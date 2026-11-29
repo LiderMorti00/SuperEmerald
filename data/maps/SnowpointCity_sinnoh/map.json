@@ -209,7 +209,9 @@
       "y": 32,
       "elevation": 3,
       "item": "ITEM_RARE_CANDY",
-      "flag": "FLAG_SN_HIDDEN_ITEM_FALLARBOR_TOWN_NUGGET"
+      "flag": "FLAG_SN_HIDDEN_ITEM_FALLARBOR_TOWN_NUGGET",
+      "quantity": 0,
+      "underfoot": false
     }
   ]
 }
