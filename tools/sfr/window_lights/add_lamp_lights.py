@@ -22,6 +22,11 @@ LAMPS = {
     'gTileset_SafariZoneJohto_Hns': [0x2AB, 0x2B3],
     'gTileset_VioletCity_Hns': [0x37E, 0x37F, 0x2EF, 0x30F, 0x2FF, 0x2DF, 0x377, 0x357, 0x31F, 0x32F],
 }
+# stone lanterns: the light sits in the body, one tile below the roof that is matched
+LANTERNS = {'gTileset_BellchimeTrail_Hns', 'gTileset_Blackthorn_Hns', 'gTileset_Ecruteak_City_Hns',
+            'gTileset_RuinsOfAlph_Outside_Hns', 'gTileset_SafariZoneJohto_Hns', 'gTileset_VioletCity_Hns'}
+LANTERNS = {'gTileset_BellchimeTrail_Hns', 'gTileset_Blackthorn_Hns', 'gTileset_Ecruteak_City_Hns',
+            'gTileset_RuinsOfAlph_Outside_Hns', 'gTileset_SafariZoneJohto_Hns', 'gTileset_VioletCity_Hns'}
 OUT = ('MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_ROUTE', 'MAP_TYPE_OCEAN_ROUTE')
 def main(dry):
     L = {l['id']: l for l in json.load(open(ROOT + 'data/layouts/layouts.json'))['layouts'] if 'id' in l}
@@ -36,20 +41,35 @@ def main(dry):
         if not heads: continue
         d = open(ROOT + l['blockdata_filepath'], 'rb').read(); W, H = l['width'], l['height']
         objs = j.get('object_events', [])
+        dy = 1 if l['secondary_tileset'] in LANTERNS else 0
+        moved = 0
+        if dy:
+            # lights added on the lantern roof by the first version of this script move down to the body
+            for o in objs:
+                if o.get('graphics_id') == 'OBJ_EVENT_GFX_LIGHT_SPRITE' and o['y'] + 1 < H:
+                    m = struct.unpack_from('<H', d, (o['y'] * W + o['x']) * 2)[0] & 0x3ff
+                    if m >= np_ and m in heads: o['y'] += 1; moved += 1
         have = {(o['x'], o['y']) for o in objs if o.get('graphics_id') == 'OBJ_EVENT_GFX_LIGHT_SPRITE'}
+        kind = 'LIGHT_TYPE_LANTERN' if l['secondary_tileset'] in LANTERNS else 'LIGHT_TYPE_BALL'
+        changed = False
+        for o in objs:   # stone lanterns glow lower than a lamp head
+            if o.get('graphics_id') == 'OBJ_EVENT_GFX_LIGHT_SPRITE' and o.get('trainer_sight_or_berry_tree_id') != kind \
+               and (struct.unpack_from('<H', d, (o['y'] * W + o['x']) * 2)[0] & 0x3ff) in heads:
+                o['trainer_sight_or_berry_tree_id'] = kind; changed = True
         new = []
         for y in range(H):
             for x in range(W):
                 m = struct.unpack_from('<H', d, (y * W + x) * 2)[0] & 0x3ff
-                if m >= np_ and m in heads and (x, y) not in have:
-                    new.append({"type": "object", "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE", "x": x, "y": y,
+                if m >= np_ and m in heads and (x, y + dy) not in have:
+                    new.append({"type": "object", "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE", "x": x, "y": y + dy,
                                 "elevation": 3, "movement_type": "MOVEMENT_TYPE_NONE", "movement_range_x": 0,
                                 "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE",
-                                "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL", "script": "0x0", "flag": "0"})
+                                "trainer_sight_or_berry_tree_id": kind, "script": "0x0", "flag": "0"})
         total = len(objs) + len(new)
         report[j['name']] = (len(have), len(new), total)
+        if moved: print(j['name'], 'moved', moved)
         if total > 64: print('TOO MANY OBJECTS', j['name'], total); continue
-        if new and not dry:
+        if (new or moved) and not dry:
             j['object_events'] = objs + new
             txt = json.dumps(j, indent=2, ensure_ascii=False) + '\n'
             open(mj, 'w').write(txt)

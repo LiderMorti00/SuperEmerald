@@ -5,12 +5,16 @@ import re, sys, os
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tslib import ROOT
-FOLDS = {  # tileset: {palette: {old: new}}  (from auto_secondary.py's log)
-    'gTileset_CeladonCity': {10: {1: 5}},
+FOLDS = {  # tileset: {palette: {old: new}}  (both auto_secondary.py runs, in order)
+    'gTileset_CeladonCity': {10: {1: 5, 2: 5}},
     'gTileset_CinnabarIsland': {8: {3: 8}},
+    'gTileset_Fallarbor': {12: {12: 13}},
     'gTileset_Lavaridge': {7: {11: 12}},
-    'gTileset_Rustboro_Sinnoh': {6: {1: 5, 2: 6}},
-    'gTileset_Slateport': {6: {2: 11}},
+    'gTileset_Mauville': {11: {2: 11, 5: 6}, 12: {12: 13}},
+    'gTileset_Rustboro_Sinnoh': {6: {1: 6, 2: 6, 5: 6}},
+    'gTileset_SaffronCity_Hns': {12: {3: 12}},
+    'gTileset_SeviiIslands67': {9: {9: 10, 5: 6}},
+    'gTileset_Slateport': {6: {2: 11}, 11: {5: 13}, 12: {12: 13}},
     'gTileset_Veilstone_Sinnoh': {11: {6: 7}},
 }
 src = open(ROOT + 'src/data/field_door_regions_table.h').read() + open(ROOT + 'src/field_door.c').read()

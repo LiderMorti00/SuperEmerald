@@ -12,6 +12,7 @@ from tslib import Pair, ROOT, readpal
 from used import PLACED
 from PIL import Image
 import pla as plamod
+KW = {}            # extra analyse() limits (big windows pass)
 MIN = 12
 MAX = 3000        # more 'window' pixels than this is snow, panels or water, not windows
 SKIP = {'gTileset_Facility', 'gTileset_Shop', 'gTileset_DepartmentStore', 'gTileset_Cave', 'gTileset_Cave_Sinnoh',
@@ -40,7 +41,7 @@ def used_idx(sec, pi):
                 if v and (v >> 12) == pi:
                     for row in p.tile(v & 0x3ff): used.update(row)
     return used
-def merge_slot(sec, pi, p, protect, dry):
+def merge_slot(sec, pi, p, protect, dry, maxd=48):
     """Frees a slot of a full palette by folding a colour into its nearest twin (at most a small
     step in RGB) on this tileset's own tiles; only tiles that are never drawn with another palette
     are touched. Returns the freed index or None."""
@@ -57,7 +58,7 @@ def merge_slot(sec, pi, p, protect, dry):
     for b in sorted(used - protect - {0}):
         for a in sorted(used - {0, b} - protect):
             dist = sum(abs(x - y) for x, y in zip(pal[a], pal[b]))
-            if dist <= 48: cands.append((dist, b, a))
+            if dist <= maxd: cands.append((dist, b, a))
     for dist, b, a in sorted(cands):
         bad = False; touch = []
         for (is_sec, n), pals in tiles_pal.items():
@@ -79,18 +80,23 @@ def merge_slot(sec, pi, p, protect, dry):
         return b, a, dist
     return None
 
-def run(sec, dry):
+def run(sec, dry, extra=None):
+    """extra: {pal: {idx}} colours to treat as window glass too (dark panes)"""
     ls = layouts_for(sec)
     l = ls[0]; p = Pair(l['primary_tileset'], sec, l.get('layout_version') == 'frlg')
     d = os.path.dirname(p.S['pals'][0])[:-len('/palettes')] if p.S['pals'] else None
     log = []
     for pi in range(p.npal, 13):
         if pi >= len(p.S['pals']): continue
+        if p.frlg and pi == 7: continue   # FRLG palette 7 = Poke Center/Mart roofs, its 'windows' are roof grids
         plaf = p.S['pals'][pi][:-4] + '.pla'
         lit = {int(x) for x in open(plaf) if x.strip() and not x.startswith('#')} if os.path.exists(plaf) else set()
         G = {c for c in range(1, 16) if glassy(p.pal[pi][c])}
+        if extra is not None:
+            if pi not in extra: continue
+            G = set(extra[pi])
         if not G - lit: continue
-        v, pairs = analyse(sec, pi, G)
+        v, pairs = analyse(sec, pi, G, **KW)
         agg = collections.defaultdict(lambda: [0, 0]); pix = collections.defaultdict(list)
         for (key, tx, ty), vv in v.items():
             if key[0] != sec: continue          # only this tileset's own tiles are repainted
@@ -110,15 +116,23 @@ def run(sec, dry):
             if y < MIN or y > MAX: continue
             if n == 0: add.add(c); log.append('%d:%d light (%d px)' % (pi, c, y))
             elif pix[c] and not free and n > 0:
-                r = merge_slot(sec, pi, p, G | lit | set(paledit) | add | folded, dry)
+                r = merge_slot(sec, pi, p, G | lit | set(paledit) | add | folded, dry) \
+                    or merge_slot(sec, pi, p, G | lit | set(paledit) | add | folded, dry, 64)
                 if r:
                     folded |= {r[0], r[1]}; free.append(r[0]); log.append('%d: folded %d into %d (dRGB %d) to free a slot' % (pi, r[0], r[1], r[2]))
             if n and pix[c] and free and c not in add:
                 f = free.pop(0); paledit[f] = p.pal[pi][c]; add.add(f); repaint[c] = (f, pix[c])
                 log.append('%d:%d -> copy in %d (%d window px, %d other)' % (pi, c, f, y, n))
             elif n:
-                log.append('%d:%d mixed %d/%d, no free slot' % (pi, c, y, n))
-        if dry or not add: continue
+                # last resort: the window pixels take an existing light of the same palette
+                L = [k for k in sorted(lit | add) if k in paledit or (p.pal[pi][k][2] >= p.pal[pi][k][0] + 40)]
+                if pix[c] and L:
+                    best = min(L, key=lambda k: sum(abs(a - b) for a, b in zip(paledit.get(k, p.pal[pi][k]), p.pal[pi][c])))
+                    repaint[c] = (best, pix[c])
+                    log.append('%d:%d -> window pixels to existing light %d (%d window px, %d other)' % (pi, c, best, y, n))
+                else:
+                    log.append('%d:%d mixed %d/%d, no free slot' % (pi, c, y, n))
+        if dry or not (add or repaint): continue
         if paledit:
             pal = readpal(p.S['pals'][pi])
             for f, rgb in paledit.items(): pal[f] = rgb
@@ -134,6 +148,12 @@ def run(sec, dry):
     print(sec.replace('gTileset_', ''), '; '.join(log) or '-')
 if __name__ == '__main__':
     dry = '--dry' in sys.argv
-    secs = [a for a in sys.argv[1:] if not a.startswith('--')] or outdoor_secondaries()
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    if args and ':' in args[0]:
+        # Tileset:pal:idx[,idx] -> dark window panes given by hand
+        for a in args:
+            t, pi, cs = a.split(':'); run('gTileset_' + t, dry, {int(pi): [int(c) for c in cs.split(',')]})
+        sys.exit(0)
+    secs = args or outdoor_secondaries()
     for s in secs:
         if s not in SKIP: run(s, dry)
