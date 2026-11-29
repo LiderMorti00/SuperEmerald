@@ -22,9 +22,9 @@ def loadtiles(path):
     im=Image.open(path); px=im.load(); w,h=im.size
     return [[[px[tx*8+x,ty*8+y]&15 for x in range(8)] for y in range(8)] for ty in range(h//8) for tx in range(w//8)]
 class Pair:
-    def __init__(s,prim,sec):
+    def __init__(s,prim,sec,frlg=None):
         s.P=info(prim); s.S=info(sec)
-        s.frlg='Frlg' in prim
+        s.frlg=('Frlg' in prim) if frlg is None else frlg
         s.np=640 if s.frlg else 512; s.npal=7 if s.frlg else 6
         s.pt=loadtiles(s.P['tiles']); s.st=loadtiles(s.S['tiles'])
         pp=[readpal(p) for p in s.P['pals']]; sp=[readpal(p) for p in s.S['pals']]
@@ -35,6 +35,7 @@ class Pair:
         s.nsec=len(s.sm)//24
     def entries(s,m):
         data,i=(s.pm,m) if m<s.np else (s.sm,m-s.np)
+        if (i+1)*24>len(data): return (0,)*12
         return struct.unpack_from('<12H',data,i*24)
     def tile(s,n):
         if n<s.np: return s.pt[n] if n<len(s.pt) else [[0]*8]*8

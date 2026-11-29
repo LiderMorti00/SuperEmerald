@@ -1,0 +1,96 @@
+# auto_secondary.py: lights the window glass of the outdoor secondary tilesets' own palettes.
+# For each glass-like colour (from auto_glass's map analysis):
+#  - shown only inside windows on every map -> marked as a light in the palette's .pla;
+#  - shown in windows and also elsewhere (walls, water...) -> copied to a free slot of the same
+#    palette, the copy is the light, and only the window pixels are repainted to it.
+# Johto tilesets are left as they are (they are the reference).
+# Usage: python3 tools/sfr/window_lights/auto_secondary.py [--dry] [Tileset ...]
+import sys, os, json, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from auto_glass import analyse, layouts_for
+from tslib import Pair, ROOT, readpal
+from used import PLACED
+from PIL import Image
+import pla as plamod
+MIN = 12
+MAX = 3000        # more 'window' pixels than this is snow, panels or water, not windows
+SKIP = {'gTileset_Facility', 'gTileset_Shop', 'gTileset_DepartmentStore', 'gTileset_Cave', 'gTileset_Cave_Sinnoh',
+        'gTileset_BattleFrontierOutsideEast', 'gTileset_BattleFrontierOutsideWest', 'gTileset_VeilstoneDepartmentStore_Sinnoh',
+        'gTileset_BerryForest', 'gTileset_ViridianForest', 'gTileset_IndigoPlateau_Hns'}
+def glassy(c):
+    r, g, b = c
+    return b >= 140 and b >= r + 25 and b >= g - 15
+def outdoor_secondaries():
+    L = {l['id']: l for l in json.load(open(ROOT + 'data/layouts/layouts.json'))['layouts'] if 'id' in l}
+    import glob
+    out = set()
+    for mj in glob.glob(ROOT + 'data/maps/*/map.json'):
+        j = json.load(open(mj))
+        if j.get('map_type') not in ('MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_ROUTE', 'MAP_TYPE_OCEAN_ROUTE'): continue
+        l = L.get(j.get('layout'))
+        if l and 'Johto' not in l['primary_tileset']: out.add(l['secondary_tileset'])
+    return sorted(out)
+def used_idx(sec, pi):
+    used = set()
+    for (prim, s, fr), ms in PLACED.items():
+        if s != sec: continue
+        p = Pair(prim, s, fr)
+        for m in ms:
+            for v in p.entries(m):
+                if v and (v >> 12) == pi:
+                    for row in p.tile(v & 0x3ff): used.update(row)
+    return used
+def run(sec, dry):
+    ls = layouts_for(sec)
+    l = ls[0]; p = Pair(l['primary_tileset'], sec, l.get('layout_version') == 'frlg')
+    d = os.path.dirname(p.S['pals'][0])[:-len('/palettes')] if p.S['pals'] else None
+    log = []
+    for pi in range(p.npal, 13):
+        if pi >= len(p.S['pals']): continue
+        plaf = p.S['pals'][pi][:-4] + '.pla'
+        lit = {int(x) for x in open(plaf) if x.strip() and not x.startswith('#')} if os.path.exists(plaf) else set()
+        G = {c for c in range(1, 16) if glassy(p.pal[pi][c])}
+        if not G - lit: continue
+        v, pairs = analyse(sec, pi, G)
+        agg = collections.defaultdict(lambda: [0, 0]); pix = collections.defaultdict(list)
+        for (key, tx, ty), vv in v.items():
+            if key[0] != sec: continue          # only this tileset's own tiles are repainted
+            c = p.st[key[1]][ty][tx] if key[1] < len(p.st) else 0
+            if c not in G: continue
+            agg[c][0] += vv[0]; agg[c][1] += vv[4]
+            if vv[0] and not vv[1]: pix[c].append((key[1], tx, ty))
+        # colours of the palette's primary-tile uses count too (their pixels are not repainted)
+        for (key, tx, ty), vv in v.items():
+            if key[0] is None:
+                c = p.pt[key[1]][ty][tx] if key[1] < len(p.pt) else 0
+                if c in G: agg[c][0] += vv[0]; agg[c][1] += vv[4]
+        free = [f for f in range(1, 16) if f not in used_idx(sec, pi) and f not in lit]
+        add = set(); paledit = {}; repaint = {}
+        for c in sorted(G - lit):
+            y, n = agg[c]
+            if y < MIN or y > MAX: continue
+            if n == 0: add.add(c); log.append('%d:%d light (%d px)' % (pi, c, y))
+            elif pix[c] and free:
+                f = free.pop(0); paledit[f] = p.pal[pi][c]; add.add(f); repaint[c] = (f, pix[c])
+                log.append('%d:%d -> copy in %d (%d window px, %d other)' % (pi, c, f, y, n))
+            else:
+                log.append('%d:%d mixed %d/%d, no free slot' % (pi, c, y, n))
+        if dry or not add: continue
+        if paledit:
+            pal = readpal(p.S['pals'][pi])
+            for f, rgb in paledit.items(): pal[f] = rgb
+            open(p.S['pals'][pi], 'w').write('JASC-PAL\r\n0100\r\n16\r\n' + ''.join('%d %d %d\r\n' % c for c in pal))
+        if repaint:
+            im = Image.open(p.S['tiles']); px = im.load(); w = im.size[0] // 8
+            for c, (f, lst) in repaint.items():
+                for n, tx, ty in lst:
+                    X, Y = (n % w) * 8 + tx, (n // w) * 8 + ty
+                    if px[X, Y] & 15 == c: px[X, Y] = (px[X, Y] & ~15) | f
+            im.save(p.S['tiles'])
+        plamod.edit(os.path.dirname(os.path.dirname(p.S['pals'][pi])), pi, add)
+    print(sec.replace('gTileset_', ''), '; '.join(log) or '-')
+if __name__ == '__main__':
+    dry = '--dry' in sys.argv
+    secs = [a for a in sys.argv[1:] if not a.startswith('--')] or outdoor_secondaries()
+    for s in secs:
+        if s not in SKIP: run(s, dry)
