@@ -11,20 +11,21 @@
   "allow_escaping": true,
   "allow_running": true,
   "show_map_name": true,
+  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
   "object_events": [],
   "warp_events": [
     {
-      "x": 7,
-      "y": 4,
+      "x": 14,
+      "y": 3,
       "elevation": 0,
       "dest_map": "MAP_SNOWPOINT_TEMPLE_B2F_SINNOH",
       "dest_warp_id": "1"
     },
     {
-      "x": 15,
-      "y": 4,
+      "x": 4,
+      "y": 3,
       "elevation": 0,
       "dest_map": "MAP_SNOWPOINT_TEMPLE_B4F_SINNOH",
       "dest_warp_id": "0"
