@@ -50,9 +50,10 @@ def save(fs, pal, name):
                 im.putpixel((x, i * 16 + y), f[y][x])
     im.save(ROOT + 'graphics/door_anims/sinnoh/' + name)
 
-px, pal = closed(0x21F)
-assert pal == 7
-save(frames(px, 1, 12, 1, 2, 10), pal, 'jubilife_flat.png')
-px, pal = closed(0x22F)
-assert pal == 11
-save(frames(px, 1, 13, 1, 2, 11), pal, 'jubilife_school.png')
+if __name__ == '__main__':
+    px, pal = closed(0x21F)
+    assert pal == 7
+    save(frames(px, 1, 12, 1, 2, 10), pal, 'jubilife_flat.png')
+    px, pal = closed(0x22F)
+    assert pal == 11
+    save(frames(px, 1, 13, 1, 2, 11), pal, 'jubilife_school.png')
