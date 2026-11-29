@@ -194,6 +194,8 @@ static const u8 sMapSectionToThemeId[MAPSEC_COUNT - KANTO_MAPSEC_COUNT - 1] =
     [MAPSEC_TRAINER_HILL - KANTO_MAPSEC_COUNT] = MAPPOPUP_THEME_MARBLE,
 };
 
+#include "data/map_popup_themes_se.h"
+
 #if OW_POPUP_GENERATION == GEN_5
 // Gen5 assets
 static const u8 sMapPopUpTilesPrimary_BW[] = INCGFX_U8("graphics/map_popup/bw/bw_primary.png", ".4bpp");
@@ -679,8 +681,14 @@ static void LoadMapNamePopUpWindowBg(void)
     if (OW_POPUP_GENERATION == GEN_5)
         secondaryPopUpWindowId = GetSecondaryPopUpWindowId();
 
+    // Super Emerald: Kanto, Sevii, Johto and Sinnoh sections take their theme from
+    // GetMapPopUpThemeSE, chosen like Hoenn's.
+    bool32 themeSE = (regionMapSectionId >= JOHTO_MAPSEC_START)
+                  || (regionMapSectionId >= KANTO_MAPSEC_START && regionMapSectionId <= KANTO_MAPSEC_END);
+    u8 themeIdSE = themeSE ? GetMapPopUpThemeSE(regionMapSectionId) : 0;
+
     if (regionMapSectionId >= JOHTO_MAPSEC_START)
-        regionMapSectionId = 0; // Super Emerald: Johto/Sinnoh use the default theme
+        regionMapSectionId = 0;
     else if (regionMapSectionId >= KANTO_MAPSEC_START)
     {
         if (regionMapSectionId > KANTO_MAPSEC_END)
@@ -711,7 +719,7 @@ static void LoadMapNamePopUpWindowBg(void)
     }
     else
     {
-        popUpThemeId = sMapSectionToThemeId[regionMapSectionId];
+        popUpThemeId = themeSE ? themeIdSE : sMapSectionToThemeId[regionMapSectionId];
         LoadBgTiles(GetWindowAttribute(popupWindowId, WINDOW_BG), sMapPopUp_OutlineTable[popUpThemeId], 0x400, 0x21D);
         CallWindowFunction(popupWindowId, DrawMapNamePopUpFrame);
         PutWindowTilemap(popupWindowId);
