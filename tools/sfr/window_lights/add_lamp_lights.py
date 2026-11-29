@@ -14,6 +14,7 @@ LAMPS = {
     'gTileset_NationalPark_Hns': [0x2DA, 0x2DB, 0x2DD, 0x2DE, 0x2DF],
     'gTileset_Celestic_Sinnoh': [0x2BA],
     'gTileset_ViridianCity_Hns': [0x374],
+    'gTileset_Lilycove': [0x240],
     # stone lanterns
     'gTileset_BellchimeTrail_Hns': [0x2D2, 0x2F5, 0x386, 0x38E, 0x391, 0x392, 0x38B],
     'gTileset_Blackthorn_Hns': [0x299, 0x298, 0x2EA],
@@ -27,6 +28,8 @@ LANTERNS = {'gTileset_BellchimeTrail_Hns', 'gTileset_Blackthorn_Hns', 'gTileset_
             'gTileset_RuinsOfAlph_Outside_Hns', 'gTileset_SafariZoneJohto_Hns', 'gTileset_VioletCity_Hns'}
 LANTERNS = {'gTileset_BellchimeTrail_Hns', 'gTileset_Blackthorn_Hns', 'gTileset_Ecruteak_City_Hns',
             'gTileset_RuinsOfAlph_Outside_Hns', 'gTileset_SafariZoneJohto_Hns', 'gTileset_VioletCity_Hns'}
+# lamps whose bulb sits low in the head tile: the light is drawn 11px lower
+LAMPS_LOW = {'gTileset_NationalPark_Hns'}
 OUT = ('MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_ROUTE', 'MAP_TYPE_OCEAN_ROUTE')
 def main(dry):
     L = {l['id']: l for l in json.load(open(ROOT + 'data/layouts/layouts.json'))['layouts'] if 'id' in l}
@@ -50,7 +53,8 @@ def main(dry):
                     m = struct.unpack_from('<H', d, (o['y'] * W + o['x']) * 2)[0] & 0x3ff
                     if m >= np_ and m in heads: o['y'] += 1; moved += 1
         have = {(o['x'], o['y']) for o in objs if o.get('graphics_id') == 'OBJ_EVENT_GFX_LIGHT_SPRITE'}
-        kind = 'LIGHT_TYPE_LANTERN' if l['secondary_tileset'] in LANTERNS else 'LIGHT_TYPE_BALL'
+        kind = 'LIGHT_TYPE_LANTERN' if l['secondary_tileset'] in LANTERNS else \
+               'LIGHT_TYPE_LAMP_LOW' if l['secondary_tileset'] in LAMPS_LOW else 'LIGHT_TYPE_BALL'
         changed = False
         for o in objs:   # stone lanterns glow lower than a lamp head
             if o.get('graphics_id') == 'OBJ_EVENT_GFX_LIGHT_SPRITE' and o.get('trainer_sight_or_berry_tree_id') != kind \

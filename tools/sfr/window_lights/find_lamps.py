@@ -30,7 +30,8 @@ def full(p, m): return layer_img(p, m, (0, 1, 2))[0]
 KNOWN = [('RustboroCity', 19, 15), ('JubilifeCity_sinnoh', 47, 11), ('SaffronCity_Frlg', 26, 11),
          ('SaffronCity_Frlg', 8, 19), ('SaffronCity_Frlg', 57, 21), ('GoldenrodCity_hns', 52, 14),
          ('OlivineCity_hns', 24, 44), ('OlivineCity_hns', 18, 11), ('OlivineCity_hns', 20, 11),
-         ('EcruteakCity_hns', 16, 21), ('EcruteakCity_hns', 15, 24), ('VioletCity_hns', 12, 42)]
+         ('EcruteakCity_hns', 16, 21), ('EcruteakCity_hns', 15, 24), ('VioletCity_hns', 12, 42),
+         ('LilycoveCity', 61, 33), ('NationalPark_Normal_hns', 3, 12), ('NationalPark_Normal_hns', 11, 20)]
 def mt_at(l, x, y):
     d = open(ROOT + l['blockdata_filepath'], 'rb').read(); return struct.unpack_from('<H', d, (y * l['width'] + x) * 2)[0] & 0x3ff
 templates = []

@@ -2969,7 +2969,7 @@ void UpdateLightSprite(struct Sprite *sprite)
     if (sprite->invisible)
         return;
 
-    if ((sprite->sLightType == LIGHT_TYPE_BALL || sprite->sLightType == LIGHT_TYPE_LANTERN)
+    if ((sprite->sLightType == LIGHT_TYPE_BALL || sprite->sLightType == LIGHT_TYPE_LANTERN || sprite->sLightType == LIGHT_TYPE_LAMP_LOW)
      && !gPaletteFade.active
      && (gPlayerAvatar.tileTransitionState || (gTimeUpdateCounter & 1))
      && GetSpritePaletteTagByPaletteNum(sprite->oam.paletteNum) == OBJ_EVENT_PAL_TAG_LIGHT_2)
@@ -3006,7 +3006,7 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
     }
 
     sprite = &gSprites[spriteId];
-    if ((lightType == LIGHT_TYPE_BALL || lightType == LIGHT_TYPE_LANTERN) && (i = IndexOfSpritePaletteTag(template->paletteTag + 1)) < 16)
+    if ((lightType == LIGHT_TYPE_BALL || lightType == LIGHT_TYPE_LANTERN || lightType == LIGHT_TYPE_LAMP_LOW) && (i = IndexOfSpritePaletteTag(template->paletteTag + 1)) < 16)
         sprite->oam.paletteNum = i;
     else
         UpdateSpritePaletteByTemplate(template, sprite);
@@ -3022,6 +3022,7 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
     default:
     case LIGHT_TYPE_BALL:
     case LIGHT_TYPE_LANTERN:
+    case LIGHT_TYPE_LAMP_LOW:
         sprite->centerToCornerVecX = -(32 >> 1);
         sprite->centerToCornerVecY = -(32 >> 1);
         sprite->oam.priority = 1;
@@ -3030,6 +3031,8 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
         sprite->y += 22 + sprite->centerToCornerVecY;
         if (lightType == LIGHT_TYPE_LANTERN)
             sprite->y += 6;
+        else if (lightType == LIGHT_TYPE_LAMP_LOW)
+            sprite->y += 11;
         break;
     case LIGHT_TYPE_PKMN_CENTER_SIGN:
     case LIGHT_TYPE_POKE_MART_SIGN:

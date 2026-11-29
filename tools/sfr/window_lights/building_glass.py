@@ -5,6 +5,7 @@
 # same tiles elsewhere (roofs, water, other buildings) do not change. A palette switch (pal -> SW)
 # lets a primary palette without lights use another one whose colours match.
 #   building_glass.py MAP x0 y0 x1 y1 PAL GLASS(a,b,..) TO|a:b,.. [SW] [--dry]
+# METS=2e1,2e3 (hex) takes these metatiles instead of the rectangle.
 import sys, os, json, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tslib import Pair, ROOT, loadtiles
@@ -21,6 +22,7 @@ def main(a):
         same = [i for i in range(16) if p.pal[pal][i] == p.pal[sw][i]]
     d = open(ROOT + l['blockdata_filepath'], 'rb').read(); W = l['width']
     mets = sorted({struct.unpack_from('<H', d, (y * W + x) * 2)[0] & 0x3ff for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)})
+    if os.environ.get('METS'): mets = sorted(int(x, 16) for x in os.environ['METS'].split(','))  # explicit metatiles
     sec = [m for m in mets if m >= p.np]; prim = [m for m in mets if m < p.np]
     meta = bytearray(open(p.S['meta'], 'rb').read())
     im = Image.open(p.S['tiles']); w = im.size[0] // 8
@@ -36,7 +38,7 @@ def main(a):
     for mm in range(p.np, p.np + p.nsec):
         for vv in p.entries(mm):
             if vv and (vv & 0x3ff) >= p.np: ref.add((vv & 0x3ff) - p.np)
-    slots = list(range(ntiles, 512)) + [t for t in range(1, ntiles) if t not in ref and t not in anim]
+    slots = list(range(ntiles, 1024 - p.np)) + [t for t in range(1, ntiles) if t not in ref and t not in anim]
     changed = 0; skipped = []
     for m in sec:
         i = m - p.np

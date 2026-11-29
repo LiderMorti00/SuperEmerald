@@ -898,11 +898,13 @@ void BlendPalettes(u32 selectedPalettes, u8 coeff, u32 color)
 
 // Blends a weighted average of two blend parameters
 // Parameters can be either blended (as in BlendPalettes) or tinted (as in TintPaletteRGB_Copy)
+#define LIGHT_COEFF 24 // of 32: how far a lit colour goes towards the light colour at night
+
 void TimeMixPalettes(u32 palettes, u16 *src, u16 *dst, struct BlendSettings *blend0, struct BlendSettings *blend1, u16 weight0)
 {
     s32 r0, g0, b0, r1, g1, b1, defR, defG, defB, altR, altG, altB;
     u32 color0, coeff0, color1, coeff1;
-    bool8 tint0, tint1;
+    bool8 tint0, tint1, lit0, lit1;
     u32 defaultColor = DEFAULT_LIGHT_COLOR;
 
     if (!palettes)
@@ -914,6 +916,9 @@ void TimeMixPalettes(u32 palettes, u16 *src, u16 *dst, struct BlendSettings *ble
     color1 = blend1->blendColor;
     tint1 = blend1->isTint;
     coeff1 = tint1 ? 16 : blend1->coeff * 2;
+    // only the night tint (the strongest one) turns the lights on
+    lit0 = tint0 && blend0->coeff >= 10;
+    lit1 = tint1 && blend1->coeff >= 10;
 
     if (tint0)
     {
@@ -967,31 +972,8 @@ void TimeMixPalettes(u32 palettes, u16 *src, u16 *dst, struct BlendSettings *ble
                 s32 b = (srcColor << 17) >> 27;
                 s32 r2, g2, b2;
 
-                if (OW_DNS_WINDOW_LIGHTS && (srcColor >> 15))
                 {
-                    if (altBlendColor)
-                    {
-                        // Use alternate blend color
-                        r2 = r + (((altR - r) * (s32)coeff1) >> 5);
-                        g2 = g + (((altG - g) * (s32)coeff1) >> 5);
-                        b2 = b + (((altB - b) * (s32)coeff1) >> 5);
-                        r  = r + (((altR - r) * (s32)coeff0) >> 5);
-                        g  = g + (((altG - g) * (s32)coeff0) >> 5);
-                        b  = b + (((altB - b) * (s32)coeff0) >> 5);
-                    }
-                    else
-                    {
-                        // Use default blend color
-                        r2 = r + (((defR - r) * (s32)coeff1) >> 5);
-                        g2 = g + (((defG - g) * (s32)coeff1) >> 5);
-                        b2 = b + (((defB - b) * (s32)coeff1) >> 5);
-                        r  = r + (((defR - r) * (s32)coeff0) >> 5);
-                        g  = g + (((defG - g) * (s32)coeff0) >> 5);
-                        b  = b + (((defB - b) * (s32)coeff0) >> 5);
-                    }
-                }
-                else
-                {
+                    s32 lr = r, lg = g, lb = b;
                     // Use provided blend colors
                     if (!tint1)
                     {
@@ -1032,6 +1014,24 @@ void TimeMixPalettes(u32 palettes, u16 *src, u16 *dst, struct BlendSettings *ble
                             g = 31;
                         if (b > 31)
                             b = 31;
+                    }
+                    // Super Emerald: a light (high bit) shines only in the night blend, towards
+                    // the light colour, so morning and evening tint it like any other colour.
+                    if (OW_DNS_WINDOW_LIGHTS && (srcColor >> 15))
+                    {
+                        s32 lR = altBlendColor ? altR : defR, lG = altBlendColor ? altG : defG, lB = altBlendColor ? altB : defB;
+                        if (lit1)
+                        {
+                            r2 = lr + (((lR - lr) * LIGHT_COEFF) >> 5);
+                            g2 = lg + (((lG - lg) * LIGHT_COEFF) >> 5);
+                            b2 = lb + (((lB - lb) * LIGHT_COEFF) >> 5);
+                        }
+                        if (lit0)
+                        {
+                            r = lr + (((lR - lr) * LIGHT_COEFF) >> 5);
+                            g = lg + (((lG - lg) * LIGHT_COEFF) >> 5);
+                            b = lb + (((lB - lb) * LIGHT_COEFF) >> 5);
+                        }
                     }
                 }
                 r  = r2 + (((r - r2) * (s32)weight0) >> 8);

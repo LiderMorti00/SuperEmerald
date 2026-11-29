@@ -1,5 +1,5 @@
 # night.py MAPNAME [out_prefix] : renders a map layout as it looks by day and by night
-# (night = TimeMixPalettes with TINT_NIGHT; colours flagged in the .pla sidecars blend halfway
+# (night = TimeMixPalettes with TINT_NIGHT; colours flagged in the .pla sidecars blend three quarters
 # to the window-light colour), so every exterior can be reviewed without the emulator.
 import sys, os, json, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -12,7 +12,7 @@ def night_color(c, lit):
     r, g, b = q5(c)
     if lit:
         L = q5(LIGHT)
-        r, g, b = r + (((L[0] - r) * 16) >> 5), g + (((L[1] - g) * 16) >> 5), b + (((L[2] - b) * 16) >> 5)
+        r, g, b = r + (((L[0] - r) * 24) >> 5), g + (((L[1] - g) * 24) >> 5), b + (((L[2] - b) * 24) >> 5)
     else:
         r = min(31, (r * 116) >> 8); g = min(31, (g * 116) >> 8); b = min(31, (b * 157) >> 8)
     return (r << 3, g << 3, b << 3)
