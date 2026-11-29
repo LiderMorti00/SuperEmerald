@@ -824,7 +824,6 @@
     "SixIsland_AlteringCave_Frlg"
   ],
   "gMapGroup_SpecialArea_Frlg": [
-    "NavelRock_Exterior_Frlg",
     "TrainerTower_1F_Frlg",
     "TrainerTower_2F_Frlg",
     "TrainerTower_3F_Frlg",
@@ -878,10 +877,11 @@
     "NavelRock_BasePath_B9F_Frlg",
     "NavelRock_BasePath_B10F_Frlg",
     "NavelRock_BasePath_B11F_Frlg",
+    "OneIsland_KindleRoad_EmberSpa_Frlg",
+    "NavelRock_Exterior_Frlg",
     "NavelRock_B1F_Frlg",
     "NavelRock_Fork_Frlg",
     "BirthIsland_Exterior_Frlg",
-    "OneIsland_KindleRoad_EmberSpa_Frlg",
     "BirthIsland_Harbor_Frlg",
     "NavelRock_Harbor_Frlg"
   ],
