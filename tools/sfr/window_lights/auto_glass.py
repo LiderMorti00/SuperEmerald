@@ -11,6 +11,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tslib import Pair, ROOT
 from PIL import Image
 
+WINMETA = {}   # (secondary, metatile) -> window glass tile pixels seen in it
+
 def framey(rgb):
     r, g, b = rgb; lum = (r * 3 + g * 6 + b) / 10
     return lum < 120 or (max(r, g, b) - min(r, g, b) < 45 and lum < 220)
@@ -29,6 +31,7 @@ def analyse(owner, pal, glass, maxpix=110, maxw=40, maxh=28, frame=0.6, only=Non
         p = pairs[k]
         d = open(ROOT + l['blockdata_filepath'], 'rb').read(); W, H = l['width'], l['height']
         P = np.full((H * 16, W * 16), -1, np.int16); I = np.zeros_like(P); T = np.full_like(P, -1, dtype=np.int32)
+        M = np.zeros((H * 16, W * 16), np.int32)
         TX = np.zeros_like(P, dtype=np.int8); TY = np.zeros_like(TX)
         cache = {}
         for y in range(H):
@@ -53,7 +56,7 @@ def analyse(owner, pal, glass, maxpix=110, maxw=40, maxh=28, frame=0.6, only=Non
                     cache[m] = (cp, ci, ct, cx, cy)
                 cp, ci, ct, cx, cy = cache[m]
                 sl = (slice(y * 16, y * 16 + 16), slice(x * 16, x * 16 + 16))
-                P[sl] = cp; I[sl] = ci; T[sl] = ct; TX[sl] = cx; TY[sl] = cy
+                P[sl] = cp; I[sl] = ci; T[sl] = ct; TX[sl] = cx; TY[sl] = cy; M[sl] = m
         G = (P == pal) & np.isin(I, list(glass))
         lab, n = ndimage.label(G)
         win = np.zeros(n + 1, bool); big = np.zeros(n + 1, bool)
@@ -77,6 +80,7 @@ def analyse(owner, pal, glass, maxpix=110, maxw=40, maxh=28, frame=0.6, only=Non
         for a, b in zip(ys, xs):
             t = int(T[a, b]); key = (None, t) if t < 100000 else (sec, t - 100000)
             ok = P[a, b] == pal and win[lab[a, b]]
+            if ok: WINMETA.setdefault((k[1], int(M[a, b])), set()).add((key, int(TX[a, b]), int(TY[a, b])))
             vv = votes[(key, int(TX[a, b]), int(TY[a, b]))]
             vv[0 if ok else 1] += 1
             if len(vv) == 2: vv += [0, 0, 0]
