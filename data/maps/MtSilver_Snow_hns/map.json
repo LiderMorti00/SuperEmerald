@@ -11,12 +11,10 @@
   "allow_escaping": true,
   "allow_running": false,
   "show_map_name": false,
-  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL_HNS",
       "x": 10,
       "y": 40,
@@ -30,7 +28,6 @@
       "flag": "FLAG_ITEM_MTSILVER_RARECANDY"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL_HNS",
       "x": 31,
       "y": 41,
@@ -44,7 +41,6 @@
       "flag": "FLAG_ITEM_MTSILVER_NERVERMELTICE"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ANNIHILAPE",
       "x": 6,
       "y": 40,
@@ -58,7 +54,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MISMAGIUS",
       "x": 42,
       "y": 17,
@@ -72,7 +67,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MISMAGIUS",
       "x": 42,
       "y": 38,
@@ -86,7 +80,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MACHOKE",
       "x": 3,
       "y": 45,
@@ -100,7 +93,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_PILOSWINE",
       "x": 35,
       "y": 35,
@@ -114,7 +106,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_PILOSWINE",
       "x": 35,
       "y": 31,
@@ -128,7 +119,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MAMOSWINE",
       "x": 36,
       "y": 33,
@@ -142,7 +132,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WEAVILE",
       "x": 9,
       "y": 52,
@@ -156,7 +145,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_RAPIDASH",
       "x": 37,
       "y": 12,
@@ -170,7 +158,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_HOUNDOOM",
       "x": 30,
       "y": 13,
@@ -184,7 +171,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WEAVILE",
       "x": 44,
       "y": 10,
@@ -198,7 +184,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_URSARING",
       "x": 36,
       "y": 25,
@@ -285,5 +270,6 @@
       "quantity": 0,
       "underfoot": false
     }
-  ]
+  ],
+  "floor_number": 0
 }

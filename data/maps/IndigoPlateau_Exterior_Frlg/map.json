@@ -22,6 +22,7 @@
   ],
   "object_events": [
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_GOLD_NORMAL_HNS",
       "x": 18,
       "y": 13,

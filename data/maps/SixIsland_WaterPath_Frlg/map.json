@@ -3,7 +3,6 @@
   "name": "SixIsland_WaterPath_Frlg",
   "layout": "LAYOUT_SIX_ISLAND_WATER_PATH",
   "music": "MUS_RG_SEVII_ROUTE",
-  "region": "REGION_KANTO",
   "region_map_section": "MAPSEC_WATER_PATH",
   "requires_flash": false,
   "weather": "WEATHER_SUNNY",
@@ -160,6 +159,7 @@
     },
     {
       "local_id": "LOCALID_SE_LEG_CELESTEELA",
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(CELESTEELA)",
       "x": 18,
       "y": 23,
@@ -174,6 +174,7 @@
     },
     {
       "local_id": "LOCALID_SE_LEG_XURKITREE",
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(XURKITREE)",
       "x": 6,
       "y": 90,
@@ -251,5 +252,6 @@
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "SixIsland_WaterPath_EventScript_RouteSign"
     }
-  ]
+  ],
+  "region": "REGION_KANTO"
 }
