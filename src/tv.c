@@ -79,6 +79,8 @@ static EWRAM_DATA u16 sFindThatGamerCoinsSpent = 0;
 static EWRAM_DATA u8 sFindThatGamerWhichGame = SLOT_MACHINE;
 static EWRAM_DATA ALIGNED(4) u8 sRecordMixingPartnersWithoutShowsToShare = 0;
 static EWRAM_DATA ALIGNED(4) u8 sTVShowState = 0;
+static EWRAM_DATA u8 sTVShowPageCount = 0;
+extern const u8 gText_MomOrDadMightLikeThisProgram[]; // Super Emerald: guard against shows that never finish
 
 static void ClearPokeNews(void);
 static u8 GetTVGroupByShowId(u8);
@@ -3964,7 +3966,11 @@ void SanitizeTVShowLocationsForRuby(TVShow *shows)
 // gSpecialVar_0x8004 here is set from GetRandomActiveShowIdx in EventScript_TryDoTVShow
 void DoTVShow(void)
 {
-    if (gSaveBlock1Ptr->tvShows[gSpecialVar_0x8004].common.active)
+    // Super Emerald: the script keeps calling DoTVShow until VAR_RESULT is TRUE. A show that is
+    // inactive, of an unknown kind or stuck in a state that prints nothing used to leave the
+    // player pressing A on an empty screen forever, which looked like a freeze.
+    gSpecialVar_Result = FALSE;
+    if (gSpecialVar_0x8004 < TV_SHOWS_COUNT && gSaveBlock1Ptr->tvShows[gSpecialVar_0x8004].common.active)
     {
         switch (gSaveBlock1Ptr->tvShows[gSpecialVar_0x8004].common.kind)
         {
@@ -4065,6 +4071,19 @@ void DoTVShow(void)
             DoTVShowLilycoveContestLady();
             break;
         }
+    }
+
+    if (IsFieldMessageBoxHidden() || ++sTVShowPageCount > 40)
+    {
+        // Nothing was printed (or the show never ends): take it off the air and close the TV.
+        if (gSpecialVar_0x8004 < TV_SHOWS_COUNT)
+            gSaveBlock1Ptr->tvShows[gSpecialVar_0x8004].common.active = FALSE;
+        if (IsFieldMessageBoxHidden())
+        {
+            GetMomOrDadStringForTVMessage();
+            ShowFieldMessage(gText_MomOrDadMightLikeThisProgram);
+        }
+        gSpecialVar_Result = TRUE;
     }
 }
 
@@ -6550,4 +6569,5 @@ static void TVShowDone(void)
 void ResetTVShowState(void)
 {
     sTVShowState = 0;
+    sTVShowPageCount = 0;
 }

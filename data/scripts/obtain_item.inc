@@ -239,7 +239,8 @@ EventScript_NoRoomForHiddenItem::
 	end
 
 EventScript_RestorePrevTextColor::
-	copyvar VAR_TEXT_COLOR, VAR_PREV_TEXT_COLOR
+	@ Super Emerald: FRLG text colours are not kept (VAR_TEXT_COLOR is 0), so there is nothing
+	@ to restore; copying into var 0 stopped Kanto leaders' TM gifts with a debug crash screen.
 	return
 
 Std_PutItemAway::

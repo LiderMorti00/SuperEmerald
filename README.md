@@ -1,6 +1,18 @@
 # Pokémon Super Emerald
 
-A ROM hack built on [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) 1.17.2. It plays the story of Pokémon Emerald in Hoenn with Omega Ruby / Alpha Sapphire data, then opens Kanto, in its HeartGold / SoulSilver era, and the Sevii Islands as postgame.
+A ROM hack built on [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) 1.17.2. It plays the story of Pokémon Emerald in Hoenn with Omega Ruby / Alpha Sapphire data. After the Hoenn League it opens Johto, then Kanto and the Sevii Islands, and finally Sinnoh.
+
+## Region order
+
+| Step | How to get there | Requirement |
+| --- | --- | --- |
+| 1. Hoenn | Main story | — |
+| 2. Johto (Olivine City) | S.S. Tidal from Slateport Harbor | **Johto Ticket**, from Norman at the Petalburg Gym after you become Hoenn Champion |
+| 3. Kanto | S.S. Aqua from Slateport or Olivine to Vermilion, the Magnet Train from Goldenrod to Saffron, or Route 22 from the Pokémon League gate | Beat the **Johto League** (the Magnet Train also needs the **Pass**, from Prof. Elm in New Bark Town) |
+| 4. Sevii Islands | Seagallop ferry from Vermilion | **Rainbow Pass**, from Bill at his Sea Cottage on Cerulean Cape |
+| 5. Sinnoh (Canalave City) | Ship from Slateport, Olivine or Vermilion | **Canalave Ticket**, from Prof. Birch in Littleroot after the Johto League |
+
+Once a port is unlocked, every ship sails to every other unlocked port.
 
 ## The game
 
@@ -11,19 +23,28 @@ A ROM hack built on [pokeemerald-expansion](https://github.com/rh-hideout/pokeem
 - Steven gives the Mega Ring outside the Petalburg Gym after you beat Norman.
 
 **Hoenn postgame**
+- Norman gives the Johto Ticket. Prof. Birch gives a Johto starter (level 45, holding an Everstone).
 - Gym Leader rematches up to level 75, Wally rematches, and an Elite Four and Steven rematch with ORAS teams.
-- Prof. Birch gives a Johto starter (level 45, holding an Everstone) and the Kanto Ticket.
 - Event tickets from your rival, Mr. Briney, Prof. Cozmo and Wally; every legendary is at level 75.
 
+**Johto (Heart & Soul maps)**
+- You arrive in Olivine, the city where your family used to live.
+- Eight Johto Gyms, the rival Oro and the Johto League at Indigo Plateau.
+- Lugia (Silver Wing, from Jasmine) and Ho-Oh (Rainbow Wing, from Morty) once you have all eight badges.
+- After the Johto League, Team Rocket returns. Their trail runs through Johto, Kanto and the Sevii Islands.
+
 **Kanto (HeartGold / SoulSilver era)**
-- The ferry from Slateport or Lilycove goes to Vermilion City. Prof. Oak meets you at the dock with a Kanto starter and the Rainbow Pass.
-- There is no Team Rocket. Kanto is already in its post-story state.
-- Leaders in the HGSS order: Blue leads Viridian and Janine leads Fuchsia. The Elite Four are Koga, Bruno, Karen and Lance, and Red is the silent Champion.
-- HGSS wild Pokémon by time of day, and HGSS trainers in the Fire Red trainer spots, all on a postgame level curve.
-- After Red: a Sinnoh starter and the Shiny Charm from Oak, leader rematches and an Elite Four rematch.
+- Prof. Oak waits for you at the Vermilion City dock with a Kanto starter, whichever way you arrive.
+- Leaders in the HGSS order: Blue leads Viridian and Janine leads Fuchsia.
+- HGSS wild Pokémon by time of day, and HGSS trainers in the FireRed trainer spots, all on a postgame level curve.
+- With the eight Kanto badges, the League rematch is stronger and Mt. Silver opens, with Red at the summit. Gym Leader rematches come after Red.
 
 **Sevii Islands**
-- Open as soon as you arrive in Kanto. The Bill and Celio story is already over, so the islands are for exploring: Trainer Tower, Lost Cave, the Rocket Warehouse and the legendaries.
+- Bill's Rainbow Pass opens all seven islands. The Bill and Celio story is already over, so the islands are for exploring: Trainer Tower, Lost Cave, the Rocket Warehouse and the legendaries.
+
+**Sinnoh (postgame)**
+- Dawn welcomes you at Canalave. Prof. Rowan gives a Sinnoh starter in Sandgem Town, and Lucas is your rival.
+- Eight Sinnoh Gyms and the Sinnoh League. After the League, the Hall of Origin, Rock Peak Ruins and Iceberg Ruins open.
 
 ## Building
 

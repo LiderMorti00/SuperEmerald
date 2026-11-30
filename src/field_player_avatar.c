@@ -1070,6 +1070,13 @@ static void CheckAcroBikeCollision(s16 x, s16 y, u8 metatileBehavior, enum Colli
 {
     u8 i;
 
+    // Super Emerald (from the Sinnoh project): Sinnoh's cycling bridges are rail tiles on the
+    // multi-level elevation, drawn over paths the player walks under (Routes 212, 227 and 228).
+    // Underneath a bridge the rails don't count; on top (or on Hoenn's rails) they still do.
+    if (MapGridGetElevationAt(x, y) == ELEVATION_MULTI_LEVEL
+     && gObjectEvents[gPlayerAvatar.objectEventId].currentElevation < 4)
+        return;
+
     for (i = 0; i < NUM_ACRO_BIKE_COLLISIONS; i++)
     {
         if (sAcroBikeTrickMetatiles[i](metatileBehavior))

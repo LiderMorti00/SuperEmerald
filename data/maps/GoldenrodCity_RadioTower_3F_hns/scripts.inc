@@ -1,5 +1,11 @@
 GoldenrodCity_RadioTower_3F_hns_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, GoldenrodCity_RadioTower_3F_OnLoad
 	.byte 0
+
+@ Super Emerald: the CARD KEY gate stays open after leaving the floor
+GoldenrodCity_RadioTower_3F_OnLoad::
+	call_if_set FLAG_HIDE_RADIOTOWER_GATE, GoldenrodCity_RadioTower_3F_HideGate
+	end
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFPleaseSave::
 	.string "ARCHER of TEAM ROCKET went up to\n"

@@ -1,5 +1,16 @@
 GoldenrodCity_UndergroundTunnel_hns_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, GoldenrodCity_UndergroundTunnel_OnLoad
 	.byte 0
+
+@ Super Emerald: keep the warehouse door open once the BASEMENT KEY has opened it
+@ (it closed again on re-entering, so "The door is open." showed in front of a wall).
+GoldenrodCity_UndergroundTunnel_OnLoad::
+	call_if_set FLAG_UNLOCKED_GOLDENROD_UNDERGROUND_DOOR, GoldenrodCity_UndergroundTunnel_EventScript_DrawOpenDoor
+	end
+
+GoldenrodCity_UndergroundTunnel_EventScript_DrawOpenDoor::
+	setmetatile 12, 10, 0x2DD, FALSE
+	return
 
 
 GoldenrodUnderground_EventScript_Issac::
@@ -115,6 +126,9 @@ GoldenrodCity_UndergroundTunnel_EventScript_Door::
 	goto_if_set FLAG_UNLOCKED_GOLDENROD_UNDERGROUND_DOOR, GoldenrodCity_UndergroundTunnel_EventScript_DoorAlreadyOpened
 	checkitem ITEM_BASEMENT_KEY
 	goto_if_eq VAR_RESULT, TRUE, GoldenrodCity_UndergroundTunnel_EventScript_OpenDoor
+	@ Super Emerald: ARIANA's men use this door, so it's open for the ROCKET quest even without
+	@ the BASEMENT KEY (WATTSON's key is optional in HOENN, and the basement way needs a CARD KEY)
+	goto_if_ge VAR_SE_ROCKET_QUEST, 2, GoldenrodCity_UndergroundTunnel_EventScript_RocketsLeftItOpen
 	msgbox GoldenrodUnderground_Text_DoorsLocked, MSGBOX_DEFAULT
 	closemessage
 	release
@@ -133,6 +147,21 @@ GoldenrodCity_UndergroundTunnel_EventScript_OpenDoor::
 	waitse
 	release
 	end
+
+GoldenrodCity_UndergroundTunnel_EventScript_RocketsLeftItOpen::
+	msgbox GoldenrodUnderground_Text_RocketsLeftItOpen, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_UNLOCKED_GOLDENROD_UNDERGROUND_DOOR
+	setmetatile 12, 10, 0x2DD, FALSE
+	playse SE_BANG
+	special DrawWholeMapView
+	waitse
+	release
+	end
+
+GoldenrodUnderground_Text_RocketsLeftItOpen::
+	.string "The lock is broken. Someone forced\n"
+	.string "this door open…$"
 
 GoldenrodUnderground_Text_KeyOpenedDoor::
     .string "The BASEMENT KEY opened the door.$"

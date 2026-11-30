@@ -234,7 +234,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "ITEM_TM_STEEL_WING",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_SN_ITEM_TRICK_HOUSE_PUZZLE_2_WAVE_MAIL"
+      "flag": "FLAG_SE_DUPLICATE_ITEM_REMOVED"
     },
     {
       "type": "object",
@@ -262,7 +262,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "ITEM_TM_GIGA_DRAIN",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_SN_ITEM_TRICK_HOUSE_PUZZLE_3_WOOD_MAIL"
+      "flag": "FLAG_SE_DUPLICATE_ITEM_REMOVED"
     },
     {
       "type": "object",

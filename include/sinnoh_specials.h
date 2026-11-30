@@ -29,4 +29,5 @@ void SinnohSpaTreatment(void);
 void SinnohUnownFormsCount(void);
 void SinnohCountAllMons(void);
 
+void SE_SetTransferredSpeciesFromBox(void);
 #endif // GUARD_SINNOH_SPECIALS_H

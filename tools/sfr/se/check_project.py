@@ -14,6 +14,9 @@ Run from the repo root:  python3 tools/sfr/se/check_project.py
  - silent Center/Mart music and lamppost halos on their entrances
  - direct trainer battles without a corresponding party
  - PWT: enough different rivals for every cup, generated roster up to date
+ - alternate layouts (setmaplayoutindex) drifting away from the map's own layout
+ - Super Emerald Pokemon (legendaries...) that the player cannot stand next to
+ - script writes to vars that are 0 in this project (FRLG-only vars such as VAR_TEXT_COLOR)
 """
 import json, re, glob, os, sys
 from collections import defaultdict
@@ -245,6 +248,97 @@ if r.returncode != 0:
 elif after != before:
     open(gen, 'w').write(before)
     err('pwt', '%s is out of date: run tools/sfr/se/pwt_gen_data.py' % gen)
+
+# Alternate layouts swapped in by setmaplayoutindex keep the map's own tiles outside the part that
+# changes. When the main layout is edited and the alternate isn't, the old tiles come back
+# (Route 111 without the Mirage Tower showed vanilla sand edges and a blue block over the Desert
+# Ruins). The number of differing tiles is pinned; re-sync the alternate and update it here.
+ALT_LAYOUT_DIFFS = {
+    ('LAYOUT_ROUTE111', 'LAYOUT_ROUTE111_NO_MIRAGE_TOWER'): 18,
+    ('LAYOUT_ROUTE130', 'LAYOUT_ROUTE130_MIRAGE_ISLAND'): 955,
+    ('LAYOUT_ROUTE131', 'LAYOUT_ROUTE131_SKY_PILLAR'): 332,
+    ('LAYOUT_SOOTOPOLIS_CITY', 'LAYOUT_SOOTOPOLIS_CITY_LEGENDS_BATTLE'): 645,
+    ('LAYOUT_SEAFOAM_ISLANDS_B3F', 'LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED'): 92,
+    ('LAYOUT_SEAFOAM_ISLANDS_B4F', 'LAYOUT_SEAFOAM_ISLANDS_B4F_CURRENT_STOPPED'): 176,
+    ('LAYOUT_SKY_PILLAR_1F', 'LAYOUT_SKY_PILLAR_1F_CLEAN'): 21,
+    ('LAYOUT_SKY_PILLAR_2F', 'LAYOUT_SKY_PILLAR_2F_CLEAN'): 51,
+    ('LAYOUT_SKY_PILLAR_3F', 'LAYOUT_SKY_PILLAR_3F_CLEAN'): 16,
+    ('LAYOUT_SKY_PILLAR_4F', 'LAYOUT_SKY_PILLAR_4F_CLEAN'): 42,
+    ('LAYOUT_SKY_PILLAR_5F', 'LAYOUT_SKY_PILLAR_5F_CLEAN'): 15,
+    ('LAYOUT_SKY_PILLAR_TOP', 'LAYOUT_SKY_PILLAR_TOP_CLEAN'): 155,
+    ('LAYOUT_SHOAL_CAVE_LOW_TIDE_INNER_ROOM', 'LAYOUT_SHOAL_CAVE_HIGH_TIDE_INNER_ROOM'): 772,
+    ('LAYOUT_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM', 'LAYOUT_SHOAL_CAVE_HIGH_TIDE_ENTRANCE_ROOM'): 565,
+    ('LAYOUT_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB', 'LAYOUT_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB_WITH_TABLE'): 8,
+    ('LAYOUT_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F', 'LAYOUT_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F_STAIRS_UNBLOCKED'): 15,
+    ('LAYOUT_SEVEN_ISLAND_HOUSE_ROOM1', 'LAYOUT_SEVEN_ISLAND_HOUSE_ROOM1_DOOR_OPEN'): 17,
+    ('LAYOUT_THREE_ISLAND_DUNSPARCE_TUNNEL', 'LAYOUT_THREE_ISLAND_DUNSPARCE_TUNNEL_DUG_OUT'): 152,
+    ('LAYOUT_LAKE_OF_RAGE_HNS', 'LAYOUT_LAKE_OF_RAGE_LOW_TIDE_HNS'): 1178,
+}
+layouts_by_id = {l['id']: l for l in lay if 'id' in l}
+for d in glob.glob('data/maps/*/scripts.inc'):
+    j = json.load(open(os.path.join(os.path.dirname(d), 'map.json')))
+    for alt in set(re.findall(r'^\s*setmaplayoutindex\s+(LAYOUT_\w+)', open(d).read(), re.M)):
+        base = j['layout']
+        if alt == base: continue
+        b, a = layouts_by_id.get(base), layouts_by_id.get(alt)
+        if not b or not a: continue
+        if (b['width'], b['height']) != (a['width'], a['height']):
+            err('layout', '%s and %s have different sizes' % (base, alt)); continue
+        bb = open(b['blockdata_filepath'], 'rb').read(); ab = open(a['blockdata_filepath'], 'rb').read()
+        n = sum(1 for i in range(0, len(bb), 2) if bb[i:i + 2] != ab[i:i + 2])
+        want = ALT_LAYOUT_DIFFS.get((base, alt))
+        if want is None:
+            err('layout', '%s -> %s: %d tiles differ, add the pair to ALT_LAYOUT_DIFFS' % (base, alt, n))
+        elif n != want:
+            err('layout', '%s and %s differ in %d tiles (expected %d): edit both layouts together' % (base, alt, n, want))
+
+# Pokemon placed by Super Emerald (legendaries, gifts) must have a free tile next to them.
+for j in maps.values():
+    l = layouts_by_id.get(j.get('layout'))
+    if not l or not os.path.exists(l.get('blockdata_filepath', '')): continue
+    bd = open(l['blockdata_filepath'], 'rb').read(); W, H = l['width'], l['height']
+    def passable(x, y):
+        return 0 <= x < W and 0 <= y < H and ((int.from_bytes(bd[(y * W + x) * 2:(y * W + x) * 2 + 2], 'little') >> 10) & 3) == 0
+    for o in j.get('object_events') or []:
+        g = o.get('graphics_id', ''); sc = str(o.get('script', ''))
+        if not sc.startswith('SE_') or not ('SPECIES' in g): continue
+        if not any(passable(o['x'] + dx, o['y'] + dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+            err('object', '%s: %s at (%d,%d) has no free tile next to it' % (j['name'], sc, o['x'], o['y']))
+
+# Writes to vars whose value is 0 here (FRLG vars Super Emerald doesn't keep) go nowhere, and
+# copyvar/copyvarifnotzero into one stops the game with an assertion in debug builds.
+import subprocess as _sp
+try:
+    dm = _sp.run(['cpp', '-dM', '-Iinclude', '-include', 'include/constants/global.h', 'include/constants/vars.h'],
+                 capture_output=True, text=True).stdout
+except OSError:
+    dm = ''
+zero_vars = set(re.findall(r'^#define (VAR_\w+) (?:0|0x0+)$', dm, re.M))
+if zero_vars:
+    for f in glob.glob('data/maps/*/scripts.inc') + glob.glob('data/scripts/*.inc'):
+        for n, line in enumerate(open(f), 1):
+            m = re.match(r'\s*(setvar|addvar|subvar|copyvar|copyvarifnotzero|specialvar|random|getplayerxy)\s+(VAR_\w+)', line)
+            if m and m.group(2) in zero_vars:
+                err('var', '%s:%d: %s writes %s, which is 0 in this project' % (f, n, m.group(1), m.group(2)))
+
+# The same TM lying twice in one region (Sinnoh had an ITEM_TM_<MOVE> ball next to each ITEM_TMxx
+# ball). Balls hidden with FLAG_SE_DUPLICATE_ITEM_REMOVED and balls sharing one flag don't count.
+_tm_src = open('include/constants/tms_hms.h').read()
+_tms = re.findall(r'F\((\w+)\)', _tm_src[_tm_src.find('FOREACH_TM'):_tm_src.find('FOREACH_HM')])
+_tm_num = {('ITEM_TM_' + m): i + 1 for i, m in enumerate(_tms)}
+_tm_num.update({'ITEM_TM%02d' % i: i for i in range(1, 101)})
+_seen_tm = {}
+for j in maps.values():
+    region = j['name'].rsplit('_', 1)[-1] if j['name'].endswith(('_sinnoh', '_hns', '_Frlg')) else 'hoenn'
+    for o in j.get('object_events') or []:
+        it = str(o.get('trainer_sight_or_berry_tree_id'))
+        if 'ITEM_BALL' not in o.get('graphics_id', '') or it not in _tm_num: continue
+        if o.get('flag') == 'FLAG_SE_DUPLICATE_ITEM_REMOVED': continue
+        key = (region, _tm_num[it])
+        prev = _seen_tm.get(key)
+        if prev and prev[1] != o.get('flag'):
+            err('item', 'TM%02d is in two %s balls: %s and %s (%d,%d)' % (_tm_num[it], region, prev[0], j['name'], o['x'], o['y']))
+        _seen_tm.setdefault(key, (j['name'], o.get('flag')))
 
 for k, m in sorted(bad): print('[%s] %s' % (k, m))
 print('%d problems' % len(bad))

@@ -493,3 +493,13 @@ void SE_DojoSelectLeaders(void)
             FlagSet(FLAG_TEMP_11 + i);
     }
 }
+
+// Super Emerald: Common_EventScript_TransferredToPC names VAR_TEMP_TRANSFERRED_SPECIES, which the
+// FireRed gift scripts and Oak's starters never set ("?????????? was transferred to ... PC").
+// The mon that was just stored is at gSpecialVar_MonBoxId / gSpecialVar_MonBoxPos.
+void SE_SetTransferredSpeciesFromBox(void)
+{
+    u16 species = GetBoxMonDataAt(gSpecialVar_MonBoxId, gSpecialVar_MonBoxPos, MON_DATA_SPECIES);
+    if (species != SPECIES_NONE)
+        VarSet(VAR_TEMP_TRANSFERRED_SPECIES, species);
+}

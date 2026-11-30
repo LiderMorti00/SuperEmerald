@@ -937,4 +937,12 @@
 #define FLAG_SN_HIDE_LAB_OAK                                    0x2da1 // Sinnoh repo FLAG_SN_HIDE_LAB_OAK
 #define FLAG_SN_HIDE_LAB_CP_SAFE                                0x2da2 // Sinnoh repo FLAG_SN_HIDE_LAB_CP_SAFE
 
+
+// Super Emerald: objects that must never appear again but keep their slot, so saved games keep
+// their object ids. Used for the second ball of each early Sinnoh TM (an ITEM_TM_<MOVE> ball with a
+// borrowed flag lay next to the ITEM_TMxx ball, so the TM could be picked up twice) and for the
+// Gardevoirite ball that ended up outside Verdanturf Town (it now lies on Route 117).
+// FLAG_SYS_POKEMON_GET is always set once the player has a Pokemon.
+#define FLAG_SE_DUPLICATE_ITEM_REMOVED FLAG_SYS_POKEMON_GET
+
 #endif // GUARD_CONSTANTS_FLAGS_SINNOH_H

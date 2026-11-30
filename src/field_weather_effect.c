@@ -838,7 +838,9 @@ void SnowHeavy_InitAll(void) { u16 i; SnowHeavy_InitVars(); while (!gWeatherPtr-
 void SnowHeavy_Main(void) { Snow_Main(); }
 bool8 SnowHeavy_Finish(void) { return Snow_Finish(); }
 
-void Blizzard_InitVars(void) { Snow_InitVars(); gWeatherPtr->targetColorMapIndex = 3; gWeatherPtr->targetSnowflakeSpriteCount = 64; }
+// Super Emerald: 64 snowflakes took every sprite slot (MAX_SPRITES is 64), so a trainer's "!" icon
+// could not be created and the approach waited for it forever (Route 217 lock).
+void Blizzard_InitVars(void) { Snow_InitVars(); gWeatherPtr->targetColorMapIndex = 3; gWeatherPtr->targetSnowflakeSpriteCount = 32; }
 void Blizzard_InitAll(void) { u16 i; Blizzard_InitVars(); while (!gWeatherPtr->weatherGfxLoaded) { Blizzard_Main(); for (i = 0; i < gWeatherPtr->snowflakeSpriteCount; i++) UpdateSnowflakeSprite(gWeatherPtr->sprites.s1.snowflakeSprites[i]); } }
 void Blizzard_Main(void) { Snow_Main(); }
 bool8 Blizzard_Finish(void) { return Snow_Finish(); }

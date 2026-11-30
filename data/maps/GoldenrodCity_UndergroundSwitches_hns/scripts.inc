@@ -1,5 +1,26 @@
 GoldenrodCity_UndergroundSwitches_hns_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, GoldenrodCity_UndergroundSwitches_OnLoad
 	.byte 0
+
+@ Super Emerald: the walls are only metatiles, so they went back to the map's "all closed" drawing
+@ on every visit while the switch flags kept their last state, and the switches then opened the
+@ wrong walls. Solved: redraw the solved layout (the way to the warehouse). Otherwise start over.
+GoldenrodCity_UndergroundSwitches_OnLoad::
+	goto_if_unset FLAG_COMPLETED_SWITCHES, GoldenrodCity_UndergroundSwitches_EventScript_ResetSwitches
+	goto_if_unset FLAG_GOLDENROD_SWITCH_1, GoldenrodCity_UndergroundSwitches_EventScript_ResetSwitches
+	goto_if_unset FLAG_GOLDENROD_SWITCH_2, GoldenrodCity_UndergroundSwitches_EventScript_ResetSwitches
+	goto_if_unset FLAG_GOLDENROD_SWITCH_3, GoldenrodCity_UndergroundSwitches_EventScript_ResetSwitches
+	call GoldenrodCity_UndergroundSwitches_EventScript_RemoveWall2
+	call GoldenrodCity_UndergroundSwitches_EventScript_RemoveWall3
+	call GoldenrodCity_UndergroundSwitches_EventScript_RemoveWall5
+	end
+
+GoldenrodCity_UndergroundSwitches_EventScript_ResetSwitches::
+	clearflag FLAG_GOLDENROD_SWITCH_1
+	clearflag FLAG_GOLDENROD_SWITCH_2
+	clearflag FLAG_GOLDENROD_SWITCH_3
+	clearflag FLAG_GOLDENROD_SWITCH_ORDER
+	end
 
 GoldenrodCity_UndergroundSwitches_EventScript_Duncan::
     trainerbattle_single TRAINER_DUNCAN_HNS, GoldenrodUnderground_Text_BurglarDuncanSeen, GoldenrodUnderground_Text_BurglarDuncanBeaten

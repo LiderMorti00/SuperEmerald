@@ -262,7 +262,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "ITEM_TM_SHOCK_WAVE",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_SN_ITEM_ROUTE_126_GREEN_SHARD"
+      "flag": "FLAG_SE_DUPLICATE_ITEM_REMOVED"
     },
     {
       "type": "object",

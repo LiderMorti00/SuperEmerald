@@ -3382,7 +3382,12 @@ bool16 BufferUnionRoomPlayerName(void)
     if (!ShouldCheckForUnionRoom())
         return FALSE;
 
-    if (sUnionRoomPlayerName[0] != EOS)
+    // Super Emerald: the name is only set by Task_InitUnionRoom, which runs in the Pokémon Centers
+    // that call CableClub_OnResume. Elsewhere (Johto and Sinnoh centers after loading a save) the
+    // buffer still held its zeroed boot value, which is not EOS: the nurse then copied a string with
+    // no end into gStringVar1, overran the text buffers and every later message printed blank.
+    if (sUnionRoomPlayerName[0] != EOS && sUnionRoomPlayerName[0] != 0
+     && memchr(sUnionRoomPlayerName, EOS, sizeof(sUnionRoomPlayerName)) != NULL)
     {
         StringCopy(gStringVar1, sUnionRoomPlayerName);
         sUnionRoomPlayerName[0] = EOS;
@@ -3390,6 +3395,7 @@ bool16 BufferUnionRoomPlayerName(void)
     }
     else
     {
+        sUnionRoomPlayerName[0] = EOS;
         return FALSE;
     }
 }

@@ -244,7 +244,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "ITEM_TM_SANDSTORM",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_SN_ITEM_MAGMA_HIDEOUT_2F_2R_FULL_RESTORE"
+      "flag": "FLAG_SE_DUPLICATE_ITEM_REMOVED"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",

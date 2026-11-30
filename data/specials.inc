@@ -698,3 +698,4 @@ gSpecials::
 	def_special SinnohPlayerFaceObject
 	def_special SinnohGetObjectPos
 	def_special SE_SwapMapMetatiles
+	def_special SE_SetTransferredSpeciesFromBox

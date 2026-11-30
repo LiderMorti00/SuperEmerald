@@ -62,7 +62,8 @@ SFR_Text_VermilionSailorComeBackAnytime:
 	.string "to set sail.$"
 
 @ ---------------------------------------------------------------------------
-@ Slateport / Lilycove harbors: S.S. Tidal to Vermilion City with the Kanto Ticket
+@ Slateport harbor: the ship menu (Olivine with the Johto Ticket, Vermilion after the Johto League,
+@ Canalave with the Canalave Ticket)
 SE_EventScript_SlateportOfferKanto::
 	goto SE_EventScript_SlateportShips
 
@@ -797,14 +798,20 @@ SE_EventScript_VermilionOakArrivalCheck::
 	goto SE_EventScript_VermilionOakArrival
 	end
 
+@ Oak's arrival spot (23,34) is the gangway, only reachable through the pier ticket check, which
+@ always turns the player back (Rainbow Pass or not). The waiting Oak stands on the open pier.
 SE_EventScript_VermilionOakWaits::
 	setvar VAR_SE_KANTO_ARRIVAL, 3
 	clearflag FLAG_SE_HIDE_VERMILION_OAK
+	setobjectxyperm LOCALID_VERMILION_SE_OAK, 25, 30
+	setobjectmovementtype LOCALID_VERMILION_SE_OAK, MOVEMENT_TYPE_FACE_LEFT
 	addobject LOCALID_VERMILION_SE_OAK
 	end
 
 SE_EventScript_VermilionShowOak::
 	clearflag FLAG_SE_HIDE_VERMILION_OAK
+	setobjectxyperm LOCALID_VERMILION_SE_OAK, 25, 30
+	setobjectmovementtype LOCALID_VERMILION_SE_OAK, MOVEMENT_TYPE_FACE_LEFT
 	return
 
 SE_EventScript_VermilionOakTalk::

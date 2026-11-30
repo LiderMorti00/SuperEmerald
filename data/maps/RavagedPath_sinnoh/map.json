@@ -391,7 +391,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "ITEM_TM_ROCK_TOMB",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_SN_ITEM_ROUTE_120_FULL_HEAL"
+      "flag": "FLAG_SE_DUPLICATE_ITEM_REMOVED"
     },
     {
       "type": "object",
@@ -419,7 +419,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "ITEM_TM_WATER_PULSE",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_SN_ITEM_ROUTE_127_ZINC"
+      "flag": "FLAG_SE_DUPLICATE_ITEM_REMOVED"
     },
     {
       "type": "object",

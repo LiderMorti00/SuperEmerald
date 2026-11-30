@@ -14,6 +14,7 @@ Common_EventScript_NameReceivedBoxMon::
 	return
 
 Common_EventScript_TransferredToPC::
+	special SE_SetTransferredSpeciesFromBox @ Super Emerald: not every gift script set the species
 	bufferboxname STR_VAR_1, VAR_PC_BOX_TO_SEND_MON
 	bufferspeciesname STR_VAR_2, VAR_TEMP_TRANSFERRED_SPECIES
 	call_if_unset FLAG_SYS_PC_LANETTE, EventScript_TransferredSomeonesPC
