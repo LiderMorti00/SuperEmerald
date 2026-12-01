@@ -483,6 +483,20 @@ for h in _hl:
     if (h.get('respawn_x', 7), h.get('respawn_y', 4)) != (n[0]['x'], n[0]['y'] + 2):
         err('heal', '%s: respawn point (%d,%d) is not in front of the nurse at (%d,%d)' % (h['id'], h.get('respawn_x', 7), h.get('respawn_y', 4), n[0]['x'], n[0]['y']))
 
+# Alternate layouts (setmaplayoutindex) must exist and have the same size as the map's own
+# layout, or the events and connections of the map no longer match the blocks.
+_bydir = {}
+for f in glob.glob('data/maps/*/map.json'):
+    _bydir[os.path.basename(os.path.dirname(f))] = json.load(open(f))
+for d, j in _bydir.items():
+    p = 'data/maps/%s/scripts.inc' % d
+    if not os.path.exists(p): continue
+    for lid in re.findall(r'setmaplayoutindex\s+(\w+)', open(p).read()):
+        a, b = _layouts.get(j['layout']), _layouts.get(lid)
+        if not b: err('layout', '%s: setmaplayoutindex %s does not exist' % (d, lid)); continue
+        if a and (a['width'], a['height']) != (b['width'], b['height']):
+            err('layout', '%s: %s is %dx%d but the map layout is %dx%d' % (d, lid, b['width'], b['height'], a['width'], a['height']))
+
 for k, m in sorted(bad): print('[%s] %s' % (k, m))
 print('%d problems' % len(bad))
 sys.exit(1 if bad else 0)
