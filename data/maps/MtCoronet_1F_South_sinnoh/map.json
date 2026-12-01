@@ -11,12 +11,10 @@
   "allow_escaping": true,
   "allow_running": true,
   "show_map_name": false,
-  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 20,
       "y": 23,
@@ -30,7 +28,6 @@
       "flag": "FLAG_TEMP_11"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 24,
       "y": 23,
@@ -44,7 +41,6 @@
       "flag": "FLAG_TEMP_12"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 28,
       "y": 23,
@@ -58,7 +54,6 @@
       "flag": "FLAG_TEMP_13"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 29,
       "y": 22,
@@ -72,7 +67,6 @@
       "flag": "FLAG_TEMP_14"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 17,
       "y": 9,
@@ -86,7 +80,6 @@
       "flag": "FLAG_ITEM_MTCORONET_1F_SOUTH_PROTEIN"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 32,
       "y": 28,
@@ -133,5 +126,6 @@
       "item": "ITEM_STARDUST",
       "flag": "FLAG_HIDDEN_ITEM_MTCORONET_1F_SOUTH_STARDUST"
     }
-  ]
+  ],
+  "floor_number": 0
 }

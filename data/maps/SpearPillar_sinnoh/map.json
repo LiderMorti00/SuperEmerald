@@ -15,7 +15,6 @@
   "connections": null,
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_MON_DIALGA",
       "x": 11,
       "y": 10,
@@ -29,7 +28,6 @@
       "flag": "FLAG_SN_HIDE_DIALGA"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_MON_PALKIA",
       "x": 17,
       "y": 10,

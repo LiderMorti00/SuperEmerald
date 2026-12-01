@@ -11,12 +11,10 @@
   "allow_escaping": true,
   "allow_running": true,
   "show_map_name": false,
-  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 2,
       "y": 4,
@@ -30,7 +28,6 @@
       "flag": "FLAG_TEMP_11"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 4,
       "y": 14,
@@ -44,7 +41,6 @@
       "flag": "FLAG_TEMP_12"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 13,
       "y": 16,
@@ -58,7 +54,6 @@
       "flag": "FLAG_TEMP_13"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 25,
       "y": 12,
@@ -72,7 +67,6 @@
       "flag": "FLAG_TEMP_14"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 28,
       "y": 13,
@@ -86,7 +80,6 @@
       "flag": "FLAG_TEMP_15"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 29,
       "y": 14,
@@ -100,7 +93,6 @@
       "flag": "FLAG_TEMP_16"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 6,
       "y": 22,
@@ -114,7 +106,6 @@
       "flag": "FLAG_TEMP_17"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 7,
       "y": 24,
@@ -128,7 +119,6 @@
       "flag": "FLAG_TEMP_18"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 7,
       "y": 26,
@@ -142,7 +132,6 @@
       "flag": "FLAG_TEMP_19"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 5,
       "y": 29,
@@ -156,7 +145,6 @@
       "flag": "FLAG_TEMP_1A"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 7,
       "y": 33,
@@ -170,7 +158,6 @@
       "flag": "FLAG_TEMP_1B"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 29,
       "y": 29,
@@ -184,7 +171,6 @@
       "flag": "FLAG_TEMP_1C"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 4,
       "y": 42,
@@ -198,7 +184,6 @@
       "flag": "FLAG_TEMP_1D"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 7,
       "y": 44,
@@ -212,7 +197,6 @@
       "flag": "FLAG_TEMP_1E"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 4,
       "y": 58,
@@ -226,7 +210,6 @@
       "flag": "FLAG_TEMP_1F"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
       "x": 3,
       "y": 61,
@@ -240,7 +223,6 @@
       "flag": "FLAG_TEMP_1"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER_FRLG",
       "x": 17,
       "y": 11,
@@ -254,7 +236,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER_FRLG",
       "x": 5,
       "y": 25,
@@ -268,7 +249,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 17,
       "y": 10,
@@ -282,7 +262,6 @@
       "flag": "FLAG_ITEM_MTCORONET_B1F_REVIVE"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 6,
       "y": 17,
@@ -296,7 +275,6 @@
       "flag": "FLAG_ITEM_MTCORONET_B1F_SOFT_SAND"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 22,
       "y": 34,
@@ -310,7 +288,6 @@
       "flag": "FLAG_ITEM_MTCORONET_B1F_LIGHT_CLAY"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 26,
       "y": 16,
@@ -324,7 +301,6 @@
       "flag": "FLAG_ITEM_MTCORONET_B1F_MAX_ELIXIR"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 29,
       "y": 31,
@@ -338,7 +314,6 @@
       "flag": "FLAG_ITEM_MTCORONET_B1F_FULL_RESTORE"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 2,
       "y": 61,
@@ -402,5 +377,6 @@
       "item": "ITEM_GREEN_SHARD",
       "flag": "FLAG_HIDDEN_ITEM_MTCORONET_B1F_GREEN_SHARD"
     }
-  ]
+  ],
+  "floor_number": 0
 }

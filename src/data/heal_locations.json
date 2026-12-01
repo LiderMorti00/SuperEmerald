@@ -268,9 +268,9 @@
       "x": 15,
       "y": 12,
       "respawn_map": "MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_INDIGO_LEAGUE_NURSE",
       "respawn_x": 13,
-      "respawn_y": 12,
-      "respawn_npc": "LOCALID_INDIGO_LEAGUE_NURSE"
+      "respawn_y": 12
     },
     {
       "id": "HEAL_LOCATION_SAFFRON_CITY",
@@ -302,9 +302,9 @@
       "x": 14,
       "y": 6,
       "respawn_map": "MAP_ONE_ISLAND_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_ONE_ISLAND_NURSE",
       "respawn_x": 5,
-      "respawn_y": 4,
-      "respawn_npc": "LOCALID_ONE_ISLAND_NURSE"
+      "respawn_y": 4
     },
     {
       "id": "HEAL_LOCATION_TWO_ISLAND",
@@ -392,9 +392,9 @@
       "x": 28,
       "y": 37,
       "respawn_map": "MAP_GOLDENROD_CITY_POKEMON_CENTER_HNS",
+      "respawn_npc": "LOCALID_NURSE",
       "respawn_x": 5,
-      "respawn_y": 4,
-      "respawn_npc": "LOCALID_NURSE"
+      "respawn_y": 4
     },
     {
       "id": "HEAL_LOCATION_ECRUTEAK_CITY_HNS",
@@ -474,9 +474,9 @@
       "x": 12,
       "y": 6,
       "respawn_map": "MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_INDIGO_LEAGUE_NURSE",
       "respawn_x": 13,
-      "respawn_y": 12,
-      "respawn_npc": "LOCALID_INDIGO_LEAGUE_NURSE"
+      "respawn_y": 12
     },
     {
       "id": "HEAL_LOCATION_SANDGEM_TOWN_SINNOH",
@@ -620,9 +620,9 @@
       "x": 16,
       "y": 14,
       "respawn_map": "MAP_POKEMON_LEAGUE_NORTH_POKEMON_CENTER_1F_SINNOH",
+      "respawn_npc": "LOCALID_POKEMON_LEAGUE_NORTH_POKEMON_CENTER_1F_LEAGUE_NURSE",
       "respawn_x": 3,
-      "respawn_y": 4,
-      "respawn_npc": "LOCALID_POKEMON_LEAGUE_NORTH_POKEMON_CENTER_1F_LEAGUE_NURSE"
+      "respawn_y": 4
     }
   ]
 }
