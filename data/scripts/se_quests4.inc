@@ -209,6 +209,7 @@ SE_EventScript_BaseMonReceived::
 	message SE_Text_BaseMonReceived
 	waitmessage
 	waitfanfare
+	call_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Common_EventScript_TransferredToPC @ full party: say where it went
 	return
 
 SE_EventScript_BaseRewardNoRoom::

@@ -186,6 +186,7 @@ SE_EventScript_RowanGave::
 	message SE_Text_ReceivedSinnohStarter
 	waitmessage
 	waitfanfare
+	call_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Common_EventScript_TransferredToPC @ full party: say where it went
 	setflag FLAG_SE_RECEIVED_SINNOH_STARTER
 	msgbox SE_Text_RowanAfterGift, MSGBOX_DEFAULT
 	release

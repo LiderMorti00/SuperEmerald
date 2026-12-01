@@ -17,6 +17,10 @@ Run from the repo root:  python3 tools/sfr/se/check_project.py
  - alternate layouts (setmaplayoutindex) drifting away from the map's own layout
  - Super Emerald Pokemon (legendaries...) that the player cannot stand next to
  - script writes to vars that are 0 in this project (FRLG-only vars such as VAR_TEXT_COLOR)
+ - double-battle trainers started with a single-battle command
+ - gift Pokemon that can go to the PC without telling the player
+ - cycling-bridge rails whose end can't be reached (elevation step at the end of the rail)
+ - step-on warps (cave entrances, arrow warps) on tiles the player can't step on
 """
 import json, re, glob, os, sys
 from collections import defaultdict
@@ -339,6 +343,104 @@ for j in maps.values():
         if prev and prev[1] != o.get('flag'):
             err('item', 'TM%02d is in two %s balls: %s and %s (%d,%d)' % (_tm_num[it], region, prev[0], j['name'], o['x'], o['y']))
         _seen_tm.setdefault(key, (j['name'], o.get('flag')))
+
+
+# A trainer whose party is a double battle (the HGSS pairs on FireRed spots) must be started with a
+# double command: with trainerbattle_single it ignores a player with one usable Pokemon when seen
+# and starts a 2-on-1 double when spoken to.
+_dbl = set()
+for f in glob.glob('src/data/trainers*.party'):
+    cur = None
+    for line in open(f):
+        m = re.match(r'=== (TRAINER_\w+) ===', line)
+        if m: cur = m.group(1)
+        if cur and re.match(r'Double Battle:\s*Yes', line): _dbl.add(cur)
+for f in sorted(glob.glob('data/maps/*/scripts.inc') + glob.glob('data/scripts/*.inc')):
+    for n, line in enumerate(open(f), 1):
+        m = re.match(r'\s*(trainerbattle\w*)\s+(TRAINER_\w+)', line)
+        if m and m.group(2) in _dbl and 'double' not in m.group(1) and 'two_trainers' not in m.group(1):
+            err('trainer', '%s:%d: %s is a double battle but uses %s' % (f, n, m.group(2), m.group(1)))
+
+# givemon sends the Pokemon to the PC when the party is full. Each gift must refuse first
+# (getpartysize / room checks), handle MON_GIVEN_TO_PC, or call a routine that does.
+_gift_ok = ('MON_GIVEN_TO_PC', 'TransferredToPC', 'BaseMonReceived', 'StarterReceived', 'GiftMon', 'ReceivedGift', 'Hitmon', 'ReceiveLapras', 'GetEevee', 'NicknameMon', 'CheckReceivedMon', 'RowanGave')
+for f in sorted(glob.glob('data/maps/*/scripts.inc') + glob.glob('data/scripts/*.inc')):
+    if f.endswith('debug.inc'): continue
+    L = open(f).read().split('\n')
+    for i, l in enumerate(L):
+        if not re.match(r'\s*givemon\b', l): continue
+        before = '\n'.join(L[max(0, i - 14):i]); after = '\n'.join(L[i + 1:i + 12])
+        if 'PARTY_SIZE' in before or 'ScriptHasRoomFor' in before or any(k in after for k in _gift_ok): continue
+        err('gift', '%s:%d: %s can go to the PC without a message' % (f, i + 1, l.strip()))
+for f, label in (('data/scripts/se_quests4.inc', 'SE_EventScript_BaseMonReceived::'),
+                 ('data/scripts/se_dexfill.inc', 'SE_EventScript_StarterReceived::'),
+                 ('data/scripts/se_sinnoh.inc', 'SE_EventScript_RowanGave::')):
+    s = open(f).read(); body = s[s.find(label):s.find(label) + 400]
+    if 'MON_GIVEN_TO_PC' not in body.split('return')[0].split('release')[0]:
+        err('gift', '%s: %s does not say when the Pokemon went to the PC' % (f, label[:-2]))
+
+# Cycling bridges (Sinnoh): rails on the multi-level elevation are ridden at elevation 4. Where the
+# rail ends, the next tile must be walkable at elevation 4 (or 0/15), or the bridge can't be reached
+# (Route 228 had a sand row at elevation 3 there after a map edit).
+def _attrs(ts):
+    for f in glob.glob('src/data/tilesets/headers*.h'):
+        pass
+    return None
+_ts_attr = {}
+for f in glob.glob('data/tilesets/*/*/metatile_attributes.bin'):
+    _ts_attr[os.path.dirname(f)] = open(f, 'rb').read()
+_ts_dir = {}
+for f in glob.glob('src/data/tilesets/metatiles.h'):
+    for m in re.finditer(r'(gMetatileAttributes_\w+)\[\] = INCBIN_U16\("(data/tilesets/[^"]+)/metatile_attributes.bin"\)', open(f).read()):
+        _ts_dir[m.group(1)] = m.group(2)
+_ts_hdr = {}
+for f in glob.glob('src/data/tilesets/headers*.h'):
+    for m in re.finditer(r'const struct Tileset (gTileset_\w+) =\s*\{(.*?)\};', open(f).read(), re.S):
+        a = re.search(r'\.metatileAttributes = (gMetatileAttributes_\w+)', m.group(2))
+        if a and a.group(1) in _ts_dir: _ts_hdr[m.group(1)] = _ts_dir[a.group(1)]
+_layouts = {l['id']: l for l in json.load(open('data/layouts/layouts.json'))['layouts'] if 'id' in l}
+for j in maps.values():
+    if not j['name'].endswith('_sinnoh'): continue
+    l = _layouts.get(j['layout'])
+    if not l or l.get('primary_tileset') not in _ts_hdr or l.get('secondary_tileset') not in _ts_hdr: continue
+    pa = _ts_attr.get(_ts_hdr[l['primary_tileset']], b''); sa = _ts_attr.get(_ts_hdr[l['secondary_tileset']], b'')
+    blk = open(l['blockdata_filepath'], 'rb').read(); W, H = l['width'], l['height']
+    def tile(x, y):
+        if not (0 <= x < W and 0 <= y < H): return None
+        v = int.from_bytes(blk[(y * W + x) * 2:(y * W + x) * 2 + 2], 'little'); mt = v & 0x3ff
+        a = pa[mt * 2:mt * 2 + 2] if mt < 512 else sa[(mt - 512) * 2:(mt - 512) * 2 + 2]
+        return (a[0] if a else 0, (v >> 10) & 3, v >> 12)
+    for y in range(H):
+        for x in range(W):
+            b, col, el = tile(x, y)
+            if b not in (0xD5, 0xD6) or el != 4: continue
+            for dx, dy in (((0, 1), (0, -1)) if b == 0xD5 else ((1, 0), (-1, 0))):
+                n = tile(x + dx, y + dy)
+                if n is None or n[0] in (0xD5, 0xD6) or n[1]: continue
+                if n[2] not in (0, 4, 15):
+                    err('bridge', '%s: rail (%d,%d) ends next to (%d,%d) at elevation %d' % (j['name'], x, y, x + dx, y + dy, n[2]))
+
+
+# Cave entrances / non-animated doors (MB 0x60), ladders (0x61) and arrow warps (0x62-0x65) fire
+# when the player stands on the tile, so the tile must be passable. (Route 204's Ravaged Path
+# entrance, the Pokemon Mansion and Snowpoint Temple doors were solid.) Animated doors (0x69)
+# open from the tile in front and are solid on purpose. Emerald-format layouts only.
+_inc = set(re.findall(r'\.4byte (\w+)', open('data/maps/groups.inc').read())) if os.path.exists('data/maps/groups.inc') else None
+for j in maps.values():
+    if not j.get('warp_events') or (_inc is not None and j['name'] not in _inc): continue
+    l = _layouts.get(j['layout'])
+    if not l or l.get('primary_tileset') not in _ts_hdr or l.get('secondary_tileset') not in _ts_hdr: continue
+    pa = _ts_attr.get(_ts_hdr[l['primary_tileset']], b''); sa = _ts_attr.get(_ts_hdr[l['secondary_tileset']], b'')
+    fr = l.get('layout_version') == 'frlg'; ww, npri = (4, 640) if fr else (2, 512)
+    blk = open(l['blockdata_filepath'], 'rb').read(); W = l['width']
+    for w in j['warp_events']:
+        x, y = w['x'], w['y']
+        if not (0 <= x < W and 0 <= y < l['height']): continue
+        v = int.from_bytes(blk[(y * W + x) * 2:(y * W + x) * 2 + 2], 'little'); mt = v & 0x3ff
+        a = pa[mt * ww:mt * ww + ww] if mt < npri else sa[(mt - npri) * ww:(mt - npri) * ww + ww]
+        b = (int.from_bytes(a, 'little') & (0x1ff if fr else 0xff)) if a else 0
+        if 0x60 <= b <= 0x65 and (v >> 10) & 3:
+            err('warp', '%s: warp at (%d,%d) is a step-on warp (behavior 0x%02X) on a solid tile' % (j['name'], x, y, b))
 
 for k, m in sorted(bad): print('[%s] %s' % (k, m))
 print('%d problems' % len(bad))
