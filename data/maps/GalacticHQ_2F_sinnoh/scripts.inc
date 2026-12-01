@@ -94,3 +94,25 @@ GalacticHQ_2F_EventScript_PtSign10::
 
 GalacticHQ_2F_Text_PtSign10::
 	.string "It's a bed… Want to take a rest?$"
+
+@ Super Emerald: these stairs are plain floor tiles in the Sinnoh tilesets, so their warps never
+@ fired (the upper floors could not be reached or left by them). A trigger on the stairs warps instead.
+GalacticHQ_2F_EventScript_SEStairs0::
+	warp MAP_GALACTIC_HQ_1F_SINNOH, 3
+	waitstate
+	end
+
+GalacticHQ_2F_EventScript_SEStairs1::
+	warp MAP_GALACTIC_HQ_1F_SINNOH, 5
+	waitstate
+	end
+
+GalacticHQ_2F_EventScript_SEStairs3::
+	warp MAP_GALACTIC_HQ_3F_SINNOH, 0
+	waitstate
+	end
+
+GalacticHQ_2F_EventScript_SEStairs4::
+	warp MAP_GALACTIC_HQ_3F_SINNOH, 1
+	waitstate
+	end

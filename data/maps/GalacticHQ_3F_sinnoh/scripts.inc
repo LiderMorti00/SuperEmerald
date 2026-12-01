@@ -23,3 +23,20 @@ GalacticHQ_3F_Text_PtSign1::
 	.string "belongs to TEAM GALACTIC!\p"
 	.string "Look beyond the world--space will\n"
 	.string "become TEAM GALACTIC's!$"
+
+@ Super Emerald: these stairs are plain floor tiles in the Sinnoh tilesets, so their warps never
+@ fired (the upper floors could not be reached or left by them). A trigger on the stairs warps instead.
+GalacticHQ_3F_EventScript_SEStairs0::
+	warp MAP_GALACTIC_HQ_2F_SINNOH, 3
+	waitstate
+	end
+
+GalacticHQ_3F_EventScript_SEStairs1::
+	warp MAP_GALACTIC_HQ_2F_SINNOH, 4
+	waitstate
+	end
+
+GalacticHQ_3F_EventScript_SEStairs2::
+	warp MAP_GALACTIC_HQ_4F_SINNOH, 0
+	waitstate
+	end

@@ -137,7 +137,35 @@
       "dest_warp_id": "7"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 16,
+      "y": 3,
+      "elevation": 3,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "GalacticHQ_3F_EventScript_SEStairs0"
+    },
+    {
+      "type": "trigger",
+      "x": 48,
+      "y": 3,
+      "elevation": 3,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "GalacticHQ_3F_EventScript_SEStairs1"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 11,
+      "elevation": 3,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "GalacticHQ_3F_EventScript_SEStairs2"
+    }
+  ],
   "bg_events": [
     {
       "type": "hidden_item",

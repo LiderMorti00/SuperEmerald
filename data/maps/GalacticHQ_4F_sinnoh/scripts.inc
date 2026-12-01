@@ -132,3 +132,10 @@ GalacticHQ_4F_EventScript_PtSign2::
 
 GalacticHQ_4F_Text_PtSign2::
 	.string "TEAM GALACTIC Report$"
+
+@ Super Emerald: these stairs are plain floor tiles in the Sinnoh tilesets, so their warps never
+@ fired (the upper floors could not be reached or left by them). A trigger on the stairs warps instead.
+GalacticHQ_4F_EventScript_SEStairs0::
+	warp MAP_GALACTIC_HQ_3F_SINNOH, 2
+	waitstate
+	end

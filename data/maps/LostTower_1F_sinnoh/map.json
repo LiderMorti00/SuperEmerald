@@ -73,6 +73,16 @@
       "dest_warp_id": "4"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "LostTower_1F_EventScript_SEStairs3"
+    }
+  ],
   "bg_events": []
 }

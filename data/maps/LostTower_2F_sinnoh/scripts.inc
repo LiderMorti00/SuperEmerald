@@ -19,3 +19,15 @@ LostTower_2F_Text_OliverDefeat::
 LostTower_2F_Text_OliverIntro::
 	.string "Waah! Ghost! Get away! Eek! Help me,\n"
 	.string "team!$"
+
+@ Super Emerald: these stairs are plain cave floor in the Sinnoh tileset, so their warps never
+@ fired (the upper floors could not be reached by them). A trigger on the stairs warps instead.
+LostTower_2F_EventScript_SEStairs2::
+	warp MAP_LOST_TOWER_3F_SINNOH, 4
+	waitstate
+	end
+
+LostTower_2F_EventScript_SEStairs3::
+	warp MAP_LOST_TOWER_3F_SINNOH, 5
+	waitstate
+	end

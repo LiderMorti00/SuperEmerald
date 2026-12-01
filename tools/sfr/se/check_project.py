@@ -442,6 +442,28 @@ for j in maps.values():
         if 0x60 <= b <= 0x65 and (v >> 10) & 3:
             err('warp', '%s: warp at (%d,%d) is a step-on warp (behavior 0x%02X) on a solid tile' % (j['name'], x, y, b))
 
+# Sinnoh stairs that are plain floor tiles (normal/cave/grass behaviors below 0x0D, passable) never fire their warp: the
+# player walks over them. Galactic HQ and Lost Tower had such stairs. They need a coord trigger
+# on the tile that runs `warp`. The Pokemon League room entrances are arrival points only
+# (no way back during the League run), so warp 0 of those rooms is allowed. The Iceberg Ruins
+# entrance (sign script) and the Hall of Origin warp (altar script) are entered by script.
+for j in maps.values():
+    if not j['name'].endswith('_sinnoh') or not j.get('warp_events') or (_inc is not None and j['name'] not in _inc): continue
+    l = _layouts.get(j['layout'])
+    if not l or l.get('primary_tileset') not in _ts_hdr or l.get('secondary_tileset') not in _ts_hdr: continue
+    pa = _ts_attr.get(_ts_hdr[l['primary_tileset']], b''); sa = _ts_attr.get(_ts_hdr[l['secondary_tileset']], b'')
+    blk = open(l['blockdata_filepath'], 'rb').read(); W = l['width']
+    trig = {(c['x'], c['y']) for c in j.get('coord_events') or []}
+    for i, w in enumerate(j['warp_events']):
+        x, y = w['x'], w['y']
+        if not (0 <= x < W and 0 <= y < l['height']) or (x, y) in trig: continue
+        if i == 0 and re.match(r'PokemonLeague_\w+Room_sinnoh$', j['name']): continue
+        if w['dest_map'] in ('MAP_ICEBERG_RUINS_SINNOH', 'MAP_HALL_OF_ORIGIN_SINNOH'): continue
+        v = int.from_bytes(blk[(y * W + x) * 2:(y * W + x) * 2 + 2], 'little'); mt = v & 0x3ff
+        a = pa[mt * 2:mt * 2 + 2] if mt < 512 else sa[(mt - 512) * 2:(mt - 512) * 2 + 2]
+        if a and a[0] < 0x0D and not (v >> 10) & 3:
+            err('warp', '%s: warp %d at (%d,%d) is on a plain floor tile and has no trigger, so it never fires' % (j['name'], i, x, y))
+
 for k, m in sorted(bad): print('[%s] %s' % (k, m))
 print('%d problems' % len(bad))
 sys.exit(1 if bad else 0)

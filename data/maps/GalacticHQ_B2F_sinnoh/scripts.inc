@@ -26,3 +26,10 @@ GalacticHQ_B2F_Text_PtNpc2_0::
 	.string "all POKéMON, and then own it all!\p"
 	.string "Now look at us. We're just cleaning\n"
 	.string "up the labs.$"
+
+@ Super Emerald: these stairs are plain floor tiles in the Sinnoh tilesets, so their warps never
+@ fired (the upper floors could not be reached or left by them). A trigger on the stairs warps instead.
+GalacticHQ_B2F_EventScript_SEStairs2::
+	warp MAP_VEILSTONE_CITY_GALACTIC_WAREHOUSE_SINNOH, 1
+	waitstate
+	end
