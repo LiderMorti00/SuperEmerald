@@ -464,6 +464,25 @@ for j in maps.values():
         if a and a[0] < 0x0D and not (v >> 10) & 3:
             err('warp', '%s: warp %d at (%d,%d) is on a plain floor tile and has no trigger, so it never fires' % (j['name'], i, x, y))
 
+# Whiteout respawn (Gen 4+ cutscene): a heal location whose respawn map has a nurse with a local
+# id must name that nurse, and the player must appear right in front of her (two tiles below).
+# Johto centers had LOCALID_NONE (Porymap dropped the data), so a whiteout left the player
+# outside the center without the nurse scene, unlike the other regions.
+_hl = json.load(open('src/data/heal_locations.json'))['heal_locations']
+_byid = {j['id']: j for j in maps.values()}
+for h in _hl:
+    rm = _byid.get(h.get('respawn_map'))
+    if not rm: continue
+    nurses = [o for o in rm.get('object_events') or [] if 'NURSE' in (o.get('local_id') or '')]
+    if not nurses: continue
+    if h.get('respawn_npc', 'LOCALID_NONE') == 'LOCALID_NONE':
+        err('heal', '%s: %s has a nurse but respawn_npc is LOCALID_NONE (no whiteout scene)' % (h['id'], rm['name'])); continue
+    n = [o for o in nurses if o.get('local_id') == h['respawn_npc']]
+    if not n:
+        err('heal', '%s: respawn_npc %s is not an object of %s' % (h['id'], h['respawn_npc'], rm['name'])); continue
+    if (h.get('respawn_x', 7), h.get('respawn_y', 4)) != (n[0]['x'], n[0]['y'] + 2):
+        err('heal', '%s: respawn point (%d,%d) is not in front of the nurse at (%d,%d)' % (h['id'], h.get('respawn_x', 7), h.get('respawn_y', 4), n[0]['x'], n[0]['y']))
+
 for k, m in sorted(bad): print('[%s] %s' % (k, m))
 print('%d problems' % len(bad))
 sys.exit(1 if bad else 0)
