@@ -2,6 +2,7 @@
 #include "bug_contest.h"
 #include "regions.h"
 #include "overworld.h"
+#include "se_duplicate_items.h"
 #include "battle_pyramid.h"
 #include "battle_setup.h"
 #include "battle_util.h"
@@ -536,6 +537,7 @@ void ApplyNewEncryptionKeyToGameStats(u32 newKey)
 
 void LoadObjEventTemplatesFromHeader(void)
 {
+    SyncDuplicateItemFlags(); // Super Emerald: old pickups of removed duplicate item balls
     // Clear map object templates
     CpuFill32(0, gSaveBlock1Ptr->objectEventTemplates, sizeof(gSaveBlock1Ptr->objectEventTemplates));
 
@@ -2184,7 +2186,10 @@ void CB2_ContinueSavedGame(void)
     else if (trainerHillMapId != 0 && trainerHillMapId != TRAINER_HILL_ENTRANCE)
         LoadTrainerHillFloorObjectEventScripts();
     else
+    {
         LoadSaveblockObjEventScripts();
+        RefreshSavedItemBalls(); // Super Emerald: saves from versions with duplicate item balls
+    }
 
     UnfreezeObjectEvents();
     DoTimeBasedEvents();

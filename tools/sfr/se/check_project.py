@@ -344,6 +344,44 @@ for j in maps.values():
             err('item', 'TM%02d is in two %s balls: %s and %s (%d,%d)' % (_tm_num[it], region, prev[0], j['name'], o['x'], o['y']))
         _seen_tm.setdefault(key, (j['name'], o.get('flag')))
 
+# The same item in two visible balls of one map, any item. The TM check above misses other items
+# written under two names (ITEM_UP_GRADE is ITEM_UPGRADE) and balls whose item is in their script
+# (FRLG/HnS finditem). _DUP_OK lists maps where the repeat is a real second reward.
+_alias = dict(re.findall(r'^\s+(ITEM_\w+) = (ITEM_\w+),', open('include/constants/items.h').read(), re.M))
+_alias.update({k: 'ITEM_TM%02d' % v for k, v in _tm_num.items()})
+_ball_item = {}
+for f in glob.glob('data/maps/*/scripts.inc') + glob.glob('data/scripts/*.inc'):
+    cur = None
+    for line in open(f):
+        m = re.match(r'^(\w+)::', line)
+        if m: cur = m.group(1); continue
+        m = re.match(r'\s*finditem (ITEM_\w+)', line)
+        if m and cur: _ball_item.setdefault(cur, m.group(1))
+_DUP_OK = {('GreatMarsh_sinnoh', 'ITEM_POKE_BALL'), ('GreatMarsh_sinnoh', 'ITEM_GREAT_BALL'),
+           ('Route119', 'ITEM_ELIXIR'), ('Route119', 'ITEM_HYPER_POTION'),
+           ('Route212_South_sinnoh', 'ITEM_PP_UP'), ('ViridianForest_Frlg', 'ITEM_POTION'),
+           ('RuinsOfAlph_PuzzleAndRewardChambers_hns', 'ITEM_HEAL_POWDER')}
+for j in maps.values():
+    seen = {}
+    for o in j.get('object_events') or []:
+        if 'ITEM_BALL' not in o.get('graphics_id', '') or o.get('flag') == 'FLAG_SE_DUPLICATE_ITEM_REMOVED': continue
+        it = str(o.get('trainer_sight_or_berry_tree_id'))
+        if not it.startswith('ITEM_'): it = _ball_item.get(o.get('script'), '')
+        it = _alias.get(it, it)
+        if not it or (j['name'], it) in _DUP_OK: continue
+        prev = seen.get(it)
+        if prev and prev[2] != o.get('flag'):
+            err('item', '%s: two visible %s balls, (%d,%d) and (%d,%d)' % (j['name'], it, prev[0], prev[1], o['x'], o['y']))
+        seen.setdefault(it, (o['x'], o['y'], o.get('flag')))
+
+# src/se_duplicate_items.c hides the ball that stays when the removed ball's old flag is set, so
+# no object may use those old flags any more.
+_old_dup = set(re.findall(r'\{ (FLAG_\w+),', open('src/se_duplicate_items.c').read()))
+for j in maps.values():
+    for o in j.get('object_events') or []:
+        if o.get('flag') in _old_dup:
+            err('item', '%s (%d,%d) uses %s, the old flag of a removed duplicate ball' % (j['name'], o['x'], o['y'], o['flag']))
+
 
 # A trainer whose party is a double battle (the HGSS pairs on FireRed spots) must be started with a
 # double command: with trainerbattle_single it ignores a player with one usable Pokemon when seen
@@ -539,8 +577,6 @@ for d, j in _bydir.items():
 # picked up (Valor Lakefront, Raja's report). Objects (cut trees, rocks) count as passable.
 _POCKET_OK = {
     ('Route110_TrickHousePuzzle3', 1, 2),     # Trick House: opened by the puzzle doors
-    ('Route212_South_sinnoh', 99, 2),         # pending: forest pocket from the Sinnoh repo, needs a redesign
-    ('Route213_sinnoh', 79, 12),              # pending: hotel garden from the Sinnoh repo, needs a redesign
 }
 for d, j in _bydir.items():
     if _inc is not None and d not in _inc: continue
