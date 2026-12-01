@@ -497,6 +497,104 @@ for d, j in _bydir.items():
         if a and (a['width'], a['height']) != (b['width'], b['height']):
             err('layout', '%s: %s is %dx%d but the map layout is %dx%d' % (d, lid, b['width'], b['height'], a['width'], a['height']))
 
+def _tilefn(l):
+    if not l or l.get('primary_tileset') not in _ts_hdr or l.get('secondary_tileset') not in _ts_hdr: return None
+    pa = _ts_attr.get(_ts_hdr[l['primary_tileset']], b''); sa = _ts_attr.get(_ts_hdr[l['secondary_tileset']], b'')
+    fr = l.get('layout_version') == 'frlg'; ww, npri = (4, 640) if fr else (2, 512)
+    blk = open(l['blockdata_filepath'], 'rb').read(); W, H = l['width'], l['height']
+    def tile(x, y):
+        if not (0 <= x < W and 0 <= y < H): return None
+        v = int.from_bytes(blk[(y * W + x) * 2:(y * W + x) * 2 + 2], 'little'); mt = v & 0x3ff
+        a = pa[mt * ww:mt * ww + ww] if mt < npri else sa[(mt - npri) * ww:(mt - npri) * ww + ww]
+        return ((int.from_bytes(a, 'little') & (0x1ff if fr else 0xff)) if a else 0, (v >> 10) & 3, v >> 12)
+    return tile
+
+# Stair triggers added by Super Emerald must stay on their warp tile. (Mt. Coronet 4F: the exit
+# was moved to (47,11) but the trigger stayed in the corridor and warped the player early.)
+for d, j in _bydir.items():
+    ws = {(w['x'], w['y']) for w in j.get('warp_events') or []}
+    for c in j.get('coord_events') or []:
+        if 'SEStairs' in (c.get('script') or '') and (c['x'], c['y']) not in ws:
+            err('warp', '%s: stair trigger %s at (%d,%d) is not on a warp tile' % (d, c['script'], c['x'], c['y']))
+
+# Sinnoh shallow water at elevation 1 next to walkable shallow water at elevation 3: the player on
+# the shallow strip can neither walk onto it nor start Surf there (Route 223, Raja's report).
+_MB = re.findall(r'^\s+(MB_\w+)', open('include/constants/metatile_behaviors.h').read(), re.M)
+_SH = _MB.index('MB_SHALLOW_WATER')
+for d, j in _bydir.items():
+    if not d.endswith('_sinnoh') or (_inc is not None and d not in _inc): continue
+    tile = _tilefn(_layouts.get(j['layout']))
+    if not tile: continue
+    l = _layouts[j['layout']]
+    for y in range(l['height']):
+        for x in range(l['width']):
+            b, col, el = tile(x, y)
+            if b != _SH or col or el != 1: continue
+            for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                n = tile(x + dx, y + dy)
+                if n and n[0] == _SH and not n[1] and n[2] == 3:
+                    err('surf', '%s: shallow water (%d,%d) at elevation 1 next to shallow water at elevation 3' % (d, x, y)); break
+
+# Item balls closed in by solid tiles (hedges, trees, cliffs) with no warp inside: they can't be
+# picked up (Valor Lakefront, Raja's report). Objects (cut trees, rocks) count as passable.
+_POCKET_OK = {
+    ('Route110_TrickHousePuzzle3', 1, 2),     # Trick House: opened by the puzzle doors
+    ('Route212_South_sinnoh', 99, 2),         # pending: forest pocket from the Sinnoh repo, needs a redesign
+    ('Route213_sinnoh', 79, 12),              # pending: hotel garden from the Sinnoh repo, needs a redesign
+}
+for d, j in _bydir.items():
+    if _inc is not None and d not in _inc: continue
+    balls = [o for o in j.get('object_events') or [] if 'ITEM_BALL' in o.get('graphics_id', '')]
+    if not balls: continue
+    tile = _tilefn(_layouts.get(j['layout']))
+    if not tile: continue
+    warps = {(w['x'], w['y']) for w in j.get('warp_events') or []}
+    for o in balls:
+        if (d, o['x'], o['y']) in _POCKET_OK: continue
+        seen = {(o['x'], o['y'])}; todo = [(o['x'], o['y'])]; opened = False
+        while todo and len(seen) <= 40 and not opened:
+            x, y = todo.pop()
+            for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                n = (x + dx, y + dy); a = tile(*n)
+                if a is None or (a[1] and a[0] != 0): opened = True; break
+                if n in seen or a[1]: continue
+                seen.add(n); todo.append(n)
+        if not opened and len(seen) <= 40 and not (seen & warps):
+            err('item', '%s: item ball at (%d,%d) is closed in (%d tiles, no way in)' % (d, o['x'], o['y'], len(seen)))
+
+# Rails drawn over a path or water that the player crosses underneath (multi-level elevation 15)
+# must be on the top layer, or a walking or surfing player is drawn on top of the bridge
+# (Route 212 South, Raja/LiderMorti00 review). Rails used only on the bridge level don't matter.
+_mtfile = {}
+for f in glob.glob('src/data/tilesets/metatiles.h'):
+    for m in re.finditer(r'(gMetatiles_\w+)\[\] = INCBIN_U16\("(data/tilesets/[^"]+)/metatiles.bin"\)', open(f).read()):
+        _mtfile[m.group(1)] = m.group(2)
+_ts_mt = {}
+for f in glob.glob('src/data/tilesets/headers*.h'):
+    for m in re.finditer(r'const struct Tileset (gTileset_\w+) =\s*\{(.*?)\};', open(f).read(), re.S):
+        a = re.search(r'\.metatiles = (gMetatiles_\w+)', m.group(2))
+        if a and a.group(1) in _mtfile: _ts_mt[m.group(1)] = _mtfile[a.group(1)]
+_railseen = set()
+for d, j in _bydir.items():
+    if not d.endswith('_sinnoh'): continue
+    l = _layouts.get(j['layout'])
+    if not l or l.get('layout_version') == 'frlg' or l.get('primary_tileset') not in _ts_mt or l.get('secondary_tileset') not in _ts_mt: continue
+    tile = _tilefn(l)
+    if not tile: continue
+    blk = open(l['blockdata_filepath'], 'rb').read()
+    for i in range(0, len(blk), 2):
+        v = int.from_bytes(blk[i:i + 2], 'little')
+        if v >> 12 != 15: continue
+        x, y = (i // 2) % l['width'], (i // 2) // l['width']
+        if tile(x, y)[0] not in (0xD5, 0xD6): continue
+        mt = v & 0x3ff; ts = l['primary_tileset'] if mt < 512 else l['secondary_tileset']; k = mt if mt < 512 else mt - 512
+        if (ts, k) in _railseen: continue
+        _railseen.add((ts, k))
+        raw = open(_ts_mt[ts] + '/metatiles.bin', 'rb').read()[k * 24:k * 24 + 24]
+        top = [int.from_bytes(raw[16 + 2 * n:18 + 2 * n], 'little') & 0x3ff for n in range(4)]
+        if not any(top):
+            err('rail', '%s: rail metatile 0x%x at (%d,%d) passes over the player but has nothing on the top layer' % (d, mt, x, y))
+
 for k, m in sorted(bad): print('[%s] %s' % (k, m))
 print('%d problems' % len(bad))
 sys.exit(1 if bad else 0)

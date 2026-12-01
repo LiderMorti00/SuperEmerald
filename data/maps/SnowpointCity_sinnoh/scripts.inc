@@ -68,9 +68,38 @@ SnowpointCity_Text_PtNpc3_0::
 	.string "Your scarf looks nice and warm. I wish I\n"
 	.string "had one like it.$"
 
+@ Super Emerald: she stands in front of the right half of the temple door. After letting the
+@ player pass she steps aside (once per visit), so the door is clear on both tiles.
 SnowpointCity_EventScript_PtNpc4::
-	msgbox SnowpointCity_Text_PtNpc4, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox SnowpointCity_Text_PtNpc4, MSGBOX_DEFAULT
+	closemessage
+	goto_if_set FLAG_TEMP_1, SnowpointCity_EventScript_PtNpc4End
+	setflag FLAG_TEMP_1
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ge VAR_0x8004, 18, SnowpointCity_EventScript_PtNpc4StepLeft
+	applymovement VAR_LAST_TALKED, SnowpointCity_Movement_PtNpc4StepRight
+	waitmovement 0
+SnowpointCity_EventScript_PtNpc4End::
+	release
 	end
+
+SnowpointCity_EventScript_PtNpc4StepLeft::
+	applymovement VAR_LAST_TALKED, SnowpointCity_Movement_PtNpc4StepLeft
+	waitmovement 0
+	release
+	end
+
+SnowpointCity_Movement_PtNpc4StepRight:
+	walk_right
+	face_left
+	step_end
+
+SnowpointCity_Movement_PtNpc4StepLeft:
+	walk_left
+	face_right
+	step_end
 
 SnowpointCity_Text_PtNpc4::
 	.string "Only the chosen may enter the\n"

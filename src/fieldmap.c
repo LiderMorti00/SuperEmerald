@@ -1,4 +1,5 @@
 #include "global.h"
+#include "event_data.h"
 #include "battle_pyramid.h"
 #include "bg.h"
 #include "fieldmap.h"
@@ -531,6 +532,8 @@ void SaveMapView(void)
     s32 x, y;
     u16 *mapView;
     s32 width;
+
+    VarSet(VAR_SE_MAPVIEW_VERSION, SE_MAPVIEW_VERSION); // Super Emerald: see LoadSavedMapView
     mapView = gSaveBlock1Ptr->mapView;
     width = gBackupMapLayout.width;
     x = gSaveBlock1Ptr->pos.x;
@@ -577,6 +580,16 @@ static void LoadSavedMapView(void)
     mapView = gSaveBlock1Ptr->mapView;
     if (SavedMapViewIsEmpty())
         return;
+
+    // Super Emerald: a save keeps the blocks around the player (elevation and collision
+    // included). When map fixes change those blocks, a save from an older version would bring
+    // the old, broken blocks back until the player left the map. Such saves draw the screen
+    // from the ROM instead (once); objects and script changes are set up again on load.
+    if (VarGet(VAR_SE_MAPVIEW_VERSION) != SE_MAPVIEW_VERSION)
+    {
+        ClearSavedMapView();
+        return;
+    }
 
     width = gBackupMapLayout.width;
     x = gSaveBlock1Ptr->pos.x;

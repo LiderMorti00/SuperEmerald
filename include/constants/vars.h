@@ -421,6 +421,8 @@
 #define VAR_SE_DOME_DATA_START        0x5028 // 0x5028-0x5034: the Battle Dome records that aren't loaded (Hoenn's Dome or the PWT), see SE_SwapDomeData
 #define VAR_SE_DOME_DATA_END          0x5034
 #define VAR_SE_PWT_CUP                0x5035 // Pokemon World Tournament: chosen cup (SE_PWT_CUP_*)
+#define VAR_SE_MAPVIEW_VERSION        0x5036 // Super Emerald: version of the map data the saved screen (mapView) was taken from
+#define SE_MAPVIEW_VERSION            1      // bump when map blocks near save points change, so old saves redraw from the ROM
 
 #define VAR_SE_SINNOH_STATE_VERSION   0x5040 // Super Emerald: bump SE_SINNOH_STATE_VERSION when the Sinnoh state changes
 #define SE_SINNOH_STATE_VERSION       5
