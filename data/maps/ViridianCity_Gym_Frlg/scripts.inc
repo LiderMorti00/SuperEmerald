@@ -66,7 +66,7 @@ ViridianCity_Gym_EventScript_Kiyo::
 	end
 
 ViridianCity_Gym_EventScript_Takashi::
-	trainerbattle_single TRAINER_BLACK_BELT_TAKASHI, ViridianCity_Gym_Text_TakashiIntro, ViridianCity_Gym_Text_TakashiDefeat
+	trainerbattle_double TRAINER_BLACK_BELT_TAKASHI, ViridianCity_Gym_Text_TakashiIntro, ViridianCity_Gym_Text_TakashiDefeat, SE_Text_DoubleTrainerNeedTwo
 	msgbox ViridianCity_Gym_Text_TakashiPostBattle, MSGBOX_AUTOCLOSE
 	end
 
