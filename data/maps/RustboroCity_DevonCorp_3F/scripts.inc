@@ -54,6 +54,7 @@ RustboroCity_DevonCorp_3F_EventScript_MeetPresident::
 	waitfanfare
 	setflag FLAG_SYS_POKENAV_GET
 	setflag FLAG_SFR_DEXNAV_GET @ Super Emerald: the PokéNav comes with the DexNav, as in ORAS
+	setflag FLAG_SFR_DEXNAV_DETECTOR @ Super Emerald: hidden Pokémon (Detector mode) from the start
 	setflag FLAG_RECEIVED_POKENAV
 	setflag FLAG_HIDE_RUSTBORO_CITY_POKEMON_SCHOOL_SCOTT
 	msgbox RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp, MSGBOX_DEFAULT

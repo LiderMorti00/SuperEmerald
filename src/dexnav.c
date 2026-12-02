@@ -144,6 +144,9 @@ static void Task_DexNavMain(u8 taskId);
 static void PrintCurrentSpeciesInfo(void);
 // SEARCH
 static bool8 TryStartHiddenMonFieldEffect(enum EncounterType environment, u8 xSize, u8 ySize, bool8 smallScan);
+static bool8 StartHiddenMonFieldEffectAtTile(enum EncounterType environment);
+static bool8 DexNavMoveHiddenMon(enum EncounterType environment);
+static u8 GetMovementProximityBySearchLevel(void);
 static void DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encounterLevel, u16 *moveDst);
 static enum Item DexNavGenerateHeldItem(enum Species species, u8 searchLevel);
 static u8 DexNavGetAbilityNum(enum Species species, u8 searchLevel);
@@ -639,8 +642,11 @@ static bool8 DexNavPickTile(enum EncounterType environment, u8 areaX, u8 areaY, 
                         if (IsElevationMismatchAt(gObjectEvents[gPlayerAvatar.spriteId].currentElevation, topX, topY))
                             break; //occurs at same z coord
 
-                        scale = 440 - (smallScan * 200) - (GetPlayerDistance(topX, topY) / 2)  - (2 * (topX + topY));
-                        weight = ((Random() % scale) < 1) && !MapGridGetCollisionAt(topX, topY);
+                        // Super Emerald: same odds as grass. Upstream used 440 - ... in a u8, which
+                        // gave each cave tile about a 1 in 200 chance (and could reach 0), so the
+                        // detector almost never placed a Pokémon in a cave.
+                        scale = 100 - (GetPlayerDistance(topX, topY) * 2);
+                        weight = (Random() % scale <= 5) && !MapGridGetCollisionAt(topX, topY);
                     }
                     else
                     {
@@ -695,10 +701,70 @@ static bool8 DexNavPickTile(enum EncounterType environment, u8 areaX, u8 areaY, 
 
 static bool8 TryStartHiddenMonFieldEffect(enum EncounterType environment, u8 xSize, u8 ySize, bool8 smallScan)
 {
+    if (DexNavPickTile(environment, xSize, ySize, smallScan))
+        return StartHiddenMonFieldEffectAtTile(environment);
+    return FALSE;
+}
+
+// Super Emerald: in caves and water the Pokémon moves away when the player gets close.
+// The upstream code ran a new random scan for it, which rarely found a tile (in caves
+// each tile had about a 1 in 200 chance), and then the Pokémon "got away" right next to
+// the player. Move it to a free tile near its old one, out of reach of the next step,
+// or leave it where it is.
+static bool8 DexNavMoveHiddenMon(enum EncounterType environment)
+{
+    s16 oldX = sDexNavSearchDataPtr->tileX;
+    s16 oldY = sDexNavSearchDataPtr->tileY;
+    s16 playerX = gSaveBlock1Ptr->pos.x + MAP_OFFSET;
+    s16 playerY = gSaveBlock1Ptr->pos.y + MAP_OFFSET;
+    u8 elevation = gObjectEvents[gPlayerAvatar.objectEventId].currentElevation;
+    u8 minDistance = GetMovementProximityBySearchLevel() + 1;
+    s16 xs[48], ys[48];
+    u32 count = 0, i;
+    s16 x, y;
+
+    for (y = oldY - 3; y <= oldY + 3; y++)
+    {
+        for (x = oldX - 3; x <= oldX + 3; x++)
+        {
+            u32 behavior;
+
+            if ((x == oldX && y == oldY) || abs(x - oldX) + abs(y - oldY) > 3)
+                continue;
+            if (abs(x - playerX) > 7 || abs(y - playerY) > 5 || GetPlayerDistance(x, y) < minDistance)
+                continue;
+            if (MapGridGetCollisionAt(x, y) || IsElevationMismatchAt(elevation, x, y))
+                continue;
+            behavior = MapGridGetMetatileBehaviorAt(x, y);
+            if (environment == ENCOUNTER_TYPE_WATER ? !MetatileBehavior_IsSurfableWaterOrUnderwater(behavior)
+                                                    : !MetatileBehavior_IsLandWildEncounter(behavior))
+                continue;
+            for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
+            {
+                if (gObjectEvents[i].active && gObjectEvents[i].currentCoords.x == x && gObjectEvents[i].currentCoords.y == y)
+                    break;
+            }
+            if (i < OBJECT_EVENTS_COUNT || count >= ARRAY_COUNT(xs))
+                continue;
+            xs[count] = x;
+            ys[count] = y;
+            count++;
+        }
+    }
+
+    if (count == 0)
+        return FALSE;
+    i = Random() % count;
+    sDexNavSearchDataPtr->tileX = xs[i];
+    sDexNavSearchDataPtr->tileY = ys[i];
+    return TRUE;
+}
+
+static bool8 StartHiddenMonFieldEffectAtTile(enum EncounterType environment)
+{
     enum MapType currMapType = GetCurrentMapType();
     u8 fldEffId = 0;
 
-    if (DexNavPickTile(environment, xSize, ySize, smallScan))
     {
         u8 metatileBehaviour = MapGridGetMetatileBehaviorAt(sDexNavSearchDataPtr->tileX, sDexNavSearchDataPtr->tileY);
 
@@ -1116,12 +1182,15 @@ bool32 OnStep_DexNavSearch(void)
         && sDexNavSearchDataPtr->proximity < GetMovementProximityBySearchLevel() && sDexNavSearchDataPtr->movementCount < 2
         && !sDexNavSearchDataPtr->hiddenSearch)
     {
-        FieldEffectStop(&gSprites[sDexNavSearchDataPtr->fldEffSpriteId], sDexNavSearchDataPtr->fldEffId);
-
-        if (!TryStartHiddenMonFieldEffect(sDexNavSearchDataPtr->environment, 10, 10, TRUE))
+        if (DexNavMoveHiddenMon(sDexNavSearchDataPtr->environment))
         {
-            EndDexNavSearchSetupScript(EventScript_PokemonGotAway);
-            return TRUE;
+            FieldEffectStop(&gSprites[sDexNavSearchDataPtr->fldEffSpriteId], sDexNavSearchDataPtr->fldEffId);
+            if (!StartHiddenMonFieldEffectAtTile(sDexNavSearchDataPtr->environment))
+            {
+                EndDexNavSearchSetupScript(EventScript_PokemonGotAway);
+                return TRUE;
+            }
+            DexNavProximityUpdate();
         }
 
         sDexNavSearchDataPtr->movementCount++;
@@ -2471,7 +2540,7 @@ bool32 TryFindHiddenPokemon(void)
     u16 *stepPtr = GetVarPointer(DN_VAR_STEP_COUNTER);
 
     if (DEXNAV_ENABLED == 0
-            || sDexNavSearchDataPtr == NULL
+            || sDexNavSearchDataPtr != NULL // Super Emerald: upstream had == NULL, so no hidden Pokémon was ever found
             || !FlagGet(DN_FLAG_DETECTOR_MODE)
             || FlagGet(DN_FLAG_SEARCHING)
             || GetFlashLevel() > 0)

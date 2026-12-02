@@ -2189,6 +2189,8 @@ void CB2_ContinueSavedGame(void)
     {
         LoadSaveblockObjEventScripts();
         RefreshSavedItemBalls(); // Super Emerald: saves from versions with duplicate item balls
+        if (FlagGet(FLAG_SFR_DEXNAV_GET)) // Super Emerald: saves from versions without the DexNav detector
+            FlagSet(FLAG_SFR_DEXNAV_DETECTOR);
     }
 
     UnfreezeObjectEvents();
