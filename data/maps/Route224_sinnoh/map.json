@@ -11,7 +11,6 @@
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
-  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
@@ -27,7 +26,6 @@
   ],
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_ACE_TRAINER_M",
       "x": 19,
       "y": 61,
@@ -41,7 +39,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_PSYCHIC_M",
       "x": 11,
       "y": 43,
@@ -55,7 +52,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT_FRLG",
       "x": 37,
       "y": 46,
@@ -69,7 +65,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
       "x": 21,
       "y": 47,
@@ -83,7 +78,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_PSYCHIC_F",
       "x": 5,
       "y": 50,
@@ -97,7 +91,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_ACE_TRAINER_F",
       "x": 50,
       "y": 33,
@@ -111,7 +104,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_RUIN_MANIAC",
       "x": 49,
       "y": 37,
@@ -125,7 +117,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_DRAGON_TAMER",
       "x": 40,
       "y": 26,
@@ -139,7 +130,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 20,
       "y": 74,
@@ -153,7 +143,6 @@
       "flag": "FLAG_SN_ITEM_ROUTE_110_ELIXIR"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 5,
       "y": 44,
@@ -167,7 +156,6 @@
       "flag": "FLAG_SN_ITEM_ROUTE_111_ELIXIR"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 43,
       "y": 24,
@@ -181,7 +169,6 @@
       "flag": "FLAG_SN_ITEM_ROUTE_113_HYPER_POTION"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 59,
       "y": 19,
@@ -195,7 +182,6 @@
       "flag": "FLAG_SN_ITEM_ROUTE_115_HEAL_POWDER"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 40,
       "y": 38,
@@ -209,7 +195,6 @@
       "flag": "FLAG_SN_ITEM_ROUTE_116_POTION"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 50,
       "y": 24,
@@ -223,7 +208,6 @@
       "flag": "FLAG_SN_ITEM_ROUTE_119_ELIXIR_2"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 13,
       "y": 56,
@@ -237,7 +221,6 @@
       "flag": "FLAG_SE_DUPLICATE_ITEM_REMOVED"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
       "x": 42,
       "y": 37,
@@ -251,7 +234,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
       "x": 43,
       "y": 37,
@@ -265,7 +247,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
       "x": 44,
       "y": 37,
@@ -279,7 +260,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
       "x": 45,
       "y": 37,
@@ -293,7 +273,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 13,
       "y": 55,
@@ -308,7 +287,6 @@
     },
     {
       "local_id": "LOCALID_SN_SHAYMIN",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_MON_SHAYMIN",
       "x": 37,
       "y": 10,
@@ -323,7 +301,6 @@
     },
     {
       "local_id": "LOCALID_SE_LEG_ENAMORUS",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(ENAMORUS)",
       "x": 32,
       "y": 47,
@@ -404,5 +381,6 @@
       "item": "ITEM_ULTRA_BALL",
       "flag": "FLAG_SN_HIDDEN_ITEM_SAFARI_ZONE_SOUTH_EAST_FULL_RESTORE"
     }
-  ]
+  ],
+  "floor_number": 0
 }
