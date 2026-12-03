@@ -160,7 +160,10 @@ VictoryRoad_1F_Text_WallyPostBattle:
 	.string "WALLY: I couldn't beat you this time,\n"
 	.string "too… But one of these days, {PLAYER},\l"
 	.string "I'm going to catch up to you…\p"
-	.string "And challenge the POKéMON LEAGUE!$"
+	.string "I think I need to train somewhere\n"
+	.string "new, where nobody knows my team.\p"
+	.string "If you ever leave HOENN, keep an eye\n"
+	.string "out for me. I'll be getting stronger!$"
 
 VictoryRoad_1F_Text_EdgarIntro:
 	.string "I've made it this far a couple times,\n"

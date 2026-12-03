@@ -19,6 +19,18 @@
 #define FLAG_SE_RECEIVED_SINNOH_TM8          0x3217
 #define FLAG_SE_DONE_MESPRIT                 0x3206
 #define FLAG_SE_DONE_CRESSELIA               0x3207
+// Navel Rock (Mystic Ticket): Solgaleo at the summit, Lunala in the lower chamber. New flags, so saves that
+// already finished the old Ho-Oh/Lugia encounters there still meet both.
+#define FLAG_SE_CAUGHT_SOLGALEO              0x3208
+#define FLAG_SE_DEFEATED_SOLGALEO            0x3209 // cleared again by the Hall of Fame
+#define FLAG_SE_CAUGHT_LUNALA                0x320A
+#define FLAG_SE_DEFEATED_LUNALA              0x320B // cleared again by the Hall of Fame
+#define FLAG_SE_LEG_NAGANADEL                0x320C // Sevault Canyon entrance, where Melmetal stood (outside the 0x3280 block, gated by hand)
+// Olivine Lighthouse: JASMINE at the top next to AMPHY once the MINERALBADGE is won (never set: shown by
+// IsObjectTemplateHidden), and what the player has already heard from her there
+#define FLAG_SE_QUEST_JASMINE_LIGHTHOUSE     0x320D
+#define FLAG_SE_HEARD_LIGHTHOUSE_JASMINE     0x320E
+#define FLAG_SE_HEARD_LIGHTHOUSE_EPILOGUE    0x320F // after the SINNOH LEAGUE
 
 // Sinnoh Fly destinations
 #define FLAG_SE_VISITED_TWINLEAF_TOWN_SINNOH     0x3220

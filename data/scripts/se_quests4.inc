@@ -270,9 +270,10 @@ SE_Text_ArianaFinalDefeat:
 
 SE_Text_RocketFinalAfter:
 	.string "ARCHER: …Fine. You win.\p"
-	.string "We were raising this LARVITAR to be\n"
-	.string "the strongest POKéMON of TEAM\l"
-	.string "ROCKET. Take it. It likes you better.$"
+	.string "We took this LARVITAR from MT.\n"
+	.string "SILVER as an egg, to raise the\l"
+	.string "strongest POKéMON of TEAM ROCKET.\p"
+	.string "Take it. It likes you better.$"
 
 SE_Text_RocketFinalBye:
 	.string "ARIANA: GIOVANNI answered at last.\n"
@@ -317,9 +318,11 @@ SE_Text_WarehouseProtonAfter:
 	.string "these. We have no use for it now.$"
 
 SE_Text_WarehouseProtonBye:
-	.string "PROTON: The boss is in the old\n"
-	.string "hideout under the CELADON GAME\l"
-	.string "CORNER. Go, if you're so brave.\p"
+	.string "PROTON: …And now you've got the\n"
+	.string "cargo manifest too. Great.\p"
+	.string "Every crate goes to the boss, in\n"
+	.string "the old hideout under the CELADON\l"
+	.string "GAME CORNER. Go, if you're so brave.\p"
 	.string "Here, the key to its lift. He'll\n"
 	.string "teach you what real power is!$"
 
@@ -348,7 +351,12 @@ SE_Text_GiovanniFinalIntro:
 	.string "I left TEAM ROCKET once because a\n"
 	.string "child defeated me.\p"
 	.string "I came back to see if that child was\n"
-	.string "a fluke. Show me your power!$"
+	.string "a fluke.\p"
+	.string "With the money from JOHTO and the\n"
+	.string "machines stolen from SILPH, I will\l"
+	.string "rebuild TEAM ROCKET from this room.\p"
+	.string "Unless you can stop me. Show me\n"
+	.string "your power!$"
 
 SE_Text_GiovanniFinalDefeat:
 	.string "…I see. It was no fluke.$"
@@ -361,12 +369,17 @@ SE_Text_GiovanniFinalAfter:
 
 SE_Text_GiovanniFinalBye:
 	.string "GIOVANNI: TEAM ROCKET is finished.\n"
+	.string "The crates go back to SILPH. Tell\l"
+	.string "the police they can have this room.\p"
 	.string "I'll train alone, far from here.\p"
 	.string "Until we meet again, CHAMPION.$"
 
 SE_Text_SilphPresidentGift:
 	.string "PRESIDENT: I heard the news!\n"
 	.string "You stopped GIOVANNI for good!\p"
+	.string "The police brought back every crate\n"
+	.string "from CELADON: our prototype parts,\l"
+	.string "and the data that was stolen.\p"
 	.string "SILPH can finally work in peace.\n"
 	.string "Please, accept our latest creation!$"
 

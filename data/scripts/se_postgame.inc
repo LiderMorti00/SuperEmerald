@@ -598,6 +598,10 @@ SE_Text_BrineyOldSeaMap:
 	.string "While tidying up, I found this old\n"
 	.string "map. It shows an island I've never\l"
 	.string "sailed to.\p"
+	.string "Mind you, that coast doesn't show\n"
+	.string "itself easily. Keep sailing past\l"
+	.string "where the chart goes blank, and the\l"
+	.string "island will find you.\p"
 	.string "An adventurer like you should have\n"
 	.string "it!$"
 
@@ -606,13 +610,20 @@ SE_Text_CozmoAuroraTicket:
 	.string "I've been studying a strange island\n"
 	.string "where meteorites fall.\p"
 	.string "I can't go there myself, but perhaps\n"
-	.string "you could. Please take this ticket!$"
+	.string "you could. Please take this ticket!\p"
+	.string "One tip from a scientist: if you see\n"
+	.string "something move, don't chase it.\l"
+	.string "Watch where it goes between moves.$"
 
 SE_Text_WallyMysticTicket:
 	.string "WALLY: {PLAYER}! You're the CHAMPION\n"
 	.string "now. That's amazing!\p"
 	.string "My uncle got this ticket, but I'm\n"
 	.string "not strong enough to use it yet.\p"
+	.string "A sailor told him the cave inside\n"
+	.string "splits in two. One path climbs to\l"
+	.string "the summit, the other sinks deep\l"
+	.string "below, and something waits at both.\p"
 	.string "I want you to have it!$"
 
 SE_Text_TicketUseAtLilycove:
@@ -818,6 +829,7 @@ SE_EventScript_VermilionOakTalk::
 	lockall
 	faceplayer
 	goto_if_ne VAR_SE_KANTO_ARRIVAL, 3, SE_EventScript_VermilionOakTalkEnd
+	msgbox SE_Text_VermilionOakWelcomeOverland, MSGBOX_DEFAULT
 	msgbox SE_Text_VermilionOakWelcome, MSGBOX_DEFAULT
 	goto SE_EventScript_VermilionOakChoose
 	end
@@ -837,6 +849,7 @@ SE_EventScript_VermilionOakArrival::
 	addobject LOCALID_VERMILION_SE_OAK
 	applymovement LOCALID_VERMILION_SE_OAK, SE_Movement_VermilionOakApproach
 	waitmovement 0
+	msgbox SE_Text_VermilionOakWelcomeShip, MSGBOX_DEFAULT
 	msgbox SE_Text_VermilionOakWelcome, MSGBOX_DEFAULT
 SE_EventScript_VermilionOakChoose::
 	message SE_Text_OakWhichKantoStarter
@@ -903,7 +916,9 @@ SE_EventScript_OakReceivedKantoStarter::
 	return
 
 SE_EventScript_OakKantoStarterEnd::
-	msgbox SE_Text_VermilionOakBill, MSGBOX_DEFAULT
+	checkitem ITEM_RAINBOW_PASS
+	call_if_eq VAR_RESULT, FALSE, SE_EventScript_VermilionOakBill
+	call_if_eq VAR_RESULT, TRUE, SE_EventScript_VermilionOakBillMet
 	msgbox SE_Text_VermilionOakGoodbye, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_VERMILION_SE_OAK, SE_Movement_VermilionOakLeave
@@ -912,6 +927,14 @@ SE_EventScript_OakKantoStarterEnd::
 	setflag FLAG_SE_HIDE_VERMILION_OAK
 	releaseall
 	end
+
+SE_EventScript_VermilionOakBill::
+	msgbox SE_Text_VermilionOakBill, MSGBOX_DEFAULT
+	return
+
+SE_EventScript_VermilionOakBillMet::
+	msgbox SE_Text_VermilionOakBillMet, MSGBOX_DEFAULT
+	return
 
 SE_Movement_VermilionOakApproach:
 	walk_up
@@ -928,11 +951,22 @@ SE_Text_Charmander:
 SE_Text_Squirtle:
 	.string "SQUIRTLE$"
 
-SE_Text_VermilionOakWelcome:
+SE_Text_VermilionOakWelcomeShip:
 	.string "OAK: Ah, you must be {PLAYER}!\n"
 	.string "Welcome to KANTO!\p"
-	.string "I'm PROF. OAK. BIRCH told me all\n"
-	.string "about the CHAMPION of HOENN, who\l"
+	.string "How was the crossing from OLIVINE?\n"
+	.string "I hear the sea was kind today.$"
+
+SE_Text_VermilionOakWelcomeOverland:
+	.string "OAK: Ah, you must be {PLAYER}!\n"
+	.string "Welcome to KANTO!\p"
+	.string "You came overland from JOHTO, I see.\n"
+	.string "I expected you on the ship from\l"
+	.string "OLIVINE, so I waited here.$"
+
+SE_Text_VermilionOakWelcome:
+	.string "OAK: I'm PROF. OAK. BIRCH told me\n"
+	.string "all about the CHAMPION of HOENN, who\l"
 	.string "conquered JOHTO as well!\p"
 	.string "KANTO has eight GYMS of its own.\n"
 	.string "Win all eight BADGES and the\l"
@@ -957,6 +991,13 @@ SE_Text_VermilionOakBill:
 	.string "CERULEAN CAPE, north of CERULEAN.\p"
 	.string "He goes to the SEVII ISLANDS all the\n"
 	.string "time. Why don't you pay him a visit?$"
+
+SE_Text_VermilionOakBillMet:
+	.string "OAK: Oh, and BILL tells me you've\n"
+	.string "already visited his SEA COTTAGE.\p"
+	.string "With his RAINBOW PASS, the ferry\n"
+	.string "here can take you to the SEVII\l"
+	.string "ISLANDS whenever you like.$"
 
 SE_Text_VermilionOakGoodbye:
 	.string "OAK: My lab is in PALLET TOWN.\n"

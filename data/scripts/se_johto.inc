@@ -36,6 +36,10 @@ SE_Text_NormanJohtoTicketExplain:
 	.string "NORMAN: That JOHTO TICKET lets you\n"
 	.string "board the S.S. TIDAL in SLATEPORT.\p"
 	.string "It sails to OLIVINE CITY.\p"
+	.string "When you step off at the pier, look\n"
+	.string "toward the LIGHTHOUSE. You used to\l"
+	.string "run there every day. Let's see if\l"
+	.string "you still remember the way.\p"
 	.string "JOHTO has eight GYMS of its own.\n"
 	.string "Show them what HOENN's CHAMPION\l"
 	.string "is made of!$"
@@ -477,7 +481,7 @@ SE_Text_JasmineDefeat:
 	.string "…You really are amazing, {PLAYER}.\nPlease take this badge.$"
 
 SE_Text_JasminePost:
-	.string "Fighting you felt like the old days,\nwhen we raced to the LIGHTHOUSE.\pCome back and visit, OK? Olivine\nwill always be your home.$"
+	.string "Fighting you felt like the old days,\nwhen we raced to the LIGHTHOUSE.\pI go up there with AMPHY whenever\nthe GYM is quiet. Come and find me\lat the top sometime, OK?$"
 
 SE_Text_ReceivedJasmineBadge:
 	.string "{PLAYER} received the MINERALBADGE\nfrom JASMINE.$"
@@ -855,6 +859,8 @@ SE_Text_OroNewBarkIntro:
 	.string "No way I'm letting that slide!\p"
 	.string "I'm going to beat every JOHTO GYM\n"
 	.string "before you do. But first…\p"
+	.string "I want to know how someone who\n"
+	.string "already won a LEAGUE battles.\l"
 	.string "Let's see what a CHAMPION's got!$"
 
 SE_Text_OroNewBarkDefeat:
@@ -869,9 +875,11 @@ SE_Text_OroNewBarkAfter:
 SE_Text_OroGoldenrodIntro:
 	.string "{PLAYER}! Fancy meeting you in\n"
 	.string "GOLDENROD!\p"
-	.string "I've been training non-stop since\n"
-	.string "NEW BARK. My team is way stronger.\p"
-	.string "This time, I'm winning!$"
+	.string "After NEW BARK I figured it out:\n"
+	.string "I was copying your style.\p"
+	.string "So I rebuilt my team to cover each\n"
+	.string "other's weak spots. This time,\l"
+	.string "I'm winning!$"
 
 SE_Text_OroGoldenrodDefeat:
 	.string "Again?! Come on…$"
@@ -890,6 +898,8 @@ SE_Text_OroVictoryRoadIntro:
 	.string "LEAGUE.\p"
 	.string "I'm not going to let you through\n"
 	.string "without one more battle.\p"
+	.string "No copying, no tricks. This is my\n"
+	.string "own way of battling now.\p"
 	.string "Everything I've got. Let's go!$"
 
 SE_Text_OroVictoryRoadDefeat:
@@ -2111,3 +2121,66 @@ SE_JohtoMartBasicStock:
 	.2byte ITEM_ESCAPE_ROPE
 	.2byte ITEM_REPEL
 	pokemartlistend
+
+@ ---------------------------------------------------------------------------
+@ Olivine Lighthouse: JASMINE at the top after her badge, and an epilogue after the SINNOH LEAGUE.
+@ If both are new, the player hears both in one visit (badge talk first).
+SE_EventScript_LighthouseJasmine::
+	lock
+	faceplayer
+	setvar VAR_0x8008, 0
+	goto_if_set FLAG_SE_HEARD_LIGHTHOUSE_JASMINE, SE_EventScript_LighthouseJasmineEpilogue
+	msgbox SE_Text_LighthouseJasmine, MSGBOX_DEFAULT
+	setflag FLAG_SE_HEARD_LIGHTHOUSE_JASMINE
+	setvar VAR_0x8008, 1
+SE_EventScript_LighthouseJasmineEpilogue::
+	goto_if_unset FLAG_SE_SINNOH_LEAGUE_CLEARED, SE_EventScript_LighthouseJasmineEnd
+	goto_if_set FLAG_SE_HEARD_LIGHTHOUSE_EPILOGUE, SE_EventScript_LighthouseJasmineEnd
+	msgbox SE_Text_LighthouseJasmineEpilogue, MSGBOX_DEFAULT
+	setflag FLAG_SE_HEARD_LIGHTHOUSE_EPILOGUE
+	release
+	end
+
+SE_EventScript_LighthouseJasmineEnd::
+	goto_if_eq VAR_0x8008, 1, SE_EventScript_LighthouseJasmineRelease
+	goto_if_set FLAG_SE_HEARD_LIGHTHOUSE_EPILOGUE, SE_EventScript_LighthouseJasmineAfterEpilogue
+	msgbox SE_Text_LighthouseJasmineAgain, MSGBOX_DEFAULT
+SE_EventScript_LighthouseJasmineRelease::
+	release
+	end
+
+SE_EventScript_LighthouseJasmineAfterEpilogue::
+	msgbox SE_Text_LighthouseJasmineAfterEpilogue, MSGBOX_DEFAULT
+	release
+	end
+
+SE_Text_LighthouseJasmine:
+	.string "JASMINE: {PLAYER}! You found me.\p"
+	.string "After your family left, OLIVINE got\n"
+	.string "so quiet. I came up here every day\l"
+	.string "to watch the ships.\p"
+	.string "One night a storm hit, and the light\n"
+	.string "went out. AMPHY kept shining until\l"
+	.string "the last ship made it home.\p"
+	.string "That's when I decided to become a\n"
+	.string "GYM LEADER. I wanted to be strong\l"
+	.string "enough to protect this town, too.$"
+
+SE_Text_LighthouseJasmineAgain:
+	.string "JASMINE: The sea looks calm today.\n"
+	.string "AMPHY likes it when you visit.$"
+
+SE_Text_LighthouseJasmineEpilogue:
+	.string "JASMINE: I heard you're the CHAMPION\n"
+	.string "of SINNOH now, too.\p"
+	.string "When we were little, we wanted to\n"
+	.string "know where the ships from here went.\p"
+	.string "Now that you've been on so many of\n"
+	.string "them… which place would you like\l"
+	.string "to go back to?\p"
+	.string "…Hehe. You don't have to answer.\n"
+	.string "I'm just happy this is one of them.$"
+
+SE_Text_LighthouseJasmineAfterEpilogue:
+	.string "JASMINE: Wherever you sail next,\n"
+	.string "the LIGHTHOUSE will be shining.$"

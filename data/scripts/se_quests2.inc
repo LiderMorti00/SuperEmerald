@@ -476,24 +476,28 @@ SE_Text_RocketOfficer0:
 	.string "Could you check it out?$"
 
 SE_Text_RocketOfficer1:
-	.string "OFFICER: You beat PROTON? Great!\n"
-	.string "Now someone saw PETREL at the\l"
-	.string "LAKE OF RAGE. Please hurry!$"
+	.string "OFFICER: You beat PROTON? Great!\p"
+	.string "That shipping slip he dropped is\n"
+	.string "addressed to the LAKE OF RAGE.\l"
+	.string "PETREL must be there. Please hurry!$"
 
 SE_Text_RocketOfficer2:
-	.string "OFFICER: ARIANA was seen going into\n"
-	.string "the UNDERGROUND STORAGE here in\l"
-	.string "GOLDENROD. Be careful!$"
+	.string "OFFICER: PETREL's receipt matches a\n"
+	.string "storage room in GOLDENROD's\l"
+	.string "UNDERGROUND. ARIANA is guarding the\l"
+	.string "money there. Be careful!$"
 
 SE_Text_RocketOfficer3:
-	.string "OFFICER: Their leader, ARCHER, is in\n"
-	.string "the RADIO TOWER again! It's the last\l"
-	.string "one. You can do it!$"
+	.string "OFFICER: ARCHER wants to call every\n"
+	.string "old ROCKET member back with a\l"
+	.string "broadcast from the RADIO TOWER!\l"
+	.string "Stop him before it goes out!$"
 
 SE_Text_RocketOfficer4:
-	.string "OFFICER: ARCHER fled to MAHOGANY\n"
-	.string "TOWN. They're using their old\l"
-	.string "hideout under the souvenir shop!$"
+	.string "OFFICER: The broadcast was cut, but\n"
+	.string "ARCHER fled to MAHOGANY TOWN.\p"
+	.string "They're using their old hideout\n"
+	.string "under the souvenir shop!$"
 
 SE_Text_RocketOfficer5:
 	.string "OFFICER: Look for ROCKET supplies\n"
@@ -505,9 +509,11 @@ SE_Text_RocketOfficer5:
 	.string "VERMILION CITY.$"
 
 SE_Text_RocketOfficer6:
-	.string "OFFICER: GIOVANNI himself is back?!\n"
-	.string "The old hideout under the CELADON\l"
-	.string "GAME CORNER… Please, stop him!$"
+	.string "OFFICER: PROTON's cargo manifest\n"
+	.string "sends every crate to CELADON.\p"
+	.string "GIOVANNI himself is back, in the old\n"
+	.string "hideout under the GAME CORNER…\l"
+	.string "Please, stop him!$"
 
 SE_Text_RocketOfficerDone:
 	.string "OFFICER: TEAM ROCKET is gone for\n"
@@ -526,6 +532,8 @@ SE_Text_ProtonDefeat:
 SE_Text_ProtonAfter:
 	.string "PROTON: Fine, fine… But PETREL's plan\n"
 	.string "at the LAKE OF RAGE will work!\p"
+	.string "…Huh? Where's my shipping slip?\n"
+	.string "Forget you saw that!\p"
 	.string "Here, take this junk and leave me\n"
 	.string "alone!$"
 
@@ -539,7 +547,8 @@ SE_Text_PetrelDefeat:
 
 SE_Text_PetrelAfter:
 	.string "PETREL: Okay, okay! I'm out!\p"
-	.string "ARIANA is hiding our money under\n"
+	.string "…Wait, give that receipt back!\p"
+	.string "ARIANA is guarding our money under\n"
 	.string "GOLDENROD. You'll never find it!$"
 
 SE_Text_ArianaIntro:
@@ -554,6 +563,8 @@ SE_Text_ArianaDefeat:
 SE_Text_ArianaAfter:
 	.string "ARIANA: ARCHER will finish this at\n"
 	.string "the RADIO TOWER.\p"
+	.string "One broadcast, and every ROCKET\n"
+	.string "in the country will come back.\p"
 	.string "Here. Consider it a gift from the\n"
 	.string "losing side.$"
 
@@ -575,8 +586,10 @@ SE_Text_ArcherAfter:
 	.string "in KANTO. I have no use for it now.$"
 
 SE_Text_ArcherBye:
-	.string "ARCHER: But this isn't over. We'll\n"
-	.string "regroup where it all began…\p"
+	.string "ARCHER: But this isn't over. We\n"
+	.string "always keep a second way out.\p"
+	.string "We'll regroup where it all began,\n"
+	.string "under MAHOGANY…\p"
 	.string "Don't follow us, CHAMPION!$"
 
 SE_Text_MoomooSick:
@@ -765,6 +778,9 @@ SE_Text_Looker0:
 SE_Text_LookerHunting:
 	.string "LOOKER: Check all three LAKES:\n"
 	.string "VERITY, ACUITY and VALOR.\p"
+	.string "MARS guards their machines, JUPITER\n"
+	.string "the readings they take, and SATURN\l"
+	.string "knows what it is all for.\p"
 	.string "And their scientist, CHARON, may be\n"
 	.string "hiding in the GALACTIC WAREHOUSE\l"
 	.string "here in VEILSTONE!$"
@@ -799,6 +815,9 @@ SE_Text_LookerBye:
 	.string "LOOKER: CYRUS gave up for good…\n"
 	.string "The case of TEAM GALACTIC is closed\l"
 	.string "at last, thanks to you.\p"
+	.string "The machines, the readings and\n"
+	.string "CHARON's plans are with the police\l"
+	.string "now. The LAKE trio is safe.\p"
 	.string "Now I must go. Another region needs\n"
 	.string "LOOKER! Farewell, my friend!$"
 
@@ -811,7 +830,9 @@ SE_Text_MarsDefeat:
 	.string "Ugh! You're even stronger now!$"
 
 SE_Text_MarsAfter:
-	.string "MARS: JUPITER is at LAKE ACUITY.\n"
+	.string "MARS: Fine, take the machines. They\n"
+	.string "only measure the lake. JUPITER has\l"
+	.string "the readings, at LAKE ACUITY.\l"
 	.string "She won't go easy on you!$"
 
 SE_Text_JupiterIntro:
@@ -822,8 +843,11 @@ SE_Text_JupiterDefeat:
 	.string "How annoying…$"
 
 SE_Text_JupiterAfter:
-	.string "JUPITER: SATURN is at LAKE VALOR.\n"
-	.string "Go on, if you can.$"
+	.string "JUPITER: The readings? They show the\n"
+	.string "LAKE trio's power, nothing more.\p"
+	.string "Only SATURN knows what they're for.\n"
+	.string "He's at LAKE VALOR. Go on, if you\l"
+	.string "can.$"
 
 SE_Text_SaturnIntro:
 	.string "SATURN: I thought it would be you.\p"
@@ -835,9 +859,12 @@ SE_Text_SaturnDefeat:
 	.string "…Yes. I think I'm done.$"
 
 SE_Text_SaturnAfter:
-	.string "SATURN: CHARON is the one pushing\n"
-	.string "this. He's in the GALACTIC WAREHOUSE\l"
-	.string "in VEILSTONE. Stop him.$"
+	.string "SATURN: The readings were meant to\n"
+	.string "build a machine that controls the\l"
+	.string "LAKE trio, like CYRUS's red chain.\p"
+	.string "CHARON is the one pushing this.\n"
+	.string "He's in the GALACTIC WAREHOUSE in\l"
+	.string "VEILSTONE. Stop him.$"
 
 SE_Text_CharonIntro:
 	.string "CHARON: Heh heh heh… You found me.\p"
@@ -848,7 +875,10 @@ SE_Text_CharonDefeat:
 	.string "Wh-what?! My genius, defeated?!$"
 
 SE_Text_CharonAfter:
-	.string "CHARON: Fine… I'll go quietly.\n"
+	.string "CHARON: Fine… I'll go quietly.\p"
+	.string "But my plans already left this\n"
+	.string "warehouse. They went to someone\l"
+	.string "in ETERNA, heh heh…\p"
 	.string "LOOKER is waiting outside, isn't he?$"
 
 SE_Text_RotomCollector:

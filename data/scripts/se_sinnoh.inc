@@ -370,13 +370,19 @@ SE_Text_LucasSandgemDefeat:
 	.string "Wow… That's a CHAMPION for you.$"
 
 SE_Text_LucasSandgemAfter:
-	.string "I'll fill in the POKéDEX while you\n"
-	.string "take on the GYMS.\p"
+	.string "PROF. ROWAN gave me a field study:\n"
+	.string "how POKéMON change between the\l"
+	.string "coast, the cities and the mountains.\p"
+	.string "It's just lab homework for now, but\n"
+	.string "I'll fill in the POKéDEX on the way.\p"
 	.string "Next time, I'll be stronger!$"
 
 SE_Text_LucasHearthomeIntro:
 	.string "{PLAYER}! Here in HEARTHOME?\p"
-	.string "I've been training all over SINNOH.\n"
+	.string "My field study is going great. The\n"
+	.string "same species act differently in the\l"
+	.string "snow, by the sea, in the city…\p"
+	.string "I built my team around what I saw.\n"
 	.string "Let's battle again!$"
 
 SE_Text_LucasHearthomeDefeat:
@@ -390,6 +396,11 @@ SE_Text_LucasHearthomeAfter:
 
 SE_Text_LucasVictoryRoadIntro:
 	.string "There you are, {PLAYER}.\p"
+	.string "I finished my study. My conclusion:\n"
+	.string "POKéMON grow to fit where they live,\l"
+	.string "and TRAINERS do too.\p"
+	.string "You've trained in four regions, so\n"
+	.string "you're the perfect test.\p"
 	.string "The POKéMON LEAGUE is right behind\n"
 	.string "me. One last battle before you go!$"
 
@@ -397,6 +408,8 @@ SE_Text_LucasVictoryRoadDefeat:
 	.string "…Okay. You win, fair and square.$"
 
 SE_Text_LucasVictoryRoadAfter:
+	.string "Looks like my conclusion holds. I'll\n"
+	.string "send it to PROF. ROWAN today.\p"
 	.string "Go show the ELITE FOUR and CYNTHIA\n"
 	.string "what you can do.\p"
 	.string "PROF. ROWAN will be proud of us both!$"

@@ -26,7 +26,10 @@ SevenIsland_TanobyRuins_Text_BenjaminPostBattle::
 	.string "I hear there are other ruins like\n"
 	.string "the one here.\p"
 	.string "Might they be the resting places\n"
-	.string "of other mystic POKéMON?$"
+	.string "of other mystic POKéMON?\p"
+	.string "Some say fallen stars rest in the\n"
+	.string "chambers, a different color in\l"
+	.string "each one, like a rainbow in stone.$"
 
 SevenIsland_TanobyRuins_Text_EdnaIntro::
 	.string "CLIFFORD is teaching me how to\n"

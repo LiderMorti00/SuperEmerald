@@ -21,3 +21,14 @@ MtSilver_1F_WaterfallRoom_EventScript_DireHit::
 MtSilver_1F_WaterfallRoom_EventScript_UltraBall::
 	finditem ITEM_ULTRA_BALL
 	end
+
+@ Super Emerald: MOLTRES moved here from MT. EMBER (MtSilver_1F_MoltresRoom_hns)
+MtSilver_1F_WaterfallRoom_EventScript_MoltresHint::
+	msgbox MtSilver_1F_WaterfallRoom_Text_MoltresHint, MSGBOX_SIGN
+	end
+
+MtSilver_1F_WaterfallRoom_Text_MoltresHint:
+	.string "A warm draft blows out of the\n"
+	.string "opening, deep inside the mountain.\p"
+	.string "Embers drift in the dark like\n"
+	.string "feathers of flame.$"

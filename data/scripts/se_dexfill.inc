@@ -1019,11 +1019,15 @@ SE_EventScript_Leg_BLACEPHALON::
 	lock
 	faceplayer
 	waitse
+	playse SE_M_EXPLOSION @ a flash over the summit, like a firework
+	fadescreen FADE_TO_WHITE
+	fadescreen FADE_FROM_WHITE
+	waitse
 	playmoncry SPECIES_BLACEPHALON, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
 	setvar VAR_0x8004, SPECIES_BLACEPHALON
-	setwildbattle SPECIES_BLACEPHALON, 70
+	setwildbattle SPECIES_BLACEPHALON, 75
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special BattleSetup_StartLegendaryBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -1408,6 +1412,24 @@ SE_EventScript_Leg_MELMETAL::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, SE_EventScript_LegendFled
 	setflag FLAG_SE_LEG_MELMETAL
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+SE_EventScript_Leg_NAGANADEL::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_NAGANADEL, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	setvar VAR_0x8004, SPECIES_NAGANADEL
+	setwildbattle SPECIES_NAGANADEL, 70
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	special BattleSetup_StartLegendaryBattle
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, SE_EventScript_LegendFled
+	setflag FLAG_SE_LEG_NAGANADEL
 	goto Common_EventScript_RemoveStaticPokemon
 	end
 

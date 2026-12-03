@@ -326,6 +326,9 @@ SE_Text_WallyKantoDefeat:
 SE_Text_WallyKantoAfter:
 	.string "WALLY: Haha… I still lost, but it\n"
 	.string "was closer than last time, right?\p"
+	.string "In ECRUTEAK I only attacked. Here I\n"
+	.string "learned to switch out and wait for\l"
+	.string "the right moment.\p"
 	.string "Here, take these. They really helped\n"
 	.string "my team while I trained.$"
 
@@ -357,6 +360,9 @@ SE_Text_WallySinnohDefeat:
 SE_Text_WallySinnohAfter:
 	.string "WALLY: …I lost again. But I'm not sad.\n"
 	.string "I gave it everything I had.\p"
+	.string "I planned the whole battle around\n"
+	.string "my GALLADE, like you do with your\l"
+	.string "team. It almost worked!\p"
 	.string "Please take this. It's my thanks for\n"
 	.string "everything you've shown me.$"
 
@@ -389,6 +395,10 @@ SE_Text_StevenKanto:
 	.string "STEVEN: {PLAYER}, we meet again.\p"
 	.string "The fossils in the PEWTER MUSEUM\n"
 	.string "are older than any stone I've seen.\p"
+	.string "The RUINS OF ALPH stones and these\n"
+	.string "fossils share the same crystal veins.\p"
+	.string "That kind of rock forms under great\n"
+	.string "pressure, deep inside a mountain…\p"
 	.string "The stones of legend seem to come\n"
 	.string "from deep inside SINNOH's mountains.\p"
 	.string "You've helped my research more than\n"
@@ -410,6 +420,9 @@ SE_Text_StevenSinnohWait:
 SE_Text_StevenSinnoh:
 	.string "STEVEN: So you've won in SINNOH!\n"
 	.string "You've come so far since HOENN.\p"
+	.string "The coal seams run right into MT.\n"
+	.string "CORONET. That's where the veins from\l"
+	.string "ALPH and PEWTER were formed.\p"
 	.string "My team has trained in every region\n"
 	.string "I've visited, just like you.\p"
 	.string "Shall we see which of us is truly\n"
