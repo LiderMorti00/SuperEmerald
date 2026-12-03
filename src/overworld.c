@@ -2169,8 +2169,46 @@ static void FieldCB_FadeTryShowMapPopup(void)
     FieldCB_WarpExitFadeFromBlack();
 }
 
+// Super Emerald: map version 3 added two rows at the top of FUCHSIA CITY, so everything a
+// save from an older version remembers there (player, objects, warps) moves down by two.
+static void ShiftSavedWarpIfFuchsia(struct WarpData *warp)
+{
+    if (warp->mapGroup == MAP_GROUP(MAP_FUCHSIA_CITY) && warp->mapNum == MAP_NUM(MAP_FUCHSIA_CITY) && warp->y >= 0)
+        warp->y += 2;
+}
+
+static void FixSavedPositionsForMapVersion(void)
+{
+    u32 i;
+
+    if (VarGet(VAR_SE_MAPVIEW_VERSION) >= 3)
+        return;
+    ShiftSavedWarpIfFuchsia(&gSaveBlock1Ptr->continueGameWarp);
+    ShiftSavedWarpIfFuchsia(&gSaveBlock1Ptr->dynamicWarp);
+    ShiftSavedWarpIfFuchsia(&gSaveBlock1Ptr->lastHealLocation);
+    ShiftSavedWarpIfFuchsia(&gSaveBlock1Ptr->escapeWarp);
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_FUCHSIA_CITY) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_FUCHSIA_CITY))
+    {
+        gSaveBlock1Ptr->pos.y += 2;
+        if (gSaveBlock1Ptr->location.y >= 0)
+            gSaveBlock1Ptr->location.y += 2;
+        for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
+        {
+            struct ObjectEvent *obj = &gObjectEvents[i]; // already copied from the save (LoadObjectEvents)
+            if (!obj->active)
+                continue;
+            obj->currentCoords.y += 2;
+            obj->previousCoords.y += 2;
+            obj->initialCoords.y += 2;
+        }
+        for (i = 0; i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
+            gSaveBlock1Ptr->objectEventTemplates[i].y += 2;
+    }
+}
+
 void CB2_ContinueSavedGame(void)
 {
+    FixSavedPositionsForMapVersion();
     u8 trainerHillMapId;
 
     FieldClearVBlankHBlankCallbacks();

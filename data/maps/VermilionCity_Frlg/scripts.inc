@@ -80,11 +80,9 @@ VermilionCity_EventScript_CheckSeagallopPresent::
 	release
 	end
 
+@ Super Emerald: NAVEL ROCK and BIRTH ISLAND are only reached from LILYCOVE (MYSTIC TICKET from
+@ WALLY, AURORA TICKET from COZMO), so the SEAGALLOP here only sails to the SEVII ISLANDS.
 VermilionCity_EventScript_ChooseSeagallopDestRainbowPass::
-	call VermilionCity_EventScript_CheckHasMysticTicket
-	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_HasMysticTicket
-	call VermilionCity_EventScript_CheckHasAuroraTicket
-	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_HasAuroraTicket
 	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
 	message VermilionCity_Text_BoardSeagallopRainbowPass
 	waitmessage

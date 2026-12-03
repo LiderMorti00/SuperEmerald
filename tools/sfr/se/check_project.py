@@ -586,6 +586,7 @@ for d, j in _bydir.items():
 # picked up (Valor Lakefront, Raja's report). Objects (cut trees, rocks) count as passable.
 _POCKET_OK = {
     ('Route110_TrickHousePuzzle3', 1, 2),     # Trick House: opened by the puzzle doors
+    ('PokemonMansion_1F_Frlg', 34, 31),       # behind the gates opened by the statue switch (user's layout, Dec 2026)
 }
 for d, j in _bydir.items():
     if _inc is not None and d not in _inc: continue

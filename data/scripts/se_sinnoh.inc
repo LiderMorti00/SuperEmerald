@@ -35,7 +35,9 @@ SE_Text_BirchCanalaveTicketExplain:
 	.string "CANALAVE CITY, in SINNOH.\p"
 	.string "PROF. ROWAN's lab is in SANDGEM\n"
 	.string "TOWN. He looks stern, but he's a\l"
-	.string "great researcher. Say hi for me!$"
+	.string "great researcher. Say hi for me!\p"
+	.string "And don't worry about KANTO. It'll\n"
+	.string "still be there when you get back.$"
 
 SE_EventScript_SlateportOfferJohtoSinnoh::
 	message SE_Text_SlateportWhere
