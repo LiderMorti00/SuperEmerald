@@ -2169,41 +2169,101 @@ static void FieldCB_FadeTryShowMapPopup(void)
     FieldCB_WarpExitFadeFromBlack();
 }
 
-// Super Emerald: map version 3 added two rows at the top of FUCHSIA CITY, so everything a
-// save from an older version remembers there (player, objects, warps) moves down by two.
-static void ShiftSavedWarpIfFuchsia(struct WarpData *warp)
+// Super Emerald: some maps changed size after saves were made. Everything a save from an older
+// map version remembers in them (player, objects, warps) is moved to the new rows:
+//  - version 3: two rows added at the top of FUCHSIA CITY (+2)
+//  - version 4: six rows removed at the top of ROUTE 37 (-6) and four at the bottom of ECRUTEAK
+//    CITY (rows past the new edge are put back on the path to ROUTE 37)
+struct SavedMapShift
 {
-    if (warp->mapGroup == MAP_GROUP(MAP_FUCHSIA_CITY) && warp->mapNum == MAP_NUM(MAP_FUCHSIA_CITY) && warp->y >= 0)
-        warp->y += 2;
+    u16 map;
+    u8 fixedInVersion;
+    s8 dy;
+    u8 height;         // new height; a position that ends outside goes to (safeX, safeY)
+    u8 safeX, safeY;
+};
+
+static const struct SavedMapShift sSavedMapShifts[] =
+{
+    { MAP_FUCHSIA_CITY,     3,  2, 0,  0,  0 },
+    { MAP_ROUTE37_HNS,      4, -6, 35, 17, 6 },
+    { MAP_ECRUTEAK_CITY_HNS, 4, 0, 57, 33, 54 },
+};
+
+static const struct SavedMapShift *GetSavedMapShift(s8 mapGroup, s8 mapNum, u16 savedVersion)
+{
+    u32 i;
+    for (i = 0; i < ARRAY_COUNT(sSavedMapShifts); i++)
+    {
+        if (mapGroup == (s8)(sSavedMapShifts[i].map >> 8) && mapNum == (s8)(sSavedMapShifts[i].map & 0xFF)
+         && savedVersion < sSavedMapShifts[i].fixedInVersion)
+            return &sSavedMapShifts[i];
+    }
+    return NULL;
+}
+
+static void ShiftSavedCoords(const struct SavedMapShift *shift, s16 *x, s16 *y)
+{
+    *y += shift->dy;
+    if (shift->height != 0 && (*y < 1 || *y >= shift->height))
+    {
+        *x = shift->safeX;
+        *y = shift->safeY;
+    }
+}
+
+static void ShiftSavedWarp(struct WarpData *warp, u16 savedVersion)
+{
+    const struct SavedMapShift *shift = GetSavedMapShift(warp->mapGroup, warp->mapNum, savedVersion);
+    if (shift != NULL && warp->y >= 0)
+    {
+        s16 x = warp->x, y = warp->y;
+        ShiftSavedCoords(shift, &x, &y);
+        warp->x = x;
+        warp->y = y;
+    }
 }
 
 static void FixSavedPositionsForMapVersion(void)
 {
     u32 i;
+    u16 savedVersion = VarGet(VAR_SE_MAPVIEW_VERSION);
+    const struct SavedMapShift *shift;
 
-    if (VarGet(VAR_SE_MAPVIEW_VERSION) >= 3)
+    if (savedVersion >= SE_MAPVIEW_VERSION)
         return;
-    ShiftSavedWarpIfFuchsia(&gSaveBlock1Ptr->continueGameWarp);
-    ShiftSavedWarpIfFuchsia(&gSaveBlock1Ptr->dynamicWarp);
-    ShiftSavedWarpIfFuchsia(&gSaveBlock1Ptr->lastHealLocation);
-    ShiftSavedWarpIfFuchsia(&gSaveBlock1Ptr->escapeWarp);
-    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_FUCHSIA_CITY) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_FUCHSIA_CITY))
+    ShiftSavedWarp(&gSaveBlock1Ptr->continueGameWarp, savedVersion);
+    ShiftSavedWarp(&gSaveBlock1Ptr->dynamicWarp, savedVersion);
+    ShiftSavedWarp(&gSaveBlock1Ptr->lastHealLocation, savedVersion);
+    ShiftSavedWarp(&gSaveBlock1Ptr->escapeWarp, savedVersion);
+    shift = GetSavedMapShift(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum, savedVersion);
+    if (shift == NULL)
+        return;
+    ShiftSavedCoords(shift, &gSaveBlock1Ptr->pos.x, &gSaveBlock1Ptr->pos.y);
+    if (gSaveBlock1Ptr->location.y >= 0)
     {
-        gSaveBlock1Ptr->pos.y += 2;
-        if (gSaveBlock1Ptr->location.y >= 0)
-            gSaveBlock1Ptr->location.y += 2;
-        for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
-        {
-            struct ObjectEvent *obj = &gObjectEvents[i]; // already copied from the save (LoadObjectEvents)
-            if (!obj->active)
-                continue;
-            obj->currentCoords.y += 2;
-            obj->previousCoords.y += 2;
-            obj->initialCoords.y += 2;
-        }
-        for (i = 0; i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
-            gSaveBlock1Ptr->objectEventTemplates[i].y += 2;
+        s16 x = gSaveBlock1Ptr->location.x, y = gSaveBlock1Ptr->location.y;
+        ShiftSavedCoords(shift, &x, &y);
+        gSaveBlock1Ptr->location.x = x;
+        gSaveBlock1Ptr->location.y = y;
     }
+    for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
+    {
+        struct ObjectEvent *obj = &gObjectEvents[i]; // already copied from the save (LoadObjectEvents)
+        if (!obj->active)
+            continue;
+        if (obj->isPlayer)
+        {
+            obj->currentCoords.x = obj->previousCoords.x = obj->initialCoords.x = gSaveBlock1Ptr->pos.x + MAP_OFFSET;
+            obj->currentCoords.y = obj->previousCoords.y = obj->initialCoords.y = gSaveBlock1Ptr->pos.y + MAP_OFFSET;
+            continue;
+        }
+        obj->currentCoords.y += shift->dy;
+        obj->previousCoords.y += shift->dy;
+        obj->initialCoords.y += shift->dy;
+    }
+    for (i = 0; i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
+        gSaveBlock1Ptr->objectEventTemplates[i].y += shift->dy;
 }
 
 void CB2_ContinueSavedGame(void)
