@@ -102,6 +102,12 @@ for f in glob.glob('src/**/*.c', recursive=True) + glob.glob('src/**/*.h', recur
 csrc = ''.join(open(f, encoding='utf-8', errors='replace').read()
                for f in glob.glob('src/**/*.c', recursive=True) + glob.glob('src/**/*.h', recursive=True))
 ctokens = set(TOKEN_RE.findall(csrc))
+# Flags a pushable boulder clears when it falls through a hole: the boulder stores them in
+# its trainer_type field (HandleBoulderFallThroughHole). The objects they show are reachable.
+for f in glob.glob('data/maps/*/map.json'):
+    for o in json.load(open(f)).get('object_events') or []:
+        if str(o.get('trainer_type', '')).startswith('FLAG_'):
+            ctokens.add(o['trainer_type'])
 
 
 # ---------------------------------------------------------------- maps

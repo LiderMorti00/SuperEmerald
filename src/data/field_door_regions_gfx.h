@@ -33,7 +33,6 @@ extern const struct Tileset gTileset_VeilstoneDepartmentStore_Sinnoh;
 extern const struct Tileset gTileset_Valor_Sinnoh;
 extern const struct Tileset gTileset_Veilstone_Sinnoh;
 extern const struct Tileset gTileset_VioletCity_Hns;
-extern const struct Tileset gTileset_ViridianCity_Hns;
 extern const struct Tileset gTileset_ssaqua_Hns;
 static const u8 sDoorAnimTiles_JohtoGeneralHns[] = INCGFX_U8("graphics/door_anims/hns/johtogeneral_hns.png", ".4bpp");
 static const u8 sDoorAnimPalettes_Hns_2_2_2_2_2_2_2_2[] = {2, 2, 2, 2, 2, 2, 2, 2};
@@ -50,7 +49,6 @@ static const u8 sDoorAnimTiles_HnsCeruleanHns[] = INCGFX_U8("graphics/door_anims
 static const u8 sDoorAnimPalettes_Hns_7_7_7_7_7_7_7_7[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimTiles_CianwoodHns[] = INCGFX_U8("graphics/door_anims/hns/cianwood_hns.png", ".4bpp");
 static const u8 sDoorAnimPalettes_Hns_11_11_11_11_11_11_11_11[] = {11, 11, 11, 11, 11, 11, 11, 11};
-static const u8 sDoorAnimTiles_HnsViridianHns[] = INCGFX_U8("graphics/door_anims/hns/viridian_hns.png", ".4bpp");
 static const u8 sDoorAnimTiles_HnsVermilionHns[] = INCGFX_U8("graphics/door_anims/hns/vermilion_hns.png", ".4bpp");
 static const u8 sDoorAnimPalettes_Hns_9_9_9_9_9_9_9_9[] = {9, 9, 9, 9, 9, 9, 9, 9};
 static const u8 sDoorAnimTiles_HnsSafariZoneHns[] = INCGFX_U8("graphics/door_anims/hns/safari_zone_hns.png", ".4bpp");

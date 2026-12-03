@@ -729,6 +729,8 @@ enum
 #define LIGHT_TYPE_POKE_MART_SIGN   2
 #define LIGHT_TYPE_LANTERN          3 // ball of light drawn 6px lower, for Johto stone lanterns
 #define LIGHT_TYPE_LAMP_LOW         4 // ball of light drawn 11px lower, for lamps whose bulb sits low in the head tile
+#define LIGHT_TYPE_LAMP_EAST        5 // ball of light drawn 2px to the right, for lamp heads whose bulb is right of centre (Cycling Road)
+#define LIGHT_TYPE_LAMP_WEST        6 // ball of light drawn 2px to the left
 
 #define FIRST_DECORATION_SPRITE_GFX OBJ_EVENT_GFX_PICHU_DOLL
 

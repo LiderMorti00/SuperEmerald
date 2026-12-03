@@ -2951,6 +2951,9 @@ void GetFollowerAction(struct ScriptContext *ctx) // Essentially a big switch fo
 #define sLightYPos data[7]
 
 // Sprite callback for light sprites
+#define IS_BALL_LIGHT(t) ((t) == LIGHT_TYPE_BALL || (t) == LIGHT_TYPE_LANTERN || (t) == LIGHT_TYPE_LAMP_LOW \
+                       || (t) == LIGHT_TYPE_LAMP_EAST || (t) == LIGHT_TYPE_LAMP_WEST)
+
 void UpdateLightSprite(struct Sprite *sprite)
 {
     s16 left =   gSaveBlock1Ptr->pos.x - 2;
@@ -2969,7 +2972,7 @@ void UpdateLightSprite(struct Sprite *sprite)
     if (sprite->invisible)
         return;
 
-    if ((sprite->sLightType == LIGHT_TYPE_BALL || sprite->sLightType == LIGHT_TYPE_LANTERN || sprite->sLightType == LIGHT_TYPE_LAMP_LOW)
+    if (IS_BALL_LIGHT(sprite->sLightType)
      && !gPaletteFade.active
      && (gPlayerAvatar.tileTransitionState || (gTimeUpdateCounter & 1))
      && GetSpritePaletteTagByPaletteNum(sprite->oam.paletteNum) == OBJ_EVENT_PAL_TAG_LIGHT_2)
@@ -3006,7 +3009,7 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
     }
 
     sprite = &gSprites[spriteId];
-    if ((lightType == LIGHT_TYPE_BALL || lightType == LIGHT_TYPE_LANTERN || lightType == LIGHT_TYPE_LAMP_LOW) && (i = IndexOfSpritePaletteTag(template->paletteTag + 1)) < 16)
+    if (IS_BALL_LIGHT(lightType) && (i = IndexOfSpritePaletteTag(template->paletteTag + 1)) < 16)
         sprite->oam.paletteNum = i;
     else
         UpdateSpritePaletteByTemplate(template, sprite);
@@ -3023,6 +3026,8 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
     case LIGHT_TYPE_BALL:
     case LIGHT_TYPE_LANTERN:
     case LIGHT_TYPE_LAMP_LOW:
+    case LIGHT_TYPE_LAMP_EAST:
+    case LIGHT_TYPE_LAMP_WEST:
         sprite->centerToCornerVecX = -(32 >> 1);
         sprite->centerToCornerVecY = -(32 >> 1);
         sprite->oam.priority = 1;
@@ -3033,6 +3038,10 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
             sprite->y += 6;
         else if (lightType == LIGHT_TYPE_LAMP_LOW)
             sprite->y += 11;
+        else if (lightType == LIGHT_TYPE_LAMP_EAST)
+            sprite->x += 2;
+        else if (lightType == LIGHT_TYPE_LAMP_WEST)
+            sprite->x -= 2;
         break;
     case LIGHT_TYPE_PKMN_CENTER_SIGN:
     case LIGHT_TYPE_POKE_MART_SIGN:

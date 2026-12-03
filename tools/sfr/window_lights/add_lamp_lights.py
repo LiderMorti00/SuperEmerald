@@ -13,7 +13,6 @@ LAMPS = {
     'gTileset_OlivineCity_Hns': [0x348, 0x34B, 0x3C0],
     'gTileset_NationalPark_Hns': [0x2DA, 0x2DB, 0x2DD, 0x2DE, 0x2DF],
     'gTileset_Celestic_Sinnoh': [0x2BA],
-    'gTileset_ViridianCity_Hns': [0x374],
     'gTileset_Lilycove': [0x240],
     # stone lanterns
     'gTileset_BellchimeTrail_Hns': [0x2D2, 0x2F5, 0x386, 0x38E, 0x391, 0x392, 0x38B],
@@ -29,7 +28,7 @@ LANTERNS = {'gTileset_BellchimeTrail_Hns', 'gTileset_Blackthorn_Hns', 'gTileset_
 LANTERNS = {'gTileset_BellchimeTrail_Hns', 'gTileset_Blackthorn_Hns', 'gTileset_Ecruteak_City_Hns',
             'gTileset_RuinsOfAlph_Outside_Hns', 'gTileset_SafariZoneJohto_Hns', 'gTileset_VioletCity_Hns'}
 # lamps whose bulb sits low in the head tile: the light is drawn 11px lower
-LAMPS_LOW = {'gTileset_NationalPark_Hns'}
+LAMPS_LOW = {'gTileset_NationalPark_Hns', 'gTileset_SaffronCity_Hns'}  # Saffron: the globe sits low in the head tile
 OUT = ('MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_ROUTE', 'MAP_TYPE_OCEAN_ROUTE')
 def main(dry):
     L = {l['id']: l for l in json.load(open(ROOT + 'data/layouts/layouts.json'))['layouts'] if 'id' in l}

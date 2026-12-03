@@ -242,7 +242,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     },
@@ -256,7 +256,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     },
@@ -270,7 +270,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     },
@@ -284,7 +284,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     },
@@ -298,7 +298,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     },
@@ -312,7 +312,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     },
@@ -326,7 +326,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     },
@@ -340,7 +340,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     },
@@ -354,7 +354,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     },
@@ -368,7 +368,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     },
@@ -382,7 +382,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     },
@@ -396,7 +396,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_LAMP_LOW",
       "script": "0x0",
       "flag": "0"
     }

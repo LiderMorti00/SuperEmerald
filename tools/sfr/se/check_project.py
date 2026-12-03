@@ -374,6 +374,15 @@ for j in maps.values():
             err('item', '%s: two visible %s balls, (%d,%d) and (%d,%d)' % (j['name'], it, prev[0], prev[1], o['x'], o['y']))
         seen.setdefault(it, (o['x'], o['y'], o.get('flag')))
 
+# A pushable boulder that falls through a hole clears the flag in its trainer_type field and
+# so shows the boulder on the floor below. That boulder must exist (Ice Path B2F lost its four).
+_flags_used = {o.get('flag') for j in maps.values() for o in (j.get('object_events') or [])}
+for j in maps.values():
+    for o in j.get('object_events') or []:
+        t = str(o.get('trainer_type', ''))
+        if t.startswith('FLAG_') and t not in _flags_used:
+            err('object', '%s (%d,%d): boulder reveals %s but no object uses that flag' % (j['name'], o['x'], o['y'], t))
+
 # src/se_duplicate_items.c hides the ball that stays when the removed ball's old flag is set, so
 # no object may use those old flags any more.
 _old_dup = set(re.findall(r'\{ (FLAG_\w+),', open('src/se_duplicate_items.c').read()))

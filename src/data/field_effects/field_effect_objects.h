@@ -73,6 +73,8 @@ const struct SpriteTemplate *const gFieldEffectLightTemplates[] = {
     &gFieldEffectObjectTemplate_MartLight,
     [LIGHT_TYPE_LANTERN] = &gFieldEffectObjectTemplate_BallLight,
     [LIGHT_TYPE_LAMP_LOW] = &gFieldEffectObjectTemplate_BallLight,
+    [LIGHT_TYPE_LAMP_EAST] = &gFieldEffectObjectTemplate_BallLight,
+    [LIGHT_TYPE_LAMP_WEST] = &gFieldEffectObjectTemplate_BallLight,
 };
 
 const struct SpriteTemplate gFieldEffectObjectTemplate_ShadowSmall = {

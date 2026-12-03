@@ -2644,17 +2644,6 @@ const struct Tileset gTileset_VioletCity_Hns =
     .callback = NULL,
 };
 
-const struct Tileset gTileset_ViridianCity_Hns =
-{
-    .isCompressed = TRUE,
-    .isSecondary = TRUE,
-    .tiles = gTilesetTiles_ViridianCity_Hns,
-    .palettes = gTilesetPalettes_ViridianCity_Hns,
-    .metatiles = gMetatiles_ViridianCity_Hns,
-    .metatileAttributes = gMetatileAttributes_ViridianCity_Hns,
-    .callback = NULL,
-};
-
 const struct Tileset gTileset_WhirlIslands_Hns =
 {
     .isCompressed = TRUE,
