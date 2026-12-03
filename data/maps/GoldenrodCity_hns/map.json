@@ -11,6 +11,7 @@
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
+  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
@@ -26,6 +27,7 @@
   ],
   "object_events": [
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LASS_HNS",
       "x": 25,
       "y": 13,
@@ -39,6 +41,7 @@
       "flag": "FLAG_HIDE_GOLDENROD_NPCS"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_HIKER_HNS",
       "x": 20,
       "y": 30,
@@ -52,6 +55,7 @@
       "flag": "FLAG_HIDE_GOLDENROD_NPCS"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_HNS",
       "x": 17,
       "y": 36,
@@ -65,6 +69,7 @@
       "flag": "FLAG_HIDE_GOLDENROD_NPCS"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BOY_2_HNS",
       "x": 39,
       "y": 22,
@@ -78,6 +83,7 @@
       "flag": "FLAG_HIDE_GOLDENROD_NPCS"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_HNS",
       "x": 30,
       "y": 21,
@@ -91,6 +97,7 @@
       "flag": "FLAG_HIDE_GOLDENROD_NPCS"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BATTLE_GIRL_HNS",
       "x": 20,
       "y": 25,
@@ -104,6 +111,7 @@
       "flag": "FLAG_HIDE_GOLDENROD_NPCS"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FAT_MAN_HNS",
       "x": 7,
       "y": 23,
@@ -117,6 +125,7 @@
       "flag": "FLAG_HIDE_GOLDENROD_NPCS"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SNUBBULL",
       "x": 35,
       "y": 32,
@@ -130,6 +139,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_PIDGEY",
       "x": 22,
       "y": 27,
@@ -143,6 +153,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_PIDGEY",
       "x": 45,
       "y": 32,
@@ -156,6 +167,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_PIDGEY",
       "x": 42,
       "y": 19,
@@ -169,6 +181,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_CLEFAIRY",
       "x": 41,
       "y": 10,
@@ -182,6 +195,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_HOOTHOOT",
       "x": 29,
       "y": 33,
@@ -195,6 +209,7 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GRIMER",
       "x": 18,
       "y": 44,
@@ -208,6 +223,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GRIMER",
       "x": 54,
       "y": 39,
@@ -221,6 +237,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GRIMER",
       "x": 53,
       "y": 24,
@@ -234,6 +251,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GRIMER",
       "x": 45,
       "y": 44,
@@ -247,6 +265,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GRIMER",
       "x": 53,
       "y": 15,
@@ -260,6 +279,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GRIMER",
       "x": 50,
       "y": 21,
@@ -273,6 +293,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SPEAROW",
       "x": 28,
       "y": 33,
@@ -286,6 +307,7 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MR_MIME",
       "x": 9,
       "y": 24,
@@ -299,6 +321,7 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WOMAN_2_HNS",
       "x": 30,
       "y": 39,
@@ -312,6 +335,7 @@
       "flag": "FLAG_HIDE_GOLDENROD_NPCS"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_HYPNO",
       "x": 51,
       "y": 27,
@@ -325,6 +349,7 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BEAUTY_HNS",
       "x": 37,
       "y": 14,
@@ -339,6 +364,7 @@
     },
     {
       "local_id": "LOCALID_GOLDENROD_SE_ORO",
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_GOLD_NORMAL_HNS",
       "x": 34,
       "y": 16,
@@ -352,6 +378,7 @@
       "flag": "FLAG_SE_HIDE_ORO_GOLDENROD"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OFFICER_HNS",
       "x": 29,
       "y": 23,
@@ -365,6 +392,7 @@
       "flag": "FLAG_SE_QUEST_ROCKET_OFFICER"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 52,
       "y": 14,
@@ -378,6 +406,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 7,
       "y": 24,
@@ -391,6 +420,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 12,
       "y": 24,
@@ -404,6 +434,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 31,
       "y": 34,
@@ -417,6 +448,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 31,
       "y": 41,
@@ -430,6 +462,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 36,
       "y": 41,
@@ -647,6 +680,5 @@
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "EventScript_EmptyTrashCan"
     }
-  ],
-  "floor_number": 0
+  ]
 }

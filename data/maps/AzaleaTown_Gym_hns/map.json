@@ -11,10 +11,12 @@
   "allow_escaping": false,
   "allow_running": false,
   "show_map_name": false,
+  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
   "object_events": [
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_GYM_GUY_HNS",
       "x": 12,
       "y": 42,
@@ -28,6 +30,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BUGSY_HNS",
       "x": 11,
       "y": 6,
@@ -41,6 +44,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_TWIN_HNS",
       "x": 5,
       "y": 26,
@@ -54,6 +58,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_TWIN_HNS",
       "x": 6,
       "y": 26,
@@ -67,6 +72,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_HNS",
       "x": 17,
       "y": 26,
@@ -80,6 +86,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_HNS",
       "x": 17,
       "y": 5,
@@ -93,6 +100,7 @@
       "flag": "0"
     },
     {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_HNS",
       "x": 6,
       "y": 6,
@@ -107,6 +115,7 @@
     },
     {
       "local_id": "LOCALID_AZALEA_ARIADOS_LEFT1",
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ARIADOS",
       "x": 6,
       "y": 33,
@@ -121,6 +130,7 @@
     },
     {
       "local_id": "LOCALID_AZALEA_ARIADOS_MID1",
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ARIADOS",
       "x": 11,
       "y": 33,
@@ -135,6 +145,7 @@
     },
     {
       "local_id": "LOCALID_AZALEA_ARIADOS_RIGHT1",
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ARIADOS",
       "x": 16,
       "y": 33,
@@ -149,6 +160,7 @@
     },
     {
       "local_id": "LOCALID_AZALEA_ARIADOS_LEFT2",
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ARIADOS",
       "x": 6,
       "y": 17,
@@ -163,6 +175,7 @@
     },
     {
       "local_id": "LOCALID_AZALEA_ARIADOS_MID2",
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ARIADOS",
       "x": 11,
       "y": 17,
@@ -177,6 +190,7 @@
     },
     {
       "local_id": "LOCALID_AZALEA_ARIADOS_RIGHT2",
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ARIADOS",
       "x": 16,
       "y": 17,
