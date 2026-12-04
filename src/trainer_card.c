@@ -187,21 +187,29 @@ static const u16 sHoennTrainerCardGold_Pal[]     = INCGFX_U16("graphics/trainer_
 static const u16 sKantoTrainerCardGold_Pal[]     = INCGFX_U16("graphics/trainer_card/frlg/gold.pal", ".gbapal");
 static const u16 sHoennTrainerCardFemaleBg_Pal[] = INCGFX_U16("graphics/trainer_card/female_bg.pal", ".gbapal");
 static const u16 sKantoTrainerCardFemaleBg_Pal[] = INCGFX_U16("graphics/trainer_card/frlg/female_bg.pal", ".gbapal");
-static const u16 sHoennTrainerCardBadges_Pal[]   = INCGFX_U16("graphics/trainer_card/badges.png", ".gbapal");
 static const u16 sKantoTrainerCardBadges_Pal[]   = INCGFX_U16("graphics/trainer_card/frlg/badges.png", ".gbapal");
 static const u16 sTrainerCardStar_Pal[]          = INCGFX_U16("graphics/trainer_card/star.pal", ".gbapal");
 static const u16 sTrainerCardSticker1_Pal[]      = INCGFX_U16("graphics/trainer_card/frlg/stickers1.pal", ".gbapal");
 static const u16 sTrainerCardSticker2_Pal[]      = INCGFX_U16("graphics/trainer_card/frlg/stickers2.pal", ".gbapal");
 static const u16 sTrainerCardSticker3_Pal[]      = INCGFX_U16("graphics/trainer_card/frlg/stickers3.pal", ".gbapal");
 static const u16 sTrainerCardSticker4_Pal[]      = INCGFX_U16("graphics/trainer_card/frlg/stickers4.pal", ".gbapal");
-static const u32 sHoennTrainerCardBadges_Gfx[]   = INCGFX_U32("graphics/trainer_card/badges.png", ".4bpp.smol");
 static const u32 sKantoTrainerCardBadges_Gfx[]   = INCGFX_U32("graphics/trainer_card/frlg/badges.png", ".4bpp.smol");
-// Super Emerald: Johto badges from HnS (top row of hns/combined_badges.png, same palette as Hoenn's)
-// and Sinnoh badges from the Sinnoh project
-static const u16 sJohtoTrainerCardBadges_Pal[]   = INCGFX_U16("graphics/trainer_card/johto/badges.png", ".gbapal");
-static const u16 sSinnohTrainerCardBadges_Pal[]  = INCGFX_U16("graphics/trainer_card/sinnoh/badges.png", ".gbapal");
-static const u32 sJohtoTrainerCardBadges_Gfx[]   = INCGFX_U32("graphics/trainer_card/johto/badges.png", ".4bpp.smol");
-static const u32 sSinnohTrainerCardBadges_Gfx[]  = INCGFX_U32("graphics/trainer_card/sinnoh/badges.png", ".4bpp.smol");
+// Super Emerald: full-colour badges, "16x16 Pokemon Badge Sprites: Gen 1-6" by JcFerggy
+// (tools/sfr/se/gen_card_badges.py). Each region has one palette per badge; badges not obtained
+// yet leave their slot empty, as in vanilla.
+static const u16 sKantoCardBadgesColor_Pal[]  = INCGFX_U16("graphics/trainer_card/color/kanto.pal", ".gbapal");
+static const u16 sJohtoCardBadgesColor_Pal[]  = INCGFX_U16("graphics/trainer_card/color/johto.pal", ".gbapal");
+static const u16 sHoennCardBadgesColor_Pal[]  = INCGFX_U16("graphics/trainer_card/color/hoenn.pal", ".gbapal");
+static const u16 sSinnohCardBadgesColor_Pal[] = INCGFX_U16("graphics/trainer_card/color/sinnoh.pal", ".gbapal");
+static const u32 sKantoCardBadgesColor_Gfx[]  = INCGFX_U32("graphics/trainer_card/color/kanto.png", ".4bpp.smol");
+static const u32 sJohtoCardBadgesColor_Gfx[]  = INCGFX_U32("graphics/trainer_card/color/johto.png", ".4bpp.smol");
+static const u32 sHoennCardBadgesColor_Gfx[]  = INCGFX_U32("graphics/trainer_card/color/hoenn.png", ".4bpp.smol");
+static const u32 sSinnohCardBadgesColor_Gfx[] = INCGFX_U32("graphics/trainer_card/color/sinnoh.png", ".4bpp.smol");
+
+// BG palette slots of the 8 badges. On the Hoenn-style card 5-7 and 9-14
+// are free on the front (mon icons and stickers are only drawn on the FRLG card; 8 is the
+// trainer picture), 3 is the vanilla badge palette and 4 the star.
+static const u8 sCardBadgePalSlots[NUM_BADGES] = {3, 5, 6, 7, 9, 10, 11, 12};
 
 // Super Emerald: the card shows the 8 badges of the region the player is in (Kanto also in the
 // Sevii Islands; Hoenn anywhere else). With L/R the player browses the badges of the other regions
@@ -227,10 +235,10 @@ static const u32 *GetRegionBadgesGfx(void)
 {
     switch (GetCardBadgeRegion())
     {
-    case REGION_KANTO:  return sKantoTrainerCardBadges_Gfx;
-    case REGION_JOHTO:  return sJohtoTrainerCardBadges_Gfx;
-    case REGION_SINNOH: return sSinnohTrainerCardBadges_Gfx;
-    default:            return sHoennTrainerCardBadges_Gfx;
+    case REGION_KANTO:  return sKantoCardBadgesColor_Gfx;
+    case REGION_JOHTO:  return sJohtoCardBadgesColor_Gfx;
+    case REGION_SINNOH: return sSinnohCardBadgesColor_Gfx;
+    default:            return sHoennCardBadgesColor_Gfx;
     }
 }
 
@@ -238,11 +246,20 @@ static const u16 *GetRegionBadgesPal(void)
 {
     switch (GetCardBadgeRegion())
     {
-    case REGION_KANTO:  return sKantoTrainerCardBadges_Pal;
-    case REGION_JOHTO:  return sJohtoTrainerCardBadges_Pal;
-    case REGION_SINNOH: return sSinnohTrainerCardBadges_Pal;
-    default:            return sHoennTrainerCardBadges_Pal;
+    case REGION_KANTO:  return sKantoCardBadgesColor_Pal;
+    case REGION_JOHTO:  return sJohtoCardBadgesColor_Pal;
+    case REGION_SINNOH: return sSinnohCardBadgesColor_Pal;
+    default:            return sHoennCardBadgesColor_Pal;
     }
+}
+
+static void LoadRegionBadgePalettes(void)
+{
+    const u16 *pal = GetRegionBadgesPal();
+    u32 i;
+
+    for (i = 0; i < NUM_BADGES; i++)
+        LoadPalette(pal + 16 * i, BG_PLTT_ID(sCardBadgePalSlots[i]), PLTT_SIZE_4BPP);
 }
 
 static u32 GetFirstBadgeFlag(enum Region region)
@@ -1143,7 +1160,7 @@ static void SwitchBadgeRegion(s32 dir)
     }
     DecompressDataWithHeaderWram(GetRegionBadgesGfx(), sData->badgeTiles);
     LoadBgTiles(3, sData->badgeTiles, ARRAY_COUNT(sData->badgeTiles), 0);
-    LoadPalette(GetRegionBadgesPal(), BG_PLTT_ID(3), PLTT_SIZE_4BPP);
+    LoadRegionBadgePalettes();
     SetBadgeCountsForRegion();
     FillBgTilemapBufferRect(3, 0, 4, 15, 3 * NUM_BADGES, 2, 0);
     DrawStarsAndBadgesOnCard();
@@ -1669,7 +1686,7 @@ static u8 SetCardBgsAndPals(void)
         if (sData->cardType != CARD_TYPE_FRLG)
         {
             LoadPalette(sHoennTrainerCardPals[sData->trainerCard.stars], BG_PLTT_ID(0), 3 * PLTT_SIZE_4BPP);
-            LoadPalette(GetRegionBadgesPal(), BG_PLTT_ID(3), PLTT_SIZE_4BPP);
+            LoadRegionBadgePalettes();
             if (sData->trainerCard.gender != MALE)
                 LoadPalette(sHoennTrainerCardFemaleBg_Pal, BG_PLTT_ID(1), PLTT_SIZE_4BPP);
         }
@@ -1749,6 +1766,9 @@ static void DrawStarsAndBadgesOnCard(void)
         y = IS_FRLG ? 16 : 15;
         for (i = 0; i < NUM_BADGES; i++, tileNum += 2, x += 3)
         {
+            // Super Emerald: obtained badges in colour, each with its own palette
+            if (sData->cardType != CARD_TYPE_FRLG)
+                palNum = sCardBadgePalSlots[i];
             if (sData->badgeCount[i])
             {
                 FillBgTilemapBufferRect(3, tileNum, x, y, 1, 1, palNum);
