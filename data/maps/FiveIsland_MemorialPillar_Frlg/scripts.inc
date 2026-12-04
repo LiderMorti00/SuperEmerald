@@ -180,3 +180,32 @@ FiveIsland_MemorialPillar_Text_HereLiesTectonix::
 	.string "“Here lies TECTONIX” is engraved\n"
 	.string "on a boulder.$"
 
+
+@ Super Emerald: the FIVE ISLAND fisher's hint. At the end of the narrow inlet south of the
+@ PILLAR's island, reachable only by SURF, something is wedged between the rocks (once).
+FiveIsland_MemorialPillar_EventScript_CoveRock::
+	lockall
+	goto_if_set FLAG_SE_PILLAR_COVE_ITEM, FiveIsland_MemorialPillar_EventScript_CoveRockEmpty
+	msgbox FiveIsland_MemorialPillar_Text_SomethingWedged, MSGBOX_DEFAULT
+	giveitem ITEM_ABILITY_PATCH
+	goto_if_eq VAR_RESULT, FALSE, FiveIsland_MemorialPillar_EventScript_CoveRockBagFull
+	setflag FLAG_SE_PILLAR_COVE_ITEM
+	releaseall
+	end
+
+FiveIsland_MemorialPillar_EventScript_CoveRockBagFull::
+	msgbox gText_TooBadBagIsFull, MSGBOX_DEFAULT
+	releaseall
+	end
+
+FiveIsland_MemorialPillar_EventScript_CoveRockEmpty::
+	msgbox FiveIsland_MemorialPillar_Text_WavesLapRocks, MSGBOX_DEFAULT
+	releaseall
+	end
+
+FiveIsland_MemorialPillar_Text_SomethingWedged:
+	.string "Something shiny is wedged between\n"
+	.string "the rocks!$"
+
+FiveIsland_MemorialPillar_Text_WavesLapRocks:
+	.string "Waves lap quietly against the rocks.$"

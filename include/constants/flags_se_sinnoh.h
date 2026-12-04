@@ -228,5 +228,6 @@
 #define FLAG_SE_GOT_ROUTE221_BELT    0x32FA // Route 221 house: EXPERT BELT
 #define FLAG_SE_HIDE_IRON_ISLAND_BYRON 0x32FB // Iron Island house: BYRON is back at the CANALAVE GYM
 #define FLAG_SE_HIDE_SNOWPOINT_MAYLENE 0x32FC // Snowpoint Center: MAYLENE is back at the VEILSTONE GYM
+#define FLAG_SE_PILLAR_COVE_ITEM     0x32FD // Five Island: item on the sand spit west of the MEMORIAL PILLAR (fisher hint)
 
 #endif // GUARD_CONSTANTS_FLAGS_SE_SINNOH_H
