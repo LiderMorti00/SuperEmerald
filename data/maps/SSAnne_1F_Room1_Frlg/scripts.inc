@@ -9,5 +9,5 @@ SSAnne_1F_Room1_Text_ImAGlobalPoliceAgent::
 	.string "Ssh…!\n"
 	.string "I'm a GLOBAL POLICE agent.\p"
 	.string "I'm keeping an eye on what's left of\n"
-	.string "TEAM ROCKET. Don't tell anyone!$"
+	.string "Team Rocket. Don't tell anyone!$"
 

@@ -11,8 +11,8 @@ SE_KH_SaffronCity_MagnetTrainStation_Frlg_Teacher::
 	end
 
 SE_KH_SaffronCity_MagnetTrainStation_Frlg_Teacher_Text:
-	.string "Thanks to the MAGNET TRAIN, KANTO\n"
-	.string "and JOHTO are just a short ride\l"
+	.string "Thanks to the Magnet Train, Kanto\n"
+	.string "and Johto are just a short ride\l"
 	.string "apart now.$"
 
 SE_KH_SaffronCity_MagnetTrainStation_Frlg_Lass::
@@ -22,8 +22,8 @@ SE_KH_SaffronCity_MagnetTrainStation_Frlg_Lass::
 SE_KH_SaffronCity_MagnetTrainStation_Frlg_Lass_Text:
 	.string "Hi. Do you have a rail PASS?\n"
 	.string "I have one.\p"
-	.string "All the people in SAFFRON who ride\n"
-	.string "the MAGNET TRAIN have PASSES.$"
+	.string "All the people in Saffron who ride\n"
+	.string "the Magnet Train have PASSES.$"
 
 SE_KH_SaffronCity_MagnetTrainStation_Frlg_Nerd::
 	msgbox SE_KH_SaffronCity_MagnetTrainStation_Frlg_Nerd_Text, MSGBOX_NPC
@@ -32,5 +32,5 @@ SE_KH_SaffronCity_MagnetTrainStation_Frlg_Nerd::
 SE_KH_SaffronCity_MagnetTrainStation_Frlg_Nerd_Text:
 	.string "Whew…\p"
 	.string "How many times have I gone back\n"
-	.string "and forth between KANTO and JOHTO?$"
+	.string "and forth between Kanto and Johto?$"
 

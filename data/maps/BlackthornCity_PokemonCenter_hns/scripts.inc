@@ -12,8 +12,8 @@ BlackthornCity_PokemonCenter_EventScript_Gent::
 	end
 
 BlackthornCity_PokemonCenter1FGentlemanText::
-	.string "Deep inside far-off INDIGO\n"
-	.string "PLATEAU is the POKéMON LEAGUE.\p"
+	.string "Deep inside far-off Indigo\n"
+	.string "PLATEAU is the Pokémon League.\p"
 	.string "I hear the best TRAINERS gather\n"
 	.string "there from around the country.$"
 

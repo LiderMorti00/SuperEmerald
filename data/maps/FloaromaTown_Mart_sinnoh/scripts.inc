@@ -55,7 +55,7 @@ FloaromaTown_Mart_EventScript_PtNpc1::
 FloaromaTown_Mart_Text_PtNpc1::
 	.string "I'm going to dress up my POKéMON with\n"
 	.string "cute Accessories and take it to the\l"
-	.string "TV station in JUBILIFE CITY.\p"
+	.string "TV station in Jubilife City.\p"
 	.string "That way, everyone in the region will\n"
 	.string "be able to see my POKéMON!$"
 

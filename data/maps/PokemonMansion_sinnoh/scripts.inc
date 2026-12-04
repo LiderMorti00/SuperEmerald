@@ -171,7 +171,7 @@ PokemonMansion_Text_SNMLiamWon::
 	.string "Sweeping the floor with the five maids\n"
 	.string "wasn't enough for you, oh no!\p"
 	.string "Why, to think you would triumph over\n"
-	.string "even our Master LIAM!$"
+	.string "even our Master Liam!$"
 
 PokemonMansion_EventScript_SNMCelesteWon::
 	msgbox PokemonMansion_Text_SNMCelesteWon, MSGBOX_DEFAULT
@@ -239,7 +239,7 @@ PokemonMansion_Text_SNMLiamHit::
 	.string "For making the sweep in the targeted\n"
 	.string "number of turns, a special gift!\p"
 	.string "The chance to battle our very own\n"
-	.string "prodigy, Master LIAM!$"
+	.string "prodigy, Master Liam!$"
 
 PokemonMansion_EventScript_SNMCeleste::
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_SINNOH_LADY

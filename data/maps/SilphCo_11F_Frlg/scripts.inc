@@ -39,18 +39,18 @@ SilphCo_11F_EventScript_FloorSign::
 	end
 
 SilphCo_11F_Text_GiftForVisitingChampion::
-	.string "PRESIDENT: Welcome to SILPH!\p"
-	.string "Ever since TEAM ROCKET left,\n"
+	.string "President: Welcome to Silph!\p"
+	.string "Ever since Team Rocket left,\n"
 	.string "we've been busy with our research.\p"
 	.string "I hear you're the CHAMPION of\n"
-	.string "HOENN. I'd like you to have this.$"
+	.string "Hoenn. I'd like you to have this.$"
 
 SilphCo_11F_Text_ObtainedMasterBallFromPresident::
 	.string "{PLAYER} obtained a MASTER BALL\n"
 	.string "from the PRESIDENT!$"
 
 SilphCo_11F_Text_ThatsOurSecretPrototype::
-	.string "PRESIDENT: You can't buy that\n"
+	.string "President: You can't buy that\n"
 	.string "anywhere.\p"
 	.string "It's our secret prototype MASTER\n"
 	.string "BALL.\p"
@@ -63,11 +63,11 @@ SilphCo_11F_Text_YouHaveNoRoomForThis::
 	.string "You have no room for this.$"
 
 SilphCo_11F_Text_SilphOpenToVisitors::
-	.string "SECRETARY: Welcome!\p"
-	.string "SILPH is open to visitors again.\n"
+	.string "Secretary: Welcome!\p"
+	.string "Silph is open to visitors again.\n"
 	.string "It's good to see people back here.$"
 
 SilphCo_11F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. Head Office\n"
 	.string "11F$"
 

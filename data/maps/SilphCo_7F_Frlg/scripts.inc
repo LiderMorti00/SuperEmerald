@@ -118,31 +118,31 @@ SilphCo_7F_EventScript_FloorSign::
 	end
 
 SilphCo_7F_Text_LaprasNeedsTrainer::
-	.string "We raised a LAPRAS here at SILPH.\p"
+	.string "We raised a Lapras here at Silph.\p"
 	.string "I'd like it to see the world with\n"
-	.string "a TRAINER from HOENN. Will you\l"
+	.string "a TRAINER from Hoenn. Will you\l"
 	.string "look after it?$"
 
 SilphCo_7F_Text_ObtainedLaprasFromEmployee::
-	.string "{PLAYER} obtained a LAPRAS from\n"
-	.string "the SILPH employee!$"
+	.string "{PLAYER} obtained a Lapras from\n"
+	.string "the Silph employee!$"
 
 SilphCo_7F_Text_ExplainLapras::
-	.string "It's a LAPRAS.\n"
+	.string "It's a Lapras.\n"
 	.string "It's a very intelligent POKéMON.\p"
 	.string "We kept it in our lab, but it will\n"
 	.string "be much better off with you.\p"
 	.string "I think you will be a good TRAINER\n"
-	.string "for LAPRAS!\p"
+	.string "for Lapras!\p"
 	.string "It's a good swimmer.\n"
 	.string "It'll give you a lift across water!$"
 
 SilphCo_7F_Text_LaprasFarewell::
-	.string "I hope LAPRAS gets to swim in the\n"
-	.string "waters around HOENN someday.$"
+	.string "I hope Lapras gets to swim in the\n"
+	.string "waters around Hoenn someday.$"
 
 SilphCo_7F_Text_RocketsAfterMasterBall::
-	.string "TEAM ROCKET was after the MASTER\n"
+	.string "Team Rocket was after the MASTER\n"
 	.string "BALL, which catches any POKéMON.$"
 
 SilphCo_7F_Text_CanceledMasterBallProject::
@@ -150,11 +150,11 @@ SilphCo_7F_Text_CanceledMasterBallProject::
 	.string "under wraps after the break-in.$"
 
 SilphCo_7F_Text_BadIfTeamRocketTookOver::
-	.string "It would be bad if TEAM ROCKET\n"
-	.string "took over SILPH or our POKéMON.$"
+	.string "It would be bad if Team Rocket\n"
+	.string "took over Silph or our POKéMON.$"
 
 SilphCo_7F_Text_RocketsGone::
-	.string "TEAM ROCKET is gone from SILPH.\n"
+	.string "Team Rocket is gone from Silph.\n"
 	.string "Now we can get back to work.$"
 
 SilphCo_7F_Text_ReallyDangerousHere::
@@ -165,9 +165,9 @@ SilphCo_7F_Text_ReallyDangerousHere::
 
 SilphCo_7F_Text_VisitorsWelcome::
 	.string "We've had visitors again since\n"
-	.string "SILPH reopened. Welcome!$"
+	.string "Silph reopened. Welcome!$"
 
 SilphCo_7F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. Head Office\n"
 	.string "7F$"
 

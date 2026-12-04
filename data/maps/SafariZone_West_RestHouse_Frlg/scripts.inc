@@ -14,9 +14,9 @@ SafariZone_West_RestHouse_EventScript_CooltrainerF::
 	end
 
 SafariZone_West_Text_KogaPatrolsSafariEverySoOften::
-	.string "The SAFARI ZONE's huge, wouldn't\n"
+	.string "The Safari Zone's huge, wouldn't\n"
 	.string "you say?\p"
-	.string "FUCHSIA's GYM LEADER, JANINE,\n"
+	.string "Fuchsia's GYM LEADER, Janine,\n"
 	.string "patrols the grounds every so often.\p"
 	.string "Thanks to her, we can play here\n"
 	.string "knowing that we're safe.$"

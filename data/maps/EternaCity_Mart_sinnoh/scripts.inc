@@ -12,7 +12,7 @@ EternaCity_Mart_Text_PtNpc1::
 	.string "You get to buy a better selection of\n"
 	.string "merchandise, you see.\p"
 	.string "But I don't have a single GYM BADGE.\n"
-	.string "It's because GARDENIA's too much!\p"
+	.string "It's because Gardenia's too much!\p"
 	.string "Argh! I don't want to see another\n"
 	.string "grass POKéMON ever again!\p"
 	.string "If only I had Flying-type POKéMON…\n"
@@ -25,7 +25,7 @@ EternaCity_Mart_EventScript_PtNpc2::
 EternaCity_Mart_Text_PtNpc2::
 	.string "An ESCAPE ROPE is indispensable!\p"
 	.string "I wish I'd had one when I got into a\n"
-	.string "tough spot in the ETERNA FOREST.\p"
+	.string "tough spot in the Eterna Forest.\p"
 	.string "I would've been able to warp to the\n"
 	.string "entrance instantly!$"
 

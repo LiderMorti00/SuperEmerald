@@ -53,10 +53,10 @@ SproutTower_Text_SageTroy_Seen::
 
 SproutTower_Text_SageLi_Seen::
 	.string "So good of you to come here!\p"
-	.string "SPROUT TOWER is a place of training.\p"
+	.string "Sprout Tower is a place of training.\p"
 	.string "People and POKéMON test their bonds\n"
 	.string "to build a bright future together.\p"
-	.string "But you are HOENN's CHAMPION.\n"
+	.string "But you are Hoenn's CHAMPION.\n"
 	.string "The ties between you and your\l"
 	.string "POKéMON are plain to see.\p"
 	.string "There is nothing left for me to test.\n"
@@ -82,4 +82,4 @@ SproutTower_3F_EventScript_Painting::
 
 SproutTower_Text_3F_Painting::
 	.string "It's a powerful painting of a\n"
-	.string "BELLSPROUT.$"
+	.string "Bellsprout.$"

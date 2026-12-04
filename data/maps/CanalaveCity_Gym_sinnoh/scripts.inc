@@ -153,7 +153,7 @@ CanalaveCity_Gym_EventScript_Leader::
 	end
 
 CanalaveCity_Gym_Text_LeaderPostBattle::
-	.string "Gwahahahaha! The SINNOH region is\n"
+	.string "Gwahahahaha! The Sinnoh region is\n"
 	.string "vast!\p"
 	.string "Tough TRAINERS like you and {PLAYER}\n"
 	.string "crop up constantly\p"
@@ -163,7 +163,7 @@ CanalaveCity_Gym_Text_LeaderPostBattle::
 	.string "future of POKéMON is bright!\p"
 	.string "But I'm not stepping aside just yet!\p"
 	.string "I merely need to rededicate myself to\n"
-	.string "training on IRON ISLAND.$"
+	.string "training on Iron Island.$"
 
 CanalaveCity_Gym_EventScript_GiveTM::
 	giveitem ITEM_TM91
@@ -202,7 +202,7 @@ CanalaveCity_Gym_Text_ExplainBadge::
 
 CanalaveCity_Gym_Text_ReceivedBadge::
 	.string "{PLAYER} received the Mine BADGE from\n"
-	.string "BYRON!$"
+	.string "Byron!$"
 
 CanalaveCity_Gym_Text_LeaderDefeat::
 	.string "You were strong enough to take down\n"
@@ -211,11 +211,11 @@ CanalaveCity_Gym_Text_LeaderDefeat::
 	.string "you this: the Mine BADGE!$"
 
 CanalaveCity_Gym_Text_LeaderIntro::
-	.string "Ah! That's OREBURGH's GYM BADGE!\p"
+	.string "Ah! That's Oreburgh's GYM BADGE!\p"
 	.string "I see, I see! You've defeated my son.\p"
 	.string "But that's no surprise. He still has\n"
 	.string "much to learn.\p"
-	.string "In place of my son ROARK, I, BYRON, will\n"
+	.string "In place of my son Roark, I, Byron, will\n"
 	.string "take your challenge!$"
 
 CanalaveCity_Gym_EventScript_SNRematch::
@@ -249,7 +249,7 @@ CanalaveCity_Gym_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 CanalaveCity_Gym_EventScript_SNRematch_Ask::
-	.string "BYRON: You became the CHAMPION!\n"
+	.string "Byron: You became the CHAMPION!\n"
 	.string "Welcome back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -266,16 +266,16 @@ CanalaveCity_Gym_EventScript_PtGymGuide::
 
 CanalaveCity_Gym_Text_SNGuideInfo::
 	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is BYRON, the\n"
-	.string "Solid-Rock Father of ROARK from\l"
-	.string "OREBURGH.\p"
+	.string "The GYM LEADER is Byron, the\n"
+	.string "Solid-Rock Father of Roark from\l"
+	.string "Oreburgh.\p"
 	.string "He uses Steel-type POKéMON like\n"
-	.string "MAGNETON, STEELIX and BASTIODON.\p"
+	.string "Magneton, Steelix and Bastiodon.\p"
 	.string "Steel types are weak to Fire, Fighting\n"
 	.string "and Ground moves!\p"
 	.string "This GYM is a steel workshop on\n"
 	.string "three levels: the floor, the grating\l"
-	.string "catwalks and BYRON's floor on top.\p"
+	.string "catwalks and Byron's floor on top.\p"
 	.string "Each lift has the same number at both\n"
 	.string "ends. Not every lift goes somewhere\l"
 	.string "useful, so pick your platform well!\p"
@@ -313,8 +313,8 @@ CanalaveCity_Gym_EventScript_PtGymStatue::
 	end
 
 CanalaveCity_Gym_Text_PtGymStatue::
-	.string "CANALAVE CITY POKéMON GYM\n"
-	.string "LEADER: BYRON$"
+	.string "Canalave City POKéMON GYM\n"
+	.string "Leader: Byron$"
 
 CanalaveCity_Gym_EventScript_PtGymStatueWon::
 	msgbox CanalaveCity_Gym_Text_PtGymStatueWon, MSGBOX_DEFAULT
@@ -322,7 +322,7 @@ CanalaveCity_Gym_EventScript_PtGymStatueWon::
 	end
 
 CanalaveCity_Gym_Text_PtGymStatueWon::
-	.string "CANALAVE CITY POKéMON GYM\n"
-	.string "LEADER: BYRON\p"
+	.string "Canalave City POKéMON GYM\n"
+	.string "Leader: Byron\p"
 	.string "Certified TRAINERS:\n"
 	.string "{PLAYER}$"

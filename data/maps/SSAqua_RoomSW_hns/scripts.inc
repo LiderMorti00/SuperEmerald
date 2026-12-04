@@ -34,4 +34,4 @@ SSAqua_RoomSW_Text_GuitaristClydeBeaten::
 
 SSAqua_RoomSW_Text_GuitaristClydeSeen::
     .string "I'm going to audition my songs\n"
-    .string "at GOLDENROD's RADIO STATION.$"
+    .string "at Goldenrod's RADIO STATION.$"

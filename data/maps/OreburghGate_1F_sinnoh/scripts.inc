@@ -66,14 +66,14 @@ OreburghGate_1F_Text_HikerAfter::
 	.string "contains the hidden move ROCK SMASH.\p"
 	.string "A POKéMON learning ROCK SMASH can\n"
 	.string "smash small boulders in the field.\p"
-	.string "With your HOENN BADGES, your POKéMON\n"
+	.string "With your Hoenn BADGES, your POKéMON\n"
 	.string "can already use it outside of battle!$"
 
 OreburghGate_1F_Text_Hiker::
 	.string "That POKéNAV! That look on your face!\n"
 	.string "You're new around here, aren't you?\p"
 	.string "Hmm… You're still pretty new to\n"
-	.string "SINNOH, aren't you?\p"
+	.string "Sinnoh, aren't you?\p"
 	.string "But it's all good! You're a new fellow\n"
 	.string "friend of POKéMON!\p"
 	.string "So, let me make a gift of this Hidden\n"

@@ -10,7 +10,7 @@ HearthomeCity_WestGate_EventScript_PtNpc1::
 	end
 
 HearthomeCity_WestGate_Text_PtNpc1_0::
-	.string "In AMITY SQUARE, you may go for a stroll\n"
+	.string "In Amity Square, you may go for a stroll\n"
 	.string "with a cute POKéMON.$"
 
 HearthomeCity_WestGate_EventScript_PtNpc2::
@@ -21,7 +21,7 @@ HearthomeCity_WestGate_EventScript_PtNpc2::
 	end
 
 HearthomeCity_WestGate_Text_PtNpc2_0::
-	.string "My PIKACHU seems delighted to be out\n"
+	.string "My Pikachu seems delighted to be out\n"
 	.string "of its POKé BALL for a walk outside.\p"
 	.string "See? You can tell because its cheeks\n"
 	.string "are twitching away!$"
@@ -35,4 +35,4 @@ HearthomeCity_WestGate_EventScript_PtNpc3::
 	end
 
 HearthomeCity_WestGate_Text_PtNpc3_0::
-	.string "PIKACHU: Pikappi!$"
+	.string "Pikachu: Pikappi!$"

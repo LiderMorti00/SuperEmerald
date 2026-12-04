@@ -130,8 +130,8 @@ PokemonLeague_NorthPokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 PokemonLeague_NorthPokemonCenter_1F_Text_PtNpc1::
-	.string "You will be facing the ELITE FOUR of the\n"
-	.string "POKéMON LEAGUE.\p"
+	.string "You will be facing the Elite Four of the\n"
+	.string "Pokémon League.\p"
 	.string "If you can't beat all four of them in a\n"
 	.string "row, you have to start from\p"
 	.string "the first one again.$"
@@ -145,14 +145,14 @@ PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHACETRAINERF_Text:
 	.string "Nor does it matter how many challenges\n"
 	.string "it takes.\p"
 	.string "I'm never giving up! Not until I beat\n"
-	.string "the ELITE FOUR!$"
+	.string "the Elite Four!$"
 
 PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHGUITARIST::
 	msgbox PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHGUITARIST_Text, MSGBOX_NPC
 	end
 
 PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHGUITARIST_Text::
-	.string "What is the POKéMON LEAGUE? Don't\n"
+	.string "What is the Pokémon League? Don't\n"
 	.string "take my word for it.\p"
 	.string "Take the challenge and experience it\n"
 	.string "for yourself!$"

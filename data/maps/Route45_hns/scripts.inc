@@ -8,8 +8,8 @@ Route45_EventScript_Erik::
 	end
 
 Route45_Text_HikerErikAfter::
-    .string "I'll head back to BLACKTHORN's\n"
-    .string "ICE PATH and train some more.$"
+    .string "I'll head back to Blackthorn's\n"
+    .string "Ice Path and train some more.$"
 
 Route45_Text_HikerErikBeaten::
     .string "Oh, I lost that!$"
@@ -179,11 +179,11 @@ Route45_EventScript_Quentin::
 	end
 
 Route45_Text_CamperQuentinAfter::
-    .string "Have you been to the TRAINER HILL?\p"
+    .string "Have you been to the Trainer Hill?\p"
     .string "I never, ever lose there, but…$"
 
 Route45_Text_CamperQuentinBeaten::
-    .string "I was tough at the TRAINER HILL…$"
+    .string "I was tough at the Trainer Hill…$"
 
 Route45_Text_CamperQuentinSeen::
     .string "I'm really, really tough!$"
@@ -193,5 +193,5 @@ Route45_EventScript_Sign::
 	end
 
 Route45_Text_Sign::
-    .string "ROUTE 45\n"
+    .string "Route 45\n"
     .string "MOUNTAIN RD. AHEAD$"

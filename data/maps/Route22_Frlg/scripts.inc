@@ -8,6 +8,6 @@ SE_KH_Route22_Frlg_Sign::
 	end
 
 SE_KH_Route22_Frlg_Sign_Text:
-	.string "POKéMON LEAGUE\p"
-	.string "VICTORY ROAD ENTRANCE$"
+	.string "Pokémon League\p"
+	.string "Victory Road ENTRANCE$"
 

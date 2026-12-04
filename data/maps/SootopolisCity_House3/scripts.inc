@@ -21,7 +21,7 @@ SootopolisCity_House3_EventScript_Girl::
 
 SootopolisCity_House3_Text_JuanHasManyFansDoYou:
 	.string "You're a POKéMON TRAINER, aren't you?\p"
-	.string "SOOTOPOLIS's WALLACE has many fans.\n"
+	.string "Sootopolis's Wallace has many fans.\n"
 	.string "Even more than the CHAMPION!\p"
 	.string "Do you have any?$"
 
@@ -36,7 +36,7 @@ SootopolisCity_House3_Text_LonesomeTryWorkingHarder:
 
 SootopolisCity_House3_Text_TrainerFanClubWasWild:
 	.string "Dedicated fans come over from even\n"
-	.string "outside of HOENN.\p"
+	.string "outside of Hoenn.\p"
 	.string "It was really wild when I went to the\n"
-	.string "TRAINER FAN CLUB in LILYCOVE.$"
+	.string "TRAINER FAN CLUB in Lilycove.$"
 

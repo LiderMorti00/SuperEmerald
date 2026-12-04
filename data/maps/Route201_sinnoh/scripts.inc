@@ -19,7 +19,7 @@ Route201_EventScript_PtNpc2::
 
 Route201_Text_PtNpc2::
 	.string "That ledge is one way. Jump down for a\n"
-	.string "shortcut to TWINLEAF TOWN!$"
+	.string "shortcut to Twinleaf Town!$"
 
 Route201_EventScript_PtNpc3::
 	msgbox Route201_Text_PtNpc3, MSGBOX_NPC
@@ -68,9 +68,9 @@ Route201_EventScript_Sign1::
 	end
 
 Route201_Text_Sign1::
-	.string "ROUTE 201\p"
-	.string "West: LAKE VERITY South: TWINLEAF\n"
-	.string "TOWN East: SANDGEM TOWN$"
+	.string "Route 201\p"
+	.string "West: Lake Verity South: Twinleaf\n"
+	.string "TOWN East: Sandgem Town$"
 
 Route201_EventScript_Sign2::
 	msgbox Route201_Text_Sign2, MSGBOX_SIGN

@@ -4,7 +4,7 @@ GoldenrodCity_FlowerShop_hns_MapScripts::
 
 GoldenrodCity_FlowerShop_Text_Owner1::
 	.string "Have you heard? There was an odd\n"
-	.string "tree on ROUTE 36.\p"
+	.string "tree on Route 36.\p"
 	.string "They say it danced when someone\n"
 	.string "watered it…\p"
 	.string "It turned out to be a POKéMON!\n"
@@ -94,7 +94,7 @@ GoldenrodCity_FlowerShop_EventScript_Floria1::
 GoldenrodCity_FlowerShop_Text_Floria::
 	.string "When I told my sis about the jiggly\n"
 	.string "tree, she said it's dangerous.\p"
-	.string "If I beat WHITNEY, I wonder if\n"
+	.string "If I beat Whitney, I wonder if\n"
 	.string "she'll lend me her water bottle…$"
 
 GoldenrodCity_FlowerShop_EventScript_Floria2::
@@ -104,7 +104,7 @@ GoldenrodCity_FlowerShop_EventScript_Floria2::
 	end
 
 GoldenrodCity_FlowerShop_Text_FloriaYouBeatWhitney::
-    .string "Wow, you beat WHITNEY? Cool!$"
+    .string "Wow, you beat Whitney? Cool!$"
 
 GoldenrodCity_FlowerShop_EventScript_Floria3::
 	msgbox GoldenrodCity_FlowerShop_Text_FloriaItWasAMon, MSGBOX_DEFAULT

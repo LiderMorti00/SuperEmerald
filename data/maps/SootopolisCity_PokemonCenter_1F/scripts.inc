@@ -36,8 +36,8 @@ SootopolisCity_PokemonCenter_1F_EventScript_MetChampion::
 	end
 
 SootopolisCity_PokemonCenter_1F_Text_MetChampion:
-	.string "You beat WALLACE here in town,\n"
-	.string "then STEVEN at the LEAGUE?\p"
+	.string "You beat Wallace here in town,\n"
+	.string "then Steven at the LEAGUE?\p"
 	.string "Wait till I tell my grandson who\n"
 	.string "I met at the POKéMON CENTER!$"
 
@@ -56,11 +56,11 @@ SootopolisCity_PokemonCenter_1F_EventScript_WomanNoLegendaries::
 	end
 
 SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn:
-	.string "WALLACE is rumored to be one of the\n"
-	.string "toughest TRAINERS in all of HOENN.\p"
+	.string "Wallace is rumored to be one of the\n"
+	.string "toughest TRAINERS in all of Hoenn.\p"
 	.string "He leads this town's GYM.\p"
 	.string "But the CHAMPION… They say he's\n"
-	.string "even stronger than WALLACE.\p"
+	.string "even stronger than Wallace.\p"
 	.string "How strong could he be?$"
 
 SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge:

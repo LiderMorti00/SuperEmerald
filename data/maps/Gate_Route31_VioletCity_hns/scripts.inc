@@ -12,7 +12,7 @@ Gate_Route31_VioletCity_EventScript_Policeman::
 
 Gate_Route31_VioletCity_Text_Policeman::
 	.string "Hi there! Did you visit\n"
-	.string "SPROUT TOWER?$"
+	.string "Sprout Tower?$"
 
 Gate_Route31_VioletCity_EventScript_CooltrainerF::
 	lock
@@ -25,4 +25,4 @@ Gate_Route31_VioletCity_EventScript_CooltrainerF::
 Gate_Route31_VioletCity_Text_CooltrainerF::
 	.string "I saw the cutest POKéMON out\n"
 	.string "there.\p"
-	.string "It looked a lot like PIKACHU!$"
+	.string "It looked a lot like Pikachu!$"

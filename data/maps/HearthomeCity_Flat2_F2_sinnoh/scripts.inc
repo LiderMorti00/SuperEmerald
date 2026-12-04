@@ -39,4 +39,4 @@ HearthomeCity_Flat2_F2_EventScript_PtNpc2::
 	end
 
 HearthomeCity_Flat2_F2_Text_PtNpc2_0::
-	.string "CLEFAIRY: Pippi!$"
+	.string "Clefairy: Pippi!$"

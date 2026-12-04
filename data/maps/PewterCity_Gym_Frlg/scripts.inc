@@ -81,8 +81,8 @@ PewterCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 PewterCity_Gym_Text_BrockIntro::
-	.string "So, you're here. I'm BROCK.\n"
-	.string "I'm PEWTER's GYM LEADER.\p"
+	.string "So, you're here. I'm Brock.\n"
+	.string "I'm Pewter's GYM LEADER.\p"
 	.string "My rock-hard willpower is evident\n"
 	.string "even in my POKéMON.\p"
 	.string "My POKéMON are all rock hard, and\n"
@@ -103,7 +103,7 @@ PewterCity_Gym_Text_BrockDefeat::
 	.string "on you this…the official POKéMON\l"
 	.string "LEAGUE BOULDERBADGE.\p"
 	.string "{FONT_NORMAL}{PLAYER} received the BOULDERBADGE\n"
-	.string "from BROCK!{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}\p"
+	.string "from Brock!{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}\p"
 	.string "{FONT_MALE}Just having the BOULDERBADGE makes\n"
 	.string "your POKéMON more powerful.\p"
 	.string "It also enables the use of the\n"
@@ -117,7 +117,7 @@ PewterCity_Gym_Text_TakeThisWithYou::
 
 PewterCity_Gym_Text_ReceivedTM39FromBrock::
 	.string "{PLAYER} received TM39\n"
-	.string "from BROCK.$"
+	.string "from Brock.$"
 
 PewterCity_Gym_Text_ExplainTM39::
 	.string "A TM, Technical Machine, contains a\n"
@@ -138,7 +138,7 @@ PewterCity_Gym_Text_BrockPostBattle::
 	.string "You appear to be very gifted as a\n"
 	.string "POKéMON TRAINER.\p"
 	.string "So let me make a suggestion.\p"
-	.string "Go to the GYM in CERULEAN and test\n"
+	.string "Go to the GYM in Cerulean and test\n"
 	.string "your abilities.$"
 
 PewterCity_Gym_Text_DontHaveRoomForThis::
@@ -147,7 +147,7 @@ PewterCity_Gym_Text_DontHaveRoomForThis::
 PewterCity_Gym_Text_LiamIntro::
 	.string "Stop right there, kid!\p"
 	.string "You're ten thousand light-years \n"
-	.string "from facing BROCK!$"
+	.string "from facing Brock!$"
 
 PewterCity_Gym_Text_LiamDefeat::
 	.string "Darn!\p"
@@ -156,13 +156,13 @@ PewterCity_Gym_Text_LiamDefeat::
 
 PewterCity_Gym_Text_LiamPostBattle::
 	.string "You're pretty hot.\n"
-	.string "…But not as hot as BROCK!$"
+	.string "…But not as hot as Brock!$"
 
 PewterCity_Gym_Text_LetMeTakeYouToTheTop::
 	.string "Hiya!\n"
-	.string "You're the CHAMPION from HOENN?\p"
+	.string "You're the CHAMPION from Hoenn?\p"
 	.string "Then you know how to dream big!\n"
-	.string "But KANTO's GYMS are a new climb.\p"
+	.string "But Kanto's GYMS are a new climb.\p"
 	.string "I'm no TRAINER, but I can advise\n"
 	.string "you on how to win.\p"
 	.string "Want me to take you to the top?$"
@@ -188,14 +188,14 @@ PewterCity_Gym_Text_YoureChampMaterial::
 	.string "You're a true CHAMPION!$"
 
 PewterCity_Gym_Text_GymStatue::
-	.string "PEWTER POKéMON GYM\n"
-	.string "LEADER: BROCK\p"
-	.string "WINNING TRAINERS:\n"
+	.string "Pewter POKéMON GYM\n"
+	.string "Leader: Brock\p"
+	.string "Winning Trainers:\n"
 	.string "{RIVAL}$"
 
 PewterCity_Gym_Text_GymStatuePlayerWon::
-	.string "PEWTER POKéMON GYM\n"
-	.string "LEADER: BROCK\p"
-	.string "WINNING TRAINERS:\n"
+	.string "Pewter POKéMON GYM\n"
+	.string "Leader: Brock\p"
+	.string "Winning Trainers:\n"
 	.string "{RIVAL}, {PLAYER}$"
 

@@ -48,7 +48,7 @@ SE_J_IlexForest_hns_IlexForest_EventScript_Item_FalseSwipe::
 	end
 
 IlexForest_Text_Shrine::
-	.string "ILEX FOREST SHRINE…\p"
+	.string "Ilex Forest SHRINE…\p"
 	.string "It's in honor of the forest's\n"
 	.string "protector…$"
 
@@ -117,7 +117,7 @@ IlexForest_EventScript_Sign::
 	end
 
 IlexForest_Text_Signpost::
-	.string "ILEX FOREST is so overgrown with\n"
+	.string "Ilex Forest is so overgrown with\n"
 	.string "trees that you can't see the sky.\p"
 	.string "Please watch out for items that may\n"
 	.string "have been dropped.$"

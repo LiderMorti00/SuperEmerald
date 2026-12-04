@@ -30,7 +30,7 @@ SurvivalArea_PokemonCenter_1F_EventScript_PtNpc1_ChallengeWithoutOwnPokemon::
 	end
 
 SurvivalArea_PokemonCenter_1F_Text_PtNpc1_1::
-	.string "The BATTLE FACTORY lets you make\n"
+	.string "The Battle Factory lets you make\n"
 	.string "challenges without your own POKéMON.\p"
 	.string "Maybe I should try…$"
 

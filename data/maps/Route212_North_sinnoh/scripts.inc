@@ -226,7 +226,7 @@ Route212_North_EventScript_PtSign1::
 	end
 
 Route212_North_Text_PtSign1::
-	.string "Rt. 212 HEARTHOME CITY$"
+	.string "Rt. 212 Hearthome City$"
 
 Route212_North_EventScript_PtSign2::
 	msgbox Route212_North_Text_PtSign2, MSGBOX_SIGN

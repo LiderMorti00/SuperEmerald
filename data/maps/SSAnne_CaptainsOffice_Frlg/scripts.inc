@@ -47,7 +47,7 @@ SSAnne_CaptainsOffice_EventScript_Book::
 	end
 
 SSAnne_CaptainsOffice_Text_CaptainIFeelSeasick::
-	.string "CAPTAIN: Ooargh…\n"
+	.string "Captain: Ooargh…\n"
 	.string "I feel hideous…\l"
 	.string "Urrp! Seasick…$"
 
@@ -58,7 +58,7 @@ SSAnne_CaptainsOffice_Text_RubbedCaptainsBack::
 	.string "Rub-rub…$"
 
 SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
-	.string "CAPTAIN: Whew! Thank you!\n"
+	.string "Captain: Whew! Thank you!\n"
 	.string "I'm feeling much better now.\p"
 	.string "You want to see my hidden CUT\n"
 	.string "technique?\p"
@@ -77,15 +77,15 @@ SSAnne_CaptainsOffice_Text_ExplainCut::
 	.string "Using CUT, you can chop down\n"
 	.string "small trees.\p"
 	.string "Why not try it with the trees\n"
-	.string "around VERMILION CITY?$"
+	.string "around Vermilion City?$"
 
 SSAnne_CaptainsOffice_Text_SSAnneWillSetSailSoon::
-	.string "CAPTAIN: …Whew!\p"
+	.string "Captain: …Whew!\p"
 	.string "Now that I'm not sick anymore,\n"
 	.string "I guess it's time.\p"
-	.string "The S.S. ANNE will set sail soon!\p"
+	.string "The S.S. Anne will set sail soon!\p"
 	.string "Farewell, until our return to\n"
-	.string "VERMILION CITY!$"
+	.string "Vermilion City!$"
 
 SSAnne_CaptainsOffice_Text_YouHaveNoRoomForThis::
 	.string "Oh, no!\n"

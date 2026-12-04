@@ -94,14 +94,14 @@ PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei::
 	end
 
 PokemonLeague_LoreleisRoom_Text_Intro::
-	.string "Welcome to the POKéMON LEAGUE,\n"
+	.string "Welcome to the Pokémon League,\n"
 	.string "{PLAYER}.\p"
 	.string "Allow me to introduce myself.\n"
-	.string "I am WILL of the ELITE FOUR.\p"
+	.string "I am Will of the Elite Four.\p"
 	.string "I trained my psychic powers all\n"
 	.string "over the world.\p"
 	.string "I can sense it… You've come a long\n"
-	.string "way from HOENN, haven't you?\p"
+	.string "way from Hoenn, haven't you?\p"
 	.string "Losing is not an option for me.\n"
 	.string "Let's begin!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
@@ -119,6 +119,6 @@ PokemonLeague_LoreleisRoom_Text_Defeat::
 PokemonLeague_LoreleisRoom_Text_PostBattle::
 	.string "I can't accept defeat so easily…\p"
 	.string "But you are strong. Go on.\p"
-	.string "Three more of the ELITE FOUR are\n"
+	.string "Three more of the Elite Four are\n"
 	.string "waiting for you ahead.$"
 

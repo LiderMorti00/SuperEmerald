@@ -24,7 +24,7 @@ OlivineCity_EventScript_Lass::
 	end
 
 OlivineCity_Text_MartLass::
-	.string "My BUTTERFREE came from my\n"
+	.string "My Butterfree came from my\n"
 	.string "boyfriend overseas.\p"
 	.string "It carried some MAIL from him.\p"
 	.string "Want to know what it says?\p"

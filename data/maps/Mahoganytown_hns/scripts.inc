@@ -30,7 +30,7 @@ MahoganyTown_Text_Lass::
 
 MahoganyTown_Text_RageCandyBarMerchantTryOne::
 	.string "Hiya, kid!\p"
-	.string "I see you're new in MAHOGANY TOWN.\p"
+	.string "I see you're new in Mahogany Town.\p"
 	.string "Since you're new, you should try a\n"
 	.string "yummy RAGECANDYBAR!\p"
 	.string "Right now, it can be yours for just\n"
@@ -81,7 +81,7 @@ MahoganyTown_EventScript_Sign::
 	end
 
 MahoganyTown_Text_Sign::
-    .string "MAHOGANY TOWN\p"
+    .string "Mahogany Town\p"
     .string "Welcome to the Home of the Ninja$"
 
 MahoganyTown_EventScript_CandybarSign::
@@ -92,7 +92,7 @@ MahoganyTown_EventScript_CandybarSign::
 	end
 
 MahoganyTown_Text_RagecandybarSign::
-    .string "While visiting MAHOGANY TOWN, try\n"
+    .string "While visiting Mahogany Town, try\n"
     .string "a RAGECANDYBAR!$"
 
 MahoganyTown_EventScript_GymSign::
@@ -103,6 +103,6 @@ MahoganyTown_EventScript_GymSign::
 	end
 
 MahoganyTown_Text_GymSign::
-    .string "MAHOGANY TOWN POKéMON GYM\p"
-    .string "LEADER: PRYCE\p"
+    .string "Mahogany Town POKéMON GYM\p"
+    .string "Leader: Pryce\p"
     .string "The Teacher of Winter's Harshness$"

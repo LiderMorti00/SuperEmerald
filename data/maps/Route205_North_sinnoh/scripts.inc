@@ -52,7 +52,7 @@ Route205_North_Text_ZacharyPost::
 
 Route205_North_Text_ZacharyDefeat::
 	.string "Losing to a kid has me gasping like a\n"
-	.string "MAGIKARP…$"
+	.string "Magikarp…$"
 
 Route205_North_Text_ZacharyIntro::
 	.string "I fished up some tough POKéMON! Let's\n"
@@ -106,20 +106,20 @@ Route205_North_EventScript_Sign3::
 	end
 
 Route205_North_Text_Sign3::
-	.string "ROUTE 205\p"
-	.string "ETERNA FOREST / ETERNA CITY$"
+	.string "Route 205\p"
+	.string "Eterna Forest / Eterna City$"
 
 Route205_North_EventScript_Sign2::
 	msgbox Route205_North_Text_Sign2, MSGBOX_SIGN
 	end
 
 Route205_North_Text_Sign2::
-	.string "ROUTE 205$"
+	.string "Route 205$"
 
 Route205_North_EventScript_Sign1::
 	msgbox Route205_North_Text_Sign1, MSGBOX_SIGN
 	end
 
 Route205_North_Text_Sign1::
-	.string "ROUTE 205\p"
-	.string "ETERNA FOREST / ETERNA CITY$"
+	.string "Route 205\p"
+	.string "Eterna Forest / Eterna City$"

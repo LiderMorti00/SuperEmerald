@@ -10,7 +10,7 @@ PastoriaCity_House3_EventScript_PtNpc1::
 	end
 
 PastoriaCity_House3_Text_PtNpc1_0::
-	.string "The POKéMON COMBEE is quite\n"
+	.string "The POKéMON Combee is quite\n"
 	.string "interesting.\p"
 	.string "Only the female evolves and grows\n"
 	.string "strong. The male does not.\p"

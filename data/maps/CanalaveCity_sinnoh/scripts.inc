@@ -11,7 +11,7 @@ CanalaveCity_EventScript_PtNpc1::
 
 CanalaveCity_Text_PtNpc1::
 	.string "What's up? Your clothes look damp.\p"
-	.string "Maybe you took the boat to IRON\n"
+	.string "Maybe you took the boat to Iron\n"
 	.string "ISLAND to get a Hidden Machine, right?$"
 
 CanalaveCity_EventScript_PtNpc1_SNVar0::
@@ -43,7 +43,7 @@ CanalaveCity_EventScript_PtNpc2::
 	end
 
 CanalaveCity_Text_PtNpc2::
-	.string "My PSYDUCK is very close to me. That\n"
+	.string "My Psyduck is very close to me. That\n"
 	.string "makes its RETURN move powerful!$"
 
 CanalaveCity_EventScript_PtNpc2_SNVar0::
@@ -81,7 +81,7 @@ CanalaveCity_EventScript_PtNpc3_Text_SNVar1::
 	.string "me feel twitchy.$"
 
 CanalaveCity_Text_PtNpc3::
-	.string "Welcome to CANALAVE CITY, the Canal\n"
+	.string "Welcome to Canalave City, the Canal\n"
 	.string "City!\p"
 	.string "In the old days, this port used to be a\n"
 	.string "hub of cargo transportation.$"
@@ -118,7 +118,7 @@ CanalaveCity_EventScript_PtNpc4_Text_SNVar0::
 	.string "Hey, hey! Old dude and kids! Did you\n"
 	.string "hear?!\p"
 	.string "They're saying there was a huge\n"
-	.string "explosion at LAKE VALOR!\p"
+	.string "explosion at Lake Valor!\p"
 	.string "But, I hear everything's fine now. I\n"
 	.string "guess it was just a lot of noise.$"
 
@@ -133,7 +133,7 @@ CanalaveCity_EventScript_PtNpc5::
 
 CanalaveCity_Text_PtNpc5::
 	.string "The GYM LEADER and TRAINERS of this\n"
-	.string "GYM often go out to IRON ISLAND.\p"
+	.string "GYM often go out to Iron Island.\p"
 	.string "They not only train their POKéMON, but\n"
 	.string "they work out as well.$"
 
@@ -144,7 +144,7 @@ CanalaveCity_EventScript_PtNpc5_SNVar0::
 
 CanalaveCity_EventScript_PtNpc5_Text_SNVar0::
 	.string "I'm flabbergasted! What could explode\n"
-	.string "at LAKE VALOR?$"
+	.string "at Lake Valor?$"
 
 CanalaveCity_EventScript_SailorEldritch::
 	lock
@@ -179,10 +179,10 @@ CanalaveCity_EventScript_SNEldritchMenu::
 	goto CanalaveCity_EventScript_SailorMenu
 
 CanalaveCity_Text_DestNewmoon::
-	.string "NEWMOON ISLAND$"
+	.string "Newmoon Island$"
 
 CanalaveCity_Text_DestFullmoon::
-	.string "FULLMOON ISLAND$"
+	.string "Fullmoon Island$"
 
 CanalaveCity_Text_TellWheneverSetSail::
 	.string "You just tell me whenever you need to\n"
@@ -219,7 +219,7 @@ CanalaveCity_Text_DestCancel::
 	.string "CANCEL$"
 
 CanalaveCity_Text_DestIronIsland::
-	.string "IRON ISLAND$"
+	.string "Iron Island$"
 
 CanalaveCity_Text_DoYouWannaSetSail::
 	.string "Ahoy! I'm ELDRITCH, a sailor. Do you\n"
@@ -230,11 +230,11 @@ CanalaveCity_Text_SNCountingOnYou::
 	.string "Only you can awaken my son from his\n"
 	.string "awful nightmare…\p"
 	.string "Please, I need the LUNAR WING from\n"
-	.string "FULLMOON ISLAND to awaken him!\p"
+	.string "Fullmoon Island to awaken him!\p"
 	.string "I went, but I failed to find it…$"
 
 CanalaveCity_Text_SNGoingToFullmoon::
-	.string "…You…. You're going to FULLMOON ISLAND\n"
+	.string "…You…. You're going to Fullmoon Island\n"
 	.string "for us?$"
 
 CanalaveCity_EventScript_SNEldritchTakeWing::
@@ -270,14 +270,14 @@ CanalaveCity_EventScript_PtNpc6_NPCEnd::
 	end
 
 CanalaveCity_Text_PtNpc6_0::
-	.string "PSYDUCK: Gua?$"
+	.string "Psyduck: Gua?$"
 
 CanalaveCity_EventScript_PtNpc6_PsyduckCryGuaagwa::
 	msgbox CanalaveCity_Text_PtNpc6_1, MSGBOX_DEFAULT
 	goto CanalaveCity_EventScript_PtNpc6_NPCEnd
 
 CanalaveCity_Text_PtNpc6_1::
-	.string "PSYDUCK: Gua! Gua! Gwa? Guaa!\n"
+	.string "Psyduck: Gua! Gua! Gwa? Guaa!\n"
 	.string "Guuagwa?!$"
 
 CanalaveCity_EventScript_PtSign1::
@@ -285,29 +285,29 @@ CanalaveCity_EventScript_PtSign1::
 	end
 
 CanalaveCity_Text_PtSign1::
-	.string "CANALAVE Library$"
+	.string "Canalave Library$"
 
 CanalaveCity_EventScript_PtSign2::
 	msgbox CanalaveCity_Text_PtSign2, MSGBOX_SIGN
 	end
 
 CanalaveCity_Text_PtSign2::
-	.string "CANALAVE CITY POKéMON GYM LEADER:\n"
-	.string "BYRON The Man with the Steel Body!$"
+	.string "Canalave City POKéMON GYM LEADER:\n"
+	.string "Byron The Man with the Steel Body!$"
 
 CanalaveCity_EventScript_PtSign3::
 	msgbox CanalaveCity_Text_PtSign3, MSGBOX_SIGN
 	end
 
 CanalaveCity_Text_PtSign3::
-	.string "CANALAVE Dock$"
+	.string "Canalave Dock$"
 
 CanalaveCity_EventScript_PtSign4::
 	msgbox CanalaveCity_Text_PtSign4, MSGBOX_SIGN
 	end
 
 CanalaveCity_Text_PtSign4::
-	.string "CANALAVE CITY Cargo Port$"
+	.string "Canalave City Cargo Port$"
 
 CanalaveCity_EventScript_PtSign5::
 	msgbox CanalaveCity_Text_PtSign5, MSGBOX_SIGN

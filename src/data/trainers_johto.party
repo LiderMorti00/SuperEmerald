@@ -1,5 +1,5 @@
 === TRAINER_JOEY_HNS ===
-Name: JOEY
+Name: Joey
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -11,7 +11,7 @@ SPECIES_RATICATE
 Level: 48
 
 === TRAINER_DON_HNS ===
-Name: DON
+Name: Don
 Class: Bug Catcher Frlg
 Pic: Bug Catcher
 Gender: Male
@@ -26,7 +26,7 @@ SPECIES_ARIADOS
 Level: 47
 
 === TRAINER_MIKEY_HNS ===
-Name: MIKEY
+Name: Mikey
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -41,7 +41,7 @@ SPECIES_FURRET
 Level: 48
 
 === TRAINER_WADE_HNS ===
-Name: WADE
+Name: Wade
 Class: Bug Catcher Frlg
 Pic: Bug Catcher
 Gender: Male
@@ -56,7 +56,7 @@ SPECIES_FORRETRESS
 Level: 48
 
 === TRAINER_ALBERT_HNS ===
-Name: ALBERT
+Name: Albert
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -71,7 +71,7 @@ SPECIES_CROBAT
 Level: 49
 
 === TRAINER_LIZ_HNS ===
-Name: LIZ
+Name: Liz
 Class: Picnicker Frlg
 Pic: Picnicker
 Gender: Female
@@ -83,7 +83,7 @@ SPECIES_NIDOQUEEN
 Level: 49
 
 === TRAINER_ROLAND_HNS ===
-Name: ROLAND
+Name: Roland
 Class: Camper Frlg
 Pic: Camper
 Gender: Male
@@ -95,7 +95,7 @@ SPECIES_NIDOKING
 Level: 49
 
 === TRAINER_RALPH_HNS ===
-Name: RALPH
+Name: Ralph
 Class: Fisherman Frlg
 Pic: Fisherman
 Gender: Male
@@ -107,7 +107,7 @@ SPECIES_SEAKING
 Level: 49
 
 === TRAINER_HENRY_HNS ===
-Name: HENRY
+Name: Henry
 Class: Fisherman Frlg
 Pic: Fisherman
 Gender: Male
@@ -122,7 +122,7 @@ SPECIES_POLIWRATH
 Level: 49
 
 === TRAINER_JUSTIN_HNS ===
-Name: JUSTIN
+Name: Justin
 Class: Fisherman Frlg
 Pic: Fisherman
 Gender: Male
@@ -134,7 +134,7 @@ SPECIES_TENTACRUEL
 Level: 49
 
 === TRAINER_GORDON_HNS ===
-Name: GORDON
+Name: Gordon
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -146,7 +146,7 @@ SPECIES_QUAGSIRE
 Level: 50
 
 === TRAINER_PETER_HNS ===
-Name: PETER
+Name: Peter
 Class: Bird Keeper Frlg
 Pic: Bird Keeper
 Gender: Male
@@ -161,7 +161,7 @@ SPECIES_XATU
 Level: 49
 
 === TRAINER_ANTHONY_HNS ===
-Name: ANTHONY
+Name: Anthony
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -176,7 +176,7 @@ SPECIES_MACHAMP
 Level: 50
 
 === TRAINER_SAMUEL_HNS ===
-Name: SAMUEL
+Name: Samuel
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -194,7 +194,7 @@ SPECIES_FEAROW
 Level: 50
 
 === TRAINER_BRANDON_HNS ===
-Name: BRANDON
+Name: Brandon
 Class: Pokefan
 Pic: Pokefan M
 Gender: Male
@@ -206,7 +206,7 @@ SPECIES_GRANBULL
 Level: 51
 
 === TRAINER_TODD_HNS ===
-Name: TODD
+Name: Todd
 Class: Camper Frlg
 Pic: Camper
 Gender: Male
@@ -218,7 +218,7 @@ SPECIES_AZUMARILL
 Level: 51
 
 === TRAINER_IAN_HNS ===
-Name: IAN
+Name: Ian
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -233,7 +233,7 @@ SPECIES_DUGTRIO
 Level: 51
 
 === TRAINER_JENN_HNS ===
-Name: JENN
+Name: Jenn
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -248,7 +248,7 @@ SPECIES_STARMIE
 Level: 54
 
 === TRAINER_IRENE_HNS ===
-Name: IRENE
+Name: Irene
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -263,7 +263,7 @@ SPECIES_SEAKING
 Level: 54
 
 === TRAINER_KATE_HNS ===
-Name: KATE
+Name: Kate
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -278,7 +278,7 @@ SPECIES_CLOYSTER
 Level: 55
 
 === TRAINER_KEITH_HNS ===
-Name: KEITH
+Name: Keith
 Class: Officer
 Pic: Officer
 Gender: Male
@@ -290,7 +290,7 @@ SPECIES_ARCANINE
 Level: 51
 
 === TRAINER_GINA_HNS ===
-Name: GINA
+Name: Gina
 Class: Picnicker Frlg
 Pic: Picnicker
 Gender: Female
@@ -305,7 +305,7 @@ SPECIES_VENUSAUR
 Level: 51
 
 === TRAINER_KIM_HNS ===
-Name: KIM
+Name: Kim
 Class: Picnicker Frlg
 Pic: Picnicker
 Gender: Female
@@ -317,7 +317,7 @@ SPECIES_NINETALES
 Level: 52
 
 === TRAINER_BRYAN_HNS ===
-Name: BRYAN
+Name: Bryan
 Class: Bird Keeper Frlg
 Pic: Bird Keeper
 Gender: Male
@@ -335,7 +335,7 @@ SPECIES_FEAROW
 Level: 52
 
 === TRAINER_BROOKE_HNS ===
-Name: BROOKE
+Name: Brooke
 Class: Picnicker Frlg
 Pic: Picnicker
 Gender: Female
@@ -347,7 +347,7 @@ SPECIES_RAICHU
 Level: 52
 
 === TRAINER_ELLIOT_HNS ===
-Name: ELLIOT
+Name: Elliot
 Class: Camper Frlg
 Pic: Camper
 Gender: Male
@@ -362,7 +362,7 @@ SPECIES_AZUMARILL
 Level: 51
 
 === TRAINER_IVAN_HNS ===
-Name: IVAN
+Name: Ivan
 Class: Camper Frlg
 Pic: Camper
 Gender: Male
@@ -377,7 +377,7 @@ SPECIES_DUGTRIO
 Level: 51
 
 === TRAINER_WALT_HNS ===
-Name: WALT
+Name: Walt
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -392,7 +392,7 @@ SPECIES_MAGMORTAR
 Level: 51
 
 === TRAINER_IRWIN_HNS ===
-Name: IRWIN
+Name: Irwin
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -410,7 +410,7 @@ SPECIES_ELECTRODE
 Level: 51
 
 === TRAINER_DIRK_HNS ===
-Name: DIRK
+Name: Dirk
 Class: Officer
 Pic: Officer
 Gender: Male
@@ -425,7 +425,7 @@ SPECIES_HOUNDOOM
 Level: 51
 
 === TRAINER_ARNIE_HNS ===
-Name: ARNIE
+Name: Arnie
 Class: Bug Catcher Frlg
 Pic: Bug Catcher
 Gender: Male
@@ -440,7 +440,7 @@ SPECIES_VENOMOTH
 Level: 52
 
 === TRAINER_MARK_HNS ===
-Name: MARK
+Name: Mark
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -458,7 +458,7 @@ SPECIES_ALAKAZAM
 Level: 51
 
 === TRAINER_ALAN_HNS ===
-Name: ALAN
+Name: Alan
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -473,7 +473,7 @@ SPECIES_ARCANINE
 Level: 53
 
 === TRAINER_ANN_AND_ANNE_HNS ===
-Name: ANN&ANNE
+Name: Ann&Anne
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Female
@@ -488,7 +488,7 @@ SPECIES_FURRET
 Level: 52
 
 === TRAINER_GREG_HNS ===
-Name: GREG
+Name: Greg
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -500,7 +500,7 @@ SPECIES_WYRDEER
 Level: 53
 
 === TRAINER_HARRY_HNS ===
-Name: HARRY
+Name: Harry
 Class: Sailor Frlg
 Pic: Sailor
 Gender: Male
@@ -512,7 +512,7 @@ SPECIES_QUAGSIRE
 Level: 54
 
 === TRAINER_DANA_HNS ===
-Name: DANA
+Name: Dana
 Class: Lass Frlg
 Pic: Lass
 Gender: Female
@@ -527,7 +527,7 @@ SPECIES_GOLDUCK
 Level: 53
 
 === TRAINER_OLIVIA_HNS ===
-Name: OLIVIA
+Name: Olivia
 Class: Beauty Frlg
 Pic: Beauty
 Gender: Female
@@ -539,7 +539,7 @@ SPECIES_CORSOLA
 Level: 53
 
 === TRAINER_TOBY_HNS ===
-Name: TOBY
+Name: Toby
 Class: Bird Keeper Frlg
 Pic: Bird Keeper
 Gender: Male
@@ -554,7 +554,7 @@ SPECIES_DODRIO
 Level: 53
 
 === TRAINER_CHAD_HNS ===
-Name: CHAD
+Name: Chad
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -569,7 +569,7 @@ SPECIES_MAGNEZONE
 Level: 53
 
 === TRAINER_VALERIE_HNS ===
-Name: VALERIE
+Name: Valerie
 Class: Beauty Frlg
 Pic: Beauty
 Gender: Female
@@ -584,7 +584,7 @@ SPECIES_MILTANK
 Level: 53
 
 === TRAINER_NORMAN_HNS ===
-Name: NORMAN
+Name: Norman
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -599,7 +599,7 @@ SPECIES_SLOWBRO
 Level: 54
 
 === TRAINER_RUTH_HNS ===
-Name: RUTH
+Name: Ruth
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -611,7 +611,7 @@ SPECIES_RAICHU
 Level: 54
 
 === TRAINER_DEREK_HNS ===
-Name: DEREK
+Name: Derek
 Class: Pokefan
 Pic: Pokefan M
 Gender: Male
@@ -626,7 +626,7 @@ SPECIES_RAPIDASH
 Level: 53
 
 === TRAINER_EUGENE_HNS ===
-Name: EUGENE
+Name: Eugene
 Class: Sailor Frlg
 Pic: Sailor
 Gender: Male
@@ -641,7 +641,7 @@ SPECIES_TAUROS
 Level: 53
 
 === TRAINER_JAMIE_HNS ===
-Name: JAIME
+Name: Jaime
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -653,7 +653,7 @@ SPECIES_UMBREON
 Level: 53
 
 === TRAINER_ELAINE_HNS ===
-Name: ELAINE
+Name: Elaine
 Class: Swimmer F Frlg
 Pic: Swimmer F
 Gender: Female
@@ -665,7 +665,7 @@ SPECIES_STARMIE
 Level: 54
 
 === TRAINER_SIMON_HNS ===
-Name: SIMON
+Name: Simon
 Class: Swimmer M Frlg
 Pic: Swimmer M
 Gender: Male
@@ -680,7 +680,7 @@ SPECIES_TENTACRUEL
 Level: 54
 
 === TRAINER_PAULA_HNS ===
-Name: PAULA
+Name: Paula
 Class: Swimmer F Frlg
 Pic: Swimmer F
 Gender: Female
@@ -695,7 +695,7 @@ SPECIES_CLOYSTER
 Level: 54
 
 === TRAINER_RANDALL_HNS ===
-Name: RANDALL
+Name: Randall
 Class: Swimmer M Frlg
 Pic: Swimmer M
 Gender: Male
@@ -710,7 +710,7 @@ SPECIES_BLASTOISE
 Level: 54
 
 === TRAINER_BERKE_HNS ===
-Name: BERKE
+Name: Berke
 Class: Swimmer M Frlg
 Pic: Swimmer M
 Gender: Male
@@ -722,7 +722,7 @@ SPECIES_QWILFISH
 Level: 55
 
 === TRAINER_CHARLIE_HNS ===
-Name: CHARLIE
+Name: Charlie
 Class: Swimmer M Frlg
 Pic: Swimmer M
 Gender: Male
@@ -737,7 +737,7 @@ SPECIES_TENTACRUEL
 Level: 54
 
 === TRAINER_DENISE_HNS ===
-Name: DENISE
+Name: Denise
 Class: Swimmer F Frlg
 Pic: Swimmer F
 Gender: Female
@@ -749,7 +749,7 @@ SPECIES_LAPRAS
 Level: 55
 
 === TRAINER_KARA_HNS ===
-Name: KARA
+Name: Kara
 Class: Swimmer F Frlg
 Pic: Swimmer F
 Gender: Female
@@ -764,7 +764,7 @@ SPECIES_STARMIE
 Level: 54
 
 === TRAINER_KAYLEE_HNS ===
-Name: KAYLEE
+Name: Kaylee
 Class: Swimmer F Frlg
 Pic: Swimmer F
 Gender: Female
@@ -782,7 +782,7 @@ SPECIES_QUAGSIRE
 Level: 54
 
 === TRAINER_GEORGE_HNS ===
-Name: GEORGE
+Name: George
 Class: Swimmer M Frlg
 Pic: Swimmer M
 Gender: Male
@@ -800,7 +800,7 @@ SPECIES_STARMIE
 Level: 54
 
 === TRAINER_KIRK_HNS ===
-Name: KIRK
+Name: Kirk
 Class: Swimmer M Frlg
 Pic: Swimmer M
 Gender: Male
@@ -815,7 +815,7 @@ SPECIES_GYARADOS
 Level: 54
 
 === TRAINER_SUSIE_HNS ===
-Name: SUSIE
+Name: Susie
 Class: Swimmer F Frlg
 Pic: Swimmer F
 Gender: Female
@@ -830,7 +830,7 @@ SPECIES_SEAKING
 Level: 54
 
 === TRAINER_MATHEW_HNS ===
-Name: MATHEW
+Name: Mathew
 Class: Swimmer M Frlg
 Pic: Swimmer M
 Gender: Male
@@ -845,7 +845,7 @@ SPECIES_QWILFISH
 Level: 54
 
 === TRAINER_WENDY_HNS ===
-Name: WENDY
+Name: Wendy
 Class: Swimmer F Frlg
 Pic: Swimmer F
 Gender: Female
@@ -860,7 +860,7 @@ SPECIES_KINGDRA
 Level: 55
 
 === TRAINER_SHANE_HNS ===
-Name: SHANE
+Name: Shane
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -875,7 +875,7 @@ SPECIES_NIDOKING
 Level: 54
 
 === TRAINER_BENJAMIN_HNS ===
-Name: BENJAMIN
+Name: Benjamin
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -890,7 +890,7 @@ SPECIES_DUGTRIO
 Level: 54
 
 === TRAINER_SPENCER_HNS ===
-Name: SPENCER
+Name: Spencer
 Class: Camper Frlg
 Pic: Camper
 Gender: Male
@@ -905,7 +905,7 @@ SPECIES_CROBAT
 Level: 54
 
 === TRAINER_TIFFANY_HNS ===
-Name: TIFFANY
+Name: Tiffany
 Class: Picnicker Frlg
 Pic: Picnicker
 Gender: Female
@@ -920,7 +920,7 @@ SPECIES_WIGGLYTUFF
 Level: 54
 
 === TRAINER_BEN_HNS ===
-Name: BEN
+Name: Ben
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -935,7 +935,7 @@ SPECIES_BLASTOISE
 Level: 54
 
 === TRAINER_MARVIN_HNS ===
-Name: MARVIN
+Name: Marvin
 Class: Fisherman Frlg
 Pic: Fisherman
 Gender: Male
@@ -950,7 +950,7 @@ SPECIES_GYARADOS
 Level: 54
 
 === TRAINER_RON_HNS ===
-Name: RON
+Name: Ron
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -965,7 +965,7 @@ SPECIES_CHARIZARD
 Level: 54
 
 === TRAINER_BRENT_HNS ===
-Name: BRENT
+Name: Brent
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -980,7 +980,7 @@ SPECIES_VENUSAUR
 Level: 54
 
 === TRAINER_PHIL_HNS ===
-Name: PHIL
+Name: Phil
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -998,7 +998,7 @@ SPECIES_FARIGIRAF
 Level: 58
 
 === TRAINER_EDGAR_HNS ===
-Name: EDGAR
+Name: Edgar
 Class: Fisherman Frlg
 Pic: Fisherman
 Gender: Male
@@ -1016,7 +1016,7 @@ SPECIES_SEAKING
 Level: 58
 
 === TRAINER_WILTON_HNS ===
-Name: WILTON
+Name: Wilton
 Class: Fisherman Frlg
 Pic: Fisherman
 Gender: Male
@@ -1034,7 +1034,7 @@ SPECIES_SEAKING
 Level: 58
 
 === TRAINER_ZACH_HNS ===
-Name: ZACH
+Name: Zach
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -1052,7 +1052,7 @@ SPECIES_HERACROSS
 Level: 58
 
 === TRAINER_ALLEN_HNS ===
-Name: ALLEN
+Name: Allen
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M
 Gender: Male
@@ -1067,7 +1067,7 @@ SPECIES_ELECTIVIRE
 Level: 58
 
 === TRAINER_CYBIL_HNS ===
-Name: CYBIL
+Name: Cybil
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -1085,7 +1085,7 @@ SPECIES_QUAGSIRE
 Level: 58
 
 === TRAINER_VANCE_HNS ===
-Name: VANCE
+Name: Vance
 Class: Bird Keeper Frlg
 Pic: Bird Keeper
 Gender: Male
@@ -1106,7 +1106,7 @@ SPECIES_SKARMORY
 Level: 58
 
 === TRAINER_ERIK_HNS ===
-Name: ERIK
+Name: Erik
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -1124,7 +1124,7 @@ SPECIES_KANGASKHAN
 Level: 58
 
 === TRAINER_RYAN_HNS ===
-Name: RYAN
+Name: Ryan
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M
 Gender: Male
@@ -1142,7 +1142,7 @@ SPECIES_MAGMORTAR
 Level: 58
 
 === TRAINER_MICHAEL_HNS ===
-Name: MICHAEL
+Name: Michael
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -1160,7 +1160,7 @@ SPECIES_GOLEM
 Level: 58
 
 === TRAINER_KELLY_HNS ===
-Name: KELLY
+Name: Kelly
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -1181,7 +1181,7 @@ SPECIES_BLASTOISE
 Level: 58
 
 === TRAINER_KENJI_HNS ===
-Name: KENJI
+Name: Kenji
 Class: Black Belt Frlg
 Pic: Black Belt
 Gender: Male
@@ -1202,7 +1202,7 @@ SPECIES_HITMONLEE
 Level: 58
 
 === TRAINER_TIMOTHY_HNS ===
-Name: TIMOTHY
+Name: Timothy
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -1223,7 +1223,7 @@ SPECIES_DUGTRIO
 Level: 58
 
 === TRAINER_PARRY_HNS ===
-Name: PARRY
+Name: Parry
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -1241,7 +1241,7 @@ SPECIES_STEELIX
 Level: 61
 
 === TRAINER_QUENTIN_HNS ===
-Name: QUENTIN
+Name: Quentin
 Class: Camper Frlg
 Pic: Camper
 Gender: Male
@@ -1262,7 +1262,7 @@ SPECIES_RAICHU
 Level: 58
 
 === TRAINER_TED_HNS ===
-Name: TED
+Name: Ted
 Class: Camper Frlg
 Pic: Camper
 Gender: Male
@@ -1280,7 +1280,7 @@ SPECIES_NIDOKING
 Level: 59
 
 === TRAINER_ERIN_HNS ===
-Name: ERIN
+Name: Erin
 Class: Picnicker Frlg
 Pic: Picnicker
 Gender: Female
@@ -1301,7 +1301,7 @@ SPECIES_RAPIDASH
 Level: 59
 
 === TRAINER_BAILEY_HNS ===
-Name: BAILEY
+Name: Bailey
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -1325,7 +1325,7 @@ SPECIES_GOLEM
 Level: 59
 
 === TRAINER_DEVIN_HNS ===
-Name: DEVIN
+Name: Devin
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -1343,7 +1343,7 @@ SPECIES_DUDUNSPARCE
 Level: 55
 
 === TRAINER_GRANT_HNS ===
-Name: GRANT
+Name: Grant
 Class: Camper Frlg
 Pic: Camper
 Gender: Male
@@ -1358,7 +1358,7 @@ SPECIES_AZUMARILL
 Level: 54
 
 === TRAINER_THOM_AND_KAE_HNS ===
-Name: THOM & KAE
+Name: Thom & Kae
 Class: Young Couple Frlg
 Pic: Young Couple
 Gender: Female
@@ -1373,7 +1373,7 @@ SPECIES_MAGMORTAR
 Level: 54
 
 === TRAINER_DUFF_AND_EDA_HNS ===
-Name: DUFF & EDA
+Name: Duff & Eda
 Class: Young Couple Frlg
 Pic: Young Couple
 Gender: Female
@@ -1388,7 +1388,7 @@ SPECIES_CLOYSTER
 Level: 54
 
 === TRAINER_RICHARD_HNS ===
-Name: RICHARD
+Name: Richard
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -1406,7 +1406,7 @@ SPECIES_SLOWKING
 Level: 60
 
 === TRAINER_JAKE_HNS ===
-Name: JAKE
+Name: Jake
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M
 Gender: Male
@@ -1430,7 +1430,7 @@ SPECIES_JOLTEON
 Level: 60
 
 === TRAINER_JOYCE_HNS ===
-Name: JOYCE
+Name: Joyce
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -1454,7 +1454,7 @@ SPECIES_JUMPLUFF
 Level: 60
 
 === TRAINER_GAVEN_HNS ===
-Name: GAVEN
+Name: Gaven
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M
 Gender: Male
@@ -1478,7 +1478,7 @@ SPECIES_DRAGONITE
 Level: 62
 
 === TRAINER_BETH_HNS ===
-Name: BETH
+Name: Beth
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -1502,7 +1502,7 @@ SPECIES_GENGAR
 Level: 60
 
 === TRAINER_MEGAN_HNS ===
-Name: MEGAN
+Name: Megan
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -1523,7 +1523,7 @@ SPECIES_BELLOSSOM
 Level: 60
 
 === TRAINER_BRIAN_HNS ===
-Name: BRIAN
+Name: Brian
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M
 Gender: Male
@@ -1544,7 +1544,7 @@ SPECIES_URSALUNA
 Level: 60
 
 === TRAINER_JOSE_HNS ===
-Name: JOSE
+Name: Jose
 Class: Bird Keeper Frlg
 Pic: Bird Keeper
 Gender: Male
@@ -1565,7 +1565,7 @@ SPECIES_DODRIO
 Level: 60
 
 === TRAINER_BLAKE_HNS ===
-Name: BLAKE
+Name: Blake
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M
 Gender: Male
@@ -1586,7 +1586,7 @@ SPECIES_MAMOSWINE
 Level: 60
 
 === TRAINER_GILBERT_HNS ===
-Name: GILBERT
+Name: Gilbert
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -1604,7 +1604,7 @@ SPECIES_FARIGIRAF
 Level: 60
 
 === TRAINER_REENA_HNS ===
-Name: REENA
+Name: Reena
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -1628,7 +1628,7 @@ SPECIES_STARMIE
 Level: 60
 
 === TRAINER_SCOTT_HNS ===
-Name: SCOTT
+Name: Scott
 Class: Fisherman Frlg
 Pic: Fisherman
 Gender: Male
@@ -1649,7 +1649,7 @@ SPECIES_QUAGSIRE
 Level: 60
 
 === TRAINER_ABE_HNS ===
-Name: ABE
+Name: Abe
 Class: Bird Keeper Frlg
 Pic: Bird Keeper
 Gender: Male
@@ -1661,7 +1661,7 @@ SPECIES_FEAROW
 Level: 49
 
 === TRAINER_ROD_HNS ===
-Name: ROD
+Name: Rod
 Class: Bird Keeper Frlg
 Pic: Bird Keeper
 Gender: Male
@@ -1676,7 +1676,7 @@ SPECIES_XATU
 Level: 49
 
 === TRAINER_AMY_AND_MAY_HNS ===
-Name: AMY&MAY
+Name: Amy&May
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Female
@@ -1691,7 +1691,7 @@ SPECIES_ARIADOS
 Level: 50
 
 === TRAINER_BENNY_HNS ===
-Name: BENNY
+Name: Benny
 Class: Bug Catcher Frlg
 Pic: Bug Catcher
 Gender: Male
@@ -1706,7 +1706,7 @@ SPECIES_BEEDRILL
 Level: 50
 
 === TRAINER_JOSH_HNS ===
-Name: JOSH
+Name: Josh
 Class: Bug Catcher Frlg
 Pic: Bug Catcher
 Gender: Male
@@ -1718,7 +1718,7 @@ SPECIES_YANMEGA
 Level: 50
 
 === TRAINER_AL_HNS ===
-Name: AL
+Name: Al
 Class: Bug Catcher Frlg
 Pic: Bug Catcher
 Gender: Male
@@ -1733,7 +1733,7 @@ SPECIES_BUTTERFREE
 Level: 50
 
 === TRAINER_ISSAC_HNS ===
-Name: ISSAC
+Name: Issac
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -1745,7 +1745,7 @@ SPECIES_LICKILICKY
 Level: 51
 
 === TRAINER_TERU_HNS ===
-Name: TERU
+Name: Teru
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -1763,7 +1763,7 @@ SPECIES_PORYGON_Z
 Level: 51
 
 === TRAINER_ERIC_HNS ===
-Name: ERIC
+Name: Eric
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -1778,7 +1778,7 @@ SPECIES_MAROWAK
 Level: 51
 
 === TRAINER_DONALD_HNS ===
-Name: DONALD
+Name: Donald
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -1793,7 +1793,7 @@ SPECIES_SLOWBRO
 Level: 51
 
 === TRAINER_GRUNT_11_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1808,7 +1808,7 @@ SPECIES_WEEZING
 Level: 58
 
 === TRAINER_GRUNT_20_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1823,7 +1823,7 @@ SPECIES_ARBOK
 Level: 58
 
 === TRAINER_GRUNT_10_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1838,7 +1838,7 @@ SPECIES_MUK
 Level: 58
 
 === TRAINER_DUNCAN_HNS ===
-Name: DUNCAN
+Name: Duncan
 Class: Burglar Frlg
 Pic: Burglar Frlg
 Gender: Male
@@ -1853,7 +1853,7 @@ SPECIES_MAGMORTAR
 Level: 57
 
 === TRAINER_EDDIE_HNS ===
-Name: EDDIE
+Name: Eddie
 Class: Burglar Frlg
 Pic: Burglar Frlg
 Gender: Male
@@ -1868,7 +1868,7 @@ SPECIES_WEEZING
 Level: 57
 
 === TRAINER_GRUNT_27_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1889,7 +1889,7 @@ SPECIES_HONCHKROW
 Level: 58
 
 === TRAINER_GRUNT_12_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1907,7 +1907,7 @@ SPECIES_HYPNO
 Level: 57
 
 === TRAINER_GRUNT_19_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1919,7 +1919,7 @@ SPECIES_WEEZING
 Level: 58
 
 === TRAINER_ETO_3_HNS ===
-Name: ETO
+Name: Eto
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1943,7 +1943,7 @@ SPECIES_RHYPERIOR
 Level: 58
 
 === TRAINER_CARRIE_HNS ===
-Name: CARRIE
+Name: Carrie
 Class: Lass Frlg
 Pic: Lass
 Gender: Female
@@ -1955,7 +1955,7 @@ SPECIES_COMFEY
 Level: 52
 
 === TRAINER_VICTORIA_HNS ===
-Name: VICTORIA
+Name: Victoria
 Class: Beauty Frlg
 Pic: Beauty
 Gender: Female
@@ -1970,7 +1970,7 @@ SPECIES_ALCREMIE
 Level: 52
 
 === TRAINER_SAMANTHA_HNS ===
-Name: SAMANTHA
+Name: Samantha
 Class: Beauty Frlg
 Pic: Beauty
 Gender: Female
@@ -1982,7 +1982,7 @@ SPECIES_FLOETTE
 Level: 52
 
 === TRAINER_BRIDGET_HNS ===
-Name: BRIDGET
+Name: Bridget
 Class: Lass Frlg
 Pic: Lass
 Gender: Female
@@ -1997,7 +1997,7 @@ SPECIES_SPRITZEE
 Level: 51
 
 === TRAINER_GRUNT_3_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2012,7 +2012,7 @@ SPECIES_MUK
 Level: 57
 
 === TRAINER_GRUNT_5_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2027,7 +2027,7 @@ SPECIES_HYPNO
 Level: 57
 
 === TRAINER_GRUNT_26_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -2042,7 +2042,7 @@ SPECIES_VILEPLUME
 Level: 57
 
 === TRAINER_GRUNT_4_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2060,7 +2060,7 @@ SPECIES_AMBIPOM
 Level: 57
 
 === TRAINER_MARC_HNS ===
-Name: MARC
+Name: Marc
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -2072,7 +2072,7 @@ SPECIES_OMASTAR
 Level: 58
 
 === TRAINER_GRUNT_6_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2090,7 +2090,7 @@ SPECIES_FORRETRESS
 Level: 57
 
 === TRAINER_GRUNT_7_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2105,7 +2105,7 @@ SPECIES_VENOMOTH
 Level: 57
 
 === TRAINER_GRUNT_8_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2120,7 +2120,7 @@ SPECIES_SLOWBRO
 Level: 57
 
 === TRAINER_RICH_HNS ===
-Name: RICH
+Name: Rich
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -2132,7 +2132,7 @@ SPECIES_PORYGON_Z
 Level: 59
 
 === TRAINER_GRUNT_9_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2150,7 +2150,7 @@ SPECIES_ELECTIVIRE
 Level: 57
 
 === TRAINER_GRUNT_28_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -2171,7 +2171,7 @@ SPECIES_VILEPLUME
 Level: 58
 
 === TRAINER_PROTON_2_HNS ===
-Name: PROTON
+Name: Proton
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2221,7 +2221,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 
 === TRAINER_ARIANA_2_HNS ===
-Name: ARIANA
+Name: Ariana
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -2271,7 +2271,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Air Slash
 
 === TRAINER_JEFFREY_HNS ===
-Name: JEFFREY
+Name: Jeffrey
 Class: Sage
 Pic: Sage
 Gender: Male
@@ -2289,7 +2289,7 @@ SPECIES_HONCHKROW
 Level: 53
 
 === TRAINER_MARTHA_HNS ===
-Name: MARTHA
+Name: Martha
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -2304,7 +2304,7 @@ SPECIES_HOUNDOOM
 Level: 53
 
 === TRAINER_PING_HNS ===
-Name: PING
+Name: Ping
 Class: Sage
 Pic: Sage
 Gender: Male
@@ -2316,7 +2316,7 @@ SPECIES_MISMAGIUS
 Level: 53
 
 === TRAINER_GRACE_HNS ===
-Name: GRACE
+Name: Grace
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -2331,7 +2331,7 @@ SPECIES_HONCHKROW
 Level: 53
 
 === TRAINER_HUEY_HNS ===
-Name: HUEY
+Name: Huey
 Class: Sailor Frlg
 Pic: Sailor
 Gender: Male
@@ -2346,7 +2346,7 @@ SPECIES_MACHAMP
 Level: 53
 
 === TRAINER_ALFRED_HNS ===
-Name: ALFRED
+Name: Alfred
 Class: Gentleman Frlg
 Pic: Gentleman
 Gender: Male
@@ -2358,7 +2358,7 @@ SPECIES_NOCTOWL
 Level: 53
 
 === TRAINER_TERRELL_HNS ===
-Name: TERRELL
+Name: Terrell
 Class: Sailor Frlg
 Pic: Sailor
 Gender: Male
@@ -2370,7 +2370,7 @@ SPECIES_POLIWRATH
 Level: 54
 
 === TRAINER_THEO_HNS ===
-Name: THEO
+Name: Theo
 Class: Bird Keeper Frlg
 Pic: Bird Keeper
 Gender: Male
@@ -2382,7 +2382,7 @@ SPECIES_HONCHKROW
 Level: 54
 
 === TRAINER_PRESTON_HNS ===
-Name: PRESTON
+Name: Preston
 Class: Gentleman Frlg
 Pic: Gentleman
 Gender: Male
@@ -2397,7 +2397,7 @@ SPECIES_NINETALES
 Level: 53
 
 === TRAINER_KENT_HNS ===
-Name: KENT
+Name: Kent
 Class: Sailor Frlg
 Pic: Sailor
 Gender: Male
@@ -2412,7 +2412,7 @@ SPECIES_LANTURN
 Level: 54
 
 === TRAINER_CONNIE_HNS ===
-Name: CONNIE
+Name: Connie
 Class: Lass Frlg
 Pic: Lass
 Gender: Female
@@ -2427,7 +2427,7 @@ SPECIES_VICTREEBEL
 Level: 53
 
 === TRAINER_DENIS_HNS ===
-Name: DENIS
+Name: Denis
 Class: Bird Keeper Frlg
 Pic: Bird Keeper
 Gender: Male
@@ -2442,7 +2442,7 @@ SPECIES_FEAROW
 Level: 54
 
 === TRAINER_ERNEST_HNS ===
-Name: ERNEST
+Name: Ernest
 Class: Sailor Frlg
 Pic: Sailor
 Gender: Male
@@ -2460,7 +2460,7 @@ SPECIES_QUAGSIRE
 Level: 54
 
 === TRAINER_NOB_HNS ===
-Name: NOB
+Name: Nob
 Class: Black Belt Frlg
 Pic: Black Belt
 Gender: Male
@@ -2475,7 +2475,7 @@ SPECIES_MACHAMP
 Level: 55
 
 === TRAINER_YOSHI_HNS ===
-Name: YOSHI
+Name: Yoshi
 Class: Black Belt Frlg
 Pic: Black Belt
 Gender: Male
@@ -2487,7 +2487,7 @@ SPECIES_HITMONLEE
 Level: 55
 
 === TRAINER_LAO_HNS ===
-Name: LAO
+Name: Lao
 Class: Black Belt Frlg
 Pic: Black Belt
 Gender: Male
@@ -2499,7 +2499,7 @@ SPECIES_HITMONCHAN
 Level: 55
 
 === TRAINER_LUNG_HNS ===
-Name: LUNG
+Name: Lung
 Class: Black Belt Frlg
 Pic: Black Belt
 Gender: Male
@@ -2517,7 +2517,7 @@ SPECIES_ANNIHILAPE
 Level: 55
 
 === TRAINER_CLARISSA_HNS ===
-Name: CLARISSA
+Name: Clarissa
 Class: Skier
 Pic: Skier F
 Gender: Female
@@ -2529,7 +2529,7 @@ SPECIES_DEWGONG
 Level: 56
 
 === TRAINER_BRAD_HNS ===
-Name: BRAD
+Name: Brad
 Class: Skier
 Pic: Skier M
 Gender: Male
@@ -2544,7 +2544,7 @@ SPECIES_WEAVILE
 Level: 56
 
 === TRAINER_RONALD_HNS ===
-Name: RONALD
+Name: Ronald
 Class: Skier
 Pic: Skier M
 Gender: Male
@@ -2559,7 +2559,7 @@ SPECIES_DELIBIRD
 Level: 56
 
 === TRAINER_DOUGLAS_HNS ===
-Name: DOUGLAS
+Name: Douglas
 Class: Skier
 Pic: Skier M
 Gender: Male
@@ -2577,7 +2577,7 @@ SPECIES_CLOYSTER
 Level: 56
 
 === TRAINER_ROXANNE_HNS ===
-Name: ROXANNE
+Name: Roxanne
 Class: Skier
 Pic: Skier F
 Gender: Female
@@ -2589,7 +2589,7 @@ SPECIES_JYNX
 Level: 56
 
 === TRAINER_MIKE_HNS ===
-Name: MIKE
+Name: Mike
 Class: Dragon Tamer
 Pic: Dragon Tamer
 Gender: Male
@@ -2607,7 +2607,7 @@ SPECIES_VAPOREON
 Level: 60
 
 === TRAINER_PAUL_HNS ===
-Name: PAUL
+Name: Paul
 Class: Dragon Tamer
 Pic: Dragon Tamer
 Gender: Male
@@ -2628,7 +2628,7 @@ SPECIES_DRAGONITE
 Level: 59
 
 === TRAINER_LOLA_HNS ===
-Name: LOLA
+Name: Lola
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -2649,7 +2649,7 @@ SPECIES_DRAGONITE
 Level: 60
 
 === TRAINER_FRAN_HNS ===
-Name: FRAN
+Name: Fran
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -2667,7 +2667,7 @@ SPECIES_DRAGONITE
 Level: 59
 
 === TRAINER_CODY_HNS ===
-Name: CODY
+Name: Cody
 Class: Dragon Tamer
 Pic: Dragon Tamer
 Gender: Male
@@ -2688,7 +2688,7 @@ SPECIES_DRAGONITE
 Level: 60
 
 === TRAINER_CHOW_HNS ===
-Name: CHOW
+Name: Chow
 Class: Sage
 Pic: Sage
 Gender: Male
@@ -2706,7 +2706,7 @@ SPECIES_VICTREEBEL
 Level: 47
 
 === TRAINER_EDMOND_HNS ===
-Name: EDMOND
+Name: Edmond
 Class: Sage
 Pic: Sage
 Gender: Male
@@ -2724,7 +2724,7 @@ SPECIES_VICTREEBEL
 Level: 47
 
 === TRAINER_NICO_HNS ===
-Name: NICO
+Name: Nico
 Class: Sage
 Pic: Sage
 Gender: Male
@@ -2742,7 +2742,7 @@ SPECIES_VICTREEBEL
 Level: 47
 
 === TRAINER_NEAL_HNS ===
-Name: NEAL
+Name: Neal
 Class: Sage
 Pic: Sage
 Gender: Male
@@ -2754,7 +2754,7 @@ SPECIES_VICTREEBEL
 Level: 48
 
 === TRAINER_JIN_HNS ===
-Name: JIN
+Name: Jin
 Class: Sage
 Pic: Sage
 Gender: Male
@@ -2766,7 +2766,7 @@ SPECIES_VICTREEBEL
 Level: 48
 
 === TRAINER_TROY_HNS ===
-Name: TROY
+Name: Troy
 Class: Sage
 Pic: Sage
 Gender: Male
@@ -2781,7 +2781,7 @@ SPECIES_VICTREEBEL
 Level: 49
 
 === TRAINER_NATHAN_HNS ===
-Name: NATHAN
+Name: Nathan
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -2793,7 +2793,7 @@ SPECIES_FARIGIRAF
 Level: 54
 
 === TRAINER_STAN_HNS ===
-Name: STAN
+Name: Stan
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -2805,7 +2805,7 @@ SPECIES_MUK
 Level: 53
 
 === TRAINER_DANIEL_HNS ===
-Name: DANIEL
+Name: Daniel
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -2817,7 +2817,7 @@ SPECIES_STEELIX
 Level: 50
 
 === TRAINER_RUSSELL_HNS ===
-Name: RUSSELL
+Name: Russell
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -2832,7 +2832,7 @@ SPECIES_MAROWAK
 Level: 49
 
 === TRAINER_BILL_HNS ===
-Name: BILL
+Name: Bill
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -2844,7 +2844,7 @@ SPECIES_ARCANINE
 Level: 50
 
 === TRAINER_LARRY_HNS ===
-Name: LARRY
+Name: Larry
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -2856,7 +2856,7 @@ SPECIES_PUPITAR
 Level: 50
 
 === TRAINER_RAY_HNS ===
-Name: RAY
+Name: Ray
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -2868,7 +2868,7 @@ SPECIES_NINETALES
 Level: 49
 
 === TRAINER_PHILLIP_HNS ===
-Name: PHILLIP
+Name: Phillip
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -2886,7 +2886,7 @@ SPECIES_GOLEM
 Level: 54
 
 === TRAINER_LEONARD_HNS ===
-Name: LEONARD
+Name: Leonard
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -2901,7 +2901,7 @@ SPECIES_MACHAMP
 Level: 54
 
 === TRAINER_CALVIN_HNS ===
-Name: CALVIN
+Name: Calvin
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -2913,7 +2913,7 @@ SPECIES_KANGASKHAN
 Level: 54
 
 === TRAINER_ANDREW_HNS ===
-Name: ANDREW
+Name: Andrew
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -2928,7 +2928,7 @@ SPECIES_MAROWAK
 Level: 54
 
 === TRAINER_NICK_HNS ===
-Name: NICK
+Name: Nick
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M
 Gender: Male
@@ -2946,7 +2946,7 @@ SPECIES_VENUSAUR
 Level: 54
 
 === TRAINER_GWEN_HNS ===
-Name: GWEN
+Name: Gwen
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -2967,7 +2967,7 @@ SPECIES_JOLTEON
 Level: 54
 
 === TRAINER_EMMA_HNS ===
-Name: EMMA
+Name: Emma
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -2979,7 +2979,7 @@ SPECIES_POLIWRATH
 Level: 55
 
 === TRAINER_GRUNT_21_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2994,7 +2994,7 @@ SPECIES_RATICATE
 Level: 50
 
 === TRAINER_GRUNT_22_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -3009,7 +3009,7 @@ SPECIES_CROBAT
 Level: 49
 
 === TRAINER_ETO_HNS ===
-Name: ETO
+Name: Eto
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -3027,7 +3027,7 @@ SPECIES_JYNX
 Level: 50
 
 === TRAINER_WAYNE_HNS ===
-Name: WAYNE
+Name: Wayne
 Class: Bug Catcher Frlg
 Pic: Bug Catcher
 Gender: Male
@@ -3042,7 +3042,7 @@ SPECIES_VILEPLUME
 Level: 51
 
 === TRAINER_BEVERLY_HNS ===
-Name: BEVERLY
+Name: Beverly
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -3054,7 +3054,7 @@ SPECIES_GRANBULL
 Level: 53
 
 === TRAINER_JACK_HNS ===
-Name: JACK
+Name: Jack
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -3069,7 +3069,7 @@ SPECIES_ELECTRODE
 Level: 52
 
 === TRAINER_KRISE_HNS ===
-Name: KRISE
+Name: Krise
 Class: Lass Frlg
 Pic: Lass
 Gender: Female
@@ -3084,7 +3084,7 @@ SPECIES_MAROWAK
 Level: 51
 
 === TRAINER_WILLIAM_HNS ===
-Name: WILLIAM
+Name: William
 Class: Pokefan
 Pic: Pokefan M
 Gender: Male
@@ -3096,7 +3096,7 @@ SPECIES_RAICHU
 Level: 51
 
 === TRAINER_NARD_HNS ===
-Name: NARD
+Name: Nard
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3108,7 +3108,7 @@ SPECIES_CHARIZARD
 Level: 53
 
 === TRAINER_RICHARDO_HNS ===
-Name: RICHARDO
+Name: Richardo
 Class: Burglar Frlg
 Pic: Burglar Frlg
 Gender: Male
@@ -3123,7 +3123,7 @@ SPECIES_ARCANINE
 Level: 52
 
 === TRAINER_MARKUS_HNS ===
-Name: MARKUS
+Name: Markus
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -3135,7 +3135,7 @@ SPECIES_SLOWBRO
 Level: 52
 
 === TRAINER_MILLER_HNS ===
-Name: MILLER
+Name: Miller
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -3150,7 +3150,7 @@ SPECIES_NIDOQUEEN
 Level: 53
 
 === TRAINER_HUGH_HNS ===
-Name: HUGH
+Name: Hugh
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -3162,7 +3162,7 @@ SPECIES_KINGDRA
 Level: 59
 
 === TRAINER_ANDRE_HNS ===
-Name: ANDRE
+Name: Andre
 Class: Fisherman Frlg
 Pic: Fisherman
 Gender: Male
@@ -3174,7 +3174,7 @@ SPECIES_GYARADOS
 Level: 55
 
 === TRAINER_RAYMOND_HNS ===
-Name: RAYMOND
+Name: Raymond
 Class: Fisherman Frlg
 Pic: Fisherman
 Gender: Male
@@ -3186,7 +3186,7 @@ SPECIES_VAPOREON
 Level: 55
 
 === TRAINER_LOIS_HNS ===
-Name: LOIS
+Name: Lois
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -3201,7 +3201,7 @@ SPECIES_NINETALES
 Level: 55
 
 === TRAINER_AARON_HNS ===
-Name: AARON
+Name: Aaron
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M
 Gender: Male
@@ -3219,7 +3219,7 @@ SPECIES_BLASTOISE
 Level: 55
 
 === TRAINER_DARIN_HNS ===
-Name: DARIN
+Name: Darin
 Class: Dragon Tamer
 Pic: Dragon Tamer
 Gender: Male
@@ -3240,7 +3240,7 @@ SPECIES_DRAGONITE
 Level: 60
 
 === TRAINER_LEA_AND_PIA_HNS ===
-Name: LEA&PIA
+Name: Lea&Pia
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Female
@@ -3261,7 +3261,7 @@ SPECIES_GYARADOS
 Level: 60
 
 === TRAINER_CARA_HNS ===
-Name: CARA
+Name: Cara
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -3279,7 +3279,7 @@ SPECIES_GYARADOS
 Level: 60
 
 === TRAINER_JED_HNS ===
-Name: JED
+Name: Jed
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -3294,7 +3294,7 @@ SPECIES_PORYGON_Z
 Level: 55
 
 === TRAINER_GRUNT_13_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -3306,7 +3306,7 @@ SPECIES_KANGASKHAN
 Level: 55
 
 === TRAINER_GRUNT_14_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -3318,7 +3318,7 @@ SPECIES_CROBAT
 Level: 55
 
 === TRAINER_GRUNT_15_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -3336,7 +3336,7 @@ SPECIES_CROBAT
 Level: 54
 
 === TRAINER_GRUNT_16_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -3348,7 +3348,7 @@ SPECIES_VENOMOTH
 Level: 56
 
 === TRAINER_GRUNT_29_HNS ===
-Name: GRUNT
+Name: Grunt
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -3363,7 +3363,7 @@ SPECIES_WEAVILE
 Level: 55
 
 === TRAINER_ETO_2_HNS ===
-Name: ETO
+Name: Eto
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -3384,7 +3384,7 @@ SPECIES_ELECTIVIRE
 Level: 55
 
 === TRAINER_MITCH_HNS ===
-Name: MITCH
+Name: Mitch
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -3396,7 +3396,7 @@ SPECIES_ELECTRODE
 Level: 55
 
 === TRAINER_ROSS_HNS ===
-Name: ROSS
+Name: Ross
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -3411,7 +3411,7 @@ SPECIES_RAICHU
 Level: 55
 
 === TRAINER_JEFF_HNS ===
-Name: JEFF
+Name: Jeff
 Class: Sailor Frlg
 Pic: Sailor
 Gender: Male
@@ -3426,7 +3426,7 @@ SPECIES_FURRET
 Level: 64
 
 === TRAINER_WAI_HNS ===
-Name: WAI
+Name: Wai
 Class: Black Belt Frlg
 Pic: Black Belt
 Gender: Male
@@ -3444,7 +3444,7 @@ SPECIES_MACHAMP
 Level: 64
 
 === TRAINER_NATE_HNS ===
-Name: NATE
+Name: Nate
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -3459,7 +3459,7 @@ SPECIES_EXEGGUTOR
 Level: 64
 
 === TRAINER_SHIRLEY_HNS ===
-Name: SHIRLEY
+Name: Shirley
 Class: Expert
 Pic: Expert F
 Gender: Female
@@ -3474,7 +3474,7 @@ SPECIES_WIGGLYTUFF
 Level: 65
 
 === TRAINER_RICKY_HNS ===
-Name: RICKY
+Name: Ricky
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -3489,7 +3489,7 @@ SPECIES_DITTO
 Level: 64
 
 === TRAINER_DEBRA_HNS ===
-Name: DEBRA
+Name: Debra
 Class: Picnicker Frlg
 Pic: Picnicker
 Gender: Female
@@ -3501,7 +3501,7 @@ SPECIES_SEAKING
 Level: 64
 
 === TRAINER_KENNETH_HNS ===
-Name: KENNETH
+Name: Kenneth
 Class: Sailor Frlg
 Pic: Sailor
 Gender: Male
@@ -3522,7 +3522,7 @@ SPECIES_MACHAMP
 Level: 64
 
 === TRAINER_JONAH_HNS ===
-Name: JONAH
+Name: Jonah
 Class: Fisherman Frlg
 Pic: Fisherman
 Gender: Male
@@ -3543,7 +3543,7 @@ SPECIES_CLOYSTER
 Level: 64
 
 === TRAINER_FRITZ_HNS ===
-Name: FRITZ
+Name: Fritz
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -3561,7 +3561,7 @@ SPECIES_MACHAMP
 Level: 63
 
 === TRAINER_GARRETT_HNS ===
-Name: GARRETT
+Name: Garrett
 Class: Sailor Frlg
 Pic: Sailor
 Gender: Male
@@ -3573,7 +3573,7 @@ SPECIES_KINGLER
 Level: 65
 
 === TRAINER_STANLY_HNS ===
-Name: STANLY
+Name: Stanly
 Class: Sailor Frlg
 Pic: Sailor
 Gender: Male
@@ -3591,7 +3591,7 @@ SPECIES_GOLDUCK
 Level: 63
 
 === TRAINER_EDWARD_HNS ===
-Name: EDWARD
+Name: Edward
 Class: Gentleman Frlg
 Pic: Gentleman
 Gender: Male
@@ -3603,7 +3603,7 @@ SPECIES_PERSIAN
 Level: 65
 
 === TRAINER_COREY_HNS ===
-Name: COREY
+Name: Corey
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3624,7 +3624,7 @@ SPECIES_WEEZING
 Level: 64
 
 === TRAINER_NOLAND_HNS ===
-Name: NOLAND
+Name: Noland
 Class: Hiker Frlg
 Pic: Hiker
 Gender: Male
@@ -3639,7 +3639,7 @@ SPECIES_GOLEM
 Level: 63
 
 === TRAINER_ETHAN_HNS ===
-Name: ETHAN
+Name: Ethan
 Class: Pokemaniac Frlg
 Pic: Pokemaniac
 Gender: Male
@@ -3654,7 +3654,7 @@ SPECIES_RHYPERIOR
 Level: 64
 
 === TRAINER_CAROL_HNS ===
-Name: CAROL
+Name: Carol
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F
 Gender: Female
@@ -3672,7 +3672,7 @@ SPECIES_NINETALES
 Level: 64
 
 === TRAINER_SEAN_HNS ===
-Name: SEAN
+Name: Sean
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M
 Gender: Male
@@ -3690,7 +3690,7 @@ SPECIES_TAUROS
 Level: 64
 
 === TRAINER_LYLE_HNS ===
-Name: LYLE
+Name: Lyle
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3708,7 +3708,7 @@ SPECIES_NINETALES
 Level: 63
 
 === TRAINER_KEN_HNS ===
-Name: KEN
+Name: Ken
 Class: Bug Catcher Frlg
 Pic: Bug Catcher
 Gender: Male
@@ -3723,7 +3723,7 @@ SPECIES_PINSIR
 Level: 64
 
 === TRAINER_MEG_AND_PEG_HNS ===
-Name: MEG&PEG
+Name: Meg&Peg
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Female
@@ -3738,7 +3738,7 @@ SPECIES_DONPHAN
 Level: 63
 
 === TRAINER_COLIN_HNS ===
-Name: COLIN
+Name: Colin
 Class: Pokefan
 Pic: Pokefan M
 Gender: Male
@@ -3750,7 +3750,7 @@ SPECIES_DELIBIRD
 Level: 63
 
 === TRAINER_CASSIE_HNS ===
-Name: CASSIE
+Name: Cassie
 Class: Beauty Frlg
 Pic: Beauty
 Gender: Female
@@ -3765,7 +3765,7 @@ SPECIES_JYNX
 Level: 64
 
 === TRAINER_CLYDE_HNS ===
-Name: CLYDE
+Name: Clyde
 Class: Guitarist
 Pic: Guitarist
 Gender: Male

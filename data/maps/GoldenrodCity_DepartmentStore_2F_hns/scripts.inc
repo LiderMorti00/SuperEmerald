@@ -49,7 +49,7 @@ GoldenrodDeptStore2_EventScript_Gent::
 
 GoldenrodDeptStore_Text_2FGentleman::
     .string "This DEPT.STORE makes me realize\n"
-    .string "that GOLDENROD is a big city.\p"
+    .string "that Goldenrod is a big city.\p"
     .string "The selection here is unmatched\n"
     .string "anywhere else.$"
 
@@ -76,7 +76,7 @@ GoldenrodDeptStore2_EventScript_CooltrainerF::
 	end
 
 GoldenrodDeptStore_Text_2FCooltrainerF::
-    .string "I got my ABRA at the GAME CORNER.\p"
+    .string "I got my Abra at the Game Corner.\p"
     .string "Now it's my best partner.$"
 
 GoldenrodDeptStore2_EventScript_Sign::

@@ -190,7 +190,7 @@ SunyshoreCity_Gym_Text_ForrestDefeat::
 	.string "…You're tough.$"
 
 SunyshoreCity_Gym_Text_ForrestIntro::
-	.string "This is the toughest GYM in SINNOH.\p"
+	.string "This is the toughest GYM in Sinnoh.\p"
 	.string "That's why I'm here--to learn the best\n"
 	.string "battle techniques around!$"
 
@@ -316,14 +316,14 @@ SunyshoreCity_Gym_EventScript_Leader::
 	end
 
 SunyshoreCity_Gym_Text_LeaderPostBattle::
-	.string "Your next step is the POKéMON LEAGUE\n"
+	.string "Your next step is the Pokémon League\n"
 	.string "challenge.\p"
 	.string "It's time for you to cross the sea and\n"
 	.string "win your way through the\p"
-	.string "gauntlet that is VICTORY ROAD.\p"
-	.string "Demonstrate to the POKéMON LEAGUE\n"
+	.string "gauntlet that is Victory Road.\p"
+	.string "Demonstrate to the Pokémon League\n"
 	.string "your mastery of your team.\p"
-	.string "Against you, even the ELITE FOUR will be\n"
+	.string "Against you, even the Elite Four will be\n"
 	.string "pushed to fend off your challenge!$"
 
 SunyshoreCity_Gym_EventScript_GiveTM::
@@ -365,12 +365,12 @@ SunyshoreCity_Gym_Text_ExplainBadge::
 	.string "hidden move WATERFALL even when\l"
 	.string "you're not in a battle.\p"
 	.string "Waterfall happens to be key if you're\n"
-	.string "going to the POKéMON LEAGUE.\p"
+	.string "going to the Pokémon League.\p"
 	.string "I want you to take this, too.$"
 
 SunyshoreCity_Gym_Text_ReceivedBadge::
 	.string "{PLAYER} received the Beacon BADGE\n"
-	.string "from VOLKNER.$"
+	.string "from Volkner.$"
 
 SunyshoreCity_Gym_Text_LeaderDefeat::
 	.string "…Hehehe.\p"
@@ -389,9 +389,9 @@ SunyshoreCity_Gym_Text_LeaderIntro::
 	.string "manage to come and challenge me.\p"
 	.string "But they've all been boring battles. I\n"
 	.string "didn't break a sweat beating them.\p"
-	.string "…Sigh… I'm VOLKNER, the GYM LEADER.\p"
+	.string "…Sigh… I'm Volkner, the GYM LEADER.\p"
 	.string "They say I'm the top GYM LEADER in\n"
-	.string "SINNOH, but…\p"
+	.string "Sinnoh, but…\p"
 	.string "Anyway, I guess we'd better get this\n"
 	.string "done.\p"
 	.string "I hope you're the TRAINER who'll make me\n"
@@ -428,7 +428,7 @@ SunyshoreCity_Gym_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 SunyshoreCity_Gym_EventScript_SNRematch_Ask::
-	.string "VOLKNER: You became the CHAMPION!\n"
+	.string "Volkner: You became the CHAMPION!\n"
 	.string "Welcome back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -445,12 +445,12 @@ SunyshoreCity_Gym_EventScript_PtGymGuide::
 
 SunyshoreCity_Gym_Text_SNGuideInfo::
 	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is VOLKNER, the Shining,\n"
+	.string "The GYM LEADER is Volkner, the Shining,\n"
 	.string "Shocking Star and the strongest GYM\l"
-	.string "LEADER in SINNOH.\p"
+	.string "LEADER in Sinnoh.\p"
 	.string "He uses Electric-type POKéMON like\n"
-	.string "JOLTEON, RAICHU, LUXRAY and\l"
-	.string "ELECTIVIRE.\p"
+	.string "Jolteon, Raichu, Luxray and\l"
+	.string "Electivire.\p"
 	.string "Electric types are weak to Ground\n"
 	.string "moves, and Ground types are immune to\l"
 	.string "Electric moves!\p"
@@ -488,7 +488,7 @@ SunyshoreCity_Gym_Text_PtGymGuideAfter::
 	.string "Because you and your POKéMON are\n"
 	.string "capable of achieving so much more!\p"
 	.string "But, I am proud of you! You beat\n"
-	.string "VOLKNER!\p"
+	.string "Volkner!\p"
 	.string "Way to go, kiddo!$"
 
 SunyshoreCity_Gym_EventScript_PtGymStatue::
@@ -499,8 +499,8 @@ SunyshoreCity_Gym_EventScript_PtGymStatue::
 	end
 
 SunyshoreCity_Gym_Text_PtGymStatue::
-	.string "SUNYSHORE CITY POKéMON GYM\p"
-	.string "LEADER: VOLKNER$"
+	.string "Sunnyshore City POKéMON GYM\p"
+	.string "Leader: Volkner$"
 
 SunyshoreCity_Gym_EventScript_PtGymStatueWon::
 	msgbox SunyshoreCity_Gym_Text_PtGymStatueWon, MSGBOX_DEFAULT
@@ -508,7 +508,7 @@ SunyshoreCity_Gym_EventScript_PtGymStatueWon::
 	end
 
 SunyshoreCity_Gym_Text_PtGymStatueWon::
-	.string "SUNYSHORE CITY POKéMON GYM\p"
-	.string "LEADER: VOLKNER\p"
+	.string "Sunnyshore City POKéMON GYM\p"
+	.string "Leader: Volkner\p"
 	.string "Certified TRAINERS:\n"
 	.string "{PLAYER}$"

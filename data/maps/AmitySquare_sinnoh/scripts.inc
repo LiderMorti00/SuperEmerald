@@ -40,7 +40,7 @@ AmitySquare_EventScript_PtNpc4::
 	end
 
 AmitySquare_Text_PtNpc4_0::
-	.string "DRIFLOON: Foon!$"
+	.string "Drifloon: Foon!$"
 
 AmitySquare_EventScript_PtNpc5::
 	lock
@@ -50,7 +50,7 @@ AmitySquare_EventScript_PtNpc5::
 	end
 
 AmitySquare_Text_PtNpc5_0::
-	.string "HAPPINY appears to be drowsy.$"
+	.string "Happiny appears to be drowsy.$"
 
 AmitySquare_EventScript_PtNpc6::
 	lock
@@ -60,7 +60,7 @@ AmitySquare_EventScript_PtNpc6::
 	end
 
 AmitySquare_Text_PtNpc6_0::
-	.string "I come here with my HAPPINY every\n"
+	.string "I come here with my Happiny every\n"
 	.string "single day!\p"
 	.string "I can let it run free without any\n"
 	.string "worries at all.$"
@@ -74,8 +74,8 @@ AmitySquare_EventScript_PtNpc7::
 
 AmitySquare_Text_PtNpc7_0::
 	.string "Ooh, I just can't believe it! I'm so\n"
-	.string "overjoyed with my PIKACHU!\p"
-	.string "Wherever I go, my PIKACHU follows me\n"
+	.string "overjoyed with my Pikachu!\p"
+	.string "Wherever I go, my Pikachu follows me\n"
 	.string "without hesitation!\p"
 	.string "Ahaha! It's just the two of us! Woohoo!$"
 
@@ -88,7 +88,7 @@ AmitySquare_EventScript_PtNpc8::
 	end
 
 AmitySquare_Text_PtNpc8_0::
-	.string "PIKACHU: Pikka pika!$"
+	.string "Pikachu: Pikka pika!$"
 
 AmitySquare_EventScript_PtNpc9::
 	lock
@@ -110,7 +110,7 @@ AmitySquare_EventScript_PtNpc10::
 	end
 
 AmitySquare_Text_PtNpc10_0::
-	.string "There is something shiny in CLEFAIRY's\n"
+	.string "There is something shiny in Clefairy's\n"
 	.string "hands…$"
 
 AmitySquare_EventScript_SNDailyGift::

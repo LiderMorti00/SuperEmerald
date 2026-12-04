@@ -20,7 +20,7 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScript_UnownText::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_UnownText::
-	.string "It's UNOWN text!$"
+	.string "It's Unown text!$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_EventScript_Receptionist::
 	lock

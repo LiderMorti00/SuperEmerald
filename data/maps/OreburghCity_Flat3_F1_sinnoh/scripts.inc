@@ -9,7 +9,7 @@ OreburghCity_Flat3_F1_EventScript_PtNpc1::
 OreburghCity_Flat3_F1_Text_PtNpc1::
 	.string "Hiya! Your POKéMON could use some\n"
 	.string "toughening up.\p"
-	.string "Why not try training in the OREBURGH\n"
+	.string "Why not try training in the Oreburgh\n"
 	.string "MINE?$"
 
 OreburghCity_Flat3_F1_EventScript_PtNpc2::

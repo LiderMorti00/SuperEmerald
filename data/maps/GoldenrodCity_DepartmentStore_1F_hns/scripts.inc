@@ -39,7 +39,7 @@ GoldenrodDeptStore1_Text_Gentleman::
     .string "The DEPT.STORE has a decent\n"
     .string "selection.\p"
     .string "But some items are only available\n"
-    .string "as GAME CORNER prizes.$"
+    .string "as Game Corner prizes.$"
 
 GoldenrodDeptStore1_EventScript_Receptionist::
 	lock
@@ -50,7 +50,7 @@ GoldenrodDeptStore1_EventScript_Receptionist::
 	end
 
 GoldenrodDeptStor1_Text_Receptionist::
-    .string "Welcome to GOLDENROD DEPT.STORE.$"
+    .string "Welcome to Goldenrod DEPT.STORE.$"
 
 GoldenrodDeptStore1_EventScript_Directory::
 	lock

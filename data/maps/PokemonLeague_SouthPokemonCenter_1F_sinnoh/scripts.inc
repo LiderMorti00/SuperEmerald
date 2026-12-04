@@ -35,7 +35,7 @@ PokemonLeague_SouthPokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 PokemonLeague_SouthPokemonCenter_1F_Text_PtNpc2_0::
-	.string "VICTORY ROAD confuses me. I should\n"
+	.string "Victory Road confuses me. I should\n"
 	.string "draw up a map.$"
 
 SE_LeagueSouth_PC_OnTransition::

@@ -58,14 +58,14 @@ CeladonCity_DepartmentStore_3F_Text_OTStandsForOriginalTrainer::
 CeladonCity_DepartmentStore_3F_Text_BuddyTradingKangaskhanForHaunter::
 	.string "All right!\p"
 	.string "My buddy's going to trade me his\n"
-	.string "KANGASKHAN for my HAUNTER!$"
+	.string "Kangaskhan for my Haunter!$"
 
 CeladonCity_DepartmentStore_3F_Text_HaunterEvolvedOnTrade::
-	.string "Come on, HAUNTER!\p"
-	.string "I love HAUNTER!\n"
+	.string "Come on, Haunter!\p"
+	.string "I love Haunter!\n"
 	.string "I collect them!\p"
 	.string "Huh?\p"
-	.string "HAUNTER turned into a different\n"
+	.string "Haunter turned into a different\n"
 	.string "POKéMON while being traded!$"
 
 CeladonCity_DepartmentStore_3F_Text_CanIdentifyTradeMonsByID::

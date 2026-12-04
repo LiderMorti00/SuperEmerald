@@ -16,8 +16,8 @@ ViridianCity_Gym_EventScript_BlueAfterLeague::
 	end
 
 ViridianCity_Gym_Text_BlueAfterLeague::
-	.string "BLUE: So you took my EARTHBADGE\n"
-	.string "all the way past LANCE, huh?\p"
+	.string "Blue: So you took my EARTHBADGE\n"
+	.string "all the way past Lance, huh?\p"
 	.string "Heh. Next time we battle, bring\n"
 	.string "the team that beat his dragons!$"
 
@@ -112,11 +112,11 @@ ViridianCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 ViridianCity_Gym_Text_GiovanniIntro::
-	.string "BLUE: Yo! Finally got here, huh?\p"
-	.string "I'm BLUE, the LEADER of this GYM.\p"
+	.string "Blue: Yo! Finally got here, huh?\p"
+	.string "I'm Blue, the LEADER of this GYM.\p"
 	.string "…You're telling me you conquered\n"
-	.string "all the GYMS in KANTO?\p"
-	.string "Heh! And the HOENN LEAGUE too?\n"
+	.string "all the GYMS in Kanto?\p"
+	.string "Heh! And the Hoenn LEAGUE too?\n"
 	.string "Then don't hold back.\p"
 	.string "I'm going to show you why I was once\n"
 	.string "the CHAMPION!$"
@@ -129,29 +129,29 @@ ViridianCity_Gym_Text_GiovanniDefeat::
 	.string "{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}$"
 
 ViridianCity_Gym_Text_GiovanniPostBattle::
-	.string "BLUE: …Listen, you.\p"
+	.string "Blue: …Listen, you.\p"
 	.string "You'd better not get too cocky just\n"
 	.string "because you beat me.\p"
-	.string "With all eight KANTO BADGES, LANCE\n"
+	.string "With all eight Kanto BADGES, Lance\n"
 	.string "will take you on at full power.\p"
-	.string "And there's someone on MT. SILVER…\n"
-	.string "RED. The one guy I could never beat.\p"
+	.string "And there's someone on Mt. Silver…\n"
+	.string "Red. The one guy I could never beat.\p"
 	.string "Go see for yourself how strong\n"
 	.string "he is!$"
 
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
-	.string "BLUE: The EARTHBADGE is proof that\n"
-	.string "you beat every GYM in KANTO.\p"
+	.string "Blue: The EARTHBADGE is proof that\n"
+	.string "you beat every GYM in Kanto.\p"
 	.string "With it, you can face the stronger\n"
-	.string "ELITE FOUR and enter MT. SILVER.\p"
+	.string "Elite Four and enter Mt. Silver.\p"
 	.string "Here, take this TM too.$"
 
 ViridianCity_Gym_Text_ReceivedTM26FromGiovanni::
 	.string "{PLAYER} received TM26\n"
-	.string "from BLUE.$"
+	.string "from Blue.$"
 
 ViridianCity_Gym_Text_ExplainTM26::
-	.string "BLUE: TM26 contains EARTHQUAKE.\p"
+	.string "Blue: TM26 contains EARTHQUAKE.\p"
 	.string "It's a powerful attack that causes\n"
 	.string "a massive tremor.$"
 
@@ -220,7 +220,7 @@ ViridianCity_Gym_Text_TakashiDefeat::
 	.string "Ayah!$"
 
 ViridianCity_Gym_Text_TakashiPostBattle::
-	.string "The POKéMON LEAGUE?\n"
+	.string "The Pokémon League?\n"
 	.string "You? Don't get cocky!$"
 
 ViridianCity_Gym_Text_ColeIntro::
@@ -236,7 +236,7 @@ ViridianCity_Gym_Text_ColePostBattle::
 	.string "I was just careless!$"
 
 ViridianCity_Gym_Text_SamuelIntro::
-	.string "VIRIDIAN GYM was closed for a\n"
+	.string "Viridian GYM was closed for a\n"
 	.string "long time.\p"
 	.string "But now, our LEADER is back!$"
 
@@ -251,25 +251,25 @@ ViridianCity_Gym_Text_SamuelPostBattle::
 ViridianCity_Gym_Text_GymGuyAdvice::
 	.string "Yo!\n"
 	.string "Hey there, CHAMPION!\p"
-	.string "The VIRIDIAN LEADER is BLUE,\n"
-	.string "PROF. OAK's grandson.\p"
+	.string "The Viridian LEADER is Blue,\n"
+	.string "Prof. Oak's grandson.\p"
 	.string "He was the CHAMPION once, so this\n"
 	.string "will be the toughest of all the\l"
 	.string "GYM LEADERS.$"
 
 ViridianCity_Gym_Text_GymGuyPostVictory::
-	.string "Blow me away! You beat BLUE, the\n"
+	.string "Blow me away! You beat Blue, the\n"
 	.string "former CHAMPION!$"
 
 ViridianCity_Gym_Text_GymStatue::
-	.string "VIRIDIAN POKéMON GYM\n"
-	.string "LEADER: BLUE\p"
-	.string "WINNING TRAINERS:\n"
-	.string "RED$"
+	.string "Viridian POKéMON GYM\n"
+	.string "Leader: Blue\p"
+	.string "Winning Trainers:\n"
+	.string "Red$"
 
 ViridianCity_Gym_Text_GymStatuePlayerWon::
-	.string "VIRIDIAN POKéMON GYM\n"
-	.string "LEADER: BLUE\p"
-	.string "WINNING TRAINERS:\n"
-	.string "RED, {PLAYER}$"
+	.string "Viridian POKéMON GYM\n"
+	.string "Leader: Blue\p"
+	.string "Winning Trainers:\n"
+	.string "Red, {PLAYER}$"
 

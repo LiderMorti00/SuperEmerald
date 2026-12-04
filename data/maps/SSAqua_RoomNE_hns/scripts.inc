@@ -9,7 +9,7 @@ SSAqua_RoomNE_EventScript_Noland::
 
 SSAqua_RoomNE_Text_HikerNolandAfterBattle::
     .string "I wonder if there are any\n"
-    .string "mountains worth climbing in KANTO?$"
+    .string "mountains worth climbing in Kanto?$"
 
 SSAqua_RoomNE_Text_HikerNolandBeaten::
     .string "That's too much to handle!$"
@@ -25,9 +25,9 @@ SSAqua_RoomNE_EventScript_Ethan::
 
 SSAqua_RoomNE_Text_PokemaniacEthanAfterBattle::
     .string "LILY's nice, but\n"
-    .string "MARY's the best!\n"
+    .string "Mary's the best!\n"
     .string "I want to check\n"
-    .string "out JOHTO's radio\n"
+    .string "out Johto's radio\n"
     .string "programs!$"
 
 SSAqua_RoomNE_Text_PokemaniacEthanBeaten::
@@ -35,4 +35,4 @@ SSAqua_RoomNE_Text_PokemaniacEthanBeaten::
 
 SSAqua_RoomNE_Text_PokemaniacEthanSeen::
     .string "Do you know LILY?\n"
-    .string "She's a hot DJ in KANTO.$"
+    .string "She's a hot DJ in Kanto.$"

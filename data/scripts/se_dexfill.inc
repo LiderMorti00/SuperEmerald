@@ -21,10 +21,10 @@ SE_EventScript_Starters_UNOVA::
 	end
 
 SE_Text_Starters_UNOVA:
-	.string "I study POKéMON from the UNOVA region.\p"
+	.string "I study POKéMON from the Unova region.\p"
 	.string "These three were born at our lab,\n"
 	.string "but they need a TRAINER to grow up.\p"
-	.string "SNIVY, TEPIG and OSHAWOTT…\n"
+	.string "Snivy, Tepig and Oshawott…\n"
 	.string "Please take care of all three!$"
 
 SE_EventScript_Starters_KALOS::
@@ -49,10 +49,10 @@ SE_EventScript_Starters_KALOS::
 	end
 
 SE_Text_Starters_KALOS:
-	.string "I study POKéMON from the KALOS region.\p"
+	.string "I study POKéMON from the Kalos region.\p"
 	.string "These three were born at our lab,\n"
 	.string "but they need a TRAINER to grow up.\p"
-	.string "CHESPIN, FENNEKIN and FROAKIE…\n"
+	.string "Chespin, Fennekin and Froakie…\n"
 	.string "Please take care of all three!$"
 
 SE_EventScript_Starters_PALDEA::
@@ -77,10 +77,10 @@ SE_EventScript_Starters_PALDEA::
 	end
 
 SE_Text_Starters_PALDEA:
-	.string "I study POKéMON from the PALDEA region.\p"
+	.string "I study POKéMON from the Paldea region.\p"
 	.string "These three were born at our lab,\n"
 	.string "but they need a TRAINER to grow up.\p"
-	.string "SPRIGATITO, FUECOCO and QUAXLY…\n"
+	.string "Sprigatito, Fuecoco and Quaxly…\n"
 	.string "Please take care of all three!$"
 
 SE_EventScript_Starters_GALAR::
@@ -105,10 +105,10 @@ SE_EventScript_Starters_GALAR::
 	end
 
 SE_Text_Starters_GALAR:
-	.string "I study POKéMON from the GALAR region.\p"
+	.string "I study POKéMON from the Galar region.\p"
 	.string "These three were born at our lab,\n"
 	.string "but they need a TRAINER to grow up.\p"
-	.string "GROOKEY, SCORBUNNY and SOBBLE…\n"
+	.string "Grookey, Scorbunny and Sobble…\n"
 	.string "Please take care of all three!$"
 
 SE_EventScript_Starters_ALOLA::
@@ -133,10 +133,10 @@ SE_EventScript_Starters_ALOLA::
 	end
 
 SE_Text_Starters_ALOLA:
-	.string "I study POKéMON from the ALOLA region.\p"
+	.string "I study POKéMON from the Alola region.\p"
 	.string "These three were born at our lab,\n"
 	.string "but they need a TRAINER to grow up.\p"
-	.string "ROWLET, LITTEN and POPPLIO…\n"
+	.string "Rowlet, Litten and Popplio…\n"
 	.string "Please take care of all three!$"
 
 SE_EventScript_StarterReceived::

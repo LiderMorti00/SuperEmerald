@@ -25,7 +25,7 @@ BlackthornGym_EventScript_Paul::
 	end
 
 BlackthornGym_Text_CooltrainermPaulAfterBattleText::
-	.string "You know LANCE, CLAIR's cousin?\n"
+	.string "You know Lance, Clair's cousin?\n"
 	.string "Don't think that gets you any\l"
 	.string "special treatment here!$"
 
@@ -55,10 +55,10 @@ BlackthornGym_Text_CooltrainerfLolaSeenText::
     .string "be able to beat them.$"
 
 BlackthornGym_Text_ClairIntroText::
-    .string "I am CLAIR.\p"
+    .string "I am Clair.\p"
     .string "The world's best dragon master.\p"
     .string "I can hold my own against even the\n"
-    .string "POKéMON LEAGUE's ELITE FOUR.\p"
+    .string "Pokémon League's Elite Four.\p"
     .string "Do you still want to take me on?\p"
     .string "…Fine. Let's do it!\p"
     .string "As a GYM LEADER, I will use my full\n"
@@ -78,10 +78,10 @@ BlackthornGym_EventScript_GymGuy::
 	end
 
 BlackthornGym_Text_GuideText::
-	.string "CLAIR's dragons come from the sea,\n"
+	.string "Clair's dragons come from the sea,\n"
 	.string "the land, and the sky.\p"
-	.string "ICE moves work well on GARCHOMP,\n"
-	.string "but KINGDRA can take the cold.\p"
+	.string "ICE moves work well on Garchomp,\n"
+	.string "but Kingdra can take the cold.\p"
 	.string "Try a DRAGON or FAIRY move on it!$"
 
 BlackthornGym_EventScript_GymGuy3::
@@ -90,7 +90,7 @@ BlackthornGym_EventScript_GymGuy3::
 	end	
 
 BlackthornGym_Text_GuideWinText::
-	.string "CLAIR gave you the RISINGBADGE!\p"
+	.string "Clair gave you the RISINGBADGE!\p"
 	.string "See that dragon on it? She doesn't\n"
 	.string "give those out lightly.$"
 
@@ -100,7 +100,7 @@ BlackthornGym_EventScript_Fran::
 	end
 
 BlackthornGym_Text_CooltrainerfFranAfterBattleText::
-    .string "Uh-oh… CLAIR is going to be mad…$"
+    .string "Uh-oh… Clair is going to be mad…$"
 
 BlackthornGym_Text_CooltrainerfFranBeatenText::
     .string "Awww… I lost…$"
@@ -108,7 +108,7 @@ BlackthornGym_Text_CooltrainerfFranBeatenText::
 BlackthornGym_Text_CooltrainerfFranSeenText::
     .string "I can't allow a nameless TRAINER\n"
     .string "past me!\p"
-    .string "CLAIR would be livid if I did!$"
+    .string "Clair would be livid if I did!$"
 
 BlackthornGym_EventScript_Cody::
 	trainerbattle_single TRAINER_CODY_HNS, BlackthornGym_Text_CooltrainermCodySeenText, BlackthornGym_Text_CooltrainermCodyBeatenText
@@ -121,7 +121,7 @@ BlackthornGym_Text_CooltrainermCodyAfterBattleText::
     .string "our MASTER allows it.$"
 
 BlackthornGym_Text_CooltrainermCodyBeatenText::
-    .string "Rats! If only I had a DRAGONITE!$"
+    .string "Rats! If only I had a Dragonite!$"
 
 BlackthornGym_Text_CooltrainermCodySeenText::
     .string "I just got access to use DRAGON-\n"
@@ -136,7 +136,7 @@ BlackthornGym_EventScript_Statue::
 	end
 
 BlackthornGym_Text_GymStatue::
-	.string "BLACKTHORN CITY POKéMON GYM$"
+	.string "Blackthorn City POKéMON GYM$"
 
 BlackthornGym_EventScript_Statue2::
 	msgbox BlackthornGym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -145,8 +145,8 @@ BlackthornGym_EventScript_Statue2::
 	end
 
 BlackthornGym_Text_GymStatueCertified::
-	.string "BLACKTHORN CITY POKéMON GYM\p"
-	.string "CLAIR'S CERTIFIED TRAINERS:\n"
+	.string "Blackthorn City POKéMON GYM\p"
+	.string "Clair's Certified Trainers:\n"
 	.string "{PLAYER}$"
 
 @ Super Emerald: gym puzzle from Heart & Soul

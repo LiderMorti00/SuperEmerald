@@ -17,7 +17,7 @@ HearthomeCity_Gym_Text_DonnyDefeat::
 
 HearthomeCity_Gym_Text_DonnyIntro::
 	.string "Hey, now! You're not even close to\n"
-	.string "FANTINA's room yet.\p"
+	.string "Fantina's room yet.\p"
 	.string "You have to beat me before you can go,\n"
 	.string "you know?$"
 
@@ -122,7 +122,7 @@ HearthomeCity_Gym_Text_LeaderPostBattle::
 	.string "But you must not forget this. There\n"
 	.string "are many other TRAINERS.\p"
 	.string "Strong TRAINERS, too. There are many\n"
-	.string "more in SINNOH.\p"
+	.string "more in Sinnoh.\p"
 	.string "Have patience! You must become\n"
 	.string "stronger, one at a time.$"
 
@@ -162,7 +162,7 @@ HearthomeCity_Gym_Text_ExplainBadge::
 
 HearthomeCity_Gym_Text_ReceivedBadge::
 	.string "{PLAYER} received the Relic BADGE from\n"
-	.string "FANTINA!$"
+	.string "Fantina!$"
 
 HearthomeCity_Gym_Text_LeaderDefeat::
 	.string "I am dumbfounded!\p"
@@ -218,7 +218,7 @@ HearthomeCity_Gym_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 HearthomeCity_Gym_EventScript_SNRematch_Ask::
-	.string "FANTINA: You became the CHAMPION!\n"
+	.string "Fantina: You became the CHAMPION!\n"
 	.string "Welcome back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -235,15 +235,15 @@ HearthomeCity_Gym_EventScript_PtGymGuide::
 
 HearthomeCity_Gym_Text_SNGuideInfo::
 	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is FANTINA, the\n"
+	.string "The GYM LEADER is Fantina, the\n"
 	.string "Alluring, Soulful Dancer. She is also a\l"
 	.string "famous CONTEST star.\p"
 	.string "She uses Ghost-type POKéMON like\n"
-	.string "DUSKULL, HAUNTER and MISMAGIUS.\p"
+	.string "Duskull, Haunter and Mismagius.\p"
 	.string "Ghost types are weak to Ghost and\n"
 	.string "Dark moves, and Normal and Fighting\l"
 	.string "moves can't touch them!\p"
-	.string "To reach FANTINA, you must pass\n"
+	.string "To reach Fantina, you must pass\n"
 	.string "three rooms, each with two doors.\p"
 	.string "Each door bears a symbol. Only one\n"
 	.string "of them leads onward.\p"
@@ -284,8 +284,8 @@ HearthomeCity_Gym_EventScript_PtGymStatue::
 	end
 
 HearthomeCity_Gym_Text_PtGymStatue::
-	.string "HEARTHOME CITY POKéMON GYM\n"
-	.string "LEADER: FANTINA$"
+	.string "Hearthome City POKéMON GYM\n"
+	.string "Leader: Fantina$"
 
 HearthomeCity_Gym_EventScript_PtGymStatueWon::
 	msgbox HearthomeCity_Gym_Text_PtGymStatueWon, MSGBOX_DEFAULT
@@ -293,8 +293,8 @@ HearthomeCity_Gym_EventScript_PtGymStatueWon::
 	end
 
 HearthomeCity_Gym_Text_PtGymStatueWon::
-	.string "HEARTHOME CITY POKéMON GYM\n"
-	.string "LEADER: FANTINA\p"
+	.string "Hearthome City POKéMON GYM\n"
+	.string "Leader: Fantina\p"
 	.string "Certified TRAINERS:\n"
 	.string "{PLAYER}$"
 

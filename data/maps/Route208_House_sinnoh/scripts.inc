@@ -56,5 +56,5 @@ Route208_House_EventScript_BerryMaster::
 
 Route208_House_Text_VisitFloaromaFlowerShop::
 	.string "Be sure to visit the flower shop in\n"
-	.string "FLOAROMA TOWN.\p"
+	.string "Floaroma Town.\p"
 	.string "Let flowers fill the world!$"

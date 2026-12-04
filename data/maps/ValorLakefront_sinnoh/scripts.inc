@@ -47,7 +47,7 @@ ValorLakefront_EventScript_SNCynthia_Potion::
 	end
 
 ValorLakefront_EventScript_SNCynthia_T3::
-	.string "CYNTHIA: I went on a big adventure with\n"
+	.string "Cynthia: I went on a big adventure with\n"
 	.string "a POKéDEX when I was younger.\p"
 	.string "I hope you get to meet every kind of\n"
 	.string "POKéMON there is to see.\p"
@@ -57,14 +57,14 @@ ValorLakefront_EventScript_SNCynthia_T3::
 
 ValorLakefront_EventScript_SNCynthia_T2::
 	.string "Anyway, what you should do is use this\n"
-	.string "medicine on the PSYDUCK.\p"
+	.string "medicine on the Psyduck.\p"
 	.string "You're working on a POKéDEX, so it\n"
 	.string "would be worthwhile for you.$"
 
 ValorLakefront_Text_SNHaventSeen::
-	.string "CYNTHIA: You haven't seen them? By the\n"
-	.string "café on ROUTE 210.\p"
-	.string "There's a group of PSYDUCK huddled\n"
+	.string "Cynthia: You haven't seen them? By the\n"
+	.string "café on Route 210.\p"
+	.string "There's a group of Psyduck huddled\n"
 	.string "with their heads in their, uh,\p"
 	.string "hands…?$"
 
@@ -73,20 +73,20 @@ ValorLakefront_EventScript_SNCynthia_Seen::
 	goto ValorLakefront_EventScript_SNCynthia_Potion
 
 ValorLakefront_EventScript_SNCynthia_T1::
-	.string "CYNTHIA: Yes, that's right. By the café\n"
-	.string "on ROUTE 210.\p"
-	.string "You've seen that group of PSYDUCK\n"
+	.string "Cynthia: Yes, that's right. By the café\n"
+	.string "on Route 210.\p"
+	.string "You've seen that group of Psyduck\n"
 	.string "huddled with their heads in their,\p"
 	.string "uh, hands…?$"
 
 ValorLakefront_Text_SNPsyduck::
-	.string "CYNTHIA: So, getting back to what I\n"
+	.string "Cynthia: So, getting back to what I\n"
 	.string "started saying earlier…\p"
-	.string "Have you seen the group of PSYDUCK on\n"
-	.string "ROUTE 210?$"
+	.string "Have you seen the group of Psyduck on\n"
+	.string "Route 210?$"
 
 ValorLakefront_Text_SNHesYourFriend::
-	.string "CYNTHIA: He's your friend?\p"
+	.string "Cynthia: He's your friend?\p"
 	.string "He's more impatient than he is\n"
 	.string "energetic, isn't he?$"
 
@@ -94,7 +94,7 @@ ValorLakefront_Text_SNBarry1::
 	.string "That explosion in the GREAT\n"
 	.string "MARSH? It wasn't anything serious.\p"
 	.string "Mr. Wake told me to tell you that.\p"
-	.string "But that TEAM GALACTIC… Wow! Are they\n"
+	.string "But that Team Galactic… Wow! Are they\n"
 	.string "out of control or what?\p"
 	.string "Next time I see them, I'll teach them a\n"
 	.string "lesson they won't forget!\p"
@@ -108,10 +108,10 @@ ValorLakefront_Text_SNSister::
 
 ValorLakefront_Text_SNBarry0::
 	.string "{RIVAL}: Hey, {PLAYER}!\n"
-	.string "Where'd that GALACTIC goon run off to?$"
+	.string "Where'd that Galactic goon run off to?$"
 
 ValorLakefront_Text_SNIHadToTalk::
-	.string "CYNTHIA: Oh, hello, long time no see! How\n"
+	.string "Cynthia: Oh, hello, long time no see! How\n"
 	.string "is your POKéDEX filling up?\p"
 	.string "I came to research the folklore about\n"
 	.string "the lake, but…\p"

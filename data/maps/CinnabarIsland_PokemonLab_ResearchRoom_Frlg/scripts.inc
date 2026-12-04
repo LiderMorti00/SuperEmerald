@@ -18,7 +18,7 @@ CinnabarIsland_PokemonLab_ResearchRoom_EventScript_AmberPipe::
 	end
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_EeveeCanEvolveIntroThreeMons::
-	.string "EEVEE can evolve into many different\n"
+	.string "Eevee can evolve into many different\n"
 	.string "kinds of POKéMON. We keep finding\l"
 	.string "new ones!$"
 
@@ -27,11 +27,11 @@ CinnabarIsland_PokemonLab_ResearchRoom_Text_LegendaryBirdEmail::
 	.string "… … …\p"
 	.string "There are three legendary bird\n"
 	.string "POKéMON.\p"
-	.string "They are ARTICUNO, ZAPDOS, and\n"
-	.string "MOLTRES.\p"
+	.string "They are Articuno, Zapdos, and\n"
+	.string "Moltres.\p"
 	.string "Their whereabouts are unknown.\p"
 	.string "We plan to explore the cavern\n"
-	.string "close to CERULEAN.\p"
+	.string "close to Cerulean.\p"
 	.string "From: POKéMON RESEARCH TEAM…$"
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_AnAmberPipe::

@@ -10,7 +10,7 @@ CanalaveCity_Library_F1_EventScript_PtNpc1::
 	end
 
 CanalaveCity_Library_F1_Text_PtNpc1_0::
-	.string "Hello. This is the CANALAVE Library.\p"
+	.string "Hello. This is the Canalave Library.\p"
 	.string "Please keep quiet while you're on the\n"
 	.string "premises.$"
 
@@ -20,7 +20,7 @@ CanalaveCity_Library_F1_EventScript_PtNpc1_ThatWasntMeScreaming::
 	end
 
 CanalaveCity_Library_F1_Text_PtNpc1_1::
-	.string "H-hello! This is the CANALAVE Library.\p"
+	.string "H-hello! This is the Canalave Library.\p"
 	.string "Please keep quiet while you're on the\n"
 	.string "premises.\p"
 	.string "It certainly wasn't me who screamed,\p"

@@ -7,7 +7,7 @@ JubilifeCity_Flat1_F1_EventScript_PtNpc1::
 	end
 
 JubilifeCity_Flat1_F1_Text_PtNpc1::
-	.string "I got my PIKACHU through a trade from\n"
+	.string "I got my Pikachu through a trade from\n"
 	.string "someone somewhere in the world.\p"
 	.string "It grows quickly, so its level goes up\n"
 	.string "quickly, too.\p"
@@ -28,7 +28,7 @@ JubilifeCity_Flat1_F1_EventScript_PtNpc2::
 	end
 
 JubilifeCity_Flat1_F1_Text_PtNpc2::
-	.string "PIKACHU: Pikapikapikaaah!$"
+	.string "Pikachu: Pikapikapikaaah!$"
 
 JubilifeCity_Flat1_F1_EventScript_PtNpc3::
 	msgbox JubilifeCity_Flat1_F1_Text_PtNpc3, MSGBOX_NPC

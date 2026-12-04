@@ -467,78 +467,78 @@ SE_EventScript_RotomCollectorDone::
 @ Texts
 @ ===========================================================================
 SE_Text_RocketOfficer0:
-	.string "OFFICER: You're the new JOHTO\n"
+	.string "Officer: You're the new Johto\n"
 	.string "CHAMPION, right? I need your help.\p"
-	.string "TEAM ROCKET's old executives were\n"
-	.string "seen in JOHTO again.\p"
+	.string "Team Rocket's old executives were\n"
+	.string "seen in Johto again.\p"
 	.string "One of them was hanging around the\n"
-	.string "SLOWPOKE WELL in AZALEA TOWN.\l"
+	.string "Slowpoke Well in Azalea Town.\l"
 	.string "Could you check it out?$"
 
 SE_Text_RocketOfficer1:
-	.string "OFFICER: You beat PROTON? Great!\p"
+	.string "Officer: You beat Proton? Great!\p"
 	.string "That shipping slip he dropped is\n"
-	.string "addressed to the LAKE OF RAGE.\l"
-	.string "PETREL must be there. Please hurry!$"
+	.string "addressed to the Lake of Rage.\l"
+	.string "Petrel must be there. Please hurry!$"
 
 SE_Text_RocketOfficer2:
-	.string "OFFICER: PETREL's receipt matches a\n"
-	.string "storage room in GOLDENROD's\l"
-	.string "UNDERGROUND. ARIANA is guarding the\l"
+	.string "Officer: Petrel's receipt matches a\n"
+	.string "storage room in Goldenrod's\l"
+	.string "UNDERGROUND. Ariana is guarding the\l"
 	.string "money there. Be careful!$"
 
 SE_Text_RocketOfficer3:
-	.string "OFFICER: ARCHER wants to call every\n"
-	.string "old ROCKET member back with a\l"
-	.string "broadcast from the RADIO TOWER!\l"
+	.string "Officer: Archer wants to call every\n"
+	.string "old Rocket member back with a\l"
+	.string "broadcast from the Radio Tower!\l"
 	.string "Stop him before it goes out!$"
 
 SE_Text_RocketOfficer4:
-	.string "OFFICER: The broadcast was cut, but\n"
-	.string "ARCHER fled to MAHOGANY TOWN.\p"
+	.string "Officer: The broadcast was cut, but\n"
+	.string "Archer fled to Mahogany Town.\p"
 	.string "They're using their old hideout\n"
 	.string "under the souvenir shop!$"
 
 SE_Text_RocketOfficer5:
-	.string "OFFICER: Look for ROCKET supplies\n"
-	.string "in the warehouse on FIVE ISLAND.\p"
-	.string "If you need a ferry pass, BILL can\n"
+	.string "Officer: Look for Rocket supplies\n"
+	.string "in the warehouse on Five Island.\p"
+	.string "If you need a ferry pass, Bill can\n"
 	.string "help. His cottage is north of\l"
-	.string "CERULEAN CITY.\p"
+	.string "Cerulean City.\p"
 	.string "With his pass, take the ferry from\n"
-	.string "VERMILION CITY.$"
+	.string "Vermilion City.$"
 
 SE_Text_RocketOfficer6:
-	.string "OFFICER: PROTON's cargo manifest\n"
-	.string "sends every crate to CELADON.\p"
-	.string "GIOVANNI himself is back, in the old\n"
-	.string "hideout under the GAME CORNER…\l"
+	.string "Officer: Proton's cargo manifest\n"
+	.string "sends every crate to Celadon.\p"
+	.string "Giovanni himself is back, in the old\n"
+	.string "hideout under the Game Corner…\l"
 	.string "Please, stop him!$"
 
 SE_Text_RocketOfficerDone:
-	.string "OFFICER: TEAM ROCKET is gone for\n"
-	.string "good, thanks to you. JOHTO owes you\l"
+	.string "Officer: Team Rocket is gone for\n"
+	.string "good, thanks to you. Johto owes you\l"
 	.string "one, CHAMPION!$"
 
 SE_Text_ProtonIntro:
-	.string "PROTON: You again? We're only here\n"
+	.string "Proton: You again? We're only here\n"
 	.string "for a few SLOWPOKETAILS…\p"
-	.string "TEAM ROCKET needs money to bring\n"
-	.string "back GIOVANNI. Get lost!$"
+	.string "Team Rocket needs money to bring\n"
+	.string "back Giovanni. Get lost!$"
 
 SE_Text_ProtonDefeat:
 	.string "Still the same nasty brat…$"
 
 SE_Text_ProtonAfter:
-	.string "PROTON: Fine, fine… But PETREL's plan\n"
-	.string "at the LAKE OF RAGE will work!\p"
+	.string "Proton: Fine, fine… But Petrel's plan\n"
+	.string "at the Lake of Rage will work!\p"
 	.string "…Huh? Where's my shipping slip?\n"
 	.string "Forget you saw that!\p"
 	.string "Here, take this junk and leave me\n"
 	.string "alone!$"
 
 SE_Text_PetrelIntro:
-	.string "PETREL: The red GYARADOS made us\n"
+	.string "Petrel: The red Gyarados made us\n"
 	.string "famous once. Let's do it again!\p"
 	.string "And you won't stop us this time!$"
 
@@ -546,107 +546,107 @@ SE_Text_PetrelDefeat:
 	.string "Not again!$"
 
 SE_Text_PetrelAfter:
-	.string "PETREL: Okay, okay! I'm out!\p"
+	.string "Petrel: Okay, okay! I'm out!\p"
 	.string "…Wait, give that receipt back!\p"
-	.string "ARIANA is guarding our money under\n"
-	.string "GOLDENROD. You'll never find it!$"
+	.string "Ariana is guarding our money under\n"
+	.string "Goldenrod. You'll never find it!$"
 
 SE_Text_ArianaIntro:
-	.string "ARIANA: So you're the one beating\n"
+	.string "Ariana: So you're the one beating\n"
 	.string "my boys. How annoying.\p"
-	.string "This money is for GIOVANNI's return.\n"
+	.string "This money is for Giovanni's return.\n"
 	.string "I won't let you touch it!$"
 
 SE_Text_ArianaDefeat:
 	.string "You really are strong…$"
 
 SE_Text_ArianaAfter:
-	.string "ARIANA: ARCHER will finish this at\n"
-	.string "the RADIO TOWER.\p"
-	.string "One broadcast, and every ROCKET\n"
+	.string "Ariana: Archer will finish this at\n"
+	.string "the Radio Tower.\p"
+	.string "One broadcast, and every Rocket\n"
 	.string "in the country will come back.\p"
 	.string "Here. Consider it a gift from the\n"
 	.string "losing side.$"
 
 SE_Text_ArcherIntro:
-	.string "ARCHER: So it's you. JOHTO's new\n"
-	.string "CHAMPION… and HOENN's too, I hear.\p"
+	.string "Archer: So it's you. Johto's new\n"
+	.string "CHAMPION… and Hoenn's too, I hear.\p"
 	.string "I'll broadcast one last call to\n"
-	.string "GIOVANNI from this tower.\p"
-	.string "Nothing will stop TEAM ROCKET's\n"
+	.string "Giovanni from this tower.\p"
+	.string "Nothing will stop Team Rocket's\n"
 	.string "return! Not even you!$"
 
 SE_Text_ArcherDefeat:
-	.string "…So this is the end of TEAM ROCKET.$"
+	.string "…So this is the end of Team Rocket.$"
 
 SE_Text_ArcherAfter:
-	.string "ARCHER: Grr… GIOVANNI hasn't\n"
+	.string "Archer: Grr… Giovanni hasn't\n"
 	.string "answered us… yet.\p"
 	.string "Take this. We stole it from a lab\n"
-	.string "in KANTO. I have no use for it now.$"
+	.string "in Kanto. I have no use for it now.$"
 
 SE_Text_ArcherBye:
-	.string "ARCHER: But this isn't over. We\n"
+	.string "Archer: But this isn't over. We\n"
 	.string "always keep a second way out.\p"
 	.string "We'll regroup where it all began,\n"
-	.string "under MAHOGANY…\p"
+	.string "under Mahogany…\p"
 	.string "Don't follow us, CHAMPION!$"
 
 SE_Text_MoomooSick:
-	.string "MILTANK: …Moo…\n"
+	.string "Miltank: …Moo…\n"
 	.string "It looks very weak.$"
 
 SE_Text_MoomooFeed:
-	.string "Give an ORAN BERRY to MILTANK?$"
+	.string "Give an ORAN BERRY to Miltank?$"
 
 SE_Text_MoomooAte:
-	.string "MILTANK ate the ORAN BERRY.\n"
+	.string "Miltank ate the ORAN BERRY.\n"
 	.string "It still looks a little weak…$"
 
 SE_Text_MoomooBetter:
-	.string "MILTANK ate the ORAN BERRY.\n"
+	.string "Miltank ate the ORAN BERRY.\n"
 	.string "It's looking a lot better!$"
 
 SE_Text_MoomooCured:
-	.string "MILTANK ate the ORAN BERRY.\p"
-	.string "MILTANK: Mooo!\n"
-	.string "MILTANK is full of energy again!$"
+	.string "Miltank ate the ORAN BERRY.\p"
+	.string "Miltank: Mooo!\n"
+	.string "Miltank is full of energy again!$"
 
 SE_Text_MoomooHealthy:
-	.string "MILTANK: Mooo!\n"
+	.string "Miltank: Mooo!\n"
 	.string "It looks healthy and happy.$"
 
 SE_Text_MoomooNoBerry:
 	.string "Maybe an ORAN BERRY would help it…$"
 
 SE_Text_MoomooTwinsSick:
-	.string "MOOMOO is sick…\p"
+	.string "Moomoo is sick…\p"
 	.string "She needs lots of ORAN BERRIES.\n"
 	.string "Can you give her some?$"
 
 SE_Text_MoomooTwinsHappy:
-	.string "MOOMOO is all better!\n"
+	.string "Moomoo is all better!\n"
 	.string "Thank you so much!$"
 
 SE_Text_MoomooFarmerSick:
-	.string "Our MILTANK's sick, so there's no\n"
+	.string "Our Miltank's sick, so there's no\n"
 	.string "MOOMOO MILK to sell right now.\p"
-	.string "Our milk even goes out to KANTO,\n"
+	.string "Our milk even goes out to Kanto,\n"
 	.string "you know. We're in big trouble!$"
 
 SE_Text_MoomooFarmerShop:
-	.string "Thanks to you, MOOMOO's healthy\n"
+	.string "Thanks to you, Moomoo's healthy\n"
 	.string "again! Want some fresh MOOMOO MILK?$"
 
 SE_Text_MoomooFarmerBye:
 	.string "Give it to POKéMON to restore HP!$"
 
 SE_Text_MoomooWifeSick:
-	.string "MOOMOO won't give any milk…\n"
+	.string "Moomoo won't give any milk…\n"
 	.string "The twins say she needs BERRIES.$"
 
 SE_Text_MoomooWifeThanks:
-	.string "You cured MOOMOO? Bless you!\n"
+	.string "You cured Moomoo? Bless you!\n"
 	.string "Please, take these as thanks.$"
 
 SE_Text_MoomooWifeAfter:
@@ -654,7 +654,7 @@ SE_Text_MoomooWifeAfter:
 	.string "it'll slowly restore HP in battle.$"
 
 SE_Text_MoomooWifeDone:
-	.string "MOOMOO's milk is the best it's ever\n"
+	.string "Moomoo's milk is the best it's ever\n"
 	.string "been. Come back anytime!$"
 
 SE_Text_Curator0:
@@ -663,16 +663,16 @@ SE_Text_Curator0:
 	.string "Our MOON STONE, the pride of this\n"
 	.string "MUSEUM, was stolen last night!\p"
 	.string "A guard saw a man in a striped shirt\n"
-	.string "running toward MT. MOON.\l"
+	.string "running toward Mt. Moon.\l"
 	.string "Could you look for him?$"
 
 SE_Text_Curator1:
-	.string "The thief ran toward MT. MOON.\n"
+	.string "The thief ran toward Mt. Moon.\n"
 	.string "Please, find him!$"
 
 SE_Text_Curator2:
 	.string "He ran away again? He must be going\n"
-	.string "north, past CERULEAN CITY!$"
+	.string "north, past Cerulean City!$"
 
 SE_Text_Curator3:
 	.string "Our MOON STONE! You got it back!\p"
@@ -681,7 +681,7 @@ SE_Text_Curator3:
 
 SE_Text_CuratorReward:
 	.string "The OLD AMBER holds an ancient\n"
-	.string "POKéMON. A lab on CINNABAR ISLAND\l"
+	.string "POKéMON. A lab on Cinnabar Island\l"
 	.string "can bring it back to life!$"
 
 SE_Text_CuratorDone:
@@ -707,8 +707,8 @@ SE_Text_ThiefAfter:
 
 SE_Text_SpiritElder0:
 	.string "Ah, you have a strong spirit.\p"
-	.string "Since TEAM ROCKET's time, the\n"
-	.string "spirits in POKéMON TOWER can't rest.\p"
+	.string "Since Team Rocket's time, the\n"
+	.string "spirits in Pokémon Tower can't rest.\p"
 	.string "Three channelers went up to calm\n"
 	.string "them, but the spirits took them over.\p"
 	.string "Will you go to the TOWER and free\n"
@@ -723,7 +723,7 @@ SE_Text_SpiritElderNo:
 
 SE_Text_SpiritElderWaiting:
 	.string "The spirits still can't rest. Please,\n"
-	.string "keep going up the POKéMON TOWER.$"
+	.string "keep going up the Pokémon Tower.$"
 
 SE_Text_SpiritElder4:
 	.string "The TOWER feels calm again.\n"
@@ -764,94 +764,94 @@ SE_Text_Spirit2After:
 
 SE_Text_Spirit3After:
 	.string "It's over… The TOWER is quiet now.\n"
-	.string "Please tell the elder in LAVENDER.$"
+	.string "Please tell the elder in Lavender.$"
 
 SE_Text_Looker0:
-	.string "LOOKER: Ah, my friend! The CHAMPION\n"
-	.string "from HOENN, no less!\p"
-	.string "TEAM GALACTIC's commanders have\n"
-	.string "escaped. They want to finish CYRUS's\l"
+	.string "Looker: Ah, my friend! The CHAMPION\n"
+	.string "from Hoenn, no less!\p"
+	.string "Team Galactic's commanders have\n"
+	.string "escaped. They want to finish Cyrus's\l"
 	.string "plan using the three LAKES.\p"
-	.string "MARS was last seen at LAKE VERITY.\n"
+	.string "Mars was last seen at Lake Verity.\n"
 	.string "Will you help me one last time?$"
 
 SE_Text_LookerHunting:
-	.string "LOOKER: Check all three LAKES:\n"
-	.string "VERITY, ACUITY and VALOR.\p"
-	.string "MARS guards their machines, JUPITER\n"
-	.string "the readings they take, and SATURN\l"
+	.string "Looker: Check all three LAKES:\n"
+	.string "Verity, Acuity and Valor.\p"
+	.string "Mars guards their machines, Jupiter\n"
+	.string "the readings they take, and Saturn\l"
 	.string "knows what it is all for.\p"
-	.string "And their scientist, CHARON, may be\n"
-	.string "hiding in the GALACTIC WAREHOUSE\l"
-	.string "here in VEILSTONE!$"
+	.string "And their scientist, Charon, may be\n"
+	.string "hiding in the Galactic WAREHOUSE\l"
+	.string "here in Veilstone!$"
 
 SE_Text_Looker5:
-	.string "LOOKER: You caught CHARON! But his\n"
+	.string "Looker: You caught Charon! But his\n"
 	.string "notes worry me…\p"
 	.string "The INTERNATIONAL POLICE thanks you.\n"
 	.string "Please, accept this.$"
 
 SE_Text_LookerNext:
-	.string "LOOKER: With that charm, POKéMON\n"
+	.string "Looker: With that charm, POKéMON\n"
 	.string "EGGS will be found more often at the\l"
-	.string "DAY CARE.\p"
-	.string "Now, CHARON's notes speak of a\n"
-	.string "scientist working for CYRUS himself!\p"
-	.string "He is hiding in the old GALACTIC\n"
-	.string "BUILDING of ETERNA CITY. Go!$"
+	.string "Day Care.\p"
+	.string "Now, Charon's notes speak of a\n"
+	.string "scientist working for Cyrus himself!\p"
+	.string "He is hiding in the old Galactic\n"
+	.string "BUILDING of Eterna City. Go!$"
 
 SE_Text_Looker6:
-	.string "LOOKER: The scientist is in the\n"
-	.string "GALACTIC BUILDING of ETERNA CITY.\l"
+	.string "Looker: The scientist is in the\n"
+	.string "Galactic BUILDING of Eterna City.\l"
 	.string "Be careful, my friend!$"
 
 SE_Text_Looker7:
-	.string "LOOKER: CYRUS is back?! In the\n"
-	.string "GALACTIC HQ, here in VEILSTONE?\p"
+	.string "Looker: Cyrus is back?! In the\n"
+	.string "Galactic HQ, here in Veilstone?\p"
 	.string "This is beyond the INTERNATIONAL\n"
 	.string "POLICE. Only you can face him!$"
 
 SE_Text_LookerBye:
-	.string "LOOKER: CYRUS gave up for good…\n"
-	.string "The case of TEAM GALACTIC is closed\l"
+	.string "Looker: Cyrus gave up for good…\n"
+	.string "The case of Team Galactic is closed\l"
 	.string "at last, thanks to you.\p"
 	.string "The machines, the readings and\n"
-	.string "CHARON's plans are with the police\l"
+	.string "Charon's plans are with the police\l"
 	.string "now. The LAKE trio is safe.\p"
 	.string "Now I must go. Another region needs\n"
-	.string "LOOKER! Farewell, my friend!$"
+	.string "Looker! Farewell, my friend!$"
 
 SE_Text_MarsIntro:
-	.string "MARS: Oh, it's you! I've been waiting\n"
+	.string "Mars: Oh, it's you! I've been waiting\n"
 	.string "to pay you back!\p"
-	.string "CYRUS is gone, but his dream isn't!$"
+	.string "Cyrus is gone, but his dream isn't!$"
 
 SE_Text_MarsDefeat:
 	.string "Ugh! You're even stronger now!$"
 
 SE_Text_MarsAfter:
-	.string "MARS: Fine, take the machines. They\n"
-	.string "only measure the lake. JUPITER has\l"
-	.string "the readings, at LAKE ACUITY.\l"
+	.string "Mars: Fine, take the machines. They\n"
+	.string "only measure the lake. Jupiter has\l"
+	.string "the readings, at Lake Acuity.\l"
 	.string "She won't go easy on you!$"
 
 SE_Text_JupiterIntro:
-	.string "JUPITER: You beat MARS? Then I'll\n"
+	.string "Jupiter: You beat Mars? Then I'll\n"
 	.string "freeze you out right here!$"
 
 SE_Text_JupiterDefeat:
 	.string "How annoying…$"
 
 SE_Text_JupiterAfter:
-	.string "JUPITER: The readings? They show the\n"
+	.string "Jupiter: The readings? They show the\n"
 	.string "LAKE trio's power, nothing more.\p"
-	.string "Only SATURN knows what they're for.\n"
-	.string "He's at LAKE VALOR. Go on, if you\l"
+	.string "Only Saturn knows what they're for.\n"
+	.string "He's at Lake Valor. Go on, if you\l"
 	.string "can.$"
 
 SE_Text_SaturnIntro:
-	.string "SATURN: I thought it would be you.\p"
-	.string "Honestly, I don't believe in CYRUS's\n"
+	.string "Saturn: I thought it would be you.\p"
+	.string "Honestly, I don't believe in Cyrus's\n"
 	.string "plan anymore. But I'll battle you to\l"
 	.string "see if I'm right to quit.$"
 
@@ -859,27 +859,27 @@ SE_Text_SaturnDefeat:
 	.string "…Yes. I think I'm done.$"
 
 SE_Text_SaturnAfter:
-	.string "SATURN: The readings were meant to\n"
+	.string "Saturn: The readings were meant to\n"
 	.string "build a machine that controls the\l"
-	.string "LAKE trio, like CYRUS's red chain.\p"
-	.string "CHARON is the one pushing this.\n"
-	.string "He's in the GALACTIC WAREHOUSE in\l"
-	.string "VEILSTONE. Stop him.$"
+	.string "LAKE trio, like Cyrus's red chain.\p"
+	.string "Charon is the one pushing this.\n"
+	.string "He's in the Galactic WAREHOUSE in\l"
+	.string "Veilstone. Stop him.$"
 
 SE_Text_CharonIntro:
-	.string "CHARON: Heh heh heh… You found me.\p"
-	.string "With CYRUS gone, TEAM GALACTIC is\n"
+	.string "Charon: Heh heh heh… You found me.\p"
+	.string "With Cyrus gone, Team Galactic is\n"
 	.string "mine! The LAKE trio will obey ME!$"
 
 SE_Text_CharonDefeat:
 	.string "Wh-what?! My genius, defeated?!$"
 
 SE_Text_CharonAfter:
-	.string "CHARON: Fine… I'll go quietly.\p"
+	.string "Charon: Fine… I'll go quietly.\p"
 	.string "But my plans already left this\n"
 	.string "warehouse. They went to someone\l"
-	.string "in ETERNA, heh heh…\p"
-	.string "LOOKER is waiting outside, isn't he?$"
+	.string "in Eterna, heh heh…\p"
+	.string "Looker is waiting outside, isn't he?$"
 
 SE_Text_RotomCollector:
 	.string "I collect old appliances. This\n"
@@ -893,15 +893,15 @@ SE_Text_RotomCollectorNoRotom:
 	.string "Go and look, if you dare!$"
 
 SE_Text_RotomCollectorShow:
-	.string "That's ROTOM! It can get inside\n"
+	.string "That's Rotom! It can get inside\n"
 	.string "appliances and change its form!\p"
 	.string "Here, take my catalog. With it,\n"
-	.string "ROTOM can enter any appliance!$"
+	.string "Rotom can enter any appliance!$"
 
 SE_Text_RotomCollectorAfter:
 	.string "Use the ROTOM CATALOG from your BAG\n"
-	.string "to choose ROTOM's appliance.$"
+	.string "to choose Rotom's appliance.$"
 
 SE_Text_RotomCollectorDone:
-	.string "How's ROTOM? Has it tried the\n"
+	.string "How's Rotom? Has it tried the\n"
 	.string "lawn mower yet?$"

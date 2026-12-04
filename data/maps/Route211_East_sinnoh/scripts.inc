@@ -9,14 +9,14 @@ Route211_East_EventScript_Katherine::
 
 Route211_East_Text_KatherinePost::
 	.string "Even on cold days, just being with my\n"
-	.string "NOCTOWL keeps me warm!$"
+	.string "Noctowl keeps me warm!$"
 
 Route211_East_Text_KatherineDefeat::
 	.string "We did our best. That's what matters.\n"
 	.string "Right?$"
 
 Route211_East_Text_KatherineIntro::
-	.string "I go everywhere with my NOCTOWL. We're\n"
+	.string "I go everywhere with my Noctowl. We're\n"
 	.string "gonna show you owl best! Ha!$"
 
 Route211_East_EventScript_Nick::
@@ -61,7 +61,7 @@ Route211_East_EventScript_Harry::
 	end
 
 Route211_East_Text_HarryPost::
-	.string "CELESTIC TOWN is an old town. I'm sure\n"
+	.string "Celestic Town is an old town. I'm sure\n"
 	.string "to find something cool.$"
 
 Route211_East_EventScript_Harry_Rematch::
@@ -97,7 +97,7 @@ Route211_East_EventScript_PtSign1::
 
 Route211_East_Text_PtSign1::
 	.string "TRAINER Tips Even Veterans can get\n"
-	.string "lost inside of MT. CORONET.\p"
+	.string "lost inside of Mt. Coronet.\p"
 	.string "TRAINERS should check their supply of\n"
 	.string "medicine and items before trying to\l"
 	.string "venture through.$"
@@ -107,11 +107,11 @@ Route211_East_EventScript_PtSign2::
 	end
 
 Route211_East_Text_PtSign2::
-	.string "Rt. 211 MT. CORONET$"
+	.string "Rt. 211 Mt. Coronet$"
 
 Route211_East_EventScript_PtSign3::
 	msgbox Route211_East_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route211_East_Text_PtSign3::
-	.string "Rt. 211 CELESTIC TOWN$"
+	.string "Rt. 211 Celestic Town$"

@@ -22,7 +22,7 @@ VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc2::
 
 VeilstoneCity_DepartmentStore_2F_Text_PtNpc2_0::
 	.string "I'm going to give an HP UP to my\n"
-	.string "KRICKETOT.\p"
+	.string "Kricketot.\p"
 	.string "This is going to raise its HP, huh?$"
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc3::
@@ -38,7 +38,7 @@ VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc4::
 	end
 
 VeilstoneCity_DepartmentStore_2F_Text_PtNpc4::
-	.string "Welcome to the VEILSTONE Department\n"
+	.string "Welcome to the Veilstone Department\n"
 	.string "Store! Please enjoy your shopping.$"
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc5::
@@ -65,7 +65,7 @@ VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc7::
 VeilstoneCity_DepartmentStore_2F_Text_PtNpc7_0::
 	.string "I'm getting the CARBOS! I should get a\n"
 	.string "Protein instead, maybe.\p"
-	.string "But IRON's not bad, either.$"
+	.string "But Iron's not bad, either.$"
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtSign1::
 	msgbox VeilstoneCity_DepartmentStore_2F_Text_PtSign1, MSGBOX_SIGN

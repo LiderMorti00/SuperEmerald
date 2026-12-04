@@ -27,8 +27,8 @@ ResortArea_House_EventScript_PtNpc2::
 
 ResortArea_House_Text_PtNpc2_0::
 	.string "The best TRAINERS from all over\n"
-	.string "congregate at the BATTLE FRONTIER.\p"
-	.string "It's not limited to SINNOH, no.\p"
+	.string "congregate at the Battle Frontier.\p"
+	.string "It's not limited to Sinnoh, no.\p"
 	.string "It must be a happy achievement to be\n"
 	.string "able to win there with your favorite\p"
 	.string "POKéMON you've caught yourself.$"
@@ -39,6 +39,6 @@ ResortArea_House_EventScript_PtNpc3::
 
 ResortArea_House_Text_PtNpc3::
 	.string "Have you seen every POKéMON in\n"
-	.string "SINNOH? That would be so cool!\p"
+	.string "Sinnoh? That would be so cool!\p"
 	.string "I'm going to travel with POKéMON\n"
 	.string "when I get bigger!$"

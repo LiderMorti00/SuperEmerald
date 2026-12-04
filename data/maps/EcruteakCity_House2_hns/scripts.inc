@@ -49,7 +49,7 @@ Ecruteak_Text_ItemfinderExplanation::
 	.string "It doesn't show the exact spot,\n"
 	.string "so you'll have to look yourself.\p"
 	.string "Oh yeah--I heard there are items\n"
-	.string "in ECRUTEAK's BURNED TOWER.$"
+	.string "in Ecruteak's Burned Tower.$"
 
 EcruteakCity_House2_EventScript_Book::
 	lock
@@ -72,7 +72,7 @@ EcruteakCity_House2_EventScript_Book3::
 	end
 
 Ecruteak_Text_ThreeMon::
-	.string "ECRUTEAK was also home to three\n"
+	.string "Ecruteak was also home to three\n"
 	.string "POKéMON that raced around the town.\p"
 	.string "They were said to have been born\n"
 	.string "of water, lightning and fire.\p"
@@ -82,7 +82,7 @@ Ecruteak_Text_ThreeMon::
 	.string "wind off into the grassland.$"
 
 Ecruteak_Text_TwoTowers::
-	.string "In ECRUTEAK, there were two towers.\p"
+	.string "In Ecruteak, there were two towers.\p"
 	.string "Each tower was the roost of\n"
 	.string "powerful flying POKéMON.\p"
 	.string "But one of the towers burned to\n"
@@ -92,5 +92,5 @@ Ecruteak_Text_TwoTowers::
 	.string "Keep reading?$"
 
 Ecruteak_Text_HistoryBook::
-	.string "HISTORY OF ECRUTEAK\p"
+	.string "HISTORY OF Ecruteak\p"
 	.string "Want to read it?$"

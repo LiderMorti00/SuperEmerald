@@ -24,20 +24,20 @@ Route26_House2_EventScript_BookRead2::
 	end
 
 DayOfWeekSiblingsHouse_Text_Pokedex3::
-    .string "Monday, MONICA\n"
-    .string "ROUTE 40\p"
-    .string "Tuesday, TUSCANY\n"
-    .string "ROUTE 29\p"
-    .string "Wednesday, WESLEY\n"
-    .string "LAKE OF RAGE\p"
-    .string "Thursday, ARTHUR\n"
-    .string "ROUTE 36\p"
-    .string "Friday, FRIEDA\n"
-    .string "ROUTE 32\p"
-    .string "Saturday, SANTOS\n"
-    .string "BLACKTHORN CITY\p"
+    .string "Monday, Monica\n"
+    .string "Route 40\p"
+    .string "Tuesday, Tuscany\n"
+    .string "Route 29\p"
+    .string "Wednesday, Wesley\n"
+    .string "Lake of Rage\p"
+    .string "Thursday, Arthur\n"
+    .string "Route 36\p"
+    .string "Friday, Frieda\n"
+    .string "Route 32\p"
+    .string "Saturday, Santos\n"
+    .string "Blackthorn City\p"
     .string "Sunday, SUNNY\n"
-    .string "ROUTE 37$"
+    .string "Route 37$"
 
 DayOfWeekSiblingsHouse_Text_Pokedex2::
     .string "To my brothers and sisters:\p"
@@ -46,7 +46,7 @@ DayOfWeekSiblingsHouse_Text_Pokedex2::
     .string "When TRAINERS stop for a chat, tell\n"
     .string "them about your favorite spot.\p"
     .string "Love,\n"
-    .string "MONICA\p"
+    .string "Monica\p"
     .string "Keep reading?$"
 
 DayOfWeekSiblingsHouse_Text_Pokedex1::

@@ -6,6 +6,6 @@ SSAqua_CaptainsRoom_EventScript_Captain::
 	end
 
 SSAqua_CaptainsRoom_Text_CaptainHowDoYouLike::
-	.string "How do you like S.S.AQUA's ride?\p"
+	.string "How do you like S.S. Aqua's ride?\p"
 	.string "She practically skates across\n"
 	.string "the waves.$"

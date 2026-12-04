@@ -27,8 +27,8 @@ GoldenrodMagnetTrainStation_Text_GentlemanPresident::
     .string "I'm the PRESIDENT.\p"
     .string "My dream was to build a train that\n"
     .string "is faster than any POKéMON.\p"
-    .string "It really brings JOHTO much closer\n"
-    .string "to KANTO.$"
+    .string "It really brings Johto much closer\n"
+    .string "to Kanto.$"
 
 GoldenrodCity_TrainStation_EventScript_Boy::
 	lock
@@ -38,7 +38,7 @@ GoldenrodCity_TrainStation_EventScript_Boy::
 	end
 
 GoldenrodCity_TrainStation_Text_Boy::
-	.string "You brought the MAGNET TRAIN PASS,\n"
+	.string "You brought the Magnet Train PASS,\n"
 	.string "right?$"
 
 GoldenrodCity_TrainStation_EventScript_Psychic::

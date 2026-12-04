@@ -35,7 +35,7 @@ SandgemTown_EventScript_Sign6::
 	end
 
 SandgemTown_Text_Sign6::
-	.string "SANDGEM TOWN\p"
+	.string "Sandgem Town\p"
 	.string "The town of sand and sea.$"
 
 SandgemTown_EventScript_Sign1::
@@ -44,7 +44,7 @@ SandgemTown_EventScript_Sign1::
 
 SandgemTown_Text_Sign1::
 	.string "POKéMON RESEARCH LAB\p"
-	.string "PROFESSOR ROWAN$"
+	.string "PROFESSOR Rowan$"
 
 SandgemTown_EventScript_Sign3::
 	msgbox SandgemTown_Text_Sign3, MSGBOX_SIGN
@@ -52,7 +52,7 @@ SandgemTown_EventScript_Sign3::
 
 SandgemTown_Text_Sign3::
 	.string "Welcome! POKéMON CENTER and POKé\n"
-	.string "MART are right here in SANDGEM!$"
+	.string "MART are right here in Sandgem!$"
 
 SandgemTown_EventScript_Sign4::
 	msgbox SandgemTown_Text_Sign4, MSGBOX_SIGN
@@ -77,5 +77,5 @@ SandgemTown_EventScript_Sign5::
 	end
 
 SandgemTown_Text_Sign5::
-	.string "SANDGEM TOWN\p"
+	.string "Sandgem Town\p"
 	.string "Shining, shimmering sands.$"

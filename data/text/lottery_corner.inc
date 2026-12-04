@@ -1,6 +1,6 @@
 LilycoveCity_DepartmentStore_1F_Text_LotteryCornerDrawTicket:
 	.string "This is the POKéMON LOTTERY CORNER.\p"
-	.string "All shoppers at our DEPARTMENT STORE\n"
+	.string "All shoppers at our Department Store\n"
 	.string "get to draw a POKéMON LOTO TICKET.\p"
 	.string "If the LOTO TICKET's number matches\n"
 	.string "the ID number of any of your POKéMON,\l"

@@ -19,14 +19,14 @@ TwinleafTown_EventScript_PtNpc2::
 TwinleafTown_Text_PtNpc2::
 	.string "Technology just blows me away!\p"
 	.string "I mean, now you can play with people\n"
-	.string "from KANTO, JOHTO and HOENN!$"
+	.string "from Kanto, Johto and Hoenn!$"
 
 TwinleafTown_EventScript_PtNpc3::
 	msgbox TwinleafTown_Text_PtNpc3, MSGBOX_NPC
 	end
 
 TwinleafTown_Text_PtNpc3::
-	.string "When BARRY heads out on a trip,\n"
+	.string "When Barry heads out on a trip,\n"
 	.string "you can hear his door slam from here!$"
 
 TwinleafTown_EventScript_Sign1::
@@ -34,7 +34,7 @@ TwinleafTown_EventScript_Sign1::
 	end
 
 TwinleafTown_Text_Sign1::
-	.string "TWINLEAF TOWN\p"
+	.string "Twinleaf Town\p"
 	.string "Fresh and free!$"
 
 TwinleafTown_EventScript_SNMailboxPlayer::
@@ -42,7 +42,7 @@ TwinleafTown_EventScript_SNMailboxPlayer::
 	end
 
 TwinleafTown_Text_SNMailboxPlayer::
-	.string "LUCAS's House$"
+	.string "Lucas's House$"
 
 TwinleafTown_EventScript_SNMailboxRival::
 	msgbox TwinleafTown_Text_SNMailboxRival, MSGBOX_SIGN

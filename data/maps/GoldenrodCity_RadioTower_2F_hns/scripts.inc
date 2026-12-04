@@ -12,7 +12,7 @@ GoldenrodCity_RadioTower_2F_EventScript_Jigglypuff::
 	end
 
 GoldenrodCity_RadioTower_2F_Text_Jigglypuff::
-	.string "JIGGLYPUFF: Jiggly…$"
+	.string "Jigglypuff: Jiggly…$"
 
 GoldenrodCity_RadioTower_2F_Text_Teacher::
 	.string "Lullabies on the radio may make\n"
@@ -35,8 +35,8 @@ GoldenrodCity_RadioTower_2F_Text_SuperNerd::
 	.string "anywhere. Tune in!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAskPassword::
-	.string "BUENA: Hi there! I'm BUENA, the host\n"
-	.string "of BUENA'S PASSWORD!\p"
+	.string "Buena: Hi there! I'm Buena, the host\n"
+	.string "of Buena's PASSWORD!\p"
 	.string "The show is taking a little break\n"
 	.string "right now. Tune in again soon!$"
 
@@ -62,5 +62,5 @@ GoldenrodCity_RadioTower_2F_EventScript_Sign2::
 	end
 
 GoldenrodCity_RadioTower_2F_Text_OakTalkSign::
-	.string "PROF.OAK'S POKéMON TALK\p"
+	.string "Prof. Oak's POKéMON TALK\p"
 	.string "The Hottest Show on the Air!$"

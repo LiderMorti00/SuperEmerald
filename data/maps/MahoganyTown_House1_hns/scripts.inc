@@ -17,10 +17,10 @@ MahoganyTown_House1_EventScript_BlackBelt::
 	end
 
 MahoganyRedGyaradosHouse_Text_BlackBelt::
-    .string "I heard that a red GYARADOS appeared\n"
+    .string "I heard that a red Gyarados appeared\n"
     .string "at the LAKE.\p"
     .string "That's odd, since even ordinary\n"
-    .string "GYARADOS are rare in that lake…$"
+    .string "Gyarados are rare in that lake…$"
 
 SE_MahoganyHouse1_Radio_Script::
 	msgbox SE_MahoganyHouse1_Radio_Text, MSGBOX_NPC

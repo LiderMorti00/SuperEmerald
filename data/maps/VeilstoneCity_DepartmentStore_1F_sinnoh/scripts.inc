@@ -10,7 +10,7 @@ VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_DepartmentStore_1F_Text_PtNpc1_0::
-	.string "Welcome to the fabulous VEILSTONE\n"
+	.string "Welcome to the fabulous Veilstone\n"
 	.string "Department Store.$"
 
 VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc2::
@@ -65,7 +65,7 @@ VeilstoneCity_DepartmentStore_1F_EventScript_PtSign1::
 	end
 
 VeilstoneCity_DepartmentStore_1F_Text_PtSign1::
-	.string "Discover a new you! VEILSTONE\n"
+	.string "Discover a new you! Veilstone\n"
 	.string "Department Store$"
 
 VeilstoneCity_DepartmentStore_1F_EventScript_PtSign2::

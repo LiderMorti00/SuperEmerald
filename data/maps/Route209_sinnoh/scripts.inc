@@ -129,7 +129,7 @@ Route209_EventScript_EmmaLil::
 	end
 
 Route209_Text_EmmaLilPost::
-	.string "EMMA: That was awesome! Are you maybe\n"
+	.string "Emma: That was awesome! Are you maybe\n"
 	.string "a POKéMON genius?\p"
 	.string "You're well deserving of respect!$"
 
@@ -138,10 +138,10 @@ Route209_Text_EmmaLilNotEnough::
 	.string "one POKéMON!$"
 
 Route209_Text_EmmaLilDefeat::
-	.string "EMMA: Waaah!$"
+	.string "Emma: Waaah!$"
 
 Route209_Text_EmmaLilIntro::
-	.string "EMMA: We're tough because we battle\n"
+	.string "Emma: We're tough because we battle\n"
 	.string "together!$"
 
 Route209_EventScript_TySue::
@@ -172,7 +172,7 @@ Route209_EventScript_PtNpc1::
 
 Route209_Text_PtNpc1::
 	.string "Where departed POKéMON sleep… This\n"
-	.string "is the LOST TOWER.$"
+	.string "is the Lost Tower.$"
 
 Route209_EventScript_SNFisher_Done::
 	msgbox Route209_EventScript_SNFisher_After, MSGBOX_DEFAULT
@@ -240,14 +240,14 @@ Route209_EventScript_PtSign1::
 	end
 
 Route209_Text_PtSign1::
-	.string "Rt. 209 HEARTHOME CITY$"
+	.string "Rt. 209 Hearthome City$"
 
 Route209_EventScript_PtSign2::
 	msgbox Route209_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route209_Text_PtSign2::
-	.string "Rt. 209 SOLACEON TOWN$"
+	.string "Rt. 209 Solaceon Town$"
 
 Route209_EventScript_PtSign3::
 	msgbox Route209_Text_PtSign3, MSGBOX_SIGN

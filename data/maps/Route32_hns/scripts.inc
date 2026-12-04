@@ -12,7 +12,7 @@ Route32_EventScript_BaldingMan::
 	end
 
 Route32_Text_CooltrainerM_Experiences::
-	.string "Your experiences in VIOLET CITY\n"
+	.string "Your experiences in Violet City\n"
 	.string "should be useful for your journey.$"
 
 Route32_Text_RoarIntro::
@@ -273,7 +273,7 @@ Route32_EventScript_BirdkeeperPeter::
 
 Route32_Text_BirdKeeperPeter_After::
 	.string "I should train again at the\n"
-	.string "GYM in VIOLET CITY.$"
+	.string "GYM in Violet City.$"
 
 Route32_Text_BirdKeeperPeter_Beaten::
 	.string "I know what my weaknesses are.$"
@@ -284,7 +284,7 @@ Route32_Text_BirdKeeperPeter_Seen::
 	.string "bird POKéMON!$"
 
 Route32_Text_MeetFrieda::
-    .string "FRIEDA: Yahoo! Friday at last!\p"
+    .string "Frieda: Yahoo! Friday at last!\p"
     .string "After a long week, I like to come\n"
     .string "down here and watch the anglers.$"
 
@@ -300,8 +300,8 @@ Route32_EventScript_Sign1::
 	end
 
 Route32_Text_Sign1::
-	.string "ROUTE 32\p"
-	.string "VIOLET CITY - AZALEA TOWN$"
+	.string "Route 32\p"
+	.string "Violet City - Azalea Town$"
 
 Route32_EventScript_Sign2::
 	lock
@@ -311,7 +311,7 @@ Route32_EventScript_Sign2::
 	end
 
 Route32_Text_Sign2::
-	.string "RUINS OF ALPH\n"
+	.string "Ruins of Alph\n"
 	.string "EAST ENTRANCE$"
 
 Route32_EventScript_Sign3::
@@ -322,5 +322,5 @@ Route32_EventScript_Sign3::
 	end
 
 Route32_Text_Sign3::
-	.string "UNION CAVE\n"
+	.string "Union Cave\n"
 	.string "AHEAD$"

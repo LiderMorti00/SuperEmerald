@@ -10,7 +10,7 @@ FloaromaMeadow_House_Text_PtNpc1::
 	.string "The flowers that grow in the fields\n"
 	.string "here are special.\p"
 	.string "Do you see how they're more vivid than\n"
-	.string "flowers elsewhere in SINNOH?\p"
+	.string "flowers elsewhere in Sinnoh?\p"
 	.string "You can thank POKéMON for that.$"
 
 FloaromaMeadow_House_EventScript_PtNpc2::

@@ -112,7 +112,7 @@ CeladonCity_Condominiums_RoofRoom_Text_TheresNothingIDontKnow::
 	.string "enjoy trading POKéMON!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ObtainedAnEevee::
-	.string "{PLAYER} obtained an EEVEE!$"
+	.string "{PLAYER} obtained an Eevee!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_BoxIsFull::
 	.string "ポケモンが　いっぱいだ\n"
@@ -141,10 +141,10 @@ CeladonCity_Condominiums_RoofRoom_Text_ExplainDirectCorner::
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainUnionRoom::
 	.string "To link and communicate with\n"
-	.string "anyone, go to the UNION ROOM.\p"
+	.string "anyone, go to the Union Room.\p"
 	.string "It is the left counter at the\n"
 	.string "POKéMON WIRELESS CLUB.\p"
-	.string "Go to the UNION ROOM and enjoy\n"
+	.string "Go to the Union Room and enjoy\n"
 	.string "meeting other TRAINERS.$"
 
 CeladonCity_Condominiums_RoofRoom_Text_PamphletOnTMs::
@@ -152,5 +152,5 @@ CeladonCity_Condominiums_RoofRoom_Text_PamphletOnTMs::
 	.string "… …\p"
 	.string "TMs can be used again and again,\n"
 	.string "just like HMs!\p"
-	.string "SILPH CO.$"
+	.string "Silph Co.$"
 

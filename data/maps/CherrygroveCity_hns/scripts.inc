@@ -40,7 +40,7 @@ CherryGroveCity_EventScript_Boy::
 	end
 
 CherrygroveCity_Text_YoungsterNoPokedex::
-	.string "MR. POKéMON's house is still\n"
+	.string "Mr. Pokémon's house is still\n"
 	.string "farther up ahead.$"
 
 CherryGroveCity_EventScript_Boy2::
@@ -79,7 +79,7 @@ CherryGroveCity_EventScript_Corsola::
 	end
 
 CherryGroveCity_Text_Corsola::
-	.string "CORSOLA: CORSOLA! La!$"
+	.string "Corsola: Corsola! La!$"
 
 CherryGroveCity_EventScript_Staryu::
 	lock
@@ -92,7 +92,7 @@ CherryGroveCity_EventScript_Staryu::
 	end
 
 CherryGroveCity_Text_Staryu::
-	.string "STARYU: Yuuuuuuuu.$"
+	.string "Staryu: Yuuuuuuuu.$"
 
 CherryGroveCity_EventScript_Krabby::
 	lock
@@ -105,7 +105,7 @@ CherryGroveCity_EventScript_Krabby::
 	end
 
 CherryGroveCity_Text_Krabby::
-	.string "KRABBY: KOOOOKEEE!$"
+	.string "Krabby: KOOOOKEEE!$"
 
 CherryGroveCity_EventScript_Sign::
 	lock
@@ -115,6 +115,6 @@ CherryGroveCity_EventScript_Sign::
 	end	
 
 CherrygroveCity_Text_CitySign::
-	.string "CHERRYGROVE CITY\p"
+	.string "Cherrygrove City\p"
 	.string "The City of Cute, Fragrant\n"
 	.string "Flowers$"

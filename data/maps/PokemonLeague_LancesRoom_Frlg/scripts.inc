@@ -165,7 +165,7 @@ PokemonLeague_LancesRoom_Movement_LanceMoveOutOfWayRight::
 	step_end
 
 PokemonLeague_LancesRoom_Text_Intro::
-	.string "I'm KAREN of the ELITE FOUR.\p"
+	.string "I'm Karen of the Elite Four.\p"
 	.string "You're {PLAYER}? How amusing.\p"
 	.string "I love dark-type POKéMON.\p"
 	.string "I find their wild, tough image\n"

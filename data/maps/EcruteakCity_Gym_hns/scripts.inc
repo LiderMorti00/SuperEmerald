@@ -13,7 +13,7 @@ EcruteakCity_Gym_EventScript_GymGuy::
 
 EcruteakCity_GymGuideText::
 	.string "Watch your step in the dark.\p"
-	.string "MORTY's GENGAR is just as tricky\n"
+	.string "Morty's Gengar is just as tricky\n"
 	.string "as the path through this GYM!$"
 
 EcruteakCity_Gym_EventScript_GymGuy2::
@@ -97,7 +97,7 @@ MediumGraceSeenText::
 
 MortyIntroText::
 	.string "Good of you to have come.\p"
-	.string "Here in ECRUTEAK, POKéMON have\n"
+	.string "Here in Ecruteak, POKéMON have\n"
 	.string "always been revered.\p"
 	.string "It's said that a rainbow-colored\n"
 	.string "POKéMON will come down to\l"
@@ -126,7 +126,7 @@ EcruteakCity_Gym_EventScript_Statue::
 	end
 
 EcruteakCity_Gym_Text_GymStatue::
-	.string "ECRUTEAK CITY POKéMON GYM$"
+	.string "Ecruteak City POKéMON GYM$"
 
 EcruteakCity_Gym_EventScript_Statue2::
 	msgbox EcruteakCity_Gym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -135,6 +135,6 @@ EcruteakCity_Gym_EventScript_Statue2::
 	end
 
 EcruteakCity_Gym_Text_GymStatueCertified::
-	.string "ECRUTEAK CITY POKéMON GYM\p"
-	.string "MORTY'S CERTIFIED TRAINERS:\n"
+	.string "Ecruteak City POKéMON GYM\p"
+	.string "Morty's Certified Trainers:\n"
 	.string "{PLAYER}$"

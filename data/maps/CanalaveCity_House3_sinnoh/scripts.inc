@@ -82,7 +82,7 @@ CanalaveCity_House3_Text_SNSailor::
 	.string "He's a real man among men! Even the sea\n"
 	.string "doesn't scare him!\p"
 	.string "Oh, but a GYM LEADER'd be cool, too!\n"
-	.string "BYRON is so awesome!$"
+	.string "Byron is so awesome!$"
 
 CanalaveCity_House3_EventScript_PtNpc2::
 	lock
@@ -105,13 +105,13 @@ CanalaveCity_House3_EventScript_SNMomWorried::
 CanalaveCity_House3_Text_PtNpc2::
 	.string "I never thought our boy would fall into\n"
 	.string "this endless nightmare…\p"
-	.string "It's happened in the past in CANALAVE…\p"
+	.string "It's happened in the past in Canalave…\p"
 	.string "There were people who never woke up\n"
 	.string "from their nightmares…\p"
 	.string "…That is, until they were awoken using\n"
 	.string "something called the LUNAR WING.\p"
 	.string "My husband went to find a LUNAR WING\n"
-	.string "on FULLMOON ISLAND, but he failed…\p"
+	.string "on Fullmoon Island, but he failed…\p"
 	.string "Does it take a TRAINER to do that? We\n"
 	.string "feel so frustrated by this…$"
 

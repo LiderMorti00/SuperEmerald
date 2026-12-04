@@ -73,7 +73,7 @@ Route223_EventScript_Colton::
 
 Route223_Text_ColtonPost::
 	.string "What is the sea like in places like the\n"
-	.string "KANTO and HOENN regions?$"
+	.string "Kanto and Hoenn regions?$"
 
 Route223_Text_ColtonDefeat::
 	.string "Boo! I'm not done with my dream!$"
@@ -109,7 +109,7 @@ Route223_Text_OscarPost::
 	.string "train by myself…$"
 
 Route223_Text_OscarDefeat::
-	.string "Master Wake… I mean, CRASHER WAKE,\n"
+	.string "Master Wake… I mean, Crasher Wake,\n"
 	.string "sorry!$"
 
 Route223_Text_OscarIntro::
@@ -126,7 +126,7 @@ Route223_EventScript_Miranda::
 Route223_Text_MirandaPost::
 	.string "Losing won't make me quit. I mean, this\n"
 	.string "is my dream!\p"
-	.string "The POKéMON LEAGUE isn't going\n"
+	.string "The Pokémon League isn't going\n"
 	.string "anywhere, either.$"
 
 Route223_EventScript_Miranda_Rematch::
@@ -250,7 +250,7 @@ Route223_EventScript_Zachariah::
 
 Route223_Text_ZachariahPost::
 	.string "The way I battle now, well, I can only\n"
-	.string "look at the POKéMON LEAGUE!\p"
+	.string "look at the Pokémon League!\p"
 	.string "You, go on! You go to the POKéMON\n"
 	.string "LEAGUE for me, too!$"
 
@@ -264,4 +264,4 @@ Route223_Text_ZachariahDefeat::
 
 Route223_Text_ZachariahIntro::
 	.string "I came out here because I wanted to\n"
-	.string "see the POKéMON LEAGUE for myself.$"
+	.string "see the Pokémon League for myself.$"

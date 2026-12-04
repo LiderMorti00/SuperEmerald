@@ -19,7 +19,7 @@ FightArea_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 FightArea_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "The BATTLE FRONTIER's as tough as they\n"
+	.string "The Battle Frontier's as tough as they\n"
 	.string "say…\p"
 	.string "None of the facilities are cakewalks,\n"
 	.string "that's for sure.$"
@@ -35,7 +35,7 @@ FightArea_PokemonCenter_1F_Text_PtNpc2_0::
 	.string "The best TRAINERS from around the\n"
 	.string "country…\p"
 	.string "No, the best TRAINERS from around the\n"
-	.string "world gather at the BATTLE ZONE.$"
+	.string "world gather at the Battle Zone.$"
 
 FightArea_PokemonCenter_1F_EventScript_PtNpc3::
 	lock

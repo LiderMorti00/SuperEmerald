@@ -3,7 +3,7 @@ Gate_GoldenrodCity_Route35_hns_MapScripts::
 
 
 Route35GoldenrodGate_Text_RandyAskFavor::
-	.string "My buddy on ROUTE 31 and I used to\n"
+	.string "My buddy on Route 31 and I used to\n"
 	.string "send MAIL by POKéMON.\p"
 	.string "Now we just call each other on the\n"
 	.string "POKéGEAR. Times change, huh?$"
@@ -48,7 +48,7 @@ Gate_GoldenrodCity_Route35_EventScript_Fisher::
 Route35GoldenrodGate_Text_Fisher::
 	.string "I wonder how many kinds of POKéMON\n"
 	.string "there are in the world.\p"
-	.string "Three years ago, PROF. OAK said that\n"
+	.string "Three years ago, Prof. Oak said that\n"
 	.string "there were 150 different kinds.\p"
 	.string "But now I hear there are over\n"
 	.string "a thousand!$"

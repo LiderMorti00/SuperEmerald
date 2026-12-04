@@ -57,7 +57,7 @@ OreburghCity_Flat2_F1_EventScript_PtNpc2::
 
 OreburghCity_Flat2_F1_Text_PtNpc2_Yes::
 	.string "Really?! …Wait.\p"
-	.string "My ABRA just teleported behind me.\n"
+	.string "My Abra just teleported behind me.\n"
 	.string "I don't think it wants to go…\p"
 	.string "Sorry, never mind! Forget I asked!$"
 
@@ -74,9 +74,9 @@ OreburghCity_Flat2_F1_Text_PtNpc2_No::
 
 OreburghCity_Flat2_F1_Text_PtNpc2::
 	.string "Listen, listen. Do you have a POKéMON\n"
-	.string "called MACHOP?\p"
+	.string "called Machop?\p"
 	.string "Would you be willing to trade your\n"
-	.string "MACHOP for my ABRA?$"
+	.string "Machop for my Abra?$"
 
 OreburghCity_Flat2_F1_EventScript_PtNpc3::
 	msgbox OreburghCity_Flat2_F1_Text_PtNpc3, MSGBOX_NPC

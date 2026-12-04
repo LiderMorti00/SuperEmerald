@@ -20,7 +20,7 @@ VeilstoneCity_GameCorner_Text_RouletteOnlyLuck::
 	.string "records is hot, too!$"
 
 VeilstoneCity_GameCorner_Text_ThisIsMauvilleGameCorner::
-	.string "This is VEILSTONE GAME CORNER.$"
+	.string "This is Veilstone Game Corner.$"
 
 SE_S_VeilstoneCity_GameCorner_VeilstoneCity_GameCorner_EventScript_CoinsClerk::
 	msgbox VeilstoneCity_GameCorner_Text_ThisIsMauvilleGameCorner, MSGBOX_NPC
@@ -85,9 +85,9 @@ VeilstoneCity_GameCorner_EventScript_PokefanMNormal::
 	end
 
 VeilstoneCity_GameCorner_Text_MauvilleSomethingForEveryone::
-	.string "VEILSTONE has something for\n"
+	.string "Veilstone has something for\n"
 	.string "everyone.\p"
-	.string "For me, it's the GAME CORNER.$"
+	.string "For me, it's the Game Corner.$"
 
 VeilstoneCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins::
 	.string "My luck can only last so long.\n"
@@ -117,7 +117,7 @@ VeilstoneCity_GameCorner_EventScript_Cook::
 VeilstoneCity_GameCorner_Text_EasyToLoseTrackOfTime::
 	.string "When a POKé BALL appears, it's a chance\n"
 	.string "to line up slot marks.\p"
-	.string "Replays and PIKACHU line up even if\n"
+	.string "Replays and Pikachu line up even if\n"
 	.string "you don't make an effort.\p"
 	.string "But you need to aim for better marks,\n"
 	.string "like POKé BALLS and Moon Stones.$"
@@ -145,7 +145,7 @@ VeilstoneCity_GameCorner_EventScript_Maniac::
 	end
 
 VeilstoneCity_GameCorner_Text_DifficultToStopOn7::
-	.string "Listen, when CLEFAIRY appears, that's\n"
+	.string "Listen, when Clefairy appears, that's\n"
 	.string "your chance to line up sevens.\p"
 	.string "Line those babies up and you're into\n"
 	.string "the bonus round!$"

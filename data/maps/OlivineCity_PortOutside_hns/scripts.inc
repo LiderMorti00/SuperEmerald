@@ -11,9 +11,9 @@ OlivineCity_PortOutside_EventScript_Fisherman1::
 	end
 
 OlivineCity_PortOutside_Text_PortFisherman1::
-	.string "The S.S. TIDAL sails to SLATEPORT.\p"
+	.string "The S.S. Tidal sails to Slateport.\p"
 	.string "Ask the sailor inside if you're\n"
-	.string "heading back to HOENN.$"
+	.string "heading back to Hoenn.$"
 
 OlivineCity_PortOutside_EventScript_AquaAvailable::
 	msgbox OlivineCity_PortOutside_Text_AquaAvailable, MSGBOX_DEFAULT
@@ -22,8 +22,8 @@ OlivineCity_PortOutside_EventScript_AquaAvailable::
 	end
 
 OlivineCity_PortOutside_Text_AquaAvailable::
-	.string "Heading for KANTO, CHAMPION?\p"
-	.string "The S.S. AQUA sails to VERMILION.\n"
+	.string "Heading for Kanto, CHAMPION?\p"
+	.string "The S.S. Aqua sails to Vermilion.\n"
 	.string "Ask the sailor inside about it.$"
 
 OlivineCity_PortOutside_EventScript_Fisherman2::

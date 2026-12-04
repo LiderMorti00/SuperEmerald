@@ -8,22 +8,22 @@ BlackthornCity_EventScript_Youngster::
 
 BlackthornYoungsterText::
 	.string "Dragon masters all come from the city\n"
-	.string "of BLACKTHORN.$"
+	.string "of Blackthorn.$"
 
 BlackthornCity_EventScript_ClairNotBeaten::
 	msgbox BlackthornCity_Text_ClairUnbeaten, MSGBOX_NPC
 	end
 
 BlackthornCity_Text_ClairUnbeaten::
-	.string "CLAIR is the GYM LEADER here.\p"
+	.string "Clair is the GYM LEADER here.\p"
 	.string "I've never heard of her losing to\n"
-	.string "anyone other than LANCE.$"
+	.string "anyone other than Lance.$"
 
 BlackthornCity_Text_ClairIsBeaten::
-	.string "You defeated CLAIR?\p"
+	.string "You defeated Clair?\p"
 	.string "That's amazing!\p"
 	.string "I've never heard of her losing to\n"
-	.string "anyone other than LANCE.$"
+	.string "anyone other than Lance.$"
 
 SE_J_BlackthornCity_hns_BlackthornCity_EventScript_GymBoy::
 	goto_if_unset FLAG_JOHTO_BADGE8_GET, BlackthornCity_EventScript_ClairNotBeaten
@@ -31,8 +31,8 @@ SE_J_BlackthornCity_hns_BlackthornCity_EventScript_GymBoy::
 	end
 
 BlackthornCity_MeetSantosText::
-	.string "SANTOS: …\p"
-	.string "I'm SANTOS of the weekday family.\p"
+	.string "Santos: …\p"
+	.string "I'm Santos of the weekday family.\p"
 	.string "Take a guess.$"
 
 SE_J_BlackthornCity_hns_BlackthornCity_EventScript_Santos::
@@ -44,7 +44,7 @@ BlackthornCity_EventScript_CoolTrainerF2::
 	end
 
 BlackthornCooltrainerF2Text::
-	.string "Wow, you came through the ICE PATH?\p"
+	.string "Wow, you came through the Ice Path?\p"
 	.string "You must be a real hotshot TRAINER!$"
 
 BlackthornCity_EventScript_CoolTrainerF::
@@ -64,7 +64,7 @@ BlackBeltText_VoicesInMyHead::
 	.string "Huh? I'm listening to my radio!$"
 
 BlackthornGrampsGrantsEntryText::
-	.string "If CLAIR allows it, her grand-\n"
+	.string "If Clair allows it, her grand-\n"
 	.string "father--our MASTER--will also.\p"
 	.string "You may enter.$"
 
@@ -77,15 +77,15 @@ BlackthornCity_EventScript_DragonsDenSign::
 	end
 
 BlackthornCity_Text_DragonDenSign::
-	.string "DRAGON'S DEN AHEAD$"
+	.string "Dragon's Den AHEAD$"
 
 BlackthornCity_EventScript_GymSign::
 	msgbox BlackthornGymSignText, MSGBOX_SIGN
 	end
 
 BlackthornGymSignText::
-	.string "BLACKTHORN CITY POKéMON GYM\n"
-	.string "LEADER: CLAIR\p"
+	.string "Blackthorn City POKéMON GYM\n"
+	.string "Leader: Clair\p"
 	.string "The Blessed User of Dragon POKéMON$"
 
 BlackthornCity_EventScript_MoveHouseSign::
@@ -100,5 +100,5 @@ BlackthornCity_EventScript_CitySign::
 	end
 
 BlackthornCitySignText::
-	.string "BLACKTHORN CITY\p"
+	.string "Blackthorn City\p"
 	.string "A Quiet Mountain Retreat$"

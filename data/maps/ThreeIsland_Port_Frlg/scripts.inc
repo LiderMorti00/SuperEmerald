@@ -38,7 +38,7 @@ ThreeIsland_Port_Text_ThankGoodnessBikersGone::
 	.string "They certainly had me terrified!$"
 
 ThreeIsland_Port_Text_EverythingTurnedOutForBest::
-	.string "LOSTELLE was found safe, and those\n"
+	.string "Lostelle was found safe, and those\n"
 	.string "BIKERS finally calmed down.\p"
 	.string "Everything turned out for the best!$"
 

@@ -20,7 +20,7 @@ PastoriaCity_EventScript_PtNpc2::
 	end
 
 PastoriaCity_Text_PtNpc2::
-	.string "PASTORIA's GYM LEADER is awesome with\n"
+	.string "Pastoria's GYM LEADER is awesome with\n"
 	.string "his water attacks.\p"
 	.string "You'll know what I mean when you\n"
 	.string "challenge him.$"
@@ -31,7 +31,7 @@ PastoriaCity_EventScript_PtNpc2_SNVar0::
 	end
 
 PastoriaCity_Text_PtNpc2_SNVar0::
-	.string "Wasn't the PASTORIA GYM LEADER kind of\n"
+	.string "Wasn't the Pastoria GYM LEADER kind of\n"
 	.string "awesome in all sorts of ways?\p"
 	.string "But don't judge him by the way he looks\n"
 	.string "and acts.\p"
@@ -51,7 +51,7 @@ PastoriaCity_EventScript_PtNpc3::
 	end
 
 PastoriaCity_Text_PtNpc3::
-	.string "CLEFAIRY: Fiiih?!$"
+	.string "Clefairy: Fiiih?!$"
 
 PastoriaCity_EventScript_PtNpc4::
 	msgbox PastoriaCity_Text_PtNpc4, MSGBOX_NPC
@@ -84,7 +84,7 @@ PastoriaCity_EventScript_PtNpc7::
 
 PastoriaCity_Text_PtNpc7::
 	.string "Have you been to the POKéMON\n"
-	.string "Mansion? It's on ROUTE 212.\p"
+	.string "Mansion? It's on Route 212.\p"
 	.string "The owner, Mr. Backlot, likes to brag\n"
 	.string "about his herd of rare POKéMON.$"
 
@@ -94,7 +94,7 @@ PastoriaCity_EventScript_SNPtSCIENTISTM::
 
 PastoriaCity_EventScript_SNPtSCIENTISTM_Text::
 	.string "I study rare POKéMON that appear only\n"
-	.string "in the GREAT MARSH.$"
+	.string "in the Great Marsh.$"
 
 PastoriaCity_EventScript_SNPtPARASOLLADY::
 	msgbox PastoriaCity_EventScript_SNPtPARASOLLADY_Text, MSGBOX_NPC
@@ -113,15 +113,15 @@ PastoriaCity_EventScript_PtSign1::
 	end
 
 PastoriaCity_Text_PtSign1::
-	.string "PASTORIA CITY The Marsh City$"
+	.string "Pastoria City The Marsh City$"
 
 PastoriaCity_EventScript_PtSign2::
 	msgbox PastoriaCity_Text_PtSign2, MSGBOX_SIGN
 	end
 
 PastoriaCity_Text_PtSign2::
-	.string "PASTORIA CITY POKéMON GYM LEADER:\n"
-	.string "CRASHER WAKE The Torrential Masked\l"
+	.string "Pastoria City POKéMON GYM LEADER:\n"
+	.string "Crasher Wake The Torrential Masked\l"
 	.string "Master!$"
 
 PastoriaCity_EventScript_PtSign3::
@@ -129,7 +129,7 @@ PastoriaCity_EventScript_PtSign3::
 	end
 
 PastoriaCity_Text_PtSign3::
-	.string "PASTORIA GREAT MARSH Observatory\n"
+	.string "Pastoria Great Marsh Observatory\n"
 	.string "Gate$"
 
 PastoriaCity_EventScript_PtSign4::
@@ -137,5 +137,5 @@ PastoriaCity_EventScript_PtSign4::
 	end
 
 PastoriaCity_Text_PtSign4::
-	.string "Try the Safari Game in PASTORIA's\n"
-	.string "GREAT MARSH!$"
+	.string "Try the Safari Game in Pastoria's\n"
+	.string "Great Marsh!$"

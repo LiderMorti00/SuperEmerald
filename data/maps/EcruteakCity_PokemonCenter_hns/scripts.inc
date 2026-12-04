@@ -17,7 +17,7 @@ EcruteakCity_PokemonCenter_EventScript_Nerd::
 
 EcruteakCity_PokemonCenter1F_Text_GymGuide::
 	.string "My radio keeps picking up a strange\n"
-	.string "signal near the LAKE OF RAGE.\p"
+	.string "signal near the Lake of Rage.\p"
 	.string "It sounds like someone giving\n"
 	.string "orders… Creepy!$"
 
@@ -30,7 +30,7 @@ EcruteakCity_PokemonCenter_EventScript_Hiker::
 	end
 
 EcruteakCity_PokemonCenter1F_Text_PokefanM::
-	.string "The way the KIMONO GIRLS dance is\n"
+	.string "The way the Kimono Girls dance is\n"
 	.string "marvelous.\p"
 	.string "Just like the way they use their\n"
 	.string "POKéMON.$"
@@ -44,7 +44,7 @@ EcruteakCity_PokemonCenter_EventScript_Woman::
 	end
 
 EcruteakCity_PokemonCenter1F_Text_CooltrainerF::
-	.string "MORTY, the GYM LEADER, is soooo\n"
+	.string "Morty, the GYM LEADER, is soooo\n"
 	.string "cool.\p"
 	.string "His POKéMON are really tough too.$"
 
@@ -56,5 +56,5 @@ SE_EcruteakPC_RadioCalm_Script::
 
 SE_EcruteakPC_RadioCalm_Text::
 	.string "My radio used to pick up a strange\n"
-	.string "signal near the LAKE OF RAGE.\p"
+	.string "signal near the Lake of Rage.\p"
 	.string "These days all I hear is music.$"

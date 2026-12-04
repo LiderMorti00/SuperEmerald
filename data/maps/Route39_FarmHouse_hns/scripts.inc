@@ -15,8 +15,8 @@ SE_J_Route39_FarmHouse_hns_Route39_FarmHouse_EventScript_FarmerM::
 
 Route39_Text_FarmerFInTrouble::
 	.string "Our milk even goes out to\n"
-	.string "KANTO.\p"
-	.string "So if our own MILTANK won't\n"
+	.string "Kanto.\p"
+	.string "So if our own Miltank won't\n"
 	.string "give us any milk, we're in trouble.$"
 
 SE_J_Route39_FarmHouse_hns_Route39House_EventScript_FarmerF::

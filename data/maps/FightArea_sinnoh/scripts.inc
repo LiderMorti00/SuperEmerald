@@ -27,7 +27,7 @@ FightArea_EventScript_PtNpc3::
 	end
 
 FightArea_Text_PtNpc3::
-	.string "The way the BATTLE TOWER looms…\p"
+	.string "The way the Battle Tower looms…\p"
 	.string "It really is a wall that stands before\n"
 	.string "every TRAINER.$"
 
@@ -48,7 +48,7 @@ FightArea_EventScript_PtNpc5::
 	end
 
 FightArea_Text_PtNpc5::
-	.string "The POKéMON LEAGUE's ELITE FOUR come\n"
+	.string "The Pokémon League's Elite Four come\n"
 	.string "here sometimes!$"
 
 FightArea_EventScript_PtNpc6::
@@ -87,7 +87,7 @@ FightArea_Text_PtNpc7_No::
 
 FightArea_Text_PtNpc7::
 	.string "What's up? Do you want to sail to\n"
-	.string "SNOWPOINT CITY?$"
+	.string "Snowpoint City?$"
 
 FightArea_EventScript_PtNpc8::
 	msgbox FightArea_Text_PtNpc8, MSGBOX_NPC

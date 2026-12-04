@@ -34,7 +34,7 @@ Route32_PokemonCenter_EventScript_FishingGuru2::
 Route32_Pokecenter_Text_FishingGuruGiveRod::
 	.string "Fishing is great!\p"
 	.string "If there's water, be it the sea or\n"
-	.string "a stream, try out your ROD.$"
+	.string "a stream, try out your Rod.$"
 
 Route32_Pokecenter_Text_FishingGuruYes::
 	.string "Heh, that's good to hear.\p"

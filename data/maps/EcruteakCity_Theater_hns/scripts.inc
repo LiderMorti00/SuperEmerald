@@ -9,7 +9,7 @@ SE_J_EcruteakCity_Theater_hns_EcruteakCity_Theater_EventScript_KimonoGirl::
 	end
 
 EcruteakCity_Theater_Text_Kimono::
-	.string "For KIMONO GIRLS like me,\n"
+	.string "For Kimono Girls like me,\n"
 	.string "dancing is everything.\p"
 	.string "I have never gone a day\n"
 	.string "without a dance practice.\p"
@@ -23,7 +23,7 @@ SE_J_EcruteakCity_Theater_hns_EcruteakCity_Theater_EventScript_Zuki::
 
 EcruteakCity_Theater_Text_Granny::
 	.string "That man's always with his\n"
-	.string "PSYDUCK.\p"
+	.string "Psyduck.\p"
 	.string "Says he wants a POKéMON that\n"
 	.string "can SURF and dance.\p"
 	.string "Is he trying to make a POKéMON\n"
@@ -35,7 +35,7 @@ SE_J_EcruteakCity_Theater_hns_EcruteakCity_Theater_EventScript_Granny::
 	end
 
 EcruteakCity_Theater_Text_SurfGuyAfter::
-	.string "Not only are the KIMONO GIRLS\n"
+	.string "Not only are the Kimono Girls\n"
 	.string "great dancers, they're also\l"
 	.string "skilled at POKéMON.\p"
 	.string "But they battle only for good\n"
@@ -50,7 +50,7 @@ SE_J_EcruteakCity_Theater_hns_EcruteakCity_Theater_EventScript_SurfGuy::
 EcruteakCity_Theater_Text_Boy::
 	.string "I tried to follow their steps once.\p"
 	.string "By the time I turned around, the\n"
-	.string "KIMONO GIRLS had finished the dance!$"
+	.string "Kimono Girls had finished the dance!$"
 
 SE_J_EcruteakCity_Theater_hns_EcruteakCity_Theater_EventScript_Boy::
 	msgbox EcruteakCity_Theater_Text_Boy, MSGBOX_NPC
@@ -67,10 +67,10 @@ EcruteakCity_Theater_EventScript_Psyduck::
 	end
 
 EcruteakCity_Theater_Text_Psyduck::
-	.string "PSYDUCK: Dau dau!$"
+	.string "Psyduck: Dau dau!$"
 
 EcruteakCity_Theater_Text_Gramps::
-	.string "The KIMONO GIRLS are so\n"
+	.string "The Kimono Girls are so\n"
 	.string "beautiful…\p"
 	.string "But they have to go through\n"
 	.string "rigorous training.\p"
@@ -85,7 +85,7 @@ SE_J_EcruteakCity_Theater_hns_EcruteakCity_Theater_EventScript_Gramps::
 	end
 
 EcruteakCity_Theater_Text_Girl::
-	.string "The KIMONO GIRLS are my big\n"
+	.string "The Kimono Girls are my big\n"
 	.string "sisters! I'll be like them one\l"
 	.string "day!$"
 

@@ -28,7 +28,7 @@ EternaCity_Flat1_F3_EventScript_PtNpc3::
 EternaCity_Flat1_F3_Text_PtNpc3::
 	.string "I gathered up a lot of Berries, so I'm\n"
 	.string "trading them in for Accessories.\p"
-	.string "Next stop, HEARTHOME CITY! I'm taking\n"
+	.string "Next stop, Hearthome City! I'm taking\n"
 	.string "the CONTEST challenge!$"
 
 EternaCity_Flat1_F3_EventScript_PtNpc4::

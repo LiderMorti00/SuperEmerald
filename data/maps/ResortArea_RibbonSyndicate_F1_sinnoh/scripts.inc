@@ -44,7 +44,7 @@ ResortArea_RibbonSyndicate_F1_EventScript_PtNpc4::
 	end
 
 ResortArea_RibbonSyndicate_F1_Text_PtNpc4_0::
-	.string "SKITTY: Skiii!$"
+	.string "Skitty: Skiii!$"
 
 ResortArea_RibbonSyndicate_F1_EventScript_PtNpc5::
 	lock
@@ -55,4 +55,4 @@ ResortArea_RibbonSyndicate_F1_EventScript_PtNpc5::
 	end
 
 ResortArea_RibbonSyndicate_F1_Text_PtNpc5_0::
-	.string "PSYDUCK: Gyaugyau!$"
+	.string "Psyduck: Gyaugyau!$"

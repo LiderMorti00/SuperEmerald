@@ -61,7 +61,7 @@ Route16_NorthEntrance_2F_Text_RidingTogetherOnNewBikes::
 Route16_NorthEntrance_2F_Text_ItsCeladonDeptStore::
 	.string "Let's see what the binoculars have\n"
 	.string "to show…\p"
-	.string "It's the CELADON DEPT. STORE!$"
+	.string "It's the Celadon Dept. Store!$"
 
 Route16_NorthEntrance_2F_Text_LongPathOverWater::
 	.string "Let's see what the binoculars have\n"
@@ -70,12 +70,12 @@ Route16_NorthEntrance_2F_Text_LongPathOverWater::
 	.string "away.$"
 
 Route16_NorthEntrance_2F_Text_GiveAmuletCoinIfCaught40::
-	.string "Hello! I help PROF. OAK survey\n"
-	.string "the POKéMON of KANTO.\p"
-	.string "If your KANTO POKéDEX has data\n"
+	.string "Hello! I help Prof. Oak survey\n"
+	.string "the POKéMON of Kanto.\p"
+	.string "If your Kanto POKéDEX has data\n"
 	.string "on 40 species, I'm supposed to\l"
 	.string "give you a reward.\p"
-	.string "PROF. OAK entrusted me with an\n"
+	.string "Prof. Oak entrusted me with an\n"
 	.string "AMULET COIN for you.\p"
 	.string "So, {PLAYER}, let me ask you.\p"
 	.string "Have you gathered data on at least\n"

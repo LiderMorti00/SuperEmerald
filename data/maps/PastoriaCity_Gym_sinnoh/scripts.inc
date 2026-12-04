@@ -74,7 +74,7 @@ PastoriaCity_Gym_EventScript_Jacky::
 
 PastoriaCity_Gym_Text_JackyPost::
 	.string "Maybe I'll do like Wake,\p"
-	.string "I mean, CRASHER WAKE, and wear the same\n"
+	.string "I mean, Crasher Wake, and wear the same\n"
 	.string "kind of mask.$"
 
 PastoriaCity_Gym_Text_JackyDefeat::
@@ -113,7 +113,7 @@ PastoriaCity_Gym_EventScript_Caitlyn::
 
 PastoriaCity_Gym_Text_CaitlynPost::
 	.string "Maybe I'll do like Wake…\p"
-	.string "I mean, CRASHER WAKE, and use the same\n"
+	.string "I mean, Crasher Wake, and use the same\n"
 	.string "kinds of POKéMON.$"
 
 PastoriaCity_Gym_Text_CaitlynDefeat::
@@ -121,7 +121,7 @@ PastoriaCity_Gym_Text_CaitlynDefeat::
 
 PastoriaCity_Gym_Text_CaitlynIntro::
 	.string "I want to become a strong TRAINER like\n"
-	.string "CRASHER WAKE!$"
+	.string "Crasher Wake!$"
 
 PastoriaCity_Gym_EventScript_Samson::
 	trainerbattle_single TRAINER_WALTER_4_SINNOH, PastoriaCity_Gym_Text_SamsonIntro, PastoriaCity_Gym_Text_SamsonDefeat
@@ -240,8 +240,8 @@ PastoriaCity_Gym_Text_LeaderIntro::
 	.string "Welcome! I don't get challenged very\n"
 	.string "often!\p"
 	.string "The glory you are now beholding is the\n"
-	.string "PASTORIA GYM LEADER!\p"
-	.string "That's right, I'm CRASHER WAKE!\p"
+	.string "Pastoria GYM LEADER!\p"
+	.string "That's right, I'm Crasher Wake!\p"
 	.string "My POKéMON were toughened up by\n"
 	.string "stormy white waters!\p"
 	.string "They'll take everything you can throw\n"
@@ -280,7 +280,7 @@ PastoriaCity_Gym_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 PastoriaCity_Gym_EventScript_SNRematch_Ask::
-	.string "WAKE: You became the CHAMPION! Welcome\n"
+	.string "Wake: You became the CHAMPION! Welcome\n"
 	.string "back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -297,11 +297,11 @@ PastoriaCity_Gym_EventScript_PtGymGuide::
 
 PastoriaCity_Gym_Text_SNGuideInfo::
 	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is CRASHER WAKE, the\n"
+	.string "The GYM LEADER is Crasher Wake, the\n"
 	.string "masked wrestler who is a master of\l"
 	.string "Water-type POKéMON.\p"
-	.string "He uses GYARADOS, QUAGSIRE and\n"
-	.string "FLOATZEL.\p"
+	.string "He uses Gyarados, Quagsire and\n"
+	.string "Floatzel.\p"
 	.string "Water types are weak to Electric and\n"
 	.string "Grass moves!\p"
 	.string "This GYM is a water plant. The yellow\n"
@@ -311,11 +311,11 @@ PastoriaCity_Gym_Text_SNGuideInfo::
 	.string "floats rise and you can cross them.\l"
 	.string "When it's low, the paths below dry out.\p"
 	.string "The gauges on the walls show the\n"
-	.string "level. Switch it to reach WAKE!$"
+	.string "level. Switch it to reach Wake!$"
 
 PastoriaCity_Gym_Text_PtGymGuide::
-	.string "The GYM LEADER WAKE… Uh, I mean\n"
-	.string "CRASHER WAKE, is a master of\p"
+	.string "The GYM LEADER Wake… Uh, I mean\n"
+	.string "Crasher Wake, is a master of\p"
 	.string "Water-type POKéMON.\p"
 	.string "I'd say you've got guts if you try to\n"
 	.string "face down Water types with Fire-\p"
@@ -333,10 +333,10 @@ PastoriaCity_Gym_Text_PtGymGuideAfter::
 	.string "LEADER!\p"
 	.string "So, how was it?\p"
 	.string "Did you enjoy your battle against\n"
-	.string "Wake… I mean CRASHER WAKE?\p"
+	.string "Wake… I mean Crasher Wake?\p"
 	.string "Sure, winning is important, but don't\n"
 	.string "forget to have fun, too!\p"
-	.string "I think Wake… I mean CRASHER WAKE,\n"
+	.string "I think Wake… I mean Crasher Wake,\n"
 	.string "showed you what I mean by fun.$"
 
 PastoriaCity_Gym_EventScript_PtGymStatue::
@@ -347,8 +347,8 @@ PastoriaCity_Gym_EventScript_PtGymStatue::
 	end
 
 PastoriaCity_Gym_Text_PtGymStatue::
-	.string "PASTORIA CITY POKéMON GYM\n"
-	.string "LEADER: CRASHER WAKE$"
+	.string "Pastoria City POKéMON GYM\n"
+	.string "Leader: Crasher Wake$"
 
 PastoriaCity_Gym_EventScript_PtGymStatueWon::
 	msgbox PastoriaCity_Gym_Text_PtGymStatueWon, MSGBOX_DEFAULT
@@ -356,7 +356,7 @@ PastoriaCity_Gym_EventScript_PtGymStatueWon::
 	end
 
 PastoriaCity_Gym_Text_PtGymStatueWon::
-	.string "PASTORIA CITY POKéMON GYM\n"
-	.string "LEADER: CRASHER WAKE\p"
+	.string "Pastoria City POKéMON GYM\n"
+	.string "Leader: Crasher Wake\p"
 	.string "Certified TRAINERS:\n"
 	.string "{PLAYER}$"

@@ -61,7 +61,7 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohMyth::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohMyth::
-	.string "“SINNOH Myth”\p"
+	.string "“Sinnoh Myth”\p"
 	.string "Betray not your anger, lest ??? will\n"
 	.string "come.\p"
 	.string "Weep not with sorrow, or ??? will draw\n"
@@ -82,7 +82,7 @@ CanalaveCity_Library_F3_Text_SNPutSinnohMythBack::
 	.string "{PLAYER} put the book back.$"
 
 CanalaveCity_Library_F3_Text_SNAskReadSinnohMyth::
-	.string "This book is titled “SINNOH Myth.” Want\n"
+	.string "This book is titled “Sinnoh Myth.” Want\n"
 	.string "to read it?$"
 
 CanalaveCity_Library_F3_EventScript_PtSign2::
@@ -102,8 +102,8 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohRegionsMythology::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohRegionsMythology::
-	.string "“SINNOH Region's Mythology”\p"
-	.string "Long ago, when SINNOH had just been\n"
+	.string "“Sinnoh Region's Mythology”\p"
+	.string "Long ago, when Sinnoh had just been\n"
 	.string "made, POKéMON and humans led\p"
 	.string "separate lives.\p"
 	.string "That is not to say they did not help\n"
@@ -126,7 +126,7 @@ CanalaveCity_Library_F3_Text_SNPutSinnohRegionsMythologyBack::
 	.string "{PLAYER} put the book back.$"
 
 CanalaveCity_Library_F3_Text_SNAskReadSinnohRegionsMythology::
-	.string "This book is titled “SINNOH Region's\n"
+	.string "This book is titled “Sinnoh Region's\n"
 	.string "Mythology.” Want to read it?$"
 
 CanalaveCity_Library_F3_EventScript_PtSign4::
@@ -146,7 +146,7 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohsMyth::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohsMyth::
-	.string "“SINNOH's Myth”\p"
+	.string "“Sinnoh's Myth”\p"
 	.string "Three POKéMON there were.\p"
 	.string "Into the lakes they dove. Deep, deep,\n"
 	.string "drawing no breath.\p"
@@ -166,7 +166,7 @@ CanalaveCity_Library_F3_Text_SNPutSinnohsMythBack::
 	.string "{PLAYER} put the book back.$"
 
 CanalaveCity_Library_F3_Text_SNAskReadSinnohsMyth::
-	.string "This book is titled “SINNOH's Myth.”\n"
+	.string "This book is titled “Sinnoh's Myth.”\n"
 	.string "Want to read it?$"
 
 CanalaveCity_Library_F3_EventScript_PtSign6::
@@ -230,7 +230,7 @@ CanalaveCity_Library_F3_Text_SNVeilstonesMyth2::
 	.string "…Would you like to keep reading?$"
 
 CanalaveCity_Library_F3_Text_SNVeilstonesMyth1::
-	.string "“VEILSTONE's Myth”\p"
+	.string "“Veilstone's Myth”\p"
 	.string "A young man, callow and foolish in\n"
 	.string "innocence, came to own a sword.\p"
 	.string "With it, he smote POKéMON, which gave\n"
@@ -242,7 +242,7 @@ CanalaveCity_Library_F3_Text_SNVeilstonesMyth1::
 	.string "…Would you like to keep reading?$"
 
 CanalaveCity_Library_F3_Text_SNAskReadVeilstonesMyth::
-	.string "This book is titled “VEILSTONE's Myth.”\n"
+	.string "This book is titled “Veilstone's Myth.”\n"
 	.string "Want to read it?$"
 
 CanalaveCity_Library_F3_EventScript_PtSign8::
@@ -376,7 +376,7 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_3::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohFolkStory3::
-	.string "“SINNOH Folk Story 3”\p"
+	.string "“Sinnoh Folk Story 3”\p"
 	.string "There once were POKéMON that became\n"
 	.string "very close to humans.\p"
 	.string "There once were humans and POKéMON\n"
@@ -390,7 +390,7 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_2::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohFolkStory2::
-	.string "“SINNOH Folk Story 2”\p"
+	.string "“Sinnoh Folk Story 2”\p"
 	.string "There lived a POKéMON in a forest.\p"
 	.string "In the forest, the POKéMON shed its\n"
 	.string "hide to sleep as a human.\p"
@@ -403,7 +403,7 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_1::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohFolkStory1::
-	.string "“SINNOH Folk Story 1”\p"
+	.string "“Sinnoh Folk Story 1”\p"
 	.string "Pick clean the bones of POKéMON\n"
 	.string "caught in the sea or stream.\p"
 	.string "Thank them for the meals they provide,\n"
@@ -430,7 +430,7 @@ CanalaveCity_Library_F3_Text_SNReadWhichStory::
 	.string "Which story would you like to read?$"
 
 CanalaveCity_Library_F3_Text_SNSinnohFolkStories::
-	.string "This book is titled “SINNOH Folk\n"
+	.string "This book is titled “Sinnoh Folk\n"
 	.string "Stories.”$"
 
 CanalaveCity_Library_F3_EventScript_PtSign14::
@@ -444,7 +444,7 @@ CanalaveCity_Library_F3_EventScript_PtSign15::
 CanalaveCity_Library_F3_Text_PtSign15::
 	.string "On this floor, you will find many books\n"
 	.string "on the myths and legends of\p"
-	.string "the SINNOH region.$"
+	.string "the Sinnoh region.$"
 
 CanalaveCity_Library_F3_EventScript_PtSign16::
 	goto CanalaveCity_Library_F3_EventScript_SNBookTheOriginalStory

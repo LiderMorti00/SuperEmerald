@@ -9,7 +9,7 @@ Route210_South_EventScript_Fabian::
 Route210_South_Text_FabianPost::
 	.string "My cover is blown, so what should I do?\p"
 	.string "Maybe I'll go catch some CONTESTS in\n"
-	.string "HEARTHOME CITY. Maybe I'll do that.$"
+	.string "Hearthome City. Maybe I'll do that.$"
 
 Route210_South_Text_FabianDefeat::
 	.string "I concede defeat…$"
@@ -44,7 +44,7 @@ Route210_South_EventScript_TeriTia::
 	end
 
 Route210_South_Text_TeriTiaPost::
-	.string "TERI: Our mommy is a twin, too.$"
+	.string "Teri: Our mommy is a twin, too.$"
 
 Route210_South_EventScript_TeriTia_Rematch::
 	trainerbattle_rematch_double TRAINER_RICHARD_SINNOH, Route210_South_Text_TeriTiaIntro, Route210_South_Text_TeriTiaDefeat, Route210_South_Text_TeriTiaNotEnough
@@ -52,15 +52,15 @@ Route210_South_EventScript_TeriTia_Rematch::
 	end
 
 Route210_South_Text_TeriTiaNotEnough::
-	.string "TERI: We want to battle with lots of\n"
+	.string "Teri: We want to battle with lots of\n"
 	.string "POKéMON.$"
 
 Route210_South_Text_TeriTiaDefeat::
-	.string "TERI: We tried really hard together,\n"
+	.string "Teri: We tried really hard together,\n"
 	.string "but we lost anyway.$"
 
 Route210_South_Text_TeriTiaIntro::
-	.string "TERI: Yay! We're gonna battle with lots\n"
+	.string "Teri: Yay! We're gonna battle with lots\n"
 	.string "of POKéMON!$"
 
 Route210_South_EventScript_Bruce::
@@ -104,7 +104,7 @@ Route210_South_EventScript_Kahlil::
 	end
 
 Route210_South_Text_KahlilPost::
-	.string "The VEILSTONE Department Store is\n"
+	.string "The Veilstone Department Store is\n"
 	.string "pretty impressive!\p"
 	.string "Did you know they even sell POKéBLOCKS?$"
 
@@ -193,7 +193,7 @@ Route210_South_EventScript_PtSign1::
 	end
 
 Route210_South_Text_PtSign1::
-	.string "Rt. 210 SOLACEON TOWN$"
+	.string "Rt. 210 Solaceon Town$"
 
 Route210_South_EventScript_PtSign2::
 	msgbox Route210_South_Text_PtSign2, MSGBOX_SIGN

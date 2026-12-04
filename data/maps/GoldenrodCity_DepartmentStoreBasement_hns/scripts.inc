@@ -98,7 +98,7 @@ GoldenrodCity_DepartmentStoreBasement_Movement_Boulder2::
 	step_end
 
 GoldenrodDeptStore_Text_BlackBeltMove::
-	.string "MACHOKE, help us move that boulder!$"
+	.string "Machoke, help us move that boulder!$"
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt1::
 	lock
@@ -200,4 +200,4 @@ GoldenrodCity_DepartmentStoreBasement_EventScript_Machoke::
 	end
 
 GoldenrodDeptStore_Text_B1FMachoke::
-    .string "MACHOKE: Maaacho!$"
+    .string "Machoke: Maaacho!$"

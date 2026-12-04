@@ -37,7 +37,7 @@ HearthomeCity_Flat1_F1_EventScript_PtNpc3::
 	end
 
 HearthomeCity_Flat1_F1_Text_PtNpc3_0::
-	.string "PIKACHU: Pikapii?$"
+	.string "Pikachu: Pikapii?$"
 
 HearthomeCity_Flat1_F1_EventScript_PtNpc4::
 	lock

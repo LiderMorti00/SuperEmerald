@@ -379,7 +379,7 @@ BattleFrontier_BattlePalaceLobby_EventScript_ExitRules::
 BattleFrontier_BattlePalaceLobby_Text_WelcomeForSingleBattle:
 	.string "Where the hearts of TRAINERS\n"
 	.string "are put to the test.\p"
-	.string "I welcome you to the BATTLE PALACE.\p"
+	.string "I welcome you to the Battle Palace.\p"
 	.string "I accept challenges to the SINGLE\n"
 	.string "BATTLE HALLS.$"
 
@@ -388,7 +388,7 @@ BattleFrontier_BattlePalaceLobby_Text_TakeSingleBattleChallenge:
 	.string "the SINGLE BATTLE HALL challenge?$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainSingleBattleChallenge:
-	.string "In the BATTLE PALACE, there are\n"
+	.string "In the Battle Palace, there are\n"
 	.string "several auditoriums for SINGLE BATTLES\l"
 	.string "that are named SINGLE BATTLE HALLS.\p"
 	.string "The SINGLE BATTLES are conducted in\n"
@@ -549,7 +549,7 @@ BattleFrontier_BattlePalaceLobby_Text_WhatNatureFavorsChippingAway:
 BattleFrontier_BattlePalaceLobby_Text_WelcomeForDoubleBattle:
 	.string "Where the hearts of TRAINERS\n"
 	.string "are put to the test.\p"
-	.string "I welcome you to the BATTLE PALACE.\p"
+	.string "I welcome you to the Battle Palace.\p"
 	.string "I accept challenges to the DOUBLE\n"
 	.string "BATTLE HALLS.$"
 
@@ -558,7 +558,7 @@ BattleFrontier_BattlePalaceLobby_Text_TakeDoubleBattleChallenge:
 	.string "the DOUBLE BATTLE HALL challenge?$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainDoubleBattleChallenge:
-	.string "In the BATTLE PALACE, there are\n"
+	.string "In the Battle Palace, there are\n"
 	.string "several auditoriums for DOUBLE BATTLES\l"
 	.string "that are named DOUBLE BATTLE HALLS.\p"
 	.string "The DOUBLE BATTLES are conducted in\n"
@@ -591,7 +591,7 @@ BattleFrontier_BattlePalaceLobby_Text_PresentYouWithBattlePoints:
 
 BattleFrontier_BattlePalaceLobby_Text_LikeToRecordMatch:
 	.string "Would you like to record your latest\n"
-	.string "BATTLE PALACE match on your\l"
+	.string "Battle Palace match on your\l"
 	.string "FRONTIER PASS?$"
 
 BattleFrontier_BattlePalaceLobby_Text_RulesAreListed:

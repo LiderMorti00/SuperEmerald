@@ -63,7 +63,7 @@ Route41_EventScript_Kara::
 
 Route41_Text_SwimmerfKaraAfter::
 	.string "I heard roars from deep inside\n"
-	.string "the ISLANDS.$"
+	.string "the Islands.$"
 
 Route41_Text_SwimmerfKaraBeaten::
 	.string "Oh! You have more energy than I do.$"
@@ -81,14 +81,14 @@ Route41_EventScript_Kaylee::
 
 Route41_Text_SwimmerfKayleeAfter::
 	.string "There's supposed to be a big\n"
-	.string "POKéMON deep beneath WHIRL ISLANDS.\p"
+	.string "POKéMON deep beneath Whirl Islands.\p"
 	.string "I wonder what it could be?$"
 
 Route41_Text_SwimmerfKayleeBeaten::
 	.string "Is that how you do it?$"
 
 Route41_Text_SwimmerfKayleeSeen::
-	.string "I'm on my way to WHIRL ISLANDS.\p"
+	.string "I'm on my way to Whirl Islands.\p"
 	.string "I'm going exploring with friends.$"
 
 Route41_EventScript_George::
@@ -97,9 +97,9 @@ Route41_EventScript_George::
 	end
 
 Route41_Text_SwimmermGeorgeAfter::
-	.string "It's so far to CIANWOOD.\p"
+	.string "It's so far to Cianwood.\p"
 	.string "But it's no easy return trip\n"
-	.string "to OLIVINE either.\p"
+	.string "to Olivine either.\p"
 	.string "What should I do?$"
 
 Route41_Text_SwimmermGeorgeBeaten::
@@ -133,7 +133,7 @@ Route41_EventScript_Susie::
 
 Route41_Text_SwimmerfSusieAfter::
 	.string "Wasn't there a hit song about\n"
-	.string "a boy riding a LAPRAS?$"
+	.string "a boy riding a Lapras?$"
 
 Route41_Text_SwimmerfSusieBeaten::
 	.string "I'm crushed…$"
@@ -158,7 +158,7 @@ Route41_Text_SwimmermMathewBeaten::
 
 Route41_Text_SwimmermMathewSeen::
 	.string "Are you seeking the secrets\n"
-	.string "of WHIRL ISLANDS?$"
+	.string "of Whirl Islands?$"
 
 Route41_EventScript_Wendy::
 	trainerbattle_single TRAINER_WENDY_HNS, Route41_Text_SwimmerfWendySeen, Route41_Text_SwimmerfWendyBeaten
@@ -166,7 +166,7 @@ Route41_EventScript_Wendy::
 	end
 
 Route41_Text_SwimmerfWendyAfter::
-	.string "The clusters of STARYU light up\n"
+	.string "The clusters of Staryu light up\n"
 	.string "at the same time.\p"
 	.string "It's so beautiful, it's scary.$"
 
@@ -174,6 +174,6 @@ Route41_Text_SwimmerfWendyBeaten::
 	.string "Oh, dear…$"
 
 Route41_Text_SwimmerfWendySeen::
-	.string "At night, STARYU gather near\n"
+	.string "At night, Staryu gather near\n"
 	.string "the water's surface.$"
 

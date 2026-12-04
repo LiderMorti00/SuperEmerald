@@ -23,12 +23,12 @@ OlivineCity_EventScript_Sailor2::
 	end
 
 OlivineCity_Text_Sailor2::
-	.string "The league has JASMINE\n"
+	.string "The league has Jasmine\n"
 	.string "pegged as the sixth\l"
 	.string "strongest GYM LEADER!\p"
 	.string "Hah! That's a load of crud.\p"
-	.string "There's no way PRYCE could\n"
-	.string "hurt JASMINE's STEEL-type\l"
+	.string "There's no way Pryce could\n"
+	.string "hurt Jasmine's STEEL-type\l"
 	.string "POKéMON!\p"
 	.string "Bureaucracy if you ask me.\p"
 	.string "She's something to be feared,\n"
@@ -63,7 +63,7 @@ OlivineCity_EventScript_Machoke::
 	end
 
 OlivineCity_Text_Machoke::
-	.string "MACHOKE: CHO!$"
+	.string "Machoke: CHO!$"
 
 SE_J_OlivineCity_hns_OlivineCity_EventScript_Item_ChargeBeam::
 	finditem ITEM_TM_SHOCK_WAVE
@@ -79,8 +79,8 @@ OlivineCity_EventScript_EonTicketWoman::
 	end
 
 OlivineCity_Text_EonTicketWoman1::
-	.string "My name is MARY!\p"
-	.string "Just kidding, but I love MARY's\n"
+	.string "My name is Mary!\p"
+	.string "Just kidding, but I love Mary's\n"
 	.string "radio show!$"
 
 OlivineCity_EventScript_EonTicketWomanChamp::
@@ -92,8 +92,8 @@ OlivineCity_EventScript_EonTicketWomanChamp::
 OlivineCity_Text_EonTicketWoman2::
 	.string "You must be {PLAYER}!!!\p"
 	.string "Oh my goodness! The champion!\p"
-	.string "I heard about your win in KANTO\n"
-	.string "on MARY's radio show!$"
+	.string "I heard about your win in Kanto\n"
+	.string "on Mary's radio show!$"
 
 OlivineCity_EventScript_GymSign::
 	lock
@@ -101,8 +101,8 @@ OlivineCity_EventScript_GymSign::
 	end
 
 OlivineCity_Text_GymSign::
-	.string "OLIVINE CITY POKéMON GYM\n"
-	.string "LEADER: JASMINE\p"
+	.string "Olivine City POKéMON GYM\n"
+	.string "Leader: Jasmine\p"
 	.string "The Steel-Clad Defense Girl$"
 
 OlivineCity_EventScript_LighthouseSign::
@@ -111,7 +111,7 @@ OlivineCity_EventScript_LighthouseSign::
 	end
 
 OlivineCity_Text_LighthouseSign::
-	.string "OLIVINE LIGHTHOUSE\n"
+	.string "Olivine Lighthouse\n"
 	.string "Also known as the GLITTER\l"
 	.string "LIGHTHOUSE$"
 
@@ -121,7 +121,7 @@ OlivineCity_EventScript_PortSign::
 	end
 
 OlivineCity_Text_PortSign::
-	.string "OLIVINE PORT\n"
+	.string "Olivine PORT\n"
 	.string "FAST SHIP PIER$"
 
 OlivineCity_EventScript_Sign::
@@ -130,7 +130,7 @@ OlivineCity_EventScript_Sign::
 	end
 
 OlivineCity_Text_Sign::
-	.string "OLIVINE CITY\p"
+	.string "Olivine City\p"
 	.string "The Port Closest to Foreign Lands$"
 
 OlivineCity_EventScript_CafeSign::
@@ -138,6 +138,6 @@ OlivineCity_EventScript_CafeSign::
 	end
 
 OlivineCity_Text_CafeSign::
-	.string "OLIVINE CAFE\n"
+	.string "Olivine Cafe\n"
 	.string "WHERE STRONG SAILORS ENJOY\l"
 	.string "HEARTY MEALS OF STRENGTH$"

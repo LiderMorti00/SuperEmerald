@@ -32,7 +32,7 @@ Route38_Text_LassDana1Beaten::
 
 Route38_Text_LassDanaAfter::
 	.string "I know something good!\p"
-	.string "MOOMOO FARM's milk is\n"
+	.string "Moomoo FARM's milk is\n"
 	.string "famous for its flavor.$"
 
 SE_J_Route38_hns_Route38_EventScript_Dana::
@@ -48,7 +48,7 @@ Route38_EventScript_Olivia::
 
 Route38_Text_BeautyOliviaAfter::
 	.string "I brought my empty bottles, but the\n"
-	.string "farmer says MOOMOO is sick.\p"
+	.string "farmer says Moomoo is sick.\p"
 	.string "I hope she's back on her feet soon.$"
 
 Route38_EventScript_OliviaFarmOpen::
@@ -56,7 +56,7 @@ Route38_EventScript_OliviaFarmOpen::
 	end
 
 Route38_Text_BeautyOliviaFarmOpen::
-	.string "MOOMOO's well again! I bought enough\n"
+	.string "Moomoo's well again! I bought enough\n"
 	.string "milk to last me all the way home.$"
 
 Route38_Text_BeautyOliviaBeaten::
@@ -73,7 +73,7 @@ Route38_EventScript_Toby::
 	end
 
 Route38_Text_BirdKeeperTobyAfter::
-	.string "I plan to train in CIANWOOD CITY\n"
+	.string "I plan to train in Cianwood City\n"
 	.string "to teach my POKéMON how to FLY.$"
 
 Route38_Text_BirdKeeperTobyBeaten::
@@ -171,8 +171,8 @@ Route38_EventScript_Sign1::
 	end
 
 Route38_Text_Sign::
-	.string "ROUTE 38\p"
-	.string "OLIVINE CITY - ECRUTEAK CITY$"
+	.string "Route 38\p"
+	.string "Olivine City - Ecruteak City$"
 
 Route38_EventScript_Sign2::
 	lock
@@ -184,4 +184,4 @@ Route38_EventScript_Sign2::
 Route38_Text_WaterSign::
 	.string "NO SWIMMING OR FISHING.\n"
 	.string "WATER FOR FARMING ONLY.\p"
-	.string "-ECRUTEAK COUNCIL$"
+	.string "-Ecruteak COUNCIL$"

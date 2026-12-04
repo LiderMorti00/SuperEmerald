@@ -15,7 +15,7 @@ Route40_Text_SwimmerfElaineBeaten::
 	.string "I lost that one!$"
 
 Route40_Text_SwimmerfElaineSeen::
-	.string "Are you going to CIANWOOD?\p"
+	.string "Are you going to Cianwood?\p"
 	.string "How about a quick battle\n"
 	.string "first?$"
 
@@ -29,7 +29,7 @@ Route40_EventScript_Youngster::
 
 Route40_Text_StandingYoungster::
 	.string "The gate here leads to the POKéMON\n"
-	.string "WORLD TOURNAMENT.\p"
+	.string "World Tournament.\p"
 	.string "I like to watch TRAINERS from all\n"
 	.string "over the world battle there!$"
 
@@ -43,7 +43,7 @@ Route40_EventScript_Woman1::
 
 Route40_Text_Lass1::
 	.string "Although you can't see it from here,\n"
-	.string "CIANWOOD is across the sea.$"
+	.string "Cianwood is across the sea.$"
 
 Route40_EventScript_Simon::
 	trainerbattle_single TRAINER_SIMON_HNS, Route40_Text_SwimmermSimonSeen, Route40_Text_SwimmermSimonBeaten
@@ -51,7 +51,7 @@ Route40_EventScript_Simon::
 	end
 
 Route40_Text_SwimmermSimonAfter::
-	.string "CIANWOOD CITY is a good\n"
+	.string "Cianwood City is a good\n"
 	.string "distance away from here.$"
 
 Route40_Text_SwimmermSimonBeaten::
@@ -97,8 +97,8 @@ Route40_Text_SwimmermRandallSeen::
 	.string "Swim!$"
 
 Route40_Text_Monica::
-	.string "MONICA: Glad to meet you.\n"
-	.string "I'm MONICA of the WEEKDAY FAMILY.\p"
+	.string "Monica: Glad to meet you.\n"
+	.string "I'm Monica of the WEEKDAY FAMILY.\p"
 	.string "Monday is my favorite day. I like to\n"
 	.string "start the week here by the sea.$"
 

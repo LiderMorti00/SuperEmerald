@@ -9,7 +9,7 @@ EternaCity_CycleShop_EventScript_Clerk::
 
 EternaCity_CycleShop_Text_Clerk::
 	.string "Sorry, we're closed! Our boss went\n"
-	.string "to talk to those GALACTIC people\l"
+	.string "to talk to those Galactic people\l"
 	.string "and hasn't come back…\p"
 	.string "Without him, I can't sell any\n"
 	.string "bikes. I'm so worried!$"
@@ -19,7 +19,7 @@ EternaCity_CycleShop_EventScript_ClerkAfter::
 	end
 
 EternaCity_CycleShop_Text_ClerkAfter::
-	.string "What was TEAM GALACTIC trying to do\n"
+	.string "What was Team Galactic trying to do\n"
 	.string "with other people's POKéMON?$"
 
 EternaCity_CycleShop_EventScript_PtNpc1::
@@ -29,7 +29,7 @@ EternaCity_CycleShop_EventScript_PtNpc1::
 
 EternaCity_CycleShop_Text_PtNpc1::
 	.string "The manager's gone off to the TEAM\n"
-	.string "GALACTIC building and hasn't\l"
+	.string "Galactic building and hasn't\l"
 	.string "returned.\p"
 	.string "I wonder what's holding him up?$"
 
@@ -40,7 +40,7 @@ EternaCity_CycleShop_EventScript_PtNpc1After::
 EternaCity_CycleShop_Text_PtNpc1After::
 	.string "The manager's back!\p"
 	.string "I was worried he wouldn't make it\n"
-	.string "out of the GALACTIC building.$"
+	.string "out of the Galactic building.$"
 
 EternaCity_CycleShop_EventScript_Owner::
 	lock
@@ -68,7 +68,7 @@ EternaCity_CycleShop_Text_OwnerManual::
 
 EternaCity_CycleShop_Text_OwnerThanks::
 	.string "Welcome to the CYCLE SHOP!\p"
-	.string "A BIKE is a good way to see SINNOH.\n"
+	.string "A BIKE is a good way to see Sinnoh.\n"
 	.string "Here, I'd like you to have one.$"
 
 EternaCity_CycleShop_EventScript_OwnerManual::
@@ -87,4 +87,4 @@ EternaCity_CycleShop_EventScript_Clefairy::
 	end
 
 EternaCity_CycleShop_Text_Clefairy::
-	.string "CLEFAIRY: Pip piih!$"
+	.string "Clefairy: Pip piih!$"

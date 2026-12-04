@@ -31,7 +31,7 @@ Route29_Text_OldManDeclined::
 	.string "Your POKéDEX shows where you can\n"
 	.string "find them too!\p"
 	.string "If you want to learn more,\n"
-	.string "go to the ACADEMY in VIOLET CITY!\p"
+	.string "go to the ACADEMY in Violet City!\p"
 	.string "The students know a lot about\n"
 	.string "POKéMON.$"
 
@@ -47,7 +47,7 @@ Route29_Text_OldManExplanation::
 	.string "Then, throw a ball at them from\n"
 	.string "your bag! Any ball will do.\p"
 	.string "If you want to learn more,\n"
-	.string "go to the ACADEMY in VIOLET CITY!\p"
+	.string "go to the ACADEMY in Violet City!\p"
 	.string "The students there know a lot\n"
 	.string "about POKéMON.$"
 
@@ -94,9 +94,9 @@ Route29_Text_Boy_WaitingForNight::
 	.string "appear only at night.$"
 
 Route29_Text_MeetTuscany::
-    .string "TUSCANY: Tuesday is my day!\p"
+    .string "Tuscany: Tuesday is my day!\p"
     .string "On this route, I get to meet TRAINERS\n"
-    .string "just setting out from NEW BARK TOWN.$"
+    .string "just setting out from New Bark Town.$"
 
 SE_J_Route29_hns_Route29_EventScript_Tuscany::
 	msgbox Route29_Text_MeetTuscany, MSGBOX_NPC
@@ -125,7 +125,7 @@ Route29_EventScript_Lass::
 Route29_Text_Lass::
 	.string "See those ledges?\n"
 	.string "It's scary to jump off them.\p"
-	.string "But you can go to NEW BARK\n"
+	.string "But you can go to New Bark\n"
 	.string "without walking through the grass.$"
 
 Route29_EventScript_ItemPotion::
@@ -140,5 +140,5 @@ Route29_EventScript_Sign::
 	end
 
 Route29_Text_Sign1::
-	.string "ROUTE 29\p"
-	.string "CHERRYGROVE CITY - NEW BARK TOWN$"
+	.string "Route 29\p"
+	.string "Cherrygrove City - New Bark Town$"

@@ -10,7 +10,7 @@ OlivineCity_EventScript_Cook::
 	end
 
 OlivineCity_Text_CafeFishingGuru::
-	.string "OLIVINE CAFE's menu is packed\n"
+	.string "Olivine Cafe's menu is packed\n"
 	.string "with hearty fare for beefy\l"
 	.string "SAILORS like me!$"
 
@@ -33,6 +33,6 @@ OlivineCity_EventScript_SailorB::
 
 OlivineCity_Text_CafeSailor::
 	.string "Whenever I roll into this town,\n"
-	.string "I always visit the OLIVINE CAFE.\p"
+	.string "I always visit the Olivine CAFE.\p"
 	.string "Everything on the menu makes me\n"
 	.string "feel stronger. I can't stop eating!$"

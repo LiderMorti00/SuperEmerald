@@ -11,7 +11,7 @@ FightArea_House1_EventScript_PtNpc1::
 
 FightArea_House1_Text_PtNpc1_0::
 	.string "Even from here, we could see the peak\n"
-	.string "of MT. CORONET.\p"
+	.string "of Mt. Coronet.\p"
 	.string "Most people didn't notice what\n"
 	.string "happened up there, but I did.\p"
 	.string "But I don't know what took place\n"

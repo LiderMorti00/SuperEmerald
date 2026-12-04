@@ -3,9 +3,9 @@ GoldenrodCity_BillsHouse_hns_MapScripts::
 
 BillHouse_Text_MomBeforeEcruteak::
 	.string "Oh, you collect POKéMON? My son\n"
-	.string "BILL is an expert.\p"
+	.string "Bill is an expert.\p"
 	.string "He's working at his SEA COTTAGE\n"
-	.string "in KANTO these days.\p"
+	.string "in Kanto these days.\p"
 	.string "My husband went off to the GAME\n"
 	.string "CORNER without being called…$"
 
@@ -22,5 +22,5 @@ GoldenrodCity_BillsHouse_EventScript_Sister::
 	end
 
 BillHouse_Text_SisterStorageSystem::
-    .string "My big brother BILL made the PC\n"
+    .string "My big brother Bill made the PC\n"
     .string "POKéMON storage system.$"

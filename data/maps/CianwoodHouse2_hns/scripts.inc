@@ -25,7 +25,7 @@ CianwoodHouse2_EventScript_Teacher::
 	end
 
 CianwoodCity_Text_LugiaHouseTeacher::
-	.string "You came from OLIVINE?\p"
+	.string "You came from Olivine?\p"
 	.string "Do you remember the four islands\n"
 	.string "along the way?\p"
 	.string "I heard that a mythical sea crea-\n"

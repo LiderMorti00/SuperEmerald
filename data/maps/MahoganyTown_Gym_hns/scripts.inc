@@ -59,16 +59,16 @@ MahoganyTown_Gym_EventScript_Douglas::
 	end
 
 MahoganyTown_Gym_Text_BoarderDouglasAfter::
-    .string "The secret behind PRYCE's power…\p"
+    .string "The secret behind Pryce's power…\p"
     .string "He meditates under a waterfall\n"
     .string "daily to strengthen his mind\l"
     .string "and body.$"
 
 MahoganyTown_Gym_Text_BoarderDouglasBeaten::
-    .string "OK. I'll tell you PRYCE's secret.$"
+    .string "OK. I'll tell you Pryce's secret.$"
 
 MahoganyTown_Gym_Text_BoarderDouglasSeen::
-    .string "I know PRYCE's secret.$"
+    .string "I know Pryce's secret.$"
 
 MahoganyTown_Gym_EventScript_Roxanne::
 	trainerbattle_single TRAINER_ROXANNE_HNS, MahoganyTown_Gym_Text_SkierRoxanneSeen, MahoganyTown_Gym_Text_SkierRoxanneBeaten
@@ -83,7 +83,7 @@ MahoganyTown_Gym_Text_SkierRoxanneBeaten::
     .string "I wouldn't lose to you in skiing!$"
 
 MahoganyTown_Gym_Text_SkierRoxanneSeen::
-    .string "To get to PRYCE, our GYM LEADER,\n"
+    .string "To get to Pryce, our GYM LEADER,\n"
     .string "you need to think before you skate.$"
 
 MahoganyTown_Gym_Text_PryceIntro::
@@ -113,13 +113,13 @@ MahoganyTown_GymEventScript_GymGuy::
 	end
 
 MahoganyTown_Gym_Text_Guide::
-    .string "PRYCE is a veteran who has\n"
+    .string "Pryce is a veteran who has\n"
     .string "trained POKéMON for some 50 years.\p"
     .string "He's got a solid lineup of\n"
     .string "POKéMON to cover whatever\l"
     .string "you bring his way.\p"
     .string "Thinking of using FIRE? Watch out\n"
-    .string "for DEWGONG and WALREIN's SURF!$"
+    .string "for Dewgong and Walrein's SURF!$"
 
 MahoganyTown_Gym_EventScript_GymGuy2::
 	msgbox MahoganyTown_Gym_Text_GuideWin, MSGBOX_DEFAULT
@@ -127,7 +127,7 @@ MahoganyTown_Gym_EventScript_GymGuy2::
 	end	
 
 MahoganyTown_Gym_Text_GuideWin::
-    .string "PRYCE is something, but you're\n"
+    .string "Pryce is something, but you're\n"
     .string "something else!\p"
     .string "That was a hot battle that\n"
     .string "bridged the generation gap!$"
@@ -141,7 +141,7 @@ MahoganyTown_Gym_EventScript_Statue::
 	end
 
 MahoganyTown_Gym_Text_GymStatue::
-	.string "MAHOGANY TOWN POKéMON GYM$"
+	.string "Mahogany Town POKéMON GYM$"
 
 MahoganyTown_Gym_EventScript_Statue2::
 	msgbox MahoganyTown_Gym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -150,6 +150,6 @@ MahoganyTown_Gym_EventScript_Statue2::
 	end
 
 MahoganyTown_Gym_Text_GymStatueCertified::
-	.string "MAHOGANY TOWN POKéMON GYM\p"
-	.string "PRYCE'S CERTIFIED TRAINERS:\n"
+	.string "Mahogany Town POKéMON GYM\p"
+	.string "Pryce's Certified Trainers:\n"
 	.string "{PLAYER}$"

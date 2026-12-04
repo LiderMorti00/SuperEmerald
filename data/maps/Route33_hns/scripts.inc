@@ -65,4 +65,4 @@ Route33_Text_Lass::
 	.string "That cave was bigger than\n"
 	.string "I'd expected.\p"
 	.string "I got too tired exploring\n"
-	.string "for MARILL, so I came outside.$"
+	.string "for Marill, so I came outside.$"

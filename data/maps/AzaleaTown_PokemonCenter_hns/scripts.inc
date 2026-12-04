@@ -32,7 +32,7 @@ AzaleaPokeCenter_EventScript_Fisher::
 	end
 
 AzaleaPokecenter_Text_FishingGuru::
-	.string "BILL's PC can store up to 30\n"
+	.string "Bill's PC can store up to 30\n"
 	.string "POKéMON per BOX.$"
 
 AzaleaPokeCenter_EventScript_Gentleman::

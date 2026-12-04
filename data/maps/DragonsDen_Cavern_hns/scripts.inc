@@ -44,7 +44,7 @@ DragonsDen_Cavern_EventScript_TwinLea::
 
 DragonsDen_Cavern_Text_TwinsLeaandPia1After::
     .string "It was like having to battle\n"
-    .string "LANCE.$"
+    .string "Lance.$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia1Beaten::
     .string "Ouchies.$"

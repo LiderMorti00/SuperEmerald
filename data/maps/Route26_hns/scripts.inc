@@ -31,14 +31,14 @@ Route26_Text_CooltrainermJakeAfter::
     .string "the LEAGUE.\p"
     .string "I need to do some more training.\p"
     .string "I hear that the LEAGUE's ELITE\n"
-    .string "FOUR are tougher than GYM LEADERS.$"
+    .string "Four are tougher than GYM LEADERS.$"
 
 Route26_Text_CooltrainermJakeBeaten::
     .string "I blew it!$"
 
 Route26_Text_CooltrainermJakeSeen::
     .string "I'm making my final preparations\n"
-    .string "for the POKéMON LEAGUE.$"
+    .string "for the Pokémon League.$"
 
 Route26_EventScript_Joyce::
 	trainerbattle_single TRAINER_JOYCE_HNS, Route26_Text_CooltrainerfJoyceSeen, Route26_Text_CooltrainerfJoyceBeaten
@@ -67,9 +67,9 @@ Route26_EventScript_Gaven::
 	end
 
 Route26_Text_CooltrainermGavenAfter::
-    .string "To get to POKéMON LEAGUE, you have\n"
-    .string "to get through VICTORY ROAD.\p"
-    .string "But VICTORY ROAD is tough.\p"
+    .string "To get to Pokémon League, you have\n"
+    .string "to get through Victory Road.\p"
+    .string "But Victory Road is tough.\p"
     .string "Practically nobody goes there!$"
 
 Route26_EventScript_RematchGaven::
@@ -78,9 +78,9 @@ Route26_EventScript_RematchGaven::
 	end
 
 Route26_Text_GavenPostRematch::
-    .string "To get to POKéMON LEAGUE, you have\n"
-    .string "to get through VICTORY ROAD.\p"
-    .string "But VICTORY ROAD is tough.\p"
+    .string "To get to Pokémon League, you have\n"
+    .string "to get through Victory Road.\p"
+    .string "But Victory Road is tough.\p"
     .string "Practically nobody goes there!$"
 
 Route26_Text_GavenRematchDefeat::
@@ -99,9 +99,9 @@ Route26_EventScript_RegisterGaven::
 	end
 
 Route26_Text_GavenRegister::
-    .string "To get to POKéMON LEAGUE, you have\n"
-    .string "to get through VICTORY ROAD.\p"
-    .string "But VICTORY ROAD is tough.\p"
+    .string "To get to Pokémon League, you have\n"
+    .string "to get through Victory Road.\p"
+    .string "But Victory Road is tough.\p"
     .string "Practically nobody goes there!$"
 
 Route26_Text_CooltrainermGavenBeaten::

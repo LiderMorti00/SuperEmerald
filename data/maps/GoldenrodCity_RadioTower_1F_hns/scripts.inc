@@ -10,7 +10,7 @@ RadioTower1F_EventScript_Youngster::
 	end
 
 RadioTower1F_Text_Youngster::
-    .string "I love MARY, from POKéMON TALK.\p"
+    .string "I love Mary, from POKéMON TALK.\p"
     .string "I only know what she sounds like,\n"
     .string "though.$"
 
@@ -23,7 +23,7 @@ RadioTower1F_EventScript_Lass::
 	end
 
 RadioTower1F_Text_Lass::
-    .string "BEN is a fabulous DJ.\p"
+    .string "Ben is a fabulous DJ.\p"
     .string "His sweet voice makes me melt!$"
 
 GoldenrodCity_RadioTower_1F_Text_LotteryCornerDrawTicket::

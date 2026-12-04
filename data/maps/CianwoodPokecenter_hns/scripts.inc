@@ -73,7 +73,7 @@ CianwoodCity_Text_PokecenterLass::
 
 CianwoodPokemoncenter_Text_Fisher2::
 	.string "My WATER POKéMON carried me here\n"
-	.string "from OLIVINE. Now it's their turn\l"
+	.string "from Olivine. Now it's their turn\l"
 	.string "to rest.$"
 
 SE_J_CianwoodPokecenter_hns_CianwoodPokemoncenter_EventScript_Fisher::

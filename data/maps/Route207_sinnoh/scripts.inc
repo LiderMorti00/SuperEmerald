@@ -25,7 +25,7 @@ Route207_EventScript_Lauren::
 
 Route207_Text_LaurenPost::
 	.string "I think we'll visit the TV station in\n"
-	.string "JUBILIFE CITY next.\p"
+	.string "Jubilife City next.\p"
 	.string "Or maybe we should go to the Global\n"
 	.string "Terminal?$"
 
@@ -59,14 +59,14 @@ Route207_EventScript_Justin::
 	end
 
 Route207_Text_JustinPost::
-	.string "We need to rest up in OREBURGH CITY\n"
-	.string "before heading to MT. CORONET again.$"
+	.string "We need to rest up in Oreburgh City\n"
+	.string "before heading to Mt. Coronet again.$"
 
 Route207_Text_JustinDefeat::
 	.string "Whoops! Taken down easily!$"
 
 Route207_Text_JustinIntro::
-	.string "I just got through MT. CORONET, but\n"
+	.string "I just got through Mt. Coronet, but\n"
 	.string "I've still got energy to burn!$"
 
 Route207_EventScript_Kevin::
@@ -117,21 +117,21 @@ Route207_Text_PtNpc1::
 	.string "That slope's too slippery. You'll need\n"
 	.string "a BIKE to get up.\p"
 	.string "You don't have a Bicycle? There's a\n"
-	.string "Cycle Shop in ETERNA CITY.$"
+	.string "Cycle Shop in Eterna City.$"
 
 Route207_EventScript_PtSign1::
 	msgbox Route207_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route207_Text_PtSign1::
-	.string "Rt. 207 OREBURGH CITY$"
+	.string "Rt. 207 Oreburgh City$"
 
 Route207_EventScript_PtSign2::
 	msgbox Route207_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route207_Text_PtSign2::
-	.string "Rt. 207 MT. CORONET$"
+	.string "Rt. 207 Mt. Coronet$"
 
 Route207_EventScript_PtSign3::
 	msgbox Route207_Text_PtSign3, MSGBOX_SIGN

@@ -96,14 +96,14 @@ SootopolisCity_Gym_1F_EventScript_WelcomeChampion::
 	end
 
 SootopolisCity_Gym_1F_Text_WelcomeChampion:
-	.string "WALLACE: Welcome back, CHAMPION.\p"
+	.string "Wallace: Welcome back, CHAMPION.\p"
 	.string "The younger TRAINERS still ask me\n"
 	.string "about the day you crossed that ice.\p"
-	.string "The CAVE OF ORIGIN has been silent\n"
-	.string "since RAYQUAZA calmed the skies.\p"
+	.string "The Cave of Origin has been silent\n"
+	.string "since Rayquaza calmed the skies.\p"
 	.string "Still, I keep watch over it. A GYM\n"
 	.string "LEADER guards more than a BADGE.\p"
-	.string "And you? I hear HOENN's CHAMPION\n"
+	.string "And you? I hear Hoenn's CHAMPION\n"
 	.string "has the whole sea to explore now.$"
 
 SootopolisCity_Gym_1F_EventScript_JuanDefeated::
@@ -195,9 +195,9 @@ SootopolisCity_Gym_1F_EventScript_GymStatue::
 SootopolisCity_Gym_1F_Text_GymGuideAdvice:
 	.string "Yo! How's it going, CHAMPION-\n"
 	.string "bound {PLAYER}?\p"
-	.string "SOOTOPOLIS's GYM LEADER WALLACE is\n"
+	.string "Sootopolis's GYM LEADER Wallace is\n"
 	.string "a master of WATER-type POKéMON.\p"
-	.string "And, to get to WALLACE, an icy floor\n"
+	.string "And, to get to Wallace, an icy floor\n"
 	.string "will hamper your progress…\p"
 	.string "Listen, I'm sorry, but that's all the\n"
 	.string "advice that I have for you.\p"
@@ -205,21 +205,21 @@ SootopolisCity_Gym_1F_Text_GymGuideAdvice:
 	.string "go for it yourself!$"
 
 SootopolisCity_Gym_1F_Text_GymGuidePostVictory:
-	.string "Yow! You've beaten even WALLACE, the\n"
-	.string "pride of SOOTOPOLIS!\p"
+	.string "Yow! You've beaten even Wallace, the\n"
+	.string "pride of Sootopolis!\p"
 	.string "Okay! Check out your TRAINER CARD.\p"
 	.string "If you've gotten all the BADGES, you're\n"
-	.string "set for the POKéMON LEAGUE challenge!$"
+	.string "set for the Pokémon League challenge!$"
 
 SootopolisCity_Gym_1F_Text_JuanIntro:
-	.string "WALLACE: Welcome, {PLAYER}{KUN}.\n"
+	.string "Wallace: Welcome, {PLAYER}{KUN}.\n"
 	.string "I've been expecting you.\p"
-	.string "You saved SOOTOPOLIS from the clash\n"
+	.string "You saved Sootopolis from the clash\n"
 	.string "of the super-ancient POKéMON.\p"
 	.string "For that, you have my thanks.\p"
 	.string "But now I stand before you as the\n"
 	.string "GYM LEADER of this city.\p"
-	.string "My mentor JUAN taught me that a battle\n"
+	.string "My mentor Juan taught me that a battle\n"
 	.string "should be a work of art.\p"
 	.string "Bear witness to a grand illusion of\n"
 	.string "water, sculpted by my POKéMON\l"
@@ -232,12 +232,12 @@ SootopolisCity_Gym_1F_Text_JuanIntro:
 SootopolisCity_Gym_1F_Text_JuanDefeat:
 	.string "Bravo! You are the winner.\p"
 	.string "Your POKéMON shone even brighter\n"
-	.string "than the waters of SOOTOPOLIS.\p"
+	.string "than the waters of Sootopolis.\p"
 	.string "Please, accept the RAIN BADGE!$"
 
 SootopolisCity_Gym_1F_Text_ReceivedRainBadge:
 	.string "{PLAYER} received the RAIN BADGE\n"
-	.string "from WALLACE.$"
+	.string "from Wallace.$"
 
 SootopolisCity_Gym_1F_Text_ExplainRainBadgeTakeThis:
 	.string "Having the RAIN BADGE shall assure you\n"
@@ -257,44 +257,44 @@ SootopolisCity_Gym_1F_Text_ExplainWaterPulse:
 	.string "… … … … … …$"
 
 SootopolisCity_Gym_1F_Text_RegisteredJuan:
-	.string "Registered GYM LEADER WALLACE\n"
+	.string "Registered GYM LEADER Wallace\n"
 	.string "in the POKéNAV.$"
 
 SootopolisCity_Gym_1F_Text_JuanPostBattle:
-	.string "WALLACE: Look at the water today.\n"
+	.string "Wallace: Look at the water today.\n"
 	.string "Not a ripple out of place.\p"
-	.string "RAYQUAZA has gone back to the sky,\n"
-	.string "and SOOTOPOLIS can breathe again.\l"
+	.string "Rayquaza has gone back to the sky,\n"
+	.string "and Sootopolis can breathe again.\l"
 	.string "We owe that calm to you.\p"
 	.string "The TRAINERS who have gathered all\n"
-	.string "the GYM BADGES of HOENN should make\l"
+	.string "the GYM BADGES of Hoenn should make\l"
 	.string "way to the ultimate destination.\p"
-	.string "The POKéMON LEAGUE.\p"
+	.string "The Pokémon League.\p"
 	.string "Travel to the easternmost reaches\n"
-	.string "of HOENN, to the island EVER GRANDE.\p"
+	.string "of Hoenn, to the island Ever Grande.\p"
 	.string "There, you shall find the POKéMON\n"
 	.string "LEAGUE.\p"
 	.string "The CHAMPION who awaits you there is\n"
 	.string "a dear friend of mine.\p"
-	.string "Give STEVEN my regards!$"
+	.string "Give Steven my regards!$"
 
 SootopolisCity_Gym_1F_Text_GoGetFortreeBadge:
 	.string "There remains but one BADGE to\n"
-	.string "obtain in HOENN.\p"
+	.string "obtain in Hoenn.\p"
 	.string "If you wish to challenge the POKéMON\n"
 	.string "LEAGUE, you must obtain the last\l"
-	.string "BADGE from the GYM in FORTREE.$"
+	.string "BADGE from the GYM in Fortree.$"
 
 SootopolisCity_Gym_1F_Text_GymStatue:
-	.string "SOOTOPOLIS CITY POKéMON GYM$"
+	.string "Sootopolis City POKéMON GYM$"
 
 SootopolisCity_Gym_1F_Text_GymStatueCertified:
-	.string "SOOTOPOLIS CITY POKéMON GYM\p"
-	.string "WALLACE'S CERTIFIED TRAINERS:\n"
+	.string "Sootopolis City POKéMON GYM\p"
+	.string "Wallace's Certified Trainers:\n"
 	.string "{PLAYER}$"
 
 SootopolisCity_Gym_1F_Text_JuanPreRematch:
-	.string "WALLACE: Ah, this GYM had returned to\n"
+	.string "Wallace: Ah, this GYM had returned to\n"
 	.string "its usual state of serenity…\p"
 	.string "But our young typhoon has returned\n"
 	.string "to put us to the test again!\p"
@@ -307,15 +307,15 @@ SootopolisCity_Gym_1F_Text_JuanRematchDefeat:
 	.string "You have defeated me again!$"
 
 SootopolisCity_Gym_1F_Text_JuanPostRematch:
-	.string "WALLACE: If I asked you to become my\n"
+	.string "Wallace: If I asked you to become my\n"
 	.string "apprentice, you would refuse, I am sure.\p"
-	.string "Just as I once learned from JUAN,\n"
+	.string "Just as I once learned from Juan,\n"
 	.string "you learn from every battle you fight.\p"
 	.string "And that, my friend, is a certain sign\n"
 	.string "of greatness!$"
 
 SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons:
-	.string "WALLACE: Ah, this GYM had returned to\n"
+	.string "Wallace: Ah, this GYM had returned to\n"
 	.string "its usual state of serenity…\p"
 	.string "But our young typhoon has returned\n"
 	.string "to put us to the test again!\p"

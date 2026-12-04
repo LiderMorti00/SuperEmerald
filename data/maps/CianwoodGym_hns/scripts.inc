@@ -86,7 +86,7 @@ CianwoodGym_EventScript_Statue::
 	end
 
 CianwoodGym_Text_GymStatue::
-	.string "CIANWOOD CITY POKéMON GYM$"
+	.string "Cianwood City POKéMON GYM$"
 
 CianwoodGym_EventScript_Statue2::
 	msgbox CianwoodGym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -95,6 +95,6 @@ CianwoodGym_EventScript_Statue2::
 	end
 
 CianwoodGym_Text_GymStatueCertified::
-	.string "CIANWOOD CITY POKéMON GYM\p"
-	.string "CHUCK'S CERTIFIED TRAINERS:\n"
+	.string "Cianwood City POKéMON GYM\p"
+	.string "Chuck's Certified Trainers:\n"
 	.string "{PLAYER}$"

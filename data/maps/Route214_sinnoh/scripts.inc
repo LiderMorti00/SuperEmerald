@@ -11,7 +11,7 @@ Route214_EventScript_Carlos::
 
 Route214_Text_CarlosPost::
 	.string "I flipped a coin when I was ten. I\n"
-	.string "decided to live in SINNOH then.$"
+	.string "decided to live in Sinnoh then.$"
 
 Route214_EventScript_Carlos_Rematch::
 	trainerbattle_rematch TRAINER_KATELYNN_SINNOH, Route214_Text_CarlosIntro, Route214_Text_CarlosDefeat
@@ -37,7 +37,7 @@ Route214_Text_DouglasPost::
 	.string "I take pride in having POKéMON that\n"
 	.string "others don't.\p"
 	.string "Oh, I'm also proud about winning\n"
-	.string "second prize in one of JUBILIFE TV's\l"
+	.string "second prize in one of Jubilife TV's\l"
 	.string "drawings.$"
 
 Route214_Text_DouglasDefeat::
@@ -227,11 +227,11 @@ Route214_EventScript_PtSign1::
 	end
 
 Route214_Text_PtSign1::
-	.string "Rt. 214 VEILSTONE CITY$"
+	.string "Rt. 214 Veilstone City$"
 
 Route214_EventScript_PtSign2::
 	msgbox Route214_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route214_Text_PtSign2::
-	.string "Rt. 214 LAKE VALOR$"
+	.string "Rt. 214 Lake Valor$"

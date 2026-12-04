@@ -114,7 +114,7 @@ PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayDown::
 
 PokemonLeague_BrunosRoom_Text_Intro::
 	.string "Fwahahahaha!\p"
-	.string "I am KOGA of the ELITE FOUR.\p"
+	.string "I am Koga of the Elite Four.\p"
 	.string "I live in the shadows, a ninja!\p"
 	.string "My intricate style will confound\n"
 	.string "and destroy you!\p"
@@ -125,9 +125,9 @@ PokemonLeague_BrunosRoom_Text_Intro::
 PokemonLeague_BrunosRoom_Text_RematchIntro::
 	.string "Fwahahahaha!\p"
 	.string "So, you have returned to face\n"
-	.string "KOGA of the ELITE FOUR!\p"
-	.string "My daughter JANINE told me of\n"
-	.string "your battle in FUCHSIA.\p"
+	.string "Koga of the Elite Four!\p"
+	.string "My daughter Janine told me of\n"
+	.string "your battle in Fuchsia.\p"
 	.string "Now it is my turn.\n"
 	.string "Prepare yourself!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 

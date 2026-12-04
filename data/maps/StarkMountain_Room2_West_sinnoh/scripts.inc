@@ -118,7 +118,7 @@ StarkMountain_Room2_Text_SkylarDefeat::
 	.string "out…$"
 
 StarkMountain_Room2_Text_SkylarIntro::
-	.string "I was born in FLOAROMA TOWN. I'm sure\n"
+	.string "I was born in Floaroma Town. I'm sure\n"
 	.string "thrilled to be here.\p"
 	.string "It took a long time to get here. We're\n"
 	.string "not going to lose again!$"
@@ -129,7 +129,7 @@ StarkMountain_Room2_EventScript_Natasha::
 	end
 
 StarkMountain_Room2_Text_NatashaPost::
-	.string "Train more at the BATTLE TOWER… That's\n"
+	.string "Train more at the Battle Tower… That's\n"
 	.string "what I'll do.$"
 
 StarkMountain_Room2_Text_NatashaDefeat::
@@ -137,7 +137,7 @@ StarkMountain_Room2_Text_NatashaDefeat::
 
 StarkMountain_Room2_Text_NatashaIntro::
 	.string "I came here after winning my way\n"
-	.string "through the BATTLE TOWER!$"
+	.string "through the Battle Tower!$"
 
 StarkMountain_Room2_EventScript_Chelsey::
 	trainerbattle_single TRAINER_DALTON_5_SINNOH, StarkMountain_Room2_Text_ChelseyIntro, StarkMountain_Room2_Text_ChelseyDefeat

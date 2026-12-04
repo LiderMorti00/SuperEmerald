@@ -43,9 +43,9 @@ Route213_EventScript_Mary::
 
 Route213_Text_MaryPost::
 	.string "There aren't many sea routes that you\n"
-	.string "can swim in SINNOH.\p"
+	.string "can swim in Sinnoh.\p"
 	.string "It makes me want to take a vacation in\n"
-	.string "the HOENN region.$"
+	.string "the Hoenn region.$"
 
 Route213_Text_MaryDefeat::
 	.string "What's saltier? My tears or the sea…$"
@@ -77,7 +77,7 @@ Route213_EventScript_Jared::
 	end
 
 Route213_Text_JaredPost::
-	.string "MOM blew up my inflatable tube for me.\n"
+	.string "Mom blew up my inflatable tube for me.\n"
 	.string "I ran out of breath just opening it!$"
 
 Route213_EventScript_Jared_Rematch::
@@ -246,7 +246,7 @@ Route213_EventScript_PtSign1::
 	end
 
 Route213_Text_PtSign1::
-	.string "Rt. 213 PASTORIA CITY$"
+	.string "Rt. 213 Pastoria City$"
 
 Route213_EventScript_PtSign2::
 	msgbox Route213_Text_PtSign2, MSGBOX_SIGN
@@ -262,4 +262,4 @@ Route213_EventScript_PtSign3::
 
 Route213_Text_PtSign3::
 	.string "Hotel Grand Lake Another World on\n"
-	.string "LAKE VALOR$"
+	.string "Lake Valor$"

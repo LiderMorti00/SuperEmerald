@@ -41,11 +41,11 @@ Route39_Text_PokefanFRuthSeen::
 
 Route39_Text_PokefanMDerekSeen::
 	.string "This is a good time to brag\n"
-	.string "about my PIKACHU!$"
+	.string "about my Pikachu!$"
 
 Route39_Text_PokefanMDerekBeaten::
 	.string "I had no time to show off\n"
-	.string "PIKACHU…$"
+	.string "Pikachu…$"
 
 Route39_Text_PokefanMDerekAfter::
 	.string "I'm not listening to your\n"
@@ -73,7 +73,7 @@ Route39_Text_SailorEugeneBeaten::
 	.string "Awaaargh!$"
 
 Route39_Text_SailorEugeneSeen::
-	.string "I just got back to OLIVINE.\p"
+	.string "I just got back to Olivine.\p"
 	.string "So how about a POKéMON battle?$"
 
 Route39_EventScript_Miltank::
@@ -87,7 +87,7 @@ Route39_EventScript_Miltank::
 	end
 
 Route39_Text_Miltank::
-	.string "MILTANK: Mooo!$"
+	.string "Miltank: Mooo!$"
 
 SE_J_Route39_hns_Route39_EventScript_Item_TM::
 	end
@@ -98,8 +98,8 @@ Route39_EventScript_Jamie::
 	end
 
 Route39_Text_PokefanFJaimeAfter::
-	.string "I met UMBREON at night right\n"
-	.string "here on ROUTE 39.\p"
+	.string "I met Umbreon at night right\n"
+	.string "here on Route 39.\p"
 	.string "I'm not sure why, but it\n"
 	.string "seems to like it when I\l"
 	.string "train here.\p"
@@ -129,7 +129,7 @@ Route39_EventScript_Woman::
 
 Route39_Text_Woman::
 	.string "That shadow… Maybe it was a giant\n"
-	.string "PIDGEY?$"
+	.string "Pidgey?$"
 
 Route39_EventScript_Sign3::
 	lock
@@ -155,8 +155,8 @@ Route39_EventScript_Sign1::
 	end
 
 Route39_Text_Sign::
-	.string "ROUTE 39\p"
-	.string "OLIVINE CITY - ECRUTEAK CITY$"
+	.string "Route 39\p"
+	.string "Olivine City - Ecruteak City$"
 
 Route39_EventScript_Sign2::
 	lock
@@ -166,5 +166,5 @@ Route39_EventScript_Sign2::
 	end
 
 Route39_Text_MoomooFarmSign::
-	.string "MOOMOO FARM\p"
+	.string "Moomoo FARM\p"
 	.string "Enjoy Our Fresh and Tasty Milk$"

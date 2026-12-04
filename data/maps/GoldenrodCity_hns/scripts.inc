@@ -25,7 +25,7 @@ GoldenrodCity_EventScript_Hiker::
 	end
 
 GoldenrodCity_Text_HikerDay::
-	.string "When I went into the GAME CORNER\n"
+	.string "When I went into the Game Corner\n"
 	.string "it was night time… How long was I\l"
 	.string "in there?!$"
 
@@ -36,7 +36,7 @@ GoldenrodCity_EventScript_Hiker2::
 	end
 
 GoldenrodCity_Text_HikerNight::
-	.string "When I went into the GAME CORNER\n"
+	.string "When I went into the Game Corner\n"
 	.string "it was day time… How long was I\l"
 	.string "in there?!$"
 
@@ -80,7 +80,7 @@ GoldenrodCity_EventScript_CooltrainerF::
 
 GoldenrodCity_Text_CooltrainerF1::
 	.string "Is that man in black dressed up\n"
-	.string "like a TEAM ROCKET member?\p"
+	.string "like a Team Rocket member?\p"
 	.string "How silly!$"
 
 GoldenrodCity_EventScript_CooltrainerFCleared::
@@ -90,7 +90,7 @@ GoldenrodCity_EventScript_CooltrainerFCleared::
 
 GoldenrodCity_Text_CooltrainerF1_Cleared::
 	.string "Was that man in black really part\n"
-	.string "of TEAM ROCKET? I can't believe it!$"
+	.string "of Team Rocket? I can't believe it!$"
 
 GoldenrodCity_EventScript_PokefanM::
 	lock
@@ -101,7 +101,7 @@ GoldenrodCity_EventScript_PokefanM::
 	end
 
 GoldenrodCity_Text_PokefanM::
-	.string "They built the new RADIO TOWER\n"
+	.string "They built the new Radio Tower\n"
 	.string "to replace the old creaky one.$"
 
 GoldenrodCity_EventScript_Snubbull::
@@ -115,7 +115,7 @@ GoldenrodCity_EventScript_Snubbull::
 	end
 
 GoldenrodCity_Text_Snubbull::
-	.string "SNUBBULL: SNUUUBUUUULL!$"
+	.string "Snubbull: SNUUUBUUUULL!$"
 
 GoldenrodCity_EventScript_Mime::
 	lock
@@ -139,7 +139,7 @@ GoldenrodCity_EventScript_Woman::
 	end
 
 GoldenrodCity_Text_Woman::
-	.string "I used to train in WHITNEY's GYM,\n"
+	.string "I used to train in Whitney's GYM,\n"
 	.string "but all her crying gave me a\l"
 	.string "headache.$"
 
@@ -152,9 +152,9 @@ GoldenrodCity_EventScript_Beauty::
 	end
 
 GoldenrodCity_Text_Beauty::
-	.string "This is the GOLDENROD GYM!\p"
-	.string "Our leader WHITNEY is the cutest\n"
-	.string "GYM LEADER in all of JOHTO!$"
+	.string "This is the Goldenrod GYM!\p"
+	.string "Our leader Whitney is the cutest\n"
+	.string "GYM LEADER in all of Johto!$"
 
 GoldenrodCity_EventScript_SignRadio::
 	lock
@@ -164,7 +164,7 @@ GoldenrodCity_EventScript_SignRadio::
 	end
 
 GoldenrodCity_Text_RadioTowerSign::
-	.string "GOLDENROD CITY RADIO TOWER$"
+	.string "Goldenrod City Radio Tower$"
 
 GoldenrodCity_EventScript_SignGameCorner::
 	lock
@@ -175,7 +175,7 @@ GoldenrodCity_EventScript_SignGameCorner::
 
 GoldenrodCity_Text_GameCornerSign::
 	.string "Your Playground!\p"
-	.string "GOLDENROD CITY GAME CORNER$"
+	.string "Goldenrod City Game Corner$"
 
 GoldenrodCity_EventScript_SignTrain::
 	lock
@@ -185,7 +185,7 @@ GoldenrodCity_EventScript_SignTrain::
 	end
 
 GoldenrodCity_Text_StationSign::
-	.string "GOLDENROD CITY STATION$"
+	.string "Goldenrod City STATION$"
 
 GoldenrodCity_EventScript_SignUnderground::
 	lock
@@ -216,8 +216,8 @@ GoldenrodCity_EventScript_SignGym::
 	end
 
 GoldenrodCity_Text_GymSign::
-	.string "GOLDENROD CITY POKéMON GYM\n"
-	.string "LEADER: WHITNEY\p"
+	.string "Goldenrod City POKéMON GYM\n"
+	.string "Leader: Whitney\p"
 	.string "The Incredibly Pretty Girl!$"
 
 GoldenrodCity_EventScript_SignFlower::
@@ -239,7 +239,7 @@ GoldenrodCity_EventScript_SignDept::
 
 GoldenrodCity_Text_DeptStoreSign::
 	.string "Full Selection of POKéMON Goods!\p"
-	.string "GOLDENROD CITY DEPT.STORE$"
+	.string "Goldenrod City DEPT.STORE$"
 
 GoldenrodCity_EventScript_NameRaterSign::
 	msgbox GoldenrodCity_Text_NameRaterSign, MSGBOX_SIGN
@@ -254,6 +254,6 @@ SE_GoldenrodCooltrainer_Rumor_Script::
 	end
 
 SE_GoldenrodCooltrainer_Rumor_Text::
-	.string "Did you hear? Some of TEAM ROCKET's\n"
-	.string "old bosses were seen in JOHTO again!\p"
+	.string "Did you hear? Some of Team Rocket's\n"
+	.string "old bosses were seen in Johto again!\p"
 	.string "I hope it's just a rumor…$"

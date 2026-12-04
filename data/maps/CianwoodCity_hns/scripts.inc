@@ -26,7 +26,7 @@ CianwoodCity_EventScript_Youngster::
 
 CianwoodCity_Text_Youngster::
 	.string "If you use FLY, you can get back\n"
-	.string "to OLIVINE instantly.$"
+	.string "to Olivine instantly.$"
 
 CianwoodCity_EventScript_Lass::
 	lock
@@ -37,7 +37,7 @@ CianwoodCity_EventScript_Lass::
 	end
 
 CianwoodCity_Text_Lass::
-	.string "CHUCK, the GYM LEADER, spars with\n"
+	.string "Chuck, the GYM LEADER, spars with\n"
 	.string "his fighting POKéMON.$"
 
 CianwoodCity_Text_ChucksWifeEasierToFly::
@@ -58,7 +58,7 @@ CianwoodCity_EventScript_CitySign::
 	end
 
 CianwoodCity_Text_Sign::
-	.string "CIANWOOD CITY\p"
+	.string "Cianwood City\p"
 	.string "A Port Surrounded by Rough Seas$"
 
 CianwoodCity_EventScript_Pharmacy::
@@ -70,7 +70,7 @@ CianwoodCity_EventScript_Pharmacy::
 
 CianwoodCity_Text_PharmacySign::
 	.string "500 Years of Tradition\p"
-	.string "CIANWOOD CITY PHARMACY\p"
+	.string "Cianwood City PHARMACY\p"
 	.string "We Await Your Medicinal Queries$"
 
 CianwoodCity_EventScript_GymSign::
@@ -81,8 +81,8 @@ CianwoodCity_EventScript_GymSign::
 	end
 
 CianwoodCity_Text_GymSign::
-	.string "CIANWOOD CITY POKéMON GYM\p"
-	.string "LEADER: CHUCK\p"
+	.string "Cianwood City POKéMON GYM\p"
+	.string "Leader: Chuck\p"
 	.string "His Roaring Fists Do the Talking$"
 
 CianwoodCity_EventScript_CaveSign::
@@ -94,4 +94,4 @@ CianwoodCity_EventScript_CaveSign::
 
 CianwoodCity_Text_Safari::
 	.string "CLIFF EDGE CAVE\n"
-	.string "Road to the SAFARI ZONE.$"
+	.string "Road to the Safari Zone.$"

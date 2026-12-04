@@ -323,7 +323,7 @@ Route35NationalParkGate_Text_Rocker:
 	.string "last night!$"
 
 Route35NationalParkGate_Text_BC2:
-	.string "I caught a whopping SCYTHER!$"
+	.string "I caught a whopping Scyther!$"
 
 Route35NationalParkGate_Text_Beauty:
 	.string "He always wins these contests!$"

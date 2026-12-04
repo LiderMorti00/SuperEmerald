@@ -62,7 +62,7 @@ CeladonCity_Condominiums_1F_EventScript_SuiteSign::
 	end
 
 CeladonCity_Condominiums_1F_Text_Meowth::
-	.string "MEOWTH: Meow!$"
+	.string "Meowth: Meow!$"
 
 CeladonCity_Condominiums_1F_Text_TryThisDrinkInstead::
 	.string "You shouldn't spend all your money\n"
@@ -76,22 +76,22 @@ CeladonCity_Condominiums_1F_Text_NothingBeatsThirstLikeTea::
 
 CeladonCity_Condominiums_1F_Text_MyDearMonsKeepMeCompany::
 	.string "My dear POKéMON keep me company.\n"
-	.string "MEOWTH even brings money home!$"
+	.string "Meowth even brings money home!$"
 
 CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea::
 	.string "Oh, hello, dearie.\p"
-	.string "If you visit PALLET TOWN, tell\n"
-	.string "DAISY I've got a new blend.\p"
-	.string "She comes to the CELADON DEPT.\n"
+	.string "If you visit Pallet Town, tell\n"
+	.string "Daisy I've got a new blend.\p"
+	.string "She comes to the Celadon DEPT.\n"
 	.string "STORE to buy TEA for her family.$"
 
 CeladonCity_Condominiums_1F_Text_Clefairy::
-	.string "CLEFAIRY: Pi pippippi!$"
+	.string "Clefairy: Pi pippippi!$"
 
 CeladonCity_Condominiums_1F_Text_Nidoran::
-	.string "NIDORAN♀: Kya kyaoo!$"
+	.string "Nidoran♀: Kya kyaoo!$"
 
 CeladonCity_Condominiums_1F_Text_ManagersSuite::
-	.string "CELADON MANSION\n"
+	.string "Celadon Mansion\n"
 	.string "Manager's Suite$"
 

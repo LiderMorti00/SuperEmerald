@@ -114,7 +114,7 @@ SE_BattleTowerSinnoh_BrainReadyMessage_Palmer:
 
 SE_Text_PalmerOnHisWay:
 	.string "Excuse me, but…\p"
-	.string "Our TOWER TYCOON, PALMER, is on his\n"
+	.string "Our TOWER TYCOON, Palmer, is on his\n"
 	.string "way here in hopes of battling you.\p"
 	.string "He should be arriving very shortly.$"
 
@@ -123,9 +123,9 @@ SE_Text_PalmerReady:
 	.string "Are you prepared?$"
 
 SE_Text_PalmerGreeting:
-	.string "Hey! I'm PALMER, the TOWER TYCOON!\p"
+	.string "Hey! I'm Palmer, the TOWER TYCOON!\p"
 	.string "I keep hearing about a TRAINER who\n"
-	.string "came all the way from HOENN.\p"
+	.string "came all the way from Hoenn.\p"
 	.string "Is that really you? Ha! Then I can't\n"
 	.string "wait any longer!\p"
 	.string "Trainers who've come this far always\n"
@@ -135,7 +135,7 @@ SE_Text_PalmerLetsGo:
 	.string "Show me everything you've got!$"
 
 SE_Text_PalmerSilverWon:
-	.string "PALMER: Ha! That was a fantastic\n"
+	.string "Palmer: Ha! That was a fantastic\n"
 	.string "battle! You earned this.\p"
 	.string "Let me see your FRONTIER PASS!$"
 
@@ -145,7 +145,7 @@ SE_Text_PalmerUntilNextTime:
 	.string "See you at the top of the TOWER!$"
 
 SE_Text_PalmerGoldIntro:
-	.string "PALMER: You came back! I knew you\n"
+	.string "Palmer: You came back! I knew you\n"
 	.string "would!\p"
 	.string "This time I'm using my strongest\n"
 	.string "POKéMON. No holding back!$"
@@ -154,12 +154,12 @@ SE_Text_PalmerLetsGoGold:
 	.string "Here I come!$"
 
 SE_Text_PalmerGoldWon:
-	.string "PALMER: Bravo! You're the strongest\n"
+	.string "Palmer: Bravo! You're the strongest\n"
 	.string "trainer I've ever faced!\p"
 	.string "Your FRONTIER PASS, please!$"
 
 SE_Text_PalmerWishBattleAgain:
-	.string "Ha ha! My son BARRY is going to be\n"
+	.string "Ha ha! My son Barry is going to be\n"
 	.string "so jealous when I tell him about this!\p"
 	.string "Come back anytime. I'd love to battle\n"
 	.string "you again!$"

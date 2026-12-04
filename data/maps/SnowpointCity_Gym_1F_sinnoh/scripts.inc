@@ -92,7 +92,7 @@ SnowpointCity_Gym_1F_Text_ExplainBadge::
 
 SnowpointCity_Gym_1F_Text_ReceivedBadge::
 	.string "{PLAYER} received the Icicle BADGE\n"
-	.string "from CANDICE.$"
+	.string "from Candice.$"
 
 SnowpointCity_Gym_1F_Text_LeaderDefeat::
 	.string "Wow! You're great! You've earned my\n"
@@ -103,7 +103,7 @@ SnowpointCity_Gym_1F_Text_LeaderDefeat::
 	.string "you this!$"
 
 SnowpointCity_Gym_1F_Text_LeaderIntro::
-	.string "You want to challenge CANDICE?\p"
+	.string "You want to challenge Candice?\p"
 	.string "Sure thing! I was waiting for someone\n"
 	.string "tough!\p"
 	.string "But I should tell you, I'm tough\n"
@@ -144,7 +144,7 @@ SnowpointCity_Gym_1F_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 SnowpointCity_Gym_1F_EventScript_SNRematch_Ask::
-	.string "CANDICE: You became the CHAMPION!\n"
+	.string "Candice: You became the CHAMPION!\n"
 	.string "Welcome back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -161,14 +161,14 @@ SnowpointCity_Gym_1F_EventScript_PtGymGuide::
 
 SnowpointCity_Gym_1F_Text_SNGuideInfo::
 	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is CANDICE, the Diamond\n"
+	.string "The GYM LEADER is Candice, the Diamond\n"
 	.string "Dust Girl, who is all about focus!\p"
 	.string "She uses Ice-type POKéMON like\n"
-	.string "SNEASEL, PILOSWINE, ABOMASNOW and\l"
-	.string "FROSLASS.\p"
+	.string "Sneasel, Piloswine, Abomasnow and\l"
+	.string "Froslass.\p"
 	.string "Ice types are weak to Fire, Fighting,\n"
 	.string "Rock and Steel moves!\p"
-	.string "CANDICE waits on the ice platform in\n"
+	.string "Candice waits on the ice platform in\n"
 	.string "the middle of the rink.\p"
 	.string "Once you slide, only a snow mound, the\n"
 	.string "snowbank or firm ground stops you.\p"
@@ -204,8 +204,8 @@ SnowpointCity_Gym_1F_EventScript_PtGymStatue::
 	end
 
 SnowpointCity_Gym_1F_Text_PtGymStatue::
-	.string "SNOWPOINT CITY POKéMON GYM\n"
-	.string "LEADER: CANDICE$"
+	.string "Snowpoint City POKéMON GYM\n"
+	.string "Leader: Candice$"
 
 SnowpointCity_Gym_1F_EventScript_PtGymStatueWon::
 	msgbox SnowpointCity_Gym_1F_Text_PtGymStatueWon, MSGBOX_DEFAULT
@@ -213,7 +213,7 @@ SnowpointCity_Gym_1F_EventScript_PtGymStatueWon::
 	end
 
 SnowpointCity_Gym_1F_Text_PtGymStatueWon::
-	.string "SNOWPOINT CITY POKéMON GYM\n"
-	.string "LEADER: CANDICE\p"
+	.string "Snowpoint City POKéMON GYM\n"
+	.string "Leader: Candice\p"
 	.string "Certified TRAINERS:\n"
 	.string "{PLAYER}$"

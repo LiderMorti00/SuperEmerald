@@ -216,7 +216,7 @@ BattleFrontier_BattlePyramidTop_Movement_CameraPanUp:
 BattleFrontier_BattlePyramidTop_Text_ReachedSummitUpYouGo:
 	.string "It is a delight to see you here!\n"
 	.string "You have reached the summit of\l"
-	.string "the BATTLE PYRAMID!\p"
+	.string "the Battle Pyramid!\p"
 	.string "Above here is the PYRAMID's\n"
 	.string "lookout point.\p"
 	.string "It is a place open only to those\n"
@@ -254,7 +254,7 @@ BattleFrontier_BattlePyramidTop_Text_ExplorationsAreGrandestAdventure:
 BattleFrontier_BattlePyramidTop_Text_ImPyramidKingBrandon:
 	.string "Aah, yes, indeed this life is grand!\n"
 	.string "Grand, it is! Eh?\p"
-	.string "I'm BRANDON!\p"
+	.string "I'm Brandon!\p"
 	.string "I'm the PYRAMID KING, which means\n"
 	.string "I'm in charge here.\p"
 	.string "Most people call me the chief!\p"
@@ -269,7 +269,7 @@ BattleFrontier_BattlePyramidTop_Text_BringCourageToOurBattle:
 	.string "Bring your courage to our battle!$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonFrontierPassPlease:
-	.string "BRANDON: Hahahah! Grand it was!\n"
+	.string "Brandon: Hahahah! Grand it was!\n"
 	.string "Grand, yes, indeed!\p"
 	.string "Well done! You've earned recognition!\n"
 	.string "Your FRONTIER PASS, please!$"
@@ -283,7 +283,7 @@ BattleFrontier_BattlePyramidTop_Text_LookForwardToNextMeeting:
 	.string "I look forward to our next meeting!$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonYouveReturned:
-	.string "BRANDON: …You've finally returned,\n"
+	.string "Brandon: …You've finally returned,\n"
 	.string "young explorer…\p"
 	.string "Your love of adventure seems to come\n"
 	.string "deep from within your heart…\p"
@@ -306,7 +306,7 @@ BattleFrontier_BattlePyramidTop_Text_EverythingYouHave:
 	.string "I'm braced for it all!$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonRemarkableHaveThis:
-	.string "BRANDON: Hahahah!\n"
+	.string "Brandon: Hahahah!\n"
 	.string "Remarkable!\l"
 	.string "Yes, it's grand, indeed!\p"
 	.string "Young explorer!\p"

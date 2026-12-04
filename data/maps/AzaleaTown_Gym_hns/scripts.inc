@@ -13,8 +13,8 @@ AzaleaTown_Gym_EventScript_GymGuy::
 	end
 
 AzaleaTown_Gym_Text_GymGuide::
-	.string "BUGSY can tell you all about bugs.\n"
-	.string "Ask him about SCIZOR sometime!\p"
+	.string "Bugsy can tell you all about bugs.\n"
+	.string "Ask him about Scizor sometime!\p"
 	.string "That metal shell is tough, but a\n"
 	.string "FIRE move can get through it.$"
 
@@ -31,7 +31,7 @@ AzaleaTown_Gym_Text_GymGuideWin::
 	.string "future of POKéMON is bright!$"
 
 AzaleaTown_Gym_Text_BugsyIntro::
-	.string "I'm BUGSY!\p"
+	.string "I'm Bugsy!\p"
 	.string "I never lose when it comes\n"
 	.string "to bug POKéMON.\p"
 	.string "My research is going to make me the\n"
@@ -51,16 +51,16 @@ AzaleaTown_Gym_EventScript_Amy::
 	end
 
 AzaleaTown_Gym_Text_TwinsAmyMay1After::
-	.string "AMY: You're really strong!\p"
-	.string "But BUGSY's SCIZOR can strike\n"
+	.string "Amy: You're really strong!\p"
+	.string "But Bugsy's Scizor can strike\n"
 	.string "before you even get to move!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1Beaten::
-	.string "AMY & MAY: Oh, double\n"
+	.string "Amy & May: Oh, double\n"
 	.string "goodness!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1Seen::
-	.string "AMY: Hi! Are you challenging\n"
+	.string "Amy: Hi! Are you challenging\n"
 	.string "the LEADER? No way!$"
 
 AzaleaTown_Gym_EventScript_May::
@@ -71,18 +71,18 @@ AzaleaTown_Gym_EventScript_May::
 	end
 
 AzaleaTown_Gym_Text_TwinsAmyMay2After::
-	.string "MAY: Our bug POKéMON lost!\p"
-	.string "Wait till you see BUGSY's PINSIR.\n"
+	.string "May: Our bug POKéMON lost!\p"
+	.string "Wait till you see Bugsy's Pinsir.\n"
 	.string "It can even take on ROCK types!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2Beaten::
-	.string "AMY & MAY: Oh, double\n"
+	.string "Amy & May: Oh, double\n"
 	.string "goodness!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2Seen::
-	.string "MAY: You want to see the\n"
+	.string "May: You want to see the\n"
 	.string "LEADER? Good luck!\p"
-	.string "BUGSY's SCIZOR is really fast!$"
+	.string "Bugsy's Scizor is really fast!$"
 
 AzaleaTown_Gym_EventScript_Benny::
 	trainerbattle_single TRAINER_BENNY_HNS, AzaleaTown_Gym_Text_BugCatcherBennySeen, AzaleaTown_Gym_Text_BugCatcherBennyBeaten
@@ -113,7 +113,7 @@ AzaleaTown_Gym_Text_BugCatcherJoshBeaten::
 	.string "Urrgggh!$"
 
 AzaleaTown_Gym_Text_BugCatcherJoshSeen::
-	.string "You came all the way from HOENN?\n"
+	.string "You came all the way from Hoenn?\n"
 	.string "Then I want to see how you battle!\p"
 	.string "But my grown-up POKéMON are\n"
 	.string "pretty tough too!$"
@@ -144,7 +144,7 @@ AzaleaTown_Gym_EventScript_Statue::
 	end
 
 AzaleaTown_Gym_Text_GymStatue::
-	.string "AZALEA POKéMON GYM$"
+	.string "Azalea POKéMON GYM$"
 
 AzaleaTown_Gym_EventScript_Statue2::
 	msgbox AzaleaTown_Gym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -153,8 +153,8 @@ AzaleaTown_Gym_EventScript_Statue2::
 	end
 
 AzaleaTown_Gym_Text_GymStatueCertified::
-	.string "AZALEA TOWN POKéMON GYM\p"
-	.string "BUGSY'S CERTIFIED TRAINERS:\n"
+	.string "Azalea Town POKéMON GYM\p"
+	.string "Bugsy's Certified Trainers:\n"
 	.string "{PLAYER}$"
 
 @ Super Emerald: gym puzzle from Heart & Soul

@@ -13,7 +13,7 @@ Route34IlexForestGate_EventScript_Butterfree::
 	end
 
 Route34IlexForestGate_Text_Butterfree::
-	.string "BUTTERFREE: Freeh!$"
+	.string "Butterfree: Freeh!$"
 
 Route34IlexForestGate_EventScript_Lass::
 	lock

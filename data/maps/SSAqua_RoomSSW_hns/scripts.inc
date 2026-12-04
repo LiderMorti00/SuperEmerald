@@ -16,7 +16,7 @@ SSAqua_RoomSSW_Text_FirebreatherLyleBeaten::
 
 SSAqua_RoomSSW_Text_FirebreatherLyleSeen::
 	.string "I put on fire-breathing shows in\n"
-	.string "KANTO. Care for a preview?$"
+	.string "Kanto. Care for a preview?$"
 
 SSAqua_RoomSSW_EventScript_Ken::
 	trainerbattle_single TRAINER_KEN_HNS, SSAqua_RoomSSW_Text_BugCatcherKenSeen, SSAqua_RoomSSW_Text_BugCatcherKenBeaten
@@ -25,7 +25,7 @@ SSAqua_RoomSSW_EventScript_Ken::
 
 SSAqua_RoomSSW_Text_BugCatcherKenAfterBattle::
     .string "You can find lots of POKéMON\n"
-    .string "in the trees of JOHTO!$"
+    .string "in the trees of Johto!$"
 
 SSAqua_RoomSSW_Text_BugCatcherKenBeaten::
     .string "Ooh, wow. You're tough!$"

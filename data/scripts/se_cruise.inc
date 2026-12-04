@@ -124,13 +124,13 @@ SSAqua_1F_OnFrame::
 	.2byte 0
 
 SE_Text_CruiseOlivine:
-	.string "OLIVINE CITY$"
+	.string "Olivine City$"
 SE_Text_CruiseSlateport:
-	.string "SLATEPORT CITY$"
+	.string "Slateport City$"
 SE_Text_CruiseVermilion:
-	.string "VERMILION CITY$"
+	.string "Vermilion City$"
 SE_Text_CruiseCanalave:
-	.string "CANALAVE CITY$"
+	.string "Canalave City$"
 
 SE_Text_CruiseDepart:
 	.string "Welcome aboard! This ship is bound\n"

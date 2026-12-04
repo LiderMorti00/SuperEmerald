@@ -13,7 +13,7 @@ AzaleaTown_Mart_EventScriptBugCatcher::
 AzaleaMart_Text_BugCatcher::
 	.string "A GREAT BALL is better for catch-\n"
 	.string "ing POKéMON than a POKé BALL.\p"
-	.string "But KURT's might be better some-\n"
+	.string "But Kurt's might be better some-\n"
 	.string "times.$"
 
 AzaleaTown_Mart_EventScriptCooltrainerM::
@@ -30,7 +30,7 @@ AzaleaMart_Text_CooltrainerM::
 	.string "I heard that more items become\n"
 	.string "available to buy when you earn\l"
 	.string "GYM BADGES!\p"
-	.string "I wish KURT would make me some\n"
+	.string "I wish Kurt would make me some\n"
 	.string "of his custom BALLS.$"
 
 SE_J_AzaleaTown_Mart_hns_Cherrygrove_Pokemart_EventScript_Clerk::

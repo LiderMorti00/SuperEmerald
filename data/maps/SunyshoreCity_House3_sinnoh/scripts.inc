@@ -49,9 +49,9 @@ SunyshoreCity_House3_EventScript_PtNpc4::
 	end
 
 SunyshoreCity_House3_Text_PtNpc4_0::
-	.string "The UNDERGROUND Man in ETERNA and\n"
-	.string "BYRON of CANALAVE are related.\p"
-	.string "Add BYRON's son ROARK, and you have a\n"
+	.string "The UNDERGROUND Man in Eterna and\n"
+	.string "Byron of Canalave are related.\p"
+	.string "Add Byron's son Roark, and you have a\n"
 	.string "trio of dedicated diggers.$"
 
 SunyshoreCity_House3_EventScript_PtNpc5::
@@ -76,9 +76,9 @@ SunyshoreCity_House3_EventScript_PtNpc6::
 	end
 
 SunyshoreCity_House3_Text_PtNpc6_0::
-	.string "My cousin in HOENN has a SECRET BASE\n"
+	.string "My cousin in Hoenn has a SECRET BASE\n"
 	.string "hidden in a tree!\p"
-	.string "There's no such thing here in SINNOH.\n"
+	.string "There's no such thing here in Sinnoh.\n"
 	.string "I'm so jealous!$"
 
 SunyshoreCity_House3_EventScript_PtNpc7::

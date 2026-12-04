@@ -14,8 +14,8 @@ SE_J_GoldenrodCity_House1_hns_GoldenrodCity_NameRatersHouse_EventScript_NameRate
 
 GoldenrodCity_NameRatersHouse_Text_RenameRival::
 	.string "It's the news…\p"
-	.string "A TRAINER from HOENN has been\n"
-	.string "making waves all over JOHTO!$"
+	.string "A TRAINER from Hoenn has been\n"
+	.string "making waves all over Johto!$"
 
 SE_J_GoldenrodCity_House1_hns_GoldenrodCity_NameRatersHouse_EventScript_RenameRival::
 	msgbox GoldenrodCity_NameRatersHouse_Text_RenameRival, MSGBOX_SIGN

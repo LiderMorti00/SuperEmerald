@@ -6,7 +6,7 @@ VeilstoneCity_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_Text_PtNpc1::
-	.string "Yeah, TEAM GALACTIC is hiding all\n"
+	.string "Yeah, Team Galactic is hiding all\n"
 	.string "sorts of good stuff in their\l"
 	.string "warehouse.\p"
 	.string "I hear they even have a Hidden\n"
@@ -54,8 +54,8 @@ VeilstoneCity_EventScript_PtNpc6::
 	end
 
 VeilstoneCity_Text_PtNpc6::
-	.string "MAYLENE is VEILSTONE's GYM LEADER.\n"
-	.string "Then, there's Wake in PASTORIA…\p"
+	.string "Maylene is Veilstone's GYM LEADER.\n"
+	.string "Then, there's Wake in Pastoria…\p"
 	.string "They're way too tough for me. I can't\n"
 	.string "even come close to them.$"
 
@@ -122,11 +122,11 @@ VeilstoneCity_Text_PtNpc10_1::
 	.string "If someone uses EMBARGO on your\n"
 	.string "POKéMON, it becomes impossible to\p"
 	.string "use any items on it.\p"
-	.string "Anyway, enjoy your visit to VEILSTONE,\n"
+	.string "Anyway, enjoy your visit to Veilstone,\n"
 	.string "the city of…well, stone.$"
 
 VeilstoneCity_Text_PtNpc10_0::
-	.string "VEILSTONE is the city of stone. We even\n"
+	.string "Veilstone is the city of stone. We even\n"
 	.string "have meteorites!\p"
 	.string "This has nothing to do with anything,\n"
 	.string "but take this Technical Machine!$"
@@ -136,21 +136,21 @@ VeilstoneCity_EventScript_PtSign1::
 	end
 
 VeilstoneCity_Text_PtSign1::
-	.string "VEILSTONE CITY Hewn from Rock$"
+	.string "Veilstone City Hewn from Rock$"
 
 VeilstoneCity_EventScript_PtSign2::
 	msgbox VeilstoneCity_Text_PtSign2, MSGBOX_SIGN
 	end
 
 VeilstoneCity_Text_PtSign2::
-	.string "GALACTIC Warehouse NO TRESPASSING!$"
+	.string "Galactic Warehouse NO TRESPASSING!$"
 
 VeilstoneCity_EventScript_PtSign3::
 	msgbox VeilstoneCity_Text_PtSign3, MSGBOX_SIGN
 	end
 
 VeilstoneCity_Text_PtSign3::
-	.string "GALACTIC VEILSTONE Building We Dream\n"
+	.string "Galactic Veilstone Building We Dream\n"
 	.string "of the Universe!$"
 
 VeilstoneCity_EventScript_PtSign4::
@@ -158,7 +158,7 @@ VeilstoneCity_EventScript_PtSign4::
 	end
 
 VeilstoneCity_Text_PtSign4::
-	.string "VEILSTONE Department Store A Shop\n"
+	.string "Veilstone Department Store A Shop\n"
 	.string "Full of Dreams!$"
 
 VeilstoneCity_EventScript_PtSign5::
@@ -166,8 +166,8 @@ VeilstoneCity_EventScript_PtSign5::
 	end
 
 VeilstoneCity_Text_PtSign5::
-	.string "VEILSTONE CITY POKéMON GYM LEADER:\n"
-	.string "MAYLENE The Barefoot, Fighting\l"
+	.string "Veilstone City POKéMON GYM LEADER:\n"
+	.string "Maylene The Barefoot, Fighting\l"
 	.string "Genius!$"
 
 VeilstoneCity_EventScript_PtSign6::
@@ -175,7 +175,7 @@ VeilstoneCity_EventScript_PtSign6::
 	end
 
 VeilstoneCity_Text_PtSign6::
-	.string "VEILSTONE Game Corner Aim for an\n"
+	.string "Veilstone Game Corner Aim for an\n"
 	.string "Explosion of Luck!$"
 
 VeilstoneCity_EventScript_PtSign7::
@@ -191,5 +191,5 @@ VeilstoneCity_EventScript_PtSign8::
 	end
 
 VeilstoneCity_Text_PtSign8::
-	.string "Visit Beautiful LAKE VALOR! Right off\n"
+	.string "Visit Beautiful Lake Valor! Right off\n"
 	.string "Rt. 214!$"

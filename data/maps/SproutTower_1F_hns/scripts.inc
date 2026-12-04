@@ -23,7 +23,7 @@ SproutTower_1F_EventScript_Sage2::
 	end
 
 SproutTower_Text_1F_Sage2::
-	.string "SPROUT TOWER was built long ago\n"
+	.string "Sprout Tower was built long ago\n"
 	.string "as a place for POKéMON training.$"
 
 SproutTower_1F_EventScript_Sage1::
@@ -66,7 +66,7 @@ SproutTower_1F_EventScript_Granny::
 	end
 
 SproutTower_Text_1F_Granny::
-	.string "A BELLSPROUT over 100 feet\n"
+	.string "A Bellsprout over 100 feet\n"
 	.string "tall…\p"
 	.string "People say that it became the\n"
 	.string "center pillar here.$"

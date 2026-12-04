@@ -82,7 +82,7 @@ WaywardCave_1F_Text_ReginaldDefeat::
 	.string "I strayed from the battle plan!$"
 
 WaywardCave_1F_Text_ReginaldIntro::
-	.string "Look! A TRAINER lost in WAYWARD CAVE!$"
+	.string "Look! A TRAINER lost in Wayward Cave!$"
 
 WaywardCave_1F_EventScript_Terry::
 	trainerbattle_single TRAINER_WILTON_3_SINNOH, WaywardCave_1F_Text_TerryIntro, WaywardCave_1F_Text_TerryDefeat
@@ -156,7 +156,7 @@ WaywardCave_1F_Text_GeraldDefeat::
 WaywardCave_1F_Text_GeraldIntro::
 	.string "In deep tunnels and caves, there're a\n"
 	.string "couple things you're sure to see.\p"
-	.string "ZUBAT and Ruin Maniacs!$"
+	.string "Zubat and Ruin Maniacs!$"
 
 WaywardCave_1F_EventScript_Lorenzo::
 	trainerbattle_single TRAINER_BROOKE_2_SINNOH, WaywardCave_1F_Text_LorenzoIntro, WaywardCave_1F_Text_LorenzoDefeat

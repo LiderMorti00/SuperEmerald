@@ -39,12 +39,12 @@ Route2_EastBuilding_EventScript_Rocker::
 	end
 
 Route2_EastBuilding_Text_GiveHM05IfSeen10Mons::
-	.string "Hello! I help PROF. OAK survey\n"
-	.string "the POKéMON of KANTO.\p"
-	.string "If your KANTO POKéDEX has data\n"
+	.string "Hello! I help Prof. Oak survey\n"
+	.string "the POKéMON of Kanto.\p"
+	.string "If your Kanto POKéDEX has data\n"
 	.string "on ten species, I'm supposed to\l"
 	.string "give you a reward.\p"
-	.string "PROF. OAK entrusted me with\n"
+	.string "Prof. Oak entrusted me with\n"
 	.string "HM05 for you.\p"
 	.string "So, {PLAYER}, let me ask you.\p"
 	.string "Have you gathered data on at least\n"
@@ -68,5 +68,5 @@ Route2_EastBuilding_Text_ExplainHM05::
 
 Route2_EastBuilding_Text_CanGetThroughRockTunnel::
 	.string "Once a POKéMON learns FLASH, you\n"
-	.string "can get through ROCK TUNNEL.$"
+	.string "can get through Rock Tunnel.$"
 

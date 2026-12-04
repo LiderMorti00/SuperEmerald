@@ -90,26 +90,26 @@ FuchsiaCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 FuchsiaCity_Gym_Text_KogaIntro::
-	.string "JANINE: Fufufufu…\p"
+	.string "Janine: Fufufufu…\p"
 	.string "I'm sorry to disappoint you…\p"
 	.string "I'm only joking!\p"
 	.string "I'm the real deal!\p"
-	.string "JANINE of FUCHSIA GYM, that's me!\n"
-	.string "My father, KOGA, taught me all\l"
+	.string "Janine of Fuchsia GYM, that's me!\n"
+	.string "My father, Koga, taught me all\l"
 	.string "the arts of the ninja.\p"
-	.string "Now he's one of the ELITE FOUR,\n"
+	.string "Now he's one of the Elite Four,\n"
 	.string "and I lead this GYM in his place!\p"
 	.string "Prepare for my POISON-type\n"
 	.string "POKéMON!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 FuchsiaCity_Gym_Text_KogaDefeat::
-	.string "JANINE: …!\n"
+	.string "Janine: …!\n"
 	.string "No! You're too good!\p"
 	.string "I still have much to learn.\n"
 	.string "Here, take the SOULBADGE!$"
 
 FuchsiaCity_Gym_Text_KogaPostBattle::
-	.string "JANINE: I'm going to train even\n"
+	.string "Janine: I'm going to train even\n"
 	.string "harder with my father.\p"
 	.string "One day, I'll be as strong as him.\n"
 	.string "You'll see!$"
@@ -124,7 +124,7 @@ FuchsiaCity_Gym_Text_KogaExplainSoulBadge::
 
 FuchsiaCity_Gym_Text_ReceivedTM06FromKoga::
 	.string "{PLAYER} received TM06\n"
-	.string "from JANINE.$"
+	.string "from Janine.$"
 
 FuchsiaCity_Gym_Text_KogaExplainTM06::
 	.string "Sealed within that TM06 lies\n"
@@ -163,7 +163,7 @@ FuchsiaCity_Gym_Text_KirkDefeat::
 FuchsiaCity_Gym_Text_KirkPostBattle::
 	.string "Even though I've lost, I will keep\n"
 	.string "training according to the teachings\l"
-	.string "of JANINE, my ninja master.$"
+	.string "of Janine, my ninja master.$"
 
 FuchsiaCity_Gym_Text_NateIntro::
 	.string "Let's see you beat my special\n"
@@ -179,7 +179,7 @@ FuchsiaCity_Gym_Text_NatePostBattle::
 FuchsiaCity_Gym_Text_PhilIntro::
 	.string "Stop right there!\p"
 	.string "The famed invisible walls of\n"
-	.string "FUCHSIA GYM have you frustrated?$"
+	.string "Fuchsia GYM have you frustrated?$"
 
 FuchsiaCity_Gym_Text_PhilDefeat::
 	.string "Whoa!\n"
@@ -193,7 +193,7 @@ FuchsiaCity_Gym_Text_PhilPostBattle::
 
 FuchsiaCity_Gym_Text_EdgarIntro::
 	.string "I also study the way of the ninja\n"
-	.string "with Master JANINE!\p"
+	.string "with Master Janine!\p"
 	.string "Ninja have a long history of using\n"
 	.string "animals!$"
 
@@ -204,7 +204,7 @@ FuchsiaCity_Gym_Text_EdgarPostBattle::
 	.string "I still have much to learn.$"
 
 FuchsiaCity_Gym_Text_ShawnIntro::
-	.string "Master JANINE comes from a long line\n"
+	.string "Master Janine comes from a long line\n"
 	.string "of ninjas.\p"
 	.string "What did you descend from?$"
 
@@ -221,9 +221,9 @@ FuchsiaCity_Gym_Text_ShawnPostBattle::
 FuchsiaCity_Gym_Text_GymGuyAdvice::
 	.string "Yo!\n"
 	.string "Hey there, CHAMPION!\p"
-	.string "FUCHSIA GYM is a tricked-up place.\n"
+	.string "Fuchsia GYM is a tricked-up place.\n"
 	.string "It's riddled with invisible walls!\p"
-	.string "JANINE might appear close, but she's\n"
+	.string "Janine might appear close, but she's\n"
 	.string "blocked off.\p"
 	.string "You have to find gaps in the walls\n"
 	.string "to reach her.$"
@@ -233,14 +233,14 @@ FuchsiaCity_Gym_Text_GymGuyPostVictory::
 	.string "even now!$"
 
 FuchsiaCity_Gym_Text_GymStatue::
-	.string "FUCHSIA POKéMON GYM\n"
-	.string "LEADER: JANINE\p"
-	.string "WINNING TRAINERS:\n"
+	.string "Fuchsia POKéMON GYM\n"
+	.string "Leader: Janine\p"
+	.string "Winning Trainers:\n"
 	.string "{RIVAL}$"
 
 FuchsiaCity_Gym_Text_GymStatuePlayerWon::
-	.string "FUCHSIA POKéMON GYM\n"
-	.string "LEADER: JANINE\p"
-	.string "WINNING TRAINERS:\n"
+	.string "Fuchsia POKéMON GYM\n"
+	.string "Leader: Janine\p"
+	.string "Winning Trainers:\n"
 	.string "{RIVAL}, {PLAYER}$"
 

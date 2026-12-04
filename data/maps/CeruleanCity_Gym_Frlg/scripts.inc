@@ -95,7 +95,7 @@ CeruleanCity_Gym_Text_ExplainCascadeBadge::
 
 CeruleanCity_Gym_Text_ReceivedTM03FromMisty::
 	.string "{PLAYER} received TM03\n"
-	.string "from MISTY.$"
+	.string "from Misty.$"
 
 CeruleanCity_Gym_Text_BetterMakeRoomForThis::
 	.string "You better make room for this!$"
@@ -110,7 +110,7 @@ CeruleanCity_Gym_Text_MistyDefeat::
 CeruleanCity_Gym_Text_DianaIntro::
 	.string "What? You?\n"
 	.string "I'm more than good enough for you!\p"
-	.string "MISTY won't have to be bothered.$"
+	.string "Misty won't have to be bothered.$"
 
 CeruleanCity_Gym_Text_DianaDefeat::
 	.string "You overwhelmed me!$"
@@ -128,7 +128,7 @@ CeruleanCity_Gym_Text_LuisDefeat::
 	.string "That can't be!$"
 
 CeruleanCity_Gym_Text_LuisPostBattle::
-	.string "MISTY is a TRAINER who's going to\n"
+	.string "Misty is a TRAINER who's going to\n"
 	.string "keep improving.\p"
 	.string "She won't lose to someone like you!$"
 
@@ -136,7 +136,7 @@ CeruleanCity_Gym_Text_GymGuyAdvice::
 	.string "Yo!\n"
 	.string "Hey there, CHAMPION!\p"
 	.string "Let me give you some advice!\p"
-	.string "The LEADER, MISTY, is a pro who\n"
+	.string "The LEADER, Misty, is a pro who\n"
 	.string "uses WATER-type POKéMON.\p"
 	.string "You can drain all their water with\n"
 	.string "GRASS-type POKéMON.\p"
@@ -144,20 +144,20 @@ CeruleanCity_Gym_Text_GymGuyAdvice::
 	.string "POKéMON and zap them!$"
 
 CeruleanCity_Gym_Text_WeMakePrettyGoodTeam::
-	.string "You beat MISTY!\n"
+	.string "You beat Misty!\n"
 	.string "See, what'd I tell ya?\p"
 	.string "You and me, kid, we make a pretty\n"
 	.string "darn-good team!$"
 
 CeruleanCity_Gym_Text_GymStatue::
-	.string "CERULEAN POKéMON GYM\n"
-	.string "LEADER: MISTY\p"
-	.string "WINNING TRAINERS:\n"
+	.string "Cerulean POKéMON GYM\n"
+	.string "Leader: Misty\p"
+	.string "Winning Trainers:\n"
 	.string "{RIVAL}$"
 
 CeruleanCity_Gym_Text_GymStatuePlayerWon::
-	.string "CERULEAN POKéMON GYM\n"
-	.string "LEADER: MISTY\p"
-	.string "WINNING TRAINERS:\n"
+	.string "Cerulean POKéMON GYM\n"
+	.string "Leader: Misty\p"
+	.string "Winning Trainers:\n"
 	.string "{RIVAL}, {PLAYER}$"
 

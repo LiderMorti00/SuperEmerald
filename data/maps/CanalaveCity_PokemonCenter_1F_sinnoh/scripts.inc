@@ -20,9 +20,9 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc1::
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc1_0::
 	.string "I was lucky enough to get a STRENGTH\n"
-	.string "HM from IRON ISLAND.\p"
+	.string "HM from Iron Island.\p"
 	.string "But I can't use it for moving boulders\n"
-	.string "until I beat BYRON, the GYM LEADER.\p"
+	.string "until I beat Byron, the GYM LEADER.\p"
 	.string "I'd better train a little more\n"
 	.string "before I challenge him.$"
 
@@ -34,7 +34,7 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "It's easy to get to IRON ISLAND. It's\n"
+	.string "It's easy to get to Iron Island. It's\n"
 	.string "one boat trip from here.$"
 
 CanalaveCity_PokemonCenter_1F_EventScript_PtNpc3::
@@ -47,8 +47,8 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc3::
 CanalaveCity_PokemonCenter_1F_Text_PtNpc3_0::
 	.string "I heard this cool rumor.\p"
 	.string "A ship from this port can take you\n"
-	.string "all the way to KANTO, JOHTO and\l"
-	.string "even HOENN!\p"
+	.string "all the way to Kanto, Johto and\l"
+	.string "even Hoenn!\p"
 	.string "I wonder what POKéMON live there…$"
 
 CanalaveCity_PokemonCenter_1F_EventScript_PtNpc4::

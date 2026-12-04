@@ -2,7 +2,7 @@ AzaleaTown_KurtsHouse_hns_MapScripts::
 	.byte 0
 
 KurtsHouse_Text_GranddaughterSlowpokeGone::
-	.string "The SLOWPOKE came back to town!\p"
+	.string "The Slowpoke came back to town!\p"
 	.string "Grandpa says they were just\n"
 	.string "foolin' around somewhere.$"
 
@@ -11,7 +11,7 @@ SE_J_AzaleaTown_KurtsHouse_hns_AzaleaTown_KurtsHouse_EventScript_Girl::
 	end
 
 KurtsHouse_Text_KurtAskYouHaveAnApricorn::
-	.string "KURT: You have BERRIES for me?\p"
+	.string "Kurt: You have BERRIES for me?\p"
 	.string "Fine! I'll turn them into POKé BALLS.$"
 
 AzaleaTown_KurtsHouse_EventScript_CelebiStatue::
@@ -29,4 +29,4 @@ AzaleaTown_KurtsHouse_EventScript_OakPhoto::
 	end
 
 KurtsHouse_Text_OakPhoto::
-	.string "…A young PROF. OAK?$"
+	.string "…A young Prof. Oak?$"

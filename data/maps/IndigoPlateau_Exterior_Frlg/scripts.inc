@@ -21,7 +21,7 @@ SE_KH_IndigoPlateau_Exterior_Frlg_IndigoPlateau_Sign::
 	end
 
 SE_KH_IndigoPlateau_Exterior_Frlg_IndigoPlateau_Sign_Text:
-	.string "INDIGO PLATEAU\p"
+	.string "Indigo Plateau\p"
 	.string "The Ultimate Goal for TRAINERS!\p"
-	.string "POKéMON LEAGUE HQ$"
+	.string "Pokémon League HQ$"
 

@@ -431,7 +431,7 @@ CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor::
 	.string "fabulous prizes next door.$"
 
 CeladonCity_GameCorner_Text_WelcomeBuySomeCoins::
-	.string "Welcome to the GAME CORNER!\p"
+	.string "Welcome to the Game Corner!\p"
 	.string "Do you need some game COINS?\n"
 	.string "Would you like to buy some?$"
 
@@ -457,7 +457,7 @@ CeladonCity_GameCorner_Text_HereAreYourCoins::
 CeladonCity_GameCorner_Text_RumoredTeamRocketRunsThisPlace::
 	.string "Keep this quiet.\p"
 	.string "They say this place used to be run\n"
-	.string "by TEAM ROCKET, a long time ago.$"
+	.string "by Team Rocket, a long time ago.$"
 
 CeladonCity_GameCorner_Text_ThinkMachinesHaveDifferentOdds::
 	.string "I think these machines have\n"
@@ -485,7 +485,7 @@ CeladonCity_GameCorner_Text_GymGuyAdvice::
 	.string "Hey!\p"
 	.string "You have better things to do,\n"
 	.string "CHAMPION!\p"
-	.string "CELADON GYM's LEADER is ERIKA.\p"
+	.string "Celadon GYM's LEADER is Erika.\p"
 	.string "She is a user of GRASS-type\n"
 	.string "POKéMON, and at one with nature.\p"
 	.string "She might appear docile because of\n"

@@ -7,7 +7,7 @@ JubilifeCity_PoketchCompany_F3_EventScript_PtNpc1::
 	end
 
 JubilifeCity_PoketchCompany_F3_Text_PtNpc1::
-	.string "That POKéNAV is from HOENN!\p"
+	.string "That POKéNAV is from Hoenn!\p"
 	.string "Which do you open first, the map\n"
 	.string "or your list of TRAINERS?$"
 

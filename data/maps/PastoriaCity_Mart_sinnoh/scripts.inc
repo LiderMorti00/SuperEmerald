@@ -10,9 +10,9 @@ PastoriaCity_Mart_EventScript_PtNpc1::
 	end
 
 PastoriaCity_Mart_Text_PtNpc1_0::
-	.string "The POKéMON CROAGUNK is the city's\n"
+	.string "The POKéMON Croagunk is the city's\n"
 	.string "official mascot.\p"
-	.string "CROAGUNK sure is purdy--we're hopin'\n"
+	.string "Croagunk sure is purdy--we're hopin'\n"
 	.string "it'll get popular 'round the world.$"
 
 PastoriaCity_Mart_EventScript_PtNpc2::
@@ -35,6 +35,6 @@ PastoriaCity_Mart_EventScript_PtSign1::
 
 PastoriaCity_Mart_Text_PtSign1::
 	.string "It's a wood carving of the POKéMON\n"
-	.string "CROAGUNK.\p"
+	.string "Croagunk.\p"
 	.string "Even though it's made of wood, it looks\n"
 	.string "like it's seeping poison…$"

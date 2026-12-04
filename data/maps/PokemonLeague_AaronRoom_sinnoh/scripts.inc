@@ -47,8 +47,8 @@ PokemonLeague_AaronRoom_Text_PostBattleSpeech::
 	.string "my beautiful and tough bug POKéMON!$"
 
 PokemonLeague_AaronRoom_Text_IntroSpeech::
-	.string "Hello! Welcome to the POKéMON LEAGUE!\p"
-	.string "I'm AARON of the ELITE FOUR. It's good\n"
+	.string "Hello! Welcome to the Pokémon League!\p"
+	.string "I'm Aaron of the Elite Four. It's good\n"
 	.string "to meet you.\p"
 	.string "Oh, I should explain, I'm a huge fan of\n"
 	.string "bug POKéMON.\p"
@@ -70,4 +70,4 @@ PokemonLeague_AaronRoom_EventScript_SERematchIntro:: @ Super Emerald: the rematc
 	goto PokemonLeague_AaronRoom_EventScript_SNRematchBattle
 
 PokemonLeague_AaronRoom_Text_SERematchIntro::
-	.string "AARON: You're back! Welcome to the\nPOKéMON LEAGUE once again!\pMy bug POKéMON and I have trained\nhard since our last battle.\pThis time, we'll be perfect! Let's go!$"
+	.string "Aaron: You're back! Welcome to the\nPOKéMON LEAGUE once again!\pMy bug POKéMON and I have trained\nhard since our last battle.\pThis time, we'll be perfect! Let's go!$"

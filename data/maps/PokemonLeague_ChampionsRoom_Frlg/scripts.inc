@@ -217,7 +217,7 @@ PokemonLeague_ChampionsRoom_Movement_RivalWatchOakEnter::
 	step_end
 
 PokemonLeague_ChampionsRoom_Text_Intro::
-	.string "LANCE: I've been waiting for you,\n"
+	.string "Lance: I've been waiting for you,\n"
 	.string "{PLAYER}!\p"
 	.string "I knew that you, with your skills,\n"
 	.string "would eventually reach me here.\p"
@@ -225,13 +225,13 @@ PokemonLeague_ChampionsRoom_Text_Intro::
 	.string "We will battle to determine who is\n"
 	.string "the stronger of the two of us.\p"
 	.string "As the most powerful TRAINER and\n"
-	.string "as the POKéMON LEAGUE CHAMPION…\p"
-	.string "I, LANCE the dragon master,\n"
+	.string "as the Pokémon League CHAMPION…\p"
+	.string "I, Lance the dragon master,\n"
 	.string "accept your challenge!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_ChampionsRoom_Text_RematchIntro::
-	.string "LANCE: {PLAYER}!\n"
-	.string "So you've conquered KANTO too.\p"
+	.string "Lance: {PLAYER}!\n"
+	.string "So you've conquered Kanto too.\p"
 	.string "My dragons have grown stronger\n"
 	.string "while you were away.\p"
 	.string "Come! Show me the power of a\n"
@@ -242,8 +242,8 @@ PokemonLeague_ChampionsRoom_EventScript_RematchIntroFour::
 	return
 
 PokemonLeague_ChampionsRoom_Text_RematchIntroFour::
-	.string "LANCE: {PLAYER}!\n"
-	.string "So you've conquered KANTO too.\p"
+	.string "Lance: {PLAYER}!\n"
+	.string "So you've conquered Kanto too.\p"
 	.string "My dragons have grown stronger\n"
 	.string "while you were away.\p"
 	.string "Come! Show me the power of a\n"
@@ -267,7 +267,7 @@ PokemonLeague_ChampionsRoom_Text_Victory::
 	.string "はーッ！　はーはッはッ！$"
 
 PokemonLeague_ChampionsRoom_Text_PostBattle::
-	.string "LANCE: …Whew.\p"
+	.string "Lance: …Whew.\p"
 	.string "You have become truly powerful,\n"
 	.string "{PLAYER}.\p"
 	.string "Your POKéMON have responded to\n"
@@ -278,18 +278,18 @@ PokemonLeague_ChampionsRoom_Text_PostBattle::
 	.string "There's something I want to show you.$"
 
 PokemonLeague_ChampionsRoom_Text_OakPlayer::
-	.string "OAK: {PLAYER}!$"
+	.string "Oak: {PLAYER}!$"
 
 PokemonLeague_ChampionsRoom_Text_OakCongratulations::
-	.string "OAK: So, you've won!\n"
+	.string "Oak: So, you've won!\n"
 	.string "Sincerely, congratulations!\p"
-	.string "You've beaten RED, the strongest\n"
+	.string "You've beaten Red, the strongest\n"
 	.string "TRAINER I have ever known.\p"
-	.string "The CHAMPION of HOENN is now the\n"
-	.string "CHAMPION of KANTO too!$"
+	.string "The CHAMPION of Hoenn is now the\n"
+	.string "CHAMPION of Kanto too!$"
 
 PokemonLeague_ChampionsRoom_Text_OakImDisappointedRival::
-	.string "OAK: RED…\n"
+	.string "Oak: Red…\n"
 	.string "You must be glad, aren't you?\p"
 	.string "You've finally found a TRAINER who\n"
 	.string "can stand up to you.\p"
@@ -297,7 +297,7 @@ PokemonLeague_ChampionsRoom_Text_OakImDisappointedRival::
 	.string "Hohoho! As quiet as ever.$"
 
 PokemonLeague_ChampionsRoom_Text_OakPlayerComeWithMe::
-	.string "OAK: {PLAYER}.\p"
+	.string "Oak: {PLAYER}.\p"
 	.string "You understand that your victory\n"
 	.string "was not just your own doing.\p"
 	.string "The bond you share with your\n"

@@ -12,11 +12,11 @@ VioletCity_EventScript_Lass::
 
 VioletCity_Text_Lass::
 	.string "Ghosts are rumored to appear\n"
-	.string "in SPROUT TOWER.\p"
+	.string "in Sprout Tower.\p"
 	.string "They say that GHOST-type\n"
 	.string "moves can bypass the defenses\p"
-	.string "of tough POKéMON like ONIX\n"
-	.string "and GEODUDE.$"
+	.string "of tough POKéMON like Onix\n"
+	.string "and Geodude.$"
 
 VioletCity_EventScript_Boy::
 	lock
@@ -40,7 +40,7 @@ VioletCity_EventScript_Gramps::
 	end
 
 VioletCity_Text_Gramps::
-	.string "FALKNER, from the VIOLET\n"
+	.string "Falkner, from the Violet\n"
 	.string "POKéMON GYM, is a fine TRAINER!\p"
 	.string "He inherited his father's gym\n"
 	.string "and has done a great job with\l"
@@ -66,7 +66,7 @@ VioletCity_EventScript_Youngster::
 
 VioletCity_Text_Youngster::
 	.string "There used to be a wiggly tree on\n"
-	.string "ROUTE 36.\p"
+	.string "Route 36.\p"
 	.string "When someone watered it, it jumped\n"
 	.string "up! It was a POKéMON all along!$"
 
@@ -89,7 +89,7 @@ VioletCity_EventScript_Bellsprout::
 	end
 
 VioletCity_Text_Bellsprout::
-	.string "BELLSPROUT: Sprouuuut.$"
+	.string "Bellsprout: Sprouuuut.$"
 
 VioletCity_EventScript_Pichu::
 	lock
@@ -102,7 +102,7 @@ VioletCity_EventScript_Pichu::
 	end
 
 VioletCity_Text_Pichu::
-	.string "PICHU: Chuuuu!$"
+	.string "Pichu: Chuuuu!$"
 
 VioletCity_EventScript_Rattata::
 	lock
@@ -115,7 +115,7 @@ VioletCity_EventScript_Rattata::
 	end
 
 VioletCity_Text_Rattata::
-	.string "RATTATA: RATTATARATTA!$"
+	.string "Rattata: RATTATARATTA!$"
 
 VioletCity_EventScript_ItemRareCandy::
 	finditem ITEM_RARE_CANDY
@@ -126,8 +126,8 @@ VioletCity_EventScript_GymSign::
 	end
 
 VioletCity_Text_GymSign::
-	.string "VIOLET CITY POKéMON GYM\p"
-	.string "LEADER: FALKNER, The Elegant\n"
+	.string "Violet City POKéMON GYM\p"
+	.string "Leader: Falkner, The Elegant\n"
 	.string "Master of Flying POKéMON$"
 
 VioletCity_EventScript_LiquidJustice::

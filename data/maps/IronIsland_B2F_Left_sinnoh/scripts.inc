@@ -64,8 +64,8 @@ IronIsland_B2F_Left_EventScript_Tyler::
 	end
 
 IronIsland_B2F_Left_Text_TylerPost::
-	.string "I wish I could beat MAYLENE in\n"
-	.string "VEILSTONE CITY one day…$"
+	.string "I wish I could beat Maylene in\n"
+	.string "Veilstone City one day…$"
 
 IronIsland_B2F_Left_Text_TylerDefeat::
 	.string "How could I lose now?! This is beyond\n"
@@ -99,7 +99,7 @@ IronIsland_B2F_Left_EventScript_Quentin::
 	end
 
 IronIsland_B2F_Left_Text_QuentinPost::
-	.string "ROARK spent his childhood playing here,\n"
+	.string "Roark spent his childhood playing here,\n"
 	.string "I think…$"
 
 IronIsland_B2F_Left_Text_QuentinDefeat::
@@ -107,7 +107,7 @@ IronIsland_B2F_Left_Text_QuentinDefeat::
 	.string "work out there…$"
 
 IronIsland_B2F_Left_Text_QuentinIntro::
-	.string "The CANALAVE GYM folks use this place\n"
+	.string "The Canalave GYM folks use this place\n"
 	.string "as their training grounds.$"
 
 IronIsland_B2F_Left_EventScript_Jonah::

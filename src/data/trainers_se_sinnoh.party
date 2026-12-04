@@ -1,5 +1,5 @@
 === TRAINER_SE_LEADER_ROARK ===
-Name: ROARK
+Name: Roark
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_ROARK
 Gender: Male
@@ -49,7 +49,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FIRE_FANG
 
 === TRAINER_SE_LEADER_GARDENIA ===
-Name: GARDENIA
+Name: Gardenia
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_GARDENIA
 Gender: Female
@@ -99,7 +99,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HYPER_BEAM
 
 === TRAINER_SE_LEADER_MAYLENE ===
-Name: MAYLENE
+Name: Maylene
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_MAYLENE
 Gender: Female
@@ -149,7 +149,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BONE_RUSH
 
 === TRAINER_SE_LEADER_WAKE ===
-Name: WAKE
+Name: Wake
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_WAKE
 Gender: Male
@@ -199,7 +199,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FOCUS_BLAST
 
 === TRAINER_SE_LEADER_FANTINA ===
-Name: FANTINA
+Name: Fantina
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_FANTINA
 Gender: Female
@@ -249,7 +249,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_THUNDER
 
 === TRAINER_SE_LEADER_BYRON ===
-Name: BYRON
+Name: Byron
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_BYRON
 Gender: Male
@@ -299,7 +299,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 
 === TRAINER_SE_LEADER_CANDICE ===
-Name: CANDICE
+Name: Candice
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_CANDICE
 Gender: Female
@@ -349,7 +349,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_WATER_PULSE
 
 === TRAINER_SE_LEADER_VOLKNER ===
-Name: VOLKNER
+Name: Volkner
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_VOLKNER
 Gender: Male
@@ -399,7 +399,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_GIGA_IMPACT
 
 === TRAINER_SE_ELITE_FOUR_AARON ===
-Name: AARON
+Name: Aaron
 Class: Elite Four
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_AARON
 Gender: Male
@@ -449,7 +449,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AERIAL_ACE
 
 === TRAINER_SE_ELITE_FOUR_BERTHA ===
-Name: BERTHA
+Name: Bertha
 Class: Elite Four
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_BERTHA
 Gender: Female
@@ -499,7 +499,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 
 === TRAINER_SE_ELITE_FOUR_FLINT ===
-Name: FLINT
+Name: Flint
 Class: Elite Four
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_FLINT
 Gender: Male
@@ -549,7 +549,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HYPER_BEAM
 
 === TRAINER_SE_ELITE_FOUR_LUCIAN ===
-Name: LUCIAN
+Name: Lucian
 Class: Elite Four
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_LUCIAN
 Gender: Male
@@ -599,7 +599,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 
 === TRAINER_SE_CHAMPION_CYNTHIA ===
-Name: CYNTHIA
+Name: Cynthia
 Class: Champion
 Pic: TRAINER_PIC_SINNOH_CHAMPION_CYNTHIA
 Gender: Female
@@ -657,7 +657,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_GIGA_IMPACT
 
 === TRAINER_SE_LUCAS_1_INFERNAPE ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -697,7 +697,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Thunder Punch
 
 === TRAINER_SE_LUCAS_1_EMPOLEON ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -737,7 +737,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Grass Knot
 
 === TRAINER_SE_LUCAS_1_TORTERRA ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -777,7 +777,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Crunch
 
 === TRAINER_SE_LUCAS_2_INFERNAPE ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -837,7 +837,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Thunder Punch
 
 === TRAINER_SE_LUCAS_2_EMPOLEON ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -897,7 +897,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Grass Knot
 
 === TRAINER_SE_LUCAS_2_TORTERRA ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -957,7 +957,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Crunch
 
 === TRAINER_SE_LUCAS_3_INFERNAPE ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -1027,7 +1027,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Thunder Punch
 
 === TRAINER_SE_LUCAS_3_EMPOLEON ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -1097,7 +1097,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Grass Knot
 
 === TRAINER_SE_LUCAS_3_TORTERRA ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -1167,7 +1167,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Crunch
 
 === TRAINER_SE_LEADER_ROARK_REMATCH ===
-Name: ROARK
+Name: Roark
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_ROARK
 Gender: Male
@@ -1217,7 +1217,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FIRE_FANG
 
 === TRAINER_SE_LEADER_GARDENIA_REMATCH ===
-Name: GARDENIA
+Name: Gardenia
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_GARDENIA
 Gender: Female
@@ -1259,7 +1259,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HYPER_BEAM
 
 === TRAINER_SE_LEADER_MAYLENE_REMATCH ===
-Name: MAYLENE
+Name: Maylene
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_MAYLENE
 Gender: Female
@@ -1309,7 +1309,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BONE_RUSH
 
 === TRAINER_SE_LEADER_WAKE_REMATCH ===
-Name: WAKE
+Name: Wake
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_WAKE
 Gender: Male
@@ -1363,7 +1363,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FOCUS_BLAST
 
 === TRAINER_SE_LEADER_FANTINA_REMATCH ===
-Name: FANTINA
+Name: Fantina
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_FANTINA
 Gender: Female
@@ -1405,7 +1405,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_THUNDER
 
 === TRAINER_SE_LEADER_BYRON_REMATCH ===
-Name: BYRON
+Name: Byron
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_BYRON
 Gender: Male
@@ -1459,7 +1459,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 
 === TRAINER_SE_LEADER_CANDICE_REMATCH ===
-Name: CANDICE
+Name: Candice
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_CANDICE
 Gender: Female
@@ -1513,7 +1513,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_WATER_PULSE
 
 === TRAINER_SE_LEADER_VOLKNER_REMATCH ===
-Name: VOLKNER
+Name: Volkner
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_VOLKNER
 Gender: Male
@@ -1563,7 +1563,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_GIGA_IMPACT
 
 === TRAINER_SE_ELITE_FOUR_AARON_REMATCH ===
-Name: AARON
+Name: Aaron
 Class: Elite Four
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_AARON
 Gender: Male
@@ -1609,7 +1609,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AERIAL_ACE
 
 === TRAINER_SE_ELITE_FOUR_BERTHA_REMATCH ===
-Name: BERTHA
+Name: Bertha
 Class: Elite Four
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_BERTHA
 Gender: Female
@@ -1655,7 +1655,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 
 === TRAINER_SE_ELITE_FOUR_FLINT_REMATCH ===
-Name: FLINT
+Name: Flint
 Class: Elite Four
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_FLINT
 Gender: Male
@@ -1693,7 +1693,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HYPER_BEAM
 
 === TRAINER_SE_ELITE_FOUR_LUCIAN_REMATCH ===
-Name: LUCIAN
+Name: Lucian
 Class: Elite Four
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_LUCIAN
 Gender: Male
@@ -1743,7 +1743,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 
 === TRAINER_SE_CHAMPION_CYNTHIA_REMATCH ===
-Name: CYNTHIA
+Name: Cynthia
 Class: Champion
 Pic: TRAINER_PIC_SINNOH_CHAMPION_CYNTHIA
 Gender: Female
@@ -1785,7 +1785,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_GIGA_IMPACT
 
 === TRAINER_SE_LUCAS_REMATCH_INFERNAPE ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -1854,7 +1854,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - U-turn
 
 === TRAINER_SE_LUCAS_REMATCH_EMPOLEON ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -1923,7 +1923,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 
 === TRAINER_SE_LUCAS_REMATCH_TORTERRA ===
-Name: LUCAS
+Name: Lucas
 Class: Rival
 Pic: TRAINER_PIC_SINNOH_LUCAS
 Gender: Male
@@ -1991,7 +1991,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shell Smash
 
 === TRAINER_SE_WALLY_KANTO ===
-Name: WALLY
+Name: Wally
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -2051,7 +2051,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Night Slash
 
 === TRAINER_SE_WALLY_SINNOH ===
-Name: WALLY
+Name: Wally
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -2121,7 +2121,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Night Slash
 
 === TRAINER_SE_STEVEN_SINNOH ===
-Name: STEVEN
+Name: Steven
 Class: Champion
 Pic: Steven
 Gender: Male
@@ -2192,7 +2192,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_MARS_RETURN ===
-Name: MARS
+Name: Mars
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: TRAINER_PIC_SINNOH_COMMANDER_MARS
 Gender: Female
@@ -2242,7 +2242,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sucker Punch
 
 === TRAINER_SE_JUPITER_RETURN ===
-Name: JUPITER
+Name: Jupiter
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: TRAINER_PIC_SINNOH_COMMANDER_JUPITER
 Gender: Female
@@ -2292,7 +2292,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 
 === TRAINER_SE_SATURN_RETURN ===
-Name: SATURN
+Name: Saturn
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: TRAINER_PIC_SINNOH_COMMANDER_SATURN
 Gender: Male
@@ -2342,7 +2342,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Swords Dance
 
 === TRAINER_SE_CHARON_RETURN ===
-Name: CHARON
+Name: Charon
 Class: TRAINER_CLASS_SCIENTIST
 Pic: TRAINER_PIC_SINNOH_SCIENTIST
 Gender: Male
@@ -2403,7 +2403,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_PALMER ===
-Name: PALMER
+Name: Palmer
 Class: Tower Tycoon
 Pic: Sinnoh Tower Tycoon Palmer
 Gender: Male
@@ -2417,7 +2417,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 
 === TRAINER_SE_ETERNA_GRUNT_1 ===
-Name: GRUNT
+Name: Grunt
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -2439,7 +2439,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_ETERNA_GRUNT_2 ===
-Name: GRUNT
+Name: Grunt
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -2461,7 +2461,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_ETERNA_SCIENTIST ===
-Name: TRAVIS
+Name: Travis
 Class: TRAINER_CLASS_SCIENTIST
 Pic: TRAINER_PIC_SINNOH_SCIENTIST
 Gender: Male
@@ -2512,7 +2512,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_CYRUS_FINAL ===
-Name: CYRUS
+Name: Cyrus
 Class: TRAINER_CLASS_BOSS_FRLG
 Pic: TRAINER_PIC_SINNOH_GALACTIC_BOSS_CYRUS
 Gender: Male

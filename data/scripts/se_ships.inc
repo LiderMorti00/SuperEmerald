@@ -188,13 +188,13 @@ SE_Text_ShipWhere:
 	.string "Where would you like to sail?$"
 
 SE_Text_ChoiceSevii:
-	.string "SEVII ISLANDS$"
+	.string "Sevii Islands$"
 
 SE_Text_ChoiceLilycove:
-	.string "LILYCOVE$"
+	.string "Lilycove$"
 
 SE_Text_ChoiceFrontier:
-	.string "BATTLE FRONTIER$"
+	.string "Battle Frontier$"
 
 SE_Text_ChoiceExit:
 	.string "EXIT$"

@@ -159,7 +159,7 @@ Route208_EventScript_PtNpc1_Received::
 	end
 
 Route208_Text_PtNpc1_Received::
-	.string "Go to ROUTE 209!\p"
+	.string "Go to Route 209!\p"
 	.string "Put that ODD KEYSTONE into the\n"
 	.string "wrecked stone pillar there!$"
 
@@ -203,7 +203,7 @@ Route208_EventScript_PtSign1::
 	end
 
 Route208_Text_PtSign1::
-	.string "Rt. 208 HEARTHOME CITY$"
+	.string "Rt. 208 Hearthome City$"
 
 Route208_EventScript_PtSign2::
 	msgbox Route208_Text_PtSign2, MSGBOX_SIGN
@@ -218,7 +218,7 @@ Route208_EventScript_PtSign3::
 	end
 
 Route208_Text_PtSign3::
-	.string "Rt. 208 MT. CORONET$"
+	.string "Rt. 208 Mt. Coronet$"
 
 Route208_EventScript_PtSign4::
 	msgbox Route208_Text_PtSign4, MSGBOX_SIGN

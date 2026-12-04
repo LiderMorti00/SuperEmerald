@@ -83,7 +83,7 @@ GoldenrodUnderground_Text_SupernerdEricBeaten::
     .string "…Grumble…$"
 
 GoldenrodUnderground_Text_SupernerdEricSeen::
-    .string "I got booted out of the GAME CORNER.\p"
+    .string "I got booted out of the Game Corner.\p"
     .string "I was trying to cheat using my\n"
     .string "POKéMON…$"
 

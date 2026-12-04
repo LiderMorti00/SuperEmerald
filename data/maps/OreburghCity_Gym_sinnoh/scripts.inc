@@ -3,7 +3,7 @@ OreburghCity_Gym_sinnoh_MapScripts::
 
 
 OreburghCity_Gym_Text_RoarkPost::
-	.string "In this region of SINNOH, there are\n"
+	.string "In this region of Sinnoh, there are\n"
 	.string "seven other GYM LEADERS.\p"
 	.string "I should warn you--they're a lot\n"
 	.string "tougher than I am!$"
@@ -56,12 +56,12 @@ OreburghCity_Gym_EventScript_Guide::
 
 OreburghCity_Gym_Text_SNGuideInfo::
 	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is ROARK, the\n"
+	.string "The GYM LEADER is Roark, the\n"
 	.string "Rock-Loving Honor Student. He is also\l"
-	.string "the young boss of the OREBURGH MINE.\p"
+	.string "the young boss of the Oreburgh Mine.\p"
 	.string "He uses Rock-type POKéMON like\n"
-	.string "GEODUDE, ONIX and his partner\l"
-	.string "CRANIDOS.\p"
+	.string "Geodude, Onix and his partner\l"
+	.string "Cranidos.\p"
 	.string "Rock types are weak to Water, Grass,\n"
 	.string "Fighting, Ground and Steel moves!\p"
 	.string "This GYM is a mine dig. Twice, the\n"
@@ -71,7 +71,7 @@ OreburghCity_Gym_Text_SNGuideInfo::
 	.string "to battle.\p"
 	.string "But every rock pile hides a short way\n"
 	.string "around. Take it and you can reach\l"
-	.string "ROARK without a fight. Your call!$"
+	.string "Roark without a fight. Your call!$"
 
 OreburghCity_Gym_Text_Guide::
 	.string "Howdy! How's it going, CHAMPION?\p"
@@ -111,8 +111,8 @@ OreburghCity_Gym_EventScript_GymStatue::
 	end
 
 OreburghCity_Gym_Text_GymStatue::
-	.string "OREBURGH CITY POKéMON GYM\n"
-	.string "LEADER: ROARK$"
+	.string "Oreburgh City POKéMON GYM\n"
+	.string "Leader: Roark$"
 
 OreburghCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox OreburghCity_Gym_Text_GymStatuePlayerWon, MSGBOX_DEFAULT
@@ -120,7 +120,7 @@ OreburghCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 OreburghCity_Gym_Text_GymStatuePlayerWon::
-	.string "OREBURGH CITY POKéMON GYM\n"
-	.string "LEADER: ROARK\p"
+	.string "Oreburgh City POKéMON GYM\n"
+	.string "Leader: Roark\p"
 	.string "Certified TRAINERS:\n"
 	.string "{PLAYER}$"

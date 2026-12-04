@@ -55,7 +55,7 @@ Route204_Text_TylerDefeat::
 	.string "dad…$"
 
 Route204_Text_TylerIntro::
-	.string "I'll beat you with the MAGIKARP my dad\n"
+	.string "I'll beat you with the Magikarp my dad\n"
 	.string "gave me!$"
 
 Route204_EventScript_Brandon::
@@ -90,7 +90,7 @@ Route204_EventScript_Taylor::
 	end
 
 Route204_Text_TaylorPost::
-	.string "Have you seen the clowns in JUBILIFE?\n"
+	.string "Have you seen the clowns in Jubilife?\n"
 	.string "They quiz TRAINERS for the POKéNAV\l"
 	.string "Company.$"
 
@@ -109,7 +109,7 @@ Route204_EventScript_Twins::
 
 Route204_Text_TwinsPost::
 	.string "Liv: This TRAINER…will brag about\n"
-	.string "beating us, LIZ.$"
+	.string "beating us, Liz.$"
 
 Route204_Text_TwinsNotEnough::
 	.string "We battle as a team! Come back\n"
@@ -120,7 +120,7 @@ Route204_Text_TwinsDefeat::
 
 Route204_Text_TwinsIntro::
 	.string "Liv: We can one-shot this TRAINER,\n"
-	.string "can't we, LIZ?$"
+	.string "can't we, Liz?$"
 
 Route204_EventScript_PtNpc1::
 	msgbox Route204_Text_PtNpc1, MSGBOX_NPC
@@ -190,28 +190,28 @@ Route204_EventScript_Sign3::
 	end
 
 Route204_Text_Sign3::
-	.string "ROUTE 204$"
+	.string "Route 204$"
 
 Route204_EventScript_Sign1::
 	msgbox Route204_Text_Sign1, MSGBOX_SIGN
 	end
 
 Route204_Text_Sign1::
-	.string "ROUTE 204\p"
-	.string "JUBILIFE CITY / FLOAROMA TOWN$"
+	.string "Route 204\p"
+	.string "Jubilife City / Floaroma Town$"
 
 Route204_EventScript_Sign2::
 	msgbox Route204_Text_Sign2, MSGBOX_SIGN
 	end
 
 Route204_Text_Sign2::
-	.string "ROUTE 204\p"
-	.string "JUBILIFE CITY / FLOAROMA TOWN$"
+	.string "Route 204\p"
+	.string "Jubilife City / Floaroma Town$"
 
 Route204_EventScript_Sign4::
 	msgbox Route204_Text_Sign4, MSGBOX_SIGN
 	end
 
 Route204_Text_Sign4::
-	.string "ROUTE 204\p"
-	.string "JUBILIFE CITY / FLOAROMA TOWN$"
+	.string "Route 204\p"
+	.string "Jubilife City / Floaroma Town$"

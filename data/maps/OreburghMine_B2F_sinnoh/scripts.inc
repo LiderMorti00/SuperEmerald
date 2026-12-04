@@ -39,7 +39,7 @@ OreburghMine_B2F_EventScript_Worker::
 	end
 
 OreburghMine_B2F_Text_Worker::
-	.string "ROARK is always the first to start\n"
+	.string "Roark is always the first to start\n"
 	.string "digging and the last to leave.\l"
 	.string "He's a great boss!$"
 
@@ -48,21 +48,21 @@ OreburghMine_B2F_EventScript_Machop1::
 	end
 
 OreburghMine_B2F_Text_Machop1::
-	.string "MACHOP: MACHOP! Machoo!$"
+	.string "Machop: Machop! Machoo!$"
 
 OreburghMine_B2F_EventScript_Machop2::
 	msgbox OreburghMine_B2F_Text_Machop2, MSGBOX_NPC
 	end
 
 OreburghMine_B2F_Text_Machop2::
-	.string "MACHOP: Maaachop!$"
+	.string "Machop: Maaachop!$"
 
 OreburghMine_B2F_EventScript_Machop3::
 	msgbox OreburghMine_B2F_Text_Machop3, MSGBOX_NPC
 	end
 
 OreburghMine_B2F_Text_Machop3::
-	.string "MACHOP: Mach! MACHOP!$"
+	.string "Machop: Mach! Machop!$"
 
 OreburghMine_B2F_EventScript_PtNpc1::
 	lock
@@ -75,4 +75,4 @@ OreburghMine_B2F_EventScript_PtNpc1::
 	end
 
 OreburghMine_B2F_Text_PtNpc1::
-	.string "MACHOP: Maaacho!$"
+	.string "Machop: Maaacho!$"

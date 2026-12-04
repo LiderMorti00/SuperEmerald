@@ -42,7 +42,7 @@ OreburghCity_Flat3_F2_EventScript_PtNpc2::
 	end
 
 OreburghCity_Flat3_F2_Text_PtNpc2::
-	.string "The OREBURGH MINE is operated with\n"
+	.string "The Oreburgh Mine is operated with\n"
 	.string "the utmost care.\p"
 	.string "We avoid causing any damage to the\n"
 	.string "natural habitats of POKéMON.$"

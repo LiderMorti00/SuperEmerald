@@ -28,11 +28,11 @@ CelesticTown_Ruins_Text_SNElder1::
 	.string "failed to understand that.\p"
 	.string "He wanted to change the world…\n"
 	.string "What need is there to change it?\p"
-	.string "The time and space of SINNOH are\n"
+	.string "The time and space of Sinnoh are\n"
 	.string "filled with the memories of\l"
 	.string "countless people and POKéMON.\p"
 	.string "Oh, yes. You came all the way from\n"
-	.string "HOENN, didn't you? Take this.\p"
+	.string "Hoenn, didn't you? Take this.\p"
 	.string "It belonged to my granddaughter,\n"
 	.string "but she doesn't use it anymore.$"
 
@@ -68,12 +68,12 @@ CelesticTown_Ruins_EventScript_SNCharm::
 
 CelesticTown_Ruins_Text_SNCharm3::
 	.string "This Old CHARM is something made in\n"
-	.string "CELESTIC TOWN long, long ago.\p"
+	.string "Celestic Town long, long ago.\p"
 	.string "It was made in honor of a mythical\n"
-	.string "deity said to have created SINNOH.\p"
+	.string "deity said to have created Sinnoh.\p"
 	.string "These Old Charms are still discovered\n"
 	.string "now and again.\p"
-	.string "Since you're in CELESTIC TOWN, why not\n"
+	.string "Since you're in Celestic Town, why not\n"
 	.string "look around inside the ruins?$"
 
 CelesticTown_Ruins_Text_SNCharm2::
@@ -83,14 +83,14 @@ CelesticTown_Ruins_Text_SNCharm2::
 CelesticTown_Ruins_Text_SNCharm::
 	.string "Oh, you were magnificent! Aren't you\n"
 	.string "quite the TRAINER?\p"
-	.string "As the elder of CELESTIC TOWN, I give\n"
+	.string "As the elder of Celestic Town, I give\n"
 	.string "you my thanks.\p"
 	.string "Oh? That Old CHARM… May I see that,\n"
 	.string "dear?\p"
 	.string "… What's that?\p"
-	.string "You say CYNTHIA entrusted you with it\n"
+	.string "You say Cynthia entrusted you with it\n"
 	.string "to deliver to me?\p"
-	.string "That CYNTHIA… She's my granddaughter.$"
+	.string "That Cynthia… She's my granddaughter.$"
 
 CelesticTown_Ruins_EventScript_PtSign1::
 	msgbox CelesticTown_Ruins_Text_PtSign1, MSGBOX_SIGN

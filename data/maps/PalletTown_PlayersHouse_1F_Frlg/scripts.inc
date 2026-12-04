@@ -36,17 +36,17 @@ PalletTown_PlayersHouse_1F_EventScript_TVScreenFemale::
 	return
 
 PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest::
-	.string "WOMAN: Oh, a visitor! You're the\n"
-	.string "TRAINER from HOENN, aren't you?\p"
-	.string "My son RED left on his journey\n"
+	.string "Woman: Oh, a visitor! You're the\n"
+	.string "TRAINER from Hoenn, aren't you?\p"
+	.string "My son Red left on his journey\n"
 	.string "years ago… He hardly ever visits.\p"
 	.string "You look tired. Why don't you and\n"
 	.string "your POKéMON take a quick rest?$"
 
 PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare::
-	.string "WOMAN: There! You and your\n"
+	.string "Woman: There! You and your\n"
 	.string "POKéMON are looking great.\p"
-	.string "If you ever meet RED, tell him\n"
+	.string "If you ever meet Red, tell him\n"
 	.string "to call his mother!$"
 
 PalletTown_PlayersHouse_1F_Text_MovieOnTVFourBoysOnRailroad::

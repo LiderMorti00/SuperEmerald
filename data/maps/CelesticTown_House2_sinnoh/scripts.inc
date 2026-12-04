@@ -17,15 +17,15 @@ CelesticTown_House2_EventScript_PtNpc1_ExpertMEnd::
 	end
 
 CelesticTown_House2_Text_PtNpc1_1::
-	.string "MESPRIT is the legendary POKéMON that\n"
+	.string "Mesprit is the legendary POKéMON that\n"
 	.string "symbolizes the emotions.\p"
-	.string "Beside it are also UXIE, “The Being of\n"
-	.string "Knowledge,” and AZELF, “The Being of\p"
+	.string "Beside it are also Uxie, “The Being of\n"
+	.string "Knowledge,” and Azelf, “The Being of\p"
 	.string "Willpower.”\p"
 	.string "These three POKéMON are said to have\n"
 	.string "strong and compassionate spirits.\p"
 	.string "The power of their spirits maintains\n"
-	.string "the natural balance of SINNOH.$"
+	.string "the natural balance of Sinnoh.$"
 
 CelesticTown_House2_EventScript_PtNpc1_YouWouldnt::
 	msgbox CelesticTown_House2_Text_PtNpc1_2, MSGBOX_DEFAULT
@@ -41,15 +41,15 @@ CelesticTown_House2_Text_PtNpc1_2::
 CelesticTown_House2_Text_PtNpc1_0::
 	.string "Where are you from?\p"
 	.string "…\p"
-	.string "Hm, HOENN, you say. You came a long\n"
-	.string "way to visit SINNOH!\p"
-	.string "LAKE VERITY, in the south, is said to\n"
-	.string "be home to MESPRIT, “The Being of\l"
+	.string "Hm, Hoenn, you say. You came a long\n"
+	.string "way to visit Sinnoh!\p"
+	.string "Lake Verity, in the south, is said to\n"
+	.string "be home to Mesprit, “The Being of\l"
 	.string "Emotion.”\p"
 	.string "That POKéMON may well be watching over\n"
 	.string "travelers like you.\p"
 	.string "Would you like to know more about\n"
-	.string "MESPRIT?$"
+	.string "Mesprit?$"
 
 CelesticTown_House2_EventScript_PtNpc2::
 	msgbox CelesticTown_House2_Text_PtNpc2, MSGBOX_NPC
@@ -58,22 +58,22 @@ CelesticTown_House2_EventScript_PtNpc2::
 CelesticTown_House2_Text_PtNpc2::
 	.string "Well, hello! Are you traveling?\p"
 	.string "I've been doing some research of my\n"
-	.string "own about MT. CORONET.\p"
+	.string "own about Mt. Coronet.\p"
 	.string "This is what I found in the shrine.\p"
 	.string "It's a book, and it's quite old.\n"
 	.string "Let me read a bit for you.\p"
 	.string "“The bearer of the shining ADAMANT\n"
-	.string "ORB summons DIALGA to the SPEAR\l"
+	.string "ORB summons Dialga to the SPEAR\l"
 	.string "PILLAR.\p"
 	.string "“The guardian POKéMON of time will\n"
 	.string "answer the call.\p"
 	.string "“The bearer of the shining LUSTROUS\n"
-	.string "ORB summons PALKIA to the SPEAR\l"
+	.string "ORB summons Palkia to the SPEAR\l"
 	.string "PILLAR.\p"
 	.string "“The POKéMON that binds the spatial\n"
 	.string "dimensions will answer the call.”\p"
 	.string "It seems the people of long ago met\n"
-	.string "both DIALGA and PALKIA, the POKéMON\l"
+	.string "both Dialga and Palkia, the POKéMON\l"
 	.string "of time and space.$"
 
 CelesticTown_House2_EventScript_PtNpc3::
@@ -85,7 +85,7 @@ CelesticTown_House2_EventScript_PtNpc3::
 
 CelesticTown_House2_Text_PtNpc3_0::
 	.string "My big sister is studying the myths of\n"
-	.string "SINNOH.\p"
+	.string "Sinnoh.\p"
 	.string "She wants to know how people and\n"
 	.string "POKéMON interacted in the days of\p"
 	.string "myths.\p"

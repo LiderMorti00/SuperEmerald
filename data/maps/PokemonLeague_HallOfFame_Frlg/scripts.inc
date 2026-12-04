@@ -24,10 +24,10 @@ PokemonLeague_HallOfFame_EventScript_LanceCongratulationsAgain::
 	return
 
 PokemonLeague_HallOfFame_Text_LanceCongratulationsAgain::
-	.string "LANCE: Once again, {PLAYER}, your name\n"
-	.string "joins the HALL OF FAME.\p"
+	.string "Lance: Once again, {PLAYER}, your name\n"
+	.string "joins the Hall of Fame.\p"
 	.string "This time, you earned all sixteen\n"
-	.string "BADGES of JOHTO and KANTO first.\p"
+	.string "BADGES of Johto and Kanto first.\p"
 	.string "You and your POKéMON have truly\n"
 	.string "earned this honor. Congratulations!$"
 
@@ -71,8 +71,8 @@ PokemonLeague_HallOfFame_Movement_EnterRoom::
 	step_end
 
 PokemonLeague_HallOfFame_Text_OakCongratulations::
-	.string "LANCE: This is the POKéMON\n"
-	.string "HALL OF FAME.\p"
+	.string "Lance: This is the POKéMON\n"
+	.string "Hall of Fame.\p"
 	.string "Here we honor the LEAGUE\n"
 	.string "CHAMPIONS for all eternity.\p"
 	.string "Their courageous POKéMON are also\n"

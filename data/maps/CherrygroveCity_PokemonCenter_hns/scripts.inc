@@ -18,7 +18,7 @@ CherryGrove_Pokecenter_Chansey::
 	end
 
 CherryGrove_Pokecenter_Text_Chansey::
-	.string "CHANSEY: Chaan! Sii!$"
+	.string "Chansey: Chaan! Sii!$"
 
 CherryGrove_Pokecenter_EventScript_Lass::
 	lock

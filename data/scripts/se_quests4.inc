@@ -235,7 +235,7 @@ SE_Text_MahoganyGruntIntro:
 	.string "Nobody gets past me!$"
 
 SE_Text_MahoganyGruntIntro2:
-	.string "ARCHER said TEAM ROCKET is coming\n"
+	.string "Archer said Team Rocket is coming\n"
 	.string "back for real this time!$"
 
 SE_Text_MahoganyGruntIntro3:
@@ -248,40 +248,40 @@ SE_Text_MahoganyGruntAfter:
 
 SE_Text_MahoganyGruntAfter3:
 	.string "The stairs on the left lead to\n"
-	.string "ARCHER's room… Oops.$"
+	.string "Archer's room… Oops.$"
 
 SE_Text_RocketFinalIntro:
-	.string "ARCHER: So you followed us all the\n"
-	.string "way to MAHOGANY.\p"
-	.string "ARIANA: This hideout is where it all\n"
+	.string "Archer: So you followed us all the\n"
+	.string "way to Mahogany.\p"
+	.string "Ariana: This hideout is where it all\n"
 	.string "began. It's where we'll rise again!\p"
-	.string "ARCHER: Two against one, CHAMPION.\n"
+	.string "Archer: Two against one, CHAMPION.\n"
 	.string "Let's see you handle that!$"
 
 SE_Text_RocketFinalNeedTwo:
-	.string "ARIANA: Only one POKéMON that can\n"
+	.string "Ariana: Only one POKéMON that can\n"
 	.string "fight? Come back with two, at least!$"
 
 SE_Text_ArcherFinalDefeat:
-	.string "ARCHER: Impossible… Again?!$"
+	.string "Archer: Impossible… Again?!$"
 
 SE_Text_ArianaFinalDefeat:
-	.string "ARIANA: Ugh! You're a nightmare!$"
+	.string "Ariana: Ugh! You're a nightmare!$"
 
 SE_Text_RocketFinalAfter:
-	.string "ARCHER: …Fine. You win.\p"
-	.string "We took this LARVITAR from MT.\n"
-	.string "SILVER as an egg, to raise the\l"
-	.string "strongest POKéMON of TEAM ROCKET.\p"
+	.string "Archer: …Fine. You win.\p"
+	.string "We took this Larvitar from MT.\n"
+	.string "Silver as an egg, to raise the\l"
+	.string "strongest POKéMON of Team Rocket.\p"
 	.string "Take it. It likes you better.$"
 
 SE_Text_RocketFinalBye:
-	.string "ARIANA: GIOVANNI answered at last.\n"
-	.string "PROTON has his supplies in a\l"
-	.string "warehouse on FIVE ISLAND.\p"
-	.string "ARCHER: Those crates are all he\n"
+	.string "Ariana: Giovanni answered at last.\n"
+	.string "Proton has his supplies in a\l"
+	.string "warehouse on Five Island.\p"
+	.string "Archer: Those crates are all he\n"
 	.string "needs to start over.\p"
-	.string "Our boss is waiting in KANTO.\n"
+	.string "Our boss is waiting in Kanto.\n"
 	.string "You'll never find him!$"
 
 SE_Text_WarehouseGruntIntro:
@@ -289,23 +289,23 @@ SE_Text_WarehouseGruntIntro:
 	.string "Get out of here!$"
 
 SE_Text_WarehouseGruntIntro2:
-	.string "These crates are for GIOVANNI.\n"
+	.string "These crates are for Giovanni.\n"
 	.string "Hands off!$"
 
 SE_Text_WarehouseGruntIntro3:
-	.string "PROTON is in charge here.\n"
+	.string "Proton is in charge here.\n"
 	.string "You'll have to beat me first!$"
 
 SE_Text_WarehouseGruntAfter:
-	.string "Once GIOVANNI is back, we'll take\n"
-	.string "KANTO and JOHTO in one go!$"
+	.string "Once Giovanni is back, we'll take\n"
+	.string "Kanto and Johto in one go!$"
 
 SE_Text_WarehouseGruntAfter3:
-	.string "PROTON is guarding the stolen goods\n"
+	.string "Proton is guarding the stolen goods\n"
 	.string "at the back of the warehouse.$"
 
 SE_Text_WarehouseProtonIntro:
-	.string "PROTON: You again? Do you enjoy\n"
+	.string "Proton: You again? Do you enjoy\n"
 	.string "ruining everything?\p"
 	.string "This time I'm not losing. The boss\n"
 	.string "is counting on me!$"
@@ -314,20 +314,20 @@ SE_Text_WarehouseProtonDefeat:
 	.string "Why does this keep happening?!$"
 
 SE_Text_WarehouseProtonAfter:
-	.string "PROTON: Fine, fine… Take one of\n"
+	.string "Proton: Fine, fine… Take one of\n"
 	.string "these. We have no use for it now.$"
 
 SE_Text_WarehouseProtonBye:
-	.string "PROTON: …And now you've got the\n"
+	.string "Proton: …And now you've got the\n"
 	.string "cargo manifest too. Great.\p"
 	.string "Every crate goes to the boss, in\n"
-	.string "the old hideout under the CELADON\l"
-	.string "GAME CORNER. Go, if you're so brave.\p"
+	.string "the old hideout under the Celadon\l"
+	.string "Game Corner. Go, if you're so brave.\p"
 	.string "Here, the key to its lift. He'll\n"
 	.string "teach you what real power is!$"
 
 SE_Text_CeladonGruntIntro:
-	.string "GIOVANNI is back! TEAM ROCKET is\n"
+	.string "Giovanni is back! Team Rocket is\n"
 	.string "back! You're too late!$"
 
 SE_Text_CeladonGruntIntro2:
@@ -346,15 +346,15 @@ SE_Text_CeladonGruntAfter3:
 	.string "floor…$"
 
 SE_Text_GiovanniFinalIntro:
-	.string "GIOVANNI: So you're the CHAMPION who\n"
-	.string "beat my executives in JOHTO.\p"
-	.string "I left TEAM ROCKET once because a\n"
+	.string "Giovanni: So you're the CHAMPION who\n"
+	.string "beat my executives in Johto.\p"
+	.string "I left Team Rocket once because a\n"
 	.string "child defeated me.\p"
 	.string "I came back to see if that child was\n"
 	.string "a fluke.\p"
-	.string "With the money from JOHTO and the\n"
-	.string "machines stolen from SILPH, I will\l"
-	.string "rebuild TEAM ROCKET from this room.\p"
+	.string "With the money from Johto and the\n"
+	.string "machines stolen from Silph, I will\l"
+	.string "rebuild Team Rocket from this room.\p"
 	.string "Unless you can stop me. Show me\n"
 	.string "your power!$"
 
@@ -362,39 +362,39 @@ SE_Text_GiovanniFinalDefeat:
 	.string "…I see. It was no fluke.$"
 
 SE_Text_GiovanniFinalAfter:
-	.string "GIOVANNI: Your bond with your\n"
+	.string "Giovanni: Your bond with your\n"
 	.string "POKéMON is stronger than my ambition.\p"
 	.string "Take this MASTER BALL we took from\n"
-	.string "SILPH. A true TRAINER should have it.$"
+	.string "Silph. A true TRAINER should have it.$"
 
 SE_Text_GiovanniFinalBye:
-	.string "GIOVANNI: TEAM ROCKET is finished.\n"
-	.string "The crates go back to SILPH. Tell\l"
+	.string "Giovanni: Team Rocket is finished.\n"
+	.string "The crates go back to Silph. Tell\l"
 	.string "the police they can have this room.\p"
 	.string "I'll train alone, far from here.\p"
 	.string "Until we meet again, CHAMPION.$"
 
 SE_Text_SilphPresidentGift:
-	.string "PRESIDENT: I heard the news!\n"
-	.string "You stopped GIOVANNI for good!\p"
+	.string "President: I heard the news!\n"
+	.string "You stopped Giovanni for good!\p"
 	.string "The police brought back every crate\n"
-	.string "from CELADON: our prototype parts,\l"
+	.string "from Celadon: our prototype parts,\l"
 	.string "and the data that was stolen.\p"
-	.string "SILPH can finally work in peace.\n"
+	.string "Silph can finally work in peace.\n"
 	.string "Please, accept our latest creation!$"
 
 SE_Text_SilphPresidentGiftAfter:
-	.string "PRESIDENT: That PORYGON2 was made\n"
-	.string "right here at SILPH.\p"
+	.string "President: That Porygon2 was made\n"
+	.string "right here at Silph.\p"
 	.string "It holds a DUBIOUS DISC… Our\n"
 	.string "engineers say it does something odd.$"
 
 SE_Text_GalacticGruntDefeat:
-	.string "No way! TEAM GALACTIC can't lose!$"
+	.string "No way! Team Galactic can't lose!$"
 
 SE_Text_EternaGruntIntro:
 	.string "This building still belongs to\n"
-	.string "TEAM GALACTIC! Get lost!$"
+	.string "Team Galactic! Get lost!$"
 
 SE_Text_EternaGruntIntro2:
 	.string "Our scientist is working upstairs.\n"
@@ -408,29 +408,29 @@ SE_Text_EternaGruntAfter2:
 	.string "He got a message signed by our\n"
 	.string "old boss. It gave me chills.\p"
 	.string "No one had heard from him since\n"
-	.string "he vanished at SPEAR PILLAR.$"
+	.string "he vanished at Spear Pillar.$"
 
 SE_Text_EternaScientistIntro:
-	.string "TRAVIS: CHARON's\n"
-	.string "assistant? No, I work for CYRUS!\p"
-	.string "CYRUS came back from the other world.\n"
+	.string "Travis: Charon's\n"
+	.string "assistant? No, I work for Cyrus!\p"
+	.string "Cyrus came back from the other world.\n"
 	.string "I won't let you get in his way!$"
 
 SE_Text_EternaScientistDefeat:
 	.string "My calculations were off…$"
 
 SE_Text_EternaScientistAfter:
-	.string "TRAVIS: CYRUS wanted this\n"
-	.string "GIBLE for his new team…\p"
+	.string "Travis: Cyrus wanted this\n"
+	.string "Gible for his new team…\p"
 	.string "Take it. It never liked me anyway.$"
 
 SE_Text_EternaScientistBye:
-	.string "TRAVIS: CYRUS is waiting\n"
-	.string "in his old office, at the GALACTIC\l"
-	.string "HQ in VEILSTONE.$"
+	.string "Travis: Cyrus is waiting\n"
+	.string "in his old office, at the Galactic\l"
+	.string "HQ in Veilstone.$"
 
 SE_Text_CyrusFinalIntro:
-	.string "CYRUS: So you are the one who\n"
+	.string "Cyrus: So you are the one who\n"
 	.string "stopped my commanders again.\p"
 	.string "I saw a world without spirit,\n"
 	.string "without strife. And yet…\p"
@@ -441,12 +441,12 @@ SE_Text_CyrusFinalDefeat:
 	.string "…This feeling. I remember it.$"
 
 SE_Text_CyrusFinalAfter:
-	.string "CYRUS: The strength of your spirit…\n"
+	.string "Cyrus: The strength of your spirit…\n"
 	.string "It is what I tried to erase.\p"
 	.string "Perhaps I was the one who was wrong.\n"
 	.string "Take this. I no longer need it.$"
 
 SE_Text_CyrusFinalBye:
-	.string "CYRUS: TEAM GALACTIC is over.\n"
-	.string "Tell LOOKER he can rest.\p"
+	.string "Cyrus: Team Galactic is over.\n"
+	.string "Tell Looker he can rest.\p"
 	.string "Farewell… CHAMPION.$"

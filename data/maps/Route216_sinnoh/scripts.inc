@@ -178,7 +178,7 @@ Route216_EventScript_PtSign1::
 	end
 
 Route216_Text_PtSign1::
-	.string "Rt. 216 MT. CORONET$"
+	.string "Rt. 216 Mt. Coronet$"
 
 Route216_EventScript_PtSign2::
 	msgbox Route216_Text_PtSign2, MSGBOX_SIGN

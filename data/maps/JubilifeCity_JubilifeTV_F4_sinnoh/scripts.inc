@@ -8,7 +8,7 @@ JubilifeCity_JubilifeTV_F4_EventScript_PtNpc1::
 
 JubilifeCity_JubilifeTV_F4_Text_PtNpc1::
 	.string "From up here, you can see the\n"
-	.string "whole of JUBILIFE. Isn't it\l"
+	.string "whole of Jubilife. Isn't it\l"
 	.string "wonderful?$"
 
 JubilifeCity_JubilifeTV_F4_EventScript_PtNpc2::

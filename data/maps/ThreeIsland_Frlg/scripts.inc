@@ -382,7 +382,7 @@ ThreeIsland_EventScript_Biker6::
 	end
 
 ThreeIsland_Text_IslandSign::
-	.string "THREE ISLAND\n"
+	.string "Three Island\n"
 	.string "Kin Island of Family Bonding$"
 
 ThreeIsland_Text_IslandBelongsToUs::
@@ -394,7 +394,7 @@ ThreeIsland_Text_GoBackToKanto::
 	.string "We don't need you people bringing\n"
 	.string "your noise and trouble here!\p"
 	.string "We're asking you to go back to\n"
-	.string "KANTO!$"
+	.string "Kanto!$"
 
 ThreeIsland_Text_BossIsOnHisWay::
 	.string "Hey, go cry somewhere else.\n"
@@ -412,7 +412,7 @@ ThreeIsland_Text_WhosGonnaMakeMe::
 
 ThreeIsland_Text_AreYouBossGoBackToKanto::
 	.string "Are you the boss?\n"
-	.string "Go back to KANTO right now!$"
+	.string "Go back to Kanto right now!$"
 
 ThreeIsland_Text_JustGotHerePal::
 	.string "Hah?\p"
@@ -463,7 +463,7 @@ ThreeIsland_Text_Biker1PostBattle::
 	.string "Don't you dare laugh!$"
 
 ThreeIsland_Text_Biker2Intro::
-	.string "Aren't you from KANTO?\n"
+	.string "Aren't you from Kanto?\n"
 	.string "You should be on our side!$"
 
 ThreeIsland_Text_Biker2Defeat::
@@ -528,12 +528,12 @@ ThreeIsland_Text_LostelleWentOffTowardsBondBridge::
 	.string "I hope you'll at least stay here\n"
 	.string "a while.\p"
 	.string "…I beg your pardon?\n"
-	.string "You're looking for LOSTELLE?\p"
-	.string "LOSTELLE went off towards BOND\n"
+	.string "You're looking for Lostelle?\p"
+	.string "Lostelle went off towards BOND\n"
 	.string "BRIDGE a while ago.$"
 
 ThreeIsland_Text_WouldntWantToSeeBikersHereAgain::
-	.string "THREE ISLAND is actually the most\n"
+	.string "Three Island is actually the most\n"
 	.string "populous of the islands here.\p"
 	.string "Still, it could be less sleepy.\p"
 	.string "Those BIKERS were awful when they\n"
@@ -541,13 +541,13 @@ ThreeIsland_Text_WouldntWantToSeeBikersHereAgain::
 	.string "calmed down now.$"
 
 ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame::
-	.string "I'm going to train my DODUO in the\n"
-	.string "BERRY FOREST.\p"
+	.string "I'm going to train my Doduo in the\n"
+	.string "Berry Forest.\p"
 	.string "When it evolves, I'm going to play\n"
-	.string "a game on TWO ISLAND.$"
+	.string "a game on Two Island.$"
 
 ThreeIsland_Text_Doduo::
-	.string "DODUO: Gigiih!$"
+	.string "Doduo: Gigiih!$"
 
 
 @ Super Emerald: the bikers stay on Three Island as ordinary trainers
@@ -572,7 +572,7 @@ SE_ThreeIsland_EventScript_Paxton::
 	end
 
 SE_ThreeIsland_Text_Biker1Intro:
-	.string "We ride all the way from KANTO\n"
+	.string "We ride all the way from Kanto\n"
 	.string "just to race on these roads!\p"
 	.string "You look like a tough one.\n"
 	.string "Let's see what you've got!$"
@@ -607,7 +607,7 @@ SE_ThreeIsland_Text_Biker3PostBattle:
 	.string "CENTER. He's tougher than me.$"
 
 SE_ThreeIsland_Text_PaxtonIntro:
-	.string "I'm PAXTON, leader of this gang.\p"
+	.string "I'm Paxton, leader of this gang.\p"
 	.string "You beat my boys? Then you'll\n"
 	.string "have to deal with me!$"
 
@@ -615,5 +615,5 @@ SE_ThreeIsland_Text_PaxtonDefeat:
 	.string "Hmph… Fine. You win this time.$"
 
 SE_ThreeIsland_Text_PaxtonPostBattle:
-	.string "We'll keep it down on THREE ISLAND.\n"
+	.string "We'll keep it down on Three Island.\n"
 	.string "A TRAINER like you earns respect.$"

@@ -36,11 +36,11 @@ MtMortar_1F_North_EventScript_Markus::
 	end
 
 MountMortar2_Text_SupernerdMarkusAfter::
-	.string "I came to explore MT.MORTAR,\n"
+	.string "I came to explore Mt. Mortar,\n"
 	.string "but I got separated from my\l"
 	.string "partner…\p"
 	.string "Did you run into a TRAINER\n"
-	.string "who uses a SEADRA that knows\l"
+	.string "who uses a Seadra that knows\l"
 	.string "WATERFALL?$"
 
 MountMortar2_Text_SupernerdMarkusBeaten::
@@ -48,7 +48,7 @@ MountMortar2_Text_SupernerdMarkusBeaten::
 	.string "else…$"
 
 MountMortar2_Text_SupernerdMarkusSeen::
-	.string "Hey! HUGH!$"
+	.string "Hey! Hugh!$"
 
 MtMortar_1F_North_EventScript_Miller::
 	trainerbattle_single TRAINER_MILLER_HNS, MountMortar2_Text_PokemaniacMillerSeen, MountMortar2_Text_PokemaniacMillerBeaten

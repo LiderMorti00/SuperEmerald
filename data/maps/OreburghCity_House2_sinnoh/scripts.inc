@@ -9,9 +9,9 @@ OreburghCity_House2_EventScript_PtNpc1::
 OreburghCity_House2_Text_PtNpc1::
 	.string "Have you ever seen or heard about\n"
 	.string "differently colored POKéMON?\p"
-	.string "For instance, a regular PIKACHU has a\n"
+	.string "For instance, a regular Pikachu has a\n"
 	.string "yellow body, correct?\p"
-	.string "Well, the different-colored PIKACHU\n"
+	.string "Well, the different-colored Pikachu\n"
 	.string "has a sort of orange body.$"
 
 OreburghCity_House2_EventScript_PtNpc2::
@@ -35,4 +35,4 @@ OreburghCity_House2_EventScript_PtNpc3::
 	end
 
 OreburghCity_House2_Text_PtNpc3::
-	.string "PIKACHU: Pikaaah!$"
+	.string "Pikachu: Pikaaah!$"

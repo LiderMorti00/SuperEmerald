@@ -32,5 +32,5 @@ SunyshoreCity_VistaLighthouse_EventScript_PtSign1::
 SunyshoreCity_VistaLighthouse_Text_PtSign1::
 	.string "{PLAYER} took a look through the\n"
 	.string "binoculars.\p"
-	.string "Far across the sea, the POKéMON LEAGUE\n"
+	.string "Far across the sea, the Pokémon League\n"
 	.string "can be seen!$"

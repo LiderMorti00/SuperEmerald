@@ -34,8 +34,8 @@ SFR_EventScript_VermilionHoennSailorDeclined::
 	end
 
 SFR_Text_VermilionSailorBoardToSlateport:
-	.string "The S.S. TIDAL is bound for\n"
-	.string "SLATEPORT CITY in HOENN.\p"
+	.string "The S.S. Tidal is bound for\n"
+	.string "Slateport City in Hoenn.\p"
 	.string "Would you like to board?$"
 
 SFR_Text_VermilionSailorAllAboard:
@@ -63,14 +63,14 @@ SFR_EventScript_BrockRematch::
 	end
 
 SFR_Text_BrockRematch:
-	.string "BROCK: {PLAYER}! I heard about your\n"
-	.string "win at the POKéMON LEAGUE!\p"
+	.string "Brock: {PLAYER}! I heard about your\n"
+	.string "win at the Pokémon League!\p"
 	.string "My rock-hard POKéMON have trained\n"
 	.string "harder than ever.\p"
 	.string "Want to test them?$"
 
 SFR_Text_BrockRematchDefeat:
-	.string "BROCK: My defense crumbled…\n"
+	.string "Brock: My defense crumbled…\n"
 	.string "You're as solid as ever!$"
 
 SFR_EventScript_MistyRematch::
@@ -85,14 +85,14 @@ SFR_EventScript_MistyRematch::
 	end
 
 SFR_Text_MistyRematch:
-	.string "MISTY: Oh, it's you! I heard you\n"
-	.string "defeated LANCE!\p"
+	.string "Misty: Oh, it's you! I heard you\n"
+	.string "defeated Lance!\p"
 	.string "I've been training WATER POKéMON\n"
 	.string "from all over the world.\p"
 	.string "Care for a splash?$"
 
 SFR_Text_MistyRematchDefeat:
-	.string "MISTY: You're still way too strong!$"
+	.string "Misty: You're still way too strong!$"
 
 SFR_EventScript_LtSurgeRematch::
 	lock
@@ -106,13 +106,13 @@ SFR_EventScript_LtSurgeRematch::
 	end
 
 SFR_Text_LtSurgeRematch:
-	.string "LT. SURGE: Hey, CHAMPION! Ready\n"
+	.string "Lt. Surge: Hey, CHAMPION! Ready\n"
 	.string "for another battle?\p"
 	.string "My ELECTRIC troops are charged up\n"
 	.string "like never before! Wanna rumble?$"
 
 SFR_Text_LtSurgeRematchDefeat:
-	.string "LT. SURGE: Whoa! You zapped us good!$"
+	.string "Lt. Surge: Whoa! You zapped us good!$"
 
 SFR_EventScript_ErikaRematch::
 	lock
@@ -126,13 +126,13 @@ SFR_EventScript_ErikaRematch::
 	end
 
 SFR_Text_ErikaRematch:
-	.string "ERIKA: Oh, welcome back…\p"
+	.string "Erika: Oh, welcome back…\p"
 	.string "My garden has grown with flowers\n"
 	.string "from many lands.\p"
 	.string "Would you care for a battle?$"
 
 SFR_Text_ErikaRematchDefeat:
-	.string "ERIKA: Oh my… Splendid, as always.$"
+	.string "Erika: Oh my… Splendid, as always.$"
 
 SFR_EventScript_KogaRematch::
 	lock
@@ -146,14 +146,14 @@ SFR_EventScript_KogaRematch::
 	end
 
 SFR_Text_KogaRematch:
-	.string "JANINE: Fufufu… The CHAMPION has\n"
+	.string "Janine: Fufufu… The CHAMPION has\n"
 	.string "come back!\p"
 	.string "My father trained me even harder\n"
 	.string "after our last battle.\p"
 	.string "Will you face my new techniques?$"
 
 SFR_Text_KogaRematchDefeat:
-	.string "JANINE: Hmph… I still have a long\n"
+	.string "Janine: Hmph… I still have a long\n"
 	.string "way to go!$"
 
 SFR_EventScript_SabrinaRematch::
@@ -168,13 +168,13 @@ SFR_EventScript_SabrinaRematch::
 	end
 
 SFR_Text_SabrinaRematch:
-	.string "SABRINA: I foresaw your return.\p"
+	.string "Sabrina: I foresaw your return.\p"
 	.string "My psychic powers have grown\n"
 	.string "stronger still.\p"
 	.string "Shall we battle?$"
 
 SFR_Text_SabrinaRematchDefeat:
-	.string "SABRINA: Even my visions could not\n"
+	.string "Sabrina: Even my visions could not\n"
 	.string "foresee this outcome…$"
 
 SFR_EventScript_BlaineRematch::
@@ -189,12 +189,12 @@ SFR_EventScript_BlaineRematch::
 	end
 
 SFR_Text_BlaineRematch:
-	.string "BLAINE: Hah! The CHAMPION is back!\p"
+	.string "Blaine: Hah! The CHAMPION is back!\p"
 	.string "My fiery POKéMON burn hotter than\n"
 	.string "any volcano! Ready to get scorched?$"
 
 SFR_Text_BlaineRematchDefeat:
-	.string "BLAINE: I've burned out!\n"
+	.string "Blaine: I've burned out!\n"
 	.string "You're a true flame, kid!$"
 
 SFR_EventScript_BlueRematch::
@@ -209,13 +209,13 @@ SFR_EventScript_BlueRematch::
 	end
 
 SE_Text_BlueRematch:
-	.string "BLUE: So you beat LANCE again…\p"
+	.string "Blue: So you beat Lance again…\p"
 	.string "Heh. I knew you had it in you.\p"
 	.string "But I've been training too.\n"
 	.string "Let's see who's stronger now!$"
 
 SE_Text_BlueRematchDefeat:
-	.string "BLUE: …Tch. Still can't beat you.\n"
+	.string "Blue: …Tch. Still can't beat you.\n"
 	.string "Next time, for sure!$"
 
 SFR_EventScript_KantoRematchDecline::
@@ -335,34 +335,34 @@ SFR_EventScript_OakSinnohStarterEnd::
 	end
 
 SFR_Text_Turtwig:
-	.string "TURTWIG$"
+	.string "Turtwig$"
 SFR_Text_Chimchar:
-	.string "CHIMCHAR$"
+	.string "Chimchar$"
 SFR_Text_Piplup:
-	.string "PIPLUP$"
+	.string "Piplup$"
 
 SFR_Text_OakSinnohStarterIntro:
-	.string "OAK: {PLAYER}! You earned all\n"
-	.string "sixteen BADGES of JOHTO and KANTO\l"
+	.string "Oak: {PLAYER}! You earned all\n"
+	.string "sixteen BADGES of Johto and Kanto\l"
 	.string "and beat the LEAGUE again!\p"
 	.string "You've come a long way since\n"
-	.string "HOENN. Three regions conquered!\l"
+	.string "Hoenn. Three regions conquered!\l"
 	.string "Remarkable!\p"
 	.string "To celebrate, I have a gift for you.\p"
-	.string "A friend of mine, PROF. ROWAN, sent\n"
-	.string "me three POKéMON from SINNOH.\p"
+	.string "A friend of mine, Prof. Rowan, sent\n"
+	.string "me three POKéMON from Sinnoh.\p"
 	.string "Like the others, they hold an\n"
 	.string "EVERSTONE.$"
 
 SFR_Text_OakSinnohStarterIntroFour:
-	.string "OAK: {PLAYER}! You earned all\n"
-	.string "sixteen BADGES of JOHTO and KANTO\l"
+	.string "Oak: {PLAYER}! You earned all\n"
+	.string "sixteen BADGES of Johto and Kanto\l"
 	.string "and beat the LEAGUE again!\p"
-	.string "HOENN, JOHTO, KANTO and SINNOH…\n"
+	.string "Hoenn, Johto, Kanto and Sinnoh…\n"
 	.string "Four regions conquered! Remarkable!\p"
 	.string "To celebrate, I have a gift for you.\p"
-	.string "PROF. ROWAN, whom you've met in\n"
-	.string "SINNOH, sent me three POKéMON.\p"
+	.string "Prof. Rowan, whom you've met in\n"
+	.string "Sinnoh, sent me three POKéMON.\p"
 	.string "Like the others, they hold an\n"
 	.string "EVERSTONE.$"
 
@@ -370,32 +370,32 @@ SFR_Text_OakWhichSinnohStarter:
 	.string "Which one will you choose?$"
 
 SFR_Text_OakSoYouWant:
-	.string "OAK: So, you want {STR_VAR_1}?$"
+	.string "Oak: So, you want {STR_VAR_1}?$"
 
 SFR_Text_ReceivedSinnohStarter:
 	.string "{PLAYER} received the {STR_VAR_1}\n"
-	.string "from PROF. OAK!$"
+	.string "from Prof. Oak!$"
 
 SFR_Text_OakAfterSinnohStarter:
-	.string "OAK: There are so many POKéMON out\n"
+	.string "Oak: There are so many POKéMON out\n"
 	.string "there, from every corner of the world.\p"
 	.string "Oh, and there's one more thing\n"
 	.string "I'd like you to have.$"
 
 SFR_Text_OakShinyCharmFour:
-	.string "OAK: A TRAINER who has conquered\n"
+	.string "Oak: A TRAINER who has conquered\n"
 	.string "four regions deserves something\l"
 	.string "special.\p"
 	.string "Please, take this!$"
 
 SFR_Text_OakShinyCharm:
-	.string "OAK: A TRAINER who has conquered\n"
+	.string "Oak: A TRAINER who has conquered\n"
 	.string "three regions deserves something\l"
 	.string "special.\p"
 	.string "Please, take this!$"
 
 SFR_Text_OakExplainShinyCharm:
-	.string "OAK: That's the SHINY CHARM.\p"
+	.string "Oak: That's the SHINY CHARM.\p"
 	.string "It makes rare, differently colored\n"
 	.string "POKéMON appear more often.$"
 
@@ -569,16 +569,16 @@ SE_EventScript_CozmoMetVisitor::
 	end
 
 SE_Text_CozmoBirthIslandNotYet:
-	.string "PROF. COZMO: Have you been to\n"
-	.string "BIRTH ISLAND yet?\p"
-	.string "The ship leaves from LILYCOVE's\n"
+	.string "Prof. Cozmo: Have you been to\n"
+	.string "Birth Island yet?\p"
+	.string "The ship leaves from Lilycove's\n"
 	.string "harbor. Show them the AURORA TICKET.\p"
 	.string "Remember: watch where it goes each\n"
 	.string "time you move. Don't chase it!$"
 
 SE_Text_CozmoBirthIslandMet:
-	.string "PROF. COZMO: You met the visitor on\n"
-	.string "BIRTH ISLAND? So it was a POKéMON!\p"
+	.string "Prof. Cozmo: You met the visitor on\n"
+	.string "Birth Island? So it was a POKéMON!\p"
 	.string "Then those traces in the METEORITE…\n"
 	.string "It must have come down with them.\p"
 	.string "Thank you, {PLAYER}! My research has\n"
@@ -604,7 +604,7 @@ SE_Text_RivalEonTicket:
 	.string "POKéMON is said to live.$"
 
 SE_Text_BrineyOldSeaMap:
-	.string "MR. BRINEY: Ahoy, CHAMPION!\p"
+	.string "Mr. Briney: Ahoy, CHAMPION!\p"
 	.string "While tidying up, I found this old\n"
 	.string "map. It shows an island I've never\l"
 	.string "sailed to.\p"
@@ -616,11 +616,11 @@ SE_Text_BrineyOldSeaMap:
 	.string "it!$"
 
 SE_Text_CozmoAuroraTicket:
-	.string "PROF. COZMO: Ah, the new CHAMPION!\p"
-	.string "That METEORITE from METEOR FALLS left\n"
+	.string "Prof. Cozmo: Ah, the new CHAMPION!\p"
+	.string "That METEORITE from Meteor Falls left\n"
 	.string "me with a question I couldn't drop.\p"
 	.string "I traced where stones like it fell.\n"
-	.string "One landed on BIRTH ISLAND, far out\l"
+	.string "One landed on Birth Island, far out\l"
 	.string "at sea… and something there moves.\p"
 	.string "I can't go there myself, but perhaps\n"
 	.string "you could. Please take this ticket!\p"
@@ -629,7 +629,7 @@ SE_Text_CozmoAuroraTicket:
 	.string "Watch where it goes between moves.$"
 
 SE_Text_WallyMysticTicket:
-	.string "WALLY: {PLAYER}! You're the CHAMPION\n"
+	.string "Wally: {PLAYER}! You're the CHAMPION\n"
 	.string "now. That's amazing!\p"
 	.string "My uncle got this ticket, but I'm\n"
 	.string "not strong enough to use it yet.\p"
@@ -640,7 +640,7 @@ SE_Text_WallyMysticTicket:
 	.string "I want you to have it!$"
 
 SE_Text_TicketUseAtLilycove:
-	.string "Show it at LILYCOVE CITY's harbor\n"
+	.string "Show it at Lilycove City's harbor\n"
 	.string "to set sail.$"
 
 @ ---------------------------------------------------------------------------
@@ -958,32 +958,32 @@ SE_Movement_VermilionOakLeave:
 	step_end
 
 SE_Text_Bulbasaur:
-	.string "BULBASAUR$"
+	.string "Bulbasaur$"
 SE_Text_Charmander:
-	.string "CHARMANDER$"
+	.string "Charmander$"
 SE_Text_Squirtle:
-	.string "SQUIRTLE$"
+	.string "Squirtle$"
 
 SE_Text_VermilionOakWelcomeShip:
-	.string "OAK: Ah, you must be {PLAYER}!\n"
-	.string "Welcome to KANTO!\p"
-	.string "How was the crossing from OLIVINE?\n"
+	.string "Oak: Ah, you must be {PLAYER}!\n"
+	.string "Welcome to Kanto!\p"
+	.string "How was the crossing from Olivine?\n"
 	.string "I hear the sea was kind today.$"
 
 SE_Text_VermilionOakWelcomeOverland:
-	.string "OAK: Ah, you must be {PLAYER}!\n"
-	.string "Welcome to KANTO!\p"
-	.string "You came overland from JOHTO, I see.\n"
+	.string "Oak: Ah, you must be {PLAYER}!\n"
+	.string "Welcome to Kanto!\p"
+	.string "You came overland from Johto, I see.\n"
 	.string "I expected you on the ship from\l"
-	.string "OLIVINE, so I waited here.$"
+	.string "Olivine, so I waited here.$"
 
 SE_Text_VermilionOakWelcome:
-	.string "OAK: I'm PROF. OAK. BIRCH told me\n"
-	.string "all about the CHAMPION of HOENN, who\l"
-	.string "conquered JOHTO as well!\p"
-	.string "KANTO has eight GYMS of its own.\n"
+	.string "Oak: I'm Prof. Oak. Birch told me\n"
+	.string "all about the CHAMPION of Hoenn, who\l"
+	.string "conquered Johto as well!\p"
+	.string "Kanto has eight GYMS of its own.\n"
 	.string "Win all eight BADGES and the\l"
-	.string "POKéMON LEAGUE will welcome you\l"
+	.string "Pokémon League will welcome you\l"
 	.string "back for a tougher challenge.\p"
 	.string "To start you off, I'd like you\n"
 	.string "to have one of these POKéMON.\p"
@@ -995,28 +995,28 @@ SE_Text_OakWhichKantoStarter:
 
 SE_Text_ReceivedKantoStarter:
 	.string "{PLAYER} received the {STR_VAR_1}\n"
-	.string "from PROF. OAK!$"
+	.string "from Prof. Oak!$"
 
 SE_Text_VermilionOakBill:
-	.string "OAK: Oh, and my friend BILL asked\n"
+	.string "Oak: Oh, and my friend Bill asked\n"
 	.string "about you.\p"
 	.string "He's staying at his SEA COTTAGE on\n"
-	.string "CERULEAN CAPE, north of CERULEAN.\p"
-	.string "He goes to the SEVII ISLANDS all the\n"
+	.string "Cerulean Cape, north of Cerulean.\p"
+	.string "He goes to the Sevii Islands all the\n"
 	.string "time. Why don't you pay him a visit?$"
 
 SE_Text_VermilionOakBillMet:
-	.string "OAK: Oh, and BILL tells me you've\n"
+	.string "Oak: Oh, and Bill tells me you've\n"
 	.string "already visited his SEA COTTAGE.\p"
 	.string "With his RAINBOW PASS, the ferry\n"
-	.string "here can take you to the SEVII\l"
-	.string "ISLANDS whenever you like.$"
+	.string "here can take you to the Sevii\l"
+	.string "Islands whenever you like.$"
 
 SE_Text_VermilionOakGoodbye:
-	.string "OAK: My lab is in PALLET TOWN.\n"
+	.string "Oak: My lab is in Pallet Town.\n"
 	.string "Come and visit me anytime!\p"
 	.string "And if you beat the LEAGUE again\n"
-	.string "with all eight KANTO BADGES, I'll\l"
+	.string "with all eight Kanto BADGES, I'll\l"
 	.string "have something special for you.$"
 
 @ ---------------------------------------------------------------------------
@@ -1044,20 +1044,20 @@ SE_EventScript_SeaCottageBillAfter::
 	end
 
 SE_Text_SeaCottageBillPass:
-	.string "BILL: Hiya! You must be {PLAYER}!\n"
-	.string "PROF. OAK told me all about you.\p"
-	.string "I just got back from the SEVII\n"
-	.string "ISLANDS. My friend CELIO lives on\l"
-	.string "ONE ISLAND.\p"
+	.string "Bill: Hiya! You must be {PLAYER}!\n"
+	.string "Prof. Oak told me all about you.\p"
+	.string "I just got back from the Sevii\n"
+	.string "Islands. My friend Celio lives on\l"
+	.string "One Island.\p"
 	.string "You should see them for yourself!\n"
 	.string "Here, take this.$"
 
 SE_Text_SeaCottageBillAfterPass:
-	.string "BILL: That RAINBOW PASS works on\n"
-	.string "the SEAGALLOP ferries.\p"
-	.string "Show it to the crew at VERMILION's\n"
+	.string "Bill: That RAINBOW PASS works on\n"
+	.string "the Seagallop ferries.\p"
+	.string "Show it to the crew at Vermilion's\n"
 	.string "port and they'll take you to every\l"
-	.string "one of the SEVII ISLANDS!$"
+	.string "one of the Sevii Islands!$"
 
 @ ---------------------------------------------------------------------------
 @ Saffron City Dojo: four Gym Leaders of Kanto and Johto come to train each day
@@ -1372,9 +1372,9 @@ SE_EventScript_LucasRematchNo::
 	end
 
 SE_Text_OroRematch:
-	.string "ORO: Hey, {PLAYER}! I knew you'd\n"
+	.string "Oro: Hey, {PLAYER}! I knew you'd\n"
 	.string "show up here sooner or later.\p"
-	.string "I've been training on MT. SILVER.\n"
+	.string "I've been training on Mt. Silver.\n"
 	.string "My team's never been stronger!\p"
 	.string "Come on, one more battle!$"
 
@@ -1382,16 +1382,16 @@ SE_Text_OroRematchDefeat:
 	.string "Argh! You're still ahead of me!$"
 
 SE_Text_OroRematchDone:
-	.string "ORO: That was awesome! I'll be here\n"
+	.string "Oro: That was awesome! I'll be here\n"
 	.string "again tomorrow. Don't keep me waiting!$"
 
 SE_Text_OroRematchNo:
-	.string "ORO: Huh? Not today? Fine, I'll be\n"
+	.string "Oro: Huh? Not today? Fine, I'll be\n"
 	.string "right here!$"
 
 SE_Text_LucasRematch:
-	.string "LUCAS: {PLAYER}! I've been training\n"
-	.string "with the people at the BATTLEGROUND.\p"
+	.string "Lucas: {PLAYER}! I've been training\n"
+	.string "with the people at the Battleground.\p"
 	.string "I want to see how far I've come.\n"
 	.string "Will you battle me?$"
 
@@ -1399,9 +1399,9 @@ SE_Text_LucasRematchDefeat:
 	.string "You're amazing, as always!$"
 
 SE_Text_LucasRematchDone:
-	.string "LUCAS: Thanks for the battle!\n"
+	.string "Lucas: Thanks for the battle!\n"
 	.string "Let's do it again tomorrow!$"
 
 SE_Text_LucasRematchNo:
-	.string "LUCAS: Oh, OK. I'll keep training\n"
+	.string "Lucas: Oh, OK. I'll keep training\n"
 	.string "here for now.$"

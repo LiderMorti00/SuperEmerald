@@ -8,5 +8,5 @@ SolaceonRuins_Room2_EventScript_PtNpc1::
 
 SolaceonRuins_Room2_Text_PtNpc1::
 	.string "I've finally got DEFOG!\p"
-	.string "I'll get to climbing the LOST TOWER\n"
+	.string "I'll get to climbing the Lost Tower\n"
 	.string "now that I've got it.$"

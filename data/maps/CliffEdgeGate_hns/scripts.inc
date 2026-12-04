@@ -11,7 +11,7 @@ CliffEdgeGate_EventScript_Woman::
 
 CliffEdgeGate_Text_IntroOpen::
 	.string "Follow ROUTES 47 and 48 to reach\n"
-	.string "the SAFARI ZONE.\p"
+	.string "the Safari Zone.\p"
 	.string "They lend you SAFARI BALLS at the\n"
 	.string "entrance. Make every throw count!$"
 
@@ -25,5 +25,5 @@ CliffEdgeGate_EventScript_CaveSign::
 CliffEdgeGate_Text_SignOpen::
 	.string "Everything Is Thrilling!\n"
 	.string "Explore to Find Wild POKéMON!\l"
-	.string "Warden BAOBA's SAFARI ZONE\l"
+	.string "Warden Baoba's Safari Zone\l"
 	.string "Up and Running!$"

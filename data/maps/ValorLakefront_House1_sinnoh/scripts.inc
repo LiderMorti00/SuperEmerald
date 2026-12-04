@@ -14,7 +14,7 @@ ValorLakefront_House1_EventScript_PtNpc1::
 	end
 
 ValorLakefront_House1_Text_PtNpc1_0::
-	.string "A visitor from HOENN!\p"
+	.string "A visitor from Hoenn!\p"
 	.string "I brought this flute back from a\n"
 	.string "trip there. Would you like it?$"
 
@@ -27,4 +27,4 @@ ValorLakefront_House1_Text_PtNpc1_1::
 	.string "Blow the WHITE FLUTE if you want to\n"
 	.string "attract more wild POKéMON.\p"
 	.string "It was made from volcanic ash\n"
-	.string "collected in HOENN.$"
+	.string "collected in Hoenn.$"

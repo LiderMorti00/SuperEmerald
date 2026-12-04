@@ -7,7 +7,7 @@ OlivineCity_Gym_Text_JasmineSteelTypeIntro::
 	.string "LIGHTHOUSE…\p"
 	.string "But this is different.\n"
 	.string "Please allow me to introduce myself.\p"
-	.string "I am JASMINE, a GYM LEADER.\n"
+	.string "I am Jasmine, a GYM LEADER.\n"
 	.string "I use the STEEL-type.\p"
 	.string "…Do you know about the STEEL-type?\p"
 	.string "It's a type that was only recently\n"
@@ -28,7 +28,7 @@ OlivineCity_Gym_EventScript_Lass::
 	end
 
 OlivineCity_Gym_Text_Lass::
-	.string "JASMINE is so gentle outside the GYM.\n"
+	.string "Jasmine is so gentle outside the GYM.\n"
 	.string "Wait until you see her battle!$"
 
 OlivineCity_Gym_EventScript_Lass2::
@@ -41,7 +41,7 @@ OlivineCity_Gym_Text_Lass2::
 	.string "You are amazing…\n"
 	.string "You should aim even higher, since\l"
 	.string "you have such potential.\p"
-	.string "Have you been to MAHOGANY TOWN?$"
+	.string "Have you been to Mahogany Town?$"
 
 OlivineCity_Gym_EventScript_Gent::
 	lock
@@ -53,7 +53,7 @@ OlivineCity_Gym_EventScript_Gent::
 	end
 
 OlivineCity_Gym_Text_Gent::
-	.string "Listen carefully when JASMINE speaks.\p"
+	.string "Listen carefully when Jasmine speaks.\p"
 	.string "Her voice is soft, but her POKéMON\n"
 	.string "never miss a command.$"
 
@@ -68,13 +68,13 @@ OlivineCity_Gym_Text_Gent2::
 	.string "You should continue your journey to\l"
 	.string "different places.\p"
 	.string "Since you can use SURF, why don't you\n"
-	.string "try it on the LAKE OF RAGE?$"
+	.string "try it on the Lake of Rage?$"
 
 OlivineCity_Gym_Text_GymGuideText::
-	.string "JASMINE's SKARMORY scatters spikes.\p"
+	.string "Jasmine's Skarmory scatters spikes.\p"
 	.string "The more you switch POKéMON, the\n"
 	.string "more those spikes can hurt.\p"
-	.string "Save some strength for STEELIX, too!$"
+	.string "Save some strength for Steelix, too!$"
 
 SE_J_OlivineCity_Gym_hns_OlivineCity_Gym_EventScript_GymGuide::
 	msgbox OlivineCity_Gym_Text_GymGuideText, MSGBOX_NPC
@@ -89,7 +89,7 @@ OlivineCity_Gym_EventScript_Statue::
 	end
 
 OlivineCity_Gym_Text_GymStatue::
-	.string "OLIVINE CITY POKéMON GYM$"
+	.string "Olivine City POKéMON GYM$"
 
 OlivineCity_Gym_EventScript_Statue2::
 	msgbox OlivineCity_Gym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -98,6 +98,6 @@ OlivineCity_Gym_EventScript_Statue2::
 	end
 
 OlivineCity_Gym_Text_GymStatueCertified::
-	.string "OLIVINE CITY POKéMON GYM\p"
-	.string "JASMINE'S CERTIFIED TRAINERS:\n"
+	.string "Olivine City POKéMON GYM\p"
+	.string "Jasmine's Certified Trainers:\n"
 	.string "{PLAYER}$"

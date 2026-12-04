@@ -37,7 +37,7 @@ UnionCave_1F_Text_HikerRussellBeaten::
 	.string "Oh, oh, oh!$"
 
 UnionCave_1F_Text_HikerRussellSeen::
-	.string "You're headed to AZALEA, are you?\p"
+	.string "You're headed to Azalea, are you?\p"
 	.string "Let my POKéMON see if you are good\n"
 	.string "enough to battle.$"
 
@@ -58,7 +58,7 @@ UnionCave_1F_Text_FirebreatherBillBeaten::
 	.string "I flamed out!$"
 
 UnionCave_1F_Text_FirebreatherBillSeen::
-	.string "ZUBAT's SUPERSONIC keeps confusing\n"
+	.string "Zubat's SUPERSONIC keeps confusing\n"
 	.string "my POKéMON.\p"
 	.string "I'm seriously upset about that!$"
 

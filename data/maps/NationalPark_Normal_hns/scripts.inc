@@ -79,7 +79,7 @@ NationalPark_Normal_EventScript_Persian::
 	end
 
 NationalPark_Normal_Text_Persian::
-	.string "PERSIAN: Fufushaa!$"
+	.string "Persian: Fufushaa!$"
 
 NationalPark_Normal_Text_PokefanFBeverly1_Seen::
 	.string "My POKéMON are simply darling.\p"

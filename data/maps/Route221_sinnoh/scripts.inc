@@ -64,7 +64,7 @@ Route221_EventScript_Ivan::
 	end
 
 Route221_Text_IvanPost::
-	.string "PAL PARK, huh? I wonder what kinds of\n"
+	.string "Pal Park, huh? I wonder what kinds of\n"
 	.string "POKéMON you can see there?$"
 
 Route221_EventScript_Ivan_Rematch::
@@ -77,7 +77,7 @@ Route221_Text_IvanDefeat::
 	.string "proud of my POKéMON!$"
 
 Route221_Text_IvanIntro::
-	.string "Are you going to the PAL PARK, too?\p"
+	.string "Are you going to the Pal Park, too?\p"
 	.string "For you, I'm willing to show off my\n"
 	.string "prized POKéMON!$"
 
@@ -169,4 +169,4 @@ Route221_EventScript_PtSign1::
 	end
 
 Route221_Text_PtSign1::
-	.string "PAL PARK A Place for New Beginnings$"
+	.string "Pal Park A Place for New Beginnings$"

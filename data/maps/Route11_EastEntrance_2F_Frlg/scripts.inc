@@ -85,12 +85,12 @@ Route11_EastEntrance_2F_EventScript_GetAideRequestInfo::
 	return
 
 Route11_EastEntrance_2F_Text_GiveItemfinderIfCaught30::
-	.string "Hello! I help PROF. OAK survey\n"
-	.string "the POKéMON of KANTO.\p"
-	.string "If your KANTO POKéDEX has data\n"
+	.string "Hello! I help Prof. Oak survey\n"
+	.string "the POKéMON of Kanto.\p"
+	.string "If your Kanto POKéDEX has data\n"
 	.string "on {STR_VAR_1} species, I'm supposed to\l"
 	.string "give you a reward.\p"
-	.string "PROF. OAK entrusted me with the\n"
+	.string "Prof. Oak entrusted me with the\n"
 	.string "{STR_VAR_2} for you.\p"
 	.string "So, {PLAYER}, let me ask you.\p"
 	.string "Have you gathered data on at least\n"
@@ -131,8 +131,8 @@ Route11_EastEntrance_2F_Text_WhatABreathtakingView::
 Route11_EastEntrance_2F_Text_RockTunnelGoodRouteToLavender::
 	.string "Let's see what the binoculars have\n"
 	.string "to show…\p"
-	.string "To get to LAVENDER TOWN from\n"
-	.string "CERULEAN CITY…\p"
-	.string "ROCK TUNNEL appears to be a good\n"
+	.string "To get to Lavender Town from\n"
+	.string "Cerulean City…\p"
+	.string "Rock Tunnel appears to be a good\n"
 	.string "route to take.$"
 

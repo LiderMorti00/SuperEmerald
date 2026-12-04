@@ -159,7 +159,7 @@ Route224_EventScript_Hayden::
 
 Route224_Text_HaydenPost::
 	.string "It's been several years since I left\n"
-	.string "the DRAGON'S DEN.\p"
+	.string "the Dragon's Den.\p"
 	.string "I've got to say, your POKéMON are in\n"
 	.string "the top class for toughness.$"
 

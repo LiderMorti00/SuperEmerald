@@ -16,8 +16,8 @@ JubilifeCity_PoketchCompany_F2_EventScript_PtNpc2::
 
 JubilifeCity_PoketchCompany_F2_Text_PtNpc2::
 	.string "My child runs the POKéNAV branch\n"
-	.string "here in JUBILIFE.\p"
-	.string "We get visitors from HOENN who\n"
+	.string "here in Jubilife.\p"
+	.string "We get visitors from Hoenn who\n"
 	.string "already know every menu.\p"
 	.string "I still ask for help finding the\n"
 	.string "map sometimes!$"
@@ -33,7 +33,7 @@ JubilifeCity_PoketchCompany_F2_EventScript_PtNpc3::
 	end
 
 JubilifeCity_PoketchCompany_F2_Text_PtNpc3::
-	.string "CLEFAIRY: Cleffy?$"
+	.string "Clefairy: Cleffy?$"
 
 JubilifeCity_PoketchCompany_F2_EventScript_PtNpc4::
 	lock
@@ -46,4 +46,4 @@ JubilifeCity_PoketchCompany_F2_EventScript_PtNpc4::
 	end
 
 JubilifeCity_PoketchCompany_F2_Text_PtNpc4::
-	.string "PACHIRISU: Patchii?$"
+	.string "Pachirisu: Patchii?$"

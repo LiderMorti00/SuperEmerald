@@ -17,7 +17,7 @@ OreburghCity_Flat1_F2_EventScript_PtNpc2::
 	end
 
 OreburghCity_Flat1_F2_Text_PtNpc2::
-	.string "But he named our PSYDUCK “Yellow”\n"
+	.string "But he named our Psyduck “Yellow”\n"
 	.string "just because of its color…\p"
 	.string "I don't understand the logic behind\n"
 	.string "that at all.$"

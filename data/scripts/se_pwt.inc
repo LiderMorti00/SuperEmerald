@@ -59,15 +59,15 @@ SE_Pwt_ExplainCups::
 	return
 
 SE_Text_CupKanto:
-	.string "KANTO LEADERS$"
+	.string "Kanto LEADERS$"
 SE_Text_CupJohto:
-	.string "JOHTO LEADERS$"
+	.string "Johto LEADERS$"
 SE_Text_CupHoenn:
-	.string "HOENN LEADERS$"
+	.string "Hoenn LEADERS$"
 SE_Text_CupSinnoh:
-	.string "SINNOH LEADERS$"
+	.string "Sinnoh LEADERS$"
 SE_Text_CupKalos:
-	.string "KALOS LEADERS$"
+	.string "Kalos LEADERS$"
 SE_Text_CupChampions:
 	.string "CHAMPIONS$"
 SE_Text_CupWorld:
@@ -79,22 +79,22 @@ SE_Text_PwtWhichCup:
 
 SE_Text_PwtCupChosen:
 	.string "The {STR_VAR_3}!\p"
-	.string "In the POKéMON WORLD TOURNAMENT,\n"
+	.string "In the Pokémon World Tournament,\n"
 	.string "every POKéMON battles at level 50.$"
 
 SE_Text_PwtExplainCups:
-	.string "At the POKéMON WORLD TOURNAMENT,\n"
-	.string "you face the GYM LEADERS, ELITE FOUR\l"
+	.string "At the Pokémon World Tournament,\n"
+	.string "you face the GYM LEADERS, Elite Four\l"
 	.string "and CHAMPIONS of every region!\p"
 	.string "In the LEADERS cups you battle seven\n"
-	.string "GYM LEADERS of KANTO, JOHTO, HOENN,\l"
-	.string "SINNOH or KALOS.\p"
+	.string "GYM LEADERS of Kanto, Johto, Hoenn,\l"
+	.string "Sinnoh or Kalos.\p"
 	.string "The CHAMPIONS CUP gathers seven\n"
 	.string "CHAMPIONS.\p"
 	.string "Win three matches to take one\n"
 	.string "of these cups.\p"
 	.string "In the WORLD CUP, sixteen TRAINERS\n"
-	.string "compete: GYM LEADERS, ELITE FOUR,\l"
+	.string "compete: GYM LEADERS, Elite Four,\l"
 	.string "CHAMPIONS and famous TRAINERS.\p"
 	.string "It takes four wins!\p"
 	.string "Every POKéMON is set to level 50\n"

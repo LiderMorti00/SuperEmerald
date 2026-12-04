@@ -75,7 +75,7 @@ CeladonCity_DepartmentStore_5F_Text_HereForStatEnhancers::
 	.string "enhancers.\p"
 	.string "PROTEIN increases the base ATTACK\n"
 	.string "power.\p"
-	.string "IRON increases the base DEFENSE\n"
+	.string "Iron increases the base DEFENSE\n"
 	.string "stat.$"
 
 CeladonCity_DepartmentStore_5F_Text_Drugstore::

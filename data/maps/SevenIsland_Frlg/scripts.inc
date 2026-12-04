@@ -38,12 +38,12 @@ Text_SwordsDanceTaught::
 	.string "stronger and stronger, eh?$"
 
 SevenIsland_Text_IslandSign::
-	.string "SEVEN ISLAND\n"
+	.string "Seven Island\n"
 	.string "Quest Island of Infinity$"
 
 SevenIsland_Text_IslandsMadeInSevenDays::
-	.string "These islands are called the SEVII\n"
-	.string "ISLANDS because there are seven.\p"
+	.string "These islands are called the Sevii\n"
+	.string "Islands because there are seven.\p"
 	.string "…Or at least that's what the young\n"
 	.string "people believe.\p"
 	.string "The truth is, these islands are so\n"

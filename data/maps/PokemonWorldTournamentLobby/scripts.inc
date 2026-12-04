@@ -610,7 +610,7 @@ PokemonWorldTournamentLobby_Text_LastWinnerWasTough:
 	.string "on the monitor beside the PC.$"
 
 PokemonWorldTournamentLobby_OutsideWest_Text_LongDreamedAboutBattleFrontier:
-	.string "The BATTLE FRONTIER…\n"
+	.string "The Battle Frontier…\n"
 	.string "I've long dreamed about a place like it.$"
 
 @ Functionally unused

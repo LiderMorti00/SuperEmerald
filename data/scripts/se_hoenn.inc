@@ -14,18 +14,18 @@ SE_EventScript_StevenStarterStoneFound::
 	return
 
 SE_Text_StevenStarterStoneHint::
-	.string "STEVEN: About those MEGA STONES…\p"
+	.string "Steven: About those MEGA STONES…\p"
 	.string "I followed the trail of the shower\n"
 	.string "and spotted a {STR_VAR_1}.\p"
 	.string "It answers {STR_VAR_2}, doesn't it?\n"
 	.string "Your partner could use it.\p"
-	.string "It landed on ROUTE 114, west of\n"
-	.string "LANETTE's house, near FALLARBOR.\p"
+	.string "It landed on Route 114, west of\n"
+	.string "Lanette's house, near Fallarbor.\p"
 	.string "Pick it up before you take on the\n"
-	.string "POKéMON LEAGUE!$"
+	.string "Pokémon League!$"
 
 SE_Text_StevenStarterStoneFound::
-	.string "STEVEN: And you already found the\n"
+	.string "Steven: And you already found the\n"
 	.string "{STR_VAR_1}, I see.\p"
 	.string "I'd love to see your {STR_VAR_2}\n"
 	.string "MEGA EVOLVE someday.$"

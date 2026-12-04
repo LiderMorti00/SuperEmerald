@@ -200,4 +200,4 @@ Route217_EventScript_PtSign1::
 	end
 
 Route217_Text_PtSign1::
-	.string "Rt. 217 LAKE ACUITY$"
+	.string "Rt. 217 Lake Acuity$"

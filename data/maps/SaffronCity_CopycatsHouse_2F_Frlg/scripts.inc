@@ -50,7 +50,7 @@ SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyMale::
 	.string "{PLAYER}: Uh, no, I just asked you.\p"
 	.string "{PLAYER}: Huh?\n"
 	.string "You're strange!\p"
-	.string "COPYCAT: Hmm? Quit mimicking?\n"
+	.string "Copycat: Hmm? Quit mimicking?\n"
 	.string "But, that's my favorite hobby!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyFemale::
@@ -61,7 +61,7 @@ SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyFemale::
 	.string "{PLAYER}: Pardon?\n"
 	.string "You're weird!\l"
 	.string " \l"
-	.string "COPYCAT: Hmm? Quit mimicking?\l"
+	.string "Copycat: Hmm? Quit mimicking?\l"
 	.string "But that's my favorite hobby!$"
 
 Text_MimicTeach::
@@ -85,7 +85,7 @@ Text_MimicTaughtMale::
 	.string "{PLAYER}: Pardon?\p"
 	.string "{PLAYER}: Is it that fun to mimic my\n"
 	.string "every move?\p"
-	.string "COPYCAT: You bet!\n"
+	.string "Copycat: You bet!\n"
 	.string "It's a scream!$"
 
 Text_MimicTaughtFemale::
@@ -94,11 +94,11 @@ Text_MimicTaughtFemale::
 	.string "{PLAYER}: Pardon?\p"
 	.string "{PLAYER}: Is it really that fun to\n"
 	.string "copy what I say and do?\p"
-	.string "COPYCAT: You bet!\n"
+	.string "Copycat: You bet!\n"
 	.string "It's a scream!$"
 
 SaffronCity_CopycatsHouse_2F_Text_Doduo::
-	.string "DODUO: Giiih!\p"
+	.string "Doduo: Giiih!\p"
 	.string "PRETTY MIRROR LOOK AT ME,\n"
 	.string "SEE HOW PRETTY I CAN BE?$"
 
@@ -107,7 +107,7 @@ SaffronCity_CopycatsHouse_2F_Text_RareMonOnlyDoll::
 	.string "Huh? It's only a doll!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MarioWearingABucket::
-	.string "A game with MARIO wearing a bucket\n"
+	.string "A game with Mario wearing a bucket\n"
 	.string "on his head!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MySecrets::
@@ -115,5 +115,5 @@ SaffronCity_CopycatsHouse_2F_Text_MySecrets::
 	.string "My Secrets!\p"
 	.string "Skill: Mimicry!\n"
 	.string "Hobby: Collecting dolls!\l"
-	.string "Favorite POKéMON: CLEFAIRY!$"
+	.string "Favorite POKéMON: Clefairy!$"
 

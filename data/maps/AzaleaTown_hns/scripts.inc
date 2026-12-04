@@ -11,7 +11,7 @@ AzaleaTown_EventScript_Gramps::
 	end
 
 AzaleaTown_Text_GrampsBefore::
-	.string "The SLOWPOKE have disappeared\n"
+	.string "The Slowpoke have disappeared\n"
 	.string "from town…\p"
 	.string "I heard their TAILS are being\n"
 	.string "sold somewhere.$"
@@ -23,7 +23,7 @@ AzaleaTown_EventScript_Gramps2::
 	end
 
 AzaleaTown_Text_GrampsAfter::
-	.string "The SLOWPOKE have returned.\p"
+	.string "The Slowpoke have returned.\p"
 	.string "Knowing them, they could've just\n"
 	.string "been goofing off somewhere.$"
 
@@ -36,8 +36,8 @@ AzaleaTown_EventScript_Youngster::
 	end
 
 AzaleaTown_Text_Youngster::
-	.string "Cut through AZALEA and you'll be\n"
-	.string "in ILEX FOREST.\p"
+	.string "Cut through Azalea and you'll be\n"
+	.string "in Ilex Forest.\p"
 	.string "But these skinny trees make it\n"
 	.string "impossible to get through.\p"
 	.string "The CHARCOAL MAN's POKéMON\n"
@@ -52,7 +52,7 @@ AzaleaTown_EventScript_Lass::
 	end
 
 AzaleaTown_Text_Teacher::
-	.string "Did you come to get KURT to make\n"
+	.string "Did you come to get Kurt to make\n"
 	.string "some BALLS?\p"
 	.string "A lot of people do just that.$"
 
@@ -67,7 +67,7 @@ AzaleaTown_EventScript_Slowpoke::
 	end
 
 AzaleaTown_Text_Slowpoke1::
-	.string "SLOWPOKE:……….\p"
+	.string "Slowpoke:……….\p"
 	.string "……………YAWN?$"
 
 AzaleaTown_EventScript_GymSign::
@@ -78,9 +78,9 @@ AzaleaTown_EventScript_GymSign::
 	end
 
 AzaleaTown_Text_GymSign::
-	.string "AZALEA TOWN\n"
+	.string "Azalea Town\n"
 	.string "POKéMON GYM\p"
-	.string "LEADER: BUGSY\p"
+	.string "Leader: Bugsy\p"
 	.string "The Walking Bug POKéMON\n"
 	.string "Encyclopedia$"
 
@@ -92,7 +92,7 @@ AzaleaTown_EventScript_KurtSign::
 	end
 
 AzaleaTown_Text_KurtsHouseSign::
-	.string "KURT'S HOUSE$"
+	.string "Kurt's HOUSE$"
 
 AzaleaTown_EventScript_IlexSign::
 	lock
@@ -102,7 +102,7 @@ AzaleaTown_EventScript_IlexSign::
 	end
 
 AzaleaTown_Text_IlexForestSign::
-	.string "ILEX FOREST\p"
+	.string "Ilex Forest\p"
 	.string "Enter through the gate.$"
 
 AzaleaTown_EventScript_KilnSign::
@@ -123,11 +123,11 @@ AzaleaTown_EventScript_WellSign::
 	end
 
 AzaleaTown_Text_SlowpokeWellSign::
-	.string "SLOWPOKE WELL\p"
+	.string "Slowpoke Well\p"
 	.string "Also known as the RAINMAKER WELL.\p"
-	.string "Locals believe that a SLOWPOKE's\n"
+	.string "Locals believe that a Slowpoke's\n"
 	.string "yawn summons rain.\p"
-	.string "Records show that a SLOWPOKE's\n"
+	.string "Records show that a Slowpoke's\n"
 	.string "yawn ended a drought 400 years ago.$"
 
 AzaleaTown_EventScript_AzaleaSign::
@@ -138,6 +138,6 @@ AzaleaTown_EventScript_AzaleaSign::
 	end
 
 AzaleaTown_Text_Sign::
-	.string "AZALEA TOWN\n"
+	.string "Azalea Town\n"
 	.string "Where People and POKéMON Live in\l"
 	.string "Happy Harmony.$"

@@ -32,7 +32,7 @@ Route46_EventScript_Erin::
 
 Route46_Text_PicnickerErinAfterBattle::
 	.string "I've been to many GYMS, but the\n"
-	.string "GYM in GOLDENROD is my favorite.\p"
+	.string "GYM in Goldenrod is my favorite.\p"
 	.string "It's filled with pretty flowers!$"
 
 Route46_EventScript_RematchErin::
@@ -42,7 +42,7 @@ Route46_EventScript_RematchErin::
 
 Route46_Text_ErinPostRematch::
 	.string "I've been to many GYMS, but the\n"
-	.string "GYM in GOLDENROD is my favorite.\p"
+	.string "GYM in Goldenrod is my favorite.\p"
 	.string "It's filled with pretty flowers!$"
 
 Route46_Text_ErinRematchDefeat::
@@ -62,7 +62,7 @@ Route46_EventScript_RegisterErin::
 
 Route46_Text_ErinRegister::
 	.string "I've been to many GYMS, but the\n"
-	.string "GYM in GOLDENROD is my favorite.\p"
+	.string "GYM in Goldenrod is my favorite.\p"
 	.string "It's filled with pretty flowers!$"
 
 Route46_Text_PicnickerErinBeaten::
@@ -97,5 +97,5 @@ Route46_EventScript_Sign::
 	end
 
 Route46_Text_Sign::
-	.string "ROUTE 46\n"
+	.string "Route 46\n"
 	.string "MOUNTAIN RD. AHEAD$"

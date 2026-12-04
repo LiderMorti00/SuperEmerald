@@ -50,7 +50,7 @@ Route228_House2_Text_PtNpc1_1::
 
 Route228_House2_Text_PtNpc1_0::
 	.string "You're a TRAINER who travels all over…\n"
-	.string "Have you been to SUNYSHORE, the port\l"
+	.string "Have you been to Sunnyshore, the port\l"
 	.string "town?\p"
 	.string "Would… Would you lend an ear to this\n"
 	.string "old man's tale?$"

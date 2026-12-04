@@ -26,7 +26,7 @@ ResortArea_EventScript_PtNpc4::
 
 ResortArea_Text_PtNpc4::
 	.string "Nobody believes me, but something\n"
-	.string "lurks in the RESORT AREA.\p"
+	.string "lurks in the Resort Area.\p"
 	.string "It's the hidden ruler of the area! You\n"
 	.string "have to believe me!\p"
 	.string "If you believe me, whip out your Super\n"
@@ -63,9 +63,9 @@ ResortArea_EventScript_SNVillaOwner_Yes::
 
 ResortArea_Text_SNVilla2::
 	.string "Whew, that's a load off my mind.\p"
-	.string "The original owner was from HOENN, see?\p"
+	.string "The original owner was from Hoenn, see?\p"
 	.string "The owner collected up all the rare\n"
-	.string "stones of SINNOH and went back home.\p"
+	.string "stones of Sinnoh and went back home.\p"
 	.string "I somehow got saddled with this place\n"
 	.string "as if it were some gift.\p"
 	.string "There's no figuring what rich folks will\n"

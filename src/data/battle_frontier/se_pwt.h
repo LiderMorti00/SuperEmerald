@@ -6730,7 +6730,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
 {
     [SE_PWT_TRAINER_BROCK] = {
         .facilityClass = FACILITY_CLASS_SE_BROCK,
-        .trainerName = _("BROCK"),
+        .trainerName = _("Brock"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6738,7 +6738,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_MISTY] = {
         .facilityClass = FACILITY_CLASS_SE_MISTY,
-        .trainerName = _("MISTY"),
+        .trainerName = _("Misty"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6746,7 +6746,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_SURGE] = {
         .facilityClass = FACILITY_CLASS_SE_SURGE,
-        .trainerName = _("LT.SURG"),
+        .trainerName = _("Lt.Surg"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6754,7 +6754,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_ERIKA] = {
         .facilityClass = FACILITY_CLASS_SE_ERIKA,
-        .trainerName = _("ERIKA"),
+        .trainerName = _("Erika"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6762,7 +6762,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_JANINE] = {
         .facilityClass = FACILITY_CLASS_SE_JANINE,
-        .trainerName = _("JANINE"),
+        .trainerName = _("Janine"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6770,7 +6770,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_SABRINA] = {
         .facilityClass = FACILITY_CLASS_SE_SABRINA,
-        .trainerName = _("SABRINA"),
+        .trainerName = _("Sabrina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6778,7 +6778,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_BLAINE] = {
         .facilityClass = FACILITY_CLASS_SE_BLAINE,
-        .trainerName = _("BLAINE"),
+        .trainerName = _("Blaine"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6786,7 +6786,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_GIOVANNI] = {
         .facilityClass = FACILITY_CLASS_SE_GIOVANNI,
-        .trainerName = _("GIOVANN"),
+        .trainerName = _("Giovann"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6794,7 +6794,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_BLUE] = {
         .facilityClass = FACILITY_CLASS_SE_BLUE,
-        .trainerName = _("BLUE"),
+        .trainerName = _("Blue"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6802,7 +6802,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_LORELEI] = {
         .facilityClass = FACILITY_CLASS_SE_LORELEI,
-        .trainerName = _("LORELEI"),
+        .trainerName = _("Lorelei"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6810,7 +6810,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_AGATHA] = {
         .facilityClass = FACILITY_CLASS_SE_AGATHA,
-        .trainerName = _("AGATHA"),
+        .trainerName = _("Agatha"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6818,7 +6818,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_KOGA] = {
         .facilityClass = FACILITY_CLASS_SE_KOGA,
-        .trainerName = _("KOGA"),
+        .trainerName = _("Koga"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6826,7 +6826,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_BRUNO] = {
         .facilityClass = FACILITY_CLASS_SE_BRUNO,
-        .trainerName = _("BRUNO"),
+        .trainerName = _("Bruno"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6834,7 +6834,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_KAREN] = {
         .facilityClass = FACILITY_CLASS_SE_KAREN,
-        .trainerName = _("KAREN"),
+        .trainerName = _("Karen"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6842,7 +6842,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_LANCE] = {
         .facilityClass = FACILITY_CLASS_SE_LANCE,
-        .trainerName = _("LANCE"),
+        .trainerName = _("Lance"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6850,7 +6850,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_RED] = {
         .facilityClass = FACILITY_CLASS_SE_RED,
-        .trainerName = _("RED"),
+        .trainerName = _("Red"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6858,7 +6858,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_FALKNER] = {
         .facilityClass = FACILITY_CLASS_SE_FALKNER,
-        .trainerName = _("FALKNER"),
+        .trainerName = _("Falkner"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6866,7 +6866,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_BUGSY] = {
         .facilityClass = FACILITY_CLASS_SE_BUGSY,
-        .trainerName = _("BUGSY"),
+        .trainerName = _("Bugsy"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6874,7 +6874,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_WHITNEY] = {
         .facilityClass = FACILITY_CLASS_SE_WHITNEY,
-        .trainerName = _("WHITNEY"),
+        .trainerName = _("Whitney"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6882,7 +6882,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_MORTY] = {
         .facilityClass = FACILITY_CLASS_SE_MORTY,
-        .trainerName = _("MORTY"),
+        .trainerName = _("Morty"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6890,7 +6890,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_CHUCK] = {
         .facilityClass = FACILITY_CLASS_SE_CHUCK,
-        .trainerName = _("CHUCK"),
+        .trainerName = _("Chuck"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6898,7 +6898,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_JASMINE] = {
         .facilityClass = FACILITY_CLASS_SE_JASMINE,
-        .trainerName = _("JASMINE"),
+        .trainerName = _("Jasmine"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6906,7 +6906,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_PRYCE] = {
         .facilityClass = FACILITY_CLASS_SE_PRYCE,
-        .trainerName = _("PRYCE"),
+        .trainerName = _("Pryce"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6914,7 +6914,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_CLAIR] = {
         .facilityClass = FACILITY_CLASS_SE_CLAIR,
-        .trainerName = _("CLAIR"),
+        .trainerName = _("Clair"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6922,7 +6922,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_WILL] = {
         .facilityClass = FACILITY_CLASS_SE_WILL,
-        .trainerName = _("WILL"),
+        .trainerName = _("Will"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6930,7 +6930,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_ROXANNE] = {
         .facilityClass = FACILITY_CLASS_SE_ROXANNE,
-        .trainerName = _("ROXANNE"),
+        .trainerName = _("Roxanne"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6938,7 +6938,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_BRAWLY] = {
         .facilityClass = FACILITY_CLASS_SE_BRAWLY,
-        .trainerName = _("BRAWLY"),
+        .trainerName = _("Brawly"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6946,7 +6946,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_WATTSON] = {
         .facilityClass = FACILITY_CLASS_SE_WATTSON,
-        .trainerName = _("WATTSON"),
+        .trainerName = _("Wattson"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6954,7 +6954,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_FLANNERY] = {
         .facilityClass = FACILITY_CLASS_SE_FLANNERY,
-        .trainerName = _("FLANNER"),
+        .trainerName = _("Flanner"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6962,7 +6962,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_NORMAN] = {
         .facilityClass = FACILITY_CLASS_SE_NORMAN,
-        .trainerName = _("NORMAN"),
+        .trainerName = _("Norman"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6970,7 +6970,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_WINONA] = {
         .facilityClass = FACILITY_CLASS_SE_WINONA,
-        .trainerName = _("WINONA"),
+        .trainerName = _("Winona"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6978,7 +6978,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_TATE] = {
         .facilityClass = FACILITY_CLASS_SE_TATE,
-        .trainerName = _("TATE"),
+        .trainerName = _("Tate"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6986,7 +6986,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_LIZA] = {
         .facilityClass = FACILITY_CLASS_SE_LIZA,
-        .trainerName = _("LIZA"),
+        .trainerName = _("Liza"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -6994,7 +6994,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_JUAN] = {
         .facilityClass = FACILITY_CLASS_SE_JUAN,
-        .trainerName = _("JUAN"),
+        .trainerName = _("Juan"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7002,7 +7002,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_SIDNEY] = {
         .facilityClass = FACILITY_CLASS_SE_SIDNEY,
-        .trainerName = _("SIDNEY"),
+        .trainerName = _("Sidney"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7010,7 +7010,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_PHOEBE] = {
         .facilityClass = FACILITY_CLASS_SE_PHOEBE,
-        .trainerName = _("PHOEBE"),
+        .trainerName = _("Phoebe"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7018,7 +7018,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_GLACIA] = {
         .facilityClass = FACILITY_CLASS_SE_GLACIA,
-        .trainerName = _("GLACIA"),
+        .trainerName = _("Glacia"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7026,7 +7026,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_DRAKE] = {
         .facilityClass = FACILITY_CLASS_SE_DRAKE,
-        .trainerName = _("DRAKE"),
+        .trainerName = _("Drake"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7034,7 +7034,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_WALLACE] = {
         .facilityClass = FACILITY_CLASS_SE_WALLACE,
-        .trainerName = _("WALLACE"),
+        .trainerName = _("Wallace"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7042,7 +7042,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_STEVEN] = {
         .facilityClass = FACILITY_CLASS_SE_STEVEN,
-        .trainerName = _("STEVEN"),
+        .trainerName = _("Steven"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7050,7 +7050,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_ROARK] = {
         .facilityClass = FACILITY_CLASS_SE_ROARK,
-        .trainerName = _("ROARK"),
+        .trainerName = _("Roark"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7058,7 +7058,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_GARDENIA] = {
         .facilityClass = FACILITY_CLASS_SE_GARDENIA,
-        .trainerName = _("GARDENI"),
+        .trainerName = _("Gardeni"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7066,7 +7066,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_MAYLENE] = {
         .facilityClass = FACILITY_CLASS_SE_MAYLENE,
-        .trainerName = _("MAYLENE"),
+        .trainerName = _("Maylene"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7074,7 +7074,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_WAKE] = {
         .facilityClass = FACILITY_CLASS_SE_WAKE,
-        .trainerName = _("WAKE"),
+        .trainerName = _("Wake"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7082,7 +7082,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_FANTINA] = {
         .facilityClass = FACILITY_CLASS_SE_FANTINA,
-        .trainerName = _("FANTINA"),
+        .trainerName = _("Fantina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7090,7 +7090,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_BYRON] = {
         .facilityClass = FACILITY_CLASS_SE_BYRON,
-        .trainerName = _("BYRON"),
+        .trainerName = _("Byron"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7098,7 +7098,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_CANDICE] = {
         .facilityClass = FACILITY_CLASS_SE_CANDICE,
-        .trainerName = _("CANDICE"),
+        .trainerName = _("Candice"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7106,7 +7106,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_VOLKNER] = {
         .facilityClass = FACILITY_CLASS_SE_VOLKNER,
-        .trainerName = _("VOLKNER"),
+        .trainerName = _("Volkner"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7114,7 +7114,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_AARON] = {
         .facilityClass = FACILITY_CLASS_SE_AARON,
-        .trainerName = _("AARON"),
+        .trainerName = _("Aaron"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7122,7 +7122,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_BERTHA] = {
         .facilityClass = FACILITY_CLASS_SE_BERTHA,
-        .trainerName = _("BERTHA"),
+        .trainerName = _("Bertha"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7130,7 +7130,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_FLINT] = {
         .facilityClass = FACILITY_CLASS_SE_FLINT,
-        .trainerName = _("FLINT"),
+        .trainerName = _("Flint"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7138,7 +7138,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_LUCIAN] = {
         .facilityClass = FACILITY_CLASS_SE_LUCIAN,
-        .trainerName = _("LUCIAN"),
+        .trainerName = _("Lucian"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7146,7 +7146,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_CYNTHIA] = {
         .facilityClass = FACILITY_CLASS_SE_CYNTHIA,
-        .trainerName = _("CYNTHIA"),
+        .trainerName = _("Cynthia"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7154,7 +7154,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_PALMER] = {
         .facilityClass = FACILITY_CLASS_SE_PALMER,
-        .trainerName = _("PALMER"),
+        .trainerName = _("Palmer"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7162,7 +7162,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_VIOLA] = {
         .facilityClass = FACILITY_CLASS_SE_VIOLA,
-        .trainerName = _("VIOLA"),
+        .trainerName = _("Viola"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7170,7 +7170,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_GRANT] = {
         .facilityClass = FACILITY_CLASS_SE_GRANT,
-        .trainerName = _("GRANT"),
+        .trainerName = _("Grant"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7178,7 +7178,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_KORRINA] = {
         .facilityClass = FACILITY_CLASS_SE_KORRINA,
-        .trainerName = _("KORRINA"),
+        .trainerName = _("Korrina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7186,7 +7186,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_RAMOS] = {
         .facilityClass = FACILITY_CLASS_SE_RAMOS,
-        .trainerName = _("RAMOS"),
+        .trainerName = _("Ramos"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7194,7 +7194,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_CLEMONT] = {
         .facilityClass = FACILITY_CLASS_SE_CLEMONT,
-        .trainerName = _("CLEMONT"),
+        .trainerName = _("Clemont"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7202,7 +7202,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_VALERIE] = {
         .facilityClass = FACILITY_CLASS_SE_VALERIE,
-        .trainerName = _("VALERIE"),
+        .trainerName = _("Valerie"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7210,7 +7210,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_OLYMPIA] = {
         .facilityClass = FACILITY_CLASS_SE_OLYMPIA,
-        .trainerName = _("OLYMPIA"),
+        .trainerName = _("Olympia"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7218,7 +7218,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_WULFRIC] = {
         .facilityClass = FACILITY_CLASS_SE_WULFRIC,
-        .trainerName = _("WULFRIC"),
+        .trainerName = _("Wulfric"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7226,7 +7226,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_DIANTHA] = {
         .facilityClass = FACILITY_CLASS_SE_DIANTHA,
-        .trainerName = _("DIANTHA"),
+        .trainerName = _("Diantha"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7234,7 +7234,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_ALDER] = {
         .facilityClass = FACILITY_CLASS_SE_ALDER,
-        .trainerName = _("ALDER"),
+        .trainerName = _("Alder"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7242,7 +7242,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_IRIS] = {
         .facilityClass = FACILITY_CLASS_SE_IRIS,
-        .trainerName = _("IRIS"),
+        .trainerName = _("Iris"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7250,7 +7250,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_KT_GRANT] = {
         .facilityClass = FACILITY_CLASS_SE_KT_GRANT,
-        .trainerName = _("GRANT"),
+        .trainerName = _("Grant"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7258,7 +7258,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_KT_MARY] = {
         .facilityClass = FACILITY_CLASS_SE_KT_MARY,
-        .trainerName = _("MARY"),
+        .trainerName = _("Mary"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7266,7 +7266,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_JT_ZUKI] = {
         .facilityClass = FACILITY_CLASS_SE_JT_ZUKI,
-        .trainerName = _("ZUKI"),
+        .trainerName = _("Zuki"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7274,7 +7274,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_JT_GAVEN] = {
         .facilityClass = FACILITY_CLASS_SE_JT_GAVEN,
-        .trainerName = _("GAVEN"),
+        .trainerName = _("Gaven"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7282,7 +7282,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_JT_BETH] = {
         .facilityClass = FACILITY_CLASS_SE_JT_BETH,
-        .trainerName = _("BETH"),
+        .trainerName = _("Beth"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7290,7 +7290,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_HT_ALBERT] = {
         .facilityClass = FACILITY_CLASS_SE_HT_ALBERT,
-        .trainerName = _("ALBERT"),
+        .trainerName = _("Albert"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7298,7 +7298,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_HT_JESSICA] = {
         .facilityClass = FACILITY_CLASS_SE_HT_JESSICA,
-        .trainerName = _("JESSICA"),
+        .trainerName = _("Jessica"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7306,7 +7306,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_ST_ALLEN] = {
         .facilityClass = FACILITY_CLASS_SE_ST_ALLEN,
-        .trainerName = _("ALLEN"),
+        .trainerName = _("Allen"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7314,7 +7314,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_ST_LAURA] = {
         .facilityClass = FACILITY_CLASS_SE_ST_LAURA,
-        .trainerName = _("LAURA"),
+        .trainerName = _("Laura"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7322,7 +7322,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_ST_KELSEY] = {
         .facilityClass = FACILITY_CLASS_SE_ST_KELSEY,
-        .trainerName = _("KELSEY"),
+        .trainerName = _("Kelsey"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7330,7 +7330,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_XT_EMMA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_EMMA,
-        .trainerName = _("EMMA"),
+        .trainerName = _("Emma"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7338,7 +7338,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_XT_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_XT_LUCAS,
-        .trainerName = _("LUCAS"),
+        .trainerName = _("Lucas"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7346,7 +7346,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_XT_SERENA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SERENA,
-        .trainerName = _("SERENA"),
+        .trainerName = _("Serena"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7354,7 +7354,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_XT_CALEM] = {
         .facilityClass = FACILITY_CLASS_SE_XT_CALEM,
-        .trainerName = _("CALEM"),
+        .trainerName = _("Calem"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7362,7 +7362,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_XT_SINA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SINA,
-        .trainerName = _("SINA"),
+        .trainerName = _("Sina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7370,7 +7370,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_XT_MIETTE] = {
         .facilityClass = FACILITY_CLASS_SE_XT_MIETTE,
-        .trainerName = _("MIETTE"),
+        .trainerName = _("Miette"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7378,7 +7378,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_LEAF] = {
         .facilityClass = FACILITY_CLASS_SE_LEAF,
-        .trainerName = _("LEAF"),
+        .trainerName = _("Leaf"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7386,7 +7386,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_GOLD] = {
         .facilityClass = FACILITY_CLASS_SE_GOLD,
-        .trainerName = _("GOLD"),
+        .trainerName = _("Gold"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7394,7 +7394,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_KRIS] = {
         .facilityClass = FACILITY_CLASS_SE_KRIS,
-        .trainerName = _("KRIS"),
+        .trainerName = _("Kris"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7402,7 +7402,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_SILVER] = {
         .facilityClass = FACILITY_CLASS_SE_SILVER,
-        .trainerName = _("SILVER"),
+        .trainerName = _("Silver"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7410,7 +7410,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_MAY] = {
         .facilityClass = FACILITY_CLASS_SE_MAY,
-        .trainerName = _("MAY"),
+        .trainerName = _("May"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7418,7 +7418,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_BRENDAN] = {
         .facilityClass = FACILITY_CLASS_SE_BRENDAN,
-        .trainerName = _("BRENDAN"),
+        .trainerName = _("Brendan"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7426,7 +7426,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_LUCAS,
-        .trainerName = _("LUCAS"),
+        .trainerName = _("Lucas"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7434,7 +7434,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_DAWN] = {
         .facilityClass = FACILITY_CLASS_SE_DAWN,
-        .trainerName = _("DAWN"),
+        .trainerName = _("Dawn"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7442,7 +7442,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
     },
     [SE_PWT_TRAINER_BARRY] = {
         .facilityClass = FACILITY_CLASS_SE_BARRY,
-        .trainerName = _("BARRY"),
+        .trainerName = _("Barry"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7455,7 +7455,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
 {
     [SE_PWT_TRAINER_BROCK] = {
         .facilityClass = FACILITY_CLASS_SE_BROCK,
-        .trainerName = _("BROCK"),
+        .trainerName = _("Brock"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7463,7 +7463,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_MISTY] = {
         .facilityClass = FACILITY_CLASS_SE_MISTY,
-        .trainerName = _("MISTY"),
+        .trainerName = _("Misty"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7471,7 +7471,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_SURGE] = {
         .facilityClass = FACILITY_CLASS_SE_SURGE,
-        .trainerName = _("LT.SURG"),
+        .trainerName = _("Lt.Surg"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7479,7 +7479,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_ERIKA] = {
         .facilityClass = FACILITY_CLASS_SE_ERIKA,
-        .trainerName = _("ERIKA"),
+        .trainerName = _("Erika"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7487,7 +7487,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_JANINE] = {
         .facilityClass = FACILITY_CLASS_SE_JANINE,
-        .trainerName = _("JANINE"),
+        .trainerName = _("Janine"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7495,7 +7495,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_SABRINA] = {
         .facilityClass = FACILITY_CLASS_SE_SABRINA,
-        .trainerName = _("SABRINA"),
+        .trainerName = _("Sabrina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7503,7 +7503,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_BLAINE] = {
         .facilityClass = FACILITY_CLASS_SE_BLAINE,
-        .trainerName = _("BLAINE"),
+        .trainerName = _("Blaine"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7511,7 +7511,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_GIOVANNI] = {
         .facilityClass = FACILITY_CLASS_SE_GIOVANNI,
-        .trainerName = _("GIOVANN"),
+        .trainerName = _("Giovann"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7519,7 +7519,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_BLUE] = {
         .facilityClass = FACILITY_CLASS_SE_BLUE,
-        .trainerName = _("BLUE"),
+        .trainerName = _("Blue"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7527,7 +7527,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_LORELEI] = {
         .facilityClass = FACILITY_CLASS_SE_LORELEI,
-        .trainerName = _("LORELEI"),
+        .trainerName = _("Lorelei"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7535,7 +7535,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_AGATHA] = {
         .facilityClass = FACILITY_CLASS_SE_AGATHA,
-        .trainerName = _("AGATHA"),
+        .trainerName = _("Agatha"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7543,7 +7543,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_KOGA] = {
         .facilityClass = FACILITY_CLASS_SE_KOGA,
-        .trainerName = _("KOGA"),
+        .trainerName = _("Koga"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7551,7 +7551,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_BRUNO] = {
         .facilityClass = FACILITY_CLASS_SE_BRUNO,
-        .trainerName = _("BRUNO"),
+        .trainerName = _("Bruno"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7559,7 +7559,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_KAREN] = {
         .facilityClass = FACILITY_CLASS_SE_KAREN,
-        .trainerName = _("KAREN"),
+        .trainerName = _("Karen"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7567,7 +7567,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_LANCE] = {
         .facilityClass = FACILITY_CLASS_SE_LANCE,
-        .trainerName = _("LANCE"),
+        .trainerName = _("Lance"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7575,7 +7575,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_RED] = {
         .facilityClass = FACILITY_CLASS_SE_RED,
-        .trainerName = _("RED"),
+        .trainerName = _("Red"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7583,7 +7583,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_FALKNER] = {
         .facilityClass = FACILITY_CLASS_SE_FALKNER,
-        .trainerName = _("FALKNER"),
+        .trainerName = _("Falkner"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7591,7 +7591,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_BUGSY] = {
         .facilityClass = FACILITY_CLASS_SE_BUGSY,
-        .trainerName = _("BUGSY"),
+        .trainerName = _("Bugsy"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7599,7 +7599,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_WHITNEY] = {
         .facilityClass = FACILITY_CLASS_SE_WHITNEY,
-        .trainerName = _("WHITNEY"),
+        .trainerName = _("Whitney"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7607,7 +7607,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_MORTY] = {
         .facilityClass = FACILITY_CLASS_SE_MORTY,
-        .trainerName = _("MORTY"),
+        .trainerName = _("Morty"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7615,7 +7615,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_CHUCK] = {
         .facilityClass = FACILITY_CLASS_SE_CHUCK,
-        .trainerName = _("CHUCK"),
+        .trainerName = _("Chuck"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7623,7 +7623,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_JASMINE] = {
         .facilityClass = FACILITY_CLASS_SE_JASMINE,
-        .trainerName = _("JASMINE"),
+        .trainerName = _("Jasmine"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7631,7 +7631,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_PRYCE] = {
         .facilityClass = FACILITY_CLASS_SE_PRYCE,
-        .trainerName = _("PRYCE"),
+        .trainerName = _("Pryce"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7639,7 +7639,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_CLAIR] = {
         .facilityClass = FACILITY_CLASS_SE_CLAIR,
-        .trainerName = _("CLAIR"),
+        .trainerName = _("Clair"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7647,7 +7647,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_WILL] = {
         .facilityClass = FACILITY_CLASS_SE_WILL,
-        .trainerName = _("WILL"),
+        .trainerName = _("Will"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7655,7 +7655,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_ROXANNE] = {
         .facilityClass = FACILITY_CLASS_SE_ROXANNE,
-        .trainerName = _("ROXANNE"),
+        .trainerName = _("Roxanne"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7663,7 +7663,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_BRAWLY] = {
         .facilityClass = FACILITY_CLASS_SE_BRAWLY,
-        .trainerName = _("BRAWLY"),
+        .trainerName = _("Brawly"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7671,7 +7671,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_WATTSON] = {
         .facilityClass = FACILITY_CLASS_SE_WATTSON,
-        .trainerName = _("WATTSON"),
+        .trainerName = _("Wattson"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7679,7 +7679,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_FLANNERY] = {
         .facilityClass = FACILITY_CLASS_SE_FLANNERY,
-        .trainerName = _("FLANNER"),
+        .trainerName = _("Flanner"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7687,7 +7687,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_NORMAN] = {
         .facilityClass = FACILITY_CLASS_SE_NORMAN,
-        .trainerName = _("NORMAN"),
+        .trainerName = _("Norman"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7695,7 +7695,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_WINONA] = {
         .facilityClass = FACILITY_CLASS_SE_WINONA,
-        .trainerName = _("WINONA"),
+        .trainerName = _("Winona"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7703,7 +7703,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_TATE] = {
         .facilityClass = FACILITY_CLASS_SE_TATE,
-        .trainerName = _("TATE"),
+        .trainerName = _("Tate"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7711,7 +7711,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_LIZA] = {
         .facilityClass = FACILITY_CLASS_SE_LIZA,
-        .trainerName = _("LIZA"),
+        .trainerName = _("Liza"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7719,7 +7719,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_JUAN] = {
         .facilityClass = FACILITY_CLASS_SE_JUAN,
-        .trainerName = _("JUAN"),
+        .trainerName = _("Juan"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7727,7 +7727,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_SIDNEY] = {
         .facilityClass = FACILITY_CLASS_SE_SIDNEY,
-        .trainerName = _("SIDNEY"),
+        .trainerName = _("Sidney"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7735,7 +7735,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_PHOEBE] = {
         .facilityClass = FACILITY_CLASS_SE_PHOEBE,
-        .trainerName = _("PHOEBE"),
+        .trainerName = _("Phoebe"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7743,7 +7743,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_GLACIA] = {
         .facilityClass = FACILITY_CLASS_SE_GLACIA,
-        .trainerName = _("GLACIA"),
+        .trainerName = _("Glacia"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7751,7 +7751,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_DRAKE] = {
         .facilityClass = FACILITY_CLASS_SE_DRAKE,
-        .trainerName = _("DRAKE"),
+        .trainerName = _("Drake"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7759,7 +7759,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_WALLACE] = {
         .facilityClass = FACILITY_CLASS_SE_WALLACE,
-        .trainerName = _("WALLACE"),
+        .trainerName = _("Wallace"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7767,7 +7767,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_STEVEN] = {
         .facilityClass = FACILITY_CLASS_SE_STEVEN,
-        .trainerName = _("STEVEN"),
+        .trainerName = _("Steven"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7775,7 +7775,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_ROARK] = {
         .facilityClass = FACILITY_CLASS_SE_ROARK,
-        .trainerName = _("ROARK"),
+        .trainerName = _("Roark"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7783,7 +7783,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_GARDENIA] = {
         .facilityClass = FACILITY_CLASS_SE_GARDENIA,
-        .trainerName = _("GARDENI"),
+        .trainerName = _("Gardeni"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7791,7 +7791,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_MAYLENE] = {
         .facilityClass = FACILITY_CLASS_SE_MAYLENE,
-        .trainerName = _("MAYLENE"),
+        .trainerName = _("Maylene"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7799,7 +7799,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_WAKE] = {
         .facilityClass = FACILITY_CLASS_SE_WAKE,
-        .trainerName = _("WAKE"),
+        .trainerName = _("Wake"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7807,7 +7807,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_FANTINA] = {
         .facilityClass = FACILITY_CLASS_SE_FANTINA,
-        .trainerName = _("FANTINA"),
+        .trainerName = _("Fantina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7815,7 +7815,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_BYRON] = {
         .facilityClass = FACILITY_CLASS_SE_BYRON,
-        .trainerName = _("BYRON"),
+        .trainerName = _("Byron"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7823,7 +7823,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_CANDICE] = {
         .facilityClass = FACILITY_CLASS_SE_CANDICE,
-        .trainerName = _("CANDICE"),
+        .trainerName = _("Candice"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7831,7 +7831,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_VOLKNER] = {
         .facilityClass = FACILITY_CLASS_SE_VOLKNER,
-        .trainerName = _("VOLKNER"),
+        .trainerName = _("Volkner"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7839,7 +7839,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_AARON] = {
         .facilityClass = FACILITY_CLASS_SE_AARON,
-        .trainerName = _("AARON"),
+        .trainerName = _("Aaron"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7847,7 +7847,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_BERTHA] = {
         .facilityClass = FACILITY_CLASS_SE_BERTHA,
-        .trainerName = _("BERTHA"),
+        .trainerName = _("Bertha"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7855,7 +7855,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_FLINT] = {
         .facilityClass = FACILITY_CLASS_SE_FLINT,
-        .trainerName = _("FLINT"),
+        .trainerName = _("Flint"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7863,7 +7863,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_LUCIAN] = {
         .facilityClass = FACILITY_CLASS_SE_LUCIAN,
-        .trainerName = _("LUCIAN"),
+        .trainerName = _("Lucian"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7871,7 +7871,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_CYNTHIA] = {
         .facilityClass = FACILITY_CLASS_SE_CYNTHIA,
-        .trainerName = _("CYNTHIA"),
+        .trainerName = _("Cynthia"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7879,7 +7879,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_PALMER] = {
         .facilityClass = FACILITY_CLASS_SE_PALMER,
-        .trainerName = _("PALMER"),
+        .trainerName = _("Palmer"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7887,7 +7887,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_VIOLA] = {
         .facilityClass = FACILITY_CLASS_SE_VIOLA,
-        .trainerName = _("VIOLA"),
+        .trainerName = _("Viola"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7895,7 +7895,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_GRANT] = {
         .facilityClass = FACILITY_CLASS_SE_GRANT,
-        .trainerName = _("GRANT"),
+        .trainerName = _("Grant"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7903,7 +7903,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_KORRINA] = {
         .facilityClass = FACILITY_CLASS_SE_KORRINA,
-        .trainerName = _("KORRINA"),
+        .trainerName = _("Korrina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7911,7 +7911,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_RAMOS] = {
         .facilityClass = FACILITY_CLASS_SE_RAMOS,
-        .trainerName = _("RAMOS"),
+        .trainerName = _("Ramos"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7919,7 +7919,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_CLEMONT] = {
         .facilityClass = FACILITY_CLASS_SE_CLEMONT,
-        .trainerName = _("CLEMONT"),
+        .trainerName = _("Clemont"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7927,7 +7927,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_VALERIE] = {
         .facilityClass = FACILITY_CLASS_SE_VALERIE,
-        .trainerName = _("VALERIE"),
+        .trainerName = _("Valerie"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7935,7 +7935,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_OLYMPIA] = {
         .facilityClass = FACILITY_CLASS_SE_OLYMPIA,
-        .trainerName = _("OLYMPIA"),
+        .trainerName = _("Olympia"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7943,7 +7943,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_WULFRIC] = {
         .facilityClass = FACILITY_CLASS_SE_WULFRIC,
-        .trainerName = _("WULFRIC"),
+        .trainerName = _("Wulfric"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7951,7 +7951,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_DIANTHA] = {
         .facilityClass = FACILITY_CLASS_SE_DIANTHA,
-        .trainerName = _("DIANTHA"),
+        .trainerName = _("Diantha"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7959,7 +7959,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_ALDER] = {
         .facilityClass = FACILITY_CLASS_SE_ALDER,
-        .trainerName = _("ALDER"),
+        .trainerName = _("Alder"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7967,7 +7967,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_IRIS] = {
         .facilityClass = FACILITY_CLASS_SE_IRIS,
-        .trainerName = _("IRIS"),
+        .trainerName = _("Iris"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7975,7 +7975,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_KT_GRANT] = {
         .facilityClass = FACILITY_CLASS_SE_KT_GRANT,
-        .trainerName = _("GRANT"),
+        .trainerName = _("Grant"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7983,7 +7983,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_KT_MARY] = {
         .facilityClass = FACILITY_CLASS_SE_KT_MARY,
-        .trainerName = _("MARY"),
+        .trainerName = _("Mary"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7991,7 +7991,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_JT_ZUKI] = {
         .facilityClass = FACILITY_CLASS_SE_JT_ZUKI,
-        .trainerName = _("ZUKI"),
+        .trainerName = _("Zuki"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -7999,7 +7999,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_JT_GAVEN] = {
         .facilityClass = FACILITY_CLASS_SE_JT_GAVEN,
-        .trainerName = _("GAVEN"),
+        .trainerName = _("Gaven"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8007,7 +8007,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_JT_BETH] = {
         .facilityClass = FACILITY_CLASS_SE_JT_BETH,
-        .trainerName = _("BETH"),
+        .trainerName = _("Beth"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8015,7 +8015,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_HT_ALBERT] = {
         .facilityClass = FACILITY_CLASS_SE_HT_ALBERT,
-        .trainerName = _("ALBERT"),
+        .trainerName = _("Albert"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8023,7 +8023,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_HT_JESSICA] = {
         .facilityClass = FACILITY_CLASS_SE_HT_JESSICA,
-        .trainerName = _("JESSICA"),
+        .trainerName = _("Jessica"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8031,7 +8031,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_ST_ALLEN] = {
         .facilityClass = FACILITY_CLASS_SE_ST_ALLEN,
-        .trainerName = _("ALLEN"),
+        .trainerName = _("Allen"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8039,7 +8039,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_ST_LAURA] = {
         .facilityClass = FACILITY_CLASS_SE_ST_LAURA,
-        .trainerName = _("LAURA"),
+        .trainerName = _("Laura"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8047,7 +8047,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_ST_KELSEY] = {
         .facilityClass = FACILITY_CLASS_SE_ST_KELSEY,
-        .trainerName = _("KELSEY"),
+        .trainerName = _("Kelsey"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8055,7 +8055,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_XT_EMMA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_EMMA,
-        .trainerName = _("EMMA"),
+        .trainerName = _("Emma"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8063,7 +8063,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_XT_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_XT_LUCAS,
-        .trainerName = _("LUCAS"),
+        .trainerName = _("Lucas"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8071,7 +8071,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_XT_SERENA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SERENA,
-        .trainerName = _("SERENA"),
+        .trainerName = _("Serena"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8079,7 +8079,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_XT_CALEM] = {
         .facilityClass = FACILITY_CLASS_SE_XT_CALEM,
-        .trainerName = _("CALEM"),
+        .trainerName = _("Calem"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8087,7 +8087,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_XT_SINA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SINA,
-        .trainerName = _("SINA"),
+        .trainerName = _("Sina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8095,7 +8095,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_XT_MIETTE] = {
         .facilityClass = FACILITY_CLASS_SE_XT_MIETTE,
-        .trainerName = _("MIETTE"),
+        .trainerName = _("Miette"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8103,7 +8103,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_LEAF] = {
         .facilityClass = FACILITY_CLASS_SE_LEAF,
-        .trainerName = _("LEAF"),
+        .trainerName = _("Leaf"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8111,7 +8111,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_GOLD] = {
         .facilityClass = FACILITY_CLASS_SE_GOLD,
-        .trainerName = _("GOLD"),
+        .trainerName = _("Gold"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8119,7 +8119,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_KRIS] = {
         .facilityClass = FACILITY_CLASS_SE_KRIS,
-        .trainerName = _("KRIS"),
+        .trainerName = _("Kris"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8127,7 +8127,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_SILVER] = {
         .facilityClass = FACILITY_CLASS_SE_SILVER,
-        .trainerName = _("SILVER"),
+        .trainerName = _("Silver"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8135,7 +8135,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_MAY] = {
         .facilityClass = FACILITY_CLASS_SE_MAY,
-        .trainerName = _("MAY"),
+        .trainerName = _("May"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8143,7 +8143,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_BRENDAN] = {
         .facilityClass = FACILITY_CLASS_SE_BRENDAN,
-        .trainerName = _("BRENDAN"),
+        .trainerName = _("Brendan"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8151,7 +8151,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_LUCAS,
-        .trainerName = _("LUCAS"),
+        .trainerName = _("Lucas"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8159,7 +8159,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_DAWN] = {
         .facilityClass = FACILITY_CLASS_SE_DAWN,
-        .trainerName = _("DAWN"),
+        .trainerName = _("Dawn"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8167,7 +8167,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
     },
     [SE_PWT_TRAINER_BARRY] = {
         .facilityClass = FACILITY_CLASS_SE_BARRY,
-        .trainerName = _("BARRY"),
+        .trainerName = _("Barry"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8180,7 +8180,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
 {
     [SE_PWT_TRAINER_BROCK] = {
         .facilityClass = FACILITY_CLASS_SE_BROCK,
-        .trainerName = _("BROCK"),
+        .trainerName = _("Brock"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8188,7 +8188,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_MISTY] = {
         .facilityClass = FACILITY_CLASS_SE_MISTY,
-        .trainerName = _("MISTY"),
+        .trainerName = _("Misty"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8196,7 +8196,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_SURGE] = {
         .facilityClass = FACILITY_CLASS_SE_SURGE,
-        .trainerName = _("LT.SURG"),
+        .trainerName = _("Lt.Surg"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8204,7 +8204,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_ERIKA] = {
         .facilityClass = FACILITY_CLASS_SE_ERIKA,
-        .trainerName = _("ERIKA"),
+        .trainerName = _("Erika"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8212,7 +8212,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_JANINE] = {
         .facilityClass = FACILITY_CLASS_SE_JANINE,
-        .trainerName = _("JANINE"),
+        .trainerName = _("Janine"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8220,7 +8220,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_SABRINA] = {
         .facilityClass = FACILITY_CLASS_SE_SABRINA,
-        .trainerName = _("SABRINA"),
+        .trainerName = _("Sabrina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8228,7 +8228,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_BLAINE] = {
         .facilityClass = FACILITY_CLASS_SE_BLAINE,
-        .trainerName = _("BLAINE"),
+        .trainerName = _("Blaine"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8236,7 +8236,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_GIOVANNI] = {
         .facilityClass = FACILITY_CLASS_SE_GIOVANNI,
-        .trainerName = _("GIOVANN"),
+        .trainerName = _("Giovann"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8244,7 +8244,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_BLUE] = {
         .facilityClass = FACILITY_CLASS_SE_BLUE,
-        .trainerName = _("BLUE"),
+        .trainerName = _("Blue"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8252,7 +8252,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_LORELEI] = {
         .facilityClass = FACILITY_CLASS_SE_LORELEI,
-        .trainerName = _("LORELEI"),
+        .trainerName = _("Lorelei"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8260,7 +8260,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_AGATHA] = {
         .facilityClass = FACILITY_CLASS_SE_AGATHA,
-        .trainerName = _("AGATHA"),
+        .trainerName = _("Agatha"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8268,7 +8268,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_KOGA] = {
         .facilityClass = FACILITY_CLASS_SE_KOGA,
-        .trainerName = _("KOGA"),
+        .trainerName = _("Koga"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8276,7 +8276,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_BRUNO] = {
         .facilityClass = FACILITY_CLASS_SE_BRUNO,
-        .trainerName = _("BRUNO"),
+        .trainerName = _("Bruno"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8284,7 +8284,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_KAREN] = {
         .facilityClass = FACILITY_CLASS_SE_KAREN,
-        .trainerName = _("KAREN"),
+        .trainerName = _("Karen"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8292,7 +8292,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_LANCE] = {
         .facilityClass = FACILITY_CLASS_SE_LANCE,
-        .trainerName = _("LANCE"),
+        .trainerName = _("Lance"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8300,7 +8300,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_RED] = {
         .facilityClass = FACILITY_CLASS_SE_RED,
-        .trainerName = _("RED"),
+        .trainerName = _("Red"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8308,7 +8308,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_FALKNER] = {
         .facilityClass = FACILITY_CLASS_SE_FALKNER,
-        .trainerName = _("FALKNER"),
+        .trainerName = _("Falkner"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8316,7 +8316,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_BUGSY] = {
         .facilityClass = FACILITY_CLASS_SE_BUGSY,
-        .trainerName = _("BUGSY"),
+        .trainerName = _("Bugsy"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8324,7 +8324,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_WHITNEY] = {
         .facilityClass = FACILITY_CLASS_SE_WHITNEY,
-        .trainerName = _("WHITNEY"),
+        .trainerName = _("Whitney"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8332,7 +8332,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_MORTY] = {
         .facilityClass = FACILITY_CLASS_SE_MORTY,
-        .trainerName = _("MORTY"),
+        .trainerName = _("Morty"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8340,7 +8340,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_CHUCK] = {
         .facilityClass = FACILITY_CLASS_SE_CHUCK,
-        .trainerName = _("CHUCK"),
+        .trainerName = _("Chuck"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8348,7 +8348,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_JASMINE] = {
         .facilityClass = FACILITY_CLASS_SE_JASMINE,
-        .trainerName = _("JASMINE"),
+        .trainerName = _("Jasmine"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8356,7 +8356,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_PRYCE] = {
         .facilityClass = FACILITY_CLASS_SE_PRYCE,
-        .trainerName = _("PRYCE"),
+        .trainerName = _("Pryce"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8364,7 +8364,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_CLAIR] = {
         .facilityClass = FACILITY_CLASS_SE_CLAIR,
-        .trainerName = _("CLAIR"),
+        .trainerName = _("Clair"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8372,7 +8372,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_WILL] = {
         .facilityClass = FACILITY_CLASS_SE_WILL,
-        .trainerName = _("WILL"),
+        .trainerName = _("Will"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8380,7 +8380,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_ROXANNE] = {
         .facilityClass = FACILITY_CLASS_SE_ROXANNE,
-        .trainerName = _("ROXANNE"),
+        .trainerName = _("Roxanne"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8388,7 +8388,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_BRAWLY] = {
         .facilityClass = FACILITY_CLASS_SE_BRAWLY,
-        .trainerName = _("BRAWLY"),
+        .trainerName = _("Brawly"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8396,7 +8396,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_WATTSON] = {
         .facilityClass = FACILITY_CLASS_SE_WATTSON,
-        .trainerName = _("WATTSON"),
+        .trainerName = _("Wattson"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8404,7 +8404,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_FLANNERY] = {
         .facilityClass = FACILITY_CLASS_SE_FLANNERY,
-        .trainerName = _("FLANNER"),
+        .trainerName = _("Flanner"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8412,7 +8412,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_NORMAN] = {
         .facilityClass = FACILITY_CLASS_SE_NORMAN,
-        .trainerName = _("NORMAN"),
+        .trainerName = _("Norman"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8420,7 +8420,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_WINONA] = {
         .facilityClass = FACILITY_CLASS_SE_WINONA,
-        .trainerName = _("WINONA"),
+        .trainerName = _("Winona"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8428,7 +8428,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_TATE] = {
         .facilityClass = FACILITY_CLASS_SE_TATE,
-        .trainerName = _("TATE"),
+        .trainerName = _("Tate"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8436,7 +8436,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_LIZA] = {
         .facilityClass = FACILITY_CLASS_SE_LIZA,
-        .trainerName = _("LIZA"),
+        .trainerName = _("Liza"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8444,7 +8444,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_JUAN] = {
         .facilityClass = FACILITY_CLASS_SE_JUAN,
-        .trainerName = _("JUAN"),
+        .trainerName = _("Juan"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8452,7 +8452,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_SIDNEY] = {
         .facilityClass = FACILITY_CLASS_SE_SIDNEY,
-        .trainerName = _("SIDNEY"),
+        .trainerName = _("Sidney"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8460,7 +8460,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_PHOEBE] = {
         .facilityClass = FACILITY_CLASS_SE_PHOEBE,
-        .trainerName = _("PHOEBE"),
+        .trainerName = _("Phoebe"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8468,7 +8468,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_GLACIA] = {
         .facilityClass = FACILITY_CLASS_SE_GLACIA,
-        .trainerName = _("GLACIA"),
+        .trainerName = _("Glacia"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8476,7 +8476,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_DRAKE] = {
         .facilityClass = FACILITY_CLASS_SE_DRAKE,
-        .trainerName = _("DRAKE"),
+        .trainerName = _("Drake"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8484,7 +8484,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_WALLACE] = {
         .facilityClass = FACILITY_CLASS_SE_WALLACE,
-        .trainerName = _("WALLACE"),
+        .trainerName = _("Wallace"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8492,7 +8492,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_STEVEN] = {
         .facilityClass = FACILITY_CLASS_SE_STEVEN,
-        .trainerName = _("STEVEN"),
+        .trainerName = _("Steven"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8500,7 +8500,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_ROARK] = {
         .facilityClass = FACILITY_CLASS_SE_ROARK,
-        .trainerName = _("ROARK"),
+        .trainerName = _("Roark"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8508,7 +8508,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_GARDENIA] = {
         .facilityClass = FACILITY_CLASS_SE_GARDENIA,
-        .trainerName = _("GARDENI"),
+        .trainerName = _("Gardeni"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8516,7 +8516,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_MAYLENE] = {
         .facilityClass = FACILITY_CLASS_SE_MAYLENE,
-        .trainerName = _("MAYLENE"),
+        .trainerName = _("Maylene"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8524,7 +8524,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_WAKE] = {
         .facilityClass = FACILITY_CLASS_SE_WAKE,
-        .trainerName = _("WAKE"),
+        .trainerName = _("Wake"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8532,7 +8532,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_FANTINA] = {
         .facilityClass = FACILITY_CLASS_SE_FANTINA,
-        .trainerName = _("FANTINA"),
+        .trainerName = _("Fantina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8540,7 +8540,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_BYRON] = {
         .facilityClass = FACILITY_CLASS_SE_BYRON,
-        .trainerName = _("BYRON"),
+        .trainerName = _("Byron"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8548,7 +8548,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_CANDICE] = {
         .facilityClass = FACILITY_CLASS_SE_CANDICE,
-        .trainerName = _("CANDICE"),
+        .trainerName = _("Candice"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8556,7 +8556,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_VOLKNER] = {
         .facilityClass = FACILITY_CLASS_SE_VOLKNER,
-        .trainerName = _("VOLKNER"),
+        .trainerName = _("Volkner"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8564,7 +8564,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_AARON] = {
         .facilityClass = FACILITY_CLASS_SE_AARON,
-        .trainerName = _("AARON"),
+        .trainerName = _("Aaron"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8572,7 +8572,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_BERTHA] = {
         .facilityClass = FACILITY_CLASS_SE_BERTHA,
-        .trainerName = _("BERTHA"),
+        .trainerName = _("Bertha"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8580,7 +8580,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_FLINT] = {
         .facilityClass = FACILITY_CLASS_SE_FLINT,
-        .trainerName = _("FLINT"),
+        .trainerName = _("Flint"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8588,7 +8588,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_LUCIAN] = {
         .facilityClass = FACILITY_CLASS_SE_LUCIAN,
-        .trainerName = _("LUCIAN"),
+        .trainerName = _("Lucian"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8596,7 +8596,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_CYNTHIA] = {
         .facilityClass = FACILITY_CLASS_SE_CYNTHIA,
-        .trainerName = _("CYNTHIA"),
+        .trainerName = _("Cynthia"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8604,7 +8604,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_PALMER] = {
         .facilityClass = FACILITY_CLASS_SE_PALMER,
-        .trainerName = _("PALMER"),
+        .trainerName = _("Palmer"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8612,7 +8612,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_VIOLA] = {
         .facilityClass = FACILITY_CLASS_SE_VIOLA,
-        .trainerName = _("VIOLA"),
+        .trainerName = _("Viola"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8620,7 +8620,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_GRANT] = {
         .facilityClass = FACILITY_CLASS_SE_GRANT,
-        .trainerName = _("GRANT"),
+        .trainerName = _("Grant"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8628,7 +8628,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_KORRINA] = {
         .facilityClass = FACILITY_CLASS_SE_KORRINA,
-        .trainerName = _("KORRINA"),
+        .trainerName = _("Korrina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8636,7 +8636,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_RAMOS] = {
         .facilityClass = FACILITY_CLASS_SE_RAMOS,
-        .trainerName = _("RAMOS"),
+        .trainerName = _("Ramos"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8644,7 +8644,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_CLEMONT] = {
         .facilityClass = FACILITY_CLASS_SE_CLEMONT,
-        .trainerName = _("CLEMONT"),
+        .trainerName = _("Clemont"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8652,7 +8652,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_VALERIE] = {
         .facilityClass = FACILITY_CLASS_SE_VALERIE,
-        .trainerName = _("VALERIE"),
+        .trainerName = _("Valerie"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8660,7 +8660,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_OLYMPIA] = {
         .facilityClass = FACILITY_CLASS_SE_OLYMPIA,
-        .trainerName = _("OLYMPIA"),
+        .trainerName = _("Olympia"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8668,7 +8668,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_WULFRIC] = {
         .facilityClass = FACILITY_CLASS_SE_WULFRIC,
-        .trainerName = _("WULFRIC"),
+        .trainerName = _("Wulfric"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8676,7 +8676,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_DIANTHA] = {
         .facilityClass = FACILITY_CLASS_SE_DIANTHA,
-        .trainerName = _("DIANTHA"),
+        .trainerName = _("Diantha"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8684,7 +8684,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_ALDER] = {
         .facilityClass = FACILITY_CLASS_SE_ALDER,
-        .trainerName = _("ALDER"),
+        .trainerName = _("Alder"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8692,7 +8692,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_IRIS] = {
         .facilityClass = FACILITY_CLASS_SE_IRIS,
-        .trainerName = _("IRIS"),
+        .trainerName = _("Iris"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8700,7 +8700,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_KT_GRANT] = {
         .facilityClass = FACILITY_CLASS_SE_KT_GRANT,
-        .trainerName = _("GRANT"),
+        .trainerName = _("Grant"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8708,7 +8708,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_KT_MARY] = {
         .facilityClass = FACILITY_CLASS_SE_KT_MARY,
-        .trainerName = _("MARY"),
+        .trainerName = _("Mary"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8716,7 +8716,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_JT_ZUKI] = {
         .facilityClass = FACILITY_CLASS_SE_JT_ZUKI,
-        .trainerName = _("ZUKI"),
+        .trainerName = _("Zuki"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8724,7 +8724,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_JT_GAVEN] = {
         .facilityClass = FACILITY_CLASS_SE_JT_GAVEN,
-        .trainerName = _("GAVEN"),
+        .trainerName = _("Gaven"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8732,7 +8732,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_JT_BETH] = {
         .facilityClass = FACILITY_CLASS_SE_JT_BETH,
-        .trainerName = _("BETH"),
+        .trainerName = _("Beth"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8740,7 +8740,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_HT_ALBERT] = {
         .facilityClass = FACILITY_CLASS_SE_HT_ALBERT,
-        .trainerName = _("ALBERT"),
+        .trainerName = _("Albert"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8748,7 +8748,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_HT_JESSICA] = {
         .facilityClass = FACILITY_CLASS_SE_HT_JESSICA,
-        .trainerName = _("JESSICA"),
+        .trainerName = _("Jessica"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8756,7 +8756,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_ST_ALLEN] = {
         .facilityClass = FACILITY_CLASS_SE_ST_ALLEN,
-        .trainerName = _("ALLEN"),
+        .trainerName = _("Allen"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8764,7 +8764,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_ST_LAURA] = {
         .facilityClass = FACILITY_CLASS_SE_ST_LAURA,
-        .trainerName = _("LAURA"),
+        .trainerName = _("Laura"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8772,7 +8772,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_ST_KELSEY] = {
         .facilityClass = FACILITY_CLASS_SE_ST_KELSEY,
-        .trainerName = _("KELSEY"),
+        .trainerName = _("Kelsey"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8780,7 +8780,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_XT_EMMA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_EMMA,
-        .trainerName = _("EMMA"),
+        .trainerName = _("Emma"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8788,7 +8788,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_XT_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_XT_LUCAS,
-        .trainerName = _("LUCAS"),
+        .trainerName = _("Lucas"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8796,7 +8796,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_XT_SERENA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SERENA,
-        .trainerName = _("SERENA"),
+        .trainerName = _("Serena"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8804,7 +8804,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_XT_CALEM] = {
         .facilityClass = FACILITY_CLASS_SE_XT_CALEM,
-        .trainerName = _("CALEM"),
+        .trainerName = _("Calem"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8812,7 +8812,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_XT_SINA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SINA,
-        .trainerName = _("SINA"),
+        .trainerName = _("Sina"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8820,7 +8820,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_XT_MIETTE] = {
         .facilityClass = FACILITY_CLASS_SE_XT_MIETTE,
-        .trainerName = _("MIETTE"),
+        .trainerName = _("Miette"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8828,7 +8828,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_LEAF] = {
         .facilityClass = FACILITY_CLASS_SE_LEAF,
-        .trainerName = _("LEAF"),
+        .trainerName = _("Leaf"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8836,7 +8836,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_GOLD] = {
         .facilityClass = FACILITY_CLASS_SE_GOLD,
-        .trainerName = _("GOLD"),
+        .trainerName = _("Gold"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8844,7 +8844,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_KRIS] = {
         .facilityClass = FACILITY_CLASS_SE_KRIS,
-        .trainerName = _("KRIS"),
+        .trainerName = _("Kris"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8852,7 +8852,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_SILVER] = {
         .facilityClass = FACILITY_CLASS_SE_SILVER,
-        .trainerName = _("SILVER"),
+        .trainerName = _("Silver"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8860,7 +8860,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_MAY] = {
         .facilityClass = FACILITY_CLASS_SE_MAY,
-        .trainerName = _("MAY"),
+        .trainerName = _("May"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8868,7 +8868,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_BRENDAN] = {
         .facilityClass = FACILITY_CLASS_SE_BRENDAN,
-        .trainerName = _("BRENDAN"),
+        .trainerName = _("Brendan"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8876,7 +8876,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_LUCAS,
-        .trainerName = _("LUCAS"),
+        .trainerName = _("Lucas"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8884,7 +8884,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_DAWN] = {
         .facilityClass = FACILITY_CLASS_SE_DAWN,
-        .trainerName = _("DAWN"),
+        .trainerName = _("Dawn"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8892,7 +8892,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
     },
     [SE_PWT_TRAINER_BARRY] = {
         .facilityClass = FACILITY_CLASS_SE_BARRY,
-        .trainerName = _("BARRY"),
+        .trainerName = _("Barry"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
@@ -8902,96 +8902,96 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
 
 const u8 *const gSEPwtNames[] =
 {
-    [SE_PWT_TRAINER_BROCK] = COMPOUND_STRING("BROCK"),
-    [SE_PWT_TRAINER_MISTY] = COMPOUND_STRING("MISTY"),
-    [SE_PWT_TRAINER_SURGE] = COMPOUND_STRING("LT.SURGE"),
-    [SE_PWT_TRAINER_ERIKA] = COMPOUND_STRING("ERIKA"),
-    [SE_PWT_TRAINER_JANINE] = COMPOUND_STRING("JANINE"),
-    [SE_PWT_TRAINER_SABRINA] = COMPOUND_STRING("SABRINA"),
-    [SE_PWT_TRAINER_BLAINE] = COMPOUND_STRING("BLAINE"),
-    [SE_PWT_TRAINER_GIOVANNI] = COMPOUND_STRING("GIOVANNI"),
-    [SE_PWT_TRAINER_BLUE] = COMPOUND_STRING("BLUE"),
-    [SE_PWT_TRAINER_LORELEI] = COMPOUND_STRING("LORELEI"),
-    [SE_PWT_TRAINER_AGATHA] = COMPOUND_STRING("AGATHA"),
-    [SE_PWT_TRAINER_KOGA] = COMPOUND_STRING("KOGA"),
-    [SE_PWT_TRAINER_BRUNO] = COMPOUND_STRING("BRUNO"),
-    [SE_PWT_TRAINER_KAREN] = COMPOUND_STRING("KAREN"),
-    [SE_PWT_TRAINER_LANCE] = COMPOUND_STRING("LANCE"),
-    [SE_PWT_TRAINER_RED] = COMPOUND_STRING("RED"),
-    [SE_PWT_TRAINER_FALKNER] = COMPOUND_STRING("FALKNER"),
-    [SE_PWT_TRAINER_BUGSY] = COMPOUND_STRING("BUGSY"),
-    [SE_PWT_TRAINER_WHITNEY] = COMPOUND_STRING("WHITNEY"),
-    [SE_PWT_TRAINER_MORTY] = COMPOUND_STRING("MORTY"),
-    [SE_PWT_TRAINER_CHUCK] = COMPOUND_STRING("CHUCK"),
-    [SE_PWT_TRAINER_JASMINE] = COMPOUND_STRING("JASMINE"),
-    [SE_PWT_TRAINER_PRYCE] = COMPOUND_STRING("PRYCE"),
-    [SE_PWT_TRAINER_CLAIR] = COMPOUND_STRING("CLAIR"),
-    [SE_PWT_TRAINER_WILL] = COMPOUND_STRING("WILL"),
-    [SE_PWT_TRAINER_ROXANNE] = COMPOUND_STRING("ROXANNE"),
-    [SE_PWT_TRAINER_BRAWLY] = COMPOUND_STRING("BRAWLY"),
-    [SE_PWT_TRAINER_WATTSON] = COMPOUND_STRING("WATTSON"),
-    [SE_PWT_TRAINER_FLANNERY] = COMPOUND_STRING("FLANNERY"),
-    [SE_PWT_TRAINER_NORMAN] = COMPOUND_STRING("NORMAN"),
-    [SE_PWT_TRAINER_WINONA] = COMPOUND_STRING("WINONA"),
-    [SE_PWT_TRAINER_TATE] = COMPOUND_STRING("TATE"),
-    [SE_PWT_TRAINER_LIZA] = COMPOUND_STRING("LIZA"),
-    [SE_PWT_TRAINER_JUAN] = COMPOUND_STRING("JUAN"),
-    [SE_PWT_TRAINER_SIDNEY] = COMPOUND_STRING("SIDNEY"),
-    [SE_PWT_TRAINER_PHOEBE] = COMPOUND_STRING("PHOEBE"),
-    [SE_PWT_TRAINER_GLACIA] = COMPOUND_STRING("GLACIA"),
-    [SE_PWT_TRAINER_DRAKE] = COMPOUND_STRING("DRAKE"),
-    [SE_PWT_TRAINER_WALLACE] = COMPOUND_STRING("WALLACE"),
-    [SE_PWT_TRAINER_STEVEN] = COMPOUND_STRING("STEVEN"),
-    [SE_PWT_TRAINER_ROARK] = COMPOUND_STRING("ROARK"),
-    [SE_PWT_TRAINER_GARDENIA] = COMPOUND_STRING("GARDENIA"),
-    [SE_PWT_TRAINER_MAYLENE] = COMPOUND_STRING("MAYLENE"),
-    [SE_PWT_TRAINER_WAKE] = COMPOUND_STRING("WAKE"),
-    [SE_PWT_TRAINER_FANTINA] = COMPOUND_STRING("FANTINA"),
-    [SE_PWT_TRAINER_BYRON] = COMPOUND_STRING("BYRON"),
-    [SE_PWT_TRAINER_CANDICE] = COMPOUND_STRING("CANDICE"),
-    [SE_PWT_TRAINER_VOLKNER] = COMPOUND_STRING("VOLKNER"),
-    [SE_PWT_TRAINER_AARON] = COMPOUND_STRING("AARON"),
-    [SE_PWT_TRAINER_BERTHA] = COMPOUND_STRING("BERTHA"),
-    [SE_PWT_TRAINER_FLINT] = COMPOUND_STRING("FLINT"),
-    [SE_PWT_TRAINER_LUCIAN] = COMPOUND_STRING("LUCIAN"),
-    [SE_PWT_TRAINER_CYNTHIA] = COMPOUND_STRING("CYNTHIA"),
-    [SE_PWT_TRAINER_PALMER] = COMPOUND_STRING("PALMER"),
-    [SE_PWT_TRAINER_VIOLA] = COMPOUND_STRING("VIOLA"),
-    [SE_PWT_TRAINER_GRANT] = COMPOUND_STRING("GRANT"),
-    [SE_PWT_TRAINER_KORRINA] = COMPOUND_STRING("KORRINA"),
-    [SE_PWT_TRAINER_RAMOS] = COMPOUND_STRING("RAMOS"),
-    [SE_PWT_TRAINER_CLEMONT] = COMPOUND_STRING("CLEMONT"),
-    [SE_PWT_TRAINER_VALERIE] = COMPOUND_STRING("VALERIE"),
-    [SE_PWT_TRAINER_OLYMPIA] = COMPOUND_STRING("OLYMPIA"),
-    [SE_PWT_TRAINER_WULFRIC] = COMPOUND_STRING("WULFRIC"),
-    [SE_PWT_TRAINER_DIANTHA] = COMPOUND_STRING("DIANTHA"),
-    [SE_PWT_TRAINER_ALDER] = COMPOUND_STRING("ALDER"),
-    [SE_PWT_TRAINER_IRIS] = COMPOUND_STRING("IRIS"),
-    [SE_PWT_TRAINER_KT_GRANT] = COMPOUND_STRING("GRANT"),
-    [SE_PWT_TRAINER_KT_MARY] = COMPOUND_STRING("MARY"),
-    [SE_PWT_TRAINER_JT_ZUKI] = COMPOUND_STRING("ZUKI"),
-    [SE_PWT_TRAINER_JT_GAVEN] = COMPOUND_STRING("GAVEN"),
-    [SE_PWT_TRAINER_JT_BETH] = COMPOUND_STRING("BETH"),
-    [SE_PWT_TRAINER_HT_ALBERT] = COMPOUND_STRING("ALBERT"),
-    [SE_PWT_TRAINER_HT_JESSICA] = COMPOUND_STRING("JESSICA"),
-    [SE_PWT_TRAINER_ST_ALLEN] = COMPOUND_STRING("ALLEN"),
-    [SE_PWT_TRAINER_ST_LAURA] = COMPOUND_STRING("LAURA"),
-    [SE_PWT_TRAINER_ST_KELSEY] = COMPOUND_STRING("KELSEY"),
-    [SE_PWT_TRAINER_XT_EMMA] = COMPOUND_STRING("EMMA"),
-    [SE_PWT_TRAINER_XT_LUCAS] = COMPOUND_STRING("LUCAS"),
-    [SE_PWT_TRAINER_XT_SERENA] = COMPOUND_STRING("SERENA"),
-    [SE_PWT_TRAINER_XT_CALEM] = COMPOUND_STRING("CALEM"),
-    [SE_PWT_TRAINER_XT_SINA] = COMPOUND_STRING("SINA"),
-    [SE_PWT_TRAINER_XT_MIETTE] = COMPOUND_STRING("MIETTE"),
-    [SE_PWT_TRAINER_LEAF] = COMPOUND_STRING("LEAF"),
-    [SE_PWT_TRAINER_GOLD] = COMPOUND_STRING("GOLD"),
-    [SE_PWT_TRAINER_KRIS] = COMPOUND_STRING("KRIS"),
-    [SE_PWT_TRAINER_SILVER] = COMPOUND_STRING("SILVER"),
-    [SE_PWT_TRAINER_MAY] = COMPOUND_STRING("MAY"),
-    [SE_PWT_TRAINER_BRENDAN] = COMPOUND_STRING("BRENDAN"),
-    [SE_PWT_TRAINER_LUCAS] = COMPOUND_STRING("LUCAS"),
-    [SE_PWT_TRAINER_DAWN] = COMPOUND_STRING("DAWN"),
-    [SE_PWT_TRAINER_BARRY] = COMPOUND_STRING("BARRY"),
+    [SE_PWT_TRAINER_BROCK] = COMPOUND_STRING("Brock"),
+    [SE_PWT_TRAINER_MISTY] = COMPOUND_STRING("Misty"),
+    [SE_PWT_TRAINER_SURGE] = COMPOUND_STRING("Lt.Surge"),
+    [SE_PWT_TRAINER_ERIKA] = COMPOUND_STRING("Erika"),
+    [SE_PWT_TRAINER_JANINE] = COMPOUND_STRING("Janine"),
+    [SE_PWT_TRAINER_SABRINA] = COMPOUND_STRING("Sabrina"),
+    [SE_PWT_TRAINER_BLAINE] = COMPOUND_STRING("Blaine"),
+    [SE_PWT_TRAINER_GIOVANNI] = COMPOUND_STRING("Giovanni"),
+    [SE_PWT_TRAINER_BLUE] = COMPOUND_STRING("Blue"),
+    [SE_PWT_TRAINER_LORELEI] = COMPOUND_STRING("Lorelei"),
+    [SE_PWT_TRAINER_AGATHA] = COMPOUND_STRING("Agatha"),
+    [SE_PWT_TRAINER_KOGA] = COMPOUND_STRING("Koga"),
+    [SE_PWT_TRAINER_BRUNO] = COMPOUND_STRING("Bruno"),
+    [SE_PWT_TRAINER_KAREN] = COMPOUND_STRING("Karen"),
+    [SE_PWT_TRAINER_LANCE] = COMPOUND_STRING("Lance"),
+    [SE_PWT_TRAINER_RED] = COMPOUND_STRING("Red"),
+    [SE_PWT_TRAINER_FALKNER] = COMPOUND_STRING("Falkner"),
+    [SE_PWT_TRAINER_BUGSY] = COMPOUND_STRING("Bugsy"),
+    [SE_PWT_TRAINER_WHITNEY] = COMPOUND_STRING("Whitney"),
+    [SE_PWT_TRAINER_MORTY] = COMPOUND_STRING("Morty"),
+    [SE_PWT_TRAINER_CHUCK] = COMPOUND_STRING("Chuck"),
+    [SE_PWT_TRAINER_JASMINE] = COMPOUND_STRING("Jasmine"),
+    [SE_PWT_TRAINER_PRYCE] = COMPOUND_STRING("Pryce"),
+    [SE_PWT_TRAINER_CLAIR] = COMPOUND_STRING("Clair"),
+    [SE_PWT_TRAINER_WILL] = COMPOUND_STRING("Will"),
+    [SE_PWT_TRAINER_ROXANNE] = COMPOUND_STRING("Roxanne"),
+    [SE_PWT_TRAINER_BRAWLY] = COMPOUND_STRING("Brawly"),
+    [SE_PWT_TRAINER_WATTSON] = COMPOUND_STRING("Wattson"),
+    [SE_PWT_TRAINER_FLANNERY] = COMPOUND_STRING("Flannery"),
+    [SE_PWT_TRAINER_NORMAN] = COMPOUND_STRING("Norman"),
+    [SE_PWT_TRAINER_WINONA] = COMPOUND_STRING("Winona"),
+    [SE_PWT_TRAINER_TATE] = COMPOUND_STRING("Tate"),
+    [SE_PWT_TRAINER_LIZA] = COMPOUND_STRING("Liza"),
+    [SE_PWT_TRAINER_JUAN] = COMPOUND_STRING("Juan"),
+    [SE_PWT_TRAINER_SIDNEY] = COMPOUND_STRING("Sidney"),
+    [SE_PWT_TRAINER_PHOEBE] = COMPOUND_STRING("Phoebe"),
+    [SE_PWT_TRAINER_GLACIA] = COMPOUND_STRING("Glacia"),
+    [SE_PWT_TRAINER_DRAKE] = COMPOUND_STRING("Drake"),
+    [SE_PWT_TRAINER_WALLACE] = COMPOUND_STRING("Wallace"),
+    [SE_PWT_TRAINER_STEVEN] = COMPOUND_STRING("Steven"),
+    [SE_PWT_TRAINER_ROARK] = COMPOUND_STRING("Roark"),
+    [SE_PWT_TRAINER_GARDENIA] = COMPOUND_STRING("Gardenia"),
+    [SE_PWT_TRAINER_MAYLENE] = COMPOUND_STRING("Maylene"),
+    [SE_PWT_TRAINER_WAKE] = COMPOUND_STRING("Wake"),
+    [SE_PWT_TRAINER_FANTINA] = COMPOUND_STRING("Fantina"),
+    [SE_PWT_TRAINER_BYRON] = COMPOUND_STRING("Byron"),
+    [SE_PWT_TRAINER_CANDICE] = COMPOUND_STRING("Candice"),
+    [SE_PWT_TRAINER_VOLKNER] = COMPOUND_STRING("Volkner"),
+    [SE_PWT_TRAINER_AARON] = COMPOUND_STRING("Aaron"),
+    [SE_PWT_TRAINER_BERTHA] = COMPOUND_STRING("Bertha"),
+    [SE_PWT_TRAINER_FLINT] = COMPOUND_STRING("Flint"),
+    [SE_PWT_TRAINER_LUCIAN] = COMPOUND_STRING("Lucian"),
+    [SE_PWT_TRAINER_CYNTHIA] = COMPOUND_STRING("Cynthia"),
+    [SE_PWT_TRAINER_PALMER] = COMPOUND_STRING("Palmer"),
+    [SE_PWT_TRAINER_VIOLA] = COMPOUND_STRING("Viola"),
+    [SE_PWT_TRAINER_GRANT] = COMPOUND_STRING("Grant"),
+    [SE_PWT_TRAINER_KORRINA] = COMPOUND_STRING("Korrina"),
+    [SE_PWT_TRAINER_RAMOS] = COMPOUND_STRING("Ramos"),
+    [SE_PWT_TRAINER_CLEMONT] = COMPOUND_STRING("Clemont"),
+    [SE_PWT_TRAINER_VALERIE] = COMPOUND_STRING("Valerie"),
+    [SE_PWT_TRAINER_OLYMPIA] = COMPOUND_STRING("Olympia"),
+    [SE_PWT_TRAINER_WULFRIC] = COMPOUND_STRING("Wulfric"),
+    [SE_PWT_TRAINER_DIANTHA] = COMPOUND_STRING("Diantha"),
+    [SE_PWT_TRAINER_ALDER] = COMPOUND_STRING("Alder"),
+    [SE_PWT_TRAINER_IRIS] = COMPOUND_STRING("Iris"),
+    [SE_PWT_TRAINER_KT_GRANT] = COMPOUND_STRING("Grant"),
+    [SE_PWT_TRAINER_KT_MARY] = COMPOUND_STRING("Mary"),
+    [SE_PWT_TRAINER_JT_ZUKI] = COMPOUND_STRING("Zuki"),
+    [SE_PWT_TRAINER_JT_GAVEN] = COMPOUND_STRING("Gaven"),
+    [SE_PWT_TRAINER_JT_BETH] = COMPOUND_STRING("Beth"),
+    [SE_PWT_TRAINER_HT_ALBERT] = COMPOUND_STRING("Albert"),
+    [SE_PWT_TRAINER_HT_JESSICA] = COMPOUND_STRING("Jessica"),
+    [SE_PWT_TRAINER_ST_ALLEN] = COMPOUND_STRING("Allen"),
+    [SE_PWT_TRAINER_ST_LAURA] = COMPOUND_STRING("Laura"),
+    [SE_PWT_TRAINER_ST_KELSEY] = COMPOUND_STRING("Kelsey"),
+    [SE_PWT_TRAINER_XT_EMMA] = COMPOUND_STRING("Emma"),
+    [SE_PWT_TRAINER_XT_LUCAS] = COMPOUND_STRING("Lucas"),
+    [SE_PWT_TRAINER_XT_SERENA] = COMPOUND_STRING("Serena"),
+    [SE_PWT_TRAINER_XT_CALEM] = COMPOUND_STRING("Calem"),
+    [SE_PWT_TRAINER_XT_SINA] = COMPOUND_STRING("Sina"),
+    [SE_PWT_TRAINER_XT_MIETTE] = COMPOUND_STRING("Miette"),
+    [SE_PWT_TRAINER_LEAF] = COMPOUND_STRING("Leaf"),
+    [SE_PWT_TRAINER_GOLD] = COMPOUND_STRING("Gold"),
+    [SE_PWT_TRAINER_KRIS] = COMPOUND_STRING("Kris"),
+    [SE_PWT_TRAINER_SILVER] = COMPOUND_STRING("Silver"),
+    [SE_PWT_TRAINER_MAY] = COMPOUND_STRING("May"),
+    [SE_PWT_TRAINER_BRENDAN] = COMPOUND_STRING("Brendan"),
+    [SE_PWT_TRAINER_LUCAS] = COMPOUND_STRING("Lucas"),
+    [SE_PWT_TRAINER_DAWN] = COMPOUND_STRING("Dawn"),
+    [SE_PWT_TRAINER_BARRY] = COMPOUND_STRING("Barry"),
 };
 
 const u16 gSEPwtGfx[] =

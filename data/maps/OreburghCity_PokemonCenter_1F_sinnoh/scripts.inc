@@ -37,7 +37,7 @@ OreburghCity_PokemonCenter_1F_EventScript_PtNpc3::
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc3::
 	.string "Yay! I traded with a TRAINER from\n"
-	.string "JOHTO in the Union Room upstairs!$"
+	.string "Johto in the Union Room upstairs!$"
 
 OreburghCity_PokemonCenter_1F_EventScript_PtNpc4::
 	lock
@@ -49,7 +49,7 @@ OreburghCity_PokemonCenter_1F_EventScript_PtNpc4::
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc4::
 	.string "Hmmm! What, or who, is this TEAM\n"
-	.string "GALACTIC?!\p"
+	.string "Galactic?!\p"
 	.string "They make wonderful claims of a dream\n"
 	.string "energy source on one hand…\p"
 	.string "But rumor has it, they steal POKéMON\n"
@@ -64,7 +64,7 @@ OreburghCity_PokemonCenter_1F_EventScript_PtNpc4_SNVar0::
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc4_SNVar0::
 	.string "Hmmm! What, or who, is this Team\n"
-	.string "GALACTIC?!\p"
+	.string "Galactic?!\p"
 	.string "Lately, they've renounced such acts as\n"
 	.string "stealing POKéMON.\p"
 	.string "They're still involved in developing\n"

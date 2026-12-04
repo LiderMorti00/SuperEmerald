@@ -44,7 +44,7 @@ EternaCity_Gym_EventScript_GardenNotice::
 EternaCity_Gym_Text_GardenNotice::
 	.string "GARDEN NOTICE\p"
 	.string "Defeat all three gardeners to open\n"
-	.string "the gate to GARDENIA's garden.\p"
+	.string "the gate to Gardenia's garden.\p"
 	.string "From the main junction, take the\n"
 	.string "west and east paths to find two.\p"
 	.string "For the third, look west of the\n"
@@ -57,7 +57,7 @@ EternaCity_Gym_EventScript_Caroline::
 	end
 
 EternaCity_Gym_Text_CarolinePost::
-	.string "GARDENIA loves GRASS-type POKéMON\n"
+	.string "Gardenia loves GRASS-type POKéMON\n"
 	.string "more than anything.$"
 
 EternaCity_Gym_Text_CarolineDefeat::
@@ -89,7 +89,7 @@ EternaCity_Gym_EventScript_Angela::
 	end
 
 EternaCity_Gym_Text_AngelaPost::
-	.string "GARDENIA's ROSERADE is her\n"
+	.string "Gardenia's Roserade is her\n"
 	.string "strongest POKéMON.$"
 
 EternaCity_Gym_Text_AngelaDefeat::
@@ -147,7 +147,7 @@ EternaCity_Gym_EventScript_GardeniaDefeated::
 
 EternaCity_Gym_Text_ReceivedBadge::
 	.string "{PLAYER} received the Forest BADGE\n"
-	.string "from GARDENIA!$"
+	.string "from Gardenia!$"
 
 EternaCity_Gym_Text_GardeniaDefeat::
 	.string "I might've said it before, but you're\n"
@@ -161,7 +161,7 @@ EternaCity_Gym_Text_GardeniaDefeat::
 
 EternaCity_Gym_Text_GardeniaIntro::
 	.string "You kept me waiting!\p"
-	.string "I'm ETERNA's GYM LEADER, GARDENIA, the\n"
+	.string "I'm Eterna's GYM LEADER, Gardenia, the\n"
 	.string "Grass-type master!\p"
 	.string "When I first saw you, I was convinced\n"
 	.string "you'd find your way to me.\p"
@@ -201,7 +201,7 @@ EternaCity_Gym_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 EternaCity_Gym_EventScript_SNRematch_Ask::
-	.string "GARDENIA: You became the CHAMPION!\n"
+	.string "Gardenia: You became the CHAMPION!\n"
 	.string "Welcome back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -218,21 +218,21 @@ EternaCity_Gym_EventScript_Guide::
 
 EternaCity_Gym_Text_SNGuideInfo::
 	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is GARDENIA, the\n"
+	.string "The GYM LEADER is Gardenia, the\n"
 	.string "Grass-Type Lover. Her GYM is a big\l"
 	.string "greenhouse of glass and iron.\p"
 	.string "She uses Grass-type POKéMON like\n"
-	.string "TURTWIG, CHERRIM and ROSERADE.\p"
+	.string "Turtwig, Cherrim and Roserade.\p"
 	.string "Grass types are weak to Fire, Flying,\n"
 	.string "Ice, Poison and Bug moves!\p"
-	.string "GARDENIA's garden is behind a gate\n"
+	.string "Gardenia's garden is behind a gate\n"
 	.string "north of the central clearing.\p"
 	.string "It only opens once you've beaten\n"
 	.string "her three gardeners.\p"
 	.string "Each one tends a different corner:\n"
-	.string "the RED roses by the white bench,\l"
+	.string "the Red roses by the white bench,\l"
 	.string "the tall YELLOW sunflowers, and the\l"
-	.string "BLUE flowers around the lily pond.\p"
+	.string "Blue flowers around the lily pond.\p"
 	.string "The notice in the clearing tells you\n"
 	.string "where to look.$"
 
@@ -262,8 +262,8 @@ EternaCity_Gym_EventScript_GymStatue::
 	end
 
 EternaCity_Gym_Text_GymStatue::
-	.string "ETERNA CITY POKéMON GYM\n"
-	.string "LEADER: GARDENIA$"
+	.string "Eterna City POKéMON GYM\n"
+	.string "Leader: Gardenia$"
 
 EternaCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox EternaCity_Gym_Text_GymStatuePlayerWon, MSGBOX_DEFAULT
@@ -271,7 +271,7 @@ EternaCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 EternaCity_Gym_Text_GymStatuePlayerWon::
-	.string "ETERNA CITY POKéMON GYM\n"
-	.string "LEADER: GARDENIA\p"
+	.string "Eterna City POKéMON GYM\n"
+	.string "Leader: Gardenia\p"
 	.string "Certified TRAINERS:\n"
 	.string "{PLAYER}$"

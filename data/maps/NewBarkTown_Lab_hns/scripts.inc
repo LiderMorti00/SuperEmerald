@@ -19,7 +19,7 @@ NewBarkTown_Lab_Text_AideAlwaysBusy::
 	.string "we're always busy.$"
 
 NewBarkTown_Lab_Text_ShowTogepi1::
-	.string "ELM: {PLAYER}, you look great!$"
+	.string "Elm: {PLAYER}, you look great!$"
 
 SE_J_NewBarkTown_Lab_hns_NewBarkTown_Lab_EventScript_Elm::
 	lock
@@ -42,10 +42,10 @@ NewBarkTown_Lab_EventScript_ElmBirch::
 	end
 
 NewBarkTown_Lab_Text_ElmBirch:
-	.string "ELM: PROF. BIRCH called from HOENN.\n"
+	.string "Elm: Prof. Birch called from Hoenn.\n"
 	.string "He has something for you, CHAMPION.\p"
-	.string "Drop by his lab in LITTLEROOT TOWN\n"
-	.string "when you're back in HOENN!$"
+	.string "Drop by his lab in Littleroot Town\n"
+	.string "when you're back in Hoenn!$"
 
 NewBarkTown_Lab_EventScript_ElmTalk::
 	msgbox NewBarkTown_Lab_Text_ShowTogepi1, MSGBOX_DEFAULT
@@ -53,20 +53,20 @@ NewBarkTown_Lab_EventScript_ElmTalk::
 	end
 
 NewBarkTown_Lab_Text_ElmPass:
-	.string "ELM: {PLAYER}! You beat the JOHTO\n"
+	.string "Elm: {PLAYER}! You beat the Johto\n"
 	.string "LEAGUE? Congratulations!\p"
 	.string "Here, this is a little present.\n"
-	.string "It's a PASS for the MAGNET TRAIN.$"
+	.string "It's a PASS for the Magnet Train.$"
 
 NewBarkTown_Lab_Text_ElmPassAfter:
-	.string "ELM: The MAGNET TRAIN leaves from\n"
-	.string "GOLDENROD CITY and goes all the way\l"
-	.string "to SAFFRON CITY in KANTO.\p"
+	.string "Elm: The Magnet Train leaves from\n"
+	.string "Goldenrod City and goes all the way\l"
+	.string "to Saffron City in Kanto.\p"
 	.string "Go and see what POKéMON live there!\p"
-	.string "Oh, and PROF. BIRCH called from\n"
-	.string "HOENN. He has something for you.\p"
-	.string "Drop by his lab in LITTLEROOT TOWN\n"
-	.string "when you're back in HOENN!$"
+	.string "Oh, and Prof. Birch called from\n"
+	.string "Hoenn. He has something for you.\p"
+	.string "Drop by his lab in Littleroot Town\n"
+	.string "when you're back in Hoenn!$"
 
 NewBarkTown_Lab_Text_AideSave::
 	.string "Don't forget to save your game\n"

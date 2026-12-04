@@ -5,7 +5,7 @@ CianwoodHouse3_hns_MapScripts::
 CianwoodCity_Text_ManiacAskShuckle::
 	.string "See that shelf? It used to be full\n"
 	.string "of souvenirs from my travels.\p"
-	.string "Now I keep BERRIES there. My SHUCKLE\n"
+	.string "Now I keep BERRIES there. My Shuckle\n"
 	.string "likes to turn them into juice.$"
 
 SE_J_CianwoodHouse3_hns_CianwoodCity_EventScript_Kirk::

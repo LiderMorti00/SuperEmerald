@@ -140,23 +140,23 @@ Route210_North_EventScript_ZacJen::
 	end
 
 Route210_North_Text_ZacJenPost::
-	.string "ZAC: I don't care if I get to meet the\n"
+	.string "Zac: I don't care if I get to meet the\n"
 	.string "greatest TRAINER in the region…\p"
-	.string "I'd still rather learn from JEN.$"
+	.string "I'd still rather learn from Jen.$"
 
 Route210_North_Text_ZacJenNotEnough::
-	.string "ZAC: Would you be interested in\n"
+	.string "Zac: Would you be interested in\n"
 	.string "battling the two of us at the same\l"
 	.string "time?\p"
 	.string "What I mean is, do you have two or more\n"
 	.string "POKéMON with you?$"
 
 Route210_North_Text_ZacJenDefeat::
-	.string "ZAC: Wow. Someone that's even better\n"
-	.string "than JEN…$"
+	.string "Zac: Wow. Someone that's even better\n"
+	.string "than Jen…$"
 
 Route210_North_Text_ZacJenIntro::
-	.string "ZAC: JEN, watch this! I'm going to use\n"
+	.string "Zac: Jen, watch this! I'm going to use\n"
 	.string "everything you've taught me!$"
 
 Route210_North_EventScript_Brian::
@@ -218,7 +218,7 @@ Route210_North_EventScript_PtSign1::
 	end
 
 Route210_North_Text_PtSign1::
-	.string "Rt. 210 CELESTIC TOWN$"
+	.string "Rt. 210 Celestic Town$"
 
 Route210_North_EventScript_PtSign2::
 	msgbox Route210_North_Text_PtSign2, MSGBOX_SIGN

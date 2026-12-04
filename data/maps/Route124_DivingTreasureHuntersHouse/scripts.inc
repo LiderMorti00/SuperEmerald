@@ -296,7 +296,7 @@ Route124_DivingTreasureHuntersHouse_Text_HaveYouSeenAnyShards:
 Route124_DivingTreasureHuntersHouse_Text_YouHaventGotAnyShards:
 	.string "You haven't got any treasures\n"
 	.string "for me…\p"
-	.string "If you see any SHARDS, like the RED\n"
+	.string "If you see any SHARDS, like the Red\n"
 	.string "SHARD, you've got to trade it with me!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ThatsAShardIllTradeYou:

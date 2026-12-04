@@ -7,6 +7,6 @@ VerityLakefront_EventScript_Sign1::
 	end
 
 VerityLakefront_Text_Sign1::
-	.string "LAKE VERITY\p"
+	.string "Lake Verity\p"
 	.string "A lake said to be home to a\n"
 	.string "POKéMON of emotion.$"

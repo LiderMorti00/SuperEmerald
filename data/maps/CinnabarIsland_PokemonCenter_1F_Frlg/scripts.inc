@@ -140,8 +140,8 @@ CinnabarIsland_PokemonCenter_1F_Movement_PlayerExitWest::
 	step_end
 
 CinnabarIsland_PokemonCenter_1F_Text_CinnabarGymLocked::
-	.string "I came to challenge the CINNABAR GYM.\n"
-	.string "BLAINE quizzes you before you can\l"
+	.string "I came to challenge the Cinnabar GYM.\n"
+	.string "Blaine quizzes you before you can\l"
 	.string "reach him!\p"
 	.string "They say his old friend used to live\n"
 	.string "in that burned-out mansion.$"
@@ -151,11 +151,11 @@ CinnabarIsland_PokemonCenter_1F_Text_VisitUnionRoom::
 	.string "Linking up with the usual friends\n"
 	.string "is fun, of course.\p"
 	.string "But how about visiting the\n"
-	.string "UNION ROOM every so often?\p"
+	.string "Union Room every so often?\p"
 	.string "Who knows, you may end up making\n"
 	.string "new friends.\p"
 	.string "I think it would be worth your time\n"
-	.string "to check the UNION ROOM.$"
+	.string "to check the Union Room.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_EvolutionCanWaitForNewMoves::
 	.string "POKéMON can still learn techniques\n"
@@ -164,8 +164,8 @@ CinnabarIsland_PokemonCenter_1F_Text_EvolutionCanWaitForNewMoves::
 	.string "have been learned.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_ReadyToSailToOneIsland::
-	.string "BILL: Hey, you kept me waiting!\n"
-	.string "Ready to set sail to ONE ISLAND?$"
+	.string "Bill: Hey, you kept me waiting!\n"
+	.string "Ready to set sail to One Island?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_OhNotDoneYet::
 	.string "Oh, you're still not done yet?$"

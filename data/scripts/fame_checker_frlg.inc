@@ -50,9 +50,9 @@ Route4_EventScript_BoyNoBoulderBadge::
 	end
 
 Route4_Text_BrockIsCool::
-	.string "Have you met BROCK, the GYM LEADER\n"
-	.string "of PEWTER CITY?\p"
-	.string "BROCK is cool. He's not just tough.\n"
+	.string "Have you met Brock, the GYM LEADER\n"
+	.string "of Pewter City?\p"
+	.string "Brock is cool. He's not just tough.\n"
 	.string "People like and respect him.\p"
 	.string "I want to become a GYM LEADER\n"
 	.string "like him.$"

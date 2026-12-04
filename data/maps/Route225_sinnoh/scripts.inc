@@ -60,7 +60,7 @@ Route225_EventScript_Audrey::
 	end
 
 Route225_Text_AudreyPost::
-	.string "I was born in the HOENN region. I've\n"
+	.string "I was born in the Hoenn region. I've\n"
 	.string "only just recently flown here.$"
 
 Route225_EventScript_Audrey_Rematch::
@@ -70,7 +70,7 @@ Route225_EventScript_Audrey_Rematch::
 
 Route225_Text_AudreyDefeat::
 	.string "Sheesh… I arrive in a new place, and it\n"
-	.string "turns out to be the BATTLE ZONE…$"
+	.string "turns out to be the Battle Zone…$"
 
 Route225_Text_AudreyIntro::
 	.string "I let my bird POKéMON carry me to\n"
@@ -192,11 +192,11 @@ Route225_EventScript_PtSign1::
 	end
 
 Route225_Text_PtSign1::
-	.string "Rt. 225 FIGHT AREA$"
+	.string "Rt. 225 Fight Area$"
 
 Route225_EventScript_PtSign2::
 	msgbox Route225_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route225_Text_PtSign2::
-	.string "Rt. 225 SURVIVAL AREA$"
+	.string "Rt. 225 Survival Area$"

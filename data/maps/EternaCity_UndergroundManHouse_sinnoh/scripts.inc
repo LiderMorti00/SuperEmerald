@@ -48,8 +48,8 @@ EternaCity_UndergroundManHouse_EventScript_UndergroundMan::
 	end
 
 EternaCity_UndergroundManHouse_Text_Man::
-	.string "UNDERGROUND MAN: Hohoh! I've dug\n"
-	.string "tunnels under all of SINNOH!\p"
+	.string "Underground Man: Hohoh! I've dug\n"
+	.string "tunnels under all of Sinnoh!\p"
 	.string "The UNDERGROUND is closed to\n"
 	.string "visitors for now, but come back\l"
 	.string "someday. There are treasures down\n"
@@ -92,15 +92,15 @@ EternaCity_UndergroundManHouse_Text_SNSecretPower2::
 	.string "I find FOSSILS while digging!$"
 
 EternaCity_UndergroundManHouse_Text_SNSecretPower1::
-	.string "UNDERGROUND MAN: Oh! A new face!\n"
+	.string "Underground Man: Oh! A new face!\n"
 	.string "I'm the UNDERGROUND MAN!\p"
-	.string "I've dug tunnels under all of SINNOH!\p"
+	.string "I've dug tunnels under all of Sinnoh!\p"
 	.string "SECRET BASES, you say? Ah, those are\n"
-	.string "a HOENN thing. Here in SINNOH, we\l"
+	.string "a Hoenn thing. Here in Sinnoh, we\l"
 	.string "dig for treasure instead!$"
 
 EternaCity_UndergroundManHouse_EventScript_SNFossilGift_T2::
-	.string "The scientist at the OREBURGH Mining\n"
+	.string "The scientist at the Oreburgh Mining\n"
 	.string "Museum can bring Fossils back to life!$"
 
 EternaCity_UndergroundManHouse_EventScript_SNFossilGift_T1::

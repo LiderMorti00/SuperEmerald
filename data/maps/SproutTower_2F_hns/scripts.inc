@@ -18,7 +18,7 @@ SproutTower_2F_EventScript_SageEdmond::
 	end
 
 SproutTower_Text_SageEdmond_AfterBattle::
-	.string "I tried to copy BELLSPROUT's\n"
+	.string "I tried to copy Bellsprout's\n"
 	.string "gentle movements for battle…\p"
 	.string "But I didn't train well enough.$"
 

@@ -11,7 +11,7 @@ EcruteakCity_SageOffice1_OnTransition_End::
 
 
 EcruteakTinTowerEntrance_Text_WanderingSage::
-	.string "The TIN TOWER ahead is a nine-\n"
+	.string "The Tin Tower ahead is a nine-\n"
 	.string "tier tower of divine beauty.\p"
 	.string "It soothes the soul of all who\n"
 	.string "see it.$"
@@ -34,7 +34,7 @@ EcruteakTinTowerEntrance_Text_Gramps::
 	.string "kept watch for their return.$"
 
 EcruteakTinTowerEntrance_Text_SageNoBadge::
-	.string "TIN TOWER is off limits to the\n"
+	.string "Tin Tower is off limits to the\n"
 	.string "unworthy. Sorry but you'll have\l"
 	.string "to leave.$"
 
@@ -56,6 +56,6 @@ EcruteakCity_SageOffice1_EventScript_Pass::
 	end
 
 EcruteakTinTowerEntrance_Text_FogBadge::
-	.string "That FOGBADGE bears MORTY's mark.\p"
+	.string "That FOGBADGE bears Morty's mark.\p"
 	.string "You may pass. Tread quietly as you\n"
 	.string "approach the tower.$"

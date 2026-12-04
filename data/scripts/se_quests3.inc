@@ -125,31 +125,31 @@ SE_EventScript_EeveeFanDone:
 	end
 
 SE_Text_EeveeFanIntro:
-	.string "I adore EEVEE! It can become so many\n"
+	.string "I adore Eevee! It can become so many\n"
 	.string "different POKéMON!\p"
-	.string "Show me every evolution of EEVEE\n"
+	.string "Show me every evolution of Eevee\n"
 	.string "and I'll give you a little present!$"
 SE_Text_EeveeFanShown:
 	.string "Oh my! That's a {STR_VAR_1}!\n"
 	.string "Isn't it just gorgeous?\p"
 	.string "Here, take this for showing me!$"
 SE_Text_EeveeFanNothing:
-	.string "Hmm… You don't have any EEVEE\n"
+	.string "Hmm… You don't have any Eevee\n"
 	.string "evolution I haven't seen yet.\p"
 	.string "Put one in your party and come back!$"
 SE_Text_EeveeFanMore:
 	.string "There are still more evolutions of\n"
-	.string "EEVEE I want to see!\p"
-	.string "VAPOREON, JOLTEON, FLAREON, ESPEON,\n"
-	.string "UMBREON, LEAFEON, GLACEON, SYLVEON…\p"
+	.string "Eevee I want to see!\p"
+	.string "Vaporeon, Jolteon, Flareon, Espeon,\n"
+	.string "Umbreon, Leafeon, Glaceon, Sylveon…\p"
 	.string "Come back when you've got another!$"
 SE_Text_EeveeFanAll:
 	.string "That's all eight of them!\n"
-	.string "You truly are an EEVEE master!\p"
+	.string "You truly are an Eevee master!\p"
 	.string "Please take my most precious treasure.\n"
 	.string "It can change a POKéMON's ability!$"
 SE_Text_EeveeFanThanks:
-	.string "Thanks to you, I've seen every EEVEE\n"
+	.string "Thanks to you, I've seen every Eevee\n"
 	.string "evolution. I'm so happy!$"
 
 @ ===========================================================================

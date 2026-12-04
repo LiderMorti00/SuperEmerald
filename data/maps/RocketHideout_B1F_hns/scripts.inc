@@ -32,4 +32,4 @@ RocketHideout_B1F_EventScript_Persian::
 	end
 
 RocketHideout_B1F_Text_SecurityCameraStatue::
-    .string "It's a PERSIAN statue…$"
+    .string "It's a Persian statue…$"

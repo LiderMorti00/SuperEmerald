@@ -42,7 +42,7 @@ HearthomeCity_Text_PtNpc1_No::
 
 HearthomeCity_Text_PtNpc1::
 	.string "I'm visiting here all the way from the\n"
-	.string "HOENN region.\p"
+	.string "Hoenn region.\p"
 	.string "I had been hoping to find the CONTEST\n"
 	.string "Hall, but being new, I lost my way.\p"
 	.string "Fortunately, the local people very\n"
@@ -77,10 +77,10 @@ HearthomeCity_EventScript_PtNpc4::
 	end
 
 HearthomeCity_Text_PtNpc4::
-	.string "At the LOST TOWER, people unburden\n"
+	.string "At the Lost Tower, people unburden\n"
 	.string "themselves of unbearable sorrow…\p"
 	.string "You'll understand what I mean if you\n"
-	.string "visit the LOST TOWER on ROUTE 209.$"
+	.string "visit the Lost Tower on Route 209.$"
 
 HearthomeCity_EventScript_PtNpc5::
 	msgbox HearthomeCity_Text_PtNpc5, MSGBOX_NPC
@@ -107,7 +107,7 @@ HearthomeCity_EventScript_SNMrGoods::
 HearthomeCity_EventScript_SNMrGoods_Sent::
 	.string "A fine TRAINER like you deserves a fine\n"
 	.string "decoration! DECORATE your SECRET BASE\l"
-	.string "in HOENN with it!$"
+	.string "in Hoenn with it!$"
 
 HearthomeCity_EventScript_SNMrGoods_Full::
 	msgbox HearthomeCity_EventScript_SNMrGoods_FullT, MSGBOX_DEFAULT
@@ -124,7 +124,7 @@ HearthomeCity_EventScript_SNMrGoods_Later::
 	end
 
 HearthomeCity_EventScript_SNMrGoods_LaterT::
-	.string "Show me a BADGE from the HEARTHOME\n"
+	.string "Show me a BADGE from the Hearthome\n"
 	.string "GYM, and I may have something rare for\l"
 	.string "you.$"
 
@@ -164,11 +164,11 @@ HearthomeCity_EventScript_PtNpc9::
 	end
 
 HearthomeCity_Text_PtNpc9::
-	.string "I went for a stroll in AMITY SQUARE\n"
-	.string "with my PACHIRISU today.\p"
+	.string "I went for a stroll in Amity Square\n"
+	.string "with my Pachirisu today.\p"
 	.string "We came across a POKéMON feather\n"
 	.string "while we walked.\p"
-	.string "Do you think it'd make my PACHIRISU\n"
+	.string "Do you think it'd make my Pachirisu\n"
 	.string "look any cuter?$"
 
 HearthomeCity_EventScript_PtNpc10::
@@ -176,10 +176,10 @@ HearthomeCity_EventScript_PtNpc10::
 	end
 
 HearthomeCity_Text_PtNpc10::
-	.string "I'd like to live in HEARTHOME when I\n"
+	.string "I'd like to live in Hearthome when I\n"
 	.string "get married.\p"
 	.string "But my boyfriend wants to live in\n"
-	.string "VEILSTONE 'cause of its Game Corner…$"
+	.string "Veilstone 'cause of its Game Corner…$"
 
 HearthomeCity_EventScript_PtNpc11::
 	msgbox HearthomeCity_Text_PtNpc11, MSGBOX_NPC
@@ -242,7 +242,7 @@ HearthomeCity_EventScript_PtNpc16::
 	end
 
 HearthomeCity_Text_PtNpc16_0::
-	.string "PACHIRISU: Kyukyuuh!$"
+	.string "Pachirisu: Kyukyuuh!$"
 
 HearthomeCity_EventScript_PtNpc17::
 	lock
@@ -266,14 +266,14 @@ HearthomeCity_EventScript_PtSign2::
 	end
 
 HearthomeCity_Text_PtSign2::
-	.string "Rt. 209 SOLACEON TOWN$"
+	.string "Rt. 209 Solaceon Town$"
 
 HearthomeCity_EventScript_PtSign3::
 	msgbox HearthomeCity_Text_PtSign3, MSGBOX_SIGN
 	end
 
 HearthomeCity_Text_PtSign3::
-	.string "AMITY SQUARE West Gate Stroll with\n"
+	.string "Amity Square West Gate Stroll with\n"
 	.string "Your POKéMON!$"
 
 HearthomeCity_EventScript_PtSign4::
@@ -289,7 +289,7 @@ HearthomeCity_EventScript_PtSign5::
 	end
 
 HearthomeCity_Text_PtSign5::
-	.string "AMITY SQUARE East Gate Stroll with\n"
+	.string "Amity Square East Gate Stroll with\n"
 	.string "Your POKéMON!$"
 
 HearthomeCity_EventScript_PtSign6::
@@ -304,15 +304,15 @@ HearthomeCity_EventScript_PtSign7::
 	end
 
 HearthomeCity_Text_PtSign7::
-	.string "HEARTHOME CITY POKéMON GYM LEADER:\n"
-	.string "FANTINA The Alluring, Soulful Dancer!$"
+	.string "Hearthome City POKéMON GYM LEADER:\n"
+	.string "Fantina The Alluring, Soulful Dancer!$"
 
 HearthomeCity_EventScript_PtSign8::
 	msgbox HearthomeCity_Text_PtSign8, MSGBOX_SIGN
 	end
 
 HearthomeCity_Text_PtSign8::
-	.string "HEARTHOME CITY Warm & Kind$"
+	.string "Hearthome City Warm & Kind$"
 
 HearthomeCity_EventScript_PtSign9::
 	msgbox HearthomeCity_Text_PtSign9, MSGBOX_SIGN

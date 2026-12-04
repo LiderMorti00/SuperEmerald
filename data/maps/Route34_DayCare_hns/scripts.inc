@@ -29,13 +29,13 @@ Route34_DayCare_EventScript_Ditto::
 	end
 
 Route34_DayCare_Text_Ditto::
-	.string "DITTO: Tto!$"
+	.string "Ditto: Tto!$"
 
 Route34_DayCare_Text_ClerkBefore::
 	.string "I'm the DAY-CARE couple's son.\p"
-	.string "I grew up watching DITTO play.\p"
+	.string "I grew up watching Ditto play.\p"
 	.string "Some days I could swear we had two\n"
-	.string "EEVEE in here!$"
+	.string "Eevee in here!$"
 
 SE_J_Route34_DayCare_hns_Route34_DayCare_EventScript_Clerk::
 	msgbox Route34_DayCare_Text_ClerkBefore, MSGBOX_NPC

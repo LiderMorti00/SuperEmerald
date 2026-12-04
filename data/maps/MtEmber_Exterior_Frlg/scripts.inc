@@ -162,12 +162,12 @@ MtEmber_Exterior_Text_WhatsPasswordAgain::
 	.string "Any treasure we find, we haul back\n"
 	.string "to the WAREHOUSE, understood?\p"
 	.string "…Oh, and what're the passwords?\n"
-	.string "At the ROCKET WAREHOUSE, I mean.$"
+	.string "At the Rocket Warehouse, I mean.$"
 
 MtEmber_Exterior_Text_FirstPasswordGoldeen::
 	.string "What, you forgot the password?\n"
 	.string "There're actually two.\p"
-	.string "The first one's “GOLDEEN need\n"
+	.string "The first one's “Goldeen need\n"
 	.string "log.”\p"
 	.string "And the second one is…$"
 

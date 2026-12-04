@@ -29,7 +29,7 @@ Route31_EventScript_Youngster::
 	end
 
 Route31_Text_CooltrainerM::
-	.string "DARK CAVE…\p"
+	.string "Dark Cave…\p"
 	.string "If POKéMON could light it up,\n"
 	.string "I'd explore it.$"
 
@@ -58,8 +58,8 @@ Route31_Text_Youngster::
 	.string "I found a good POKéMON in DARK\n"
 	.string "CAVE.\p"
 	.string "I'm going to raise it to take\n"
-	.string "on FALKNER.\p"
-	.string "He's the leader of VIOLET\n"
+	.string "on Falkner.\p"
+	.string "He's the leader of Violet\n"
 	.string "CITY's GYM.$"
 
 Route31_EventScript_ItemPokeBall::
@@ -78,8 +78,8 @@ Route31_EventScript_Sign::
 	end
 
 Route31_Text_Sign::
-	.string "ROUTE 31\p"
-	.string "VIOLET CITY - CHERRYGROVE CITY$"
+	.string "Route 31\p"
+	.string "Violet City - Cherrygrove City$"
 
 Route31_EventScript_DarkCaveSign::
 	lock
@@ -89,4 +89,4 @@ Route31_EventScript_DarkCaveSign::
 	end
 
 Route31_Text_DarkCaveSign::
-	.string "DARK CAVE$"
+	.string "Dark Cave$"

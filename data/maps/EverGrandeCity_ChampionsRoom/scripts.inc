@@ -231,17 +231,17 @@ EverGrandeCity_ChampionsRoom_Movement_BirchArrives:
 	step_end
 
 EverGrandeCity_ChampionsRoom_Text_IntroSpeech:
-	.string "STEVEN: Welcome, {PLAYER}{KUN}.\p"
-	.string "Ever since we met in GRANITE CAVE,\n"
+	.string "Steven: Welcome, {PLAYER}{KUN}.\p"
+	.string "Ever since we met in Granite Cave,\n"
 	.string "I had a feeling this day would come.\p"
-	.string "That crisis in SOOTOPOLIS…\n"
+	.string "That crisis in Sootopolis…\n"
 	.string "You and your POKéMON faced it\l"
 	.string "together, and you won through.\p"
 	.string "We TRAINERS raise our POKéMON, but\n"
 	.string "we also learn so much from them.\p"
 	.string "And this is where all that you've\n"
 	.string "learned is put to the test.\p"
-	.string "As the CHAMPION of HOENN, I'll answer\n"
+	.string "As the CHAMPION of Hoenn, I'll answer\n"
 	.string "you with everything I have!\p"
 	.string "Now, show me!$"
 
@@ -252,46 +252,46 @@ EverGrandeCity_ChampionsRoom_Text_Defeat:
 	.string "Congratulations, {PLAYER}{KUN}!$"
 
 EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
-	.string "STEVEN: The bond between you and\n"
+	.string "Steven: The bond between you and\n"
 	.string "your POKéMON…\p"
 	.string "It's harder than any stone I've ever\n"
 	.string "found.\p"
 	.string "You now stand at the glorious peak\n"
-	.string "of the POKéMON LEAGUE.\p"
+	.string "of the Pokémon League.\p"
 	.string "I now proclaim you to be the new\n"
-	.string "HOENN region…$"
+	.string "Hoenn region…$"
 
 EverGrandeCity_ChampionsRoom_Text_MayAdvice:
-	.string "MAY: {PLAYER}{KUN}!\p"
+	.string "May: {PLAYER}{KUN}!\p"
 	.string "Here's some advice before you challenge\n"
 	.string "the CHAMPION…$"
 
 EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver:
-	.string "MAY: Huh?\n"
+	.string "May: Huh?\n"
 	.string "What, what, what?\p"
 	.string "{PLAYER}{KUN}…\n"
 	.string "Could it be that…\l"
 	.string "It's already over?$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanAdvice:
-	.string "BRENDAN: {PLAYER}!\p"
+	.string "Brendan: {PLAYER}!\p"
 	.string "How would you like some advice before\n"
 	.string "you challenge the CHAMPION?…$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon:
-	.string "BRENDAN: {PLAYER}…\p"
+	.string "Brendan: {PLAYER}…\p"
 	.string "Are you trying to tell me…\n"
 	.string "You've beaten the CHAMPION?$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
-	.string "PROF. BIRCH: See?\n"
+	.string "Prof. Birch: See?\n"
 	.string "What did I tell you, {RIVAL}?\p"
 	.string "Didn't I tell you that you don't need\n"
 	.string "to worry about {PLAYER}{KUN}?\p"
 	.string "… … … … … … … …\n"
 	.string "{PLAYER}{KUN}, you've finally done it.\p"
 	.string "When I heard that you defeated your\n"
-	.string "own father at the PETALBURG GYM,\l"
+	.string "own father at the Petalburg GYM,\l"
 	.string "I thought perhaps you had a chance…\p"
 	.string "But to think you've actually become\n"
 	.string "the CHAMPION!\p"
@@ -300,25 +300,25 @@ EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
 	.string "Here, let me see.$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchCongratulations:
-	.string "PROF. BIRCH: Anyways,\n"
+	.string "Prof. Birch: Anyways,\n"
 	.string "congratulations!\p"
 	.string "Now, go proudly into the final room!$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe:
-	.string "STEVEN: {PLAYER}{KUN}…\p"
+	.string "Steven: {PLAYER}{KUN}…\p"
 	.string "No, let me rephrase that properly.\p"
 	.string "The new CHAMPION!\p"
 	.string "Come with me.$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside:
-	.string "STEVEN: I'm sorry, but…\p"
+	.string "Steven: I'm sorry, but…\p"
 	.string "From here on, only those TRAINERS who\n"
 	.string "have become CHAMPIONS may enter.\p"
 	.string "You'll have to wait outside with\n"
-	.string "PROF. BIRCH.$"
+	.string "Prof. Birch.$"
 
 EverGrandeCity_ChampionsRoom_Text_MayCongratulations:
-	.string "MAY: Groan…\p"
+	.string "May: Groan…\p"
 	.string "… … … … … … … …\n"
 	.string "… … … … … … … …\p"
 	.string "I'm just joking! That's okay!\n"
@@ -327,7 +327,7 @@ EverGrandeCity_ChampionsRoom_Text_MayCongratulations:
 	.string "Honestly, congratulations!$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
-	.string "BRENDAN: Whaaaat?! … … … … …\n"
+	.string "Brendan: Whaaaat?! … … … … …\n"
 	.string "… … … … … … … …\p"
 	.string "It can't be helped if that's the rule.\p"
 	.string "{PLAYER}, way to go!\n"
@@ -335,7 +335,7 @@ EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
 
 
 EverGrandeCity_ChampionsRoom_Text_StevenRematchIntro:
-	.string "STEVEN: Welcome back, {PLAYER}{KUN}.\p"
+	.string "Steven: Welcome back, {PLAYER}{KUN}.\p"
 	.string "I've been out searching for stones\n"
 	.string "and training my POKéMON harder\l"
 	.string "than ever.\p"
@@ -347,6 +347,6 @@ EverGrandeCity_ChampionsRoom_Text_RematchDefeat:
 	.string "Well battled, CHAMPION!$"
 
 EverGrandeCity_ChampionsRoom_Text_RecordRematch:
-	.string "STEVEN: Come with me, {PLAYER}.\p"
+	.string "Steven: Come with me, {PLAYER}.\p"
 	.string "Let's record the team that earned\n"
 	.string "you this victory.$"

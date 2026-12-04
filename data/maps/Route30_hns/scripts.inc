@@ -12,7 +12,7 @@ Route30_EventScript_Poliwag::
 	end
 
 Route30_Text_Poliwag::
-	.string "POLIWAG: Wag waag!$"
+	.string "Poliwag: Wag waag!$"
 
 Route30_EventScript_Boy::
 	lock
@@ -24,7 +24,7 @@ Route30_EventScript_Boy::
 	end
 
 Route30_Text_YoungsterDirectionsToMrPokemon::
-	.string "MR. POKéMON's house?\n"
+	.string "Mr. Pokémon's house?\n"
 	.string "It's a bit farther ahead.$"
 
 Route30_EventScript_Boy2::
@@ -60,7 +60,7 @@ Route30_EventScript_RematchJoey::
 
 Route30_Text_JoeyPostRematch::
 	.string "I'm checking out my\n"
-	.string "RATTATA's moves and devising\l"
+	.string "Rattata's moves and devising\l"
 	.string "some strategies.\p"
 	.string "When I come up with a good\n"
 	.string "one, let's battle!$"
@@ -83,7 +83,7 @@ Route30_EventScript_RegisterJoey::
 
 Route30_Text_JoeyRegister::
 	.string "You're pretty good!\p"
-	.string "My RATTATA's raring to go,\n"
+	.string "My Rattata's raring to go,\n"
 	.string "just like always.\p"
 	.string "It's the only one I have.\n"
 	.string "I'm going to become a great\l"
@@ -158,8 +158,8 @@ Route30_EventScript_Sign::
 	end
 
 Route30_Text_Sign::
-	.string "ROUTE 30\p"
-	.string "VIOLET CITY - CHERRYGROVE CITY$"
+	.string "Route 30\p"
+	.string "Violet City - Cherrygrove City$"
 
 Route30_EventScript_TrainerTips::
 	lock
@@ -180,4 +180,4 @@ Route30_EventScript_Mailbox::
 	end
 
 Route30_Text_Mailbox::
-	.string "MR.POKéMON's House$"
+	.string "Mr. Pokémon's House$"

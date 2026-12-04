@@ -99,7 +99,7 @@ SilphCo_6F_Text_NeedsMeToLookAfterHim::
 	.string "someone like me to look after him.$"
 
 SilphCo_6F_Text_RocketsTryingToConquerWorld::
-	.string "TEAM ROCKET is trying to conquer\n"
+	.string "Team Rocket is trying to conquer\n"
 	.string "the world with POKéMON.$"
 
 SilphCo_6F_Text_ResearchResumed::
@@ -108,14 +108,14 @@ SilphCo_6F_Text_ResearchResumed::
 	.string "It feels good to be working again.$"
 
 SilphCo_6F_Text_TargetedSilphForOurMonProducts::
-	.string "They must have targeted SILPH for\n"
+	.string "They must have targeted Silph for\n"
 	.string "our POKéMON products.$"
 
 SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
-	.string "Come work for SILPH when you\n"
+	.string "Come work for Silph when you\n"
 	.string "get older.$"
 
 SilphCo_6F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. Head Office\n"
 	.string "6F$"
 

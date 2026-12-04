@@ -12,7 +12,7 @@ Route212_House_EventScript_PtNpc1::
 Route212_House_Text_PtNpc1_0::
 	.string "My daddy likes Blue Shards.\p"
 	.string "There are other people who like shards\n"
-	.string "in SINNOH.\p"
+	.string "in Sinnoh.\p"
 	.string "One person likes Red Shards. Another\n"
 	.string "collects Yellow Shards.$"
 

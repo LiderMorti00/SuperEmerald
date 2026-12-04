@@ -38,7 +38,7 @@ Twinleaf_Town_RivalsHouse_F1_EventScript_PtNpc1_S1::
 Twinleaf_Town_RivalsHouse_F1_Text_SNRocketed::
 	.string "{RIVAL}'s mom: That kid rocketed off\n"
 	.string "again like usual.\p"
-	.string "I'd guess he would be out on ROUTE 201\n"
+	.string "I'd guess he would be out on Route 201\n"
 	.string "by now?\p"
 	.string "He just can't sit still, that boy. I\n"
 	.string "wonder who he takes after?$"
@@ -50,7 +50,7 @@ Twinleaf_Town_RivalsHouse_F1_EventScript_PtNpc1_S0::
 
 Twinleaf_Town_RivalsHouse_F1_Text_SNLooking::
 	.string "{RIVAL}'s mom: Oh, hello! You're the\n"
-	.string "TRAINER from HOENN, aren't you?\p"
+	.string "TRAINER from Hoenn, aren't you?\p"
 	.string "Are you looking for {RIVAL}?\p"
 	.string "He was gone for a second, but then he\n"
 	.string "came running right back home.\p"

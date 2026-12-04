@@ -28,10 +28,10 @@ SE_EventScript_NormanJohtoTicketBagFull::
 	end
 
 SE_Text_NormanJohtoTicket:
-	.string "NORMAN: {PLAYER}, you've become the\n"
-	.string "CHAMPION of HOENN. I'm proud of you.\p"
+	.string "Norman: {PLAYER}, you've become the\n"
+	.string "CHAMPION of Hoenn. I'm proud of you.\p"
 	.string "You know, before we moved here, we\n"
-	.string "lived in OLIVINE CITY, in JOHTO.\p"
+	.string "lived in Olivine City, in Johto.\p"
 	.string "You were so small… I wonder if you\n"
 	.string "still remember your old friends there.\p"
 	.string "Why don't you go and see your home\n"
@@ -39,25 +39,25 @@ SE_Text_NormanJohtoTicket:
 	.string "Here, take this.$"
 
 SE_Text_NormanFarewell:
-	.string "NORMAN: Oh, you're still here?\p"
-	.string "The S.S. TIDAL leaves from SLATEPORT.\n"
+	.string "Norman: Oh, you're still here?\p"
+	.string "The S.S. Tidal leaves from Slateport.\n"
 	.string "Your mother already packed you a lunch.\p"
-	.string "OLIVINE's GYM LEADER is JASMINE.\n"
+	.string "Olivine's GYM LEADER is Jasmine.\n"
 	.string "She's gentle, but her STEEL POKéMON\l"
 	.string "won't give an inch. Keep that in mind.\p"
 	.string "And {PLAYER}… say hello to the old\n"
 	.string "LIGHTHOUSE for me.$"
 
 SE_Text_NormanJohtoTicketExplain:
-	.string "NORMAN: That JOHTO TICKET lets you\n"
-	.string "board the S.S. TIDAL in SLATEPORT.\p"
-	.string "It sails to OLIVINE CITY.\p"
+	.string "Norman: That JOHTO TICKET lets you\n"
+	.string "board the S.S. Tidal in Slateport.\p"
+	.string "It sails to Olivine City.\p"
 	.string "When you step off at the pier, look\n"
 	.string "toward the LIGHTHOUSE. You used to\l"
 	.string "run there every day. Let's see if\l"
 	.string "you still remember the way.\p"
-	.string "JOHTO has eight GYMS of its own.\n"
-	.string "Show them what HOENN's CHAMPION\l"
+	.string "Johto has eight GYMS of its own.\n"
+	.string "Show them what Hoenn's CHAMPION\l"
 	.string "is made of!$"
 
 @ ---------------------------------------------------------------------------
@@ -82,7 +82,7 @@ SE_EventScript_SlateportToOlivine::
 SE_Text_HarborJohtoTicket:
 	.string "Oh, that's a JOHTO TICKET!\p"
 	.string "Would you like to sail to\n"
-	.string "OLIVINE CITY in JOHTO?$"
+	.string "Olivine City in Johto?$"
 
 @ ---------------------------------------------------------------------------
 @ Olivine Port: the S.S. Aqua / S.S. Tidal sailor
@@ -136,21 +136,21 @@ SE_EventScript_OlivinePortSailorDeclined::
 	end
 
 SE_Text_OlivineSailorSlateport:
-	.string "The S.S. TIDAL is bound for\n"
-	.string "SLATEPORT CITY in HOENN.\p"
+	.string "The S.S. Tidal is bound for\n"
+	.string "Slateport City in Hoenn.\p"
 	.string "Would you like to board?$"
 
 SE_Text_OlivineSailorWhere:
 	.string "Where would you like to sail?$"
 
 SE_Text_ChoiceSlateport:
-	.string "SLATEPORT$"
+	.string "Slateport$"
 
 SE_Text_ChoiceOlivine:
-	.string "OLIVINE$"
+	.string "Olivine$"
 
 SE_Text_ChoiceVermilion:
-	.string "VERMILION$"
+	.string "Vermilion$"
 
 SE_Text_OlivineSailorAllAboard:
 	.string "All aboard!$"
@@ -198,16 +198,16 @@ SE_Movement_JasmineLeave:
 SE_Text_JasmineWelcome:
 	.string "…Um… Excuse me…\p"
 	.string "Is that… {PLAYER}? It really is you!\p"
-	.string "It's me, JASMINE! We used to play\n"
+	.string "It's me, Jasmine! We used to play\n"
 	.string "by the LIGHTHOUSE when we were\l"
 	.string "little, remember?\p"
 	.string "I heard you became the CHAMPION\n"
-	.string "of HOENN… That's amazing.\p"
-	.string "I'm the GYM LEADER of OLIVINE now.\n"
+	.string "of Hoenn… That's amazing.\p"
+	.string "I'm the GYM LEADER of Olivine now.\n"
 	.string "My STEEL-type POKéMON and I have\l"
 	.string "become really strong, too.\p"
 	.string "If you're going to challenge the\n"
-	.string "GYMS of JOHTO… please come and see\l"
+	.string "GYMS of Johto… please come and see\l"
 	.string "me at the GYM. I'll be waiting.\p"
 	.string "Welcome home, {PLAYER}.$"
 
@@ -232,8 +232,8 @@ SE_Text_OlivineNeighbor:
 	.string "I'd know that face anywhere!\n"
 	.string "Your family lived right here, in\l"
 	.string "this very house, before you all\l"
-	.string "moved away to HOENN.\p"
-	.string "You and little JASMINE were\n"
+	.string "moved away to Hoenn.\p"
+	.string "You and little Jasmine were\n"
 	.string "always running to the LIGHTHOUSE\l"
 	.string "together.\p"
 	.string "Now look at you, a grown TRAINER!\n"
@@ -269,16 +269,16 @@ SE_EventScript_FalknerGiveTM::
 	end
 
 SE_Text_FalknerIntro:
-	.string "I'm FALKNER, the VIOLET CITY GYM\nLEADER!\pPeople say you can clip a FLYING-\ntype's wings with a jolt of\lelectricity…\pI won't let anyone say that about\nmy magnificent bird POKéMON!$"
+	.string "I'm Falkner, the Violet City GYM\nLEADER!\pPeople say you can clip a FLYING-\ntype's wings with a jolt of\lelectricity…\pI won't let anyone say that about\nmy magnificent bird POKéMON!$"
 
 SE_Text_FalknerDefeat:
 	.string "…Darn! My dad's cherished bird\nPOKéMON… All right. Take this.$"
 
 SE_Text_FalknerPost:
-	.string "There are POKéMON GYMS in cities\nall over JOHTO.\pI'm going to train harder and become\nthe greatest bird master!$"
+	.string "There are POKéMON GYMS in cities\nall over Johto.\pI'm going to train harder and become\nthe greatest bird master!$"
 
 SE_Text_ReceivedFalknerBadge:
-	.string "{PLAYER} received the ZEPHYRBADGE\nfrom FALKNER.$"
+	.string "{PLAYER} received the ZEPHYRBADGE\nfrom Falkner.$"
 
 SE_EventScript_JohtoLeader_Bugsy::
 	trainerbattle_single TRAINER_SE_LEADER_BUGSY, SE_Text_BugsyIntro, SE_Text_BugsyDefeat, SE_EventScript_BugsyDefeated, NO_MUSIC
@@ -304,7 +304,7 @@ SE_EventScript_BugsyGiveTM::
 	end
 
 SE_Text_BugsyIntro:
-	.string "I'm BUGSY! I never lose when it\ncomes to bug POKéMON.\pMy research is going to make me the\nauthority on bug POKéMON!\pLet me demonstrate what I've learned\nfrom my studies.$"
+	.string "I'm Bugsy! I never lose when it\ncomes to bug POKéMON.\pMy research is going to make me the\nauthority on bug POKéMON!\pLet me demonstrate what I've learned\nfrom my studies.$"
 
 SE_Text_BugsyDefeat:
 	.string "Whoa, amazing! You're an expert on\nPOKéMON! My research isn't complete\lyet. OK, you win. Take this badge.$"
@@ -313,7 +313,7 @@ SE_Text_BugsyPost:
 	.string "Bug POKéMON are deep. There are\nmany mysteries to be explored.\pStudy your favorites thoroughly.$"
 
 SE_Text_ReceivedBugsyBadge:
-	.string "{PLAYER} received the HIVEBADGE\nfrom BUGSY.$"
+	.string "{PLAYER} received the HIVEBADGE\nfrom Bugsy.$"
 
 SE_EventScript_JohtoLeader_Whitney::
 	trainerbattle_single TRAINER_SE_LEADER_WHITNEY, SE_Text_WhitneyIntro, SE_Text_WhitneyDefeat, SE_EventScript_WhitneyDefeated, NO_MUSIC
@@ -339,7 +339,7 @@ SE_EventScript_WhitneyGiveTM::
 	end
 
 SE_Text_WhitneyIntro:
-	.string "Hi! I'm WHITNEY!\pEveryone was into POKéMON, so I got\ninto it too! POKéMON are super cute!\pI only use FAIRY-type POKéMON now.\nAren't they the cutest?\pYou want to battle? I'm warning you\n--I'm good!$"
+	.string "Hi! I'm Whitney!\pEveryone was into POKéMON, so I got\ninto it too! POKéMON are super cute!\pI only use FAIRY-type POKéMON now.\nAren't they the cutest?\pYou want to battle? I'm warning you\n--I'm good!$"
 
 SE_Text_WhitneyDefeat:
 	.string "Waaah! My precious FAIRIES…\n…Sniff… OK, OK. Here's your badge.$"
@@ -348,7 +348,7 @@ SE_Text_WhitneyPost:
 	.string "Ah, that was a blast! I can't wait\nto show you how much stronger my\lfairies get next time!$"
 
 SE_Text_ReceivedWhitneyBadge:
-	.string "{PLAYER} received the PLAINBADGE\nfrom WHITNEY.$"
+	.string "{PLAYER} received the PLAINBADGE\nfrom Whitney.$"
 
 SE_EventScript_JohtoLeader_Morty::
 	trainerbattle_single TRAINER_SE_LEADER_MORTY, SE_Text_MortyIntro, SE_Text_MortyDefeat, SE_EventScript_MortyDefeated, NO_MUSIC
@@ -390,7 +390,7 @@ SE_EventScript_MortyPost::
 	end
 
 SE_Text_MortyIntro:
-	.string "Good of you to have come.\pHere in ECRUTEAK, POKéMON have\nbeen revered.\pI've trained here since I was a\nchild, to see what cannot be seen.\pLet me show you what I've learned.$"
+	.string "Good of you to have come.\pHere in Ecruteak, POKéMON have\nbeen revered.\pI've trained here since I was a\nchild, to see what cannot be seen.\pLet me show you what I've learned.$"
 
 SE_Text_MortyDefeat:
 	.string "I'm not good enough yet…\nAll right. This badge is yours.$"
@@ -399,7 +399,7 @@ SE_Text_MortyPost:
 	.string "I see… Your journey has taken you\nto far-away places.\pAnd you have witnessed much more\nthan I have.$"
 
 SE_Text_ReceivedMortyBadge:
-	.string "{PLAYER} received the FOGBADGE\nfrom MORTY.$"
+	.string "{PLAYER} received the FOGBADGE\nfrom Morty.$"
 
 SE_EventScript_JohtoLeader_Chuck::
 	trainerbattle_single TRAINER_SE_LEADER_CHUCK, SE_Text_ChuckIntro, SE_Text_ChuckDefeat, SE_EventScript_ChuckDefeated, NO_MUSIC
@@ -434,7 +434,7 @@ SE_Text_ChuckPost:
 	.string "WAHAHAH! I enjoyed battling you!\pBut a loss is a loss!\pFrom now on, I'm going to train\n24 hours a day!$"
 
 SE_Text_ReceivedChuckBadge:
-	.string "{PLAYER} received the STORMBADGE\nfrom CHUCK.$"
+	.string "{PLAYER} received the STORMBADGE\nfrom Chuck.$"
 
 SE_EventScript_JohtoLeader_Jasmine::
 	trainerbattle_single TRAINER_SE_LEADER_JASMINE, SE_Text_JasmineIntro, SE_Text_JasmineDefeat, SE_EventScript_JasmineDefeated, NO_MUSIC
@@ -482,13 +482,13 @@ SE_EventScript_JasmineAfterLeague::
 	end
 
 SE_Text_JasmineAfterLeague:
-	.string "JASMINE: I heard you beat LANCE.\p"
+	.string "Jasmine: I heard you beat Lance.\p"
 	.string "When we raced to the LIGHTHOUSE,\n"
 	.string "I always wanted to get there first.\p"
 	.string "Now I'm glad I got to see how far\n"
 	.string "we've both come.\p"
 	.string "Whatever port you sail to next,\n"
-	.string "I hope you'll visit OLIVINE again.$"
+	.string "I hope you'll visit Olivine again.$"
 
 SE_Text_JasmineIntro:
 	.string "{PLAYER}… You came.\pI've been waiting for this ever\nsince we were little.\pI use the… the clang! STEEL type!\pPlease, show me how strong you've\nbecome. I won't hold back.$"
@@ -497,10 +497,10 @@ SE_Text_JasmineDefeat:
 	.string "…You really are amazing, {PLAYER}.\nPlease take this badge.$"
 
 SE_Text_JasminePost:
-	.string "Fighting you felt like the old days,\nwhen we raced to the LIGHTHOUSE.\pI go up there with AMPHY whenever\nthe GYM is quiet. Come and find me\lat the top sometime, OK?$"
+	.string "Fighting you felt like the old days,\nwhen we raced to the LIGHTHOUSE.\pI go up there with Amphy whenever\nthe GYM is quiet. Come and find me\lat the top sometime, OK?$"
 
 SE_Text_ReceivedJasmineBadge:
-	.string "{PLAYER} received the MINERALBADGE\nfrom JASMINE.$"
+	.string "{PLAYER} received the MINERALBADGE\nfrom Jasmine.$"
 
 SE_EventScript_JohtoLeader_Pryce::
 	trainerbattle_single TRAINER_SE_LEADER_PRYCE, SE_Text_PryceIntro, SE_Text_PryceDefeat, SE_EventScript_PryceDefeated, NO_MUSIC
@@ -535,7 +535,7 @@ SE_Text_PrycePost:
 	.string "When the ice and snow melt, spring\narrives.\pYou and your POKéMON will be\ntogether for many years to come.$"
 
 SE_Text_ReceivedPryceBadge:
-	.string "{PLAYER} received the GLACIERBADGE\nfrom PRYCE.$"
+	.string "{PLAYER} received the GLACIERBADGE\nfrom Pryce.$"
 
 SE_EventScript_JohtoLeader_Clair::
 	trainerbattle_single TRAINER_SE_LEADER_CLAIR, SE_Text_ClairIntro, SE_Text_ClairDefeat, SE_EventScript_ClairDefeated, NO_MUSIC
@@ -561,16 +561,16 @@ SE_EventScript_ClairGiveTM::
 	end
 
 SE_Text_ClairIntro:
-	.string "I am CLAIR.\pThe world's best dragon master.\pI can hold my own against even the\nPOKéMON LEAGUE's ELITE FOUR.\pDo you still want to take me on?\n…Fine. Let's do it!$"
+	.string "I am Clair.\pThe world's best dragon master.\pI can hold my own against even the\nPOKéMON LEAGUE's Elite Four.\pDo you still want to take me on?\n…Fine. Let's do it!$"
 
 SE_Text_ClairDefeat:
 	.string "I lost?\pI don't believe it. There must be\nsome mistake… Fine. Take the\lRISINGBADGE.$"
 
 SE_Text_ClairPost:
-	.string "With all eight JOHTO badges, the\nPOKéMON LEAGUE awaits you.\pHead east of NEW BARK TOWN, through\nROUTE 27 and the TOHJO FALLS.$"
+	.string "With all eight Johto badges, the\nPOKéMON LEAGUE awaits you.\pHead east of New Bark Town, through\nROUTE 27 and the Tohjo Falls.$"
 
 SE_Text_ReceivedClairBadge:
-	.string "{PLAYER} received the RISINGBADGE\nfrom CLAIR.$"
+	.string "{PLAYER} received the RISINGBADGE\nfrom Clair.$"
 
 @ ---------------------------------------------------------------------------
 @ Pokemon League Reception Gate (Route 26 / Route 22 / Route 23 / Route 28)
@@ -659,7 +659,7 @@ SE_EventScript_ReceptionGateChampion::
 
 SE_Text_ReceptionGateChampion:
 	.string "Welcome back, CHAMPION.\p"
-	.string "Heading east? The road to VIRIDIAN\n"
+	.string "Heading east? The road to Viridian\n"
 	.string "CITY is open to you.$"
 
 SE_EventScript_ReceptionGateSilverGuard::
@@ -672,27 +672,27 @@ SE_EventScript_ReceptionGateKantoGuard::
 
 SE_Text_ReceptionGateNotEnoughBadges:
 	.string "Only TRAINERS who have all eight\n"
-	.string "JOHTO GYM BADGES may challenge\l"
-	.string "the POKéMON LEAGUE.\p"
+	.string "Johto GYM BADGES may challenge\l"
+	.string "the Pokémon League.\p"
 	.string "I'm sorry, but you can't go\n"
 	.string "through yet.$"
 
 SE_Text_ReceptionGateEightBadges:
-	.string "You have all eight JOHTO BADGES!\p"
-	.string "VICTORY ROAD lies ahead, past\n"
-	.string "ROUTE 23. Good luck!$"
+	.string "You have all eight Johto BADGES!\p"
+	.string "Victory Road lies ahead, past\n"
+	.string "Route 23. Good luck!$"
 
 SE_Text_ReceptionGateSilverGuard:
-	.string "MT. SILVER is home to very\n"
+	.string "Mt. Silver is home to very\n"
 	.string "dangerous wild POKéMON.\p"
 	.string "Only TRAINERS who have earned all\n"
-	.string "eight KANTO GYM BADGES may enter.$"
+	.string "eight Kanto GYM BADGES may enter.$"
 
 SE_Text_ReceptionGateKantoGuard:
-	.string "ROUTE 22 leads to VIRIDIAN CITY\n"
-	.string "in KANTO.\p"
+	.string "Route 22 leads to Viridian City\n"
+	.string "in Kanto.\p"
 	.string "The way is only open to the\n"
-	.string "CHAMPION of the JOHTO LEAGUE.$"
+	.string "CHAMPION of the Johto LEAGUE.$"
 
 @ ---------------------------------------------------------------------------
 @ Hall of Fame (hall_of_fame_frlg.inc): the first time is the Johto League, the second
@@ -867,13 +867,13 @@ SE_EventScript_OroVictoryRoadWon::
 
 SE_Text_OroNewBarkIntro:
 	.string "Hey! You're {PLAYER}, right?\p"
-	.string "I'm ORO. I live here in\n"
-	.string "NEW BARK TOWN.\p"
+	.string "I'm Oro. I live here in\n"
+	.string "New Bark Town.\p"
 	.string "My mom says your family lived in\n"
-	.string "OLIVINE before moving to HOENN.\p"
-	.string "And now you're the HOENN CHAMPION?\n"
+	.string "Olivine before moving to Hoenn.\p"
+	.string "And now you're the Hoenn CHAMPION?\n"
 	.string "No way I'm letting that slide!\p"
-	.string "I'm going to beat every JOHTO GYM\n"
+	.string "I'm going to beat every Johto GYM\n"
 	.string "before you do. But first…\p"
 	.string "I want to know how someone who\n"
 	.string "already won a LEAGUE battles.\l"
@@ -884,14 +884,14 @@ SE_Text_OroNewBarkDefeat:
 
 SE_Text_OroNewBarkAfter:
 	.string "Okay, I lost this time.\p"
-	.string "But JOHTO is my turf! I'll train\n"
+	.string "But Johto is my turf! I'll train\n"
 	.string "harder than anyone and catch up.\p"
 	.string "See you around, {PLAYER}!$"
 
 SE_Text_OroGoldenrodIntro:
 	.string "{PLAYER}! Fancy meeting you in\n"
-	.string "GOLDENROD!\p"
-	.string "After NEW BARK I figured it out:\n"
+	.string "Goldenrod!\p"
+	.string "After New Bark I figured it out:\n"
 	.string "I was copying your style.\p"
 	.string "So I rebuilt my team to cover each\n"
 	.string "other's weak spots. This time,\l"
@@ -910,7 +910,7 @@ SE_Text_OroGoldenrodAfter:
 
 SE_Text_OroVictoryRoadIntro:
 	.string "There you are, {PLAYER}!\p"
-	.string "Past VICTORY ROAD is the POKéMON\n"
+	.string "Past Victory Road is the POKéMON\n"
 	.string "LEAGUE.\p"
 	.string "I'm not going to let you through\n"
 	.string "without one more battle.\p"
@@ -925,8 +925,8 @@ SE_Text_OroVictoryRoadDefeat:
 SE_Text_OroVictoryRoadAfter:
 	.string "You and your POKéMON trust each\n"
 	.string "other completely. I get it now.\p"
-	.string "Go beat the ELITE FOUR and LANCE.\n"
-	.string "Show them what HOENN's CHAMPION\l"
+	.string "Go beat the Elite Four and Lance.\n"
+	.string "Show them what Hoenn's CHAMPION\l"
 	.string "can do!\p"
 	.string "I'll be cheering for you.$"
 
@@ -971,8 +971,8 @@ SE_EventScript_SaffronStationNpc::
 	end
 
 SE_Text_SaffronStationNpc:
-	.string "The MAGNET TRAIN links SAFFRON CITY\n"
-	.string "and GOLDENROD CITY in no time!$"
+	.string "The Magnet Train links Saffron City\n"
+	.string "and Goldenrod City in no time!$"
 
 SE_EventScript_MagnetTrainClosed::
 	msgbox SE_Text_MagnetTrainClosed, MSGBOX_DEFAULT
@@ -986,17 +986,17 @@ SE_EventScript_MagnetTrainNo::
 
 SE_Text_MagnetTrainClosed:
 	.string "Sorry, you can't board the\n"
-	.string "MAGNET TRAIN without a PASS.$"
+	.string "Magnet Train without a PASS.$"
 
 SE_Text_MagnetTrainToSaffron:
-	.string "Welcome to the MAGNET TRAIN!\p"
+	.string "Welcome to the Magnet Train!\p"
 	.string "Would you like to ride to\n"
-	.string "SAFFRON CITY in KANTO?$"
+	.string "Saffron City in Kanto?$"
 
 SE_Text_MagnetTrainToGoldenrod:
-	.string "I'm the MAGNET TRAIN clerk.\p"
+	.string "I'm the Magnet Train clerk.\p"
 	.string "Would you like to ride to\n"
-	.string "GOLDENROD CITY in JOHTO?$"
+	.string "Goldenrod City in Johto?$"
 
 SE_Text_MagnetTrainDepart:
 	.string "All aboard!\n"
@@ -1006,9 +1006,9 @@ SE_Text_MagnetTrainNo:
 	.string "We hope to see you again.$"
 
 SE_Text_MortyRainbowWing:
-	.string "Eight JOHTO BADGES…\n"
+	.string "Eight Johto BADGES…\n"
 	.string "So the legend was true.\p"
-	.string "It is said that HO-OH appears\n"
+	.string "It is said that Ho-Oh appears\n"
 	.string "before a TRAINER of true skill.\p"
 	.string "My family has guarded this\n"
 	.string "feather for generations.\p"
@@ -1016,12 +1016,12 @@ SE_Text_MortyRainbowWing:
 
 SE_Text_MortyRainbowWingAfter:
 	.string "Take the RAINBOW WING to the top\n"
-	.string "of the TIN TOWER.\p"
-	.string "HO-OH will be waiting for you.$"
+	.string "of the Tin Tower.\p"
+	.string "Ho-Oh will be waiting for you.$"
 
 SE_Text_JasmineSilverWing:
 	.string "{PLAYER}… You collected all eight\n"
-	.string "JOHTO BADGES. I'm so proud of you.\p"
+	.string "Johto BADGES. I'm so proud of you.\p"
 	.string "Do you remember the stories we\n"
 	.string "heard as kids, about the guardian\l"
 	.string "of the seas?\p"
@@ -1031,8 +1031,8 @@ SE_Text_JasmineSilverWing:
 
 SE_Text_JasmineSilverWingAfter:
 	.string "That's the SILVER WING.\p"
-	.string "They say LUGIA sleeps deep inside\n"
-	.string "the WHIRL ISLANDS…\p"
+	.string "They say Lugia sleeps deep inside\n"
+	.string "the Whirl Islands…\p"
 	.string "Maybe it will answer the feather's\n"
 	.string "call.$"
 
@@ -1198,14 +1198,14 @@ SE_EventScript_BurnedTowerBeasts::
 
 SE_Text_BurnedTowerBeastsAwake:
 	.string "Three POKéMON are resting in the\n"
-	.string "basement of the BURNED TOWER…\p"
+	.string "basement of the Burned Tower…\p"
 	.string "They noticed you!$"
 
 SE_Text_BurnedTowerBeastsFled:
-	.string "RAIKOU and ENTEI ran off across\n"
-	.string "JOHTO!\p"
-	.string "SUICUNE dashed away toward the\n"
-	.string "TIN TOWER…$"
+	.string "Raikou and Entei ran off across\n"
+	.string "Johto!\p"
+	.string "Suicune dashed away toward the\n"
+	.string "Tin Tower…$"
 
 
 @ ---------------------------------------------------------------------------
@@ -1303,20 +1303,20 @@ SE_Text_KurtWhichBall:
 	.string "Which BALL do you want?$"
 
 SE_Text_KurtNoBerries:
-	.string "KURT: You don't have any\n"
+	.string "Kurt: You don't have any\n"
 	.string "{STR_VAR_1} for the {STR_VAR_2}!\p"
 	.string "Bring me some and I'll get to work.$"
 
 SE_Text_KurtCancel:
-	.string "KURT: Come back if you find\n"
+	.string "Kurt: Come back if you find\n"
 	.string "some good BERRIES.$"
 
 SE_Text_KurtMadeBalls:
-	.string "KURT made {STR_VAR_3} {STR_VAR_2}(S)\n"
+	.string "Kurt made {STR_VAR_3} {STR_VAR_2}(S)\n"
 	.string "from your {STR_VAR_1}!$"
 
 SE_Text_KurtTurnedOutGreat:
-	.string "KURT: They turned out great!\n"
+	.string "Kurt: They turned out great!\n"
 	.string "Try catching POKéMON with them.$"
 
 SE_Text_KurtLove:
@@ -1544,9 +1544,9 @@ SE_EventScript_RadioTowerDirector::
 	end
 
 SE_Text_RadioTowerDirector:
-	.string "I'm the DIRECTOR of the RADIO TOWER.\p"
+	.string "I'm the DIRECTOR of the Radio Tower.\p"
 	.string "Our programs reach every corner of\n"
-	.string "JOHTO and KANTO.\p"
+	.string "Johto and Kanto.\p"
 	.string "Busy days, but I wouldn't have it\n"
 	.string "any other way!$"
 
@@ -1556,16 +1556,16 @@ SE_EventScript_StationEngineer::
 	end
 
 SE_EventScript_StationEngineer_Text:
-	.string "I keep the MAGNET TRAIN running.\n"
-	.string "It links GOLDENROD and SAFFRON!$"
+	.string "I keep the Magnet Train running.\n"
+	.string "It links Goldenrod and Saffron!$"
 
 SE_EventScript_StationBlackBelt::
 	msgbox SE_EventScript_StationBlackBelt_Text, MSGBOX_NPC
 	end
 
 SE_EventScript_StationBlackBelt_Text:
-	.string "I train in SAFFRON every weekend.\p"
-	.string "The MAGNET TRAIN gets me there\n"
+	.string "I train in Saffron every weekend.\p"
+	.string "The Magnet Train gets me there\n"
 	.string "in no time.$"
 
 SE_EventScript_StationWoman::
@@ -1573,15 +1573,15 @@ SE_EventScript_StationWoman::
 	end
 
 SE_EventScript_StationWoman_Text:
-	.string "I'm going shopping in KANTO.\n"
-	.string "I hear SAFFRON has huge stores!$"
+	.string "I'm going shopping in Kanto.\n"
+	.string "I hear Saffron has huge stores!$"
 
 SE_EventScript_StationOldWoman::
 	msgbox SE_EventScript_StationOldWoman_Text, MSGBOX_NPC
 	end
 
 SE_EventScript_StationOldWoman_Text:
-	.string "In my day, going to KANTO took\n"
+	.string "In my day, going to Kanto took\n"
 	.string "several days on foot!$"
 
 SE_EventScript_OlivineWoman::
@@ -1590,22 +1590,22 @@ SE_EventScript_OlivineWoman::
 
 SE_EventScript_OlivineWoman_Text:
 	.string "Ships from all over the world stop\n"
-	.string "at OLIVINE's port.$"
+	.string "at Olivine's port.$"
 
 SE_EventScript_Route38TwinA::
 	msgbox SE_EventScript_Route38TwinA_Text, MSGBOX_NPC
 	end
 
 SE_EventScript_Route38TwinA_Text:
-	.string "We love the cows at MOOMOO FARM!$"
+	.string "We love the cows at Moomoo FARM!$"
 
 SE_EventScript_Route38TwinB::
 	msgbox SE_EventScript_Route38TwinB_Text, MSGBOX_NPC
 	end
 
 SE_EventScript_Route38TwinB_Text:
-	.string "The MILTANK milk here is the\n"
-	.string "best in JOHTO!$"
+	.string "The Miltank milk here is the\n"
+	.string "best in Johto!$"
 
 SE_EventScript_SafariIndoorAttendant::
 	msgbox SE_EventScript_SafariIndoorAttendant_Text, MSGBOX_NPC
@@ -1613,7 +1613,7 @@ SE_EventScript_SafariIndoorAttendant::
 
 SE_EventScript_SafariIndoorAttendant_Text:
 	.string "This is a rest house for visitors\n"
-	.string "of the SAFARI ZONE.\p"
+	.string "of the Safari Zone.\p"
 	.string "Take your time!$"
 
 SE_EventScript_SafariIndoorWorker::
@@ -1622,7 +1622,7 @@ SE_EventScript_SafariIndoorWorker::
 
 SE_EventScript_SafariIndoorWorker_Text:
 	.string "We're always working to make the\n"
-	.string "SAFARI ZONE better for POKéMON.$"
+	.string "Safari Zone better for POKéMON.$"
 
 @ ---------------------------------------------------------------------------
 @ Johto Gym Leader rematches (stronger teams), after beating Red
@@ -1639,7 +1639,7 @@ SE_EventScript_FalknerRematch::
 	end
 
 SE_Text_FalknerRematch:
-	.string "FALKNER: My birds and I have been\nsoaring higher than ever!\pWill you face my new team?$"
+	.string "Falkner: My birds and I have been\nsoaring higher than ever!\pWill you face my new team?$"
 
 SE_Text_FalknerRematchDefeat:
 	.string "My birds… still not enough.$"
@@ -1657,7 +1657,7 @@ SE_EventScript_BugsyRematch::
 	end
 
 SE_Text_BugsyRematch:
-	.string "BUGSY: I've studied bug POKéMON\neven more since our battle.\pWant to see my research in action?$"
+	.string "Bugsy: I've studied bug POKéMON\neven more since our battle.\pWant to see my research in action?$"
 
 SE_Text_BugsyRematchDefeat:
 	.string "Your team is amazing!\nI have to study more.$"
@@ -1675,7 +1675,7 @@ SE_EventScript_WhitneyRematch::
 	end
 
 SE_Text_WhitneyRematch:
-	.string "WHITNEY: I'm not gonna cry this\ntime! My team's way tougher now!\pBattle me again?$"
+	.string "Whitney: I'm not gonna cry this\ntime! My team's way tougher now!\pBattle me again?$"
 
 SE_Text_WhitneyRematchDefeat:
 	.string "Waaah! …No, no, I'm not crying!\nThat was fun!$"
@@ -1693,7 +1693,7 @@ SE_EventScript_MortyRematch::
 	end
 
 SE_Text_MortyRematch:
-	.string "MORTY: I have seen a new future\nin my training.\pWill you battle me once more?$"
+	.string "Morty: I have seen a new future\nin my training.\pWill you battle me once more?$"
 
 SE_Text_MortyRematchDefeat:
 	.string "I still couldn't see past you.$"
@@ -1711,7 +1711,7 @@ SE_EventScript_ChuckRematch::
 	end
 
 SE_Text_ChuckRematch:
-	.string "CHUCK: WAHAHAH! I've been training\nunder the waterfall day and night!\pFight me again!$"
+	.string "Chuck: WAHAHAH! I've been training\nunder the waterfall day and night!\pFight me again!$"
 
 SE_Text_ChuckRematchDefeat:
 	.string "Hoo! You're stronger than a\nwaterfall!$"
@@ -1729,7 +1729,7 @@ SE_EventScript_JasmineRematch::
 	end
 
 SE_Text_JasmineRematch:
-	.string "JASMINE: I… I've grown stronger\ntoo, like steel.\pWould you battle me again?$"
+	.string "Jasmine: I… I've grown stronger\ntoo, like steel.\pWould you battle me again?$"
 
 SE_Text_JasmineRematchDefeat:
 	.string "You are truly strong…$"
@@ -1747,7 +1747,7 @@ SE_EventScript_PryceRematch::
 	end
 
 SE_Text_PryceRematch:
-	.string "PRYCE: Even an old man keeps\nlearning. My ice is colder now.\pWill you battle me?$"
+	.string "Pryce: Even an old man keeps\nlearning. My ice is colder now.\pWill you battle me?$"
 
 SE_Text_PryceRematchDefeat:
 	.string "Your fire melted my ice again.$"
@@ -1765,7 +1765,7 @@ SE_EventScript_ClairRematch::
 	end
 
 SE_Text_ClairRematch:
-	.string "CLAIR: I won't lose to you again!\nMy dragons have grown even mightier!\pAccept my challenge!$"
+	.string "Clair: I won't lose to you again!\nMy dragons have grown even mightier!\pAccept my challenge!$"
 
 SE_Text_ClairRematchDefeat:
 	.string "…I admit it. You're the stronger\nTRAINER.$"
@@ -1869,7 +1869,7 @@ SE_JohtoSafari_Movement_Exit:
 	step_end
 
 SE_JohtoSafari_Text_Ask:
-	.string "Welcome to the SAFARI ZONE!\p"
+	.string "Welcome to the Safari Zone!\p"
 	.string "Would you like to play the Safari\n"
 	.string "Game? It costs ¥500.$"
 
@@ -1882,7 +1882,7 @@ SE_JohtoSafari_Text_Balls:
 
 SE_JohtoSafari_Text_Enjoy:
 	.string "You have 500 steps. Please enjoy\n"
-	.string "the SAFARI ZONE!$"
+	.string "the Safari Zone!$"
 
 SE_JohtoSafari_Text_Full:
 	.string "Your PC boxes are full. Please make\n"
@@ -1898,7 +1898,7 @@ SE_JohtoSafari_Text_GameOver:
 
 SE_JohtoSafari_Text_LeaveEarly:
 	.string "Are you going to leave the\n"
-	.string "SAFARI ZONE early?$"
+	.string "Safari Zone early?$"
 
 SE_JohtoSafari_Text_ReturnBalls:
 	.string "Please return any SAFARI BALLS\n"
@@ -1925,7 +1925,7 @@ SE_EventScript_LeagueDoorOpen::
 	end
 
 SE_Text_LeagueClosedToday:
-	.string "The ELITE FOUR have already faced a\n"
+	.string "The Elite Four have already faced a\n"
 	.string "challenger today.\p"
 	.string "Please come back tomorrow!$"
 
@@ -2171,24 +2171,24 @@ SE_EventScript_LighthouseJasmineAfterEpilogue::
 	end
 
 SE_Text_LighthouseJasmine:
-	.string "JASMINE: {PLAYER}! You found me.\p"
-	.string "After your family left, OLIVINE got\n"
+	.string "Jasmine: {PLAYER}! You found me.\p"
+	.string "After your family left, Olivine got\n"
 	.string "so quiet. I came up here every day\l"
 	.string "to watch the ships.\p"
 	.string "One night a storm hit, and the light\n"
-	.string "went out. AMPHY kept shining until\l"
+	.string "went out. Amphy kept shining until\l"
 	.string "the last ship made it home.\p"
 	.string "That's when I decided to become a\n"
 	.string "GYM LEADER. I wanted to be strong\l"
 	.string "enough to protect this town, too.$"
 
 SE_Text_LighthouseJasmineAgain:
-	.string "JASMINE: The sea looks calm today.\n"
-	.string "AMPHY likes it when you visit.$"
+	.string "Jasmine: The sea looks calm today.\n"
+	.string "Amphy likes it when you visit.$"
 
 SE_Text_LighthouseJasmineEpilogue:
-	.string "JASMINE: I heard you're the CHAMPION\n"
-	.string "of SINNOH now, too.\p"
+	.string "Jasmine: I heard you're the CHAMPION\n"
+	.string "of Sinnoh now, too.\p"
 	.string "When we were little, we wanted to\n"
 	.string "know where the ships from here went.\p"
 	.string "Now that you've been on so many of\n"
@@ -2198,5 +2198,5 @@ SE_Text_LighthouseJasmineEpilogue:
 	.string "I'm just happy this is one of them.$"
 
 SE_Text_LighthouseJasmineAfterEpilogue:
-	.string "JASMINE: Wherever you sail next,\n"
+	.string "Jasmine: Wherever you sail next,\n"
 	.string "the LIGHTHOUSE will be shining.$"

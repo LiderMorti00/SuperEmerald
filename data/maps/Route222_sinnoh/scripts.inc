@@ -173,7 +173,7 @@ Route222_EventScript_Holly::
 	end
 
 Route222_Text_HollyPost::
-	.string "I want to hang on to a BUIZEL and just\n"
+	.string "I want to hang on to a Buizel and just\n"
 	.string "bob around.$"
 
 Route222_Text_HollyDefeat::
@@ -261,7 +261,7 @@ Route222_EventScript_PtSign1::
 	end
 
 Route222_Text_PtSign1::
-	.string "Rt. 222 SUNYSHORE CITY$"
+	.string "Rt. 222 Sunnyshore City$"
 
 Route222_EventScript_PtSign2::
 	msgbox Route222_Text_PtSign2, MSGBOX_SIGN
@@ -275,7 +275,7 @@ Route222_EventScript_PtSign3::
 	end
 
 Route222_Text_PtSign3::
-	.string "PIKACHU Fan Club Pikapikapikah!\n"
+	.string "Pikachu Fan Club Pikapikapikah!\n"
 	.string "Pikapika?$"
 
 Route222_EventScript_PtSign4::

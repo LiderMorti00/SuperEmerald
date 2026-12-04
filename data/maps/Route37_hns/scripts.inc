@@ -10,15 +10,15 @@ Route37_EventScript_TwinAnn::
 	end
 
 Route37_Text_TwinsAnnAndAnne1_After::
-	.string "ANN: I can tell what my sister and\n"
+	.string "Ann: I can tell what my sister and\n"
 	.string "my POKéMON are thinking.$"
 
 Route37_Text_TwinsAnnAndAnne1_Beaten::
-	.string "ANN & ANNE: Nnn… A little too\n"
+	.string "Ann & Anne: Nnn… A little too\n"
 	.string "strong.$"
 
 Route37_Text_TwinsAnnAndAnne1_Seen::
-	.string "ANN: ANNE and I are in this\n"
+	.string "Ann: Anne and I are in this\n"
 	.string "together!$"
 
 Route37_EventScript_TwinAnne::
@@ -29,15 +29,15 @@ Route37_EventScript_TwinAnne::
 	end
 
 Route37_Text_TwinsAnnAndAnne2_After::
-	.string "ANNE: We share the same feelings as\n"
+	.string "Anne: We share the same feelings as\n"
 	.string "our POKéMON.$"
 
 Route37_Text_TwinsAnnAndAnne2_Beaten::
-	.string "ANN & ANNE: Nnn… A little too\n"
+	.string "Ann & Anne: Nnn… A little too\n"
 	.string "strong.$"
 
 Route37_Text_TwinsAnnAndAnne2_Seen::
-	.string "ANNE: ANN and I are in this\n"
+	.string "Anne: Ann and I are in this\n"
 	.string "together!$"
 
 Route37_EventScript_Greg::
@@ -58,9 +58,9 @@ Route37_Text_PsychicGreg_Seen::
 	.string "I'll show you how scary that is!$"
 
 Route37_Text_Sunny_Meet::
-    .string "SUNNY: Sunday is my favorite day!\p"
+    .string "Sunny: Sunday is my favorite day!\p"
     .string "From here it's just a short walk\n"
-    .string "to ECRUTEAK CITY.$"
+    .string "to Ecruteak City.$"
 
 SE_J_Route37_hns_Route37_EventScript_Sunny::
 	msgbox Route37_Text_Sunny_Meet, MSGBOX_NPC
@@ -74,5 +74,5 @@ Route37_EventScript_Sign::
 	end
 
 Route37_Text_Sign::
-	.string "ROUTE 37\n"
-	.string "ECRUTEAK CITY AHEAD$"
+	.string "Route 37\n"
+	.string "Ecruteak City AHEAD$"

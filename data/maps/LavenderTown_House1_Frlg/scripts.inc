@@ -31,22 +31,22 @@ LavenderTown_House1_EventScript_Cubone::
 	end
 
 LavenderTown_House1_Text_Cubone::
-	.string "CUBONE: Kyarugoo!$"
+	.string "Cubone: Kyarugoo!$"
 
 LavenderTown_House1_Text_RocketsKilledCubonesMother::
 	.string "Those horrible ROCKETS!\n"
 	.string "They deserve no mercy!\p"
-	.string "That poor CUBONE's mother…\p"
+	.string "That poor Cubone's mother…\p"
 	.string "It was killed trying to escape from\n"
-	.string "TEAM ROCKET.$"
+	.string "Team Rocket.$"
 
 LavenderTown_House1_Text_TowerIsCalmAgain::
-	.string "POKéMON TOWER feels peaceful again.\p"
+	.string "Pokémon Tower feels peaceful again.\p"
 	.string "Someone must have soothed the\n"
 	.string "restless spirits up there!$"
 
 LavenderTown_House1_Text_GhostOfPokemonTowerIsGone::
-	.string "The spirits in POKéMON TOWER still\n"
+	.string "The spirits in Pokémon Tower still\n"
 	.string "can't rest, they say.\p"
 	.string "Even the CHANNELERS who went up to\n"
 	.string "calm them haven't come back down…$"

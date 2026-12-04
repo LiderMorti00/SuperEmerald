@@ -34,7 +34,7 @@ Route203_Text_MichaelDefeat::
 Route203_Text_MichaelIntro::
 	.string "I get my get-up-and-go from my\n"
 	.string "POKéMON!\p"
-	.string "Here we go! KRICKETOT! ZUBAT!$"
+	.string "Here we go! Kricketot! Zubat!$"
 
 Route203_EventScript_Kaitlin::
 	trainerbattle_single TRAINER_DILLON_SINNOH, Route203_Text_KaitlinIntro, Route203_Text_KaitlinDefeat
@@ -72,7 +72,7 @@ Route203_Text_DallasDefeat::
 	.string "So sad… And so crushed…$"
 
 Route203_Text_DallasIntro::
-	.string "I'm never apart from my SHINX. Our\n"
+	.string "I'm never apart from my Shinx. Our\n"
 	.string "bond is strong!$"
 
 Route203_EventScript_Madeline::
@@ -96,7 +96,7 @@ Route203_Text_MadelineDefeat::
 
 Route203_Text_MadelineIntro::
 	.string "I got a nifty-keen GYM BADGE from the\n"
-	.string "GYM LEADER in OREBURGH CITY!$"
+	.string "GYM LEADER in Oreburgh City!$"
 
 Route203_EventScript_PtNpc1::
 	msgbox Route203_Text_PtNpc1, MSGBOX_NPC
@@ -114,8 +114,8 @@ Route203_EventScript_Sign1::
 	end
 
 Route203_Text_Sign1::
-	.string "ROUTE 203\p"
-	.string "West: JUBILIFE CITY East: OREBURGH\n"
+	.string "Route 203\p"
+	.string "West: Jubilife City East: Oreburgh\n"
 	.string "GATE$"
 
 Route203_EventScript_Sign2::
@@ -134,7 +134,7 @@ Route203_EventScript_Sign3::
 
 Route203_Text_Sign3::
 	.string "TRAINER TIPS\p"
-	.string "ZUBAT fly out in dark caves. REPEL\n"
+	.string "Zubat fly out in dark caves. REPEL\n"
 	.string "keeps weak wild POKéMON away.$"
 
 Route203_EventScript_Sign4::
@@ -142,6 +142,6 @@ Route203_EventScript_Sign4::
 	end
 
 Route203_Text_Sign4::
-	.string "OREBURGH GATE\p"
-	.string "The tunnel ahead leads to OREBURGH\n"
+	.string "Oreburgh Gate\p"
+	.string "The tunnel ahead leads to Oreburgh\n"
 	.string "CITY.$"

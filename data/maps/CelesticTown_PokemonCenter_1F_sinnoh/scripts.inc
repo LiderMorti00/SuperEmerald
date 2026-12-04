@@ -33,7 +33,7 @@ CelesticTown_PokemonCenter_1F_EventScript_PtNpc2::
 
 CelesticTown_PokemonCenter_1F_Text_PtNpc2_0::
 	.string "They say this town has been here since\n"
-	.string "SINNOH was made.$"
+	.string "Sinnoh was made.$"
 
 CelesticTown_PokemonCenter_1F_EventScript_PtNpc3::
 	msgbox CelesticTown_PokemonCenter_1F_Text_PtNpc3, MSGBOX_NPC

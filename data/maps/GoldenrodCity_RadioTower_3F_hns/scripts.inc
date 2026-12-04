@@ -8,7 +8,7 @@ GoldenrodCity_RadioTower_3F_OnLoad::
 	end
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFPleaseSave::
-	.string "ARCHER of TEAM ROCKET went up to\n"
+	.string "Archer of Team Rocket went up to\n"
 	.string "the fifth floor!\p"
 	.string "He's taken over the broadcast\n"
 	.string "room. Please hurry!$"
@@ -39,7 +39,7 @@ GoldenrodCity_RadioTower_3F_EventScript_Sign2::
 	end
 
 GoldenrodCity_RadioTower_3F_Text_PokemonMusicSign::
-	.string "POKéMON MUSIC with Host DJ BEN$"
+	.string "POKéMON MUSIC with Host DJ Ben$"
 
 GoldenrodCity_RadioTower_3F_EventScript_Sign1::
 	lock
@@ -115,6 +115,6 @@ SE_RadioTower3F_Calm_Script::
 	end
 
 SE_RadioTower3F_Calm_Text::
-	.string "TEAM ROCKET took over this tower\n"
+	.string "Team Rocket took over this tower\n"
 	.string "once. What a scare that was!\p"
 	.string "Now it's back to business as usual.$"

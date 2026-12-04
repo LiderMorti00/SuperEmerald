@@ -12,7 +12,7 @@ EternaCity_PokemonCenter_F1_EventScript_PtNpc1::
 	end
 
 EternaCity_PokemonCenter_F1_Text_PtNpc1::
-	.string "TEAM GALACTIC took my POKéMON away\n"
+	.string "Team Galactic took my POKéMON away\n"
 	.string "once. They took other people's, too.\p"
 	.string "After they broke up, I finally got\n"
 	.string "it back. Thank goodness!$"

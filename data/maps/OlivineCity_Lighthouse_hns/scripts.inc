@@ -11,7 +11,7 @@ OlivineLighthouse_EventScript_1FPokefanF::
 
 OlivineLighthouse_Text_1FPokefanF::
 	.string "In the past, POKéMON used to light\n"
-	.string "the sea around OLIVINE at night.\p"
+	.string "the sea around Olivine at night.\p"
 	.string "The LIGHTHOUSE was built in honor\n"
 	.string "of those noble POKéMON.$"
 
@@ -84,7 +84,7 @@ OlivineLighthouse_EventScript_GentlemanAlfred::
     end
 
 OlivineLighthouse_Text_GentlemanAlfredAfter::
-	.string "AMPHY is back on duty upstairs.\p"
+	.string "Amphy is back on duty upstairs.\p"
 	.string "The ships can see the light again.$"
 
 @3rd floor==============================================================================================================================
@@ -103,7 +103,7 @@ OlivineLighthouse_EventScript_SailorTerrell::
     end
 
 OlivineLighthouse_Text_SailorTerrellAfter::
-	.string "Every time I return to OLIVINE,\n"
+	.string "Every time I return to Olivine,\n"
 	.string "I visit the GYM.\p"
 	.string "The GYM LEADER's POKéMON type\n"
 	.string "changed without me noticing.$"
@@ -121,7 +121,7 @@ OlivineLighthouse_EventScript_BirdKeeperTheo::
     end
 
 OlivineLighthouse_Text_BirdKeeperTheoAfter::
-	.string "I came to see AMPHY's light.\p"
+	.string "I came to see Amphy's light.\p"
 	.string "Now I'm trying to find my way\n"
 	.string "up to the lantern room.$"
 
@@ -138,8 +138,8 @@ OlivineLighthouse_EventScript_GentlemanPreston::
     end
 
 OlivineLighthouse_Text_GentlemanPrestonAfter::
-	.string "JASMINE used to use ROCK-type\n"
-	.string "POKéMON like ONIX.$"
+	.string "Jasmine used to use ROCK-type\n"
+	.string "POKéMON like Onix.$"
 
 @4th floor==============================================================================================================================
 
@@ -156,15 +156,15 @@ OlivineLighthouse_EventScript_SailorKent::
     end
 
 OlivineLighthouse_Text_SailorKentAfter::
-	.string "The pharmacy in CIANWOOD helped\n"
-	.string "AMPHY get back on its feet.$"
+	.string "The pharmacy in Cianwood helped\n"
+	.string "Amphy get back on its feet.$"
 
 OlivineLighthouse_Text_SailorKentBeaten::
 	.string "I can't manage a smile either…$"
 
 OlivineLighthouse_Text_SailorKentSeen::
-	.string "JASMINE used to spend whole nights\n"
-	.string "here looking after AMPHY.\p"
+	.string "Jasmine used to spend whole nights\n"
+	.string "here looking after Amphy.\p"
 	.string "I'd do the same for my POKéMON!$"
 
 OlivineLighthouse_EventScript_LassConnie::
@@ -173,9 +173,9 @@ OlivineLighthouse_EventScript_LassConnie::
     end
 
 OlivineLighthouse_Text_LassConnieAfter::
-	.string "I'm glad AMPHY is well enough to\n"
+	.string "I'm glad Amphy is well enough to\n"
 	.string "light the sea again.\p"
-	.string "JASMINE can get back to her GYM.$"
+	.string "Jasmine can get back to her GYM.$"
 
 @5th floor==============================================================================================================================
 
@@ -183,7 +183,7 @@ OlivineLighthouse_Text_LassConnieBeaten::
 	.string "Aaack! My POKéMON!$"
 
 OlivineLighthouse_Text_LassConnieSeen::
-	.string "I'm heading upstairs to see AMPHY.\p"
+	.string "I'm heading upstairs to see Amphy.\p"
 	.string "How about a battle on the way?$"
 
 OlivineLighthouse_EventScript_BirdKeeperDenis::
@@ -193,7 +193,7 @@ OlivineLighthouse_EventScript_BirdKeeperDenis::
 
 OlivineLighthouse_Text_BirdKeeperDenisAfter::
 	.string "My POKéMON learned how to use FLY in\n"
-	.string "CIANWOOD.\p"
+	.string "Cianwood.\p"
 	.string "Well, since I'm a loser, I'll FLY\n"
 	.string "across the sea…$"
 
@@ -221,12 +221,12 @@ OlivineLighthouse_Text_SailorErnestBeaten::
 	.string "Whoa, whoa. You're overwhelming!$"
 
 OlivineLighthouse_Text_SailorErnestSeen::
-	.string "I was going to challenge JASMINE\n"
+	.string "I was going to challenge Jasmine\n"
 	.string "at the GYM after my shift.\p"
 	.string "Care to help me warm up?$"
 
 OlivineLighthouse_Text_AmphyPaluPalulu::
-	.string "AMPHY: Palu! Palulu!$"
+	.string "Amphy: Palu! Palulu!$"
 
 SE_J_OlivineCity_Lighthouse_hns_OlivineLighthouse_EventScript_Ampharos::
 	msgbox OlivineLighthouse_Text_AmphyPaluPalulu, MSGBOX_NPC

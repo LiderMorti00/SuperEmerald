@@ -40,7 +40,7 @@ BurnedTower_Text_RichardoBeaten::
 
 BurnedTower_Text_RichardoSeen::
 	.string "I'm practicing my stealing in the\n"
-	.string "BURNED TOWER! Don't try\l"
+	.string "Burned Tower! Don't try\l"
 	.string "this at home!$"
 
 BurnedTower_1F_EventScript_Item_HpUp::

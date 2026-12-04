@@ -185,7 +185,7 @@ Route212_South_EventScript_Shaun::
 
 Route212_South_Text_ShaunPost::
 	.string "A huge variety of POKéMON live in the\n"
-	.string "GREAT MARSH.\p"
+	.string "Great Marsh.\p"
 	.string "You see, countless years ago, this\n"
 	.string "whole area was under the sea.$"
 
@@ -267,7 +267,7 @@ Route212_South_EventScript_PtNpc3::
 	end
 
 Route212_South_Text_PtNpc3::
-	.string "You've been to the GREAT MARSH? How\n"
+	.string "You've been to the Great Marsh? How\n"
 	.string "about the POKéMON Mansion?\p"
 	.string "Wherever I go, I get to meet new and\n"
 	.string "different POKéMON.\p"
@@ -279,7 +279,7 @@ Route212_South_EventScript_PtSign1::
 	end
 
 Route212_South_Text_PtSign1::
-	.string "Rt. 212 PASTORIA CITY$"
+	.string "Rt. 212 Pastoria City$"
 
 Route212_South_EventScript_PtSign2::
 	msgbox Route212_South_Text_PtSign2, MSGBOX_SIGN

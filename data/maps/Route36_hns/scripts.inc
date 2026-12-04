@@ -13,7 +13,7 @@ Route36_EventScript_Lass::
 Route36_Text_Lass1::
 	.string "Be careful at night on this route!\p"
 	.string "I saw a POKéMON that looked like\n"
-	.string "GROWLITHE, but it had a scary aura\l"
+	.string "Growlithe, but it had a scary aura\l"
 	.string "to it.$"
 
 Route36_EventScript_Lass2::
@@ -29,9 +29,9 @@ Route36_Text_Lass2_ClearedSudowoodo::
 	.string "POKéMON?$"
 
 Route36_Text_MeetArthur::
-    .string "ARTHUR: Thursday belongs to me.\p"
+    .string "Arthur: Thursday belongs to me.\p"
     .string "My brothers and sisters each have a\n"
-    .string "favorite spot. ROUTE 36 is mine.$"
+    .string "favorite spot. Route 36 is mine.$"
 
 SE_J_Route36_hns_Route36_EventScript_Arthur::
 	msgbox Route36_Text_MeetArthur, MSGBOX_NPC
@@ -87,7 +87,7 @@ Route36_EventScript_Sign::
 	end
 
 Route36_Text_Sign_RuinsNorth::
-	.string "RUINS OF ALPH\n"
+	.string "Ruins of Alph\n"
 	.string "NORTH ENTRANCE$"
 
 Route36_EventScript_Sign2::

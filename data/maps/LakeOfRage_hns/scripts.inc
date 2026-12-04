@@ -28,8 +28,8 @@ LakeOfRage_EventScript_Lass::
 
 LakeOfRage_Text_CooltrainerF::
     .string "Did my eyes deceive me? I saw a\n"
-    .string "red GYARADOS in the LAKE…\p"
-    .string "But I thought GYARADOS were\n"
+    .string "red Gyarados in the LAKE…\p"
+    .string "But I thought Gyarados were\n"
     .string "usually blue?$"
 
 LakeOfRage_EventScript_Andre::
@@ -50,7 +50,7 @@ LakeOfRage_Text_FisherAndreSeen::
     .string "just caught!$"
 
 LakeOfRage_Text_Gramps::
-	.string "The GYARADOS here went on a\n"
+	.string "The Gyarados here went on a\n"
 	.string "rampage once. A bad omen, it was!\p"
 	.string "Thankfully, the LAKE is calm again.$"
 
@@ -75,7 +75,7 @@ LakeOfRage_Text_FisherRaymondSeen::
     .string "are the same POKéMON…$"
 
 LakeOfRage_Text_MeetWesley::
-    .string "WESLEY: Well, how do you do?\p"
+    .string "Wesley: Well, how do you do?\p"
     .string "I'm a member of the WEEKDAY family!\n"
     .string "Can you guess my favorite day?$"
 
@@ -90,21 +90,21 @@ LakeOfRage_EventScript_Lois::
 
 LakeOfRage_Text_CooltrainerfLoisAfter::
     .string "Come to think of it, I've seen a\n"
-    .string "pink BUTTERFREE.$"
+    .string "pink Butterfree.$"
 
 LakeOfRage_Text_CooltrainerfLoisBeaten::
     .string "Good going!$"
 
 LakeOfRage_Text_CooltrainerfLoisSeen::
     .string "What happened to the red\n"
-    .string "GYARADOS?\p"
+    .string "Gyarados?\p"
     .string "It's gone?\p"
     .string "Oh, darn. I came here for\n"
     .string "nothing?\p"
     .string "I know--let's battle!$"
 
 LakeOfRage_Text_GyaradosCry::
-    .string "GYARADOS: Gyashaa!$"
+    .string "Gyarados: Gyashaa!$"
 
 SE_J_LakeOfRage_hns_LakeOfRage_EventScript_Gyarados::
 	msgbox LakeOfRage_Text_GyaradosCry, MSGBOX_NPC
@@ -145,7 +145,7 @@ LakeOfRage_EventScript_Nerd::
 
 LakeOfRage_Text_SuperNerd::
 	.string "I heard this lake was made by\n"
-	.string "rampaging GYARADOS.\p"
+	.string "rampaging Gyarados.\p"
 	.string "I wonder if that's really true?$"
 
 LakeOfRage_EventScript_Sign1::
@@ -153,8 +153,8 @@ LakeOfRage_EventScript_Sign1::
 	end
 
 LakeOfRage_Text_Sign::
-    .string "LAKE OF RAGE,\n"
-    .string "also known as GYARADOS LAKE.$"
+    .string "Lake of Rage,\n"
+    .string "also known as Gyarados LAKE.$"
 
 LakeOfRage_EventScript_Sign2::
 	msgbox LakeOfRage_Text_FishingGuruSign, MSGBOX_SIGN

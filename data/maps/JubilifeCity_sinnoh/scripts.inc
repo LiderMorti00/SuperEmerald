@@ -16,9 +16,9 @@ JubilifeCity_EventScript_PtNpc2::
 JubilifeCity_Text_PtNpc2::
 	.string "Hiya, where'd you come from?\p"
 	.string "…\p"
-	.string "HOENN, huh… That's really far away!\n"
+	.string "Hoenn, huh… That's really far away!\n"
 	.string "You came by ship?\p"
-	.string "JUBILIFE CITY is a big place, so it\n"
+	.string "Jubilife City is a big place, so it\n"
 	.string "might be a bit of a shock to you.$"
 
 JubilifeCity_EventScript_PtNpc3::
@@ -88,9 +88,9 @@ JubilifeCity_EventScript_PtNpc7::
 	end
 
 JubilifeCity_Text_PtNpc7::
-	.string "JUBILIFE CITY's built on land they\n"
+	.string "Jubilife City's built on land they\n"
 	.string "carved out of a mountain.\p"
-	.string "The people and POKéMON of OREBURGH\n"
+	.string "The people and POKéMON of Oreburgh\n"
 	.string "CITY helped out with that\l"
 	.string "undertaking.$"
 
@@ -164,7 +164,7 @@ JubilifeCity_EventScript_ClownRight::
 JubilifeCity_Text_ClownRight2::
 	.string "Collect all three COUPONS and\n"
 	.string "bring them to the president of the\l"
-	.string "POKéNAV COMPANY's SINNOH branch!$"
+	.string "POKéNAV COMPANY's Sinnoh branch!$"
 
 JubilifeCity_Text_ClownRight::
 	.string "Correct! Here's your COUPON!$"
@@ -261,7 +261,7 @@ JubilifeCity_EventScript_President::
 
 JubilifeCity_Text_PresidentPokenav::
 	.string "That's a CATCHING CHARM, made by our\n"
-	.string "SINNOH branch.\p"
+	.string "Sinnoh branch.\p"
 	.string "Keep it in your BAG and you'll get\n"
 	.string "more critical captures. Perfect for\l"
 	.string "filling up your POKéDEX!$"
@@ -274,7 +274,7 @@ JubilifeCity_Text_PresidentCoupons::
 	.string "Wonderful! You found all three\n"
 	.string "COUPONS!\p"
 	.string "Oh, you already carry a POKéNAV from\n"
-	.string "HOENN? Then this prize is for you!$"
+	.string "Hoenn? Then this prize is for you!$"
 
 JubilifeCity_EventScript_PresidentNoCoupons::
 	msgbox JubilifeCity_Text_PresidentNoCoupons, MSGBOX_DEFAULT
@@ -284,7 +284,7 @@ JubilifeCity_EventScript_PresidentNoCoupons::
 JubilifeCity_Text_PresidentNoCoupons::
 	.string "Find all three clowns and bring me\n"
 	.string "their COUPONS. They're somewhere\l"
-	.string "in JUBILIFE!$"
+	.string "in Jubilife!$"
 
 JubilifeCity_EventScript_PresidentAfter::
 	msgbox JubilifeCity_Text_PresidentAfter, MSGBOX_DEFAULT
@@ -293,15 +293,15 @@ JubilifeCity_EventScript_PresidentAfter::
 
 JubilifeCity_Text_PresidentAfter::
 	.string "How do you like the CATCHING CHARM?\n"
-	.string "Our SINNOH branch is very proud of it!$"
+	.string "Our Sinnoh branch is very proud of it!$"
 
 JubilifeCity_EventScript_Sign10::
 	msgbox JubilifeCity_Text_Sign10, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign10::
-	.string "JUBILIFE CITY\p"
-	.string "The most modern city in SINNOH.$"
+	.string "Jubilife City\p"
+	.string "The most modern city in Sinnoh.$"
 
 JubilifeCity_EventScript_Sign8::
 	msgbox JubilifeCity_Text_Sign8, MSGBOX_SIGN
@@ -326,40 +326,40 @@ JubilifeCity_EventScript_Sign3::
 	end
 
 JubilifeCity_Text_Sign3::
-	.string "JUBILIFE TV\p"
-	.string "Broadcasting across all of SINNOH.$"
+	.string "Jubilife TV\p"
+	.string "Broadcasting across all of Sinnoh.$"
 
 JubilifeCity_EventScript_Sign1::
 	msgbox JubilifeCity_Text_Sign1, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign1::
-	.string "JUBILIFE CITY\p"
-	.string "The most modern city in SINNOH.$"
+	.string "Jubilife City\p"
+	.string "The most modern city in Sinnoh.$"
 
 JubilifeCity_EventScript_Sign5::
 	msgbox JubilifeCity_Text_Sign5, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign5::
-	.string "JUBILIFE CITY\p"
-	.string "The most modern city in SINNOH.$"
+	.string "Jubilife City\p"
+	.string "The most modern city in Sinnoh.$"
 
 JubilifeCity_EventScript_Sign6::
 	msgbox JubilifeCity_Text_Sign6, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign6::
-	.string "JUBILIFE CITY\p"
-	.string "The most modern city in SINNOH.$"
+	.string "Jubilife City\p"
+	.string "The most modern city in Sinnoh.$"
 
 JubilifeCity_EventScript_Sign7::
 	msgbox JubilifeCity_Text_Sign7, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign7::
-	.string "JUBILIFE CITY\p"
-	.string "The most modern city in SINNOH.$"
+	.string "Jubilife City\p"
+	.string "The most modern city in Sinnoh.$"
 
 JubilifeCity_EventScript_Sign4::
 	msgbox JubilifeCity_Text_Sign4, MSGBOX_SIGN
@@ -373,5 +373,5 @@ JubilifeCity_EventScript_Sign9::
 	end
 
 JubilifeCity_Text_Sign9::
-	.string "JUBILIFE CITY\p"
-	.string "The most modern city in SINNOH.$"
+	.string "Jubilife City\p"
+	.string "The most modern city in Sinnoh.$"

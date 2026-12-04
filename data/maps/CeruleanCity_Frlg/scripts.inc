@@ -373,11 +373,11 @@ CeruleanCity_Text_RivalDefeat::
 
 CeruleanCity_Text_RivalPostBattle::
 	.string "{RIVAL}: Hey, guess what?\p"
-	.string "I went to BILL's and got him to\n"
+	.string "I went to Bill's and got him to\n"
 	.string "show me his rare POKéMON.\p"
 	.string "That added a lot of pages to my\n"
 	.string "POKéDEX!\p"
-	.string "After all, BILL's world famous as a\n"
+	.string "After all, Bill's world famous as a\n"
 	.string "POKéMANIAC.\p"
 	.string "He invented the POKéMON Storage\n"
 	.string "System on PC, too.\p"
@@ -410,7 +410,7 @@ CeruleanCity_Text_GruntIntro::
 	.string "Don't you believe me?{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$"
 
 CeruleanCity_Text_GruntDefeat::
-	.string "GRUNT: Stop! I give up!\n"
+	.string "Grunt: Stop! I give up!\n"
 	.string "I'll leave quietly!$"
 
 CeruleanCity_Text_OkayIllReturnStolenTM::
@@ -419,7 +419,7 @@ CeruleanCity_Text_OkayIllReturnStolenTM::
 
 CeruleanCity_Text_RecoveredTM28FromGrunt::
 	.string "{PLAYER} recovered TM28 from\n"
-	.string "the TEAM ROCKET GRUNT.$"
+	.string "the Team Rocket GRUNT.$"
 
 CeruleanCity_Text_BetterGetMovingBye::
 	.string "I better get moving!\n"
@@ -443,7 +443,7 @@ CeruleanCity_Text_YouCanCutDownSmallTrees::
 	.string "though.$"
 
 CeruleanCity_Text_IfSlowbroWasntThereCouldCutTree::
-	.string "If that SLOWBRO wasn't there, you\n"
+	.string "If that Slowbro wasn't there, you\n"
 	.string "could CUT down the small tree.\p"
 	.string "That way, you could get to the\n"
 	.string "other side.\p"
@@ -456,26 +456,26 @@ CeruleanCity_Text_PokemonEncyclopediaAmusing::
 
 CeruleanCity_Text_PeopleHereWereRobbed::
 	.string "A house here was robbed by TEAM\n"
-	.string "ROCKET a few years back.\p"
+	.string "Rocket a few years back.\p"
 	.string "Even our POLICE FORCE had trouble\n"
 	.string "with the ROCKETS back then!$"
 
 CeruleanCity_Text_SlowbroUseSonicboom::
-	.string "Okay! SLOWBRO!\n"
+	.string "Okay! Slowbro!\n"
 	.string "Use SONICBOOM!$"
 
 CeruleanCity_Text_SlowbroPayAttention::
-	.string "Come on, SLOWBRO, pay attention!$"
+	.string "Come on, Slowbro, pay attention!$"
 
 CeruleanCity_Text_SlowbroPunch::
-	.string "SLOWBRO, punch!$"
+	.string "Slowbro, punch!$"
 
 CeruleanCity_Text_NoYouBlewItAgain::
 	.string "No!\n"
 	.string "You blew it again!$"
 
 CeruleanCity_Text_SlowbroWithdraw::
-	.string "SLOWBRO, WITHDRAW!$"
+	.string "Slowbro, WITHDRAW!$"
 
 CeruleanCity_Text_HardToControlMonsObedience::
 	.string "No! That's wrong!\n"
@@ -484,16 +484,16 @@ CeruleanCity_Text_HardToControlMonsObedience::
 	.string "on your abilities as a TRAINER.$"
 
 CeruleanCity_Text_SlowbroTookSnooze::
-	.string "SLOWBRO took a snooze…$"
+	.string "Slowbro took a snooze…$"
 
 CeruleanCity_Text_SlowbroLoafingAround::
-	.string "SLOWBRO is loafing around…$"
+	.string "Slowbro is loafing around…$"
 
 CeruleanCity_Text_SlowbroTurnedAway::
-	.string "SLOWBRO turned away…$"
+	.string "Slowbro turned away…$"
 
 CeruleanCity_Text_SlowbroIgnoredOrders::
-	.string "SLOWBRO ignored orders…$"
+	.string "Slowbro ignored orders…$"
 
 CeruleanCity_Text_WantBrightRedBicycle::
 	.string "I want a bright red bicycle.\p"
@@ -501,19 +501,19 @@ CeruleanCity_Text_WantBrightRedBicycle::
 	.string "get dirty.$"
 
 CeruleanCity_Text_ThisIsCeruleanCave::
-	.string "This is CERULEAN CAVE.\p"
+	.string "This is Cerulean Cave.\p"
 	.string "Horribly strong POKéMON live inside\n"
 	.string "there.\p"
 	.string "It takes a very special TRAINER to\n"
 	.string "be allowed inside there.\p"
 	.string "You'd have to be strong enough to\n"
-	.string "become the POKéMON LEAGUE\l"
+	.string "become the Pokémon League\l"
 	.string "CHAMPION for starters.\p"
 	.string "And, you would have to have\n"
 	.string "made a great achievement.$"
 
 CeruleanCity_Text_CitySign::
-	.string "CERULEAN CITY\n"
+	.string "Cerulean City\n"
 	.string "A Mysterious, Blue Aura Surrounds\l"
 	.string "It$"
 
@@ -529,7 +529,7 @@ CeruleanCity_Text_BikeShopSign::
 	.string "BIKE SHOP$"
 
 CeruleanCity_Text_GymSign::
-	.string "CERULEAN CITY POKéMON GYM\n"
-	.string "LEADER: MISTY\l"
+	.string "Cerulean City POKéMON GYM\n"
+	.string "Leader: Misty\l"
 	.string "The Tomboyish Mermaid!$"
 

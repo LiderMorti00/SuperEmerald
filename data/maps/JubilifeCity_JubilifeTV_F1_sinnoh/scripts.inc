@@ -34,7 +34,7 @@ JubilifeCity_JubilifeTV_F1_Text_PtNpc3::
 	.string "Personally, I'd like to learn more\n"
 	.string "about GYM LEADERS.\p"
 	.string "I'd also like to hear about the tough\n"
-	.string "ELITE FOUR of the POKéMON LEAGUE.$"
+	.string "Elite Four of the Pokémon League.$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_PtNpc4::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_PtNpc4, MSGBOX_NPC

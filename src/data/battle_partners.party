@@ -6,7 +6,7 @@ Gender: Male
 Music: Male
 
 === PARTNER_STEVEN ===
-Name: STEVEN
+Name: Steven
 Class: Rival
 Pic: Steven
 Gender: Male
@@ -44,7 +44,7 @@ EVs: 252 Atk / 252 SpA / 6 SpD
 - Dragon Claw
 
 === PARTNER_CHERYL ===
-Name: CHERYL
+Name: Cheryl
 Class: Pkmn Trainer 1
 Pic: Sinnoh Cheryl
 Gender: Female
@@ -59,7 +59,7 @@ Level: 52
 - Pound
 
 === PARTNER_BARRY_CHIMCHAR ===
-Name: BARRY
+Name: Barry
 Class: Rival
 Pic: Sinnoh Barry
 Gender: Male
@@ -91,7 +91,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Swagger
 
 === PARTNER_BARRY_PIPLUP ===
-Name: BARRY
+Name: Barry
 Class: Rival
 Pic: Sinnoh Barry
 Gender: Male
@@ -123,7 +123,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Synthesis
 
 === PARTNER_BARRY_TURTWIG ===
-Name: BARRY
+Name: Barry
 Class: Rival
 Pic: Sinnoh Barry
 Gender: Male
@@ -155,7 +155,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Will O Wisp
 
 === PARTNER_RILEY ===
-Name: RILEY
+Name: Riley
 Class: Pkmn Trainer 1
 Pic: Sinnoh Riley
 Gender: Male
@@ -171,7 +171,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Bone Rush
 
 === PARTNER_BUCK ===
-Name: BUCK
+Name: Buck
 Class: Pkmn Trainer 1
 Pic: Sinnoh Buck
 Gender: Male
@@ -187,7 +187,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - MOVE_REFLECT
 
 === PARTNER_MIRA ===
-Name: MIRA
+Name: Mira
 Class: Pkmn Trainer 1
 Pic: Sinnoh Mira
 Gender: Female
@@ -203,7 +203,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - MOVE_KINESIS
 
 === PARTNER_MARLEY ===
-Name: MARLEY
+Name: Marley
 Class: Pkmn Trainer 1
 Pic: Sinnoh Marley
 Gender: Female
@@ -219,7 +219,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - MOVE_AGILITY
 
 === PARTNER_DAWN_TURTWIG ===
-Name: DAWN
+Name: Dawn
 Class: Pkmn Trainer 1
 Pic: Sinnoh Dawn
 Gender: Female
@@ -251,7 +251,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 - MOVE_GROWL
 
 === PARTNER_DAWN_CHIMCHAR ===
-Name: DAWN
+Name: Dawn
 Class: Pkmn Trainer 1
 Pic: Sinnoh Dawn
 Gender: Female
@@ -283,7 +283,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 - MOVE_CURSE
 
 === PARTNER_DAWN_PIPLUP ===
-Name: DAWN
+Name: Dawn
 Class: Pkmn Trainer 1
 Pic: Sinnoh Dawn
 Gender: Female
@@ -315,7 +315,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 - MOVE_TORMENT
 
 === PARTNER_LUCAS_TURTWIG ===
-Name: LUCAS
+Name: Lucas
 Class: Pkmn Trainer 1
 Pic: Sinnoh Lucas
 Gender: Male
@@ -347,7 +347,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 - MOVE_GROWL
 
 === PARTNER_LUCAS_CHIMCHAR ===
-Name: LUCAS
+Name: Lucas
 Class: Pkmn Trainer 1
 Pic: Sinnoh Lucas
 Gender: Male
@@ -379,7 +379,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 - MOVE_CURSE
 
 === PARTNER_LUCAS_PIPLUP ===
-Name: LUCAS
+Name: Lucas
 Class: Pkmn Trainer 1
 Pic: Sinnoh Lucas
 Gender: Male
@@ -411,7 +411,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 - MOVE_TORMENT
 
 === PARTNER_DAWN_J_TURTWIG ===
-Name: DAWN
+Name: Dawn
 Class: Pkmn Trainer 1
 Pic: Sinnoh Dawn
 Gender: Female
@@ -425,7 +425,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - MOVE_POUND
 
 === PARTNER_DAWN_J_CHIMCHAR ===
-Name: DAWN
+Name: Dawn
 Class: Pkmn Trainer 1
 Pic: Sinnoh Dawn
 Gender: Female
@@ -439,7 +439,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - MOVE_TACKLE
 
 === PARTNER_DAWN_J_PIPLUP ===
-Name: DAWN
+Name: Dawn
 Class: Pkmn Trainer 1
 Pic: Sinnoh Dawn
 Gender: Female
@@ -453,7 +453,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - MOVE_SCRATCH
 
 === PARTNER_LUCAS_J_TURTWIG ===
-Name: LUCAS
+Name: Lucas
 Class: Pkmn Trainer 1
 Pic: Sinnoh Lucas
 Gender: Male
@@ -467,7 +467,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - MOVE_POUND
 
 === PARTNER_LUCAS_J_CHIMCHAR ===
-Name: LUCAS
+Name: Lucas
 Class: Pkmn Trainer 1
 Pic: Sinnoh Lucas
 Gender: Male
@@ -481,7 +481,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - MOVE_TACKLE
 
 === PARTNER_LUCAS_J_PIPLUP ===
-Name: LUCAS
+Name: Lucas
 Class: Pkmn Trainer 1
 Pic: Sinnoh Lucas
 Gender: Male

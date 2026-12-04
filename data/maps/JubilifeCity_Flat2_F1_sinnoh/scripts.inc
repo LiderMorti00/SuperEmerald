@@ -38,4 +38,4 @@ JubilifeCity_Flat2_F1_EventScript_PtNpc3::
 	end
 
 JubilifeCity_Flat2_F1_Text_PtNpc3::
-	.string "PACHIRISU: Kukkuuh!$"
+	.string "Pachirisu: Kukkuuh!$"

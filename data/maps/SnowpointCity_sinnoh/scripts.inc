@@ -24,13 +24,13 @@ SnowpointCity_EventScript_FerryNo::
 
 SnowpointCity_Text_PtNpc1::
 	.string "There is nothing exceptional here.\n"
-	.string "That makes SNOWPOINT unique.\p"
+	.string "That makes Snowpoint unique.\p"
 	.string "There's nothing exceptional about me.\n"
 	.string "That's what makes me stand out!$"
 
 SnowpointCity_Text_SailToBattleZone::
 	.string "What is it? Do you want to sail to the\n"
-	.string "FIGHT AREA?$"
+	.string "Fight Area?$"
 
 SnowpointCity_EventScript_FerryNotYet::
 	msgbox SnowpointCity_Text_GreatTrainer, MSGBOX_DEFAULT
@@ -39,7 +39,7 @@ SnowpointCity_EventScript_FerryNotYet::
 
 SnowpointCity_Text_GreatTrainer::
 	.string "A great TRAINER recognized by the\n"
-	.string "POKéMON LEAGUE…\p"
+	.string "Pokémon League…\p"
 	.string "I look forward to carrying someone like\n"
 	.string "that on this ship!$"
 
@@ -103,8 +103,8 @@ SnowpointCity_Movement_PtNpc4StepLeft:
 
 SnowpointCity_Text_PtNpc4::
 	.string "Only the chosen may enter the\n"
-	.string "SNOWPOINT TEMPLE.\p"
-	.string "…You're the CHAMPION from HOENN?\n"
+	.string "Snowpoint Temple.\p"
+	.string "…You're the CHAMPION from Hoenn?\n"
 	.string "Then you may pass. Take care inside.$"
 
 SnowpointCity_EventScript_PtNpc5::
@@ -115,7 +115,7 @@ SnowpointCity_EventScript_PtNpc5::
 	end
 
 SnowpointCity_Text_PtNpc5_0::
-	.string "CANDICE is teaching me about POKéMON.\p"
+	.string "Candice is teaching me about POKéMON.\p"
 	.string "She says I have to start by making\n"
 	.string "friends with POKéMON.$"
 
@@ -125,11 +125,11 @@ SnowpointCity_EventScript_SNPtSNOWPOINTNPCM::
 
 SnowpointCity_EventScript_SNPtSNOWPOINTNPCM_Text::
 	.string "POKéMON are said to have dragged\n"
-	.string "SNOWPOINT CITY here.\p"
-	.string "The SNOWPOINT TEMPLE is their resting\n"
+	.string "Snowpoint City here.\p"
+	.string "The Snowpoint Temple is their resting\n"
 	.string "place, they say.\p"
 	.string "I want to take a look around in the\n"
-	.string "SNOWPOINT TEMPLE.\p"
+	.string "Snowpoint Temple.\p"
 	.string "But only really tough TRAINERS are\n"
 	.string "allowed inside.$"
 
@@ -138,12 +138,12 @@ SnowpointCity_EventScript_PtSign1::
 	end
 
 SnowpointCity_Text_PtSign1::
-	.string "SNOWPOINT CITY City of Snow$"
+	.string "Snowpoint City City of Snow$"
 
 SnowpointCity_EventScript_PtSign2::
 	msgbox SnowpointCity_Text_PtSign2, MSGBOX_SIGN
 	end
 
 SnowpointCity_Text_PtSign2::
-	.string "SNOWPOINT CITY POKéMON GYM LEADER:\n"
-	.string "CANDICE The Diamond Dust Girl!$"
+	.string "Snowpoint City POKéMON GYM LEADER:\n"
+	.string "Candice The Diamond Dust Girl!$"

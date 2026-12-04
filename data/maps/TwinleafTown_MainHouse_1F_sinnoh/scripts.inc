@@ -13,15 +13,15 @@ TwinleafTown_MainHouse_1F_EventScript_Mom::
 	end
 
 TwinleafTown_MainHouse_1F_Text_SNMomRest::
-	.string "WOMAN: Oh! You must be the CHAMPION\n"
-	.string "from HOENN everyone is talking about!\p"
+	.string "Woman: Oh! You must be the CHAMPION\n"
+	.string "from Hoenn everyone is talking about!\p"
 	.string "My son is out traveling with his\n"
-	.string "friend BARRY, so the house is so\l"
+	.string "friend Barry, so the house is so\l"
 	.string "quiet…\p"
 	.string "Please, take a quick rest here.$"
 
 TwinleafTown_MainHouse_1F_Text_MomTalk::
-	.string "WOMAN: Always treat your POKéMON\n"
+	.string "Woman: Always treat your POKéMON\n"
 	.string "with kindness.\p"
 	.string "Your POKéMON work hard, not for\n"
 	.string "themselves, but for you!$"

@@ -38,7 +38,7 @@ SilphCo_5F_EventScript_FloorSign::
 	end
 
 SilphCo_5F_Text_RocketsInUproarAboutIntruder::
-	.string "TEAM ROCKET is in an uproar over\n"
+	.string "Team Rocket is in an uproar over\n"
 	.string "some intruder.\p"
 	.string "That's you, right?$"
 
@@ -48,7 +48,7 @@ SilphCo_5F_Text_SilphSecurity::
 
 SilphCo_5F_Text_PorygonFirstVRMon::
 	.string "It's a POKéMON REPORT!\p"
-	.string "POKéMON LAB created PORYGON,\n"
+	.string "POKéMON LAB created Porygon,\n"
 	.string "the first virtual-reality POKéMON.$"
 
 SilphCo_5F_Text_Over350TechniquesConfirmed::
@@ -62,7 +62,7 @@ SilphCo_5F_Text_SomeMonsEvolveWhenTraded::
 	.string "to evolve when they are traded.$"
 
 SilphCo_5F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. Head Office\n"
 	.string "5F$"
 
 SilphCo_5F_Text_RocketBossLookingForStrongMons::

@@ -11,7 +11,7 @@ OlivinePort_EventScript_Youngster::
 	end
 
 OlivinePort_Text_Youngster::
-    .string "S.S.AQUA uses jets to skim\n"
+    .string "S.S. Aqua uses jets to skim\n"
     .string "over the waves!$"
 
 OlivinePort_EventScript_CooltrainerF::
@@ -19,7 +19,7 @@ OlivinePort_EventScript_CooltrainerF::
 	end
 
 OlivinePort_Text_CooltrainerF::
-    .string "There are lots of POKéMON in KANTO.\p"
+    .string "There are lots of POKéMON in Kanto.\p"
     .string "I wish I could go…$"
 
 OlivinePort_EventScript_Fisher2::
@@ -36,5 +36,5 @@ OlivinePort_EventScript_Fisher1::
 	end
 
 OlivinePort_Text_FishingGuru1::
-    .string "SHELLDER are easy to catch here.\p"
+    .string "Shellder are easy to catch here.\p"
     .string "They're kind of rare elsewhere.$"

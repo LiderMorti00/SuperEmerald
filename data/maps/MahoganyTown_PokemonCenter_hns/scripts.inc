@@ -13,7 +13,7 @@ MahoganyTown_PokemonCenter_EventScript_Hiker::
 	end
 
 MahoganyTown_PokemonCenter_Text_PokefanM::
-    .string "What's this? TEAM ROCKET has come\n"
+    .string "What's this? Team Rocket has come\n"
     .string "back?\p"
     .string "I saw some men in black at LAKE OF\n"
     .string "RAGE…$"
@@ -43,6 +43,6 @@ SE_MahoganyPC_HikerCalm_Script::
 	end
 
 SE_MahoganyPC_HikerCalm_Text::
-	.string "TEAM ROCKET had a hideout right\n"
-	.string "here in MAHOGANY once.\p"
+	.string "Team Rocket had a hideout right\n"
+	.string "here in Mahogany once.\p"
 	.string "Hard to believe, isn't it?$"

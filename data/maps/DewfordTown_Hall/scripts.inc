@@ -340,7 +340,7 @@ DewfordTown_Hall_Text_LastTrend:
 	.string "{STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_BirthOfTrend:
-	.string "It's titled “THE BIRTH OF\n"
+	.string "It's titled “THE Birth OF\n"
 	.string "{STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_SawTrendCoolestThing:

@@ -35,7 +35,7 @@ Route8_Text_GlennDefeat::
 	.string "It's not logical!$"
 
 Route8_Text_GlennPostBattle::
-	.string "Go with GRIMER first…and…\n"
+	.string "Go with Grimer first…and…\n"
 	.string "…and…then…$"
 
 Route8_Text_PaigeIntro::
@@ -59,18 +59,18 @@ Route8_Text_LeslieDefeat::
 Route8_Text_LesliePostBattle::
 	.string "I was planning on getting some fresh\n"
 	.string "air for a change, but…\p"
-	.string "I keep getting lost in SAFFRON's\n"
+	.string "I keep getting lost in Saffron's\n"
 	.string "busy streets.$"
 
 Route8_Text_AndreaIntro::
-	.string "MEOWTH is so cute, meow, meow,\n"
+	.string "Meowth is so cute, meow, meow,\n"
 	.string "meow!$"
 
 Route8_Text_AndreaDefeat::
 	.string "Meeeeyow!$"
 
 Route8_Text_AndreaPostBattle::
-	.string "I think PIDGEY and RATTATA are\n"
+	.string "I think Pidgey and Rattata are\n"
 	.string "cute, too!$"
 
 Route8_Text_MeganIntro::
@@ -82,7 +82,7 @@ Route8_Text_MeganDefeat::
 	.string "POKéMON!$"
 
 Route8_Text_MeganPostBattle::
-	.string "SAFFRON's gatekeepers used to be so\n"
+	.string "Saffron's gatekeepers used to be so\n"
 	.string "strict. Now they just say hello!$"
 
 Route8_Text_RichIntro::
@@ -101,47 +101,47 @@ Route8_Text_JuliaIntro::
 
 Route8_Text_JuliaDefeat::
 	.string "Stop!\p"
-	.string "Don't be so mean to my CLEFAIRY!$"
+	.string "Don't be so mean to my Clefairy!$"
 
 Route8_Text_JuliaPostBattle::
-	.string "I read that CLEFAIRY evolves when\n"
+	.string "I read that Clefairy evolves when\n"
 	.string "it's exposed to a MOON STONE.\p"
 	.string "I read that in a POKéMON JOURNAL.\n"
 	.string "I wonder if it's true?$"
 
 Route8_Text_UndergroundPathSign::
-	.string "UNDERGROUND PATH\n"
-	.string "CELADON CITY - LAVENDER TOWN$"
+	.string "Underground Path\n"
+	.string "Celadon City - Lavender Town$"
 
 Route8_Text_EliIntro::
-	.string "ELI: Twin power is fantastic.\n"
+	.string "Eli: Twin power is fantastic.\n"
 	.string "Did you know?$"
 
 Route8_Text_EliDefeat::
-	.string "ELI: But…\n"
+	.string "Eli: But…\n"
 	.string "We used our twin power…$"
 
 Route8_Text_EliPostBattle::
-	.string "ELI: I caught my POKéMON with\n"
-	.string "ANNE!$"
+	.string "Eli: I caught my POKéMON with\n"
+	.string "Anne!$"
 
 Route8_Text_EliNotEnoughMons::
-	.string "ELI: We can't battle if you don't\n"
+	.string "Eli: We can't battle if you don't\n"
 	.string "have two POKéMON.$"
 
 Route8_Text_AnneIntro::
-	.string "ANNE: We'll shock you with our twin\n"
+	.string "Anne: We'll shock you with our twin\n"
 	.string "power!$"
 
 Route8_Text_AnneDefeat::
-	.string "ANNE: Our twin power…$"
+	.string "Anne: Our twin power…$"
 
 Route8_Text_AnnePostBattle::
-	.string "ANNE: I'm raising POKéMON with\n"
-	.string "ELI.$"
+	.string "Anne: I'm raising POKéMON with\n"
+	.string "Eli.$"
 
 Route8_Text_AnneNotEnoughMons::
-	.string "ANNE: Hi, hi! Let's battle!\n"
+	.string "Anne: Hi, hi! Let's battle!\n"
 	.string "But bring two POKéMON.$"
 
 Route8_Text_RicardoIntro::

@@ -47,4 +47,4 @@ SafariZoneGate_PokemonCenter_Text_SafariSong::
 	.string "Safari, safari, so interesting, huh!\p"
 	.string "So many POKéMON are waiting for us!\p"
 	.string "…That's a song I made up.\n"
-	.string "I sing it when I am in the SAFARI ZONE.$"
+	.string "I sing it when I am in the Safari Zone.$"

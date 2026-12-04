@@ -6,7 +6,7 @@ EternaCity_EventScript_PtNpc1::
 	end
 
 EternaCity_Text_PtNpc1::
-	.string "If you're visiting ETERNA, you need to\n"
+	.string "If you're visiting Eterna, you need to\n"
 	.string "get yourself a Bicycle and take a ride\l"
 	.string "down the Cycling Road.$"
 
@@ -15,7 +15,7 @@ EternaCity_EventScript_PtNpc2::
 	end
 
 EternaCity_Text_PtNpc2::
-	.string "ETERNA CITY's not anything like it was\n"
+	.string "Eterna City's not anything like it was\n"
 	.string "before, way back in the day.$"
 
 EternaCity_EventScript_PtNpc3::
@@ -31,7 +31,7 @@ EternaCity_EventScript_PtNpc4::
 	end
 
 EternaCity_Text_PtNpc4::
-	.string "That TEAM GALACTIC building still\n"
+	.string "That Team Galactic building still\n"
 	.string "gives me the creeps.\p"
 	.string "I hope there's nobody left inside…$"
 
@@ -49,7 +49,7 @@ EternaCity_EventScript_PtNpc6::
 	end
 
 EternaCity_Text_PtNpc6::
-	.string "My friend said TEAM GALACTIC took\n"
+	.string "My friend said Team Galactic took\n"
 	.string "his favorite POKéMON away.\p"
 	.string "I didn't believe him, but he got it\n"
 	.string "back after they broke up!$"
@@ -69,7 +69,7 @@ EternaCity_EventScript_PtNpc8::
 EternaCity_Text_PtNpc8::
 	.string "Oh, wow! You got a Bicycle!\p"
 	.string "You can ride down Cycling Road and end\n"
-	.string "up in HEARTHOME CITY.\p"
+	.string "up in Hearthome City.\p"
 	.string "It's a fast and fun ride. You should\n"
 	.string "check it out!$"
 
@@ -88,7 +88,7 @@ EternaCity_EventScript_Sign1::
 	end
 
 EternaCity_Text_Sign1::
-	.string "ETERNA CITY\p"
+	.string "Eterna City\p"
 	.string "A city that remembers the past.$"
 
 EternaCity_EventScript_Sign2::
@@ -96,7 +96,7 @@ EternaCity_EventScript_Sign2::
 	end
 
 EternaCity_Text_Sign2::
-	.string "ETERNA CITY\p"
+	.string "Eterna City\p"
 	.string "A city that remembers the past.$"
 
 EternaCity_EventScript_Sign3::

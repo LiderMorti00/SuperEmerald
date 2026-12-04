@@ -91,7 +91,7 @@ CeladonCity_EventScript_GameCornerSign::
 	end
 
 CeladonCity_Text_GotMyKoffingInCinnabar::
-	.string "I got my KOFFING in CINNABAR.\p"
+	.string "I got my Koffing in Cinnabar.\p"
 	.string "It's usually nice, but it breathes\n"
 	.string "poison when it's angry.$"
 
@@ -100,9 +100,9 @@ CeladonCity_Text_GymIsGreatFullOfWomen::
 	.string "It's full of women!$"
 
 CeladonCity_Text_GameCornerIsBadForCitysImage::
-	.string "CELADON takes pride in its efforts\n"
+	.string "Celadon takes pride in its efforts\n"
 	.string "to keep the city beautiful.\p"
-	.string "That's why I think the GAME CORNER\n"
+	.string "That's why I think the Game Corner\n"
 	.string "is bad for our city's image.$"
 
 CeladonCity_Text_BlewItAllAtSlots::
@@ -112,12 +112,12 @@ CeladonCity_Text_BlewItAllAtSlots::
 	.string "COINS for prizes!$"
 
 CeladonCity_Text_MyTrustedPalPoliwrath::
-	.string "This is my trusted pal, POLIWRATH.\p"
-	.string "It evolved from a POLIWHIRL when\n"
+	.string "This is my trusted pal, Poliwrath.\p"
+	.string "It evolved from a Poliwhirl when\n"
 	.string "I used a WATER STONE.$"
 
 CeladonCity_Text_Poliwrath::
-	.string "POLIWRATH: Ribi ribit!$"
+	.string "Poliwrath: Ribi ribit!$"
 
 CeladonCity_Text_ExplainXAccuracyDireHit::
 	.string "TRAINER TIPS\p"
@@ -125,24 +125,24 @@ CeladonCity_Text_ExplainXAccuracyDireHit::
 	.string "techniques.\p"
 	.string "DIRE HIT jacks up the likelihood\n"
 	.string "of critical hits.\p"
-	.string "Get your items at the CELADON\n"
-	.string "DEPT. STORE!$"
+	.string "Get your items at the Celadon\n"
+	.string "Dept. Store!$"
 
 CeladonCity_Text_CitySign::
-	.string "CELADON CITY\n"
+	.string "Celadon City\n"
 	.string "The City of Rainbow Dreams$"
 
 CeladonCity_Text_GymSign::
-	.string "CELADON CITY POKéMON GYM\n"
-	.string "LEADER: ERIKA\l"
+	.string "Celadon City POKéMON GYM\n"
+	.string "Leader: Erika\l"
 	.string "The Nature-Loving Princess!$"
 
 CeladonCity_Text_MansionSign::
-	.string "CELADON MANSION$"
+	.string "Celadon Mansion$"
 
 CeladonCity_Text_DeptStoreSign::
 	.string "Find what you need at the\n"
-	.string "CELADON DEPT. STORE!$"
+	.string "Celadon Dept. Store!$"
 
 CeladonCity_Text_GuardSpecProtectsFromStatus::
 	.string "TRAINER TIPS\p"
@@ -150,14 +150,14 @@ CeladonCity_Text_GuardSpecProtectsFromStatus::
 	.string "from status-reduction moves during\l"
 	.string "battle.\p"
 	.string "Get your items at the\n"
-	.string "CELADON DEPT. STORE!$"
+	.string "Celadon Dept. Store!$"
 
 CeladonCity_Text_PrizeExchangeSign::
 	.string "COINS exchanged for prizes!\n"
 	.string "PRIZE EXCHANGE$"
 
 CeladonCity_Text_GameCornerSign::
-	.string "CELADON GAME CORNER\n"
+	.string "Celadon Game Corner\n"
 	.string "The playground for grown-ups!$"
 
 CeladonCity_Text_ScaldedTongueOnTea::

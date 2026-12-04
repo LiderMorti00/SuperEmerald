@@ -19,10 +19,10 @@ GalacticHQ_3F_EventScript_PtSign1::
 	end
 
 GalacticHQ_3F_Text_PtSign1::
-	.string "The TEAM GALACTIC credo! Everything\n"
-	.string "belongs to TEAM GALACTIC!\p"
+	.string "The Team Galactic credo! Everything\n"
+	.string "belongs to Team Galactic!\p"
 	.string "Look beyond the world--space will\n"
-	.string "become TEAM GALACTIC's!$"
+	.string "become Team Galactic's!$"
 
 @ Super Emerald: these stairs are plain floor tiles in the Sinnoh tilesets, so their warps never
 @ fired (the upper floors could not be reached or left by them). A trigger on the stairs warps instead.

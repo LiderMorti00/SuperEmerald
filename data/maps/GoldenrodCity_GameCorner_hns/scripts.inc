@@ -26,7 +26,7 @@ GoldenrodCity_GameCorner_EventScript_PokefanM::
 GoldenrodCity_GameCorner_Text_PokefanM1::
     .string "I just love this new slot machine.\p"
     .string "It's more of a challenge than the\n"
-    .string "ones in CELADON.$"
+    .string "ones in Celadon.$"
 
 GoldenrodCity_GameCorner_EventScript_PokefanM2::
 	lock
@@ -116,12 +116,12 @@ GoldenrodCity_GameCorner_EventScript_VFAttendant1::
 	end
 
 GoldenrodCity_GameCorner_Text_VFAttendant1::
-	.string "You want to play VOLTORB FLIP?\p"
+	.string "You want to play Voltorb FLIP?\p"
 	.string "You need to be on the other\n"
 	.string "side of the table.$"
 
 GoldenrodCity_GameCorner_Text_VF_Welcome::
-	.string "Welcome to VOLTORB FLIP!\p$"
+	.string "Welcome to Voltorb FLIP!\p$"
 
 GoldenrodCity_GameCorner_EventScript_VF_NoCoinCase::
 	msgbox GoldenrodCity_GameCorner_Text_VF_NeedCoinCase, MSGBOX_DEFAULT
@@ -144,4 +144,4 @@ GoldenrodCity_GameCorner_EventScript_CoinsClerk::
 	goto MauvilleCity_GameCorner_EventScript_ChooseCoinsDefault50
 
 GoldenrodCity_GameCorner_Text_ThisIsGoldenrodGameCorner::
-	.string "This is the GOLDENROD GAME CORNER.$"
+	.string "This is the Goldenrod Game Corner.$"

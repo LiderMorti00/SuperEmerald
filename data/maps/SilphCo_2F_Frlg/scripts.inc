@@ -16,7 +16,7 @@ SilphCo_2F_EventScript_FloorSign::
 	end
 
 Text_ThunderWaveTeach::
-	.string "Welcome to SILPH!\p"
+	.string "Welcome to Silph!\p"
 	.string "We work with all sorts of POKéMON\n"
 	.string "here. I teach moves in my spare time.\p"
 	.string "Would you like me to teach one of\n"
@@ -39,6 +39,6 @@ Text_ThunderWaveTaught::
 	.string "won't work on some POKéMON.$"
 
 SilphCo_2F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. Head Office\n"
 	.string "2F$"
 

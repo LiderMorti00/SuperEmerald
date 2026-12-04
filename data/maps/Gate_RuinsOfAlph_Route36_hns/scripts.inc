@@ -11,7 +11,7 @@ Gate_RuinsOfAlph_Route36_EventScript_Officer::
 	end
 
 Gate_RuinsOfAlph_Route36_Text_Officer::
-	.string "RUINS OF ALPH\p"
+	.string "Ruins of Alph\p"
 	.string "A Look-and-Touch Tourist Site\p"
 	.string "Try the sliding stone panels!$"
 

@@ -76,7 +76,7 @@ OneIsland_KindleRoad_EmberSpa_Text_BrunoVisitsSpaOnOccasion::
 	.string "After an honest day of training,\n"
 	.string "nothing beats a relaxing soak in\l"
 	.string "the hot spring pool.\p"
-	.string "BRUNO, who's a senior ahead of me,\n"
+	.string "Bruno, who's a senior ahead of me,\n"
 	.string "visits the SPA on occasion.\p"
 	.string "He comes to rehab injuries, both\n"
 	.string "his own and his POKéMON's.$"
@@ -84,7 +84,7 @@ OneIsland_KindleRoad_EmberSpa_Text_BrunoVisitsSpaOnOccasion::
 OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa::
 	.string "Hot springs go hand-in-hand with\n"
 	.string "volcanoes.\p"
-	.string "The EMBER SPA here, well,\n"
+	.string "The Ember Spa here, well,\n"
 	.string "I made it years ago.\p"
 	.string "My POKéMON and I hewed the pool\n"
 	.string "out of a gigantic boulder with\l"

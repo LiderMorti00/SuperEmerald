@@ -123,4 +123,4 @@ Route230_EventScript_PtSign1::
 	end
 
 Route230_Text_PtSign1::
-	.string "Rt. 230 FIGHT AREA$"
+	.string "Rt. 230 Fight Area$"

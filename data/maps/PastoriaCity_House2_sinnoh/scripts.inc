@@ -25,7 +25,7 @@ PastoriaCity_House2_EventScript_PtNpc2::
 
 PastoriaCity_House2_Text_PtNpc2_0::
 	.string "My brother's girlfriend is the Massage\n"
-	.string "Girl in VEILSTONE CITY.\p"
+	.string "Girl in Veilstone City.\p"
 	.string "They stay in touch by having POKéMON\n"
 	.string "hold Mail for each other.$"
 
@@ -38,4 +38,4 @@ PastoriaCity_House2_EventScript_PtNpc3::
 	end
 
 PastoriaCity_House2_Text_PtNpc3_0::
-	.string "PACHIRISU: Suuu pasuu!$"
+	.string "Pachirisu: Suuu pasuu!$"

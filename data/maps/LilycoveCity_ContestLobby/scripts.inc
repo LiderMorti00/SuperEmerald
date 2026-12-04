@@ -1082,10 +1082,10 @@ LilycoveCity_ContestLobby_EventScript_Juan::
 	end
 
 LilycoveCity_ContestLobby_Text_Juan:
-	.string "JUAN: Ah, a young TRAINER with a\n"
+	.string "Juan: Ah, a young TRAINER with a\n"
 	.string "sparkle in the eyes.\p"
-	.string "I am JUAN. In SOOTOPOLIS, I once\n"
-	.string "taught WALLACE all I know.\p"
+	.string "I am Juan. In Sootopolis, I once\n"
+	.string "taught Wallace all I know.\p"
 	.string "Now that he leads the GYM, I devote\n"
 	.string "myself to POKéMON CONTESTS.\p"
 	.string "A battle is won with strength, but\n"

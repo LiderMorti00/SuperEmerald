@@ -11,7 +11,7 @@ HearthomeCity_EastGate_EventScript_PtNpc1::
 
 HearthomeCity_EastGate_Text_PtNpc1_0::
 	.string "You can take a cute POKéMON out for a\n"
-	.string "stroll in AMITY SQUARE.$"
+	.string "stroll in Amity Square.$"
 
 HearthomeCity_EastGate_EventScript_PtNpc2::
 	lock
@@ -23,5 +23,5 @@ HearthomeCity_EastGate_EventScript_PtNpc2::
 HearthomeCity_EastGate_Text_PtNpc2_0::
 	.string "I'm appalled! They refused entry to my\n"
 	.string "POKéMON!\p"
-	.string "Oh, my poor GYARADOS and STEELIX! This\n"
+	.string "Oh, my poor Gyarados and Steelix! This\n"
 	.string "is discrimination!$"

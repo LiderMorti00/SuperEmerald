@@ -28,11 +28,11 @@ SilphCo_10F_Text_WaaaImScared::
 	.string "I'm scared!$"
 
 SilphCo_10F_Text_NewStaff::
-	.string "I started here after SILPH reopened.\p"
+	.string "I started here after Silph reopened.\p"
 	.string "The warp panels help when I get\n"
 	.string "sent from floor to floor.$"
 
 SilphCo_10F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. Head Office\n"
 	.string "10F$"
 

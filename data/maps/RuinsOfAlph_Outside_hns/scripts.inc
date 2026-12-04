@@ -49,7 +49,7 @@ RuinsOfAlph_Outside_EventScript_Quagsire::
 	end
 
 RuinsOfAlph_Outside_Text_Quagsire::
-	.string "QUAGSIRE: Quag Quag$"
+	.string "Quagsire: Quag Quag$"
 
 RuinsOfAlph_Outside_EventScript_Youngster1::
 	lock
@@ -60,7 +60,7 @@ RuinsOfAlph_Outside_EventScript_Youngster1::
 	end
 
 RuinsOfAlph_Outside_Text_Youngster1::
-	.string "There are many kinds of UNOWN, so\n"
+	.string "There are many kinds of Unown, so\n"
 	.string "we use them for our secret codes.$"
 
 RuinsOfAlph_Outside_EventScript_Fisher1::
@@ -110,7 +110,7 @@ RuinsOfAlph_Outside_EventScript_Sign1::
 	end
 
 RuinsOfAlph_Outside_Text_MainSign::
-	.string "RUINS OF ALPH\n"
+	.string "Ruins of Alph\n"
 	.string "VISITORS WELCOME$"
 
 RuinsOfAlph_Outside_EventScript_Sign2::
@@ -121,9 +121,9 @@ RuinsOfAlph_Outside_EventScript_Sign2::
 	end
 
 RuinsOfAlph_Outside_Text_ResearchSign::
-	.string "RUINS OF ALPH RESEARCH CENTER\p"
+	.string "Ruins of Alph RESEARCH CENTER\p"
 	.string "THE AUTHORITY ON THE\n"
-	.string "RUINS OF ALPH$"
+	.string "Ruins of Alph$"
 
 RuinsOfAlph_Outside_EventScript_Sign3::
 	lock

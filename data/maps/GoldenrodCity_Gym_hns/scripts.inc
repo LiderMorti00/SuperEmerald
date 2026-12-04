@@ -12,11 +12,11 @@ GoldenrodCity_Gym_EventScript_Gym_Guy::
 	end
 
 GoldenrodCity_Gym_Text_GymGuide::
-	.string "WHITNEY switched to FAIRY types.\p"
+	.string "Whitney switched to FAIRY types.\p"
 	.string "If you came ready for NORMAL types,\n"
 	.string "you might want to rethink your team.\p"
 	.string "Try POISON or STEEL moves against\n"
-	.string "her CLEFABLE!$"
+	.string "her Clefable!$"
 
 GoldenrodCity_Gym_EventScript_Gym_Guy_After::
 	msgbox GoldenrodCity_Gym_Text_GymGuideWin, MSGBOX_DEFAULT
@@ -61,7 +61,7 @@ GoldenrodCity_Gym_Text_BeautyVictoriaSeen::
     .string "I like you, but I won't hold back!$"
 
 GoldenrodCity_Gym_Text_WhitneyBefore::
-    .string "Hi! I'm WHITNEY!\p"
+    .string "Hi! I'm Whitney!\p"
     .string "Everyone was into POKéMON, so I got\n"
     .string "into it too!\p"
     .string "POKéMON are super-cute!\p"
@@ -78,11 +78,11 @@ GoldenrodCity_Gym_EventScript_Samantha::
 	end
 
 GoldenrodCity_Gym_Text_BeautySamanthaAfter::
-    .string "I taught MEOWTH moves for taking on\n"
+    .string "I taught Meowth moves for taking on\n"
     .string "any type…$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaBeaten::
-    .string "No! Oh, MEOWTH, I'm so sorry!$"
+    .string "No! Oh, Meowth, I'm so sorry!$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaSeen::
     .string "Give it your best shot, or I'll take\n"
@@ -94,7 +94,7 @@ GoldenrodCity_Gym_EventScript_Bridget::
 	end
 
 GoldenrodCity_Gym_Text_LassBridgetAfter::
-    .string "I'm trying to beat WHITNEY, but…\n"
+    .string "I'm trying to beat Whitney, but…\n"
     .string "It's depressing.\p"
     .string "I'm okay! If I lose, I'll just try\n"
     .string "harder next time!$"
@@ -116,7 +116,7 @@ GoldenrodCity_Gym_EventScript_Statue::
 	end
 
 GoldenrodCity_Gym_Text_GymStatue::
-	.string "GOLDENROD POKéMON GYM$"
+	.string "Goldenrod POKéMON GYM$"
 
 GoldenrodCity_Gym_EventScript_Statue2::
 	msgbox GoldenrodCity_Gym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -125,6 +125,6 @@ GoldenrodCity_Gym_EventScript_Statue2::
 	end
 
 GoldenrodCity_Gym_Text_GymStatueCertified::
-	.string "GOLDENROD CITY POKéMON GYM\p"
-	.string "WHITNEY'S CERTIFIED TRAINERS:\n"
+	.string "Goldenrod City POKéMON GYM\p"
+	.string "Whitney's Certified Trainers:\n"
 	.string "{PLAYER}$"

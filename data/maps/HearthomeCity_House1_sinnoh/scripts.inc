@@ -22,12 +22,12 @@ HearthomeCity_House1_EventScript_SNBebe::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_T2::
-	.string "BEBE: EEVEE can evolve in many\n"
+	.string "Bebe: Eevee can evolve in many\n"
 	.string "different ways. Which one will it\l"
 	.string "become, I wonder?$"
 
 HearthomeCity_House1_EventScript_SNBebe_Got::
-	.string "{PLAYER} received an EEVEE!$"
+	.string "{PLAYER} received an Eevee!$"
 
 HearthomeCity_House1_EventScript_SNBebe_Full::
 	msgbox HearthomeCity_House1_EventScript_SNBebe_FullT, MSGBOX_DEFAULT
@@ -35,7 +35,7 @@ HearthomeCity_House1_EventScript_SNBebe_Full::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_FullT::
-	.string "BEBE: Your party is full! You can use my\n"
+	.string "Bebe: Your party is full! You can use my\n"
 	.string "POKéMON Storage System at any\l"
 	.string "POKéMON Center.$"
 
@@ -45,14 +45,14 @@ HearthomeCity_House1_EventScript_SNBebe_No::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_NoT::
-	.string "BEBE: Oh… If you change your mind,\n"
+	.string "Bebe: Oh… If you change your mind,\n"
 	.string "come back anytime.$"
 
 HearthomeCity_House1_EventScript_SNBebe_T1::
-	.string "BEBE: Hi! I'm BEBE. I'm the one who made\n"
+	.string "Bebe: Hi! I'm Bebe. I'm the one who made\n"
 	.string "the POKéMON Storage System!\p"
 	.string "There's a POKéMON here I'd like you to\n"
-	.string "raise. It's an EEVEE. Would you like it?$"
+	.string "raise. It's an Eevee. Would you like it?$"
 
 HearthomeCity_House1_EventScript_SNBebe_After::
 	msgbox HearthomeCity_House1_EventScript_SNBebe_AfterT, MSGBOX_DEFAULT
@@ -60,5 +60,5 @@ HearthomeCity_House1_EventScript_SNBebe_After::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_AfterT::
-	.string "BEBE: How is that EEVEE doing? I hope\n"
+	.string "Bebe: How is that Eevee doing? I hope\n"
 	.string "it's happy with you!$"

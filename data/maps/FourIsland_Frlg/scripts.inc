@@ -159,19 +159,19 @@ FourIsland_EventScript_LoreleisHouseSign::
 	end
 
 FourIsland_Text_IslandSign::
-	.string "FOUR ISLAND\n"
+	.string "Four Island\n"
 	.string "The Warm, Blue, Floe Island$"
 
 FourIsland_Text_LoreleiHasReturned::
-	.string "LORELEI has returned.\p"
+	.string "Lorelei has returned.\p"
 	.string "Did she find the city life too\n"
 	.string "stressful, I wonder?$"
 
 FourIsland_Text_LoreleiMetLaprasAsChild::
-	.string "LORELEI has come home for good.\p"
-	.string "The LAPRAS she has, I imagine it\n"
+	.string "Lorelei has come home for good.\p"
+	.string "The Lapras she has, I imagine it\n"
 	.string "to be the one she met as a child.\p"
-	.string "I believe it was in ICEFALL CAVE\n"
+	.string "I believe it was in Icefall Cave\n"
 	.string "that she caught it.\p"
 	.string "Perhaps that POKéMON has been with\n"
 	.string "her ever since.$"
@@ -180,7 +180,7 @@ FourIsland_Text_RivalAlreadyGotEggBeSmellingYa::
 	.string "{RIVAL}: Hey!\n"
 	.string "{PLAYER}!\p"
 	.string "What are you doing here in the\n"
-	.string "SEVII ISLANDS?\p"
+	.string "Sevii Islands?\p"
 	.string "You should quit copying me,\n"
 	.string "you know?\p"
 	.string "Anyways, I already got my POKéMON\n"
@@ -199,18 +199,18 @@ FourIsland_Text_RivalAlreadyGotEggBeSmellingYa::
 
 FourIsland_Text_LoreleiHasLotsOfStuffedDolls::
 	.string "Oh, you found me!\n"
-	.string "Please don't tell LORELEI.\p"
-	.string "Did you know that LORELEI has lots\n"
+	.string "Please don't tell Lorelei.\p"
+	.string "Did you know that Lorelei has lots\n"
 	.string "and lots of stuffed dolls?\p"
-	.string "Since she came home to FOUR ISLAND,\n"
+	.string "Since she came home to Four Island,\n"
 	.string "her collection just keeps growing!$"
 
 FourIsland_Text_MadeSlushieUsingIcefallCaveIce::
 	.string "Ooh, chilly!\p"
 	.string "I made a slushie using ice I\n"
-	.string "shaved inside ICEFALL CAVE.\p"
+	.string "shaved inside Icefall Cave.\p"
 	.string "It's chilly and tasty!$"
 
 FourIsland_Text_LoreleisHouse::
-	.string "LORELEI'S HOUSE$"
+	.string "Lorelei's HOUSE$"
 

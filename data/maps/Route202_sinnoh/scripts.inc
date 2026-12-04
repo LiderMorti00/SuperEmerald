@@ -74,9 +74,9 @@ Route202_EventScript_Sign1::
 	end
 
 Route202_Text_Sign1::
-	.string "ROUTE 202\p"
-	.string "North: JUBILIFE CITY South:\n"
-	.string "SANDGEM TOWN$"
+	.string "Route 202\p"
+	.string "North: Jubilife City South:\n"
+	.string "Sandgem Town$"
 
 Route202_EventScript_Sign2::
 	msgbox Route202_Text_Sign2, MSGBOX_SIGN

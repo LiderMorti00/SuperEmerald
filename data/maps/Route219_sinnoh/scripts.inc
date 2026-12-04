@@ -8,7 +8,7 @@ Route219_EventScript_Trenton::
 	end
 
 Route219_Text_TrentonPost::
-	.string "I wish PROFESSOR ROWAN would give me\n"
+	.string "I wish PROFESSOR Rowan would give me\n"
 	.string "a POKéDEX.\p"
 	.string "But that old guy looks kind of scary.$"
 
@@ -25,7 +25,7 @@ Route219_EventScript_Mariel::
 	end
 
 Route219_Text_MarielPost::
-	.string "My mommy said that PROFESSOR ROWAN is\n"
+	.string "My mommy said that PROFESSOR Rowan is\n"
 	.string "really kindhearted.$"
 
 Route219_Text_MarielDefeat::
@@ -40,4 +40,4 @@ Route219_EventScript_PtSign1::
 	end
 
 Route219_Text_PtSign1::
-	.string "Rt. 219 SANDGEM Beach$"
+	.string "Rt. 219 Sandgem Beach$"

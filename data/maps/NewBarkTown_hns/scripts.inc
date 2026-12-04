@@ -3,8 +3,8 @@ NewBarkTown_hns_MapScripts::
 	.byte 0
 
 NewBarkTown_Text_FatManState3::
-	.string "Yo! Welcome to NEW BARK TOWN!\p"
-	.string "I hear PROF.ELM discovered some\n"
+	.string "Yo! Welcome to New Bark Town!\p"
+	.string "I hear Prof. Elm discovered some\n"
 	.string "new POKéMON.$"
 
 SE_J_NewBarkTown_hns_NewBarkTown_EventScript_FatMan::
@@ -12,7 +12,7 @@ SE_J_NewBarkTown_hns_NewBarkTown_EventScript_FatMan::
 	end
 
 NewBarkTown_Text_LassState5::
-	.string "You came all the way from HOENN?\n"
+	.string "You came all the way from Hoenn?\n"
 	.string "Your family must miss you!$"
 
 SE_J_NewBarkTown_hns_NewBarkTown_EventScript_Lass::
@@ -30,7 +30,7 @@ NewBarkTown_EventScript_Wooper::
 	end
 
 NewBarkTown_Text_Wooper::
-	.string "WOOPER: Woooooop.$"
+	.string "Wooper: Woooooop.$"
 
 NewBarkTown_EventScript_TownSign::
 	msgbox NewBarkTown_Text_Sign, MSGBOX_SIGN
@@ -38,7 +38,7 @@ NewBarkTown_EventScript_TownSign::
 	end
 
 NewBarkTown_Text_Sign::
-	.string "NEW BARK TOWN\p"
+	.string "New Bark Town\p"
 	.string "The Town Where the Winds of\n"
 	.string "a New Beginning Blow$"
 
@@ -54,18 +54,18 @@ NewBarkTown_EventScript_PlayersHouseMailbox::
 	end
 
 NewBarkTown_Text_PlayersHouse::
-	.string "ORO'S HOUSE$"
+	.string "Oro's HOUSE$"
 
 NewBarkTown_EventScript_ElmsHouseMailbox::
 	msgbox NewBarkTown_Text_ElmsHouse, MSGBOX_SIGN
 	end
 
 NewBarkTown_Text_ElmsHouse::
-	.string "PROF.ELM'S HOUSE$"
+	.string "Prof. Elm's HOUSE$"
 
 NewBarkTown_EventScript_LabSign::
 	msgbox NewBarkTown_Text_LabSign, MSGBOX_SIGN
 	end
 
 NewBarkTown_Text_LabSign::
-	.string "PROF.ELM'S LAB$"
+	.string "Prof. Elm's LAB$"

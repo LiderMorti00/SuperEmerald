@@ -24,22 +24,22 @@ VermilionCity_House3_EventScript_Letter::
 	end
 
 VermilionCity_House3_Text_PidgeyFlyLetterToSaffron::
-	.string "I'm getting my PIDGEY to fly a\n"
-	.string "letter to SAFFRON in the north.$"
+	.string "I'm getting my Pidgey to fly a\n"
+	.string "letter to Saffron in the north.$"
 
 VermilionCity_House3_Text_Pidgey::
-	.string "PIDGEY: Kurukkoo!$"
+	.string "Pidgey: Kurukkoo!$"
 
 VermilionCity_House3_Text_DearPippiLetter::
-	.string "Dear PIPPI,\n"
+	.string "Dear Pippi,\n"
 	.string "I hope to see you soon.\p"
-	.string "SAFFRON is peaceful again now that\n"
-	.string "TEAM ROCKET is gone.\p"
-	.string "VERMILION is as lovely as ever.$"
+	.string "Saffron is peaceful again now that\n"
+	.string "Team Rocket is gone.\p"
+	.string "Vermilion is as lovely as ever.$"
 
 VermilionCity_House3_Text_SendMyPidgeyToUnionRoom::
 	.string "I want to exchange MAIL with all\n"
 	.string "sorts of people.\p"
-	.string "I send my PIDGEY to a UNION ROOM\n"
+	.string "I send my Pidgey to a Union Room\n"
 	.string "to exchange MAIL for me.$"
 

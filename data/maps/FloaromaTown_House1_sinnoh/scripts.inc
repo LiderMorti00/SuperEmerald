@@ -7,7 +7,7 @@ FloaromaTown_House1_EventScript_PtNpc1::
 	end
 
 FloaromaTown_House1_Text_PtNpc1::
-	.string "FLOAROMA TOWN was a barren, desolate\n"
+	.string "Floaroma Town was a barren, desolate\n"
 	.string "hill long ago, avoided even by POKéMON.\p"
 	.string "People started planting flowers on it\n"
 	.string "because it was such a sad place.\p"
@@ -54,7 +54,7 @@ FloaromaTown_House1_EventScript_PtNpc3::
 	end
 
 FloaromaTown_House1_Text_PtNpc3::
-	.string "CLEFAIRY: Rii?$"
+	.string "Clefairy: Rii?$"
 
 FloaromaTown_House1_EventScript_TMGirl::
 	lock

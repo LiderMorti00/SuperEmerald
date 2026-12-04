@@ -8,7 +8,7 @@ OreburghCity_Flat1_F1_EventScript_PtNpc1::
 
 OreburghCity_Flat1_F1_Text_PtNpc1::
 	.string "There are eight GYM LEADERS in the\n"
-	.string "SINNOH region.\p"
+	.string "Sinnoh region.\p"
 	.string "The objective for TRAINERS is to get\n"
 	.string "GYM BADGES from them all.\p"
 	.string "That means you have to defeat all of\n"
@@ -30,5 +30,5 @@ OreburghCity_Flat1_F1_EventScript_PtNpc3::
 	end
 
 OreburghCity_Flat1_F1_Text_PtNpc3::
-	.string "ROARK lets us train our POKéMON in the\n"
+	.string "Roark lets us train our POKéMON in the\n"
 	.string "mine.$"

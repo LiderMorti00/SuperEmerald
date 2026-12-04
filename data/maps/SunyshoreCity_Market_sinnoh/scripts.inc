@@ -26,8 +26,8 @@ SunyshoreCity_Market_EventScript_PtNpc3::
 	end
 
 SunyshoreCity_Market_Text_PtNpc3_0::
-	.string "SUNYSHORE Market is best known for its\n"
-	.string "big selection of Seals.$"
+	.string "Sunnyshore Market is best known\n"
+	.string "for its big selection of Seals.$"
 
 SunyshoreCity_Market_EventScript_PtNpc4::
 	msgbox SunyshoreCity_Market_Text_PtNpc4, MSGBOX_NPC
@@ -50,5 +50,5 @@ SunyshoreCity_Market_EventScript_PtNpc5::
 SunyshoreCity_Market_Text_PtNpc5_0::
 	.string "I love Tap Toys! Plaza Games are great,\n"
 	.string "too!\p"
-	.string "I'm a huge fan of the GAME CORNER in\n"
-	.string "VEILSTONE, so I'm promoting it!$"
+	.string "I'm a huge fan of the Game Corner in\n"
+	.string "Veilstone, so I'm promoting it!$"

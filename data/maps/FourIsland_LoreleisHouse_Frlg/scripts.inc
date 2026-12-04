@@ -39,30 +39,30 @@ FourIsland_LoreleisHouse_EventScript_Doll::
 	end
 
 FourIsland_LoreleisHouse_Text_IfAnythingWereToHappenToIsland::
-	.string "LORELEI: Welcome to FOUR ISLAND.\p"
-	.string "I left the ELITE FOUR so I could\n"
+	.string "Lorelei: Welcome to Four Island.\p"
+	.string "I left the Elite Four so I could\n"
 	.string "look after the island where I was\l"
 	.string "born.\p"
 	.string "It's quiet here. I like it that way.$"
 
 FourIsland_LoreleisHouse_Text_RocketIsGone::
-	.string "LORELEI: Welcome to FOUR ISLAND.\p"
-	.string "TEAM ROCKET used to cause trouble\n"
+	.string "Lorelei: Welcome to Four Island.\p"
+	.string "Team Rocket used to cause trouble\n"
 	.string "out here. The islands have been\l"
 	.string "quieter since they left.\p"
 	.string "I grew up here. Even now, I like to\n"
 	.string "stay close to home.$"
 
 FourIsland_LoreleisHouse_Text_WillDoWhatICanHereAndNow::
-	.string "LORELEI: Being home lets me keep an\n"
+	.string "Lorelei: Being home lets me keep an\n"
 	.string "eye on the islands.\p"
 	.string "I don't know what the future holds,\n"
 	.string "but I'll do what I can here and now.$"
 
 FourIsland_LoreleisHouse_Text_RocketsAtWarehouse::
-	.string "LORELEI: The fishermen say TEAM\n"
-	.string "ROCKET is back in the old warehouse\l"
-	.string "on FIVE ISLAND.\p"
+	.string "Lorelei: The fishermen say TEAM\n"
+	.string "Rocket is back in the old warehouse\l"
+	.string "on Five Island.\p"
 	.string "I thought we were rid of them…\p"
 	.string "If you're going there, be careful.$"
 

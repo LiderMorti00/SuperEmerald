@@ -15,7 +15,7 @@ CelesticTown_EventScript_PtNpc2::
 CelesticTown_Text_PtNpc2::
 	.string "Hey, do you know what they say?\p"
 	.string "They say a POKéMON created the\n"
-	.string "SINNOH region.$"
+	.string "Sinnoh region.$"
 
 CelesticTown_EventScript_PtNpc3::
 	msgbox CelesticTown_Text_PtNpc3, MSGBOX_NPC
@@ -58,7 +58,7 @@ CelesticTown_EventScript_SNCEL_GRUNT_Defeat::
 	.string "Too much to handle…$"
 
 CelesticTown_EventScript_SNCEL_GRUNT_Intro::
-	.string "You dare to oppose TEAM GALACTIC?\p"
+	.string "You dare to oppose Team Galactic?\p"
 	.string "That means you're taking on the world…\n"
 	.string "No, the universe, even!$"
 
@@ -70,7 +70,7 @@ CelesticTown_EventScript_SNCEL_GRUNT_No::
 CelesticTown_Text_SNVerySmart::
 	.string "That's right! Very smart! You know\n"
 	.string "what's good for you!\p"
-	.string "TEAM GALACTIC has come out to the\n"
+	.string "Team Galactic has come out to the\n"
 	.string "boonies like this for everyone's sake.\p"
 	.string "Your cooperation is appreciated. Now,\n"
 	.string "where is my partner…?$"
@@ -79,7 +79,7 @@ CelesticTown_Text_SNWillYouMess::
 	.string "This town is insignificant! There's\n"
 	.string "nothing of value here.\p"
 	.string "It doesn't need to exist, so I'll blow it\n"
-	.string "up with a GALACTIC Bomb!\p"
+	.string "up with a Galactic Bomb!\p"
 	.string "If you try to mess with me, I'll shut\n"
 	.string "you down with a POKéMON battle.\p"
 	.string "So, what's it going to be? Are you going\n"
@@ -105,4 +105,4 @@ CelesticTown_EventScript_PtSign1::
 	end
 
 CelesticTown_Text_PtSign1::
-	.string "CELESTIC TOWN The Past Lives$"
+	.string "Celestic Town The Past Lives$"

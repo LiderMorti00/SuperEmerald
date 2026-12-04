@@ -44,10 +44,10 @@ GoldenrodCity_BikeShop_EventScript_Clerk_BikeReceived::
 	end
 
 GoldenrodCity_BikeShop_Text_Mainshop::
-	.string "When we moved here from KANTO,\n"
+	.string "When we moved here from Kanto,\n"
 	.string "hardly anyone knew our shop.\p"
 	.string "Then a kid started riding one of\n"
-	.string "our bikes all over JOHTO. Best\l"
+	.string "our bikes all over Johto. Best\l"
 	.string "advertising we ever had!$"
 
 GoldenrodCity_BikeShop_EventScript_Clerk2::

@@ -37,14 +37,14 @@ Route44_Text_FisherEdgarSeen::
 
 Route44_Text_FisherWilton1Seen::
     .string "Aack!\p"
-    .string "You made me lose a POLIWAG!\n"
+    .string "You made me lose a Poliwag!\n"
     .string "What are you going to do about it?$"
 
 Route44_Text_FisherWilton1Beaten::
     .string "Just forget about it.$"
 
 Route44_Text_FisherWiltonHugePoliwag::
-    .string "That POLIWAG that got away…\n"
+    .string "That Poliwag that got away…\n"
     .string "it was huge.\p"
     .string "I swear it must've been\n"
     .string "16 feet long!$"
@@ -80,7 +80,7 @@ Route44_EventScript_Allen::
 Route44_Text_CooltrainermAllenAfter::
     .string "Wow. You have a lot of BADGES.\p"
     .string "No wonder you're so tough.\p"
-    .string "I wonder if ECRUTEAK GYM's MORTY\n"
+    .string "I wonder if Ecruteak GYM's Morty\n"
     .string "is still in training?\p"
     .string "He really hammered me.$"
 
@@ -132,7 +132,7 @@ Route44_EventScript_Vance::
 	end
 
 Route44_Text_BirdKeeperVanceBirds::
-    .string "ARTICUNO, ZAPDOS and MOLTRES are\n"
+    .string "Articuno, Zapdos and Moltres are\n"
     .string "the three legendary bird POKéMON.\p"
     .string "I heard there are other legendary\n"
     .string "birds, though.$"
@@ -143,7 +143,7 @@ Route44_EventScript_RematchVance::
 	end
 
 Route44_Text_VancePostRematch::
-    .string "ARTICUNO, ZAPDOS and MOLTRES are\n"
+    .string "Articuno, Zapdos and Moltres are\n"
     .string "the three legendary bird POKéMON.\p"
     .string "I heard there are other legendary\n"
     .string "birds, though.$"
@@ -164,7 +164,7 @@ Route44_EventScript_RegisterVance::
 	end
 
 Route44_Text_VanceRegister::
-    .string "ARTICUNO, ZAPDOS and MOLTRES are\n"
+    .string "Articuno, Zapdos and Moltres are\n"
     .string "the three legendary bird POKéMON.\p"
     .string "I heard there are other legendary\n"
     .string "birds, though.$"
@@ -181,13 +181,13 @@ Route44_EventScript_Sign1::
 	end
 
 Route44_Text_Sign1::
-    .string "ROUTE 44\n"
-    .string "ICE PATH AHEAD$"
+    .string "Route 44\n"
+    .string "Ice Path AHEAD$"
 
 Route44_EventScript_Sign2::
 	msgbox Route44_Text_Sign2, MSGBOX_SIGN
 	end
 
 Route44_Text_Sign2::
-    .string "ROUTE 44\p"
-    .string "MAHOGANY TOWN - BLACKTHORN CITY$"
+    .string "Route 44\p"
+    .string "Mahogany Town - Blackthorn City$"

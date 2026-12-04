@@ -1061,14 +1061,14 @@ PokemonWorldTournamentRoom_Text_MakeWayForDomeAceTucker:
 	.string "Yes! The one and only!\n"
 	.string "The PWT COMMISSIONER!\l"
 	.string "Our very own DOME ACE!\l"
-	.string "Make way for TUCKER!$"
+	.string "Make way for Tucker!$"
 
 PokemonWorldTournamentRoom_Text_SpectatorTuckerChant:
-	.string "Spectators: TUCKER! TUCKER!\n"
-	.string "TUCKER! TUCKER! TUCKER!$"
+	.string "Spectators: Tucker! Tucker!\n"
+	.string "Tucker! Tucker! Tucker!$"
 
 PokemonWorldTournamentRoom_Text_TuckerSilverIntro:
-	.string "TUCKER: Ahahah!\p"
+	.string "Tucker: Ahahah!\p"
 	.string "Do you hear it? This crowd!\n"
 	.string "They're all itching to see our match!\p"
 	.string "Ahahah!\p"
@@ -1076,7 +1076,7 @@ PokemonWorldTournamentRoom_Text_TuckerSilverIntro:
 	.string "the tension of getting to battle me!\p"
 	.string "But don't you worry about a thing!\p"
 	.string "I'm the no. 1 star of the PWT!\n"
-	.string "I, TUCKER the DOME ACE, will bathe you\l"
+	.string "I, Tucker the DOME ACE, will bathe you\l"
 	.string "in my brilliant glow!$"
 
 PokemonWorldTournamentRoom_Text_LetsSeeYourStrategy:
@@ -1088,12 +1088,12 @@ PokemonWorldTournamentRoom_Text_IncredibleVictorIsPlayer:
 	.string "The victor is {PLAYER}!$"
 
 PokemonWorldTournamentRoom_Text_WinnerIsTucker:
-	.string "The winner is TUCKER!\n"
+	.string "The winner is Tucker!\n"
 	.string "The DOME ACE has prevailed!\p"
-	.string "Congratulations, TUCKER!$"
+	.string "Congratulations, Tucker!$"
 
 PokemonWorldTournamentRoom_Text_SeeYourFrontierPass:
-	.string "TUCKER: Rules are rules!\n"
+	.string "Tucker: Rules are rules!\n"
 	.string "Let me see your FRONTIER PASS.$"
 
 PokemonWorldTournamentRoom_Text_ReceivedTacticsSymbol:
@@ -1116,10 +1116,10 @@ PokemonWorldTournamentRoom_Text_LegendHasReturnedDomeAceTucker:
 	.string "Finally, the legend has returned!\p"
 	.string "Yes, the name of that legend!\n"
 	.string "Our very own DOME ACE!\l"
-	.string "It's none other than TUCKER!$"
+	.string "It's none other than Tucker!$"
 
 PokemonWorldTournamentRoom_Text_TuckerGoldIntro:
-	.string "TUCKER: Ah…\n"
+	.string "Tucker: Ah…\n"
 	.string "The pummeling roar of the crowd…\l"
 	.string "Their furnace-like heat of excitement…\l"
 	.string "This is a wonderful place…\p"
@@ -1135,7 +1135,7 @@ PokemonWorldTournamentRoom_Text_UnleashAllPowerIPossess:
 	.string "I possess! Right here and now!$"
 
 PokemonWorldTournamentRoom_Text_NeverLostWhenPowerUnleashed:
-	.string "TUCKER: You're genuinely fantastic!\p"
+	.string "Tucker: You're genuinely fantastic!\p"
 	.string "Never before! I haven't ever lost in the\n"
 	.string "times I've had to unleash my power.\p"
 	.string "Yes, quite fantastic!\n"
@@ -1167,7 +1167,7 @@ PokemonWorldTournamentRoom_Text_PlayerIsLvOpenChamp2:
 
 PokemonWorldTournamentRoom_Text_PlayerVersusTucker:
 	.string "The final match!\p"
-	.string "{PLAYER} versus the DOME ACE, TUCKER!\p"
+	.string "{PLAYER} versus the DOME ACE, Tucker!\p"
 	.string "Let the battle begin!$"
 
 PokemonWorldTournamentRoom_Text_RefereesDecidedWinnerTucker:
@@ -1176,6 +1176,6 @@ PokemonWorldTournamentRoom_Text_RefereesDecidedWinnerTucker:
 	.string "The winner is…\n"
 	.string "Oh, my goodness!\l"
 	.string "The winner is our very own DOME ACE!\l"
-	.string "It's TUCKER!\p"
+	.string "It's Tucker!\p"
 	.string "Congratulations! And thank you!\n"
-	.string "Let's hear it for the DOME ACE, TUCKER!$"
+	.string "Let's hear it for the DOME ACE, Tucker!$"

@@ -710,8 +710,8 @@ CinnabarIsland_Gym_EventScript_OpenDoor6::
 
 CinnabarIsland_Gym_Text_BlaineIntro::
 	.string "Hah!\p"
-	.string "I am BLAINE, the red-hot LEADER\n"
-	.string "of CINNABAR GYM!\p"
+	.string "I am Blaine, the red-hot LEADER\n"
+	.string "of Cinnabar GYM!\p"
 	.string "My fiery POKéMON are all rough\n"
 	.string "and ready with intense heat!\p"
 	.string "They incinerate all challengers!\p"
@@ -736,12 +736,12 @@ CinnabarIsland_Gym_Text_ExplainVolcanoBadge::
 
 CinnabarIsland_Gym_Text_ReceivedTM38FromBlaine::
 	.string "{PLAYER} received TM38\n"
-	.string "from BLAINE.$"
+	.string "from Blaine.$"
 
 CinnabarIsland_Gym_Text_BlainePostBattle::
 	.string "TM38 contains FIRE BLAST.\n"
 	.string "Teach it to FIRE-type POKéMON.\p"
-	.string "VULPIX or CHARMELEON would be\n"
+	.string "Vulpix or Charmeleon would be\n"
 	.string "ideal for that move.$"
 
 CinnabarIsland_Gym_Text_MakeSpaceForThis::
@@ -796,18 +796,18 @@ CinnabarIsland_Gym_Text_RamonPostBattle::
 	.string "I'd use that!$"
 
 CinnabarIsland_Gym_Text_DerekIntro::
-	.string "I know why BLAINE became a\n"
+	.string "I know why Blaine became a\n"
 	.string "TRAINER.$"
 
 CinnabarIsland_Gym_Text_DerekDefeat::
 	.string "Ow!$"
 
 CinnabarIsland_Gym_Text_DerekPostBattle::
-	.string "Our LEADER, BLAINE, became lost\n"
+	.string "Our LEADER, Blaine, became lost\n"
 	.string "in the mountains but good.\p"
 	.string "Night fell when a fiery bird\n"
 	.string "POKéMON appeared.\p"
-	.string "Its light allowed BLAINE to find\n"
+	.string "Its light allowed Blaine to find\n"
 	.string "his way down safely.$"
 
 CinnabarIsland_Gym_Text_DustyIntro::
@@ -819,7 +819,7 @@ CinnabarIsland_Gym_Text_DustyDefeat::
 	.string "Too hot!$"
 
 CinnabarIsland_Gym_Text_DustyPostBattle::
-	.string "PONYTA, NINETALES…\n"
+	.string "Ponyta, Ninetales…\n"
 	.string "Those are popular FIRE POKéMON.$"
 
 CinnabarIsland_Gym_Text_ZacIntro::
@@ -837,7 +837,7 @@ CinnabarIsland_Gym_Text_ZacPostBattle::
 CinnabarIsland_Gym_Text_GymGuyAdvice::
 	.string "Yo!\n"
 	.string "Hey there, CHAMPION!\p"
-	.string "The hotheaded BLAINE is a FIRE\n"
+	.string "The hotheaded Blaine is a FIRE\n"
 	.string "POKéMON pro.\p"
 	.string "Douse his spirits with water!\p"
 	.string "You'd better take some\n"
@@ -848,15 +848,15 @@ CinnabarIsland_Gym_Text_GymGuyPostVictory::
 	.string "You beat that firebrand!$"
 
 CinnabarIsland_Gym_Text_GymStatue::
-	.string "CINNABAR POKéMON GYM\n"
-	.string "LEADER: BLAINE\p"
-	.string "WINNING TRAINERS:\n"
+	.string "Cinnabar POKéMON GYM\n"
+	.string "Leader: Blaine\p"
+	.string "Winning Trainers:\n"
 	.string "{RIVAL}$"
 
 CinnabarIsland_Gym_Text_GymStatuePlayerWon::
-	.string "CINNABAR POKéMON GYM\n"
-	.string "LEADER: BLAINE\p"
-	.string "WINNING TRAINERS:\n"
+	.string "Cinnabar POKéMON GYM\n"
+	.string "Leader: Blaine\p"
+	.string "Winning Trainers:\n"
 	.string "{RIVAL}, {PLAYER}$"
 
 CinnabarIsland_Gym_Text_PokemonQuizRules::
@@ -870,14 +870,14 @@ CinnabarIsland_Gym_Text_PokemonQuizRules::
 	.string "Here we go!$"
 
 CinnabarIsland_Gym_Text_QuizQuestion1::
-	.string "CATERPIE evolves into METAPOD?$"
+	.string "Caterpie evolves into Metapod?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion2::
 	.string "There are nine certified POKéMON\n"
 	.string "LEAGUE BADGES?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion3::
-	.string "POLIWAG evolves three times?$"
+	.string "Poliwag evolves three times?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion4::
 	.string "Are electric moves effective\n"

@@ -16,7 +16,7 @@ SnowpointCity_Gym_B1F_Text_AntonDefeat::
 
 SnowpointCity_Gym_B1F_Text_AntonIntro::
 	.string "We spend all our time battling in the\n"
-	.string "blizzards of SNOWPOINT CITY.\p"
+	.string "blizzards of Snowpoint City.\p"
 	.string "We'll show you how it's toughened us\n"
 	.string "up!$"
 

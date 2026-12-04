@@ -25,7 +25,7 @@ VioletCity_House2_EventScript_Lass::
 	end
 
 VioletCity_NicknameHouse_Text_Lass::
-	.string "I call my PIDGEY STRAWBERRY!$"
+	.string "I call my Pidgey STRAWBERRY!$"
 
 VioletCity_House2_EventScript_Pidgey::
 	lock
@@ -38,4 +38,4 @@ VioletCity_House2_EventScript_Pidgey::
 	end
 
 VioletCity_NicknameHouse_Text_Bird::
-	.string "STRAWBERRY: Pijji!$"
+	.string "Strawberry: Pijji!$"

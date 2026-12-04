@@ -699,8 +699,8 @@ PetalburgCity_EventScript_GymBoy::
 	end
 
 PetalburgCity_Text_WhereIsWally:
-	.string "Where has our WALLY gone?\p"
-	.string "We have to leave for VERDANTURF TOWN\n"
+	.string "Where has our Wally gone?\p"
+	.string "We have to leave for Verdanturf Town\n"
 	.string "very soon…$"
 
 PetalburgCity_Text_AreYouRookieTrainer:
@@ -712,7 +712,7 @@ PetalburgCity_Text_AreYouRookieTrainer:
 	.string "is in the town.$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:
-	.string "See? This is PETALBURG CITY's GYM.$"
+	.string "See? This is Petalburg City's GYM.$"
 
 PetalburgCity_Text_ThisIsGymSign:
 	.string "This is the GYM's sign. Look for it\n"
@@ -732,16 +732,16 @@ PetalburgCity_Text_FullPartyExplanation:
 	.string "BOX over a PC connection.$"
 
 PetalburgCity_Text_GymSign:
-	.string "PETALBURG CITY POKéMON GYM\n"
-	.string "LEADER: NORMAN\l"
+	.string "Petalburg City POKéMON GYM\n"
+	.string "Leader: Norman\l"
 	.string "“A man in pursuit of power!”$"
 
 PetalburgCity_Text_CitySign:
-	.string "PETALBURG CITY\n"
+	.string "Petalburg City\n"
 	.string "“Where people mingle with nature.”$"
 
 PetalburgCity_Text_WallyHouseSign:
-	.string "WALLY'S HOUSE$"
+	.string "Wally's HOUSE$"
 
 PetalburgCity_Text_AreYouATrainer:
 	.string "Excuse me!\p"
@@ -797,8 +797,8 @@ PetalburgCity_Movement_StevenLeave:
 	step_end
 
 PetalburgCity_Text_StevenMegaRing:
-	.string "STEVEN: Hello, {PLAYER}{KUN}.\n"
-	.string "So you beat your father, NORMAN!\p"
+	.string "Steven: Hello, {PLAYER}{KUN}.\n"
+	.string "So you beat your father, Norman!\p"
 	.string "I had a feeling you would.\n"
 	.string "That's why I came all this way.\p"
 	.string "There's a power that only POKéMON\n"
@@ -807,10 +807,10 @@ PetalburgCity_Text_StevenMegaRing:
 	.string "I want you to have this.$"
 
 PetalburgCity_Text_StevenExplainMegaRing:
-	.string "STEVEN: That MEGA RING holds a KEY\n"
+	.string "Steven: That MEGA RING holds a KEY\n"
 	.string "STONE.\p"
 	.string "Remember the stones I found in\n"
-	.string "GRANITE CAVE? The ones that fell\l"
+	.string "Granite Cave? The ones that fell\l"
 	.string "from the sky?\p"
 	.string "I studied them. They're MEGA STONES!\n"
 	.string "Each kind of MEGA STONE answers one\l"
@@ -819,6 +819,6 @@ PetalburgCity_Text_StevenExplainMegaRing:
 	.string "STONE, your KEY STONE can make it\l"
 	.string "MEGA EVOLVE, once in each battle.\p"
 	.string "The shower scattered them all over\n"
-	.string "HOENN. Keep your eyes open!\p"
+	.string "Hoenn. Keep your eyes open!\p"
 	.string "Well, I'm off to look for rare\n"
 	.string "stones. See you around, {PLAYER}{KUN}!$"

@@ -8,7 +8,7 @@ OreburghCity_EventScript_PtNpc1::
 OreburghCity_Text_PtNpc1::
 	.string "Up ahead there's a huge mountain that\n"
 	.string "towers above everything.\p"
-	.string "It divides SINNOH into two distinct\n"
+	.string "It divides Sinnoh into two distinct\n"
 	.string "halves.$"
 
 OreburghCity_EventScript_PtNpc2::
@@ -16,7 +16,7 @@ OreburghCity_EventScript_PtNpc2::
 	end
 
 OreburghCity_Text_PtNpc2::
-	.string "ROARK, our GYM LEADER, works in the\n"
+	.string "Roark, our GYM LEADER, works in the\n"
 	.string "mine whenever he isn't at the GYM.$"
 
 OreburghCity_EventScript_PtNpc3::
@@ -34,7 +34,7 @@ OreburghCity_EventScript_PtNpc4::
 	end
 
 OreburghCity_Text_PtNpc4::
-	.string "Have you met ROARK yet?\p"
+	.string "Have you met Roark yet?\p"
 	.string "He may be young, but he's one tough\n"
 	.string "GYM LEADER!$"
 
@@ -104,7 +104,7 @@ OreburghCity_EventScript_PtNpc9::
 	end
 
 OreburghCity_Text_PtNpc9::
-	.string "Chop, chop, MACHOP! Chop, chop away on\n"
+	.string "Chop, chop, Machop! Chop, chop away on\n"
 	.string "rocks! -~$"
 
 OreburghCity_EventScript_PtNpc10::
@@ -136,7 +136,7 @@ OreburghCity_EventScript_PtNpc12::
 	end
 
 OreburghCity_Text_PtNpc12::
-	.string "MACHOP: Macho! Chopo!$"
+	.string "Machop: Macho! Chopo!$"
 
 OreburghCity_EventScript_PtNpc13::
 	lock
@@ -149,7 +149,7 @@ OreburghCity_EventScript_PtNpc13::
 	end
 
 OreburghCity_Text_PtNpc13::
-	.string "MACHOP: Pigyooh!$"
+	.string "Machop: Pigyooh!$"
 
 OreburghCity_EventScript_PtNpc14::
 	lock
@@ -162,7 +162,7 @@ OreburghCity_EventScript_PtNpc14::
 	end
 
 OreburghCity_Text_PtNpc14::
-	.string "MACHOP: Gwooh! Gogogooh!$"
+	.string "Machop: Gwooh! Gogogooh!$"
 
 OreburghCity_EventScript_PtNpc15::
 	msgbox OreburghCity_Text_PtNpc15, MSGBOX_NPC
@@ -178,7 +178,7 @@ OreburghCity_EventScript_Sign4::
 	end
 
 OreburghCity_Text_Sign4::
-	.string "OREBURGH CITY\p"
+	.string "Oreburgh City\p"
 	.string "The energetic town of coal.$"
 
 OreburghCity_EventScript_Sign6::
@@ -186,8 +186,8 @@ OreburghCity_EventScript_Sign6::
 	end
 
 OreburghCity_Text_Sign6::
-	.string "OREBURGH CITY POKéMON GYM\p"
-	.string "LEADER: ROARK\p"
+	.string "Oreburgh City POKéMON GYM\p"
+	.string "Leader: Roark\p"
 	.string "The rock-solid POKéMON pro!$"
 
 OreburghCity_EventScript_Sign7::
@@ -195,7 +195,7 @@ OreburghCity_EventScript_Sign7::
 	end
 
 OreburghCity_Text_Sign7::
-	.string "OREBURGH MINE\p"
+	.string "Oreburgh Mine\p"
 	.string "Coal mining site. Watch your step!$"
 
 OreburghCity_EventScript_Sign3::
@@ -203,15 +203,15 @@ OreburghCity_EventScript_Sign3::
 	end
 
 OreburghCity_Text_Sign3::
-	.string "OREBURGH GATE$"
+	.string "Oreburgh Gate$"
 
 OreburghCity_EventScript_Sign5::
 	msgbox OreburghCity_Text_Sign5, MSGBOX_SIGN
 	end
 
 OreburghCity_Text_Sign5::
-	.string "OREBURGH CITY POKéMON GYM\p"
-	.string "LEADER: ROARK\p"
+	.string "Oreburgh City POKéMON GYM\p"
+	.string "Leader: Roark\p"
 	.string "The rock-hard TRAINER!$"
 
 OreburghCity_EventScript_Sign2::
@@ -219,7 +219,7 @@ OreburghCity_EventScript_Sign2::
 	end
 
 OreburghCity_Text_Sign2::
-	.string "OREBURGH CITY\p"
+	.string "Oreburgh City\p"
 	.string "The energetic town of coal.$"
 
 OreburghCity_EventScript_Sign1::
@@ -227,5 +227,5 @@ OreburghCity_EventScript_Sign1::
 	end
 
 OreburghCity_Text_Sign1::
-	.string "OREBURGH CITY\p"
+	.string "Oreburgh City\p"
 	.string "The energetic town of coal.$"

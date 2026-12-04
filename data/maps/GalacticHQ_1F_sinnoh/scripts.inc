@@ -10,9 +10,9 @@ GalacticHQ_1F_EventScript_PtNpc1::
 	end
 
 GalacticHQ_1F_Text_PtNpc1_0::
-	.string "Welcome. This is TEAM GALACTIC Headqu…\p"
-	.string "I'm sorry, this is the GALACTIC\n"
-	.string "VEILSTONE Building.\p"
+	.string "Welcome. This is Team Galactic Headqu…\p"
+	.string "I'm sorry, this is the Galactic\n"
+	.string "Veilstone Building.\p"
 	.string "Cosmic energy for the win!\p"
 	.string "Wouldn't it be wonderful if we could\n"
 	.string "harness that boundless energy?$"
@@ -23,9 +23,9 @@ GalacticHQ_1F_EventScript_PtNpc1_WeHaveNoPlansNow::
 	end
 
 GalacticHQ_1F_Text_PtNpc1_1::
-	.string "Welcome. This is TEAM GALACTIC Headqu…\p"
-	.string "I'm sorry, this is the GALACTIC\n"
-	.string "VEILSTONE Building.\p"
+	.string "Welcome. This is Team Galactic Headqu…\p"
+	.string "I'm sorry, this is the Galactic\n"
+	.string "Veilstone Building.\p"
 	.string "I'm not certain if it's a good thing or\n"
 	.string "not, but we have no plans now.$"
 
@@ -38,7 +38,7 @@ GalacticHQ_1F_EventScript_PtNpc2::
 	end
 
 GalacticHQ_1F_Text_PtNpc2_0::
-	.string "TEAM GALACTIC conducts R&D around the\n"
+	.string "Team Galactic conducts R&D around the\n"
 	.string "clock here.\p"
 	.string "We focus on the development of new\n"
 	.string "energy resources.$"
@@ -49,7 +49,7 @@ GalacticHQ_1F_EventScript_PtNpc2_ThisIsWhereWeWork::
 	end
 
 GalacticHQ_1F_Text_PtNpc2_1::
-	.string "This is where we, TEAM GALACTIC, work.\n"
+	.string "This is where we, Team Galactic, work.\n"
 	.string "What are we supposed to do?\p"
 	.string "I'm not sure how, but we're supposed to\n"
 	.string "chase our dream.\p"
@@ -85,11 +85,11 @@ GalacticHQ_1F_EventScript_PtNpc4::
 	end
 
 GalacticHQ_1F_Text_PtNpc4_0::
-	.string "We, TEAM GALACTIC, will take everything\n"
+	.string "We, Team Galactic, will take everything\n"
 	.string "that can be taken!\p"
 	.string "We will eliminate everything that is\n"
 	.string "not needed!\p"
-	.string "That is TEAM GALACTIC's policy!$"
+	.string "That is Team Galactic's policy!$"
 
 GalacticHQ_1F_EventScript_PtNpc4_NothingLeftNow::
 	msgbox GalacticHQ_1F_Text_PtNpc4_1, MSGBOX_DEFAULT
@@ -97,11 +97,11 @@ GalacticHQ_1F_EventScript_PtNpc4_NothingLeftNow::
 	end
 
 GalacticHQ_1F_Text_PtNpc4_1::
-	.string "We, TEAM GALACTIC, will take everything\n"
+	.string "We, Team Galactic, will take everything\n"
 	.string "that can be taken!\p"
 	.string "We will eliminate everything that is\n"
 	.string "not needed!\p"
-	.string "That is TEAM GALACTIC's policy!\p"
+	.string "That is Team Galactic's policy!\p"
 	.string "At least it used to be. There's nothing\n"
 	.string "left now…$"
 
@@ -110,7 +110,7 @@ GalacticHQ_1F_EventScript_PtSign1::
 	end
 
 GalacticHQ_1F_Text_PtSign1::
-	.string "The TEAM GALACTIC credo! Everything\n"
-	.string "belongs to TEAM GALACTIC!\p"
+	.string "The Team Galactic credo! Everything\n"
+	.string "belongs to Team Galactic!\p"
 	.string "Look beyond the world--space will\n"
-	.string "become TEAM GALACTIC's!$"
+	.string "become Team Galactic's!$"

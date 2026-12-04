@@ -38,7 +38,7 @@ SurvivalArea_EventScript_PtNpc4::
 SurvivalArea_Text_PtNpc4::
 	.string "I'm a Cameraman, obviously.\p"
 	.string "Have you seen that TV program,\n"
-	.string "“Search for the Red GYARADOS!”?\p"
+	.string "“Search for the Red Gyarados!”?\p"
 	.string "Yeah, that outstanding documentary!\n"
 	.string "I filmed that!$"
 
@@ -69,7 +69,7 @@ SurvivalArea_EventScript_SNBarry_After::
 	end
 
 SurvivalArea_EventScript_SNBarry_Post::
-	.string "BARRY: …!\p"
+	.string "Barry: …!\p"
 	.string "It's all right, though. Keep getting\n"
 	.string "tougher, {PLAYER}.\p"
 	.string "The more you do, the tougher my\n"
@@ -78,15 +78,15 @@ SurvivalArea_EventScript_SNBarry_Post::
 	.string "I'm saying, {PLAYER}!$"
 
 SurvivalArea_EventScript_SNBarry_Defeat::
-	.string "BARRY: …!$"
+	.string "Barry: …!$"
 
 SurvivalArea_EventScript_SNBarry_B1::
 	trainerbattle_no_intro TRAINER_ISAIAH_2_SINNOH, SurvivalArea_EventScript_SNBarry_Defeat
 	goto SurvivalArea_EventScript_SNBarry_After
 
 SurvivalArea_EventScript_SNBarry_Intro::
-	.string "BARRY: Hey! You're that CHAMPION from\n"
-	.string "HOENN, right? I'm BARRY!\p"
+	.string "Barry: Hey! You're that CHAMPION from\n"
+	.string "Hoenn, right? I'm Barry!\p"
 	.string "I'm gonna be the greatest TRAINER\n"
 	.string "ever! Let's battle! Let's go!$"
 
@@ -103,10 +103,10 @@ SurvivalArea_EventScript_SNBarry_Done::
 	end
 
 SurvivalArea_EventScript_SNBarry_DoneT::
-	.string "BARRY: Hey, {PLAYER}! How are you\n"
+	.string "Barry: Hey, {PLAYER}! How are you\n"
 	.string "doing?\p"
 	.string "Me? You even need to ask? Piling up the\n"
-	.string "wins at the BATTLE TOWER!\p"
+	.string "wins at the Battle Tower!\p"
 	.string "Huh? My longest winning streak? What,\n"
 	.string "you're going to grill me now?$"
 
@@ -148,4 +148,4 @@ SurvivalArea_EventScript_PtSign1::
 	end
 
 SurvivalArea_Text_PtSign1::
-	.string "SURVIVAL AREA Staging Point$"
+	.string "Survival Area Staging Point$"

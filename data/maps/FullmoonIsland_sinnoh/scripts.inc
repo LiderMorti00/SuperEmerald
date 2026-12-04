@@ -21,7 +21,7 @@ FullmoonIsland_EventScript_SailNo::
 
 FullmoonIsland_Text_AllRightThen::
 	.string "All right, then. Tell me if you'd like to\n"
-	.string "return to CANALAVE.$"
+	.string "return to Canalave.$"
 
 FullmoonIsland_Text_SailBack::
-	.string "Should we sail back to CANALAVE?$"
+	.string "Should we sail back to Canalave?$"

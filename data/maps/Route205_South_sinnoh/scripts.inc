@@ -51,7 +51,7 @@ Route205_South_EventScript_Jacob::
 
 Route205_South_Text_JacobPost::
 	.string "I heard that really tough POKéMON\n"
-	.string "appear in ETERNA FOREST.\p"
+	.string "appear in Eterna Forest.\p"
 	.string "I need to be more prepared than this!$"
 
 Route205_South_Text_JacobDefeat::
@@ -59,7 +59,7 @@ Route205_South_Text_JacobDefeat::
 
 Route205_South_Text_JacobIntro::
 	.string "Hey, how about you and me battle\n"
-	.string "before I go into ETERNA FOREST?$"
+	.string "before I go into Eterna Forest?$"
 
 Route205_South_EventScript_Siena::
 	trainerbattle_single TRAINER_CHIP_SINNOH, Route205_South_Text_SienaIntro, Route205_South_Text_SienaDefeat
@@ -156,8 +156,8 @@ Route205_South_Text_ZackaryDefeat::
 	.string "go!$"
 
 Route205_South_Text_ZackaryIntro::
-	.string "It's a long way between FLOAROMA and\n"
-	.string "ETERNA CITY. So, let's battle!$"
+	.string "It's a long way between Floaroma and\n"
+	.string "Eterna City. So, let's battle!$"
 
 Route205_South_EventScript_PtNpc1::
 	msgbox Route205_South_Text_PtNpc1, MSGBOX_NPC
@@ -165,7 +165,7 @@ Route205_South_EventScript_PtNpc1::
 
 Route205_South_Text_PtNpc1::
 	.string "Many Poison-type POKéMON make the\n"
-	.string "ETERNA FOREST their home.\p"
+	.string "Eterna Forest their home.\p"
 	.string "But I didn't buy any Antidotes. What\n"
 	.string "should I do?\p"
 	.string "Do I press on, or do I go back?$"
@@ -210,8 +210,8 @@ Route205_South_EventScript_Sign1::
 	end
 
 Route205_South_Text_Sign1::
-	.string "ROUTE 205\p"
-	.string "FLOAROMA TOWN / ETERNA FOREST$"
+	.string "Route 205\p"
+	.string "Floaroma Town / Eterna Forest$"
 
 Route205_South_EventScript_Sign2::
 	msgbox Route205_South_Text_Sign2, MSGBOX_SIGN
@@ -227,5 +227,5 @@ Route205_South_EventScript_Sign3::
 	end
 
 Route205_South_Text_Sign3::
-	.string "ROUTE 205\p"
-	.string "FLOAROMA TOWN / ETERNA FOREST$"
+	.string "Route 205\p"
+	.string "Floaroma Town / Eterna Forest$"

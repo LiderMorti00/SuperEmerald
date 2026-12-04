@@ -15,7 +15,7 @@ SE_KH_SaffronCity_Frlg_Lass1A::
 SE_KH_SaffronCity_Frlg_Lass1A_Text:
 	.string "The COPYCAT girl loves POKé DOLLS.\p"
 	.string "She says her favorite one is\n"
-	.string "CLEFAIRY.$"
+	.string "Clefairy.$"
 
 SE_KH_SaffronCity_Frlg_Lass2::
 	msgbox SE_KH_SaffronCity_Frlg_Lass2_Text, MSGBOX_NPC
@@ -33,7 +33,7 @@ SE_KH_SaffronCity_Frlg_Youngster2::
 	end
 
 SE_KH_SaffronCity_Frlg_Youngster2_Text:
-	.string "There's a FIGHTING DOJO right next\n"
+	.string "There's a Fighting Dojo right next\n"
 	.string "to the GYM.\p"
 	.string "TRAINERS gather there from all\n"
 	.string "over the place.$"
@@ -43,18 +43,18 @@ SE_KH_SaffronCity_Frlg_PokefanM::
 	end
 
 SE_KH_SaffronCity_Frlg_PokefanM_Text:
-	.string "You came over from JOHTO?\p"
+	.string "You came over from Johto?\p"
 	.string "You can zip back there by hopping\n"
-	.string "on the MAGNET TRAIN.$"
+	.string "on the Magnet Train.$"
 
 SE_KH_SaffronCity_Frlg_CooltrainerF::
 	msgbox SE_KH_SaffronCity_Frlg_CooltrainerF_Text, MSGBOX_NPC
 	end
 
 SE_KH_SaffronCity_Frlg_CooltrainerF_Text:
-	.string "This is SILPH CO., famous for\n"
+	.string "This is Silph Co., famous for\n"
 	.string "POKéMON merchandise.\p"
-	.string "In the past, TEAM ROCKET wanted\n"
+	.string "In the past, Team Rocket wanted\n"
 	.string "the company because of that.$"
 
 SE_KH_SaffronCity_Frlg_Youngster1::
@@ -72,7 +72,7 @@ SE_KH_SaffronCity_Frlg_Fisher::
 SE_KH_SaffronCity_Frlg_Fisher_Text:
 	.string "Chew… Chew…\p"
 	.string "I hear a powerful ELECTRIC POKéMON\n"
-	.string "nests at the POWER PLANT.\p"
+	.string "nests at the Power Plant.\p"
 	.string "Chew… Chew… Haaah, I'm full!$"
 
 SE_KH_SaffronCity_Frlg_CooltrainerM::
@@ -83,7 +83,7 @@ SE_KH_SaffronCity_Frlg_CooltrainerM_Text:
 	.string "I went to the GYM, raring for\n"
 	.string "battles against TRAINERS…\p"
 	.string "It turns out, I stumbled into the\n"
-	.string "FIGHTING DOJO next door.\p"
+	.string "Fighting Dojo next door.\p"
 	.string "Boy, I was pretty embarrassed.$"
 
 SE_KH_SaffronCity_Frlg_Elli::
@@ -91,29 +91,29 @@ SE_KH_SaffronCity_Frlg_Elli::
 	end
 
 SE_KH_SaffronCity_Frlg_Elli_Text:
-	.string "I love VULPIX! :D$"
+	.string "I love Vulpix! :D$"
 
 SE_KH_SaffronCity_Frlg_Vulpix::
 	msgbox SE_KH_SaffronCity_Frlg_Vulpix_Text, MSGBOX_NPC
 	end
 
 SE_KH_SaffronCity_Frlg_Vulpix_Text:
-	.string "VULPIX: Vullll Pix!$"
+	.string "Vulpix: Vullll Pix!$"
 
 SE_KH_SaffronCity_Frlg_MagnetTrainSign::
 	msgbox SE_KH_SaffronCity_Frlg_MagnetTrainSign_Text, MSGBOX_SIGN
 	end
 
 SE_KH_SaffronCity_Frlg_MagnetTrainSign_Text:
-	.string "SAFFRON CITY\n"
-	.string "MAGNET TRAIN STATION$"
+	.string "Saffron City\n"
+	.string "Magnet Train STATION$"
 
 SE_KH_SaffronCity_Frlg_MrPsychicSign::
 	msgbox SE_KH_SaffronCity_Frlg_MrPsychicSign_Text, MSGBOX_SIGN
 	end
 
 SE_KH_SaffronCity_Frlg_MrPsychicSign_Text:
-	.string "MR.PSYCHIC'S\n"
+	.string "Mr. Psychic's\n"
 	.string "HOUSE$"
 
 SE_KH_SaffronCity_Frlg_SilphCoSign::
@@ -121,22 +121,22 @@ SE_KH_SaffronCity_Frlg_SilphCoSign::
 	end
 
 SE_KH_SaffronCity_Frlg_SilphCoSign_Text:
-	.string "SILPH CO. OFFICE BUILDING$"
+	.string "Silph Co. Office BUILDING$"
 
 SE_KH_SaffronCity_Frlg_DojoSign::
 	msgbox SE_KH_SaffronCity_Frlg_DojoSign_Text, MSGBOX_SIGN
 	end
 
 SE_KH_SaffronCity_Frlg_DojoSign_Text:
-	.string "FIGHTING DOJO$"
+	.string "Fighting Dojo$"
 
 SE_KH_SaffronCity_Frlg_GymSign::
 	msgbox SE_KH_SaffronCity_Frlg_GymSign_Text, MSGBOX_SIGN
 	end
 
 SE_KH_SaffronCity_Frlg_GymSign_Text:
-	.string "SAFFRON CITY POKéMON GYM\n"
-	.string "LEADER: SABRINA\l"
+	.string "Saffron City POKéMON GYM\n"
+	.string "Leader: Sabrina\l"
 	.string "The Master of PSYCHIC POKéMON!$"
 
 SE_KH_SaffronCity_Frlg_CitySign::
@@ -144,6 +144,6 @@ SE_KH_SaffronCity_Frlg_CitySign::
 	end
 
 SE_KH_SaffronCity_Frlg_CitySign_Text:
-	.string "SAFFRON CITY\n"
+	.string "Saffron City\n"
 	.string "Shining, Golden Land of Commerce$"
 

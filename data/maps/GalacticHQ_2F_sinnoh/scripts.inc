@@ -13,7 +13,7 @@ GalacticHQ_2F_EventScript_PtSign2::
 	end
 
 GalacticHQ_2F_Text_PtSign2::
-	.string "TEAM GALACTIC Nap Room\p"
+	.string "Team Galactic Nap Room\p"
 	.string "Ensure the bed is unoccupied before\n"
 	.string "getting into it!$"
 
@@ -22,21 +22,21 @@ GalacticHQ_2F_EventScript_PtSign3::
 	end
 
 GalacticHQ_2F_Text_PtSign3::
-	.string "TEAM GALACTIC TV Room\p"
+	.string "Team Galactic TV Room\p"
 	.string "State-of-the-art audio & video\n"
 	.string "system for member use only!\p"
 	.string "Onward to a new universe! Team\n"
-	.string "GALACTIC!$"
+	.string "Galactic!$"
 
 GalacticHQ_2F_EventScript_PtSign4::
 	msgbox GalacticHQ_2F_Text_PtSign4, MSGBOX_SIGN
 	end
 
 GalacticHQ_2F_Text_PtSign4::
-	.string "The TEAM GALACTIC credo! Everything\n"
-	.string "belongs to TEAM GALACTIC!\p"
+	.string "The Team Galactic credo! Everything\n"
+	.string "belongs to Team Galactic!\p"
 	.string "Look beyond the world--space will\n"
-	.string "become TEAM GALACTIC's!$"
+	.string "become Team Galactic's!$"
 
 GalacticHQ_2F_EventScript_PtSign5::
 	msgbox GalacticHQ_2F_Text_PtSign5, MSGBOX_SIGN

@@ -42,7 +42,7 @@ Route206_North_EventScript_SNDawnFather_T3::
 
 Route206_North_EventScript_SNDawnFather_T2::
 	.string "Oh, my! You've met {STR_VAR_1} POKéMON!\p"
-	.string "Wonderful! Yes, bravo! PROFESSOR ROWAN\n"
+	.string "Wonderful! Yes, bravo! PROFESSOR Rowan\n"
 	.string "should be delighted!\p"
 	.string "Here is something for you!$"
 
@@ -55,13 +55,13 @@ Route206_North_EventScript_SNDawnFather_NotYetT::
 	.string "You've met only {STR_VAR_1} POKéMON?\p"
 	.string "Hmm… You've got to find at least 35.\p"
 	.string "If you can't, it will be tough to\n"
-	.string "complete the SINNOH POKéDEX.$"
+	.string "complete the Sinnoh POKéDEX.$"
 
 Route206_North_EventScript_SNDawnFather_T1::
 	.string "Hello! You must be {PLAYER}, the\n"
-	.string "TRAINER from HOENN.\p"
-	.string "I'm PROFESSOR ROWAN's assistant and\n"
-	.string "DAWN's father.\p"
+	.string "TRAINER from Hoenn.\p"
+	.string "I'm PROFESSOR Rowan's assistant and\n"
+	.string "Dawn's father.\p"
 	.string "The professor asked me to help\n"
 	.string "TRAINERS on their adventures.\p"
 	.string "{PLAYER}, let me ask you, how many\n"
@@ -73,9 +73,9 @@ Route206_North_EventScript_SNDawnFather_G_L::
 
 Route206_North_EventScript_SNDawnFather_T1L::
 	.string "Hello! You must be {PLAYER}, the\n"
-	.string "TRAINER from HOENN.\p"
-	.string "I'm PROFESSOR ROWAN's assistant and\n"
-	.string "LUCAS's father.\p"
+	.string "TRAINER from Hoenn.\p"
+	.string "I'm PROFESSOR Rowan's assistant and\n"
+	.string "Lucas's father.\p"
 	.string "The professor asked me to help\n"
 	.string "TRAINERS on their adventures.\p"
 	.string "{PLAYER}, let me ask you, how many\n"

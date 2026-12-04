@@ -18,7 +18,7 @@ Route13_Text_SebastianIntro::
 	.string "with you!$"
 
 Route13_Text_SebastianDefeat::
-	.string "My PIDGEY and PIDGEOTTO combo\n"
+	.string "My Pidgey and Pidgeotto combo\n"
 	.string "lost?$"
 
 Route13_Text_SebastianPostBattle::
@@ -124,8 +124,8 @@ Route13_Text_RobertDefeat::
 	.string "Out of power!$"
 
 Route13_Text_RobertPostBattle::
-	.string "I wish I could fly like PIDGEY and\n"
-	.string "PIDGEOTTO…$"
+	.string "I wish I could fly like Pidgey and\n"
+	.string "Pidgeotto…$"
 
 Route13_Text_LookToLeftOfThatPost::
 	.string "TRAINER TIPS\p"
@@ -138,6 +138,6 @@ Route13_Text_SelectToSwitchItems::
 	.string "ITEMS window.$"
 
 Route13_Text_RouteSign::
-	.string "ROUTE 13\n"
+	.string "Route 13\n"
 	.string "North to SILENCE BRIDGE$"
 

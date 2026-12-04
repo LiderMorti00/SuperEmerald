@@ -6,7 +6,7 @@ FloaromaTown_EventScript_PtNpc1::
 	end
 
 FloaromaTown_Text_PtNpc1::
-	.string "Welcome to FLOAROMA, the town of\n"
+	.string "Welcome to Floaroma, the town of\n"
 	.string "flowers, flowers, and more flowers!\p"
 	.string "You should plant some flowers of your\n"
 	.string "own, too. Yay for flowers!$"
@@ -26,9 +26,9 @@ FloaromaTown_EventScript_PtNpc3::
 	end
 
 FloaromaTown_Text_PtNpc3::
-	.string "Some TEAM GALACTIC guys in snazzy\n"
+	.string "Some Team Galactic guys in snazzy\n"
 	.string "outfits used to hang around the\l"
-	.string "FLOAROMA MEADOW…\p"
+	.string "Floaroma Meadow…\p"
 	.string "They're gone now, so I can go pick\n"
 	.string "flowers there again!$"
 
@@ -51,7 +51,7 @@ FloaromaTown_EventScript_PtNpc4::
 	goto FloaromaTown_EventScript_SNGracideaDone
 
 FloaromaTown_Text_SNHaveGracidea::
-	.string "Oh, a SHAYMIN?\p"
+	.string "Oh, a Shaymin?\p"
 	.string "If you have that POKéMON, then you\n"
 	.string "also should have some GRACIDEA\l"
 	.string "flowers.\p"
@@ -115,7 +115,7 @@ FloaromaTown_EventScript_Sign2::
 	end
 
 FloaromaTown_Text_Sign2::
-	.string "FLOAROMA TOWN\p"
+	.string "Floaroma Town\p"
 	.string "The town of flower scents.$"
 
 FloaromaTown_EventScript_Sign3::
@@ -123,7 +123,7 @@ FloaromaTown_EventScript_Sign3::
 	end
 
 FloaromaTown_Text_Sign3::
-	.string "FLOAROMA TOWN\p"
+	.string "Floaroma Town\p"
 	.string "The town of flower scents.$"
 
 FloaromaTown_EventScript_Sign4::

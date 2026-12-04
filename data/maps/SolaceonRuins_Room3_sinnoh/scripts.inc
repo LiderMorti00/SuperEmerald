@@ -19,7 +19,7 @@ SolaceonRuins_Room3_Text_KarlDefeat::
 	.string "The search must continue!$"
 
 SolaceonRuins_Room3_Text_KarlIntro::
-	.string "Ancient ruins rife with the UNOWN…\n"
+	.string "Ancient ruins rife with the Unown…\n"
 	.string "There has to be a meaning!\p"
 	.string "But its significance eludes me, and\n"
 	.string "that's gotten me cranky!$"

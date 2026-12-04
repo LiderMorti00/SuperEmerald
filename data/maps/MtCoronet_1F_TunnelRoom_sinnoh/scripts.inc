@@ -8,7 +8,7 @@ MtCoronet_1F_TunnelRoom_EventScript_Grunt::
 	end
 
 MtCoronet_1F_TunnelRoom_Text_GruntPost::
-	.string "MT. CORONET…\p"
+	.string "Mt. Coronet…\p"
 	.string "I might be just a grunt, but even I can\n"
 	.string "tell it has a weird energy!$"
 
@@ -28,14 +28,14 @@ MtCoronet_1F_TunnelRoom_Text_Grunt2Post::
 	.string "The closer you are to the peak, the\n"
 	.string "closer you are to space!\p"
 	.string "I still come up here to think about\n"
-	.string "what TEAM GALACTIC left behind.$"
+	.string "what Team Galactic left behind.$"
 
 MtCoronet_1F_TunnelRoom_Text_Grunt2Defeat::
 	.string "You turned the tables on me… I call\n"
 	.string "interference…$"
 
 MtCoronet_1F_TunnelRoom_Text_Grunt2Intro::
-	.string "TEAM GALACTIC may be finished, but\n"
+	.string "Team Galactic may be finished, but\n"
 	.string "I can still battle!$"
 
 MtCoronet_1F_TunnelRoom_EventScript_Grunt3::
@@ -48,7 +48,7 @@ MtCoronet_1F_TunnelRoom_Text_Grunt3Post::
 	.string "sorrow…\p"
 	.string "Everyone be happy and laughing? How\n"
 	.string "ridiculous!\p"
-	.string "TEAM GALACTIC should be doing all the\n"
+	.string "Team Galactic should be doing all the\n"
 	.string "laughing!$"
 
 MtCoronet_1F_TunnelRoom_Text_Grunt3Defeat::
@@ -59,14 +59,14 @@ MtCoronet_1F_TunnelRoom_Text_Grunt3Intro::
 	.string "Say, listen, do you realize you're\n"
 	.string "breaking hearts by being successful?\p"
 	.string "Some of us still haven't moved on\n"
-	.string "since TEAM GALACTIC fell.$"
+	.string "since Team Galactic fell.$"
 
 MtCoronet_1F_TunnelRoom_EventScript_PtNpc1::
 	msgbox MtCoronet_1F_TunnelRoom_Text_PtNpc1, MSGBOX_NPC
 	end
 
 MtCoronet_1F_TunnelRoom_Text_PtNpc1::
-	.string "I used to wear a GALACTIC uniform.\p"
+	.string "I used to wear a Galactic uniform.\p"
 	.string "I come here to hike now. I knew\n"
 	.string "these tunnels better than I knew\l"
 	.string "what our boss was planning.\p"

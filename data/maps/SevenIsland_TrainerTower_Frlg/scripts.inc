@@ -40,9 +40,9 @@ SevenIsland_TrainerTower_Text_RodettePostBattle::
 	.string "for you?$"
 
 SevenIsland_TrainerTower_Text_TrainerTowerSign::
-	.string "TRAINER TOWER ENTRANCE\n"
+	.string "Trainer Tower ENTRANCE\n"
 	.string "Rise to the Challenge, TRAINERS!$"
 
 SevenIsland_TrainerTower_Text_TrainerTowerAhead::
-	.string "TRAINER TOWER AHEAD$"
+	.string "Trainer Tower AHEAD$"
 

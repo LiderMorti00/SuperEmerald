@@ -11,11 +11,11 @@ SandgemTown_RivalHouse_F1_EventScript_PtNpc1::
 	end
 
 SandgemTown_RivalHouse_F1_Text_PtNpc1::
-	.string "Ah, so that ROWAN fellow is back? He's\n"
+	.string "Ah, so that Rowan fellow is back? He's\n"
 	.string "quite the remarkable man.\p"
 	.string "He's been studying POKéMON since way,\n"
 	.string "way back.\p"
-	.string "My son and grandchild help ROWAN with\n"
+	.string "My son and grandchild help Rowan with\n"
 	.string "his studies now.$"
 
 SandgemTown_RivalHouse_F1_EventScript_SNNational::
@@ -26,7 +26,7 @@ SandgemTown_RivalHouse_F1_EventScript_SNNational::
 SandgemTown_RivalHouse_F1_Text_SNNational::
 	.string "Oh, my! You've got a National POKéDEX?\p"
 	.string "How fantastic is that?!\p"
-	.string "ROWAN should be delighted. It will\n"
+	.string "Rowan should be delighted. It will\n"
 	.string "greatly help his research.\p"
 	.string "But, young TRAINER… You should know\n"
 	.string "this.\p"

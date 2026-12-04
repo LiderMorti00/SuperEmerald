@@ -24,7 +24,7 @@ Route211_West_EventScript_Louis::
 	end
 
 Route211_West_Text_LouisPost::
-	.string "MT. CORONET has long been known as an\n"
+	.string "Mt. Coronet has long been known as an\n"
 	.string "ancient and mysterious mountain.$"
 
 Route211_West_Text_LouisDefeat::
@@ -32,7 +32,7 @@ Route211_West_Text_LouisDefeat::
 	.string "presence!$"
 
 Route211_West_Text_LouisIntro::
-	.string "See how MT. CORONET towers above us. I\n"
+	.string "See how Mt. Coronet towers above us. I\n"
 	.string "want to be big like that one day!$"
 
 Route211_West_EventScript_Zach::
@@ -54,10 +54,10 @@ Route211_West_EventScript_Zach_Rematch::
 	end
 
 Route211_West_Text_ZachDefeat::
-	.string "Oh! My ZUBAT tristars…$"
+	.string "Oh! My Zubat tristars…$"
 
 Route211_West_Text_ZachIntro::
-	.string "ZUBAT! Doesn't that sound like a ninja\n"
+	.string "Zubat! Doesn't that sound like a ninja\n"
 	.string "bursting from cover?$"
 
 Route211_West_EventScript_PtSign1::
@@ -65,11 +65,11 @@ Route211_West_EventScript_PtSign1::
 	end
 
 Route211_West_Text_PtSign1::
-	.string "Rt. 211 MT. CORONET$"
+	.string "Rt. 211 Mt. Coronet$"
 
 Route211_West_EventScript_PtSign2::
 	msgbox Route211_West_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route211_West_Text_PtSign2::
-	.string "Rt. 211 ETERNA CITY$"
+	.string "Rt. 211 Eterna City$"

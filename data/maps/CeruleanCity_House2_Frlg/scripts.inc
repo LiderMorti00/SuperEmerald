@@ -27,7 +27,7 @@ CeruleanCity_House2_EventScript_WallHole::
 	end
 
 CeruleanCity_House2_Text_RocketsStoleTMForDig::
-	.string "Years ago, TEAM ROCKET broke into\n"
+	.string "Years ago, Team Rocket broke into\n"
 	.string "my house and stole a TM for DIG!\p"
 	.string "The POLICE got it back for me,\n"
 	.string "but I don't need it anymore.\p"
@@ -35,13 +35,13 @@ CeruleanCity_House2_Text_RocketsStoleTMForDig::
 	.string "Here, you can have it!$"
 
 CeruleanCity_House2_Text_TeachDiglettDigWithoutTM::
-	.string "My DIGLETT learned how to DIG\n"
+	.string "My Diglett learned how to DIG\n"
 	.string "without a TM. It works just fine!$"
 
 CeruleanCity_House2_Text_TeamRocketTryingToDigIntoNoGood::
-	.string "TEAM ROCKET dug right through our\n"
+	.string "Team Rocket dug right through our\n"
 	.string "wall back then. We never fixed it.$"
 
 CeruleanCity_House2_Text_TeamRocketLeftWayOut::
-	.string "A hole TEAM ROCKET dug long ago.$"
+	.string "A hole Team Rocket dug long ago.$"
 

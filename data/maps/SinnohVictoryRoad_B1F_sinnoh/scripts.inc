@@ -67,7 +67,7 @@ SinnohVictoryRoad_B1F_Text_HenryDefeat::
 	.string "chapter to go in my writing class…$"
 
 SinnohVictoryRoad_B1F_Text_HenryIntro::
-	.string "VICTORY ROAD… Somehow, it feels as if\n"
+	.string "Victory Road… Somehow, it feels as if\n"
 	.string "my journey is now coming to an end.\p"
 	.string "But, before the final chapter is\n"
 	.string "written, I must pen your defeat!$"

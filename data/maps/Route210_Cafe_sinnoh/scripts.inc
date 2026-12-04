@@ -122,8 +122,8 @@ Route210_Cafe_EventScript_PtNpc3::
 
 Route210_Cafe_Text_PtNpc3_0::
 	.string "Youngster, did you hear about the\n"
-	.string "PSYDUCK that used to huddle outside?\p"
-	.string "PSYDUCK suffer from chronic\n"
+	.string "Psyduck that used to huddle outside?\p"
+	.string "Psyduck suffer from chronic\n"
 	.string "headaches, you know…\p"
 	.string "Thankfully, those ones got better\n"
 	.string "and went on their way.$"
@@ -135,7 +135,7 @@ Route210_Cafe_EventScript_PtNpc3_RelievedPsyduckOfHeadaches::
 
 Route210_Cafe_Text_PtNpc3_1::
 	.string "Well, well! So I hear you've relieved the\n"
-	.string "PSYDUCK of their headaches.\p"
+	.string "Psyduck of their headaches.\p"
 	.string "The person who gave you the\n"
 	.string "SecretPotion must be quite the\l"
 	.string "TRAINER!$"

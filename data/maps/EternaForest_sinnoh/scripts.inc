@@ -30,29 +30,29 @@ EternaForest_EventScript_CherylHeal::
 	end
 
 EternaForest_Text_CherylHeal::
-	.string "CHERYL: I'll keep your POKéMON in\n"
+	.string "Cheryl: I'll keep your POKéMON in\n"
 	.string "perfect health.$"
 
 EternaForest_Text_CherylAsk::
-	.string "Hello, my name's CHERYL. And you are…?\p"
+	.string "Hello, my name's Cheryl. And you are…?\p"
 	.string "OK, so your name is {PLAYER}. I'm\n"
 	.string "sincerely glad to meet you.\p"
 	.string "{PLAYER}, may I ask a big favor of you?\p"
 	.string "I want to get through this forest, but\n"
 	.string "I'm afraid of doing it alone.\p"
 	.string "I've heard that there is a sinister\n"
-	.string "group of people called TEAM GALACTIC\p"
+	.string "group of people called Team Galactic\p"
 	.string "about.\p"
 	.string "I think there'd be safety in numbers.\n"
 	.string "Please, may I go through with you?\p"
-	.string "{PLAYER} decided to go with CHERYL!$"
+	.string "{PLAYER} decided to go with Cheryl!$"
 
 EternaForest_EventScript_SNCherylAgain::
 	msgbox EternaForest_Text_SNCherylAgain, MSGBOX_DEFAULT
 	goto EternaForest_EventScript_SNCherylGo
 
 EternaForest_Text_SNCherylAgain::
-	.string "CHERYL: Oh, hi, {PLAYER}! I've been\n"
+	.string "Cheryl: Oh, hi, {PLAYER}! I've been\n"
 	.string "waiting like I said.\p"
 	.string "Let's get through this forest\n"
 	.string "together.$"
@@ -97,7 +97,7 @@ EternaForest_EventScript_Lindsey::
 	end
 
 EternaForest_Text_LindseyPost::
-	.string "The OLD CHATEAU… There should be\n"
+	.string "The Old Chateau… There should be\n"
 	.string "none alive in it…\p"
 	.string "And yet there is a pervasive sense of\n"
 	.string "a presence…$"
@@ -161,11 +161,11 @@ EternaForest_EventScript_Kody::
 	end
 
 EternaForest_Text_KodyPost::
-	.string "The OLD CHATEAU… I sense… a\n"
+	.string "The Old Chateau… I sense… a\n"
 	.string "particularly strong presence there.$"
 
 EternaForest_Text_KodyDefeat::
-	.string "Oh, no! My MEDITITE!$"
+	.string "Oh, no! My Meditite!$"
 
 EternaForest_Text_KodyIntro::
 	.string "A strange presence has been felt… It\n"
@@ -194,7 +194,7 @@ EternaForest_EventScript_PtNpc1::
 
 EternaForest_Text_PtNpc1::
 	.string "I'm searching for bug POKéMON so I can\n"
-	.string "win at the ETERNA GYM.\p"
+	.string "win at the Eterna GYM.\p"
 	.string "Bug POKéMON are great, you know? They\n"
 	.string "grow really fast!$"
 
@@ -246,11 +246,11 @@ EternaForest_EventScript_Sign2::
 	end
 
 EternaForest_Text_Sign2::
-	.string "ETERNA FOREST$"
+	.string "Eterna Forest$"
 
 EternaForest_EventScript_Sign1::
 	msgbox EternaForest_Text_Sign1, MSGBOX_SIGN
 	end
 
 EternaForest_Text_Sign1::
-	.string "ETERNA FOREST$"
+	.string "Eterna Forest$"

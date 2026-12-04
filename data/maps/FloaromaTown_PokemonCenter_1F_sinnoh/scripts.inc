@@ -16,7 +16,7 @@ FloaromaTown_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 FloaromaTown_PokemonCenter_1F_Text_PtNpc1::
-	.string "The VALLEY WINDWORKS keeps the power\n"
+	.string "The Valley Windworks keeps the power\n"
 	.string "running smoothly these days.\p"
 	.string "There was some trouble there once,\n"
 	.string "but it's all fixed now.$"

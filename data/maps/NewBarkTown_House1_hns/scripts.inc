@@ -10,8 +10,8 @@ NewBarkTown_House1_EventScript_Daughter::
 	end
 
 NewBarkTown_House1_Text_NeighborsDaughter::
-	.string "PIKACHU is an evolved POKéMON.\p"
-	.string "I was amazed by PROF.ELM's\n"
+	.string "Pikachu is an evolved POKéMON.\p"
+	.string "I was amazed by Prof. Elm's\n"
 	.string "findings.\p"
 	.string "He's so famous for his research\n"
 	.string "on POKéMON evolution.\p"

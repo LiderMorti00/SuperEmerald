@@ -31,7 +31,7 @@ VeilstoneCity_DepartmentStore_4F_EventScript_PtNpc3::
 	end
 
 VeilstoneCity_DepartmentStore_4F_Text_PtNpc3::
-	.string "Welcome to the VEILSTONE Department\n"
+	.string "Welcome to the Veilstone Department\n"
 	.string "Store! Please enjoy your shopping.$"
 
 VeilstoneCity_DepartmentStore_4F_EventScript_PtNpc4::

@@ -89,7 +89,7 @@ PokemonLeague_AgathasRoom_EventScript_DefeatedAgatha::
 	end
 
 PokemonLeague_AgathasRoom_Text_Intro::
-	.string "I am BRUNO of the ELITE FOUR!\p"
+	.string "I am Bruno of the Elite Four!\p"
 	.string "Through rigorous training, people\n"
 	.string "and POKéMON can become stronger.\p"
 	.string "I've weight trained with my\n"

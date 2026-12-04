@@ -38,7 +38,7 @@ HearthomeCity_PoffinHouse_EventScript_SNHasCase::
 
 HearthomeCity_PoffinHouse_Text_SNHasCase::
 	.string "Oh, you already have a POKéBLOCK CASE\n"
-	.string "from HOENN! Then you're all set.\p"
+	.string "from Hoenn! Then you're all set.\p"
 	.string "Feed POKéBLOCKS to your POKéMON and\n"
 	.string "they'll shine in CONTESTS!$"
 
@@ -46,7 +46,7 @@ HearthomeCity_PoffinHouse_Text_SNCase2::
 	.string "Put BERRIES in a BERRY BLENDER to\n"
 	.string "make POKéBLOCKS for your POKéMON.\p"
 	.string "You'll find BERRY BLENDERS at the\n"
-	.string "CONTEST HALL here in HEARTHOME!$"
+	.string "Contest Hall here in Hearthome!$"
 
 HearthomeCity_PoffinHouse_Text_SNCase::
 	.string "Welcome to the POKéBLOCK HOUSE!\p"
@@ -88,7 +88,7 @@ HearthomeCity_PoffinHouse_EventScript_PtNpc4::
 	end
 
 HearthomeCity_PoffinHouse_Text_PtNpc4_0::
-	.string "At the BERRY BLENDERS in HOENN, I can\n"
+	.string "At the BERRY BLENDERS in Hoenn, I can\n"
 	.string "cook up POKéBLOCKS with my friends!$"
 
 Sinnoh_EventScript_GenericMart::

@@ -223,7 +223,7 @@ TrainerTower_Lobby_EventScript_BaldingMan::
 
 TrainerTower_Lobby_Text_WelcomeToTrainerTower::
 	.string "Hello!\p"
-	.string "Welcome to TRAINER TOWER where\n"
+	.string "Welcome to Trainer Tower where\n"
 	.string "TRAINERS gather from all over!$"
 
 TrainerTower_Lobby_Text_TrainersUpToFloorNum::
@@ -312,7 +312,7 @@ TrainerTower_Lobby_Text_NeedTwoMonsForDouble::
 	.string "at least two POKéMON.$"
 
 TrainerTower_Lobby_Text_ExplainTrainerTower::
-	.string "Here at TRAINER TOWER, there is an\n"
+	.string "Here at Trainer Tower, there is an\n"
 	.string "event called TIME ATTACK.\p"
 	.string "You will be timed on how quickly\n"
 	.string "you can get from the reception\l"

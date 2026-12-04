@@ -7,7 +7,7 @@ VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_DepartmentStore_3F_Text_PtNpc1::
-	.string "Welcome to the VEILSTONE Department\n"
+	.string "Welcome to the Veilstone Department\n"
 	.string "Store! Please enjoy your shopping.$"
 
 VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc2::
@@ -18,9 +18,9 @@ VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc2::
 	end
 
 VeilstoneCity_DepartmentStore_3F_Text_PtNpc2_0::
-	.string "A friend traded me a MACHOKE using\n"
+	.string "A friend traded me a Machoke using\n"
 	.string "a link cable.\p"
-	.string "But instead of a MACHOKE, I got a\n"
+	.string "But instead of a Machoke, I got a\n"
 	.string "different POKéMON!$"
 
 VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc3::

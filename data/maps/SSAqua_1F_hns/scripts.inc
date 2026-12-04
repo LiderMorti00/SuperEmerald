@@ -22,8 +22,8 @@ SSAqua_1F_Text_Sailor2_FirstTime::
     .string "That will heal them.$"
 
 SSAqua_1F_Text_Sailor1_ToVermilion::
-	.string "The S.S. AQUA runs between OLIVINE\n"
-	.string "and VERMILION. Welcome aboard!$"
+	.string "The S.S. Aqua runs between Olivine\n"
+	.string "and Vermilion. Welcome aboard!$"
 
 SE_J_SSAqua_1F_hns_SSAqua_1F_EventScript_DoorSailor::
 	goto_if_ne VAR_SE_CRUISE_STATE, 0, SE_EventScript_CruiseExitSailor

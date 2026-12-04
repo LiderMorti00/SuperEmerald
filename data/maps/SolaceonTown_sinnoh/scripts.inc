@@ -49,7 +49,7 @@ SolaceonTown_EventScript_PtNpc4::
 	end
 
 SolaceonTown_Text_PtNpc4::
-	.string "Every Sunday, I visit the LOST TOWER…$"
+	.string "Every Sunday, I visit the Lost Tower…$"
 
 SolaceonTown_EventScript_PtNpc5::
 	msgbox SolaceonTown_Text_PtNpc5, MSGBOX_NPC
@@ -84,7 +84,7 @@ SolaceonTown_EventScript_SNMon1Buneary::
 	end
 
 SolaceonTown_EventScript_SNMon1Buneary_Text::
-	.string "BUNEARY: Bun! BUNEARY!$"
+	.string "Buneary: Bun! Buneary!$"
 
 SolaceonTown_EventScript_SNMon2Buneary::
 	lock
@@ -97,7 +97,7 @@ SolaceonTown_EventScript_SNMon2Buneary::
 	end
 
 SolaceonTown_EventScript_SNMon2Buneary_Text::
-	.string "BUNEARY: Bun! BUNEARY!$"
+	.string "Buneary: Bun! Buneary!$"
 
 SolaceonTown_EventScript_SNMonPachirisu::
 	lock
@@ -110,14 +110,14 @@ SolaceonTown_EventScript_SNMonPachirisu::
 	end
 
 SolaceonTown_EventScript_SNMonPachirisu_Text::
-	.string "PACHIRISU: Pachi! Pachiri!$"
+	.string "Pachirisu: Pachi! Pachiri!$"
 
 SolaceonTown_EventScript_PtSign1::
 	msgbox SolaceonTown_Text_PtSign1, MSGBOX_SIGN
 	end
 
 SolaceonTown_Text_PtSign1::
-	.string "SOLACEON TOWN Free of Worry!$"
+	.string "Solaceon Town Free of Worry!$"
 
 SolaceonTown_EventScript_PtSign2::
 	msgbox SolaceonTown_Text_PtSign2, MSGBOX_SIGN

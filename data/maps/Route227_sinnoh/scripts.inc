@@ -88,4 +88,4 @@ Route227_EventScript_PtSign1::
 	end
 
 Route227_Text_PtSign1::
-	.string "Rt. 227 STARK MOUNTAIN$"
+	.string "Rt. 227 Stark Mountain$"

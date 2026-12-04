@@ -16,12 +16,12 @@ IronIsland_House_EventScript_ByronAfter::
 	end
 
 IronIsland_House_Text_ByronAfter::
-	.string "BYRON: A METAL COAT hardens STEEL-type\n"
+	.string "Byron: A METAL COAT hardens STEEL-type\n"
 	.string "moves. Some POKéMON even evolve with it!\p"
 	.string "Gwahahaha! Train hard, CHAMPION!$"
 
 IronIsland_House_Text_PtNpc1::
-	.string "BYRON: Hm? You're in training, then?\p"
+	.string "Byron: Hm? You're in training, then?\p"
 	.string "You know, my son trains as hard as you\n"
 	.string "do.\p"
 	.string "But I still treat him as if he were a\n"

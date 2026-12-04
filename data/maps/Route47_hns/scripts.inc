@@ -48,18 +48,18 @@ Route47_EventScript_Kae::
 	end
 
 Route47_Text_Couple1After2::
-	.string "KAE: I figured you were an ordinary\n"
+	.string "Kae: I figured you were an ordinary\n"
 	.string "lone TRAINER. Boy was I wrong!$"
 
 Route47_Text_Couple1Beaten::
-	.string "THOM: That wasn't what I expected.\l"
-	.string "KAE: You're unusual too!$"
+	.string "Thom: That wasn't what I expected.\l"
+	.string "Kae: You're unusual too!$"
 
 Route47_Text_Couple1Seen::
-	.string "THOM: One plus one is two. But the\n"
+	.string "Thom: One plus one is two. But the\n"
 	.string "two of us together is much\l"
 	.string "stronger!\p"
-	.string "KAE: The two of us aren't just some\n"
+	.string "Kae: The two of us aren't just some\n"
 	.string "boring pair!$"
 
 Route47_EventScript_Thom::
@@ -69,7 +69,7 @@ Route47_EventScript_Thom::
 	end
 
 Route47_Text_Couple1After1::
-	.string "THOM: It seems your power is\n"
+	.string "Thom: It seems your power is\n"
 	.string "impossible to predict!$"
 
 Route47_EventScript_Item_WhiteFlute::
@@ -112,17 +112,17 @@ Route47_EventScript_Duff::
 	end
 
 Route47_Text_Couple2After1::
-	.string "DUFF: Thank you for the awe-\n"
+	.string "Duff: Thank you for the awe-\n"
 	.string "inspiring battle! Bye!$"
 
 Route47_Text_Couple2Beaten::
-	.string "DUFF: I was no match for you…\l"
-	.string "EDA: You are really something…$"
+	.string "Duff: I was no match for you…\l"
+	.string "Eda: You are really something…$"
 
 Route47_Text_Couple2Seen::
-	.string "DUFF: Watching over my girlfriend\n"
+	.string "Duff: Watching over my girlfriend\n"
 	.string "makes my heart soar!\p"
-	.string "EDA: My heart's feelings for my\n"
+	.string "Eda: My heart's feelings for my\n"
 	.string "boyfriend are as wide and deep\l"
 	.string "the ocean!$"
 
@@ -132,7 +132,7 @@ Route47_EventScript_Eda::
 	end
 
 Route47_Text_Couple2After2::
-	.string "EDA: You should really find a\n"
+	.string "Eda: You should really find a\n"
 	.string "wonderful partner, too!$"
 
 Route47_EventScript_Item_Pearl::
@@ -154,7 +154,7 @@ Route47_EventScript_Chinchou::
 	end
 
 Route47_Text_Chinchou::
-	.string "CHINCHOU: Chou!$"
+	.string "Chinchou: Chou!$"
 
 Route47_EventScript_Item_LuckyPunch::
 	finditem ITEM_LUCKY_PUNCH

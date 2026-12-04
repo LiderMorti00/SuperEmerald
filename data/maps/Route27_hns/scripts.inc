@@ -8,7 +8,7 @@ Route27_EventScript_Fatman::
 
 Route27_Text_FisherMessage::
     .string "The falls mark the border. Cross them\n"
-    .string "from JOHTO and you're in KANTO!$"
+    .string "from Johto and you're in Kanto!$"
 
 Route27_EventScript_Megan::
 	trainerbattle_single TRAINER_MEGAN_HNS, Route27_Text_CooltrainerfMeganSeen, Route27_Text_CooltrainerfMeganBeaten
@@ -182,5 +182,5 @@ Route27_EventScript_TohjoFallsSign::
     end
 
 TohjoFalls_Text_Sign::
-    .string "TOHJO FALLS\p"
-    .string "THE LINK BETWEEN KANTO AND JOHTO$"
+    .string "Tohjo Falls\p"
+    .string "THE LINK BETWEEN Kanto AND Johto$"

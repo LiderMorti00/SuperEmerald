@@ -12,7 +12,7 @@ GoldenrodDeptStore4_EventScript_BugCatcher::
 	end
 
 GoldenrodDeptStore_Text_4FBugCatcher::
-    .string "IRON adds to your POKéMON's\n"
+    .string "Iron adds to your POKéMON's\n"
     .string "DEFENSE.$"
 
 GoldenrodDeptStore4_EventScript_Cooltrainer::
@@ -44,9 +44,9 @@ GoldenrodDeptStore_Text_4FGameboyKid::
     .string "Pfft…\p"
     .string "Such misinformation.\p"
     .string "I know some of the rumoured\n"
-    .string "POKéMON:\l"
-    .string "MACHOKE, KADABRA, HAUNTER and,\l"
-    .string "um, GRAVELER,\l"
+    .string "Pokémon:\l"
+    .string "Machoke, Kadabra, Haunter and,\l"
+    .string "um, Graveler,\l"
     .string "but they all evolve through\l"
     .string "level up.$"
 

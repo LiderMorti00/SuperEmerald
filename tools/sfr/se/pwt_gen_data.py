@@ -9,6 +9,9 @@ sys.path.insert(0, HERE)
 from pwt_roster import R, EV
 from pwt_variants import REGIONAL, WORLD, CHAMPIONS_CUP, EXTRA_LEADERS
 
+# Proper-case trainer names in dialogue and on the PWT screens (Brock, not BROCK)
+R = [(r[0], r[1].title()) + tuple(r[2:]) for r in R]
+
 def consts(path, prefix):
     return set(re.findall(r'\b(%s[A-Z0-9_]+)\b' % prefix, open(os.path.join(ROOT, path)).read()))
 SPECIES = consts('include/constants/species.h', 'SPECIES_')

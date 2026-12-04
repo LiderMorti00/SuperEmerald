@@ -21,12 +21,12 @@ JubilifeCity_Flat2_F2_Text_PtNpc2::
 	.string "Evolution makes POKéMON just that\n"
 	.string "much more fascinating.\p"
 	.string "The mysteries of evolution… Can that\n"
-	.string "dandy PROF. ROWAN unravel them?$"
+	.string "dandy Prof. Rowan unravel them?$"
 
 JubilifeCity_Flat2_F2_EventScript_PtNpc3::
 	msgbox JubilifeCity_Flat2_F2_Text_PtNpc3, MSGBOX_NPC
 	end
 
 JubilifeCity_Flat2_F2_Text_PtNpc3::
-	.string "Didn't PROF. ROWAN conduct research\n"
-	.string "with PROF. OAK of the KANTO region?$"
+	.string "Didn't Prof. Rowan conduct research\n"
+	.string "with Prof. Oak of the Kanto region?$"

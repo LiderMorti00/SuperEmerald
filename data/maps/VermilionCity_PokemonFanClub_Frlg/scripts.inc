@@ -119,30 +119,30 @@ VermilionCity_PokemonFanClub_EventScript_RulesSign2::
 	end
 
 VermilionCity_PokemonFanClub_Text_AdmirePikachusTail::
-	.string "Won't you admire my PIKACHU's\n"
+	.string "Won't you admire my Pikachu's\n"
 	.string "adorable tail?$"
 
 VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute::
 	.string "Humph!\p"
-	.string "My PIKACHU is twice as cute as\n"
+	.string "My Pikachu is twice as cute as\n"
 	.string "that one!$"
 
 VermilionCity_PokemonFanClub_Text_AdoreMySeel::
-	.string "I just adore my SEEL!\n"
+	.string "I just adore my Seel!\n"
 	.string "It's so lovable!\p"
 	.string "It squeals, “Kyuuuh,” when I\n"
 	.string "hug it!$"
 
 VermilionCity_PokemonFanClub_Text_SeelFarMoreAttractive::
 	.string "Oh, dear!\p"
-	.string "My SEEL is far more attractive.\n"
+	.string "My Seel is far more attractive.\n"
 	.string "By double, I would say.$"
 
 VermilionCity_PokemonFanClub_Text_Pikachu::
-	.string "PIKACHU: Chu! PIKACHU!$"
+	.string "Pikachu: Chu! Pikachu!$"
 
 VermilionCity_PokemonFanClub_Text_Seel::
-	.string "SEEL: Kyuoo!$"
+	.string "Seel: Kyuoo!$"
 
 VermilionCity_PokemonFanClub_Text_DidYouComeToHearAboutMyMons::
 	.string "I chair the POKéMON Fan Club!\p"
@@ -157,7 +157,7 @@ VermilionCity_PokemonFanClub_Text_DidYouComeToHearAboutMyMons::
 VermilionCity_PokemonFanClub_Text_ChairmansStory::
 	.string "Good!\n"
 	.string "Then listen up!\p"
-	.string "My favorite RAPIDASH…\p"
+	.string "My favorite Rapidash…\p"
 	.string "It's…cute…lovely…smart… \n"
 	.string "plus…amazing…you think so?…\l"
 	.string "oh yes…it's…stunning…\l"
@@ -176,10 +176,10 @@ VermilionCity_PokemonFanClub_Text_ReceivedBikeVoucherFromChairman::
 
 VermilionCity_PokemonFanClub_Text_ExplainBikeVoucher::
 	.string "Take that BIKE VOUCHER to the\n"
-	.string "BIKE SHOP in CERULEAN CITY.\p"
+	.string "BIKE SHOP in Cerulean City.\p"
 	.string "Exchange that for a BICYCLE\n"
 	.string "free of charge!\p"
-	.string "Don't worry, my favorite FEAROW\n"
+	.string "Don't worry, my favorite Fearow\n"
 	.string "will FLY me anywhere I need to go.\p"
 	.string "So, I have no need for a BICYCLE.\p"
 	.string "I hope you like cycling!$"
@@ -213,4 +213,4 @@ VermilionCity_PokemonFanClub_Text_ChairmanReallyAdoresHisMons::
 	.string "Our CHAIRMAN really does adore his\n"
 	.string "POKéMON.\p"
 	.string "But the person who is most liked by\n"
-	.string "POKéMON is DAISY, I think.$"
+	.string "POKéMON is Daisy, I think.$"

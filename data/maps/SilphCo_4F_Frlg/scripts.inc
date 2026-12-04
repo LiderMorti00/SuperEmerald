@@ -29,10 +29,10 @@ SilphCo_4F_Text_CantYouSeeImHiding::
 	.string "Can't you see I'm hiding?$"
 
 SilphCo_4F_Text_TeamRocketIsGone::
-	.string "After the trouble with TEAM ROCKET,\n"
+	.string "After the trouble with Team Rocket,\n"
 	.string "we reopened this floor to visitors.$"
 
 SilphCo_4F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. Head Office\n"
 	.string "4F$"
 

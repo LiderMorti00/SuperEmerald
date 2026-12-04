@@ -17,14 +17,14 @@ DragonsDen_Shrine_Text_Elder2::
     .string "It's been quite some time since a\n"
     .string "trainer has gained our MASTER's\l"
     .string "rare approval.\p"
-    .string "In fact, not since Master LANCE.$"
+    .string "In fact, not since Master Lance.$"
 
 DragonsDen_Shrine_EventScript_Elder3::
 	msgbox DragonsDen_Shrine_Text_Elder3, MSGBOX_NPC
 	end
 
 DragonsDen_Shrine_Text_Elder3::
-    .string "You know young Master LANCE?\p"
+    .string "You know young Master Lance?\p"
     .string "He looks so much like our MASTER\n"
     .string "did in his youth.\p"
     .string "It's in their blood.$"

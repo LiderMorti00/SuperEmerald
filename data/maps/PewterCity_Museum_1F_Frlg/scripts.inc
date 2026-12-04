@@ -210,19 +210,19 @@ PewterCity_Museum_1F_Text_DoYouKnowWhatAmberIs::
 	.string "You can't sneak in the back way!\n"
 	.string "Nice try, kid, but no.\p"
 	.string "Oh, whatever!\n"
-	.string "Do you know what AMBER is?$"
+	.string "Do you know what Amber is?$"
 
 PewterCity_Museum_1F_Text_AmberContainsGeneticMatter::
-	.string "AMBER contains the genetic matter\n"
+	.string "Amber contains the genetic matter\n"
 	.string "of ancient POKéMON.\p"
 	.string "There's a LAB somewhere trying to\n"
-	.string "resurrect POKéMON from AMBER.$"
+	.string "resurrect POKéMON from Amber.$"
 
 PewterCity_Museum_1F_Text_AmberIsFossilizedSap::
-	.string "AMBER is actually sap, that gooey\n"
+	.string "Amber is actually sap, that gooey\n"
 	.string "stuff that oozes from trees.\p"
 	.string "The ancient sap fossilized over\n"
-	.string "time to become rock-hard AMBER.$"
+	.string "time to become rock-hard Amber.$"
 
 @ Unused
 PewterCity_Museum_1F_Text_PleaseGoAround::
@@ -237,7 +237,7 @@ PewterCity_Museum_1F_Text_ShouldBeGratefulForLongLife::
 PewterCity_Museum_1F_Text_WantYouToGetAmberExamined::
 	.string "Ssh! Listen, I need to share a\n"
 	.string "secret with someone.\p"
-	.string "I think that this chunk of AMBER\n"
+	.string "I think that this chunk of Amber\n"
 	.string "contains POKéMON DNA!\p"
 	.string "It would be a shattering scientific\n"
 	.string "breakthrough if POKéMON could be\l"
@@ -265,13 +265,13 @@ PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit::
 
 PewterCity_Museum_1F_Text_BeautifulPieceOfAmber::
 	.string "There is a beautiful piece of\n"
-	.string "AMBER in a clear gold color.$"
+	.string "Amber in a clear gold color.$"
 
 PewterCity_Museum_1F_Text_AerodactylFossil::
-	.string "AERODACTYL Fossil\n"
+	.string "Aerodactyl Fossil\n"
 	.string "A primitive and rare POKéMON.$"
 
 PewterCity_Museum_1F_Text_KabutopsFossil::
-	.string "KABUTOPS Fossil\n"
+	.string "Kabutops Fossil\n"
 	.string "A primitive and rare POKéMON.$"
 

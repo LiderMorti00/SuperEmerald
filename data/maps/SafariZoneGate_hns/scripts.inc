@@ -56,7 +56,7 @@ SafariZoneGate_EventScript_SlowpokeLady::
 SafariZone_Text_SlowpokeFan::
 	.string "There are many POKéMON to choose from,\n"
 	.string "but nothing beats the cuteness of\l"
-	.string "SLOWPOKE.\p"
+	.string "Slowpoke.\p"
 	.string "People often say that I look like one!$"
 
 SafariZoneGate_EventScript_WorkerM::
@@ -68,7 +68,7 @@ SafariZoneGate_EventScript_WorkerM::
 	end
 
 SafariZone_Text_ForeignFeeling::
-	.string "SAFARI ZONE…\n"
+	.string "Safari Zone…\n"
 	.string "It makes me feel like I am in a\l"
 	.string "foreign country.\p"
 	.string "It brings up a strange feeling.$"
@@ -83,7 +83,7 @@ SafariZoneGate_EventScript_Girl::
 
 SafariZone_Text_FirstCatch::
 	.string "I have always wanted to catch my first\n"
-	.string "POKéMON at the SAFARI ZONE.$"
+	.string "POKéMON at the Safari Zone.$"
 
 SafariZoneGate_EventScript_Kangaskhan::
 	lock
@@ -96,7 +96,7 @@ SafariZoneGate_EventScript_Kangaskhan::
 	end
 
 SafariZone_Text_Kangaskhan::
-	.string "KANGASKHAN: ………………$"
+	.string "Kangaskhan: ………………$"
 
 SafariZoneGate_EventScript_Engineer::
 	lock
@@ -107,6 +107,6 @@ SafariZoneGate_EventScript_Engineer::
 	end
 
 SafariZone_Text_JigglypuffTrainer::
-	.string "This SAFARI ZONE is great!\n"
+	.string "This Safari Zone is great!\n"
 	.string "I just kept going after POKéMON!\p"
-	.string "That made my JIGGLYPUFF upset though.$"
+	.string "That made my Jigglypuff upset though.$"

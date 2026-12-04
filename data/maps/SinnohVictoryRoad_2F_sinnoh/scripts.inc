@@ -27,7 +27,7 @@ SinnohVictoryRoad_2F_EventScript_Sydney::
 SinnohVictoryRoad_2F_Text_SydneyPost::
 	.string "It doesn't appear as if anyone could\n"
 	.string "even try to stand against your might.\p"
-	.string "The ELITE FOUR should just surrender.$"
+	.string "The Elite Four should just surrender.$"
 
 SinnohVictoryRoad_2F_Text_SydneyDefeat::
 	.string "That battle just now must make you\n"
@@ -36,7 +36,7 @@ SinnohVictoryRoad_2F_Text_SydneyDefeat::
 SinnohVictoryRoad_2F_Text_SydneyIntro::
 	.string "This total stranger'll be a good way to\n"
 	.string "see if I have what it takes to own\p"
-	.string "the POKéMON LEAGUE's ELITE FOUR!$"
+	.string "the Pokémon League's Elite Four!$"
 
 SinnohVictoryRoad_2F_EventScript_Clayton::
 	trainerbattle_single TRAINER_WINSTON_2_SINNOH, SinnohVictoryRoad_2F_Text_ClaytonIntro, SinnohVictoryRoad_2F_Text_ClaytonDefeat
@@ -44,7 +44,7 @@ SinnohVictoryRoad_2F_EventScript_Clayton::
 	end
 
 SinnohVictoryRoad_2F_Text_ClaytonPost::
-	.string "Rather than navigating VICTORY ROAD, I\n"
+	.string "Rather than navigating Victory Road, I\n"
 	.string "have a much better time putting\p"
 	.string "young TRAINERS like you to the test.$"
 

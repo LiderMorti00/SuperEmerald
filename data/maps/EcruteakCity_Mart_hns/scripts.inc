@@ -23,11 +23,11 @@ EcruteakCity_Mart_EventScript_Nerd::
 	end
 
 EcruteakMart_Text_SuperNerd::
-	.string "My EEVEE evolved into an ESPEON.\p"
-	.string "But my friend's EEVEE turned into\n"
-	.string "an UMBREON.\p"
+	.string "My Eevee evolved into an Espeon.\p"
+	.string "But my friend's Eevee turned into\n"
+	.string "an Umbreon.\p"
 	.string "I wonder why? We both were raising\n"
-	.string "our EEVEE in the same way…$"
+	.string "our Eevee in the same way…$"
 
 SE_J_EcruteakCity_Mart_hns_Cherrygrove_Pokemart_EventScript_Clerk::
 	goto SE_EventScript_JohtoMartClerk

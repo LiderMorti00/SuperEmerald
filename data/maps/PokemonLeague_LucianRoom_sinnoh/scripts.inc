@@ -20,12 +20,12 @@ PokemonLeague_LucianRoom_EventScript_Drake::
 
 PokemonLeague_LucianRoom_Text_Defeat::
 	.string "Congratulations. You've now beaten\n"
-	.string "the ELITE FOUR.\p"
+	.string "the Elite Four.\p"
 	.string "However, that doesn't mean you're done\n"
-	.string "with the POKéMON LEAGUE.\p"
+	.string "with the Pokémon League.\p"
 	.string "There remains the CHAMPION.\p"
 	.string "I should warn you--the CHAMPION is far\n"
-	.string "stronger than the ELITE FOUR.\p"
+	.string "stronger than the Elite Four.\p"
 	.string "Now, go on. Step through the doorway\n"
 	.string "to your final battle.$"
 
@@ -54,13 +54,13 @@ PokemonLeague_LucianRoom_Text_IntroSpeech::
 	.string "I've just finished reading a book, you\n"
 	.string "see.\p"
 	.string "Allow me to introduce myself.\p"
-	.string "I am LUCIAN. I am a user of the PSYCHIC\n"
+	.string "I am Lucian. I am a user of the PSYCHIC\n"
 	.string "type.\p"
 	.string "I must say, you've already proven\n"
 	.string "yourself to be outstanding by coming\p"
 	.string "this far.\p"
 	.string "They say I am the toughest of the\n"
-	.string "ELITE FOUR.\p"
+	.string "Elite Four.\p"
 	.string "I'm afraid I will have to go all out\n"
 	.string "against you to live up to that\p"
 	.string "reputation.$"
@@ -75,4 +75,4 @@ PokemonLeague_LucianRoom_EventScript_SERematchIntro:: @ Super Emerald: the remat
 	goto PokemonLeague_LucianRoom_EventScript_SNRematchBattle
 
 PokemonLeague_LucianRoom_Text_SERematchIntro::
-	.string "LUCIAN: Ah, the CHAMPION returns.\pI have read a great many books since\nour last battle.\pLet us see whether all that study\nwas enough.$"
+	.string "Lucian: Ah, the CHAMPION returns.\pI have read a great many books since\nour last battle.\pLet us see whether all that study\nwas enough.$"

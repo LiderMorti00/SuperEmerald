@@ -68,7 +68,7 @@ Route42_EventScript_MortarSign::
 	end
 
 Route42_Text_MtMortarSign1::
-	.string "MT.MORTAR\p"
+	.string "Mt. Mortar\p"
 	.string "WATERFALL CAVE INSIDE$"
 
 Route42_EventScript_Sign::
@@ -79,5 +79,5 @@ Route42_EventScript_Sign::
 	end
 
 Route42_Text_Sign1::
-	.string "ROUTE 42\p"
-	.string "ECRUTEAK CITY - MAHOGANY TOWN$"
+	.string "Route 42\p"
+	.string "Ecruteak City - Mahogany Town$"

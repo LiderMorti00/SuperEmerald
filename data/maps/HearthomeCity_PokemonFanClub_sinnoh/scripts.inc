@@ -32,7 +32,7 @@ HearthomeCity_PokemonFanClub_EventScript_PtNpc3::
 	end
 
 HearthomeCity_PokemonFanClub_Text_PtNpc3_0::
-	.string "PSYDUCK: Gua gwah?!$"
+	.string "Psyduck: Gua gwah?!$"
 
 HearthomeCity_PokemonFanClub_EventScript_PtNpc4::
 	lock
@@ -43,7 +43,7 @@ HearthomeCity_PokemonFanClub_EventScript_PtNpc4::
 	end
 
 HearthomeCity_PokemonFanClub_Text_PtNpc4_0::
-	.string "BUNEARY: Kukuuh.$"
+	.string "Buneary: Kukuuh.$"
 
 HearthomeCity_PokemonFanClub_EventScript_PtNpc5::
 	lock
@@ -54,4 +54,4 @@ HearthomeCity_PokemonFanClub_EventScript_PtNpc5::
 	end
 
 HearthomeCity_PokemonFanClub_Text_PtNpc5_0::
-	.string "CLEFAIRY: Pip piiih!$"
+	.string "Clefairy: Pip piiih!$"

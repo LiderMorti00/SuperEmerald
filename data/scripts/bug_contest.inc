@@ -153,12 +153,12 @@ BugContest_Text_WhiteOut:
 
 BugContest_Text_First1:
 	.string "Placing third is the COOLTRAINER\n"
-	.string "BELINDA, who caught a wriggling\l"
-	.string "BUTTERFREE!$"
+	.string "Belinda, who caught a wriggling\l"
+	.string "Butterfree!$"
 BugContest_Text_First2:
 	.string "Placing second is the BUGCATCHER\n"
-	.string "SHAUN, who caught a writhing\l"
-	.string "PINSIR!$"
+	.string "Shaun, who caught a writhing\l"
+	.string "Pinsir!$"
 BugContest_Text_First3:
 	.string "This Bug-Catching Contest Winner\n"
 	.string "is…\p"
@@ -167,29 +167,29 @@ BugContest_Text_First3:
 
 BugContest_Text_Second1:
 	.string "Placing third is the COOLTRAINER\n"
-	.string "BELINDA, who caught a wriggling\l"
-	.string "BUTTERFREE!$"
+	.string "Belinda, who caught a wriggling\l"
+	.string "Butterfree!$"
 BugContest_Text_Second2:
 	.string "Placing second is {PLAYER}, who\n"
 	.string "caught a writhing {STR_VAR_1}!$"
 BugContest_Text_Second3:
 	.string "This Bug-Catching Contest Winner\n"
 	.string "is…\p"
-	.string "BUGCATCHER SHAUN, who caught a\n"
-	.string "whopping PINSIR!$"
+	.string "BUGCATCHER Shaun, who caught a\n"
+	.string "whopping Pinsir!$"
 
 BugContest_Text_Third1:
 	.string "Placing third is {PLAYER}, who\n"
 	.string "caught a wriggling {STR_VAR_1}!$"
 BugContest_Text_Third2:
 	.string "Placing second is the COOLTRAINER\n"
-	.string "BELINDA, who caught a writhing\l"
-	.string "BUTTERFREE!$"
+	.string "Belinda, who caught a writhing\l"
+	.string "Butterfree!$"
 BugContest_Text_Third3:
 	.string "This Bug-Catching Contest Winner\n"
 	.string "is…\p"
-	.string "BUGCATCHER SHAUN, who caught a\n"
-	.string "whopping PINSIR!$"
+	.string "BUGCATCHER Shaun, who caught a\n"
+	.string "whopping Pinsir!$"
 
 BugContest_Text_TakePartInFuture:
 	.string "Thank you for participating!\n"

@@ -20,6 +20,6 @@ SilphCo_1F_Text_WelcomePresidentInBoardroom::
 	.string "on 11F.$"
 
 SilphCo_1F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. Head Office\n"
 	.string "1F$"
 

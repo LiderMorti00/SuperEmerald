@@ -15,8 +15,8 @@ GoldenrodCity_RadioTower_4F4_Text_Fisher::
 	.string "I heard a strange broadcast there.$"
 
 GoldenrodCity_RadioTower_4F4_Text_DJMaryAfter::
-	.string "MARY: Please tune into me on PROF.\n"
-	.string "OAK'S POKéMON TALK show!$"
+	.string "Mary: Please tune into me on PROF.\n"
+	.string "Oak's POKéMON TALK show!$"
 
 SE_J_GoldenrodCity_RadioTower_4F_hns_GoldenrodCity_RadioTower_4F4_EventScript_Mary::
 	msgbox GoldenrodCity_RadioTower_4F4_Text_DJMaryAfter, MSGBOX_NPC
@@ -33,7 +33,7 @@ GoldenrodCity_RadioTower_4F4_EventScript_Meowth::
 	end
 
 GoldenrodCity_RadioTower_4F4_Text_Meowth::
-	.string "MEOWTH: MEOWTH…$"
+	.string "Meowth: Meowth…$"
 
 GoldenrodCity_RadioTower_4F4_EventScript_Sign2::
 	lock

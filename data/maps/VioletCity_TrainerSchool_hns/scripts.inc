@@ -24,11 +24,11 @@ VioletCity_TrainerSchool_EventScript_Boy2::
 	end
 
 VioletCity_TrainerSchool_Text_GameboyKid2::
-	.string "BERRIES in the JOHTO region are\n"
+	.string "BERRIES in the Johto region are\n"
 	.string "good for healing and making BALLS.\p"
-	.string "BERRIES in KANTO are good for\n"
+	.string "BERRIES in Kanto are good for\n"
 	.string "reducing a POKéMON's stats.\p"
-	.string "The DOJO in KANTO helps POKéMON\n"
+	.string "The DOJO in Kanto helps POKéMON\n"
 	.string "perfect individual stats.$"
 
 VioletCity_TrainerSchool_EventScript_Girl::
@@ -57,9 +57,9 @@ VioletCity_TrainerSchool_Text_Youngster1::
 	.string "POKéMON previously thought to\n"
 	.string "only evolve through trade can\p"
 	.string "evolve through leveling.\n"
-	.string "MACHOKE and GRAVELER evolve\p"
-	.string "at LVL 38, while KADABRA and\n"
-	.string "HAUNTER evolve at LVL 42.\p"
+	.string "Machoke and Graveler evolve\p"
+	.string "at LVL 38, while Kadabra and\n"
+	.string "Haunter evolve at LVL 42.\p"
 	.string "Some items, like the METAL\n"
 	.string "COAT, have also been found to\p"
 	.string "evolve certain POKéMON\n"
@@ -77,9 +77,9 @@ VioletCity_TrainerSchool_Text_Teacher::
 	.string "Certain POKéMON start off weak and\n"
 	.string "require much more EXP to become\l"
 	.string "strong than others do.\p"
-	.string "For example, LARVITAR is quite weak\n"
+	.string "For example, Larvitar is quite weak\n"
 	.string "but will eventually become a\l"
-	.string "mighty TYRANITAR, at the cost of\l"
+	.string "mighty Tyranitar, at the cost of\l"
 	.string "much EXP.\p"
 	.string "Only the most dedicated TRAINERS\n"
 	.string "should attempt to train such a\l"

@@ -10,7 +10,7 @@ MtCoronet_2F_EventScript_PtNpc1::
 	end
 
 MtCoronet_2F_Text_PtNpc1_0::
-	.string "MT. CORONET is full of surprises.\n"
+	.string "Mt. Coronet is full of surprises.\n"
 	.string "Who knows what else is buried here?$"
 
 MtCoronet_2F_EventScript_PtNpc1_TryAgainGiveBlackFlute::
@@ -27,7 +27,7 @@ MtCoronet_2F_EventScript_PtNpc1_YouMustStopTeamGalactic::
 	return
 
 MtCoronet_2F_Text_PtNpc1_2::
-	.string "MT. CORONET is full of surprises.\n"
+	.string "Mt. Coronet is full of surprises.\n"
 	.string "Who knows what else is buried here?$"
 
 MtCoronet_2F_Text_PtNpc1_1::

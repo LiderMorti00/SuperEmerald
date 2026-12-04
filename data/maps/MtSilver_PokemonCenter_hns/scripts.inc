@@ -8,10 +8,10 @@ MtSilver_PokemonCenter_hns_OnTransition:
 
 
 MtSilver_PokemonCenter_Text_Meara1::
-	.string "I'm a researcher from the PEWTER\n"
+	.string "I'm a researcher from the Pewter\n"
 	.string "MUSEUM.\p"
 	.string "An unusual number of artifacts have\n"
-	.string "been found around MT. SILVER.\p"
+	.string "been found around Mt. Silver.\p"
 	.string "So I've come here to investigate.$"
 
 SE_J_MtSilver_PokemonCenter_hns_MtSilver_PokemonCenter_EventScript_Meara::

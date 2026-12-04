@@ -16,7 +16,7 @@ Route34_Text_YoungsterSamuel_Beaten::
 	.string "Beaten by a passing stranger!$"
 
 Route34_Text_YoungsterSamuel_Seen::
-	.string "Hey! I'm looking for MANKEY!$"
+	.string "Hey! I'm looking for Mankey!$"
 
 Route34_EventScript_PokefanMBrandon::
 	trainerbattle_single TRAINER_BRANDON_HNS, Route34_Text_PokefanBrandon_Seen, Route34_Text_PokefanBrandon_Beaten
@@ -105,14 +105,14 @@ Route34_EventScript_Jenn::
 	end
 
 Route34_Text_CooltrainerJenn_After2::
-	.string "JENN: Sunlight makes your body\n"
+	.string "Jenn: Sunlight makes your body\n"
 	.string "stronger.$"
 
 Route34_Text_CooltrainerJenn_Beaten::
-	.string "JENN: So sorry, IRENE! Dear Sis!$"
+	.string "Jenn: So sorry, Irene! Dear Sis!$"
 
 Route34_Text_CooltrainerJenn_Seen::
-	.string "JENN: What the…?\n"
+	.string "Jenn: What the…?\n"
 	.string "What are you doing?$"
 
 Route34_EventScript_Irene::
@@ -121,14 +121,14 @@ Route34_EventScript_Irene::
 	end
 
 Route34_Text_CooltrainerIrene_After2::
-	.string "IRENE: Isn't this beach great?\p"
+	.string "Irene: Isn't this beach great?\p"
 	.string "It's our secret little getaway!$"
 
 Route34_Text_CooltrainerIrene_Beaten::
-	.string "IRENE: Ohhh! You're too strong!$"
+	.string "Irene: Ohhh! You're too strong!$"
 
 Route34_Text_CooltrainerIrene_Seen::
-	.string "IRENE: Who are you?!$"
+	.string "Irene: Who are you?!$"
 
 Route34_EventScript_Kate::
 	trainerbattle_single TRAINER_KATE_HNS, Route34_Text_CooltrainerKate_Seen, Route34_Text_CooltrainerKate_Beaten
@@ -136,15 +136,15 @@ Route34_EventScript_Kate::
 	end
 
 Route34_Text_CooltrainerKate_After::
-	.string "KATE: I'm sorry we jumped you.\p"
+	.string "Kate: I'm sorry we jumped you.\p"
 	.string "We never expected anyone to find\n"
 	.string "us here. You sure startled us.$"
 
 Route34_Text_CooltrainerKate_Beaten::
-	.string "KATE: No! I can't believe I lost.$"
+	.string "Kate: No! I can't believe I lost.$"
 
 Route34_Text_CooltrainerKate_Seen::
-	.string "KATE: I must pay you back for\n"
+	.string "Kate: I must pay you back for\n"
 	.string "taking care of my sisters!$"
 
 Route34_EventScript_Item_SoftSand::
@@ -246,6 +246,6 @@ Route34_EventScript_Sign1::
 	end
 
 Route34_Text_Sign_Route34::
-	.string "ROUTE 34\n"
-	.string "GOLDENROD CITY - AZALEA TOWN\p"
-	.string "ILEX FOREST SOMEWHERE BETWEEN$"
+	.string "Route 34\n"
+	.string "Goldenrod City - Azalea Town\p"
+	.string "Ilex Forest SOMEWHERE BETWEEN$"

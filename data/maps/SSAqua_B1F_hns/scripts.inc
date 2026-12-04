@@ -25,7 +25,7 @@ SSAqua_B1F_EventScript_Wai::
 
 SSAqua_B1F_Text_BlackbeltWaiAfter::
 	.string "I couldn't find the KARATE KING\n"
-	.string "in JOHTO.\p"
+	.string "in Johto.\p"
 	.string "He's supposed to be training in\n"
 	.string "a cave somewhere.$"
 
@@ -50,7 +50,7 @@ SSAqua_B1F_Text_SchoolboyNateBeaten::
 	.string "Yaargh!$"
 
 SSAqua_B1F_Text_SchoolboyNateSeen::
-	.string "Do you know the RUINS OF ALPH?$"
+	.string "Do you know the Ruins of Alph?$"
 
 SSAqua_B1F_EventScript_Shirley::
 	trainerbattle_single TRAINER_SHIRLEY_HNS, SSAqua_B1F_Text_TeacherShirleySeen, SSAqua_B1F_Text_TeacherShirleyBeaten
@@ -59,7 +59,7 @@ SSAqua_B1F_EventScript_Shirley::
 
 SSAqua_B1F_Text_TeacherShirleyAfter::
 	.string "We're on a field trip to the\n"
-	.string "RUINS outside VIOLET.$"
+	.string "RUINS outside Violet.$"
 
 SSAqua_B1F_Text_TeacherShirleyBeaten::
 	.string "Aaack!$"
@@ -82,7 +82,7 @@ SSAqua_B1F_Text_SchoolboyRickyBeaten::
 
 SSAqua_B1F_Text_SchoolboyRickySeen::
 	.string "There are some odd stone panels\n"
-	.string "in the RUINS OF ALPH.$"
+	.string "in the Ruins of Alph.$"
 
 SSAqua_B1F_EventScript_Debra::
 	trainerbattle_single TRAINER_DEBRA_HNS, SSAqua_B1F_Text_PicnickerDebraSeen, SSAqua_B1F_Text_PicnickerDebraBeaten
@@ -90,8 +90,8 @@ SSAqua_B1F_EventScript_Debra::
 	end
 
 SSAqua_B1F_Text_PicnickerDebraAfter::
-	.string "SAFFRON, CELADON… I hear there\n"
-	.string "are many big cities in KANTO.$"
+	.string "Saffron, Celadon… I hear there\n"
+	.string "are many big cities in Kanto.$"
 
 SSAqua_B1F_Text_PicnickerDebraBeaten::
 	.string "Yow! You're too strong!$"
@@ -134,7 +134,7 @@ SSAqua_B1F_EventScript_Jonah::
 
 SSAqua_B1F_Text_FisherJonahAfter::
 	.string "I plan to fish off\n"
-	.string "VERMILION's pier.$"
+	.string "Vermilion's pier.$"
 
 SSAqua_B1F_Text_FisherJonahBeaten::
 	.string "I… I'm not bored anymore…$"
@@ -152,7 +152,7 @@ SSAqua_B1F_EventScript_Fritz::
 SSAqua_B1F_Text_JugglerFritzAfter::
 	.string "No more ships for me.\n"
 	.string "Next time,\p"
-	.string "I'm taking the MAGNET TRAIN.$"
+	.string "I'm taking the Magnet Train.$"
 
 SSAqua_B1F_Text_JugglerFritzBeaten::
 	.string "I can't move anymore…$"
@@ -176,8 +176,8 @@ SSAqua_B1F_EventScript_Garrett::
 
 SSAqua_B1F_Text_SailorGarrettAfter::
 	.string "We get different passengers\n"
-	.string "from VERMILION CITY to\p"
-	.string "OLIVINE CITY.$"
+	.string "from Vermilion City to\p"
+	.string "Olivine City.$"
 
 SSAqua_B1F_Text_SailorGarrettBeaten::
 	.string "I lost on my home field…$"

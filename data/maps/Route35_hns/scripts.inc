@@ -24,10 +24,10 @@ Route35_EventScript_BirdKeeperBryan::
 
 Route35_Text_BirdKeeperBryanAfter::
 	.string "Some POKéMON flee right away.\p"
-	.string "Try catching them with KURT's\n"
+	.string "Try catching them with Kurt's\n"
 	.string "FAST BALL.\p"
 	.string "Whenever I find a ASPEAR BERRY, I\n"
-	.string "take it to KURT.\p"
+	.string "take it to Kurt.\p"
 	.string "He turns it into a custom BALL.$"
 
 Route35_Text_BirdKeeperBryanBeaten::
@@ -159,8 +159,8 @@ Route35_EventScript_BugCatcherArnie::
 	end
 
 Route35_Text_BugCatcherArnieAfter::
-	.string "My VENONAT won me the Bug-Catching\n"
-	.string "Contest at the NATIONAL PARK.$"
+	.string "My Venonat won me the Bug-Catching\n"
+	.string "Contest at the National Park.$"
 
 Route35_EventScript_RematchArnie::
 	trainerbattle_rematch TRAINER_ARNIE_HNS, Route35_Text_ArnieRematchIntro, Route35_Text_ArnieRematchDefeat
@@ -168,8 +168,8 @@ Route35_EventScript_RematchArnie::
 	end
 
 Route35_Text_ArniePostRematch::
-	.string "My VENONAT won me the Bug-Catching\n"
-	.string "Contest at the NATIONAL PARK.$"
+	.string "My Venonat won me the Bug-Catching\n"
+	.string "Contest at the National Park.$"
 
 Route35_Text_ArnieRematchDefeat::
 	.string "Huh? I shouldn't have lost that…$"
@@ -187,8 +187,8 @@ Route35_EventScript_RegisterArnie::
 	end
 
 Route35_Text_ArnieRegister::
-	.string "My VENONAT won me the Bug-Catching\n"
-	.string "Contest at the NATIONAL PARK.$"
+	.string "My Venonat won me the Bug-Catching\n"
+	.string "Contest at the National Park.$"
 
 Route35_Text_BugCatcherArnieBeaten::
 	.string "Huh? I shouldn't have lost that…$"
@@ -216,7 +216,7 @@ Route35_EventScript_Sign2::
 	end
 
 Route35_Text_Sign2::
-	.string "NATIONAL PARK GATE$"
+	.string "National Park Gate$"
 
 Route35_EventScript_Sign1::
 	lock
@@ -226,4 +226,4 @@ Route35_EventScript_Sign1::
 	end
 
 Route35_Text_Sign::
-	.string "ROUTE 35$"
+	.string "Route 35$"

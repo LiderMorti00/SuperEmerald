@@ -16,7 +16,7 @@ OreburghCity_Flat2_F2_EventScript_PtNpc2::
 
 OreburghCity_Flat2_F2_Text_PtNpc2::
 	.string "My favorite POKéMON ability is my\n"
-	.string "PACHIRISU's Pickup.\p"
+	.string "Pachirisu's Pickup.\p"
 	.string "My darling picks up a lot of dropped\n"
 	.string "items without me noticing!$"
 
@@ -26,4 +26,4 @@ OreburghCity_Flat2_F2_EventScript_PtNpc3::
 
 OreburghCity_Flat2_F2_Text_PtNpc3::
 	.string "I collect fossils. Some are older\n"
-	.string "than SINNOH itself!$"
+	.string "than Sinnoh itself!$"

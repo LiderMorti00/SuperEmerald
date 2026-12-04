@@ -33,27 +33,27 @@ GalacticHQ_4F_EventScript_SNCyrus::
 GalacticHQ_4F_Text_SNWarpPanel::
 	.string "If you wish to save the POKéMON from\n"
 	.string "the lakes, take the warp panel ahead.\p"
-	.string "I am off to MT. CORONET.\p"
+	.string "I am off to Mt. Coronet.\p"
 	.string "I will ascend the mountain to its peak\n"
 	.string "where destiny awaits me.\p"
 	.string "It is there that I will create my new\n"
 	.string "world…$"
 
 GalacticHQ_4F_EventScript_SNCyrus_Post2::
-	.string "CYRUS: The MASTER BALL is the ultimate\n"
+	.string "Cyrus: The MASTER BALL is the ultimate\n"
 	.string "POKé BALL.\p"
 	.string "It will unfailingly catch any POKéMON\n"
 	.string "in the wild.\p"
 	.string "But it is not anything that I require.\p"
 	.string "Unlike you TRAINERS, I do not make\n"
 	.string "POKéMON my friends or partners.\p"
-	.string "Unlike other TEAM GALACTIC members, I\n"
+	.string "Unlike other Team Galactic members, I\n"
 	.string "don't use POKéMON as tools.\p"
 	.string "Instead, I make the power of POKéMON\n"
 	.string "my own.$"
 
 GalacticHQ_4F_EventScript_SNCyrus_Post::
-	.string "CYRUS: I see. You are indeed strong.\p"
+	.string "Cyrus: I see. You are indeed strong.\p"
 	.string "And the basis of your power is your\n"
 	.string "compassion toward POKéMON.\p"
 	.string "…How wasteful… Such emotions are but\n"
@@ -70,12 +70,12 @@ GalacticHQ_4F_EventScript_SNCyrus_Post::
 	.string "This is your reward.$"
 
 GalacticHQ_4F_EventScript_SNCyrus_Defeat::
-	.string "CYRUS: …$"
+	.string "Cyrus: …$"
 
 GalacticHQ_4F_Text_SNIKnowWhy::
 	.string "I know why you're here. I can sense it\n"
 	.string "in you.\p"
-	.string "It's about UXIE, MESPRIT, and AZELF,\n"
+	.string "It's about Uxie, Mesprit, and Azelf,\n"
 	.string "correct? You want to save them…\p"
 	.string "I no longer have any need for them. I\n"
 	.string "am finished with them.\p"
@@ -99,19 +99,19 @@ GalacticHQ_4F_Text_SNIKnowWhy::
 	.string "your heart!$"
 
 GalacticHQ_4F_EventScript_SNCyrus_Intro::
-	.string "CYRUS: …So, you've come. You heard my\n"
+	.string "Cyrus: …So, you've come. You heard my\n"
 	.string "speech, I take it.\p"
 	.string "Snicker… A big lie, of course.\p"
 	.string "It's true insofar as my intention is to\n"
 	.string "create a new world.\p"
 	.string "But that world isn't for the likes of\n"
-	.string "TEAM GALACTIC.\p"
+	.string "Team Galactic.\p"
 	.string "I seek an entirely new world solely for\n"
 	.string "myself.\p"
 	.string "If not, it could never be the complete\n"
 	.string "and perfect world.\p"
 	.string "You've seen my minions of Team\n"
-	.string "GALACTIC.\p"
+	.string "Galactic.\p"
 	.string "You yourself must know that they are\n"
 	.string "uniformly useless and incomplete.$"
 
@@ -120,18 +120,18 @@ GalacticHQ_4F_EventScript_PtSign1::
 	end
 
 GalacticHQ_4F_Text_PtSign1::
-	.string "TEAM GALACTIC Warp Panels!\p"
+	.string "Team Galactic Warp Panels!\p"
 	.string "The green warp panel returns you to\n"
 	.string "the ground floor.\p"
 	.string "Onward to a new universe! -Team\n"
-	.string "GALACTIC$"
+	.string "Galactic$"
 
 GalacticHQ_4F_EventScript_PtSign2::
 	msgbox GalacticHQ_4F_Text_PtSign2, MSGBOX_SIGN
 	end
 
 GalacticHQ_4F_Text_PtSign2::
-	.string "TEAM GALACTIC Report$"
+	.string "Team Galactic Report$"
 
 @ Super Emerald: these stairs are plain floor tiles in the Sinnoh tilesets, so their warps never
 @ fired (the upper floors could not be reached or left by them). A trigger on the stairs warps instead.

@@ -22,7 +22,7 @@ EcruteakCity_EventScript_SageRight::
 	end
 
 EcruteakCity_Text_Gramps2::
-	.string "Have you seen the KIMONO GIRLS dance?\p"
+	.string "Have you seen the Kimono Girls dance?\p"
 	.string "Watch their feet when the music slows.\n"
 	.string "All five turn as one!$"
 
@@ -35,7 +35,7 @@ EcruteakCity_EventScript_Gramps::
 	end
 
 EcruteakCity_Text_Gramps1::
-	.string "ECRUTEAK used to have two towers:\n"
+	.string "Ecruteak used to have two towers:\n"
 	.string "one each in the east and west.$"
 
 EcruteakCity_EventScript_SageTower::
@@ -53,7 +53,7 @@ EcruteakCity_Text_Gramps3::
 	.string "A rainbow-colored POKéMON descended\n"
 	.string "from the sky and resurrected them…\p"
 	.string "It's a legend that has been passed\n"
-	.string "down by ECRUTEAK GYM LEADERS.\p"
+	.string "down by Ecruteak GYM LEADERS.\p"
 	.string "Me?\p"
 	.string "I was a TRAINER way back when.\n"
 	.string "Hohoho!$"
@@ -68,7 +68,7 @@ EcruteakCity_EventScrip_Man::
 	end
 
 EcruteakCity_Text_Fisher::
-	.string "I heard a rumor about OLIVINE\n"
+	.string "I heard a rumor about Olivine\n"
 	.string "LIGHTHOUSE.\p"
 	.string "The POKéMON that serves as the\n"
 	.string "beacon fell ill. Sounds like they\l"
@@ -81,7 +81,7 @@ EcruteakCity_EventScrip_Man2::
 	end
 
 EcruteakCity_Text_Fisher_JasmineReturned::
-	.string "The POKéMON at OLIVINE LIGHTHOUSE\n"
+	.string "The POKéMON at Olivine Lighthouse\n"
 	.string "has been cured.\p"
 	.string "Boats can safely sail out to sea at\n"
 	.string "night again.$"
@@ -126,7 +126,7 @@ EcruteakCity_EventScript_Vulpix::
 	end
 
 EcruteakCity_Text_Vulpix::
-	.string "VULPIX: Vullll Pix!$"
+	.string "Vulpix: Vullll Pix!$"
 
 EcruteakCity_EventScript_Eevee::
 	lock
@@ -139,7 +139,7 @@ EcruteakCity_EventScript_Eevee::
 	end
 
 EcruteakCity_Text_Eevee::
-	.string "EEVEE: Veee!$"
+	.string "Eevee: Veee!$"
 
 EcruteakCity_EventScript_Youngster::
 	lock
@@ -150,8 +150,8 @@ EcruteakCity_EventScript_Youngster::
 	end
 
 EcruteakCity_Text_Youngster::
-	.string "My grandpa saw a red GYARADOS at the\n"
-	.string "LAKE OF RAGE. Imagine seeing that!$"
+	.string "My grandpa saw a red Gyarados at the\n"
+	.string "Lake of Rage. Imagine seeing that!$"
 
 EcruteakCity_EventScript_GymSign::
 	lock
@@ -161,8 +161,8 @@ EcruteakCity_EventScript_GymSign::
 	end
 
 EcruteakCity_Text_GymSign::
-	.string "ECRUTEAK CITY POKéMON GYM\n"
-	.string "LEADER: MORTY\p"
+	.string "Ecruteak City POKéMON GYM\n"
+	.string "Leader: Morty\p"
 	.string "The Mystic Seer of the Future$"
 
 EcruteakCity_EventScript_TheaterSign::
@@ -173,7 +173,7 @@ EcruteakCity_EventScript_TheaterSign::
 	end	
 
 EcruteakCity_Text_DanceTheaterSign::
-	.string "ECRUTEAK DANCE THEATER$"
+	.string "Ecruteak DANCE THEATER$"
 
 EcruteakCity_EventScript_OfficeSign::
 	lock
@@ -183,7 +183,7 @@ EcruteakCity_EventScript_OfficeSign::
 	end	
 
 EcruteakCity_Text_OfficeSign::
-	.string "Barrier Station to TIN TOWER\p"
+	.string "Barrier Station to Tin Tower\p"
 	.string "No Trespassing by the Unworthy.$"
 
 EcruteakCity_EventScript_BurnedSign::
@@ -194,7 +194,7 @@ EcruteakCity_EventScript_BurnedSign::
 	end	
 
 EcruteakCity_Text_BurnedTowerSign::
-	.string "BURNED TOWER\p"
+	.string "Burned Tower\p"
 	.string "It was destroyed by a mysterious\n"
 	.string "fire.\p"
 	.string "Please stay away, as it is unsafe.$"
@@ -207,6 +207,6 @@ EcruteakCity_EventScript_CitySign::
 	end	
 
 EcruteakCity_Text_Sign::
-	.string "ECRUTEAK CITY\n"
+	.string "Ecruteak City\n"
 	.string "A Historical City\p"
 	.string "Where the Past Meets the PRESENT$"

@@ -90,7 +90,7 @@ SinnohVictoryRoad_1F_Room2_Text_EddieDefeat::
 
 SinnohVictoryRoad_1F_Room2_Text_EddieIntro::
 	.string "I trained all of my gnarly POKéMON at\n"
-	.string "the Fighting Dojo in KANTO!$"
+	.string "the Fighting Dojo in Kanto!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Terrell::
 	trainerbattle_single TRAINER_TONY_2_SINNOH, SinnohVictoryRoad_1F_Room2_Text_TerrellIntro, SinnohVictoryRoad_1F_Room2_Text_TerrellDefeat

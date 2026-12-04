@@ -26,7 +26,7 @@ JubilifeCity_Flat3_F1_EventScript_PtNpc2::
 	end
 
 JubilifeCity_Flat3_F1_Text_PtNpc2::
-	.string "PACHIRISU: Pachipachii?$"
+	.string "Pachirisu: Pachipachii?$"
 
 JubilifeCity_Flat3_F1_EventScript_PtNpc3::
 	lock
@@ -39,7 +39,7 @@ JubilifeCity_Flat3_F1_EventScript_PtNpc3::
 	end
 
 JubilifeCity_Flat3_F1_Text_PtNpc3::
-	.string "PIKACHU: Piika pi!$"
+	.string "Pikachu: Piika pi!$"
 
 JubilifeCity_Flat3_F1_EventScript_PtNpc4::
 	msgbox JubilifeCity_Flat3_F1_Text_PtNpc4, MSGBOX_NPC

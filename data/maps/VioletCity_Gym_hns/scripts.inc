@@ -3,7 +3,7 @@ VioletCity_Gym_hns_MapScripts::
 
 
 VioletGym_Text_Falkner_Intro::
-	.string "I'm FALKNER, the VIOLET POKéMON\n"
+	.string "I'm Falkner, the Violet POKéMON\n"
 	.string "GYM leader!\p"
 	.string "People say you can clip\n"
 	.string "FLYING-type POKéMON's wings\p"
@@ -31,7 +31,7 @@ VioletGym_Text_BirdKeeperAbe_Beaten::
 
 VioletGym_Text_BirdKeeperAbe_Seen::
 	.string "Let me see if you are good\n"
-	.string "enough to face FALKNER!$"
+	.string "enough to face Falkner!$"
 
 VioletCity_Gym_EventScript_Rod::
 	trainerbattle_single TRAINER_ROD_HNS, VioletGym_Text_BirdKeeperRod_Seen, VioletGym_Text_BirdKeeperRod_Beaten
@@ -39,7 +39,7 @@ VioletCity_Gym_EventScript_Rod::
 	end
 
 VioletGym_Text_BirdKeeperRod_After::
-	.string "FALKNER's skills are for real!\p"
+	.string "Falkner's skills are for real!\p"
 	.string "Don't get cocky just because\n"
 	.string "you beat me!$"
 
@@ -62,9 +62,9 @@ VioletCity_Gym_EventScript_GymGuy::
 	end
 
 VioletGym_Text_GymGuide_Intro::
-	.string "FALKNER's birds can swoop in fast.\p"
+	.string "Falkner's birds can swoop in fast.\p"
 	.string "Save an ELECTRIC or ROCK move for\n"
-	.string "his PIDGEOT. It's holding a BERRY!$"
+	.string "his Pidgeot. It's holding a BERRY!$"
 
 VioletCity_Gym_EventScript_GymGuy2::
 	msgbox VioletGym_Text_GymGuide_Win, MSGBOX_DEFAULT
@@ -72,7 +72,7 @@ VioletCity_Gym_EventScript_GymGuy2::
 	end	
 
 VioletGym_Text_GymGuide_Win::
-	.string "You grounded FALKNER's team!\p"
+	.string "You grounded Falkner's team!\p"
 	.string "That ZEPHYRBADGE looks good on\n"
 	.string "you, {PLAYER}.$"
 
@@ -85,7 +85,7 @@ VioletCity_Gym_EventScript_Statue::
 	end
 
 VioletCity_Gym_Text_GymStatue::
-	.string "VIOLET CITY POKéMON GYM$"
+	.string "Violet City POKéMON GYM$"
 
 VioletCity_Gym_EventScript_Statue2::
 	msgbox VioletCity_Gym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -94,6 +94,6 @@ VioletCity_Gym_EventScript_Statue2::
 	end
 
 VioletCity_Gym_Text_GymStatueCertified::
-	.string "VIOLET CITY POKéMON GYM\p"
-	.string "FALKNER'S CERTIFIED TRAINERS:\n"
+	.string "Violet City POKéMON GYM\p"
+	.string "Falkner's Certified Trainers:\n"
 	.string "{PLAYER}$"

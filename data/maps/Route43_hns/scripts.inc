@@ -8,7 +8,7 @@ Route43_EventScript_Spencer::
 	end
 
 Route43_Text_CamperSpencerAfter::
-	.string "The LAKE OF RAGE is calm again.\n"
+	.string "The Lake of Rage is calm again.\n"
 	.string "We're going to camp there tonight!$"
 
 Route43_Text_CamperSpencerBeaten::
@@ -42,7 +42,7 @@ Route43_Text_TiffanyRematchDefeat::
     .string "I played too much!$"
 
 Route43_Text_TiffanyRematchIntro::
-    .string "Are you going to LAKE OF RAGE too?\p"
+    .string "Are you going to Lake of Rage too?\p"
     .string "Let's play for a little while!$"
 
 Route43_EventScript_RegisterTiffany::
@@ -61,7 +61,7 @@ Route43_Text_PicnickerTiffanyBeaten::
     .string "I played too much!$"
 
 Route43_Text_PicnickerTiffanySeen::
-    .string "Are you going to LAKE OF RAGE too?\p"
+    .string "Are you going to Lake of Rage too?\p"
     .string "Let's play for a little while!$"
 
 Route43_EventScript_Ben::
@@ -72,7 +72,7 @@ Route43_EventScript_Ben::
 Route43_Text_PokemaniacBenAfter::
     .string "What else do I like besides\n"
     .string "POKéMON?\p"
-    .string "MARY on the radio. I bet she's\n"
+    .string "Mary on the radio. I bet she's\n"
     .string "cute!$"
 
 Route43_Text_PokemaniacBenBeaten::
@@ -89,7 +89,7 @@ Route43_EventScript_Marvin::
 	end
 
 Route43_Text_FisherMarvinAfter::
-    .string "KURT's LURE BALL is the best for\n"
+    .string "Kurt's LURE BALL is the best for\n"
     .string "catching hooked POKéMON.\p"
     .string "It's much more effective than a\n"
     .string "ULTRA BALL.$"
@@ -118,7 +118,7 @@ Route43_Text_PokemaniacRonAfter::
     .string "most powerful one.$"
 
 Route43_Text_PokemaniacRonBeaten::
-    .string "My NIDOKING did pretty right on!$"
+    .string "My Nidoking did pretty right on!$"
 
 Route43_Text_PokemaniacRonSeen::
 	.string "Would you get this?\p"
@@ -177,8 +177,8 @@ Route43_EventScript_Sign1::
 	end
 
 Route43_Sign2::
-    .string "ROUTE 43\p"
-    .string "LAKE OF RAGE - MAHOGANY TOWN$"
+    .string "Route 43\p"
+    .string "Lake of Rage - Mahogany Town$"
 
 Route43_EventScript_Sign2::
 	msgbox Route43_TrainerTips, MSGBOX_SIGN

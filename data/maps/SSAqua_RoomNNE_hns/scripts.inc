@@ -25,8 +25,8 @@ SSAqua_RoomNNE_EventScript_Sean::
 	end
 
 SSAqua_RoomNNE_Text_CooltrainermSeanAfterBattle::
-    .string "TRAINERS from JOHTO\n"
-    .string "can battle with KANTO\l"
+    .string "TRAINERS from Johto\n"
+    .string "can battle with Kanto\l"
     .string "GYM LEADERS.$"
 
 SSAqua_RoomNNE_Text_CooltrainermSeanBeaten::

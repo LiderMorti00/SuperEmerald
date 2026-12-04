@@ -3,8 +3,8 @@ CianwoodShop_hns_MapScripts::
 
 
 CianwoodCity_Text_PharmacistGivePotion::
-	.string "The medicine we sent to OLIVINE\n"
-	.string "worked. AMPHY's back on its feet!\p"
+	.string "The medicine we sent to Olivine\n"
+	.string "worked. Amphy's back on its feet!\p"
 	.string "I can see the lighthouse from here\n"
 	.string "on a clear night.$"
 

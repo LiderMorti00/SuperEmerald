@@ -41,7 +41,7 @@ BattlePark_EventScript_Gentleman::
 	end
 
 BattlePark_Text_TowerSign:
-	.string "BATTLE TOWER\n"
+	.string "Battle Tower\n"
 	.string "Gather, All Ye Greatest!$"
 
 BattlePark_Text_AceTrainerM:
@@ -52,21 +52,21 @@ BattlePark_Text_AceTrainerM:
 
 BattlePark_Text_AceTrainerF:
 	.string "If you get a big win streak at the\n"
-	.string "BATTLE TOWER, you get to battle\l"
+	.string "Battle Tower, you get to battle\l"
 	.string "some real superstars.$"
 
 BattlePark_Text_RichBoy:
 	.string "Mwahahaha! We earned a lot of BP\n"
-	.string "at the BATTLE TOWER.\p"
+	.string "at the Battle Tower.\p"
 	.string "Now I can trade them for loads of\n"
-	.string "prizes at HOENN's BATTLE FRONTIER!$"
+	.string "prizes at Hoenn's Battle Frontier!$"
 
 BattlePark_Text_Kid:
 	.string "Aah.$"
 
 BattlePark_Text_Babysitter:
 	.string "I'm a babysitting TRAINER!\p"
-	.string "I'm off to the BATTLE TOWER\n"
+	.string "I'm off to the Battle Tower\n"
 	.string "with my beloved son!$"
 
 BattlePark_Text_BattleGirl:

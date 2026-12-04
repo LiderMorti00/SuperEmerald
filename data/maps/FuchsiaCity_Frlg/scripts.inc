@@ -144,13 +144,13 @@ FuchsiaCity_Text_DidYouTrySafariGame::
 	.string "can only be caught there.$"
 
 FuchsiaCity_Text_SafariZoneZooInFront::
-	.string "The SAFARI ZONE has a zoo in front\n"
+	.string "The Safari Zone has a zoo in front\n"
 	.string "of the entrance.\p"
 	.string "Out back is the SAFARI GAME for\n"
 	.string "catching POKéMON.$"
 
 FuchsiaCity_Text_WheresSara::
-	.string "ERIK: Where's SARA?\n"
+	.string "Erik: Where's Sara?\n"
 	.string "I said I'd meet her here.$"
 
 FuchsiaCity_Text_ItemBallInThere::
@@ -160,59 +160,59 @@ FuchsiaCity_Text_ItemBallInThere::
 	.string "…Huh? That's a POKéMON?$"
 
 FuchsiaCity_Text_CitySign::
-	.string "FUCHSIA CITY\n"
+	.string "Fuchsia City\n"
 	.string "Behold! It's Passion Pink!$"
 
 FuchsiaCity_Text_SafariZoneSign::
 	.string "POKéMON PARADISE\n"
-	.string "SAFARI ZONE$"
+	.string "Safari Zone$"
 
 FuchsiaCity_Text_SafariGameSign::
 	.string "SAFARI GAME\n"
 	.string "POKéMON-U-CATCH!$"
 
 FuchsiaCity_Text_WardensHomeSign::
-	.string "SAFARI ZONE\n"
+	.string "Safari Zone\n"
 	.string "WARDEN'S HOME$"
 
 FuchsiaCity_Text_SafariZoneOfficeSign::
 	.string "POKéMON PARADISE!\n"
-	.string "Welcome to the SAFARI ZONE!\l"
-	.string "SAFARI ZONE OFFICE$"
+	.string "Welcome to the Safari Zone!\l"
+	.string "Safari Zone Office$"
 
 FuchsiaCity_Text_GymSign::
-	.string "FUCHSIA CITY POKéMON GYM\n"
-	.string "LEADER: JANINE\l"
+	.string "Fuchsia City POKéMON GYM\n"
+	.string "Leader: Janine\l"
 	.string "The Poisonous Ninja Girl$"
 
 FuchsiaCity_Text_ChanseySign::
-	.string "Name: CHANSEY\n"
+	.string "Name: Chansey\n"
 	.string "Catching one is all up to chance.$"
 
 FuchsiaCity_Text_VoltorbSign::
-	.string "Name: VOLTORB\n"
+	.string "Name: Voltorb\n"
 	.string "The very image of a POKé BALL.$"
 
 FuchsiaCity_Text_KangaskhanSign::
-	.string "Name: KANGASKHAN\p"
+	.string "Name: Kangaskhan\p"
 	.string "A maternal POKéMON that raises its\n"
 	.string "young in a pouch on its belly.$"
 
 FuchsiaCity_Text_SlowpokeSign::
-	.string "Name: SLOWPOKE\n"
+	.string "Name: Slowpoke\n"
 	.string "Friendly and very slow moving.$"
 
 FuchsiaCity_Text_LaprasSign::
-	.string "Name: LAPRAS\n"
+	.string "Name: Lapras\n"
 	.string "AKA the king of the seas.$"
 
 FuchsiaCity_Text_OmanyteSign::
-	.string "Name: OMANYTE\n"
+	.string "Name: Omanyte\n"
 	.string "An extremely rare POKéMON that was\l"
 	.string "regenerated from a fossil.$"
 
 FuchsiaCity_Text_KabutoSign::
-	.string "Name: KABUTO\n"
+	.string "Name: Kabuto\n"
 	.string "An extremely rare POKéMON that was\l"
 	.string "regenerated from a fossil.$"
 
@@ -221,12 +221,12 @@ FuchsiaCity_Text_Ellipsis::
 	.string "……$"
 
 Text_SubstituteTeach::
-	.string "Aww, I wish I was a KANGASKHAN\n"
+	.string "Aww, I wish I was a Kangaskhan\n"
 	.string "baby.\p"
 	.string "I'd love to be a substitute for the\n"
 	.string "baby…\p"
 	.string "And snuggle in the mother\n"
-	.string "KANGASKHAN's belly pouch.\p"
+	.string "Kangaskhan's belly pouch.\p"
 	.string "But only POKéMON can use the\n"
 	.string "technique SUBSTITUTE…\p"
 	.string "Want me to teach SUBSTITUTE to\n"
@@ -242,11 +242,11 @@ Text_SubstituteWhichMon::
 
 Text_SubstituteTaught::
 	.string "Boy, what I'd give to crawl inside\n"
-	.string "a KANGASKHAN belly pouch…$"
+	.string "a Kangaskhan belly pouch…$"
 
 FuchsiaCity_Text_MyFatherIsGymLeader::
-	.string "My big sister JANINE is the GYM\n"
+	.string "My big sister Janine is the GYM\n"
 	.string "LEADER of this town now.\p"
-	.string "Her father KOGA joined the ELITE\n"
-	.string "FOUR, so she took over the GYM!$"
+	.string "Her father Koga joined the ELITE\n"
+	.string "Four, so she took over the GYM!$"
 

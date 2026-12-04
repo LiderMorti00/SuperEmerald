@@ -10,10 +10,10 @@ TinTower_1F_Sage2_Text::
 	.string "However…\p"
 	.string "A rainbow-colored POKéMON…\n"
 	.string "In other words…\p"
-	.string "HO-OH descended from the sky and\n"
+	.string "Ho-Oh descended from the sky and\n"
 	.string "gave new life to the three POKéMON.\p"
 	.string "They are…\n"
-	.string "SUICUNE, ENTEI and RAIKOU.\p"
+	.string "Suicune, Entei and Raikou.\p"
 	.string "That is what they say.$"
 
 SE_J_TinTower_1F_hns_TinTower_1F_EventScript_SageB::
@@ -32,10 +32,10 @@ SE_J_TinTower_1F_hns_TinTower_1F_EventScript_SageA::
 	end
 
 TinTower_1F_Sage6_Text2::
-	.string "Of the legendary POKéMON, SUICUNE\n"
-	.string "is said to be the closest to HO-OH.\p"
+	.string "Of the legendary POKéMON, Suicune\n"
+	.string "is said to be the closest to Ho-Oh.\p"
 	.string "Keep an eye on the path to the tower.\n"
-	.string "SUICUNE moves like the north wind.$"
+	.string "Suicune moves like the north wind.$"
 
 SE_J_TinTower_1F_hns_TinTower_1F_EventScript_SageC::
 	msgbox TinTower_1F_Sage6_Text2, MSGBOX_NPC

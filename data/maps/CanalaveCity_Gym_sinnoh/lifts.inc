@@ -87,7 +87,7 @@ CanalaveCity_Gym_EventScript_Lift4A::
 	end
 
 CanalaveCity_Gym_Text_Lift4A::
-	.string "LIFT 4: to the BYRON'S FLOOR.\n"
+	.string "LIFT 4: to the Byron's FLOOR.\n"
 	.string "Ride it?$"
 
 CanalaveCity_Gym_EventScript_Lift4B::

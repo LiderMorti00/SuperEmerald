@@ -7,5 +7,5 @@ JubilifeCity_Flat2_F3_EventScript_PtNpc1::
 	end
 
 JubilifeCity_Flat2_F3_Text_PtNpc1::
-	.string "I've lived in JUBILIFE my whole\n"
+	.string "I've lived in Jubilife my whole\n"
 	.string "life. It keeps getting bigger!$"

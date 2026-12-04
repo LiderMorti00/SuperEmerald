@@ -37,9 +37,9 @@ SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc2::
 
 SunyshoreCity_PokemonCenter_1F_Text_PtNpc2_0::
 	.string "Wow, you're a TRAINER! Are you\n"
-	.string "collecting SINNOH's GYM BADGES?\p"
+	.string "collecting Sinnoh's GYM BADGES?\p"
 	.string "You need all eight to challenge the\n"
-	.string "POKéMON LEAGUE!$"
+	.string "Pokémon League!$"
 
 SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc2_AwesomelyCoolEightBadges::
 	msgbox SunyshoreCity_PokemonCenter_1F_Text_PtNpc2_1, MSGBOX_DEFAULT
@@ -64,7 +64,7 @@ SunyshoreCity_PokemonCenter_1F_Text_PtNpc3_0::
 	.string "city built roads out of solar panels.\p"
 	.string "Those solar panels provide us with\n"
 	.string "clean energy, and they're good roads.\p"
-	.string "It's a symbol of SUNYSHORE's will to\n"
+	.string "It's a symbol of Sunnyshore's will to\n"
 	.string "survive, I think.$"
 
 SE_SunyshoreCity_PC_OnTransition::

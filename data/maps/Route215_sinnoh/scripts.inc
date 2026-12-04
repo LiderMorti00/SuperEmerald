@@ -24,7 +24,7 @@ Route215_EventScript_Gregory::
 
 Route215_Text_GregoryPost::
 	.string "If I lose here, I wouldn't stand a\n"
-	.string "chance at the BATTLE FRONTIER.\p"
+	.string "chance at the Battle Frontier.\p"
 	.string "Not against those hard-core pros, I\n"
 	.string "wouldn't!$"
 
@@ -133,7 +133,7 @@ Route215_Text_MayaDefeat::
 	.string "…My confidence is crushed.$"
 
 Route215_Text_MayaIntro::
-	.string "I'm taking the VEILSTONE GYM\n"
+	.string "I'm taking the Veilstone GYM\n"
 	.string "challenge. But first…$"
 
 Route215_EventScript_Craig::
@@ -201,14 +201,14 @@ Route215_EventScript_PtSign1::
 	end
 
 Route215_Text_PtSign1::
-	.string "CELESTIC TOWN SOLACEON TOWN$"
+	.string "Celestic Town Solaceon Town$"
 
 Route215_EventScript_PtSign2::
 	msgbox Route215_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route215_Text_PtSign2::
-	.string "Rt. 215 VEILSTONE CITY$"
+	.string "Rt. 215 Veilstone City$"
 
 Route215_EventScript_PtSign3::
 	msgbox Route215_Text_PtSign3, MSGBOX_SIGN

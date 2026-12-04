@@ -24,18 +24,18 @@ SilphCo_8F_EventScript_FloorSign::
 	end
 
 SilphCo_8F_Text_WonderIfSilphIsFinished::
-	.string "I wonder if SILPH is finished…$"
+	.string "I wonder if Silph is finished…$"
 
 SilphCo_8F_Text_BackToWork::
-	.string "It took a while after the ROCKET\n"
+	.string "It took a while after the Rocket\n"
 	.string "incident, but we're back to work.$"
 
 SilphCo_8F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. Head Office\n"
 	.string "8F$"
 
 SilphCo_8F_Text_ToRocketBossMonsAreTools::
-	.string "TEAM ROCKET's BOSS was terribly\n"
+	.string "Team Rocket's BOSS was terribly\n"
 	.string "cruel!\p"
 	.string "To him, POKéMON were just tools to\n"
 	.string "be used.\p"

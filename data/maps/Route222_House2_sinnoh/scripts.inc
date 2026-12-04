@@ -10,10 +10,10 @@ Route222_House2_EventScript_Janet::
 Route222_House2_Text_JanetPost::
 	.string "Pika…\p"
 	.string "I'll need a lot more practice to become\n"
-	.string "a real PIKACHU…$"
+	.string "a real Pikachu…$"
 
 Route222_House2_Text_JanetDefeat::
-	.string "PIKACHU…$"
+	.string "Pikachu…$"
 
 Route222_House2_Text_JanetIntro::
 	.string "Bika bikabika! Pigachu!$"
@@ -27,7 +27,7 @@ Route222_House2_EventScript_PtNpc1::
 	end
 
 Route222_House2_Text_PtNpc1_0::
-	.string "PIKACHU: Pikachuu!$"
+	.string "Pikachu: Pikachuu!$"
 
 Route222_House2_EventScript_PtNpc2::
 	lock
@@ -38,7 +38,7 @@ Route222_House2_EventScript_PtNpc2::
 	end
 
 Route222_House2_Text_PtNpc2_0::
-	.string "PIKACHU: Pikachuu!$"
+	.string "Pikachu: Pikachuu!$"
 
 Route222_House2_EventScript_PtNpc3::
 	lock
@@ -49,7 +49,7 @@ Route222_House2_EventScript_PtNpc3::
 	end
 
 Route222_House2_Text_PtNpc3_0::
-	.string "PIKACHU: Pikachuu!$"
+	.string "Pikachu: Pikachuu!$"
 
 Route222_House2_EventScript_PtNpc4::
 	lock
@@ -60,7 +60,7 @@ Route222_House2_EventScript_PtNpc4::
 	end
 
 Route222_House2_Text_PtNpc4_0::
-	.string "PIKACHU: Pikachuu!$"
+	.string "Pikachu: Pikachuu!$"
 
 Route222_House2_EventScript_PtNpc5::
 	lock
@@ -71,7 +71,7 @@ Route222_House2_EventScript_PtNpc5::
 	end
 
 Route222_House2_Text_PtNpc5_0::
-	.string "PIKACHU: Pikachuu!$"
+	.string "Pikachu: Pikachuu!$"
 
 Route222_House2_EventScript_PtNpc6::
 	lock
@@ -82,4 +82,4 @@ Route222_House2_EventScript_PtNpc6::
 
 Route222_House2_Text_PtNpc6_0::
 	.string "Eehehe! I'm going for the POKéMON\n"
-	.string "Championship with only PIKACHU!$"
+	.string "Championship with only Pikachu!$"

@@ -20,7 +20,7 @@ SnowpointCity_PokemonCenter_1F_EventScript_PtNpc1::
 
 SnowpointCity_PokemonCenter_1F_Text_PtNpc1_0::
 	.string "You know how there are many Ice-type\n"
-	.string "POKéMON around SNOWPOINT CITY?\p"
+	.string "POKéMON around Snowpoint City?\p"
 	.string "I wonder if they also live in the\n"
 	.string "temple?$"
 
@@ -44,7 +44,7 @@ SnowpointCity_PokemonCenter_1F_EventScript_PtNpc3::
 	end
 
 SnowpointCity_PokemonCenter_1F_Text_PtNpc3_0::
-	.string "PSYDUCK: Gaga guwawa!$"
+	.string "Psyduck: Gaga guwawa!$"
 
 SnowpointCity_PokemonCenter_1F_EventScript_PtNpc4::
 	goto_if_set FLAG_SINNOH_BADGE7_GET, SnowpointCity_PokemonCenter_1F_EventScript_SNMayleneAfter
@@ -52,15 +52,15 @@ SnowpointCity_PokemonCenter_1F_EventScript_PtNpc4::
 	end
 
 SnowpointCity_PokemonCenter_1F_Text_SNMayleneBefore::
-	.string "MAYLENE: Brrr…\p"
-	.string "Oh! You're the CHAMPION from HOENN,\n"
+	.string "Maylene: Brrr…\p"
+	.string "Oh! You're the CHAMPION from Hoenn,\n"
 	.string "aren't you? Are you taking the GYM\l"
 	.string "challenge?\p"
-	.string "I'm hoping to see CANDICE soon, but I'm\n"
+	.string "I'm hoping to see Candice soon, but I'm\n"
 	.string "staying put until I warm up again first.\p"
-	.string "Oh, you should know that CANDICE is a\n"
+	.string "Oh, you should know that Candice is a\n"
 	.string "user of Ice-type POKéMON.\p"
-	.string "I really admire CANDICE. She's so\n"
+	.string "I really admire Candice. She's so\n"
 	.string "studious.\p"
 	.string "She wanted to practice against me to\n"
 	.string "learn about the Fighting type.\p"
@@ -72,8 +72,8 @@ SnowpointCity_PokemonCenter_1F_EventScript_SNMayleneAfter::
 	end
 
 SnowpointCity_PokemonCenter_1F_Text_PtNpc4::
-	.string "MAYLENE: Oh! That's the Icicle BADGE!\n"
-	.string "You must have beaten CANDICE.\p"
+	.string "Maylene: Oh! That's the Icicle BADGE!\n"
+	.string "You must have beaten Candice.\p"
 	.string "With that BADGE, aren't you allowed to\n"
 	.string "use the hidden move ROCK CLIMB?\p"
 	.string "Rock Climb can be learned by Rock-type\n"

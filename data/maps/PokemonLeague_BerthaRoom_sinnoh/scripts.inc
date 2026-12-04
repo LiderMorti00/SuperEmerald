@@ -49,7 +49,7 @@ PokemonLeague_BerthaRoom_Text_IntroSpeech::
 	.string "Well, well.\p"
 	.string "You're quite the adorable TRAINER, but\n"
 	.string "you've also got a spine.\p"
-	.string "Ahaha! I'm BERTHA.\p"
+	.string "Ahaha! I'm Bertha.\p"
 	.string "I have a preference for Ground-type\n"
 	.string "POKéMON.\p"
 	.string "Well, would you show this old lady how\n"
@@ -65,4 +65,4 @@ PokemonLeague_BerthaRoom_EventScript_SERematchIntro:: @ Super Emerald: the remat
 	goto PokemonLeague_BerthaRoom_EventScript_SNRematchBattle
 
 PokemonLeague_BerthaRoom_Text_SERematchIntro::
-	.string "BERTHA: Well, well. Back again,\nyoungster?\pAhaha! This old lady has been looking\nforward to it.\pShow me how much stronger you've\nbecome!$"
+	.string "Bertha: Well, well. Back again,\nyoungster?\pAhaha! This old lady has been looking\nforward to it.\pShow me how much stronger you've\nbecome!$"
