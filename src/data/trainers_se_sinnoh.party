@@ -6,10 +6,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_AERODACTYL
-Level: 62
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 - MOVE_AERIAL_ACE
@@ -17,7 +17,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DRAGON_CLAW
 
 SPECIES_PROBOPASS
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTH_POWER
 - MOVE_STEALTH_ROCK
@@ -25,7 +25,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 
 SPECIES_GOLEM
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 - MOVE_EARTHQUAKE
@@ -33,7 +33,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FLAMETHROWER
 
 SPECIES_RAMPARDOS
-Level: 63
+Level: 74
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HEAD_SMASH
 - MOVE_ZEN_HEADBUTT
@@ -41,7 +41,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTHQUAKE
 
 SPECIES_TYRANITAR @ ITEM_SITRUS_BERRY
-Level: 65
+Level: 76
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 - MOVE_CRUNCH
@@ -56,10 +56,10 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_JUMPLUFF
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SILVER_WIND
 - MOVE_TOXIC
@@ -67,7 +67,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BOUNCE
 
 SPECIES_CHERRIM
-Level: 62
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SOLAR_BEAM
 - MOVE_TOXIC
@@ -75,7 +75,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_LEECH_SEED
 
 SPECIES_BELLOSSOM
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_GIGA_DRAIN
@@ -83,7 +83,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SUNNY_DAY
 
 SPECIES_TORTERRA
-Level: 63
+Level: 74
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_WOOD_HAMMER
 - MOVE_CRUNCH
@@ -91,7 +91,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 
 SPECIES_ROSERADE @ ITEM_SITRUS_BERRY
-Level: 65
+Level: 76
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SHADOW_BALL
 - MOVE_LEAF_STORM
@@ -106,10 +106,10 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_HITMONTOP
-Level: 62
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_TRIPLE_KICK
 - MOVE_AERIAL_ACE
@@ -117,7 +117,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FAKE_OUT
 
 SPECIES_MEDICHAM
-Level: 63
+Level: 74
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FIRE_PUNCH
 - MOVE_ICE_PUNCH
@@ -125,7 +125,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HIGH_JUMP_KICK
 
 SPECIES_BRELOOM
-Level: 62
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 - MOVE_SPORE
@@ -133,7 +133,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SEED_BOMB
 
 SPECIES_MACHAMP
-Level: 64
+Level: 75
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_CROSS_CHOP
 - MOVE_ROCK_CLIMB
@@ -141,7 +141,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 
 SPECIES_LUCARIO
-Level: 66
+Level: 77
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_CLOSE_COMBAT
@@ -156,10 +156,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_SHARPEDO
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AQUA_JET
 - MOVE_NIGHT_SLASH
@@ -167,7 +167,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_ENDURE
 
 SPECIES_QUAGSIRE
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTHQUAKE
 - MOVE_STONE_EDGE
@@ -175,7 +175,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SURF
 
 SPECIES_GYARADOS
-Level: 62
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AQUA_TAIL
 - MOVE_AVALANCHE
@@ -183,7 +183,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_GIGA_IMPACT
 
 SPECIES_FLOATZEL
-Level: 63
+Level: 74
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BRINE
 - MOVE_ICE_FANG
@@ -191,7 +191,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AQUA_JET
 
 SPECIES_LUDICOLO @ ITEM_SITRUS_BERRY
-Level: 65
+Level: 76
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SURF
 - MOVE_ICE_BEAM
@@ -206,10 +206,10 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_BANETTE
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SHADOW_CLAW
 - MOVE_FEINT_ATTACK
@@ -217,7 +217,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_WILL_O_WISP
 
 SPECIES_DRIFBLIM
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_OMINOUS_WIND
 - MOVE_PSYCHIC
@@ -225,7 +225,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BATON_PASS
 
 SPECIES_DUSKNOIR
-Level: 62
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_ROCK_SLIDE
 - MOVE_SHADOW_PUNCH
@@ -233,7 +233,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_PROTECT
 
 SPECIES_MISMAGIUS
-Level: 63
+Level: 74
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SHADOW_BALL
 - MOVE_PSYCHIC
@@ -241,7 +241,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_THUNDERBOLT
 
 SPECIES_GENGAR @ ITEM_SITRUS_BERRY
-Level: 65
+Level: 76
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SHADOW_BALL
 - MOVE_PSYCHIC
@@ -256,10 +256,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_SKARMORY
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_NIGHT_SLASH
 - MOVE_DRILL_PECK
@@ -267,7 +267,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STEALTH_ROCK
 
 SPECIES_STEELIX
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_GYRO_BALL
 - MOVE_ICE_FANG
@@ -275,7 +275,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SANDSTORM
 
 SPECIES_MAGNEZONE
-Level: 62
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FLASH_CANNON
 - MOVE_THUNDERBOLT
@@ -283,7 +283,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_THUNDER_WAVE
 
 SPECIES_BASTIODON
-Level: 63
+Level: 74
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_METAL_BURST
 - MOVE_ANCIENT_POWER
@@ -291,7 +291,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_REST
 
 SPECIES_AGGRON @ ITEM_SITRUS_BERRY
-Level: 65
+Level: 76
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_METAL_BURST
 - MOVE_STONE_EDGE
@@ -306,10 +306,10 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_WEAVILE
-Level: 62
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 - MOVE_SLASH
@@ -317,7 +317,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_TAUNT
 
 SPECIES_MAMOSWINE
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 - MOVE_ANCIENT_POWER
@@ -325,7 +325,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HAIL
 
 SPECIES_ABOMASNOW
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 - MOVE_WOOD_HAMMER
@@ -333,7 +333,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_INGRAIN
 
 SPECIES_FROSLASS
-Level: 63
+Level: 74
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BLIZZARD
 - MOVE_CONFUSE_RAY
@@ -341,7 +341,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HAIL
 
 SPECIES_GLACEON @ ITEM_SITRUS_BERRY
-Level: 65
+Level: 76
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BLIZZARD
 - MOVE_MIRROR_COAT
@@ -356,10 +356,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_JOLTEON
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_PIN_MISSILE
 - MOVE_CHARGE_BEAM
@@ -367,7 +367,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_QUICK_ATTACK
 
 SPECIES_RAICHU
-Level: 61
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_CHARGE_BEAM
 - MOVE_BRICK_BREAK
@@ -375,7 +375,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_LIGHT_SCREEN
 
 SPECIES_LUXRAY
-Level: 62
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_ICE_FANG
 - MOVE_THUNDER_FANG
@@ -383,7 +383,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FIRE_FANG
 
 SPECIES_LANTURN
-Level: 63
+Level: 74
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DISCHARGE
 - MOVE_SIGNAL_BEAM
@@ -391,7 +391,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_ICE_BEAM
 
 SPECIES_ELECTIVIRE @ ITEM_SITRUS_BERRY
-Level: 65
+Level: 76
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_THUNDER_PUNCH
 - MOVE_FIRE_PUNCH
@@ -406,10 +406,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_YANMEGA
-Level: 61
+Level: 77
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AIR_SLASH
 - MOVE_BUG_BUZZ
@@ -417,7 +417,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DOUBLE_TEAM
 
 SPECIES_SCIZOR
-Level: 61
+Level: 77
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_IRON_HEAD
 - MOVE_X_SCISSOR
@@ -425,7 +425,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_QUICK_ATTACK
 
 SPECIES_VESPIQUEN
-Level: 62
+Level: 78
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_ATTACK_ORDER
 - MOVE_DEFEND_ORDER
@@ -433,7 +433,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_POWER_GEM
 
 SPECIES_HERACROSS
-Level: 63
+Level: 79
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_MEGAHORN
 - MOVE_CLOSE_COMBAT
@@ -441,7 +441,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 
 SPECIES_DRAPION @ ITEM_SITRUS_BERRY
-Level: 65
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_X_SCISSOR
 - MOVE_CROSS_POISON
@@ -456,10 +456,10 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_WHISCASH
-Level: 62
+Level: 78
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTH_POWER
 - MOVE_AQUA_TAIL
@@ -467,7 +467,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SANDSTORM
 
 SPECIES_GLISCOR
-Level: 65
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTHQUAKE
 - MOVE_ICE_FANG
@@ -475,7 +475,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_THUNDER_FANG
 
 SPECIES_HIPPOWDON
-Level: 64
+Level: 79
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTHQUAKE
 - MOVE_STONE_EDGE
@@ -483,7 +483,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_YAWN
 
 SPECIES_GOLEM
-Level: 64
+Level: 79
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTHQUAKE
 - MOVE_FIRE_PUNCH
@@ -491,7 +491,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SANDSTORM
 
 SPECIES_RHYPERIOR @ ITEM_SITRUS_BERRY
-Level: 67
+Level: 82
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTHQUAKE
 - MOVE_ROCK_WRECKER
@@ -506,10 +506,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_HOUNDOOM
-Level: 64
+Level: 79
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FLAMETHROWER
 - MOVE_SLUDGE_BOMB
@@ -517,7 +517,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SUNNY_DAY
 
 SPECIES_FLAREON
-Level: 67
+Level: 82
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_OVERHEAT
 - MOVE_GIGA_IMPACT
@@ -525,7 +525,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_WILL_O_WISP
 
 SPECIES_RAPIDASH
-Level: 65
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FLARE_BLITZ
 - MOVE_SOLAR_BEAM
@@ -533,7 +533,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SUNNY_DAY
 
 SPECIES_INFERNAPE
-Level: 67
+Level: 82
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FLARE_BLITZ
 - MOVE_THUNDER_PUNCH
@@ -541,7 +541,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTHQUAKE
 
 SPECIES_MAGMORTAR @ ITEM_SITRUS_BERRY
-Level: 69
+Level: 83
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FLAMETHROWER
 - MOVE_THUNDERBOLT
@@ -556,10 +556,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_MR_MIME
-Level: 65
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_PSYCHIC
 - MOVE_THUNDERBOLT
@@ -567,7 +567,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_LIGHT_SCREEN
 
 SPECIES_ESPEON
-Level: 67
+Level: 82
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_PSYCHIC
 - MOVE_SHADOW_BALL
@@ -575,7 +575,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SIGNAL_BEAM
 
 SPECIES_BRONZONG
-Level: 66
+Level: 81
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_PSYCHIC
 - MOVE_GYRO_BALL
@@ -583,7 +583,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_CALM_MIND
 
 SPECIES_ALAKAZAM
-Level: 68
+Level: 83
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_PSYCHIC
 - MOVE_ENERGY_BALL
@@ -591,7 +591,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_RECOVER
 
 SPECIES_GALLADE @ ITEM_SITRUS_BERRY
-Level: 71
+Level: 85
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_PSYCHO_CUT
@@ -606,10 +606,10 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_SPIRITOMB
-Level: 66
+Level: 83
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DARK_PULSE
 - MOVE_PSYCHIC
@@ -617,7 +617,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SHADOW_BALL
 
 SPECIES_ROSERADE
-Level: 66
+Level: 83
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_ENERGY_BALL
 - MOVE_SLUDGE_BOMB
@@ -625,7 +625,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EXTRASENSORY
 
 SPECIES_TOGEKISS
-Level: 68
+Level: 85
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AIR_SLASH
 - MOVE_AURA_SPHERE
@@ -633,7 +633,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SHOCK_WAVE
 
 SPECIES_LUCARIO
-Level: 68
+Level: 85
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AURA_SPHERE
 - MOVE_EXTREME_SPEED
@@ -641,7 +641,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 
 SPECIES_MILOTIC
-Level: 66
+Level: 83
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SURF
 - MOVE_ICE_BEAM
@@ -649,7 +649,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DRAGON_PULSE
 
 SPECIES_GARCHOMP @ ITEM_SITRUS_BERRY
-Level: 70
+Level: 86
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DRAGON_RUSH
 - MOVE_EARTHQUAKE
@@ -664,19 +664,37 @@ Gender: Male
 Music: Male
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Staraptor
-Level: 49
+Level: 67
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brave Bird
+- Close Combat
+- Aerial Ace
+- Quick Attack
 
 Luxray
-Level: 50
+Level: 68
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Thunder Fang
+- Crunch
+- Ice Fang
+- Fire Fang
 
 Infernape @ Sitrus Berry
-Level: 52
+Level: 69
+Ability: Blaze
+Naive Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Flare Blitz
+- Close Combat
+- Mach Punch
+- Thunder Punch
 
 === TRAINER_SE_LUCAS_1_EMPOLEON ===
 Name: LUCAS
@@ -686,19 +704,37 @@ Gender: Male
 Music: Male
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Staraptor
-Level: 49
+Level: 67
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brave Bird
+- Close Combat
+- Aerial Ace
+- Quick Attack
 
 Luxray
-Level: 50
+Level: 68
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Thunder Fang
+- Crunch
+- Ice Fang
+- Fire Fang
 
 Empoleon @ Sitrus Berry
-Level: 52
+Level: 69
+Ability: Torrent
+Modest Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Surf
+- Flash Cannon
+- Ice Beam
+- Grass Knot
 
 === TRAINER_SE_LUCAS_1_TORTERRA ===
 Name: LUCAS
@@ -708,19 +744,37 @@ Gender: Male
 Music: Male
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Staraptor
-Level: 49
+Level: 67
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brave Bird
+- Close Combat
+- Aerial Ace
+- Quick Attack
 
 Luxray
-Level: 50
+Level: 68
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Thunder Fang
+- Crunch
+- Ice Fang
+- Fire Fang
 
 Torterra @ Sitrus Berry
-Level: 52
+Level: 69
+Ability: Overgrow
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Wood Hammer
+- Earthquake
+- Stone Edge
+- Crunch
 
 === TRAINER_SE_LUCAS_2_INFERNAPE ===
 Name: LUCAS
@@ -730,27 +784,57 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
-Staraptor
-Level: 56
+Staraptor @ Sharp Beak
+Level: 67
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Luxray
-Level: 57
+Luxray @ Magnet
+Level: 68
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Thunder Fang
+- Crunch
+- Ice Fang
+- Fire Fang
 
-Roserade
-Level: 57
+Roserade @ Black Sludge
+Level: 68
+Ability: Natural Cure
+Modest Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Giga Drain
+- Sludge Bomb
+- Shadow Ball
+- Sleep Powder
 
-Gastrodon
-Level: 58
+Gastrodon @ Leftovers
+Level: 69
+Ability: Storm Drain
+Calm Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Muddy Water
+- Earth Power
+- Ice Beam
+- Recover
 
 Infernape @ Sitrus Berry
-Level: 60
+Level: 71
+Ability: Blaze
+Naive Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Flare Blitz
+- Close Combat
+- Mach Punch
+- Thunder Punch
 
 === TRAINER_SE_LUCAS_2_EMPOLEON ===
 Name: LUCAS
@@ -760,27 +844,57 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
-Staraptor
-Level: 56
+Staraptor @ Sharp Beak
+Level: 67
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Luxray
-Level: 57
+Luxray @ Magnet
+Level: 68
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Thunder Fang
+- Crunch
+- Ice Fang
+- Fire Fang
 
-Roserade
-Level: 57
+Roserade @ Black Sludge
+Level: 68
+Ability: Natural Cure
+Modest Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Giga Drain
+- Sludge Bomb
+- Shadow Ball
+- Sleep Powder
 
-Gastrodon
-Level: 58
+Gastrodon @ Leftovers
+Level: 69
+Ability: Storm Drain
+Calm Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Muddy Water
+- Earth Power
+- Ice Beam
+- Recover
 
 Empoleon @ Sitrus Berry
-Level: 60
+Level: 71
+Ability: Torrent
+Modest Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Surf
+- Flash Cannon
+- Ice Beam
+- Grass Knot
 
 === TRAINER_SE_LUCAS_2_TORTERRA ===
 Name: LUCAS
@@ -790,27 +904,57 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
-Staraptor
-Level: 56
+Staraptor @ Sharp Beak
+Level: 67
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Luxray
-Level: 57
+Luxray @ Magnet
+Level: 68
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Thunder Fang
+- Crunch
+- Ice Fang
+- Fire Fang
 
-Floatzel
-Level: 57
+Floatzel @ Mystic Water
+Level: 68
+Ability: Swift Swim
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Waterfall
+- Ice Fang
+- Crunch
+- Aqua Jet
 
-Gastrodon
-Level: 58
+Gastrodon @ Leftovers
+Level: 69
+Ability: Storm Drain
+Calm Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Muddy Water
+- Earth Power
+- Ice Beam
+- Recover
 
 Torterra @ Sitrus Berry
-Level: 60
+Level: 71
+Ability: Overgrow
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Wood Hammer
+- Earthquake
+- Stone Edge
+- Crunch
 
 === TRAINER_SE_LUCAS_3_INFERNAPE ===
 Name: LUCAS
@@ -820,31 +964,67 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
-Staraptor
-Level: 64
+Staraptor @ Sharp Beak
+Level: 75
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Luxray
-Level: 65
+Luxray @ Magnet
+Level: 76
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Thunder Fang
+- Crunch
+- Ice Fang
+- Fire Fang
 
-Roserade
-Level: 65
+Roserade @ Black Sludge
+Level: 76
+Ability: Natural Cure
+Modest Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Giga Drain
+- Sludge Bomb
+- Shadow Ball
+- Sleep Powder
 
-Gastrodon
-Level: 66
+Gastrodon @ Leftovers
+Level: 77
+Ability: Storm Drain
+Calm Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Muddy Water
+- Earth Power
+- Ice Beam
+- Recover
 
-Lucario
-Level: 66
+Lucario @ Expert Belt
+Level: 77
+Ability: Inner Focus
+Modest Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Aura Sphere
+- Flash Cannon
+- Dark Pulse
+- Vacuum Wave
 
 Infernape @ Sitrus Berry
-Level: 68
+Level: 79
+Ability: Blaze
+Naive Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Flare Blitz
+- Close Combat
+- Mach Punch
+- Thunder Punch
 
 === TRAINER_SE_LUCAS_3_EMPOLEON ===
 Name: LUCAS
@@ -854,31 +1034,67 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
-Staraptor
-Level: 64
+Staraptor @ Sharp Beak
+Level: 75
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Luxray
-Level: 65
+Luxray @ Magnet
+Level: 76
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Thunder Fang
+- Crunch
+- Ice Fang
+- Fire Fang
 
-Roserade
-Level: 65
+Roserade @ Black Sludge
+Level: 76
+Ability: Natural Cure
+Modest Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Giga Drain
+- Sludge Bomb
+- Shadow Ball
+- Sleep Powder
 
-Gastrodon
-Level: 66
+Gastrodon @ Leftovers
+Level: 77
+Ability: Storm Drain
+Calm Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Muddy Water
+- Earth Power
+- Ice Beam
+- Recover
 
-Lucario
-Level: 66
+Lucario @ Expert Belt
+Level: 77
+Ability: Inner Focus
+Modest Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Aura Sphere
+- Flash Cannon
+- Dark Pulse
+- Vacuum Wave
 
 Empoleon @ Sitrus Berry
-Level: 68
+Level: 79
+Ability: Torrent
+Modest Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Surf
+- Flash Cannon
+- Ice Beam
+- Grass Knot
 
 === TRAINER_SE_LUCAS_3_TORTERRA ===
 Name: LUCAS
@@ -888,31 +1104,67 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
-Staraptor
-Level: 64
+Staraptor @ Sharp Beak
+Level: 75
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Luxray
-Level: 65
+Luxray @ Magnet
+Level: 76
+Ability: Intimidate
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Thunder Fang
+- Crunch
+- Ice Fang
+- Fire Fang
 
-Floatzel
-Level: 65
+Floatzel @ Mystic Water
+Level: 76
+Ability: Swift Swim
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Waterfall
+- Ice Fang
+- Crunch
+- Aqua Jet
 
-Gastrodon
-Level: 66
+Gastrodon @ Leftovers
+Level: 77
+Ability: Storm Drain
+Calm Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Muddy Water
+- Earth Power
+- Ice Beam
+- Recover
 
-Lucario
-Level: 66
+Lucario @ Expert Belt
+Level: 77
+Ability: Inner Focus
+Modest Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Aura Sphere
+- Flash Cannon
+- Dark Pulse
+- Vacuum Wave
 
 Torterra @ Sitrus Berry
-Level: 68
+Level: 79
+Ability: Overgrow
+Adamant Nature
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Wood Hammer
+- Earthquake
+- Stone Edge
+- Crunch
 
 === TRAINER_SE_LEADER_ROARK_REMATCH ===
 Name: ROARK
@@ -922,18 +1174,18 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_CRUSTLE
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_CRADILY
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_PROBOPASS
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTH_POWER
 - MOVE_STEALTH_ROCK
@@ -941,7 +1193,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 
 SPECIES_GOLEM
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 - MOVE_EARTHQUAKE
@@ -949,7 +1201,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FLAMETHROWER
 
 SPECIES_RAMPARDOS
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HEAD_SMASH
 - MOVE_ZEN_HEADBUTT
@@ -957,7 +1209,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTHQUAKE
 
 SPECIES_TYRANITAR @ ITEM_SITRUS_BERRY
-Level: 78
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 - MOVE_CRUNCH
@@ -972,14 +1224,14 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_SIMISAGE
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_JUMPLUFF
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SILVER_WIND
 - MOVE_TOXIC
@@ -987,19 +1239,19 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BOUNCE
 
 SPECIES_LEAVANNY
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_FERROTHORN
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_SAWSBUCK_SPRING
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_ROSERADE @ ITEM_SITRUS_BERRY
-Level: 78
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SHADOW_BALL
 - MOVE_LEAF_STORM
@@ -1014,14 +1266,14 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_PANGORO
-Level: 77
+Level: 91
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_HITMONTOP
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_TRIPLE_KICK
 - MOVE_AERIAL_ACE
@@ -1029,11 +1281,11 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FAKE_OUT
 
 SPECIES_HERACROSS
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_BRELOOM
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 - MOVE_SPORE
@@ -1041,7 +1293,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SEED_BOMB
 
 SPECIES_MACHAMP
-Level: 77
+Level: 91
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_CROSS_CHOP
 - MOVE_ROCK_CLIMB
@@ -1049,7 +1301,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 
 SPECIES_LUCARIO
-Level: 79
+Level: 93
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_CLOSE_COMBAT
@@ -1064,14 +1316,14 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_CARRACOSTA
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_SHARPEDO
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AQUA_JET
 - MOVE_NIGHT_SLASH
@@ -1079,7 +1331,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_ENDURE
 
 SPECIES_QUAGSIRE
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTHQUAKE
 - MOVE_STONE_EDGE
@@ -1087,7 +1339,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SURF
 
 SPECIES_GYARADOS
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AQUA_TAIL
 - MOVE_AVALANCHE
@@ -1095,7 +1347,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_GIGA_IMPACT
 
 SPECIES_FLOATZEL
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BRINE
 - MOVE_ICE_FANG
@@ -1103,7 +1355,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AQUA_JET
 
 SPECIES_LUDICOLO @ ITEM_SITRUS_BERRY
-Level: 78
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SURF
 - MOVE_ICE_BEAM
@@ -1118,14 +1370,14 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_CHANDELURE
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_BANETTE
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SHADOW_CLAW
 - MOVE_FEINT_ATTACK
@@ -1133,19 +1385,19 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_WILL_O_WISP
 
 SPECIES_POLTEAGEIST_PHONY
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_HOUNDSTONE
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_BASCULEGION_M
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_GENGAR @ ITEM_SITRUS_BERRY
-Level: 78
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SHADOW_BALL
 - MOVE_PSYCHIC
@@ -1160,14 +1412,14 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_KLEFKI
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_SKARMORY
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_NIGHT_SLASH
 - MOVE_DRILL_PECK
@@ -1175,7 +1427,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STEALTH_ROCK
 
 SPECIES_STEELIX
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_GYRO_BALL
 - MOVE_ICE_FANG
@@ -1183,7 +1435,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SANDSTORM
 
 SPECIES_MAGNEZONE
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FLASH_CANNON
 - MOVE_THUNDERBOLT
@@ -1191,7 +1443,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_THUNDER_WAVE
 
 SPECIES_BASTIODON
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_METAL_BURST
 - MOVE_ANCIENT_POWER
@@ -1199,7 +1451,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_REST
 
 SPECIES_AGGRON @ ITEM_SITRUS_BERRY
-Level: 78
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_METAL_BURST
 - MOVE_STONE_EDGE
@@ -1214,14 +1466,14 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_ARCTOVISH
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_WEAVILE
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 - MOVE_SLASH
@@ -1229,7 +1481,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_TAUNT
 
 SPECIES_MAMOSWINE
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 - MOVE_ANCIENT_POWER
@@ -1237,7 +1489,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HAIL
 
 SPECIES_ABOMASNOW
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 - MOVE_WOOD_HAMMER
@@ -1245,7 +1497,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_INGRAIN
 
 SPECIES_FROSLASS
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BLIZZARD
 - MOVE_CONFUSE_RAY
@@ -1253,7 +1505,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HAIL
 
 SPECIES_GLACEON @ ITEM_SITRUS_BERRY
-Level: 78
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BLIZZARD
 - MOVE_MIRROR_COAT
@@ -1268,14 +1520,14 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_AMPHAROS
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_JOLTEON
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_PIN_MISSILE
 - MOVE_CHARGE_BEAM
@@ -1283,11 +1535,11 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_QUICK_ATTACK
 
 SPECIES_VIKAVOLT
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_LUXRAY
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_ICE_FANG
 - MOVE_THUNDER_FANG
@@ -1295,7 +1547,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FIRE_FANG
 
 SPECIES_LANTURN
-Level: 76
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DISCHARGE
 - MOVE_SIGNAL_BEAM
@@ -1303,7 +1555,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_ICE_BEAM
 
 SPECIES_ELECTIVIRE @ ITEM_SITRUS_BERRY
-Level: 78
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_THUNDER_PUNCH
 - MOVE_FIRE_PUNCH
@@ -1318,14 +1570,14 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_DURANT
-Level: 75
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_YANMEGA
-Level: 73
+Level: 86
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AIR_SLASH
 - MOVE_BUG_BUZZ
@@ -1333,15 +1585,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DOUBLE_TEAM
 
 SPECIES_VIKAVOLT
-Level: 73
+Level: 86
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_SHUCKLE
-Level: 74
+Level: 87
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_HERACROSS
-Level: 75
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_MEGAHORN
 - MOVE_CLOSE_COMBAT
@@ -1349,7 +1601,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_STONE_EDGE
 
 SPECIES_DRAPION @ ITEM_SITRUS_BERRY
-Level: 77
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_X_SCISSOR
 - MOVE_CROSS_POISON
@@ -1364,14 +1616,14 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_NIDOQUEEN
-Level: 77
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_WHISCASH
-Level: 74
+Level: 87
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTH_POWER
 - MOVE_AQUA_TAIL
@@ -1379,15 +1631,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SANDSTORM
 
 SPECIES_MAMOSWINE
-Level: 77
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_GOLURK
-Level: 76
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_GOLEM
-Level: 76
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTHQUAKE
 - MOVE_FIRE_PUNCH
@@ -1395,7 +1647,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SANDSTORM
 
 SPECIES_RHYPERIOR @ ITEM_SITRUS_BERRY
-Level: 79
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_EARTHQUAKE
 - MOVE_ROCK_WRECKER
@@ -1410,30 +1662,30 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_SCOVILLAIN
-Level: 79
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_GRENINJA
-Level: 76
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_HEATMOR
-Level: 79
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_ARMAROUGE
-Level: 77
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_TORKOAL
-Level: 79
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_MAGMORTAR @ ITEM_SITRUS_BERRY
-Level: 81
+Level: 94
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FLAMETHROWER
 - MOVE_THUNDERBOLT
@@ -1448,14 +1700,14 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_INDEEDEE_M
-Level: 81
+Level: 94
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_MR_MIME
-Level: 77
+Level: 90
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_PSYCHIC
 - MOVE_THUNDERBOLT
@@ -1463,11 +1715,11 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_LIGHT_SCREEN
 
 SPECIES_HATTERENE
-Level: 79
+Level: 92
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_BRONZONG
-Level: 78
+Level: 91
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_PSYCHIC
 - MOVE_GYRO_BALL
@@ -1475,7 +1727,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_CALM_MIND
 
 SPECIES_ALAKAZAM
-Level: 80
+Level: 93
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_PSYCHIC
 - MOVE_ENERGY_BALL
@@ -1483,7 +1735,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_RECOVER
 
 SPECIES_GALLADE @ ITEM_SITRUS_BERRY
-Level: 83
+Level: 96
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_PSYCHO_CUT
@@ -1498,26 +1750,26 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 SPECIES_COFAGRIGUS
-Level: 82
+Level: 94
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_TREVENANT
-Level: 82
+Level: 94
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_TORKOAL
-Level: 84
+Level: 96
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_CRABOMINABLE
-Level: 84
+Level: 96
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 SPECIES_MILOTIC
-Level: 82
+Level: 94
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SURF
 - MOVE_ICE_BEAM
@@ -1525,7 +1777,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AQUA_RING
 
 SPECIES_GARCHOMP @ ITEM_SITRUS_BERRY
-Level: 86
+Level: 98
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DRAGON_RUSH
 - MOVE_EARTHQUAKE
@@ -1540,10 +1792,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Staraptor @ Choice Band
-Level: 78
+Level: 90
 Ability: Reckless
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1553,7 +1805,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Quick Attack
 
 Luxray @ Life Orb
-Level: 78
+Level: 90
 Ability: Intimidate
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1563,7 +1815,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Play Rough
 
 Roserade @ Focus Sash
-Level: 78
+Level: 90
 Ability: Technician
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1573,7 +1825,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Spikes
 
 Gastrodon @ Leftovers
-Level: 79
+Level: 91
 Ability: Storm Drain
 Bold Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1583,7 +1835,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 
 Lucario @ Life Orb
-Level: 80
+Level: 92
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aura Sphere
@@ -1592,7 +1844,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Nasty Plot
 
 Infernape @ Life Orb
-Level: 82
+Level: 94
 Ability: Iron Fist
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1609,10 +1861,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Staraptor @ Choice Band
-Level: 78
+Level: 90
 Ability: Reckless
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1622,7 +1874,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Quick Attack
 
 Luxray @ Life Orb
-Level: 78
+Level: 90
 Ability: Intimidate
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1632,7 +1884,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Play Rough
 
 Roserade @ Focus Sash
-Level: 78
+Level: 90
 Ability: Technician
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1642,7 +1894,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Spikes
 
 Gastrodon @ Leftovers
-Level: 79
+Level: 91
 Ability: Storm Drain
 Bold Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1652,7 +1904,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 
 Lucario @ Life Orb
-Level: 80
+Level: 92
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aura Sphere
@@ -1661,7 +1913,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Nasty Plot
 
 Empoleon @ Leftovers
-Level: 82
+Level: 94
 Ability: Competitive
 Modest Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1678,10 +1930,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Staraptor @ Choice Band
-Level: 78
+Level: 90
 Ability: Reckless
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1691,7 +1943,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Quick Attack
 
 Luxray @ Life Orb
-Level: 78
+Level: 90
 Ability: Intimidate
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1701,7 +1953,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Play Rough
 
 Floatzel @ Choice Band
-Level: 78
+Level: 90
 Ability: Water Veil
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1711,7 +1963,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 
 Gastrodon @ Leftovers
-Level: 79
+Level: 91
 Ability: Storm Drain
 Bold Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1721,7 +1973,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 
 Lucario @ Life Orb
-Level: 80
+Level: 92
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aura Sphere
@@ -1730,7 +1982,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Nasty Plot
 
 Torterra @ Leftovers
-Level: 82
+Level: 94
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Wood Hammer
@@ -1746,7 +1998,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Altaria @ Leftovers
 Level: 65
@@ -1806,10 +2058,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Altaria @ Leftovers
-Level: 76
+Level: 88
 Ability: Natural Cure
 Calm Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1819,7 +2071,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 
 Delcatty @ Sitrus Berry
-Level: 76
+Level: 88
 Ability: Normalize
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1829,7 +2081,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 
 Roserade @ Black Sludge
-Level: 77
+Level: 89
 Ability: Natural Cure
 Modest Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1839,7 +2091,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Extrasensory
 
 Magnezone @ Choice Specs
-Level: 77
+Level: 89
 Ability: Magnet Pull
 Modest Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1849,7 +2101,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tri Attack
 
 Gardevoir @ Choice Scarf
-Level: 77
+Level: 89
 Ability: Trace
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1859,7 +2111,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Focus Blast
 
 Gallade @ Galladite
-Level: 79
+Level: 91
 Ability: Sharpness
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1876,10 +2128,10 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Skarmory @ Leftovers
-Level: 78
+Level: 90
 Ability: Sturdy
 Impish Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1889,7 +2141,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 
 Claydol @ Light Clay
-Level: 78
+Level: 90
 Ability: Levitate
 Bold Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1899,7 +2151,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Light Screen
 
 Aggron @ Shuca Berry
-Level: 78
+Level: 90
 Ability: Rock Head
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1909,7 +2161,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Punch
 
 Cradily @ Leftovers
-Level: 78
+Level: 90
 Ability: Storm Drain
 Calm Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1919,7 +2171,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Recover
 
 Armaldo @ Life Orb
-Level: 79
+Level: 91
 Ability: Battle Armor
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1929,7 +2181,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aqua Jet
 
 Metagross @ Metagrossite
-Level: 80
+Level: 92
 Ability: Clear Body
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1947,10 +2199,10 @@ Gender: Female
 Music: Dangerous
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Bronzong @ Leftovers
-Level: 72
+Level: 88
 Ability: Levitate
 Relaxed Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1960,7 +2212,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hypnosis
 
 Golbat @ Eviolite
-Level: 72
+Level: 88
 Ability: Inner Focus
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1970,7 +2222,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - U-turn
 
 Mismagius @ Life Orb
-Level: 73
+Level: 89
 Ability: Levitate
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1980,7 +2232,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Nasty Plot
 
 Purugly @ Silk Scarf
-Level: 74
+Level: 90
 Ability: Thick Fat
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -1997,10 +2249,10 @@ Gender: Female
 Music: Dangerous
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Bronzong @ Leftovers
-Level: 73
+Level: 89
 Ability: Levitate
 Relaxed Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2010,7 +2262,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hypnosis
 
 Golbat @ Eviolite
-Level: 73
+Level: 89
 Ability: Inner Focus
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2020,7 +2272,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - U-turn
 
 Toxicroak @ Life Orb
-Level: 74
+Level: 90
 Ability: Dry Skin
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2030,7 +2282,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Punch
 
 Skuntank @ Black Sludge
-Level: 75
+Level: 91
 Ability: Aftermath
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2047,10 +2299,10 @@ Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Bronzong @ Leftovers
-Level: 74
+Level: 90
 Ability: Levitate
 Relaxed Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2060,7 +2312,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hypnosis
 
 Kadabra @ Eviolite
-Level: 74
+Level: 90
 Ability: Magic Guard
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2070,7 +2322,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Calm Mind
 
 Crobat @ Black Sludge
-Level: 75
+Level: 91
 Ability: Inner Focus
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2080,7 +2332,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Taunt
 
 Toxicroak @ Life Orb
-Level: 76
+Level: 92
 Ability: Dry Skin
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2097,10 +2349,10 @@ Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Rotom-Heat @ Leftovers
-Level: 76
+Level: 92
 Ability: Levitate
 Modest Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2110,7 +2362,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Volt Switch
 
 Magnezone @ Choice Specs
-Level: 76
+Level: 92
 Ability: Magnet Pull
 Modest Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2120,7 +2372,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tri Attack
 
 Porygon-Z @ Life Orb
-Level: 77
+Level: 93
 Ability: Adaptability
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2130,7 +2382,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Nasty Plot
 
 Electivire @ Expert Belt
-Level: 77
+Level: 93
 Ability: Motor Drive
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2140,7 +2392,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 Bronzong @ Leftovers
-Level: 78
+Level: 94
 Ability: Heatproof
 Relaxed Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2174,15 +2426,15 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint
 
 Skuntank
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Toxicroak
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Bronzong
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
@@ -2196,15 +2448,15 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint
 
 Purugly
-Level: 74
+Level: 88
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Golbat
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Glameow
-Level: 75
+Level: 89
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
@@ -2216,10 +2468,10 @@ Gender: Male
 Music: Aqua
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Magnezone @ Leftovers
-Level: 76
+Level: 90
 Ability: Magnet Pull
 Modest Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2229,7 +2481,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder Wave
 
 Porygon-Z @ Choice Specs
-Level: 76
+Level: 90
 Ability: Adaptability
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2239,7 +2491,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 
 Bronzong @ Leftovers
-Level: 77
+Level: 91
 Ability: Levitate
 Relaxed Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2249,7 +2501,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Trick Room
 
 Rotom-Wash @ Sitrus Berry
-Level: 77
+Level: 91
 Ability: Levitate
 Bold Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2267,10 +2519,10 @@ Gender: Male
 Music: Aqua
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Houndoom @ Life Orb
-Level: 80
+Level: 92
 Ability: Flash Fire
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2280,7 +2532,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Nasty Plot
 
 Honchkrow @ Life Orb
-Level: 81
+Level: 93
 Ability: Moxie
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2290,7 +2542,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 
 Crobat @ Black Sludge
-Level: 81
+Level: 93
 Ability: Inner Focus
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2300,7 +2552,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Super Fang
 
 Weavile @ Focus Sash
-Level: 82
+Level: 94
 Ability: Pressure
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2310,7 +2562,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Low Kick
 
 Porygon-Z @ Choice Specs
-Level: 83
+Level: 95
 Ability: Adaptability
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -2320,7 +2572,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 
 Gyarados @ Gyaradosite
-Level: 84
+Level: 96
 Ability: Intimidate
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe

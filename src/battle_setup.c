@@ -62,6 +62,7 @@
 #include "constants/weather.h"
 #include "fishing.h"
 #include "bxpy.h"
+#include "data/se_sinnoh_story_trainers.h"
 
 enum TransitionType
 {
@@ -2316,11 +2317,51 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
     Free(trainerGen);
 }
 
+// Super Emerald: once the player is the KANTO CHAMPION (beat RED), the trainers of the SINNOH story
+// (routes, GYMS, LUCAS, the ELITE FOUR and CYNTHIA) bring stronger teams. Rematches are not affected.
+#define SE_KANTO_CHAMPION_LEVEL_BONUS 6
+
+static u32 GetSeTrainerLevelBonus(u16 trainerNum)
+{
+    u32 i;
+
+    if (!FlagGet(FLAG_SE_KANTO_CHAMPION))
+        return 0;
+    for (i = 0; i < ARRAY_COUNT(sSeSinnohStoryTrainers); i++)
+    {
+        if (sSeSinnohStoryTrainers[i] == trainerNum)
+            return SE_KANTO_CHAMPION_LEVEL_BONUS;
+    }
+    return 0;
+}
+
+void ApplySeTrainerLevelBonus(struct Pokemon *party, u16 trainerNum)
+{
+    u32 i, bonus = GetSeTrainerLevelBonus(trainerNum);
+
+    if (bonus == 0)
+        return;
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        u32 species = GetMonData(&party[i], MON_DATA_SPECIES);
+        u32 level;
+
+        if (species == SPECIES_NONE)
+            continue;
+        level = GetMonData(&party[i], MON_DATA_LEVEL) + bonus;
+        if (level > MAX_LEVEL)
+            level = MAX_LEVEL;
+        SetMonData(&party[i], MON_DATA_EXP, &gExperienceTables[gSpeciesInfo[species].growthRate][level]);
+        CalculateMonStats(&party[i]);
+    }
+}
+
 static void CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
 {
     if (!GetTrainerStructFromId(trainerNum)->overrideTrainer)
     {
         CreateNPCTrainerPartyFromTrainer(party, GetTrainerStructFromId(trainerNum));
+        ApplySeTrainerLevelBonus(party, trainerNum);
         return;
     }
 
@@ -2334,6 +2375,7 @@ static void CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
     if (tempTrainer.partySize == 0)
         tempTrainer.partySize = origTrainer->partySize;
     CreateNPCTrainerPartyFromTrainer(party, (const struct Trainer *)(&tempTrainer));
+    ApplySeTrainerLevelBonus(party, trainerNum);
 }
 
 void CreateTrainerPartyForPlayer(void)

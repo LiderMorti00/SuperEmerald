@@ -6,7 +6,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Noctowl
 Level: 58
@@ -56,7 +56,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ariados
 Level: 58
@@ -106,7 +106,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Granbull
 Level: 59
@@ -164,7 +164,7 @@ Gender: Male
 Music: Intense
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Drifblim
 Level: 59
@@ -214,7 +214,7 @@ Gender: Male
 Music: Intense
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Hitmontop
 Level: 59
@@ -264,7 +264,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Skarmory
 Level: 59
@@ -314,7 +314,7 @@ Gender: Male
 Music: Intense
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Dewgong
 Level: 59
@@ -364,7 +364,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Altaria
 Level: 60
@@ -414,7 +414,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Pikachu @ Light Ball
 Level: 80
@@ -472,7 +472,7 @@ Gender: Male
 Music: Male
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom
 Level: 48
@@ -498,7 +498,7 @@ Gender: Male
 Music: Male
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom
 Level: 48
@@ -524,7 +524,7 @@ Gender: Male
 Music: Male
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom
 Level: 48
@@ -550,7 +550,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom
 Level: 56
@@ -580,7 +580,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom
 Level: 56
@@ -610,7 +610,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom
 Level: 56
@@ -640,7 +640,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom
 Level: 64
@@ -674,7 +674,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom
 Level: 64
@@ -708,7 +708,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom
 Level: 64
@@ -742,7 +742,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Staraptor
 Level: 71
@@ -800,7 +800,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Scizor @ Sitrus Berry
 Level: 73
@@ -858,7 +858,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Girafarig
 Level: 71
@@ -916,7 +916,7 @@ Gender: Male
 Music: Intense
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Drifblim @ Sitrus Berry
 Level: 71
@@ -974,7 +974,7 @@ Gender: Male
 Music: Intense
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Medicham @ Sitrus Berry
 Level: 72
@@ -1032,7 +1032,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Metagross
 Level: 71
@@ -1090,7 +1090,7 @@ Gender: Male
 Music: Intense
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Abomasnow
 Level: 73
@@ -1148,7 +1148,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Gyarados @ Wacan Berry
 Level: 73
@@ -1206,7 +1206,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom @ Silk Scarf
 Level: 78
@@ -1273,7 +1273,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom @ Silk Scarf
 Level: 78
@@ -1340,7 +1340,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Ambipom @ Silk Scarf
 Level: 78
@@ -1407,7 +1407,7 @@ Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Golbat @ Black Sludge
 Level: 58
@@ -1457,7 +1457,7 @@ Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Koffing @ Eviolite
 Level: 59
@@ -1507,7 +1507,7 @@ Gender: Female
 Music: Dangerous
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Arbok @ Black Sludge
 Level: 61
@@ -1567,7 +1567,7 @@ Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Honchkrow @ Life Orb
 Level: 64
@@ -1627,7 +1627,7 @@ Gender: Male
 Music: Suspicious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Sableye @ Leftovers
 Level: 62
@@ -1884,7 +1884,7 @@ Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Honchkrow @ Life Orb
 Level: 67
@@ -1925,7 +1925,7 @@ Gender: Female
 Music: Dangerous
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Arbok @ Black Sludge
 Level: 66
@@ -2031,7 +2031,7 @@ Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Crobat @ Black Sludge
 Level: 70
@@ -2145,7 +2145,7 @@ Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: SE Boss
 
 Persian @ Choice Band
 Level: 74

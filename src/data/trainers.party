@@ -13361,7 +13361,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Cradily @ Sitrus Berry
 Level: 61
@@ -13416,7 +13416,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Probopass @ Leftovers
 Level: 64
@@ -13480,7 +13480,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Probopass @ Leftovers
 Level: 67
@@ -13544,7 +13544,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Probopass @ Leftovers
 Level: 71
@@ -13608,7 +13608,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Breloom @ Focus Sash
 Level: 61
@@ -13663,7 +13663,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Hitmontop @ Sitrus Berry
 Level: 64
@@ -13727,7 +13727,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Hitmontop @ Sitrus Berry
 Level: 67
@@ -13791,7 +13791,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Hitmontop @ Sitrus Berry
 Level: 71
@@ -13855,7 +13855,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Magnezone @ Air Balloon
 Level: 61
@@ -13910,7 +13910,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Electrode @ Lum Berry
 Level: 64
@@ -13974,7 +13974,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Electrode @ Lum Berry
 Level: 67
@@ -14038,7 +14038,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Electrode @ Lum Berry
 Level: 71
@@ -14102,7 +14102,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Ninetales @ Heat Rock
 Level: 61
@@ -14157,7 +14157,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Torkoal @ Charcoal
 Level: 64
@@ -14221,7 +14221,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Torkoal @ Charcoal
 Level: 67
@@ -14285,7 +14285,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Torkoal @ Charcoal
 Level: 71
@@ -14349,7 +14349,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Blissey @ Leftovers
 Level: 61
@@ -14404,7 +14404,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Spinda @ Sitrus Berry
 Level: 64
@@ -14468,7 +14468,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Spinda @ Sitrus Berry
 Level: 67
@@ -14532,7 +14532,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Spinda @ Sitrus Berry
 Level: 71
@@ -14596,7 +14596,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Pelipper @ Damp Rock
 Level: 61
@@ -14651,7 +14651,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Swellow @ Flame Orb
 Level: 64
@@ -14715,7 +14715,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Swellow @ Flame Orb
 Level: 67
@@ -14779,7 +14779,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Swellow @ Flame Orb
 Level: 71
@@ -14843,7 +14843,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Claydol @ Leftovers
 Level: 61
@@ -14898,7 +14898,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Xatu @ Light Clay
 Level: 64
@@ -14962,7 +14962,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Xatu @ Light Clay
 Level: 67
@@ -15026,7 +15026,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Xatu @ Light Clay
 Level: 71
@@ -15090,7 +15090,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Tentacruel @ Black Sludge
 Level: 61
@@ -15145,7 +15145,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Wailord @ Sitrus Berry
 Level: 64
@@ -15209,7 +15209,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Wailord @ Sitrus Berry
 Level: 67
@@ -15273,7 +15273,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Smart Trainer
+AI: SE Boss
 
 Wailord @ Sitrus Berry
 Level: 71
