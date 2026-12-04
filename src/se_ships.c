@@ -114,7 +114,7 @@ const u8 *SeGetShipRequirement(u32 from, u32 to)
     case SE_PORT_SEVII:     return COMPOUND_STRING("Needs RAINBOW PASS");
     case SE_PORT_FRONTIER:
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
-            return COMPOUND_STRING("Meet SCOTT aboard");
+            return COMPOUND_STRING("Meet SCOTT aboard"); // the card adds "the S.S. TIDAL"
         return COMPOUND_STRING("After HOENN LEAGUE");
     case SE_PORT_SLATEPORT:
     case SE_PORT_LILYCOVE:  return COMPOUND_STRING("After HOENN LEAGUE");
@@ -140,6 +140,21 @@ static u32 GetPortForMapSec(u32 mapSecId)
     case MAPSEC_CANALAVE_CITY:  return SE_PORT_CANALAVE;
     }
     return SE_PORT_NONE;
+}
+
+// The heading of the ships card: the port the ships leave from. Only the card uses it, so the
+// city names of the map and of every other screen stay as they are.
+const u8 *SeGetPokenavCardTitle(u32 mapSecId)
+{
+    switch (GetPortForMapSec(mapSecId))
+    {
+    case SE_PORT_SLATEPORT: return COMPOUND_STRING("SLATEPORT HARBOR");
+    case SE_PORT_LILYCOVE:  return COMPOUND_STRING("LILYCOVE HARBOR");
+    case SE_PORT_VERMILION: return COMPOUND_STRING("VERMILION HARBOR");
+    case SE_PORT_OLIVINE:   return COMPOUND_STRING("OLIVINE PORT");
+    case SE_PORT_CANALAVE:  return COMPOUND_STRING("CANALAVE PORT");
+    }
+    return NULL;
 }
 
 u32 SeGetPokenavCardType(u32 mapSecId)
@@ -227,7 +242,15 @@ u32 SeBuildPokenavCard(u32 mapSecId, struct SePokenavCardLine *lines)
             else if (!SeIsExpeditionDest(dests[i])) // never give an expedition away
             {
                 n = AddLine(lines, n, SeGetPortName(dests[i]), SE_CARD_LINE_CLOSED);
-                n = AddLine(lines, n, SeGetShipRequirement(port, dests[i]), SE_CARD_LINE_NOTE);
+                if (dests[i] == SE_PORT_FRONTIER && FlagGet(FLAG_SYS_GAME_CLEAR))
+                {
+                    n = AddLine(lines, n, COMPOUND_STRING("Meet SCOTT aboard"), SE_CARD_LINE_NOTE);
+                    n = AddLine(lines, n, COMPOUND_STRING("the S.S. TIDAL"), SE_CARD_LINE_NOTE);
+                }
+                else
+                {
+                    n = AddLine(lines, n, SeGetShipRequirement(port, dests[i]), SE_CARD_LINE_NOTE);
+                }
             }
         }
         return n;

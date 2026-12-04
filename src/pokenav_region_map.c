@@ -1308,19 +1308,21 @@ static u32 LoopedTask_SeToggleCard(s32 taskState)
 static void DrawSeCard(struct Pokenav_RegionMapGfx *state, struct RegionMap *regionMap)
 {
     static const u8 sOpenColor[3]   = {0, 2, 3};
-    static const u8 sClosedColor[3] = {0, 3, 2};
+    static const u8 sClosedColor[3] = {0, 2, 0};
     static const u8 sNoteColor[3]   = {0, 2, 0};
     struct SePokenavCardLine lines[SE_CARD_MAX_LINES];
     u32 i, n = SeBuildPokenavCard(regionMap->mapSecId, lines);
+    const u8 *title = SeGetPokenavCardTitle(regionMap->mapSecId);
 
     FillWindowPixelBuffer(state->infoWindowId, PIXEL_FILL(1));
     PutWindowTilemap(state->infoWindowId);
-    AddTextPrinterParameterized(state->infoWindowId, FONT_NARROW, regionMap->mapSecName, 0, 1, TEXT_SKIP_DRAW, NULL);
+    // A port's card is headed by its harbor; the map's label keeps the city's name
+    AddTextPrinterParameterized(state->infoWindowId, FONT_NARROW, title != NULL ? title : regionMap->mapSecName, 0, 1, TEXT_SKIP_DRAW, NULL);
     for (i = 0; i < n; i++)
     {
         const u8 *color = lines[i].style == SE_CARD_LINE_OPEN ? sOpenColor : (lines[i].style == SE_CARD_LINE_NOTE ? sNoteColor : sClosedColor);
-        u32 x = lines[i].style == SE_CARD_LINE_NOTE ? 4 : 0;
-        AddTextPrinterParameterized4(state->infoWindowId, FONT_SMALL, x, 14 + i * 9, 0, 0, color, TEXT_SKIP_DRAW, lines[i].text);
+        u32 x = lines[i].style == SE_CARD_LINE_NOTE ? 6 : 0;
+        AddTextPrinterParameterized4(state->infoWindowId, FONT_SMALL, x, 13 + i * 8, 0, 0, color, TEXT_SKIP_DRAW, lines[i].text);
     }
     CopyWindowToVram(state->infoWindowId, COPYWIN_FULL);
     SetCityZoomTextInvisibility(TRUE);
