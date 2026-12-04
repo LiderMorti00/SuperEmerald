@@ -261,7 +261,7 @@ Route222_EventScript_PtSign1::
 	end
 
 Route222_Text_PtSign1::
-	.string "Rt. 222 Sunnyshore City$"
+	.string "Rt. 222 Sunyshore City$"
 
 Route222_EventScript_PtSign2::
 	msgbox Route222_Text_PtSign2, MSGBOX_SIGN

@@ -18,7 +18,7 @@ SunyshoreCity_Text_PtNpc2::
 	.string "especially the lighthouse and the GYM.\p"
 	.string "They finally decided to turn all the\n"
 	.string "city's roads into giant solar panels.\p"
-	.string "Sunnyshore is the Sunshine City, so\n"
+	.string "Sunyshore is the Sunshine City, so\n"
 	.string "the system works perfectly.$"
 
 SunyshoreCity_EventScript_PtNpc3::
@@ -54,7 +54,7 @@ SunyshoreCity_EventScript_PtSign1::
 	end
 
 SunyshoreCity_Text_PtSign1::
-	.string "Sunnyshore Market A Selection of the\n"
+	.string "Sunyshore Market A Selection of the\n"
 	.string "World's Seals$"
 
 SunyshoreCity_EventScript_PtSign2::
@@ -62,7 +62,7 @@ SunyshoreCity_EventScript_PtSign2::
 	end
 
 SunyshoreCity_Text_PtSign2::
-	.string "Sunnyshore City POKéMON GYM LEADER:\n"
+	.string "Sunyshore City POKéMON GYM LEADER:\n"
 	.string "Volkner The Shining, Shocking Star$"
 
 SunyshoreCity_EventScript_PtSign3::

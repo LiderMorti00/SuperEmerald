@@ -12,7 +12,7 @@ SunyshoreCity_House1_EventScript_PtNpc1::
 SunyshoreCity_House1_Text_PtNpc1_0::
 	.string "I'd heard that Team Galactic was up to\n"
 	.string "no good.\p"
-	.string "But here in Sunnyshore, we've never\n"
+	.string "But here in Sunyshore, we've never\n"
 	.string "even seen any of them around.\p"
 	.string "Of course, our GYM LEADER Volkner is\n"
 	.string "invincible in every way.$"

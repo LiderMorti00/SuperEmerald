@@ -499,7 +499,7 @@ SunyshoreCity_Gym_EventScript_PtGymStatue::
 	end
 
 SunyshoreCity_Gym_Text_PtGymStatue::
-	.string "Sunnyshore City POKéMON GYM\p"
+	.string "Sunyshore City POKéMON GYM\p"
 	.string "Leader: Volkner$"
 
 SunyshoreCity_Gym_EventScript_PtGymStatueWon::
@@ -508,7 +508,7 @@ SunyshoreCity_Gym_EventScript_PtGymStatueWon::
 	end
 
 SunyshoreCity_Gym_Text_PtGymStatueWon::
-	.string "Sunnyshore City POKéMON GYM\p"
+	.string "Sunyshore City POKéMON GYM\p"
 	.string "Leader: Volkner\p"
 	.string "Certified TRAINERS:\n"
 	.string "{PLAYER}$"

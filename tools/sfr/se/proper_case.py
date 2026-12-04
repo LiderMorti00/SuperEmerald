@@ -122,7 +122,7 @@ for r in 'HOENN KANTO JOHTO SINNOH ORRE UNOVA KALOS ALOLA GALAR PALDEA HISUI SEV
     add(r, title(r), force=True)
 for k, v in {'VERITY': 'Verity', 'ACUITY': 'Acuity', 'VALOR': 'Valor', 'ALPH': 'Alph', 'SEAGALLOP': 'Seagallop',
              'KIMONO GIRLS': 'Kimono Girls', 'HALL OF FAME': 'Hall of Fame', 'TRICK MASTER': 'Trick Master',
-             'BLEND MASTER': 'Blend Master', 'SUNYSHORE': 'Sunnyshore', 'EVERGRANDE': 'Ever Grande',
+             'BLEND MASTER': 'Blend Master', 'SUNYSHORE': 'Sunyshore', 'SUNNYSHORE': 'Sunyshore', 'EVERGRANDE': 'Ever Grande',
              'PROF.OAK': 'Prof. Oak', 'PROF.ELM': 'Prof. Elm', 'MR.POKéMON': 'Mr. Pokémon', 'MT.MORTAR': 'Mt. Mortar',
              'S.S.AQUA': 'S.S. Aqua', 'MR.PSYCHIC': 'Mr. Psychic', 'WINSTRATES': 'Winstrates',
              'OLIVINE LIGHTHOUSE': 'Olivine Lighthouse', 'GLITTER LIGHTHOUSE': 'Glitter Lighthouse'}.items():
@@ -190,7 +190,8 @@ PLACE_TAIL = {'MANSION', 'CAPE', 'HARBOR', 'CAFE', 'MUSEUM', 'SHIPYARD', 'CYCLES
 for k in ('DEVON GOODS', 'DEVON SCOPE', 'DEVON PARTS', 'SILPH SCOPE', 'CANALAVE TICKET', 'RED TENT', 'BLUE TENT',
           'ROTOM CATALOG', 'GOLD CARD', 'SILVER CARD', 'GOLD SHIELD', 'SILVER SHIELD', 'BRAVO TRAINER'):
     GENERIC.add(k)
-DICT['SUNYSHORE CITY'] = 'Sunnyshore City'
+DICT['SUNYSHORE CITY'] = 'Sunyshore City'  # official English spelling: one N
+DICT['SUNNYSHORE CITY'] = 'Sunyshore City'
 
 # titles before a known name (PROF. ROWAN, MR. STONE...)
 TITLES = {'PROF.': 'Prof.', 'MR.': 'Mr.', 'MRS.': 'Mrs.', 'MS.': 'Ms.', 'DR.': 'Dr.', 'CAPT.': 'Capt.',
@@ -310,7 +311,7 @@ def process_inc(path, counter):
 # ---------------------------------------------------------------- C sources and generated names
 C_FILES = """src/data/contest_opponents.h src/trainer_tower_sets.c src/data/battle_frontier/se_pwt.h
 src/data/battle_frontier/trainer_hill.h src/data/battle_frontier/battle_frontier_trainers.h
-src/data/battle_frontier/battle_tent.h src/data/battle_frontier/apprentice.h src/data/battle_partners.h
+src/data/battle_frontier/battle_tent.h src/data/battle_frontier/apprentice.h
 src/strings.c src/battle_message.c src/battle_controller_oak_old_man.c src/field_specials.c src/match_call.c
 src/data/text/match_call_messages.h src/data/trade.h src/trader.c src/data/text/ribbon_descriptions.h
 src/data/text/gift_ribbon_descriptions.h src/trainer_fan_club.c src/field_screen_effect.c
@@ -319,13 +320,20 @@ C_STR = re.compile(r'((?:\b_|COMPOUND_STRING)\(")((?:[^"\\]|\\.)*)("\))')
 CLASS_FIX = {'POKéFAN': 'PokéFan', 'POKéMANIAC': 'PokéManiac', 'POKé KID': 'Poké Kid', 'COOLTRAINER': 'CoolTrainer',
              'SR. AND JR.': 'Sr. and Jr.', 'P.I.': 'P.I.', 'BELLE & PA': 'Belle & Pa', 'SIS AND BRO': 'Sis and Bro'}
 
+SPELLING_FIX = {'Sunnyshore': 'Sunyshore'}
+
 def full_title(t):
     """Title-case a whole name (trainer names, classes, map sections, landmarks)."""
+    if up(t) in DICT and ' ' in t:
+        return DICT[up(t)]
     if t in CLASS_FIX:
         return CLASS_FIX[t]
     if not re.search(r'[A-Z]{2}', re.sub(r'\{[^}]*\}', '', t)):
         return t
-    return title(t)
+    t = title(t)
+    for a, b in SPELLING_FIX.items():
+        t = t.replace(a, b)
+    return t
 
 def process_c(path, counter):
     s = read(path)
