@@ -6243,6 +6243,11 @@ static void Cmd_trygivecaughtmonnick(void)
     switch (gBattleCommunication[MULTIUSE_STATE])
     {
     case 0:
+        // Super Emerald: fill the caught mon's nickname before asking. If the player declines,
+        // caughtMonNick used to stay all zeros (no terminator), and the "POKéMON Today" TV show
+        // then copied it until the next 0xFF in memory, wiping the start of SaveBlock2
+        // (player name, trainer ID, options and encryption key).
+        GetMonData(GetBattlerMon(gBattlerTarget), MON_DATA_NICKNAME, gBattleResults.caughtMonNick);
         HandleBattleWindow(YESNOBOX_X_Y, 0);
         BattlePutTextOnWindow(gText_BattleYesNoChoice, B_WIN_YESNO);
         gBattleCommunication[MULTIUSE_STATE]++;

@@ -1025,6 +1025,10 @@ void TryPutPokemonTodayOnAir(void)
     }
     else
     {
+        // Super Emerald: never trust caughtMonNick to be terminated (see Cmd_trygivecaughtmonnick)
+        gBattleResults.caughtMonNick[POKEMON_NAME_LENGTH] = EOS;
+        if (gBattleResults.caughtMonNick[0] == EOS || gBattleResults.caughtMonNick[0] == 0)
+            StringCopy(gBattleResults.caughtMonNick, GetSpeciesName(gBattleResults.caughtMonSpecies));
         InitWorldOfMastersShowAttempt();
         if (StringCompare(GetSpeciesName(gBattleResults.caughtMonSpecies), gBattleResults.caughtMonNick))
         {
@@ -1048,7 +1052,8 @@ void TryPutPokemonTodayOnAir(void)
                     show->pokemonToday.nBallsUsed = ballsUsed;
                     show->pokemonToday.ball = itemLastUsed;
                     StringCopy(show->pokemonToday.playerName, gSaveBlock2Ptr->playerName);
-                    StringCopy(show->pokemonToday.nickname, gBattleResults.caughtMonNick);
+                    StringCopyN(show->pokemonToday.nickname, gBattleResults.caughtMonNick, VANILLA_POKEMON_NAME_LENGTH);
+                    show->pokemonToday.nickname[VANILLA_POKEMON_NAME_LENGTH] = EOS;
                     language2 = GetNicknameLanguage(show->pokemonToday.nickname);
                     StripExtCtrlCodes(show->pokemonToday.nickname);
                     show->pokemonToday.species = gBattleResults.caughtMonSpecies;
