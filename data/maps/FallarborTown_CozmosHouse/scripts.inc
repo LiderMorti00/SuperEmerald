@@ -92,7 +92,12 @@ FallarborTown_CozmosHouse_Text_PleaseUseThisTM:
 FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch:
 	.string "PROF. COZMO: Oh, I can't believe it.\n"
 	.string "This is really, really great!\p"
-	.string "This is really going to help my research!$"
+	.string "This is really going to help my research!\p"
+	.string "Only one thing puzzles me. Inside the\n"
+	.string "METEORITE there are traces of\l"
+	.string "something that isn't rock at all.\p"
+	.string "Where did it come from? And did it\n"
+	.string "fall alone? I can't answer that yet.$"
 
 FallarborTown_CozmosHouse_Text_CrushedWithDisappointment:
 	.string "PROF. COZMO: Oh, but…\n"

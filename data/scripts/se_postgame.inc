@@ -543,14 +543,46 @@ SE_EventScript_BrineyOldSeaMap::
 	return
 
 SE_EventScript_CozmoAuroraTicket::
-	goto_if_set FLAG_SFR_RECEIVED_AURORA_TICKET, Common_EventScript_NopReturn
+	goto_if_set FLAG_SFR_RECEIVED_AURORA_TICKET, SE_EventScript_CozmoAfterTicket
+	goto_if_set FLAG_RECEIVED_AURORA_TICKET, SE_EventScript_CozmoAfterTicket
 	msgbox SE_Text_CozmoAuroraTicket, MSGBOX_DEFAULT
 	giveitem ITEM_AURORA_TICKET
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	setflag FLAG_SFR_RECEIVED_AURORA_TICKET
 	setflag FLAG_ENABLE_SHIP_BIRTH_ISLAND
 	msgbox SE_Text_TicketUseAtLilycove, MSGBOX_DEFAULT
-	return
+	release
+	end
+
+@ Talking to COZMO again once the player has the AURORA TICKET (also from older saves)
+SE_EventScript_CozmoAfterTicket::
+	goto_if_unset FLAG_RECEIVED_TM_RETURN, Common_EventScript_NopReturn @ the METEORITE is still to be handed over
+	goto_if_set FLAG_BATTLED_DEOXYS, SE_EventScript_CozmoMetVisitor
+	goto_if_set FLAG_DEFEATED_DEOXYS, SE_EventScript_CozmoMetVisitor
+	msgbox SE_Text_CozmoBirthIslandNotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SE_EventScript_CozmoMetVisitor::
+	msgbox SE_Text_CozmoBirthIslandMet, MSGBOX_DEFAULT
+	release
+	end
+
+SE_Text_CozmoBirthIslandNotYet:
+	.string "PROF. COZMO: Have you been to\n"
+	.string "BIRTH ISLAND yet?\p"
+	.string "The ship leaves from LILYCOVE's\n"
+	.string "harbor. Show them the AURORA TICKET.\p"
+	.string "Remember: watch where it goes each\n"
+	.string "time you move. Don't chase it!$"
+
+SE_Text_CozmoBirthIslandMet:
+	.string "PROF. COZMO: You met the visitor on\n"
+	.string "BIRTH ISLAND? So it was a POKéMON!\p"
+	.string "Then those traces in the METEORITE…\n"
+	.string "It must have come down with them.\p"
+	.string "Thank you, {PLAYER}! My research has\n"
+	.string "a whole new chapter now.$"
 
 SE_EventScript_WallyMysticTicket::
 	goto_if_set FLAG_SFR_RECEIVED_MYSTIC_TICKET, Common_EventScript_NopReturn
@@ -585,8 +617,11 @@ SE_Text_BrineyOldSeaMap:
 
 SE_Text_CozmoAuroraTicket:
 	.string "PROF. COZMO: Ah, the new CHAMPION!\p"
-	.string "I've been studying a strange island\n"
-	.string "where meteorites fall.\p"
+	.string "That METEORITE from METEOR FALLS left\n"
+	.string "me with a question I couldn't drop.\p"
+	.string "I traced where stones like it fell.\n"
+	.string "One landed on BIRTH ISLAND, far out\l"
+	.string "at sea… and something there moves.\p"
 	.string "I can't go there myself, but perhaps\n"
 	.string "you could. Please take this ticket!\p"
 	.string "One tip from a scientist: if you see\n"
