@@ -25,21 +25,10 @@ OneIsland_KindleRoad_EmberSpa_EventScript_BlackBelt::
 	release
 	end
 
+@ Super Emerald: ROCK SMASH comes from MAUVILLE in the Hoenn story, so the spa's builder only
+@ talks about his work (saves that already got the HM from him keep it)
 OneIsland_KindleRoad_EmberSpa_EventScript_RockSmashMan::
-	lock
-	faceplayer
-	goto_if_set FLAG_GOT_HM06, OneIsland_KindleRoad_EmberSpa_EventScript_AlreadyGotHM06
-	msgbox OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa
-	giveitem ITEM_HM06
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_GOT_HM06
-	msgbox OneIsland_KindleRoad_EmberSpa_Text_ExplainHM06
-	release
-	end
-
-OneIsland_KindleRoad_EmberSpa_EventScript_AlreadyGotHM06::
-	msgbox OneIsland_KindleRoad_EmberSpa_Text_ExplainHM06
-	release
+	msgbox OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa, MSGBOX_NPC
 	end
 
 OneIsland_KindleRoad_EmberSpa_EventScript_SpaHeal::
@@ -97,12 +86,9 @@ OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa::
 	.string "volcanoes.\p"
 	.string "The EMBER SPA here, well,\n"
 	.string "I made it years ago.\p"
-	.string "I hewed the pool right out of a\n"
-	.string "gigantic boulder by hand.\p"
-	.string "I was using this at the time.\n"
-	.string "I suppose I can part with it.$"
-
-OneIsland_KindleRoad_EmberSpa_Text_ExplainHM06::
-	.string "That shatters boulders as if they\n"
-	.string "were made of crackers.$"
+	.string "My POKéMON and I hewed the pool\n"
+	.string "out of a gigantic boulder with\l"
+	.string "ROCK SMASH.\p"
+	.string "That move shatters boulders as if\n"
+	.string "they were made of crackers!$"
 

@@ -614,8 +614,9 @@ FourIsland_IcefallCave_1F_EventScript_ItemUltraBall::
 	finditem ITEM_ULTRA_BALL
 	end
 
+@ Super Emerald: WATERFALL comes from WALLACE in SOOTOPOLIS, so this ball holds an ICY ROCK
 FourIsland_IcefallCave_1F_EventScript_ItemHM07::
-	finditem ITEM_HM07
+	finditem ITEM_ICY_ROCK
 	end
 
 FourIsland_IcefallCave_B1F_EventScript_ItemFullRestore::

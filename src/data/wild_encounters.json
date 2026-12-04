@@ -27201,7 +27201,7 @@
           "map": "MAP_THREE_ISLAND_PORT",
           "base_label": "sThreeIslandPort_FireRed",
           "land_mons": {
-            "encounter_rate": 1,
+            "encounter_rate": 21,
             "mons": [
               {
                 "min_level": 53,
@@ -27270,7 +27270,7 @@
           "map": "MAP_THREE_ISLAND_PORT",
           "base_label": "sThreeIslandPort_LeafGreen",
           "land_mons": {
-            "encounter_rate": 1,
+            "encounter_rate": 21,
             "mons": [
               {
                 "min_level": 15,
