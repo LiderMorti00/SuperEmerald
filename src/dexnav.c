@@ -185,7 +185,7 @@ static const u32 sHiddenMonIconGfx[] = INCGFX_U32("graphics/dexnav/hidden.png", 
 // strings
 static const u8 sText_DexNav_NoInfo[] = _("--------");
 static const u8 sText_DexNav_CaptureToSee[] = _("Capture first!");
-static const u8 sText_DexNav_PressRToRegister[] = _("R TO REGISTER!");
+static const u8 sText_DexNav_PressRToRegister[] = _("{R_BUTTON}REG. {SELECT_BUTTON}ITEMS");
 static const u8 sText_DexNav_SearchForRegisteredSpecies[] = _("Search {STR_VAR_1}");
 static const u8 sText_DexNav_NotFoundHere[] = _("This Pokémon cannot be found here!");
 static const u8 sText_ThreeQmarks[] = _("???");
@@ -207,9 +207,9 @@ static const struct WindowTemplate sDexNavGuiWindowTemplates[] =
     [WINDOW_INFO] =
     {
         .bg = 0,
-        .tilemapLeft = 21,
+        .tilemapLeft = 20, // Super Emerald: one tile wider, so the held-items page can cover the labels
         .tilemapTop = 5,
-        .width = 9,
+        .width = 10,
         .height = 15,
         .paletteNum = 15,
         .baseBlock = 1,
@@ -228,6 +228,11 @@ static const struct WindowTemplate sDexNavGuiWindowTemplates[] =
 };
 
 //gui font
+// Super Emerald: WINDOW_INFO starts one tile left of the info column (see the template)
+#define INFO_X 8
+static EWRAM_DATA bool8 sDexNavShowItems = FALSE;
+static const u16 sDexNavLabelRed = RGB(27, 9, 9);
+static void PrintSpeciesHeldItems(enum Species species, bool32 caught);
 static const u8 sFontColor_Black[3] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY};
 static const u8 sFontColor_White[3] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY};
 //search window font
@@ -1687,6 +1692,7 @@ static bool8 DexNav_LoadGraphics(void)
         break;
     case 2:
         LoadPalette(sDexNavGuiPal, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
+        LoadPalette(&sDexNavLabelRed, BG_PLTT_ID(15) + TEXT_COLOR_RED, PLTT_SIZEOF(1)); // Super Emerald
         sDexNavUiDataPtr->state++;
         break;
     default:
@@ -2156,9 +2162,9 @@ static void PrintCurrentSpeciesInfo(void)
 
     //species name
     if (species == SPECIES_NONE)
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SPECIES_INFO_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, SPECIES_INFO_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
     else
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SPECIES_INFO_Y, sFontColor_Black, 0, GetSpeciesName(species));
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, SPECIES_INFO_Y, sFontColor_Black, 0, GetSpeciesName(species));
 
     //type icon(s)
     type1 = GetSpeciesType(species, 0);
@@ -2180,34 +2186,37 @@ static void PrintCurrentSpeciesInfo(void)
     //search level
     if (species == SPECIES_NONE)
     {
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, SEARCH_LEVEL_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
     }
     else
     {
         ConvertIntToDecimalStringN(gStringVar4, GetSearchLevel(species), 0, 4);
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, gStringVar4);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, SEARCH_LEVEL_Y, sFontColor_Black, 0, gStringVar4);
     }
 
     //hidden ability
     if (species == SPECIES_NONE)
     {
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, HA_INFO_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, HA_INFO_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
     }
     else if (GetSetPokedexFlag(dexNum, FLAG_GET_CAUGHT))
     {
         if (GetSpeciesAbility(species, 2) != ABILITY_NONE)
-            AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, HA_INFO_Y, sFontColor_Black, 0, gAbilitiesInfo[GetSpeciesAbility(species, 2)].name);
+            AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, HA_INFO_Y, sFontColor_Black, 0, gAbilitiesInfo[GetSpeciesAbility(species, 2)].name);
         else
-            AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, HA_INFO_Y, sFontColor_Black, 0, gText_None);
+            AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, HA_INFO_Y, sFontColor_Black, 0, gText_None);
     }
     else
     {
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, HA_INFO_Y, sFontColor_Black, 0, sText_DexNav_CaptureToSee);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, HA_INFO_Y, sFontColor_Black, 0, sText_DexNav_CaptureToSee);
     }
 
     //current chain
     ConvertIntToDecimalStringN(gStringVar1, gSaveBlock3Ptr->dexNavChain, STR_CONV_MODE_LEFT_ALIGN, 3);
-    AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, CHAIN_BONUS_Y, sFontColor_Black, 0, gStringVar1);
+    AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, CHAIN_BONUS_Y, sFontColor_Black, 0, gStringVar1);
+
+    if (sDexNavShowItems)
+        PrintSpeciesHeldItems(species, species != SPECIES_NONE && GetSetPokedexFlag(dexNum, FLAG_GET_CAUGHT));
 
     CopyWindowToVram(WINDOW_INFO, 3);
     PutWindowTilemap(WINDOW_INFO);
@@ -2494,6 +2503,13 @@ static void Task_DexNavMain(u8 taskId)
         PlaySE(SE_RG_BAG_CURSOR);
         UpdateCursorPosition();
     }
+    else if (JOY_NEW(SELECT_BUTTON))
+    {
+        // Super Emerald: the held items the species can carry, in place of hidden ability and chain
+        sDexNavShowItems ^= TRUE;
+        PlaySE(SE_SELECT);
+        PrintCurrentSpeciesInfo();
+    }
     else if (JOY_NEW(R_BUTTON))
     {
         // check selection is valid. Play sound if invalid
@@ -2738,4 +2754,67 @@ void IncrementDexNavChain(void)
 {
     if (gSaveBlock3Ptr->dexNavChain < DEXNAV_CHAIN_MAX)
         gSaveBlock3Ptr->dexNavChain++;
+}
+
+// Super Emerald: the items a wild POKéMON of this species (and form) may hold, from gSpeciesInfo.
+// This is what the species can carry; the search window shows what the one you found holds.
+static void PrintItemLabel(u32 y, const u8 *label)
+{
+    static const u8 sLabelColor[3] = {TEXT_COLOR_RED, TEXT_COLOR_WHITE, TEXT_COLOR_RED};
+    FillWindowPixelRect(WINDOW_INFO, PIXEL_FILL(TEXT_COLOR_RED), 2, y - 9, 76, 9);
+    AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 3, y - 10, sLabelColor, 0, label);
+}
+
+static void PrintSpeciesHeldItems(enum Species species, bool32 caught)
+{
+    enum Item common = species != SPECIES_NONE ? gSpeciesInfo[species].itemCommon : ITEM_NONE;
+    enum Item rare = species != SPECIES_NONE ? gSpeciesInfo[species].itemRare : ITEM_NONE;
+
+    FillWindowPixelRect(WINDOW_INFO, PIXEL_FILL(TEXT_COLOR_TRANSPARENT), 0, HA_INFO_Y - 9, 80, CHAIN_BONUS_Y + 14 - (HA_INFO_Y - 9));
+    if (common != ITEM_NONE && common == rare)
+    {
+        PrintItemLabel(HA_INFO_Y, COMPOUND_STRING("ALWAYS HOLDS"));
+        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("ITEMS ON SPECIES"));
+    }
+    else
+    {
+        PrintItemLabel(HA_INFO_Y, COMPOUND_STRING("MAY HOLD (50%)"));
+        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("RARELY (5%)"));
+    }
+    if (species == SPECIES_NONE)
+    {
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, HA_INFO_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, CHAIN_BONUS_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+        return;
+    }
+    if (!caught)
+    {
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, HA_INFO_Y, sFontColor_Black, 0, sText_DexNav_CaptureToSee);
+        return;
+    }
+    if (common == ITEM_NONE && rare == ITEM_NONE)
+    {
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, HA_INFO_Y, sFontColor_Black, 0, gText_None);
+        return;
+    }
+    if (common != ITEM_NONE)
+    {
+        CopyItemName(common, gStringVar1);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, HA_INFO_Y, sFontColor_Black, 0, gStringVar1);
+    }
+    else
+    {
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, HA_INFO_Y, sFontColor_Black, 0, gText_None);
+    }
+    if (common == rare)
+        return;
+    if (rare != ITEM_NONE)
+    {
+        CopyItemName(rare, gStringVar1);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, CHAIN_BONUS_Y, sFontColor_Black, 0, gStringVar1);
+    }
+    else
+    {
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, CHAIN_BONUS_Y, sFontColor_Black, 0, gText_None);
+    }
 }
