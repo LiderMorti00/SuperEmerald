@@ -305,6 +305,7 @@ enum
     POKENAV_MAP_FUNC_WORLD_MOVED,   // Super Emerald: world map
     POKENAV_MAP_FUNC_OPEN_REGION,
     POKENAV_MAP_FUNC_BACK_TO_WORLD,
+    POKENAV_MAP_FUNC_SE_CARD,       // Super Emerald: SELECT card (ships, rematches)
 };
 
 // Modes for PokenavFadeScreen
@@ -375,6 +376,7 @@ bool32 AreLeftHeaderSpritesMoving(void);
 void InitBgTemplates(const struct BgTemplate *templates, int count);
 bool32 IsPaletteFadeActive(void);
 void PrintHelpBarText(u32 textId);
+void PrintHelpBarString(const u8 *str);
 bool32 WaitForHelpBar(void);
 void SlideMenuHeaderDown(void);
 bool32 MainMenuLoopedTaskIsBusy(void);

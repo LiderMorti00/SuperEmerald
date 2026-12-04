@@ -30,4 +30,6 @@ void SinnohUnownFormsCount(void);
 void SinnohCountAllMons(void);
 
 void SE_SetTransferredSpeciesFromBox(void);
+u32 SeGetBattlegroundLeadersToday(u32 *seedPtr);
+void SeGetDojoLeadersToday(u8 *leaders);
 #endif // GUARD_SINNOH_SPECIALS_H

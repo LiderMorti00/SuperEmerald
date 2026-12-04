@@ -80,6 +80,7 @@
 #include "constants/weather.h"
 #include "constants/speaker_names.h"
 #include "constants/bxpy.h" 
+#include "constants/se_ships.h"
 	.include "asm/macros.inc"
 	.include "asm/macros/event.inc"
 	.include "constants/constants.inc"

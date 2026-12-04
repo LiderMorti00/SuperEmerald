@@ -99,8 +99,9 @@ LilycoveCity_Harbor_EventScript_GoToBattleFrontier::
 
 LilycoveCity_Harbor_EventScript_GetEonTicketState::
 	setvar VAR_TEMP_E, 0
-	goto_if_unset FLAG_ENABLE_SHIP_SOUTHERN_ISLAND, Common_EventScript_NopReturn
-	checkitem ITEM_EON_TICKET
+	setvar VAR_0x8008, SE_PORT_LILYCOVE @ Super Emerald: same check as the POKéNAV port card
+	setvar VAR_0x800B, SE_PORT_SOUTHERN_ISLAND
+	specialvar VAR_RESULT, SeShipRouteOpen
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	setvar VAR_TEMP_E, 1
 	goto_if_set FLAG_SHOWN_EON_TICKET, Common_EventScript_NopReturn
@@ -109,8 +110,9 @@ LilycoveCity_Harbor_EventScript_GetEonTicketState::
 
 LilycoveCity_Harbor_EventScript_GetAuroraTicketState::
 	setvar VAR_TEMP_D, 0
-	goto_if_unset FLAG_ENABLE_SHIP_BIRTH_ISLAND, Common_EventScript_NopReturn
-	checkitem ITEM_AURORA_TICKET
+	setvar VAR_0x8008, SE_PORT_LILYCOVE @ Super Emerald: same check as the POKéNAV port card
+	setvar VAR_0x800B, SE_PORT_BIRTH_ISLAND
+	specialvar VAR_RESULT, SeShipRouteOpen
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	setvar VAR_TEMP_D, 1
 	goto_if_set FLAG_SHOWN_AURORA_TICKET, Common_EventScript_NopReturn
@@ -119,8 +121,9 @@ LilycoveCity_Harbor_EventScript_GetAuroraTicketState::
 
 LilycoveCity_Harbor_EventScript_GetOldSeaMapState::
 	setvar VAR_TEMP_C, 0
-	goto_if_unset FLAG_ENABLE_SHIP_FARAWAY_ISLAND, Common_EventScript_NopReturn
-	checkitem ITEM_OLD_SEA_MAP
+	setvar VAR_0x8008, SE_PORT_LILYCOVE @ Super Emerald: same check as the POKéNAV port card
+	setvar VAR_0x800B, SE_PORT_FARAWAY_ISLAND
+	specialvar VAR_RESULT, SeShipRouteOpen
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	setvar VAR_TEMP_C, 1
 	goto_if_set FLAG_SHOWN_OLD_SEA_MAP, Common_EventScript_NopReturn
@@ -129,8 +132,9 @@ LilycoveCity_Harbor_EventScript_GetOldSeaMapState::
 
 LilycoveCity_Harbor_EventScript_GetMysticTicketState::
 	setvar VAR_TEMP_9, 0
-	goto_if_unset FLAG_ENABLE_SHIP_NAVEL_ROCK, Common_EventScript_NopReturn
-	checkitem ITEM_MYSTIC_TICKET
+	setvar VAR_0x8008, SE_PORT_LILYCOVE @ Super Emerald: same check as the POKéNAV port card
+	setvar VAR_0x800B, SE_PORT_NAVEL_ROCK
+	specialvar VAR_RESULT, SeShipRouteOpen
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	setvar VAR_TEMP_9, 1
 	goto_if_set FLAG_SHOWN_MYSTIC_TICKET, Common_EventScript_NopReturn

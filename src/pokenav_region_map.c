@@ -89,6 +89,9 @@ static u32 LoopedTask_OpenWorldMap(s32);
 static u32 LoopedTask_WorldMapMoved(s32);
 static u32 LoopedTask_OpenRegionFromWorld(s32);
 static u32 LoopedTask_BackToWorldMap(s32);
+static u32 LoopedTask_SeToggleCard(s32);
+static u32 SeTryCardInput(void);
+static void DrawSeCard(struct Pokenav_RegionMapGfx *, struct RegionMap *);
 static bool32 CanFlyFromPokenavMap(struct RegionMap *regionMap);
 
 extern const u16 gRegionMapCityZoomTiles_Pal[];
@@ -98,6 +101,10 @@ static const u16 sMapSecInfoWindow_Pal[] = INCGFX_U16("graphics/pokenav/region_m
 static const u32 sRegionMapCityZoomTiles_Gfx[] = INCGFX_U32("graphics/pokenav/region_map/zoom_tiles.png", ".4bpp.smol");
 
 #include "regions.h"
+#include "se_ships.h"
+
+static EWRAM_DATA bool8 sSeCardShown = FALSE;
+#define SE_CARD_INPUT_SWALLOWED 0xFF
 #include "data/region_map/city_map_tilemaps.h"
 
 static const struct BgTemplate sRegionMapBgTemplates[3] =
@@ -142,6 +149,7 @@ static const LoopedTask sRegionMapLoopTaskFuncs[] =
     [POKENAV_MAP_FUNC_WORLD_MOVED]  = LoopedTask_WorldMapMoved,
     [POKENAV_MAP_FUNC_OPEN_REGION]  = LoopedTask_OpenRegionFromWorld,
     [POKENAV_MAP_FUNC_BACK_TO_WORLD] = LoopedTask_BackToWorldMap,
+    [POKENAV_MAP_FUNC_SE_CARD]      = LoopedTask_SeToggleCard,
 };
 
 static const struct CompressedSpriteSheet sCityZoomTextSpriteSheet[1] =
@@ -281,19 +289,19 @@ static u8 GetWorldTargetForRegionMap(enum RegionMapType type)
     return WORLD_HOENN;
 }
 
+// Super Emerald: the same check as the sailors (src/se_ships.c)
 static bool32 IsSeaLaneOpen(u32 lane)
 {
-    bool32 league = FlagGet(FLAG_SE_JOHTO_LEAGUE_CLEARED);
     switch (lane)
     {
     case LANE_SLATEPORT_OLIVINE:
-        return CheckBagHasItem(ITEM_JOHTO_TICKET, 1);
+        return SeIsShipRouteOpen(SE_PORT_SLATEPORT, SE_PORT_OLIVINE);
     case LANE_OLIVINE_VERMILION:
-        return league && CheckBagHasItem(ITEM_JOHTO_TICKET, 1);
+        return SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_VERMILION);
     case LANE_VERMILION_CANALAVE:
-        return league && CheckBagHasItem(ITEM_CANALAVE_TICKET, 1);
+        return SeIsShipRouteOpen(SE_PORT_VERMILION, SE_PORT_CANALAVE);
     case LANE_VERMILION_SEVII:
-        return league && CheckBagHasItem(ITEM_RAINBOW_PASS, 1);
+        return SeIsShipRouteOpen(SE_PORT_VERMILION, SE_PORT_SEVII);
     case LANE_OLIVINE_CHANNEL:
         return IsSeaLaneOpen(LANE_SLATEPORT_OLIVINE) || IsSeaLaneOpen(LANE_OLIVINE_VERMILION);
     }
@@ -412,6 +420,12 @@ u32 GetRegionMapCallback(void)
 static u32 HandleRegionMapInput(struct Pokenav_RegionMapMenu *state)
 {
     struct RegionMap* regionMap = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP);
+    u32 card = SeTryCardInput();
+
+    if (card == SE_CARD_INPUT_SWALLOWED)
+        return POKENAV_MAP_FUNC_NONE;
+    if (card != POKENAV_MAP_FUNC_NONE)
+        return card;
 
     switch (DoRegionMapInputCallback())
     {
@@ -435,6 +449,12 @@ static u32 HandleRegionMapInput(struct Pokenav_RegionMapMenu *state)
 static u32 HandleRegionMapInputZoomDisabled(struct Pokenav_RegionMapMenu *state)
 {
     struct RegionMap *regionMap = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP);
+    u32 card = SeTryCardInput();
+
+    if (card == SE_CARD_INPUT_SWALLOWED)
+        return POKENAV_MAP_FUNC_NONE;
+    if (card != POKENAV_MAP_FUNC_NONE)
+        return card;
 
     // Kanto has a full region map but no city zoom artwork. Keep cursor
     // navigation and Poke Rider flight available without enabling zoom.
@@ -492,6 +512,7 @@ static u32 HandleWorldMapInput(struct Pokenav_RegionMapMenu *state)
         else
             state->callback = HandleRegionMapInputZoomDisabled;
         state->inRegion = TRUE;
+        sSeCardShown = FALSE;
         return POKENAV_MAP_FUNC_OPEN_REGION;
     }
     if (JOY_NEW(B_BUTTON))
@@ -965,6 +986,11 @@ static bool32 TryFreeTempTileDataBuffers(void)
 static void UpdateMapSecInfoWindow(struct Pokenav_RegionMapGfx *state)
 {
     struct RegionMap *regionMap = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP);
+    if (sSeCardShown)
+    {
+        DrawSeCard(state, regionMap);
+        return;
+    }
     switch (regionMap->mapSecType)
     {
     case MAPSECTYPE_CITY_CANFLY:
@@ -1173,29 +1199,129 @@ static void SetCityZoomTextInvisibility(bool32 invisible)
         state->cityZoomTextSprites[i]->invisible = invisible;
 }
 
+// Super Emerald: on a place with a SELECT card the bar drops CANCEL to make room for it
+static void PrintRegionMapHelpBar(u32 textId)
+{
+    struct RegionMap *regionMap = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP);
+    u32 card = SeGetPokenavCardType(regionMap->mapSecId);
+    u8 *str = gStringVar4;
+
+    if (card == SE_CARD_NONE)
+    {
+        PrintHelpBarText(textId);
+        return;
+    }
+    str[0] = EOS;
+    if (textId == HELPBAR_MAP_ZOOMED_OUT || textId == HELPBAR_MAP_ZOOMED_OUT_CANFLY)
+        StringAppend(str, COMPOUND_STRING("{A_BUTTON}ZOOM "));
+    else if (textId == HELPBAR_MAP_ZOOMED_IN || textId == HELPBAR_MAP_ZOOMED_IN_CANFLY)
+        StringAppend(str, COMPOUND_STRING("{A_BUTTON}FULL "));
+    StringAppend(str, card == SE_CARD_SHIPS ? COMPOUND_STRING("{SELECT_BUTTON}SHIPS") : COMPOUND_STRING("{SELECT_BUTTON}REMATCH"));
+    if (textId == HELPBAR_MAP_ZOOMED_OUT_CANFLY || textId == HELPBAR_MAP_ZOOMED_IN_CANFLY || textId == HELPBAR_MAP_NO_ZOOM_CANFLY)
+        StringAppend(str, COMPOUND_STRING(" {R_BUTTON}FLY"));
+    PrintHelpBarString(str);
+}
+
 void UpdateRegionMapHelpBarText(void)
 {
     struct RegionMap* regionMap = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP);
 
+    if (sSeCardShown)
+    {
+        if (SeGetPokenavCardType(regionMap->mapSecId) == SE_CARD_SHIPS)
+            PrintHelpBarString(COMPOUND_STRING("SHIPS {SELECT_BUTTON}CLOSE"));
+        else
+            PrintHelpBarString(COMPOUND_STRING("TODAY {SELECT_BUTTON}CLOSE"));
+        return;
+    }
+
     if (IsRegionMapShowingKanto()) // Super Fire Red: no zoom on the Kanto map
     {
         if (CanFlyFromPokenavMap(regionMap))
-            PrintHelpBarText(HELPBAR_MAP_NO_ZOOM_CANFLY);
+            PrintRegionMapHelpBar(HELPBAR_MAP_NO_ZOOM_CANFLY);
         else
-            PrintHelpBarText(HELPBAR_MAP_NO_ZOOM);
+            PrintRegionMapHelpBar(HELPBAR_MAP_NO_ZOOM);
     }
     else if (CanFlyFromPokenavMap(regionMap))
     {
         if (IsRegionMapZoomed())
-            PrintHelpBarText(HELPBAR_MAP_ZOOMED_IN_CANFLY);
+            PrintRegionMapHelpBar(HELPBAR_MAP_ZOOMED_IN_CANFLY);
         else
-            PrintHelpBarText(HELPBAR_MAP_ZOOMED_OUT_CANFLY);
+            PrintRegionMapHelpBar(HELPBAR_MAP_ZOOMED_OUT_CANFLY);
     }
     else
     {
         if (IsRegionMapZoomed())
-            PrintHelpBarText(HELPBAR_MAP_ZOOMED_IN);
+            PrintRegionMapHelpBar(HELPBAR_MAP_ZOOMED_IN);
         else
-            PrintHelpBarText(HELPBAR_MAP_ZOOMED_OUT);
+            PrintRegionMapHelpBar(HELPBAR_MAP_ZOOMED_OUT);
     }
+}
+
+// ---------------------------------------------------------------------------
+// Super Emerald: SELECT on a port shows its ships and on a place with daily rematches who is
+// there today (src/se_ships.c). Out of the zoomed view the info panel slides up to show it.
+
+static u32 SeTryCardInput(void)
+{
+    struct RegionMap *regionMap = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP);
+
+    if (sSeCardShown)
+    {
+        if (JOY_NEW(SELECT_BUTTON | A_BUTTON | B_BUTTON | R_BUTTON | DPAD_ANY))
+        {
+            sSeCardShown = FALSE;
+            PlaySE(SE_SELECT);
+            return POKENAV_MAP_FUNC_SE_CARD;
+        }
+        return SE_CARD_INPUT_SWALLOWED; // the card stays up and takes the input
+    }
+    if (JOY_NEW(SELECT_BUTTON) && SeGetPokenavCardType(regionMap->mapSecId) != SE_CARD_NONE)
+    {
+        sSeCardShown = TRUE;
+        PlaySE(SE_SELECT);
+        return POKENAV_MAP_FUNC_SE_CARD;
+    }
+    return POKENAV_MAP_FUNC_NONE;
+}
+
+static u32 LoopedTask_SeToggleCard(s32 taskState)
+{
+    struct Pokenav_RegionMapGfx *state = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP_ZOOM);
+
+    switch (taskState)
+    {
+    case 0:
+        UpdateMapSecInfoWindow(state);
+        UpdateRegionMapHelpBarText();
+        if (!IsRegionMapZoomed())
+            ChangeBgYForZoom(sSeCardShown);
+        return LT_INC_AND_PAUSE;
+    case 1:
+        if (IsChangeBgYForZoomActive() || IsDma3ManagerBusyWithBgCopy_(state))
+            return LT_PAUSE;
+        break;
+    }
+    return LT_FINISH;
+}
+
+static void DrawSeCard(struct Pokenav_RegionMapGfx *state, struct RegionMap *regionMap)
+{
+    static const u8 sOpenColor[3]   = {0, 2, 3};
+    static const u8 sClosedColor[3] = {0, 3, 2};
+    static const u8 sNoteColor[3]   = {0, 2, 0};
+    struct SePokenavCardLine lines[SE_CARD_MAX_LINES];
+    u32 i, n = SeBuildPokenavCard(regionMap->mapSecId, lines);
+
+    FillWindowPixelBuffer(state->infoWindowId, PIXEL_FILL(1));
+    PutWindowTilemap(state->infoWindowId);
+    AddTextPrinterParameterized(state->infoWindowId, FONT_NARROW, regionMap->mapSecName, 0, 1, TEXT_SKIP_DRAW, NULL);
+    for (i = 0; i < n; i++)
+    {
+        const u8 *color = lines[i].style == SE_CARD_LINE_OPEN ? sOpenColor : (lines[i].style == SE_CARD_LINE_NOTE ? sNoteColor : sClosedColor);
+        u32 x = lines[i].style == SE_CARD_LINE_NOTE ? 4 : 0;
+        AddTextPrinterParameterized4(state->infoWindowId, FONT_SMALL, x, 14 + i * 9, 0, 0, color, TEXT_SKIP_DRAW, lines[i].text);
+    }
+    CopyWindowToVram(state->infoWindowId, COPYWIN_FULL);
+    SetCityZoomTextInvisibility(TRUE);
 }

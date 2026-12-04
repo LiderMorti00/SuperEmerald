@@ -560,6 +560,15 @@ void PrintHelpBarText(u32 textId)
     AddTextPrinterParameterized3(menu->helpBarWindowId, FONT_NORMAL, 0, 1, sHelpBarTextColors, 0, sHelpBarTexts[textId]);
 }
 
+// Super Emerald: any text in the help bar (the region map's SELECT card)
+void PrintHelpBarString(const u8 *str)
+{
+    struct Pokenav_MainMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_MAIN_MENU);
+
+    DrawHelpBar(menu->helpBarWindowId);
+    AddTextPrinterParameterized3(menu->helpBarWindowId, FONT_NORMAL, 0, 1, sHelpBarTextColors, 0, str);
+}
+
 bool32 WaitForHelpBar(void)
 {
     return IsDma3ManagerBusyWithBgCopy();

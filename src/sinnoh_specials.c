@@ -322,6 +322,26 @@ static const u16 sBattlegroundOtherFlags[] = {
     FLAG_SN_HIDE_BG_CHERYL, FLAG_SN_HIDE_BG_RILEY, FLAG_SN_HIDE_BG_MARLEY, FLAG_SN_HIDE_BG_BUCK, FLAG_SN_HIDE_BG_MIRA,
 };
 
+// Super Emerald: the three leaders of the day as a bitmask of sBattlegroundLeaderFlags, without
+// touching any flag (the POKéNAV rematch card asks it too). Advances *seed like the selection does.
+u32 SeGetBattlegroundLeadersToday(u32 *seedPtr)
+{
+    u32 i, picked = 0, seed = seedPtr != NULL ? *seedPtr : (VarGet(VAR_DAYS) + 1) * 2654435761u;
+
+    for (i = 0; i < 3; i++)
+    {
+        u32 k;
+        seed = seed * 1103515245u + 12345u;
+        k = (seed >> 16) % ARRAY_COUNT(sBattlegroundLeaderFlags);
+        while (picked & (1u << k))
+            k = (k + 1) % ARRAY_COUNT(sBattlegroundLeaderFlags);
+        picked |= 1u << k;
+    }
+    if (seedPtr != NULL)
+        *seedPtr = seed;
+    return picked;
+}
+
 void SinnohBattlegroundSelect(void)
 {
     u32 seed = (VarGet(VAR_DAYS) + 1) * 2654435761u;
@@ -348,15 +368,7 @@ void SinnohBattlegroundSelect(void)
 #endif
 
     // Tres líderes distintos
-    for (i = 0; i < 3; i++)
-    {
-        u32 k;
-        seed = seed * 1103515245u + 12345u;
-        k = (seed >> 16) % ARRAY_COUNT(sBattlegroundLeaderFlags);
-        while (picked & (1u << k))
-            k = (k + 1) % ARRAY_COUNT(sBattlegroundLeaderFlags);
-        picked |= 1u << k;
-    }
+    picked = SeGetBattlegroundLeadersToday(&seed);
     for (i = 0; i < ARRAY_COUNT(sBattlegroundLeaderFlags); i++)
     {
         if (!(picked & (1u << i)))
@@ -468,7 +480,8 @@ static const u16 sSEDojoLeaderGfx[16] =
     OBJ_EVENT_GFX_CHUCK_HNS, OBJ_EVENT_GFX_JASMINE_HNS, OBJ_EVENT_GFX_PRYCE_HNS, OBJ_EVENT_GFX_CLAIR_HNS,
 };
 
-void SE_DojoSelectLeaders(void)
+// Super Emerald: the four leaders of the day (indexes of sSEDojoLeaderGfx), also for the POKéNAV
+void SeGetDojoLeadersToday(u8 *leaders)
 {
     u32 seed = gSaveBlock1Ptr->dailySeed;
     u8 order[16];
@@ -486,9 +499,19 @@ void SE_DojoSelectLeaders(void)
         order[j] = tmp;
     }
     for (i = 0; i < 4; i++)
+        leaders[i] = order[i];
+}
+
+void SE_DojoSelectLeaders(void)
+{
+    u8 leaders[4];
+    u32 i;
+
+    SeGetDojoLeadersToday(leaders);
+    for (i = 0; i < 4; i++)
     {
-        VarSet(VAR_TEMP_4 + i, order[i]);
-        VarSet(VAR_OBJ_GFX_ID_0 + i, sSEDojoLeaderGfx[order[i]]);
+        VarSet(VAR_TEMP_4 + i, leaders[i]);
+        VarSet(VAR_OBJ_GFX_ID_0 + i, sSEDojoLeaderGfx[leaders[i]]);
         if (!FlagGet(FLAG_SE_KANTO_CHAMPION))
             FlagSet(FLAG_TEMP_11 + i);
     }

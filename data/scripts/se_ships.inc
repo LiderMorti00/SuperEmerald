@@ -29,7 +29,7 @@ SE_EventScript_ShipMenuOlivine::
 SE_EventScript_ShipMenuSlateport::
 	dynmultipush SE_Text_ChoiceLilycove, 6
 	addvar VAR_0x800A, 1
-	call_if_set FLAG_MET_SCOTT_ON_SS_TIDAL, SE_EventScript_ShipPushFrontier
+	call SE_EventScript_ShipPushFrontier
 	call SE_EventScript_ShipPushOlivine
 	call SE_EventScript_ShipPushVermilion
 	call SE_EventScript_ShipPushCanalave
@@ -39,8 +39,7 @@ SE_EventScript_ShipMenuVermilion::
 	call SE_EventScript_ShipPushSlateport
 	call SE_EventScript_ShipPushOlivine
 	call SE_EventScript_ShipPushCanalave
-	checkitem ITEM_RAINBOW_PASS
-	call_if_eq VAR_RESULT, TRUE, SE_EventScript_ShipPushSevii
+	call SE_EventScript_ShipPushSevii
 SE_EventScript_ShipMenuShow::
 	dynmultipush SE_Text_ChoiceExit, 8
 	switch VAR_0x800A
@@ -67,46 +66,52 @@ SE_EventScript_ShipMenuShow5::
 	dynmultistack 18, 3, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	return
 
-@ OLIVINE: the JOHTO TICKET, or any earlier trip there
+@ Each entry is listed when SeIsShipRouteOpen (src/se_ships.c) allows the trip from VAR_0x8008;
+@ the POKéNAV map and port card ask the same function.
 SE_EventScript_ShipPushOlivine::
-	goto_if_ne VAR_SE_JOHTO_ARRIVAL, 0, SE_EventScript_ShipPushOlivineGo
-	checkitem ITEM_JOHTO_TICKET
+	setvar VAR_0x800B, SE_PORT_OLIVINE
+	specialvar VAR_RESULT, SeShipRouteOpen
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
-SE_EventScript_ShipPushOlivineGo::
 	dynmultipush SE_Text_ChoiceOlivine, 1
 	addvar VAR_0x800A, 1
 	return
 
 SE_EventScript_ShipPushSlateport::
+	setvar VAR_0x800B, SE_PORT_SLATEPORT
+	specialvar VAR_RESULT, SeShipRouteOpen
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	dynmultipush SE_Text_ChoiceSlateport, 2
 	addvar VAR_0x800A, 1
 	return
 
-@ VERMILION: after the JOHTO LEAGUE, or once the player has been to KANTO
 SE_EventScript_ShipPushVermilion::
-	goto_if_set FLAG_SE_KANTO_INITIALIZED, SE_EventScript_ShipPushVermilionGo
-	goto_if_unset FLAG_SE_JOHTO_LEAGUE_CLEARED, Common_EventScript_NopReturn
-SE_EventScript_ShipPushVermilionGo::
+	setvar VAR_0x800B, SE_PORT_VERMILION
+	specialvar VAR_RESULT, SeShipRouteOpen
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	dynmultipush SE_Text_ChoiceVermilion, 3
 	addvar VAR_0x800A, 1
 	return
 
-@ CANALAVE: the CANALAVE TICKET, or any earlier trip there
 SE_EventScript_ShipPushCanalave::
-	goto_if_ne VAR_SE_SINNOH_ARRIVAL, 0, SE_EventScript_ShipPushCanalaveGo
-	checkitem ITEM_CANALAVE_TICKET
+	setvar VAR_0x800B, SE_PORT_CANALAVE
+	specialvar VAR_RESULT, SeShipRouteOpen
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
-SE_EventScript_ShipPushCanalaveGo::
 	dynmultipush SE_Text_ChoiceCanalave, 4
 	addvar VAR_0x800A, 1
 	return
 
 SE_EventScript_ShipPushSevii::
+	setvar VAR_0x800B, SE_PORT_SEVII
+	specialvar VAR_RESULT, SeShipRouteOpen
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	dynmultipush SE_Text_ChoiceSevii, 5
 	addvar VAR_0x800A, 1
 	return
 
 SE_EventScript_ShipPushFrontier::
+	setvar VAR_0x800B, SE_PORT_FRONTIER
+	specialvar VAR_RESULT, SeShipRouteOpen
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	dynmultipush SE_Text_ChoiceFrontier, 7
 	addvar VAR_0x800A, 1
 	return
