@@ -5,7 +5,13 @@
 SE_EventScript_NormanTickets::
 	checkitem ITEM_JOHTO_TICKET
 	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_NormanJohtoTicket
-	return
+	@ farewell once per visit to the Gym, until the player first reaches JOHTO
+	goto_if_set FLAG_SE_JOHTO_INITIALIZED, Common_EventScript_NopReturn
+	goto_if_set FLAG_TEMP_1, Common_EventScript_NopReturn
+	setflag FLAG_TEMP_1
+	msgbox SE_Text_NormanFarewell, MSGBOX_DEFAULT
+	release
+	end
 
 SE_EventScript_NormanJohtoTicket::
 	msgbox SE_Text_NormanJohtoTicket, MSGBOX_DEFAULT
@@ -31,6 +37,16 @@ SE_Text_NormanJohtoTicket:
 	.string "Why don't you go and see your home\n"
 	.string "region with your own eyes?\p"
 	.string "Here, take this.$"
+
+SE_Text_NormanFarewell:
+	.string "NORMAN: Oh, you're still here?\p"
+	.string "The S.S. TIDAL leaves from SLATEPORT.\n"
+	.string "Your mother already packed you a lunch.\p"
+	.string "OLIVINE's GYM LEADER is JASMINE.\n"
+	.string "She's gentle, but her STEEL POKéMON\l"
+	.string "won't give an inch. Keep that in mind.\p"
+	.string "And {PLAYER}… say hello to the old\n"
+	.string "LIGHTHOUSE for me.$"
 
 SE_Text_NormanJohtoTicketExplain:
 	.string "NORMAN: That JOHTO TICKET lets you\n"

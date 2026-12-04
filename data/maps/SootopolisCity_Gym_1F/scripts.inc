@@ -98,7 +98,13 @@ SootopolisCity_Gym_1F_EventScript_WelcomeChampion::
 SootopolisCity_Gym_1F_Text_WelcomeChampion:
 	.string "WALLACE: Welcome back, CHAMPION.\p"
 	.string "The younger TRAINERS still ask me\n"
-	.string "about the day you crossed that ice.$"
+	.string "about the day you crossed that ice.\p"
+	.string "The CAVE OF ORIGIN has been silent\n"
+	.string "since RAYQUAZA calmed the skies.\p"
+	.string "Still, I keep watch over it. A GYM\n"
+	.string "LEADER guards more than a BADGE.\p"
+	.string "And you? I hear HOENN's CHAMPION\n"
+	.string "has the whole sea to explore now.$"
 
 SootopolisCity_Gym_1F_EventScript_JuanDefeated::
 	message SootopolisCity_Gym_1F_Text_ReceivedRainBadge
@@ -255,6 +261,11 @@ SootopolisCity_Gym_1F_Text_RegisteredJuan:
 	.string "in the POKéNAV.$"
 
 SootopolisCity_Gym_1F_Text_JuanPostBattle:
+	.string "WALLACE: Look at the water today.\n"
+	.string "Not a ripple out of place.\p"
+	.string "RAYQUAZA has gone back to the sky,\n"
+	.string "and SOOTOPOLIS can breathe again.\l"
+	.string "We owe that calm to you.\p"
 	.string "The TRAINERS who have gathered all\n"
 	.string "the GYM BADGES of HOENN should make\l"
 	.string "way to the ultimate destination.\p"
