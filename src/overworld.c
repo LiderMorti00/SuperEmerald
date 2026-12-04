@@ -2224,6 +2224,43 @@ static void ShiftSavedWarp(struct WarpData *warp, u16 savedVersion)
     }
 }
 
+// Version 5: VERMILION CITY lost its second sailor (local id 9; the SEAGALLOP sailor took over his
+// trips), so the objects after him moved down one id. A save made there is renumbered to match.
+#define OLD_VERMILION_SAILOR_ID 9
+static void RemoveOldVermilionSailor(void)
+{
+    u32 i, j;
+    struct ObjectEventTemplate *templates = gSaveBlock1Ptr->objectEventTemplates;
+
+    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_VERMILION_CITY)
+     || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_VERMILION_CITY))
+        return;
+    for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
+    {
+        struct ObjectEvent *obj = &gObjectEvents[i];
+        if (!obj->active || obj->isPlayer
+         || obj->mapGroup != MAP_GROUP(MAP_VERMILION_CITY) || obj->mapNum != MAP_NUM(MAP_VERMILION_CITY))
+            continue;
+        if (obj->localId == OLD_VERMILION_SAILOR_ID)
+            obj->active = FALSE;
+        else if (obj->localId > OLD_VERMILION_SAILOR_ID && obj->localId <= OBJECT_EVENT_TEMPLATES_COUNT)
+            obj->localId--;
+    }
+    for (i = 0; i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
+    {
+        if (templates[i].localId != OLD_VERMILION_SAILOR_ID)
+            continue;
+        for (j = i; j + 1 < OBJECT_EVENT_TEMPLATES_COUNT; j++)
+        {
+            templates[j] = templates[j + 1];
+            if (templates[j].localId > OLD_VERMILION_SAILOR_ID)
+                templates[j].localId--;
+        }
+        memset(&templates[OBJECT_EVENT_TEMPLATES_COUNT - 1], 0, sizeof(templates[0]));
+        break;
+    }
+}
+
 static void FixSavedPositionsForMapVersion(void)
 {
     u32 i;
@@ -2232,6 +2269,8 @@ static void FixSavedPositionsForMapVersion(void)
 
     if (savedVersion >= SE_MAPVIEW_VERSION)
         return;
+    if (savedVersion < 5)
+        RemoveOldVermilionSailor();
     ShiftSavedWarp(&gSaveBlock1Ptr->continueGameWarp, savedVersion);
     ShiftSavedWarp(&gSaveBlock1Ptr->dynamicWarp, savedVersion);
     ShiftSavedWarp(&gSaveBlock1Ptr->lastHealLocation, savedVersion);

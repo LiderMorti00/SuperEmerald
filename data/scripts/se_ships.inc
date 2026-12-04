@@ -3,36 +3,112 @@
 @ Olivine needs the JOHTO TICKET, Vermilion the JOHTO LEAGUE, Canalave the CANALAVE TICKET.
 @ VAR_0x8008 = the port the player is at. Trips to or from Vermilion use the S.S. AQUA.
 
-@ Shows the menu; VAR_RESULT = chosen port, or MULTI_B_PRESSED
+@ Shows the port menu; VAR_RESULT = chosen entry, or MULTI_B_PRESSED.
+@ Entries: 1 OLIVINE, 2 SLATEPORT, 3 VERMILION, 4 CANALAVE (the ports), 5 SEVII ISLANDS (VERMILION),
+@ 6 LILYCOVE and 7 BATTLE FRONTIER (SLATEPORT), 8 EXIT. Only the trips this save has unlocked are listed.
+@ VAR_0x800A counts the entries, so the window sits just above the message box.
 SE_EventScript_ShipChooseDest::
 	message SE_Text_ShipWhere
 	waitmessage
-	call_if_ne VAR_0x8008, 1, SE_EventScript_ShipPushOlivine
-	call_if_ne VAR_0x8008, 2, SE_EventScript_ShipPushSlateport
-	call_if_ne VAR_0x8008, 3, SE_EventScript_ShipPushVermilion
-	call_if_ne VAR_0x8008, 4, SE_EventScript_ShipPushCanalave
-	dynmultistack 18, 5, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+SE_EventScript_ShipChooseDestNoMsg::
+	setvar VAR_0x800A, 1
+	goto_if_eq VAR_0x8008, 1, SE_EventScript_ShipMenuOlivine
+	goto_if_eq VAR_0x8008, 2, SE_EventScript_ShipMenuSlateport
+	goto_if_eq VAR_0x8008, 3, SE_EventScript_ShipMenuVermilion
+	call SE_EventScript_ShipPushSlateport
+	call SE_EventScript_ShipPushOlivine
+	call SE_EventScript_ShipPushVermilion
+	goto SE_EventScript_ShipMenuShow
+
+SE_EventScript_ShipMenuOlivine::
+	call SE_EventScript_ShipPushSlateport
+	call SE_EventScript_ShipPushVermilion
+	call SE_EventScript_ShipPushCanalave
+	goto SE_EventScript_ShipMenuShow
+
+SE_EventScript_ShipMenuSlateport::
+	dynmultipush SE_Text_ChoiceLilycove, 6
+	addvar VAR_0x800A, 1
+	call_if_set FLAG_MET_SCOTT_ON_SS_TIDAL, SE_EventScript_ShipPushFrontier
+	call SE_EventScript_ShipPushOlivine
+	call SE_EventScript_ShipPushVermilion
+	call SE_EventScript_ShipPushCanalave
+	goto SE_EventScript_ShipMenuShow
+
+SE_EventScript_ShipMenuVermilion::
+	call SE_EventScript_ShipPushSlateport
+	call SE_EventScript_ShipPushOlivine
+	call SE_EventScript_ShipPushCanalave
+	checkitem ITEM_RAINBOW_PASS
+	call_if_eq VAR_RESULT, TRUE, SE_EventScript_ShipPushSevii
+SE_EventScript_ShipMenuShow::
+	dynmultipush SE_Text_ChoiceExit, 8
+	switch VAR_0x800A
+	case 2, SE_EventScript_ShipMenuShow2
+	case 3, SE_EventScript_ShipMenuShow3
+	case 4, SE_EventScript_ShipMenuShow4
+	case 5, SE_EventScript_ShipMenuShow5
+	dynmultistack 18, 1, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	return
 
+SE_EventScript_ShipMenuShow2::
+	dynmultistack 18, 9, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	return
+
+SE_EventScript_ShipMenuShow3::
+	dynmultistack 18, 7, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	return
+
+SE_EventScript_ShipMenuShow4::
+	dynmultistack 18, 5, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	return
+
+SE_EventScript_ShipMenuShow5::
+	dynmultistack 18, 3, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	return
+
+@ OLIVINE: the JOHTO TICKET, or any earlier trip there
 SE_EventScript_ShipPushOlivine::
+	goto_if_ne VAR_SE_JOHTO_ARRIVAL, 0, SE_EventScript_ShipPushOlivineGo
 	checkitem ITEM_JOHTO_TICKET
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+SE_EventScript_ShipPushOlivineGo::
 	dynmultipush SE_Text_ChoiceOlivine, 1
+	addvar VAR_0x800A, 1
 	return
 
 SE_EventScript_ShipPushSlateport::
 	dynmultipush SE_Text_ChoiceSlateport, 2
+	addvar VAR_0x800A, 1
 	return
 
+@ VERMILION: after the JOHTO LEAGUE, or once the player has been to KANTO
 SE_EventScript_ShipPushVermilion::
+	goto_if_set FLAG_SE_KANTO_INITIALIZED, SE_EventScript_ShipPushVermilionGo
 	goto_if_unset FLAG_SE_JOHTO_LEAGUE_CLEARED, Common_EventScript_NopReturn
+SE_EventScript_ShipPushVermilionGo::
 	dynmultipush SE_Text_ChoiceVermilion, 3
+	addvar VAR_0x800A, 1
 	return
 
+@ CANALAVE: the CANALAVE TICKET, or any earlier trip there
 SE_EventScript_ShipPushCanalave::
+	goto_if_ne VAR_SE_SINNOH_ARRIVAL, 0, SE_EventScript_ShipPushCanalaveGo
 	checkitem ITEM_CANALAVE_TICKET
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+SE_EventScript_ShipPushCanalaveGo::
 	dynmultipush SE_Text_ChoiceCanalave, 4
+	addvar VAR_0x800A, 1
+	return
+
+SE_EventScript_ShipPushSevii::
+	dynmultipush SE_Text_ChoiceSevii, 5
+	addvar VAR_0x800A, 1
+	return
+
+SE_EventScript_ShipPushFrontier::
+	dynmultipush SE_Text_ChoiceFrontier, 7
+	addvar VAR_0x800A, 1
 	return
 
 @ True when the menu was cancelled
@@ -73,6 +149,7 @@ SE_EventScript_ShipSailor::
 	call SE_EventScript_ShipChooseDest
 	call SE_EventScript_ShipCheckCancel
 	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_ShipDeclined
+SE_EventScript_ShipSailorGo::
 	msgbox SFR_Text_VermilionSailorAllAboard, MSGBOX_DEFAULT
 	closemessage
 	call_if_eq VAR_SE_CRUISE_DEST, 3, SE_EventScript_InitKantoPostgame
@@ -89,17 +166,14 @@ SE_EventScript_ShipDeclined::
 	release
 	end
 
-@ Slateport harbor: called from the Emerald ferry clerk, returns if the player says no
+@ Slateport harbor: the ferry clerk's one menu, HOENN trips and the other regions together
 SE_EventScript_SlateportShips::
-	checkitem ITEM_JOHTO_TICKET
-	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_SlateportShipsMenu
-	checkitem ITEM_CANALAVE_TICKET
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
-SE_EventScript_SlateportShipsMenu::
 	setvar VAR_0x8008, 2
-	call SE_EventScript_ShipChooseDest
+	call SE_EventScript_ShipChooseDestNoMsg
+	goto_if_eq VAR_RESULT, 6, SlateportCity_Harbor_EventScript_Lilycove
+	goto_if_eq VAR_RESULT, 7, SlateportCity_Harbor_EventScript_BattleFrontier
 	call SE_EventScript_ShipCheckCancel
-	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_NopReturn
+	goto_if_eq VAR_RESULT, TRUE, SlateportCity_Harbor_EventScript_CancelDestinationSelect
 	call_if_eq VAR_SE_CRUISE_DEST, 3, SE_EventScript_InitKantoPostgame
 	call SlateportCity_Harbor_EventScript_BoardFerry
 	goto SE_EventScript_ShipBoard
@@ -107,3 +181,15 @@ SE_EventScript_SlateportShipsMenu::
 
 SE_Text_ShipWhere:
 	.string "Where would you like to sail?$"
+
+SE_Text_ChoiceSevii:
+	.string "SEVII ISLANDS$"
+
+SE_Text_ChoiceLilycove:
+	.string "LILYCOVE$"
+
+SE_Text_ChoiceFrontier:
+	.string "BATTLE FRONTIER$"
+
+SE_Text_ChoiceExit:
+	.string "EXIT$"

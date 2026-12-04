@@ -48,123 +48,81 @@ VermilionCity_EventScript_OldMan1SSAnneLeft::
 	release
 	end
 
+@ Super Emerald: the SEAGALLOP sailor runs every trip from VERMILION: the S.S. AQUA to SLATEPORT,
+@ OLIVINE and CANALAVE (data/scripts/se_ships.inc) and the SEAGALLOP to the SEVII ISLANDS (with the
+@ RAINBOW PASS from BILL). NAVEL ROCK and BIRTH ISLAND are only reached from LILYCOVE.
 VermilionCity_EventScript_FerrySailor::
 	lock
 	faceplayer
-	goto_if_eq VAR_MAP_SCENE_VERMILION_CITY, 3, VermilionCity_EventScript_CheckSeagallopPresent
+	goto_if_eq VAR_MAP_SCENE_VERMILION_CITY, 3, VermilionCity_EventScript_FerryGreet
 	msgbox VermilionCity_Text_WelcomeToTheSSAnne
 	release
 	end
 
-VermilionCity_EventScript_CheckHasMysticTicket::
-	goto_if_unset FLAG_ENABLE_SHIP_NAVEL_ROCK, EventScript_SetResultFalse
-	checkitem ITEM_MYSTIC_TICKET
-	goto_if_eq VAR_RESULT, FALSE, EventScript_SetResultFalse
-	goto EventScript_SetResultTrue
+VermilionCity_EventScript_FerryGreet::
+	checkitem ITEM_RAINBOW_PASS
+	call_if_eq VAR_RESULT, FALSE, VermilionCity_EventScript_FerryNoPassHint
+VermilionCity_EventScript_FerryMenu::
+	setvar VAR_0x8008, 3
+	call SE_EventScript_ShipChooseDest
+	goto_if_eq VAR_RESULT, 5, VermilionCity_EventScript_FerrySevii
+	call SE_EventScript_ShipCheckCancel
+	goto_if_eq VAR_RESULT, TRUE, EventScript_CancelSail
+	goto SE_EventScript_ShipSailorGo
 	end
 
-VermilionCity_EventScript_CheckHasAuroraTicket::
-	goto_if_unset FLAG_ENABLE_SHIP_BIRTH_ISLAND, EventScript_SetResultFalse
-	checkitem ITEM_AURORA_TICKET
-	goto_if_eq VAR_RESULT, FALSE, EventScript_SetResultFalse
-	goto EventScript_SetResultTrue
-	end
-
-VermilionCity_EventScript_CheckSeagallopPresent::
-	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
-	checkitem ITEM_RAINBOW_PASS @ Super Emerald: BILL gives the pass at his SEA COTTAGE
-	goto_if_eq VAR_RESULT, FALSE, VermilionCity_EventScript_NoRainbowPass
-	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, VermilionCity_EventScript_ChooseSeagallopDestRainbowPass
-	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 1, VermilionCity_EventScript_ChooseSeagallopDestTriPass
-	msgbox VermilionCity_Text_TheShipSetSail
-	release
-	end
-
-@ Super Emerald: NAVEL ROCK and BIRTH ISLAND are only reached from LILYCOVE (MYSTIC TICKET from
-@ WALLY, AURORA TICKET from COZMO), so the SEAGALLOP here only sails to the SEVII ISLANDS.
-VermilionCity_EventScript_ChooseSeagallopDestRainbowPass::
-	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
-	message VermilionCity_Text_BoardSeagallopRainbowPass
-	waitmessage
-	goto EventScript_SeviiDestinationsPage1
-	end
-
-VermilionCity_EventScript_HasMysticTicket::
-	call VermilionCity_EventScript_CheckHasAuroraTicket
-	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_HasMysticAndAuroraTickets
-	call_if_unset FLAG_SHOWN_MYSTIC_TICKET, VermilionCity_EventScript_ShowMysticTicket
-	message VermilionCity_Text_BoardSeagallopFerry
-	waitmessage
-	multichoice 17, 6, MULTI_SEVII_NAVEL, FALSE
-	switch VAR_RESULT
-	case 0, EventScript_SeviiDestinationsPage1
-	case 1, EventScript_SailToNavelRock
-	case 2, EventScript_CancelSail
-	case 127, EventScript_CancelSail
-	end
-
-VermilionCity_EventScript_ShowMysticTicket::
-	setflag FLAG_SHOWN_MYSTIC_TICKET
-	msgbox VermilionCity_Text_OhMysticTicketTakeYouToNavelRock
+VermilionCity_EventScript_FerryNoPassHint::
+	msgbox VermilionCity_Text_NeedRainbowPass
 	return
 
-VermilionCity_EventScript_HasAuroraTicket::
-	call_if_unset FLAG_SHOWN_AURORA_TICKET, VermilionCity_EventScript_ShowAuroraTicket
-	message VermilionCity_Text_BoardSeagallopFerry
-	waitmessage
-	multichoice 13, 6, MULTI_SEVII_BIRTH, FALSE
-	switch VAR_RESULT
-	case 0, EventScript_SeviiDestinationsPage1
-	case 1, EventScript_SailToBirthIsland
-	case 2, EventScript_CancelSail
-	case 127, EventScript_CancelSail
-	end
-
-VermilionCity_EventScript_ShowAuroraTicket::
-	setflag FLAG_SHOWN_AURORA_TICKET
-	msgbox VermilionCity_Text_OhAuroraTicketTakeYouToBirthIsland
-	return
-
-VermilionCity_EventScript_HasMysticAndAuroraTickets::
-	call_if_unset FLAG_SHOWN_MYSTIC_TICKET, VermilionCity_EventScript_ShowMysticTicket
-	call_if_unset FLAG_SHOWN_AURORA_TICKET, VermilionCity_EventScript_ShowAuroraTicket
-	message VermilionCity_Text_BoardSeagallopFerry
-	waitmessage
-	multichoice 13, 5, MULTI_SEVII_NAVEL_BIRTH, FALSE
-	switch VAR_RESULT
-	case 0, EventScript_SeviiDestinationsPage1
-	case 1, EventScript_SailToNavelRock
-	case 2, EventScript_SailToBirthIsland
-	case 3, EventScript_CancelSail
-	case 127, EventScript_CancelSail
-	end
-
-EventScript_SailToNavelRock::
-	msgbox VermilionCity_Text_Seagallop10Departing
+@ The SEVII ISLANDS pages; EXIT or B on them goes back to the port menu
+VermilionCity_EventScript_FerrySevii::
 	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
-	setvar VAR_0x8006, SEAGALLOP_NAVEL_ROCK
-	goto EventScript_SetSail
-	end
-
-EventScript_SailToBirthIsland::
-	msgbox VermilionCity_Text_Seagallop12Departing
-	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
-	setvar VAR_0x8006, SEAGALLOP_BIRTH_ISLAND
-	goto EventScript_SetSail
-	end
-
-VermilionCity_EventScript_ChooseSeagallopDestTriPass::
-	message VermilionCity_Text_BoardSeagallopTriPass
+	goto_if_lt VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, VermilionCity_EventScript_FerryTriPass
+	message VermilionCity_Text_WhichIsland
 	waitmessage
-	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
+VermilionCity_EventScript_FerrySeviiPage1::
+	setvar VAR_0x8005, 0
+	special DrawSeagallopDestinationMenu
+	waitstate
+	specialvar VAR_0x8006, GetSelectedSeagallopDestination
+	switch VAR_0x8006
+	case SEAGALLOP_ONE_ISLAND,     EventScript_SailToOneIsland
+	case SEAGALLOP_TWO_ISLAND,     EventScript_SailToTwoIsland
+	case SEAGALLOP_THREE_ISLAND,   EventScript_SailToThreeIsland
+	case SEAGALLOP_FOUR_ISLAND,    EventScript_SailToFourIsland
+	case SEAGALLOP_MORE,           VermilionCity_EventScript_FerrySeviiPage2
+	goto VermilionCity_EventScript_FerryMenu
+	end
+
+VermilionCity_EventScript_FerrySeviiPage2::
+	setvar VAR_0x8005, 1
+	special DrawSeagallopDestinationMenu
+	waitstate
+	specialvar VAR_0x8006, GetSelectedSeagallopDestination
+	switch VAR_0x8006
+	case SEAGALLOP_FOUR_ISLAND,  EventScript_SailToFourIsland
+	case SEAGALLOP_FIVE_ISLAND,  EventScript_SailToFiveIsland
+	case SEAGALLOP_SIX_ISLAND,   EventScript_SailToSixIsland
+	case SEAGALLOP_SEVEN_ISLAND, EventScript_SailToSevenIsland
+	case SEAGALLOP_MORE,         VermilionCity_EventScript_FerrySeviiPage1
+	goto VermilionCity_EventScript_FerryMenu
+	end
+
+VermilionCity_EventScript_FerryTriPass::
+	message VermilionCity_Text_WhichIsland
+	waitmessage
 	multichoice 19, 5, MULTI_SEAGALLOP_123, FALSE
 	switch VAR_RESULT
 	case 0, EventScript_SailToOneIsland2
 	case 1, EventScript_SailToTwoIsland2
 	case 2, EventScript_SailToThreeIsland2
-	case 3, EventScript_CancelSail
-	case 127, EventScript_CancelSail
+	goto VermilionCity_EventScript_FerryMenu
 	end
+
+VermilionCity_Text_WhichIsland:
+	.string "Which island would you like\n"
+	.string "to visit?$"
 
 @ Unreachable
 Vermilion_EventScript_Unused::
@@ -207,25 +165,7 @@ VermilionCity_EventScript_DontHaveSSTicket::
 	end
 
 VermilionCity_EventScript_CheckSeagallopPresentTrigger::
-	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
-	checkitem ITEM_RAINBOW_PASS
-	goto_if_eq VAR_RESULT, FALSE, VermilionCity_EventScript_NoRainbowPassTrigger
-	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, VermilionCity_EventScript_ChooseSeagallopDestRainbowPass
-	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 1, VermilionCity_EventScript_ChooseSeagallopDestTriPass
-	msgbox VermilionCity_Text_TheShipSetSail
-	closemessage
-	goto VermilionCity_EventScript_WalkUpPier
-	end
-
-VermilionCity_EventScript_NoRainbowPass::
-	msgbox VermilionCity_Text_NeedRainbowPass
-	release
-	end
-
-VermilionCity_EventScript_NoRainbowPassTrigger::
-	msgbox VermilionCity_Text_NeedRainbowPass
-	closemessage
-	goto VermilionCity_EventScript_WalkUpPier
+	goto VermilionCity_EventScript_FerryGreet
 	end
 
 VermilionCity_Text_NeedRainbowPass:

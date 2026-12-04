@@ -1223,6 +1223,7 @@ bool8 CloseMuseumFossilPic(void)
 }
 
 static const u8 sText_Other[] = _("OTHER");
+static const u8 sText_Back[] = _("BACK");
 
 void DrawSeagallopDestinationMenu(void)
 {
@@ -1270,7 +1271,8 @@ void DrawSeagallopDestinationMenu(void)
     }
     AddTextPrinterParameterized(windowId, FONT_NORMAL, sText_Other, cursorWidth, i * 16 + 2, TEXT_SKIP_DRAW, NULL);
     i++;
-    AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_Exit, cursorWidth, i * 16 + 2, TEXT_SKIP_DRAW, NULL);
+    // Super Emerald: from VERMILION the last entry goes back to the port menu
+    AddTextPrinterParameterized(windowId, FONT_NORMAL, gSpecialVar_0x8004 == SEAGALLOP_VERMILION_CITY ? sText_Back : gText_Exit, cursorWidth, i * 16 + 2, TEXT_SKIP_DRAW, NULL);
     InitMenuNormal(windowId, FONT_NORMAL, 0, 2, 16, numItems, 0);
     InitMultichoiceCheckWrap(FALSE, numItems, windowId, MULTI_NONE);
     ScheduleBgCopyTilemapToVram(0);

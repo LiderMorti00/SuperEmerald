@@ -1,22 +1,6 @@
 @ Pokémon Super Emerald: postgame scripts (Kanto and Hoenn) carried over from Super Fire Red.
 @ Kanto ones are reworked in the Kanto blocks; Hoenn ones are unlocked by FLAG_SYS_GAME_CLEAR.
 
-@ ---------------------------------------------------------------------------
-@ Vermilion City: sailor of the S.S. Tidal, Kanto -> Slateport
-SFR_EventScript_VermilionHoennSailor::
-	lock
-	faceplayer
-	msgbox SE_Text_VermilionShipSailorIntro, MSGBOX_DEFAULT
-	setvar VAR_0x8008, 3
-	goto SE_EventScript_ShipSailor
-	end
-
-SE_Text_VermilionShipSailorIntro:
-	.string "I'm with the S.S. AQUA. We sail to\n"
-	.string "other regions from VERMILION.\p"
-	.string "For the SEVII ISLANDS, talk to the\n"
-	.string "SEAGALLOP crew down on the pier.$"
-
 SE_EventScript_VermilionToOlivine::
 	msgbox SFR_Text_VermilionSailorAllAboard, MSGBOX_DEFAULT
 	closemessage
@@ -60,12 +44,6 @@ SFR_Text_VermilionSailorAllAboard:
 SFR_Text_VermilionSailorComeBackAnytime:
 	.string "Come back whenever you're ready\n"
 	.string "to set sail.$"
-
-@ ---------------------------------------------------------------------------
-@ Slateport harbor: the ship menu (Olivine with the Johto Ticket, Vermilion after the Johto League,
-@ Canalave with the Canalave Ticket)
-SE_EventScript_SlateportOfferKanto::
-	goto SE_EventScript_SlateportShips
 
 @ Super Emerald: Kanto is reached from Johto now; Lilycove has no ferry to Kanto.
 SE_EventScript_LilycoveOfferKanto::
