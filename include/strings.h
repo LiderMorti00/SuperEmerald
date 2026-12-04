@@ -1560,6 +1560,8 @@ extern const u8 MatchCall_Text_Mom2[];
 extern const u8 MatchCall_Text_Mom3[];
 extern const u8 MatchCall_Text_Steven1[];
 extern const u8 MatchCall_Text_Steven2[];
+extern const u8 MatchCall_Text_StevenMegaStone[]; // Super Emerald
+extern const u8 MatchCall_Text_StevenMegaStoneFound[];
 extern const u8 MatchCall_Text_Steven3[];
 extern const u8 MatchCall_Text_Steven4[];
 extern const u8 MatchCall_Text_Steven5[];

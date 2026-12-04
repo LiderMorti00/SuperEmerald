@@ -699,3 +699,4 @@ gSpecials::
 	def_special SinnohGetObjectPos
 	def_special SE_SwapMapMetatiles
 	def_special SE_SetTransferredSpeciesFromBox
+	def_special SeBufferStarterMegaStone

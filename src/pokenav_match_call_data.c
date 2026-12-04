@@ -2,6 +2,7 @@
 #include "battle_setup.h"
 #include "data.h"
 #include "event_data.h"
+#include "field_specials.h"
 #include "string_util.h"
 #include "battle.h"
 #include "gym_leader_rematch.h"
@@ -262,6 +263,7 @@ static const struct MatchCallStructNPC sStevenMatchCallHeader =
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Steven1, ALWAYS_AVAILABLE,                    NO_FLAG_TO_SET },
         { MatchCall_Text_Steven2, FLAG_RUSTURF_TUNNEL_OPENED,          NO_FLAG_TO_SET },
+        { MatchCall_Text_StevenMegaStone, FLAG_BADGE05_GET,            NO_FLAG_TO_SET }, // Super Emerald
         { MatchCall_Text_Steven3, FLAG_RECEIVED_RED_OR_BLUE_ORB,       NO_FLAG_TO_SET },
         { MatchCall_Text_Steven4, FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, NO_FLAG_TO_SET },
         { MatchCall_Text_Steven5, FLAG_DEFEATED_MOSSDEEP_GYM,          NO_FLAG_TO_SET },
@@ -993,6 +995,12 @@ static void MatchCall_BufferCallMessageText(const match_call_text_data_t *textDa
     }
     if (textData[i].flagToSetOnCompletion != NO_FLAG_TO_SET)
         FlagSet(textData[i].flagToSetOnCompletion);
+    // Super Emerald: STEVEN names the MEGA STONE of the player's starter, or knows it was found
+    if (textData[i].text == MatchCall_Text_StevenMegaStone && SeBufferStarterMegaStone())
+    {
+        StringExpandPlaceholders(dest, MatchCall_Text_StevenMegaStoneFound);
+        return;
+    }
     StringExpandPlaceholders(dest, textData[i].text);
 }
 

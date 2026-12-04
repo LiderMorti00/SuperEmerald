@@ -2789,6 +2789,25 @@ MatchCall_Text_Steven2::
 	.string "But you're one of a kind.\n"
 	.string "You're not like anyone else.$"
 
+@ Super Emerald: after the MEGA RING (PETALBURG) and before MT. PYRE
+MatchCall_Text_StevenMegaStone::
+	.string "STEVEN: Hi, {PLAYER}{KUN}!\p"
+	.string "I've been following the trail of that\n"
+	.string "shower of MEGA STONES.\p"
+	.string "One of them is a {STR_VAR_1}.\n"
+	.string "It answers {STR_VAR_2}!\p"
+	.string "It landed on ROUTE 114, west of\n"
+	.string "LANETTE's house, near FALLARBOR.\p"
+	.string "Your partner could use it before\n"
+	.string "you take on the POKéMON LEAGUE.$"
+
+MatchCall_Text_StevenMegaStoneFound::
+	.string "STEVEN: Hi, {PLAYER}{KUN}!\p"
+	.string "So you found the {STR_VAR_1}.\n"
+	.string "Have you tried MEGA EVOLUTION yet?\p"
+	.string "The bond between you and {STR_VAR_2}\n"
+	.string "is what makes it shine.$"
+
 MatchCall_Text_Steven3::
 	.string "STEVEN: Hi, {PLAYER}{KUN}!\p"
 	.string "When you're on an adventure with\n"

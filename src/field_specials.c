@@ -5981,3 +5981,24 @@ void SE_GetSinnohContestAudienceGfx(void)
 {
     VarSet(VAR_TEMP_1, sSinnohContestAudience[Random() % ARRAY_COUNT(sSinnohContestAudience)]);
 }
+
+// Super Emerald: the MEGA STONE of the player's HOENN starter, for STEVEN's hint on ROUTE 120 and his
+// POKéNAV call. Fills gStringVar1 (the stone) and gStringVar2 (the final evolution); returns TRUE once
+// the stone has been picked up from ROUTE 114.
+static const struct { u16 stone; u16 species; u16 flag; } sSeStarterMegaStones[] =
+{
+    { ITEM_SCEPTILITE,  SPECIES_SCEPTILE, FLAG_SFR_ITEM_SCEPTILITE },
+    { ITEM_BLAZIKENITE, SPECIES_BLAZIKEN, FLAG_SFR_ITEM_BLAZIKENITE },
+    { ITEM_SWAMPERTITE, SPECIES_SWAMPERT, FLAG_SFR_ITEM_SWAMPERTITE },
+};
+
+bool8 SeBufferStarterMegaStone(void)
+{
+    u32 starter = VarGet(VAR_STARTER_MON);
+
+    if (starter >= ARRAY_COUNT(sSeStarterMegaStones))
+        starter = 0;
+    CopyItemName(sSeStarterMegaStones[starter].stone, gStringVar1);
+    StringCopy(gStringVar2, GetSpeciesName(sSeStarterMegaStones[starter].species));
+    return FlagGet(sSeStarterMegaStones[starter].flag);
+}
