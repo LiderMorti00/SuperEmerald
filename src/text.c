@@ -1848,6 +1848,8 @@ s32 GetStringWidth(u8 fontId, const u8 *str, s16 letterSpacing)
         switch (*str)
         {
         case CHAR_NEWLINE:
+        case CHAR_PROMPT_SCROLL:
+        case CHAR_PROMPT_CLEAR:
             if (lineWidth > width)
                 width = lineWidth;
             lineWidth = 0;
@@ -1967,9 +1969,6 @@ s32 GetStringWidth(u8 fontId, const u8 *str, s16 letterSpacing)
                 if (isJapanese && str[1] != EOS)
                     lineWidth += localLetterSpacing;
             }
-            break;
-        case CHAR_PROMPT_SCROLL:
-        case CHAR_PROMPT_CLEAR:
             break;
         default:
             glyphWidth = func(*str, isJapanese);

@@ -48,7 +48,18 @@ VerdanturfTown_WandasHouse_EventScript_WallysUncleEverGrande::
 	end
 
 VerdanturfTown_WandasHouse_EventScript_WandasBoyfriend::
-	msgbox VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay, MSGBOX_NPC
+	lock
+	faceplayer
+	checkitem ITEM_HM_STRENGTH
+	goto_if_eq VAR_RESULT, TRUE, VerdanturfTown_WandasHouse_EventScript_WandasBoyfriendTalk
+	call RusturfTunnel_EventScript_TryGiveStrength
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	release
+	end
+
+VerdanturfTown_WandasHouse_EventScript_WandasBoyfriendTalk::
+	msgbox VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay, MSGBOX_DEFAULT
+	release
 	end
 
 VerdanturfTown_WandasHouse_EventScript_Wanda::

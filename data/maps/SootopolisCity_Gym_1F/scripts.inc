@@ -80,6 +80,11 @@ SootopolisCity_Gym_1F_Movement_FallThroughIce:
 	step_end
 
 SootopolisCity_Gym_1F_EventScript_Juan::
+	goto_if_unset FLAG_RECEIVED_HM_WATERFALL, SootopolisCity_Gym_1F_EventScript_JuanBattle
+	checkitem ITEM_HM_WATERFALL
+	goto_if_eq VAR_RESULT, FALSE, SootopolisCity_Gym_1F_EventScript_RecoverWaterfall
+
+SootopolisCity_Gym_1F_EventScript_JuanBattle::
 	trainerbattle_single TRAINER_JUAN_1, SootopolisCity_Gym_1F_Text_JuanIntro, SootopolisCity_Gym_1F_Text_JuanDefeat, SootopolisCity_Gym_1F_EventScript_JuanDefeated, NO_MUSIC
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, SootopolisCity_Gym_1F_EventScript_JuanRematch
@@ -89,6 +94,19 @@ SootopolisCity_Gym_1F_EventScript_Juan::
 	msgbox SootopolisCity_Gym_1F_Text_JuanPostBattle, MSGBOX_DEFAULT
 	release
 	end
+
+SootopolisCity_Gym_1F_EventScript_RecoverWaterfall::
+	lock
+	faceplayer
+	msgbox SootopolisCity_Gym_1F_Text_RecoverWaterfall, MSGBOX_DEFAULT
+	giveitem ITEM_HM_WATERFALL
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	release
+	end
+
+SootopolisCity_Gym_1F_Text_RecoverWaterfall:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I still have Waterfall\n"
+	.string "here for you.$"
 
 SootopolisCity_Gym_1F_EventScript_WelcomeChampion::
 	msgbox SootopolisCity_Gym_1F_Text_WelcomeChampion, MSGBOX_DEFAULT

@@ -267,12 +267,41 @@ static u32 NONNULL BagPocket_GetFreeSpaceForItem(struct BagPocket *pocket, enum 
     return spaceForItem;
 }
 
-u32 GetFreeSpaceForItemInBag(enum Item itemId)
+static u32 GetFreeSpaceForMachineOrBerry(struct BagPocket *pocket, enum Item itemId)
 {
-    if (GetItemPocket(itemId) >= POCKETS_COUNT)
+    u32 freeSlots = 0;
+    u32 hmSlots = 0;
+
+    for (u32 slot = 0; slot < pocket->capacity; slot++)
+    {
+        struct ItemSlot entry = BagPocket_GetSlotData(pocket, slot);
+
+        if (entry.itemId == itemId)
+            return MAX_BAG_ITEM_CAPACITY - entry.quantity;
+        if (entry.itemId == ITEM_NONE)
+            freeSlots++;
+        else if (pocket->id == POCKET_TM_HM && IsMoveHM(GetItemTMHMMoveId(entry.itemId)))
+            hmSlots++;
+    }
+
+    // Reusable TMs must leave room for HMs the player has not obtained yet.
+    if (pocket->id == POCKET_TM_HM && !IsMoveHM(GetItemTMHMMoveId(itemId))
+     && freeSlots + hmSlots <= NUM_HIDDEN_MACHINES)
         return 0;
 
-    return BagPocket_GetFreeSpaceForItem(&gBagPockets[GetItemPocket(itemId)], itemId);
+    return freeSlots != 0 ? MAX_BAG_ITEM_CAPACITY : 0;
+}
+
+u32 GetFreeSpaceForItemInBag(enum Item itemId)
+{
+    enum Pocket id = GetItemPocket(itemId);
+
+    if (id >= POCKETS_COUNT)
+        return 0;
+    if (id == POCKET_TM_HM || id == POCKET_BERRIES)
+        return GetFreeSpaceForMachineOrBerry(&gBagPockets[id], itemId);
+
+    return BagPocket_GetFreeSpaceForItem(&gBagPockets[id], itemId);
 }
 
 static inline bool32 NONNULL CheckSlotAndUpdateCount(struct BagPocket *pocket, enum Item itemId, u32 pocketPos, u32 *nextPocketPos, u16 *count, u16 *tempPocketSlotQuantities)
@@ -350,7 +379,11 @@ bool32 AddBagItem(enum Item itemId, u16 count)
     if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE || FlagGet(FLAG_STORING_ITEMS_IN_PYRAMID_BAG) == TRUE)
         return AddPyramidBagItem(itemId, count);
 
-    return BagPocket_AddItem(&gBagPockets[GetItemPocket(itemId)], itemId, count);
+    enum Pocket id = GetItemPocket(itemId);
+    if ((id == POCKET_TM_HM || id == POCKET_BERRIES) && GetFreeSpaceForItemInBag(itemId) < count)
+        return FALSE;
+
+    return BagPocket_AddItem(&gBagPockets[id], itemId, count);
 }
 
 static bool32 NONNULL BagPocket_RemoveItem(struct BagPocket *pocket, enum Item itemId, u16 count)

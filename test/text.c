@@ -854,3 +854,33 @@ TEST("Battle strings fit on the battle message window")
     Free(battleString);
 }
 //*/
+
+TEST("SE: Expanding dialogue stops at the terminator after a wait")
+{
+    static const u8 text[] = {EXT_CTRL_CODE_BEGIN, EXT_CTRL_CODE_WAIT_SE, EOS, CHAR_A, EOS};
+    u8 output[sizeof(text)];
+
+    EXPECT(StringExpandDialogue(output, text) == &output[2]);
+    EXPECT_EQ(memcmp(output, text, 3), 0);
+}
+
+TEST("SE: Expanding dialogue copies sound and speaker arguments verbatim")
+{
+    static const u8 text[] = {
+        EXT_CTRL_CODE_BEGIN, EXT_CTRL_CODE_PLAY_SE, 1, PLACEHOLDER_BEGIN,
+        EXT_CTRL_CODE_BEGIN, EXT_CTRL_CODE_SPEAKER, 1, CHAR_A, EOS,
+    };
+    u8 output[sizeof(text)];
+
+    EXPECT(StringExpandDialogue(output, text) == &output[sizeof(text) - 1]);
+    EXPECT_EQ(memcmp(output, text, sizeof(text)), 0);
+    EXPECT_EQ(GetExtCtrlCodeLength(EXT_CTRL_CODE_SPEAKER), 2);
+}
+
+TEST("SE: Text width measures the widest displayed row across pages and scrolls")
+{
+    static const u8 text[] = _("Short\pWider line\lLast");
+    static const u8 widest[] = _("Wider line");
+
+    EXPECT_EQ(GetStringWidth(FONT_NORMAL, text, 0), GetStringWidth(FONT_NORMAL, widest, 0));
+}

@@ -2369,9 +2369,10 @@ static void TryDepositItem(u8 taskId)
     s16 *data = gTasks[taskId].data;
 
     FillWindowPixelBuffer(WIN_DESCRIPTION, PIXEL_FILL(0));
-    if (GetItemImportance(gSpecialVar_ItemId))
+    if (GetItemImportance(gSpecialVar_ItemId)
+     && (GetItemPocket(gSpecialVar_ItemId) != POCKET_TM_HM || IsMoveHM(GetItemTMHMMoveId(gSpecialVar_ItemId))))
     {
-        // Can't deposit important items
+        // Reusable TMs can be stored, but HMs and other important items stay in the Bag.
         BagMenu_Print(WIN_DESCRIPTION, FONT_NORMAL, sText_CantStoreImportantItems, 3, 1, 0, 0, 0, COLORID_NORMAL);
         gTasks[taskId].func = WaitDepositErrorMessage;
     }

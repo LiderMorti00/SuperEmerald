@@ -28,6 +28,23 @@ Route119_WeatherInstitute_1F_EventScript_LittleBoyTeamAquaHere::
 Route119_WeatherInstitute_1F_EventScript_InstituteWorker1::
 	lock
 	faceplayer
+	goto_if_eq VAR_ROUTE119_STATE, 1, Route119_WeatherInstitute_1F_EventScript_CheckFly
+	goto Route119_WeatherInstitute_1F_EventScript_InstituteWorker1Talk
+
+Route119_WeatherInstitute_1F_EventScript_CheckFly::
+	checkitem ITEM_HM_FLY
+	goto_if_eq VAR_RESULT, TRUE, Route119_WeatherInstitute_1F_EventScript_InstituteWorker1Talk
+	msgbox Route119_WeatherInstitute_1F_Text_KeptFly, MSGBOX_DEFAULT
+	call Route119_EventScript_GiveFlyHM
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	release
+	end
+
+Route119_WeatherInstitute_1F_Text_KeptFly:
+	.string "Your rival wanted you to have Fly.\n"
+	.string "I kept it here for you.$"
+
+Route119_WeatherInstitute_1F_EventScript_InstituteWorker1Talk::
 	goto_if_unset FLAG_SYS_GAME_CLEAR, Route119_WeatherInstitute_1F_EventScript_StudyingRain
 	setvar VAR_0x8004, 0
 	call_if_set FLAG_DEFEATED_KYOGRE, Route119_WeatherInstitute_1F_EventScript_LegendaryDefeated

@@ -19,16 +19,38 @@ PetalburgCity_WallysHouse_OnFrame:
 PetalburgCity_WallysHouse_EventScript_GiveHMSurf::
 	lockall
 	msgbox PetalburgCity_WallysHouse_Text_PleaseExcuseUs, MSGBOX_DEFAULT
+	setvar VAR_PETALBURG_CITY_STATE, 5
+	goto PetalburgCity_WallysHouse_EventScript_TryGiveHMSurf
+
+PetalburgCity_WallysHouse_EventScript_TryGiveHMSurf::
 	giveitem ITEM_HM_SURF
+	goto_if_eq VAR_RESULT, FALSE, PetalburgCity_WallysHouse_EventScript_SurfBagFull
 	setflag FLAG_RECEIVED_HM_SURF
 	msgbox PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces, MSGBOX_DEFAULT
-	setvar VAR_PETALBURG_CITY_STATE, 5
 	releaseall
 	end
+
+PetalburgCity_WallysHouse_EventScript_SurfBagFull::
+	call Common_EventScript_BagIsFull
+	msgbox PetalburgCity_WallysHouse_Text_SurfTryAgain, MSGBOX_DEFAULT
+	releaseall
+	end
+
+PetalburgCity_WallysHouse_Text_SurfTryAgain:
+	.string "Come back when there's room.\n"
+	.string "I'll keep Surf for you.$"
 
 PetalburgCity_WallysHouse_EventScript_WallysDad::
 	lock
 	faceplayer
+	goto_if_ge VAR_PETALBURG_CITY_STATE, 5, PetalburgCity_WallysHouse_EventScript_DadCheckSurf
+	goto PetalburgCity_WallysHouse_EventScript_DadStory
+
+PetalburgCity_WallysHouse_EventScript_DadCheckSurf::
+	checkitem ITEM_HM_SURF
+	goto_if_eq VAR_RESULT, FALSE, PetalburgCity_WallysHouse_EventScript_TryGiveHMSurf
+
+PetalburgCity_WallysHouse_EventScript_DadStory::
 	goto_if_ge VAR_SE_WALLY_QUEST, 3, PetalburgCity_WallysHouse_EventScript_DadWallyHome
 	goto_if_ge VAR_SE_WALLY_QUEST, 1, PetalburgCity_WallysHouse_EventScript_DadWallyAbroad
 	goto_if_set FLAG_DEFEATED_WALLY_VICTORY_ROAD, PetalburgCity_WallysHouse_EventScript_DefeatedWallyInVictoryRoad

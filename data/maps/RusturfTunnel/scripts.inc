@@ -55,9 +55,8 @@ RusturfTunnel_EventScript_ClearTunnelScene::
 	call RusturfTunnel_EventScript_WandasBoyfriendNotice
 	msgbox RusturfTunnel_Text_YouShatteredBoulderTakeHM, MSGBOX_DEFAULT
 	call_if_between VAR_TEMP_1, 2, 3, RusturfTunnel_EventScript_WandasBoyfriendApproachPlayer
-	giveitem ITEM_HM_STRENGTH
-	setflag FLAG_RECEIVED_HM_STRENGTH
-	msgbox RusturfTunnel_Text_ExplainStrength, MSGBOX_DEFAULT
+	call RusturfTunnel_EventScript_TryGiveStrength
+	call_if_eq VAR_RESULT, FALSE, RusturfTunnel_EventScript_StrengthBagFull
 	closemessage
 	call_if_eq VAR_TEMP_1, 1, RusturfTunnel_EventScript_BoyfriendApproachWanda1
 	call_if_eq VAR_TEMP_1, 2, RusturfTunnel_EventScript_BoyfriendApproachWanda2
@@ -69,6 +68,23 @@ RusturfTunnel_EventScript_ClearTunnelScene::
 	call RusturfTunnel_EventScript_SetRusturfTunnelOpen
 	releaseall
 	end
+
+RusturfTunnel_EventScript_TryGiveStrength::
+	giveitem ITEM_HM_STRENGTH
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+	setflag FLAG_RECEIVED_HM_STRENGTH
+	msgbox RusturfTunnel_Text_ExplainStrength, MSGBOX_DEFAULT
+	setvar VAR_RESULT, TRUE
+	return
+
+RusturfTunnel_EventScript_StrengthBagFull::
+	call Common_EventScript_BagIsFull
+	msgbox RusturfTunnel_Text_StrengthTryAgain, MSGBOX_DEFAULT
+	return
+
+RusturfTunnel_Text_StrengthTryAgain:
+	.string "I'll keep Strength for you at\n"
+	.string "Wanda's house in Verdanturf.$"
 
 RusturfTunnel_EventScript_BoyfriendApproachWanda1::
 	applymovement LOCALID_PLAYER, RusturfTunnel_Movement_PlayerWatchBoyfriend1

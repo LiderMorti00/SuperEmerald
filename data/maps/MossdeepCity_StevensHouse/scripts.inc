@@ -46,10 +46,7 @@ MossdeepCity_StevensHouse_EventScript_StevenGivesDive::
 	applymovement LOCALID_STEVENS_HOUSE_STEVEN, MossdeepCity_StevensHouse_Movement_StevenApproachPlayer
 	waitmovement 0
 	msgbox MossdeepCity_StevensHouse_Text_YouveEarnedHMDive, MSGBOX_DEFAULT
-	giveitem ITEM_HM_DIVE
-	setflag FLAG_RECEIVED_HM_DIVE
-	setflag FLAG_OMIT_DIVE_FROM_STEVEN_LETTER
-	msgbox MossdeepCity_StevensHouse_Text_ExplainDive, MSGBOX_DEFAULT
+	call MossdeepCity_StevensHouse_EventScript_TryGiveDive
 	closemessage
 	delay 20
 	applymovement LOCALID_STEVENS_HOUSE_STEVEN, MossdeepCity_StevensHouse_Movement_StevenReturn
@@ -141,6 +138,36 @@ MossdeepCity_StevensHouse_EventScript_RockDisplay::
 	end
 
 MossdeepCity_StevensHouse_EventScript_Steven::
+	goto_if_ge VAR_STEVENS_HOUSE_STATE, 2, MossdeepCity_StevensHouse_EventScript_CheckDive
+	goto MossdeepCity_StevensHouse_EventScript_StevenStory
+
+MossdeepCity_StevensHouse_EventScript_CheckDive::
+	checkitem ITEM_HM_DIVE
+	goto_if_eq VAR_RESULT, TRUE, MossdeepCity_StevensHouse_EventScript_StevenStory
+	lock
+	faceplayer
+	call MossdeepCity_StevensHouse_EventScript_TryGiveDive
+	release
+	end
+
+MossdeepCity_StevensHouse_EventScript_TryGiveDive::
+	giveitem ITEM_HM_DIVE
+	goto_if_eq VAR_RESULT, FALSE, MossdeepCity_StevensHouse_EventScript_DiveBagFull
+	setflag FLAG_RECEIVED_HM_DIVE
+	setflag FLAG_OMIT_DIVE_FROM_STEVEN_LETTER
+	msgbox MossdeepCity_StevensHouse_Text_ExplainDive, MSGBOX_DEFAULT
+	return
+
+MossdeepCity_StevensHouse_EventScript_DiveBagFull::
+	call Common_EventScript_BagIsFull
+	msgbox MossdeepCity_StevensHouse_Text_DiveTryAgain, MSGBOX_DEFAULT
+	return
+
+MossdeepCity_StevensHouse_Text_DiveTryAgain:
+	.string "I'll keep Dive here. Come talk to\n"
+	.string "me when there's room in your Bag.$"
+
+MossdeepCity_StevensHouse_EventScript_StevenStory::
 	goto_if_ge VAR_SE_STEVEN_QUEST, 3, MossdeepCity_StevensHouse_EventScript_StevenBackHome
 	msgbox MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis, MSGBOX_NPC
 	end

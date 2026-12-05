@@ -93,7 +93,8 @@ Route119_EventScript_BattleMayMudkip::
 Route119_EventScript_DefeatedMay::
 	msgbox Route119_Text_MayPresentForYou, MSGBOX_DEFAULT
 	call Route119_EventScript_GiveFlyHM
-	msgbox Route119_Text_MayExplainFly, MSGBOX_DEFAULT
+	call_if_eq VAR_RESULT, TRUE, Route119_EventScript_MayExplainFly
+	call_if_eq VAR_RESULT, FALSE, Route119_EventScript_FlyBagFull
 	goto Route119_EventScript_RivalExitScottArrive
 	end
 
@@ -123,14 +124,35 @@ Route119_EventScript_BattleBrendanMudkip::
 Route119_EventScript_DefeatedBrendan::
 	msgbox Route119_Text_BrendanIllGiveYouThis, MSGBOX_DEFAULT
 	call Route119_EventScript_GiveFlyHM
-	msgbox Route119_Text_BrendanExplainFly, MSGBOX_DEFAULT
+	call_if_eq VAR_RESULT, TRUE, Route119_EventScript_BrendanExplainFly
+	call_if_eq VAR_RESULT, FALSE, Route119_EventScript_FlyBagFull
 	goto Route119_EventScript_RivalExitScottArrive
 	end
 
 Route119_EventScript_GiveFlyHM::
 	giveitem ITEM_HM_FLY
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	setflag FLAG_RECEIVED_HM_FLY
 	return
+
+Route119_EventScript_MayExplainFly::
+	msgbox Route119_Text_MayExplainFly, MSGBOX_DEFAULT
+	setvar VAR_RESULT, TRUE
+	return
+
+Route119_EventScript_BrendanExplainFly::
+	msgbox Route119_Text_BrendanExplainFly, MSGBOX_DEFAULT
+	setvar VAR_RESULT, TRUE
+	return
+
+Route119_EventScript_FlyBagFull::
+	call Common_EventScript_BagIsFull
+	msgbox Route119_Text_FlyTryAgain, MSGBOX_DEFAULT
+	return
+
+Route119_Text_FlyTryAgain:
+	.string "I'll leave Fly with the researcher\n"
+	.string "at the Weather Institute.$"
 
 Route119_EventScript_RivalExitScottArrive::
 	closemessage

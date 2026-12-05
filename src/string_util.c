@@ -385,30 +385,20 @@ static u8 *ExpandText(u8 *dest, const u8 *src, bool32 dialogue)
             atWordStart = FALSE;
             break;
         case EXT_CTRL_CODE_BEGIN:
-            *dest++ = c;
-            c = *src++;
-            *dest++ = c;
+        {
+            u32 length = max(1, GetExtCtrlCodeLength(*src));
 
-            switch (c)
-            {
-            case EXT_CTRL_CODE_RESET_FONT:
-            case EXT_CTRL_CODE_PAUSE_UNTIL_PRESS:
-            case EXT_CTRL_CODE_FILL_WINDOW:
-            case EXT_CTRL_CODE_JPN:
-            case EXT_CTRL_CODE_ENG:
-            case EXT_CTRL_CODE_PAUSE_MUSIC:
-            case EXT_CTRL_CODE_RESUME_MUSIC:
-                break;
-            case EXT_CTRL_CODE_COLOR_HIGHLIGHT_SHADOW:
-            case EXT_CTRL_CODE_TEXT_COLORS:
+            *dest++ = c;
+            while (length-- != 0)
                 *dest++ = *src++;
-                [[fallthrough]];
-            case EXT_CTRL_CODE_PLAY_BGM:
-                *dest++ = *src++;
-                [[fallthrough]];
-            default:
-                *dest++ = *src++;
-            }
+            break;
+        }
+        case CHAR_DYNAMIC:
+        case CHAR_KEYPAD_ICON:
+        case CHAR_EXTRA_SYMBOL:
+            *dest++ = c;
+            *dest++ = *src++;
+            atWordStart = TRUE;
             break;
         case EOS:
             *dest = EOS;
@@ -761,7 +751,7 @@ u8 GetExtCtrlCodeLength(u8 code)
         [EXT_CTRL_CODE_ENG]                    = 1,
         [EXT_CTRL_CODE_PAUSE_MUSIC]            = 1,
         [EXT_CTRL_CODE_RESUME_MUSIC]           = 1,
-        [EXT_CTRL_CODE_SPEAKER]                = 1,
+        [EXT_CTRL_CODE_SPEAKER]                = 2,
         [EXT_CTRL_CODE_ACCENT]                 = 2,
         [EXT_CTRL_CODE_BACKGROUND]             = 2,
         [EXT_CTRL_CODE_TEXT_COLORS]            = 4,

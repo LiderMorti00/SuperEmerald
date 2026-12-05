@@ -17,25 +17,25 @@ GHOST_BATTLE_TEST("Ghost battle: Player cannot use select moves")
         NOT ANIMATION(ANIM_TYPE_MOVE, MOVE_CONFUSION, player);
         MESSAGE("Wobbuffet is too scared to move!");
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_MON_SCARED, player);
-        MESSAGE("GHOST: Get out…… Get out……");
+        MESSAGE("Ghost: Get out…… Get out……");
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_GHOST_GET_OUT, opponent);
 
         NOT ANIMATION(ANIM_TYPE_MOVE, MOVE_WATER_GUN, player);
         MESSAGE("Wobbuffet is too scared to move!");
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_MON_SCARED, player);
-        MESSAGE("GHOST: Get out…… Get out……");
+        MESSAGE("Ghost: Get out…… Get out……");
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_GHOST_GET_OUT, opponent);
 
         NOT ANIMATION(ANIM_TYPE_MOVE, MOVE_THUNDERSHOCK, player);
         MESSAGE("Wobbuffet is too scared to move!");
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_MON_SCARED, player);
-        MESSAGE("GHOST: Get out…… Get out……");
+        MESSAGE("Ghost: Get out…… Get out……");
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_GHOST_GET_OUT, opponent);
 
         NOT ANIMATION(ANIM_TYPE_MOVE, MOVE_EMBER, player);
         MESSAGE("Wobbuffet is too scared to move!");
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_MON_SCARED, player);
-        MESSAGE("GHOST: Get out…… Get out……");
+        MESSAGE("Ghost: Get out…… Get out……");
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_GHOST_GET_OUT, opponent);
     }
 }
@@ -65,7 +65,7 @@ GHOST_BATTLE_TEST("Ghost battle: Intro plays correctly (with Silph Scope)")
         MESSAGE("The GHOST appeared!");
         MESSAGE("SILPH SCOPE unveiled the GHOST's identity!");
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_SILPH_SCOPED, opponent);
-        MESSAGE("The GHOST was MAROWAK!");
+        MESSAGE("The GHOST was Marowak!");
         MESSAGE("Go! Wobbuffet!");
     }
 }
