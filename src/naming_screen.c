@@ -1888,7 +1888,14 @@ static void BufferCharacter(u8 ch)
 
 static void SaveInputText(void)
 {
-    StringCopyN(sNamingScreen->destBuffer, sNamingScreen->textBuffer, sNamingScreen->template->maxChars + 1);
+    // A caught Pokemon must keep its species name when the player confirms
+    // an empty nickname. Handle this in the naming screen itself so it works
+    // regardless of which callback is used after the naming screen closes.
+    if (sNamingScreen->templateNum == NAMING_SCREEN_CAUGHT_MON
+     && sNamingScreen->textBuffer[0] == EOS)
+        StringCopy(sNamingScreen->destBuffer, GetSpeciesName(sNamingScreen->monSpecies));
+    else
+        StringCopyN(sNamingScreen->destBuffer, sNamingScreen->textBuffer, sNamingScreen->template->maxChars + 1);
 }
 
 static void LoadGfx(void)
