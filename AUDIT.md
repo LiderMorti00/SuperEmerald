@@ -653,14 +653,16 @@ Similar characters kept because they have distinct roles:
 - `.github/workflows/build.yml`: build-firered and build-leafgreen removed (Emerald is the
   only target). The `build` job now needs [build-emerald, release, test].
 - Save format, measured in the game build and the test build:
-  - SaveBlock1: 15192 bytes, including the Johto/Kanto/Sinnoh extFlags block
+  - SaveBlock1: 15472 bytes after expanding the Items pocket from 30 to 100 slots, including the Johto/Kanto/Sinnoh extFlags block
     (EXT_FLAGS_START 0x2000, 0x1300 flags);
   - SaveBlock2: 3884 bytes;
   - SaveBlock3: 924 bytes;
   - PokemonStorage: 34144 bytes.
 
-  `test/save.c` now pins these values, so any accidental layout change fails CI.
-  `make check TESTS=SaveBlock`: 3/3 PASS.
+  The 100-slot Items pocket adds 280 bytes inside SaveBlock1 and shifts fields that follow the bag.
+  The test now pins the intentional 15472-byte layout; loading saves made with the old 30-slot layout
+  has not been verified and should not be assumed compatible.
+  `test/save.c` pins these values, so any further accidental layout change fails CI.
 - Item descriptions shortened: SILVER WING ("colored feather that" was 110 px), SECRET POTION
   (108 px) and LUNAR WING (106 px). `make check TESTS="Item descriptions"`: PASS.
 - Save round trip in ROM: save at Vermilion, close mGBA, reopen with the same .sav,
