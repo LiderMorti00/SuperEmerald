@@ -34,15 +34,15 @@ RustboroCity_CuttersHouse_Text_YouCanPutThisHMToGoodUse:
 	.string "Go on, take it!$"
 
 RustboroCity_CuttersHouse_Text_ExplainCut:
-	.string "That HIDDEN MACHINE contains CUT.\p"
+	.string "That hidden machine contains Cut.\p"
 	.string "You can use HM moves outside battle\n"
-	.string "without teaching them to a POKéMON.\p"
-	.string "Keep the HM in your BAG and bring a\n"
-	.string "POKéMON that can learn the move.\p"
-	.string "Once you earn the STONE BADGE,\n"
+	.string "without teaching them to a Pokémon.\p"
+	.string "Keep the HM in your Bag and bring a\n"
+	.string "Pokémon that can learn the move.\p"
+	.string "Once you earn the Stone Badge,\n"
 	.string "face a small tree and press A to\l"
-	.string "use CUT. Look for FIELD MOVES in\l"
-	.string "your POKéMON's menu, too.$"
+	.string "use Cut. Look for FIELD MOVES in\l"
+	.string "your Pokémon's menu, too.$"
 
 RustboroCity_CuttersHouse_Text_DadHelpedClearLandOfTrees:
 	.string "When they were expanding the city of\n"

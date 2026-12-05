@@ -998,10 +998,10 @@ static void MatchCall_BufferCallMessageText(const match_call_text_data_t *textDa
     // Super Emerald: STEVEN names the MEGA STONE of the player's starter, or knows it was found
     if (textData[i].text == MatchCall_Text_StevenMegaStone && SeBufferStarterMegaStone())
     {
-        StringExpandPlaceholders(dest, MatchCall_Text_StevenMegaStoneFound);
+        StringExpandDialogue(dest, MatchCall_Text_StevenMegaStoneFound);
         return;
     }
-    StringExpandPlaceholders(dest, textData[i].text);
+    StringExpandDialogue(dest, textData[i].text);
 }
 
 static void MatchCall_BufferCallMessageTextByRematchTeam(const match_call_text_data_t *textData, u16 idx, u8 *dest)
@@ -1021,7 +1021,7 @@ static void MatchCall_BufferCallMessageTextByRematchTeam(const match_call_text_d
             i--;
         if (textData[i].flagToSetOnCompletion != NO_FLAG_TO_SET)
             FlagSet(textData[i].flagToSetOnCompletion);
-        StringExpandPlaceholders(dest, textData[i].text);
+        StringExpandDialogue(dest, textData[i].text);
     }
     else
     {
@@ -1040,7 +1040,7 @@ static void MatchCall_BufferCallMessageTextByRematchTeam(const match_call_text_d
             } while (0);
         }
         // If the game hasn't been cleared yet, the index remains on the basic "preparing for rematch" call.
-        StringExpandPlaceholders(dest, textData[i].text);
+        StringExpandDialogue(dest, textData[i].text);
     }
 #endif //FREE_MATCH_CALL
 }

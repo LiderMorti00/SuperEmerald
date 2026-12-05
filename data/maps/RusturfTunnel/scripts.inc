@@ -495,11 +495,9 @@ RusturfTunnel_Text_ExplainStrength:
 	.string "large boulders for you.$"
 
 RusturfTunnel_Text_WandaReunion:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}"
-	.string "{FONT_NORMAL_HEAVY}Wanda's boyfriend:{FONT_NORMAL} Wanda!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wanda's boyfriend:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wanda!\n"
 	.string "Now I can see you anytime!\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}"
-	.string "{FONT_NORMAL_HEAVY}Wanda:{FONT_NORMAL} That's…wonderful.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wanda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That's…wonderful.\p"
 	.string "Please, take some rest at my home.$"
 
 RusturfTunnel_Text_BoyfriendOnOtherSideOfRock:

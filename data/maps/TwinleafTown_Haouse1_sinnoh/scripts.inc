@@ -8,7 +8,7 @@ TwinleafTown_Haouse1_EventScript_PtNpc1::
 
 TwinleafTown_Haouse1_Text_PtNpc1::
 	.string "Did you know?\p"
-	.string "The POKéMON PROFESSOR in the next\n"
+	.string "The Pokémon professor in the next\n"
 	.string "town over once spent four long years\l"
 	.string "away on his research.\p"
 	.string "I wonder what amazing POKéMON he\n"

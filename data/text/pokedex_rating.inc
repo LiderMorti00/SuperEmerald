@@ -92,7 +92,7 @@ gBirchDexRatingText_LessThan170::
 
 gBirchDexRatingText_LessThan180::
 	.string "I would say you already qualify as\n"
-	.string "a POKéMON PROFESSOR, and a good\l"
+	.string "a Pokémon professor, and a good\l"
 	.string "one, too!$"
 
 gBirchDexRatingText_LessThan190::
@@ -198,7 +198,7 @@ PokedexRating_Text_LessThan140::
 
 PokedexRating_Text_LessThan150::
 	.string "I have nothing left to say!\n"
-	.string "You're the POKéMON PROFESSOR now!$"
+	.string "You're the Pokémon professor now!$"
 
 PokedexRating_Text_Complete::
 	.string "Your POKéDEX is entirely complete!\n"

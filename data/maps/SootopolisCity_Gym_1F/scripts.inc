@@ -96,7 +96,7 @@ SootopolisCity_Gym_1F_EventScript_WelcomeChampion::
 	end
 
 SootopolisCity_Gym_1F_Text_WelcomeChampion:
-	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} Welcome back, CHAMPION.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome back, CHAMPION.\p"
 	.string "The younger TRAINERS still ask me\n"
 	.string "about the day you crossed that ice.\p"
 	.string "The Cave of Origin has been silent\n"
@@ -212,7 +212,7 @@ SootopolisCity_Gym_1F_Text_GymGuidePostVictory:
 	.string "set for the Pokémon League challenge!$"
 
 SootopolisCity_Gym_1F_Text_JuanIntro:
-	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} Welcome, {PLAYER}{KUN}.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome, {PLAYER}{KUN}.\n"
 	.string "I've been expecting you.\p"
 	.string "You saved Sootopolis from the clash\n"
 	.string "of the super-ancient POKéMON.\p"
@@ -261,7 +261,7 @@ SootopolisCity_Gym_1F_Text_RegisteredJuan:
 	.string "in the POKéNAV.$"
 
 SootopolisCity_Gym_1F_Text_JuanPostBattle:
-	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} Look at the water today.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Look at the water today.\n"
 	.string "Not a ripple out of place.\p"
 	.string "Rayquaza has gone back to the sky,\n"
 	.string "and Sootopolis can breathe again.\l"
@@ -289,7 +289,7 @@ SootopolisCity_Gym_1F_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 SootopolisCity_Gym_1F_Text_JuanPreRematch:
-	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} Ah, this GYM had returned to\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, this GYM had returned to\n"
 	.string "its usual state of serenity…\p"
 	.string "But our young typhoon has returned\n"
 	.string "to put us to the test again!\p"
@@ -302,7 +302,7 @@ SootopolisCity_Gym_1F_Text_JuanRematchDefeat:
 	.string "You have defeated me again!$"
 
 SootopolisCity_Gym_1F_Text_JuanPostRematch:
-	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} If I asked you to become my\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If I asked you to become my\n"
 	.string "apprentice, you would refuse, I am sure.\p"
 	.string "Just as I once learned from Juan,\n"
 	.string "you learn from every battle you fight.\p"
@@ -310,7 +310,7 @@ SootopolisCity_Gym_1F_Text_JuanPostRematch:
 	.string "of greatness!$"
 
 SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons:
-	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} Ah, this GYM had returned to\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, this GYM had returned to\n"
 	.string "its usual state of serenity…\p"
 	.string "But our young typhoon has returned\n"
 	.string "to put us to the test again!\p"

@@ -14,7 +14,7 @@ SE_EventScript_StevenStarterStoneFound::
 	return
 
 SE_Text_StevenStarterStoneHint::
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} About those MEGA STONES…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} About those MEGA STONES…\p"
 	.string "I found a {STR_VAR_1}.\n"
 	.string "It works with {STR_VAR_2}.\p"
 	.string "It's on Route 114, just west of\n"
@@ -23,7 +23,7 @@ SE_Text_StevenStarterStoneHint::
 	.string "to the Pokémon League.$"
 
 SE_Text_StevenStarterStoneFound::
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} And you already found the\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} And you already found the\n"
 	.string "{STR_VAR_1}, I see.\p"
 	.string "I'd love to see your {STR_VAR_2}\n"
 	.string "MEGA EVOLVE someday.$"

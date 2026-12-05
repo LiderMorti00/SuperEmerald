@@ -23,7 +23,7 @@ SE_Text_BirchCanalaveTicket:
 	.string "CHAMPION of Johto now, too?\l"
 	.string "That's incredible!\p"
 	.string "Listen, I have a friend who is a\n"
-	.string "POKéMON PROFESSOR in Sinnoh.\l"
+	.string "Pokémon professor in Sinnoh.\l"
 	.string "His name is Prof. Rowan.\p"
 	.string "I told him all about you, and he\n"
 	.string "said he'd love to meet you.\p"

@@ -2293,7 +2293,7 @@ MatchCall_Text_Drake::
 	.string "Don't you agree, {PLAYER}?$"
 
 MatchCall_Text_Wallace::
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} Hello, {PLAYER}{KUN}.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, {PLAYER}{KUN}.\n"
 	.string "Have you been to Sootopolis lately?\p"
 	.string "Wallace, its GYM LEADER, is a dear\n"
 	.string "friend of mine.\p"
@@ -2772,7 +2772,7 @@ MatchCall_Text_Norman_PostRematch::
 	.string "How much higher will you soar?$"
 
 MatchCall_Text_Steven1::
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} Hi, {PLAYER}{KUN}!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, {PLAYER}{KUN}!\p"
 	.string "Have you been to Mauville\n"
 	.string "already?\p"
 	.string "You should visit the BIKE SHOP\n"
@@ -2783,7 +2783,7 @@ MatchCall_Text_Steven1::
 	.string "there.$"
 
 MatchCall_Text_Steven2::
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} Hi, {PLAYER}{KUN}!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, {PLAYER}{KUN}!\p"
 	.string "I've met a lot of different\n"
 	.string "TRAINERS so far.\p"
 	.string "But you're one of a kind.\n"
@@ -2791,7 +2791,7 @@ MatchCall_Text_Steven2::
 
 @ Super Emerald: after the MEGA RING (PETALBURG) and before MT. PYRE
 MatchCall_Text_StevenMegaStone::
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} Hi, {PLAYER}{KUN}!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, {PLAYER}{KUN}!\p"
 	.string "I've found a {STR_VAR_1}.\n"
 	.string "It works with {STR_VAR_2}.\p"
 	.string "Look on Route 114, just west of\n"
@@ -2800,14 +2800,14 @@ MatchCall_Text_StevenMegaStone::
 	.string "Pokémon League.$"
 
 MatchCall_Text_StevenMegaStoneFound::
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} Hi, {PLAYER}{KUN}!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, {PLAYER}{KUN}!\p"
 	.string "So you found the {STR_VAR_1}.\n"
 	.string "Have you tried MEGA EVOLUTION yet?\p"
 	.string "The bond between you and {STR_VAR_2}\n"
 	.string "is what makes it shine.$"
 
 MatchCall_Text_Steven3::
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} Hi, {PLAYER}{KUN}!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, {PLAYER}{KUN}!\p"
 	.string "When you're on an adventure with\n"
 	.string "your POKéMON, what do you think?\p"
 	.string "Do you consider them to be strong\n"
@@ -2818,7 +2818,7 @@ MatchCall_Text_Steven3::
 	.string "adventure's significance changes.$"
 
 MatchCall_Text_Steven4::
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} Hello?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello?\n"
 	.string "{PLAYER}{KUN}?\p"
 	.string "I'm involved in a spot of trouble\n"
 	.string "at the Space Center.\p"
@@ -2826,7 +2826,7 @@ MatchCall_Text_Steven4::
 	.string "Bye!$"
 
 MatchCall_Text_Steven5::
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} Oh!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh!\n"
 	.string "{PLAYER}{KUN}!\p"
 	.string "There's no need to talk.\n"
 	.string "It's past time for talking.\p"
@@ -2839,7 +2839,7 @@ MatchCall_Text_Steven6::
 	.string "the call…$"
 
 MatchCall_Text_Steven7::
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} {PLAYER}{KUN}… Congratulations\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}… Congratulations\n"
 	.string "for entering the Hall of Fame.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"

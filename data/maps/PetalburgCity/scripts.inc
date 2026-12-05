@@ -797,7 +797,7 @@ PetalburgCity_Movement_StevenLeave:
 	step_end
 
 PetalburgCity_Text_StevenMegaRing:
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} Hello, {PLAYER}{KUN}.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, {PLAYER}{KUN}.\n"
 	.string "So you beat your father, Norman!\p"
 	.string "I had a feeling you would.\n"
 	.string "That's why I came all this way.\p"
@@ -807,7 +807,7 @@ PetalburgCity_Text_StevenMegaRing:
 	.string "I want you to have this.$"
 
 PetalburgCity_Text_StevenExplainMegaRing:
-	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} That MEGA RING holds a KEY\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That MEGA RING holds a KEY\n"
 	.string "STONE.\p"
 	.string "Remember the stones I found in\n"
 	.string "Granite Cave? The ones that fell\l"

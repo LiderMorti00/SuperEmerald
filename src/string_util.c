@@ -344,8 +344,31 @@ u8 *ConvertIntToHexStringN(u8 *dest, s32 value, enum StringConvertMode mode, u8 
     return dest;
 }
 
-u8 *StringExpandPlaceholders(u8 *dest, const u8 *src)
+static const struct
 {
+    const u8 *original;
+    const u8 *replacement;
+} sDialogueSpellings[] =
+{
+    {COMPOUND_STRING("POKéMON"), COMPOUND_STRING("Pokémon")},
+    {COMPOUND_STRING("POKEMON"), COMPOUND_STRING("Pokémon")},
+    {COMPOUND_STRING("POKéDEX"), COMPOUND_STRING("Pokédex")},
+    {COMPOUND_STRING("POKéNAV"), COMPOUND_STRING("PokéNav")},
+    {COMPOUND_STRING("POKéNAVS"), COMPOUND_STRING("PokéNavs")},
+};
+
+static bool32 IsDialogueWordChar(u8 c)
+{
+    return (c >= CHAR_A && c <= CHAR_Z)
+        || (c >= CHAR_a && c <= CHAR_z)
+        || c == CHAR_e_ACUTE
+        || c == CHAR_E_ACUTE;
+}
+
+static u8 *ExpandText(u8 *dest, const u8 *src, bool32 dialogue)
+{
+    bool32 atWordStart = TRUE;
+
     for (;;)
     {
         u8 c = *src++;
@@ -357,7 +380,9 @@ u8 *StringExpandPlaceholders(u8 *dest, const u8 *src)
         case PLACEHOLDER_BEGIN:
             placeholderId = *src++;
             expandedString = GetExpandedPlaceholder(placeholderId);
-            dest = StringExpandPlaceholders(dest, expandedString);
+            // Player names and nicknames must retain their original spelling.
+            dest = ExpandText(dest, expandedString, FALSE);
+            atWordStart = FALSE;
             break;
         case EXT_CTRL_CODE_BEGIN:
             *dest++ = c;
@@ -388,13 +413,40 @@ u8 *StringExpandPlaceholders(u8 *dest, const u8 *src)
         case EOS:
             *dest = EOS;
             return dest;
-        case CHAR_PROMPT_SCROLL:
-        case CHAR_PROMPT_CLEAR:
-        case CHAR_NEWLINE:
         default:
+            if (dialogue && atWordStart && c == CHAR_P)
+            {
+                const u8 *word = src - 1;
+                for (u32 i = 0; i < ARRAY_COUNT(sDialogueSpellings); i++)
+                {
+                    const u8 *original = sDialogueSpellings[i].original;
+                    u32 length = StringLength(original);
+                    if (StringCompareN(word, original, length) == 0 && !IsDialogueWordChar(word[length]))
+                    {
+                        dest = StringCopy(dest, sDialogueSpellings[i].replacement);
+                        src = word + length;
+                        break;
+                    }
+                }
+                if (src != word + 1)
+                {
+                    atWordStart = FALSE;
+                    break;
+                }
+            }
+            atWordStart = !IsDialogueWordChar(c);
             *dest++ = c;
         }
     }
+}
+u8 *StringExpandPlaceholders(u8 *dest, const u8 *src)
+{
+    return ExpandText(dest, src, FALSE);
+}
+
+u8 *StringExpandDialogue(u8 *dest, const u8 *src)
+{
+    return ExpandText(dest, src, TRUE);
 }
 
 u8 *StringBraille(u8 *dest, const u8 *src)

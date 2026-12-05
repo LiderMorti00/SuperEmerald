@@ -569,7 +569,7 @@ SE_EventScript_CozmoMetVisitor::
 	end
 
 SE_Text_CozmoBirthIslandNotYet:
-	.string "{FONT_NORMAL_HEAVY}Prof. Cozmo:{FONT_NORMAL} Have you been to\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Have you been to\n"
 	.string "Birth Island yet?\p"
 	.string "Show your AURORA TICKET at the\n"
 	.string "harbor in Lilycove City.\p"
@@ -577,7 +577,7 @@ SE_Text_CozmoBirthIslandNotYet:
 	.string "stop and see where it goes.$"
 
 SE_Text_CozmoBirthIslandMet:
-	.string "{FONT_NORMAL_HEAVY}Prof. Cozmo:{FONT_NORMAL} You met the visitor on\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You met the visitor on\n"
 	.string "Birth Island? So it was a POKéMON!\p"
 	.string "Those traces in the METEORITE…\n"
 	.string "Could they have come from it?\p"
@@ -595,7 +595,7 @@ SE_EventScript_WallyMysticTicket::
 	return
 
 SE_Text_RivalEonTicket:
-	.string "{FONT_NORMAL_HEAVY}{RIVAL}:{FONT_NORMAL} {PLAYER}{KUN}! Congratulations,\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}! Congratulations,\n"
 	.string "CHAMPION!\p"
 	.string "Dad got this from a friend, but I\n"
 	.string "think you should have it.\p"
@@ -604,7 +604,7 @@ SE_Text_RivalEonTicket:
 	.string "POKéMON is said to live.$"
 
 SE_Text_BrineyOldSeaMap:
-	.string "{FONT_NORMAL_HEAVY}Mr. Briney:{FONT_NORMAL} Ahoy, CHAMPION!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahoy, CHAMPION!\p"
 	.string "While tidying up, I found this old\n"
 	.string "map. It shows an island I've never\l"
 	.string "sailed to.\p"
@@ -616,7 +616,7 @@ SE_Text_BrineyOldSeaMap:
 	.string "it!$"
 
 SE_Text_CozmoAuroraTicket:
-	.string "{FONT_NORMAL_HEAVY}Prof. Cozmo:{FONT_NORMAL} Ah, the new CHAMPION!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, the new CHAMPION!\p"
 	.string "I've traced other meteorite falls.\n"
 	.string "One of the stones landed far out\l"
 	.string "at sea, on Birth Island.\p"
@@ -627,7 +627,7 @@ SE_Text_CozmoAuroraTicket:
 	.string "goes before you take another step.$"
 
 SE_Text_WallyMysticTicket:
-	.string "{FONT_NORMAL_HEAVY}Wally:{FONT_NORMAL} {PLAYER}! You're the CHAMPION\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You're the CHAMPION\n"
 	.string "now. That's amazing!\p"
 	.string "My uncle got this ticket, but I'm\n"
 	.string "not strong enough to use it yet.\p"

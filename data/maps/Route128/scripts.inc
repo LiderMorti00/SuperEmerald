@@ -242,16 +242,16 @@ Route128_EventScript_Carlee::
 	end
 
 Route128_Text_ArchieWhatHappened:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}{FONT_NORMAL_HEAVY}Archie:{FONT_NORMAL} What happened…\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What happened…\n"
 	.string "What is this wretched scene…\p"
 	.string "Did I…make a horrible mistake?$"
 
 Route128_Text_ArchieIOnlyWanted:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}{FONT_NORMAL_HEAVY}Archie:{FONT_NORMAL} I…\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I…\n"
 	.string "I only wanted…$"
 
 Route128_Text_MaxieDoYouUnderstandNow:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{FONT_NORMAL_HEAVY}Maxie:{FONT_NORMAL} Do you understand now,\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you understand now,\n"
 	.string "Archie?\p"
 	.string "Do you finally see how disastrous\n"
 	.string "your dream turned out to be?\p"
@@ -260,7 +260,7 @@ Route128_Text_MaxieDoYouUnderstandNow:
 	.string "completely out of control!$"
 
 Route128_Text_MaxieResposibilityFallsToArchieAndMe:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{FONT_NORMAL_HEAVY}Maxie:{FONT_NORMAL} {PLAYER}, don't say anything.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, don't say anything.\p"
 	.string "I know that I have no right to be\n"
 	.string "critical of Archie…\p"
 	.string "But the way things are now, I doubt\n"
@@ -272,17 +272,17 @@ Route128_Text_MaxieResposibilityFallsToArchieAndMe:
 	.string "to this falls to Archie and me…$"
 
 Route128_Text_MaxieThisDefiesBelief:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{FONT_NORMAL_HEAVY}Maxie:{FONT_NORMAL} This defies belief…\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This defies belief…\p"
 	.string "Those super-ancient POKéMON…\p"
 	.string "Their power is unbelievable.\n"
 	.string "They've upset the balance of nature…$"
 
 Route128_Text_StevenWhatIsHappening:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} {PLAYER}{KUN}!\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}!\n"
 	.string "What is happening?$"
 
 Route128_Text_StevenWholeWorldWillDrown:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} This is terrible…\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This is terrible…\p"
 	.string "After the scorching heat wave ended,\n"
 	.string "this deluge began.\p"
 	.string "If this doesn't stop, all of Hoenn…\n"
@@ -294,7 +294,7 @@ Route128_Text_StevenWholeWorldWillDrown:
 	.string "Sootopolis might provide answers…$"
 
 Route128_Text_StevenImGoingToSootopolis:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} {PLAYER}{KUN}…\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}…\n"
 	.string "I don't know what you intend to do,\l"
 	.string "but don't do anything reckless.\p"
 	.string "Okay.\n"
