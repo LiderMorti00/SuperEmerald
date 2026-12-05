@@ -6,6 +6,7 @@ on:
       - master
       - upcoming
       - custom-features
+      - 'upstream-sync-*'
   pull_request:
   workflow_dispatch:
 
