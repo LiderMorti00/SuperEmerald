@@ -687,7 +687,7 @@ LittlerootTown_ProfessorBirchsLab_Text_BirchEnjoysRivalsHelpToo:
 	.string "There's a lot of love there.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon:
-	.string "Prof. Birch: So, {PLAYER}{KUN}.\p"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} So, {PLAYER}{KUN}.\p"
 	.string "I've heard so much about you from\n"
 	.string "your father.\p"
 	.string "I've heard that you don't have your\n"
@@ -702,11 +702,11 @@ LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon:
 	.string "{PLAYER} received the {STR_VAR_1}!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_WhyNotGiveNicknameToMon:
-	.string "Prof. Birch: While you're at it, why not\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} While you're at it, why not\n"
 	.string "give a nickname to that {STR_VAR_1}?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MightBeGoodIdeaToGoSeeRival:
-	.string "Prof. Birch: If you work at POKéMON\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} If you work at POKéMON\n"
 	.string "and gain experience, I think you'll make\l"
 	.string "an extremely good TRAINER.\p"
 	.string "My kid, {RIVAL}, is also studying\n"
@@ -715,17 +715,17 @@ LittlerootTown_ProfessorBirchsLab_Text_MightBeGoodIdeaToGoSeeRival:
 	.string "a good idea to go see {RIVAL}?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou:
-	.string "Prof. Birch: Great!\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} Great!\n"
 	.string "{RIVAL} should be happy, too.\p"
 	.string "Get {RIVAL} to teach you what it\n"
 	.string "means to be a TRAINER.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_DontBeThatWay:
-	.string "Prof. Birch: Oh, don't be that way.\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} Oh, don't be that way.\n"
 	.string "You should go meet my kid.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchRivalGoneHome:
-	.string "Prof. Birch: {RIVAL}?\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} {RIVAL}?\n"
 	.string "Gone home, I think.\p"
 	.string "Or maybe that kid's scrabbling around\n"
 	.string "in tall grass again somewhere…\p"
@@ -733,7 +733,7 @@ LittlerootTown_ProfessorBirchsLab_Text_BirchRivalGoneHome:
 	.string "you should get some rest at home.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_HeardYouBeatRivalTakePokedex:
-	.string "Prof. Birch: Oh, hi, {PLAYER}{KUN}!\p"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} Oh, hi, {PLAYER}{KUN}!\p"
 	.string "I heard you beat {RIVAL} on\n"
 	.string "your first try. That's excellent!\p"
 	.string "{RIVAL}'s been helping with my research\n"
@@ -748,7 +748,7 @@ LittlerootTown_ProfessorBirchsLab_Text_ReceivedPokedex:
 	.string "{PLAYER} received the POKéDEX!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex:
-	.string "Prof. Birch: The POKéDEX is a high-tech\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} The POKéDEX is a high-tech\n"
 	.string "tool that automatically makes a record\l"
 	.string "of any POKéMON you meet or catch.\p"
 	.string "My kid, {RIVAL}, goes everywhere\n"
@@ -759,19 +759,19 @@ LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex:
 	.string "doing fieldwork, and shows me.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CountlessPokemonAwait:
-	.string "Prof. Birch: Countless POKéMON\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} Countless POKéMON\n"
 	.string "await you!\p"
 	.string "Argh, I'm getting the itch to get out\n"
 	.string "and do fieldwork again!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayGotPokedexTooTakeThese:
-	.string "May: Oh, wow, {PLAYER}{KUN}!\n"
+	.string "{FONT_NORMAL_HEAVY}May:{FONT_NORMAL} Oh, wow, {PLAYER}{KUN}!\n"
 	.string "You got a POKéDEX, too!\p"
 	.string "That's great! Just like me!\n"
 	.string "I've got something for you, too!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CatchCutePokemonWithPokeBalls:
-	.string "May: It's fun if you can get a lot of\n"
+	.string "{FONT_NORMAL_HEAVY}May:{FONT_NORMAL} It's fun if you can get a lot of\n"
 	.string "POKéMON!\p"
 	.string "I'm going to look all over the place\n"
 	.string "because I want different POKéMON.\p"
@@ -782,17 +782,17 @@ LittlerootTown_ProfessorBirchsLab_Text_OhYourBagsFull:
 	.string "Oh? Your BAG's full.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayWhereShouldIGoNext:
-	.string "May: I wonder where I should go look\n"
+	.string "{FONT_NORMAL_HEAVY}May:{FONT_NORMAL} I wonder where I should go look\n"
 	.string "for POKéMON next?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanGotPokedexTooTakeThese:
-	.string "Brendan: Huh…\n"
+	.string "{FONT_NORMAL_HEAVY}Brendan:{FONT_NORMAL} Huh…\n"
 	.string "So you got a POKéDEX, too.\p"
 	.string "Well then, here.\n"
 	.string "I'll give you these.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CatchCoolPokemonWithPokeBalls:
-	.string "Brendan: You know it's more fun to\n"
+	.string "{FONT_NORMAL_HEAVY}Brendan:{FONT_NORMAL} You know it's more fun to\n"
 	.string "have a whole bunch of POKéMON.\p"
 	.string "I'm going to explore all over the place\n"
 	.string "to find different POKéMON.\p"
@@ -803,7 +803,7 @@ LittlerootTown_ProfessorBirchsLab_Text_HeyYourBagsFull:
 	.string "Hey, your BAG's full.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanWhereShouldIGoNext:
-	.string "Brendan: Where should I look for\n"
+	.string "{FONT_NORMAL_HEAVY}Brendan:{FONT_NORMAL} Where should I look for\n"
 	.string "POKéMON next…$"
 
 LittlerootTown_ProfessorBirchsLab_Text_SeriousLookingMachine:
@@ -821,7 +821,7 @@ LittlerootTown_ProfessorBirchsLab_Text_BookTooHardToRead:
 	.string "It's a book that's too hard to read.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_OtherRegionsUpgradeToNational:
-	.string "Prof. Birch: Now…\p"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} Now…\p"
 	.string "{PLAYER}{KUN} and {RIVAL}, I've had the two\n"
 	.string "of you help me study POKéMON.\p"
 	.string "Thanks to your help, new facts\n"
@@ -838,47 +838,47 @@ LittlerootTown_ProfessorBirchsLab_Text_OtherRegionsUpgradeToNational:
 	.string "Here, let me see your POKéDEX units.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayUpgradeSoCool:
-	.string "May: Eheheh!\p"
+	.string "{FONT_NORMAL_HEAVY}May:{FONT_NORMAL} Eheheh!\p"
 	.string "It's so cool that even my POKéDEX\n"
 	.string "is getting updated!\p"
 	.string "It's because you went out and caught\n"
 	.string "so many POKéMON, {PLAYER}{KUN}!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanYouCanThankMe:
-	.string "Brendan: I went out all over Hoenn\n"
+	.string "{FONT_NORMAL_HEAVY}Brendan:{FONT_NORMAL} I went out all over Hoenn\n"
 	.string "and checked out POKéMON.\p"
 	.string "You can thank me for getting\n"
 	.string "the NATIONAL Mode POKéDEX.\p"
 	.string "Yep, you're lucky, {PLAYER}!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_OkayAllDone:
-	.string "Prof. Birch: Okay, all done!$"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} Okay, all done!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_PokedexUpgradedToNational:
 	.string "{PLAYER}'s POKéDEX was upgraded\n"
 	.string "to the NATIONAL Mode!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting2:
-	.string "Prof. Birch: But listen.\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} But listen.\n"
 	.string "You've become the CHAMPION,\l"
 	.string "but your POKéMON journey isn't over.\p"
 	.string "Come back and see me later.\n"
 	.string "I'll have something special for you!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork:
-	.string "May: I think I'll take a short break\n"
+	.string "{FONT_NORMAL_HEAVY}May:{FONT_NORMAL} I think I'll take a short break\n"
 	.string "from fieldwork.\p"
 	.string "I think I'll help the PROF here for\n"
 	.string "a while.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanTakeBreakFromFieldwork:
-	.string "Brendan: For the time being,\n"
+	.string "{FONT_NORMAL_HEAVY}Brendan:{FONT_NORMAL} For the time being,\n"
 	.string "I'm taking a break from fieldwork.\p"
 	.string "I'll be helping out the PROF here\n"
 	.string "for a while.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CompletedDexChoosePokemon:
-	.string "Prof. Birch: Oh, {PLAYER}{KUN}!\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} Oh, {PLAYER}{KUN}!\n"
 	.string "I was waiting for you.\p"
 	.string "You've become the CHAMPION of Hoenn.\n"
 	.string "That's more than just impressive.\p"
@@ -893,37 +893,37 @@ LittlerootTown_ProfessorBirchsLab_Text_CompletedDexChoosePokemon:
 	.string "three POKéMON!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CanHaveAnyOneOfRarePokemon:
-	.string "Prof. Birch: These are rare POKéMON\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} These are rare POKéMON\n"
 	.string "only found in another region!\p"
 	.string "You can have any one of these\n"
 	.string "three POKéMON!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_YoullTakeCyndaquil:
-	.string "Prof. Birch: The FIRE POKéMON\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} The FIRE POKéMON\n"
 	.string "Cyndaquil caught your eye!\p"
 	.string "You're as sharp as ever!\p"
 	.string "So the Cyndaquil is your choice?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_YoullTakeTotodile:
-	.string "Prof. Birch: The WATER POKéMON\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} The WATER POKéMON\n"
 	.string "Totodile is your choice!\p"
 	.string "You know how to pick a good one.\p"
 	.string "So, you'll take the Totodile?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_YoullTakeChikorita:
-	.string "Prof. Birch: The GRASS POKéMON\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} The GRASS POKéMON\n"
 	.string "Chikorita is your choice!\p"
 	.string "You sure know what you're doing.\p"
 	.string "So, you'll take the Chikorita?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_TakeYourTimeAllInvaluable:
-	.string "Prof. Birch: Take your time before\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} Take your time before\n"
 	.string "you decide.\p"
 	.string "They're all invaluable POKéMON.$"
 
 @ Unused
 LittlerootTown_ProfessorBirchsLab_Text_PickedFinePokemon:
-	.string "Prof. Birch: I see!\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} I see!\n"
 	.string "You picked a fine POKéMON!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ReceivedJohtoStarter:
@@ -936,7 +936,7 @@ LittlerootTown_ProfessorBirchsLab_Text_NicknameJohtoStarter:
 	.string "the {STR_VAR_1} you received?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting:
-	.string "Prof. Birch: Listen, {PLAYER}{KUN}.\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} Listen, {PLAYER}{KUN}.\n"
 	.string "You've become the CHAMPION,\l"
 	.string "but your POKéMON journey isn't over.\p"
 	.string "There is no end to the road\n"
@@ -954,7 +954,7 @@ LittlerootTown_ProfessorBirchsLab_Text_DontHaveAnyRoomForPokemon:
 	.string "this POKéMON.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere:
-	.string "May: {PLAYER}{KUN}, after this…\n"
+	.string "{FONT_NORMAL_HEAVY}May:{FONT_NORMAL} {PLAYER}{KUN}, after this…\n"
 	.string "What are you going to do?\p"
 	.string "Are you going to keep battling\n"
 	.string "and sharpening your skills?\p"
@@ -963,17 +963,17 @@ LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere:
 	.string "I'm staying here to help the PROF.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanPreferCollectingSlowly:
-	.string "Brendan: Rather than collecting\n"
+	.string "{FONT_NORMAL_HEAVY}Brendan:{FONT_NORMAL} Rather than collecting\n"
 	.string "POKéMON, I prefer slowly and \l"
 	.string "steadily raising the one I chose.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier:
-	.string "May: Oh, hi, {PLAYER}{KUN}!\n"
+	.string "{FONT_NORMAL_HEAVY}May:{FONT_NORMAL} Oh, hi, {PLAYER}{KUN}!\n"
 	.string "Have you gone to that place,\l"
 	.string "the Battle Frontier?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanHaveYouGoneToBattleFrontier:
-	.string "Brendan: Hey, {PLAYER}!\n"
+	.string "{FONT_NORMAL_HEAVY}Brendan:{FONT_NORMAL} Hey, {PLAYER}!\n"
 	.string "Have you gone out to that place,\l"
 	.string "the Battle Frontier?$"
 
@@ -1000,7 +1000,7 @@ LittlerootTown_ProfessorBirchsLab_EventScript_GiveKantoTicket::
 	return
 
 LittlerootTown_ProfessorBirchsLab_Text_SeeYourDad:
-	.string "Prof. Birch: Oh, and one more thing.\p"
+	.string "{FONT_NORMAL_HEAVY}Prof. Birch:{FONT_NORMAL} Oh, and one more thing.\p"
 	.string "Your father dropped by earlier.\n"
 	.string "He has something for you.\p"
 	.string "Go see him at the Petalburg GYM!$"

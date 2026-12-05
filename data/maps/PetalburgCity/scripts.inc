@@ -797,7 +797,7 @@ PetalburgCity_Movement_StevenLeave:
 	step_end
 
 PetalburgCity_Text_StevenMegaRing:
-	.string "Steven: Hello, {PLAYER}{KUN}.\n"
+	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} Hello, {PLAYER}{KUN}.\n"
 	.string "So you beat your father, Norman!\p"
 	.string "I had a feeling you would.\n"
 	.string "That's why I came all this way.\p"
@@ -807,17 +807,17 @@ PetalburgCity_Text_StevenMegaRing:
 	.string "I want you to have this.$"
 
 PetalburgCity_Text_StevenExplainMegaRing:
-	.string "Steven: That MEGA RING holds a KEY\n"
+	.string "{FONT_NORMAL_HEAVY}Steven:{FONT_NORMAL} That MEGA RING holds a KEY\n"
 	.string "STONE.\p"
 	.string "Remember the stones I found in\n"
 	.string "Granite Cave? The ones that fell\l"
 	.string "from the sky?\p"
 	.string "I studied them. They're MEGA STONES!\n"
-	.string "Each kind of MEGA STONE answers one\l"
+	.string "Each one works with a particular\l"
 	.string "kind of POKéMON.\p"
-	.string "When a POKéMON holds its own MEGA\n"
-	.string "STONE, your KEY STONE can make it\l"
-	.string "MEGA EVOLVE, once in each battle.\p"
+	.string "Give a POKéMON its MEGA STONE.\n"
+	.string "With your KEY STONE, you can make\l"
+	.string "it MEGA EVOLVE once per battle.\p"
 	.string "The shower scattered them all over\n"
 	.string "Hoenn. Keep your eyes open!\p"
 	.string "Well, I'm off to look for rare\n"

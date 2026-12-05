@@ -64,20 +64,18 @@ FiveIsland_EventScript_FisherCoveFound::
 
 FiveIsland_Text_FisherCoveHint::
 	.string "Say, can your POKéMON SURF?\p"
-	.string "Then try this. Cross Five Isle Meadow\n"
-	.string "and surf on to the Memorial Pillar.\p"
-	.string "South of the Pillar's island, the sea\n"
-	.string "squeezes into a narrow gap between\l"
-	.string "the rocks. Follow it to the very end.\p"
-	.string "The tide washes all sorts of things\n"
-	.string "in there. Last time I rowed past,\l"
-	.string "something was shining in the rocks.$"
+	.string "Cross Five Isle Meadow, then surf\n"
+	.string "over to the Memorial Pillar.\p"
+	.string "Look for a narrow gap in the rocks\n"
+	.string "just south of the pillar.\l"
+	.string "Follow it as far as you can.\p"
+	.string "The tide washes things in there.\n"
+	.string "Last time I rowed past, I saw\l"
+	.string "something glinting in the rocks.$"
 
 FiveIsland_Text_FisherCoveFound::
-	.string "You found that gap in the rocks by the\n"
-	.string "Memorial Pillar? Ha, good for you!\p"
-	.string "The sea gives to those who bother\n"
-	.string "to look.$"
+	.string "Found something by the pillar, eh?\n"
+	.string "I thought it was worth a look!$"
 
 FiveIsland_Text_QuietDayForFishing::
 	.string "It's nice and quiet out here.\n"

@@ -38,6 +38,7 @@ static void DecompressGlyph_Short(u16, bool32);
 static void DecompressGlyph_Narrow(u16, bool32);
 static void DecompressGlyph_SmallNarrow(u16, bool32);
 static void DecompressGlyph_Bold(u16);
+static void EmboldenLatinGlyph(void);
 static void DecompressGlyph_Narrower(u16, bool32);
 static void DecompressGlyph_SmallNarrower(u16, bool32);
 static void DecompressGlyph_ShortNarrow(u16, bool32);
@@ -76,6 +77,7 @@ static const struct GlyphWidthFunc sGlyphWidthFuncs[] =
 {
     { FONT_SMALL,          GetGlyphWidth_Small },
     { FONT_NORMAL,         GetGlyphWidth_Normal },
+    { FONT_NORMAL_HEAVY,   GetGlyphWidth_Normal },
     { FONT_SHORT,          GetGlyphWidth_Short },
     { FONT_SHORT_COPY_1,   GetGlyphWidth_Short },
     { FONT_SHORT_COPY_2,   GetGlyphWidth_Short },
@@ -127,6 +129,17 @@ static const struct FontInfo sFontInfos[] =
         .color.shadow = 3,
     },
     [FONT_NORMAL] = {
+        .fontFunction = FontFunc_Normal,
+        .maxLetterWidth = 6,
+        .maxLetterHeight = 16,
+        .letterSpacing = 0,
+        .lineSpacing = 0,
+        .color.foreground = 2,
+        .color.background = 1,
+        .color.accent = 1,
+        .color.shadow = 3,
+    },
+    [FONT_NORMAL_HEAVY] = {
         .fontFunction = FontFunc_Normal,
         .maxLetterWidth = 6,
         .maxLetterHeight = 16,
@@ -275,6 +288,7 @@ static const u8 sMenuCursorDimensions[][2] =
 {
     [FONT_SMALL]          = { 8,  12 },
     [FONT_NORMAL]         = { 8,  15 },
+    [FONT_NORMAL_HEAVY]   = { 8,  15 },
     [FONT_SHORT]          = { 8,  14 },
     [FONT_SHORT_COPY_1]   = { 8,  14 },
     [FONT_SHORT_COPY_2]   = { 8,  14 },
@@ -1055,7 +1069,7 @@ static u16 FontFunc_Normal(struct TextPrinter *textPrinter)
 {
     if (textPrinter->hasFontIdBeenSet == FALSE)
     {
-        textPrinter->fontId = FONT_NORMAL;
+        textPrinter->fontId = textPrinter->printerTemplate.fontId;
         textPrinter->hasFontIdBeenSet = TRUE;
     }
     return RenderText(textPrinter);
@@ -1587,7 +1601,10 @@ static u16 RenderText(struct TextPrinter *textPrinter)
             DecompressGlyph_Small(currChar, textPrinter->japanese);
             break;
         case FONT_NORMAL:
+        case FONT_NORMAL_HEAVY:
             DecompressGlyph_Normal(currChar, textPrinter->japanese);
+            if (textPrinter->fontId == FONT_NORMAL_HEAVY && !textPrinter->japanese)
+                EmboldenLatinGlyph();
             break;
         case FONT_SHORT:
         case FONT_SHORT_COPY_1:
@@ -2409,6 +2426,27 @@ static void DecompressGlyph_Normal(u16 glyphId, bool32 isJapanese)
     }
 }
 
+// Thicken the Latin foreground by one pixel inside the original glyph advance.
+static void EmboldenLatinGlyph(void)
+{
+    u32 ink = sLastTextColor.foreground;
+
+    for (u32 y = 0; y < gCurGlyph.height; y++)
+    {
+        u32 *row = y < 8 ? &gCurGlyph.gfxBufferTop[y] : &gCurGlyph.gfxBufferBottom[y - 8];
+        bool32 previousWasInk = FALSE;
+        for (u32 x = 0; x < gCurGlyph.width; x++)
+        {
+            u32 *tileRow = &row[(x / 8) * 8];
+            u32 shift = (x % 8) * 4;
+            u32 pixel = (*tileRow >> shift) & 0xF;
+            if (previousWasInk)
+                *tileRow = (*tileRow & ~(0xFu << shift)) | (ink << shift);
+            previousWasInk = pixel == ink;
+        }
+    }
+}
+
 static u32 GetGlyphWidth_Normal(u16 glyphId, bool32 isJapanese)
 {
     if (isJapanese == TRUE)
@@ -2604,6 +2642,7 @@ static const s8 sNarrowerFontIds[] =
 {
     [FONT_SMALL] = FONT_SMALL_NARROW,
     [FONT_NORMAL] = FONT_NARROW,
+    [FONT_NORMAL_HEAVY] = -1,
     [FONT_SHORT] = FONT_SHORT_NARROW,
     [FONT_SHORT_COPY_1] = FONT_SHORT_NARROW,
     [FONT_SHORT_COPY_2] = FONT_SHORT_NARROW,

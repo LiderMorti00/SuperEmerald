@@ -66,8 +66,10 @@ SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
 	.string "technique if I weren't so ill…\p"
 	.string "I know! You can have this!\n"
 	.string "This HIDDEN MACHINE!\p"
-	.string "Teach CUT to your POKéMON, and\n"
-	.string "you can see it CUT anytime!$"
+	.string "With that HM and a POKéMON that\n"
+	.string "can learn CUT, try it on a tree.\p"
+	.string "There's no need to teach it CUT\n"
+	.string "unless you want it for battle.$"
 
 SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain::
 	.string "{PLAYER} obtained HM01\n"

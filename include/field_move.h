@@ -32,6 +32,10 @@ struct FieldMoveInfo
 extern const struct FieldMoveInfo gFieldMoveInfo[];
 extern const struct FieldMoveUnlock gFieldMoveUnlocks[];
 
+struct Pokemon;
+bool32 CanMonUseFieldMove(struct Pokemon *mon, enum FieldMove fieldMove);
+enum PartySlot FindFieldMoveUser(enum FieldMove fieldMove);
+
 static inline bool32 SetUpFieldMove(enum FieldMove fieldMove)
 {
     return gFieldMoveInfo[fieldMove].fieldMoveFunc();

@@ -111,13 +111,12 @@ GraniteCave_StevensRoom_Text_RegisteredSteven:
 	.string "in the POKéNAV.$"
 
 GraniteCave_StevensRoom_Text_IveGotToHurryAlong:
-	.string "Oh, one more thing. Deep in this cave\n"
-	.string "I found fragments of stones that\l"
-	.string "aren't from around here.\p"
+	.string "One more thing. I found some odd\n"
+	.string "stone fragments deep in this cave.\p"
 	.string "I think they fell from the sky.\n"
-	.string "A shower of stones, all over Hoenn.\p"
-	.string "I'm going to find out what they are.\n"
-	.string "Now, I've got to hurry along.$"
+	.string "There may be more all over Hoenn.\p"
+	.string "I'd like to find out what they are.\n"
+	.string "Well, I'd better get going.$"
 
 GraniteCave_StevensRoom_Text_OhBagIsFull:
 	.string "Oh, your BAG is full…\n"

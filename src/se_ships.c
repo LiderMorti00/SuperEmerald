@@ -114,7 +114,7 @@ const u8 *SeGetShipRequirement(u32 from, u32 to)
     case SE_PORT_SEVII:     return COMPOUND_STRING("Needs RAINBOW PASS");
     case SE_PORT_FRONTIER:
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
-            return COMPOUND_STRING("Meet SCOTT aboard"); // the card adds "the S.S. TIDAL"
+            return COMPOUND_STRING("Meet Scott aboard"); // the card adds "the S.S. Tidal"
         return COMPOUND_STRING("After HOENN LEAGUE");
     case SE_PORT_SLATEPORT:
     case SE_PORT_LILYCOVE:  return COMPOUND_STRING("After HOENN LEAGUE");
@@ -244,8 +244,8 @@ u32 SeBuildPokenavCard(u32 mapSecId, struct SePokenavCardLine *lines)
                 n = AddLine(lines, n, SeGetPortName(dests[i]), SE_CARD_LINE_CLOSED);
                 if (dests[i] == SE_PORT_FRONTIER && FlagGet(FLAG_SYS_GAME_CLEAR))
                 {
-                    n = AddLine(lines, n, COMPOUND_STRING("Meet SCOTT aboard"), SE_CARD_LINE_NOTE);
-                    n = AddLine(lines, n, COMPOUND_STRING("the S.S. TIDAL"), SE_CARD_LINE_NOTE);
+                    n = AddLine(lines, n, COMPOUND_STRING("Meet Scott aboard"), SE_CARD_LINE_NOTE);
+                    n = AddLine(lines, n, COMPOUND_STRING("the S.S. Tidal"), SE_CARD_LINE_NOTE);
                 }
                 else
                 {

@@ -66,7 +66,7 @@ FallarborTown_CozmosHouse_EventScript_CozmoIsHappy::
 	end
 
 FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow:
-	.string "Prof. Cozmo: Oh…\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Cozmo:{FONT_NORMAL} Oh…\n"
 	.string "I never should have let myself be\l"
 	.string "conned into telling Team Magma where\l"
 	.string "you can find METEORITES…\p"
@@ -85,26 +85,24 @@ FallarborTown_CozmosHouse_Text_IsThatMeteoriteMayIHaveIt:
 	.string "How about in exchange for this TM?$"
 
 FallarborTown_CozmosHouse_Text_PleaseUseThisTM:
-	.string "Prof. Cozmo: This TM, it represents\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Cozmo:{FONT_NORMAL} This TM, it represents\n"
 	.string "my feeling of gratitude.\l"
 	.string "Please use it!$"
 
 FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch:
-	.string "Prof. Cozmo: Oh, I can't believe it.\n"
-	.string "This is really, really great!\p"
-	.string "This is really going to help my research!\p"
-	.string "Only one thing puzzles me. Inside the\n"
-	.string "METEORITE there are traces of\l"
-	.string "something that isn't rock at all.\p"
-	.string "Where did it come from? And did it\n"
-	.string "fall alone? I can't answer that yet.$"
+	.string "{FONT_NORMAL_HEAVY}Prof. Cozmo:{FONT_NORMAL} Oh, thank you!\n"
+	.string "Now I can get back to my research.\p"
+	.string "There's something odd inside\n"
+	.string "this METEORITE. It looks like\l"
+	.string "traces of something other than rock.\p"
+	.string "I wonder what else fell with it.$"
 
 FallarborTown_CozmosHouse_Text_CrushedWithDisappointment:
-	.string "Prof. Cozmo: Oh, but…\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Cozmo:{FONT_NORMAL} Oh, but…\n"
 	.string "I'm crushed with disappointment…$"
 
 FallarborTown_CozmosHouse_Text_MayIHaveMeteorite:
-	.string "Prof. Cozmo: Please, may I have that\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Cozmo:{FONT_NORMAL} Please, may I have that\n"
 	.string "METEORITE?\p"
 	.string "I'm not asking for it for free.\n"
 	.string "How about in exchange for this TM?$"

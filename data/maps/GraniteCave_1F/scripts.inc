@@ -30,10 +30,10 @@ GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
 	.string "Here you go, I'll pass this on to you.$"
 
 GraniteCave_1F_Text_ExplainFlash:
-	.string "Teach that hidden move FLASH to\n"
-	.string "a POKéMON and use it.\p"
-	.string "It lights up even the inky darkness\n"
-	.string "of caves.\p"
-	.string "But, to use it, you need the GYM BADGE\n"
-	.string "from Dewford's POKéMON GYM.$"
+	.string "FLASH lights up dark caves.\p"
+	.string "Bring a POKéMON that can learn it.\n"
+	.string "You can use it from FIELD MOVES\l"
+	.string "without teaching it the move.\p"
+	.string "You'll need the BADGE from\n"
+	.string "Dewford's GYM first.$"
 

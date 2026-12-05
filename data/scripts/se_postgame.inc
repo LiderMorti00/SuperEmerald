@@ -569,20 +569,20 @@ SE_EventScript_CozmoMetVisitor::
 	end
 
 SE_Text_CozmoBirthIslandNotYet:
-	.string "Prof. Cozmo: Have you been to\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Cozmo:{FONT_NORMAL} Have you been to\n"
 	.string "Birth Island yet?\p"
-	.string "The ship leaves from Lilycove's\n"
-	.string "harbor. Show them the AURORA TICKET.\p"
-	.string "Remember: watch where it goes each\n"
-	.string "time you move. Don't chase it!$"
+	.string "Show your AURORA TICKET at the\n"
+	.string "harbor in Lilycove City.\p"
+	.string "If something moves on the island,\n"
+	.string "stop and see where it goes.$"
 
 SE_Text_CozmoBirthIslandMet:
-	.string "Prof. Cozmo: You met the visitor on\n"
+	.string "{FONT_NORMAL_HEAVY}Prof. Cozmo:{FONT_NORMAL} You met the visitor on\n"
 	.string "Birth Island? So it was a POKéMON!\p"
-	.string "Then those traces in the METEORITE…\n"
-	.string "It must have come down with them.\p"
-	.string "Thank you, {PLAYER}! My research has\n"
-	.string "a whole new chapter now.$"
+	.string "Those traces in the METEORITE…\n"
+	.string "Could they have come from it?\p"
+	.string "Thank you, {PLAYER}! That gives me\n"
+	.string "something new to look for.$"
 
 SE_EventScript_WallyMysticTicket::
 	goto_if_set FLAG_SFR_RECEIVED_MYSTIC_TICKET, Common_EventScript_NopReturn
@@ -595,7 +595,7 @@ SE_EventScript_WallyMysticTicket::
 	return
 
 SE_Text_RivalEonTicket:
-	.string "{RIVAL}: {PLAYER}{KUN}! Congratulations,\n"
+	.string "{FONT_NORMAL_HEAVY}{RIVAL}:{FONT_NORMAL} {PLAYER}{KUN}! Congratulations,\n"
 	.string "CHAMPION!\p"
 	.string "Dad got this from a friend, but I\n"
 	.string "think you should have it.\p"
@@ -604,7 +604,7 @@ SE_Text_RivalEonTicket:
 	.string "POKéMON is said to live.$"
 
 SE_Text_BrineyOldSeaMap:
-	.string "Mr. Briney: Ahoy, CHAMPION!\p"
+	.string "{FONT_NORMAL_HEAVY}Mr. Briney:{FONT_NORMAL} Ahoy, CHAMPION!\p"
 	.string "While tidying up, I found this old\n"
 	.string "map. It shows an island I've never\l"
 	.string "sailed to.\p"
@@ -616,20 +616,18 @@ SE_Text_BrineyOldSeaMap:
 	.string "it!$"
 
 SE_Text_CozmoAuroraTicket:
-	.string "Prof. Cozmo: Ah, the new CHAMPION!\p"
-	.string "That METEORITE from Meteor Falls left\n"
-	.string "me with a question I couldn't drop.\p"
-	.string "I traced where stones like it fell.\n"
-	.string "One landed on Birth Island, far out\l"
-	.string "at sea… and something there moves.\p"
-	.string "I can't go there myself, but perhaps\n"
-	.string "you could. Please take this ticket!\p"
-	.string "One tip from a scientist: if you see\n"
-	.string "something move, don't chase it.\l"
-	.string "Watch where it goes between moves.$"
+	.string "{FONT_NORMAL_HEAVY}Prof. Cozmo:{FONT_NORMAL} Ah, the new CHAMPION!\p"
+	.string "I've traced other meteorite falls.\n"
+	.string "One of the stones landed far out\l"
+	.string "at sea, on Birth Island.\p"
+	.string "Something's been seen moving there.\n"
+	.string "Could you go take a look? I've got\l"
+	.string "a ticket for you.\p"
+	.string "If something moves, watch where it\n"
+	.string "goes before you take another step.$"
 
 SE_Text_WallyMysticTicket:
-	.string "Wally: {PLAYER}! You're the CHAMPION\n"
+	.string "{FONT_NORMAL_HEAVY}Wally:{FONT_NORMAL} {PLAYER}! You're the CHAMPION\n"
 	.string "now. That's amazing!\p"
 	.string "My uncle got this ticket, but I'm\n"
 	.string "not strong enough to use it yet.\p"

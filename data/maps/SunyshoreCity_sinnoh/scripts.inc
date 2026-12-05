@@ -54,16 +54,17 @@ SunyshoreCity_EventScript_PtSign1::
 	end
 
 SunyshoreCity_Text_PtSign1::
-	.string "Sunyshore Market A Selection of the\n"
-	.string "World's Seals$"
+	.string "Sunyshore Market\n"
+	.string "Seals from around the world$"
 
 SunyshoreCity_EventScript_PtSign2::
 	msgbox SunyshoreCity_Text_PtSign2, MSGBOX_SIGN
 	end
 
 SunyshoreCity_Text_PtSign2::
-	.string "Sunyshore City POKéMON GYM LEADER:\n"
-	.string "Volkner The Shining, Shocking Star$"
+	.string "Sunyshore City POKéMON GYM\n"
+	.string "Gym Leader Volkner\p"
+	.string "The Shining, Shocking Star$"
 
 SunyshoreCity_EventScript_PtSign3::
 	msgbox SunyshoreCity_Text_PtSign3, MSGBOX_SIGN

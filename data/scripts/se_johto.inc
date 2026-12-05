@@ -28,7 +28,7 @@ SE_EventScript_NormanJohtoTicketBagFull::
 	end
 
 SE_Text_NormanJohtoTicket:
-	.string "Norman: {PLAYER}, you've become the\n"
+	.string "{FONT_NORMAL_HEAVY}Norman:{FONT_NORMAL} {PLAYER}, you've become the\n"
 	.string "CHAMPION of Hoenn. I'm proud of you.\p"
 	.string "You know, before we moved here, we\n"
 	.string "lived in Olivine City, in Johto.\p"
@@ -39,17 +39,17 @@ SE_Text_NormanJohtoTicket:
 	.string "Here, take this.$"
 
 SE_Text_NormanFarewell:
-	.string "Norman: Oh, you're still here?\p"
+	.string "{FONT_NORMAL_HEAVY}Norman:{FONT_NORMAL} Heading out soon?\p"
 	.string "The S.S. Tidal leaves from Slateport.\n"
-	.string "Your mother already packed you a lunch.\p"
-	.string "Olivine's GYM LEADER is Jasmine.\n"
+	.string "Your mom packed you a lunch.\p"
+	.string "Jasmine runs the GYM in Olivine City.\n"
 	.string "She's gentle, but her STEEL POKéMON\l"
-	.string "won't give an inch. Keep that in mind.\p"
+	.string "won't give an inch.\p"
 	.string "And {PLAYER}… say hello to the old\n"
 	.string "LIGHTHOUSE for me.$"
 
 SE_Text_NormanJohtoTicketExplain:
-	.string "Norman: That JOHTO TICKET lets you\n"
+	.string "{FONT_NORMAL_HEAVY}Norman:{FONT_NORMAL} That JOHTO TICKET lets you\n"
 	.string "board the S.S. Tidal in Slateport.\p"
 	.string "It sails to Olivine City.\p"
 	.string "When you step off at the pier, look\n"

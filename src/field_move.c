@@ -3,7 +3,9 @@
 #include "field_move.h"
 #include "fldeff.h"
 #include "fldeff_misc.h"
+#include "item.h"
 #include "party_menu.h"
+#include "pokemon.h"
 #include "strings.h"
 #include "constants/field_move.h"
 #include "constants/moves.h"
@@ -191,3 +193,28 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
         .hideIfLocked = TRUE,
     },
 };
+
+bool32 CanMonUseFieldMove(struct Pokemon *mon, enum FieldMove fieldMove)
+{
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES_OR_EGG);
+    enum Move move = FieldMove_GetMoveId(fieldMove);
+
+    if (species == SPECIES_NONE || species == SPECIES_EGG)
+        return FALSE;
+    if (MonKnowsMove(mon, move))
+        return TRUE;
+
+    return IsMoveHM(move)
+        && CheckBagHasItem(GetTMHMItemIdFromMoveId(move), 1)
+        && CanLearnTeachableMove(species, move);
+}
+
+enum PartySlot FindFieldMoveUser(enum FieldMove fieldMove)
+{
+    for (enum PartySlot slot = PARTY_SLOT_0; slot < PARTY_SIZE; slot++)
+    {
+        if (CanMonUseFieldMove(&gParties[B_TRAINER_PLAYER][slot], fieldMove))
+            return slot;
+    }
+    return PARTY_SIZE;
+}

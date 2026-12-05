@@ -96,15 +96,15 @@ SootopolisCity_Gym_1F_EventScript_WelcomeChampion::
 	end
 
 SootopolisCity_Gym_1F_Text_WelcomeChampion:
-	.string "Wallace: Welcome back, CHAMPION.\p"
+	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} Welcome back, CHAMPION.\p"
 	.string "The younger TRAINERS still ask me\n"
 	.string "about the day you crossed that ice.\p"
 	.string "The Cave of Origin has been silent\n"
 	.string "since Rayquaza calmed the skies.\p"
 	.string "Still, I keep watch over it. A GYM\n"
 	.string "LEADER guards more than a BADGE.\p"
-	.string "And you? I hear Hoenn's CHAMPION\n"
-	.string "has the whole sea to explore now.$"
+	.string "So, CHAMPION, where will the sea\n"
+	.string "take you next?$"
 
 SootopolisCity_Gym_1F_EventScript_JuanDefeated::
 	message SootopolisCity_Gym_1F_Text_ReceivedRainBadge
@@ -212,7 +212,7 @@ SootopolisCity_Gym_1F_Text_GymGuidePostVictory:
 	.string "set for the Pokémon League challenge!$"
 
 SootopolisCity_Gym_1F_Text_JuanIntro:
-	.string "Wallace: Welcome, {PLAYER}{KUN}.\n"
+	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} Welcome, {PLAYER}{KUN}.\n"
 	.string "I've been expecting you.\p"
 	.string "You saved Sootopolis from the clash\n"
 	.string "of the super-ancient POKéMON.\p"
@@ -261,19 +261,14 @@ SootopolisCity_Gym_1F_Text_RegisteredJuan:
 	.string "in the POKéNAV.$"
 
 SootopolisCity_Gym_1F_Text_JuanPostBattle:
-	.string "Wallace: Look at the water today.\n"
+	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} Look at the water today.\n"
 	.string "Not a ripple out of place.\p"
 	.string "Rayquaza has gone back to the sky,\n"
 	.string "and Sootopolis can breathe again.\l"
 	.string "We owe that calm to you.\p"
-	.string "The TRAINERS who have gathered all\n"
-	.string "the GYM BADGES of Hoenn should make\l"
-	.string "way to the ultimate destination.\p"
-	.string "The Pokémon League.\p"
-	.string "Travel to the easternmost reaches\n"
-	.string "of Hoenn, to the island Ever Grande.\p"
-	.string "There, you shall find the POKéMON\n"
-	.string "LEAGUE.\p"
+	.string "Once you have all eight GYM BADGES,\n"
+	.string "head east to Ever Grande City.\l"
+	.string "The Pokémon League awaits you.\p"
 	.string "The CHAMPION who awaits you there is\n"
 	.string "a dear friend of mine.\p"
 	.string "Give Steven my regards!$"
@@ -294,7 +289,7 @@ SootopolisCity_Gym_1F_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 SootopolisCity_Gym_1F_Text_JuanPreRematch:
-	.string "Wallace: Ah, this GYM had returned to\n"
+	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} Ah, this GYM had returned to\n"
 	.string "its usual state of serenity…\p"
 	.string "But our young typhoon has returned\n"
 	.string "to put us to the test again!\p"
@@ -307,7 +302,7 @@ SootopolisCity_Gym_1F_Text_JuanRematchDefeat:
 	.string "You have defeated me again!$"
 
 SootopolisCity_Gym_1F_Text_JuanPostRematch:
-	.string "Wallace: If I asked you to become my\n"
+	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} If I asked you to become my\n"
 	.string "apprentice, you would refuse, I am sure.\p"
 	.string "Just as I once learned from Juan,\n"
 	.string "you learn from every battle you fight.\p"
@@ -315,7 +310,7 @@ SootopolisCity_Gym_1F_Text_JuanPostRematch:
 	.string "of greatness!$"
 
 SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons:
-	.string "Wallace: Ah, this GYM had returned to\n"
+	.string "{FONT_NORMAL_HEAVY}Wallace:{FONT_NORMAL} Ah, this GYM had returned to\n"
 	.string "its usual state of serenity…\p"
 	.string "But our young typhoon has returned\n"
 	.string "to put us to the test again!\p"

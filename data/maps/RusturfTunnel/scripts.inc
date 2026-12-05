@@ -490,14 +490,16 @@ RusturfTunnel_Text_YouShatteredBoulderTakeHM:
 
 RusturfTunnel_Text_ExplainStrength:
 	.string "That HM contains STRENGTH.\p"
-	.string "If a muscular POKéMON were to learn\n"
-	.string "that, it would be able to move even\l"
-	.string "large boulders.$"
+	.string "Bring a POKéMON that can learn it.\n"
+	.string "With the right BADGE, it can move\l"
+	.string "large boulders for you.$"
 
 RusturfTunnel_Text_WandaReunion:
-	.string "Wanda!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}"
+	.string "{FONT_NORMAL_HEAVY}Wanda's boyfriend:{FONT_NORMAL} Wanda!\n"
 	.string "Now I can see you anytime!\p"
-	.string "Wanda: That's…wonderful.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}"
+	.string "{FONT_NORMAL_HEAVY}Wanda:{FONT_NORMAL} That's…wonderful.\p"
 	.string "Please, take some rest at my home.$"
 
 RusturfTunnel_Text_BoyfriendOnOtherSideOfRock:
