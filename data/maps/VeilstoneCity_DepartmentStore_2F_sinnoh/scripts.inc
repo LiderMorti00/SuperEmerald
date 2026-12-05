@@ -11,7 +11,7 @@ VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc1::
 
 VeilstoneCity_DepartmentStore_2F_Text_PtNpc1_0::
 	.string "Where can I find matching dresses for\n"
-	.string "myself and my dear POKéMON?$"
+	.string "myself and my dear Pokémon?$"
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc2::
 	lock
@@ -31,7 +31,7 @@ VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc3::
 
 VeilstoneCity_DepartmentStore_2F_Text_PtNpc3::
 	.string "Our Battle Collection has everything\n"
-	.string "a TRAINER needs!$"
+	.string "a trainer needs!$"
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc4::
 	msgbox VeilstoneCity_DepartmentStore_2F_Text_PtNpc4, MSGBOX_NPC

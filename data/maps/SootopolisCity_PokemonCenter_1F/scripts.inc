@@ -39,7 +39,7 @@ SootopolisCity_PokemonCenter_1F_Text_MetChampion:
 	.string "You beat Wallace here in town,\n"
 	.string "then Steven at the LEAGUE?\p"
 	.string "Wait till I tell my grandson who\n"
-	.string "I met at the POKéMON CENTER!$"
+	.string "I met at the Pokémon CENTER!$"
 
 SootopolisCity_PokemonCenter_1F_EventScript_Woman::
 	lock
@@ -57,9 +57,9 @@ SootopolisCity_PokemonCenter_1F_EventScript_WomanNoLegendaries::
 
 SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn:
 	.string "Wallace is rumored to be one of the\n"
-	.string "toughest TRAINERS in all of Hoenn.\p"
-	.string "He leads this town's GYM.\p"
-	.string "But the CHAMPION… They say he's\n"
+	.string "toughest trainers in all of Hoenn.\p"
+	.string "He leads this town's gym.\p"
+	.string "But the champion… They say he's\n"
 	.string "even stronger than Wallace.\p"
 	.string "How strong could he be?$"
 
@@ -72,10 +72,10 @@ SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge:
 SootopolisCity_PokemonCenter_1F_Text_AlwaysBeFriendsWithPokemon:
 	.string "Whenever, wherever, and whatever\n"
 	.string "happens, I will always be friends with\l"
-	.string "POKéMON.\p"
-	.string "Because it's fun to be with POKéMON!$"
+	.string "Pokémon.\p"
+	.string "Because it's fun to be with Pokémon!$"
 
 SootopolisCity_PokemonCenter_1F_Text_ArentPokemonOurFriends:
-	.string "Aren't POKéMON our friends?\p"
+	.string "Aren't Pokémon our friends?\p"
 	.string "Why are they going wild this way?$"
 

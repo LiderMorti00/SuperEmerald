@@ -6,7 +6,7 @@ SandgemTown_EventScript_PtNpc1::
 	end
 
 SandgemTown_Text_PtNpc1::
-	.string "Oh, wow! POKéMON are so cool!\p"
+	.string "Oh, wow! Pokémon are so cool!\p"
 	.string "You can make yours battle and make\n"
 	.string "them stronger!\p"
 	.string "I wish I had some! It's so cool!$"
@@ -17,8 +17,8 @@ SandgemTown_EventScript_PtNpc2::
 
 SandgemTown_Text_PtNpc2::
 	.string "That thing you have!\p"
-	.string "It's a POKéDEX, isn't it?!\p"
-	.string "You're off to see all kinds of POKéMON\n"
+	.string "It's a Pokédex, isn't it?!\p"
+	.string "You're off to see all kinds of Pokémon\n"
 	.string "now! Lucky you!$"
 
 SandgemTown_EventScript_PtNpc3::

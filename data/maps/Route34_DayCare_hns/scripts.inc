@@ -5,13 +5,13 @@ Route34_DayCare_hns_MapScripts::
 Route34_Text_SeeWifeIfYoudLikeMeToRaiseMon::
 	.string "I'm the DAY-CARE MAN.\p"
 	.string "I help take care of the precious\n"
-	.string "POKéMON of TRAINERS.\p"
-	.string "If you'd like me to raise your POKéMON,\n"
+	.string "Pokémon of trainers.\p"
+	.string "If you'd like me to raise your Pokémon,\n"
 	.string "have a word with my wife.$"
 
 Route34_DayCare_Text_WouldYouLikeUsToRaiseAMon::
 	.string "I'm the DAY-CARE LADY.\p"
-	.string "We can raise POKéMON for you.\p"
+	.string "We can raise Pokémon for you.\p"
 	.string "Would you like us to raise one?$"
 
 SE_J_Route34_DayCare_hns_Route34_DayCare_EventScript_DaycareWoman::
@@ -29,7 +29,7 @@ Route34_DayCare_EventScript_Ditto::
 	end
 
 Route34_DayCare_Text_Ditto::
-	.string "Ditto: Tto!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ditto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tto!$"
 
 Route34_DayCare_Text_ClerkBefore::
 	.string "I'm the DAY-CARE couple's son.\p"

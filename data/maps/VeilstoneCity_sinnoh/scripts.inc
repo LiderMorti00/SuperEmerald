@@ -28,7 +28,7 @@ VeilstoneCity_EventScript_PtNpc3::
 VeilstoneCity_Text_PtNpc3::
 	.string "I got a TM as a prize from the Game\n"
 	.string "Corner.\p"
-	.string "I used it on my POKéMON right away!$"
+	.string "I used it on my Pokémon right away!$"
 
 VeilstoneCity_EventScript_PtNpc4::
 	msgbox VeilstoneCity_Text_PtNpc4, MSGBOX_NPC
@@ -54,7 +54,7 @@ VeilstoneCity_EventScript_PtNpc6::
 	end
 
 VeilstoneCity_Text_PtNpc6::
-	.string "Maylene is Veilstone's GYM LEADER.\n"
+	.string "Maylene is Veilstone's gym leader.\n"
 	.string "Then, there's Wake in Pastoria…\p"
 	.string "They're way too tough for me. I can't\n"
 	.string "even come close to them.$"
@@ -77,7 +77,7 @@ VeilstoneCity_Text_PtNpc8::
 	.string "A man spoke to me in a foreign\n"
 	.string "language. He really surprised me!\p"
 	.string "I think he was asking if I liked\n"
-	.string "POKéMON or something.$"
+	.string "Pokémon or something.$"
 
 VeilstoneCity_EventScript_PtNpc9::
 	lock
@@ -101,7 +101,7 @@ VeilstoneCity_Text_PtNpc9_No::
 	.string "vous regarder!$"
 
 VeilstoneCity_Text_PtNpc9::
-	.string "Salut, TRAINER! Tu aimes les POKéMON?$"
+	.string "Salut, trainer! Tu aimes les Pokémon?$"
 
 VeilstoneCity_EventScript_PtNpc10::
 	lock
@@ -120,7 +120,7 @@ VeilstoneCity_EventScript_PtNpc10_EmbargoMakesItemsUnusable::
 
 VeilstoneCity_Text_PtNpc10_1::
 	.string "If someone uses EMBARGO on your\n"
-	.string "POKéMON, it becomes impossible to\p"
+	.string "Pokémon, it becomes impossible to\p"
 	.string "use any items on it.\p"
 	.string "Anyway, enjoy your visit to Veilstone,\n"
 	.string "the city of…well, stone.$"

@@ -63,7 +63,7 @@ PalPark_Lobby_EventScript_PaldeaFan::
 
 PalPark_Lobby_Text_Welcome:
 	.string "Welcome to the Pal Park!\p"
-	.string "POKéMON from faraway lands and\n"
+	.string "Pokémon from faraway lands and\n"
 	.string "long-gone times live in our park.\p"
 	.string "You'll find them in the FIELD,\n"
 	.string "the FOREST, up on the HIGHLANDS\l"
@@ -75,31 +75,31 @@ PalPark_Lobby_Text_Closed:
 	.string "Welcome to the Pal Park!\p"
 	.string "I'm sorry, the park is getting ready\n"
 	.string "for its new residents.\p"
-	.string "We'll open it to the TRAINER who\n"
-	.string "becomes Sinnoh's CHAMPION.$"
+	.string "We'll open it to the trainer who\n"
+	.string "becomes Sinnoh's champion.$"
 
 PalPark_Lobby_Text_Guard:
 	.string "The Pal Park isn't open yet.\p"
-	.string "Our new POKéMON are still settling\n"
-	.string "in. Only the Sinnoh CHAMPION may\l"
+	.string "Our new Pokémon are still settling\n"
+	.string "in. Only the Sinnoh champion may\l"
 	.string "go through before the opening.$"
 
 PalPark_Lobby_Text_HisuiBefore:
-	.string "I study POKéMON of Hisui, the\n"
+	.string "I study Pokémon of Hisui, the\n"
 	.string "land Sinnoh was long, long ago.\p"
 	.string "The forms of that age are living in\n"
 	.string "the park now. Isn't it wonderful?$"
 
 PalPark_Lobby_Text_HisuiGift:
-	.string "You're the CHAMPION, aren't you?\n"
-	.string "I study POKéMON of ancient Hisui.\p"
+	.string "You're the champion, aren't you?\n"
+	.string "I study Pokémon of ancient Hisui.\p"
 	.string "These three grew up the HISUIAN way,\n"
 	.string "but they long to see the world.\p"
 	.string "Decidueye, Typhlosion and Samurott…\n"
 	.string "Please take all three with you!$"
 
 PalPark_Lobby_Text_HisuiGiven:
-	.string "In Hisui, POKéMON and people learned\n"
+	.string "In Hisui, Pokémon and people learned\n"
 	.string "to live together, step by step.\p"
 	.string "I'm sure they'll learn a lot\n"
 	.string "travelling with you!$"

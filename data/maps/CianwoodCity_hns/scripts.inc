@@ -13,7 +13,7 @@ CianwoodCity_Text_PokefanM::
 	.string "Boulders to the north of town can\n"
 	.string "be crushed.\p"
 	.string "They may be hiding something.\p"
-	.string "Your POKéMON could use ROCK SMASH\n"
+	.string "Your Pokémon could use ROCK SMASH\n"
 	.string "to break them.$"
 
 CianwoodCity_EventScript_Youngster::
@@ -37,14 +37,14 @@ CianwoodCity_EventScript_Lass::
 	end
 
 CianwoodCity_Text_Lass::
-	.string "Chuck, the GYM LEADER, spars with\n"
-	.string "his fighting POKéMON.$"
+	.string "Chuck, the gym leader, spars with\n"
+	.string "his fighting Pokémon.$"
 
 CianwoodCity_Text_ChucksWifeEasierToFly::
 	.string "You crossed the sea to get here?\p"
 	.string "That must have been hard.\p"
 	.string "It would be much easier if your\n"
-	.string "POKéMON knew how to FLY…$"
+	.string "Pokémon knew how to FLY…$"
 
 SE_J_CianwoodCity_hns_CianwoodCity_EventScript_ChucksWife::
 	msgbox CianwoodCity_Text_ChucksWifeEasierToFly, MSGBOX_NPC

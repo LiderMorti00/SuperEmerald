@@ -30,7 +30,7 @@ Route210_North_Text_AlyssaDefeat::
 	.string "Aiyeeeeh! We lost!$"
 
 Route210_North_Text_AlyssaIntro::
-	.string "As an Ace TRAINER, I have to take\n"
+	.string "As an Ace trainer, I have to take\n"
 	.string "battles in stride.\p"
 	.string "I need to stay cool and calm whether I\n"
 	.string "win or lose.$"
@@ -60,8 +60,8 @@ Route210_North_EventScript_Nathan::
 
 Route210_North_Text_NathanPost::
 	.string "While hiding, I think about what\n"
-	.string "POKéMON must be thinking inside their\l"
-	.string "POKé BALLS.$"
+	.string "Pokémon must be thinking inside their\l"
+	.string "Poké Balls.$"
 
 Route210_North_Text_NathanDefeat::
 	.string "I didn't expect to lose…$"
@@ -76,7 +76,7 @@ Route210_North_EventScript_Davido::
 	end
 
 Route210_North_Text_DavidoPost::
-	.string "There's a ninja GYM LEADER somewhere\n"
+	.string "There's a ninja gym leader somewhere\n"
 	.string "far away.\p"
 	.string "I should become a devotee of theirs.$"
 
@@ -96,7 +96,7 @@ Route210_North_EventScript_Patrick::
 	end
 
 Route210_North_Text_PatrickPost::
-	.string "A dragon POKéMON's real power is\n"
+	.string "A dragon Pokémon's real power is\n"
 	.string "nothing like mine!$"
 
 Route210_North_EventScript_Patrick_Rematch::
@@ -109,7 +109,7 @@ Route210_North_Text_PatrickDefeat::
 
 Route210_North_Text_PatrickIntro::
 	.string "Try not to be shocked when you lay\n"
-	.string "your eyes on my POKéMON!$"
+	.string "your eyes on my Pokémon!$"
 
 Route210_North_EventScript_Brianna::
 	trainerbattle_single TRAINER_ROLAND_SINNOH, Route210_North_Text_BriannaIntro, Route210_North_Text_BriannaDefeat
@@ -132,7 +132,7 @@ Route210_North_Text_BriannaDefeat::
 
 Route210_North_Text_BriannaIntro::
 	.string "I'll teach you about the charms of\n"
-	.string "bird POKéMON!$"
+	.string "bird Pokémon!$"
 
 Route210_North_EventScript_ZacJen::
 	trainerbattle_double TRAINER_NOLEN_SINNOH, Route210_North_Text_ZacJenIntro, Route210_North_Text_ZacJenDefeat, Route210_North_Text_ZacJenNotEnough
@@ -140,23 +140,23 @@ Route210_North_EventScript_ZacJen::
 	end
 
 Route210_North_Text_ZacJenPost::
-	.string "Zac: I don't care if I get to meet the\n"
-	.string "greatest TRAINER in the region…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I don't care if I get to meet the\n"
+	.string "greatest trainer in the region…\p"
 	.string "I'd still rather learn from Jen.$"
 
 Route210_North_Text_ZacJenNotEnough::
-	.string "Zac: Would you be interested in\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Would you be interested in\n"
 	.string "battling the two of us at the same\l"
 	.string "time?\p"
 	.string "What I mean is, do you have two or more\n"
-	.string "POKéMON with you?$"
+	.string "Pokémon with you?$"
 
 Route210_North_Text_ZacJenDefeat::
-	.string "Zac: Wow. Someone that's even better\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wow. Someone that's even better\n"
 	.string "than Jen…$"
 
 Route210_North_Text_ZacJenIntro::
-	.string "Zac: Jen, watch this! I'm going to use\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jen, watch this! I'm going to use\n"
 	.string "everything you've taught me!$"
 
 Route210_North_EventScript_Brian::
@@ -167,7 +167,7 @@ Route210_North_EventScript_Brian::
 	end
 
 Route210_North_Text_BrianPost::
-	.string "Yes! This is fun! POKéMON are fun!\p"
+	.string "Yes! This is fun! Pokémon are fun!\p"
 	.string "Retire? Perish that thought!\p"
 	.string "I'll become a lot tougher. Next time,\n"
 	.string "victory is mine!$"
@@ -184,7 +184,7 @@ Route210_North_Text_BrianDefeat::
 Route210_North_Text_BrianIntro::
 	.string "Very well. I've decided.\p"
 	.string "I'll battle one last time, with you,\n"
-	.string "then I'm retiring as a TRAINER.$"
+	.string "then I'm retiring as a trainer.$"
 
 Route210_North_EventScript_Adam::
 	trainerbattle_single TRAINER_BARRY_SINNOH, Route210_North_Text_AdamIntro, Route210_North_Text_AdamDefeat
@@ -210,7 +210,7 @@ Route210_North_Text_PtNpc1::
 	.string "If I could use the hidden move DEFOG,\n"
 	.string "I'd clear up the fog so I can see.\p"
 	.string "How does DEFOG work?\p"
-	.string "Don't bird and bug POKéMON flap their\n"
+	.string "Don't bird and bug Pokémon flap their\n"
 	.string "wings to blow the fog away?$"
 
 Route210_North_EventScript_PtSign1::

@@ -16,7 +16,7 @@ FloaromaTown_FlowerShop_EventScript_Florist::
 FloaromaTown_FlowerShop_Text_Florist::
 	.string "Welcome to the PICK A PECK OF\n"
 	.string "COLORS FLOWER SHOP! Here, take\l"
-	.string "some BERRIES as a welcome gift!$"
+	.string "some berries as a welcome gift!$"
 
 FloaromaTown_FlowerShop_EventScript_FloristAfter::
 	msgbox FloaromaTown_FlowerShop_Text_FloristAfter, MSGBOX_DEFAULT
@@ -24,7 +24,7 @@ FloaromaTown_FlowerShop_EventScript_FloristAfter::
 	end
 
 FloaromaTown_FlowerShop_Text_FloristAfter::
-	.string "BERRIES grow best in soft,\n"
+	.string "Berries grow best in soft,\n"
 	.string "soil-rich ground. Take good care\l"
 	.string "of them!$"
 
@@ -44,7 +44,7 @@ FloaromaTown_FlowerShop_EventScript_SNSprayduck::
 	goto FloaromaTown_FlowerShop_EventScript_SNSprayduckDone
 
 FloaromaTown_FlowerShop_Text_SNSpray1::
-	.string "TRAINER, please water Berries using\n"
+	.string "Trainer, please water Berries using\n"
 	.string "this Sprayduck watering can.$"
 
 FloaromaTown_FlowerShop_Text_SNSpray2::

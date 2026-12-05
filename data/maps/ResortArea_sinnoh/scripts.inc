@@ -6,7 +6,7 @@ ResortArea_EventScript_PtNpc2::
 	end
 
 ResortArea_Text_PtNpc2::
-	.string "Nothing is too good for my POKéMON.\n"
+	.string "Nothing is too good for my Pokémon.\n"
 	.string "There's no mountain too high to climb.\p"
 	.string "That's how I look at it.$"
 
@@ -94,5 +94,5 @@ ResortArea_EventScript_SNPtACETRAINERF::
 ResortArea_EventScript_SNPtACETRAINERF_Text::
 	.string "Oh, how I long to become a member of\n"
 	.string "the Ribbon Syndicate.\p"
-	.string "My dearest POKéMON will be treated to\n"
+	.string "My dearest Pokémon will be treated to\n"
 	.string "dreamy experiences!$"

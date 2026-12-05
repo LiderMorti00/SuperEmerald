@@ -8,7 +8,7 @@ IronIsland_B1F_Left_EventScript_Lawrence::
 	end
 
 IronIsland_B1F_Left_Text_LawrencePost::
-	.string "When I'm with my POKéMON, I can camp\n"
+	.string "When I'm with my Pokémon, I can camp\n"
 	.string "just about anywhere I want!$"
 
 IronIsland_B1F_Left_Text_LawrenceDefeat::

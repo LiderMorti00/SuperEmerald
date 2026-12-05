@@ -10,8 +10,8 @@ Route42_EventScript_Item_UltraBall::
 	end
 
 Route42_Text_FisherTullyAfter::
-	.string "I want to become the TRAINER\n"
-	.string "CHAMP using the POKéMON I\l"
+	.string "I want to become the trainer\n"
+	.string "CHAMP using the Pokémon I\l"
 	.string "caught myself.\p"
 	.string "That's the best part of fishing!$"
 
@@ -25,9 +25,9 @@ Route42_EventScript_Shane::
 	end
 
 Route42_Text_PokemaniacShaneAfter::
-	.string "You're working on a POKéDEX?\p"
+	.string "You're working on a Pokédex?\p"
 	.string "Wow, you must know some\n"
-	.string "pretty rare POKéMON!\p"
+	.string "pretty rare Pokémon!\p"
 	.string "May I please see it?\n"
 	.string "Please?$"
 

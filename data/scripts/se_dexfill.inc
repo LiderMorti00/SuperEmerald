@@ -21,9 +21,9 @@ SE_EventScript_Starters_UNOVA::
 	end
 
 SE_Text_Starters_UNOVA:
-	.string "I study POKéMON from the Unova region.\p"
+	.string "I study Pokémon from the Unova region.\p"
 	.string "These three were born at our lab,\n"
-	.string "but they need a TRAINER to grow up.\p"
+	.string "but they need a trainer to grow up.\p"
 	.string "Snivy, Tepig and Oshawott…\n"
 	.string "Please take care of all three!$"
 
@@ -49,9 +49,9 @@ SE_EventScript_Starters_KALOS::
 	end
 
 SE_Text_Starters_KALOS:
-	.string "I study POKéMON from the Kalos region.\p"
+	.string "I study Pokémon from the Kalos region.\p"
 	.string "These three were born at our lab,\n"
-	.string "but they need a TRAINER to grow up.\p"
+	.string "but they need a trainer to grow up.\p"
 	.string "Chespin, Fennekin and Froakie…\n"
 	.string "Please take care of all three!$"
 
@@ -77,9 +77,9 @@ SE_EventScript_Starters_PALDEA::
 	end
 
 SE_Text_Starters_PALDEA:
-	.string "I study POKéMON from the Paldea region.\p"
+	.string "I study Pokémon from the Paldea region.\p"
 	.string "These three were born at our lab,\n"
-	.string "but they need a TRAINER to grow up.\p"
+	.string "but they need a trainer to grow up.\p"
 	.string "Sprigatito, Fuecoco and Quaxly…\n"
 	.string "Please take care of all three!$"
 
@@ -105,9 +105,9 @@ SE_EventScript_Starters_GALAR::
 	end
 
 SE_Text_Starters_GALAR:
-	.string "I study POKéMON from the Galar region.\p"
+	.string "I study Pokémon from the Galar region.\p"
 	.string "These three were born at our lab,\n"
-	.string "but they need a TRAINER to grow up.\p"
+	.string "but they need a trainer to grow up.\p"
 	.string "Grookey, Scorbunny and Sobble…\n"
 	.string "Please take care of all three!$"
 
@@ -133,9 +133,9 @@ SE_EventScript_Starters_ALOLA::
 	end
 
 SE_Text_Starters_ALOLA:
-	.string "I study POKéMON from the Alola region.\p"
+	.string "I study Pokémon from the Alola region.\p"
 	.string "These three were born at our lab,\n"
-	.string "but they need a TRAINER to grow up.\p"
+	.string "but they need a trainer to grow up.\p"
 	.string "Rowlet, Litten and Popplio…\n"
 	.string "Please take care of all three!$"
 
@@ -163,15 +163,15 @@ SE_Text_StarterReceived:
 
 SE_Text_StarterNoRoom:
 	.string "Oh, you'll need room for three\n"
-	.string "POKéMON in your party or PC boxes.\p"
+	.string "Pokémon in your party or PC boxes.\p"
 	.string "Come back when you've made room!$"
 
 SE_Text_StartersGiven:
-	.string "They grow strong with a TRAINER\n"
+	.string "They grow strong with a trainer\n"
 	.string "who travels as much as you do!$"
 
 SE_Text_StartersAfter:
-	.string "How are the three POKéMON doing?\n"
+	.string "How are the three Pokémon doing?\n"
 	.string "I'm sure they're in good hands.$"
 
 SE_EventScript_LegendFled::

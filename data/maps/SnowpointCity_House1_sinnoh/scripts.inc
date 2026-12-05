@@ -42,8 +42,8 @@ SnowpointCity_House1_EventScript_SNTradeGaspar_Done::
 	end
 
 SnowpointCity_House1_EventScript_SNTradeGaspar_DoneT::
-	.string "Our POKéMON are getting along great\n"
-	.string "with their new TRAINERS, don't you\l"
+	.string "Our Pokémon are getting along great\n"
+	.string "with their new trainers, don't you\l"
 	.string "think?$"
 
 SnowpointCity_House1_EventScript_PtNpc2::
@@ -51,5 +51,5 @@ SnowpointCity_House1_EventScript_PtNpc2::
 	end
 
 SnowpointCity_House1_Text_PtNpc2::
-	.string "Thanks to POKéMON, we got to be\n"
+	.string "Thanks to Pokémon, we got to be\n"
 	.string "friends, didn't we?$"

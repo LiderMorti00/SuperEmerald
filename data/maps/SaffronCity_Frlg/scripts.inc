@@ -34,8 +34,8 @@ SE_KH_SaffronCity_Frlg_Youngster2::
 
 SE_KH_SaffronCity_Frlg_Youngster2_Text:
 	.string "There's a Fighting Dojo right next\n"
-	.string "to the GYM.\p"
-	.string "TRAINERS gather there from all\n"
+	.string "to the gym.\p"
+	.string "Trainers gather there from all\n"
 	.string "over the place.$"
 
 SE_KH_SaffronCity_Frlg_PokefanM::
@@ -53,7 +53,7 @@ SE_KH_SaffronCity_Frlg_CooltrainerF::
 
 SE_KH_SaffronCity_Frlg_CooltrainerF_Text:
 	.string "This is Silph Co., famous for\n"
-	.string "POKéMON merchandise.\p"
+	.string "Pokémon merchandise.\p"
 	.string "In the past, Team Rocket wanted\n"
 	.string "the company because of that.$"
 
@@ -71,7 +71,7 @@ SE_KH_SaffronCity_Frlg_Fisher::
 
 SE_KH_SaffronCity_Frlg_Fisher_Text:
 	.string "Chew… Chew…\p"
-	.string "I hear a powerful ELECTRIC POKéMON\n"
+	.string "I hear a powerful ELECTRIC Pokémon\n"
 	.string "nests at the Power Plant.\p"
 	.string "Chew… Chew… Haaah, I'm full!$"
 
@@ -80,8 +80,8 @@ SE_KH_SaffronCity_Frlg_CooltrainerM::
 	end
 
 SE_KH_SaffronCity_Frlg_CooltrainerM_Text:
-	.string "I went to the GYM, raring for\n"
-	.string "battles against TRAINERS…\p"
+	.string "I went to the gym, raring for\n"
+	.string "battles against trainers…\p"
 	.string "It turns out, I stumbled into the\n"
 	.string "Fighting Dojo next door.\p"
 	.string "Boy, I was pretty embarrassed.$"
@@ -98,7 +98,7 @@ SE_KH_SaffronCity_Frlg_Vulpix::
 	end
 
 SE_KH_SaffronCity_Frlg_Vulpix_Text:
-	.string "Vulpix: Vullll Pix!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vulpix:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vullll Pix!$"
 
 SE_KH_SaffronCity_Frlg_MagnetTrainSign::
 	msgbox SE_KH_SaffronCity_Frlg_MagnetTrainSign_Text, MSGBOX_SIGN

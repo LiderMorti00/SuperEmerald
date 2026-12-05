@@ -96,7 +96,7 @@ FiveIsland_ResortGorgeous_Text_JackiPostBattle::
 
 FiveIsland_ResortGorgeous_Text_GillianIntro::
 	.string "I'm thinking of having a pool\n"
-	.string "made specially for POKéMON.$"
+	.string "made specially for Pokémon.$"
 
 FiveIsland_ResortGorgeous_Text_GillianDefeat::
 	.string "Oh, my goodness gracious!$"
@@ -130,7 +130,7 @@ FiveIsland_ResortGorgeous_Text_TobyPostBattle::
 	.string "How nonsensical.$"
 
 FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow::
-	.string "Selphy: Thank you.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thank you.\p"
 	.string "You may go now.$"
 
 FiveIsland_ResortGorgeous_Text_SelphysHouse::

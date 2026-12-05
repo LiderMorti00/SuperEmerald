@@ -8,7 +8,7 @@ VeilstoneCity_House3_EventScript_PtNpc1::
 
 VeilstoneCity_House3_Text_PtNpc1::
 	.string "Oh? You want me to show you how to\n"
-	.string "massage POKéMON?\p"
+	.string "massage Pokémon?\p"
 	.string "Tehehe…\p"
 	.string "It's a secret, of course!$"
 
@@ -23,7 +23,7 @@ VeilstoneCity_House3_Text_PtNpc2_0::
 	.string "My sister's boyfriend is the Scarf Guy\n"
 	.string "in Pastoria City.\p"
 	.string "They send Mail to each other by letting\n"
-	.string "POKéMON deliver it.$"
+	.string "Pokémon deliver it.$"
 
 VeilstoneCity_House3_EventScript_PtNpc3::
 	lock
@@ -34,4 +34,4 @@ VeilstoneCity_House3_EventScript_PtNpc3::
 	end
 
 VeilstoneCity_House3_Text_PtNpc3_0::
-	.string "Pachirisu: Pachi chiii!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pachi chiii!$"

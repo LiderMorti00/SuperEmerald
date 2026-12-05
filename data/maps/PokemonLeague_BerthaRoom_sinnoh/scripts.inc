@@ -20,7 +20,7 @@ PokemonLeague_BerthaRoom_EventScript_Phoebe::
 
 PokemonLeague_BerthaRoom_Text_Defeat::
 	.string "You're quite something, youngster.\p"
-	.string "I like how you and your POKéMON earned\n"
+	.string "I like how you and your Pokémon earned\n"
 	.string "the win by working as one.\p"
 	.string "That's what makes you so strong.\p"
 	.string "Ahahaha! I think that you can go as\n"
@@ -38,7 +38,7 @@ PokemonLeague_BerthaRoom_EventScript_Defeated::
 	end
 
 PokemonLeague_BerthaRoom_Text_PostBattleSpeech::
-	.string "The TRAINER in the next room is a much\n"
+	.string "The trainer in the next room is a much\n"
 	.string "more formidable opponent.\p"
 	.string "You really must have your wits about\n"
 	.string "you.\p"
@@ -47,11 +47,11 @@ PokemonLeague_BerthaRoom_Text_PostBattleSpeech::
 
 PokemonLeague_BerthaRoom_Text_IntroSpeech::
 	.string "Well, well.\p"
-	.string "You're quite the adorable TRAINER, but\n"
+	.string "You're quite the adorable trainer, but\n"
 	.string "you've also got a spine.\p"
 	.string "Ahaha! I'm Bertha.\p"
 	.string "I have a preference for Ground-type\n"
-	.string "POKéMON.\p"
+	.string "Pokémon.\p"
 	.string "Well, would you show this old lady how\n"
 	.string "much you've learned?$"
 
@@ -65,4 +65,4 @@ PokemonLeague_BerthaRoom_EventScript_SERematchIntro:: @ Super Emerald: the remat
 	goto PokemonLeague_BerthaRoom_EventScript_SNRematchBattle
 
 PokemonLeague_BerthaRoom_Text_SERematchIntro::
-	.string "Bertha: Well, well. Back again,\nyoungster?\pAhaha! This old lady has been looking\nforward to it.\pShow me how much stronger you've\nbecome!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bertha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well. Back again,\nyoungster?\pAhaha! This old lady has been looking\nforward to it.\pShow me how much stronger you've\nbecome!$"

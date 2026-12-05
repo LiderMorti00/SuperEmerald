@@ -11,7 +11,7 @@ SinnohVictoryRoad_B1F_Text_JoPatPost::
 	.string "That was a good battle.$"
 
 SinnohVictoryRoad_B1F_Text_JoPatNotEnough::
-	.string "You need two POKéMON to battle us!$"
+	.string "You need two Pokémon to battle us!$"
 
 SinnohVictoryRoad_B1F_Text_JoPatDefeat::
 	.string "I lost!$"
@@ -32,7 +32,7 @@ SinnohVictoryRoad_B1F_Text_OndrejDefeat::
 	.string "There's no way I could have won!$"
 
 SinnohVictoryRoad_B1F_Text_OndrejIntro::
-	.string "I take POKéMON that are tough to begin\n"
+	.string "I take Pokémon that are tough to begin\n"
 	.string "with and toughen them up even more.\p"
 	.string "You can help me!$"
 
@@ -43,7 +43,7 @@ SinnohVictoryRoad_B1F_EventScript_Valencia::
 
 SinnohVictoryRoad_B1F_Text_ValenciaPost::
 	.string "Let me guess. Have you met any\n"
-	.string "legendary POKéMON?$"
+	.string "legendary Pokémon?$"
 
 SinnohVictoryRoad_B1F_Text_ValenciaDefeat::
 	.string "Your past… You've been through a lot…$"
@@ -60,7 +60,7 @@ SinnohVictoryRoad_B1F_Text_HenryPost::
 	.string "If you don't give up, you can reach\n"
 	.string "your goal.\p"
 	.string "That perseverance is what's important\n"
-	.string "to TRAINERS. That's in my book, too.$"
+	.string "to trainers. That's in my book, too.$"
 
 SinnohVictoryRoad_B1F_Text_HenryDefeat::
 	.string "That wasn't how I planned the final\n"

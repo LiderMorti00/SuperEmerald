@@ -36,12 +36,12 @@ FiveIsland_RocketWarehouse_EventScript_Computer::
 	end
 
 FiveIsland_RocketWarehouse_Text_ManyMonsLockedInPen::
-	.string "There are many POKéMON locked\n"
+	.string "There are many Pokémon locked\n"
 	.string "away in the pen…$"
 
 FiveIsland_RocketWarehouse_Text_PenUnlockedMonsFled::
 	.string "The pen door is unlocked.\n"
-	.string "The POKéMON appear to have fled.$"
+	.string "The Pokémon appear to have fled.$"
 
 FiveIsland_RocketWarehouse_Text_ReportWithGraphsAndText::
 	.string "A report with graphs and text is on\n"

@@ -7,22 +7,22 @@ OreburghCity_Flat1_F1_EventScript_PtNpc1::
 	end
 
 OreburghCity_Flat1_F1_Text_PtNpc1::
-	.string "There are eight GYM LEADERS in the\n"
+	.string "There are eight gym leaders in the\n"
 	.string "Sinnoh region.\p"
-	.string "The objective for TRAINERS is to get\n"
-	.string "GYM BADGES from them all.\p"
+	.string "The objective for trainers is to get\n"
+	.string "gym badges from them all.\p"
 	.string "That means you have to defeat all of\n"
-	.string "them in battles at their GYMS!$"
+	.string "them in battles at their gyms!$"
 
 OreburghCity_Flat1_F1_EventScript_PtNpc2::
 	msgbox OreburghCity_Flat1_F1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 OreburghCity_Flat1_F1_Text_PtNpc2::
-	.string "A GYM LEADER isn't like just any\n"
-	.string "TRAINER you meet.\p"
+	.string "A gym leader isn't like just any\n"
+	.string "trainer you meet.\p"
 	.string "Obviously, they're a lot tougher. A lot.\p"
-	.string "I'd take as many POKéMON as possible\n"
+	.string "I'd take as many Pokémon as possible\n"
 	.string "if I were you.$"
 
 OreburghCity_Flat1_F1_EventScript_PtNpc3::
@@ -30,5 +30,5 @@ OreburghCity_Flat1_F1_EventScript_PtNpc3::
 	end
 
 OreburghCity_Flat1_F1_Text_PtNpc3::
-	.string "Roark lets us train our POKéMON in the\n"
+	.string "Roark lets us train our Pokémon in the\n"
 	.string "mine.$"

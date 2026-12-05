@@ -11,11 +11,11 @@ VioletCity_Mart_EventScript_Granny::
 	end
 
 VioletCity_Mart_Text_Granny::
-	.string "When you first catch a POKéMON,\n"
+	.string "When you first catch a Pokémon,\n"
 	.string "it may be weak.\p"
 	.string "But it will eventually grow to\n"
 	.string "be strong.\p"
-	.string "It's important to treat POKéMON\n"
+	.string "It's important to treat Pokémon\n"
 	.string "with love.$"
 
 VioletCity_Mart_EventScript_Rocker::
@@ -27,7 +27,7 @@ VioletCity_Mart_EventScript_Rocker::
 	end
 
 VioletCity_Mart_Text_CooltrainerM::
-	.string "POKéMON can hold items like\n"
+	.string "Pokémon can hold items like\n"
 	.string "POTION and ANTIDOTE.\p"
 	.string "But they don't appear to know\n"
 	.string "how to use man-made items.$"

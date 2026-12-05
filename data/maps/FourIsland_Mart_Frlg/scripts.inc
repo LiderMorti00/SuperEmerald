@@ -31,11 +31,11 @@ FourIsland_Mart_EventScript_Camper::
 
 FourIsland_Mart_Text_LoreleiGrewUpOnThisIsland::
 	.string "We've had a great and powerful\n"
-	.string "TRAINER grow up on this island.\p"
+	.string "trainer grow up on this island.\p"
 	.string "I bet even you'd know her. It's\n"
 	.string "Lorelei, who was in the Elite Four!\p"
 	.string "When Lorelei was just a tyke,\n"
-	.string "I taught her about POKéMON.$"
+	.string "I taught her about Pokémon.$"
 
 FourIsland_Mart_Text_IcefallCaveIsFrigid::
 	.string "The Sevii Islands are in a warm\n"
@@ -43,5 +43,5 @@ FourIsland_Mart_Text_IcefallCaveIsFrigid::
 	.string "But there is one exception you\n"
 	.string "need to know about.\p"
 	.string "The Icefall Cave is frigid because\n"
-	.string "of the POKéMON that live in it.$"
+	.string "of the Pokémon that live in it.$"
 

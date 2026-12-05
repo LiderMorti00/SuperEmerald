@@ -19,7 +19,7 @@ NewBarkTown_Lab_Text_AideAlwaysBusy::
 	.string "we're always busy.$"
 
 NewBarkTown_Lab_Text_ShowTogepi1::
-	.string "Elm: {PLAYER}, you look great!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, you look great!$"
 
 SE_J_NewBarkTown_Lab_hns_NewBarkTown_Lab_EventScript_Elm::
 	lock
@@ -42,8 +42,8 @@ NewBarkTown_Lab_EventScript_ElmBirch::
 	end
 
 NewBarkTown_Lab_Text_ElmBirch:
-	.string "Elm: Prof. Birch called from Hoenn.\n"
-	.string "He has something for you, CHAMPION.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prof. Birch called from Hoenn.\n"
+	.string "He has something for you, champion.\p"
 	.string "Drop by his lab in Littleroot Town\n"
 	.string "when you're back in Hoenn!$"
 
@@ -53,16 +53,16 @@ NewBarkTown_Lab_EventScript_ElmTalk::
 	end
 
 NewBarkTown_Lab_Text_ElmPass:
-	.string "Elm: {PLAYER}! You beat the Johto\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You beat the Johto\n"
 	.string "LEAGUE? Congratulations!\p"
 	.string "Here, this is a little present.\n"
 	.string "It's a PASS for the Magnet Train.$"
 
 NewBarkTown_Lab_Text_ElmPassAfter:
-	.string "Elm: The Magnet Train leaves from\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Magnet Train leaves from\n"
 	.string "Goldenrod City and goes all the way\l"
 	.string "to Saffron City in Kanto.\p"
-	.string "Go and see what POKéMON live there!\p"
+	.string "Go and see what Pokémon live there!\p"
 	.string "Oh, and Prof. Birch called from\n"
 	.string "Hoenn. He has something for you.\p"
 	.string "Drop by his lab in Littleroot Town\n"

@@ -29,7 +29,7 @@ SevenIsland_SevaultCanyon_Entrance_Text_MasonDefeat::
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonPostBattle::
 	.string "Lalalah…\n"
-	.string "My POKéMON, I send them out,\l"
+	.string "My Pokémon, I send them out,\l"
 	.string "all the girls scream and shout!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasIntro::
@@ -40,55 +40,55 @@ SevenIsland_SevaultCanyon_Entrance_Text_NicolasDefeat::
 	.string "Uh-huh…$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasPostBattle::
-	.string "TRAINERS like you from cities,\n"
+	.string "Trainers like you from cities,\n"
 	.string "they sure are tough.\p"
 	.string "You'll be headed for the TOWER,\n"
 	.string "won't you?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineIntro::
 	.string "I punish people who abuse\n"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineDefeat::
 	.string "You don't seem to be a problem\n"
-	.string "TRAINER.$"
+	.string "trainer.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelinePostBattle::
-	.string "If you treat your POKéMON with\n"
+	.string "If you treat your Pokémon with\n"
 	.string "kindness, they'll understand.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveIntro::
-	.string "Eve: I'll team up with Jon and\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll team up with Jon and\n"
 	.string "battle together.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveDefeat::
-	.string "Eve: Me and Jon, we lost.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me and Jon, we lost.\n"
 	.string "Ehehe.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EvePostBattle::
-	.string "Eve: I'm going to work harder with\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going to work harder with\n"
 	.string "Jon.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveNotEnoughMons::
-	.string "Eve: I want to team up with Jon\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I want to team up with Jon\n"
 	.string "when I battle you.\p"
-	.string "Come back with two POKéMON, okay?$"
+	.string "Come back with two Pokémon, okay?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonIntro::
-	.string "Jon: When I'm with Eve, it feels\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I'm with Eve, it feels\n"
 	.string "like we could never lose.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonDefeat::
-	.string "Jon: When I'm with Eve,\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I'm with Eve,\n"
 	.string "it doesn't feel like I've lost!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonPostBattle::
-	.string "Jon: When I'm with Eve, I feel\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I'm with Eve, I feel\n"
 	.string "giddy whether I win or lose.\p"
 	.string "It's magical!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonNotEnoughMons::
-	.string "Jon: If it's with Eve, I'll be\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If it's with Eve, I'll be\n"
 	.string "happy to battle with you.\p"
 	.string "So, I'd like to make it a\n"
 	.string "two-on-two battle, if I may.$"

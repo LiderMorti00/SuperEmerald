@@ -55,7 +55,7 @@ CanalaveCity_Gym_EventScript_Gary::
 	end
 
 CanalaveCity_Gym_Text_GaryPost::
-	.string "I get to work all day with my POKéMON,\n"
+	.string "I get to work all day with my Pokémon,\n"
 	.string "and even battle sometimes.\p"
 	.string "I get all the fun I need every day!$"
 
@@ -63,8 +63,8 @@ CanalaveCity_Gym_Text_GaryDefeat::
 	.string "That move was devastating!$"
 
 CanalaveCity_Gym_Text_GaryIntro::
-	.string "A POKéMON GYM isn't only about seeing\n"
-	.string "how tough your POKéMON happen to be.\p"
+	.string "A Pokémon gym isn't only about seeing\n"
+	.string "how tough your Pokémon happen to be.\p"
 	.string "It's so much deeper than just that.\n"
 	.string "It's a test of you as a person.$"
 
@@ -94,7 +94,7 @@ CanalaveCity_Gym_EventScript_Cesar::
 CanalaveCity_Gym_Text_CesarPost::
 	.string "Your earnest enthusiasm… I guess\n"
 	.string "that kinda makes you an ace.\p"
-	.string "Maybe you're a TRAINER who has the\n"
+	.string "Maybe you're a trainer who has the\n"
 	.string "potential to surpass aces!$"
 
 CanalaveCity_Gym_Text_CesarDefeat::
@@ -120,7 +120,7 @@ CanalaveCity_Gym_Text_GerardoDefeat::
 	.string "loss!$"
 
 CanalaveCity_Gym_Text_GerardoIntro::
-	.string "POKéMON and people have worked\n"
+	.string "Pokémon and people have worked\n"
 	.string "together for many years.\p"
 	.string "Let us show you an example of that\n"
 	.string "history!$"
@@ -132,7 +132,7 @@ CanalaveCity_Gym_EventScript_Breanna::
 
 CanalaveCity_Gym_Text_BreannaPost::
 	.string "Start by becoming friendly with your\n"
-	.string "POKéMON. I mean really friendly.\p"
+	.string "Pokémon. I mean really friendly.\p"
 	.string "If you do that, you'll learn naturally\n"
 	.string "how you should battle with it.$"
 
@@ -142,7 +142,7 @@ CanalaveCity_Gym_Text_BreannaDefeat::
 CanalaveCity_Gym_Text_BreannaIntro::
 	.string "By focusing on only one type, you can\n"
 	.string "really see the strengths and\p"
-	.string "weaknesses of that POKéMON.$"
+	.string "weaknesses of that Pokémon.$"
 
 CanalaveCity_Gym_EventScript_Leader::
 	goto_if_set FLAG_SYS_GAME_CLEAR, CanalaveCity_Gym_EventScript_SNRematch
@@ -155,12 +155,12 @@ CanalaveCity_Gym_EventScript_Leader::
 CanalaveCity_Gym_Text_LeaderPostBattle::
 	.string "Gwahahahaha! The Sinnoh region is\n"
 	.string "vast!\p"
-	.string "Tough TRAINERS like you and {PLAYER}\n"
+	.string "Tough trainers like you and {PLAYER}\n"
 	.string "crop up constantly\p"
 	.string "to challenge the old guard!\p"
-	.string "With more young TRAINERS like my son\n"
+	.string "With more young trainers like my son\n"
 	.string "and you two taking charge, the\p"
-	.string "future of POKéMON is bright!\p"
+	.string "future of Pokémon is bright!\p"
 	.string "But I'm not stepping aside just yet!\p"
 	.string "I merely need to rededicate myself to\n"
 	.string "training on Iron Island.$"
@@ -195,23 +195,23 @@ CanalaveCity_Gym_EventScript_LeaderDefeated::
 	goto CanalaveCity_Gym_EventScript_GiveTM
 
 CanalaveCity_Gym_Text_ExplainBadge::
-	.string "Having the Mine BADGE enables you to\n"
+	.string "Having the Mine badge enables you to\n"
 	.string "use the hidden move STRENGTH anytime\p"
 	.string "outside of battle.\p"
 	.string "Here! Take this, too!$"
 
 CanalaveCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Mine BADGE from\n"
+	.string "{PLAYER} received the Mine badge from\n"
 	.string "Byron!$"
 
 CanalaveCity_Gym_Text_LeaderDefeat::
 	.string "You were strong enough to take down\n"
-	.string "my prized team of POKéMON.\p"
+	.string "my prized team of Pokémon.\p"
 	.string "In recognition of that power, I give\n"
-	.string "you this: the Mine BADGE!$"
+	.string "you this: the Mine badge!$"
 
 CanalaveCity_Gym_Text_LeaderIntro::
-	.string "Ah! That's Oreburgh's GYM BADGE!\p"
+	.string "Ah! That's Oreburgh's gym badge!\p"
 	.string "I see, I see! You've defeated my son.\p"
 	.string "But that's no surprise. He still has\n"
 	.string "much to learn.\p"
@@ -249,7 +249,7 @@ CanalaveCity_Gym_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 CanalaveCity_Gym_EventScript_SNRematch_Ask::
-	.string "Byron: You became the CHAMPION!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
 	.string "Welcome back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -265,15 +265,15 @@ CanalaveCity_Gym_EventScript_PtGymGuide::
 	end
 
 CanalaveCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is Byron, the\n"
+	.string "Let me tell you about this gym!\p"
+	.string "The gym leader is Byron, the\n"
 	.string "Solid-Rock Father of Roark from\l"
 	.string "Oreburgh.\p"
-	.string "He uses Steel-type POKéMON like\n"
+	.string "He uses Steel-type Pokémon like\n"
 	.string "Magneton, Steelix and Bastiodon.\p"
 	.string "Steel types are weak to Fire, Fighting\n"
 	.string "and Ground moves!\p"
-	.string "This GYM is a steel workshop on\n"
+	.string "This gym is a steel workshop on\n"
 	.string "three levels: the floor, the grating\l"
 	.string "catwalks and Byron's floor on top.\p"
 	.string "Each lift has the same number at both\n"
@@ -282,10 +282,10 @@ CanalaveCity_Gym_Text_SNGuideInfo::
 	.string "Step on a pad again to ride back!$"
 
 CanalaveCity_Gym_Text_PtGymGuide::
-	.string "Hey there, CHAMPION!\p"
-	.string "The GYM LEADER here uses Steel-type\n"
-	.string "POKéMON.\p"
-	.string "Steel-type POKéMON have high Defense,\n"
+	.string "Hey there, champion!\p"
+	.string "The gym leader here uses Steel-type\n"
+	.string "Pokémon.\p"
+	.string "Steel-type Pokémon have high Defense,\n"
 	.string "so you'd have to hit them hard!$"
 
 CanalaveCity_Gym_EventScript_PtGymGuideAfter::
@@ -294,14 +294,14 @@ CanalaveCity_Gym_EventScript_PtGymGuideAfter::
 	end
 
 CanalaveCity_Gym_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! You've beaten the GYM\n"
-	.string "LEADER!\p"
-	.string "Good going! That's one more GYM\n"
-	.string "BADGE for your TRAINER Case!\p"
+	.string "Oh! {PLAYER}! You've beaten the gym\n"
+	.string "leader!\p"
+	.string "Good going! That's one more gym\n"
+	.string "badge for your trainer Case!\p"
 	.string "I tell you what, you're really turning\n"
-	.string "into one fine TRAINER.\p"
+	.string "into one fine trainer.\p"
 	.string "If you were to say you're going to try\n"
-	.string "to become the POKéMON CHAMP…\p"
+	.string "to become the Pokémon CHAMP…\p"
 	.string "No one'd laugh at you now! I'm in your\n"
 	.string "corner, kiddo!$"
 

@@ -100,7 +100,7 @@ SilphCo_6F_Text_NeedsMeToLookAfterHim::
 
 SilphCo_6F_Text_RocketsTryingToConquerWorld::
 	.string "Team Rocket is trying to conquer\n"
-	.string "the world with POKéMON.$"
+	.string "the world with Pokémon.$"
 
 SilphCo_6F_Text_ResearchResumed::
 	.string "We had to stop our research during\n"
@@ -109,7 +109,7 @@ SilphCo_6F_Text_ResearchResumed::
 
 SilphCo_6F_Text_TargetedSilphForOurMonProducts::
 	.string "They must have targeted Silph for\n"
-	.string "our POKéMON products.$"
+	.string "our Pokémon products.$"
 
 SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
 	.string "Come work for Silph when you\n"

@@ -467,8 +467,8 @@ SE_EventScript_RotomCollectorDone::
 @ Texts
 @ ===========================================================================
 SE_Text_RocketOfficer0:
-	.string "Officer: You're the new Johto\n"
-	.string "CHAMPION, right? I need your help.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're the new Johto\n"
+	.string "champion, right? I need your help.\p"
 	.string "Team Rocket's old executives were\n"
 	.string "seen in Johto again.\p"
 	.string "One of them was hanging around the\n"
@@ -476,31 +476,31 @@ SE_Text_RocketOfficer0:
 	.string "Could you check it out?$"
 
 SE_Text_RocketOfficer1:
-	.string "Officer: You beat Proton? Great!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You beat Proton? Great!\p"
 	.string "That shipping slip he dropped is\n"
 	.string "addressed to the Lake of Rage.\l"
 	.string "Petrel must be there. Please hurry!$"
 
 SE_Text_RocketOfficer2:
-	.string "Officer: Petrel's receipt matches a\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Petrel's receipt matches a\n"
 	.string "storage room in Goldenrod's\l"
 	.string "UNDERGROUND. Ariana is guarding the\l"
 	.string "money there. Be careful!$"
 
 SE_Text_RocketOfficer3:
-	.string "Officer: Archer wants to call every\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Archer wants to call every\n"
 	.string "old Rocket member back with a\l"
 	.string "broadcast from the Radio Tower!\l"
 	.string "Stop him before it goes out!$"
 
 SE_Text_RocketOfficer4:
-	.string "Officer: The broadcast was cut, but\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The broadcast was cut, but\n"
 	.string "Archer fled to Mahogany Town.\p"
 	.string "They're using their old hideout\n"
 	.string "under the souvenir shop!$"
 
 SE_Text_RocketOfficer5:
-	.string "Officer: Look for Rocket supplies\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Look for Rocket supplies\n"
 	.string "in the warehouse on Five Island.\p"
 	.string "If you need a ferry pass, Bill can\n"
 	.string "help. His cottage is north of\l"
@@ -509,19 +509,19 @@ SE_Text_RocketOfficer5:
 	.string "Vermilion City.$"
 
 SE_Text_RocketOfficer6:
-	.string "Officer: Proton's cargo manifest\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Proton's cargo manifest\n"
 	.string "sends every crate to Celadon.\p"
 	.string "Giovanni himself is back, in the old\n"
 	.string "hideout under the Game Corner…\l"
 	.string "Please, stop him!$"
 
 SE_Text_RocketOfficerDone:
-	.string "Officer: Team Rocket is gone for\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Team Rocket is gone for\n"
 	.string "good, thanks to you. Johto owes you\l"
-	.string "one, CHAMPION!$"
+	.string "one, champion!$"
 
 SE_Text_ProtonIntro:
-	.string "Proton: You again? We're only here\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Proton:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You again? We're only here\n"
 	.string "for a few SLOWPOKETAILS…\p"
 	.string "Team Rocket needs money to bring\n"
 	.string "back Giovanni. Get lost!$"
@@ -530,7 +530,7 @@ SE_Text_ProtonDefeat:
 	.string "Still the same nasty brat…$"
 
 SE_Text_ProtonAfter:
-	.string "Proton: Fine, fine… But Petrel's plan\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Proton:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fine, fine… But Petrel's plan\n"
 	.string "at the Lake of Rage will work!\p"
 	.string "…Huh? Where's my shipping slip?\n"
 	.string "Forget you saw that!\p"
@@ -538,7 +538,7 @@ SE_Text_ProtonAfter:
 	.string "alone!$"
 
 SE_Text_PetrelIntro:
-	.string "Petrel: The red Gyarados made us\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Petrel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The red Gyarados made us\n"
 	.string "famous once. Let's do it again!\p"
 	.string "And you won't stop us this time!$"
 
@@ -546,13 +546,13 @@ SE_Text_PetrelDefeat:
 	.string "Not again!$"
 
 SE_Text_PetrelAfter:
-	.string "Petrel: Okay, okay! I'm out!\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Petrel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, okay! I'm out!\p"
 	.string "…Wait, give that receipt back!\p"
 	.string "Ariana is guarding our money under\n"
 	.string "Goldenrod. You'll never find it!$"
 
 SE_Text_ArianaIntro:
-	.string "Ariana: So you're the one beating\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ariana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you're the one beating\n"
 	.string "my boys. How annoying.\p"
 	.string "This money is for Giovanni's return.\n"
 	.string "I won't let you touch it!$"
@@ -561,7 +561,7 @@ SE_Text_ArianaDefeat:
 	.string "You really are strong…$"
 
 SE_Text_ArianaAfter:
-	.string "Ariana: Archer will finish this at\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ariana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Archer will finish this at\n"
 	.string "the Radio Tower.\p"
 	.string "One broadcast, and every Rocket\n"
 	.string "in the country will come back.\p"
@@ -569,8 +569,8 @@ SE_Text_ArianaAfter:
 	.string "losing side.$"
 
 SE_Text_ArcherIntro:
-	.string "Archer: So it's you. Johto's new\n"
-	.string "CHAMPION… and Hoenn's too, I hear.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Archer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So it's you. Johto's new\n"
+	.string "champion… and Hoenn's too, I hear.\p"
 	.string "I'll broadcast one last call to\n"
 	.string "Giovanni from this tower.\p"
 	.string "Nothing will stop Team Rocket's\n"
@@ -580,48 +580,48 @@ SE_Text_ArcherDefeat:
 	.string "…So this is the end of Team Rocket.$"
 
 SE_Text_ArcherAfter:
-	.string "Archer: Grr… Giovanni hasn't\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Archer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Grr… Giovanni hasn't\n"
 	.string "answered us… yet.\p"
 	.string "Take this. We stole it from a lab\n"
 	.string "in Kanto. I have no use for it now.$"
 
 SE_Text_ArcherBye:
-	.string "Archer: But this isn't over. We\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Archer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} But this isn't over. We\n"
 	.string "always keep a second way out.\p"
 	.string "We'll regroup where it all began,\n"
 	.string "under Mahogany…\p"
-	.string "Don't follow us, CHAMPION!$"
+	.string "Don't follow us, champion!$"
 
 SE_Text_MoomooSick:
-	.string "Miltank: …Moo…\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Moo…\n"
 	.string "It looks very weak.$"
 
 SE_Text_MoomooFeed:
-	.string "Give an ORAN BERRY to Miltank?$"
+	.string "Give an Oran Berry to Miltank?$"
 
 SE_Text_MoomooAte:
-	.string "Miltank ate the ORAN BERRY.\n"
+	.string "Miltank ate the Oran Berry.\n"
 	.string "It still looks a little weak…$"
 
 SE_Text_MoomooBetter:
-	.string "Miltank ate the ORAN BERRY.\n"
+	.string "Miltank ate the Oran Berry.\n"
 	.string "It's looking a lot better!$"
 
 SE_Text_MoomooCured:
-	.string "Miltank ate the ORAN BERRY.\p"
-	.string "Miltank: Mooo!\n"
+	.string "Miltank ate the Oran Berry.\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mooo!\n"
 	.string "Miltank is full of energy again!$"
 
 SE_Text_MoomooHealthy:
-	.string "Miltank: Mooo!\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mooo!\n"
 	.string "It looks healthy and happy.$"
 
 SE_Text_MoomooNoBerry:
-	.string "Maybe an ORAN BERRY would help it…$"
+	.string "Maybe an Oran Berry would help it…$"
 
 SE_Text_MoomooTwinsSick:
 	.string "Moomoo is sick…\p"
-	.string "She needs lots of ORAN BERRIES.\n"
+	.string "She needs lots of Oran Berries.\n"
 	.string "Can you give her some?$"
 
 SE_Text_MoomooTwinsHappy:
@@ -639,18 +639,18 @@ SE_Text_MoomooFarmerShop:
 	.string "again! Want some fresh MOOMOO MILK?$"
 
 SE_Text_MoomooFarmerBye:
-	.string "Give it to POKéMON to restore HP!$"
+	.string "Give it to Pokémon to restore HP!$"
 
 SE_Text_MoomooWifeSick:
 	.string "Moomoo won't give any milk…\n"
-	.string "The twins say she needs BERRIES.$"
+	.string "The twins say she needs berries.$"
 
 SE_Text_MoomooWifeThanks:
 	.string "You cured Moomoo? Bless you!\n"
 	.string "Please, take these as thanks.$"
 
 SE_Text_MoomooWifeAfter:
-	.string "Have your POKéMON hold LEFTOVERS and\n"
+	.string "Have your Pokémon hold LEFTOVERS and\n"
 	.string "it'll slowly restore HP in battle.$"
 
 SE_Text_MoomooWifeDone:
@@ -658,7 +658,7 @@ SE_Text_MoomooWifeDone:
 	.string "been. Come back anytime!$"
 
 SE_Text_Curator0:
-	.string "Oh, a CHAMPION! Please, you must\n"
+	.string "Oh, a champion! Please, you must\n"
 	.string "help me!\p"
 	.string "Our MOON STONE, the pride of this\n"
 	.string "MUSEUM, was stolen last night!\p"
@@ -681,12 +681,12 @@ SE_Text_Curator3:
 
 SE_Text_CuratorReward:
 	.string "The OLD AMBER holds an ancient\n"
-	.string "POKéMON. A lab on Cinnabar Island\l"
+	.string "Pokémon. A lab on Cinnabar Island\l"
 	.string "can bring it back to life!$"
 
 SE_Text_CuratorDone:
 	.string "Our MOON STONE is safe again.\n"
-	.string "Thank you, CHAMPION!$"
+	.string "Thank you, champion!$"
 
 SE_Text_ThiefMtMoon:
 	.string "Huh?! Are you from the MUSEUM?\p"
@@ -712,7 +712,7 @@ SE_Text_SpiritElder0:
 	.string "Three channelers went up to calm\n"
 	.string "them, but the spirits took them over.\p"
 	.string "Will you go to the TOWER and free\n"
-	.string "them with a POKéMON battle?$"
+	.string "them with a Pokémon battle?$"
 
 SE_Text_SpiritElderYes:
 	.string "Thank you. The first one is on the\n"
@@ -732,7 +732,7 @@ SE_Text_SpiritElder4:
 	.string "the TOWER long ago.$"
 
 SE_Text_SpiritElderBye:
-	.string "Some GHOST POKéMON evolve when traded\n"
+	.string "Some GHOST Pokémon evolve when traded\n"
 	.string "holding a REAPER CLOTH, they say.$"
 
 SE_Text_SpiritElder5:
@@ -767,7 +767,7 @@ SE_Text_Spirit3After:
 	.string "Please tell the elder in Lavender.$"
 
 SE_Text_Looker0:
-	.string "Looker: Ah, my friend! The CHAMPION\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, my friend! The champion\n"
 	.string "from Hoenn, no less!\p"
 	.string "Team Galactic's commanders have\n"
 	.string "escaped. They want to finish Cyrus's\l"
@@ -776,7 +776,7 @@ SE_Text_Looker0:
 	.string "Will you help me one last time?$"
 
 SE_Text_LookerHunting:
-	.string "Looker: Check all three LAKES:\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Check all three LAKES:\n"
 	.string "Verity, Acuity and Valor.\p"
 	.string "Mars guards their machines, Jupiter\n"
 	.string "the readings they take, and Saturn\l"
@@ -786,14 +786,14 @@ SE_Text_LookerHunting:
 	.string "here in Veilstone!$"
 
 SE_Text_Looker5:
-	.string "Looker: You caught Charon! But his\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You caught Charon! But his\n"
 	.string "notes worry me…\p"
 	.string "The INTERNATIONAL POLICE thanks you.\n"
 	.string "Please, accept this.$"
 
 SE_Text_LookerNext:
-	.string "Looker: With that charm, POKéMON\n"
-	.string "EGGS will be found more often at the\l"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} With that charm, Pokémon\n"
+	.string "eggs will be found more often at the\l"
 	.string "Day Care.\p"
 	.string "Now, Charon's notes speak of a\n"
 	.string "scientist working for Cyrus himself!\p"
@@ -801,18 +801,18 @@ SE_Text_LookerNext:
 	.string "BUILDING of Eterna City. Go!$"
 
 SE_Text_Looker6:
-	.string "Looker: The scientist is in the\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The scientist is in the\n"
 	.string "Galactic BUILDING of Eterna City.\l"
 	.string "Be careful, my friend!$"
 
 SE_Text_Looker7:
-	.string "Looker: Cyrus is back?! In the\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cyrus is back?! In the\n"
 	.string "Galactic HQ, here in Veilstone?\p"
 	.string "This is beyond the INTERNATIONAL\n"
 	.string "POLICE. Only you can face him!$"
 
 SE_Text_LookerBye:
-	.string "Looker: Cyrus gave up for good…\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cyrus gave up for good…\n"
 	.string "The case of Team Galactic is closed\l"
 	.string "at last, thanks to you.\p"
 	.string "The machines, the readings and\n"
@@ -822,7 +822,7 @@ SE_Text_LookerBye:
 	.string "Looker! Farewell, my friend!$"
 
 SE_Text_MarsIntro:
-	.string "Mars: Oh, it's you! I've been waiting\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mars:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, it's you! I've been waiting\n"
 	.string "to pay you back!\p"
 	.string "Cyrus is gone, but his dream isn't!$"
 
@@ -830,27 +830,27 @@ SE_Text_MarsDefeat:
 	.string "Ugh! You're even stronger now!$"
 
 SE_Text_MarsAfter:
-	.string "Mars: Fine, take the machines. They\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mars:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fine, take the machines. They\n"
 	.string "only measure the lake. Jupiter has\l"
 	.string "the readings, at Lake Acuity.\l"
 	.string "She won't go easy on you!$"
 
 SE_Text_JupiterIntro:
-	.string "Jupiter: You beat Mars? Then I'll\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Jupiter:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You beat Mars? Then I'll\n"
 	.string "freeze you out right here!$"
 
 SE_Text_JupiterDefeat:
 	.string "How annoying…$"
 
 SE_Text_JupiterAfter:
-	.string "Jupiter: The readings? They show the\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Jupiter:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The readings? They show the\n"
 	.string "LAKE trio's power, nothing more.\p"
 	.string "Only Saturn knows what they're for.\n"
 	.string "He's at Lake Valor. Go on, if you\l"
 	.string "can.$"
 
 SE_Text_SaturnIntro:
-	.string "Saturn: I thought it would be you.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Saturn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I thought it would be you.\p"
 	.string "Honestly, I don't believe in Cyrus's\n"
 	.string "plan anymore. But I'll battle you to\l"
 	.string "see if I'm right to quit.$"
@@ -859,7 +859,7 @@ SE_Text_SaturnDefeat:
 	.string "…Yes. I think I'm done.$"
 
 SE_Text_SaturnAfter:
-	.string "Saturn: The readings were meant to\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Saturn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The readings were meant to\n"
 	.string "build a machine that controls the\l"
 	.string "LAKE trio, like Cyrus's red chain.\p"
 	.string "Charon is the one pushing this.\n"
@@ -867,7 +867,7 @@ SE_Text_SaturnAfter:
 	.string "Veilstone. Stop him.$"
 
 SE_Text_CharonIntro:
-	.string "Charon: Heh heh heh… You found me.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Charon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Heh heh heh… You found me.\p"
 	.string "With Cyrus gone, Team Galactic is\n"
 	.string "mine! The LAKE trio will obey ME!$"
 
@@ -875,7 +875,7 @@ SE_Text_CharonDefeat:
 	.string "Wh-what?! My genius, defeated?!$"
 
 SE_Text_CharonAfter:
-	.string "Charon: Fine… I'll go quietly.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Charon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fine… I'll go quietly.\p"
 	.string "But my plans already left this\n"
 	.string "warehouse. They went to someone\l"
 	.string "in Eterna, heh heh…\p"
@@ -899,7 +899,7 @@ SE_Text_RotomCollectorShow:
 	.string "Rotom can enter any appliance!$"
 
 SE_Text_RotomCollectorAfter:
-	.string "Use the ROTOM CATALOG from your BAG\n"
+	.string "Use the ROTOM CATALOG from your Bag\n"
 	.string "to choose Rotom's appliance.$"
 
 SE_Text_RotomCollectorDone:

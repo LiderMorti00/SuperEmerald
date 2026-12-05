@@ -140,24 +140,24 @@ FuchsiaCity_EventScript_OmanyteSign::
 
 FuchsiaCity_Text_DidYouTrySafariGame::
 	.string "Did you try the SAFARI GAME?\p"
-	.string "There are some rare POKéMON that\n"
+	.string "There are some rare Pokémon that\n"
 	.string "can only be caught there.$"
 
 FuchsiaCity_Text_SafariZoneZooInFront::
 	.string "The Safari Zone has a zoo in front\n"
 	.string "of the entrance.\p"
 	.string "Out back is the SAFARI GAME for\n"
-	.string "catching POKéMON.$"
+	.string "catching Pokémon.$"
 
 FuchsiaCity_Text_WheresSara::
-	.string "Erik: Where's Sara?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Erik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Where's Sara?\n"
 	.string "I said I'd meet her here.$"
 
 FuchsiaCity_Text_ItemBallInThere::
 	.string "That item ball in there…\n"
 	.string "Were you wanting that?\p"
 	.string "Me, too!\n"
-	.string "…Huh? That's a POKéMON?$"
+	.string "…Huh? That's a Pokémon?$"
 
 FuchsiaCity_Text_CitySign::
 	.string "Fuchsia City\n"
@@ -227,17 +227,17 @@ Text_SubstituteTeach::
 	.string "baby…\p"
 	.string "And snuggle in the mother\n"
 	.string "Kangaskhan's belly pouch.\p"
-	.string "But only POKéMON can use the\n"
+	.string "But only Pokémon can use the\n"
 	.string "technique SUBSTITUTE…\p"
 	.string "Want me to teach SUBSTITUTE to\n"
-	.string "one of your POKéMON?$"
+	.string "one of your Pokémon?$"
 
 Text_SubstituteDeclined::
 	.string "Oh, really?\n"
 	.string "SUBSTITUTE seems so fun…$"
 
 Text_SubstituteWhichMon::
-	.string "Which POKéMON wants to learn\n"
+	.string "Which Pokémon wants to learn\n"
 	.string "SUBSTITUTE?$"
 
 Text_SubstituteTaught::
@@ -245,8 +245,8 @@ Text_SubstituteTaught::
 	.string "a Kangaskhan belly pouch…$"
 
 FuchsiaCity_Text_MyFatherIsGymLeader::
-	.string "My big sister Janine is the GYM\n"
-	.string "LEADER of this town now.\p"
+	.string "My big sister Janine is the gym\n"
+	.string "leader of this town now.\p"
 	.string "Her father Koga joined the ELITE\n"
-	.string "Four, so she took over the GYM!$"
+	.string "Four, so she took over the gym!$"
 

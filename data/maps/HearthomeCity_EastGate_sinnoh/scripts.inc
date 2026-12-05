@@ -10,7 +10,7 @@ HearthomeCity_EastGate_EventScript_PtNpc1::
 	end
 
 HearthomeCity_EastGate_Text_PtNpc1_0::
-	.string "You can take a cute POKéMON out for a\n"
+	.string "You can take a cute Pokémon out for a\n"
 	.string "stroll in Amity Square.$"
 
 HearthomeCity_EastGate_EventScript_PtNpc2::
@@ -22,6 +22,6 @@ HearthomeCity_EastGate_EventScript_PtNpc2::
 
 HearthomeCity_EastGate_Text_PtNpc2_0::
 	.string "I'm appalled! They refused entry to my\n"
-	.string "POKéMON!\p"
+	.string "Pokémon!\p"
 	.string "Oh, my poor Gyarados and Steelix! This\n"
 	.string "is discrimination!$"

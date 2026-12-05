@@ -173,11 +173,11 @@ CeruleanCity_House5_EventScript_BerryCrushRankings::
 
 CeruleanCity_House1_Text_AnyInterestInBerries::
 	.string "I concoct a variety of medicine\n"
-	.string "from BERRY POWDER.\p"
-	.string "Using good BERRY POWDER, I can\n"
+	.string "from berry POWDER.\p"
+	.string "Using good berry POWDER, I can\n"
 	.string "make any kind of medicine.\p"
 	.string "Now tell me, have you any interest\n"
-	.string "in BERRIES?$"
+	.string "in berries?$"
 
 CeruleanCity_House1_Text_HaveJustTheThing::
 	.string "Ah, good! For you, then, I have\n"
@@ -185,52 +185,52 @@ CeruleanCity_House1_Text_HaveJustTheThing::
 
 CeruleanCity_House1_Text_GoCrushBerriesAtDirectCorner::
 	.string "There's something new on the second\n"
-	.string "floor of POKéMON CENTERS, at the\l"
+	.string "floor of Pokémon CENTERS, at the\l"
 	.string "DIRECT CORNER.\p"
 	.string "They installed a Wireless Adapter\n"
-	.string "machine for crushing BERRIES.\p"
+	.string "machine for crushing berries.\p"
 	.string "This is where you come in.\p"
 	.string "I have a favor to ask, one that\n"
 	.string "I can entrust only to you.\p"
-	.string "Could you make BERRY POWDER for\n"
+	.string "Could you make berry POWDER for\n"
 	.string "me using that machine?\p"
 	.string "Don't forget, the machine is at the\n"
-	.string "DIRECT CORNER of POKéMON CENTERS.\p"
+	.string "DIRECT CORNER of Pokémon CENTERS.\p"
 	.string "I'll concoct medicine for you if\n"
-	.string "you bring me some BERRY POWDER.\p"
-	.string "Don't forget, crush BERRIES into\n"
-	.string "BERRY POWDER and bring it to me.$"
+	.string "you bring me some berry POWDER.\p"
+	.string "Don't forget, crush berries into\n"
+	.string "berry POWDER and bring it to me.$"
 
 CeruleanCity_House1_Text_WhyMustYouLieNoBerries::
 	.string "Why must you lie to me?\p"
-	.string "How many BERRIES do you have?\n"
+	.string "How many berries do you have?\n"
 	.string "Not a one!$"
 
 CeruleanCity_House1_Text_TakeInterestInAllSortsOfThings::
-	.string "You have no interest in BERRIES?\p"
+	.string "You have no interest in berries?\p"
 	.string "Young one, it's important to take an\n"
 	.string "interest in all sorts of things.$"
 
 CeruleanCity_House1_Text_HaveYouBroughtBerryPowder::
 	.string "Er-hem! Have you brought me some\n"
-	.string "BERRY POWDER?$"
+	.string "berry POWDER?$"
 
 CeruleanCity_House5_Text_ExchangeWithWhat::
 	.string "With what would you like to \n"
 	.string "exchange it?$"
 
 CeruleanCity_House1_Text_YoullExchangeBerryPowderForItem::
-	.string "Fine, you'll exchange your BERRY\n"
+	.string "Fine, you'll exchange your berry\n"
 	.string "POWDER for one {STR_VAR_1}?$"
 
 CeruleanCity_House1_Text_DontHaveEnoughBerryPowder::
 	.string "Hm? You don't have enough\n"
-	.string "BERRY POWDER.$"
+	.string "berry POWDER.$"
 
 CeruleanCity_House1_Text_TradeMoreBerryPowder::
-	.string "This is fine BERRY POWDER indeed.\n"
+	.string "This is fine berry POWDER indeed.\n"
 	.string "It will make excellent medicine.\p"
-	.string "Would you like to trade more BERRY\n"
+	.string "Would you like to trade more berry\n"
 	.string "POWDER for something else?$"
 
 CeruleanCity_House1_Text_HopeToSeeYouAgain::
@@ -239,5 +239,5 @@ CeruleanCity_House1_Text_HopeToSeeYouAgain::
 
 CeruleanCity_House1_Text_SeeMeIfYoudLikeToTradePowder::
 	.string "Come see me if you'd like to trade\n"
-	.string "your BERRY POWDER.$"
+	.string "your berry POWDER.$"
 

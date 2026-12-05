@@ -10,7 +10,7 @@ VioletCity_TrainerSchool_EventScript_Boy1::
 	end
 
 VioletCity_TrainerSchool_Text_GameboyKid1::
-	.string "Notable POKéMON available in an\n"
+	.string "Notable Pokémon available in an\n"
 	.string "area can be seen in the overworld!\p"
 	.string "But make sure to check routes\n"
 	.string "at DAY and NIGHT!$"
@@ -24,11 +24,11 @@ VioletCity_TrainerSchool_EventScript_Boy2::
 	end
 
 VioletCity_TrainerSchool_Text_GameboyKid2::
-	.string "BERRIES in the Johto region are\n"
+	.string "Berries in the Johto region are\n"
 	.string "good for healing and making BALLS.\p"
-	.string "BERRIES in Kanto are good for\n"
-	.string "reducing a POKéMON's stats.\p"
-	.string "The DOJO in Kanto helps POKéMON\n"
+	.string "Berries in Kanto are good for\n"
+	.string "reducing a Pokémon's stats.\p"
+	.string "The DOJO in Kanto helps Pokémon\n"
 	.string "perfect individual stats.$"
 
 VioletCity_TrainerSchool_EventScript_Girl::
@@ -54,7 +54,7 @@ VioletCity_TrainerSchool_EventScript_Kid::
 	end
 
 VioletCity_TrainerSchool_Text_Youngster1::
-	.string "POKéMON previously thought to\n"
+	.string "Pokémon previously thought to\n"
 	.string "only evolve through trade can\p"
 	.string "evolve through leveling.\n"
 	.string "Machoke and Graveler evolve\p"
@@ -62,7 +62,7 @@ VioletCity_TrainerSchool_Text_Youngster1::
 	.string "Haunter evolve at LVL 42.\p"
 	.string "Some items, like the METAL\n"
 	.string "COAT, have also been found to\p"
-	.string "evolve certain POKéMON\n"
+	.string "evolve certain Pokémon\n"
 	.string "while holding and leveling up.$"
 
 VioletCity_TrainerSchool_EventScript_Teacher::
@@ -74,16 +74,16 @@ VioletCity_TrainerSchool_EventScript_Teacher::
 	end
 
 VioletCity_TrainerSchool_Text_Teacher::
-	.string "Certain POKéMON start off weak and\n"
+	.string "Certain Pokémon start off weak and\n"
 	.string "require much more EXP to become\l"
 	.string "strong than others do.\p"
 	.string "For example, Larvitar is quite weak\n"
 	.string "but will eventually become a\l"
 	.string "mighty Tyranitar, at the cost of\l"
 	.string "much EXP.\p"
-	.string "Only the most dedicated TRAINERS\n"
+	.string "Only the most dedicated trainers\n"
 	.string "should attempt to train such a\l"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 
 VioletCity_TrainerSchool_EventScript_Twin::
 	msgbox VioletCity_TrainerSchool_Text_Twin, MSGBOX_NPC
@@ -91,14 +91,14 @@ VioletCity_TrainerSchool_EventScript_Twin::
 
 VioletCity_TrainerSchool_Text_Twin::
 	.string "I'm not a GBA kid, but I love\n"
-	.string "playing POKéMON games!\p"
+	.string "playing Pokémon games!\p"
 	.string "In the old games, you had to battle\n"
-	.string "a lot of wild POKéMON to get enough\l"
+	.string "a lot of wild Pokémon to get enough\l"
 	.string "EXP.\p"
 	.string "But in newer games, the EXP. SHARE\n"
-	.string "makes your POKéMON level up too fast.\p"
+	.string "makes your Pokémon level up too fast.\p"
 	.string "In this game, the EXP. SHARE is\n"
-	.string "balanced to put your POKéMON at just\l"
+	.string "balanced to put your Pokémon at just\l"
 	.string "the right level. Or slightly higher,\l"
 	.string "depending on how many battles you do.\p"
 	.string "If you want a traditional GEN 1-4\n"
@@ -116,6 +116,6 @@ VioletCity_TrainerSchool_EventScript_BlackBoard::
 
 VioletCity_TrainerSchool_Text_Blackboard::
 	.string "The blackboard describes\n"
-	.string "POKéMON HM moves.\p"
+	.string "Pokémon HM moves.\p"
 	.string "HMs, once unlocked, don't need to\n"
 	.string "be taught to be used.$"

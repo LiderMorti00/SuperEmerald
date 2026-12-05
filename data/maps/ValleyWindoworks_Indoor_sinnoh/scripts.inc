@@ -18,7 +18,7 @@ ValleyWindoworks_Indoor_EventScript_WorkerAfter::
 	end
 
 ValleyWindoworks_Indoor_Text_WorkerAfter::
-	.string "Papa: Oh, yes, a balloon POKéMON\n"
+	.string "Papa: Oh, yes, a balloon Pokémon\n"
 	.string "appears in front of the windworks.\p"
 	.string "It's always a certain day of the week,\n"
 	.string "but I'm not sure which day.\p"

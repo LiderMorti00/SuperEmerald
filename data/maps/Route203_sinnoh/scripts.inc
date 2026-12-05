@@ -7,16 +7,16 @@ Route203_EventScript_Sebastian::
 	end
 
 Route203_Text_SebastianPost::
-	.string "I guess if you don't have a single GYM\n"
-	.string "BADGE, you're a total nobody…$"
+	.string "I guess if you don't have a single gym\n"
+	.string "badge, you're a total nobody…$"
 
 Route203_Text_SebastianDefeat::
 	.string "I guess it means I'm not ready for the\n"
-	.string "GYM challenge yet…$"
+	.string "gym challenge yet…$"
 
 Route203_Text_SebastianIntro::
-	.string "Before I challenge the POKéMON GYM\n"
-	.string "LEADER, I'll test my strength on you!$"
+	.string "Before I challenge the Pokémon gym\n"
+	.string "leader, I'll test my strength on you!$"
 
 Route203_EventScript_Michael::
 	trainerbattle_single TRAINER_ALLEN_SINNOH, Route203_Text_MichaelIntro, Route203_Text_MichaelDefeat
@@ -25,15 +25,15 @@ Route203_EventScript_Michael::
 
 Route203_Text_MichaelPost::
 	.string "Keep out of the grass or dodge the\n"
-	.string "eyes of TRAINERS…?\p"
+	.string "eyes of trainers…?\p"
 	.string "I always have a tough time choosing.$"
 
 Route203_Text_MichaelDefeat::
-	.string "Ack! My POKéMON…$"
+	.string "Ack! My Pokémon…$"
 
 Route203_Text_MichaelIntro::
 	.string "I get my get-up-and-go from my\n"
-	.string "POKéMON!\p"
+	.string "Pokémon!\p"
 	.string "Here we go! Kricketot! Zubat!$"
 
 Route203_EventScript_Kaitlin::
@@ -43,14 +43,14 @@ Route203_EventScript_Kaitlin::
 
 Route203_Text_KaitlinPost::
 	.string "I walk through tall grass until I find\n"
-	.string "the POKéMON I want.$"
+	.string "the Pokémon I want.$"
 
 Route203_Text_KaitlinDefeat::
 	.string "Hunh? You're finished so soon?$"
 
 Route203_Text_KaitlinIntro::
-	.string "I found a TRAINER while looking for\n"
-	.string "some POKéMON!$"
+	.string "I found a trainer while looking for\n"
+	.string "some Pokémon!$"
 
 Route203_EventScript_Dallas::
 	trainerbattle_single TRAINER_JAYLEN_SINNOH, Route203_Text_DallasIntro, Route203_Text_DallasDefeat
@@ -83,7 +83,7 @@ Route203_EventScript_Madeline::
 	end
 
 Route203_Text_MadelinePost::
-	.string "I'm collecting lots of GYM BADGES.\n"
+	.string "I'm collecting lots of gym badges.\n"
 	.string "They're so sparkly and pretty!$"
 
 Route203_EventScript_Madeline_Rematch::
@@ -95,15 +95,15 @@ Route203_Text_MadelineDefeat::
 	.string "Oh, I lost! Lalala!$"
 
 Route203_Text_MadelineIntro::
-	.string "I got a nifty-keen GYM BADGE from the\n"
-	.string "GYM LEADER in Oreburgh City!$"
+	.string "I got a nifty-keen gym badge from the\n"
+	.string "gym leader in Oreburgh City!$"
 
 Route203_EventScript_PtNpc1::
 	msgbox Route203_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route203_Text_PtNpc1::
-	.string "Your favorite POKéMON should be\n"
+	.string "Your favorite Pokémon should be\n"
 	.string "placed at the top left of your party\l"
 	.string "list.\p"
 	.string "That way, it will be the first to go out\n"

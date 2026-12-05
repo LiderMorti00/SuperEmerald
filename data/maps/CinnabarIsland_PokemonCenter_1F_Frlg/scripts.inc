@@ -140,7 +140,7 @@ CinnabarIsland_PokemonCenter_1F_Movement_PlayerExitWest::
 	step_end
 
 CinnabarIsland_PokemonCenter_1F_Text_CinnabarGymLocked::
-	.string "I came to challenge the Cinnabar GYM.\n"
+	.string "I came to challenge the Cinnabar Gym.\n"
 	.string "Blaine quizzes you before you can\l"
 	.string "reach him!\p"
 	.string "They say his old friend used to live\n"
@@ -158,13 +158,13 @@ CinnabarIsland_PokemonCenter_1F_Text_VisitUnionRoom::
 	.string "to check the Union Room.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_EvolutionCanWaitForNewMoves::
-	.string "POKéMON can still learn techniques\n"
+	.string "Pokémon can still learn techniques\n"
 	.string "after canceling evolution.\p"
 	.string "Evolution can wait until new moves\n"
 	.string "have been learned.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_ReadyToSailToOneIsland::
-	.string "Bill: Hey, you kept me waiting!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, you kept me waiting!\n"
 	.string "Ready to set sail to One Island?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_OhNotDoneYet::

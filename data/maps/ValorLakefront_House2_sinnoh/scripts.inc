@@ -7,8 +7,8 @@ ValorLakefront_House2_EventScript_PtNpc1::
 	end
 
 ValorLakefront_House2_Text_PtNpc1::
-	.string "How did you meet all the POKéMON that\n"
-	.string "filled your POKéDEX?\p"
+	.string "How did you meet all the Pokémon that\n"
+	.string "filled your Pokédex?\p"
 	.string "Did you work long and hard to catch and\n"
 	.string "raise them?\p"
 	.string "Did you receive them as gifts from\n"

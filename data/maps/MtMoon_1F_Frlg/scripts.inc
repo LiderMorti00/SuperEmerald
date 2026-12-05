@@ -87,10 +87,10 @@ MtMoon_1F_Text_JovanIntro::
 	.string "Don't sneak up on me!$"
 
 MtMoon_1F_Text_JovanDefeat::
-	.string "My POKéMON won't do!$"
+	.string "My Pokémon won't do!$"
 
 MtMoon_1F_Text_JovanPostBattle::
-	.string "I have to find stronger POKéMON.\n"
+	.string "I have to find stronger Pokémon.\n"
 	.string "Where might they be?$"
 
 MtMoon_1F_Text_IrisIntro::
@@ -135,5 +135,5 @@ MtMoon_1F_Text_ZubatIsABloodsucker::
 MtMoon_1F_Text_BrockHelpsExcavateFossils::
 	.string "Hi, I'm excavating for fossils here\n"
 	.string "under Mt. Moon.\p"
-	.string "Sometimes, Brock of Pewter GYM\n"
+	.string "Sometimes, Brock of Pewter Gym\n"
 	.string "lends me a hand.$"

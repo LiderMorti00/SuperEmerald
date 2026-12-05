@@ -941,12 +941,12 @@ BattleFrontier_BattleDomeBattleRoom_Text_TrainerIsWinner:
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ:
 	.string "{PLAYER} is the Level 50\n"
-	.string "Battle Tournament CHAMPION!\p"
+	.string "Battle Tournament champion!\p"
 	.string "Congratulations!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp:
 	.string "{PLAYER} is the Open Level\n"
-	.string "Battle Tournament CHAMPION!\p"
+	.string "Battle Tournament champion!\p"
 	.string "Congratulations!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereeDecisionPleaseWait:
@@ -982,7 +982,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_RisingStar:
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillTheyRaceToChampionship:
-	.string "Will this TRAINER race to\n"
+	.string "Will this trainer race to\n"
 	.string "the championship?\p"
 	.string "$"
 
@@ -997,12 +997,12 @@ BattleFrontier_BattleDomeBattleRoom_Text_CanLossBeAvenged:
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_OnFireForChampionship:
-	.string "The TRAINER is on fire for\n"
+	.string "The trainer is on fire for\n"
 	.string "the first championship try!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WinHereAdvancesToFinal:
-	.string "A win here means this TRAINER\n"
+	.string "A win here means this trainer\n"
 	.string "advances to the final!\p"
 	.string "$"
 
@@ -1017,12 +1017,12 @@ BattleFrontier_BattleDomeBattleRoom_Text_TheInvincibleChampion:
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanAnyoneHopeToBeatTrainer:
 	.string "Can anyone hope to beat this\n"
-	.string "TRAINER?\p"
+	.string "trainer?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_DoBattlesExistSolelyForTrainer:
 	.string "Do battles exist solely for\n"
-	.string "this TRAINER?\p"
+	.string "this trainer?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CurrentChampAimingToRetainTitle:
@@ -1039,7 +1039,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_FormerToughnessReturned:
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillDoExpectedAdvanceToFinals:
-	.string "Will this TRAINER do as expected\n"
+	.string "Will this trainer do as expected\n"
 	.string "and advance to the finals?\p"
 	.string "$"
 
@@ -1052,7 +1052,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_FeelGlowOfTrueMaster:
 	.string "Feel the glow of a true master!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_MakeWayForDomeAceTucker:
-	.string "And now… The TRAINER standing in\n"
+	.string "And now… The trainer standing in\n"
 	.string "{PLAYER}'s record-setting path…\p"
 	.string "Yes! The one and only!\n"
 	.string "The Battle Dome COMMISSIONER!\l"
@@ -1060,11 +1060,11 @@ BattleFrontier_BattleDomeBattleRoom_Text_MakeWayForDomeAceTucker:
 	.string "Make way for Tucker!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_SpectatorTuckerChant:
-	.string "Spectators: Tucker! Tucker!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spectators:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tucker! Tucker!\n"
 	.string "Tucker! Tucker! Tucker!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TuckerSilverIntro:
-	.string "Tucker: Ahahah!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahahah!\p"
 	.string "Do you hear it? This crowd!\n"
 	.string "They're all itching to see our match!\p"
 	.string "Ahahah!\p"
@@ -1089,7 +1089,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_WinnerIsTucker:
 	.string "Congratulations, Tucker!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_SeeYourFrontierPass:
-	.string "Tucker: Rules are rules!\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Rules are rules!\n"
 	.string "Let me see your FRONTIER PASS.$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_ReceivedTacticsSymbol:
@@ -1107,7 +1107,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_CanWinStreakBeStretched:
 
 BattleFrontier_BattleDomeBattleRoom_Text_LegendHasReturnedDomeAceTucker:
 	.string "Ladies and gentlemen!\n"
-	.string "Boys, girls, and POKéMON!\p"
+	.string "Boys, girls, and Pokémon!\p"
 	.string "Finally!\n"
 	.string "Finally, the legend has returned!\p"
 	.string "Yes, the name of that legend!\n"
@@ -1115,7 +1115,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_LegendHasReturnedDomeAceTucker:
 	.string "It's none other than Tucker!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TuckerGoldIntro:
-	.string "Tucker: Ah…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah…\n"
 	.string "The pummeling roar of the crowd…\l"
 	.string "Their furnace-like heat of excitement…\l"
 	.string "This is a wonderful place…\p"
@@ -1131,7 +1131,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_UnleashAllPowerIPossess:
 	.string "I possess! Right here and now!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_NeverLostWhenPowerUnleashed:
-	.string "Tucker: You're genuinely fantastic!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're genuinely fantastic!\p"
 	.string "Never before! I haven't ever lost in the\n"
 	.string "times I've had to unleash my power.\p"
 	.string "Yes, quite fantastic!\n"
@@ -1152,13 +1152,13 @@ BattleFrontier_BattleDomeBattleRoom_Text_LookForwardToNextEncounter:
 @ Unused
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ2:
 	.string "{PLAYER} is the Level 50\n"
-	.string "Battle Tournament CHAMPION!\p"
+	.string "Battle Tournament champion!\p"
 	.string "Congratulations!$"
 
 @ Unused
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp2:
 	.string "{PLAYER} is the Open Level\n"
-	.string "Battle Tournament CHAMPION!\p"
+	.string "Battle Tournament champion!\p"
 	.string "Congratulations!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTucker:

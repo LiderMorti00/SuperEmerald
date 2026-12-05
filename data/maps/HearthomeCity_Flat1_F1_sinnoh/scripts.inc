@@ -10,10 +10,10 @@ HearthomeCity_Flat1_F1_EventScript_PtNpc1::
 	end
 
 HearthomeCity_Flat1_F1_Text_PtNpc1_0::
-	.string "Well, now, you're a TRAINER?\p"
+	.string "Well, now, you're a trainer?\p"
 	.string "That makes you both papa and mama to\n"
-	.string "your POKéMON.\p"
-	.string "You know how having POKéMON around\n"
+	.string "your Pokémon.\p"
+	.string "You know how having Pokémon around\n"
 	.string "leads to new discoveries?\p"
 	.string "It's the same for parents and kids. I'm\n"
 	.string "always learning from my kids.$"
@@ -37,7 +37,7 @@ HearthomeCity_Flat1_F1_EventScript_PtNpc3::
 	end
 
 HearthomeCity_Flat1_F1_Text_PtNpc3_0::
-	.string "Pikachu: Pikapii?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikapii?$"
 
 HearthomeCity_Flat1_F1_EventScript_PtNpc4::
 	lock
@@ -47,9 +47,9 @@ HearthomeCity_Flat1_F1_EventScript_PtNpc4::
 	end
 
 HearthomeCity_Flat1_F1_Text_PtNpc4_0::
-	.string "Babies and POKéMON get along\n"
+	.string "Babies and Pokémon get along\n"
 	.string "perfectly together.\p"
-	.string "When babies take naps, POKéMON go to\n"
+	.string "When babies take naps, Pokémon go to\n"
 	.string "sleep right next to them.$"
 
 HearthomeCity_Flat1_F1_EventScript_PtNpc5::
@@ -61,7 +61,7 @@ HearthomeCity_Flat1_F1_EventScript_PtNpc5::
 
 HearthomeCity_Flat1_F1_Text_PtNpc5_0::
 	.string "When I get bigger, I'm going to be a\n"
-	.string "TRAINER, too!$"
+	.string "trainer, too!$"
 
 HearthomeCity_Flat1_F1_EventScript_PtNpc6::
 	lock
@@ -72,7 +72,7 @@ HearthomeCity_Flat1_F1_EventScript_PtNpc6::
 
 HearthomeCity_Flat1_F1_Text_PtNpc6_0::
 	.string "When I grow up, I want to become a\n"
-	.string "POKéMON coordinator.$"
+	.string "Pokémon coordinator.$"
 
 HearthomeCity_Flat1_F1_EventScript_PtNpc7::
 	lock
@@ -82,8 +82,8 @@ HearthomeCity_Flat1_F1_EventScript_PtNpc7::
 	end
 
 HearthomeCity_Flat1_F1_Text_PtNpc7_0::
-	.string "Oh, wow, you're a POKéMON TRAINER.\p"
-	.string "Having lots of POKéMON around is a lot\n"
+	.string "Oh, wow, you're a Pokémon trainer.\p"
+	.string "Having lots of Pokémon around is a lot\n"
 	.string "of responsibility.\p"
 	.string "But that also comes with a lot of fun!$"
 

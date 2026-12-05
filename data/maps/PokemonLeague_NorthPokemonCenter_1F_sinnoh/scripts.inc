@@ -62,8 +62,8 @@ PokemonLeague_NorthPokemonCenter_1F_EventScript_DoorGuard::
 	end
 
 PokemonLeague_NorthPokemonCenter_1F_Text_GoForth::
-	.string "TRAINER! Believe in yourself and your\n"
-	.string "POKéMON, and go forth!$"
+	.string "Trainer! Believe in yourself and your\n"
+	.string "Pokémon, and go forth!$"
 
 PokemonLeague_NorthPokemonCenter_1F_Movement_RightGuardOutOfWay::
 	walk_right
@@ -82,16 +82,16 @@ PokemonLeague_NorthPokemonCenter_1F_EventScript_NotAllBadges::
 	end
 
 PokemonLeague_NorthPokemonCenter_1F_Text_HaventObtainedAllBadges::
-	.string "You haven't obtained all the BADGES.\p"
-	.string "If you're bound for the POKéMON\n"
+	.string "You haven't obtained all the badges.\p"
+	.string "If you're bound for the Pokémon\n"
 	.string "LEAGUE, you must return with them.$"
 
 PokemonLeague_NorthPokemonCenter_1F_Text_MustHaveAllGymBadges::
-	.string "Beyond this point, only those TRAINERS\n"
-	.string "who have collected all the GYM BADGES\l"
+	.string "Beyond this point, only those trainers\n"
+	.string "who have collected all the gym badges\l"
 	.string "are permitted to enter.\p"
-	.string "TRAINER, let us confirm that you have\n"
-	.string "all the GYM BADGES.$"
+	.string "Trainer, let us confirm that you have\n"
+	.string "all the gym badges.$"
 
 PokemonLeague_NorthPokemonCenter_1F_EventScript_PlayerMoveToFrontFromLeft::
 	applymovement LOCALID_PLAYER, PokemonLeague_NorthPokemonCenter_1F_Movement_MoveToFrontFromLeft

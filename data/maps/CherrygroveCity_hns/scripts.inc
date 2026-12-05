@@ -24,7 +24,7 @@ CherrygroveCity_Text_MysticWaterGuyAfter::
 	.string "Back to fishing for me, then.$"
 
 CherrygroveCity_Text_MysticWaterGuyBefore::
-	.string "A POKéMON I caught had an\n"
+	.string "A Pokémon I caught had an\n"
 	.string "item.\p"
 	.string "I think it's MYSTIC WATER.\p"
 	.string "I don't need it, so do you\n"
@@ -50,11 +50,11 @@ CherryGroveCity_EventScript_Boy2::
 	end
 
 CherrygroveCity_Text_YoungsterHavePokedex::
-	.string "I battled the TRAINERS on the\n"
+	.string "I battled the trainers on the\n"
 	.string "road.\p"
-	.string "My POKéMON lost. They're a\n"
+	.string "My Pokémon lost. They're a\n"
 	.string "mess! I must take them to a\l"
-	.string "POKéMON CENTER.$"
+	.string "Pokémon CENTER.$"
 
 CherryGroveCity_EventScript_Lass::
 	lock
@@ -65,7 +65,7 @@ CherryGroveCity_EventScript_Lass::
 	end
 
 CherrygroveCity_Text_TeacherHaveMapCard::
-	.string "When you're with POKéMON,\n"
+	.string "When you're with Pokémon,\n"
 	.string "going anywhere is fun.$"
 
 CherryGroveCity_EventScript_Corsola::
@@ -79,7 +79,7 @@ CherryGroveCity_EventScript_Corsola::
 	end
 
 CherryGroveCity_Text_Corsola::
-	.string "Corsola: Corsola! La!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Corsola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Corsola! La!$"
 
 CherryGroveCity_EventScript_Staryu::
 	lock
@@ -92,7 +92,7 @@ CherryGroveCity_EventScript_Staryu::
 	end
 
 CherryGroveCity_Text_Staryu::
-	.string "Staryu: Yuuuuuuuu.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Staryu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yuuuuuuuu.$"
 
 CherryGroveCity_EventScript_Krabby::
 	lock
@@ -105,7 +105,7 @@ CherryGroveCity_EventScript_Krabby::
 	end
 
 CherryGroveCity_Text_Krabby::
-	.string "Krabby: KOOOOKEEE!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Krabby:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} KOOOOKEEE!$"
 
 CherryGroveCity_EventScript_Sign::
 	lock

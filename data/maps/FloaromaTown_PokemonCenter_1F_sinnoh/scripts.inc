@@ -27,9 +27,9 @@ FloaromaTown_PokemonCenter_1F_EventScript_PtNpc2::
 
 FloaromaTown_PokemonCenter_1F_Text_PtNpc2::
 	.string "I had a battle the other day, and my\n"
-	.string "POKéMON's HP got low.\p"
+	.string "Pokémon's HP got low.\p"
 	.string "I thought we were done for.\p"
-	.string "And then, all of a sudden, my POKéMON\n"
+	.string "And then, all of a sudden, my Pokémon\n"
 	.string "ate the Berry it was holding! Whew!$"
 
 FloaromaTown_PokemonCenter_1F_EventScript_PtNpc3::
@@ -37,7 +37,7 @@ FloaromaTown_PokemonCenter_1F_EventScript_PtNpc3::
 	end
 
 FloaromaTown_PokemonCenter_1F_Text_PtNpc3::
-	.string "If you've got POKéMON with you, it's\n"
+	.string "If you've got Pokémon with you, it's\n"
 	.string "safe for even a kid like you to go off\l"
 	.string "traveling alone.$"
 

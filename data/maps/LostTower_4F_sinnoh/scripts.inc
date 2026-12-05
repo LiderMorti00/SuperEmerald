@@ -8,7 +8,7 @@ LostTower_4F_EventScript_Rebekah::
 	end
 
 LostTower_4F_Text_RebekahPost::
-	.string "I won't ever forget the POKéMON that\n"
+	.string "I won't ever forget the Pokémon that\n"
 	.string "I've spent time with, however fleeting.$"
 
 LostTower_4F_Text_RebekahDefeat::
@@ -27,7 +27,7 @@ LostTower_4F_Text_MikeNatPost::
 	.string "That was a good battle.$"
 
 LostTower_4F_Text_MikeNatNotEnough::
-	.string "You need two POKéMON to battle us!$"
+	.string "You need two Pokémon to battle us!$"
 
 LostTower_4F_Text_MikeNatDefeat::
 	.string "I lost!$"
@@ -44,7 +44,7 @@ LostTower_4F_Text_BethBobPost::
 	.string "That was a good battle.$"
 
 LostTower_4F_Text_BethBobNotEnough::
-	.string "You need two POKéMON to battle us!$"
+	.string "You need two Pokémon to battle us!$"
 
 LostTower_4F_Text_BethBobDefeat::
 	.string "I lost!$"

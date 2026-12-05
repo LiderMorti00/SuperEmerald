@@ -15,12 +15,12 @@ CelesticTown_Ruins_EventScript_SNElder::
 	end
 
 CelesticTown_Ruins_Text_SNElder2::
-	.string "Elder: If a POKéMON learns SURF, it\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elder:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If a Pokémon learns SURF, it\n"
 	.string "can carry you across water and the\l"
 	.string "sea. Please, use it well.$"
 
 CelesticTown_Ruins_Text_SNElder1::
-	.string "Elder: That cave painting isn't\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elder:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That cave painting isn't\n"
 	.string "protected simply because it's old.\p"
 	.string "We've preserved it because we value\n"
 	.string "the memories that it represents.\p"
@@ -30,7 +30,7 @@ CelesticTown_Ruins_Text_SNElder1::
 	.string "What need is there to change it?\p"
 	.string "The time and space of Sinnoh are\n"
 	.string "filled with the memories of\l"
-	.string "countless people and POKéMON.\p"
+	.string "countless people and Pokémon.\p"
 	.string "Oh, yes. You came all the way from\n"
 	.string "Hoenn, didn't you? Take this.\p"
 	.string "It belonged to my granddaughter,\n"
@@ -46,7 +46,7 @@ CelesticTown_Ruins_Text_PtNpc1_0::
 	.string "simply because it's old.\p"
 	.string "We've preserved it because we value\n"
 	.string "the memories that it represents.\p"
-	.string "It is a legacy of people and POKéMON\n"
+	.string "It is a legacy of people and Pokémon\n"
 	.string "beyond measure.\p"
 	.string "A man who fails to understand that…\n"
 	.string "What world could he dream of?$"
@@ -82,7 +82,7 @@ CelesticTown_Ruins_Text_SNCharm2::
 
 CelesticTown_Ruins_Text_SNCharm::
 	.string "Oh, you were magnificent! Aren't you\n"
-	.string "quite the TRAINER?\p"
+	.string "quite the trainer?\p"
 	.string "As the elder of Celestic Town, I give\n"
 	.string "you my thanks.\p"
 	.string "Oh? That Old CHARM… May I see that,\n"

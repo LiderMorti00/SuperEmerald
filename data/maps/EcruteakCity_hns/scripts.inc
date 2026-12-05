@@ -49,13 +49,13 @@ EcruteakCity_EventScript_SageTower::
 EcruteakCity_Text_Gramps3::
 	.string "In the distant past…\p"
 	.string "This tower burned in a fire. Three\n"
-	.string "nameless POKéMON perished in it.\p"
-	.string "A rainbow-colored POKéMON descended\n"
+	.string "nameless Pokémon perished in it.\p"
+	.string "A rainbow-colored Pokémon descended\n"
 	.string "from the sky and resurrected them…\p"
 	.string "It's a legend that has been passed\n"
-	.string "down by Ecruteak GYM LEADERS.\p"
+	.string "down by Ecruteak Gym leaders.\p"
 	.string "Me?\p"
-	.string "I was a TRAINER way back when.\n"
+	.string "I was a trainer way back when.\n"
 	.string "Hohoho!$"
 
 EcruteakCity_EventScrip_Man::
@@ -70,7 +70,7 @@ EcruteakCity_EventScrip_Man::
 EcruteakCity_Text_Fisher::
 	.string "I heard a rumor about Olivine\n"
 	.string "LIGHTHOUSE.\p"
-	.string "The POKéMON that serves as the\n"
+	.string "The Pokémon that serves as the\n"
 	.string "beacon fell ill. Sounds like they\l"
 	.string "are in trouble.$"
 
@@ -81,7 +81,7 @@ EcruteakCity_EventScrip_Man2::
 	end
 
 EcruteakCity_Text_Fisher_JasmineReturned::
-	.string "The POKéMON at Olivine Lighthouse\n"
+	.string "The Pokémon at Olivine Lighthouse\n"
 	.string "has been cured.\p"
 	.string "Boats can safely sail out to sea at\n"
 	.string "night again.$"
@@ -108,7 +108,7 @@ EcruteakCity_EventScript_Girl2::
 	end
 
 EcruteakCity_Text_Lass2_ReleasedBeasts::
-	.string "Three big POKéMON ran off in different\n"
+	.string "Three big Pokémon ran off in different\n"
 	.string "directions. What were they?$"
 
 EcruteakCity_EventScript_Item_RareCandy::
@@ -126,7 +126,7 @@ EcruteakCity_EventScript_Vulpix::
 	end
 
 EcruteakCity_Text_Vulpix::
-	.string "Vulpix: Vullll Pix!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vulpix:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vullll Pix!$"
 
 EcruteakCity_EventScript_Eevee::
 	lock
@@ -139,7 +139,7 @@ EcruteakCity_EventScript_Eevee::
 	end
 
 EcruteakCity_Text_Eevee::
-	.string "Eevee: Veee!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Eevee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Veee!$"
 
 EcruteakCity_EventScript_Youngster::
 	lock

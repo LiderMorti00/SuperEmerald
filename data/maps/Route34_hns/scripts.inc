@@ -10,7 +10,7 @@ Route34_EventScript_YoungsterSamuel::
 Route34_Text_YoungsterSamuel_After::
 	.string "I'm going to train even harder.\p"
 	.string "After all, I'm trying to become\n"
-	.string "a GYM LEADER.$"
+	.string "a gym leader.$"
 
 Route34_Text_YoungsterSamuel_Beaten::
 	.string "Beaten by a passing stranger!$"
@@ -24,14 +24,14 @@ Route34_EventScript_PokefanMBrandon::
 	end
 
 Route34_Text_PokefanBrandon_After::
-	.string "My POKéMON came back with new moves.\p"
+	.string "My Pokémon came back with new moves.\p"
 	.string "That confounded me to no end!$"
 
 Route34_Text_PokefanBrandon_Beaten::
 	.string "Why does it end this way?$"
 
 Route34_Text_PokefanBrandon_Seen::
-	.string "I just got my POKéMON back from\n"
+	.string "I just got my Pokémon back from\n"
 	.string "DAY-CARE.\p"
 	.string "Let's see how much stronger it got!$"
 
@@ -60,7 +60,7 @@ Route34_Text_ToddRematchDefeat::
 
 Route34_Text_ToddRematchIntro::
 	.string "I'm confident in my ability to\n"
-	.string "raise POKéMON.\p"
+	.string "raise Pokémon.\p"
 	.string "Want to see?$"
 
 Route34_EventScript_RegisterTodd::
@@ -80,7 +80,7 @@ Route34_Text_CamperTodd_Beaten::
 
 Route34_Text_CamperTodd_Seen::
 	.string "I'm confident in my ability to\n"
-	.string "raise POKéMON.\p"
+	.string "raise Pokémon.\p"
 	.string "Want to see?$"
 
 Route34_EventScript_YoungsterIan::
@@ -93,11 +93,11 @@ Route34_Text_YoungsterIan_After::
 	.string "star in my class.$"
 
 Route34_Text_YoungsterIan_Beaten::
-	.string "No! There are better TRAINERS…$"
+	.string "No! There are better trainers…$"
 
 Route34_Text_YoungsterIan_Seen::
 	.string "I'm the best in my class at\n"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 
 Route34_EventScript_Jenn::
 	trainerbattle_single TRAINER_JENN_HNS, Route34_Text_CooltrainerJenn_Seen, Route34_Text_CooltrainerJenn_Beaten
@@ -105,14 +105,14 @@ Route34_EventScript_Jenn::
 	end
 
 Route34_Text_CooltrainerJenn_After2::
-	.string "Jenn: Sunlight makes your body\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sunlight makes your body\n"
 	.string "stronger.$"
 
 Route34_Text_CooltrainerJenn_Beaten::
-	.string "Jenn: So sorry, Irene! Dear Sis!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So sorry, Irene! Dear Sis!$"
 
 Route34_Text_CooltrainerJenn_Seen::
-	.string "Jenn: What the…?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What the…?\n"
 	.string "What are you doing?$"
 
 Route34_EventScript_Irene::
@@ -121,14 +121,14 @@ Route34_EventScript_Irene::
 	end
 
 Route34_Text_CooltrainerIrene_After2::
-	.string "Irene: Isn't this beach great?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Isn't this beach great?\p"
 	.string "It's our secret little getaway!$"
 
 Route34_Text_CooltrainerIrene_Beaten::
-	.string "Irene: Ohhh! You're too strong!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohhh! You're too strong!$"
 
 Route34_Text_CooltrainerIrene_Seen::
-	.string "Irene: Who are you?!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Who are you?!$"
 
 Route34_EventScript_Kate::
 	trainerbattle_single TRAINER_KATE_HNS, Route34_Text_CooltrainerKate_Seen, Route34_Text_CooltrainerKate_Beaten
@@ -136,15 +136,15 @@ Route34_EventScript_Kate::
 	end
 
 Route34_Text_CooltrainerKate_After::
-	.string "Kate: I'm sorry we jumped you.\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm sorry we jumped you.\p"
 	.string "We never expected anyone to find\n"
 	.string "us here. You sure startled us.$"
 
 Route34_Text_CooltrainerKate_Beaten::
-	.string "Kate: No! I can't believe I lost.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No! I can't believe I lost.$"
 
 Route34_Text_CooltrainerKate_Seen::
-	.string "Kate: I must pay you back for\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I must pay you back for\n"
 	.string "taking care of my sisters!$"
 
 Route34_EventScript_Item_SoftSand::
@@ -191,7 +191,7 @@ Route34_Text_PicnickerGina_Beaten::
 	.string "Oh, no! I just can't win…$"
 
 Route34_Text_PicnickerGina_Seen::
-	.string "Are you a TRAINER?\p"
+	.string "Are you a trainer?\p"
 	.string "Let's have a practice battle.$"
 
 Route34_EventScript_RegisterGina::

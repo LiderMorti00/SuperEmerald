@@ -13,7 +13,7 @@ SSAnne_2F_Room5_Text_HaveYouGoneToSafariZone::
 	.string "Have you gone to the Safari Zone\n"
 	.string "in Fuchsia City?\p"
 	.string "There are many kinds of rare\n"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 
 SSAnne_2F_Room5_Text_WeThinkSafariZoneIsAwesome::
 	.string "Me and my daddy think the SAFARI\n"

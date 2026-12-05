@@ -298,10 +298,10 @@ DebugScript_HatchAnEgg_CantForceHatch::
 	end
 
 DebugScript_Text_EmptyParty::
-	.string "You have no POKéMON nor EGGS.$"
+	.string "You have no Pokémon nor eggs.$"
 
 DebugScript_HatchAnEgg_Text_NotAnEgg::
-	.string "That's not a POKéMON EGG.$"
+	.string "That's not a Pokémon egg.$"
 
 DebugScript_ZeroDaycareMons::
 	msgbox DebugText_DaycareNoPokemon, MSGBOX_DEFAULT
@@ -319,13 +319,13 @@ DebugScript_DaycareMonsNotCompatible::
 	end
 
 DebugText_DaycareNoPokemon:
-	.string "You have no POKéMON at Daycare.$"
+	.string "You have no Pokémon at Daycare.$"
 
 DebugText_DaycareOnePokemon:
-	.string "You have only one POKéMON at Daycare.$"
+	.string "You have only one Pokémon at Daycare.$"
 
 DebugText_DaycarePokemonNotCompatible:
-	.string "Your POKéMON at Daycare can't\n"
+	.string "Your Pokémon at Daycare can't\n"
 	.string "have babies together!$"
 
 Debug_ShowExpansionVersion::
@@ -380,7 +380,7 @@ Debug_BerryPestsDisabled::
 	end
 
 DebugText_BerryPestsDisabled:
-	.string "OW_BERRY_PESTS is disabled.\n"
+	.string "OW_berry_PESTS is disabled.\n"
 	.string "Unable to force pests onto berry trees.$"
 
 Debug_BerryWeedsDisabled::
@@ -389,7 +389,7 @@ Debug_BerryWeedsDisabled::
 	end
 
 DebugText_BerryWeedsDisabled:
-	.string "OW_BERRY_WEEDS is disabled.\n"
+	.string "OW_berry_WEEDS is disabled.\n"
 	.string "Unable to force weeds onto berry trees.$"
 
 Debug_EventScript_InflictStatus1::

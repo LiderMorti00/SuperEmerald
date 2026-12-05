@@ -911,17 +911,17 @@ Route110_TrickHousePuzzle5_Text_Mechadoll1Intro:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz1:
 	.string "Mechadoll 1 QUIZ.\p"
-	.string "One of these POKéMON is not found\n"
+	.string "One of these Pokémon is not found\n"
 	.string "on Route 110. Which one is it?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz2:
 	.string "Mechadoll 1 QUIZ.\p"
-	.string "One of these POKéMON is not of the\n"
+	.string "One of these Pokémon is not of the\n"
 	.string "WATER type. Which one is it?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz3:
 	.string "Mechadoll 1 QUIZ.\p"
-	.string "One of these POKéMON does not use\n"
+	.string "One of these Pokémon does not use\n"
 	.string "LEECH LIFE. Which one is it?$"
 
 Route110_TrickHousePuzzle5_Text_CorrectGoThrough:
@@ -947,17 +947,17 @@ Route110_TrickHousePuzzle5_Text_Mechadoll2Intro:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz1:
 	.string "Mechadoll 2 QUIZ.\p"
-	.string "Which of these POKéMON did Wally\n"
+	.string "Which of these Pokémon did Wally\n"
 	.string "borrow from your father?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz2:
 	.string "Mechadoll 2 QUIZ.\p"
-	.string "Which of these POKéMON was chasing\n"
+	.string "Which of these Pokémon was chasing\n"
 	.string "Prof. Birch?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz3:
 	.string "Mechadoll 2 QUIZ.\p"
-	.string "Which of these POKéMON did Team Aqua\n"
+	.string "Which of these Pokémon did Team Aqua\n"
 	.string "use in Petalburg Forest?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Intro:
@@ -972,7 +972,7 @@ Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz1:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz2:
 	.string "Mechadoll 3 QUIZ.\p"
-	.string "Sell one GREAT BALL and buy\n"
+	.string "Sell one Great Ball and buy\n"
 	.string "one POTION. How much money remains?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz3:
@@ -997,7 +997,7 @@ Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz2:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz3:
 	.string "Mechadoll 4 QUIZ.\p"
-	.string "In the TRAINER'S SCHOOL, how many\n"
+	.string "In the trainer's SCHOOL, how many\n"
 	.string "girl students were there?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Intro:
@@ -1009,7 +1009,7 @@ Route110_TrickHousePuzzle5_Text_Mechadoll5Intro:
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz1:
 	.string "Mechadoll 5 QUIZ.\p"
 	.string "In Slateport's Pokémon Fan Club,\n"
-	.string "how many POKéMON were there?$"
+	.string "how many Pokémon were there?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz2:
 	.string "Mechadoll 5 QUIZ.\p"

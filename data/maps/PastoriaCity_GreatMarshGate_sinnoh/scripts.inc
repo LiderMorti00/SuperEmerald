@@ -163,7 +163,7 @@ PastoriaCity_GreatMarshGate_Text_PtNpc1_0::
 	.string "The rule--yep, there's only one--is\n"
 	.string "real simple.\p"
 	.string "All you have to do is capture five or\n"
-	.string "more POKéMON in one Safari Game.\p"
+	.string "more Pokémon in one Safari Game.\p"
 	.string "If you can do that, I'll give you\n"
 	.string "something real rare!$"
 
@@ -179,13 +179,13 @@ PastoriaCity_GreatMarshGate_EventScript_PtNpc1_ExplainMatchupChecker::
 	goto PastoriaCity_GreatMarshGate_EventScript_PtNpc1_CowgirlEnd
 
 PastoriaCity_GreatMarshGate_Text_PtNpc1_1::
-	.string "Rare Candies make a POKéMON grow\n"
+	.string "Rare Candies make a Pokémon grow\n"
 	.string "stronger in a snap.\p"
 	.string "Use 'em well, and come back to the\n"
 	.string "Great Marsh anytime, y'hear?$"
 
 PastoriaCity_GreatMarshGate_Text_SNCowgirlWin::
-	.string "So, how many POKéMON did you catch in\n"
+	.string "So, how many Pokémon did you catch in\n"
 	.string "your Safari Game? At least five?\p"
 	.string "Ayup! You've done that all right! Isn't\n"
 	.string "that something!\p"
@@ -239,5 +239,5 @@ PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T2::
 PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T1::
 	.string "Use a pair of binoculars to look out\n"
 	.string "over the Great Marsh.\p"
-	.string "You can see what kinds of POKéMON can\n"
+	.string "You can see what kinds of Pokémon can\n"
 	.string "be caught, and where they are.$"

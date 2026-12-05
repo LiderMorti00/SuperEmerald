@@ -79,14 +79,14 @@ Route17_Text_NikolasPostBattle::
 	.string "Power Plant.$"
 
 Route17_Text_ZeekIntro::
-	.string "I leveled up my POKéMON, but it\n"
+	.string "I leveled up my Pokémon, but it\n"
 	.string "won't evolve. Why?$"
 
 Route17_Text_ZeekDefeat::
 	.string "Why, you!$"
 
 Route17_Text_ZeekPostBattle::
-	.string "Maybe some POKéMON need element\n"
+	.string "Maybe some Pokémon need element\n"
 	.string "STONES to evolve.$"
 
 Route17_Text_JamalIntro::

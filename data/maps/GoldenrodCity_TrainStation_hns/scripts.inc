@@ -26,7 +26,7 @@ GoldenrodCity_TrainStation_EventScript_Gent::
 GoldenrodMagnetTrainStation_Text_GentlemanPresident::
     .string "I'm the PRESIDENT.\p"
     .string "My dream was to build a train that\n"
-    .string "is faster than any POKéMON.\p"
+    .string "is faster than any Pokémon.\p"
     .string "It really brings Johto much closer\n"
     .string "to Kanto.$"
 

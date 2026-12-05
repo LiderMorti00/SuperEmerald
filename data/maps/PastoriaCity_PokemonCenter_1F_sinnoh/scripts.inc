@@ -37,7 +37,7 @@ PastoriaCity_PokemonCenter_1F_Text_PtNpc2_0::
 	.string "The seawater drained slowly away over\n"
 	.string "time, leaving the huge marshland.\p"
 	.string "That's why they say there are rare\n"
-	.string "POKéMON that you can only see here.$"
+	.string "Pokémon that you can only see here.$"
 
 SE_PastoriaCity_PC_OnTransition::
 	setrespawn HEAL_LOCATION_PASTORIA_CITY_SINNOH

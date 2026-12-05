@@ -30,12 +30,12 @@ WaywardCave_1F_Text_ToriPost::
 	.string "place like this…$"
 
 WaywardCave_1F_Text_ToriDefeat::
-	.string "OK, so we're both TRAINERS. That's a\n"
+	.string "OK, so we're both trainers. That's a\n"
 	.string "start, right?$"
 
 WaywardCave_1F_Text_ToriIntro::
 	.string "Where am I? Am I lost? Who are you? Are\n"
-	.string "you a POKéMON TRAINER?$"
+	.string "you a Pokémon trainer?$"
 
 WaywardCave_1F_EventScript_Cassidy::
 	trainerbattle_single TRAINER_RICKY_5_SINNOH, WaywardCave_1F_Text_CassidyIntro, WaywardCave_1F_Text_CassidyDefeat
@@ -50,7 +50,7 @@ WaywardCave_1F_Text_CassidyDefeat::
 	.string "Sniffle… W-who's crying now?$"
 
 WaywardCave_1F_Text_CassidyIntro::
-	.string "Hush now, lost little POKéMON, don't\n"
+	.string "Hush now, lost little Pokémon, don't\n"
 	.string "you cry.\p"
 	.string "I'm here to take care of you!$"
 
@@ -82,7 +82,7 @@ WaywardCave_1F_Text_ReginaldDefeat::
 	.string "I strayed from the battle plan!$"
 
 WaywardCave_1F_Text_ReginaldIntro::
-	.string "Look! A TRAINER lost in Wayward Cave!$"
+	.string "Look! A trainer lost in Wayward Cave!$"
 
 WaywardCave_1F_EventScript_Terry::
 	trainerbattle_single TRAINER_WILTON_3_SINNOH, WaywardCave_1F_Text_TerryIntro, WaywardCave_1F_Text_TerryDefeat
@@ -91,17 +91,17 @@ WaywardCave_1F_EventScript_Terry::
 
 WaywardCave_1F_Text_TerryPost::
 	.string "I'm very picky, so I want to collect\n"
-	.string "every POKéMON without anyone's help.\p"
+	.string "every Pokémon without anyone's help.\p"
 	.string "…I do have friends, though. No,\n"
 	.string "seriously! I do!$"
 
 WaywardCave_1F_Text_TerryDefeat::
-	.string "You didn't have a single POKéMON I\n"
+	.string "You didn't have a single Pokémon I\n"
 	.string "wanted… You're no Collector!$"
 
 WaywardCave_1F_Text_TerryIntro::
 	.string "You look like you might just have the\n"
-	.string "POKéMON I've been looking for!$"
+	.string "Pokémon I've been looking for!$"
 
 WaywardCave_1F_EventScript_Ana::
 	trainerbattle_single TRAINER_WILTON_4_SINNOH, WaywardCave_1F_Text_AnaIntro, WaywardCave_1F_Text_AnaDefeat
@@ -127,7 +127,7 @@ WaywardCave_1F_EventScript_Parker::
 
 WaywardCave_1F_Text_ParkerPost::
 	.string "I got separated from my friends…\p"
-	.string "I've got my POKéMON with me, so I'm OK,\n"
+	.string "I've got my Pokémon with me, so I'm OK,\n"
 	.string "but…$"
 
 WaywardCave_1F_Text_ParkerDefeat::
@@ -137,7 +137,7 @@ WaywardCave_1F_Text_ParkerDefeat::
 WaywardCave_1F_Text_ParkerIntro::
 	.string "Huh? Are you lost too? No? It doesn't\n"
 	.string "matter.\p"
-	.string "Let's have a quick POKéMON battle!$"
+	.string "Let's have a quick Pokémon battle!$"
 
 WaywardCave_1F_EventScript_Gerald::
 	trainerbattle_single TRAINER_BROOKE_1_SINNOH, WaywardCave_1F_Text_GeraldIntro, WaywardCave_1F_Text_GeraldDefeat
@@ -164,7 +164,7 @@ WaywardCave_1F_EventScript_Lorenzo::
 	end
 
 WaywardCave_1F_Text_LorenzoPost::
-	.string "I hear there's a POKéMON that has\n"
+	.string "I hear there's a Pokémon that has\n"
 	.string "mushrooms growing on its back.\p"
 	.string "Not around here, somewhere far away. I\n"
 	.string "wonder if they taste any good?$"

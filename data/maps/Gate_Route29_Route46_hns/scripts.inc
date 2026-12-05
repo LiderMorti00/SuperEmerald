@@ -24,7 +24,7 @@ Gate_Route29_Route46_EventScript_Youngster::
 	end
 
 Gate_Route29_Route46_Text_Youngster::
-	.string "Different kinds of POKéMON\n"
+	.string "Different kinds of Pokémon\n"
 	.string "appear past here.\p"
 	.string "If you want to catch them all,\n"
 	.string "you have to look everywhere.$"

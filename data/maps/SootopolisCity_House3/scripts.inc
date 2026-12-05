@@ -20,9 +20,9 @@ SootopolisCity_House3_EventScript_Girl::
 	end
 
 SootopolisCity_House3_Text_JuanHasManyFansDoYou:
-	.string "You're a POKéMON TRAINER, aren't you?\p"
+	.string "You're a Pokémon trainer, aren't you?\p"
 	.string "Sootopolis's Wallace has many fans.\n"
-	.string "Even more than the CHAMPION!\p"
+	.string "Even more than the champion!\p"
 	.string "Do you have any?$"
 
 SootopolisCity_House3_Text_YouMustBePrettyStrong:
@@ -38,5 +38,5 @@ SootopolisCity_House3_Text_TrainerFanClubWasWild:
 	.string "Dedicated fans come over from even\n"
 	.string "outside of Hoenn.\p"
 	.string "It was really wild when I went to the\n"
-	.string "TRAINER FAN CLUB in Lilycove.$"
+	.string "trainer FAN CLUB in Lilycove.$"
 

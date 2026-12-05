@@ -183,17 +183,17 @@ MauvilleCity_BikeShop_Text_RydelGreeting:
 	.string "I'm the owner of this cycle shop.$"
 
 MauvilleCity_BikeShop_Text_DidYouComeFromFarAway:
-	.string "Rydel: Your RUNNING SHOES…\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your RUNNING SHOES…\n"
 	.string "They're awfully filthy.\p"
 	.string "Did you come from far away?$"
 
 MauvilleCity_BikeShop_Text_GuessYouDontNeedBike:
-	.string "Rydel: Is that right?\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Is that right?\p"
 	.string "Then, I guess you have no need for\n"
 	.string "any of my BIKES.$"
 
 MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne:
-	.string "Rydel: Hm, hm… … … … …\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hm, hm… … … … …\p"
 	.string "You're saying that you came all this\n"
 	.string "way from Littleroot?\p"
 	.string "My goodness!\n"
@@ -223,15 +223,15 @@ MauvilleCity_BikeShop_Text_ChoseAcroBike:
 	.string "{PLAYER} chose the ACRO BIKE.$"
 
 MauvilleCity_BikeShop_Text_ComeBackToSwitchBikes:
-	.string "Rydel: If you get the urge to switch\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you get the urge to switch\n"
 	.string "BIKES, just come see me!$"
 
 MauvilleCity_BikeShop_Text_WantToSwitchBikes:
-	.string "Rydel: Oh? Were you thinking about\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Were you thinking about\n"
 	.string "switching BIKES?$"
 
 MauvilleCity_BikeShop_Text_IllSwitchBikes:
-	.string "Rydel: Okay, no problem!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, no problem!\n"
 	.string "I'll switch BIKES for you!$"
 
 MauvilleCity_BikeShop_Text_ExchangedMachForAcro:
@@ -243,7 +243,7 @@ MauvilleCity_BikeShop_Text_ExchangedAcroForMach:
 	.string "for a MACH BIKE.$"
 
 MauvilleCity_BikeShop_Text_HappyYouLikeIt:
-	.string "Rydel: Good, good!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good, good!\n"
 	.string "I'm happy that you like it!$"
 
 MauvilleCity_BikeShop_Text_OhYourBikeIsInPC:

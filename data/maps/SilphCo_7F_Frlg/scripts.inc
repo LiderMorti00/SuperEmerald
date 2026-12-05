@@ -120,7 +120,7 @@ SilphCo_7F_EventScript_FloorSign::
 SilphCo_7F_Text_LaprasNeedsTrainer::
 	.string "We raised a Lapras here at Silph.\p"
 	.string "I'd like it to see the world with\n"
-	.string "a TRAINER from Hoenn. Will you\l"
+	.string "a trainer from Hoenn. Will you\l"
 	.string "look after it?$"
 
 SilphCo_7F_Text_ObtainedLaprasFromEmployee::
@@ -129,10 +129,10 @@ SilphCo_7F_Text_ObtainedLaprasFromEmployee::
 
 SilphCo_7F_Text_ExplainLapras::
 	.string "It's a Lapras.\n"
-	.string "It's a very intelligent POKéMON.\p"
+	.string "It's a very intelligent Pokémon.\p"
 	.string "We kept it in our lab, but it will\n"
 	.string "be much better off with you.\p"
-	.string "I think you will be a good TRAINER\n"
+	.string "I think you will be a good trainer\n"
 	.string "for Lapras!\p"
 	.string "It's a good swimmer.\n"
 	.string "It'll give you a lift across water!$"
@@ -142,16 +142,16 @@ SilphCo_7F_Text_LaprasFarewell::
 	.string "waters around Hoenn someday.$"
 
 SilphCo_7F_Text_RocketsAfterMasterBall::
-	.string "Team Rocket was after the MASTER\n"
-	.string "BALL, which catches any POKéMON.$"
+	.string "Team Rocket was after the Master\n"
+	.string "Ball, which catches any Pokémon.$"
 
 SilphCo_7F_Text_CanceledMasterBallProject::
-	.string "We kept the MASTER BALL project\n"
+	.string "We kept the Master Ball project\n"
 	.string "under wraps after the break-in.$"
 
 SilphCo_7F_Text_BadIfTeamRocketTookOver::
 	.string "It would be bad if Team Rocket\n"
-	.string "took over Silph or our POKéMON.$"
+	.string "took over Silph or our Pokémon.$"
 
 SilphCo_7F_Text_RocketsGone::
 	.string "Team Rocket is gone from Silph.\n"

@@ -7,13 +7,13 @@ JubilifeCity_Flat3_F1_EventScript_PtNpc1::
 	end
 
 JubilifeCity_Flat3_F1_Text_PtNpc1::
-	.string "Oh, hello, darlings. Isn't my POKéNAV\n"
+	.string "Oh, hello, darlings. Isn't my PokéNav\n"
 	.string "quite fetching?\p"
 	.string "It's the latest design that just came\n"
 	.string "out. I obtained it instantly, of\l"
 	.string "course.\p"
-	.string "A TRAINER would be simply lost without\n"
-	.string "a POKéNAV, after all.$"
+	.string "A trainer would be simply lost without\n"
+	.string "a PokéNav, after all.$"
 
 JubilifeCity_Flat3_F1_EventScript_PtNpc2::
 	lock
@@ -26,7 +26,7 @@ JubilifeCity_Flat3_F1_EventScript_PtNpc2::
 	end
 
 JubilifeCity_Flat3_F1_Text_PtNpc2::
-	.string "Pachirisu: Pachipachii?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pachipachii?$"
 
 JubilifeCity_Flat3_F1_EventScript_PtNpc3::
 	lock
@@ -39,7 +39,7 @@ JubilifeCity_Flat3_F1_EventScript_PtNpc3::
 	end
 
 JubilifeCity_Flat3_F1_Text_PtNpc3::
-	.string "Pikachu: Piika pi!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Piika pi!$"
 
 JubilifeCity_Flat3_F1_EventScript_PtNpc4::
 	msgbox JubilifeCity_Flat3_F1_Text_PtNpc4, MSGBOX_NPC

@@ -33,7 +33,7 @@ Route44_Text_FisherEdgarSeen::
     .string "I fish until I can't anymore.\p"
     .string "I also battle until I drop.\p"
     .string "That's my relationship with my\n"
-    .string "POKéMON.$"
+    .string "Pokémon.$"
 
 Route44_Text_FisherWilton1Seen::
     .string "Aack!\p"
@@ -60,17 +60,17 @@ Route44_EventScript_Zach::
 	end
 
 Route44_Text_PokemaniacZachAfter::
-    .string "If a POKéMON has different colors\n"
+    .string "If a Pokémon has different colors\n"
     .string "from usual, it's more valuable.\p"
     .string "What? You mean that's not true?$"
 
 Route44_Text_PokemaniacZachBeaten::
-    .string "Oooh, your POKéMON are so\n"
+    .string "Oooh, your Pokémon are so\n"
     .string "appealing.$"
 
 Route44_Text_PokemaniacZachSeen::
     .string "I'll do anything to get my hands\n"
-    .string "on rare POKéMON!$"
+    .string "on rare Pokémon!$"
 
 Route44_EventScript_Allen::
 	trainerbattle_single TRAINER_ALLEN_HNS, Route44_Text_CooltrainermAllenSeen, Route44_Text_CooltrainermAllenBeaten
@@ -78,7 +78,7 @@ Route44_EventScript_Allen::
 	end
 
 Route44_Text_CooltrainermAllenAfter::
-    .string "Wow. You have a lot of BADGES.\p"
+    .string "Wow. You have a lot of badges.\p"
     .string "No wonder you're so tough.\p"
     .string "I wonder if Ecruteak GYM's Morty\n"
     .string "is still in training?\p"
@@ -88,9 +88,9 @@ Route44_Text_CooltrainermAllenBeaten::
     .string "Tch! It's a total loss on my part.$"
 
 Route44_Text_CooltrainermAllenSeen::
-    .string "I can tell you're a good TRAINER\n"
+    .string "I can tell you're a good trainer\n"
     .string "by looking at you.\p"
-    .string "I'm good at POKéMON, and I can\n"
+    .string "I'm good at Pokémon, and I can\n"
     .string "see that you are too.$"
 
 Route44_EventScript_Cybil::
@@ -109,7 +109,7 @@ Route44_Text_CooltrainerfCybilBeaten::
 
 Route44_Text_CooltrainerfCybilSeen::
     .string "You look strong.\p"
-    .string "Good TRAINERS seek tough\n"
+    .string "Good trainers seek tough\n"
     .string "opponents instinctively.$"
 
 Route44_EventScript_Item_Elixir::
@@ -133,7 +133,7 @@ Route44_EventScript_Vance::
 
 Route44_Text_BirdKeeperVanceBirds::
     .string "Articuno, Zapdos and Moltres are\n"
-    .string "the three legendary bird POKéMON.\p"
+    .string "the three legendary bird Pokémon.\p"
     .string "I heard there are other legendary\n"
     .string "birds, though.$"
 
@@ -144,7 +144,7 @@ Route44_EventScript_RematchVance::
 
 Route44_Text_VancePostRematch::
     .string "Articuno, Zapdos and Moltres are\n"
-    .string "the three legendary bird POKéMON.\p"
+    .string "the three legendary bird Pokémon.\p"
     .string "I heard there are other legendary\n"
     .string "birds, though.$"
 
@@ -153,7 +153,7 @@ Route44_Text_VanceRematchDefeat::
 
 Route44_Text_VanceRematchIntro::
     .string "Do you know about the legendary\n"
-    .string "bird POKéMON?$"
+    .string "bird Pokémon?$"
 
 Route44_EventScript_RegisterVance::
 	special PlayerFaceTrainerAfterBattle
@@ -165,7 +165,7 @@ Route44_EventScript_RegisterVance::
 
 Route44_Text_VanceRegister::
     .string "Articuno, Zapdos and Moltres are\n"
-    .string "the three legendary bird POKéMON.\p"
+    .string "the three legendary bird Pokémon.\p"
     .string "I heard there are other legendary\n"
     .string "birds, though.$"
 
@@ -174,7 +174,7 @@ Route44_Text_BirdKeeperVance1Beaten::
 
 Route44_Text_BirdKeeperVance1Seen::
     .string "Do you know about the legendary\n"
-    .string "bird POKéMON?$"
+    .string "bird Pokémon?$"
 
 Route44_EventScript_Sign1::
 	msgbox Route44_Text_Sign1, MSGBOX_SIGN

@@ -10,7 +10,7 @@ SolaceonTown_EventScript_PtNpc1::
 	end
 
 SolaceonTown_Text_PtNpc1::
-	.string "Howdy, traveling TRAINER. Take it easy,\n"
+	.string "Howdy, traveling trainer. Take it easy,\n"
 	.string "slow, and casual.$"
 
 SolaceonTown_EventScript_PtNpc1_SNVar0::
@@ -19,7 +19,7 @@ SolaceonTown_EventScript_PtNpc1_SNVar0::
 	end
 
 SolaceonTown_Text_PtNpc1_SNVar0::
-	.string "Howdy, traveling TRAINER. There's\n"
+	.string "Howdy, traveling trainer. There's\n"
 	.string "nothing here.\p"
 	.string "Well, nothing but plenty of time to\n"
 	.string "think, anyway.\p"
@@ -34,7 +34,7 @@ SolaceonTown_Text_PtNpc2::
 	.string "I'm too little, so I don't know how to\n"
 	.string "battle very good.\p"
 	.string "The nice Day-Care Lady is raising my\n"
-	.string "POKéMON for me.$"
+	.string "Pokémon for me.$"
 
 SolaceonTown_EventScript_PtNpc3::
 	msgbox SolaceonTown_Text_PtNpc3, MSGBOX_NPC
@@ -42,7 +42,7 @@ SolaceonTown_EventScript_PtNpc3::
 
 SolaceonTown_Text_PtNpc3::
 	.string "Breathing in this refreshing air… It\n"
-	.string "perks up POKéMON, don't you think?$"
+	.string "perks up Pokémon, don't you think?$"
 
 SolaceonTown_EventScript_PtNpc4::
 	msgbox SolaceonTown_Text_PtNpc4, MSGBOX_NPC
@@ -56,9 +56,9 @@ SolaceonTown_EventScript_PtNpc5::
 	end
 
 SolaceonTown_Text_PtNpc5::
-	.string "Your encounters with POKéMON can be\n"
+	.string "Your encounters with Pokémon can be\n"
 	.string "considered your shared history.\p"
-	.string "Your POKéDEX records the species\n"
+	.string "Your Pokédex records the species\n"
 	.string "you've caught.\p"
 	.string "I like to keep a journal of where\n"
 	.string "I met each of my partners, too.$"
@@ -70,7 +70,7 @@ SolaceonTown_EventScript_PtNpc6::
 SolaceonTown_Text_PtNpc6::
 	.string "There used to be nothing here but a\n"
 	.string "road that went straight through.\p"
-	.string "Over time, POKéMON and people just\n"
+	.string "Over time, Pokémon and people just\n"
 	.string "gathered, and the town came to be.$"
 
 SolaceonTown_EventScript_SNMon1Buneary::
@@ -84,7 +84,7 @@ SolaceonTown_EventScript_SNMon1Buneary::
 	end
 
 SolaceonTown_EventScript_SNMon1Buneary_Text::
-	.string "Buneary: Bun! Buneary!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bun! Buneary!$"
 
 SolaceonTown_EventScript_SNMon2Buneary::
 	lock
@@ -97,7 +97,7 @@ SolaceonTown_EventScript_SNMon2Buneary::
 	end
 
 SolaceonTown_EventScript_SNMon2Buneary_Text::
-	.string "Buneary: Bun! Buneary!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bun! Buneary!$"
 
 SolaceonTown_EventScript_SNMonPachirisu::
 	lock
@@ -110,7 +110,7 @@ SolaceonTown_EventScript_SNMonPachirisu::
 	end
 
 SolaceonTown_EventScript_SNMonPachirisu_Text::
-	.string "Pachirisu: Pachi! Pachiri!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pachi! Pachiri!$"
 
 SolaceonTown_EventScript_PtSign1::
 	msgbox SolaceonTown_Text_PtSign1, MSGBOX_SIGN

@@ -350,14 +350,14 @@ Text_DreamEaterTeach::
 	.string "And…\n"
 	.string "I learned how to eat dreams…\p"
 	.string "Oogh, this is too spooky!\p"
-	.string "Let me teach it to a POKéMON so\n"
+	.string "Let me teach it to a Pokémon so\n"
 	.string "I can forget about it!$"
 
 Text_DreamEaterDeclined::
 	.string "…Snore…$"
 
 Text_DreamEaterWhichMon::
-	.string "Which POKéMON wants to learn\n"
+	.string "Which Pokémon wants to learn\n"
 	.string "DREAM EATER?$"
 
 Text_DreamEaterTaught::
@@ -371,8 +371,8 @@ PewterCity_Text_ClefairyCameFromMoon::
 	.string "fell on Mt. Moon.$"
 
 PewterCity_Text_BrockOnlySeriousTrainerHere::
-	.string "There aren't many serious POKéMON\n"
-	.string "TRAINERS here.\p"
+	.string "There aren't many serious Pokémon\n"
+	.string "trainers here.\p"
 	.string "They're all like BUG CATCHERS,\n"
 	.string "you know, just hobbyists.\p"
 	.string "But Pewter GYM's Brock isn't like\n"
@@ -404,7 +404,7 @@ PewterCity_Text_ThatsRightItsHardWork::
 
 PewterCity_Text_SprayingRepelToKeepWildMonsOut::
 	.string "I'm spraying REPEL to keep wild\n"
-	.string "POKéMON out of my garden!$"
+	.string "Pokémon out of my garden!$"
 
 PewterCity_Text_TrainerTipsEarningEXP::
 	.string "TRAINER TIPS\p"

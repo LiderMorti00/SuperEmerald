@@ -12,7 +12,7 @@ Route30_EventScript_Poliwag::
 	end
 
 Route30_Text_Poliwag::
-	.string "Poliwag: Wag waag!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwag:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wag waag!$"
 
 Route30_EventScript_Boy::
 	lock
@@ -48,7 +48,7 @@ Route30_EventScript_Youngster_Joey::
 	end
 
 Route30_Text_YoungsterJoey1After::
-	.string "Do I have to have more POKéMON\n"
+	.string "Do I have to have more Pokémon\n"
 	.string "in order to battle better?\p"
 	.string "No! I'm sticking with this one\n"
 	.string "no matter what!$"
@@ -87,7 +87,7 @@ Route30_Text_JoeyRegister::
 	.string "just like always.\p"
 	.string "It's the only one I have.\n"
 	.string "I'm going to become a great\l"
-	.string "TRAINER with it!\p"
+	.string "trainer with it!\p"
 	.string "Let's battle again sometime!$"
 
 Route30_Text_YoungsterJoey1Beaten::
@@ -96,7 +96,7 @@ Route30_Text_YoungsterJoey1Beaten::
 
 Route30_Text_YoungsterJoey1Seen::
 	.string "I just lost, so I'm trying to\n"
-	.string "find more POKéMON.\p"
+	.string "find more Pokémon.\p"
 	.string "Wait! You look weak! Come on,\n"
 	.string "let's battle!$"
 
@@ -109,7 +109,7 @@ Route30_EventScript_Girl::
 	end
 
 Route30_Text_CooltrainerF::
-	.string "I'm not a TRAINER.\p"
+	.string "I'm not a trainer.\p"
 	.string "But if you look one in the\n"
 	.string "eyes, prepare to battle.$"
 
@@ -119,16 +119,16 @@ Route30_EventScript_Bugcatcher_Don::
 	end
 
 Route30_Text_BugCatcherDonAfter::
-	.string "I ran out of POKé BALLS while\n"
-	.string "I was catching POKéMON.\p"
+	.string "I ran out of Poké Balls while\n"
+	.string "I was catching Pokémon.\p"
 	.string "I should've bought some more…$"
 
 Route30_Text_BugCatcherDonBeaten::
 	.string "Argh! You're too strong!$"
 
 Route30_Text_BugCatcherDonSeen::
-	.string "Instead of a bug POKéMON,\n"
-	.string "I found a TRAINER!$"
+	.string "Instead of a bug Pokémon,\n"
+	.string "I found a trainer!$"
 
 Route30_EventScript_Youngster_Mikey::
 	trainerbattle_single TRAINER_MIKEY_HNS, Route30_Text_YoungsterMikeySeen, Route30_Text_YoungsterMikeyBeaten
@@ -136,7 +136,7 @@ Route30_EventScript_Youngster_Mikey::
 	end
 
 Route30_Text_YoungsterMikeyAfter::
-	.string "Becoming a good TRAINER is\n"
+	.string "Becoming a good trainer is\n"
 	.string "really tough.\p"
 	.string "I'm going to battle other\n"
 	.string "people to get better.$"
@@ -146,7 +146,7 @@ Route30_Text_YoungsterMikeyBeaten::
 	.string "I won before.$"
 
 Route30_Text_YoungsterMikeySeen::
-	.string "You're a POKéMON TRAINER,\n"
+	.string "You're a Pokémon trainer,\n"
 	.string "right?\p"
 	.string "Then you have to battle!$"
 

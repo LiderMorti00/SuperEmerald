@@ -30,7 +30,7 @@ RuinsOfAlph_Lab_Text_Scientist1::
 
 RuinsOfAlph_Lab_Text_DevelopDeviceToResurrectFossils::
 	.string "I've been trying to develop a device\n"
-	.string "that resurrects POKéMON from fossils…\p"
+	.string "that resurrects Pokémon from fossils…\p"
 	.string "And, it's working!$"
 
 @ Super Emerald: the lab revives every kind of fossil (like Devon in Rustboro).
@@ -244,4 +244,4 @@ RuinsOfAlph_Lab_Text_ReceivedFossilMon:
 
 RuinsOfAlph_Lab_Text_FossilNoRoom:
 	.string "Your party is full. Come back when\n"
-	.string "you have room for one more POKéMON.$"
+	.string "you have room for one more Pokémon.$"

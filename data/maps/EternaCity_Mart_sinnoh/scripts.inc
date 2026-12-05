@@ -7,15 +7,15 @@ EternaCity_Mart_EventScript_PtNpc1::
 	end
 
 EternaCity_Mart_Text_PtNpc1::
-	.string "The more GYM BADGES you have, the\n"
+	.string "The more gym badges you have, the\n"
 	.string "better they treat you at POKé MARTs.\p"
 	.string "You get to buy a better selection of\n"
 	.string "merchandise, you see.\p"
-	.string "But I don't have a single GYM BADGE.\n"
+	.string "But I don't have a single gym badge.\n"
 	.string "It's because Gardenia's too much!\p"
 	.string "Argh! I don't want to see another\n"
-	.string "grass POKéMON ever again!\p"
-	.string "If only I had Flying-type POKéMON…\n"
+	.string "grass Pokémon ever again!\p"
+	.string "If only I had Flying-type Pokémon…\n"
 	.string "Then my losing streak would end!$"
 
 EternaCity_Mart_EventScript_PtNpc2::

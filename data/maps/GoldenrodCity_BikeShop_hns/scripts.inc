@@ -61,7 +61,7 @@ GoldenrodCity_BikeShop_EventScript_Clerk2::
 GoldenrodCity_BikeShop_Text_Clerk2::
 	.string "Riding the BIKE is as simple as\n"
 	.string "pressing a button if you\l"
-	.string "REGISTER it from the BAG.\p"
+	.string "REGISTER it from the Bag.\p"
 	.string "If you need to go faster,\n"
 	.string "you first need to come to a stop!\p"
 	.string "That might seem like strange\n"

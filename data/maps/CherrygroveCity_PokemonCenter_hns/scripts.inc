@@ -18,7 +18,7 @@ CherryGrove_Pokecenter_Chansey::
 	end
 
 CherryGrove_Pokecenter_Text_Chansey::
-	.string "Chansey: Chaan! Sii!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chansey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chaan! Sii!$"
 
 CherryGrove_Pokecenter_EventScript_Lass::
 	lock
@@ -43,7 +43,7 @@ CherryGrove_Pokecenter_EventScript_Fisher::
 
 CherryGrove_Pokecenter_Text_Fisher::
 	.string "It's great. I can store any number\n"
-	.string "of POKéMON, and it's all free.$"
+	.string "of Pokémon, and it's all free.$"
 
 CherryGrove_Pokecenter_EventScript_Gentleman::
 	lock

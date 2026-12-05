@@ -12,7 +12,7 @@ Route36_EventScript_Lass::
 
 Route36_Text_Lass1::
 	.string "Be careful at night on this route!\p"
-	.string "I saw a POKéMON that looked like\n"
+	.string "I saw a Pokémon that looked like\n"
 	.string "Growlithe, but it had a scary aura\l"
 	.string "to it.$"
 
@@ -26,10 +26,10 @@ Route36_Text_Lass2_ClearedSudowoodo::
 	.string "That odd tree disappeared without\n"
 	.string "a trace.\p"
 	.string "Oh! That tree was really a\n"
-	.string "POKéMON?$"
+	.string "Pokémon?$"
 
 Route36_Text_MeetArthur::
-    .string "Arthur: Thursday belongs to me.\p"
+    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Arthur:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thursday belongs to me.\p"
     .string "My brothers and sisters each have a\n"
     .string "favorite spot. Route 36 is mine.$"
 
@@ -64,7 +64,7 @@ Route36_Text_PsychicMarkSeen::
 
 Route36_Text_SchoolboyAlan1Seen::
 	.string "Thanks to my studies, I'm ready\n"
-	.string "for any POKéMON!$"
+	.string "for any Pokémon!$"
 
 Route36_Text_SchoolboyAlan1Beaten::
 	.string "Oops! Computation error?$"

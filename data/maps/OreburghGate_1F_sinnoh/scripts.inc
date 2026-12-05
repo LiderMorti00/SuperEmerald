@@ -25,7 +25,7 @@ OreburghGate_1F_EventScript_Curtis::
 	end
 
 OreburghGate_1F_Text_CurtisPost::
-	.string "POKéMON can appear anywhere in a\n"
+	.string "Pokémon can appear anywhere in a\n"
 	.string "cave. It's not like the tall grass by\l"
 	.string "roads.$"
 
@@ -33,7 +33,7 @@ OreburghGate_1F_Text_CurtisDefeat::
 	.string "Hmm… Insufficiently raised?$"
 
 OreburghGate_1F_Text_CurtisIntro::
-	.string "We TRAINERS will accept challenges\n"
+	.string "We trainers will accept challenges\n"
 	.string "anywhere! It's what we do.$"
 
 @ Super Emerald: the two hikers had the same job (ROCK SMASH and the COAL BADGE). This one now
@@ -64,18 +64,18 @@ OreburghGate_1F_EventScript_HikerHM::
 OreburghGate_1F_Text_HikerAfter::
 	.string "That Hidden Machine, or HM for short,\n"
 	.string "contains the hidden move ROCK SMASH.\p"
-	.string "A POKéMON learning ROCK SMASH can\n"
+	.string "A Pokémon learning ROCK SMASH can\n"
 	.string "smash small boulders in the field.\p"
-	.string "With your Hoenn BADGES, your POKéMON\n"
+	.string "With your Hoenn badges, your Pokémon\n"
 	.string "can already use it outside of battle!$"
 
 OreburghGate_1F_Text_Hiker::
-	.string "That POKéNAV! That look on your face!\n"
+	.string "That PokéNav! That look on your face!\n"
 	.string "You're new around here, aren't you?\p"
 	.string "Hmm… You're still pretty new to\n"
 	.string "Sinnoh, aren't you?\p"
 	.string "But it's all good! You're a new fellow\n"
-	.string "friend of POKéMON!\p"
+	.string "friend of Pokémon!\p"
 	.string "So, let me make a gift of this Hidden\n"
 	.string "Machine to you!$"
 

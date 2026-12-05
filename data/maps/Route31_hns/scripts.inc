@@ -3,14 +3,14 @@ Route31_hns_MapScripts::
 
 
 Route31_Text_BugCatcherWade1_Seen::
-	.string "I caught a bunch of POKéMON.\n"
+	.string "I caught a bunch of Pokémon.\n"
 	.string "Let me battle with you!$"
 
 Route31_Text_BugCatcherWade1_Beaten::
 	.string "Awwwww…$"
 
 Route31_Text_BugCatcherWade1_After::
-	.string "You can catch POKéMON even if\n"
+	.string "You can catch Pokémon even if\n"
 	.string "you have six with you.\p"
 	.string "If you catch one, it'll go to\n"
 	.string "your BOX automatically.$"
@@ -30,15 +30,15 @@ Route31_EventScript_Youngster::
 
 Route31_Text_CooltrainerM::
 	.string "Dark Cave…\p"
-	.string "If POKéMON could light it up,\n"
+	.string "If Pokémon could light it up,\n"
 	.string "I'd explore it.$"
 
 Route31_Text_SleepyMan::
 	.string "… Hnuurg… Huh?\p"
 	.string "I walked too far today looking\n"
-	.string "for POKéMON.\p"
+	.string "for Pokémon.\p"
 	.string "My feet hurt and I'm sleepy…\p"
-	.string "If I were a wild POKéMON, I'd\n"
+	.string "If I were a wild Pokémon, I'd\n"
 	.string "be easy to catch…\p"
 	.string "…Zzzz…$"
 
@@ -55,12 +55,12 @@ Route31_EventScript_Boy::
 	end
 
 Route31_Text_Youngster::
-	.string "I found a good POKéMON in DARK\n"
+	.string "I found a good Pokémon in DARK\n"
 	.string "CAVE.\p"
 	.string "I'm going to raise it to take\n"
 	.string "on Falkner.\p"
 	.string "He's the leader of Violet\n"
-	.string "CITY's GYM.$"
+	.string "CITY's gym.$"
 
 Route31_EventScript_ItemPokeBall::
 	finditem ITEM_POKE_BALL

@@ -6,7 +6,7 @@ JubilifeCity_EventScript_PtNpc1::
 	end
 
 JubilifeCity_Text_PtNpc1::
-	.string "When you walk with your POKéMON, they\n"
+	.string "When you walk with your Pokémon, they\n"
 	.string "gradually grow friendlier.$"
 
 JubilifeCity_EventScript_PtNpc2::
@@ -26,7 +26,7 @@ JubilifeCity_EventScript_PtNpc3::
 	end
 
 JubilifeCity_Text_PtNpc3::
-	.string "The TRAINERS' SCHOOL is where I\n"
+	.string "The trainers' SCHOOL is where I\n"
 	.string "learned everything I know!$"
 
 JubilifeCity_EventScript_PtNpc4::
@@ -49,7 +49,7 @@ JubilifeCity_EventScript_PtNpc5::
 JubilifeCity_Text_PtNpc5_Yes::
 	.string "Ah, I see! You are knowledgeable!\p"
 	.string "I imagine you wouldn't see the need to\n"
-	.string "visit the TRAINERS' School, then.\p"
+	.string "visit the trainers' School, then.\p"
 	.string "But do visit if you have the time. You\n"
 	.string "may discover something new!$"
 
@@ -61,22 +61,22 @@ JubilifeCity_EventScript_PtNpc5_No::
 JubilifeCity_Text_PtNpc5_No::
 	.string "Oh, you're not knowledgeable… But not\n"
 	.string "to worry!\p"
-	.string "There's the TRAINERS' School.\p"
+	.string "There's the trainers' School.\p"
 	.string "The school will teach you the basics\n"
-	.string "of POKéMON.$"
+	.string "of Pokémon.$"
 
 JubilifeCity_Text_PtNpc5::
-	.string "Hello, TRAINER! Do you know much about\n"
-	.string "POKéMON?$"
+	.string "Hello, trainer! Do you know much about\n"
+	.string "Pokémon?$"
 
 JubilifeCity_EventScript_PtNpc6::
 	msgbox JubilifeCity_Text_PtNpc6, MSGBOX_NPC
 	end
 
 JubilifeCity_Text_PtNpc6::
-	.string "OK, set six POKé BALLS in my belt…\p"
+	.string "OK, set six Poké Balls in my belt…\p"
 	.string "Yeah, that'll do it. At most, you can\n"
-	.string "have six POKéMON with you.$"
+	.string "have six Pokémon with you.$"
 
 JubilifeCity_EventScript_PtNpc7::
 	lock
@@ -90,7 +90,7 @@ JubilifeCity_EventScript_PtNpc7::
 JubilifeCity_Text_PtNpc7::
 	.string "Jubilife City's built on land they\n"
 	.string "carved out of a mountain.\p"
-	.string "The people and POKéMON of Oreburgh\n"
+	.string "The people and Pokémon of Oreburgh\n"
 	.string "CITY helped out with that\l"
 	.string "undertaking.$"
 
@@ -122,7 +122,7 @@ JubilifeCity_EventScript_PtNpc9::
 	end
 
 JubilifeCity_Text_PtNpc9::
-	.string "Trading POKéMON means connecting\n"
+	.string "Trading Pokémon means connecting\n"
 	.string "with friends, both old and new.\p"
 	.string "That's awesome!$"
 
@@ -131,16 +131,16 @@ JubilifeCity_EventScript_PtNpc10::
 	end
 
 JubilifeCity_Text_PtNpc10::
-	.string "I'm trading POKéMON with my buddy!$"
+	.string "I'm trading Pokémon with my buddy!$"
 
 JubilifeCity_EventScript_PtNpc11::
 	msgbox JubilifeCity_Text_PtNpc11, MSGBOX_NPC
 	end
 
 JubilifeCity_Text_PtNpc11::
-	.string "I made my POKéMON hold an item before\n"
+	.string "I made my Pokémon hold an item before\n"
 	.string "trading it.\p"
-	.string "That will make the other TRAINER\n"
+	.string "That will make the other trainer\n"
 	.string "double happy!$"
 
 JubilifeCity_EventScript_Clown1::
@@ -164,7 +164,7 @@ JubilifeCity_EventScript_ClownRight::
 JubilifeCity_Text_ClownRight2::
 	.string "Collect all three COUPONS and\n"
 	.string "bring them to the president of the\l"
-	.string "POKéNAV COMPANY's Sinnoh branch!$"
+	.string "PokéNav COMPANY's Sinnoh branch!$"
 
 JubilifeCity_Text_ClownRight::
 	.string "Correct! Here's your COUPON!$"
@@ -179,9 +179,9 @@ JubilifeCity_Text_ClownWrong::
 	.string "try again!$"
 
 JubilifeCity_Text_ClownQuiz1::
-	.string "POKéNAV campaign quiz! Answer\n"
+	.string "PokéNav campaign quiz! Answer\n"
 	.string "correctly to win a COUPON!\p"
-	.string "Does a POKéMON grow by defeating\n"
+	.string "Does a Pokémon grow by defeating\n"
 	.string "others and gaining EXP. Points?$"
 
 JubilifeCity_EventScript_ClownDone::
@@ -207,8 +207,8 @@ JubilifeCity_EventScript_Clown2::
 	goto JubilifeCity_EventScript_ClownRight
 
 JubilifeCity_Text_ClownQuiz2::
-	.string "POKéNAV campaign quiz time!\p"
-	.string "Just like POKéMON have types, do\n"
+	.string "PokéNav campaign quiz time!\p"
+	.string "Just like Pokémon have types, do\n"
 	.string "moves have types too?$"
 
 JubilifeCity_EventScript_Clown3::
@@ -225,8 +225,8 @@ JubilifeCity_EventScript_Clown3::
 	goto JubilifeCity_EventScript_ClownRight
 
 JubilifeCity_Text_ClownQuiz3::
-	.string "Last POKéNAV campaign quiz! Ready?\p"
-	.string "Can a POKéMON hold an item?$"
+	.string "Last PokéNav campaign quiz! Ready?\p"
+	.string "Can a Pokémon hold an item?$"
 
 JubilifeCity_EventScript_CampaignComplete::
 	msgbox JubilifeCity_Text_CampaignComplete, MSGBOX_DEFAULT
@@ -262,9 +262,9 @@ JubilifeCity_EventScript_President::
 JubilifeCity_Text_PresidentPokenav::
 	.string "That's a CATCHING CHARM, made by our\n"
 	.string "Sinnoh branch.\p"
-	.string "Keep it in your BAG and you'll get\n"
+	.string "Keep it in your Bag and you'll get\n"
 	.string "more critical captures. Perfect for\l"
-	.string "filling up your POKéDEX!$"
+	.string "filling up your Pokédex!$"
 
 JubilifeCity_EventScript_SetStory16::
 	setvar VAR_SN_SINNOH_STORY, 16
@@ -273,7 +273,7 @@ JubilifeCity_EventScript_SetStory16::
 JubilifeCity_Text_PresidentCoupons::
 	.string "Wonderful! You found all three\n"
 	.string "COUPONS!\p"
-	.string "Oh, you already carry a POKéNAV from\n"
+	.string "Oh, you already carry a PokéNav from\n"
 	.string "Hoenn? Then this prize is for you!$"
 
 JubilifeCity_EventScript_PresidentNoCoupons::

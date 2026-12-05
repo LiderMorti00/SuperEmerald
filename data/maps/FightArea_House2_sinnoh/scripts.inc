@@ -11,7 +11,7 @@ FightArea_House2_EventScript_PtNpc1::
 
 FightArea_House2_Text_PtNpc1_0::
 	.string "The Battle Zone used to attract only\n"
-	.string "the hardiest of the TRAINERS.\p"
+	.string "the hardiest of the trainers.\p"
 	.string "They were considered eccentric for\n"
 	.string "gathering at a place like this.\p"
 	.string "It's hard to believe how much it's\n"
@@ -29,7 +29,7 @@ FightArea_House2_EventScript_PtNpc2::
 	end
 
 FightArea_House2_Text_PtNpc2_0::
-	.string "Torchic: Chiic chic!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Torchic:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chiic chic!$"
 
 FightArea_House2_EventScript_PtNpc3::
 	lock
@@ -50,7 +50,7 @@ FightArea_House2_EventScript_PtNpc4::
 FightArea_House2_Text_PtNpc4::
 	.string "I am the Item Expert! I have mastery in\n"
 	.string "the way of items!\p"
-	.string "Your POKéMON… Do they hold items?\p"
+	.string "Your Pokémon… Do they hold items?\p"
 	.string "The better the item they hold, the\n"
 	.string "stronger they become.\p"
 	.string "For raw power, a LIFE ORB. For speed,\n"

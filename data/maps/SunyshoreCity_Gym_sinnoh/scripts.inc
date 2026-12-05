@@ -173,7 +173,7 @@ SunyshoreCity_Gym_Text_TieraDefeat::
 	.string "I'm spun right out…$"
 
 SunyshoreCity_Gym_Text_TieraIntro::
-	.string "Can you make it to the GYM LEADER? You\n"
+	.string "Can you make it to the gym leader? You\n"
 	.string "sure now?$"
 
 SunyshoreCity_Gym_EventScript_Forrest::
@@ -184,13 +184,13 @@ SunyshoreCity_Gym_EventScript_Forrest::
 SunyshoreCity_Gym_Text_ForrestPost::
 	.string "You just showed me that there's still\n"
 	.string "lots I need to learn.\p"
-	.string "The world of POKéMON is deep!$"
+	.string "The world of Pokémon is deep!$"
 
 SunyshoreCity_Gym_Text_ForrestDefeat::
 	.string "…You're tough.$"
 
 SunyshoreCity_Gym_Text_ForrestIntro::
-	.string "This is the toughest GYM in Sinnoh.\p"
+	.string "This is the toughest gym in Sinnoh.\p"
 	.string "That's why I'm here--to learn the best\n"
 	.string "battle techniques around!$"
 
@@ -211,7 +211,7 @@ SunyshoreCity_Gym_Text_JerryIntro::
 	.string "I want to win! That desire I pour into\n"
 	.string "my guitar!\p"
 	.string "I want to win! That passion compels my\n"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 
 SunyshoreCity_Gym_EventScript_Meghan::
 	trainerbattle_single TRAINER_ISABEL_1_SINNOH, SunyshoreCity_Gym_Text_MeghanIntro, SunyshoreCity_Gym_Text_MeghanDefeat
@@ -220,7 +220,7 @@ SunyshoreCity_Gym_EventScript_Meghan::
 
 SunyshoreCity_Gym_Text_MeghanPost::
 	.string "I dress this way so I can get a feel for\n"
-	.string "how electric POKéMON think.\p"
+	.string "how electric Pokémon think.\p"
 	.string "Would you like to try, too?$"
 
 SunyshoreCity_Gym_Text_MeghanDefeat::
@@ -237,16 +237,16 @@ SunyshoreCity_Gym_EventScript_Destiny::
 	end
 
 SunyshoreCity_Gym_Text_DestinyPost::
-	.string "I'm so glad that there are POKéMON!\p"
+	.string "I'm so glad that there are Pokémon!\p"
 	.string "There isn't much else that gives me the\n"
-	.string "thrill that POKéMON do!$"
+	.string "thrill that Pokémon do!$"
 
 SunyshoreCity_Gym_Text_DestinyDefeat::
 	.string "Your power is thrilling… I'm thrilled\n"
 	.string "down to my toes!$"
 
 SunyshoreCity_Gym_Text_DestinyIntro::
-	.string "I'm not just looking for tough TRAINERS\n"
+	.string "I'm not just looking for tough trainers\n"
 	.string "to battle.\p"
 	.string "I've been battling here because I want\n"
 	.string "to feel the rush!$"
@@ -266,8 +266,8 @@ SunyshoreCity_Gym_Text_PrestonDefeat::
 
 SunyshoreCity_Gym_Text_PrestonIntro::
 	.string "Spark!\p"
-	.string "This is what our GYM LEADER did to the\n"
-	.string "GYM out of boredom!$"
+	.string "This is what our gym leader did to the\n"
+	.string "gym out of boredom!$"
 
 SunyshoreCity_Gym_EventScript_Lonnie::
 	trainerbattle_single TRAINER_ISABEL_4_SINNOH, SunyshoreCity_Gym_Text_LonnieIntro, SunyshoreCity_Gym_Text_LonnieDefeat
@@ -285,7 +285,7 @@ SunyshoreCity_Gym_Text_LonnieDefeat::
 	.string "must have been out of tune!$"
 
 SunyshoreCity_Gym_Text_LonnieIntro::
-	.string "Whether you're a TRAINER or a Guitarist,\n"
+	.string "Whether you're a trainer or a Guitarist,\n"
 	.string "it takes dedication to\p"
 	.string "improve your mad skills!$"
 
@@ -296,10 +296,10 @@ SunyshoreCity_Gym_EventScript_Zachery::
 
 SunyshoreCity_Gym_Text_ZacheryPost::
 	.string "As a challenger, you're one tough\n"
-	.string "TRAINER.$"
+	.string "trainer.$"
 
 SunyshoreCity_Gym_Text_ZacheryDefeat::
-	.string "What makes your POKéMON so special?$"
+	.string "What makes your Pokémon so special?$"
 
 SunyshoreCity_Gym_Text_ZacheryIntro::
 	.string "Wow! I'm surprised you've come this far,\n"
@@ -361,7 +361,7 @@ SunyshoreCity_Gym_EventScript_LeaderDefeated::
 	goto SunyshoreCity_Gym_EventScript_GiveTM
 
 SunyshoreCity_Gym_Text_ExplainBadge::
-	.string "That Beacon BADGE lets you use the\n"
+	.string "That Beacon badge lets you use the\n"
 	.string "hidden move WATERFALL even when\l"
 	.string "you're not in a battle.\p"
 	.string "Waterfall happens to be key if you're\n"
@@ -369,7 +369,7 @@ SunyshoreCity_Gym_Text_ExplainBadge::
 	.string "I want you to take this, too.$"
 
 SunyshoreCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Beacon BADGE\n"
+	.string "{PLAYER} received the Beacon badge\n"
 	.string "from Volkner.$"
 
 SunyshoreCity_Gym_Text_LeaderDefeat::
@@ -380,21 +380,21 @@ SunyshoreCity_Gym_Text_LeaderDefeat::
 	.string "It's also made me excited to know you\n"
 	.string "and your team will keep battling\p"
 	.string "to greater heights!\p"
-	.string "This GYM BADGE is yours. You've\n"
+	.string "This gym badge is yours. You've\n"
 	.string "earned it!$"
 
 SunyshoreCity_Gym_Text_LeaderIntro::
 	.string "…All right, challenger.\p"
-	.string "It's not often, but some TRAINERS\n"
+	.string "It's not often, but some trainers\n"
 	.string "manage to come and challenge me.\p"
 	.string "But they've all been boring battles. I\n"
 	.string "didn't break a sweat beating them.\p"
-	.string "…Sigh… I'm Volkner, the GYM LEADER.\p"
-	.string "They say I'm the top GYM LEADER in\n"
+	.string "…Sigh… I'm Volkner, the gym leader.\p"
+	.string "They say I'm the top gym leader in\n"
 	.string "Sinnoh, but…\p"
 	.string "Anyway, I guess we'd better get this\n"
 	.string "done.\p"
-	.string "I hope you're the TRAINER who'll make me\n"
+	.string "I hope you're the trainer who'll make me\n"
 	.string "remember how fun it is to battle!$"
 
 SunyshoreCity_Gym_EventScript_SNRematch::
@@ -428,7 +428,7 @@ SunyshoreCity_Gym_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 SunyshoreCity_Gym_EventScript_SNRematch_Ask::
-	.string "Volkner: You became the CHAMPION!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
 	.string "Welcome back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -444,11 +444,11 @@ SunyshoreCity_Gym_EventScript_PtGymGuide::
 	end
 
 SunyshoreCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is Volkner, the Shining,\n"
-	.string "Shocking Star and the strongest GYM\l"
-	.string "LEADER in Sinnoh.\p"
-	.string "He uses Electric-type POKéMON like\n"
+	.string "Let me tell you about this gym!\p"
+	.string "The gym leader is Volkner, the Shining,\n"
+	.string "Shocking Star and the strongest gym\l"
+	.string "leader in Sinnoh.\p"
+	.string "He uses Electric-type Pokémon like\n"
 	.string "Jolteon, Raichu, Luxray and\l"
 	.string "Electivire.\p"
 	.string "Electric types are weak to Ground\n"
@@ -465,11 +465,11 @@ SunyshoreCity_Gym_Text_SNGuideInfo::
 	.string "backward arrow turns it back!$"
 
 SunyshoreCity_Gym_Text_PtGymGuide::
-	.string "Hey there, CHAMPION! How's it going?\p"
-	.string "Let me check out your TRAINER Case…\n"
-	.string "Whoa! Look at all those BADGES!\p"
-	.string "The GYM LEADER here is a master of\n"
-	.string "Electric-type POKéMON!\p"
+	.string "Hey there, champion! How's it going?\p"
+	.string "Let me check out your trainer Case…\n"
+	.string "Whoa! Look at all those badges!\p"
+	.string "The gym leader here is a master of\n"
+	.string "Electric-type Pokémon!\p"
 	.string "That's all I have to say. The rest is\n"
 	.string "up to you!$"
 
@@ -479,13 +479,13 @@ SunyshoreCity_Gym_EventScript_PtGymGuideAfter::
 	end
 
 SunyshoreCity_Gym_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! Did you beat the GYM\n"
-	.string "LEADER?\p"
+	.string "Oh! {PLAYER}! Did you beat the gym\n"
+	.string "leader?\p"
 	.string "Well, of course you did!\p"
 	.string "But, you know what? You haven't made\n"
 	.string "it in my mind yet!\p"
 	.string "Do you know why?\p"
-	.string "Because you and your POKéMON are\n"
+	.string "Because you and your Pokémon are\n"
 	.string "capable of achieving so much more!\p"
 	.string "But, I am proud of you! You beat\n"
 	.string "Volkner!\p"

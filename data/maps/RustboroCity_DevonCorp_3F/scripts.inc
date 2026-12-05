@@ -213,21 +213,21 @@ RustboroCity_DevonCorp_3F_Text_MrStoneIHaveFavor:
 	.string "LETTER to Steven in Dewford.$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneWantYouToHaveThis:
-	.string "Mr. Stone: Now, you should know that\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Stone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Now, you should know that\n"
 	.string "I am a great PRESIDENT.\p"
 	.string "So, I'd never be so cheap as to ask\n"
 	.string "a favor for nothing in return.\p"
 	.string "That's why I want you to have this!$"
 
 RustboroCity_DevonCorp_3F_Text_ReceivedPokenav:
-	.string "{PLAYER} received a POKéNAV.$"
+	.string "{PLAYER} received a PokéNav.$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp:
-	.string "Mr. Stone: That device…\p"
-	.string "It's a POKéMON NAVIGATOR, or POKéNAV\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Stone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That device…\p"
+	.string "It's a Pokémon NAVIGATOR, or PokéNav\n"
 	.string "for short.\p"
 	.string "It's an indispensable tool for any\n"
-	.string "TRAINER on an adventure.\p"
+	.string "trainer on an adventure.\p"
 	.string "It has a map of the Hoenn region.\p"
 	.string "You can check the locations of\n"
 	.string "Dewford and Slateport easily!\p"
@@ -238,34 +238,34 @@ RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp:
 	.string "up before you go on your way.$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneGoWithCautionAndCare:
-	.string "Mr. Stone: Well, then, {PLAYER}{KUN},\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Stone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, then, {PLAYER}{KUN},\n"
 	.string "go with caution and care!$"
 
 RustboroCity_DevonCorp_3F_Text_CountingOnYou:
-	.string "Mr. Stone: I'm counting on you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Stone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm counting on you!$"
 
 RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter:
-	.string "Mr. Stone: You delivered my LETTER?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Stone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You delivered my LETTER?\n"
 	.string "Thank you kindly!\p"
 	.string "This is my way of thanking you.\n"
-	.string "It should help you, a TRAINER.$"
+	.string "It should help you, a trainer.$"
 
 RustboroCity_DevonCorp_3F_Text_ExplainExpShare:
-	.string "Mr. Stone: A POKéMON holding that\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Stone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A Pokémon holding that\n"
 	.string "EXP. SHARE will be given some of the\l"
 	.string "EXP Points from battle.\p"
 	.string "It will get EXP Points even if it didn't\n"
 	.string "actually battle.\p"
 	.string "I would say EXP. SHARE is quite useful\n"
-	.string "for raising weak POKéMON.$"
+	.string "for raising weak Pokémon.$"
 
 RustboroCity_DevonCorp_3F_Text_NotFamiliarWithTrends:
-	.string "Mr. Stone: Since my youth, I've immersed\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Stone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Since my youth, I've immersed\n"
 	.string "myself in work.\p"
 	.string "Consequently, I'm not familiar with\n"
 	.string "trends and that sort of thing.\p"
 	.string "But do young people all want to be\n"
-	.string "TRAINERS in the Pokémon League?$"
+	.string "trainers in the Pokémon League?$"
 
 RustboroCity_DevonCorp_3F_Text_ThisIs3rdFloorWaitHere:
 	.string "This is the Devon Corporation's\n"
@@ -300,7 +300,7 @@ RustboroCity_DevonCorp_3F_Text_VisitCaptSternShipyard:
 RustboroCity_DevonCorp_3F_Text_RepeatAndTimerHugelyPopular:
 	.string "Devon's new products, the REPEAT BALL\n"
 	.string "and TIMER BALL, have become hugely\l"
-	.string "popular among TRAINERS.$"
+	.string "popular among trainers.$"
 
 RustboroCity_DevonCorp_3F_Text_RareRocksDisplay:
 	.string "It's a collection of rare rocks and\n"

@@ -48,7 +48,7 @@ SnowpointCity_Gym_1F_EventScript_Leader::
 
 SnowpointCity_Gym_1F_Text_LeaderPostBattle::
 	.string "Do you think I should try to act more\n"
-	.string "like an Ice-type GYM LEADER?\p"
+	.string "like an Ice-type gym leader?\p"
 	.string "Like, do you think I should be more cool\n"
 	.string "and distant?\p"
 	.string "That sort of thing I have trouble with.$"
@@ -84,14 +84,14 @@ SnowpointCity_Gym_1F_EventScript_LeaderDefeated::
 	goto SnowpointCity_Gym_1F_EventScript_GiveTM
 
 SnowpointCity_Gym_1F_Text_ExplainBadge::
-	.string "That Icicle BADGE I just gave you?\p"
+	.string "That Icicle badge I just gave you?\p"
 	.string "Because you have it, you can use the\n"
 	.string "hidden move ROCK CLIMB anytime, even\p"
 	.string "when you're not in a battle.\p"
 	.string "Oh, and take this, too.$"
 
 SnowpointCity_Gym_1F_Text_ReceivedBadge::
-	.string "{PLAYER} received the Icicle BADGE\n"
+	.string "{PLAYER} received the Icicle badge\n"
 	.string "from Candice.$"
 
 SnowpointCity_Gym_1F_Text_LeaderDefeat::
@@ -108,7 +108,7 @@ SnowpointCity_Gym_1F_Text_LeaderIntro::
 	.string "tough!\p"
 	.string "But I should tell you, I'm tough\n"
 	.string "because I know how to focus.\p"
-	.string "POKéMON, fashion, romance… It's all\n"
+	.string "Pokémon, fashion, romance… It's all\n"
 	.string "about focus!\p"
 	.string "I'll show you just what I mean. Get\n"
 	.string "ready to lose!$"
@@ -144,7 +144,7 @@ SnowpointCity_Gym_1F_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 SnowpointCity_Gym_1F_EventScript_SNRematch_Ask::
-	.string "Candice: You became the CHAMPION!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
 	.string "Welcome back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -160,10 +160,10 @@ SnowpointCity_Gym_1F_EventScript_PtGymGuide::
 	end
 
 SnowpointCity_Gym_1F_Text_SNGuideInfo::
-	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is Candice, the Diamond\n"
+	.string "Let me tell you about this gym!\p"
+	.string "The gym leader is Candice, the Diamond\n"
 	.string "Dust Girl, who is all about focus!\p"
-	.string "She uses Ice-type POKéMON like\n"
+	.string "She uses Ice-type Pokémon like\n"
 	.string "Sneasel, Piloswine, Abomasnow and\l"
 	.string "Froslass.\p"
 	.string "Ice types are weak to Fire, Fighting,\n"
@@ -177,13 +177,13 @@ SnowpointCity_Gym_1F_Text_SNGuideInfo::
 	.string "Try the gap on the left first. If you\n"
 	.string "slide wrong, aim for a gap in the bank\l"
 	.string "and you're back on the walkway.\p"
-	.string "Her TRAINERS train in the basement.\n"
+	.string "Her trainers train in the basement.\n"
 	.string "Take the ladder over there!$"
 
 SnowpointCity_Gym_1F_Text_PtGymGuide::
-	.string "Hey there, CHAMPION!\p"
-	.string "I'm the GYM guide! I help out TRAINERS\n"
-	.string "who come to challenge the GYM LEADER.$"
+	.string "Hey there, champion!\p"
+	.string "I'm the gym guide! I help out trainers\n"
+	.string "who come to challenge the gym leader.$"
 
 SnowpointCity_Gym_1F_EventScript_PtGymGuideAfter::
 	msgbox SnowpointCity_Gym_1F_Text_PtGymGuideAfter, MSGBOX_DEFAULT
@@ -191,10 +191,10 @@ SnowpointCity_Gym_1F_EventScript_PtGymGuideAfter::
 	end
 
 SnowpointCity_Gym_1F_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! You've beaten the GYM\n"
-	.string "LEADER!\p"
+	.string "Oh! {PLAYER}! You've beaten the gym\n"
+	.string "leader!\p"
 	.string "You were more focused than her, and\n"
-	.string "your POKéMON picked up on it!$"
+	.string "your Pokémon picked up on it!$"
 
 SnowpointCity_Gym_1F_EventScript_PtGymStatue::
 	lockall

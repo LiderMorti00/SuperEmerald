@@ -31,7 +31,7 @@ CeruleanCity_House2_Text_RocketsStoleTMForDig::
 	.string "my house and stole a TM for DIG!\p"
 	.string "The POLICE got it back for me,\n"
 	.string "but I don't need it anymore.\p"
-	.string "You look like a strong TRAINER.\n"
+	.string "You look like a strong trainer.\n"
 	.string "Here, you can have it!$"
 
 CeruleanCity_House2_Text_TeachDiglettDigWithoutTM::

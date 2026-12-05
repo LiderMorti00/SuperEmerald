@@ -8,7 +8,7 @@ EventTicket_Text_OldSeaMapTooFar:
 	.string "I'm afraid I can't help you…$"
 
 EventTicket_Text_BrineyHoldOnASecond:
-	.string "Briney: Hold on a second!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hold on a second!\p"
 	.string "What's the idea of turning down\n"
 	.string "someone that I owe so much to?$"
 

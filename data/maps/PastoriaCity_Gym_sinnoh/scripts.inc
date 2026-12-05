@@ -78,13 +78,13 @@ PastoriaCity_Gym_Text_JackyPost::
 	.string "kind of mask.$"
 
 PastoriaCity_Gym_Text_JackyDefeat::
-	.string "Wow, TRAINER! You just might be tougher\n"
-	.string "than our GYM LEADER!$"
+	.string "Wow, trainer! You just might be tougher\n"
+	.string "than our gym leader!$"
 
 PastoriaCity_Gym_Text_JackyIntro::
 	.string "My body isn't the only thing I work on\n"
 	.string "toughening up here.\p"
-	.string "I also work on my POKéMON and my\n"
+	.string "I also work on my Pokémon and my\n"
 	.string "spirit!$"
 
 PastoriaCity_Gym_EventScript_Damian::
@@ -94,15 +94,15 @@ PastoriaCity_Gym_EventScript_Damian::
 
 PastoriaCity_Gym_Text_DamianPost::
 	.string "If you were to go around the world, I'm\n"
-	.string "sure you'd meet tougher POKéMON.$"
+	.string "sure you'd meet tougher Pokémon.$"
 
 PastoriaCity_Gym_Text_DamianDefeat::
 	.string "You! You're truly top-class tough!$"
 
 PastoriaCity_Gym_Text_DamianIntro::
 	.string "I've been around the world, going from\n"
-	.string "place to place training POKéMON.\p"
-	.string "It's this GYM I've chosen to make my\n"
+	.string "place to place training Pokémon.\p"
+	.string "It's this gym I've chosen to make my\n"
 	.string "home!\p"
 	.string "You can bet it's tough!$"
 
@@ -114,13 +114,13 @@ PastoriaCity_Gym_EventScript_Caitlyn::
 PastoriaCity_Gym_Text_CaitlynPost::
 	.string "Maybe I'll do like Wake…\p"
 	.string "I mean, Crasher Wake, and use the same\n"
-	.string "kinds of POKéMON.$"
+	.string "kinds of Pokémon.$"
 
 PastoriaCity_Gym_Text_CaitlynDefeat::
 	.string "Groan… You're too much.$"
 
 PastoriaCity_Gym_Text_CaitlynIntro::
-	.string "I want to become a strong TRAINER like\n"
+	.string "I want to become a strong trainer like\n"
 	.string "Crasher Wake!$"
 
 PastoriaCity_Gym_EventScript_Samson::
@@ -153,7 +153,7 @@ PastoriaCity_Gym_Text_ErickDefeat::
 	.string "mean a thing…$"
 
 PastoriaCity_Gym_Text_ErickIntro::
-	.string "I've landed the most fish POKéMON in\n"
+	.string "I've landed the most fish Pokémon in\n"
 	.string "the world. I'm next!$"
 
 PastoriaCity_Gym_EventScript_Walter::
@@ -185,7 +185,7 @@ PastoriaCity_Gym_EventScript_Leader::
 
 PastoriaCity_Gym_Text_LeaderPostBattle::
 	.string "The styles of battling and winning are\n"
-	.string "as widely varied as TRAINERS are.\p"
+	.string "as widely varied as trainers are.\p"
 	.string "Do you want to know how I battle? I\n"
 	.string "battle so I can say I had fun at\p"
 	.string "the end, whether I win or lose!$"
@@ -220,13 +220,13 @@ PastoriaCity_Gym_EventScript_LeaderDefeated::
 	goto PastoriaCity_Gym_EventScript_GiveTM
 
 PastoriaCity_Gym_Text_ExplainBadge::
-	.string "You need that Fen BADGE to use the\n"
+	.string "You need that Fen badge to use the\n"
 	.string "hidden move SURF outside of battle.\p"
 	.string "This is a special reward from me in\n"
 	.string "recognition of your team's power.$"
 
 PastoriaCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Fen BADGE from\n"
+	.string "{PLAYER} received the Fen badge from\n"
 	.string "Wake!$"
 
 PastoriaCity_Gym_Text_LeaderDefeat::
@@ -240,9 +240,9 @@ PastoriaCity_Gym_Text_LeaderIntro::
 	.string "Welcome! I don't get challenged very\n"
 	.string "often!\p"
 	.string "The glory you are now beholding is the\n"
-	.string "Pastoria GYM LEADER!\p"
+	.string "Pastoria Gym leader!\p"
 	.string "That's right, I'm Crasher Wake!\p"
-	.string "My POKéMON were toughened up by\n"
+	.string "My Pokémon were toughened up by\n"
 	.string "stormy white waters!\p"
 	.string "They'll take everything you can throw\n"
 	.string "at them and then pull you under!\p"
@@ -280,7 +280,7 @@ PastoriaCity_Gym_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 PastoriaCity_Gym_EventScript_SNRematch_Ask::
-	.string "Wake: You became the CHAMPION! Welcome\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion! Welcome\n"
 	.string "back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -296,15 +296,15 @@ PastoriaCity_Gym_EventScript_PtGymGuide::
 	end
 
 PastoriaCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is Crasher Wake, the\n"
+	.string "Let me tell you about this gym!\p"
+	.string "The gym leader is Crasher Wake, the\n"
 	.string "masked wrestler who is a master of\l"
-	.string "Water-type POKéMON.\p"
+	.string "Water-type Pokémon.\p"
 	.string "He uses Gyarados, Quagsire and\n"
 	.string "Floatzel.\p"
 	.string "Water types are weak to Electric and\n"
 	.string "Grass moves!\p"
-	.string "This GYM is a water plant. The yellow\n"
+	.string "This gym is a water plant. The yellow\n"
 	.string "buttons drain the tanks and the blue\l"
 	.string "ones fill them back up.\p"
 	.string "When the water is high, the orange\n"
@@ -314,12 +314,12 @@ PastoriaCity_Gym_Text_SNGuideInfo::
 	.string "level. Switch it to reach Wake!$"
 
 PastoriaCity_Gym_Text_PtGymGuide::
-	.string "The GYM LEADER Wake… Uh, I mean\n"
+	.string "The gym leader Wake… Uh, I mean\n"
 	.string "Crasher Wake, is a master of\p"
-	.string "Water-type POKéMON.\p"
+	.string "Water-type Pokémon.\p"
 	.string "I'd say you've got guts if you try to\n"
 	.string "face down Water types with Fire-\p"
-	.string "or Ground-type POKéMON!\p"
+	.string "or Ground-type Pokémon!\p"
 	.string "But that part I'll leave up to you! Go\n"
 	.string "and have some good battles!$"
 
@@ -329,8 +329,8 @@ PastoriaCity_Gym_EventScript_PtGymGuideAfter::
 	end
 
 PastoriaCity_Gym_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! You've beaten the GYM\n"
-	.string "LEADER!\p"
+	.string "Oh! {PLAYER}! You've beaten the gym\n"
+	.string "leader!\p"
 	.string "So, how was it?\p"
 	.string "Did you enjoy your battle against\n"
 	.string "Wake… I mean Crasher Wake?\p"

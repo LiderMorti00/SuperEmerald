@@ -17,12 +17,12 @@ Route30_BerryHouse_Text_MonEatBerries::
 	.string "When you follow that path up north,\n"
 	.string "you will see Mr. Pokémon's house.\p"
 	.string "But before you go, allow me to\n"
-	.string "tell you about BERRIES!\p"
-	.string "POKéMON get healthier by eating\n"
-	.string "BERRIES.\p"
-	.string "They can even eat BERRIES\n"
+	.string "tell you about berries!\p"
+	.string "Pokémon get healthier by eating\n"
+	.string "berries.\p"
+	.string "They can even eat berries\n"
 	.string "they're holding in battle.\p"
-	.string "BERRIES can also be turned into\n"
+	.string "Berries can also be turned into\n"
 	.string "BALLS by Kurt in Azalea Town.\p"
 	.string "Here. I'll share one with you!$"
 
@@ -33,5 +33,5 @@ Route30_House_EventScript_BaldMan2::
 	end
 
 Route30_BerryHouse_Text_CheckTrees::
-	.string "Check trees for BERRIES.\n"
+	.string "Check trees for berries.\n"
 	.string "They grow back after a few hours.$"

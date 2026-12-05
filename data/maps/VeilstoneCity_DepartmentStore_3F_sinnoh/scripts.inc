@@ -21,7 +21,7 @@ VeilstoneCity_DepartmentStore_3F_Text_PtNpc2_0::
 	.string "A friend traded me a Machoke using\n"
 	.string "a link cable.\p"
 	.string "But instead of a Machoke, I got a\n"
-	.string "different POKéMON!$"
+	.string "different Pokémon!$"
 
 VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc3::
 	lock

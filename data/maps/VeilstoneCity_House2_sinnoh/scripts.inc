@@ -41,15 +41,15 @@ VeilstoneCity_House2_EventScript_SNPorygonFull::
 VeilstoneCity_House2_Text_SNPoryFull::
 	.string "Thanks!\p"
 	.string "…But, oops, you already have a whole\n"
-	.string "team of POKéMON with you.\p"
+	.string "team of Pokémon with you.\p"
 	.string "If you want this Porygon, you'd better\n"
 	.string "put one in a PC Box first.$"
 
 VeilstoneCity_House2_Text_SNPory1::
-	.string "You're a TRAINER, aren't you?\p"
-	.string "You see, there's this POKéMON I'd like\n"
+	.string "You're a trainer, aren't you?\p"
+	.string "You see, there's this Pokémon I'd like\n"
 	.string "someone to look after.\p"
-	.string "It's a POKéMON called Porygon. Can you\n"
+	.string "It's a Pokémon called Porygon. Can you\n"
 	.string "take it off my hands?$"
 
 VeilstoneCity_House2_EventScript_SNPorygonDone::

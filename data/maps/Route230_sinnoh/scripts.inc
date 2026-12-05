@@ -11,7 +11,7 @@ Route230_EventScript_Glenn::
 
 Route230_Text_GlennPost::
 	.string "You ride atop the waves while riding\n"
-	.string "on a POKéMON!\p"
+	.string "on a Pokémon!\p"
 	.string "And you rode right over me!$"
 
 Route230_EventScript_Glenn_Rematch::
@@ -23,7 +23,7 @@ Route230_Text_GlennDefeat::
 	.string "Awesome! You're a real wild child!$"
 
 Route230_Text_GlennIntro::
-	.string "A TRAINER riding a POKéMON! I like\n"
+	.string "A trainer riding a Pokémon! I like\n"
 	.string "that! Let's battle it out!$"
 
 Route230_EventScript_Joanna::
@@ -36,7 +36,7 @@ Route230_EventScript_Joanna::
 Route230_Text_JoannaPost::
 	.string "I wanted to be alone, but swatting\n"
 	.string "away immature boys on the prowl…\p"
-	.string "Well, my POKéMON grew tough without me\n"
+	.string "Well, my Pokémon grew tough without me\n"
 	.string "really even trying.$"
 
 Route230_EventScript_Joanna_Rematch::
@@ -57,7 +57,7 @@ Route230_EventScript_Kurt::
 	end
 
 Route230_Text_KurtPost::
-	.string "Seeing a POKéMON use SURF to carry\n"
+	.string "Seeing a Pokémon use SURF to carry\n"
 	.string "you out on the sea…\p"
 	.string "It strikes an emotional chord with me\n"
 	.string "somewhere deep down.$"
@@ -76,14 +76,14 @@ Route230_EventScript_Sophia::
 	end
 
 Route230_Text_SophiaPost::
-	.string "I've grown with my POKéMON, too. My\n"
+	.string "I've grown with my Pokémon, too. My\n"
 	.string "swimsuit's getting a little tight…$"
 
 Route230_Text_SophiaDefeat::
 	.string "Maybe too grown up!$"
 
 Route230_Text_SophiaIntro::
-	.string "Are your POKéMON growing properly?$"
+	.string "Are your Pokémon growing properly?$"
 
 Route230_EventScript_Sam::
 	trainerbattle_single TRAINER_ATHENA_SINNOH, Route230_Text_SamIntro, Route230_Text_SamDefeat
@@ -92,7 +92,7 @@ Route230_EventScript_Sam::
 
 Route230_Text_SamPost::
 	.string "Being a good swimmer doesn't make me\n"
-	.string "any better as a TRAINER…$"
+	.string "any better as a trainer…$"
 
 Route230_Text_SamDefeat::
 	.string "Oh. That's how it is.$"
@@ -116,7 +116,7 @@ Route230_Text_MalloryIntro::
 	.string "I'm a mermaid drifting among the\n"
 	.string "waves…\p"
 	.string "And a high-spirited gal who battles\n"
-	.string "with POKéMON!$"
+	.string "with Pokémon!$"
 
 Route230_EventScript_PtSign1::
 	msgbox Route230_Text_PtSign1, MSGBOX_SIGN

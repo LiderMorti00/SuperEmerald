@@ -26,12 +26,12 @@ SafariZoneGate_SafariZoneEntrance_Text_Boy::
 	.string "Do you know about POKéBLOCK\n"
 	.string "feeders?\p"
 	.string "Putting a POKéBLOCK in the feeder\n"
-	.string "brings out POKéMON with HIDDEN\l"
+	.string "brings out Pokémon with HIDDEN\l"
 	.string "ABILITIES!\p"
 	.string "The type of POKéBLOCK also affects\n"
-	.string "the POKéMON's nature.\p"
+	.string "the Pokémon's nature.\p"
 	.string "And best of all, the type of POKéBLOCK\n"
-	.string "you use can attract POKéMON with\l"
+	.string "you use can attract Pokémon with\l"
 	.string "perfect IVs!\p"
 	.string "Those charts on the wall have all\n"
 	.string "the details.$"
@@ -61,6 +61,6 @@ SafariZoneGate_SafariZoneEntrance_EventScript_Engineer::
 	end
 
 SafariZoneGate_SafariZoneEntrance_Text_Engineer::
-	.string "Sorry TRAINER, this area is still\n"
+	.string "Sorry trainer, this area is still\n"
 	.string "under construction. Check back\l"
 	.string "later!$"

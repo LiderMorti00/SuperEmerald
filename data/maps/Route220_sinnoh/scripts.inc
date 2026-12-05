@@ -41,7 +41,7 @@ Route220_EventScript_Jessica::
 	end
 
 Route220_Text_JessicaPost::
-	.string "Well, POKéMON's one thing, but you\n"
+	.string "Well, Pokémon's one thing, but you\n"
 	.string "should take up swimming, too!$"
 
 Route220_Text_JessicaDefeat::
@@ -74,7 +74,7 @@ Route220_EventScript_Adrian::
 	end
 
 Route220_Text_AdrianPost::
-	.string "It's what I live for! POKéMON!$"
+	.string "It's what I live for! Pokémon!$"
 
 Route220_Text_AdrianDefeat::
 	.string "Oh, yeah, that was fun! I learned\n"
@@ -82,7 +82,7 @@ Route220_Text_AdrianDefeat::
 
 Route220_Text_AdrianIntro::
 	.string "I only live to swim. Teach me what's so\n"
-	.string "fun about POKéMON!$"
+	.string "fun about Pokémon!$"
 
 Route220_EventScript_Katelyn::
 	trainerbattle_single TRAINER_MISSY_SINNOH, Route220_Text_KatelynIntro, Route220_Text_KatelynDefeat
@@ -90,7 +90,7 @@ Route220_EventScript_Katelyn::
 	end
 
 Route220_Text_KatelynPost::
-	.string "If it were an underwater POKéMON\n"
+	.string "If it were an underwater Pokémon\n"
 	.string "show, I would have shined.$"
 
 Route220_Text_KatelynDefeat::
@@ -98,7 +98,7 @@ Route220_Text_KatelynDefeat::
 
 Route220_Text_KatelynIntro::
 	.string "I may not look it now, but I'm a star.\n"
-	.string "I'm always with my POKéMON.$"
+	.string "I'm always with my Pokémon.$"
 
 Route220_EventScript_Claire::
 	trainerbattle_single TRAINER_ALICE_SINNOH, Route220_Text_ClaireIntro, Route220_Text_ClaireDefeat

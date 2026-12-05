@@ -7,7 +7,7 @@ AmitySquare_EventScript_PtNpc1::
 	end
 
 AmitySquare_Text_PtNpc1::
-	.string "Your POKéMON looks quite pleased\n"
+	.string "Your Pokémon looks quite pleased\n"
 	.string "following you around.\p"
 	.string "It really is adorable!$"
 
@@ -16,7 +16,7 @@ AmitySquare_EventScript_PtNpc2::
 	end
 
 AmitySquare_Text_PtNpc2::
-	.string "Your POKéMON looks quite pleased\n"
+	.string "Your Pokémon looks quite pleased\n"
 	.string "following you around.\p"
 	.string "It really is adorable!$"
 
@@ -40,7 +40,7 @@ AmitySquare_EventScript_PtNpc4::
 	end
 
 AmitySquare_Text_PtNpc4_0::
-	.string "Drifloon: Foon!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Drifloon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Foon!$"
 
 AmitySquare_EventScript_PtNpc5::
 	lock
@@ -88,7 +88,7 @@ AmitySquare_EventScript_PtNpc8::
 	end
 
 AmitySquare_Text_PtNpc8_0::
-	.string "Pikachu: Pikka pika!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikka pika!$"
 
 AmitySquare_EventScript_PtNpc9::
 	lock
@@ -98,7 +98,7 @@ AmitySquare_EventScript_PtNpc9::
 	end
 
 AmitySquare_Text_PtNpc9_0::
-	.string "You should talk to your POKéMON. It\n"
+	.string "You should talk to your Pokémon. It\n"
 	.string "can occasionally find things.$"
 
 AmitySquare_EventScript_PtNpc10::
@@ -150,7 +150,7 @@ AmitySquare_EventScript_SNDailyGift_B0::
 	goto AmitySquare_EventScript_SNDailyGift_Set
 
 AmitySquare_EventScript_SNDailyGift_Hello::
-	.string "My POKéMON keeps finding things on our\n"
+	.string "My Pokémon keeps finding things on our\n"
 	.string "walks! Here, you can have today's find!$"
 
 AmitySquare_EventScript_SNDailyGift_Done::
@@ -159,5 +159,5 @@ AmitySquare_EventScript_SNDailyGift_Done::
 	end
 
 AmitySquare_EventScript_SNDailyGift_DoneT::
-	.string "Come back tomorrow! My POKéMON might\n"
+	.string "Come back tomorrow! My Pokémon might\n"
 	.string "find something else!$"

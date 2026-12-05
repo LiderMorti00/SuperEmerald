@@ -6,7 +6,7 @@ CianwoodGym_Text_ChuckIntro1::
 	.string "WAHAHAH!\p"
 	.string "So you've come this far!\p"
 	.string "Let me tell you, I'm tough!\p"
-	.string "My POKéMON will crush stones and\n"
+	.string "My Pokémon will crush stones and\n"
 	.string "shatter bones!\p"
 	.string "Watch this!$"
 
@@ -36,13 +36,13 @@ CianwoodGym_EventScript_Yoshi::
 
 CianwoodGym_Text_BlackbeltYoshiAfter::
 	.string "You seem to have a strong bond\n"
-	.string "with your POKéMON too!$"
+	.string "with your Pokémon too!$"
 
 CianwoodGym_Text_BlackbeltYoshiBeaten::
 	.string "This isn't real!$"
 
 CianwoodGym_Text_BlackbeltYoshiSeen::
-	.string "My POKéMON and I are bound togeth-\n"
+	.string "My Pokémon and I are bound togeth-\n"
 	.string "er by friendship.\p"
 	.string "Our bond will never be broken!$"
 
@@ -52,7 +52,7 @@ CianwoodGym_EventScript_Lao::
 	end
 
 CianwoodGym_Text_BlackbeltLaoAfter::
-	.string "Fighting POKéMON are afraid of\n"
+	.string "Fighting Pokémon are afraid of\n"
 	.string "psychics…$"
 
 CianwoodGym_Text_BlackbeltLaoBeaten::
@@ -67,7 +67,7 @@ CianwoodGym_EventScript_Lung::
 	end
 
 CianwoodGym_Text_BlackbeltLungAfter::
-	.string "My POKéMON lost…\n"
+	.string "My Pokémon lost…\n"
 	.string "My… my pride is shattered…$"
 
 CianwoodGym_Text_BlackbeltLungBeaten::
@@ -75,7 +75,7 @@ CianwoodGym_Text_BlackbeltLungBeaten::
 
 CianwoodGym_Text_BlackbeltLungSeen::
 	.string "My raging fists will shatter your\n"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 
 CianwoodGym_EventScript_Statue::
 	lock

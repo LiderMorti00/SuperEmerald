@@ -20,8 +20,8 @@ Route225_House_EventScript_PtNpc1_WellspringOfLife::
 Route225_House_Text_PtNpc1_1::
 	.string "Water is the wellspring of life.\p"
 	.string "Having said that, no one knows where\n"
-	.string "POKéMON originated.$"
+	.string "Pokémon originated.$"
 
 Route225_House_Text_PtNpc1_0::
 	.string "Isn't it hot in the Battle Zone? Why\n"
-	.string "not let your POKéMON drink this?$"
+	.string "not let your Pokémon drink this?$"

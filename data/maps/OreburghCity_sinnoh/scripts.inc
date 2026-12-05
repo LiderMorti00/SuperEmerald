@@ -16,8 +16,8 @@ OreburghCity_EventScript_PtNpc2::
 	end
 
 OreburghCity_Text_PtNpc2::
-	.string "Roark, our GYM LEADER, works in the\n"
-	.string "mine whenever he isn't at the GYM.$"
+	.string "Roark, our gym leader, works in the\n"
+	.string "mine whenever he isn't at the gym.$"
 
 OreburghCity_EventScript_PtNpc3::
 	msgbox OreburghCity_Text_PtNpc3, MSGBOX_NPC
@@ -36,7 +36,7 @@ OreburghCity_EventScript_PtNpc4::
 OreburghCity_Text_PtNpc4::
 	.string "Have you met Roark yet?\p"
 	.string "He may be young, but he's one tough\n"
-	.string "GYM LEADER!$"
+	.string "gym leader!$"
 
 OreburghCity_EventScript_PtNpc5::
 	msgbox OreburghCity_Text_PtNpc5, MSGBOX_NPC
@@ -67,7 +67,7 @@ OreburghCity_Text_PtNpc6_After::
 OreburghCity_Text_PtNpc6::
 	.string "There's no question. This is hard, hard\n"
 	.string "work.\p"
-	.string "But working alongside POKéMON… It\n"
+	.string "But working alongside Pokémon… It\n"
 	.string "gives me a boost somehow.\p"
 	.string "Here, take one of these.$"
 
@@ -123,7 +123,7 @@ OreburghCity_Text_PtNpc11::
 	.string "TMs are single use only, but HMs can be\n"
 	.string "used over and over.\p"
 	.string "It's tricky trying to decide which\n"
-	.string "POKéMON should learn what moves.$"
+	.string "Pokémon should learn what moves.$"
 
 OreburghCity_EventScript_PtNpc12::
 	lock
@@ -136,7 +136,7 @@ OreburghCity_EventScript_PtNpc12::
 	end
 
 OreburghCity_Text_PtNpc12::
-	.string "Machop: Macho! Chopo!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Macho! Chopo!$"
 
 OreburghCity_EventScript_PtNpc13::
 	lock
@@ -149,7 +149,7 @@ OreburghCity_EventScript_PtNpc13::
 	end
 
 OreburghCity_Text_PtNpc13::
-	.string "Machop: Pigyooh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pigyooh!$"
 
 OreburghCity_EventScript_PtNpc14::
 	lock
@@ -162,7 +162,7 @@ OreburghCity_EventScript_PtNpc14::
 	end
 
 OreburghCity_Text_PtNpc14::
-	.string "Machop: Gwooh! Gogogooh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwooh! Gogogooh!$"
 
 OreburghCity_EventScript_PtNpc15::
 	msgbox OreburghCity_Text_PtNpc15, MSGBOX_NPC

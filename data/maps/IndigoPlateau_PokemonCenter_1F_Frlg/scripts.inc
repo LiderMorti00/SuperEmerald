@@ -70,7 +70,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_Nurse::
 
 IndigoPlateau_PokemonCenter_1F_Text_GymGuyAdvice::
 	.string "Yo!\n"
-	.string "Hey there, CHAMPION!\p"
+	.string "Hey there, champion!\p"
 	.string "At the Pokémon League, you will\n"
 	.string "face the Elite Four all in a row.\p"
 	.string "If you lose, you have to start all\n"
@@ -82,7 +82,7 @@ IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck::
 	.string "From here on, you face the\n"
 	.string "Elite Four one by one.\p"
 	.string "If you win, a door opens to the\n"
-	.string "next TRAINER. Good luck!$"
+	.string "next trainer. Good luck!$"
 
 IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing::
 	.string "I am so sorry, but you've wasted\n"
@@ -93,17 +93,17 @@ IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing::
 	.string "closed for the time being.$"
 
 IndigoPlateau_PokemonCenter_1F_Text_AgathaWhuppedUs::
-	.string "Karen's DARK-type POKéMON are\n"
+	.string "Karen's DARK-type Pokémon are\n"
 	.string "horrifically tough.\p"
-	.string "I took my PSYCHIC-type POKéMON\n"
+	.string "I took my PSYCHIC-type Pokémon\n"
 	.string "and raised them to the max.\p"
-	.string "But against DARK-type POKéMON,\n"
+	.string "But against DARK-type Pokémon,\n"
 	.string "they couldn't do a thing!$"
 
 IndigoPlateau_PokemonCenter_1F_Text_LancesCousinGymLeaderFarAway::
 	.string "Maybe being a DRAGON master is in\n"
 	.string "the blood.\p"
 	.string "From what I've heard, Lance has\n"
-	.string "a cousin, Clair, who's the GYM\l"
-	.string "LEADER of Blackthorn City.$"
+	.string "a cousin, Clair, who's the gym\l"
+	.string "leader of Blackthorn City.$"
 

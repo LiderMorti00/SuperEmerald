@@ -65,12 +65,12 @@ ViridianForest_EventScript_Charlie::
 
 ViridianForest_Text_FriendsItchingToBattle::
 	.string "I came here with some friends to\n"
-	.string "catch us some BUG POKéMON!\p"
+	.string "catch us some BUG Pokémon!\p"
 	.string "They're all itching to get into\n"
-	.string "some POKéMON battles!$"
+	.string "some Pokémon battles!$"
 
 ViridianForest_Text_RickIntro::
-	.string "Hey! You have POKéMON!\n"
+	.string "Hey! You have Pokémon!\n"
 	.string "Come on!\l"
 	.string "Let's battle 'em!$"
 
@@ -84,11 +84,11 @@ ViridianForest_Text_RickPostBattle::
 ViridianForest_Text_DougIntro::
 	.string "Yo!\n"
 	.string "You can't jam out if you're a\l"
-	.string "POKéMON TRAINER!$"
+	.string "Pokémon trainer!$"
 
 ViridianForest_Text_DougDefeat::
 	.string "Huh?\n"
-	.string "I ran out of POKéMON!$"
+	.string "I ran out of Pokémon!$"
 
 ViridianForest_Text_DougPostBattle::
 	.string "That totally stinks! I'm going to\n"
@@ -120,21 +120,21 @@ ViridianForest_Text_AnthonyPostBattle::
 	.string "I lost some of my allowance…$"
 
 ViridianForest_Text_CharlieIntro::
-	.string "Did you know that POKéMON evolve?$"
+	.string "Did you know that Pokémon evolve?$"
 
 ViridianForest_Text_CharlieDefeat::
 	.string "Oh!\n"
 	.string "I lost!$"
 
 ViridianForest_Text_CharliePostBattle::
-	.string "BUG POKéMON evolve quickly.\n"
+	.string "BUG Pokémon evolve quickly.\n"
 	.string "They're a lot of fun!$"
 
 ViridianForest_Text_RanOutOfPokeBalls::
-	.string "I was throwing POKé BALLS to\n"
-	.string "catch POKéMON, and I ran out.\p"
+	.string "I was throwing Poké Balls to\n"
+	.string "catch Pokémon, and I ran out.\p"
 	.string "That's why you can never have too\n"
-	.string "many POKé BALLS.$"
+	.string "many Poké Balls.$"
 
 ViridianForest_Text_AvoidGrassyAreasWhenWeak::
 	.string "TRAINER TIPS\p"

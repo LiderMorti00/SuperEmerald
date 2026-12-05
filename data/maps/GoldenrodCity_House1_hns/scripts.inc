@@ -6,7 +6,7 @@ GoldenrodCity_NameRatersHouse_Text_PleasedToRateMonNickname::
 	.string "Hi, hi! I'm the NAME RATER!\n"
 	.string "I'm the fortune-teller of names!\p"
 	.string "I shall be pleased to rate your\n"
-	.string "POKéMON's nickname.$"
+	.string "Pokémon's nickname.$"
 
 SE_J_GoldenrodCity_House1_hns_GoldenrodCity_NameRatersHouse_EventScript_NameRater::
 	goto SlateportCity_NameRatersHouse_EventScript_NameRater

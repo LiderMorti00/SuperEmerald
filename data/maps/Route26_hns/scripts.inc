@@ -8,7 +8,7 @@ Route26_EventScript_Richard::
 	end
 
 Route26_Text_PsychicRichardAfter::
-    .string "People and POKéMON grow from their\n"
+    .string "People and Pokémon grow from their\n"
     .string "experiences.\p"
     .string "Don't get lazy and complacent.$"
 
@@ -16,7 +16,7 @@ Route26_Text_PsychicRichardBeaten::
     .string "Good battle!$"
 
 Route26_Text_PsychicRichardSeen::
-    .string "Wow, look at all those BADGES!\n"
+    .string "Wow, look at all those badges!\n"
     .string "I'm impressed.\p"
     .string "But you're not satisfied by just\n"
     .string "collecting them, right?$"
@@ -31,7 +31,7 @@ Route26_Text_CooltrainermJakeAfter::
     .string "the LEAGUE.\p"
     .string "I need to do some more training.\p"
     .string "I hear that the LEAGUE's ELITE\n"
-    .string "Four are tougher than GYM LEADERS.$"
+    .string "Four are tougher than gym leaders.$"
 
 Route26_Text_CooltrainermJakeBeaten::
     .string "I blew it!$"
@@ -46,7 +46,7 @@ Route26_EventScript_Joyce::
 	end
 
 Route26_Text_CooltrainerfJoyceAfter::
-    .string "I've defeated eight GYM LEADERS,\n"
+    .string "I've defeated eight gym leaders,\n"
     .string "so I was feeling confident.\p"
     .string "I'll have to try harder next time.$"
 
@@ -119,7 +119,7 @@ Route26_EventScript_Beth::
 	end
 
 Route26_Text_CooltrainerfBethAfter::
-    .string "POKéMON are invaluable, lifelong\n"
+    .string "Pokémon are invaluable, lifelong\n"
     .string "partners.$"
 
 Route26_EventScript_RematchBeth::
@@ -128,14 +128,14 @@ Route26_EventScript_RematchBeth::
 	end
 
 Route26_Text_BethPostRematch::
-    .string "POKéMON are invaluable, lifelong\n"
+    .string "Pokémon are invaluable, lifelong\n"
     .string "partners.$"
 
 Route26_Text_BethRematchDefeat::
-    .string "POKéMON aren't tools of war.$"
+    .string "Pokémon aren't tools of war.$"
 
 Route26_Text_BethRematchIntro::
-    .string "I lost to a red-haired TRAINER.\p"
+    .string "I lost to a red-haired trainer.\p"
     .string "But I won't lose to you!$"
 
 Route26_EventScript_RegisterBeth::
@@ -147,15 +147,15 @@ Route26_EventScript_RegisterBeth::
 	end
 
 Route26_Text_BethRegister::
-    .string "POKéMON are invaluable, lifelong\n"
+    .string "Pokémon are invaluable, lifelong\n"
     .string "partners.$"
 
 Route26_Text_CooltrainerfBethBeaten::
-    .string "POKéMON aren't tools of war.$"
+    .string "Pokémon aren't tools of war.$"
 
 Route26_Text_CooltrainerfBethSeen::
-    .string "I lost to a red-haired TRAINER.\p"
+    .string "I lost to a red-haired trainer.\p"
     .string "He was really strong, but…\p"
     .string "It was as if he absolutely had to\n"
     .string "win at any cost.\p"
-    .string "I felt sorry for his POKéMON.$"
+    .string "I felt sorry for his Pokémon.$"

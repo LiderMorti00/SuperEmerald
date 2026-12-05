@@ -217,37 +217,37 @@ PokemonLeague_ChampionsRoom_Movement_RivalWatchOakEnter::
 	step_end
 
 PokemonLeague_ChampionsRoom_Text_Intro::
-	.string "Lance: I've been waiting for you,\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lance:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I've been waiting for you,\n"
 	.string "{PLAYER}!\p"
 	.string "I knew that you, with your skills,\n"
 	.string "would eventually reach me here.\p"
 	.string "There's no need for words now.\p"
 	.string "We will battle to determine who is\n"
 	.string "the stronger of the two of us.\p"
-	.string "As the most powerful TRAINER and\n"
-	.string "as the Pokémon League CHAMPION…\p"
+	.string "As the most powerful trainer and\n"
+	.string "as the Pokémon League champion…\p"
 	.string "I, Lance the dragon master,\n"
 	.string "accept your challenge!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_ChampionsRoom_Text_RematchIntro::
-	.string "Lance: {PLAYER}!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lance:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}!\n"
 	.string "So you've conquered Kanto too.\p"
 	.string "My dragons have grown stronger\n"
 	.string "while you were away.\p"
 	.string "Come! Show me the power of a\n"
-	.string "TRAINER who has seen three regions!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "trainer who has seen three regions!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_ChampionsRoom_EventScript_RematchIntroFour::
 	msgbox PokemonLeague_ChampionsRoom_Text_RematchIntroFour
 	return
 
 PokemonLeague_ChampionsRoom_Text_RematchIntroFour::
-	.string "Lance: {PLAYER}!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lance:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}!\n"
 	.string "So you've conquered Kanto too.\p"
 	.string "My dragons have grown stronger\n"
 	.string "while you were away.\p"
 	.string "Come! Show me the power of a\n"
-	.string "TRAINER who has seen four regions!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "trainer who has seen four regions!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_ChampionsRoom_Text_Defeat::
 	.string "…It's over.\p"
@@ -267,41 +267,41 @@ PokemonLeague_ChampionsRoom_Text_Victory::
 	.string "はーッ！　はーはッはッ！$"
 
 PokemonLeague_ChampionsRoom_Text_PostBattle::
-	.string "Lance: …Whew.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lance:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Whew.\p"
 	.string "You have become truly powerful,\n"
 	.string "{PLAYER}.\p"
-	.string "Your POKéMON have responded to\n"
+	.string "Your Pokémon have responded to\n"
 	.string "your strong and upstanding nature.\p"
-	.string "As a TRAINER, you will continue to\n"
-	.string "grow strong with your POKéMON.\p"
+	.string "As a trainer, you will continue to\n"
+	.string "grow strong with your Pokémon.\p"
 	.string "{PLAYER}, come with me.\n"
 	.string "There's something I want to show you.$"
 
 PokemonLeague_ChampionsRoom_Text_OakPlayer::
-	.string "Oak: {PLAYER}!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}!$"
 
 PokemonLeague_ChampionsRoom_Text_OakCongratulations::
-	.string "Oak: So, you've won!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So, you've won!\n"
 	.string "Sincerely, congratulations!\p"
 	.string "You've beaten Red, the strongest\n"
-	.string "TRAINER I have ever known.\p"
-	.string "The CHAMPION of Hoenn is now the\n"
-	.string "CHAMPION of Kanto too!$"
+	.string "trainer I have ever known.\p"
+	.string "The champion of Hoenn is now the\n"
+	.string "champion of Kanto too!$"
 
 PokemonLeague_ChampionsRoom_Text_OakImDisappointedRival::
-	.string "Oak: Red…\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Red…\n"
 	.string "You must be glad, aren't you?\p"
-	.string "You've finally found a TRAINER who\n"
+	.string "You've finally found a trainer who\n"
 	.string "can stand up to you.\p"
 	.string "…\p"
 	.string "Hohoho! As quiet as ever.$"
 
 PokemonLeague_ChampionsRoom_Text_OakPlayerComeWithMe::
-	.string "Oak: {PLAYER}.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}.\p"
 	.string "You understand that your victory\n"
 	.string "was not just your own doing.\p"
 	.string "The bond you share with your\n"
-	.string "POKéMON is marvelous.\p"
+	.string "Pokémon is marvelous.\p"
 	.string "{PLAYER}!\n"
 	.string "Come with me!$"
 

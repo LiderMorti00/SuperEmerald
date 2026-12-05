@@ -34,13 +34,13 @@ GoldenrodCity_Gym_EventScript_Carrie::
 	end
 
 GoldenrodCity_Gym_Text_LassCarrieAfter::
-    .string "Do my POKéMON think I'm cute?$"
+    .string "Do my Pokémon think I'm cute?$"
 
 GoldenrodCity_Gym_Text_LassCarrieBeaten::
     .string "Darn… I thought you were weak…$"
 
 GoldenrodCity_Gym_Text_LassCarrieSeen::
-    .string "Don't let my POKéMON's cute looks\n"
+    .string "Don't let my Pokémon's cute looks\n"
     .string "fool you.\p"
     .string "They can whip you!$"
 
@@ -57,14 +57,14 @@ GoldenrodCity_Gym_Text_BeautyVictoriaBeaten::
     .string "Let's see… Oops, it's over?$"
 
 GoldenrodCity_Gym_Text_BeautyVictoriaSeen::
-    .string "Oh, you are a cute little TRAINER!\p"
+    .string "Oh, you are a cute little trainer!\p"
     .string "I like you, but I won't hold back!$"
 
 GoldenrodCity_Gym_Text_WhitneyBefore::
     .string "Hi! I'm Whitney!\p"
-    .string "Everyone was into POKéMON, so I got\n"
+    .string "Everyone was into Pokémon, so I got\n"
     .string "into it too!\p"
-    .string "POKéMON are super-cute!\p"
+    .string "Pokémon are super-cute!\p"
     .string "You want to battle? I'm warning\n"
     .string "you- I'm good!$"
 
@@ -103,9 +103,9 @@ GoldenrodCity_Gym_Text_LassBridgetBeaten::
     .string "Oh, no, no, no!$"
 
 GoldenrodCity_Gym_Text_LassBridgetSeen::
-    .string "I like cute POKéMON better than\n"
-    .string "strong POKéMON.\p"
-    .string "But I have strong and cute POKéMON!$"
+    .string "I like cute Pokémon better than\n"
+    .string "strong Pokémon.\p"
+    .string "But I have strong and cute Pokémon!$"
 
 GoldenrodCity_Gym_EventScript_Statue::
 	lock

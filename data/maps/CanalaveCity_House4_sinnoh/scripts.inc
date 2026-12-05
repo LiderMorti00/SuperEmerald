@@ -12,7 +12,7 @@ CanalaveCity_House4_EventScript_PtNpc1::
 CanalaveCity_House4_Text_PtNpc1_0::
 	.string "Somewhere far beyond the vast sea…\p"
 	.string "There are other lands populated by\n"
-	.string "POKéMON and TRAINERS.$"
+	.string "Pokémon and trainers.$"
 
 CanalaveCity_House4_EventScript_PtNpc2::
 	lock
@@ -32,16 +32,16 @@ CanalaveCity_House4_EventScript_PtNpc2_ExplainSkillSwap::
 	end
 
 CanalaveCity_House4_Text_PtNpc2_1::
-	.string "You know how POKéMON have their own\n"
+	.string "You know how Pokémon have their own\n"
 	.string "abilities?\p"
 	.string "Well, the move SKILL SWAP exchanges the\n"
 	.string "user's ability with that of its\p"
-	.string "target POKéMON.\p"
+	.string "target Pokémon.\p"
 	.string "How you use SKILL SWAP is a measure of\n"
-	.string "your expertise as a TRAINER.$"
+	.string "your expertise as a trainer.$"
 
 CanalaveCity_House4_Text_PtNpc2_0::
-	.string "Hello, TRAINER! This is something I\n"
+	.string "Hello, trainer! This is something I\n"
 	.string "found.\p"
 	.string "It was mixed in with a load of cargo\n"
 	.string "from another country.\p"

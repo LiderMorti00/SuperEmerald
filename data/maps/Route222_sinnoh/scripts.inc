@@ -81,7 +81,7 @@ Route222_EventScript_Nicola::
 
 Route222_Text_NicolaPost::
 	.string "Personally, I would much rather pamper\n"
-	.string "POKéMON than make them battle.$"
+	.string "Pokémon than make them battle.$"
 
 Route222_Text_NicolaDefeat::
 	.string "Enchanting.$"
@@ -98,14 +98,14 @@ Route222_EventScript_Conner::
 
 Route222_Text_ConnerPost::
 	.string "Pools are OK, but I like the sea\n"
-	.string "because POKéMON live there.$"
+	.string "because Pokémon live there.$"
 
 Route222_Text_ConnerDefeat::
 	.string "Wowee! I had to hold on tight to my\n"
 	.string "inflatable tube!$"
 
 Route222_Text_ConnerIntro::
-	.string "Look, look! Look at my POKéMON! It's\n"
+	.string "Look, look! Look at my Pokémon! It's\n"
 	.string "really cool!$"
 
 Route222_EventScript_Trey::
@@ -148,7 +148,7 @@ Route222_Text_LutherDefeat::
 Route222_Text_LutherIntro::
 	.string "My dream's a big one!\p"
 	.string "I want to battle every kind of\n"
-	.string "POKéMON from around the world!$"
+	.string "Pokémon from around the world!$"
 
 Route222_EventScript_Thomas::
 	trainerbattle_single TRAINER_CARLEE_SINNOH, Route222_Text_ThomasIntro, Route222_Text_ThomasDefeat
@@ -181,7 +181,7 @@ Route222_Text_HollyDefeat::
 
 Route222_Text_HollyIntro::
 	.string "Listen, listen! Can you tell me what\n"
-	.string "kind of POKéMON you have?$"
+	.string "kind of Pokémon you have?$"
 
 Route222_EventScript_Marc::
 	trainerbattle_single TRAINER_BECKY_SINNOH, Route222_Text_MarcIntro, Route222_Text_MarcDefeat
@@ -202,7 +202,7 @@ Route222_EventScript_Marc_Rematch::
 	end
 
 Route222_Text_MarcDefeat::
-	.string "Your POKéMON… They're looking good!$"
+	.string "Your Pokémon… They're looking good!$"
 
 Route222_Text_MarcIntro::
 	.string "Oh, we'll ride upon the sea, in a boat,\n"

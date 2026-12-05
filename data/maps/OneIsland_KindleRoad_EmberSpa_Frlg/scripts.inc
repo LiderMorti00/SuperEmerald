@@ -59,7 +59,7 @@ OneIsland_KindleRoad_EmberSpa_Text_EnjoyBowlOfChowder::
 OneIsland_KindleRoad_EmberSpa_Text_WaterExquisiteFullyRefreshed::
 	.string "The water is perfectly warm.\n"
 	.string "It feels exquisite…\p"
-	.string "{PLAYER} and the POKéMON were\n"
+	.string "{PLAYER} and the Pokémon were\n"
 	.string "fully refreshed!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_HotSpringIsTherapeutic::
@@ -79,14 +79,14 @@ OneIsland_KindleRoad_EmberSpa_Text_BrunoVisitsSpaOnOccasion::
 	.string "Bruno, who's a senior ahead of me,\n"
 	.string "visits the SPA on occasion.\p"
 	.string "He comes to rehab injuries, both\n"
-	.string "his own and his POKéMON's.$"
+	.string "his own and his Pokémon's.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa::
 	.string "Hot springs go hand-in-hand with\n"
 	.string "volcanoes.\p"
 	.string "The Ember Spa here, well,\n"
 	.string "I made it years ago.\p"
-	.string "My POKéMON and I hewed the pool\n"
+	.string "My Pokémon and I hewed the pool\n"
 	.string "out of a gigantic boulder with\l"
 	.string "ROCK SMASH.\p"
 	.string "That move shatters boulders as if\n"

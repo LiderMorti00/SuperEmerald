@@ -40,7 +40,7 @@ Route205_North_Text_JosephDefeat::
 
 Route205_North_Text_JosephIntro::
 	.string "How about that! I've netted me a\n"
-	.string "feisty TRAINER!$"
+	.string "feisty trainer!$"
 
 Route205_North_EventScript_Zachary::
 	trainerbattle_single TRAINER_SAMUEL_SINNOH, Route205_North_Text_ZacharyIntro, Route205_North_Text_ZacharyDefeat
@@ -55,7 +55,7 @@ Route205_North_Text_ZacharyDefeat::
 	.string "Magikarp…$"
 
 Route205_North_Text_ZacharyIntro::
-	.string "I fished up some tough POKéMON! Let's\n"
+	.string "I fished up some tough Pokémon! Let's\n"
 	.string "have ourselves a battle!$"
 
 Route205_North_EventScript_PtNpc1::

@@ -25,7 +25,7 @@ HearthomeCity_Text_SNHappy::
 	.string "another person.$"
 
 HearthomeCity_Text_SNContestHall::
-	.string "This is the CONTEST Hall. Please, do go\n"
+	.string "This is the contest Hall. Please, do go\n"
 	.string "inside.$"
 
 HearthomeCity_Text_PtNpc1_Yes::
@@ -43,23 +43,23 @@ HearthomeCity_Text_PtNpc1_No::
 HearthomeCity_Text_PtNpc1::
 	.string "I'm visiting here all the way from the\n"
 	.string "Hoenn region.\p"
-	.string "I had been hoping to find the CONTEST\n"
+	.string "I had been hoping to find the contest\n"
 	.string "Hall, but being new, I lost my way.\p"
 	.string "Fortunately, the local people very\n"
 	.string "kindly led me to my destination.\p"
 	.string "I was impressed by their kindness and\n"
 	.string "generosity to a complete stranger.\p"
 	.string "Now, may I offer you the courtesy of\n"
-	.string "showing you to the CONTEST Hall?$"
+	.string "showing you to the contest Hall?$"
 
 HearthomeCity_EventScript_PtNpc2::
 	msgbox HearthomeCity_Text_PtNpc2, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc2::
-	.string "You're a TRAINER, are you?\p"
+	.string "You're a trainer, are you?\p"
 	.string "You've got two choices of challenges,\n"
-	.string "either the GYM or a CONTEST, right?$"
+	.string "either the gym or a contest, right?$"
 
 HearthomeCity_EventScript_PtNpc3::
 	msgbox HearthomeCity_Text_PtNpc3, MSGBOX_NPC
@@ -87,7 +87,7 @@ HearthomeCity_EventScript_PtNpc5::
 	end
 
 HearthomeCity_Text_PtNpc5::
-	.string "I get to see POKéMON all day long, but\n"
+	.string "I get to see Pokémon all day long, but\n"
 	.string "there sure are many kinds.\p"
 	.string "How many are there now?$"
 
@@ -105,7 +105,7 @@ HearthomeCity_EventScript_SNMrGoods::
 	end
 
 HearthomeCity_EventScript_SNMrGoods_Sent::
-	.string "A fine TRAINER like you deserves a fine\n"
+	.string "A fine trainer like you deserves a fine\n"
 	.string "decoration! DECORATE your SECRET BASE\l"
 	.string "in Hoenn with it!$"
 
@@ -124,8 +124,8 @@ HearthomeCity_EventScript_SNMrGoods_Later::
 	end
 
 HearthomeCity_EventScript_SNMrGoods_LaterT::
-	.string "Show me a BADGE from the Hearthome\n"
-	.string "GYM, and I may have something rare for\l"
+	.string "Show me a badge from the Hearthome\n"
+	.string "Gym, and I may have something rare for\l"
 	.string "you.$"
 
 HearthomeCity_EventScript_SNMrGoods_Hello::
@@ -148,7 +148,7 @@ HearthomeCity_EventScript_PtNpc7::
 
 HearthomeCity_Text_PtNpc7::
 	.string "I can't decide what Accessories I\n"
-	.string "should dress up POKéMON with.\p"
+	.string "should dress up Pokémon with.\p"
 	.string "There are just so many kinds.$"
 
 HearthomeCity_EventScript_PtNpc8::
@@ -156,7 +156,7 @@ HearthomeCity_EventScript_PtNpc8::
 	end
 
 HearthomeCity_Text_PtNpc8::
-	.string "I used a FIRE STONE on my POKéMON, and\n"
+	.string "I used a FIRE STONE on my Pokémon, and\n"
 	.string "it evolved!$"
 
 HearthomeCity_EventScript_PtNpc9::
@@ -166,7 +166,7 @@ HearthomeCity_EventScript_PtNpc9::
 HearthomeCity_Text_PtNpc9::
 	.string "I went for a stroll in Amity Square\n"
 	.string "with my Pachirisu today.\p"
-	.string "We came across a POKéMON feather\n"
+	.string "We came across a Pokémon feather\n"
 	.string "while we walked.\p"
 	.string "Do you think it'd make my Pachirisu\n"
 	.string "look any cuter?$"
@@ -188,7 +188,7 @@ HearthomeCity_EventScript_PtNpc11::
 HearthomeCity_Text_PtNpc11::
 	.string "I lived in total seclusion up in the\n"
 	.string "mountains for thirty years!\p"
-	.string "I'm going to clean up some CONTESTS\n"
+	.string "I'm going to clean up some contests\n"
 	.string "with a dance move I came up with!$"
 
 HearthomeCity_EventScript_PtNpc12::
@@ -198,7 +198,7 @@ HearthomeCity_EventScript_PtNpc12::
 HearthomeCity_Text_PtNpc12::
 	.string "I can feel the baby stroller getting\n"
 	.string "heavier each and every day.\p"
-	.string "I wonder what kind of POKéMON my child\n"
+	.string "I wonder what kind of Pokémon my child\n"
 	.string "will become friends with first?$"
 
 HearthomeCity_EventScript_PtNpc13::
@@ -208,7 +208,7 @@ HearthomeCity_EventScript_PtNpc13::
 HearthomeCity_Text_PtNpc13::
 	.string "This place is beautiful. Perhaps even\n"
 	.string "too much so.\p"
-	.string "POKéMON, people, and nature are in\n"
+	.string "Pokémon, people, and nature are in\n"
 	.string "perfect harmony here.$"
 
 HearthomeCity_EventScript_PtNpc14::
@@ -218,7 +218,7 @@ HearthomeCity_EventScript_PtNpc14::
 HearthomeCity_Text_PtNpc14::
 	.string "I put my VS. SEEKER through its paces\n"
 	.string "a lot.\p"
-	.string "I battled this one intriguing TRAINER\n"
+	.string "I battled this one intriguing trainer\n"
 	.string "over and over using it.\p"
 	.string "She asked me, “Do you like me?” Like,\n"
 	.string "oops! Hahahahah!$"
@@ -242,7 +242,7 @@ HearthomeCity_EventScript_PtNpc16::
 	end
 
 HearthomeCity_Text_PtNpc16_0::
-	.string "Pachirisu: Kyukyuuh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kyukyuuh!$"
 
 HearthomeCity_EventScript_PtNpc17::
 	lock

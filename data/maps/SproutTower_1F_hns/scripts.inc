@@ -24,7 +24,7 @@ SproutTower_1F_EventScript_Sage2::
 
 SproutTower_Text_1F_Sage2::
 	.string "Sprout Tower was built long ago\n"
-	.string "as a place for POKéMON training.$"
+	.string "as a place for Pokémon training.$"
 
 SproutTower_1F_EventScript_Sage1::
 	lock
@@ -36,7 +36,7 @@ SproutTower_1F_EventScript_Sage1::
 
 SproutTower_Text_1F_Sage1::
 	.string "The ELDER at the top tests the bond\n"
-	.string "between TRAINERS and POKéMON.$"
+	.string "between trainers and Pokémon.$"
 
 SproutTower_1F_EventScript_SageChow::
 	trainerbattle_single TRAINER_CHOW_HNS, SproutTower_Text_SageChow_Seen, SproutTower_Text_SageChow_Beaten
@@ -55,7 +55,7 @@ SproutTower_Text_SageChow_Beaten::
 SproutTower_Text_SageChow_Seen::
 	.string "We stand guard in this tower.\p"
 	.string "Here, we express our gratitude\n"
-	.string "to honor all POKéMON.$"
+	.string "to honor all Pokémon.$"
 
 SproutTower_1F_EventScript_Granny::
 	lock

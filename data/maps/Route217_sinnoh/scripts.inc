@@ -8,7 +8,7 @@ Route217_EventScript_Shawn::
 
 Route217_Text_ShawnPost::
 	.string "Maybe I should've studied at the\n"
-	.string "TRAINERS' school instead…$"
+	.string "trainers' school instead…$"
 
 Route217_Text_ShawnDefeat::
 	.string "I don't believe it… My techniques\n"
@@ -31,7 +31,7 @@ Route217_Text_LexieDefeat::
 	.string "Hunh, what…? I repeat, hunh, what…?$"
 
 Route217_Text_LexieIntro::
-	.string "I've been skiing with POKéMON since I\n"
+	.string "I've been skiing with Pokémon since I\n"
 	.string "was just five years old.$"
 
 Route217_EventScript_Bjorn::
@@ -42,8 +42,8 @@ Route217_EventScript_Bjorn::
 	end
 
 Route217_Text_BjornPost::
-	.string "TRAINERS get an appreciation of life\n"
-	.string "through POKéMON. At least I think so.$"
+	.string "Trainers get an appreciation of life\n"
+	.string "through Pokémon. At least I think so.$"
 
 Route217_EventScript_Bjorn_Rematch::
 	trainerbattle_rematch TRAINER_CHESTER_SINNOH, Route217_Text_BjornIntro, Route217_Text_BjornDefeat
@@ -65,7 +65,7 @@ Route217_EventScript_Madison::
 	end
 
 Route217_Text_MadisonPost::
-	.string "Can any of your POKéMON use that\n"
+	.string "Can any of your Pokémon use that\n"
 	.string "hidden move to climb cliffs?$"
 
 Route217_EventScript_Madison_Rematch::
@@ -87,7 +87,7 @@ Route217_EventScript_Matthew::
 	end
 
 Route217_Text_MatthewPost::
-	.string "I'll play with my POKéMON--even in a\n"
+	.string "I'll play with my Pokémon--even in a\n"
 	.string "blizzard!$"
 
 Route217_Text_MatthewDefeat::
@@ -172,7 +172,7 @@ Route217_Text_OliviaDefeat::
 	.string "Whew… You are alive, aren't you?$"
 
 Route217_Text_OliviaIntro::
-	.string "Wh-what is it? P-POKéMON battle?!$"
+	.string "Wh-what is it? P-Pokémon battle?!$"
 
 Route217_EventScript_PtNpc1::
 	lock
@@ -183,7 +183,7 @@ Route217_EventScript_PtNpc1::
 
 Route217_Text_PtNpc1_0::
 	.string "I'm using the DOWSING MACHINE on my\n"
-	.string "POKéNAV.\p"
+	.string "PokéNav.\p"
 	.string "I'm looking for things buried under the\n"
 	.string "snow.$"
 

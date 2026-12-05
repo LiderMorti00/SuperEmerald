@@ -6,9 +6,9 @@ PastoriaCity_EventScript_PtNpc1::
 	end
 
 PastoriaCity_Text_PtNpc1::
-	.string "Some TRAINERS deliberately prevent\n"
-	.string "their POKéMON from evolving.\p"
-	.string "They wait until the POKéMON levels up\n"
+	.string "Some trainers deliberately prevent\n"
+	.string "their Pokémon from evolving.\p"
+	.string "They wait until the Pokémon levels up\n"
 	.string "and learns certain moves.$"
 
 PastoriaCity_EventScript_PtNpc2::
@@ -20,7 +20,7 @@ PastoriaCity_EventScript_PtNpc2::
 	end
 
 PastoriaCity_Text_PtNpc2::
-	.string "Pastoria's GYM LEADER is awesome with\n"
+	.string "Pastoria's gym leader is awesome with\n"
 	.string "his water attacks.\p"
 	.string "You'll know what I mean when you\n"
 	.string "challenge him.$"
@@ -31,14 +31,14 @@ PastoriaCity_EventScript_PtNpc2_SNVar0::
 	end
 
 PastoriaCity_Text_PtNpc2_SNVar0::
-	.string "Wasn't the Pastoria GYM LEADER kind of\n"
+	.string "Wasn't the Pastoria Gym leader kind of\n"
 	.string "awesome in all sorts of ways?\p"
 	.string "But don't judge him by the way he looks\n"
 	.string "and acts.\p"
 	.string "I hear he enters professional\n"
 	.string "wrestling matches for prize money.\p"
 	.string "That money goes to help people and\n"
-	.string "POKéMON in trouble.$"
+	.string "Pokémon in trouble.$"
 
 PastoriaCity_EventScript_PtNpc3::
 	lock
@@ -51,7 +51,7 @@ PastoriaCity_EventScript_PtNpc3::
 	end
 
 PastoriaCity_Text_PtNpc3::
-	.string "Clefairy: Fiiih?!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fiiih?!$"
 
 PastoriaCity_EventScript_PtNpc4::
 	msgbox PastoriaCity_Text_PtNpc4, MSGBOX_NPC
@@ -76,24 +76,24 @@ PastoriaCity_EventScript_PtNpc6::
 
 PastoriaCity_Text_PtNpc6::
 	.string "I can't use the hidden move SURF until\n"
-	.string "I beat the local GYM LEADER.$"
+	.string "I beat the local gym leader.$"
 
 PastoriaCity_EventScript_PtNpc7::
 	msgbox PastoriaCity_Text_PtNpc7, MSGBOX_NPC
 	end
 
 PastoriaCity_Text_PtNpc7::
-	.string "Have you been to the POKéMON\n"
+	.string "Have you been to the Pokémon\n"
 	.string "Mansion? It's on Route 212.\p"
 	.string "The owner, Mr. Backlot, likes to brag\n"
-	.string "about his herd of rare POKéMON.$"
+	.string "about his herd of rare Pokémon.$"
 
 PastoriaCity_EventScript_SNPtSCIENTISTM::
 	msgbox PastoriaCity_EventScript_SNPtSCIENTISTM_Text, MSGBOX_NPC
 	end
 
 PastoriaCity_EventScript_SNPtSCIENTISTM_Text::
-	.string "I study rare POKéMON that appear only\n"
+	.string "I study rare Pokémon that appear only\n"
 	.string "in the Great Marsh.$"
 
 PastoriaCity_EventScript_SNPtPARASOLLADY::
@@ -106,7 +106,7 @@ PastoriaCity_EventScript_SNPtPARASOLLADY_Text::
 	.string "Then, I took the Berries and cooked\n"
 	.string "them into Poffins.\p"
 	.string "All the work is worth it when I see how\n"
-	.string "happy they make my POKéMON!$"
+	.string "happy they make my Pokémon!$"
 
 PastoriaCity_EventScript_PtSign1::
 	msgbox PastoriaCity_Text_PtSign1, MSGBOX_SIGN

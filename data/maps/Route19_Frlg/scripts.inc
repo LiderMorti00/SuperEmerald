@@ -36,7 +36,7 @@ Route19_Text_MatthewDefeat::
 	.string "Belly flop!$"
 
 Route19_Text_MatthewPostBattle::
-	.string "I can beat even marine POKéMON\n"
+	.string "I can beat even marine Pokémon\n"
 	.string "at swimming.$"
 
 Route19_Text_DouglasIntro::
@@ -50,7 +50,7 @@ Route19_Text_DouglasPostBattle::
 	.string "yonder!$"
 
 Route19_Text_DavidIntro::
-	.string "I tried diving for POKéMON, but it\n"
+	.string "I tried diving for Pokémon, but it\n"
 	.string "was a no-go.$"
 
 Route19_Text_DavidDefeat::
@@ -58,7 +58,7 @@ Route19_Text_DavidDefeat::
 
 Route19_Text_DavidPostBattle::
 	.string "I guess you have to fish for sea\n"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 
 Route19_Text_TonyIntro::
 	.string "I look at the sea to forget all\n"
@@ -115,7 +115,7 @@ Route19_Text_ConnieDefeat::
 	.string "I'm exhausted…$"
 
 Route19_Text_ConniePostBattle::
-	.string "If I were to ride a POKéMON on\n"
+	.string "If I were to ride a Pokémon on\n"
 	.string "the sea, I'd like a Lapras.\p"
 	.string "Lapras is so big, I bet it\n"
 	.string "would keep me dry on water.$"
@@ -126,7 +126,7 @@ Route19_Text_RouteSign::
 
 Route19_Text_LiaIntro::
 	.string "Lia: I'm looking after my brother.\n"
-	.string "He just became a TRAINER.$"
+	.string "He just became a trainer.$"
 
 Route19_Text_LiaDefeat::
 	.string "Lia: That's no way to treat my\n"
@@ -141,21 +141,21 @@ Route19_Text_LiaPostBattle::
 Route19_Text_LiaNotEnoughMons::
 	.string "Lia: I want to battle together\n"
 	.string "with my little brother.\p"
-	.string "Don't you have two POKéMON?$"
+	.string "Don't you have two Pokémon?$"
 
 Route19_Text_LucIntro::
-	.string "Luc: My big sis taught me how\n"
-	.string "to swim and train POKéMON.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My big sis taught me how\n"
+	.string "to swim and train Pokémon.$"
 
 Route19_Text_LucDefeat::
-	.string "Luc: Oh, wow!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, wow!\n"
 	.string "Someone tougher than my big sis!$"
 
 Route19_Text_LucPostBattle::
-	.string "Luc: My big sis is strong and nice.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My big sis is strong and nice.\n"
 	.string "I think she's awesome!$"
 
 Route19_Text_LucNotEnoughMons::
-	.string "Luc: I don't want to if I can't\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I don't want to if I can't\n"
 	.string "battle you with my big sis.\p"
-	.string "Don't you have two POKéMON?$"
+	.string "Don't you have two Pokémon?$"

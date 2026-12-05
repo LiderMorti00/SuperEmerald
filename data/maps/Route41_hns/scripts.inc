@@ -8,7 +8,7 @@ Route41_EventScript_Berke::
 
 Route41_Text_SwimmermBerkeAfter::
 	.string "It was a dark and stormy night…\p"
-	.string "I saw this giant POKéMON flying\n"
+	.string "I saw this giant Pokémon flying\n"
 	.string "from the islands.\p"
 	.string "It was scattering feathers\n"
 	.string "from its silver wings.$"
@@ -81,7 +81,7 @@ Route41_EventScript_Kaylee::
 
 Route41_Text_SwimmerfKayleeAfter::
 	.string "There's supposed to be a big\n"
-	.string "POKéMON deep beneath Whirl Islands.\p"
+	.string "Pokémon deep beneath Whirl Islands.\p"
 	.string "I wonder what it could be?$"
 
 Route41_Text_SwimmerfKayleeBeaten::
@@ -140,7 +140,7 @@ Route41_Text_SwimmerfSusieBeaten::
 
 Route41_Text_SwimmerfSusieSeen::
 	.string "You look so elegant,\n"
-	.string "riding your POKéMON.$"
+	.string "riding your Pokémon.$"
 
 Route41_EventScript_Mathew::
 	trainerbattle_single TRAINER_MATHEW_HNS, Route41_Text_SwimmermMathewSeen, Route41_Text_SwimmermMathewBeaten

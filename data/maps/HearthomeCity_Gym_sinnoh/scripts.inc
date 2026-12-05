@@ -28,7 +28,7 @@ HearthomeCity_Gym_EventScript_Molly::
 
 HearthomeCity_Gym_Text_MollyPost::
 	.string "Since you're here, you might as well\n"
-	.string "take on every TRAINER.$"
+	.string "take on every trainer.$"
 
 HearthomeCity_Gym_Text_MollyDefeat::
 	.string "Uh, whoopsie! That didn't end well!$"
@@ -60,7 +60,7 @@ HearthomeCity_Gym_EventScript_Allen::
 
 HearthomeCity_Gym_Text_AllenPost::
 	.string "I'll remember you and your shifty\n"
-	.string "POKéMON, too. I'm watching you…$"
+	.string "Pokémon, too. I'm watching you…$"
 
 HearthomeCity_Gym_Text_AllenDefeat::
 	.string "I kinda deserved that, didn't I? I\n"
@@ -118,10 +118,10 @@ HearthomeCity_Gym_EventScript_Leader::
 	end
 
 HearthomeCity_Gym_Text_LeaderPostBattle::
-	.string "Another GYM BADGE…\p"
+	.string "Another gym badge…\p"
 	.string "But you must not forget this. There\n"
-	.string "are many other TRAINERS.\p"
-	.string "Strong TRAINERS, too. There are many\n"
+	.string "are many other trainers.\p"
+	.string "Strong trainers, too. There are many\n"
 	.string "more in Sinnoh.\p"
 	.string "Have patience! You must become\n"
 	.string "stronger, one at a time.$"
@@ -154,38 +154,38 @@ HearthomeCity_Gym_EventScript_LeaderDefeated::
 	goto HearthomeCity_Gym_EventScript_GiveTM
 
 HearthomeCity_Gym_Text_ExplainBadge::
-	.string "That BADGE will let you use the hidden\n"
+	.string "That badge will let you use the hidden\n"
 	.string "move DEFOG outside of battle.\p"
 	.string "Also, you can make use of this\n"
 	.string "Technical Machine.\p"
 	.string "That is what I think.$"
 
 HearthomeCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Relic BADGE from\n"
+	.string "{PLAYER} received the Relic badge from\n"
 	.string "Fantina!$"
 
 HearthomeCity_Gym_Text_LeaderDefeat::
 	.string "I am dumbfounded!\p"
 	.string "So very, very strong! You, your\n"
-	.string "POKéMON, so strong!\p"
+	.string "Pokémon, so strong!\p"
 	.string "Your power is admirable! I shall honor\n"
-	.string "it with this GYM BADGE!$"
+	.string "it with this gym badge!$"
 
 HearthomeCity_Gym_Text_LeaderIntro::
 	.string "Ohohoho!!\p"
 	.string "Finally, you have arrived!\p"
 	.string "Since I came to this country, always I\n"
 	.string "try to learn new things.\p"
-	.string "They hold CONTESTS in this city? I say\n"
+	.string "They hold contests in this city? I say\n"
 	.string "to myself, enfin, I will excel.\p"
 	.string "That is why I dress this way. C'est une\n"
 	.string "performance!\p"
-	.string "Also, I study POKéMON very much. I have\n"
-	.string "come to be GYM LEADER.\p"
+	.string "Also, I study Pokémon very much. I have\n"
+	.string "come to be gym leader.\p"
 	.string "And, uh, so it shall be that you\n"
 	.string "challenge me.\p"
-	.string "But I shall win. That is what a GYM\n"
-	.string "LEADER does, non?$"
+	.string "But I shall win. That is what a gym\n"
+	.string "leader does, non?$"
 
 HearthomeCity_Gym_EventScript_SNRematch::
 	lock
@@ -218,7 +218,7 @@ HearthomeCity_Gym_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 HearthomeCity_Gym_EventScript_SNRematch_Ask::
-	.string "Fantina: You became the CHAMPION!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
 	.string "Welcome back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -234,11 +234,11 @@ HearthomeCity_Gym_EventScript_PtGymGuide::
 	end
 
 HearthomeCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is Fantina, the\n"
+	.string "Let me tell you about this gym!\p"
+	.string "The gym leader is Fantina, the\n"
 	.string "Alluring, Soulful Dancer. She is also a\l"
-	.string "famous CONTEST star.\p"
-	.string "She uses Ghost-type POKéMON like\n"
+	.string "famous contest star.\p"
+	.string "She uses Ghost-type Pokémon like\n"
 	.string "Duskull, Haunter and Mismagius.\p"
 	.string "Ghost types are weak to Ghost and\n"
 	.string "Dark moves, and Normal and Fighting\l"
@@ -258,9 +258,9 @@ HearthomeCity_Gym_Text_SNGuideInfo::
 
 HearthomeCity_Gym_Text_PtGymGuide::
 	.string "Hey, there! How's it going,\n"
-	.string "CHAMPION?\p"
-	.string "I'm the GYM guide! I help out TRAINERS\n"
-	.string "who come to challenge the GYM LEADER.$"
+	.string "champion?\p"
+	.string "I'm the gym guide! I help out trainers\n"
+	.string "who come to challenge the gym leader.$"
 
 HearthomeCity_Gym_EventScript_PtGymGuideAfter::
 	msgbox HearthomeCity_Gym_Text_PtGymGuideAfter, MSGBOX_DEFAULT
@@ -268,8 +268,8 @@ HearthomeCity_Gym_EventScript_PtGymGuideAfter::
 	end
 
 HearthomeCity_Gym_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! You've beaten the GYM\n"
-	.string "LEADER!\p"
+	.string "Oh! {PLAYER}! You've beaten the gym\n"
+	.string "leader!\p"
 	.string "There seems to be no end to how tough\n"
 	.string "you are getting!\p"
 	.string "At least that's how I see it!\p"

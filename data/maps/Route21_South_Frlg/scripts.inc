@@ -2,14 +2,14 @@ Route21_South_Frlg_MapScripts::
 	.byte 0
 
 Route21_South_Text_JackIntro::
-	.string "I caught my POKéMON at sea.$"
+	.string "I caught my Pokémon at sea.$"
 
 Route21_South_Text_JackDefeat::
 	.string "Diver!!\n"
 	.string "Down!!$"
 
 Route21_South_Text_JackPostBattle::
-	.string "Where'd you catch your POKéMON?$"
+	.string "Where'd you catch your Pokémon?$"
 
 Route21_South_Text_JeromeIntro::
 	.string "Right now, I'm in a triathlon meet.$"
@@ -70,21 +70,21 @@ Route21_North_Text_LilPostBattle::
 Route21_North_Text_LilNotEnoughMons::
 	.string "Lil: Huh? A battle?\n"
 	.string "I can't be bothered to do it alone.\l"
-	.string "Bring two POKéMON, won't you?$"
+	.string "Bring two Pokémon, won't you?$"
 
 Route21_North_Text_IanIntro::
-	.string "Ian: My sis doesn't get enough\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My sis doesn't get enough\n"
 	.string "exercise, so I made her come.$"
 
 Route21_North_Text_IanDefeat::
-	.string "Ian: Awww, Sis!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Awww, Sis!\n"
 	.string "Get it together!$"
 
 Route21_North_Text_IanPostBattle::
-	.string "Ian: Come on, Sis!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come on, Sis!\p"
 	.string "You're not going to lose weight\n"
 	.string "like this!$"
 
 Route21_North_Text_IanNotEnoughMons::
-	.string "Ian: We want a two-on-two battle.\n"
-	.string "So can you bring two POKéMON?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We want a two-on-two battle.\n"
+	.string "So can you bring two Pokémon?$"

@@ -91,15 +91,15 @@ PokemonLeague_AgathasRoom_EventScript_DefeatedAgatha::
 PokemonLeague_AgathasRoom_Text_Intro::
 	.string "I am Bruno of the Elite Four!\p"
 	.string "Through rigorous training, people\n"
-	.string "and POKéMON can become stronger.\p"
+	.string "and Pokémon can become stronger.\p"
 	.string "I've weight trained with my\n"
-	.string "POKéMON for years.\p"
+	.string "Pokémon for years.\p"
 	.string "Our power will crush you!\p"
 	.string "Hoo hah!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_AgathasRoom_Text_RematchIntro::
 	.string "So you're back, {PLAYER}!\p"
-	.string "My POKéMON and I never stopped\n"
+	.string "My Pokémon and I never stopped\n"
 	.string "training after our last battle.\p"
 	.string "Show me your power once more!\p"
 	.string "Hoo hah!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"

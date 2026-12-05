@@ -12,12 +12,12 @@ PastoriaCity_House4_EventScript_SNMoveRelearner::
 	end
 
 PastoriaCity_House4_Text_SNIntro::
-	.string "Everyone calls me the POKéMON Move\n"
+	.string "Everyone calls me the Pokémon Move\n"
 	.string "Maniac. I prefer Move Tutor.\p"
-	.string "I know every move that POKéMON learn\n"
+	.string "I know every move that Pokémon learn\n"
 	.string "while they're leveling up.\p"
 	.string "Bring me a HEART SCALE, and I'll teach\n"
-	.string "your POKéMON a move it has forgotten.$"
+	.string "your Pokémon a move it has forgotten.$"
 
 PastoriaCity_House4_EventScript_PtNpc2::
 	lock

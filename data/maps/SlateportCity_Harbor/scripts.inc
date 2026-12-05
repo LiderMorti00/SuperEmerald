@@ -428,12 +428,12 @@ SlateportCity_Harbor_Text_SubTooSmallForMe:
 	.string "any room for the CAPTAIN…$"
 
 SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum:
-	.string "Capt. Stern: Those thugs…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Those thugs…\p"
 	.string "They're the same lot who tried to rob\n"
 	.string "the DEVON GOODS at the MUSEUM.$"
 
 SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
-	.string "Archie: Oh?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh?\n"
 	.string "Not you again…\p"
 	.string "You are tenacious to track us here,\n"
 	.string "that much I will give you.\p"
@@ -444,23 +444,23 @@ SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
 	.string "Fwahahahaha…$"
 
 SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine:
-	.string "Capt. Stern: Why…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Why…\p"
 	.string "Why would Team Aqua steal my\n"
 	.string "SUBMARINE EXPLORER 1?\p"
 	.string "They can't be after the slumbering\n"
-	.string "POKéMON at the bottom of the sea…\p"
+	.string "Pokémon at the bottom of the sea…\p"
 	.string "But even if I were to chase them,\n"
 	.string "I don't stand a chance against them…$"
 
 SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
-	.string "Capt. Stern: Oh, {PLAYER}{KUN}…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, {PLAYER}{KUN}…\p"
 	.string "Okay… So Team Aqua left before you\n"
 	.string "could stop them…\p"
 	.string "Oh, no, don't blame yourself.\n"
 	.string "You're not responsible for this.\p"
 	.string "Trying to catch a submarine…\n"
 	.string "It's impossible for most people.\p"
-	.string "You would need a POKéMON that knows\n"
+	.string "You would need a Pokémon that knows\n"
 	.string "how to DIVE…\p"
 	.string "Perhaps if you went out to\n"
 	.string "Mossdeep City…\p"
@@ -468,9 +468,9 @@ SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
 	.string "someone might teach you…$"
 
 SlateportCity_Harbor_Text_NeedDiveToCatchSub:
-	.string "Capt. Stern: Trying to catch a\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Trying to catch a\n"
 	.string "submarine… It's impossible.\p"
-	.string "You would need a POKéMON that knows\n"
+	.string "You would need a Pokémon that knows\n"
 	.string "how to DIVE…\p"
 	.string "Perhaps if you went out to\n"
 	.string "Mossdeep City…\p"
@@ -478,13 +478,13 @@ SlateportCity_Harbor_Text_NeedDiveToCatchSub:
 	.string "someone might teach you…$"
 
 SlateportCity_Harbor_Text_WontBeLongBeforeWeFinishFerry:
-	.string "Capt. Stern: Oh, yes.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, yes.\n"
 	.string "Mr. Briney came to our SHIPYARD.\p"
 	.string "It won't be long now before we finish\n"
 	.string "making the ferry!$"
 
 SlateportCity_Harbor_Text_FinishedMakingFerry:
-	.string "Capt. Stern: {PLAYER}{KUN}!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}!\p"
 	.string "We finally finished making the ferry\n"
 	.string "S.S. Tidal!\p"
 	.string "We couldn't have done it without\n"
@@ -492,7 +492,7 @@ SlateportCity_Harbor_Text_FinishedMakingFerry:
 	.string "Please go for a short cruise on it!$"
 
 SlateportCity_Harbor_Text_WouldYouTradeScanner:
-	.string "Capt. Stern: Oh?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh?\n"
 	.string "{PLAYER}{KUN}, that item you have…\p"
 	.string "That's a SCANNER! That would sure\n"
 	.string "help us on our explorations.\p"
@@ -502,26 +502,26 @@ SlateportCity_Harbor_Text_WouldYouTradeScanner:
 	.string "a DEEPSEASCALE that I have?$"
 
 SlateportCity_Harbor_Text_IfYouWantToTradeLetMeKnow:
-	.string "Capt. Stern: Are you certain?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Are you certain?\n"
 	.string "It's useless to you, {PLAYER}{KUN}…\p"
 	.string "Well, okay, then. If you want to trade\n"
 	.string "your SCANNER, let me know.$"
 
 SlateportCity_Harbor_Text_TradeForDeepSeaTooth:
-	.string "Capt. Stern: So you'll trade it for\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you'll trade it for\n"
 	.string "my DEEPSEATOOTH?$"
 
 SlateportCity_Harbor_Text_TradeForDeepSeaScale:
-	.string "Capt. Stern: So you'll trade it for\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you'll trade it for\n"
 	.string "my DEEPSEASCALE?$"
 
 SlateportCity_Harbor_Text_WhichOneDoYouWant:
-	.string "Capt. Stern: Which one do you want?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Which one do you want?$"
 
 SlateportCity_Harbor_Text_HandedScannerToStern:
 	.string "{PLAYER} handed the SCANNER to\n"
 	.string "Capt. Stern.$"
 
 SlateportCity_Harbor_Text_ThisWillHelpResearch:
-	.string "Capt. Stern: Thanks, {PLAYER}{KUN}!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thanks, {PLAYER}{KUN}!\n"
 	.string "This will help our research a lot!$"

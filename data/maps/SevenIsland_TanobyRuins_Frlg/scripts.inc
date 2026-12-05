@@ -16,7 +16,7 @@ SevenIsland_TanobyRuins_Text_BrandonPostBattle::
 	.string "why it was built in the first place.$"
 
 SevenIsland_TanobyRuins_Text_BenjaminIntro::
-	.string "A mystic POKéMON is said to sleep\n"
+	.string "A mystic Pokémon is said to sleep\n"
 	.string "inside here.$"
 
 SevenIsland_TanobyRuins_Text_BenjaminDefeat::
@@ -26,7 +26,7 @@ SevenIsland_TanobyRuins_Text_BenjaminPostBattle::
 	.string "I hear there are other ruins like\n"
 	.string "the one here.\p"
 	.string "Might they be the resting places\n"
-	.string "of other mystic POKéMON?\p"
+	.string "of other mystic Pokémon?\p"
 	.string "Some say fallen stars rest in the\n"
 	.string "chambers, a different color in\l"
 	.string "each one, like a rainbow in stone.$"
@@ -52,7 +52,7 @@ SevenIsland_TanobyRuins_Text_CliffordDefeat::
 	.string "My, how extraordinary.$"
 
 SevenIsland_TanobyRuins_Text_CliffordPostBattle::
-	.string "Ah, so you are studying POKéMON\n"
+	.string "Ah, so you are studying Pokémon\n"
 	.string "on your own…\p"
 	.string "Yes, you certainly are quite the\n"
 	.string "extraordinary person, indeed.$"

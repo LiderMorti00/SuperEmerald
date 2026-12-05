@@ -8,7 +8,7 @@ Route205_South_EventScript_Daniel::
 
 Route205_South_Text_DanielPost::
 	.string "You can find the same kinds of\n"
-	.string "POKéMON in all sorts of places.\p"
+	.string "Pokémon in all sorts of places.\p"
 	.string "There's no law saying a Hiker can't go\n"
 	.string "searching off in the mountains!$"
 
@@ -38,10 +38,10 @@ Route205_South_EventScript_Elizabeth_Rematch::
 
 Route205_South_Text_ElizabethDefeat::
 	.string "Did you understand what I meant?\n"
-	.string "Didn't my POKéMON smell nice?$"
+	.string "Didn't my Pokémon smell nice?$"
 
 Route205_South_Text_ElizabethIntro::
-	.string "I love POKéMON that smell sweet. Like\n"
+	.string "I love Pokémon that smell sweet. Like\n"
 	.string "this one--get a whiff of this!$"
 
 Route205_South_EventScript_Jacob::
@@ -50,7 +50,7 @@ Route205_South_EventScript_Jacob::
 	end
 
 Route205_South_Text_JacobPost::
-	.string "I heard that really tough POKéMON\n"
+	.string "I heard that really tough Pokémon\n"
 	.string "appear in Eterna Forest.\p"
 	.string "I need to be more prepared than this!$"
 
@@ -68,7 +68,7 @@ Route205_South_EventScript_Siena::
 
 Route205_South_Text_SienaPost::
 	.string "I know all sorts of things about\n"
-	.string "POKéMON!\p"
+	.string "Pokémon!\p"
 	.string "Let's see… There are males and\n"
 	.string "females, and some aren't either!$"
 
@@ -76,7 +76,7 @@ Route205_South_Text_SienaDefeat::
 	.string "I'm shocked! How did I lose?$"
 
 Route205_South_Text_SienaIntro::
-	.string "What kinds of POKéMON live around\n"
+	.string "What kinds of Pokémon live around\n"
 	.string "here, I wonder?$"
 
 Route205_South_EventScript_Nicholas::
@@ -89,7 +89,7 @@ Route205_South_Text_NicholasPost::
 	.string "long, I became a Hiker…$"
 
 Route205_South_Text_NicholasDefeat::
-	.string "Having lost his way, the TRAINER lost\n"
+	.string "Having lost his way, the trainer lost\n"
 	.string "the battle too…$"
 
 Route205_South_Text_NicholasIntro::
@@ -121,7 +121,7 @@ Route205_South_EventScript_Karina::
 
 Route205_South_Text_KarinaPost::
 	.string "Listen very closely… Can you hear the\n"
-	.string "cries of POKéMON?$"
+	.string "cries of Pokémon?$"
 
 Route205_South_EventScript_Karina_Rematch::
 	trainerbattle_rematch TRAINER_GWEN_SINNOH, Route205_South_Text_KarinaIntro, Route205_South_Text_KarinaDefeat
@@ -143,7 +143,7 @@ Route205_South_EventScript_Zackary::
 	end
 
 Route205_South_Text_ZackaryPost::
-	.string "Camping with POKéMON! Do you have any\n"
+	.string "Camping with Pokémon! Do you have any\n"
 	.string "idea how fun that is?$"
 
 Route205_South_EventScript_Zackary_Rematch::
@@ -152,7 +152,7 @@ Route205_South_EventScript_Zackary_Rematch::
 	end
 
 Route205_South_Text_ZackaryDefeat::
-	.string "Wawawaah! I'm out of POKéMON that can\n"
+	.string "Wawawaah! I'm out of Pokémon that can\n"
 	.string "go!$"
 
 Route205_South_Text_ZackaryIntro::
@@ -164,7 +164,7 @@ Route205_South_EventScript_PtNpc1::
 	end
 
 Route205_South_Text_PtNpc1::
-	.string "Many Poison-type POKéMON make the\n"
+	.string "Many Poison-type Pokémon make the\n"
 	.string "Eterna Forest their home.\p"
 	.string "But I didn't buy any Antidotes. What\n"
 	.string "should I do?\p"

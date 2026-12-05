@@ -29,14 +29,14 @@ FightArea_EventScript_PtNpc3::
 FightArea_Text_PtNpc3::
 	.string "The way the Battle Tower looms…\p"
 	.string "It really is a wall that stands before\n"
-	.string "every TRAINER.$"
+	.string "every trainer.$"
 
 FightArea_EventScript_PtNpc4::
 	msgbox FightArea_Text_PtNpc4, MSGBOX_NPC
 	end
 
 FightArea_Text_PtNpc4::
-	.string "I've battled many TRAINERS over the\n"
+	.string "I've battled many trainers over the\n"
 	.string "years.\p"
 	.string "I've gained some confidence in my\n"
 	.string "skill levels, too.\p"
@@ -56,8 +56,8 @@ FightArea_EventScript_PtNpc6::
 	end
 
 FightArea_Text_PtNpc6::
-	.string "I like watching TRAINERS step off\n"
-	.string "the ferry with their POKéMON.\p"
+	.string "I like watching trainers step off\n"
+	.string "the ferry with their Pokémon.\p"
 	.string "Yesterday I saw a species I'd only\n"
 	.string "ever seen in a book!$"
 

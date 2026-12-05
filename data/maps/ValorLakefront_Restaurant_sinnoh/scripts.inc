@@ -87,7 +87,7 @@ ValorLakefront_Restaurant_Text_SNREmilioDef0::
 
 ValorLakefront_Restaurant_Text_SNREmilioAsk0::
 	.string "What is it? You are?\p"
-	.string "… …Oh, yes, a TRAINER.$"
+	.string "… …Oh, yes, a trainer.$"
 
 ValorLakefront_Restaurant_Text_SNREmilioIntro0::
 	.string "Hmm… This beverage's coloration\n"
@@ -109,7 +109,7 @@ ValorLakefront_Restaurant_Text_SNRKayleeIntro2::
 	.string "There isn't any point getting\n"
 	.string "impatient over the food, dear.\p"
 	.string "Isn't this the sort of situation that\n"
-	.string "you brought your POKéMON for?$"
+	.string "you brought your Pokémon for?$"
 
 ValorLakefront_Restaurant_EventScript_SNC8_V1::
 	msgbox ValorLakefront_Restaurant_Text_SNREmilioIntro1, MSGBOX_DEFAULT
@@ -133,7 +133,7 @@ ValorLakefront_Restaurant_EventScript_SNC8_Need::
 	end
 
 ValorLakefront_Restaurant_Text_SNREmilioNeed::
-	.string "One POKéMON is insufficient if you\n"
+	.string "One Pokémon is insufficient if you\n"
 	.string "want to battle against us.$"
 
 ValorLakefront_Restaurant_EventScript_SNC7::
@@ -180,7 +180,7 @@ ValorLakefront_Restaurant_EventScript_SNC7_D1::
 
 ValorLakefront_Restaurant_Text_SNRKendrickDef1::
 	.string "I had a bad feeling about this\n"
-	.string "TRAINER…$"
+	.string "trainer…$"
 
 ValorLakefront_Restaurant_Text_SNRGabriellaLose::
 	.string "Oh!$"
@@ -232,7 +232,7 @@ ValorLakefront_Restaurant_Text_SNRKendrickAsk1::
 	.string "It's about how they want to be\n"
 	.string "perceived.\p"
 	.string "Do you… Would you like me to think of\n"
-	.string "you as a tough TRAINER?$"
+	.string "you as a tough trainer?$"
 
 ValorLakefront_Restaurant_Text_SNRKendrickIntro1::
 	.string "There's no need for technique.\p"
@@ -247,9 +247,9 @@ ValorLakefront_Restaurant_EventScript_SNC7_Need::
 ValorLakefront_Restaurant_Text_SNRKendrickNeed::
 	.string "I'll only say this once, so listen\n"
 	.string "closely. I'll even say it slowly.\p"
-	.string "To battle against two TRAINERS, you\n"
-	.string "need two or more POKéMON.\p"
-	.string "Now if you were to bring more POKéMON,\n"
+	.string "To battle against two trainers, you\n"
+	.string "need two or more Pokémon.\p"
+	.string "Now if you were to bring more Pokémon,\n"
 	.string "I could consider a battle…$"
 
 ValorLakefront_Restaurant_EventScript_SNC6::
@@ -366,7 +366,7 @@ ValorLakefront_Restaurant_Text_SNRDarrylNeed::
 	.string "TV, too?\p"
 	.string "Oh, right, sorry! You wanted to battle!\p"
 	.string "You'll be battling the two of us. You\n"
-	.string "need at least two POKéMON.$"
+	.string "need at least two Pokémon.$"
 
 ValorLakefront_Restaurant_EventScript_SNC5::
 	goto_if_defeated TRAINER_MAKAYLA_SINNOH, ValorLakefront_Restaurant_EventScript_SNC5_Done
@@ -443,7 +443,7 @@ ValorLakefront_Restaurant_EventScript_SNC5_V2::
 	goto ValorLakefront_Restaurant_EventScript_SNC5_Ans
 
 ValorLakefront_Restaurant_Text_SNRBlytheAsk2::
-	.string "Mommy gave me my POKéMON. Want to see\n"
+	.string "Mommy gave me my Pokémon. Want to see\n"
 	.string "how tough they are?$"
 
 ValorLakefront_Restaurant_Text_SNRBlytheIntro2::
@@ -457,7 +457,7 @@ ValorLakefront_Restaurant_EventScript_SNC5_V1::
 
 ValorLakefront_Restaurant_Text_SNREmanuelAsk1::
 	.string "I'm no cook, I'll admit that freely.\p"
-	.string "But battling POKéMON… There's\n"
+	.string "But battling Pokémon… There's\n"
 	.string "something I'm comfortable with.$"
 
 ValorLakefront_Restaurant_Text_SNREmanuelIntro1::
@@ -531,8 +531,8 @@ ValorLakefront_Restaurant_Text_SNREstebanDef0::
 	.string "bread?$"
 
 ValorLakefront_Restaurant_Text_SNREstebanAsk0::
-	.string "Oh, hi, TRAINER!\p"
-	.string "Want to battle POKéMON with us before\n"
+	.string "Oh, hi, trainer!\p"
+	.string "Want to battle Pokémon with us before\n"
 	.string "we have a yummy meal?$"
 
 ValorLakefront_Restaurant_Text_SNREstebanIntro0::
@@ -574,7 +574,7 @@ ValorLakefront_Restaurant_EventScript_SNC4_Need::
 	end
 
 ValorLakefront_Restaurant_Text_SNREstebanNeed::
-	.string "If you have two POKéMON, I'll take you\n"
+	.string "If you have two Pokémon, I'll take you\n"
 	.string "on with my mom.$"
 
 ValorLakefront_Restaurant_EventScript_SNC3::
@@ -636,7 +636,7 @@ ValorLakefront_Restaurant_Text_SNREugeneDef0::
 	.string "not upset?$"
 
 ValorLakefront_Restaurant_Text_SNREugeneAsk0::
-	.string "She's the girl from the POKéMON-goods\n"
+	.string "She's the girl from the Pokémon-goods\n"
 	.string "shop I go to all the time.\p"
 	.string "We're incredibly happy together. Would\n"
 	.string "you like to battle us?$"
@@ -672,7 +672,7 @@ ValorLakefront_Restaurant_Text_SNREugeneAsk1::
 	.string "Are you Alison's fan, too?$"
 
 ValorLakefront_Restaurant_Text_SNREugeneIntro1::
-	.string "If my POKéMON buddies hear I went on a\n"
+	.string "If my Pokémon buddies hear I went on a\n"
 	.string "date with you, Alison…\p"
 	.string "They're probably going to hate me for\n"
 	.string "it…$"
@@ -684,7 +684,7 @@ ValorLakefront_Restaurant_EventScript_SNC3_Need::
 
 ValorLakefront_Restaurant_Text_SNREugeneNeed::
 	.string "If you want to battle us, you have to\n"
-	.string "have two POKéMON.$"
+	.string "have two Pokémon.$"
 
 ValorLakefront_Restaurant_EventScript_SNC2::
 	goto_if_defeated TRAINER_CALE_SINNOH, ValorLakefront_Restaurant_EventScript_SNC2_Done
@@ -750,7 +750,7 @@ ValorLakefront_Restaurant_Text_SNRLeonardoAsk0::
 	.string "We both enjoy searching for delicious\n"
 	.string "dining experiences.\p"
 	.string "You seem to enjoy battling with\n"
-	.string "POKéMON. Am I right?$"
+	.string "Pokémon. Am I right?$"
 
 ValorLakefront_Restaurant_Text_SNRLeonardoIntro0::
 	.string "Let me propose a toast to many more\n"
@@ -764,7 +764,7 @@ ValorLakefront_Restaurant_EventScript_SNC2_V2::
 
 ValorLakefront_Restaurant_Text_SNRRebeccaAsk2::
 	.string "Would you like to sample a bite?\p"
-	.string "… Oh, right. POKéMON?$"
+	.string "… Oh, right. Pokémon?$"
 
 ValorLakefront_Restaurant_Text_SNRRebeccaIntro2::
 	.string "…! This sauce!\p"
@@ -798,7 +798,7 @@ ValorLakefront_Restaurant_EventScript_SNC2_Need::
 ValorLakefront_Restaurant_Text_SNRLeonardoNeed::
 	.string "If your intention is to test your skill\n"
 	.string "on us, I daresay you ought to\p"
-	.string "bring at least another POKéMON.$"
+	.string "bring at least another Pokémon.$"
 
 ValorLakefront_Restaurant_EventScript_SNC1::
 	goto_if_defeated TRAINER_LEONEL_SINNOH, ValorLakefront_Restaurant_EventScript_SNC1_Done
@@ -904,7 +904,7 @@ ValorLakefront_Restaurant_EventScript_SNC1_Need::
 
 ValorLakefront_Restaurant_Text_SNRRomanNeed::
 	.string "If you want to challenge us, bring some\n"
-	.string "more POKéMON.$"
+	.string "more Pokémon.$"
 
 ValorLakefront_Restaurant_EventScript_SNC0::
 	goto_if_defeated TRAINER_DAYTON_SINNOH, ValorLakefront_Restaurant_EventScript_SNC0_Done
@@ -1016,7 +1016,7 @@ ValorLakefront_Restaurant_Text_SNRIsmaelNeed::
 	.string "Before we make our toast, I'd hoped for\n"
 	.string "a battle…\p"
 	.string "However, you seem to be short a\n"
-	.string "POKéMON for that.$"
+	.string "Pokémon for that.$"
 
 ValorLakefront_Restaurant_EventScript_SNT1::
 	setvar VAR_0x8004, 1

@@ -36,16 +36,16 @@ PalletTown_PlayersHouse_1F_EventScript_TVScreenFemale::
 	return
 
 PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest::
-	.string "Woman: Oh, a visitor! You're the\n"
-	.string "TRAINER from Hoenn, aren't you?\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, a visitor! You're the\n"
+	.string "trainer from Hoenn, aren't you?\p"
 	.string "My son Red left on his journey\n"
 	.string "years ago… He hardly ever visits.\p"
 	.string "You look tired. Why don't you and\n"
-	.string "your POKéMON take a quick rest?$"
+	.string "your Pokémon take a quick rest?$"
 
 PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare::
-	.string "Woman: There! You and your\n"
-	.string "POKéMON are looking great.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There! You and your\n"
+	.string "Pokémon are looking great.\p"
 	.string "If you ever meet Red, tell him\n"
 	.string "to call his mother!$"
 

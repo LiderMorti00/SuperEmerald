@@ -42,13 +42,13 @@ ThreeIsland_Mart_Text_TrueThatCeldadonDeptStoreBigger::
 
 ThreeIsland_Mart_Text_PeopleHealWithBerriesFromForest::
 	.string "I sometimes buy medicine here.\p"
-	.string "But a lot of people heal POKéMON\n"
-	.string "with BERRIES from Berry Forest.\p"
-	.string "After all, BERRIES are free and\n"
+	.string "But a lot of people heal Pokémon\n"
+	.string "with berries from Berry Forest.\p"
+	.string "After all, berries are free and\n"
 	.string "they never run out.$"
 
 ThreeIsland_Mart_Text_BikersWereAboutToTrashMart::
 	.string "Those BIKERS nearly trashed this\n"
-	.string "POKéMON MART when they first came.\p"
+	.string "Pokémon MART when they first came.\p"
 	.string "Am I glad they've calmed down!$"
 

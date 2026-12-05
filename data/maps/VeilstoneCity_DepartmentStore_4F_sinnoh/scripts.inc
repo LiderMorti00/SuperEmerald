@@ -10,7 +10,7 @@ VeilstoneCity_DepartmentStore_4F_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_DepartmentStore_4F_Text_PtNpc1_0::
-	.string "If you encounter a wild POKéMON, chuck\n"
+	.string "If you encounter a wild Pokémon, chuck\n"
 	.string "a QUICK BALL right off the bat!\p"
 	.string "If it's taking a long time to catch, the\n"
 	.string "situation calls for a TIMER BALL!$"
@@ -23,7 +23,7 @@ VeilstoneCity_DepartmentStore_4F_EventScript_PtNpc2::
 	end
 
 VeilstoneCity_DepartmentStore_4F_Text_PtNpc2_0::
-	.string "That boy doesn't have any POKéMON, but\n"
+	.string "That boy doesn't have any Pokémon, but\n"
 	.string "he says he's training his image!$"
 
 VeilstoneCity_DepartmentStore_4F_EventScript_PtNpc3::

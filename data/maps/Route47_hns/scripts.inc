@@ -35,7 +35,7 @@ Route47_Text_CamperBeaten::
 Route47_Text_CamperSeen::
 	.string "I'm not good with large crowds, so\n"
 	.string "I'm camping out here with my\l"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 
 Route47_EventScript_Item_Revive::
     finditem ITEM_REVIVE
@@ -48,18 +48,18 @@ Route47_EventScript_Kae::
 	end
 
 Route47_Text_Couple1After2::
-	.string "Kae: I figured you were an ordinary\n"
-	.string "lone TRAINER. Boy was I wrong!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kae:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I figured you were an ordinary\n"
+	.string "lone trainer. Boy was I wrong!$"
 
 Route47_Text_Couple1Beaten::
-	.string "Thom: That wasn't what I expected.\l"
-	.string "Kae: You're unusual too!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Thom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That wasn't what I expected.\l"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kae:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're unusual too!$"
 
 Route47_Text_Couple1Seen::
-	.string "Thom: One plus one is two. But the\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Thom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} One plus one is two. But the\n"
 	.string "two of us together is much\l"
 	.string "stronger!\p"
-	.string "Kae: The two of us aren't just some\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kae:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The two of us aren't just some\n"
 	.string "boring pair!$"
 
 Route47_EventScript_Thom::
@@ -69,7 +69,7 @@ Route47_EventScript_Thom::
 	end
 
 Route47_Text_Couple1After1::
-	.string "Thom: It seems your power is\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Thom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It seems your power is\n"
 	.string "impossible to predict!$"
 
 Route47_EventScript_Item_WhiteFlute::
@@ -112,17 +112,17 @@ Route47_EventScript_Duff::
 	end
 
 Route47_Text_Couple2After1::
-	.string "Duff: Thank you for the awe-\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Duff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thank you for the awe-\n"
 	.string "inspiring battle! Bye!$"
 
 Route47_Text_Couple2Beaten::
-	.string "Duff: I was no match for you…\l"
-	.string "Eda: You are really something…$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Duff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I was no match for you…\l"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You are really something…$"
 
 Route47_Text_Couple2Seen::
-	.string "Duff: Watching over my girlfriend\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Duff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Watching over my girlfriend\n"
 	.string "makes my heart soar!\p"
-	.string "Eda: My heart's feelings for my\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My heart's feelings for my\n"
 	.string "boyfriend are as wide and deep\l"
 	.string "the ocean!$"
 
@@ -132,7 +132,7 @@ Route47_EventScript_Eda::
 	end
 
 Route47_Text_Couple2After2::
-	.string "Eda: You should really find a\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You should really find a\n"
 	.string "wonderful partner, too!$"
 
 Route47_EventScript_Item_Pearl::
@@ -154,7 +154,7 @@ Route47_EventScript_Chinchou::
 	end
 
 Route47_Text_Chinchou::
-	.string "Chinchou: Chou!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Chinchou:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chou!$"
 
 Route47_EventScript_Item_LuckyPunch::
 	finditem ITEM_LUCKY_PUNCH

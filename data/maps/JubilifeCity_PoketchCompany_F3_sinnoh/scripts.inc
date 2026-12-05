@@ -7,9 +7,9 @@ JubilifeCity_PoketchCompany_F3_EventScript_PtNpc1::
 	end
 
 JubilifeCity_PoketchCompany_F3_Text_PtNpc1::
-	.string "That POKéNAV is from Hoenn!\p"
+	.string "That PokéNav is from Hoenn!\p"
 	.string "Which do you open first, the map\n"
-	.string "or your list of TRAINERS?$"
+	.string "or your list of trainers?$"
 
 JubilifeCity_PoketchCompany_F3_EventScript_PtNpc2::
 	msgbox JubilifeCity_PoketchCompany_F3_Text_PtNpc2, MSGBOX_NPC
@@ -28,6 +28,6 @@ JubilifeCity_PoketchCompany_F3_EventScript_PtNpc3::
 
 JubilifeCity_PoketchCompany_F3_Text_PtNpc3::
 	.string "When someone brings us an idea for\n"
-	.string "the POKéNAV, I sketch it on paper.\p"
+	.string "the PokéNav, I sketch it on paper.\p"
 	.string "Even the longest town name has to\n"
 	.string "fit on that little screen!$"

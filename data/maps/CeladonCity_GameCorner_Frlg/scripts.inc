@@ -484,17 +484,17 @@ CeladonCity_GameCorner_Text_WinOrLoseItsOnlyLuck::
 CeladonCity_GameCorner_Text_GymGuyAdvice::
 	.string "Hey!\p"
 	.string "You have better things to do,\n"
-	.string "CHAMPION!\p"
-	.string "Celadon GYM's LEADER is Erika.\p"
+	.string "champion!\p"
+	.string "Celadon GYM's leader is Erika.\p"
 	.string "She is a user of GRASS-type\n"
-	.string "POKéMON, and at one with nature.\p"
+	.string "Pokémon, and at one with nature.\p"
 	.string "She might appear docile because of\n"
 	.string "her flower arranging…\p"
 	.string "But she's not one to be taken\n"
 	.string "lightly!$"
 
 CeladonCity_GameCorner_Text_RareMonsForCoins::
-	.string "They offer rare POKéMON that can\n"
+	.string "They offer rare Pokémon that can\n"
 	.string "be exchanged for your COINS.\p"
 	.string "But, I just can't seem to win!$"
 
@@ -515,7 +515,7 @@ CeladonCity_GameCorner_Text_YouHaveLotsOfCoins::
 
 CeladonCity_GameCorner_Text_NeedMoreCoinsForMonIWant::
 	.string "Darn! I need more COINS for the\n"
-	.string "POKéMON I want!$"
+	.string "Pokémon I want!$"
 
 CeladonCity_GameCorner_Text_HereAreSomeCoinsShoo::
 	.string "Hey, what? You're throwing me off!\n"

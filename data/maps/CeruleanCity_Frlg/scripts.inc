@@ -358,11 +358,11 @@ CeruleanCity_EventScript_GymSign::
 	end
 
 CeruleanCity_Text_RivalIntro::
-	.string "{RIVAL}: Yo! {PLAYER}!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yo! {PLAYER}!\p"
 	.string "You're still struggling along back\n"
 	.string "here?\p"
 	.string "I'm doing great! I caught a bunch\n"
-	.string "of strong and smart POKéMON!\p"
+	.string "of strong and smart Pokémon!\p"
 	.string "Here, let me see what you caught,\n"
 	.string "{PLAYER}!$"
 
@@ -372,14 +372,14 @@ CeruleanCity_Text_RivalDefeat::
 	.string "You won already!$"
 
 CeruleanCity_Text_RivalPostBattle::
-	.string "{RIVAL}: Hey, guess what?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, guess what?\p"
 	.string "I went to Bill's and got him to\n"
-	.string "show me his rare POKéMON.\p"
+	.string "show me his rare Pokémon.\p"
 	.string "That added a lot of pages to my\n"
-	.string "POKéDEX!\p"
+	.string "Pokédex!\p"
 	.string "After all, Bill's world famous as a\n"
 	.string "POKéMANIAC.\p"
-	.string "He invented the POKéMON Storage\n"
+	.string "He invented the Pokémon Storage\n"
 	.string "System on PC, too.\p"
 	.string "Since you're using his system,\n"
 	.string "you should go thank him.\p"
@@ -410,7 +410,7 @@ CeruleanCity_Text_GruntIntro::
 	.string "Don't you believe me?{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$"
 
 CeruleanCity_Text_GruntDefeat::
-	.string "Grunt: Stop! I give up!\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Grunt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Stop! I give up!\n"
 	.string "I'll leave quietly!$"
 
 CeruleanCity_Text_OkayIllReturnStolenTM::
@@ -430,7 +430,7 @@ CeruleanCity_Text_MakeRoomForThisCantRun::
 	.string "I can't run until I give it to you!$"
 
 CeruleanCity_Text_TrainerLifeIsToughIsntIt::
-	.string "You're a TRAINER, too?\p"
+	.string "You're a trainer, too?\p"
 	.string "Collecting, battling…\n"
 	.string "It's a tough life, isn't it?$"
 
@@ -452,7 +452,7 @@ CeruleanCity_Text_IfSlowbroWasntThereCouldCutTree::
 
 CeruleanCity_Text_PokemonEncyclopediaAmusing::
 	.string "You're making an encyclopedia on\n"
-	.string "POKéMON? That sounds amusing.$"
+	.string "Pokémon? That sounds amusing.$"
 
 CeruleanCity_Text_PeopleHereWereRobbed::
 	.string "A house here was robbed by TEAM\n"
@@ -479,9 +479,9 @@ CeruleanCity_Text_SlowbroWithdraw::
 
 CeruleanCity_Text_HardToControlMonsObedience::
 	.string "No! That's wrong!\n"
-	.string "It's so hard to control POKéMON!\p"
-	.string "Your POKéMON's obedience depends\n"
-	.string "on your abilities as a TRAINER.$"
+	.string "It's so hard to control Pokémon!\p"
+	.string "Your Pokémon's obedience depends\n"
+	.string "on your abilities as a trainer.$"
 
 CeruleanCity_Text_SlowbroTookSnooze::
 	.string "Slowbro took a snooze…$"
@@ -502,13 +502,13 @@ CeruleanCity_Text_WantBrightRedBicycle::
 
 CeruleanCity_Text_ThisIsCeruleanCave::
 	.string "This is Cerulean Cave.\p"
-	.string "Horribly strong POKéMON live inside\n"
+	.string "Horribly strong Pokémon live inside\n"
 	.string "there.\p"
-	.string "It takes a very special TRAINER to\n"
+	.string "It takes a very special trainer to\n"
 	.string "be allowed inside there.\p"
 	.string "You'd have to be strong enough to\n"
 	.string "become the Pokémon League\l"
-	.string "CHAMPION for starters.\p"
+	.string "champion for starters.\p"
 	.string "And, you would have to have\n"
 	.string "made a great achievement.$"
 

@@ -126,7 +126,7 @@ SE_EventScript_EeveeFanDone:
 
 SE_Text_EeveeFanIntro:
 	.string "I adore Eevee! It can become so many\n"
-	.string "different POKéMON!\p"
+	.string "different Pokémon!\p"
 	.string "Show me every evolution of Eevee\n"
 	.string "and I'll give you a little present!$"
 SE_Text_EeveeFanShown:
@@ -147,7 +147,7 @@ SE_Text_EeveeFanAll:
 	.string "That's all eight of them!\n"
 	.string "You truly are an Eevee master!\p"
 	.string "Please take my most precious treasure.\n"
-	.string "It can change a POKéMON's ability!$"
+	.string "It can change a Pokémon's ability!$"
 SE_Text_EeveeFanThanks:
 	.string "Thanks to you, I've seen every Eevee\n"
 	.string "evolution. I'm so happy!$"
@@ -180,17 +180,17 @@ SE_EventScript_TypeMasterDone:
 	end
 
 SE_Text_TypeMasterAsk:
-	.string "I'm the TYPE MASTER! Every day I want\n"
-	.string "to see a POKéMON of a different type.\p"
+	.string "I'm the type MASTER! Every day I want\n"
+	.string "to see a Pokémon of a different type.\p"
 	.string "Today's type is {STR_VAR_1}!\n"
 	.string "Do you have one with you?$"
 SE_Text_TypeMasterGood:
 	.string "Splendid! A fine {STR_VAR_1}-type\n"
-	.string "POKéMON! You deserve a reward!$"
+	.string "Pokémon! You deserve a reward!$"
 SE_Text_TypeMasterNone:
 	.string "You don't have a {STR_VAR_1}-type\n"
-	.string "POKéMON in your party…\p"
+	.string "Pokémon in your party…\p"
 	.string "Bring one before the day is over!$"
 SE_Text_TypeMasterTomorrow:
 	.string "Come back tomorrow! I'll want to see\n"
-	.string "a POKéMON of another type!$"
+	.string "a Pokémon of another type!$"

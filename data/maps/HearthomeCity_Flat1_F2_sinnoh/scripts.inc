@@ -25,7 +25,7 @@ HearthomeCity_Flat1_F2_Text_PtNpc2_0::
 	.string "Hearthome is a kid-friendly city, they\n"
 	.string "say, but I disagree.\p"
 	.string "Hearthome is friendly to kids,\n"
-	.string "grown-ups, and POKéMON too.$"
+	.string "grown-ups, and Pokémon too.$"
 
 HearthomeCity_Flat1_F2_EventScript_PtNpc3::
 	lock
@@ -36,7 +36,7 @@ HearthomeCity_Flat1_F2_EventScript_PtNpc3::
 
 HearthomeCity_Flat1_F2_Text_PtNpc3_0::
 	.string "All my grandchildren are clamoring for\n"
-	.string "POKéMON of their own.\p"
+	.string "Pokémon of their own.\p"
 	.string "It may be tricky to manage it, but it\n"
 	.string "will brighten up the mood more.$"
 
@@ -51,4 +51,4 @@ HearthomeCity_Flat1_F2_Text_PtNpc4_0::
 	.string "Oh, no, there are no stairs in this\n"
 	.string "house. It's easier that way.\p"
 	.string "The lack of stairs makes it easy for\n"
-	.string "the little POKéMON to get about.$"
+	.string "the little Pokémon to get about.$"

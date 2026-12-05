@@ -563,15 +563,15 @@ OneIsland_PokemonCenter_1F_Movement_BillExit::
 	step_end
 
 OneIsland_PokemonCenter_1F_Text_BillHeyThereCelio::
-	.string "Bill: Hey, there!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, there!\n"
 	.string "Celio!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioCantBelieveYouCameOut::
-	.string "Celio: Bill!\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Celio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bill!\n"
 	.string "I can't believe you came out here.$"
 
 OneIsland_PokemonCenter_1F_Text_BillHowsYourResearchComing::
-	.string "Bill: Well, absolutely!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, absolutely!\n"
 	.string "How's your research coming along?\p"
 	.string "…Oh, wait a sec.$"
 
@@ -581,30 +581,30 @@ OneIsland_PokemonCenter_1F_Text_ThisIsMyBuddyCelio::
 
 OneIsland_PokemonCenter_1F_Text_PlayerIsRisingPokemonChamp::
 	.string "Celio, this is {PLAYER}, a rising\n"
-	.string "contender as the POKéMON CHAMP!$"
+	.string "contender as the Pokémon CHAMP!$"
 
 OneIsland_PokemonCenter_1F_Text_PlayerIsReigningPokemonChamp::
 	.string "Celio, this is {PLAYER}, the\n"
-	.string "reigning POKéMON CHAMP!$"
+	.string "reigning Pokémon CHAMP!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioThatsReallyImpressive::
-	.string "Celio: That's really impressive.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Celio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That's really impressive.\p"
 	.string "I hate to say it, but I have zero\n"
 	.string "aptitude for battling.\p"
 	.string "Anyways, I'm glad to meet you.$"
 
 OneIsland_PokemonCenter_1F_Text_BillBringMeUpToSpeed::
-	.string "Bill: So, bring me up to speed.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So, bring me up to speed.\n"
 	.string "How's your machine running?$"
 
 OneIsland_PokemonCenter_1F_Text_CelioPCsCantLinkWithYours::
-	.string "Celio: It's running fine, but we're\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Celio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's running fine, but we're\n"
 	.string "too remote out here.\p"
 	.string "The PCs on this island just can't\n"
 	.string "link with your PC, Bill.$"
 
 OneIsland_PokemonCenter_1F_Text_BillLetMeHelpYou::
-	.string "Bill: Oh, yeah?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, yeah?\n"
 	.string "Okay, let me take a look-see.\p"
 	.string "…Hang on here…\n"
 	.string "I think we can make it work.\l"
@@ -631,7 +631,7 @@ OneIsland_PokemonCenter_1F_Text_AcceptedMeteoriteFromBill::
 	.string "from Bill.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioPleaseTakeThis::
-	.string "Celio: {PLAYER}, if you are going\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Celio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, if you are going\n"
 	.string "to Two Island, please take this.$"
 
 OneIsland_PokemonCenter_1F_Text_PassLetsYouTravelBetweenIslands::
@@ -650,7 +650,7 @@ OneIsland_PokemonCenter_1F_Text_ReceivedTownMap::
 	.string "a TOWN MAP!$"
 
 OneIsland_PokemonCenter_1F_Text_BillCatchYouLater::
-	.string "Bill: I'll catch you later!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll catch you later!\n"
 	.string "Say hi to the guy for me!$"
 
 OneIsland_PokemonCenter_1F_Text_HmmHowAboutLikeThis::
@@ -677,44 +677,44 @@ OneIsland_PokemonCenter_1F_Text_UsualPCServicesUnavailable::
 	.string "available…$"
 
 OneIsland_PokemonCenter_1F_Text_BillOhHeyPlayer::
-	.string "Bill: Oh, hey!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hey!\n"
 	.string "{PLAYER}!$"
 
 OneIsland_PokemonCenter_1F_Text_BillWeGotItDone::
-	.string "Bill: What kept you so long?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What kept you so long?\n"
 	.string "Been out having a good time?\p"
 	.string "We got it done.\n"
 	.string "The PCs are up and running!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioJobWentQuick::
-	.string "Celio: The job went incredibly\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Celio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The job went incredibly\n"
 	.string "quick.\p"
 	.string "Bill is one amazing guy…$"
 
 OneIsland_PokemonCenter_1F_Text_BillYouveLearnedALot::
-	.string "Bill: No, no! There was almost\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No, no! There was almost\n"
 	.string "nothing left for me to do.\p"
 	.string "Celio, I have to hand it to you.\n"
 	.string "You've learned a lot.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioOhReallyEhehe::
-	.string "Celio: Oh, really?\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Celio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, really?\n"
 	.string "Ehehe…$"
 
 OneIsland_PokemonCenter_1F_Text_BillWeShouldHeadBackToKanto::
-	.string "Bill: Well, there you have it.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, there you have it.\n"
 	.string "I'm finished with the job.\l"
 	.string "We should head back to Kanto.\p"
 	.string "Celio, I'll be seeing you again.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioPromiseIllShowYouAroundSometime::
-	.string "Celio: {PLAYER}, I'm really sorry\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Celio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, I'm really sorry\n"
 	.string "that we sent you off alone today.\p"
 	.string "I promise, I will show you around\n"
 	.string "these islands sometime.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioImModifyingMyNetworkMachine::
-	.string "Celio: Hello!\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Celio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello!\n"
 	.string "You look awfully busy as always.\p"
 	.string "How am I doing?\p"
 	.string "Well, I'm modifying my Network\n"
@@ -724,10 +724,10 @@ OneIsland_PokemonCenter_1F_Text_CelioImModifyingMyNetworkMachine::
 	.string "{PLAYER}.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioCaughtMoreMonMaybeICanBeUseful::
-	.string "Celio: {PLAYER}, how have things\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Celio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, how have things\n"
 	.string "been for you?\p"
 	.string "Oh, is that right?\n"
-	.string "You've caught more POKéMON.\p"
+	.string "You've caught more Pokémon.\p"
 	.string "Do you know what?\n"
 	.string "Maybe I can be useful to you.$"
 
@@ -737,8 +737,8 @@ OneIsland_PokemonCenter_1F_Text_YoullBeTradingFromTrainersFarAway::
 	.string "I'm changing it so it can handle\n"
 	.string "trades over long distances.\p"
 	.string "When I get finished, you'll be\n"
-	.string "trading for exotic POKéMON from\l"
-	.string "TRAINERS far away.$"
+	.string "trading for exotic Pokémon from\l"
+	.string "trainers far away.$"
 
 OneIsland_PokemonCenter_1F_Text_NeedsSpecialGemstone::
 	.string "But, there is a slight catch.\p"
@@ -809,7 +809,7 @@ OneIsland_PokemonCenter_1F_Text_HandedSapphireToCelio::
 	.string "to Celio.$"
 
 OneIsland_PokemonCenter_1F_Text_ThankYouGiveMeTime::
-	.string "Celio: So this is the gem that\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Celio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So this is the gem that\n"
 	.string "forms a pair with the RUBY…\p"
 	.string "{PLAYER}, you've gone through a lot\n"
 	.string "to get this, didn't you?\p"
@@ -830,7 +830,7 @@ OneIsland_PokemonCenter_1F_Text_ManagedToLinkWithHoennThankYou::
 	.string "{PLAYER}…\n"
 	.string "{PLAYER}, I did it!\p"
 	.string "I've managed to link up with\n"
-	.string "TRAINERS in the Hoenn region!\p"
+	.string "trainers in the Hoenn region!\p"
 	.string "Finally, the Network Machine is\n"
 	.string "fully operational!\p"
 	.string "{PLAYER}, I owe it all to you!\p"
@@ -842,17 +842,17 @@ OneIsland_PokemonCenter_1F_Text_WishYouBestOfLuck::
 	.string "I'm not crying.\p"
 	.string "That's enough about me!\p"
 	.string "{PLAYER}, you're going to keep\n"
-	.string "looking for exotic POKéMON, right?\p"
+	.string "looking for exotic Pokémon, right?\p"
 	.string "I wish you the best of luck!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioHearingRumorsAboutYou::
-	.string "Celio: Hello!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Celio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello!\p"
 	.string "{PLAYER}, I've been hearing rumors\n"
 	.string "about you.$"
 
 OneIsland_PokemonCenter_1F_Text_BillsFirstMonWasAbra::
 	.string "{PLAYER}, what's your favorite kind\n"
-	.string "of POKéMON?\p"
+	.string "of Pokémon?\p"
 	.string "Bill is a POKéMANIAC, so he loves\n"
 	.string "every kind.\p"
 	.string "Apparently, the first one he caught\n"
@@ -888,11 +888,11 @@ OneIsland_PokemonCenter_1F_Text_EnormousVolcanoOnIsland::
 	.string "not enjoy a hike?$"
 
 OneIsland_PokemonCenter_1F_Text_WishICouldTradeWithBoyfriend::
-	.string "I wish I could trade POKéMON with\n"
+	.string "I wish I could trade Pokémon with\n"
 	.string "my boyfriend who lives far away…$"
 
 OneIsland_PokemonCenter_1F_Text_TradedWithFarAwayBoyfriend::
-	.string "I traded POKéMON with my boyfriend\n"
+	.string "I traded Pokémon with my boyfriend\n"
 	.string "far away!\p"
 	.string "Everyone's saying that we can\n"
 	.string "thank Celio. He's a genius!$"
@@ -900,7 +900,7 @@ OneIsland_PokemonCenter_1F_Text_TradedWithFarAwayBoyfriend::
 OneIsland_PokemonCenter_1F_Text_MachineUnderAdjustment::
 	.string "Network Machine\n"
 	.string "Link Level 0\p"
-	.string "…POKéMON Storage System under\n"
+	.string "…Pokémon Storage System under\n"
 	.string "adjustment…$"
 
 OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKanto::

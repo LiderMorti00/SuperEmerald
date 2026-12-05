@@ -19,7 +19,7 @@ SurvivalArea_EventScript_PtNpc2::
 	end
 
 SurvivalArea_Text_PtNpc2::
-	.string "TRAINERS who lose at the BATTLE\n"
+	.string "Trainers who lose at the battle\n"
 	.string "FRONTIER come here to train.$"
 
 SurvivalArea_EventScript_PtNpc3::
@@ -27,7 +27,7 @@ SurvivalArea_EventScript_PtNpc3::
 	end
 
 SurvivalArea_Text_PtNpc3::
-	.string "Hey, traveling TRAINER. Is your big Bag\n"
+	.string "Hey, traveling trainer. Is your big Bag\n"
 	.string "full of items?\p"
 	.string "Or is it full of dreams?$"
 
@@ -69,12 +69,12 @@ SurvivalArea_EventScript_SNBarry_After::
 	end
 
 SurvivalArea_EventScript_SNBarry_Post::
-	.string "Barry: …!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Barry:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …!\p"
 	.string "It's all right, though. Keep getting\n"
 	.string "tougher, {PLAYER}.\p"
 	.string "The more you do, the tougher my\n"
-	.string "POKéMON and I get, too.\p"
-	.string "There's no end to POKéMON. That's what\n"
+	.string "Pokémon and I get, too.\p"
+	.string "There's no end to Pokémon. That's what\n"
 	.string "I'm saying, {PLAYER}!$"
 
 SurvivalArea_EventScript_SNBarry_Defeat::
@@ -85,9 +85,9 @@ SurvivalArea_EventScript_SNBarry_B1::
 	goto SurvivalArea_EventScript_SNBarry_After
 
 SurvivalArea_EventScript_SNBarry_Intro::
-	.string "Barry: Hey! You're that CHAMPION from\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Barry:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey! You're that champion from\n"
 	.string "Hoenn, right? I'm Barry!\p"
-	.string "I'm gonna be the greatest TRAINER\n"
+	.string "I'm gonna be the greatest trainer\n"
 	.string "ever! Let's battle! Let's go!$"
 
 SurvivalArea_EventScript_SNBarry_Done::
@@ -103,7 +103,7 @@ SurvivalArea_EventScript_SNBarry_Done::
 	end
 
 SurvivalArea_EventScript_SNBarry_DoneT::
-	.string "Barry: Hey, {PLAYER}! How are you\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Barry:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, {PLAYER}! How are you\n"
 	.string "doing?\p"
 	.string "Me? You even need to ask? Piling up the\n"
 	.string "wins at the Battle Tower!\p"
@@ -116,19 +116,19 @@ SurvivalArea_EventScript_SNBarry_Done2::
 	end
 
 SurvivalArea_Text_SNBarryTalk2::
-	.string "{RIVAL}: …! Oh, it's you, {PLAYER}.\p"
-	.string "You know, the best TRAINERS must really\n"
-	.string "love POKéMON from their heart.\p"
-	.string "I'm talking about people like the GYM\n"
-	.string "LEADERS, of course.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …! Oh, it's you, {PLAYER}.\p"
+	.string "You know, the best trainers must really\n"
+	.string "love Pokémon from their heart.\p"
+	.string "I'm talking about people like the gym\n"
+	.string "leaders, of course.\p"
 	.string "People like the Tower Tycoon and the\n"
 	.string "other Frontier Brains, too.\p"
-	.string "You can tell they love POKéMON when\n"
+	.string "You can tell they love Pokémon when\n"
 	.string "you're battling them.\p"
 	.string "But I'm not conceding anything to\n"
 	.string "them, or to you!\p"
 	.string "Because I'm still going to be the\n"
-	.string "greatest TRAINER ever!$"
+	.string "greatest trainer ever!$"
 
 SurvivalArea_EventScript_SNBarry_Done1::
 	msgbox SurvivalArea_Text_SNBarryTalk1, MSGBOX_DEFAULT
@@ -136,11 +136,11 @@ SurvivalArea_EventScript_SNBarry_Done1::
 	end
 
 SurvivalArea_Text_SNBarryTalk1::
-	.string "{RIVAL}: Oh, it's you, {PLAYER}.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, it's you, {PLAYER}.\p"
 	.string "Did you battle with everyone?\p"
 	.string "Don't you think it's kind of cool,\n"
 	.string "though?\p"
-	.string "When people talk about POKéMON, they\n"
+	.string "When people talk about Pokémon, they\n"
 	.string "all start smiling!$"
 
 SurvivalArea_EventScript_PtSign1::

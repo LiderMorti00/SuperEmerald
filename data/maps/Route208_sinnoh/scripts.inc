@@ -47,7 +47,7 @@ Route208_Text_JonathanPost::
 	.string "Sigh… I feel even hungrier… Maybe\n"
 	.string "I'll chow down some Berries…\p"
 	.string "But that's kind of gross. What am I, a\n"
-	.string "POKéMON?$"
+	.string "Pokémon?$"
 
 Route208_Text_JonathanDefeat::
 	.string "We were starved for food, and now\n"
@@ -64,11 +64,11 @@ Route208_EventScript_Kyle::
 
 Route208_Text_KylePost::
 	.string "It's obvious I need to train myself\n"
-	.string "and my POKéMON harder.\p"
+	.string "and my Pokémon harder.\p"
 	.string "Hey, if you've got a VS. SEEKER, you'd\n"
 	.string "better put it to good use.\p"
 	.string "Nothing beats some repeated battling\n"
-	.string "for toughening up your POKéMON.$"
+	.string "for toughening up your Pokémon.$"
 
 Route208_Text_KyleDefeat::
 	.string "We got pulverized…$"
@@ -84,7 +84,7 @@ Route208_EventScript_Cody::
 
 Route208_Text_CodyPost::
 	.string "You need a GOOD ROD if you want to\n"
-	.string "catch good POKéMON.$"
+	.string "catch good Pokémon.$"
 
 Route208_Text_CodyDefeat::
 	.string "Restraint is my favorite word.\n"
@@ -99,9 +99,9 @@ Route208_EventScript_Hannah::
 	end
 
 Route208_Text_HannahPost::
-	.string "You and your POKéMON have so much\n"
+	.string "You and your Pokémon have so much\n"
 	.string "energy.\p"
-	.string "I think you would do well in CONTESTS,\n"
+	.string "I think you would do well in contests,\n"
 	.string "too.$"
 
 Route208_Text_HannahDefeat::
@@ -109,7 +109,7 @@ Route208_Text_HannahDefeat::
 
 Route208_Text_HannahIntro::
 	.string "Oh, you want to have a battle?\p"
-	.string "I was meaning to enter a CONTEST, but\n"
+	.string "I was meaning to enter a contest, but\n"
 	.string "beating you won't take long…$"
 
 Route208_EventScript_William::
@@ -123,7 +123,7 @@ Route208_Text_WilliamPost::
 	.string "That battle will surely become a\n"
 	.string "stupendous masterpiece painting!\p"
 	.string "I shall title it…\p"
-	.string "“My POKéMON Is Fight”!$"
+	.string "“My Pokémon Is Fight”!$"
 
 Route208_EventScript_William_Rematch::
 	trainerbattle_rematch TRAINER_MELISSA_SINNOH, Route208_Text_WilliamIntro, Route208_Text_WilliamDefeat

@@ -67,7 +67,7 @@ CanalaveCity_House3_Text_SNScary::
 	.string "I couldn't wake up… I saw it…\p"
 	.string "It was a scary dream… It was a dark\n"
 	.string "place…\p"
-	.string "And there was a dark POKéMON…\p"
+	.string "And there was a dark Pokémon…\p"
 	.string "But, Daddy, Mommy… I could always hear\n"
 	.string "your voices…$"
 
@@ -81,7 +81,7 @@ CanalaveCity_House3_Text_SNSailor::
 	.string "I'm going to be a Sailor like my daddy!\p"
 	.string "He's a real man among men! Even the sea\n"
 	.string "doesn't scare him!\p"
-	.string "Oh, but a GYM LEADER'd be cool, too!\n"
+	.string "Oh, but a gym LEADER'd be cool, too!\n"
 	.string "Byron is so awesome!$"
 
 CanalaveCity_House3_EventScript_PtNpc2::
@@ -112,7 +112,7 @@ CanalaveCity_House3_Text_PtNpc2::
 	.string "something called the LUNAR WING.\p"
 	.string "My husband went to find a LUNAR WING\n"
 	.string "on Fullmoon Island, but he failed…\p"
-	.string "Does it take a TRAINER to do that? We\n"
+	.string "Does it take a trainer to do that? We\n"
 	.string "feel so frustrated by this…$"
 
 CanalaveCity_House3_EventScript_SNMomThanks::

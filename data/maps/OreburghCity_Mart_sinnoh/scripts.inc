@@ -53,9 +53,9 @@ OreburghCity_Mart_EventScript_PtNpc1::
 	end
 
 OreburghCity_Mart_Text_PtNpc1::
-	.string "The BADGES that POKéMON GYMS give\n"
+	.string "The badges that Pokémon gyms give\n"
 	.string "you are a measure of a TRAINER's worth.\p"
-	.string "By getting more BADGES, you get to\n"
+	.string "By getting more badges, you get to\n"
 	.string "buy more items in POKé MARTs.$"
 
 OreburghCity_Mart_EventScript_PtNpc2::

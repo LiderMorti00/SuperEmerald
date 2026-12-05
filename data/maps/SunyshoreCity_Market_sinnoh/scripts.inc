@@ -7,9 +7,9 @@ SunyshoreCity_Market_EventScript_PtNpc1::
 	end
 
 SunyshoreCity_Market_Text_PtNpc1::
-	.string "Effort Ribbons go to POKéMON that\n"
+	.string "Effort Ribbons go to Pokémon that\n"
 	.string "train really hard.\p"
-	.string "I hope my POKéMON gets one someday!$"
+	.string "I hope my Pokémon gets one someday!$"
 
 SunyshoreCity_Market_EventScript_PtNpc2::
 	msgbox SunyshoreCity_Market_Text_PtNpc2, MSGBOX_NPC

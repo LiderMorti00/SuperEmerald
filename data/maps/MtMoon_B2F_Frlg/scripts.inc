@@ -132,7 +132,7 @@ MtMoon_B2F_Text_ThenThisFossilIsMine::
 
 MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils::
 	.string "Far away, on Cinnabar Island,\n"
-	.string "there's a POKéMON LAB.\p"
+	.string "there's a Pokémon LAB.\p"
 	.string "They do research on regenerating\n"
 	.string "fossils.$"
 

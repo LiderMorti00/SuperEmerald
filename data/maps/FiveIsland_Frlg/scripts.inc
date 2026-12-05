@@ -63,7 +63,7 @@ FiveIsland_EventScript_FisherCoveFound::
 	end
 
 FiveIsland_Text_FisherCoveHint::
-	.string "Say, can your POKéMON SURF?\p"
+	.string "Say, can your Pokémon SURF?\p"
 	.string "Cross Five Isle Meadow, then surf\n"
 	.string "over to the Memorial Pillar.\p"
 	.string "Look for a narrow gap in the rocks\n"

@@ -9,7 +9,7 @@ Route213_Access_EventScript_PtNpc1::
 Route213_Access_Text_PtNpc1::
 	.string "Footprints are left in the sand when\n"
 	.string "you walk on a beach.\p"
-	.string "POKéMON seem to enjoy leaving\n"
+	.string "Pokémon seem to enjoy leaving\n"
 	.string "footprints as much as people.$"
 
 Route213_Access_EventScript_PtNpc2::
@@ -41,5 +41,5 @@ Route213_Access_Text_PtNpc2_No::
 	.string "different sets of rules.$"
 
 Route213_Access_Text_PtNpc2::
-	.string "Listen, do you know about the BATTLE\n"
+	.string "Listen, do you know about the battle\n"
 	.string "FRONTIER?$"

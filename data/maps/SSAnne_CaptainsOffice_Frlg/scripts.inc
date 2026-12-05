@@ -47,7 +47,7 @@ SSAnne_CaptainsOffice_EventScript_Book::
 	end
 
 SSAnne_CaptainsOffice_Text_CaptainIFeelSeasick::
-	.string "Captain: Ooargh…\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Captain:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ooargh…\n"
 	.string "I feel hideous…\l"
 	.string "Urrp! Seasick…$"
 
@@ -58,7 +58,7 @@ SSAnne_CaptainsOffice_Text_RubbedCaptainsBack::
 	.string "Rub-rub…$"
 
 SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
-	.string "Captain: Whew! Thank you!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Captain:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Whew! Thank you!\n"
 	.string "I'm feeling much better now.\p"
 	.string "You want to see my hidden CUT\n"
 	.string "technique?\p"
@@ -66,7 +66,7 @@ SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
 	.string "technique if I weren't so ill…\p"
 	.string "I know! You can have this!\n"
 	.string "This HIDDEN MACHINE!\p"
-	.string "With that HM and a POKéMON that\n"
+	.string "With that HM and a Pokémon that\n"
 	.string "can learn CUT, try it on a tree.\p"
 	.string "There's no need to teach it CUT\n"
 	.string "unless you want it for battle.$"
@@ -82,7 +82,7 @@ SSAnne_CaptainsOffice_Text_ExplainCut::
 	.string "around Vermilion City?$"
 
 SSAnne_CaptainsOffice_Text_SSAnneWillSetSailSoon::
-	.string "Captain: …Whew!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Captain:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Whew!\p"
 	.string "Now that I'm not sick anymore,\n"
 	.string "I guess it's time.\p"
 	.string "The S.S. Anne will set sail soon!\p"

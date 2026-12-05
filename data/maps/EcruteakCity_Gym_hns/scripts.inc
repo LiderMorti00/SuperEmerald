@@ -14,7 +14,7 @@ EcruteakCity_Gym_EventScript_GymGuy::
 EcruteakCity_GymGuideText::
 	.string "Watch your step in the dark.\p"
 	.string "Morty's Gengar is just as tricky\n"
-	.string "as the path through this GYM!$"
+	.string "as the path through this gym!$"
 
 EcruteakCity_Gym_EventScript_GymGuy2::
 	msgbox EcruteakCity_GymGuideWinText, MSGBOX_DEFAULT
@@ -32,7 +32,7 @@ EcruteakCity_Gym_EventScript_Jeffrey::
 	end
 
 SageJeffreyAfterBattleText::
-	.string "Where did POKéMON come from?$"
+	.string "Where did Pokémon come from?$"
 
 SageJeffreyBeatenText::
 	.string "Wins and losses--I've known\n"
@@ -40,7 +40,7 @@ SageJeffreyBeatenText::
 
 SageJeffreySeenText::
 	.string "I spent the spring with my\n"
-	.string "POKéMON.\p"
+	.string "Pokémon.\p"
 	.string "Then summer, fall, and winter…\p"
 	.string "Then spring came again.\n"
 	.string "We've been together a long time.$"
@@ -66,7 +66,7 @@ EcruteakCity_Gym_EventScript_Ping::
 	end
 
 SagePingAfterBattleText::
-	.string "We use GHOST-type POKéMON.\p"
+	.string "We use GHOST-type Pokémon.\p"
 	.string "No NORMAL-type attacks can\n"
 	.string "harm them!$"
 
@@ -75,7 +75,7 @@ SagePingBeatenText::
 
 SagePingSeenText::
 	.string "Can you inflict any damage\n"
-	.string "on our POKéMON?$"
+	.string "on our Pokémon?$"
 
 EcruteakCity_Gym_EventScript_Grace::
 	trainerbattle_single TRAINER_GRACE_HNS, MediumGraceSeenText, MediumGraceBeatenText
@@ -97,11 +97,11 @@ MediumGraceSeenText::
 
 MortyIntroText::
 	.string "Good of you to have come.\p"
-	.string "Here in Ecruteak, POKéMON have\n"
+	.string "Here in Ecruteak, Pokémon have\n"
 	.string "always been revered.\p"
 	.string "It's said that a rainbow-colored\n"
-	.string "POKéMON will come down to\l"
-	.string "appear before a true TRAINER.\p"
+	.string "Pokémon will come down to\l"
+	.string "appear before a true trainer.\p"
 	.string "I believed that tale, so I've\n"
 	.string "trained here in secret.\p"
 	.string "As a result, I can now see what\n"
@@ -109,7 +109,7 @@ MortyIntroText::
 	.string "Just a bit more…\p"
 	.string "With a little more, I could see\n"
 	.string "a future where I meet the\l"
-	.string "rainbow-colored POKéMON.\p"
+	.string "rainbow-colored Pokémon.\p"
 	.string "You're going to help me reach\n"
 	.string "that level!$"
 

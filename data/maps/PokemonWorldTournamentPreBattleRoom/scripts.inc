@@ -292,7 +292,7 @@ PokemonWorldTournamentPreBattleRoom_Text_RightThisWay:
 
 PokemonWorldTournamentPreBattleRoom_Text_RestoreMonsToFullHealth:
 	.string "Thank you for competing!\p"
-	.string "I'll restore your POKéMON to\n"
+	.string "I'll restore your Pokémon to\n"
 	.string "full health.$"
 
 PokemonWorldTournamentPreBattleRoom_Text_Round1Complete:
@@ -333,7 +333,7 @@ PokemonWorldTournamentPreBattleRoom_Text_CongratsReadyForFinals:
 
 PokemonWorldTournamentPreBattleRoom_Text_PlayersNextOpponentIsTrainer:
 	.string "{PLAYER}'s next opponent\n"
-	.string "is this TRAINER.$"
+	.string "is this trainer.$"
 
 PokemonWorldTournamentPreBattleRoom_Text_TourneyInRound1:
 	.string "The tournament is in the round of 16.$"

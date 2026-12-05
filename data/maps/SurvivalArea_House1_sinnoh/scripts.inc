@@ -63,7 +63,7 @@ SurvivalArea_House1_EventScript_SNShardTutor_ByeT::
 
 SurvivalArea_House1_EventScript_SNShardTutor_Hello::
 	.string "If you'd share your colored Shards\n"
-	.string "with me, I can teach your POKéMON some\l"
+	.string "with me, I can teach your Pokémon some\l"
 	.string "moves. Would you like me to teach a\l"
 	.string "move?$"
 
@@ -88,11 +88,11 @@ SurvivalArea_House1_EventScript_SNShardTutor_M16::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_Done::
-	.string "There! Your POKéMON learned the move.\n"
+	.string "There! Your Pokémon learned the move.\n"
 	.string "Thank you for the Shards!$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_WhichMon::
-	.string "Which POKéMON should learn it?$"
+	.string "Which Pokémon should learn it?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_Poor::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_PoorT, MSGBOX_DEFAULT
@@ -534,4 +534,4 @@ SurvivalArea_House1_Text_PtNpc2_0::
 	.string "But when I stopped seeing people, I\n"
 	.string "began looking forward to visitors.\p"
 	.string "Where one lives can change people and\n"
-	.string "POKéMON, that's what I'm saying.$"
+	.string "Pokémon, that's what I'm saying.$"

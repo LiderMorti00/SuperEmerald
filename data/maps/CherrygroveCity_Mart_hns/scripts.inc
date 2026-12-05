@@ -15,14 +15,14 @@ Cherrygrove_Pokemart_EventScript_Youngster::
 
 Cherrygrove_Pokemart_Text_Youngster::
 	.string "When I was walking in the grass, a\n"
-	.string "bug POKéMON poisoned my POKéMON!\p"
+	.string "bug Pokémon poisoned my Pokémon!\p"
 	.string "I just kept going, but then my\n"
-	.string "POKéMON fainted.\p"
+	.string "Pokémon fainted.\p"
 	.string "You should keep an ANTIDOTE\n"
 	.string "with you.$"
 
 Cherrygrove_Pokemart_Text_CooltrainerM::
-	.string "I used my last POKé BALL yesterday.\p"
+	.string "I used my last Poké Ball yesterday.\p"
 	.string "Good thing this shop sells them!$"
 
 SE_J_CherrygroveCity_Mart_hns_Cherrygrove_Pokemart_EventScript_Bugcatcher::

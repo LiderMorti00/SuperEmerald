@@ -12,7 +12,7 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc1::
 HearthomeCity_ForeignBuilding_Text_PtNpc1_0::
 	.string "And there do I see my father. My son.\n"
 	.string "My life.\p"
-	.string "And there do I see nature. POKéMON.\n"
+	.string "And there do I see nature. Pokémon.\n"
 	.string "The world.$"
 
 HearthomeCity_ForeignBuilding_EventScript_PtNpc2::
@@ -37,7 +37,7 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc3::
 	end
 
 HearthomeCity_ForeignBuilding_Text_PtNpc3_0::
-	.string "When people and POKéMON join hands,\n"
+	.string "When people and Pokémon join hands,\n"
 	.string "everyone's happy.\p"
 	.string "It makes everyone come together. It\n"
 	.string "could even make the world one!$"
@@ -78,10 +78,10 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc6::
 	end
 
 HearthomeCity_ForeignBuilding_Text_PtNpc6_0::
-	.string "POKéMON… People… It's only natural\n"
+	.string "Pokémon… People… It's only natural\n"
 	.string "that we are all so very different.\p"
 	.string "Make sure that you never judge a\n"
-	.string "POKéMON on if it's weak or strong.\p"
+	.string "Pokémon on if it's weak or strong.\p"
 	.string "You must always look for the good\n"
 	.string "inside of them. That's what counts!$"
 

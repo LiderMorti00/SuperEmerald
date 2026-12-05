@@ -14,7 +14,7 @@ ThreeIsland_House1_EventScript_DisplayCase::
 	end
 
 ThreeIsland_House1_Text_YoureAlwaysSoCool::
-	.string "Lostelle: Hi! Are you a TRAINER?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lostelle:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! Are you a trainer?\n"
 	.string "You look so cool!\p"
 	.string "I'll make lunch for you too, one\n"
 	.string "day!$"

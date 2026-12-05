@@ -52,13 +52,13 @@ Route224_EventScript_Carl::
 Route224_Text_CarlPost::
 	.string "Hmm…\p"
 	.string "Gazing out over the sea doesn't do a\n"
-	.string "thing for toughening up my POKéMON!$"
+	.string "thing for toughening up my Pokémon!$"
 
 Route224_Text_CarlDefeat::
 	.string "The squad failed to hit its stride…$"
 
 Route224_Text_CarlIntro::
-	.string "All right, my POKéMON squad! Get out\n"
+	.string "All right, my Pokémon squad! Get out\n"
 	.string "there and kick up a storm!$"
 
 Route224_EventScript_Armando::
@@ -69,9 +69,9 @@ Route224_EventScript_Armando::
 	end
 
 Route224_Text_ArmandoPost::
-	.string "I've seen countless TRAINERS and even\n"
-	.string "more POKéMON.\p"
-	.string "You're a strong TRAINER. Moreover,\n"
+	.string "I've seen countless trainers and even\n"
+	.string "more Pokémon.\p"
+	.string "You're a strong trainer. Moreover,\n"
 	.string "your heart is strong.$"
 
 Route224_EventScript_Armando_Rematch::
@@ -83,9 +83,9 @@ Route224_Text_ArmandoDefeat::
 	.string "I see… Simply outstanding.$"
 
 Route224_Text_ArmandoIntro::
-	.string "I've seen countless TRAINERS and even\n"
-	.string "more POKéMON!\p"
-	.string "So, what kind of a TRAINER are you?$"
+	.string "I've seen countless trainers and even\n"
+	.string "more Pokémon!\p"
+	.string "So, what kind of a trainer are you?$"
 
 Route224_EventScript_Brittney::
 	trainerbattle_single TRAINER_MARLEY_SINNOH, Route224_Text_BrittneyIntro, Route224_Text_BrittneyDefeat
@@ -131,7 +131,7 @@ Route224_Text_JamieDefeat::
 	.string "according to my calculations…$"
 
 Route224_Text_JamieIntro::
-	.string "I constantly analyze POKéMON and\n"
+	.string "I constantly analyze Pokémon and\n"
 	.string "various battles on my laptop.$"
 
 Route224_EventScript_Larry::
@@ -144,7 +144,7 @@ Route224_Text_LarryPost::
 	.string "monument around, so I came running.$"
 
 Route224_Text_LarryDefeat::
-	.string "My POKéMON! My treasures!$"
+	.string "My Pokémon! My treasures!$"
 
 Route224_Text_LarryIntro::
 	.string "I don't care who you are--no one\n"
@@ -160,7 +160,7 @@ Route224_EventScript_Hayden::
 Route224_Text_HaydenPost::
 	.string "It's been several years since I left\n"
 	.string "the Dragon's Den.\p"
-	.string "I've got to say, your POKéMON are in\n"
+	.string "I've got to say, your Pokémon are in\n"
 	.string "the top class for toughness.$"
 
 Route224_EventScript_Hayden_Rematch::
@@ -172,7 +172,7 @@ Route224_Text_HaydenDefeat::
 	.string "Your battle style… So savage…$"
 
 Route224_Text_HaydenIntro::
-	.string "My dragon POKéMON chose to become\n"
+	.string "My dragon Pokémon chose to become\n"
 	.string "powerful here. They sure like it!$"
 
 Route224_EventScript_SNShaymin::

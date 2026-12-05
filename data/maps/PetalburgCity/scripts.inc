@@ -705,14 +705,14 @@ PetalburgCity_Text_WhereIsWally:
 
 PetalburgCity_Text_AreYouRookieTrainer:
 	.string "Hiya! Are you maybe…\n"
-	.string "A rookie TRAINER?\p"
-	.string "Do you know what POKéMON TRAINERS\n"
+	.string "A rookie trainer?\p"
+	.string "Do you know what Pokémon trainers\n"
 	.string "do when they reach a new town?\p"
-	.string "They first check what kind of GYM\n"
+	.string "They first check what kind of gym\n"
 	.string "is in the town.$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:
-	.string "See? This is Petalburg City's GYM.$"
+	.string "See? This is Petalburg City's gym.$"
 
 PetalburgCity_Text_ThisIsGymSign:
 	.string "This is the GYM's sign. Look for it\n"
@@ -726,7 +726,7 @@ PetalburgCity_Text_WaterReflection:
 	.string "What do you see reflected in your face?$"
 
 PetalburgCity_Text_FullPartyExplanation:
-	.string "Let's say you have six POKéMON.\n"
+	.string "Let's say you have six Pokémon.\n"
 	.string "If you catch another one…\p"
 	.string "It is automatically sent to a STORAGE\n"
 	.string "BOX over a PC connection.$"
@@ -746,18 +746,18 @@ PetalburgCity_Text_WallyHouseSign:
 PetalburgCity_Text_AreYouATrainer:
 	.string "Excuse me!\p"
 	.string "Let me guess, from the way you're\n"
-	.string "dressed, are you a POKéMON TRAINER?$"
+	.string "dressed, are you a Pokémon trainer?$"
 
 PetalburgCity_Text_WellMaybeNot:
 	.string "… … … … … …\p"
 	.string "Well, maybe not.\n"
 	.string "Your clothes aren't all that dirty.\p"
-	.string "You're either a rookie TRAINER,\n"
+	.string "You're either a rookie trainer,\n"
 	.string "or maybe you're just an ordinary kid.$"
 
 PetalburgCity_Text_ImLookingForTalentedTrainers:
 	.string "I'm roaming the land in search of\n"
-	.string "talented TRAINERS.\p"
+	.string "talented trainers.\p"
 	.string "I'm sorry to have taken your time.$"
 
 @ Super Emerald: as in ORAS, Steven gives the Mega Ring after Norman's Gym
@@ -797,25 +797,25 @@ PetalburgCity_Movement_StevenLeave:
 	step_end
 
 PetalburgCity_Text_StevenMegaRing:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, {PLAYER}{KUN}.\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, {PLAYER}{KUN}.\n"
 	.string "So you beat your father, Norman!\p"
 	.string "I had a feeling you would.\n"
 	.string "That's why I came all this way.\p"
-	.string "There's a power that only POKéMON\n"
-	.string "and TRAINERS who trust each other\l"
+	.string "There's a power that only Pokémon\n"
+	.string "and trainers who trust each other\l"
 	.string "can awaken. MEGA EVOLUTION.\p"
 	.string "I want you to have this.$"
 
 PetalburgCity_Text_StevenExplainMegaRing:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That MEGA RING holds a KEY\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That MEGA RING holds a KEY\n"
 	.string "STONE.\p"
 	.string "Remember the stones I found in\n"
 	.string "Granite Cave? The ones that fell\l"
 	.string "from the sky?\p"
 	.string "I studied them. They're MEGA STONES!\n"
 	.string "Each one works with a particular\l"
-	.string "kind of POKéMON.\p"
-	.string "Give a POKéMON its MEGA STONE.\n"
+	.string "kind of Pokémon.\p"
+	.string "Give a Pokémon its MEGA STONE.\n"
 	.string "With your KEY STONE, you can make\l"
 	.string "it MEGA EVOLVE once per battle.\p"
 	.string "The shower scattered them all over\n"

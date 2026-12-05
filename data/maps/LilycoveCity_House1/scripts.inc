@@ -16,11 +16,11 @@ LilycoveCity_House1_EventScript_Kecleon::
 	end
 
 LilycoveCity_House1_Text_PokemonPartnersNotTools:
-	.string "POKéMON are partners to people.\n"
+	.string "Pokémon are partners to people.\n"
 	.string "They aren't our tools.\p"
 	.string "Unfortunately, there are some people\n"
 	.string "who fail to understand that…$"
 
 LilycoveCity_House1_Text_Kecleon:
-	.string "Kecleon: Ruroro?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kecleon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ruroro?$"
 

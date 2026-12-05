@@ -296,7 +296,7 @@ Route25_SeaCottage_Movement_BillExitTeleporter::
 	step_end
 
 Route25_SeaCottage_Text_ImBillHelpMeOutPal::
-	.string "Hiya! I'm a POKéMON…\n"
+	.string "Hiya! I'm a Pokémon…\n"
 	.string "…No I'm not!\p"
 	.string "Call me Bill!\n"
 	.string "I'm a true-blue POKéMANIAC!\p"
@@ -304,12 +304,12 @@ Route25_SeaCottage_Text_ImBillHelpMeOutPal::
 	.string "What's with that skeptical look?\p"
 	.string "I'm not joshing you, pal.\p"
 	.string "I screwed up an experiment and got\n"
-	.string "combined with a POKéMON!\p"
+	.string "combined with a Pokémon!\p"
 	.string "So, how about it?\n"
 	.string "Help me out here!$"
 
 Route25_SeaCottage_Text_ImBillHelpMeOutLady::
-	.string "Hiya! I'm a POKéMON…\n"
+	.string "Hiya! I'm a Pokémon…\n"
 	.string "…No I'm not!\p"
 	.string "Call me Bill!\n"
 	.string "I'm a true-blue POKéMANIAC!\p"
@@ -317,7 +317,7 @@ Route25_SeaCottage_Text_ImBillHelpMeOutLady::
 	.string "What's with that skeptical look?\p"
 	.string "I'm not joshing you, lady.\p"
 	.string "I screwed up an experiment and got\n"
-	.string "combined with a POKéMON!\p"
+	.string "combined with a Pokémon!\p"
 	.string "So, how about it?\n"
 	.string "Help me out here!$"
 
@@ -348,20 +348,20 @@ Route25_SeaCottage_Text_NoPleaseBeautiful::
 	.string "All right!$"
 
 Route25_SeaCottage_Text_ThanksBudTakeThis::
-	.string "Bill: Yeehah!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yeehah!\n"
 	.string "Thanks, bud! I owe you one!\p"
 	.string "So, did you come to see my\n"
-	.string "POKéMON collection?\p"
+	.string "Pokémon collection?\p"
 	.string "You didn't?\n"
 	.string "That's a bummer.\p"
 	.string "I've got to thank you…\n"
 	.string "Oh, here, maybe this'll do.$"
 
 Route25_SeaCottage_Text_ThanksLadyTakeThis::
-	.string "Bill: Yeehah!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yeehah!\n"
 	.string "Thanks, lady! I owe you one!\p"
 	.string "So, did you come to see my\n"
-	.string "POKéMON collection?\p"
+	.string "Pokémon collection?\p"
 	.string "You didn't?\n"
 	.string "That's a bummer.\p"
 	.string "I've got to thank you…\n"
@@ -377,7 +377,7 @@ Route25_SeaCottage_Text_YouveGotTooMuchStuff::
 Route25_SeaCottage_Text_SSAnnePartyYouGoInstead::
 	.string "That cruise ship S.S. Anne is in\n"
 	.string "Vermilion City.\p"
-	.string "I hear there are lots of TRAINERS\n"
+	.string "I hear there are lots of trainers\n"
 	.string "on board, too.\p"
 	.string "They invited me to their party, but\n"
 	.string "I can't stand fancy do's.\p"
@@ -385,8 +385,8 @@ Route25_SeaCottage_Text_SSAnnePartyYouGoInstead::
 	.string "Go on and have a good time.$"
 
 Route25_SeaCottage_Text_CheckOutRareMonsOnPC::
-	.string "Bill: Feel like checking out some\n"
-	.string "of my rare POKéMON on my PC?\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Feel like checking out some\n"
+	.string "of my rare Pokémon on my PC?\p"
 	.string "Go on, check out my PC.$"
 
 Route25_SeaCottage_Text_TeleporterIsDisplayed::
@@ -398,8 +398,8 @@ Route25_SeaCottage_Text_InitiatedTeleportersCellSeparator::
 	.string "Cell Separator.$"
 
 Route25_SeaCottage_Text_BillsFavoriteMonList::
-	.string "Bill's favorite POKéMON list!$"
+	.string "Bill's favorite Pokémon list!$"
 
 Route25_SeaCottage_Text_SeeWhichMon::
-	.string "Which POKéMON do you want to see?$"
+	.string "Which Pokémon do you want to see?$"
 

@@ -109,7 +109,7 @@ PokemonLeague_LoreleisRoom_Text_RematchIntro::
 	.string "So you've returned, {PLAYER}.\p"
 	.string "Since our last battle, I have\n"
 	.string "sharpened my mind even further.\p"
-	.string "My POKéMON foresaw this moment.\n"
+	.string "My Pokémon foresaw this moment.\n"
 	.string "This time, I will not lose!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LoreleisRoom_Text_Defeat::

@@ -30,7 +30,7 @@ EternaForest_EventScript_CherylHeal::
 	end
 
 EternaForest_Text_CherylHeal::
-	.string "Cheryl: I'll keep your POKéMON in\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll keep your Pokémon in\n"
 	.string "perfect health.$"
 
 EternaForest_Text_CherylAsk::
@@ -52,7 +52,7 @@ EternaForest_EventScript_SNCherylAgain::
 	goto EternaForest_EventScript_SNCherylGo
 
 EternaForest_Text_SNCherylAgain::
-	.string "Cheryl: Oh, hi, {PLAYER}! I've been\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hi, {PLAYER}! I've been\n"
 	.string "waiting like I said.\p"
 	.string "Let's get through this forest\n"
 	.string "together.$"
@@ -67,12 +67,12 @@ EternaForest_Text_JackPost::
 	.string "doesn't add up to any wins…$"
 
 EternaForest_Text_JackDefeat::
-	.string "Don't ignore bug POKéMON! That really\n"
+	.string "Don't ignore bug Pokémon! That really\n"
 	.string "bugs me!$"
 
 EternaForest_Text_JackIntro::
 	.string "What's cool, you might ask? No? I'll\n"
-	.string "tell you anyway: bug POKéMON!$"
+	.string "tell you anyway: bug Pokémon!$"
 
 EternaForest_EventScript_Briana::
 	trainerbattle_single TRAINER_WENDY_SINNOH, EternaForest_Text_BrianaIntro, EternaForest_Text_BrianaDefeat
@@ -80,7 +80,7 @@ EternaForest_EventScript_Briana::
 	end
 
 EternaForest_Text_BrianaPost::
-	.string "You can't avoid bug POKéMON ever in\n"
+	.string "You can't avoid bug Pokémon ever in\n"
 	.string "the forest.\p"
 	.string "I didn't have any Antidotes with me,\n"
 	.string "either. It was the worst!$"
@@ -122,7 +122,7 @@ EternaForest_Text_ElijahDefeat::
 	.string "Urmmm… Urrrrmmmmm…$"
 
 EternaForest_Text_ElijahIntro::
-	.string "When a TRAINER and a POKéMON bond as\n"
+	.string "When a trainer and a Pokémon bond as\n"
 	.string "one, a wondrous power is born…$"
 
 EternaForest_EventScript_Phillip::
@@ -131,7 +131,7 @@ EternaForest_EventScript_Phillip::
 	end
 
 EternaForest_Text_PhillipPost::
-	.string "There's a POKéMON ability named Swarm.$"
+	.string "There's a Pokémon ability named Swarm.$"
 
 EternaForest_Text_PhillipDefeat::
 	.string "Whoooh…$"
@@ -145,15 +145,15 @@ EternaForest_EventScript_Donald::
 	end
 
 EternaForest_Text_DonaldPost::
-	.string "I thought it was a rare POKéMON, but\n"
-	.string "it turned out to be just a TRAINER!$"
+	.string "I thought it was a rare Pokémon, but\n"
+	.string "it turned out to be just a trainer!$"
 
 EternaForest_Text_DonaldDefeat::
 	.string "Awawawawah…$"
 
 EternaForest_Text_DonaldIntro::
 	.string "My senses tingle… I've spotted a rare\n"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 
 EternaForest_EventScript_Kody::
 	trainerbattle_single TRAINER_MICHELLE_SINNOH, EternaForest_Text_KodyIntro, EternaForest_Text_KodyDefeat
@@ -193,9 +193,9 @@ EternaForest_EventScript_PtNpc1::
 	end
 
 EternaForest_Text_PtNpc1::
-	.string "I'm searching for bug POKéMON so I can\n"
-	.string "win at the Eterna GYM.\p"
-	.string "Bug POKéMON are great, you know? They\n"
+	.string "I'm searching for bug Pokémon so I can\n"
+	.string "win at the Eterna Gym.\p"
+	.string "Bug Pokémon are great, you know? They\n"
 	.string "grow really fast!$"
 
 EternaForest_EventScript_SNHoneyTree::

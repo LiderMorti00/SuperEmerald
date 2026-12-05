@@ -16,11 +16,11 @@ CianwoodPokecenter_EventScript_Nerd::
 	end
 
 CianwoodCity_Text_PokecenterSuperNerd::
-	.string "I love showing off the POKéMON\n"
+	.string "I love showing off the Pokémon\n"
 	.string "that I've raised.\p"
 	.string "Don't you?\p"
 	.string "I'm going to get into a bunch of\n"
-	.string "battles, and show off my POKéMON!$"
+	.string "battles, and show off my Pokémon!$"
 
 CianwoodGym_EventScript_GymGuide::
 	lock
@@ -32,20 +32,20 @@ CianwoodGym_EventScript_GymGuide::
 	end
 
 CianwoodCity_Text_GymGuide::
-	.string "The POKéMON GYM TRAINERS here are\n"
+	.string "The Pokémon gym trainers here are\n"
 	.string "macho bullies.\p"
 	.string "If I stick around, they might\n"
 	.string "come after me.\p"
-	.string "Here's some advice: the GYM LEADER\n"
+	.string "Here's some advice: the gym leader\n"
 	.string "uses the FIGHTING-type.\p"
 	.string "So you should confound him with\n"
-	.string "psychic POKéMON.\p"
-	.string "Wipe out his POKéMON before they\n"
+	.string "psychic Pokémon.\p"
+	.string "Wipe out his Pokémon before they\n"
 	.string "can use their physical strength.\p"
 	.string "And those boulders in the middle\n"
-	.string "of the GYM?\p"
+	.string "of the gym?\p"
 	.string "If you don't move them correctly,\n"
-	.string "you won't reach the GYM LEADER.\p"
+	.string "you won't reach the gym leader.\p"
 	.string "If you get stuck, go outside.$"
 
 CianwoodGym_EventScript_GymGuideAfter::
@@ -69,10 +69,10 @@ CianwoodPokecenter_EventScript_Lass::
 CianwoodCity_Text_PokecenterLass::
 	.string "Did you meet the POKéMANIAC?\p"
 	.string "He's always bragging about his\n"
-	.string "rare POKéMON.$"
+	.string "rare Pokémon.$"
 
 CianwoodPokemoncenter_Text_Fisher2::
-	.string "My WATER POKéMON carried me here\n"
+	.string "My WATER Pokémon carried me here\n"
 	.string "from Olivine. Now it's their turn\l"
 	.string "to rest.$"
 

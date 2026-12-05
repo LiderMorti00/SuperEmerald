@@ -19,10 +19,10 @@ SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 SunyshoreCity_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "I once dreamed of becoming a GYM\n"
-	.string "LEADER…\p"
+	.string "I once dreamed of becoming a gym\n"
+	.string "leader…\p"
 	.string "Though that dream never came true, I\n"
-	.string "got to live with POKéMON all\p"
+	.string "got to live with Pokémon all\p"
 	.string "this time.\p"
 	.string "It's been a blessed life.$"
 
@@ -36,8 +36,8 @@ SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 SunyshoreCity_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "Wow, you're a TRAINER! Are you\n"
-	.string "collecting Sinnoh's GYM BADGES?\p"
+	.string "Wow, you're a trainer! Are you\n"
+	.string "collecting Sinnoh's gym badges?\p"
 	.string "You need all eight to challenge the\n"
 	.string "Pokémon League!$"
 
@@ -48,8 +48,8 @@ SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc2_AwesomelyCoolEightBadges::
 
 SunyshoreCity_PokemonCenter_1F_Text_PtNpc2_1::
 	.string "Wow! You're awesomely cool! You have\n"
-	.string "all eight GYM BADGES!\p"
-	.string "Now, you have to challenge the POKéMON\n"
+	.string "all eight gym badges!\p"
+	.string "Now, you have to challenge the Pokémon\n"
 	.string "LEAGUE!$"
 
 SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc3::

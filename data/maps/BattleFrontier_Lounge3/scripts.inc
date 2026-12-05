@@ -204,7 +204,7 @@ BattleFrontier_Lounge3_Text_CantYouSeeWereBusyHere::
 
 BattleFrontier_Lounge3_Text_YouLookToughExplainGambling::
 	.string "…Huh?\n"
-	.string "You look to me like a tough TRAINER.\p"
+	.string "You look to me like a tough trainer.\p"
 	.string "Heheh…\n"
 	.string "Listen, I have this proposition.\p"
 	.string "We have a little group going here,\n"
@@ -213,97 +213,97 @@ BattleFrontier_Lounge3_Text_YouLookToughExplainGambling::
 	.string "The rules are really simple.\p"
 	.string "First, we pick one of the facilities\n"
 	.string "in the Battle Frontier.\p"
-	.string "Then, we each pick a different TRAINER\n"
+	.string "Then, we each pick a different trainer\n"
 	.string "who's taking that facility's challenge,\l"
 	.string "and bet with our Battle Points.\p"
-	.string "The guy who bet on the TRAINER with\n"
+	.string "The guy who bet on the trainer with\n"
 	.string "the best record takes all the Battle\l"
 	.string "Points in the pool.\p"
 	.string "Sounds simple, huh?\n"
 	.string "So, anyway…$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerSingle::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be challenging the BATTLE\l"
-	.string "TOWER's SINGLE BATTLE ROOMS.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "What I'm looking for is a trainer who's\n"
+	.string "going to be challenging the battle\l"
+	.string "TOWER's Single Battle ROOMS.\p"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerDouble::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be challenging the BATTLE\l"
-	.string "TOWER's DOUBLE BATTLE ROOMS.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "What I'm looking for is a trainer who's\n"
+	.string "going to be challenging the battle\l"
+	.string "TOWER's Double Battle ROOMS.\p"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerMulti::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be challenging the BATTLE\l"
-	.string "TOWER's MULTI BATTLE ROOMS.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "What I'm looking for is a trainer who's\n"
+	.string "going to be challenging the battle\l"
+	.string "TOWER's Multi Battle ROOMS.\p"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleDomeSingle::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
-	.string "DOME's SINGLE BATTLE Tourney.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "What I'm looking for is a trainer who's\n"
+	.string "going to be entering the battle\l"
+	.string "DOME's Single Battle Tourney.\p"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleDomeDouble::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
-	.string "DOME's DOUBLE BATTLE Tourney.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "What I'm looking for is a trainer who's\n"
+	.string "going to be entering the battle\l"
+	.string "DOME's Double Battle Tourney.\p"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleFactorySingle::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
+	.string "What I'm looking for is a trainer who's\n"
+	.string "going to be entering the battle\l"
 	.string "FACTORY's Battle Swap Single Tourney.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleFactoryDouble::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
+	.string "What I'm looking for is a trainer who's\n"
+	.string "going to be entering the battle\l"
 	.string "FACTORY's Battle Swap Double Tourney.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceSingle::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be challenging the BATTLE\l"
-	.string "PALACE's SINGLE BATTLE HALLS.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "What I'm looking for is a trainer who's\n"
+	.string "going to be challenging the battle\l"
+	.string "PALACE's Single Battle HALLS.\p"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceDouble::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be challenging the BATTLE\l"
-	.string "PALACE's DOUBLE BATTLE HALLS.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "What I'm looking for is a trainer who's\n"
+	.string "going to be challenging the battle\l"
+	.string "PALACE's Double Battle HALLS.\p"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleArena::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
+	.string "What I'm looking for is a trainer who's\n"
+	.string "going to be entering the battle\l"
 	.string "ARENA's Set KO Tourney.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePike::
-	.string "What I'm looking for is a TRAINER who's\n"
+	.string "What I'm looking for is a trainer who's\n"
 	.string "going to be entering the Battle Pike's\l"
 	.string "Battle Choice.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePyramid::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
+	.string "What I'm looking for is a trainer who's\n"
+	.string "going to be entering the battle\l"
 	.string "PYRAMID's Battle Quest.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
+	.string "But so far, I haven't seen a trainer\n"
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_HowAboutEnteringEventForMe::
@@ -334,35 +334,35 @@ BattleFrontier_Lounge3_Text_ThanksOffYouGo::
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerSingle::
 	.string "Get to the Battle Tower's\n"
-	.string "SINGLE BATTLE ROOMS pronto!\p"
+	.string "Single Battle ROOMS pronto!\p"
 	.string "It's a must-win situation!\n"
 	.string "Don't blow your chance!\l"
 	.string "Both of our futures depend on you!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerDouble::
 	.string "Get to the Battle Tower's\n"
-	.string "DOUBLE BATTLE ROOMS pronto!\p"
+	.string "Double Battle ROOMS pronto!\p"
 	.string "It's a must-win situation!\n"
 	.string "Don't blow your chance!\l"
 	.string "Both of our futures depend on you!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerMulti::
 	.string "Get to the Battle Tower's\n"
-	.string "MULTI BATTLE ROOMS pronto!\p"
+	.string "Multi Battle ROOMS pronto!\p"
 	.string "It's a must-win situation!\n"
 	.string "Don't blow your chance!\l"
 	.string "Both of our futures depend on you!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleDomeSingle::
 	.string "Get to the Battle Dome's\n"
-	.string "SINGLE BATTLE Tourney pronto!\p"
+	.string "Single Battle Tourney pronto!\p"
 	.string "It's a must-win situation!\n"
 	.string "Don't blow your chance!\l"
 	.string "Both of our futures depend on you!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleDomeDouble::
 	.string "Get to the Battle Dome's\n"
-	.string "DOUBLE BATTLE Tourney pronto!\p"
+	.string "Double Battle Tourney pronto!\p"
 	.string "It's a must-win situation!\n"
 	.string "Don't blow your chance!\l"
 	.string "Both of our futures depend on you!$"
@@ -383,14 +383,14 @@ BattleFrontier_Lounge3_Text_GetToBattleFactoryDouble::
 
 BattleFrontier_Lounge3_Text_GetToBattlePalaceSingle::
 	.string "Get to the Battle Palace's\n"
-	.string "SINGLE BATTLE HALLS pronto!\p"
+	.string "Single Battle HALLS pronto!\p"
 	.string "It's a must-win situation!\n"
 	.string "Don't blow your chance!\l"
 	.string "Both of our futures depend on you!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePalaceDouble::
 	.string "Get to the Battle Palace's\n"
-	.string "DOUBLE BATTLE HALLS pronto!\p"
+	.string "Double Battle HALLS pronto!\p"
 	.string "It's a must-win situation!\n"
 	.string "Don't blow your chance!\l"
 	.string "Both of our futures depend on you!$"
@@ -449,12 +449,12 @@ BattleFrontier_Lounge3_Text_Oh::
 	.string "Oh…$"
 
 BattleFrontier_Lounge3_Text_BackedWrongTrainer::
-	.string "I backed the wrong TRAINER again!\p"
+	.string "I backed the wrong trainer again!\p"
 	.string "Maybe I should be battling normally\n"
 	.string "like everyone else…$"
 
 BattleFrontier_Lounge3_Text_TrainerGoodButRattled::
-	.string "That TRAINER…\p"
+	.string "That trainer…\p"
 	.string "He's good, but he gets rattled too\n"
 	.string "easily to survive the Battle Dome…$"
 
@@ -463,6 +463,6 @@ BattleFrontier_Lounge3_Text_KnowWinnerWhenISeeOne::
 	.string "I know a winner when I see one!$"
 
 BattleFrontier_Lounge3_Text_ShouldBeTakingChallenges::
-	.string "Those TRAINERS…\n"
+	.string "Those trainers…\n"
 	.string "What are they doing?\l"
 	.string "They should be taking challenges.$"

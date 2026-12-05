@@ -11,7 +11,7 @@ FloaromaMeadow_House_Text_PtNpc1::
 	.string "here are special.\p"
 	.string "Do you see how they're more vivid than\n"
 	.string "flowers elsewhere in Sinnoh?\p"
-	.string "You can thank POKéMON for that.$"
+	.string "You can thank Pokémon for that.$"
 
 FloaromaMeadow_House_EventScript_PtNpc2::
 	msgbox FloaromaMeadow_House_Text_PtNpc2, MSGBOX_NPC
@@ -21,6 +21,6 @@ FloaromaMeadow_House_Text_PtNpc2::
 	.string "If you put HONEY on a tree, check back\n"
 	.string "later to see if it's rustling.\p"
 	.string "If it is, it's quite often a rare\n"
-	.string "POKéMON.\p"
+	.string "Pokémon.\p"
 	.string "It gets my hopes up if I see that\n"
 	.string "happening.$"

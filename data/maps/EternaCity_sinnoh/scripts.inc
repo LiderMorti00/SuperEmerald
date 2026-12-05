@@ -23,7 +23,7 @@ EternaCity_EventScript_PtNpc3::
 	end
 
 EternaCity_Text_PtNpc3::
-	.string "They say this is an awesome POKéMON\n"
+	.string "They say this is an awesome Pokémon\n"
 	.string "that people saw long ago.$"
 
 EternaCity_EventScript_PtNpc4::
@@ -50,7 +50,7 @@ EternaCity_EventScript_PtNpc6::
 
 EternaCity_Text_PtNpc6::
 	.string "My friend said Team Galactic took\n"
-	.string "his favorite POKéMON away.\p"
+	.string "his favorite Pokémon away.\p"
 	.string "I didn't believe him, but he got it\n"
 	.string "back after they broke up!$"
 
@@ -81,7 +81,7 @@ EternaCity_Text_PtNpc9::
 	.string "Oh, don't tell me you don't have an\n"
 	.string "Explorer Kit?\p"
 	.string "You should have a word with the man\n"
-	.string "next door to the POKéMON CENTER.$"
+	.string "next door to the Pokémon CENTER.$"
 
 EternaCity_EventScript_Sign1::
 	msgbox EternaCity_Text_Sign1, MSGBOX_SIGN

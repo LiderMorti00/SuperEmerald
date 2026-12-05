@@ -36,7 +36,7 @@ FloaromaMeadow_EventScript_HoneyManNormal::
 
 FloaromaMeadow_Text_HoneyInfo::
 	.string "Slather that HONEY on a sweet-smelling\n"
-	.string "tree. It might attract POKéMON.$"
+	.string "tree. It might attract Pokémon.$"
 
 FloaromaMeadow_EventScript_SNHoneyTree::
 	lock

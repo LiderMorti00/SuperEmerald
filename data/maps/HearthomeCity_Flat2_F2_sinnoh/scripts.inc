@@ -14,7 +14,7 @@ HearthomeCity_Flat2_F2_EventScript_PtNpc1::
 	end
 
 HearthomeCity_Flat2_F2_Text_PtNpc1_0::
-	.string "I have something for your POKéMON to\n"
+	.string "I have something for your Pokémon to\n"
 	.string "hold. Take this item.$"
 
 HearthomeCity_Flat2_F2_EventScript_PtNpc1_ExplainShellBell::
@@ -23,7 +23,7 @@ HearthomeCity_Flat2_F2_EventScript_PtNpc1_ExplainShellBell::
 	end
 
 HearthomeCity_Flat2_F2_Text_PtNpc1_1::
-	.string "The item should be held by a POKéMON in\n"
+	.string "The item should be held by a Pokémon in\n"
 	.string "battles.\p"
 	.string "The holder regains HP a little every\n"
 	.string "time it inflicts damage.\p"
@@ -39,4 +39,4 @@ HearthomeCity_Flat2_F2_EventScript_PtNpc2::
 	end
 
 HearthomeCity_Flat2_F2_Text_PtNpc2_0::
-	.string "Clefairy: Pippi!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pippi!$"

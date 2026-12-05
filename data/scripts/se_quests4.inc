@@ -228,7 +228,7 @@ SE_Text_BaseRewardNoRoom:
 	.string "full… Make some room first!$"
 
 SE_Text_RocketGruntDefeat:
-	.string "Gah! The CHAMPION again?!$"
+	.string "Gah! The champion again?!$"
 
 SE_Text_MahoganyGruntIntro:
 	.string "This hideout is ours again!\n"
@@ -251,35 +251,35 @@ SE_Text_MahoganyGruntAfter3:
 	.string "Archer's room… Oops.$"
 
 SE_Text_RocketFinalIntro:
-	.string "Archer: So you followed us all the\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you followed us all the\n"
 	.string "way to Mahogany.\p"
-	.string "Ariana: This hideout is where it all\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ariana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This hideout is where it all\n"
 	.string "began. It's where we'll rise again!\p"
-	.string "Archer: Two against one, CHAMPION.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Two against one, champion.\n"
 	.string "Let's see you handle that!$"
 
 SE_Text_RocketFinalNeedTwo:
-	.string "Ariana: Only one POKéMON that can\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ariana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Only one Pokémon that can\n"
 	.string "fight? Come back with two, at least!$"
 
 SE_Text_ArcherFinalDefeat:
-	.string "Archer: Impossible… Again?!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Impossible… Again?!$"
 
 SE_Text_ArianaFinalDefeat:
-	.string "Ariana: Ugh! You're a nightmare!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ariana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ugh! You're a nightmare!$"
 
 SE_Text_RocketFinalAfter:
-	.string "Archer: …Fine. You win.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Fine. You win.\p"
 	.string "We took this Larvitar from MT.\n"
 	.string "Silver as an egg, to raise the\l"
-	.string "strongest POKéMON of Team Rocket.\p"
+	.string "strongest Pokémon of Team Rocket.\p"
 	.string "Take it. It likes you better.$"
 
 SE_Text_RocketFinalBye:
-	.string "Ariana: Giovanni answered at last.\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ariana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Giovanni answered at last.\n"
 	.string "Proton has his supplies in a\l"
 	.string "warehouse on Five Island.\p"
-	.string "Archer: Those crates are all he\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Those crates are all he\n"
 	.string "needs to start over.\p"
 	.string "Our boss is waiting in Kanto.\n"
 	.string "You'll never find him!$"
@@ -305,7 +305,7 @@ SE_Text_WarehouseGruntAfter3:
 	.string "at the back of the warehouse.$"
 
 SE_Text_WarehouseProtonIntro:
-	.string "Proton: You again? Do you enjoy\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Proton:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You again? Do you enjoy\n"
 	.string "ruining everything?\p"
 	.string "This time I'm not losing. The boss\n"
 	.string "is counting on me!$"
@@ -314,11 +314,11 @@ SE_Text_WarehouseProtonDefeat:
 	.string "Why does this keep happening?!$"
 
 SE_Text_WarehouseProtonAfter:
-	.string "Proton: Fine, fine… Take one of\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Proton:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fine, fine… Take one of\n"
 	.string "these. We have no use for it now.$"
 
 SE_Text_WarehouseProtonBye:
-	.string "Proton: …And now you've got the\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Proton:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …And now you've got the\n"
 	.string "cargo manifest too. Great.\p"
 	.string "Every crate goes to the boss, in\n"
 	.string "the old hideout under the Celadon\l"
@@ -346,7 +346,7 @@ SE_Text_CeladonGruntAfter3:
 	.string "floor…$"
 
 SE_Text_GiovanniFinalIntro:
-	.string "Giovanni: So you're the CHAMPION who\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Giovanni:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you're the champion who\n"
 	.string "beat my executives in Johto.\p"
 	.string "I left Team Rocket once because a\n"
 	.string "child defeated me.\p"
@@ -362,20 +362,20 @@ SE_Text_GiovanniFinalDefeat:
 	.string "…I see. It was no fluke.$"
 
 SE_Text_GiovanniFinalAfter:
-	.string "Giovanni: Your bond with your\n"
-	.string "POKéMON is stronger than my ambition.\p"
-	.string "Take this MASTER BALL we took from\n"
-	.string "Silph. A true TRAINER should have it.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Giovanni:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your bond with your\n"
+	.string "Pokémon is stronger than my ambition.\p"
+	.string "Take this Master Ball we took from\n"
+	.string "Silph. A true trainer should have it.$"
 
 SE_Text_GiovanniFinalBye:
-	.string "Giovanni: Team Rocket is finished.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Giovanni:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Team Rocket is finished.\n"
 	.string "The crates go back to Silph. Tell\l"
 	.string "the police they can have this room.\p"
 	.string "I'll train alone, far from here.\p"
-	.string "Until we meet again, CHAMPION.$"
+	.string "Until we meet again, champion.$"
 
 SE_Text_SilphPresidentGift:
-	.string "President: I heard the news!\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I heard the news!\n"
 	.string "You stopped Giovanni for good!\p"
 	.string "The police brought back every crate\n"
 	.string "from Celadon: our prototype parts,\l"
@@ -384,7 +384,7 @@ SE_Text_SilphPresidentGift:
 	.string "Please, accept our latest creation!$"
 
 SE_Text_SilphPresidentGiftAfter:
-	.string "President: That Porygon2 was made\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That Porygon2 was made\n"
 	.string "right here at Silph.\p"
 	.string "It holds a DUBIOUS DISC… Our\n"
 	.string "engineers say it does something odd.$"
@@ -411,7 +411,7 @@ SE_Text_EternaGruntAfter2:
 	.string "he vanished at Spear Pillar.$"
 
 SE_Text_EternaScientistIntro:
-	.string "Travis: Charon's\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Travis:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Charon's\n"
 	.string "assistant? No, I work for Cyrus!\p"
 	.string "Cyrus came back from the other world.\n"
 	.string "I won't let you get in his way!$"
@@ -420,17 +420,17 @@ SE_Text_EternaScientistDefeat:
 	.string "My calculations were off…$"
 
 SE_Text_EternaScientistAfter:
-	.string "Travis: Cyrus wanted this\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Travis:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cyrus wanted this\n"
 	.string "Gible for his new team…\p"
 	.string "Take it. It never liked me anyway.$"
 
 SE_Text_EternaScientistBye:
-	.string "Travis: Cyrus is waiting\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Travis:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cyrus is waiting\n"
 	.string "in his old office, at the Galactic\l"
 	.string "HQ in Veilstone.$"
 
 SE_Text_CyrusFinalIntro:
-	.string "Cyrus: So you are the one who\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cyrus:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you are the one who\n"
 	.string "stopped my commanders again.\p"
 	.string "I saw a world without spirit,\n"
 	.string "without strife. And yet…\p"
@@ -441,12 +441,12 @@ SE_Text_CyrusFinalDefeat:
 	.string "…This feeling. I remember it.$"
 
 SE_Text_CyrusFinalAfter:
-	.string "Cyrus: The strength of your spirit…\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cyrus:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The strength of your spirit…\n"
 	.string "It is what I tried to erase.\p"
 	.string "Perhaps I was the one who was wrong.\n"
 	.string "Take this. I no longer need it.$"
 
 SE_Text_CyrusFinalBye:
-	.string "Cyrus: Team Galactic is over.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cyrus:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Team Galactic is over.\n"
 	.string "Tell Looker he can rest.\p"
-	.string "Farewell… CHAMPION.$"
+	.string "Farewell… Champion.$"

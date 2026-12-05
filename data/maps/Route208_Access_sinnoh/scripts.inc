@@ -17,8 +17,8 @@ Route208_Access_EventScript_PtNpc2::
 
 Route208_Access_Text_PtNpc2::
 	.string "If you say Hearthome City, I only say\n"
-	.string "this: POKéMON CONTESTS!\p"
-	.string "I'm going to enter my darling POKéMON\n"
+	.string "this: Pokémon contests!\p"
+	.string "I'm going to enter my darling Pokémon\n"
 	.string "in them!$"
 
 Route208_Access_EventScript_PtNpc3::
@@ -30,4 +30,4 @@ Route208_Access_EventScript_PtNpc3::
 	end
 
 Route208_Access_Text_PtNpc3_0::
-	.string "Clefairy: Pippii?!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pippii?!$"

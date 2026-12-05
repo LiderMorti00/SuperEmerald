@@ -16,7 +16,7 @@ MtCoronet_1F_TunnelRoom_Text_GruntDefeat::
 	.string "Where do you get that power?!$"
 
 MtCoronet_1F_TunnelRoom_Text_GruntIntro::
-	.string "A TRAINER? All the way down here?\n"
+	.string "A trainer? All the way down here?\n"
 	.string "OK, let's see how tough you are.$"
 
 MtCoronet_1F_TunnelRoom_EventScript_Grunt2::

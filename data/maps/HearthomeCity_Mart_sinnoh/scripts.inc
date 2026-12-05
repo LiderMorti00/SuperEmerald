@@ -12,7 +12,7 @@ HearthomeCity_Mart_EventScript_PtNpc1::
 HearthomeCity_Mart_Text_PtNpc1_0::
 	.string "The item REVIVE is something I could\n"
 	.string "use now.\p"
-	.string "But I've only got two GYM BADGES, so I\n"
+	.string "But I've only got two gym badges, so I\n"
 	.string "can't buy any yet…$"
 
 HearthomeCity_Mart_EventScript_PtNpc2::

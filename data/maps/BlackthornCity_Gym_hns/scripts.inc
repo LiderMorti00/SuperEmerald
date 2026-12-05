@@ -30,7 +30,7 @@ BlackthornGym_Text_CooltrainermPaulAfterBattleText::
 	.string "special treatment here!$"
 
 BlackthornGym_Text_CooltrainermPaulBeatenText::
-    .string "My dragon POKéMON lost?$"
+    .string "My dragon Pokémon lost?$"
 
 BlackthornGym_Text_CooltrainermPaulSeenText::
     .string "Your first battle against dragons?\p"
@@ -49,7 +49,7 @@ BlackthornGym_Text_CooltrainerfLolaBeatenText::
     .string "Way to go!$"
 
 BlackthornGym_Text_CooltrainerfLolaSeenText::
-    .string "Dragons are sacred POKéMON.\p"
+    .string "Dragons are sacred Pokémon.\p"
     .string "They are full of life energy.\p"
     .string "If you're not serious, you won't\n"
     .string "be able to beat them.$"
@@ -61,7 +61,7 @@ BlackthornGym_Text_ClairIntroText::
     .string "Pokémon League's Elite Four.\p"
     .string "Do you still want to take me on?\p"
     .string "…Fine. Let's do it!\p"
-    .string "As a GYM LEADER, I will use my full\n"
+    .string "As a gym leader, I will use my full\n"
     .string "power against any opponent!$"
 
 SE_J_BlackthornCity_Gym_hns_BlackthornGym_EventScript_Clair::
@@ -106,7 +106,7 @@ BlackthornGym_Text_CooltrainerfFranBeatenText::
     .string "Awww… I lost…$"
 
 BlackthornGym_Text_CooltrainerfFranSeenText::
-    .string "I can't allow a nameless TRAINER\n"
+    .string "I can't allow a nameless trainer\n"
     .string "past me!\p"
     .string "Clair would be livid if I did!$"
 
@@ -117,7 +117,7 @@ BlackthornGym_EventScript_Cody::
 
 BlackthornGym_Text_CooltrainermCodyAfterBattleText::
     .string "Members of our dragon-user clan\n"
-    .string "can use dragon POKéMON only after\l"
+    .string "can use dragon Pokémon only after\l"
     .string "our MASTER allows it.$"
 
 BlackthornGym_Text_CooltrainermCodyBeatenText::
@@ -125,7 +125,7 @@ BlackthornGym_Text_CooltrainermCodyBeatenText::
 
 BlackthornGym_Text_CooltrainermCodySeenText::
     .string "I just got access to use DRAGON-\n"
-    .string "type POKéMON!$"
+    .string "type Pokémon!$"
 
 BlackthornGym_EventScript_Statue::
 	lock

@@ -34,7 +34,7 @@ MtMortar_2F_EventScript_Nerd::
 MtMortar_2F_Text_SupernerdHughAfter::
 	.string "I'm investigating Mt. Mortar,\n"
 	.string "but my pal's gone AWOL.\p"
-	.string "Have you seen a TRAINER who\n"
+	.string "Have you seen a trainer who\n"
 	.string "has a Slowpoke that can use\l"
 	.string "STRENGTH?$"
 

@@ -29,7 +29,7 @@ EcruteakCity_SageOffice2_EventScript_SageC::
 	end
 
 EcruteakTinTowerEntrance_Text_Gramps::
-	.string "When the tower burned, both POKéMON\n"
+	.string "When the tower burned, both Pokémon\n"
 	.string "flew away. For generations, we have\l"
 	.string "kept watch for their return.$"
 

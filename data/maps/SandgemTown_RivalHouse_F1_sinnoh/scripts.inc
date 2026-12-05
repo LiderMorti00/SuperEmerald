@@ -13,7 +13,7 @@ SandgemTown_RivalHouse_F1_EventScript_PtNpc1::
 SandgemTown_RivalHouse_F1_Text_PtNpc1::
 	.string "Ah, so that Rowan fellow is back? He's\n"
 	.string "quite the remarkable man.\p"
-	.string "He's been studying POKéMON since way,\n"
+	.string "He's been studying Pokémon since way,\n"
 	.string "way back.\p"
 	.string "My son and grandchild help Rowan with\n"
 	.string "his studies now.$"
@@ -24,22 +24,22 @@ SandgemTown_RivalHouse_F1_EventScript_SNNational::
 	end
 
 SandgemTown_RivalHouse_F1_Text_SNNational::
-	.string "Oh, my! You've got a National POKéDEX?\p"
+	.string "Oh, my! You've got a National Pokédex?\p"
 	.string "How fantastic is that?!\p"
 	.string "Rowan should be delighted. It will\n"
 	.string "greatly help his research.\p"
-	.string "But, young TRAINER… You should know\n"
+	.string "But, young trainer… You should know\n"
 	.string "this.\p"
 	.string "In this world, there are 300… No, 400…\p"
 	.string "No, no, no! There're a lot more kinds of\n"
-	.string "POKéMON than that!$"
+	.string "Pokémon than that!$"
 
 SandgemTown_RivalHouse_F1_Text_SNSwarm1::
 	.string "Oh, hi, {PLAYER}!\p"
 	.string "There was news on TV saying there is a\n"
-	.string "massive outbreak of POKéMON!\p"
+	.string "massive outbreak of Pokémon!\p"
 	.string "That'd be great for filling up your\n"
-	.string "POKéDEX!$"
+	.string "Pokédex!$"
 
 SE_S_SandgemTown_RivalHouse_F1_SandgemTown_RivalHouse_F1_EventScript_PtNpc2::
 	msgbox SandgemTown_RivalHouse_F1_Text_SNSwarm1, MSGBOX_NPC

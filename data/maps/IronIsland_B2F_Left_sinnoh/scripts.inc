@@ -84,7 +84,7 @@ IronIsland_B2F_Left_Text_BrendonPost::
 	.string "They were going to close this place up\n"
 	.string "so no one could get in.\p"
 	.string "But, they left it open so people and\n"
-	.string "POKéMON can get together here.$"
+	.string "Pokémon can get together here.$"
 
 IronIsland_B2F_Left_Text_BrendonDefeat::
 	.string "You played me like an amateur!$"
@@ -103,11 +103,11 @@ IronIsland_B2F_Left_Text_QuentinPost::
 	.string "I think…$"
 
 IronIsland_B2F_Left_Text_QuentinDefeat::
-	.string "Maybe I should head to the GYM and\n"
+	.string "Maybe I should head to the gym and\n"
 	.string "work out there…$"
 
 IronIsland_B2F_Left_Text_QuentinIntro::
-	.string "The Canalave GYM folks use this place\n"
+	.string "The Canalave Gym folks use this place\n"
 	.string "as their training grounds.$"
 
 IronIsland_B2F_Left_EventScript_Jonah::
@@ -117,7 +117,7 @@ IronIsland_B2F_Left_EventScript_Jonah::
 
 IronIsland_B2F_Left_Text_JonahPost::
 	.string "This mine's been abandoned, but now\n"
-	.string "it's home to many POKéMON.\p"
+	.string "it's home to many Pokémon.\p"
 	.string "I guess everything finds a place to\n"
 	.string "call home someday…$"
 
@@ -126,9 +126,9 @@ IronIsland_B2F_Left_Text_JonahDefeat::
 	.string "win there. Would've been real nice.$"
 
 IronIsland_B2F_Left_Text_JonahIntro::
-	.string "If we were to battle, your POKéMON\n"
+	.string "If we were to battle, your Pokémon\n"
 	.string "would become tougher.\p"
-	.string "Likewise, my POKéMON would also become\n"
+	.string "Likewise, my Pokémon would also become\n"
 	.string "tougher.\p"
 	.string "It's all good. This calls for a battle!$"
 
@@ -138,17 +138,17 @@ IronIsland_B2F_Left_EventScript_Brenda::
 	end
 
 IronIsland_B2F_Left_Text_BrendaPost::
-	.string "Tough POKéMON… Tough TRAINERS…\p"
+	.string "Tough Pokémon… Tough trainers…\p"
 	.string "Their strength comes from their bond.\n"
 	.string "And that's something that can be\p"
 	.string "made stronger anywhere.$"
 
 IronIsland_B2F_Left_Text_BrendaDefeat::
 	.string "That was good. You've bonded well with\n"
-	.string "your POKéMON.$"
+	.string "your Pokémon.$"
 
 IronIsland_B2F_Left_Text_BrendaIntro::
-	.string "Tough POKéMON… Tough TRAINERS…\p"
+	.string "Tough Pokémon… Tough trainers…\p"
 	.string "You tell me, where else can I find a\n"
 	.string "place as good as this to train?$"
 

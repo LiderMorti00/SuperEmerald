@@ -6,7 +6,7 @@ MountMortar4_Text_KiyoIntro::
 	.string "Hey!\p"
 	.string "I am the KARATE KING! I train alone\n"
 	.string "here in the dark!\p"
-	.string "You're the CHAMPION, aren't you?\n"
+	.string "You're the champion, aren't you?\n"
 	.string "I'm not ready to face you yet.\p"
 	.string "Come back when my training is\n"
 	.string "finished. Hwaaarggh!$"

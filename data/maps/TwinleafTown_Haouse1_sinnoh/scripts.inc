@@ -11,7 +11,7 @@ TwinleafTown_Haouse1_Text_PtNpc1::
 	.string "The Pokémon professor in the next\n"
 	.string "town over once spent four long years\l"
 	.string "away on his research.\p"
-	.string "I wonder what amazing POKéMON he\n"
+	.string "I wonder what amazing Pokémon he\n"
 	.string "found while he was gone?$"
 
 TwinleafTown_Haouse1_EventScript_PtNpc2::
@@ -20,4 +20,4 @@ TwinleafTown_Haouse1_EventScript_PtNpc2::
 
 TwinleafTown_Haouse1_Text_PtNpc2::
 	.string "Listen, listen! I want a cute\n"
-	.string "POKéMON too!$"
+	.string "Pokémon too!$"

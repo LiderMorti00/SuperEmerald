@@ -23,7 +23,7 @@ GalacticHQ_B2F_EventScript_PtNpc2::
 
 GalacticHQ_B2F_Text_PtNpc2_0::
 	.string "Team Galactic was going to set free\n"
-	.string "all POKéMON, and then own it all!\p"
+	.string "all Pokémon, and then own it all!\p"
 	.string "Now look at us. We're just cleaning\n"
 	.string "up the labs.$"
 

@@ -19,7 +19,7 @@ PokemonMansion_Text_PtNpc2::
 	.string "garden.\p"
 	.string "The garden is open for all visitors to\n"
 	.string "enjoy.\p"
-	.string "However, please beware--wild POKéMON\n"
+	.string "However, please beware--wild Pokémon\n"
 	.string "may appear in the garden.$"
 
 PokemonMansion_EventScript_SNMAsk::
@@ -116,19 +116,19 @@ PokemonMansion_EventScript_PtNpc3::
 PokemonMansion_Text_SNMExplain::
 	.string "Welcome.\p"
 	.string "Here, you may challenge the mansion's\n"
-	.string "pride--the five TRAINER maids.\p"
+	.string "pride--the five trainer maids.\p"
 	.string "The challenge is to beat all five of us\n"
 	.string "in a row without a break.\p"
 	.string "In addition to beating us, if you can\n"
 	.string "beat us in a specific number of turns,\p"
 	.string "there will be a special gift.\p"
 	.string "Incidentally, a turn refers to the time\n"
-	.string "it takes for a TRAINER and the\l"
+	.string "it takes for a trainer and the\l"
 	.string "opponent\p"
 	.string "to each make an action.\p"
 	.string "In this case, action refers to making a\n"
-	.string "POKéMON use a move, using an item, or\p"
-	.string "switching a POKéMON.\p"
+	.string "Pokémon use a move, using an item, or\p"
+	.string "switching a Pokémon.\p"
 	.string "And now…$"
 
 PokemonMansion_EventScript_SNMBoss::
@@ -195,14 +195,14 @@ PokemonMansion_Movement_SNMLeave::
 	step_end
 
 PokemonMansion_Text_SNMLiamDefeat::
-	.string "Wonderful! You're a marvel of a TRAINER!\p"
+	.string "Wonderful! You're a marvel of a trainer!\p"
 	.string "Oh, I'll ask you not to pry into what I'm\n"
 	.string "doing in the back of the mansion.\p"
 	.string "This knowing wink is all you'll get out\n"
 	.string "of me.$"
 
 PokemonMansion_Text_SNMLiamIntro::
-	.string "A TRAINER would come here and pull me\n"
+	.string "A trainer would come here and pull me\n"
 	.string "into a battle…?\p"
 	.string "I never expected this, but I may as\n"
 	.string "well enjoy it, don't you think?$"

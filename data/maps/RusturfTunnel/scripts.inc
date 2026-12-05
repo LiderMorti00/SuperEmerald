@@ -421,11 +421,11 @@ RusturfTunnel_Text_ComeAndGetSome:
 	.string "Come and get some, then!$"
 
 RusturfTunnel_Text_Peeko:
-	.string "Peeko: Pii pihyoh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pii pihyoh!$"
 
 RusturfTunnel_Text_GruntIntro:
 	.string "Grah, keelhaul it all!\p"
-	.string "That hostage POKéMON turned out to\n"
+	.string "That hostage Pokémon turned out to\n"
 	.string "be worthless!\p"
 	.string "And to think I made a getaway…\n"
 	.string "In this tunnel to nowhere!\p"
@@ -463,7 +463,7 @@ RusturfTunnel_Text_ThankYouLetsGoHomePeeko:
 	.string "by the sea near Petalburg Woods.\p"
 	.string "Come, Peeko, we should make our way\n"
 	.string "home.\p"
-	.string "Peeko: Pihyoh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pihyoh!$"
 
 RusturfTunnel_Text_WhyCantTheyKeepDigging:
 	.string "… …\p"
@@ -490,8 +490,8 @@ RusturfTunnel_Text_YouShatteredBoulderTakeHM:
 
 RusturfTunnel_Text_ExplainStrength:
 	.string "That HM contains STRENGTH.\p"
-	.string "Bring a POKéMON that can learn it.\n"
-	.string "With the right BADGE, it can move\l"
+	.string "Bring a Pokémon that can learn it.\n"
+	.string "With the right badge, it can move\l"
 	.string "large boulders for you.$"
 
 RusturfTunnel_Text_WandaReunion:
@@ -511,15 +511,15 @@ RusturfTunnel_Text_BoyfriendOnOtherSideOfRock:
 RusturfTunnel_Text_MikeIntro:
 	.string "What do you call a wild man up in the\n"
 	.string "mountains? A mountain man, right?\p"
-	.string "So why don't they call a POKéMON in\n"
-	.string "the mountains a mountain POKéMON?$"
+	.string "So why don't they call a Pokémon in\n"
+	.string "the mountains a mountain Pokémon?$"
 
 RusturfTunnel_Text_MikeDefeat:
-	.string "My POKéMON…\n"
+	.string "My Pokémon…\n"
 	.string "Ran out of power…$"
 
 RusturfTunnel_Text_MikePostBattle:
 	.string "They halted development here to\n"
-	.string "protect POKéMON, right?\l"
+	.string "protect Pokémon, right?\l"
 	.string "There's a feel-good story!$"
 

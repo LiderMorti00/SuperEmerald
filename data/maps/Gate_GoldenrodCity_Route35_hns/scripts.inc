@@ -4,7 +4,7 @@ Gate_GoldenrodCity_Route35_hns_MapScripts::
 
 Route35GoldenrodGate_Text_RandyAskFavor::
 	.string "My buddy on Route 31 and I used to\n"
-	.string "send MAIL by POKéMON.\p"
+	.string "send MAIL by Pokémon.\p"
 	.string "Now we just call each other on the\n"
 	.string "POKéGEAR. Times change, huh?$"
 
@@ -34,7 +34,7 @@ Gate_GoldenrodCity_Route35_EventScript_Lady2::
 	end
 
 Route35GoldenrodGate_Text_PokefanF_Lullaby::
-	.string "I like the POKéMON Lullaby they play\n"
+	.string "I like the Pokémon Lullaby they play\n"
 	.string "on the radio.$"
 
 Gate_GoldenrodCity_Route35_EventScript_Fisher::
@@ -46,7 +46,7 @@ Gate_GoldenrodCity_Route35_EventScript_Fisher::
 	end
 
 Route35GoldenrodGate_Text_Fisher::
-	.string "I wonder how many kinds of POKéMON\n"
+	.string "I wonder how many kinds of Pokémon\n"
 	.string "there are in the world.\p"
 	.string "Three years ago, Prof. Oak said that\n"
 	.string "there were 150 different kinds.\p"

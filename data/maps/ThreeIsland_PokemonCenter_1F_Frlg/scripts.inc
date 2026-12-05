@@ -40,8 +40,8 @@ ThreeIsland_PokemonCenter_1F_Text_ImpossibleToSurfBetweenIslands::
 	.string "treacherous.$"
 
 ThreeIsland_PokemonCenter_1F_Text_AlwaysBerriesInBerryForest::
-	.string "Let's crush BERRIES!\n"
-	.string "…That'd be wasting BERRIES?\p"
-	.string "You can always find some BERRIES\n"
+	.string "Let's crush berries!\n"
+	.string "…That'd be wasting berries?\p"
+	.string "You can always find some berries\n"
 	.string "on the ground in Berry Forest.$"
 

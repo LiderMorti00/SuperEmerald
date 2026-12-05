@@ -107,7 +107,7 @@ Route216_Text_MariaDefeat::
 Route216_Text_MariaIntro::
 	.string "To be ready to answer any call! To be\n"
 	.string "ready to accept any challenge!\p"
-	.string "That is the way of a TRAINER!$"
+	.string "That is the way of a trainer!$"
 
 Route216_EventScript_Kaitlyn::
 	trainerbattle_single TRAINER_HUGH_SINNOH, Route216_Text_KaitlynIntro, Route216_Text_KaitlynDefeat
@@ -116,14 +116,14 @@ Route216_EventScript_Kaitlyn::
 
 Route216_Text_KaitlynPost::
 	.string "If it was skiing, I wouldn't lose. I\n"
-	.string "should go ski with my POKéMON…$"
+	.string "should go ski with my Pokémon…$"
 
 Route216_Text_KaitlynDefeat::
 	.string "Snivel…$"
 
 Route216_Text_KaitlynIntro::
 	.string "The fun things about winter! One,\n"
-	.string "skiing! Two, POKéMON!$"
+	.string "skiing! Two, Pokémon!$"
 
 Route216_EventScript_Edward::
 	trainerbattle_single TRAINER_PHIL_SINNOH, Route216_Text_EdwardIntro, Route216_Text_EdwardDefeat
@@ -133,7 +133,7 @@ Route216_EventScript_Edward::
 	end
 
 Route216_Text_EdwardPost::
-	.string "You know how to play your POKéMON\n"
+	.string "You know how to play your Pokémon\n"
 	.string "with an edge!$"
 
 Route216_EventScript_Edward_Rematch::

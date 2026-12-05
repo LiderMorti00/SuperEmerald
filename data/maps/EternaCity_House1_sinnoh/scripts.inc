@@ -8,7 +8,7 @@ EternaCity_House1_EventScript_PtNpc1::
 
 EternaCity_House1_Text_PtNpc1::
 	.string "Eterna came to be long ago in honor of\n"
-	.string "ancient POKéMON.\p"
+	.string "ancient Pokémon.\p"
 	.string "Though many things have changed,\n"
 	.string "what is important has not.\p"
 	.string "I hope it remains that way forever\n"
@@ -19,7 +19,7 @@ EternaCity_House1_EventScript_PtNpc2::
 	end
 
 EternaCity_House1_Text_PtNpc2::
-	.string "Have you seen the POKéMON statue?\p"
+	.string "Have you seen the Pokémon statue?\p"
 	.string "When I was a wee child, it used to be\n"
 	.string "the centerpiece of many festivals…$"
 
@@ -57,7 +57,7 @@ EternaCity_House1_Text_PtNpc3_No::
 EternaCity_House1_Text_PtNpc3::
 	.string "Sheesh! What's the world coming to?!\p"
 	.string "Someone ripped off the descriptive\n"
-	.string "plate from the POKéMON statue!\p"
+	.string "plate from the Pokémon statue!\p"
 	.string "Now no one can read the inscription!\n"
 	.string "Why would someone do that?\p"
 	.string "Actually, want to know what it said?$"

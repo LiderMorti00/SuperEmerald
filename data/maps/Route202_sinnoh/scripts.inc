@@ -9,9 +9,9 @@ Route202_EventScript_Tristan::
 	end
 
 Route202_Text_TristanPost::
-	.string "Don't be shy about talking to TRAINERS\n"
+	.string "Don't be shy about talking to trainers\n"
 	.string "you'd like to battle.\p"
-	.string "POKéMON grow stronger and stronger\n"
+	.string "Pokémon grow stronger and stronger\n"
 	.string "from battling.$"
 
 Route202_EventScript_Tristan_Rematch::
@@ -23,7 +23,7 @@ Route202_Text_TristanDefeat::
 	.string "Too strong! Too strong!$"
 
 Route202_Text_TristanIntro::
-	.string "You're a POKéMON TRAINER, and so am I!\n"
+	.string "You're a Pokémon trainer, and so am I!\n"
 	.string "Our eyes met, so battle we must!$"
 
 Route202_EventScript_Natalie::
@@ -32,14 +32,14 @@ Route202_EventScript_Natalie::
 	end
 
 Route202_Text_NataliePost::
-	.string "My POKéMON are all tuckered out! I\n"
-	.string "need to go to a POKéMON CENTER!$"
+	.string "My Pokémon are all tuckered out! I\n"
+	.string "need to go to a Pokémon CENTER!$"
 
 Route202_Text_NatalieDefeat::
 	.string "Oh, boo! I can't win!$"
 
 Route202_Text_NatalieIntro::
-	.string "I spy, with my little eye… A TRAINER!\p"
+	.string "I spy, with my little eye… A trainer!\p"
 	.string "A battle, please!$"
 
 Route202_EventScript_Logan::
@@ -55,7 +55,7 @@ Route202_Text_LoganDefeat::
 	.string "You beat me?! You've got talent!$"
 
 Route202_Text_LoganIntro::
-	.string "Let's have a POKéMON battle! Humph!\n"
+	.string "Let's have a Pokémon battle! Humph!\n"
 	.string "But I'm gonna win!$"
 
 Route202_EventScript_PtNpc1::
@@ -63,7 +63,7 @@ Route202_EventScript_PtNpc1::
 	end
 
 Route202_Text_PtNpc1::
-	.string "Some POKéMON only appear in the\n"
+	.string "Some Pokémon only appear in the\n"
 	.string "morning.\p"
 	.string "Some only come out at night.\p"
 	.string "I'll keep looking till I've seen them\n"

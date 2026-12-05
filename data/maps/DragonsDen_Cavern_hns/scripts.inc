@@ -61,7 +61,7 @@ DragonsDen_Cavern_Text_CooltrainerfCaraAfter::
     .string "Soon I'm going to get permission\n"
     .string "from our MASTER to use dragons.\p"
     .string "When I do, I'm going to become an\n"
-    .string "admirable dragon TRAINER and gain\l"
+    .string "admirable dragon trainer and gain\l"
     .string "our MASTER's approval.$"
 
 DragonsDen_Cavern_Text_CooltrainerfCaraBeaten::

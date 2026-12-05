@@ -49,7 +49,7 @@ Route228_House2_Text_PtNpc1_1::
 	.string "this to you…$"
 
 Route228_House2_Text_PtNpc1_0::
-	.string "You're a TRAINER who travels all over…\n"
+	.string "You're a trainer who travels all over…\n"
 	.string "Have you been to Sunyshore, the port\l"
 	.string "town?\p"
 	.string "Would… Would you lend an ear to this\n"

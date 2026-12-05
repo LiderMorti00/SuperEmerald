@@ -15,5 +15,5 @@ JubilifeCity_Flat3_F3_EventScript_PtNpc2::
 	end
 
 JubilifeCity_Flat3_F3_Text_PtNpc2::
-	.string "I collect POKéMON figures. I have\n"
+	.string "I collect Pokémon figures. I have\n"
 	.string "over a hundred!$"

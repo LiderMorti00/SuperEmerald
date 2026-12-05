@@ -39,5 +39,5 @@ SootopolisCity_House1_Text_ExplainBrickBreak:
 	.string "so horrible that I can't describe it.$"
 
 SootopolisCity_House1_Text_Kecleon:
-	.string "Kecleon: Puu puhyaah.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kecleon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Puu puhyaah.$"
 

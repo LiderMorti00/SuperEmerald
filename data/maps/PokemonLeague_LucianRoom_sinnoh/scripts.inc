@@ -23,8 +23,8 @@ PokemonLeague_LucianRoom_Text_Defeat::
 	.string "the Elite Four.\p"
 	.string "However, that doesn't mean you're done\n"
 	.string "with the Pokémon League.\p"
-	.string "There remains the CHAMPION.\p"
-	.string "I should warn you--the CHAMPION is far\n"
+	.string "There remains the champion.\p"
+	.string "I should warn you--the champion is far\n"
 	.string "stronger than the Elite Four.\p"
 	.string "Now, go on. Step through the doorway\n"
 	.string "to your final battle.$"
@@ -75,4 +75,4 @@ PokemonLeague_LucianRoom_EventScript_SERematchIntro:: @ Super Emerald: the remat
 	goto PokemonLeague_LucianRoom_EventScript_SNRematchBattle
 
 PokemonLeague_LucianRoom_Text_SERematchIntro::
-	.string "Lucian: Ah, the CHAMPION returns.\pI have read a great many books since\nour last battle.\pLet us see whether all that study\nwas enough.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, the champion returns.\pI have read a great many books since\nour last battle.\pLet us see whether all that study\nwas enough.$"

@@ -10,8 +10,8 @@ CanalaveCity_Mart_EventScript_PtNpc1::
 	end
 
 CanalaveCity_Mart_Text_PtNpc1_0::
-	.string "A POKé BALL that makes it easy to\n"
-	.string "catch the same kinds of POKéMON…\p"
+	.string "A Poké Ball that makes it easy to\n"
+	.string "catch the same kinds of Pokémon…\p"
 	.string "Well, that's the REPEAT BALL!$"
 
 CanalaveCity_Mart_EventScript_PtNpc2::
@@ -26,4 +26,4 @@ CanalaveCity_Mart_Text_PtNpc2_0::
 	.string "training on Iron Island.\p"
 	.string "I'm sure they'd appreciate it.\p"
 	.string "It can be rough out there, especially\n"
-	.string "since there's no POKéMON Center.$"
+	.string "since there's no Pokémon Center.$"

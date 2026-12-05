@@ -42,8 +42,8 @@ OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Done::
 	end
 
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_DoneT::
-	.string "Our POKéMON are getting along great\n"
-	.string "with their new TRAINERS, don't you\l"
+	.string "Our Pokémon are getting along great\n"
+	.string "with their new trainers, don't you\l"
 	.string "think?$"
 
 OreburghCity_Flat2_F1_EventScript_PtNpc2::
@@ -73,7 +73,7 @@ OreburghCity_Flat2_F1_Text_PtNpc2_No::
 	.string "right here waiting!$"
 
 OreburghCity_Flat2_F1_Text_PtNpc2::
-	.string "Listen, listen. Do you have a POKéMON\n"
+	.string "Listen, listen. Do you have a Pokémon\n"
 	.string "called Machop?\p"
 	.string "Would you be willing to trade your\n"
 	.string "Machop for my Abra?$"
@@ -83,9 +83,9 @@ OreburghCity_Flat2_F1_EventScript_PtNpc3::
 	end
 
 OreburghCity_Flat2_F1_Text_PtNpc3::
-	.string "When you trade a POKéMON, the item\n"
+	.string "When you trade a Pokémon, the item\n"
 	.string "it's holding is traded as well.\p"
 	.string "That's pretty cool, huh?\p"
 	.string "It means you can send an item as a\n"
-	.string "gift along with your POKéMON in a\l"
+	.string "gift along with your Pokémon in a\l"
 	.string "trade!$"

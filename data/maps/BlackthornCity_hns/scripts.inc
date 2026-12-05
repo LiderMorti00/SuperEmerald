@@ -15,7 +15,7 @@ BlackthornCity_EventScript_ClairNotBeaten::
 	end
 
 BlackthornCity_Text_ClairUnbeaten::
-	.string "Clair is the GYM LEADER here.\p"
+	.string "Clair is the gym leader here.\p"
 	.string "I've never heard of her losing to\n"
 	.string "anyone other than Lance.$"
 
@@ -31,7 +31,7 @@ SE_J_BlackthornCity_hns_BlackthornCity_EventScript_GymBoy::
 	end
 
 BlackthornCity_MeetSantosText::
-	.string "Santos: …\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Santos:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …\p"
 	.string "I'm Santos of the weekday family.\p"
 	.string "Take a guess.$"
 
@@ -45,14 +45,14 @@ BlackthornCity_EventScript_CoolTrainerF2::
 
 BlackthornCooltrainerF2Text::
 	.string "Wow, you came through the Ice Path?\p"
-	.string "You must be a real hotshot TRAINER!$"
+	.string "You must be a real hotshot trainer!$"
 
 BlackthornCity_EventScript_CoolTrainerF::
 	msgbox BlackthornCooltrainerF1Text, MSGBOX_NPC
 	end
 
 BlackthornCooltrainerF1Text::
-	.string "Are you going to make your POKéMON\n"
+	.string "Are you going to make your Pokémon\n"
 	.string "remember some moves?$"
 
 BlackthornCity_EventScript_BlackBelt::

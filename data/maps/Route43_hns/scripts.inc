@@ -16,7 +16,7 @@ Route43_Text_CamperSpencerBeaten::
 
 Route43_Text_CamperSpencerSeen::
     .string "I can do so much with my\n"
-    .string "POKéMON--it's super-fun!$"
+    .string "Pokémon--it's super-fun!$"
 
 Route43_EventScript_Tiffany::
 	trainerbattle_single TRAINER_TIFFANY_HNS, Route43_Text_PicnickerTiffanySeen, Route43_Text_PicnickerTiffanyBeaten, Route43_EventScript_RegisterTiffany
@@ -26,7 +26,7 @@ Route43_EventScript_Tiffany::
 	end
 
 Route43_Text_PicnickerTiffanyWantsPicnic::
-    .string "I'm having a picnic with POKéMON.\p"
+    .string "I'm having a picnic with Pokémon.\p"
     .string "Won't you join us?$"
 
 Route43_EventScript_RematchTiffany::
@@ -35,7 +35,7 @@ Route43_EventScript_RematchTiffany::
 	end
 
 Route43_Text_TiffanyPostRematch::
-    .string "I'm having a picnic with POKéMON.\p"
+    .string "I'm having a picnic with Pokémon.\p"
     .string "Won't you join us?$"
 
 Route43_Text_TiffanyRematchDefeat::
@@ -54,7 +54,7 @@ Route43_EventScript_RegisterTiffany::
 	end
 
 Route43_Text_TiffanyRegister::
-    .string "I'm having a picnic with POKéMON.\p"
+    .string "I'm having a picnic with Pokémon.\p"
     .string "Won't you join us?$"
 
 Route43_Text_PicnickerTiffanyBeaten::
@@ -71,7 +71,7 @@ Route43_EventScript_Ben::
 
 Route43_Text_PokemaniacBenAfter::
     .string "What else do I like besides\n"
-    .string "POKéMON?\p"
+    .string "Pokémon?\p"
     .string "Mary on the radio. I bet she's\n"
     .string "cute!$"
 
@@ -79,9 +79,9 @@ Route43_Text_PokemaniacBenBeaten::
     .string "How could you do this to me?$"
 
 Route43_Text_PokemaniacBenSeen::
-    .string "I love POKéMON!\p"
+    .string "I love Pokémon!\p"
     .string "That's why I started--and why I'll\n"
-    .string "keep on collecting POKéMON!$"
+    .string "keep on collecting Pokémon!$"
 
 Route43_EventScript_Marvin::
 	trainerbattle_single TRAINER_MARVIN_HNS, Route43_Text_FisherMarvinSeen, Route43_Text_FisherMarvinBeaten
@@ -90,9 +90,9 @@ Route43_EventScript_Marvin::
 
 Route43_Text_FisherMarvinAfter::
     .string "Kurt's LURE BALL is the best for\n"
-    .string "catching hooked POKéMON.\p"
+    .string "catching hooked Pokémon.\p"
     .string "It's much more effective than a\n"
-    .string "ULTRA BALL.$"
+    .string "Ultra Ball.$"
 
 Route43_Text_FisherMarvinBeaten::
     .string "I lost, but I feel better anyway.$"
@@ -113,8 +113,8 @@ Route43_EventScript_Ron::
 
 Route43_Text_PokemaniacRonAfter::
     .string "It's okay for people to like\n"
-    .string "different types of POKéMON.\p"
-    .string "POKéMON isn't just about having the\n"
+    .string "different types of Pokémon.\p"
+    .string "Pokémon isn't just about having the\n"
     .string "most powerful one.$"
 
 Route43_Text_PokemaniacRonBeaten::
@@ -122,9 +122,9 @@ Route43_Text_PokemaniacRonBeaten::
 
 Route43_Text_PokemaniacRonSeen::
 	.string "Would you get this?\p"
-	.string "Some rude TRAINER made fun of my\n"
-	.string "POKéMON!\p"
-	.string "Darn it! My POKéMON's great!$"
+	.string "Some rude trainer made fun of my\n"
+	.string "Pokémon!\p"
+	.string "Darn it! My Pokémon's great!$"
 
 Route43_EventScript_Brent::
 	trainerbattle_single TRAINER_BRENT_HNS, Route43_Text_PokemaniacBrentSeen, Route43_Text_PokemaniacBrentBeaten, Route43_EventScript_RegisterBrent
@@ -135,7 +135,7 @@ Route43_EventScript_Brent::
 
 Route43_Text_PokemaniacBrentAfter::
     .string "I'd be happy just to own a single\n"
-    .string "rare POKéMON.$"
+    .string "rare Pokémon.$"
 
 Route43_EventScript_RematchBrent::
 	trainerbattle_rematch TRAINER_BRENT_HNS, Route43_Text_BrentRematchIntro, Route43_Text_BrentRematchDefeat
@@ -144,14 +144,14 @@ Route43_EventScript_RematchBrent::
 
 Route43_Text_BrentPostRematch::
     .string "I'd be happy just to own a single\n"
-    .string "rare POKéMON.$"
+    .string "rare Pokémon.$"
 
 Route43_Text_BrentRematchDefeat::
-    .string "Oh, my poor POKéMON! Darlings!$"
+    .string "Oh, my poor Pokémon! Darlings!$"
 
 Route43_Text_BrentRematchIntro::
     .string "Hey! Do you have any rare\n"
-    .string "POKéMON?$"
+    .string "Pokémon?$"
 
 Route43_EventScript_RegisterBrent::
 	special PlayerFaceTrainerAfterBattle
@@ -163,14 +163,14 @@ Route43_EventScript_RegisterBrent::
 
 Route43_Text_BrentRegister::
     .string "I'd be happy just to own a single\n"
-    .string "rare POKéMON.$"
+    .string "rare Pokémon.$"
 
 Route43_Text_PokemaniacBrentBeaten::
-    .string "Oh, my poor POKéMON! Darlings!$"
+    .string "Oh, my poor Pokémon! Darlings!$"
 
 Route43_Text_PokemaniacBrentSeen::
     .string "Hey! Do you have any rare\n"
-    .string "POKéMON?$"
+    .string "Pokémon?$"
 
 Route43_EventScript_Sign1::
 	msgbox Route43_Sign2, MSGBOX_SIGN

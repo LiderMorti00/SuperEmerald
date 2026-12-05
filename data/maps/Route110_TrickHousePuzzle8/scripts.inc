@@ -35,7 +35,7 @@ Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened::
 	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle8_Text_VincentIntro:
-	.string "Not many TRAINERS have made it\n"
+	.string "Not many trainers have made it\n"
 	.string "this far.$"
 
 Route110_TrickHousePuzzle8_Text_VincentDefeat:
@@ -43,7 +43,7 @@ Route110_TrickHousePuzzle8_Text_VincentDefeat:
 
 Route110_TrickHousePuzzle8_Text_VincentPostBattle:
 	.string "You've beaten the Pokémon League\n"
-	.string "CHAMPION? That's too much!$"
+	.string "champion? That's too much!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraIntro:
 	.string "Consider yourself lucky to be\n"

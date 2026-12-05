@@ -9,7 +9,7 @@ Route206_South_EventScript_PtNpc1::
 Route206_South_Text_PtNpc1::
 	.string "What's a Bicycle without this?\p"
 	.string "You've got to have a Flag! It's a\n"
-	.string "POKéMON Accessory!$"
+	.string "Pokémon Accessory!$"
 
 Route206_South_EventScript_SNGateGuard::
 	msgbox Route206_South_Text_SNGateGuard, MSGBOX_NPC

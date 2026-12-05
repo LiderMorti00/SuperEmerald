@@ -14,7 +14,7 @@ BlackthornCity_PokemonCenter_EventScript_Gent::
 BlackthornCity_PokemonCenter1FGentlemanText::
 	.string "Deep inside far-off Indigo\n"
 	.string "PLATEAU is the Pokémon League.\p"
-	.string "I hear the best TRAINERS gather\n"
+	.string "I hear the best trainers gather\n"
 	.string "there from around the country.$"
 
 BlackthornCity_PokemonCenter_EventScript_Twin::
@@ -23,6 +23,6 @@ BlackthornCity_PokemonCenter_EventScript_Twin::
 
 BlackthornCity_PokemonCenter1FTwinText::
 	.string "There was this move I just had\n"
-	.string "to teach my POKéMON.\p"
-	.string "So I got the MOVE DELETER to make\n"
+	.string "to teach my Pokémon.\p"
+	.string "So I got the move DELETER to make\n"
 	.string "it forget an HM move.$"

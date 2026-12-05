@@ -53,11 +53,11 @@ PewterCity_PokemonCenter_1F_Text_TeamRocketMtMoonImOnPhone::
 	.string "Scram!$"
 
 PewterCity_PokemonCenter_1F_Text_Jigglypuff::
-	.string "Jigglypuff: Puu pupuu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jigglypuff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Puu pupuu!$"
 
 PewterCity_PokemonCenter_1F_Text_WhenJiggylypuffSingsMonsGetDrowsy::
 	.string "Yawn!\p"
-	.string "When Jigglypuff sings, POKéMON get\n"
+	.string "When Jigglypuff sings, Pokémon get\n"
 	.string "drowsy…\p"
 	.string "…Me, too…\n"
 	.string "Snore…$"
@@ -67,7 +67,7 @@ PewterCity_PokemonCenter_1F_Text_TradingMyClefairyForPikachu::
 	.string "trading my Clefairy for one.$"
 
 PewterCity_PokemonCenter_1F_Text_TradingPikachuWithKid::
-	.string "I'm trading POKéMON with that kid\n"
+	.string "I'm trading Pokémon with that kid\n"
 	.string "there.\p"
 	.string "I had two Pikachu, so I figured\n"
 	.string "I might as well trade one.$"

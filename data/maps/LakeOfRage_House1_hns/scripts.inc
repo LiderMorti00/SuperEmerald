@@ -7,7 +7,7 @@ HiddenPowerGuy_Text_Intro::
     .string "Here I have meditated. Inside me,\n"
     .string "a new power has been awakened.\p"
     .string "Let me share my power with your\n"
-    .string "POKéMON. Take this, child.$"
+    .string "Pokémon. Take this, child.$"
 
 SE_J_LakeOfRage_House1_hns_LakeOfRage_House1_EventScript_HiddenPowerGuy::
 	lock
@@ -24,6 +24,6 @@ LakeOfRage_House1_EventScript_HiddenPowerGuyAfter::
 
 HiddenPowerGuy_Text_After::
 	.string "HIDDEN POWER changes with each\n"
-	.string "POKéMON that learns it.\p"
+	.string "Pokémon that learns it.\p"
 	.string "Seek the power hidden within\n"
-	.string "your POKéMON.$"
+	.string "your Pokémon.$"

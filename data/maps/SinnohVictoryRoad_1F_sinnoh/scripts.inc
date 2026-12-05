@@ -32,7 +32,7 @@ SinnohVictoryRoad_1F_Text_MilesDefeat::
 	.string "I've met my match in strength!$"
 
 SinnohVictoryRoad_1F_Text_MilesIntro::
-	.string "My POKéMON knows karate! I'm warning\n"
+	.string "My Pokémon knows karate! I'm warning\n"
 	.string "you, it's a tough one!$"
 
 SinnohVictoryRoad_1F_EventScript_Hana::
@@ -61,7 +61,7 @@ SinnohVictoryRoad_1F_Text_MariahPost::
 	.string "Once you emerge from Victory Road, the\n"
 	.string "Pokémon League lies directly\p"
 	.string "ahead…\p"
-	.string "But many TRAINERS fail to ever find\n"
+	.string "But many trainers fail to ever find\n"
 	.string "their way on Victory Road…$"
 
 SinnohVictoryRoad_1F_Text_MariahDefeat::
@@ -77,7 +77,7 @@ SinnohVictoryRoad_1F_EventScript_Edgar::
 	end
 
 SinnohVictoryRoad_1F_Text_EdgarPost::
-	.string "Neither POKéMON nor people live\n"
+	.string "Neither Pokémon nor people live\n"
 	.string "forever.\p"
 	.string "But it is the very frailty of life that\n"
 	.string "allows us to shine!$"
@@ -86,9 +86,9 @@ SinnohVictoryRoad_1F_Text_EdgarDefeat::
 	.string "Ah, I understand it now!$"
 
 SinnohVictoryRoad_1F_Text_EdgarIntro::
-	.string "I can sense that your POKéMON have a\n"
+	.string "I can sense that your Pokémon have a\n"
 	.string "lot of trust in you.\p"
-	.string "You and your POKéMON… You seem to be\n"
+	.string "You and your Pokémon… You seem to be\n"
 	.string "aglow.$"
 
 SinnohVictoryRoad_1F_EventScript_Clinton::
@@ -105,7 +105,7 @@ SinnohVictoryRoad_1F_Text_ClintonDefeat::
 	.string "battle tough characters like you.$"
 
 SinnohVictoryRoad_1F_Text_ClintonIntro::
-	.string "This is a place where tough TRAINERS\n"
+	.string "This is a place where tough trainers\n"
 	.string "naturally congregate.\p"
 	.string "It's ideal for training!$"
 
@@ -115,7 +115,7 @@ SinnohVictoryRoad_1F_EventScript_PtNpc1::
 
 SinnohVictoryRoad_1F_Text_PtNpc1::
 	.string "Let me size you up…\p"
-	.string "You'll meet many, many POKéMON. That's\n"
+	.string "You'll meet many, many Pokémon. That's\n"
 	.string "what you should be thinking.\p"
 	.string "Eventually, the world will appear\n"
 	.string "bigger to you!$"

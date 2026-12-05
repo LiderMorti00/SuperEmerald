@@ -36,7 +36,7 @@ Route225_EventScript_Ashlee::
 
 Route225_Text_AshleePost::
 	.string "It doesn't matter where they grow.\p"
-	.string "POKéMON can be made tougher anywhere\n"
+	.string "Pokémon can be made tougher anywhere\n"
 	.string "if you set your mind to it.$"
 
 Route225_EventScript_Ashlee_Rematch::
@@ -45,12 +45,12 @@ Route225_EventScript_Ashlee_Rematch::
 	end
 
 Route225_Text_AshleeDefeat::
-	.string "Your POKéMON are so muscular. It\n"
+	.string "Your Pokémon are so muscular. It\n"
 	.string "makes me sigh seeing them…$"
 
 Route225_Text_AshleeIntro::
 	.string "In the embrace of Mother Nature,\n"
-	.string "people and POKéMON grow strong!$"
+	.string "people and Pokémon grow strong!$"
 
 Route225_EventScript_Audrey::
 	trainerbattle_single TRAINER_WALLY_VR_1_SINNOH, Route225_Text_AudreyIntro, Route225_Text_AudreyDefeat
@@ -73,7 +73,7 @@ Route225_Text_AudreyDefeat::
 	.string "turns out to be the Battle Zone…$"
 
 Route225_Text_AudreyIntro::
-	.string "I let my bird POKéMON carry me to\n"
+	.string "I let my bird Pokémon carry me to\n"
 	.string "wherever. And so, here I am!$"
 
 Route225_EventScript_Daisy::
@@ -99,7 +99,7 @@ Route225_Text_DaisyDefeat::
 
 Route225_Text_DaisyIntro::
 	.string "Right after this, you will send out\n"
-	.string "your POKéMON to do battle!$"
+	.string "your Pokémon to do battle!$"
 
 Route225_EventScript_Geoffrey::
 	trainerbattle_single TRAINER_JANICE_SINNOH, Route225_Text_GeoffreyIntro, Route225_Text_GeoffreyDefeat
@@ -109,7 +109,7 @@ Route225_EventScript_Geoffrey::
 	end
 
 Route225_Text_GeoffreyPost::
-	.string "A Dragon Tamer CHAMPION…\p"
+	.string "A Dragon Tamer champion…\p"
 	.string "I'll need to train so much more to even\n"
 	.string "come close to coming close…$"
 
@@ -122,7 +122,7 @@ Route225_Text_GeoffreyDefeat::
 	.string "Potential doesn't mean I can win…$"
 
 Route225_Text_GeoffreyIntro::
-	.string "See the potential of dragon POKéMON!\n"
+	.string "See the potential of dragon Pokémon!\n"
 	.string "The Championship is within my sights!$"
 
 Route225_EventScript_Deanna::
@@ -133,7 +133,7 @@ Route225_EventScript_Deanna::
 	end
 
 Route225_Text_DeannaPost::
-	.string "How much you believe in your POKéMON…\p"
+	.string "How much you believe in your Pokémon…\p"
 	.string "That's a critical factor in how a\n"
 	.string "battle will turn out.$"
 
@@ -156,7 +156,7 @@ Route225_EventScript_Dwayne::
 	end
 
 Route225_Text_DwaynePost::
-	.string "Using the POKéMON ability Pickup for\n"
+	.string "Using the Pokémon ability Pickup for\n"
 	.string "gathering dropped items is a good\l"
 	.string "thing.\p"
 	.string "I think it's ecological, even. I am\n"
@@ -185,7 +185,7 @@ Route225_Text_QuinnDefeat::
 Route225_Text_QuinnIntro::
 	.string "I've pumped up my gang till they can't\n"
 	.string "get pumped no more.\p"
-	.string "They're going to school your POKéMON!$"
+	.string "They're going to school your Pokémon!$"
 
 Route225_EventScript_PtSign1::
 	msgbox Route225_Text_PtSign1, MSGBOX_SIGN

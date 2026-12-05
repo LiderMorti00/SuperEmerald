@@ -22,7 +22,7 @@ HearthomeCity_House1_EventScript_SNBebe::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_T2::
-	.string "Bebe: Eevee can evolve in many\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eevee can evolve in many\n"
 	.string "different ways. Which one will it\l"
 	.string "become, I wonder?$"
 
@@ -35,9 +35,9 @@ HearthomeCity_House1_EventScript_SNBebe_Full::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_FullT::
-	.string "Bebe: Your party is full! You can use my\n"
-	.string "POKéMON Storage System at any\l"
-	.string "POKéMON Center.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your party is full! You can use my\n"
+	.string "Pokémon Storage System at any\l"
+	.string "Pokémon Center.$"
 
 HearthomeCity_House1_EventScript_SNBebe_No::
 	msgbox HearthomeCity_House1_EventScript_SNBebe_NoT, MSGBOX_DEFAULT
@@ -45,13 +45,13 @@ HearthomeCity_House1_EventScript_SNBebe_No::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_NoT::
-	.string "Bebe: Oh… If you change your mind,\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… If you change your mind,\n"
 	.string "come back anytime.$"
 
 HearthomeCity_House1_EventScript_SNBebe_T1::
-	.string "Bebe: Hi! I'm Bebe. I'm the one who made\n"
-	.string "the POKéMON Storage System!\p"
-	.string "There's a POKéMON here I'd like you to\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! I'm Bebe. I'm the one who made\n"
+	.string "the Pokémon Storage System!\p"
+	.string "There's a Pokémon here I'd like you to\n"
 	.string "raise. It's an Eevee. Would you like it?$"
 
 HearthomeCity_House1_EventScript_SNBebe_After::
@@ -60,5 +60,5 @@ HearthomeCity_House1_EventScript_SNBebe_After::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_AfterT::
-	.string "Bebe: How is that Eevee doing? I hope\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How is that Eevee doing? I hope\n"
 	.string "it's happy with you!$"

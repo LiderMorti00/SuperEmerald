@@ -7,10 +7,10 @@ JubilifeCity_Flat2_F1_EventScript_PtNpc1::
 	end
 
 JubilifeCity_Flat2_F1_Text_PtNpc1::
-	.string "POKéMON are wonderful, deeply\n"
+	.string "Pokémon are wonderful, deeply\n"
 	.string "mysterious creatures.\p"
-	.string "But to TRAINERS, the key thing is to do\n"
-	.string "battle with their POKéMON.\p"
+	.string "But to trainers, the key thing is to do\n"
+	.string "battle with their Pokémon.\p"
 	.string "That's what it boils down to.$"
 
 JubilifeCity_Flat2_F1_EventScript_PtNpc2::
@@ -18,7 +18,7 @@ JubilifeCity_Flat2_F1_EventScript_PtNpc2::
 	end
 
 JubilifeCity_Flat2_F1_Text_PtNpc2::
-	.string "Hello there, TRAINER!\p"
+	.string "Hello there, trainer!\p"
 	.string "If you get stumped and don't know\n"
 	.string "what to do…\p"
 	.string "Talk to people! Talk to everyone you\n"
@@ -38,4 +38,4 @@ JubilifeCity_Flat2_F1_EventScript_PtNpc3::
 	end
 
 JubilifeCity_Flat2_F1_Text_PtNpc3::
-	.string "Pachirisu: Kukkuuh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kukkuuh!$"

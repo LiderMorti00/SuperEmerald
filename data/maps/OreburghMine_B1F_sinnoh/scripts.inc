@@ -8,7 +8,7 @@ OreburghMine_B1F_EventScript_PtNpc1::
 
 OreburghMine_B1F_Text_PtNpc1::
 	.string "Everyone that works in the coal mine\n"
-	.string "keeps their own POKéMON with them.\p"
+	.string "keeps their own Pokémon with them.\p"
 	.string "You may be challenged to battles!\n"
 	.string "Hahaha!$"
 
@@ -19,5 +19,5 @@ OreburghMine_B1F_EventScript_PtNpc2::
 OreburghMine_B1F_Text_PtNpc2::
 	.string "I found what I thought were some\n"
 	.string "rocks, then they started moving!\p"
-	.string "They were POKéMON that looked just\n"
+	.string "They were Pokémon that looked just\n"
 	.string "like rocks!$"

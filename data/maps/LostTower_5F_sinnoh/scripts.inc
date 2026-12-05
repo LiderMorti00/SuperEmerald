@@ -63,10 +63,10 @@ LostTower_5F_EventScript_PtNpc2_PokemonFindSolaceHere::
 
 LostTower_5F_Text_PtNpc2_2::
 	.string "The Lost Tower is where the spirits of\n"
-	.string "departed POKéMON are put to rest.\p"
+	.string "departed Pokémon are put to rest.\p"
 	.string "Those that enjoyed long lives… Those\n"
 	.string "whose times were short…\p"
-	.string "All the departed POKéMON shall find\n"
+	.string "All the departed Pokémon shall find\n"
 	.string "solace here…$"
 
 LostTower_5F_Text_PtNpc2_0::

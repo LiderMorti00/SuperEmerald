@@ -19,19 +19,19 @@ GoldenrodUnderground_EventScript_Issac::
 	end
 
 GoldenrodUnderground_Text_PokemaniacIssacAfterBattle::
-    .string "Your POKéMON will like you more if\n"
+    .string "Your Pokémon will like you more if\n"
     .string "you give them haircuts.$"
 
 GoldenrodUnderground_Text_PokemaniacIssacBeaten::
     .string "Aiyeeee!$"
 
 GoldenrodUnderground_Text_PokemaniacIssacSeen::
-    .string "My POKéMON just got a haircut!\p"
+    .string "My Pokémon just got a haircut!\p"
     .string "I'll show you how strong it is!$"
 
 GoldenrodUnderground_Text_OlderBrotherOffer::
 	.string "Welcome!\p"
-	.string "I run the POKéMON SALON! I'm the\n"
+	.string "I run the Pokémon SALON! I'm the\n"
 	.string "older and better of the two\l"
 	.string "HAIRCUT BROTHERS.\p"
 	.string "Sorry, but I'm fully booked today.\n"
@@ -42,7 +42,7 @@ SE_J_GoldenrodCity_UndergroundTunnel_hns_GoldenrodUnderground_EventScript_Brothe
 	end
 
 GoldenrodUnderground_Text_YoungerBrotherOffer::
-	.string "Welcome to the POKéMON SALON!\p"
+	.string "Welcome to the Pokémon SALON!\p"
 	.string "I'm the younger of the two\n"
 	.string "HAIRCUT BROTHERS.\p"
 	.string "Sorry, I'm all booked up tonight.\n"
@@ -58,8 +58,8 @@ GoldenrodUnderground_EventScript_Teru::
 	end
 
 GoldenrodUnderground_Text_SupernerdTeruAfterBattle::
-    .string "I know my POKéMON type alignments.\p"
-    .string "But I only use one type of POKéMON.$"
+    .string "I know my Pokémon type alignments.\p"
+    .string "But I only use one type of Pokémon.$"
 
 GoldenrodUnderground_Text_SupernerdTeruBeaten::
     .string "Ow, ow, ow!$"
@@ -85,7 +85,7 @@ GoldenrodUnderground_Text_SupernerdEricBeaten::
 GoldenrodUnderground_Text_SupernerdEricSeen::
     .string "I got booted out of the Game Corner.\p"
     .string "I was trying to cheat using my\n"
-    .string "POKéMON…$"
+    .string "Pokémon…$"
 
 GoldenrodUnderground_EventScript_Donald::
 	trainerbattle_single TRAINER_DONALD_HNS, GoldenrodUnderground_Text_PokemaniacDonaldSeen, GoldenrodUnderground_Text_PokemaniacDonaldBeaten
@@ -101,7 +101,7 @@ GoldenrodUnderground_Text_PokemaniacDonaldBeaten::
     .string "Gaah! I lost! That makes me mad!$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldSeen::
-    .string "I think you have some rare POKéMON\n"
+    .string "I think you have some rare Pokémon\n"
     .string "with you.\p"
     .string "Let me see them!$"
 

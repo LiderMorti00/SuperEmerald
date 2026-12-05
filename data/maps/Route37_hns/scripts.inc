@@ -10,15 +10,15 @@ Route37_EventScript_TwinAnn::
 	end
 
 Route37_Text_TwinsAnnAndAnne1_After::
-	.string "Ann: I can tell what my sister and\n"
-	.string "my POKéMON are thinking.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ann:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can tell what my sister and\n"
+	.string "my Pokémon are thinking.$"
 
 Route37_Text_TwinsAnnAndAnne1_Beaten::
-	.string "Ann & Anne: Nnn… A little too\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ann & Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nnn… A little too\n"
 	.string "strong.$"
 
 Route37_Text_TwinsAnnAndAnne1_Seen::
-	.string "Ann: Anne and I are in this\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ann:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Anne and I are in this\n"
 	.string "together!$"
 
 Route37_EventScript_TwinAnne::
@@ -29,15 +29,15 @@ Route37_EventScript_TwinAnne::
 	end
 
 Route37_Text_TwinsAnnAndAnne2_After::
-	.string "Anne: We share the same feelings as\n"
-	.string "our POKéMON.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We share the same feelings as\n"
+	.string "our Pokémon.$"
 
 Route37_Text_TwinsAnnAndAnne2_Beaten::
-	.string "Ann & Anne: Nnn… A little too\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ann & Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nnn… A little too\n"
 	.string "strong.$"
 
 Route37_Text_TwinsAnnAndAnne2_Seen::
-	.string "Anne: Ann and I are in this\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ann and I are in this\n"
 	.string "together!$"
 
 Route37_EventScript_Greg::
@@ -46,14 +46,14 @@ Route37_EventScript_Greg::
 	end
 
 Route37_Text_PsychicGreg_After::
-	.string "Putting POKéMON to sleep or paralyz-\n"
+	.string "Putting Pokémon to sleep or paralyz-\n"
 	.string "ing them are good battle techniques.$"
 
 Route37_Text_PsychicGreg_Beaten::
 	.string "I lost. That's pretty sad…$"
 
 Route37_Text_PsychicGreg_Seen::
-	.string "POKéMON can't do a thing if they are\n"
+	.string "Pokémon can't do a thing if they are\n"
 	.string "asleep.\p"
 	.string "I'll show you how scary that is!$"
 

@@ -21,7 +21,7 @@ SurvivalArea_PokemonCenter_1F_EventScript_PtNpc1::
 
 SurvivalArea_PokemonCenter_1F_Text_PtNpc1_0::
 	.string "The building next door?\p"
-	.string "I see GYM LEADERS go in and out every\n"
+	.string "I see gym leaders go in and out every\n"
 	.string "so often.$"
 
 SurvivalArea_PokemonCenter_1F_EventScript_PtNpc1_ChallengeWithoutOwnPokemon::
@@ -31,7 +31,7 @@ SurvivalArea_PokemonCenter_1F_EventScript_PtNpc1_ChallengeWithoutOwnPokemon::
 
 SurvivalArea_PokemonCenter_1F_Text_PtNpc1_1::
 	.string "The Battle Factory lets you make\n"
-	.string "challenges without your own POKéMON.\p"
+	.string "challenges without your own Pokémon.\p"
 	.string "Maybe I should try…$"
 
 SurvivalArea_PokemonCenter_1F_EventScript_PtNpc2::
@@ -59,7 +59,7 @@ SurvivalArea_PokemonCenter_1F_EventScript_PtNpc3::
 
 SurvivalArea_PokemonCenter_1F_Text_PtNpc3_0::
 	.string "Some say the universe was shaped by\n"
-	.string "something born from an EGG…\p"
+	.string "something born from an egg…\p"
 	.string "A man I met long ago told me that.$"
 
 SE_SurvivalArea_PC_OnTransition::

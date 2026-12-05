@@ -11,7 +11,7 @@ CherrygroveCity_House3_EventScript_Boy::
 	end
 
 CherrygroveCity_EvolutionHouse_Text_Youngster::
-	.string "POKéMON gain experience in\n"
+	.string "Pokémon gain experience in\n"
 	.string "battle and change their form.$"
 
 CherrygroveCity_House3_EventScript_Girl::
@@ -23,6 +23,6 @@ CherrygroveCity_House3_EventScript_Girl::
 	end
 
 CherrygroveCity_EvolutionHouse_Text_Lass::
-	.string "POKéMON change?\p"
+	.string "Pokémon change?\p"
 	.string "I would be shocked if one did\n"
 	.string "that!$"

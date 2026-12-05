@@ -8,7 +8,7 @@ Route213_EventScript_Sheltin::
 
 Route213_Text_SheltinPost::
 	.string "When you're out at sea, Water-type\n"
-	.string "POKéMON look more lively.$"
+	.string "Pokémon look more lively.$"
 
 Route213_Text_SheltinDefeat::
 	.string "I lost at sea! But I swim here the\n"
@@ -66,7 +66,7 @@ Route213_Text_HaleyDefeat::
 	.string "You sure schooled me there.$"
 
 Route213_Text_HaleyIntro::
-	.string "Hi, wave-riding TRAINER! How about a\n"
+	.string "Hi, wave-riding trainer! How about a\n"
 	.string "battle on the sea?$"
 
 Route213_EventScript_Jared::
@@ -123,7 +123,7 @@ Route213_EventScript_Cyndy::
 	end
 
 Route213_Text_CyndyPost::
-	.string "You're so much more of a TRAINER than\n"
+	.string "You're so much more of a trainer than\n"
 	.string "you look!$"
 
 Route213_EventScript_Cyndy_Rematch::

@@ -10,4 +10,4 @@ GoldenrodCity_RadioTower_5F_EventScript_Ben::
 	end
 
 GoldenrodCity_RadioTower_5F_Text_Ben::
-	.string "Ben: Do you listen to our music?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ben:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you listen to our music?$"

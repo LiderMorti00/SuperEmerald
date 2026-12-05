@@ -7,7 +7,7 @@ OreburghCity_Flat2_F2_EventScript_PtNpc1::
 	end
 
 OreburghCity_Flat2_F2_Text_PtNpc1::
-	.string "All POKéMON have a special power\n"
+	.string "All Pokémon have a special power\n"
 	.string "called an ability.$"
 
 OreburghCity_Flat2_F2_EventScript_PtNpc2::
@@ -15,7 +15,7 @@ OreburghCity_Flat2_F2_EventScript_PtNpc2::
 	end
 
 OreburghCity_Flat2_F2_Text_PtNpc2::
-	.string "My favorite POKéMON ability is my\n"
+	.string "My favorite Pokémon ability is my\n"
 	.string "Pachirisu's Pickup.\p"
 	.string "My darling picks up a lot of dropped\n"
 	.string "items without me noticing!$"

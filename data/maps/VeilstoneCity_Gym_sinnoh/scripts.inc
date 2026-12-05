@@ -159,8 +159,8 @@ VeilstoneCity_Gym_EventScript_Colby::
 	end
 
 VeilstoneCity_Gym_Text_ColbyPost::
-	.string "Your POKéMON sure are tough!\p"
-	.string "But our GYM LEADER Maylene will break\n"
+	.string "Your Pokémon sure are tough!\p"
+	.string "But our gym leader Maylene will break\n"
 	.string "you like a stack of bricks!$"
 
 VeilstoneCity_Gym_EventScript_StopCountingTrainers::
@@ -208,7 +208,7 @@ VeilstoneCity_Gym_Text_DarrenPost::
 	.string "To overwhelm by force… That is my\n"
 	.string "ideal beat-down style.\p"
 	.string "It doesn't seem to work that way with\n"
-	.string "POKéMON, however.$"
+	.string "Pokémon, however.$"
 
 VeilstoneCity_Gym_Text_DarrenDefeat::
 	.string "I couldn't force my way to victory…$"
@@ -271,7 +271,7 @@ VeilstoneCity_Gym_Text_LeaderPostBattle::
 	.string "to be strong.\p"
 	.string "I don't know how much effort goes into\n"
 	.string "being strong…\p"
-	.string "But being with POKéMON lets us keep\n"
+	.string "But being with Pokémon lets us keep\n"
 	.string "making the effort, doesn't it?$"
 
 VeilstoneCity_Gym_EventScript_GiveTM::
@@ -303,29 +303,29 @@ VeilstoneCity_Gym_EventScript_LeaderDefeated::
 
 VeilstoneCity_Gym_Text_ExplainBadge::
 	.string "Um… I should explain about that\n"
-	.string "official Pokémon League GYM BADGE.\p"
+	.string "official Pokémon League gym badge.\p"
 	.string "With it, you can use the hidden move\n"
 	.string "Fly outside of battle.\p"
 	.string "Oh, and please take this as well.$"
 
 VeilstoneCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Cobble BADGE\n"
+	.string "{PLAYER} received the Cobble badge\n"
 	.string "from Maylene.$"
 
 VeilstoneCity_Gym_Text_LeaderDefeat::
 	.string "…OK. You win.\p"
 	.string "That was a tough loss. I learned a lot\n"
 	.string "from it.\p"
-	.string "Please, accept this GYM BADGE.$"
+	.string "Please, accept this gym badge.$"
 
 VeilstoneCity_Gym_Text_LeaderIntro::
 	.string "Hello. I'm pleased to meet you.\p"
-	.string "I'm Maylene, and I'm the GYM LEADER.\p"
+	.string "I'm Maylene, and I'm the gym leader.\p"
 	.string "I don't really know what it means to be\n"
 	.string "strong, or how I got to be the\p"
-	.string "GYM LEADER.\p"
-	.string "But I will do the best I can as the GYM\n"
-	.string "LEADER.\p"
+	.string "gym leader.\p"
+	.string "But I will do the best I can as the gym\n"
+	.string "leader.\p"
 	.string "I take battling very seriously.\n"
 	.string "Whenever you're ready!$"
 
@@ -360,7 +360,7 @@ VeilstoneCity_Gym_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 VeilstoneCity_Gym_EventScript_SNRematch_Ask::
-	.string "Maylene: You became the CHAMPION!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
 	.string "Welcome back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -376,15 +376,15 @@ VeilstoneCity_Gym_EventScript_PtGymGuide::
 	end
 
 VeilstoneCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is Maylene, a young\n"
+	.string "Let me tell you about this gym!\p"
+	.string "The gym leader is Maylene, a young\n"
 	.string "genius of Fighting-type battles who\l"
 	.string "trains barefoot.\p"
-	.string "She uses POKéMON like Meditite,\n"
+	.string "She uses Pokémon like Meditite,\n"
 	.string "Machoke and her partner Lucario.\p"
 	.string "Fighting types are weak to Flying,\n"
 	.string "Psychic and Fairy moves!\p"
-	.string "This GYM is a training hall. Sliding\n"
+	.string "This gym is a training hall. Sliding\n"
 	.string "screens on floor rails close the way.\p"
 	.string "Push the sliding screens along\n"
 	.string "their rails.\p"
@@ -401,9 +401,9 @@ VeilstoneCity_Gym_Text_SNGuideInfo::
 
 VeilstoneCity_Gym_Text_PtGymGuide::
 	.string "Hey, there! How's it going,\n"
-	.string "CHAMPION?\p"
-	.string "I'm the GYM guide! I help out TRAINERS\n"
-	.string "who come to challenge the GYM LEADER.$"
+	.string "champion?\p"
+	.string "I'm the gym guide! I help out trainers\n"
+	.string "who come to challenge the gym leader.$"
 
 VeilstoneCity_Gym_EventScript_PtGymGuideAfter::
 	msgbox VeilstoneCity_Gym_Text_PtGymGuideAfter, MSGBOX_DEFAULT
@@ -411,8 +411,8 @@ VeilstoneCity_Gym_EventScript_PtGymGuideAfter::
 	end
 
 VeilstoneCity_Gym_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! You've beaten the GYM\n"
-	.string "LEADER!\p"
+	.string "Oh! {PLAYER}! You've beaten the gym\n"
+	.string "leader!\p"
 	.string "Of course, I thought you'd win.$"
 
 VeilstoneCity_Gym_EventScript_PtGymStatue::

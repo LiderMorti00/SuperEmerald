@@ -69,7 +69,7 @@ Route212_House_EventScript_SNShardTutor_ByeT::
 
 Route212_House_EventScript_SNShardTutor_Hello::
 	.string "If you'd share your colored Shards\n"
-	.string "with me, I can teach your POKéMON some\l"
+	.string "with me, I can teach your Pokémon some\l"
 	.string "moves. Would you like me to teach a\l"
 	.string "move?$"
 
@@ -91,11 +91,11 @@ Route212_House_EventScript_SNShardTutor_M12::
 	end
 
 Route212_House_EventScript_SNShardTutor_Done::
-	.string "There! Your POKéMON learned the move.\n"
+	.string "There! Your Pokémon learned the move.\n"
 	.string "Thank you for the Shards!$"
 
 Route212_House_EventScript_SNShardTutor_WhichMon::
-	.string "Which POKéMON should learn it?$"
+	.string "Which Pokémon should learn it?$"
 
 Route212_House_EventScript_SNShardTutor_Poor::
 	msgbox Route212_House_EventScript_SNShardTutor_PoorT, MSGBOX_DEFAULT

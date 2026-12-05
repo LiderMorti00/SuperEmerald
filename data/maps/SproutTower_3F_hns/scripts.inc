@@ -23,18 +23,18 @@ SproutTower_3F_EventScript_SageJin::
 	end
 
 SproutTower_Text_SageJin_AfterBattle::
-	.string "As POKéMON grow stronger,\n"
-	.string "so does the TRAINER.\p"
-	.string "No, wait. As the TRAINER\n"
+	.string "As Pokémon grow stronger,\n"
+	.string "so does the trainer.\p"
+	.string "No, wait. As the trainer\n"
 	.string "grows stronger, so do the\l"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 
 SproutTower_Text_SageJin_Beaten::
 	.string "My training is incomplete…$"
 
 SproutTower_Text_SageJin_Seen::
 	.string "I train to find enlightenment\n"
-	.string "in POKéMON!$"
+	.string "in Pokémon!$"
 
 SproutTower_3F_EventScript_SageTroy::
 	trainerbattle_single TRAINER_TROY_HNS, SproutTower_Text_SageTroy_Seen, SproutTower_Text_SageTroy_Beaten
@@ -49,16 +49,16 @@ SproutTower_Text_SageTroy_Beaten::
 
 SproutTower_Text_SageTroy_Seen::
 	.string "Let me see how much you trust\n"
-	.string "your POKéMON.$"
+	.string "your Pokémon.$"
 
 SproutTower_Text_SageLi_Seen::
 	.string "So good of you to come here!\p"
 	.string "Sprout Tower is a place of training.\p"
-	.string "People and POKéMON test their bonds\n"
+	.string "People and Pokémon test their bonds\n"
 	.string "to build a bright future together.\p"
-	.string "But you are Hoenn's CHAMPION.\n"
+	.string "But you are Hoenn's champion.\n"
 	.string "The ties between you and your\l"
-	.string "POKéMON are plain to see.\p"
+	.string "Pokémon are plain to see.\p"
 	.string "There is nothing left for me to test.\n"
 	.string "May your journey stay bright!$"
 

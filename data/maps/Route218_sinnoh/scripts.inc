@@ -32,14 +32,14 @@ Route218_EventScript_Skyler::
 
 Route218_Text_SkylerPost::
 	.string "You've got what it takes to be a\n"
-	.string "TRAINER among TRAINERS!$"
+	.string "trainer among trainers!$"
 
 Route218_Text_SkylerDefeat::
 	.string "Anchors away!$"
 
 Route218_Text_SkylerIntro::
 	.string "A man of the sea is also a man of\n"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 
 Route218_EventScript_Miguel::
 	trainerbattle_single TRAINER_PAULA_SINNOH, Route218_Text_MiguelIntro, Route218_Text_MiguelDefeat
@@ -50,7 +50,7 @@ Route218_EventScript_Miguel::
 
 Route218_Text_MiguelPost::
 	.string "Oh, right… My shouting is scaring away\n"
-	.string "the POKéMON.$"
+	.string "the Pokémon.$"
 
 Route218_EventScript_Miguel_Rematch::
 	trainerbattle_rematch TRAINER_PAULA_SINNOH, Route218_Text_MiguelIntro, Route218_Text_MiguelDefeat

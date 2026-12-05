@@ -32,8 +32,8 @@ SootopolisCity_House4_Text_StrollUnderwaterWithPokemon:
 	.string "It would be nice if they existed, but\n"
 	.string "even if they didn't, it would be so\l"
 	.string "beautiful to take an underwater\l"
-	.string "stroll with my POKéMON.$"
+	.string "stroll with my Pokémon.$"
 
 SootopolisCity_House4_Text_Azumarill:
-	.string "Azumarill: Marurii.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azumarill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Marurii.$"
 

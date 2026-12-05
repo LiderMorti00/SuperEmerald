@@ -28,7 +28,7 @@ GoldenrodCity_RadioTower_3F_EventScript_Nerd::
 
 GoldenrodCity_RadioTower_3F_Text_SuperNerd::
 	.string "We have recordings of the cries of\n"
-	.string "all POKéMON that have been found.\p"
+	.string "all Pokémon that have been found.\p"
 	.string "We must have over a thousand kinds.$"
 
 GoldenrodCity_RadioTower_3F_EventScript_Sign2::

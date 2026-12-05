@@ -63,6 +63,6 @@ Route32_PokemonCenter_EventScript_Lass::
 	end
 
 Route32_Pokecenter_Text_CooltrainerF::
-	.string "What should I make my POKéMON hold?\p"
+	.string "What should I make my Pokémon hold?\p"
 	.string "Maybe an item that increases\n"
 	.string "ATTACK power…$"

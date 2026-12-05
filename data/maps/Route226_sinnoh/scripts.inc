@@ -12,14 +12,14 @@ Route226_Text_LydiaPost::
 	.string "dedicated to training out here.\p"
 	.string "But most people are really laid back.\n"
 	.string "It's not like what I imagined.\p"
-	.string "I guess being with POKéMON, people\n"
+	.string "I guess being with Pokémon, people\n"
 	.string "get all mellowed out.$"
 
 Route226_Text_LydiaDefeat::
 	.string "Glub glub… I'm sinking…$"
 
 Route226_Text_LydiaIntro::
-	.string "I want to be with my water POKéMON!\n"
+	.string "I want to be with my water Pokémon!\n"
 	.string "That's why I swim!$"
 
 Route226_EventScript_Graham::
@@ -28,7 +28,7 @@ Route226_EventScript_Graham::
 	end
 
 Route226_Text_GrahamPost::
-	.string "My POKéMON…\p"
+	.string "My Pokémon…\p"
 	.string "They're the first friends I ever\n"
 	.string "caught. They mean everything to me!$"
 
@@ -46,8 +46,8 @@ Route226_EventScript_Geneva::
 	end
 
 Route226_Text_GenevaPost::
-	.string "Most of the time, my POKéMON return to\n"
-	.string "their POKé BALLS right away.\p"
+	.string "Most of the time, my Pokémon return to\n"
+	.string "their Poké Balls right away.\p"
 	.string "But sometimes, they just fall asleep\n"
 	.string "on top of my head. That gets messy.$"
 
@@ -56,7 +56,7 @@ Route226_Text_GenevaDefeat::
 	.string "Nature?$"
 
 Route226_Text_GenevaIntro::
-	.string "My POKéMON grew up in the arms of\n"
+	.string "My Pokémon grew up in the arms of\n"
 	.string "Mother Nature. They're tough!$"
 
 Route226_EventScript_Stanley::
@@ -78,7 +78,7 @@ Route226_Text_StanleyDefeat::
 Route226_Text_StanleyIntro::
 	.string "How do you do? I'm Stanley, and I'm a\n"
 	.string "Dragon Tamer.\p"
-	.string "What do you say we let our POKéMON\n"
+	.string "What do you say we let our Pokémon\n"
 	.string "have it out? Sound OK to you?$"
 
 Route226_EventScript_Wade::
@@ -94,7 +94,7 @@ Route226_Text_WadeDefeat::
 	.string "Our muscles are deflating…$"
 
 Route226_Text_WadeIntro::
-	.string "Me and my POKéMON are pumped up and\n"
+	.string "Me and my Pokémon are pumped up and\n"
 	.string "ready to go all out!$"
 
 Route226_EventScript_PtSign1::

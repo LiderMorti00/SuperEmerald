@@ -8,7 +8,7 @@ Route228_EventScript_Jose::
 	end
 
 Route228_Text_JosePost::
-	.string "POKéMON and numbers… Who cares\n"
+	.string "Pokémon and numbers… Who cares\n"
 	.string "about that stuff?\p"
 	.string "Winning is what's important. Numbers\n"
 	.string "aren't everything.$"
@@ -18,7 +18,7 @@ Route228_Text_JoseDefeat::
 
 Route228_Text_JoseIntro::
 	.string "Have you any knowledge of levels or\n"
-	.string "the stats of POKéMON? Well, I do!$"
+	.string "the stats of Pokémon? Well, I do!$"
 
 Route228_EventScript_Moira::
 	trainerbattle_single TRAINER_MAY_ROUTE_103_TORCHIC_SINNOH, Route228_Text_MoiraIntro, Route228_Text_MoiraDefeat
@@ -52,7 +52,7 @@ Route228_EventScript_Kyler::
 	end
 
 Route228_Text_KylerPost::
-	.string "Protecting POKéMON and nature. Think\n"
+	.string "Protecting Pokémon and nature. Think\n"
 	.string "of what that means.$"
 
 Route228_EventScript_Kyler_Rematch::
@@ -64,7 +64,7 @@ Route228_Text_KylerDefeat::
 	.string "You're A-OK!$"
 
 Route228_Text_KylerIntro::
-	.string "People! Nature! POKéMON! Harmony is\n"
+	.string "People! Nature! Pokémon! Harmony is\n"
 	.string "essential!$"
 
 Route228_EventScript_Krista::
@@ -73,8 +73,8 @@ Route228_EventScript_Krista::
 	end
 
 Route228_Text_KristaPost::
-	.string "The world is full of POKéMON and all\n"
-	.string "sorts of TRAINERS.$"
+	.string "The world is full of Pokémon and all\n"
+	.string "sorts of trainers.$"
 
 Route228_Text_KristaDefeat::
 	.string "You're not tired at all?!$"
@@ -89,9 +89,9 @@ Route228_EventScript_Keegan::
 	end
 
 Route228_Text_KeeganPost::
-	.string "It's not good enough for a POKéMON to\n"
+	.string "It's not good enough for a Pokémon to\n"
 	.string "just be tough.\p"
-	.string "It's not good enough for a TRAINER to\n"
+	.string "It's not good enough for a trainer to\n"
 	.string "just work hard.\p"
 	.string "Both have to grow together!$"
 
@@ -100,7 +100,7 @@ Route228_Text_KeeganDefeat::
 	.string "strong enough!$"
 
 Route228_Text_KeeganIntro::
-	.string "Dragon POKéMON are sacred beings…\n"
+	.string "Dragon Pokémon are sacred beings…\n"
 	.string "That's what my master taught me.\p"
 	.string "And now I'll prove it to you!$"
 
@@ -135,7 +135,7 @@ Route228_EventScript_Meagan::
 
 Route228_Text_MeaganPost::
 	.string "I heard that somewhere there's\n"
-	.string "someone who teaches POKéMON moves.$"
+	.string "someone who teaches Pokémon moves.$"
 
 Route228_Text_MeaganDefeat::
 	.string "Yowch!$"
@@ -154,9 +154,9 @@ Route228_EventScript_Davon::
 Route228_Text_DavonPost::
 	.string "I thought I couldn't win before it\n"
 	.string "became a fact…\p"
-	.string "I've let down my POKéMON…\p"
+	.string "I've let down my Pokémon…\p"
 	.string "They go to battle with faith in their\n"
-	.string "TRAINER…$"
+	.string "trainer…$"
 
 Route228_EventScript_Davon_Rematch::
 	trainerbattle_rematch TRAINER_GARRISON_SINNOH, Route228_Text_DavonIntro, Route228_Text_DavonDefeat

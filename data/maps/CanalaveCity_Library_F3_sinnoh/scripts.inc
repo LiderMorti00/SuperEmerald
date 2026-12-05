@@ -104,17 +104,17 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohRegionsMythology::
 CanalaveCity_Library_F3_Text_SNSinnohRegionsMythology::
 	.string "“Sinnoh Region's Mythology”\p"
 	.string "Long ago, when Sinnoh had just been\n"
-	.string "made, POKéMON and humans led\p"
+	.string "made, Pokémon and humans led\p"
 	.string "separate lives.\p"
 	.string "That is not to say they did not help\n"
 	.string "each other. No, indeed they did.\p"
 	.string "They supplied each other with goods,\n"
 	.string "and supported each other.\p"
-	.string "A POKéMON proposed to the others to\n"
+	.string "A Pokémon proposed to the others to\n"
 	.string "always be ready to help humans.\p"
-	.string "It asked that POKéMON be ready to\n"
+	.string "It asked that Pokémon be ready to\n"
 	.string "appear before humans always.\p"
-	.string "Thus, to this day, POKéMON appear to us\n"
+	.string "Thus, to this day, Pokémon appear to us\n"
 	.string "if we venture into tall grass.$"
 
 CanalaveCity_Library_F3_EventScript_SNBookSinnohRegionsMythology_Back::
@@ -147,7 +147,7 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohsMyth::
 
 CanalaveCity_Library_F3_Text_SNSinnohsMyth::
 	.string "“Sinnoh's Myth”\p"
-	.string "Three POKéMON there were.\p"
+	.string "Three Pokémon there were.\p"
 	.string "Into the lakes they dove. Deep, deep,\n"
 	.string "drawing no breath.\p"
 	.string "Deeper, deeper they dove. Into\n"
@@ -195,14 +195,14 @@ CanalaveCity_Library_F3_Text_SNVeilstonesMyth3::
 	.string "“In having found the sword, I have\n"
 	.string "lost so much.\p"
 	.string "“Gorged with power, I grew blind to\n"
-	.string "POKéMON being alive.\p"
+	.string "Pokémon being alive.\p"
 	.string "“I will never fall savage again. This\n"
 	.string "sword I denounce and forsake.\p"
 	.string "“I plead for forgiveness, for I was but\n"
 	.string "a fool.”\p"
 	.string "So saying, the young man hurled the\n"
 	.string "sword to the ground, snapping it.\p"
-	.string "Seeing this, the POKéMON disappeared\n"
+	.string "Seeing this, the Pokémon disappeared\n"
 	.string "to a place beyond seeing…$"
 
 CanalaveCity_Library_F3_EventScript_SNBookVeilstonesMyth_Back::
@@ -215,11 +215,11 @@ CanalaveCity_Library_F3_Text_SNPutVeilstonesMythBack::
 
 CanalaveCity_Library_F3_Text_SNVeilstonesMyth2::
 	.string "The young man, seeking the missing\n"
-	.string "POKéMON, journeyed afar.\p"
+	.string "Pokémon, journeyed afar.\p"
 	.string "Long did he search. And far and wide,\n"
 	.string "too, until one he did find.\p"
 	.string "Asked he, “Why do you hide?” To which\n"
-	.string "the POKéMON replied…\p"
+	.string "the Pokémon replied…\p"
 	.string "“If you bear your sword to bring harm\n"
 	.string "upon us, with claws and\p"
 	.string "fangs, we will exact a toll.\p"
@@ -233,11 +233,11 @@ CanalaveCity_Library_F3_Text_SNVeilstonesMyth1::
 	.string "“Veilstone's Myth”\p"
 	.string "A young man, callow and foolish in\n"
 	.string "innocence, came to own a sword.\p"
-	.string "With it, he smote POKéMON, which gave\n"
+	.string "With it, he smote Pokémon, which gave\n"
 	.string "sustenance, with carefree abandon.\p"
 	.string "Those not taken as food, he discarded,\n"
 	.string "with no afterthought.\p"
-	.string "The following year, no POKéMON\n"
+	.string "The following year, no Pokémon\n"
 	.string "appeared. Larders grew bare.\p"
 	.string "…Would you like to keep reading?$"
 
@@ -294,7 +294,7 @@ CanalaveCity_Library_F3_Text_SNTheOriginalStory1::
 	.string "In the beginning, there was only a\n"
 	.string "churning turmoil of chaos.\p"
 	.string "At the heart of chaos, where all things\n"
-	.string "became one, appeared an EGG.\p"
+	.string "became one, appeared an egg.\p"
 	.string "Having tumbled from the vortex, the\n"
 	.string "Egg gave rise to the Original One.\p"
 	.string "…Would you like to keep reading?$"
@@ -320,16 +320,16 @@ CanalaveCity_Library_F3_EventScript_SNBookHorrificMyth::
 	end
 
 CanalaveCity_Library_F3_Text_SNHorrificMyth::
-	.string "Look not into the POKéMON's eyes.\p"
+	.string "Look not into the Pokémon's eyes.\p"
 	.string "In but an instant, you'll have no\n"
 	.string "recollection of who you are.\p"
 	.string "Return home, but how? When there is\n"
 	.string "nothing to remember?\p"
-	.string "Dare not touch the POKéMON's body.\p"
+	.string "Dare not touch the Pokémon's body.\p"
 	.string "In but three short days, all emotions\n"
 	.string "will drain away.\p"
 	.string "Above all, above all, harm not the\n"
-	.string "POKéMON.\p"
+	.string "Pokémon.\p"
 	.string "In a scant five days, the offender will\n"
 	.string "grow immobile in entirety.$"
 
@@ -377,9 +377,9 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_3::
 
 CanalaveCity_Library_F3_Text_SNSinnohFolkStory3::
 	.string "“Sinnoh Folk Story 3”\p"
-	.string "There once were POKéMON that became\n"
+	.string "There once were Pokémon that became\n"
 	.string "very close to humans.\p"
-	.string "There once were humans and POKéMON\n"
+	.string "There once were humans and Pokémon\n"
 	.string "that ate together at the same table.\p"
 	.string "It was a time when there existed no\n"
 	.string "differences to distinguish the two.$"
@@ -391,10 +391,10 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_2::
 
 CanalaveCity_Library_F3_Text_SNSinnohFolkStory2::
 	.string "“Sinnoh Folk Story 2”\p"
-	.string "There lived a POKéMON in a forest.\p"
-	.string "In the forest, the POKéMON shed its\n"
+	.string "There lived a Pokémon in a forest.\p"
+	.string "In the forest, the Pokémon shed its\n"
 	.string "hide to sleep as a human.\p"
-	.string "Awakened, the human dons the POKéMON\n"
+	.string "Awakened, the human dons the Pokémon\n"
 	.string "hide to roam villages.$"
 
 CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_1::
@@ -404,14 +404,14 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_1::
 
 CanalaveCity_Library_F3_Text_SNSinnohFolkStory1::
 	.string "“Sinnoh Folk Story 1”\p"
-	.string "Pick clean the bones of POKéMON\n"
+	.string "Pick clean the bones of Pokémon\n"
 	.string "caught in the sea or stream.\p"
 	.string "Thank them for the meals they provide,\n"
 	.string "and pick their bones clean.\p"
 	.string "When the bones are as clean as can be,\n"
 	.string "set them free in the water from\p"
 	.string "which they came.\p"
-	.string "The POKéMON will return, fully fleshed,\n"
+	.string "The Pokémon will return, fully fleshed,\n"
 	.string "and it begins anew.$"
 
 CanalaveCity_Library_F3_Text_SNExit::

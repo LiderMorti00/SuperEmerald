@@ -19,7 +19,7 @@ PokemonLeague_SouthPokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 PokemonLeague_SouthPokemonCenter_1F_Text_PtNpc1_0::
-	.string "The objective is to reach the POKéMON\n"
+	.string "The objective is to reach the Pokémon\n"
 	.string "LEAGUE.\p"
 	.string "Stay focused and never lose sight of\n"
 	.string "that goal.\p"

@@ -13,7 +13,7 @@ TwinleafTown_MainHouse_1F_EventScript_Mom::
 	end
 
 TwinleafTown_MainHouse_1F_Text_SNMomRest::
-	.string "Woman: Oh! You must be the CHAMPION\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh! You must be the champion\n"
 	.string "from Hoenn everyone is talking about!\p"
 	.string "My son is out traveling with his\n"
 	.string "friend Barry, so the house is so\l"
@@ -21,7 +21,7 @@ TwinleafTown_MainHouse_1F_Text_SNMomRest::
 	.string "Please, take a quick rest here.$"
 
 TwinleafTown_MainHouse_1F_Text_MomTalk::
-	.string "Woman: Always treat your POKéMON\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Always treat your Pokémon\n"
 	.string "with kindness.\p"
-	.string "Your POKéMON work hard, not for\n"
+	.string "Your Pokémon work hard, not for\n"
 	.string "themselves, but for you!$"

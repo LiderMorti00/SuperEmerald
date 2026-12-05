@@ -132,9 +132,9 @@ CanalaveCity_EventScript_PtNpc5::
 	end
 
 CanalaveCity_Text_PtNpc5::
-	.string "The GYM LEADER and TRAINERS of this\n"
-	.string "GYM often go out to Iron Island.\p"
-	.string "They not only train their POKéMON, but\n"
+	.string "The gym leader and trainers of this\n"
+	.string "gym often go out to Iron Island.\p"
+	.string "They not only train their Pokémon, but\n"
 	.string "they work out as well.$"
 
 CanalaveCity_EventScript_PtNpc5_SNVar0::
@@ -270,14 +270,14 @@ CanalaveCity_EventScript_PtNpc6_NPCEnd::
 	end
 
 CanalaveCity_Text_PtNpc6_0::
-	.string "Psyduck: Gua?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua?$"
 
 CanalaveCity_EventScript_PtNpc6_PsyduckCryGuaagwa::
 	msgbox CanalaveCity_Text_PtNpc6_1, MSGBOX_DEFAULT
 	goto CanalaveCity_EventScript_PtNpc6_NPCEnd
 
 CanalaveCity_Text_PtNpc6_1::
-	.string "Psyduck: Gua! Gua! Gwa? Guaa!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua! Gua! Gwa? Guaa!\n"
 	.string "Guuagwa?!$"
 
 CanalaveCity_EventScript_PtSign1::

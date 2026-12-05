@@ -23,15 +23,15 @@ MahoganyTown_Gym_EventScript_Brad::
 	end
 
 MahoganyTown_Gym_Text_BoarderBradAfter::
-    .string "This GYM is great.\n"
+    .string "This gym is great.\n"
     .string "I love boarding with my\l"
-    .string "POKéMON!$"
+    .string "Pokémon!$"
 
 MahoganyTown_Gym_Text_BoarderBradBeaten::
     .string "Do you see how serious we are?$"
 
 MahoganyTown_Gym_Text_BoarderBradSeen::
-    .string "This GYM has a slippery floor.\p"
+    .string "This gym has a slippery floor.\p"
     .string "It's fun, isn't it?\p"
     .string "But hey--we're not playing\n"
     .string "games here!$"
@@ -43,14 +43,14 @@ MahoganyTown_Gym_EventScript_Ronald::
 
 MahoganyTown_Gym_Text_BoarderRonaldAfter::
     .string "I think there's a move a\n"
-    .string "POKéMON can use while it's\l"
+    .string "Pokémon can use while it's\l"
     .string "frozen.$"
 
 MahoganyTown_Gym_Text_BoarderRonaldBeaten::
     .string "Darn. I couldn't do a thing.$"
 
 MahoganyTown_Gym_Text_BoarderRonaldSeen::
-    .string "I'll freeze your POKéMON,\n"
+    .string "I'll freeze your Pokémon,\n"
     .string "so you can't do a thing!$"
 
 MahoganyTown_Gym_EventScript_Douglas::
@@ -77,26 +77,26 @@ MahoganyTown_Gym_EventScript_Roxanne::
 
 MahoganyTown_Gym_Text_SkierRoxanneAfter::
     .string "If you don't skate with precision,\n"
-    .string "you won't get far in this GYM.$"
+    .string "you won't get far in this gym.$"
 
 MahoganyTown_Gym_Text_SkierRoxanneBeaten::
     .string "I wouldn't lose to you in skiing!$"
 
 MahoganyTown_Gym_Text_SkierRoxanneSeen::
-    .string "To get to Pryce, our GYM LEADER,\n"
+    .string "To get to Pryce, our gym leader,\n"
     .string "you need to think before you skate.$"
 
 MahoganyTown_Gym_Text_PryceIntro::
-    .string "POKéMON have many experiences\n"
+    .string "Pokémon have many experiences\n"
     .string "in their lives, just like we do.\p"
     .string "I, too, have seen and suffered\n"
     .string "much in my life.\p"
     .string "Since I am your elder, let me\n"
     .string "show you what I mean.\p"
-    .string "I have been with POKéMON since\n"
+    .string "I have been with Pokémon since\n"
     .string "before you were born.\p"
     .string "I do not lose easily.\p"
-    .string "I, PRYCE--the winter TRAINER--\n"
+    .string "I, PRYCE--the winter trainer--\n"
     .string "shall demonstrate my power!$"
 
 SE_J_MahoganyTown_Gym_hns_MahoganyTown_Gym_EventScript_Pryce::
@@ -114,9 +114,9 @@ MahoganyTown_GymEventScript_GymGuy::
 
 MahoganyTown_Gym_Text_Guide::
     .string "Pryce is a veteran who has\n"
-    .string "trained POKéMON for some 50 years.\p"
+    .string "trained Pokémon for some 50 years.\p"
     .string "He's got a solid lineup of\n"
-    .string "POKéMON to cover whatever\l"
+    .string "Pokémon to cover whatever\l"
     .string "you bring his way.\p"
     .string "Thinking of using FIRE? Watch out\n"
     .string "for Dewgong and Walrein's SURF!$"

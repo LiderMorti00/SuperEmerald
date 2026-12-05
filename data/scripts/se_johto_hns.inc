@@ -90,7 +90,7 @@ MoveTutor_EventScript_HeadbuttTaught::
 
 MoveTutor_Text_HeadbuttTaught::
 	.string "Rattle trees with HEADBUTT.\n"
-	.string "Sometimes, sleeping POKéMON fall out.$"
+	.string "Sometimes, sleeping Pokémon fall out.$"
 
 MoveTutor_EventScript_HeadbuttDeclined::
 	msgbox MoveTutor_Text_HeadbuttDeclined, MSGBOX_DEFAULT
@@ -103,12 +103,12 @@ MoveTutor_Text_HeadbuttDeclined::
 
 MoveTutor_Text_HeadbuttWhichMon::
 	.string "Ehehe, sure thing! It'd be great if\n"
-	.string "the POKéMON looked like me.$"
+	.string "the Pokémon looked like me.$"
 
 MoveTutor_Text_HeadbuttTeach::
 	.string "What am I doing?\p"
 	.string "I'm shaking trees using HEADBUTT.\p"
-	.string "Do you think your POKéMON will\n"
+	.string "Do you think your Pokémon will\n"
 	.string "want to HEADBUTT, too?\p"
 	.string "I can teach one the move HEADBUTT\n"
 	.string "if you'd like. It's fun!$"

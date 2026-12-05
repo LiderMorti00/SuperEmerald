@@ -8,7 +8,7 @@ Route212_North_EventScript_Jason::
 	end
 
 Route212_North_Text_JasonPost::
-	.string "Oh, no. My POKéMON is worn out.\p"
+	.string "Oh, no. My Pokémon is worn out.\p"
 	.string "I'd better let it sleep it off in the\n"
 	.string "bed I had sent from overseas.$"
 
@@ -17,7 +17,7 @@ Route212_North_Text_JasonDefeat::
 	.string "Rich people like me don't fight.$"
 
 Route212_North_Text_JasonIntro::
-	.string "My POKéMON sleeps in a bed I got from\n"
+	.string "My Pokémon sleeps in a bed I got from\n"
 	.string "overseas.\p"
 	.string "I'm very well off, if you haven't\n"
 	.string "noticed!$"
@@ -54,9 +54,9 @@ Route212_North_EventScript_Jeremy::
 
 Route212_North_Text_JeremyPost::
 	.string "Hahaha! I was invited by the master of\n"
-	.string "the POKéMON Mansion.\p"
+	.string "the Pokémon Mansion.\p"
 	.string "He's promised to show me through his\n"
-	.string "prized garden of POKéMON.$"
+	.string "prized garden of Pokémon.$"
 
 Route212_North_EventScript_Jeremy_Rematch::
 	trainerbattle_rematch TRAINER_GRUNT_AQUA_HIDEOUT_8_SINNOH, Route212_North_Text_JeremyIntro, Route212_North_Text_JeremyDefeat
@@ -92,7 +92,7 @@ Route212_North_Text_ReinaDefeat::
 	.string "battling with my friends.$"
 
 Route212_North_Text_ReinaIntro::
-	.string "I've never battled a young TRAINER\n"
+	.string "I've never battled a young trainer\n"
 	.string "like yourself. It's quite nerve\l"
 	.string "wracking.$"
 
@@ -170,7 +170,7 @@ Route212_North_EventScript_PtNpc1::
 	end
 
 Route212_North_Text_PtNpc1::
-	.string "Mr. Backlot in the POKéMON Mansion\n"
+	.string "Mr. Backlot in the Pokémon Mansion\n"
 	.string "looks forward to seeing visitors.\p"
 	.string "He must be able to wait around\n"
 	.string "because he wants to brag about\l"
@@ -183,7 +183,7 @@ Route212_North_EventScript_PtNpc2::
 Route212_North_Text_PtNpc2::
 	.string "There are good trees that you can\n"
 	.string "smear with HONEY, and some you can't.\p"
-	.string "If you want to lure rare POKéMON, you\n"
+	.string "If you want to lure rare Pokémon, you\n"
 	.string "have to find an attractive tree.$"
 
 Route212_North_EventScript_SNHoneyTree::

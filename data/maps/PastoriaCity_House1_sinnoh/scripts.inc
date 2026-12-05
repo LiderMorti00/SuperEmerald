@@ -24,7 +24,7 @@ PastoriaCity_House1_EventScript_PtNpc2::
 	end
 
 PastoriaCity_House1_Text_PtNpc2_0::
-	.string "Psyduck: Gwah?!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwah?!$"
 
 PastoriaCity_House1_EventScript_PtNpc3::
 	lock

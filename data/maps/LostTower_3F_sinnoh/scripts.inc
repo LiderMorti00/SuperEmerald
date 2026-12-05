@@ -9,7 +9,7 @@ LostTower_3F_EventScript_Leonard::
 
 LostTower_3F_Text_LeonardPost::
 	.string "The desire to do battle lingers on…\p"
-	.string "Do such spirits of POKéMON still roam\n"
+	.string "Do such spirits of Pokémon still roam\n"
 	.string "within these walls?$"
 
 LostTower_3F_Text_LeonardDefeat::
@@ -25,7 +25,7 @@ LostTower_3F_EventScript_Kirby::
 	end
 
 LostTower_3F_Text_KirbyPost::
-	.string "I'm not doing my POKéMON any favors by\n"
+	.string "I'm not doing my Pokémon any favors by\n"
 	.string "ruining its memory like this…\p"
 	.string "I can't be wallowing around forever. I\n"
 	.string "gotta move on and turn the page.$"
@@ -34,7 +34,7 @@ LostTower_3F_Text_KirbyDefeat::
 	.string "Gwaaaaaah!$"
 
 LostTower_3F_Text_KirbyIntro::
-	.string "My POKéMON were taken from me… Team\n"
+	.string "My Pokémon were taken from me… Team\n"
 	.string "Galactic did it…\p"
 	.string "Ever since, I've never forgiven their\n"
 	.string "faces…$"

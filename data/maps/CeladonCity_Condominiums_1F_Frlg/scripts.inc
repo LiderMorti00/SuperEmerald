@@ -62,7 +62,7 @@ CeladonCity_Condominiums_1F_EventScript_SuiteSign::
 	end
 
 CeladonCity_Condominiums_1F_Text_Meowth::
-	.string "Meowth: Meow!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meowth:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Meow!$"
 
 CeladonCity_Condominiums_1F_Text_TryThisDrinkInstead::
 	.string "You shouldn't spend all your money\n"
@@ -75,7 +75,7 @@ CeladonCity_Condominiums_1F_Text_NothingBeatsThirstLikeTea::
 	.string "It really is the best.$"
 
 CeladonCity_Condominiums_1F_Text_MyDearMonsKeepMeCompany::
-	.string "My dear POKéMON keep me company.\n"
+	.string "My dear Pokémon keep me company.\n"
 	.string "Meowth even brings money home!$"
 
 CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea::
@@ -86,7 +86,7 @@ CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea::
 	.string "STORE to buy TEA for her family.$"
 
 CeladonCity_Condominiums_1F_Text_Clefairy::
-	.string "Clefairy: Pi pippippi!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pi pippippi!$"
 
 CeladonCity_Condominiums_1F_Text_Nidoran::
 	.string "Nidoran♀: Kya kyaoo!$"

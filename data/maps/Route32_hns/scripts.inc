@@ -35,7 +35,7 @@ Route32_EventScript_RoarAfter::
 
 Route32_Text_RoarAfter::
 	.string "WROOOAR! IT'S ROAR!\p"
-	.string "EVEN A POKéMON HAS TO ROAR TO\n"
+	.string "EVEN A Pokémon HAS TO ROAR TO\n"
 	.string "SCARE OFF ITS FOES!$"
 
 Route32_EventScript_SuperPotion::
@@ -59,7 +59,7 @@ Route32_Text_YoungsterAlbert_After::
 	.string "I'm going to try to be the\n"
 	.string "best with my favorites.\p"
 	.string "I'm not using the same tough\n"
-	.string "POKéMON as everyone else.$"
+	.string "Pokémon as everyone else.$"
 
 Route32_Text_YoungsterAlbert_Beaten::
 	.string "You're strong!$"
@@ -140,7 +140,7 @@ Route32_EventScript_FisherRalph::
 Route32_Text_FisherRalph1_After::
 	.string "Fishing is a lifelong\n"
 	.string "passion.\p"
-	.string "POKéMON are lifelong friends!$"
+	.string "Pokémon are lifelong friends!$"
 
 Route32_EventScript_RematchRalph::
 	trainerbattle_rematch TRAINER_RALPH_HNS, Route32_Text_RalphRematchIntro, Route32_Text_RalphRematchDefeat
@@ -150,7 +150,7 @@ Route32_EventScript_RematchRalph::
 Route32_Text_RalphPostRematch::
 	.string "Fishing is a lifelong\n"
 	.string "passion.\p"
-	.string "POKéMON are lifelong friends!$"
+	.string "Pokémon are lifelong friends!$"
 
 Route32_Text_RalphRematchDefeat::
 	.string "Tch! I tried to rush\n"
@@ -158,7 +158,7 @@ Route32_Text_RalphRematchDefeat::
 
 Route32_Text_RalphRematchIntro::
 	.string "I'm really good at both\n"
-	.string "fishing and POKéMON.\p"
+	.string "fishing and Pokémon.\p"
 	.string "I'm not about to lose to any kid!$"
 
 Route32_EventScript_RegisterRalph::
@@ -172,7 +172,7 @@ Route32_EventScript_RegisterRalph::
 Route32_Text_RalphRegister::
 	.string "Fishing is a lifelong\n"
 	.string "passion.\p"
-	.string "POKéMON are lifelong friends!$"
+	.string "Pokémon are lifelong friends!$"
 
 Route32_Text_FisherRalph1_Beaten::
 	.string "Tch! I tried to rush\n"
@@ -180,7 +180,7 @@ Route32_Text_FisherRalph1_Beaten::
 
 Route32_Text_FisherRalph1_Seen::
 	.string "I'm really good at both\n"
-	.string "fishing and POKéMON.\p"
+	.string "fishing and Pokémon.\p"
 	.string "I'm not about to lose to any kid!$"
 
 Route32_EventScript_FisherHenry::
@@ -189,14 +189,14 @@ Route32_EventScript_FisherHenry::
 	end
 
 Route32_Text_FisherHenry_After::
-	.string "Freshly caught POKéMON are\n"
+	.string "Freshly caught Pokémon are\n"
 	.string "no match for properly raised ones.$"
 
 Route32_Text_FisherHenry_Beaten::
 	.string "SPLASH?$"
 
 Route32_Text_FisherHenry_Seen::
-	.string "My POKéMON? Freshly caught!$"
+	.string "My Pokémon? Freshly caught!$"
 
 Route32_EventScript_FisherJustin::
 	trainerbattle_single TRAINER_JUSTIN_HNS, Route32_Text_FisherJustin_Seen, Route32_Text_FisherJustin_Beaten
@@ -205,7 +205,7 @@ Route32_EventScript_FisherJustin::
 
 Route32_Text_FisherJustin_After::
 	.string "Calm, collected… The essence of\n"
-	.string "fishing and POKéMON is the same.$"
+	.string "fishing and Pokémon is the same.$"
 
 Route32_Text_FisherJustin_Beaten::
 	.string "Sploosh!$"
@@ -227,7 +227,7 @@ Route32_Text_YoungsterGordon_Beaten::
 	.string "Darn. I thought I could win.$"
 
 Route32_Text_YoungsterGordon_Seen::
-	.string "I found some good POKéMON\n"
+	.string "I found some good Pokémon\n"
 	.string "in the grass!\p"
 	.string "I think they'll do it for me!$"
 
@@ -273,18 +273,18 @@ Route32_EventScript_BirdkeeperPeter::
 
 Route32_Text_BirdKeeperPeter_After::
 	.string "I should train again at the\n"
-	.string "GYM in Violet City.$"
+	.string "gym in Violet City.$"
 
 Route32_Text_BirdKeeperPeter_Beaten::
 	.string "I know what my weaknesses are.$"
 
 Route32_Text_BirdKeeperPeter_Seen::
-	.string "Look at all those BADGES!\n"
+	.string "Look at all those badges!\n"
 	.string "Let's see how you handle my\l"
-	.string "bird POKéMON!$"
+	.string "bird Pokémon!$"
 
 Route32_Text_MeetFrieda::
-    .string "Frieda: Yahoo! Friday at last!\p"
+    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Frieda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yahoo! Friday at last!\p"
     .string "After a long week, I like to come\n"
     .string "down here and watch the anglers.$"
 

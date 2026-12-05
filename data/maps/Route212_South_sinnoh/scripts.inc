@@ -34,7 +34,7 @@ Route212_South_Text_JoshDefeat::
 
 Route212_South_Text_JoshIntro::
 	.string "I wish some fishing-loving lady'd come\n"
-	.string "along. But no, it's all just TRAINERS.$"
+	.string "along. But no, it's all just trainers.$"
 
 Route212_South_EventScript_Travis::
 	trainerbattle_single TRAINER_TAYLOR_SINNOH, Route212_South_Text_TravisIntro, Route212_South_Text_TravisDefeat
@@ -50,7 +50,7 @@ Route212_South_Text_TravisDefeat::
 	.string "your feet that time!$"
 
 Route212_South_Text_TravisIntro::
-	.string "Water POKéMON sure get happy when it\n"
+	.string "Water Pokémon sure get happy when it\n"
 	.string "rains. So do I!$"
 
 Route212_South_EventScript_Taylor::
@@ -73,7 +73,7 @@ Route212_South_Text_TaylorDefeat::
 	.string "You've got energy to burn!$"
 
 Route212_South_Text_TaylorIntro::
-	.string "Hi, TRAINER! Can you keep up with me?$"
+	.string "Hi, trainer! Can you keep up with me?$"
 
 Route212_South_EventScript_Allison::
 	trainerbattle_single TRAINER_EDWARD_SINNOH, Route212_South_Text_AllisonIntro, Route212_South_Text_AllisonDefeat
@@ -104,15 +104,15 @@ Route212_South_EventScript_Jeffrey::
 	end
 
 Route212_South_Text_JeffreyPost::
-	.string "Listen, people and POKéMON, we're all a\n"
+	.string "Listen, people and Pokémon, we're all a\n"
 	.string "part of Mother Nature.$"
 
 Route212_South_Text_JeffreyDefeat::
 	.string "Good. You seem to be a kindhearted\n"
-	.string "TRAINER.$"
+	.string "trainer.$"
 
 Route212_South_Text_JeffreyIntro::
-	.string "Heya, TRAINER! Are you being good to\n"
+	.string "Heya, trainer! Are you being good to\n"
 	.string "Mother Nature?$"
 
 Route212_South_EventScript_Danny::
@@ -161,11 +161,11 @@ Route212_South_EventScript_Dean::
 
 Route212_South_Text_DeanPost::
 	.string "Oh, what have we here? That's a\n"
-	.string "POKéDEX!\p"
-	.string "It records POKéMON data upon sight?\n"
+	.string "Pokédex!\p"
+	.string "It records Pokémon data upon sight?\n"
 	.string "I've never seen one before!\p"
 	.string "I heard you can move the sun or moon\n"
-	.string "icon to check the POKéMON habitat map\l"
+	.string "icon to check the Pokémon habitat map\l"
 	.string "by time of day!$"
 
 Route212_South_Text_DeanDefeat::
@@ -173,7 +173,7 @@ Route212_South_Text_DeanDefeat::
 	.string "you were.$"
 
 Route212_South_Text_DeanIntro::
-	.string "I'm proud of my POKéMON! Here, I'll\n"
+	.string "I'm proud of my Pokémon! Here, I'll\n"
 	.string "show you why!$"
 
 Route212_South_EventScript_Shaun::
@@ -184,7 +184,7 @@ Route212_South_EventScript_Shaun::
 	end
 
 Route212_South_Text_ShaunPost::
-	.string "A huge variety of POKéMON live in the\n"
+	.string "A huge variety of Pokémon live in the\n"
 	.string "Great Marsh.\p"
 	.string "You see, countless years ago, this\n"
 	.string "whole area was under the sea.$"
@@ -199,7 +199,7 @@ Route212_South_Text_ShaunDefeat::
 	.string "conclusion: you're a tough one!$"
 
 Route212_South_Text_ShaunIntro::
-	.string "Oh? Here comes a nice-looking TRAINER.\n"
+	.string "Oh? Here comes a nice-looking trainer.\n"
 	.string "This is worth evaluation.$"
 
 Route212_South_EventScript_Alexa::
@@ -224,7 +224,7 @@ Route212_South_Text_AlexaDefeat::
 	.string "They call me the Rain Woman…$"
 
 Route212_South_Text_AlexaIntro::
-	.string "There are POKéMON that grow stronger\n"
+	.string "There are Pokémon that grow stronger\n"
 	.string "when it's raining.$"
 
 Route212_South_EventScript_Sabrina::
@@ -268,9 +268,9 @@ Route212_South_EventScript_PtNpc3::
 
 Route212_South_Text_PtNpc3::
 	.string "You've been to the Great Marsh? How\n"
-	.string "about the POKéMON Mansion?\p"
+	.string "about the Pokémon Mansion?\p"
 	.string "Wherever I go, I get to meet new and\n"
-	.string "different POKéMON.\p"
+	.string "different Pokémon.\p"
 	.string "I feel so privileged and happy about\n"
 	.string "that.$"
 

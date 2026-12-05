@@ -11,8 +11,8 @@ SE_J_AzaleaTown_KurtsHouse_hns_AzaleaTown_KurtsHouse_EventScript_Girl::
 	end
 
 KurtsHouse_Text_KurtAskYouHaveAnApricorn::
-	.string "Kurt: You have BERRIES for me?\p"
-	.string "Fine! I'll turn them into POKé BALLS.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kurt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You have berries for me?\p"
+	.string "Fine! I'll turn them into Poké Balls.$"
 
 AzaleaTown_KurtsHouse_EventScript_CelebiStatue::
 	msgbox KurtsHouse_Text_CelebiStatue, MSGBOX_SIGN

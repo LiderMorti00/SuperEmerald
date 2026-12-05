@@ -18,7 +18,7 @@ SevenIsland_SevaultCanyon_Text_CyndyPostBattle::
 
 SevenIsland_SevaultCanyon_Text_EvanIntro::
 	.string "It doesn't matter if you happen to\n"
-	.string "have the strongest POKéMON…\p"
+	.string "have the strongest Pokémon…\p"
 	.string "It doesn't mean a thing if you don't\n"
 	.string "know how to use them properly!$"
 
@@ -27,9 +27,9 @@ SevenIsland_SevaultCanyon_Text_EvanDefeat::
 
 SevenIsland_SevaultCanyon_Text_EvanPostBattle::
 	.string "You see them every so often,\n"
-	.string "TRAINERS with awesome POKéMON\l"
+	.string "trainers with awesome Pokémon\l"
 	.string "who have no idea what to do.\p"
-	.string "Before training POKéMON, TRAINERS\n"
+	.string "Before training Pokémon, trainers\n"
 	.string "themselves need to grow up.$"
 
 SevenIsland_SevaultCanyon_Text_JacksonIntro::
@@ -88,39 +88,39 @@ SevenIsland_SevaultCanyon_Text_MichellePostBattle::
 	.string "deeply.$"
 
 SevenIsland_SevaultCanyon_Text_LexIntro::
-	.string "Lex: My darling Nya, together\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My darling Nya, together\n"
 	.string "we could win!$"
 
 SevenIsland_SevaultCanyon_Text_LexDefeat::
-	.string "Lex: I seem to have been too\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I seem to have been too\n"
 	.string "careless…$"
 
 SevenIsland_SevaultCanyon_Text_LexPostBattle::
-	.string "Lex: I think it was a good\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I think it was a good\n"
 	.string "experience for Nya.\p"
 	.string "You have my gratitude.$"
 
 SevenIsland_SevaultCanyon_Text_LexNotEnoughMons::
-	.string "Lex: May I ask you to battle the\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} May I ask you to battle the\n"
 	.string "both of us at the same time?$"
 
 SevenIsland_SevaultCanyon_Text_NyaIntro::
-	.string "Nya: I'll do my best so I won't\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll do my best so I won't\n"
 	.string "drag down my mentor, Lex!$"
 
 SevenIsland_SevaultCanyon_Text_NyaDefeat::
-	.string "Nya: Oh, no…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, no…\n"
 	.string "I'm so sorry, I…$"
 
 SevenIsland_SevaultCanyon_Text_NyaPostBattle::
-	.string "Nya: I think I'm going to need\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I think I'm going to need\n"
 	.string "much more seasoning and tutoring\l"
 	.string "under Lex…\p"
 	.string "…So, Lex, please, may I stay with\n"
 	.string "you like this?$"
 
 SevenIsland_SevaultCanyon_Text_NyaNotEnoughMons::
-	.string "Nya: I'm sorry, but may we battle\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm sorry, but may we battle\n"
 	.string "in two-on-two style?$"
 
 SevenIsland_SevaultCanyon_Text_RouteSign::

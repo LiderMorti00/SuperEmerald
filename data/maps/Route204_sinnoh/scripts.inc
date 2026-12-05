@@ -9,13 +9,13 @@ Route204_EventScript_Sarah::
 
 Route204_Text_SarahPost::
 	.string "Oh, you're so mean! I just started\n"
-	.string "training POKéMON!$"
+	.string "training Pokémon!$"
 
 Route204_Text_SarahDefeat::
 	.string "Aww… I should have said no.$"
 
 Route204_Text_SarahIntro::
-	.string "Oh, a weak-looking TRAINER… Do you\n"
+	.string "Oh, a weak-looking trainer… Do you\n"
 	.string "want to have a go?$"
 
 Route204_EventScript_Samantha::
@@ -26,7 +26,7 @@ Route204_EventScript_Samantha::
 	end
 
 Route204_Text_SamanthaPost::
-	.string "Maybe I could have won if my POKéMON\n"
+	.string "Maybe I could have won if my Pokémon\n"
 	.string "was holding a Berry…$"
 
 Route204_EventScript_Samantha_Rematch::
@@ -46,12 +46,12 @@ Route204_EventScript_Tyler::
 	end
 
 Route204_Text_TylerPost::
-	.string "Who gave you your first POKéMON?\p"
-	.string "Your first POKéMON is the one with the\n"
+	.string "Who gave you your first Pokémon?\p"
+	.string "Your first Pokémon is the one with the\n"
 	.string "most fond memories, I think.$"
 
 Route204_Text_TylerDefeat::
-	.string "But they're POKéMON I got from my\n"
+	.string "But they're Pokémon I got from my\n"
 	.string "dad…$"
 
 Route204_Text_TylerIntro::
@@ -66,7 +66,7 @@ Route204_EventScript_Brandon::
 	end
 
 Route204_Text_BrandonPost::
-	.string "Bug POKéMON grow quickly, and they do\n"
+	.string "Bug Pokémon grow quickly, and they do\n"
 	.string "stuff like poison and paralyze, and\l"
 	.string "they're cute and yet cool.\p"
 	.string "You gotta believe me. They're good!$"
@@ -78,11 +78,11 @@ Route204_EventScript_Brandon_Rematch::
 
 Route204_Text_BrandonDefeat::
 	.string "I'm not going to be able to explain the\n"
-	.string "charms of bug POKéMON this way!$"
+	.string "charms of bug Pokémon this way!$"
 
 Route204_Text_BrandonIntro::
 	.string "Hey, hey, let me show off my bug\n"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 
 Route204_EventScript_Taylor::
 	trainerbattle_single TRAINER_FREDRICK_SINNOH, Route204_Text_TaylorIntro, Route204_Text_TaylorDefeat
@@ -91,11 +91,11 @@ Route204_EventScript_Taylor::
 
 Route204_Text_TaylorPost::
 	.string "Have you seen the clowns in Jubilife?\n"
-	.string "They quiz TRAINERS for the POKéNAV\l"
+	.string "They quiz trainers for the PokéNav\l"
 	.string "Company.$"
 
 Route204_Text_TaylorDefeat::
-	.string "It was a strong TRAINER who was drawn\n"
+	.string "It was a strong trainer who was drawn\n"
 	.string "here by the scent of flowers!$"
 
 Route204_Text_TaylorIntro::
@@ -108,18 +108,18 @@ Route204_EventScript_Twins::
 	end
 
 Route204_Text_TwinsPost::
-	.string "Liv: This TRAINER…will brag about\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This trainer…will brag about\n"
 	.string "beating us, Liz.$"
 
 Route204_Text_TwinsNotEnough::
 	.string "We battle as a team! Come back\n"
-	.string "with two POKéMON!$"
+	.string "with two Pokémon!$"
 
 Route204_Text_TwinsDefeat::
-	.string "Liv: Oh, oh, oh?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, oh, oh?$"
 
 Route204_Text_TwinsIntro::
-	.string "Liv: We can one-shot this TRAINER,\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We can one-shot this trainer,\n"
 	.string "can't we, Liz?$"
 
 Route204_EventScript_PtNpc1::
@@ -129,7 +129,7 @@ Route204_EventScript_PtNpc1::
 Route204_Text_PtNpc1::
 	.string "There are boulders blocking the way\n"
 	.string "inside the cavern…\p"
-	.string "I think a POKéMON's hidden move will be\n"
+	.string "I think a Pokémon's hidden move will be\n"
 	.string "able to smash those boulders, though.$"
 
 Route204_EventScript_PtNpc2::
@@ -146,9 +146,9 @@ Route204_EventScript_PtNpcN1::
 
 Route204_Text_PtNpcN1::
 	.string "Are you raising different kinds of\n"
-	.string "POKéMON?\p"
+	.string "Pokémon?\p"
 	.string "If you only have the same type of\n"
-	.string "POKéMON, you'll have a hard time\l"
+	.string "Pokémon, you'll have a hard time\l"
 	.string "against types it's weak to.$"
 
 Route204_EventScript_PtNpcN2::
@@ -164,8 +164,8 @@ Route204_EventScript_PtNpcN3::
 	end
 
 Route204_Text_PtNpcN3::
-	.string "Some TRAINERS battle in pairs.\n"
-	.string "Make sure you have two POKéMON\l"
+	.string "Some trainers battle in pairs.\n"
+	.string "Make sure you have two Pokémon\l"
 	.string "ready!$"
 
 Route204_EventScript_LivLiz::
@@ -177,7 +177,7 @@ Route204_Text_LivLizPost::
 	.string "That was a good battle.$"
 
 Route204_Text_LivLizNotEnough::
-	.string "You need two POKéMON to battle us!$"
+	.string "You need two Pokémon to battle us!$"
 
 Route204_Text_LivLizDefeat::
 	.string "I lost!$"

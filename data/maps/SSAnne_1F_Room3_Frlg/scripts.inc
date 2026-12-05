@@ -28,5 +28,5 @@ SSAnne_1F_Room3_Text_AlwaysTravelWithWigglytuff::
 	.string "I never leave home without it.$"
 
 SSAnne_1F_Room3_Text_Wigglytuff::
-	.string "Wigglytuff: Puup pupuu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wigglytuff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Puup pupuu!$"
 

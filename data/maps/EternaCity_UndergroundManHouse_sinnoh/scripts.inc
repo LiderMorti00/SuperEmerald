@@ -39,7 +39,7 @@ EternaCity_UndergroundManHouse_Text_PtNpc4::
 	.string "I wonder why that happens?\p"
 	.string "It doesn't matter though. I can just\n"
 	.string "swap them with my buddy.\p"
-	.string "I simply let a POKéMON hold an Armor\n"
+	.string "I simply let a Pokémon hold an Armor\n"
 	.string "Fossil and trade it to him.$"
 
 EternaCity_UndergroundManHouse_EventScript_UndergroundMan::
@@ -48,7 +48,7 @@ EternaCity_UndergroundManHouse_EventScript_UndergroundMan::
 	end
 
 EternaCity_UndergroundManHouse_Text_Man::
-	.string "Underground Man: Hohoh! I've dug\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Underground Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hohoh! I've dug\n"
 	.string "tunnels under all of Sinnoh!\p"
 	.string "The UNDERGROUND is closed to\n"
 	.string "visitors for now, but come back\l"
@@ -92,7 +92,7 @@ EternaCity_UndergroundManHouse_Text_SNSecretPower2::
 	.string "I find FOSSILS while digging!$"
 
 EternaCity_UndergroundManHouse_Text_SNSecretPower1::
-	.string "Underground Man: Oh! A new face!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Underground Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh! A new face!\n"
 	.string "I'm the UNDERGROUND MAN!\p"
 	.string "I've dug tunnels under all of Sinnoh!\p"
 	.string "SECRET BASES, you say? Ah, those are\n"

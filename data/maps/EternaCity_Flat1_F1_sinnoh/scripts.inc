@@ -42,8 +42,8 @@ EternaCity_Flat1_F1_EventScript_SNTradeCharap_Done::
 	end
 
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_DoneT::
-	.string "Our POKéMON are getting along great\n"
-	.string "with their new TRAINERS, don't you\l"
+	.string "Our Pokémon are getting along great\n"
+	.string "with their new trainers, don't you\l"
 	.string "think?$"
 
 EternaCity_Flat1_F1_EventScript_PtNpc2::

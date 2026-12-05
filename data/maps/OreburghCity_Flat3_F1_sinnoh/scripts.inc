@@ -7,7 +7,7 @@ OreburghCity_Flat3_F1_EventScript_PtNpc1::
 	end
 
 OreburghCity_Flat3_F1_Text_PtNpc1::
-	.string "Hiya! Your POKéMON could use some\n"
+	.string "Hiya! Your Pokémon could use some\n"
 	.string "toughening up.\p"
 	.string "Why not try training in the Oreburgh\n"
 	.string "MINE?$"
@@ -18,7 +18,7 @@ OreburghCity_Flat3_F1_EventScript_PtNpc2::
 
 OreburghCity_Flat3_F1_Text_PtNpc2::
 	.string "I always have a rotten time trying to\n"
-	.string "decide which moves my POKéMON should\l"
+	.string "decide which moves my Pokémon should\l"
 	.string "learn.$"
 
 OreburghCity_Flat3_F1_EventScript_PtNpc3::
@@ -27,4 +27,4 @@ OreburghCity_Flat3_F1_EventScript_PtNpc3::
 
 OreburghCity_Flat3_F1_Text_PtNpc3::
 	.string "You remind me so much of the time I\n"
-	.string "got my first POKéMON.$"
+	.string "got my first Pokémon.$"

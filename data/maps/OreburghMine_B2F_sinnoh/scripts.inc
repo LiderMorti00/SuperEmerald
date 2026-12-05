@@ -8,14 +8,14 @@ OreburghMine_B2F_EventScript_Mason::
 
 OreburghMine_B2F_Text_MasonPost::
 	.string "OK, OK, time for work! I'll work up a\n"
-	.string "thirst with my POKéMON!$"
+	.string "thirst with my Pokémon!$"
 
 OreburghMine_B2F_Text_MasonDefeat::
 	.string "Well, now aren't you something!$"
 
 OreburghMine_B2F_Text_MasonIntro::
 	.string "I'm gonna let you in on a secret… I\n"
-	.string "snuck my POKéMON to work!$"
+	.string "snuck my Pokémon to work!$"
 
 OreburghMine_B2F_EventScript_Colin::
 	trainerbattle_single TRAINER_ALIX_SINNOH, OreburghMine_B2F_Text_ColinIntro, OreburghMine_B2F_Text_ColinDefeat
@@ -25,7 +25,7 @@ OreburghMine_B2F_EventScript_Colin::
 OreburghMine_B2F_Text_ColinPost::
 	.string "I'd better get on back to work…\p"
 	.string "You know, I'd rather be traveling\n"
-	.string "around with POKéMON the way you do.$"
+	.string "around with Pokémon the way you do.$"
 
 OreburghMine_B2F_Text_ColinDefeat::
 	.string "Wahaha! Mercy, I cry mercy!$"
@@ -48,21 +48,21 @@ OreburghMine_B2F_EventScript_Machop1::
 	end
 
 OreburghMine_B2F_Text_Machop1::
-	.string "Machop: Machop! Machoo!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Machop! Machoo!$"
 
 OreburghMine_B2F_EventScript_Machop2::
 	msgbox OreburghMine_B2F_Text_Machop2, MSGBOX_NPC
 	end
 
 OreburghMine_B2F_Text_Machop2::
-	.string "Machop: Maaachop!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Maaachop!$"
 
 OreburghMine_B2F_EventScript_Machop3::
 	msgbox OreburghMine_B2F_Text_Machop3, MSGBOX_NPC
 	end
 
 OreburghMine_B2F_Text_Machop3::
-	.string "Machop: Mach! Machop!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mach! Machop!$"
 
 OreburghMine_B2F_EventScript_PtNpc1::
 	lock
@@ -75,4 +75,4 @@ OreburghMine_B2F_EventScript_PtNpc1::
 	end
 
 OreburghMine_B2F_Text_PtNpc1::
-	.string "Machop: Maaacho!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Maaacho!$"

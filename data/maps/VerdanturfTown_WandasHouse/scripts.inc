@@ -124,7 +124,7 @@ VerdanturfTown_WandasHouse_EventScript_WallysAuntHome::
 	end
 
 VerdanturfTown_WandasHouse_Text_WallyBackHome:
-	.string "Wally: {PLAYER}! Welcome!\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! Welcome!\p"
 	.string "Johto, Kanto, Sinnoh…\n"
 	.string "I really saw the world, just like\l"
 	.string "you did.\p"
@@ -135,7 +135,7 @@ VerdanturfTown_WandasHouse_Text_WallyBackHome:
 	.string "first trip, {PLAYER}.$"
 
 VerdanturfTown_WandasHouse_Text_WallysUncleLetters:
-	.string "Uncle: Wally sends us letters from\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Uncle:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wally sends us letters from\n"
 	.string "the other regions!\p"
 	.string "To think that frail boy would cross\n"
 	.string "the sea all by himself…\p"
@@ -143,7 +143,7 @@ VerdanturfTown_WandasHouse_Text_WallysUncleLetters:
 	.string "on the road. Look after him, okay?$"
 
 VerdanturfTown_WandasHouse_Text_WallysUncleHome:
-	.string "Uncle: Wally's back from his journey,\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Uncle:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wally's back from his journey,\n"
 	.string "and he's bursting with stories.\p"
 	.string "He says every one of them has you\n"
 	.string "in it, {PLAYER}!$"
@@ -160,32 +160,32 @@ VerdanturfTown_WandasHouse_Text_WallysAuntHome:
 	.string "relieved.$"
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeech:
-	.string "Wally: I lost to you, {PLAYER}, but I'm\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I lost to you, {PLAYER}, but I'm\n"
 	.string "not feeling down anymore.\p"
 	.string "Because I have a new purpose in life.\n"
 	.string "Together with my Ralts, I'm going\l"
-	.string "to challenge POKéMON GYMS and become\l"
-	.string "a great TRAINER.\p"
+	.string "to challenge Pokémon gyms and become\l"
+	.string "a great trainer.\p"
 	.string "Please watch me, {PLAYER}.\n"
 	.string "I'm going to be stronger than you.\p"
 	.string "When I do, I'm going to challenge you\n"
 	.string "to another battle.$"
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeechShort:
-	.string "Wally: Please watch me, {PLAYER}.\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Please watch me, {PLAYER}.\n"
 	.string "I'm going to get stronger than you.\p"
 	.string "When I do, I'm going to challenge you\n"
 	.string "to another battle.$"
 
 VerdanturfTown_WandasHouse_Text_WallysNextDoor:
-	.string "Uncle: Oh! {PLAYER}{KUN}!\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Uncle:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh! {PLAYER}{KUN}!\n"
 	.string "Wally's next door.\p"
 	.string "But, boy, there's something I have to\n"
 	.string "tell you.\p"
 	.string "This natural environment is doing\n"
 	.string "wonders for Wally's health.\p"
 	.string "Maybe it's not just the environment.\n"
-	.string "It could be POKéMON that are giving\l"
+	.string "It could be Pokémon that are giving\l"
 	.string "the boy hope.$"
 
 VerdanturfTown_WandasHouse_Text_WallySlippedOff:
@@ -193,14 +193,14 @@ VerdanturfTown_WandasHouse_Text_WallySlippedOff:
 	.string "He slipped off on his own…$"
 
 VerdanturfTown_WandasHouse_Text_WallyGoneThatFar:
-	.string "Uncle: Is that right?\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Uncle:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Is that right?\n"
 	.string "Wally's gone away that far all by\l"
 	.string "himself…\p"
 	.string "Well, I have to give him credit--he is\n"
 	.string "my little brother's son.$"
 
 VerdanturfTown_WandasHouse_Text_MeetWanda:
-	.string "Wanda: You are?\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wanda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You are?\n"
 	.string "Oh, right, I get it!\p"
 	.string "You're the {PLAYER} who Wally was\n"
 	.string "telling me about.\p"
@@ -210,10 +210,10 @@ VerdanturfTown_WandasHouse_Text_MeetWanda:
 	.string "and healthy since he came here.$"
 
 VerdanturfTown_WandasHouse_Text_DontWorryAboutWally:
-	.string "Wanda: Don't worry about Wally.\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wanda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Don't worry about Wally.\n"
 	.string "He'll be just fine.\p"
 	.string "I know my little cousin, and he has\n"
-	.string "POKéMON with him, too.$"
+	.string "Pokémon with him, too.$"
 
 VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay:
 	.string "Thanks to you, I can see my girlfriend\n"

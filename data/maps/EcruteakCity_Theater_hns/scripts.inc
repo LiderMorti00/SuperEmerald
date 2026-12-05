@@ -13,7 +13,7 @@ EcruteakCity_Theater_Text_Kimono::
 	.string "dancing is everything.\p"
 	.string "I have never gone a day\n"
 	.string "without a dance practice.\p"
-	.string "POKéMON are the same.\n"
+	.string "Pokémon are the same.\n"
 	.string "They grow with you little\l"
 	.string "by little each day.$"
 
@@ -24,9 +24,9 @@ SE_J_EcruteakCity_Theater_hns_EcruteakCity_Theater_EventScript_Zuki::
 EcruteakCity_Theater_Text_Granny::
 	.string "That man's always with his\n"
 	.string "Psyduck.\p"
-	.string "Says he wants a POKéMON that\n"
+	.string "Says he wants a Pokémon that\n"
 	.string "can SURF and dance.\p"
-	.string "Is he trying to make a POKéMON\n"
+	.string "Is he trying to make a Pokémon\n"
 	.string "that stars in synchronized\l"
 	.string "swimming?$"
 
@@ -37,7 +37,7 @@ SE_J_EcruteakCity_Theater_hns_EcruteakCity_Theater_EventScript_Granny::
 EcruteakCity_Theater_Text_SurfGuyAfter::
 	.string "Not only are the Kimono Girls\n"
 	.string "great dancers, they're also\l"
-	.string "skilled at POKéMON.\p"
+	.string "skilled at Pokémon.\p"
 	.string "But they battle only for good\n"
 	.string "reasons.\p"
 	.string "I don't know if you could beat\n"
@@ -67,7 +67,7 @@ EcruteakCity_Theater_EventScript_Psyduck::
 	end
 
 EcruteakCity_Theater_Text_Psyduck::
-	.string "Psyduck: Dau dau!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Dau dau!$"
 
 EcruteakCity_Theater_Text_Gramps::
 	.string "The Kimono Girls are so\n"

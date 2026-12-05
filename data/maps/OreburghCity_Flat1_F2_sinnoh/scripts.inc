@@ -7,7 +7,7 @@ OreburghCity_Flat1_F2_EventScript_PtNpc1::
 	end
 
 OreburghCity_Flat1_F2_Text_PtNpc1::
-	.string "Giving nicknames to POKéMON is the\n"
+	.string "Giving nicknames to Pokémon is the\n"
 	.string "way to go.\p"
 	.string "It makes you feel as if they're your\n"
 	.string "very own.$"
@@ -34,7 +34,7 @@ OreburghCity_Flat1_F2_EventScript_PtNpc3::
 	end
 
 OreburghCity_Flat1_F2_Text_PtNpc3::
-	.string "Are you catching POKéMON? Here, take\n"
+	.string "Are you catching Pokémon? Here, take\n"
 	.string "this if you'd like.$"
 
 OreburghCity_Flat1_F2_EventScript_PtNpc3_Received::
@@ -43,7 +43,7 @@ OreburghCity_Flat1_F2_EventScript_PtNpc3_Received::
 	end
 
 OreburghCity_Flat1_F2_Text_PtNpc3_Received::
-	.string "The DUSK BALL is a POKé BALL designed\n"
+	.string "The DUSK BALL is a Poké Ball designed\n"
 	.string "for use in darkness.\p"
 	.string "It works better if you use it at night\n"
 	.string "or in a cave.$"

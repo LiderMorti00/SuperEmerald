@@ -11,7 +11,7 @@ EcruteakCity_Mart_EventScript_Granny::
 	end
 
 EcruteakMart_Text_Granny::
-	.string "If you use REVIVE, a POKéMON that's\n"
+	.string "If you use REVIVE, a Pokémon that's\n"
 	.string "fainted will wake right up.$"
 
 EcruteakCity_Mart_EventScript_Nerd::

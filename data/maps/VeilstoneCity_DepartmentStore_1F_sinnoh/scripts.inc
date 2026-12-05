@@ -43,7 +43,7 @@ VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc4::
 
 VeilstoneCity_DepartmentStore_1F_Text_PtNpc4::
 	.string "Look at this Seal!\p"
-	.string "It will give your POKéMON a different\n"
+	.string "It will give your Pokémon a different\n"
 	.string "look when it comes out of its BALL.$"
 
 VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc5::

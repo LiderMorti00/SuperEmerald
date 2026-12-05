@@ -105,9 +105,9 @@ SSAqua_B1F_EventScript_Kenneth::
 	end
 
 SSAqua_B1F_Text_SailorKennethAfter::
-	.string "Eight BADGES! They must prove\n"
+	.string "Eight badges! They must prove\n"
 	.string "that you've beaten\p"
-	.string "GYM LEADERS.\p"
+	.string "gym leaders.\p"
 	.string "No wonder you're so good!$"
 
 SSAqua_B1F_Text_SailorKennethBeaten::
@@ -115,7 +115,7 @@ SSAqua_B1F_Text_SailorKennethBeaten::
 
 SSAqua_B1F_Text_SailorKennethSeen::
 	.string "I'm a sailor man!\p"
-	.string "But I'm training POKéMON, so I\n"
+	.string "But I'm training Pokémon, so I\n"
 	.string "can become the CHAMP!$"
 
 SSAqua_B1F_EventScript_SleepySailor::

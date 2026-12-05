@@ -38,7 +38,7 @@ SnowpointCity_EventScript_FerryNotYet::
 	end
 
 SnowpointCity_Text_GreatTrainer::
-	.string "A great TRAINER recognized by the\n"
+	.string "A great trainer recognized by the\n"
 	.string "Pokémon League…\p"
 	.string "I look forward to carrying someone like\n"
 	.string "that on this ship!$"
@@ -53,9 +53,9 @@ SnowpointCity_EventScript_PtNpc2::
 SnowpointCity_Text_PtNpc2_0::
 	.string "Brrr… This snowbound town is always\n"
 	.string "freezing cold.\p"
-	.string "But the spirits of the TRAINERS and\n"
-	.string "their POKéMON burn hot and bright.\p"
-	.string "Especially the GYM LEADER.$"
+	.string "But the spirits of the trainers and\n"
+	.string "their Pokémon burn hot and bright.\p"
+	.string "Especially the gym leader.$"
 
 SnowpointCity_EventScript_PtNpc3::
 	lock
@@ -104,7 +104,7 @@ SnowpointCity_Movement_PtNpc4StepLeft:
 SnowpointCity_Text_PtNpc4::
 	.string "Only the chosen may enter the\n"
 	.string "Snowpoint Temple.\p"
-	.string "…You're the CHAMPION from Hoenn?\n"
+	.string "…You're the champion from Hoenn?\n"
 	.string "Then you may pass. Take care inside.$"
 
 SnowpointCity_EventScript_PtNpc5::
@@ -115,22 +115,22 @@ SnowpointCity_EventScript_PtNpc5::
 	end
 
 SnowpointCity_Text_PtNpc5_0::
-	.string "Candice is teaching me about POKéMON.\p"
+	.string "Candice is teaching me about Pokémon.\p"
 	.string "She says I have to start by making\n"
-	.string "friends with POKéMON.$"
+	.string "friends with Pokémon.$"
 
 SnowpointCity_EventScript_SNPtSNOWPOINTNPCM::
 	msgbox SnowpointCity_EventScript_SNPtSNOWPOINTNPCM_Text, MSGBOX_NPC
 	end
 
 SnowpointCity_EventScript_SNPtSNOWPOINTNPCM_Text::
-	.string "POKéMON are said to have dragged\n"
+	.string "Pokémon are said to have dragged\n"
 	.string "Snowpoint City here.\p"
 	.string "The Snowpoint Temple is their resting\n"
 	.string "place, they say.\p"
 	.string "I want to take a look around in the\n"
 	.string "Snowpoint Temple.\p"
-	.string "But only really tough TRAINERS are\n"
+	.string "But only really tough trainers are\n"
 	.string "allowed inside.$"
 
 SnowpointCity_EventScript_PtSign1::

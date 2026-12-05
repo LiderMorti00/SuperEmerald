@@ -62,7 +62,7 @@ GoldenrodDeptStore2_EventScript_Youngster::
 	end
 
 GoldenrodDeptStore_Text_2FYoungster::
-    .string "A POKéNAV can store lots of phone\n"
+    .string "A PokéNav can store lots of phone\n"
     .string "numbers.\p"
     .string "It's hard to decide which numbers\n"
     .string "to keep.$"

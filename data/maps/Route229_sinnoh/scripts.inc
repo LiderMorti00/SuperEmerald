@@ -12,12 +12,12 @@ Route229_Text_DeshawnPost::
 	.string "nature clean. It doesn't take much.$"
 
 Route229_Text_DeshawnDefeat::
-	.string "Oh, my gosh! My poor POKéMON!$"
+	.string "Oh, my gosh! My poor Pokémon!$"
 
 Route229_Text_DeshawnIntro::
 	.string "I work to protect beautiful, natural\n"
 	.string "environments.\p"
-	.string "My POKéMON are my constant\n"
+	.string "My Pokémon are my constant\n"
 	.string "companions while I work.$"
 
 Route229_EventScript_Felix::
@@ -34,7 +34,7 @@ Route229_Text_FelixDefeat::
 	.string "fabulous, wasn't it?$"
 
 Route229_Text_FelixIntro::
-	.string "Welcome to my POKéMON show!$"
+	.string "Welcome to my Pokémon show!$"
 
 Route229_EventScript_Dana::
 	trainerbattle_single TRAINER_JENNA_SINNOH, Route229_Text_DanaIntro, Route229_Text_DanaDefeat
@@ -48,7 +48,7 @@ Route229_Text_DanaPost::
 	.string "them.$"
 
 Route229_Text_DanaDefeat::
-	.string "Your love of POKéMON really shows!$"
+	.string "Your love of Pokémon really shows!$"
 
 Route229_Text_DanaIntro::
 	.string "You're willing to battle? Let me see\n"

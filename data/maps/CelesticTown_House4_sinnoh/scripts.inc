@@ -11,7 +11,7 @@ CelesticTown_House4_EventScript_PtNpc1::
 	end
 
 CelesticTown_House4_Text_PtNpc1_0::
-	.string "Happiny: Pinny haaa!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Happiny:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pinny haaa!$"
 
 CelesticTown_House4_EventScript_PtNpc2::
 	msgbox CelesticTown_House4_Text_PtNpc2, MSGBOX_NPC

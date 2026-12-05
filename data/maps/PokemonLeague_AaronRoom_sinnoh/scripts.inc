@@ -20,13 +20,13 @@ PokemonLeague_AaronRoom_EventScript_Sidney::
 
 PokemonLeague_AaronRoom_Text_Defeat::
 	.string "I lost with the most beautiful and\n"
-	.string "toughest of the bug POKéMON…\p"
+	.string "toughest of the bug Pokémon…\p"
 	.string "We lost because I wasn't good enough…\p"
 	.string "That's it! Back to training camp! Let's\n"
 	.string "hear it for me!\p"
 	.string "No… That was wrong… Anyway… Go on to\n"
 	.string "the next room!\p"
-	.string "Three TRAINERS are waiting for you.\n"
+	.string "Three trainers are waiting for you.\n"
 	.string "They're all tougher than me.$"
 
 PokemonLeague_AaronRoom_EventScript_SNRematchBattle::
@@ -42,22 +42,22 @@ PokemonLeague_AaronRoom_EventScript_Defeated::
 
 PokemonLeague_AaronRoom_Text_PostBattleSpeech::
 	.string "Go on, go to the next room.\p"
-	.string "I'm going to become a top-level TRAINER\n"
+	.string "I'm going to become a top-level trainer\n"
 	.string "who can't be outclassed with\p"
-	.string "my beautiful and tough bug POKéMON!$"
+	.string "my beautiful and tough bug Pokémon!$"
 
 PokemonLeague_AaronRoom_Text_IntroSpeech::
 	.string "Hello! Welcome to the Pokémon League!\p"
 	.string "I'm Aaron of the Elite Four. It's good\n"
 	.string "to meet you.\p"
 	.string "Oh, I should explain, I'm a huge fan of\n"
-	.string "bug POKéMON.\p"
-	.string "Bug POKéMON are nasty-mean, and yet\n"
+	.string "bug Pokémon.\p"
+	.string "Bug Pokémon are nasty-mean, and yet\n"
 	.string "they're beautiful, too…\p"
 	.string "Would you like to know why I take on\n"
 	.string "challengers here?\p"
 	.string "It's because I want to become perfect,\n"
-	.string "just like my bug POKéMON!\p"
+	.string "just like my bug Pokémon!\p"
 	.string "OK! Let me take you on!$"
 
 PokemonLeague_AaronRoom_EventScript_PostBattleSpeech::
@@ -70,4 +70,4 @@ PokemonLeague_AaronRoom_EventScript_SERematchIntro:: @ Super Emerald: the rematc
 	goto PokemonLeague_AaronRoom_EventScript_SNRematchBattle
 
 PokemonLeague_AaronRoom_Text_SERematchIntro::
-	.string "Aaron: You're back! Welcome to the\nPOKéMON LEAGUE once again!\pMy bug POKéMON and I have trained\nhard since our last battle.\pThis time, we'll be perfect! Let's go!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Aaron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're back! Welcome to the\nPOKéMON LEAGUE once again!\pMy bug Pokémon and I have trained\nhard since our last battle.\pThis time, we'll be perfect! Let's go!$"

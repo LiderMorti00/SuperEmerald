@@ -19,18 +19,18 @@ IlexForest_EventScript_BugcatcherWayne::
 	end
 
 IlexForest_Text_BugCatcherWayneAfter::
-	.string "A POKéMON I've never seen before\n"
+	.string "A Pokémon I've never seen before\n"
 	.string "fell out of the tree when I used\l"
 	.string "HEADBUTT.\p"
 	.string "I ought to use HEADBUTT in other\n"
 	.string "places too.$"
 
 IlexForest_Text_BugCatcherWayneBeaten::
-	.string "I hadn't seen that POKéMON before…$"
+	.string "I hadn't seen that Pokémon before…$"
 
 IlexForest_Text_BugCatcherWayneSeen::
 	.string "Don't sneak up on me like that!\p"
-	.string "You frightened a POKéMON away!$"
+	.string "You frightened a Pokémon away!$"
 
 IlexForest_EventScript_FullHeal::
 	finditem ITEM_FULL_HEAL

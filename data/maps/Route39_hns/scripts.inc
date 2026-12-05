@@ -7,19 +7,19 @@ Route39_EventScript_Norman::
 	end
 
 Route39_Text_PsychicNormanAfter::
-	.string "You know how POKéMON have\n"
+	.string "You know how Pokémon have\n"
 	.string "different abilities?\p"
 	.string "People are like that too.\n"
 	.string "Everyone has different\l"
 	.string "potential.$"
 
 Route39_Text_PsychicNormanBeaten::
-	.string "Ooh, your POKéMON have\n"
+	.string "Ooh, your Pokémon have\n"
 	.string "potential.$"
 
 Route39_Text_PsychicNormanSeen::
 	.string "Let me see what your\n"
-	.string "POKéMON are capable of.$"
+	.string "Pokémon are capable of.$"
 
 Route39_EventScript_Ruth::
 	trainerbattle_single TRAINER_RUTH_HNS, Route39_Text_PokefanFRuthSeen, Route39_Text_PokefanFRuthBeaten
@@ -28,15 +28,15 @@ Route39_EventScript_Ruth::
 
 Route39_Text_PokefanFRuthAfter::
 	.string "Do you know about baby\n"
-	.string "POKéMON?\p"
+	.string "Pokémon?\p"
 	.string "I bet they're just adorable!$"
 
 Route39_Text_PokefanFRuthBeaten::
 	.string "I don't mind losing.$"
 
 Route39_Text_PokefanFRuthSeen::
-	.string "Such darling POKéMON.\p"
-	.string "Let's show our POKéMON\n"
+	.string "Such darling Pokémon.\p"
+	.string "Let's show our Pokémon\n"
 	.string "together at the same time.$"
 
 Route39_Text_PokefanMDerekSeen::
@@ -64,7 +64,7 @@ Route39_EventScript_Eugene::
 	end
 
 Route39_Text_SailorEugeneAfter::
-	.string "My POKéMON were caught and\n"
+	.string "My Pokémon were caught and\n"
 	.string "raised overseas.\p"
 	.string "They're my companions on\n"
 	.string "those long voyages.$"
@@ -74,7 +74,7 @@ Route39_Text_SailorEugeneBeaten::
 
 Route39_Text_SailorEugeneSeen::
 	.string "I just got back to Olivine.\p"
-	.string "So how about a POKéMON battle?$"
+	.string "So how about a Pokémon battle?$"
 
 Route39_EventScript_Miltank::
 	lock
@@ -87,7 +87,7 @@ Route39_EventScript_Miltank::
 	end
 
 Route39_Text_Miltank::
-	.string "Miltank: Mooo!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mooo!$"
 
 SE_J_Route39_hns_Route39_EventScript_Item_TM::
 	end

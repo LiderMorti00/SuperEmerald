@@ -20,7 +20,7 @@ Route214_EventScript_Carlos_Rematch::
 
 Route214_Text_CarlosDefeat::
 	.string "The coin came up tails, and like it, my\n"
-	.string "POKéMON is facedown…$"
+	.string "Pokémon is facedown…$"
 
 Route214_Text_CarlosIntro::
 	.string "When I toss this coin, you call it.\n"
@@ -34,7 +34,7 @@ Route214_EventScript_Douglas::
 	end
 
 Route214_Text_DouglasPost::
-	.string "I take pride in having POKéMON that\n"
+	.string "I take pride in having Pokémon that\n"
 	.string "others don't.\p"
 	.string "Oh, I'm also proud about winning\n"
 	.string "second prize in one of Jubilife TV's\l"
@@ -56,18 +56,18 @@ Route214_EventScript_Brady::
 	end
 
 Route214_Text_BradyPost::
-	.string "There's all kinds of TRAINERS with all\n"
-	.string "sorts of POKéMON with them.\p"
+	.string "There's all kinds of trainers with all\n"
+	.string "sorts of Pokémon with them.\p"
 	.string "The more you battle, the more your\n"
-	.string "POKéDEX is filled!$"
+	.string "Pokédex is filled!$"
 
 Route214_Text_BradyDefeat::
-	.string "Your POKéDEX fills me with such envy,\n"
+	.string "Your Pokédex fills me with such envy,\n"
 	.string "envy, envy…$"
 
 Route214_Text_BradyIntro::
 	.string "What's that?!\p"
-	.string "You say you have a POKéDEX? An\n"
+	.string "You say you have a Pokédex? An\n"
 	.string "authentic one!$"
 
 Route214_EventScript_Bryan::
@@ -81,12 +81,12 @@ Route214_Text_BryanPost::
 
 Route214_Text_BryanDefeat::
 	.string "It's a challenge trying to win with\n"
-	.string "POKéMON one isn't familiar with…$"
+	.string "Pokémon one isn't familiar with…$"
 
 Route214_Text_BryanIntro::
-	.string "Ah-ha! I found me a TRAINER!\p"
+	.string "Ah-ha! I found me a trainer!\p"
 	.string "I challenge you to battle with the\n"
-	.string "POKéMON I've found!$"
+	.string "Pokémon I've found!$"
 
 Route214_EventScript_Ronald::
 	trainerbattle_single TRAINER_NED_SINNOH, Route214_Text_RonaldIntro, Route214_Text_RonaldDefeat
@@ -113,16 +113,16 @@ Route214_EventScript_Jamal::
 	end
 
 Route214_Text_JamalPost::
-	.string "If you're trying to find the POKéMON\n"
+	.string "If you're trying to find the Pokémon\n"
 	.string "you want, you need to go everywhere!\p"
 	.string "Not just east and west, either. South\n"
 	.string "and north are important, too!$"
 
 Route214_Text_JamalDefeat::
-	.string "But they're rare POKéMON!$"
+	.string "But they're rare Pokémon!$"
 
 Route214_Text_JamalIntro::
-	.string "To find my favorite POKéMON, I'll go\n"
+	.string "To find my favorite Pokémon, I'll go\n"
 	.string "east, west, or any which way!$"
 
 Route214_EventScript_Devon::
@@ -131,7 +131,7 @@ Route214_EventScript_Devon::
 	end
 
 Route214_Text_DevonPost::
-	.string "There are so many kinds of POKéMON. I\n"
+	.string "There are so many kinds of Pokémon. I\n"
 	.string "can't decide which one to pamper.$"
 
 Route214_Text_DevonDefeat::
@@ -139,7 +139,7 @@ Route214_Text_DevonDefeat::
 
 Route214_Text_DevonIntro::
 	.string "Oh? A little kid like you is going to\n"
-	.string "teach me about POKéMON?$"
+	.string "teach me about Pokémon?$"
 
 Route214_EventScript_Mitchell::
 	trainerbattle_single TRAINER_BARNY_SINNOH, Route214_Text_MitchellIntro, Route214_Text_MitchellDefeat
@@ -150,7 +150,7 @@ Route214_EventScript_Mitchell::
 
 Route214_Text_MitchellPost::
 	.string "Is it possible to become more powerful\n"
-	.string "by understanding POKéMON?$"
+	.string "by understanding Pokémon?$"
 
 Route214_EventScript_Mitchell_Rematch::
 	trainerbattle_rematch TRAINER_BARNY_SINNOH, Route214_Text_MitchellIntro, Route214_Text_MitchellDefeat
@@ -161,7 +161,7 @@ Route214_Text_MitchellDefeat::
 	.string "Defeating you will be no easy matter.$"
 
 Route214_Text_MitchellIntro::
-	.string "I'd sensed the presence of a TRAINER\n"
+	.string "I'd sensed the presence of a trainer\n"
 	.string "for a while. It was you!$"
 
 Route214_EventScript_Abigail::

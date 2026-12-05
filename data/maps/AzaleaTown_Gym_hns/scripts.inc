@@ -26,16 +26,16 @@ AzaleaTown_Gym_EventScript_GymGuy2::
 
 AzaleaTown_Gym_Text_GymGuideWin::
 	.string "Well done! That was a great\n"
-	.string "clash of talented young TRAINERS.\p"
+	.string "clash of talented young trainers.\p"
 	.string "With people like you, the\n"
-	.string "future of POKéMON is bright!$"
+	.string "future of Pokémon is bright!$"
 
 AzaleaTown_Gym_Text_BugsyIntro::
 	.string "I'm Bugsy!\p"
 	.string "I never lose when it comes\n"
-	.string "to bug POKéMON.\p"
+	.string "to bug Pokémon.\p"
 	.string "My research is going to make me the\n"
-	.string "authority on bug POKéMON!\p"
+	.string "authority on bug Pokémon!\p"
 	.string "Let me demonstrate all I've\n"
 	.string "learned from my studies.$"
 
@@ -51,17 +51,17 @@ AzaleaTown_Gym_EventScript_Amy::
 	end
 
 AzaleaTown_Gym_Text_TwinsAmyMay1After::
-	.string "Amy: You're really strong!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're really strong!\p"
 	.string "But Bugsy's Scizor can strike\n"
 	.string "before you even get to move!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1Beaten::
-	.string "Amy & May: Oh, double\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Amy & May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, double\n"
 	.string "goodness!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1Seen::
-	.string "Amy: Hi! Are you challenging\n"
-	.string "the LEADER? No way!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! Are you challenging\n"
+	.string "the leader? No way!$"
 
 AzaleaTown_Gym_EventScript_May::
 	trainerbattle_double TRAINER_AMY_AND_MAY_HNS, AzaleaTown_Gym_Text_TwinsAmyMay2Seen, AzaleaTown_Gym_Text_TwinsAmyMay2Beaten, Route104_Text_GinaNotEnoughMons
@@ -71,17 +71,17 @@ AzaleaTown_Gym_EventScript_May::
 	end
 
 AzaleaTown_Gym_Text_TwinsAmyMay2After::
-	.string "May: Our bug POKéMON lost!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Our bug Pokémon lost!\p"
 	.string "Wait till you see Bugsy's Pinsir.\n"
 	.string "It can even take on ROCK types!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2Beaten::
-	.string "Amy & May: Oh, double\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Amy & May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, double\n"
 	.string "goodness!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2Seen::
-	.string "May: You want to see the\n"
-	.string "LEADER? Good luck!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You want to see the\n"
+	.string "leader? Good luck!\p"
 	.string "Bugsy's Scizor is really fast!$"
 
 AzaleaTown_Gym_EventScript_Benny::
@@ -90,14 +90,14 @@ AzaleaTown_Gym_EventScript_Benny::
 	end
 
 AzaleaTown_Gym_Text_BugCatcherBennyAfter::
-	.string "POKéMON become stronger\n"
+	.string "Pokémon become stronger\n"
 	.string "if they evolve. Really!$"
 
 AzaleaTown_Gym_Text_BugCatcherBennyBeaten::
 	.string "Just evolving isn't enough!$"
 
 AzaleaTown_Gym_Text_BugCatcherBennySeen::
-	.string "Bug POKéMON evolve young. So they\n"
+	.string "Bug Pokémon evolve young. So they\n"
 	.string "get stronger that much faster.$"
 
 AzaleaTown_Gym_EventScript_Josh::
@@ -115,7 +115,7 @@ AzaleaTown_Gym_Text_BugCatcherJoshBeaten::
 AzaleaTown_Gym_Text_BugCatcherJoshSeen::
 	.string "You came all the way from Hoenn?\n"
 	.string "Then I want to see how you battle!\p"
-	.string "But my grown-up POKéMON are\n"
+	.string "But my grown-up Pokémon are\n"
 	.string "pretty tough too!$"
 
 AzaleaTown_Gym_EventScript_Al::
@@ -125,14 +125,14 @@ AzaleaTown_Gym_EventScript_Al::
 
 AzaleaTown_Gym_Text_BugCatcherAlAfter::
 	.string "They're so cool, but most girls\n"
-	.string "don't like bug POKéMON.\p"
+	.string "don't like bug Pokémon.\p"
 	.string "I don't know why…$"
 
 AzaleaTown_Gym_Text_BugCatcherAlBeaten::
 	.string "You proved how tough you are…$"
 
 AzaleaTown_Gym_Text_BugCatcherAlSeen::
-	.string "Bug POKéMON are cool and tough!\n"
+	.string "Bug Pokémon are cool and tough!\n"
 	.string "I'll prove it to you!$"
 
 AzaleaTown_Gym_EventScript_Statue::

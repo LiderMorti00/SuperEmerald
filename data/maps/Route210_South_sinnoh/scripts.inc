@@ -8,7 +8,7 @@ Route210_South_EventScript_Fabian::
 
 Route210_South_Text_FabianPost::
 	.string "My cover is blown, so what should I do?\p"
-	.string "Maybe I'll go catch some CONTESTS in\n"
+	.string "Maybe I'll go catch some contests in\n"
 	.string "Hearthome City. Maybe I'll do that.$"
 
 Route210_South_Text_FabianDefeat::
@@ -25,7 +25,7 @@ Route210_South_EventScript_Brennan::
 
 Route210_South_Text_BrennanPost::
 	.string "While I hid in the tall grass, I sensed\n"
-	.string "POKéMON all around me!\p"
+	.string "Pokémon all around me!\p"
 	.string "Furtive sounds of movement… Stifled\n"
 	.string "cries… I heard them!$"
 
@@ -53,7 +53,7 @@ Route210_South_EventScript_TeriTia_Rematch::
 
 Route210_South_Text_TeriTiaNotEnough::
 	.string "Teri: We want to battle with lots of\n"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 
 Route210_South_Text_TeriTiaDefeat::
 	.string "Teri: We tried really hard together,\n"
@@ -61,7 +61,7 @@ Route210_South_Text_TeriTiaDefeat::
 
 Route210_South_Text_TeriTiaIntro::
 	.string "Teri: Yay! We're gonna battle with lots\n"
-	.string "of POKéMON!$"
+	.string "of Pokémon!$"
 
 Route210_South_EventScript_Bruce::
 	trainerbattle_single TRAINER_HERMAN_SINNOH, Route210_South_Text_BruceIntro, Route210_South_Text_BruceDefeat
@@ -69,7 +69,7 @@ Route210_South_EventScript_Bruce::
 	end
 
 Route210_South_Text_BrucePost::
-	.string "A POKéMON TRAINER's good at finding\n"
+	.string "A Pokémon TRAINER's good at finding\n"
 	.string "stuff, I guess.$"
 
 Route210_South_Text_BruceDefeat::
@@ -113,7 +113,7 @@ Route210_South_Text_KahlilDefeat::
 
 Route210_South_Text_KahlilIntro::
 	.string "Hey, check this out! Look at the\n"
-	.string "luster of my POKéMON's fur!$"
+	.string "luster of my Pokémon's fur!$"
 
 Route210_South_EventScript_Amber::
 	trainerbattle_single TRAINER_FRANKLIN_SINNOH, Route210_South_Text_AmberIntro, Route210_South_Text_AmberDefeat
@@ -121,7 +121,7 @@ Route210_South_EventScript_Amber::
 	end
 
 Route210_South_Text_AmberPost::
-	.string "The best way to raise POKéMON?\p"
+	.string "The best way to raise Pokémon?\p"
 	.string "…Hmm, when it comes right down to it,\n"
 	.string "isn't it all about love?$"
 
@@ -138,20 +138,20 @@ Route210_South_EventScript_AvaMatt::
 	end
 
 Route210_South_Text_AvaMattPost::
-	.string "Matt: I reckon the bonds between you\n"
-	.string "and your POKéMON are like the bonds\l"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I reckon the bonds between you\n"
+	.string "and your Pokémon are like the bonds\l"
 	.string "parents share with their kids.$"
 
 Route210_South_Text_AvaMattNotEnough::
-	.string "Matt: Oh, there's no way you could\n"
-	.string "beat us both with one POKéMON.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, there's no way you could\n"
+	.string "beat us both with one Pokémon.$"
 
 Route210_South_Text_AvaMattDefeat::
-	.string "Matt: Parent-and-child power couldn't\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Parent-and-child power couldn't\n"
 	.string "get the job done.$"
 
 Route210_South_Text_AvaMattIntro::
-	.string "Matt: Uhohoho! I'll show y'all how\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uhohoho! I'll show y'all how\n"
 	.string "tightly I've bonded with my daughter!$"
 
 Route210_South_EventScript_Marco::
@@ -162,7 +162,7 @@ Route210_South_EventScript_Marco::
 	end
 
 Route210_South_Text_MarcoPost::
-	.string "When I cuddle with my POKéMON, I can\n"
+	.string "When I cuddle with my Pokémon, I can\n"
 	.string "feel not just their bodies' warmth,\l"
 	.string "but their compassion.$"
 
@@ -172,11 +172,11 @@ Route210_South_EventScript_Marco_Rematch::
 	end
 
 Route210_South_Text_MarcoDefeat::
-	.string "Hahahah! Your POKéMON sure can be\n"
+	.string "Hahahah! Your Pokémon sure can be\n"
 	.string "counted on!$"
 
 Route210_South_Text_MarcoIntro::
-	.string "My POKéMON toughened up while working\n"
+	.string "My Pokémon toughened up while working\n"
 	.string "on the ranch.\p"
 	.string "I'm right proud of them!$"
 
@@ -186,7 +186,7 @@ Route210_South_EventScript_SNPtACETRAINERF::
 
 Route210_South_EventScript_SNPtACETRAINERF_Text::
 	.string "If they had to keep flying forever,\n"
-	.string "bird POKéMON would eventually crash.$"
+	.string "bird Pokémon would eventually crash.$"
 
 Route210_South_EventScript_PtSign1::
 	msgbox Route210_South_Text_PtSign1, MSGBOX_SIGN

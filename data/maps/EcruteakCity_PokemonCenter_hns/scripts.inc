@@ -33,7 +33,7 @@ EcruteakCity_PokemonCenter1F_Text_PokefanM::
 	.string "The way the Kimono Girls dance is\n"
 	.string "marvelous.\p"
 	.string "Just like the way they use their\n"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 
 EcruteakCity_PokemonCenter_EventScript_Woman::
 	lock
@@ -44,9 +44,9 @@ EcruteakCity_PokemonCenter_EventScript_Woman::
 	end
 
 EcruteakCity_PokemonCenter1F_Text_CooltrainerF::
-	.string "Morty, the GYM LEADER, is soooo\n"
+	.string "Morty, the gym leader, is soooo\n"
 	.string "cool.\p"
-	.string "His POKéMON are really tough too.$"
+	.string "His Pokémon are really tough too.$"
 
 SE_EcruteakPC_RadioCalm_Script::
 	msgbox SE_EcruteakPC_RadioCalm_Text, MSGBOX_DEFAULT

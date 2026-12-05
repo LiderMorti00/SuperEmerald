@@ -5,7 +5,7 @@ Route39_FarmHouse_hns_MapScripts::
 Route39_Text_FarmerMBuyMilk::
 	.string "How'd you like my MOOMOO MILK?\p"
 	.string "It's my pride and joy, there.\p"
-	.string "Give it to POKéMON to restore HP!\p"
+	.string "Give it to Pokémon to restore HP!\p"
 	.string "I'll give it to ya fer just\n"
 	.string "¥500.$"
 

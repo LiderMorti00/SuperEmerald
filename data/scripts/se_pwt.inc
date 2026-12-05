@@ -59,15 +59,15 @@ SE_Pwt_ExplainCups::
 	return
 
 SE_Text_CupKanto:
-	.string "Kanto LEADERS$"
+	.string "Kanto leaders$"
 SE_Text_CupJohto:
-	.string "Johto LEADERS$"
+	.string "Johto leaders$"
 SE_Text_CupHoenn:
-	.string "Hoenn LEADERS$"
+	.string "Hoenn leaders$"
 SE_Text_CupSinnoh:
-	.string "Sinnoh LEADERS$"
+	.string "Sinnoh leaders$"
 SE_Text_CupKalos:
-	.string "Kalos LEADERS$"
+	.string "Kalos leaders$"
 SE_Text_CupChampions:
 	.string "CHAMPIONS$"
 SE_Text_CupWorld:
@@ -80,31 +80,31 @@ SE_Text_PwtWhichCup:
 SE_Text_PwtCupChosen:
 	.string "The {STR_VAR_3}!\p"
 	.string "In the Pokémon World Tournament,\n"
-	.string "every POKéMON battles at level 50.$"
+	.string "every Pokémon battles at level 50.$"
 
 SE_Text_PwtExplainCups:
 	.string "At the Pokémon World Tournament,\n"
-	.string "you face the GYM LEADERS, Elite Four\l"
-	.string "and CHAMPIONS of every region!\p"
-	.string "In the LEADERS cups you battle seven\n"
-	.string "GYM LEADERS of Kanto, Johto, Hoenn,\l"
+	.string "you face the gym leaders, Elite Four\l"
+	.string "and champions of every region!\p"
+	.string "In the leaders cups you battle seven\n"
+	.string "gym leaders of Kanto, Johto, Hoenn,\l"
 	.string "Sinnoh or Kalos.\p"
-	.string "The CHAMPIONS CUP gathers seven\n"
-	.string "CHAMPIONS.\p"
+	.string "The champions CUP gathers seven\n"
+	.string "champions.\p"
 	.string "Win three matches to take one\n"
 	.string "of these cups.\p"
-	.string "In the WORLD CUP, sixteen TRAINERS\n"
-	.string "compete: GYM LEADERS, Elite Four,\l"
-	.string "CHAMPIONS and famous TRAINERS.\p"
+	.string "In the WORLD CUP, sixteen trainers\n"
+	.string "compete: Gym leaders, Elite Four,\l"
+	.string "champions and famous trainers.\p"
 	.string "It takes four wins!\p"
-	.string "Every POKéMON is set to level 50\n"
+	.string "Every Pokémon is set to level 50\n"
 	.string "while battling, whatever its level.\p"
 	.string "Win the tournament to earn\n"
-	.string "BATTLE POINTS!$"
+	.string "battle POINTS!$"
 
 SE_Text_PwtCupNotEnoughTrainers:
 	.string "I'm sorry, this tournament can't be\n"
-	.string "held: there aren't enough TRAINERS.$"
+	.string "held: there aren't enough trainers.$"
 
 SE_Text_PwtFirstWinPrize:
 	.string "This is your first win in the\n"
@@ -112,5 +112,5 @@ SE_Text_PwtFirstWinPrize:
 	.string "Please accept this special prize!$"
 
 SE_Text_PwtPrizeBagFull:
-	.string "Oh, your BAG is full…\n"
+	.string "Oh, your Bag is full…\n"
 	.string "Win this cup again to get your prize!$"

@@ -41,9 +41,9 @@ DayOfWeekSiblingsHouse_Text_Pokedex3::
 
 DayOfWeekSiblingsHouse_Text_Pokedex2::
     .string "To my brothers and sisters:\p"
-    .string "We take pride in serving POKéMON\n"
+    .string "We take pride in serving Pokémon\n"
     .string "trainers.\p"
-    .string "When TRAINERS stop for a chat, tell\n"
+    .string "When trainers stop for a chat, tell\n"
     .string "them about your favorite spot.\p"
     .string "Love,\n"
     .string "Monica\p"

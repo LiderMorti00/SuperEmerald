@@ -12,8 +12,8 @@ JubilifeCity_Flat1_F1_Text_PtNpc1::
 	.string "It grows quickly, so its level goes up\n"
 	.string "quickly, too.\p"
 	.string "But it doesn't always listen to me…\p"
-	.string "That's because I only have one GYM\n"
-	.string "BADGE.\p"
+	.string "That's because I only have one gym\n"
+	.string "badge.\p"
 	.string "We don't always have an easy time, but\n"
 	.string "it's still my irreplaceable partner!$"
 
@@ -28,7 +28,7 @@ JubilifeCity_Flat1_F1_EventScript_PtNpc2::
 	end
 
 JubilifeCity_Flat1_F1_Text_PtNpc2::
-	.string "Pikachu: Pikapikapikaaah!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikapikapikaaah!$"
 
 JubilifeCity_Flat1_F1_EventScript_PtNpc3::
 	msgbox JubilifeCity_Flat1_F1_Text_PtNpc3, MSGBOX_NPC

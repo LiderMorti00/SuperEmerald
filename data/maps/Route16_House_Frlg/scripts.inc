@@ -53,5 +53,5 @@ Route16_House_Text_DontHaveAnyRoomForThis::
 	.string "You don't have any room for this.$"
 
 Route16_House_Text_Fearow::
-	.string "Fearow: Kyueen!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fearow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kyueen!$"
 

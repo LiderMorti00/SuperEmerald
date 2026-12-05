@@ -15,13 +15,13 @@ OreburghCity_Flat3_F2_EventScript_PtNpc1::
 	end
 
 OreburghCity_Flat3_F2_Text_PtNpc1_After::
-	.string "You know how POKéMON stay inside\n"
-	.string "their POKé BALLS?\p"
+	.string "You know how Pokémon stay inside\n"
+	.string "their Poké Balls?\p"
 	.string "I try to think about what would be the\n"
-	.string "best POKé BALLS for them.$"
+	.string "best Poké Balls for them.$"
 
 OreburghCity_Flat3_F2_Text_PtNpc1::
-	.string "Wow… Your POKéMON's eyes are\n"
+	.string "Wow… Your Pokémon's eyes are\n"
 	.string "twinkling brightly!\p"
 	.string "Seeing that makes me happy! Here, I\n"
 	.string "want you to have this!$"
@@ -32,10 +32,10 @@ OreburghCity_Flat3_F2_EventScript_PtNpc1_Received::
 	end
 
 OreburghCity_Flat3_F2_Text_PtNpc1_Received::
-	.string "You know how POKéMON stay inside\n"
-	.string "their POKé BALLS?\p"
+	.string "You know how Pokémon stay inside\n"
+	.string "their Poké Balls?\p"
 	.string "I try to think about what would be the\n"
-	.string "best POKé BALLS for them.$"
+	.string "best Poké Balls for them.$"
 
 OreburghCity_Flat3_F2_EventScript_PtNpc2::
 	msgbox OreburghCity_Flat3_F2_Text_PtNpc2, MSGBOX_NPC
@@ -45,7 +45,7 @@ OreburghCity_Flat3_F2_Text_PtNpc2::
 	.string "The Oreburgh Mine is operated with\n"
 	.string "the utmost care.\p"
 	.string "We avoid causing any damage to the\n"
-	.string "natural habitats of POKéMON.$"
+	.string "natural habitats of Pokémon.$"
 
 OreburghCity_Flat3_F2_EventScript_PtNpc3::
 	msgbox OreburghCity_Flat3_F2_Text_PtNpc3, MSGBOX_NPC
@@ -53,4 +53,4 @@ OreburghCity_Flat3_F2_EventScript_PtNpc3::
 
 OreburghCity_Flat3_F2_Text_PtNpc3::
 	.string "I study fossils. Some can be\n"
-	.string "brought back to life as POKéMON!$"
+	.string "brought back to life as Pokémon!$"

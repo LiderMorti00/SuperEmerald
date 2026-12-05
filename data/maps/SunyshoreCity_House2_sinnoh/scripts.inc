@@ -7,5 +7,5 @@ SunyshoreCity_House2_EventScript_PtNpc1::
 	end
 
 SunyshoreCity_House2_Text_PtNpc1::
-	.string "Julia: Please tell me another story\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Julia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Please tell me another story\n"
 	.string "tomorrow.$"

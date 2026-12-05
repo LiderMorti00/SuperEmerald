@@ -2,10 +2,10 @@ NewBarkTown_PlayersHouse_1F_hns_MapScripts::
 	.byte 0
 
 NewBarkTown_PlayersHouse_1F_Text_MomHurryUpElmIsWaiting::
-	.string "Woman: Oh, hello! Are you a friend\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hello! Are you a friend\n"
 	.string "of my son's?\p"
 	.string "He left to travel all over Johto\n"
-	.string "with the POKéMON Prof. Elm gave him.\p"
+	.string "with the Pokémon Prof. Elm gave him.\p"
 	.string "If you see him, tell him his mom\n"
 	.string "says to eat properly!$"
 
@@ -19,7 +19,7 @@ SE_NewBarkMom_OroOutside_Script::
 	end
 
 SE_NewBarkMom_OroOutside_Text::
-	.string "Woman: Oh, hello! You must be the\n"
-	.string "TRAINER from Hoenn!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hello! You must be the\n"
+	.string "trainer from Hoenn!\p"
 	.string "My son Oro is right outside.\n"
 	.string "He's been dying to battle you!$"

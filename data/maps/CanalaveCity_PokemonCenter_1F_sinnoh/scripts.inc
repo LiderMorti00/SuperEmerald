@@ -22,7 +22,7 @@ CanalaveCity_PokemonCenter_1F_Text_PtNpc1_0::
 	.string "I was lucky enough to get a STRENGTH\n"
 	.string "HM from Iron Island.\p"
 	.string "But I can't use it for moving boulders\n"
-	.string "until I beat Byron, the GYM LEADER.\p"
+	.string "until I beat Byron, the gym leader.\p"
 	.string "I'd better train a little more\n"
 	.string "before I challenge him.$"
 
@@ -49,7 +49,7 @@ CanalaveCity_PokemonCenter_1F_Text_PtNpc3_0::
 	.string "A ship from this port can take you\n"
 	.string "all the way to Kanto, Johto and\l"
 	.string "even Hoenn!\p"
-	.string "I wonder what POKéMON live there…$"
+	.string "I wonder what Pokémon live there…$"
 
 CanalaveCity_PokemonCenter_1F_EventScript_PtNpc4::
 	lock
@@ -59,7 +59,7 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc4::
 	end
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc4_0::
-	.string "It's possible for one kind of POKéMON\n"
+	.string "It's possible for one kind of Pokémon\n"
 	.string "to have different abilities.\p"
 	.string "That's news to me!$"
 

@@ -7,7 +7,7 @@ PastoriaCity_House5_EventScript_PtNpc1::
 	end
 
 PastoriaCity_House5_Text_PtNpc1::
-	.string "Planting Berries is good for POKéMON.\p"
+	.string "Planting Berries is good for Pokémon.\p"
 	.string "It provides them with more things to\n"
 	.string "eat in the wild.$"
 

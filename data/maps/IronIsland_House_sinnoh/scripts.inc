@@ -16,18 +16,18 @@ IronIsland_House_EventScript_ByronAfter::
 	end
 
 IronIsland_House_Text_ByronAfter::
-	.string "Byron: A METAL COAT hardens STEEL-type\n"
-	.string "moves. Some POKéMON even evolve with it!\p"
-	.string "Gwahahaha! Train hard, CHAMPION!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A METAL COAT hardens STEEL-type\n"
+	.string "moves. Some Pokémon even evolve with it!\p"
+	.string "Gwahahaha! Train hard, champion!$"
 
 IronIsland_House_Text_PtNpc1::
-	.string "Byron: Hm? You're in training, then?\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hm? You're in training, then?\p"
 	.string "You know, my son trains as hard as you\n"
 	.string "do.\p"
 	.string "But I still treat him as if he were a\n"
 	.string "child.\p"
 	.string "It's ridiculous, really. He is a proper\n"
-	.string "GYM LEADER and all.\p"
+	.string "gym leader and all.\p"
 	.string "It's always tricky between a father\n"
 	.string "and son, it seems.\p"
 	.string "Humph, I've wasted your time. Take this\n"

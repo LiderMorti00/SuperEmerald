@@ -44,7 +44,7 @@ ResortArea_RibbonSyndicate_F1_EventScript_PtNpc4::
 	end
 
 ResortArea_RibbonSyndicate_F1_Text_PtNpc4_0::
-	.string "Skitty: Skiii!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Skiii!$"
 
 ResortArea_RibbonSyndicate_F1_EventScript_PtNpc5::
 	lock
@@ -55,4 +55,4 @@ ResortArea_RibbonSyndicate_F1_EventScript_PtNpc5::
 	end
 
 ResortArea_RibbonSyndicate_F1_Text_PtNpc5_0::
-	.string "Psyduck: Gyaugyau!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gyaugyau!$"

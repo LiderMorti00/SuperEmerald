@@ -5,7 +5,7 @@ NewBarkTown_hns_MapScripts::
 NewBarkTown_Text_FatManState3::
 	.string "Yo! Welcome to New Bark Town!\p"
 	.string "I hear Prof. Elm discovered some\n"
-	.string "new POKéMON.$"
+	.string "new Pokémon.$"
 
 SE_J_NewBarkTown_hns_NewBarkTown_EventScript_FatMan::
 	msgbox NewBarkTown_Text_FatManState3, MSGBOX_NPC
@@ -30,7 +30,7 @@ NewBarkTown_EventScript_Wooper::
 	end
 
 NewBarkTown_Text_Wooper::
-	.string "Wooper: Woooooop.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wooper:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Woooooop.$"
 
 NewBarkTown_EventScript_TownSign::
 	msgbox NewBarkTown_Text_Sign, MSGBOX_SIGN

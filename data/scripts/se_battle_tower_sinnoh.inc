@@ -124,7 +124,7 @@ SE_Text_PalmerReady:
 
 SE_Text_PalmerGreeting:
 	.string "Hey! I'm Palmer, the TOWER TYCOON!\p"
-	.string "I keep hearing about a TRAINER who\n"
+	.string "I keep hearing about a trainer who\n"
 	.string "came all the way from Hoenn.\p"
 	.string "Is that really you? Ha! Then I can't\n"
 	.string "wait any longer!\p"
@@ -135,7 +135,7 @@ SE_Text_PalmerLetsGo:
 	.string "Show me everything you've got!$"
 
 SE_Text_PalmerSilverWon:
-	.string "Palmer: Ha! That was a fantastic\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ha! That was a fantastic\n"
 	.string "battle! You earned this.\p"
 	.string "Let me see your FRONTIER PASS!$"
 
@@ -145,16 +145,16 @@ SE_Text_PalmerUntilNextTime:
 	.string "See you at the top of the TOWER!$"
 
 SE_Text_PalmerGoldIntro:
-	.string "Palmer: You came back! I knew you\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You came back! I knew you\n"
 	.string "would!\p"
 	.string "This time I'm using my strongest\n"
-	.string "POKéMON. No holding back!$"
+	.string "Pokémon. No holding back!$"
 
 SE_Text_PalmerLetsGoGold:
 	.string "Here I come!$"
 
 SE_Text_PalmerGoldWon:
-	.string "Palmer: Bravo! You're the strongest\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bravo! You're the strongest\n"
 	.string "trainer I've ever faced!\p"
 	.string "Your FRONTIER PASS, please!$"
 

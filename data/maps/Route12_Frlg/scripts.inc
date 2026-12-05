@@ -46,7 +46,7 @@ Route12_Text_ChipDefeat::
 
 Route12_Text_ChipPostBattle::
 	.string "With a better Rod, I could catch\n"
-	.string "better POKéMON…$"
+	.string "better Pokémon…$"
 
 Route12_Text_JustinIntro::
 	.string "I'm searching for a MOON STONE.\n"
@@ -56,13 +56,13 @@ Route12_Text_JustinDefeat::
 	.string "Oww!$"
 
 Route12_Text_JustinPostBattle::
-	.string "I could have made my POKéMON\n"
+	.string "I could have made my Pokémon\n"
 	.string "evolve with a MOON STONE.\p"
 	.string "I would have won then, I bet.$"
 
 Route12_Text_LucaIntro::
 	.string "Electricity is my specialty.\p"
-	.string "I don't know a thing about POKéMON\n"
+	.string "I don't know a thing about Pokémon\n"
 	.string "of the sea, though.$"
 
 Route12_Text_LucaDefeat::
@@ -70,10 +70,10 @@ Route12_Text_LucaDefeat::
 
 Route12_Text_LucaPostBattle::
 	.string "Water conducts electricity, so you\n"
-	.string "should zap sea POKéMON.$"
+	.string "should zap sea Pokémon.$"
 
 Route12_Text_HankIntro::
-	.string "The FISHING FOOL versus POKéMON\n"
+	.string "The FISHING FOOL versus Pokémon\n"
 	.string "KID!$"
 
 Route12_Text_HankDefeat::
@@ -82,7 +82,7 @@ Route12_Text_HankDefeat::
 Route12_Text_HankPostBattle::
 	.string "I guess you get to be good at\n"
 	.string "what you like.\p"
-	.string "Well, you beat me at POKéMON,\n"
+	.string "Well, you beat me at Pokémon,\n"
 	.string "but you can't top me at fishing.$"
 
 Route12_Text_ElliotIntro::
@@ -118,35 +118,35 @@ Route12_Text_SportfishingArea::
 	.string "SPORTFISHING AREA$"
 
 Route12_Text_JesIntro::
-	.string "Jes: If I win, I'm going to\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If I win, I'm going to\n"
 	.string "propose to Gia.$"
 
 Route12_Text_JesDefeat::
-	.string "Jes: Oh, please, why couldn't you\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, please, why couldn't you\n"
 	.string "let us win?$"
 
 Route12_Text_JesPostBattle::
-	.string "Jes: Oh, Gia, forgive me,\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, Gia, forgive me,\n"
 	.string "my love!$"
 
 Route12_Text_JesNotEnoughMons::
-	.string "Jes: Gia and I, we'll be\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gia and I, we'll be\n"
 	.string "together forever.\p"
 	.string "We won't battle unless you have\n"
-	.string "two POKéMON of your own.$"
+	.string "two Pokémon of your own.$"
 
 Route12_Text_GiaIntro::
-	.string "Gia: Hey, Jes…\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, Jes…\p"
 	.string "If we win, I'll marry you!$"
 
 Route12_Text_GiaDefeat::
-	.string "Gia: Oh, but why?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, but why?$"
 
 Route12_Text_GiaPostBattle::
-	.string "Gia: Jes, you silly!\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jes, you silly!\n"
 	.string "You ruined this!$"
 
 Route12_Text_GiaNotEnoughMons::
-	.string "Gia: I can't bear to battle\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can't bear to battle\n"
 	.string "without my Jes!\p"
-	.string "Don't you have one more POKéMON?$"
+	.string "Don't you have one more Pokémon?$"

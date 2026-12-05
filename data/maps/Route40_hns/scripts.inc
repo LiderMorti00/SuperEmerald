@@ -28,9 +28,9 @@ Route40_EventScript_Youngster::
 	end
 
 Route40_Text_StandingYoungster::
-	.string "The gate here leads to the POKéMON\n"
+	.string "The gate here leads to the Pokémon\n"
 	.string "World Tournament.\p"
-	.string "I like to watch TRAINERS from all\n"
+	.string "I like to watch trainers from all\n"
 	.string "over the world battle there!$"
 
 Route40_EventScript_Woman1::
@@ -77,7 +77,7 @@ Route40_Text_SwimmerfPaulaBeaten::
 Route40_Text_SwimmerfPaulaSeen::
 	.string "No inner tube for me.\p"
 	.string "I'm hanging on to a sea\n"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 
 Route40_EventScript_Randall::
 	trainerbattle_single TRAINER_RANDALL_HNS, Route40_Text_SwimmermRandallSeen, Route40_Text_SwimmermRandallBeaten
@@ -93,11 +93,11 @@ Route40_Text_SwimmermRandallBeaten::
 
 Route40_Text_SwimmermRandallSeen::
 	.string "Hey, you're young and fit!\p"
-	.string "Don't ride your POKéMON!\n"
+	.string "Don't ride your Pokémon!\n"
 	.string "Swim!$"
 
 Route40_Text_Monica::
-	.string "Monica: Glad to meet you.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Monica:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Glad to meet you.\n"
 	.string "I'm Monica of the WEEKDAY FAMILY.\p"
 	.string "Monday is my favorite day. I like to\n"
 	.string "start the week here by the sea.$"

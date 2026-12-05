@@ -7,14 +7,14 @@ StarkMountain_EventScript_Darien::
 	end
 
 StarkMountain_Text_DarienPost::
-	.string "I failed my POKéMON! I wasn't prepared\n"
+	.string "I failed my Pokémon! I wasn't prepared\n"
 	.string "enough to lead it!\p"
-	.string "I don't ever want my precious POKéMON\n"
+	.string "I don't ever want my precious Pokémon\n"
 	.string "to be humiliated again!$"
 
 StarkMountain_Text_DarienDefeat::
-	.string "Arrrgh! My POKéMON…$"
+	.string "Arrrgh! My Pokémon…$"
 
 StarkMountain_Text_DarienIntro::
-	.string "My POKéMON and I seek only victory!$"
+	.string "My Pokémon and I seek only victory!$"
 

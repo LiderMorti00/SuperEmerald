@@ -13,7 +13,7 @@ HearthomeCity_PoffinHouse_EventScript_PtNpc1::
 HearthomeCity_PoffinHouse_Text_PtNpc1_0::
 	.string "Hi! Let's get blending!\p"
 	.string "Here's my advice for making tasty\n"
-	.string "POKéBLOCKS for your POKéMON crew!\p"
+	.string "POKéBLOCKS for your Pokémon crew!\p"
 	.string "Press the A Button just as the\n"
 	.string "BLENDER's arrow reaches your marker.\p"
 	.string "The faster it spins, the better your\n"
@@ -39,13 +39,13 @@ HearthomeCity_PoffinHouse_EventScript_SNHasCase::
 HearthomeCity_PoffinHouse_Text_SNHasCase::
 	.string "Oh, you already have a POKéBLOCK CASE\n"
 	.string "from Hoenn! Then you're all set.\p"
-	.string "Feed POKéBLOCKS to your POKéMON and\n"
-	.string "they'll shine in CONTESTS!$"
+	.string "Feed POKéBLOCKS to your Pokémon and\n"
+	.string "they'll shine in contests!$"
 
 HearthomeCity_PoffinHouse_Text_SNCase2::
-	.string "Put BERRIES in a BERRY BLENDER to\n"
-	.string "make POKéBLOCKS for your POKéMON.\p"
-	.string "You'll find BERRY BLENDERS at the\n"
+	.string "Put berries in a berry BLENDER to\n"
+	.string "make POKéBLOCKS for your Pokémon.\p"
+	.string "You'll find berry BLENDERS at the\n"
 	.string "Contest Hall here in Hearthome!$"
 
 HearthomeCity_PoffinHouse_Text_SNCase::
@@ -63,7 +63,7 @@ HearthomeCity_PoffinHouse_EventScript_PtNpc2::
 
 HearthomeCity_PoffinHouse_Text_PtNpc2_0::
 	.string "Eating good food makes people and\n"
-	.string "POKéMON more energetic and happy.\p"
+	.string "Pokémon more energetic and happy.\p"
 	.string "In that sense, we're exactly alike.$"
 
 HearthomeCity_PoffinHouse_EventScript_PtNpc3::
@@ -88,7 +88,7 @@ HearthomeCity_PoffinHouse_EventScript_PtNpc4::
 	end
 
 HearthomeCity_PoffinHouse_Text_PtNpc4_0::
-	.string "At the BERRY BLENDERS in Hoenn, I can\n"
+	.string "At the berry BLENDERS in Hoenn, I can\n"
 	.string "cook up POKéBLOCKS with my friends!$"
 
 Sinnoh_EventScript_GenericMart::

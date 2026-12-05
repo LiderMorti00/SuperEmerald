@@ -8,7 +8,7 @@ Route211_West_EventScript_Alexandra::
 	end
 
 Route211_West_Text_AlexandraPost::
-	.string "There's a bird POKéMON that can learn\n"
+	.string "There's a bird Pokémon that can learn\n"
 	.string "human speech! Did you know that?$"
 
 Route211_West_Text_AlexandraDefeat::
@@ -45,7 +45,7 @@ Route211_West_EventScript_Zach::
 Route211_West_Text_ZachPost::
 	.string "Sowing confusion among the foe is one\n"
 	.string "way a ninja battles.\p"
-	.string "A POKéMON can't overcome its\n"
+	.string "A Pokémon can't overcome its\n"
 	.string "confusion unless it switches out.$"
 
 Route211_West_EventScript_Zach_Rematch::

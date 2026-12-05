@@ -26,7 +26,7 @@ SnowpointCity_Gym_B1F_EventScript_Savannah::
 	end
 
 SnowpointCity_Gym_B1F_Text_SavannahPost::
-	.string "Your POKéMON look so hot in battle. So\n"
+	.string "Your Pokémon look so hot in battle. So\n"
 	.string "hot, they're cool! Hahah!$"
 
 SnowpointCity_Gym_B1F_Text_SavannahDefeat::
@@ -45,18 +45,18 @@ SnowpointCity_Gym_B1F_EventScript_Alicia::
 	end
 
 SnowpointCity_Gym_B1F_Text_AliciaPost::
-	.string "The TRAINER's feelings… The POKéMON's\n"
+	.string "The TRAINER's feelings… The Pokémon's\n"
 	.string "feelings…\p"
 	.string "If they are one and the same, you will\n"
 	.string "never lose.$"
 
 SnowpointCity_Gym_B1F_Text_AliciaDefeat::
-	.string "That's right. A good TRAINER will win, no\n"
+	.string "That's right. A good trainer will win, no\n"
 	.string "matter what the situation may be.$"
 
 SnowpointCity_Gym_B1F_Text_AliciaIntro::
 	.string "Are you feeling all run-down?\p"
-	.string "But a good TRAINER is one who wins no\n"
+	.string "But a good trainer is one who wins no\n"
 	.string "matter the situation!$"
 
 SnowpointCity_Gym_B1F_EventScript_Isaiah::
@@ -65,8 +65,8 @@ SnowpointCity_Gym_B1F_EventScript_Isaiah::
 	end
 
 SnowpointCity_Gym_B1F_Text_IsaiahPost::
-	.string "I've battled countless TRAINERS and\n"
-	.string "many more POKéMON still.\p"
+	.string "I've battled countless trainers and\n"
+	.string "many more Pokémon still.\p"
 	.string "My spirit has been hardened from all\n"
 	.string "the battles I have fought.$"
 
@@ -91,7 +91,7 @@ SnowpointCity_Gym_B1F_Text_BrennaDefeat::
 	.string "I can't believe how tough you are!$"
 
 SnowpointCity_Gym_B1F_Text_BrennaIntro::
-	.string "I've only been involved with POKéMON\n"
+	.string "I've only been involved with Pokémon\n"
 	.string "for a short time.\p"
 	.string "I managed to get this far because\n"
 	.string "skilled friends toughened me up!$"

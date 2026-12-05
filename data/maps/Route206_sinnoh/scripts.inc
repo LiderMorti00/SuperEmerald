@@ -9,14 +9,14 @@ Route206_EventScript_Axel::
 
 Route206_Text_AxelPost::
 	.string "This Cycling Road is one fine place--\n"
-	.string "great bikes, superb POKéMON, and\l"
-	.string "awesome TRAINERS all around!$"
+	.string "great bikes, superb Pokémon, and\l"
+	.string "awesome trainers all around!$"
 
 Route206_Text_AxelDefeat::
 	.string "Hey, not bad, you!$"
 
 Route206_Text_AxelIntro::
-	.string "Yo! Cycling and POKéMON! Which do you\n"
+	.string "Yo! Cycling and Pokémon! Which do you\n"
 	.string "prefer?$"
 
 Route206_EventScript_Megan::
@@ -69,7 +69,7 @@ Route206_Text_NicoleDefeat::
 
 Route206_Text_NicoleIntro::
 	.string "The both of us are on Bikes, and we\n"
-	.string "both have POKéMON!\p"
+	.string "both have Pokémon!\p"
 	.string "I can't let you get the better of me!$"
 
 Route206_EventScript_John::
@@ -128,7 +128,7 @@ Route206_EventScript_Ryan::
 	end
 
 Route206_Text_RyanPost::
-	.string "My POKéMON and I are plumb worn out.\n"
+	.string "My Pokémon and I are plumb worn out.\n"
 	.string "We should be getting home to rest…$"
 
 Route206_Text_RyanDefeat::

@@ -14,7 +14,7 @@ CelesticTown_EventScript_PtNpc2::
 
 CelesticTown_Text_PtNpc2::
 	.string "Hey, do you know what they say?\p"
-	.string "They say a POKéMON created the\n"
+	.string "They say a Pokémon created the\n"
 	.string "Sinnoh region.$"
 
 CelesticTown_EventScript_PtNpc3::
@@ -22,7 +22,7 @@ CelesticTown_EventScript_PtNpc3::
 	end
 
 CelesticTown_Text_PtNpc3::
-	.string "There's no POKéMON Mart in this town…\p"
+	.string "There's no Pokémon Mart in this town…\p"
 	.string "Instead, you can buy and sell items in\n"
 	.string "this house here.$"
 
@@ -81,7 +81,7 @@ CelesticTown_Text_SNWillYouMess::
 	.string "It doesn't need to exist, so I'll blow it\n"
 	.string "up with a Galactic Bomb!\p"
 	.string "If you try to mess with me, I'll shut\n"
-	.string "you down with a POKéMON battle.\p"
+	.string "you down with a Pokémon battle.\p"
 	.string "So, what's it going to be? Are you going\n"
 	.string "to mess with me?$"
 
@@ -98,7 +98,7 @@ CelesticTown_Text_SNOddSpaceman::
 	.string "with a bomb…\p"
 	.string "The nerve of it all…\p"
 	.string "If only I were younger, I'd punish that\n"
-	.string "spaceman with my POKéMON…$"
+	.string "spaceman with my Pokémon…$"
 
 CelesticTown_EventScript_PtSign1::
 	msgbox CelesticTown_Text_PtSign1, MSGBOX_SIGN

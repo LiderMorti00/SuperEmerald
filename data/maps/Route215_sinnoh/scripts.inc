@@ -15,7 +15,7 @@ Route215_Text_DerekDefeat::
 
 Route215_Text_DerekIntro::
 	.string "Check the sharpness of my fighting\n"
-	.string "POKéMON's moves.$"
+	.string "Pokémon's moves.$"
 
 Route215_EventScript_Gregory::
 	trainerbattle_single TRAINER_RONALD_SINNOH, Route215_Text_GregoryIntro, Route215_Text_GregoryDefeat
@@ -95,7 +95,7 @@ Route215_EventScript_Dennis::
 	end
 
 Route215_Text_DennisPost::
-	.string "In a POKéMON battle, it doesn't matter\n"
+	.string "In a Pokémon battle, it doesn't matter\n"
 	.string "how old or young you are.\p"
 	.string "Your gender doesn't matter, either.\n"
 	.string "Nothing like that means anything!$"
@@ -121,7 +121,7 @@ Route215_EventScript_Maya::
 	end
 
 Route215_Text_MayaPost::
-	.string "I think about POKéMON all day long. I\n"
+	.string "I think about Pokémon all day long. I\n"
 	.string "was confident, you know.$"
 
 Route215_EventScript_Maya_Rematch::
@@ -133,7 +133,7 @@ Route215_Text_MayaDefeat::
 	.string "…My confidence is crushed.$"
 
 Route215_Text_MayaIntro::
-	.string "I'm taking the Veilstone GYM\n"
+	.string "I'm taking the Veilstone Gym\n"
 	.string "challenge. But first…$"
 
 Route215_EventScript_Craig::

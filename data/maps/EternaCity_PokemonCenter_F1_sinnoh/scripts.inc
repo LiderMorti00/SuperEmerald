@@ -12,7 +12,7 @@ EternaCity_PokemonCenter_F1_EventScript_PtNpc1::
 	end
 
 EternaCity_PokemonCenter_F1_Text_PtNpc1::
-	.string "Team Galactic took my POKéMON away\n"
+	.string "Team Galactic took my Pokémon away\n"
 	.string "once. They took other people's, too.\p"
 	.string "After they broke up, I finally got\n"
 	.string "it back. Thank goodness!$"
@@ -22,7 +22,7 @@ EternaCity_PokemonCenter_F1_EventScript_PtNpc2::
 	end
 
 EternaCity_PokemonCenter_F1_Text_PtNpc2::
-	.string "When a POKéMON faints, it just means\n"
+	.string "When a Pokémon faints, it just means\n"
 	.string "it doesn't have the power to battle.\p"
 	.string "But it can still use hidden moves\n"
 	.string "outside of battle!$"
@@ -32,7 +32,7 @@ EternaCity_PokemonCenter_F1_EventScript_PtNpc3::
 	end
 
 EternaCity_PokemonCenter_F1_Text_PtNpc3::
-	.string "A POKéMON's friendship grows when\n"
+	.string "A Pokémon's friendship grows when\n"
 	.string "you walk together.$"
 
 EternaCity_PokemonCenter_F1_EventScript_Nurse::

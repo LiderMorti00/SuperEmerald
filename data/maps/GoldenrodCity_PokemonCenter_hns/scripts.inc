@@ -16,12 +16,12 @@ GoldenrodCity_PokemonCenter_EventScript_Lass::
 	end
 
 GoldenrodCity_PokemonCenter_LassText::
-    .string "A higher level POKéMON doesn't\n"
+    .string "A higher level Pokémon doesn't\n"
     .string "always win.\p"
     .string "After all, it may have a type\n"
     .string "disadvantage.\p"
     .string "I don't think there is a single\n"
-    .string "POKéMON that is the toughest.$"
+    .string "Pokémon that is the toughest.$"
 
 GoldenrodCity_PokemonCenter_EventScript_GbaKid1::
 	lock
@@ -32,7 +32,7 @@ GoldenrodCity_PokemonCenter_EventScript_GbaKid1::
 	end
 
 GoldenrodCity_PokemonCenter_GameboyKidText1::
-    .string "This is a special POKéMON CENTER.\n"
+    .string "This is a special Pokémon CENTER.\n"
     .string "The roof is made of gold!$"
 
 GoldenrodCity_PokemonCenter_EventScript_Granny::
@@ -63,7 +63,7 @@ GoldenrodCity_PokemonCenter_GameboyKidText2::
 
 GoldenrodCity_PokemonCenter_LinkNpc_Text_Intro::
 	.string "LINK CORNER\p"
-	.string "SELECT LINK TYPE.$"
+	.string "SELECT LINK type.$"
 
 SE_J_GoldenrodCity_PokemonCenter_hns_GoldenrodCity_PokemonCenter_EventScript_LinkNpc::
 	msgbox GoldenrodCity_PokemonCenter_LinkNpc_Text_Intro, MSGBOX_NPC

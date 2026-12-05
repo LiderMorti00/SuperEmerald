@@ -53,7 +53,7 @@ SnowpointCity_House2_EventScript_SNShardTutor_ByeT::
 
 SnowpointCity_House2_EventScript_SNShardTutor_Hello::
 	.string "If you'd share your colored Shards\n"
-	.string "with me, I can teach your POKéMON some\l"
+	.string "with me, I can teach your Pokémon some\l"
 	.string "moves. Would you like me to teach a\l"
 	.string "move?$"
 
@@ -75,11 +75,11 @@ SnowpointCity_House2_EventScript_SNShardTutor_M7::
 	end
 
 SnowpointCity_House2_EventScript_SNShardTutor_Done::
-	.string "There! Your POKéMON learned the move.\n"
+	.string "There! Your Pokémon learned the move.\n"
 	.string "Thank you for the Shards!$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_WhichMon::
-	.string "Which POKéMON should learn it?$"
+	.string "Which Pokémon should learn it?$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_Poor::
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_PoorT, MSGBOX_DEFAULT

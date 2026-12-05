@@ -25,6 +25,6 @@ ValorLakefront_House1_EventScript_PtNpc1_BlowToAttractPokemon::
 
 ValorLakefront_House1_Text_PtNpc1_1::
 	.string "Blow the WHITE FLUTE if you want to\n"
-	.string "attract more wild POKéMON.\p"
+	.string "attract more wild Pokémon.\p"
 	.string "It was made from volcanic ash\n"
 	.string "collected in Hoenn.$"

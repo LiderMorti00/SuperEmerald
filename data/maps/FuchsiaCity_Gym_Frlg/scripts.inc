@@ -90,33 +90,33 @@ FuchsiaCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 FuchsiaCity_Gym_Text_KogaIntro::
-	.string "Janine: Fufufufu…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufufu…\p"
 	.string "I'm sorry to disappoint you…\p"
 	.string "I'm only joking!\p"
 	.string "I'm the real deal!\p"
-	.string "Janine of Fuchsia GYM, that's me!\n"
+	.string "Janine of Fuchsia Gym, that's me!\n"
 	.string "My father, Koga, taught me all\l"
 	.string "the arts of the ninja.\p"
 	.string "Now he's one of the Elite Four,\n"
-	.string "and I lead this GYM in his place!\p"
+	.string "and I lead this gym in his place!\p"
 	.string "Prepare for my POISON-type\n"
-	.string "POKéMON!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Pokémon!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 FuchsiaCity_Gym_Text_KogaDefeat::
-	.string "Janine: …!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …!\n"
 	.string "No! You're too good!\p"
 	.string "I still have much to learn.\n"
 	.string "Here, take the SOULBADGE!$"
 
 FuchsiaCity_Gym_Text_KogaPostBattle::
-	.string "Janine: I'm going to train even\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going to train even\n"
 	.string "harder with my father.\p"
 	.string "One day, I'll be as strong as him.\n"
 	.string "You'll see!$"
 
 FuchsiaCity_Gym_Text_KogaExplainSoulBadge::
 	.string "Now that you have the SOULBADGE,\n"
-	.string "the DEFENSE of your POKéMON rises.\p"
+	.string "the DEFENSE of your Pokémon rises.\p"
 	.string "It also lets you SURF outside of\n"
 	.string "battle.\p"
 	.string "Ah!\n"
@@ -136,9 +136,9 @@ FuchsiaCity_Gym_Text_MakeSpaceForThis::
 	.string "Make space for this, child!$"
 
 FuchsiaCity_Gym_Text_KaydenIntro::
-	.string "Strength isn't the key for POKéMON.\n"
+	.string "Strength isn't the key for Pokémon.\n"
 	.string "Do you understand this?\p"
-	.string "POKéMON is about strategy!\p"
+	.string "Pokémon is about strategy!\p"
 	.string "I'll show you how strategy can\n"
 	.string "beat brute strength.$"
 
@@ -150,12 +150,12 @@ FuchsiaCity_Gym_Text_KaydenPostBattle::
 	.string "So, you mix brawn with brains?\n"
 	.string "Good strategy!\p"
 	.string "That's remarkable for a child\n"
-	.string "TRAINER.$"
+	.string "trainer.$"
 
 FuchsiaCity_Gym_Text_KirkIntro::
 	.string "I was a magician once upon a time.\p"
 	.string "But I dreamt of becoming a ninja,\n"
-	.string "so I joined this GYM.$"
+	.string "so I joined this gym.$"
 
 FuchsiaCity_Gym_Text_KirkDefeat::
 	.string "I'm done for!$"
@@ -179,7 +179,7 @@ FuchsiaCity_Gym_Text_NatePostBattle::
 FuchsiaCity_Gym_Text_PhilIntro::
 	.string "Stop right there!\p"
 	.string "The famed invisible walls of\n"
-	.string "Fuchsia GYM have you frustrated?$"
+	.string "Fuchsia Gym have you frustrated?$"
 
 FuchsiaCity_Gym_Text_PhilDefeat::
 	.string "Whoa!\n"
@@ -220,8 +220,8 @@ FuchsiaCity_Gym_Text_ShawnPostBattle::
 
 FuchsiaCity_Gym_Text_GymGuyAdvice::
 	.string "Yo!\n"
-	.string "Hey there, CHAMPION!\p"
-	.string "Fuchsia GYM is a tricked-up place.\n"
+	.string "Hey there, champion!\p"
+	.string "Fuchsia Gym is a tricked-up place.\n"
 	.string "It's riddled with invisible walls!\p"
 	.string "Janine might appear close, but she's\n"
 	.string "blocked off.\p"

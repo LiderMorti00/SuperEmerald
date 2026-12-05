@@ -14,7 +14,7 @@ SunyshoreCity_House1_Text_PtNpc1_0::
 	.string "no good.\p"
 	.string "But here in Sunyshore, we've never\n"
 	.string "even seen any of them around.\p"
-	.string "Of course, our GYM LEADER Volkner is\n"
+	.string "Of course, our gym leader Volkner is\n"
 	.string "invincible in every way.$"
 
 SunyshoreCity_House1_EventScript_PtNpc2::

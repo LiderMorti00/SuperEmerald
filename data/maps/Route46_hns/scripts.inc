@@ -20,7 +20,7 @@ Route46_Text_CamperTedBeaten::
 	.string "Wha…?$"
 
 Route46_Text_CamperTedSeen::
-	.string "I'm raising POKéMON too!\p"
+	.string "I'm raising Pokémon too!\p"
 	.string "Will you battle with me?$"
 
 Route46_EventScript_Erin::
@@ -31,8 +31,8 @@ Route46_EventScript_Erin::
 	end
 
 Route46_Text_PicnickerErinAfterBattle::
-	.string "I've been to many GYMS, but the\n"
-	.string "GYM in Goldenrod is my favorite.\p"
+	.string "I've been to many gyms, but the\n"
+	.string "gym in Goldenrod is my favorite.\p"
 	.string "It's filled with pretty flowers!$"
 
 Route46_EventScript_RematchErin::
@@ -41,15 +41,15 @@ Route46_EventScript_RematchErin::
 	end
 
 Route46_Text_ErinPostRematch::
-	.string "I've been to many GYMS, but the\n"
-	.string "GYM in Goldenrod is my favorite.\p"
+	.string "I've been to many gyms, but the\n"
+	.string "gym in Goldenrod is my favorite.\p"
 	.string "It's filled with pretty flowers!$"
 
 Route46_Text_ErinRematchDefeat::
 	.string "Oh, rats!$"
 
 Route46_Text_ErinRematchIntro::
-	.string "I raise POKéMON too!\p"
+	.string "I raise Pokémon too!\p"
 	.string "Will you battle with me?$"
 
 Route46_EventScript_RegisterErin::
@@ -61,15 +61,15 @@ Route46_EventScript_RegisterErin::
 	end
 
 Route46_Text_ErinRegister::
-	.string "I've been to many GYMS, but the\n"
-	.string "GYM in Goldenrod is my favorite.\p"
+	.string "I've been to many gyms, but the\n"
+	.string "gym in Goldenrod is my favorite.\p"
 	.string "It's filled with pretty flowers!$"
 
 Route46_Text_PicnickerErinBeaten::
 	.string "Oh, rats!$"
 
 Route46_Text_PicnickerErinSeen::
-	.string "I raise POKéMON too!\p"
+	.string "I raise Pokémon too!\p"
 	.string "Will you battle with me?$"
 
 Route46_EventScript_Bailey::
@@ -87,7 +87,7 @@ Route46_Text_HikerBaileyBeaten::
 
 Route46_Text_HikerBaileySeen::
 	.string "Awright! I'll show you the\n"
-	.string "power of mountain POKéMON!$"
+	.string "power of mountain Pokémon!$"
 
 Route46_EventScript_Sign::
 	lock

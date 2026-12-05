@@ -12,11 +12,11 @@ GoldenrodCity_RadioTower_2F_EventScript_Jigglypuff::
 	end
 
 GoldenrodCity_RadioTower_2F_Text_Jigglypuff::
-	.string "Jigglypuff: Jiggly…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jigglypuff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jiggly…$"
 
 GoldenrodCity_RadioTower_2F_Text_Teacher::
 	.string "Lullabies on the radio may make\n"
-	.string "POKéMON sleep.$"
+	.string "Pokémon sleep.$"
 
 SE_J_GoldenrodCity_RadioTower_2F_hns_GoldenrodCity_RadioTower_2F_EventScript_Teacher::
 	msgbox GoldenrodCity_RadioTower_2F_Text_Teacher, MSGBOX_NPC
@@ -35,7 +35,7 @@ GoldenrodCity_RadioTower_2F_Text_SuperNerd::
 	.string "anywhere. Tune in!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAskPassword::
-	.string "Buena: Hi there! I'm Buena, the host\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Buena:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi there! I'm Buena, the host\n"
 	.string "of Buena's PASSWORD!\p"
 	.string "The show is taking a little break\n"
 	.string "right now. Tune in again soon!$"

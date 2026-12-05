@@ -39,22 +39,22 @@ SilphCo_11F_EventScript_FloorSign::
 	end
 
 SilphCo_11F_Text_GiftForVisitingChampion::
-	.string "President: Welcome to Silph!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome to Silph!\p"
 	.string "Ever since Team Rocket left,\n"
 	.string "we've been busy with our research.\p"
-	.string "I hear you're the CHAMPION of\n"
+	.string "I hear you're the champion of\n"
 	.string "Hoenn. I'd like you to have this.$"
 
 SilphCo_11F_Text_ObtainedMasterBallFromPresident::
-	.string "{PLAYER} obtained a MASTER BALL\n"
+	.string "{PLAYER} obtained a Master Ball\n"
 	.string "from the PRESIDENT!$"
 
 SilphCo_11F_Text_ThatsOurSecretPrototype::
-	.string "President: You can't buy that\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You can't buy that\n"
 	.string "anywhere.\p"
-	.string "It's our secret prototype MASTER\n"
-	.string "BALL.\p"
-	.string "It will catch any POKéMON without\n"
+	.string "It's our secret prototype Master\n"
+	.string "Ball.\p"
+	.string "It will catch any Pokémon without\n"
 	.string "fail!\p"
 	.string "You should be quiet about using it,\n"
 	.string "though.$"
@@ -63,7 +63,7 @@ SilphCo_11F_Text_YouHaveNoRoomForThis::
 	.string "You have no room for this.$"
 
 SilphCo_11F_Text_SilphOpenToVisitors::
-	.string "Secretary: Welcome!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Secretary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome!\p"
 	.string "Silph is open to visitors again.\n"
 	.string "It's good to see people back here.$"
 

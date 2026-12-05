@@ -40,8 +40,8 @@ CelesticTown_PokemonCenter_1F_EventScript_PtNpc3::
 	end
 
 CelesticTown_PokemonCenter_1F_Text_PtNpc3::
-	.string "It's about trust between the TRAINER\n"
-	.string "and the POKéMON.\p"
+	.string "It's about trust between the trainer\n"
+	.string "and the Pokémon.\p"
 	.string "Developing trust in each other is the\n"
 	.string "key to victory.$"
 

@@ -19,7 +19,7 @@ Route216_House_EventScript_PtNpc2::
 
 Route216_House_Text_PtNpc2_0::
 	.string "I don't have Thick Fat like some\n"
-	.string "POKéMON.\p"
+	.string "Pokémon.\p"
 	.string "That's why I'm bundled up in layers of\n"
 	.string "thick clothes.\p"
 	.string "Incidentally, do you know what the\n"
@@ -41,7 +41,7 @@ Route216_House_EventScript_SNBed::
 	goto Route216_House_EventScript_SNBedEnd
 
 Route216_House_Text_SNRested::
-	.string "You and your POKéMON are fully rested!$"
+	.string "You and your Pokémon are fully rested!$"
 
 Route216_House_Text_SNBed::
 	.string "It's a bed… Want to take a rest?$"

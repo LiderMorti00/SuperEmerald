@@ -507,7 +507,7 @@ ThreeIsland_Text_PaxtonPostBattle::
 ThreeIsland_Text_ThankYouOhYourMonGotHurt::
 	.string "Thank you! Those goons were\n"
 	.string "nothing but bad trouble.\p"
-	.string "Oh, look, your POKéMON got hurt\n"
+	.string "Oh, look, your Pokémon got hurt\n"
 	.string "on my account.$"
 
 ThreeIsland_Text_GivenFullRestore::
@@ -516,11 +516,11 @@ ThreeIsland_Text_GivenFullRestore::
 
 ThreeIsland_Text_OhYourBagIsFull::
 	.string "Oh?\n"
-	.string "Your BAG is full.$"
+	.string "Your Bag is full.$"
 
 ThreeIsland_Text_YouveGotImpressiveMons::
 	.string "You've got seriously impressive\n"
-	.string "POKéMON with you.$"
+	.string "Pokémon with you.$"
 
 ThreeIsland_Text_LostelleWentOffTowardsBondBridge::
 	.string "It'd be fantastic if someone as\n"
@@ -547,7 +547,7 @@ ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame::
 	.string "a game on Two Island.$"
 
 ThreeIsland_Text_Doduo::
-	.string "Doduo: Gigiih!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Doduo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gigiih!$"
 
 
 @ Super Emerald: the bikers stay on Three Island as ordinary trainers
@@ -589,7 +589,7 @@ SE_ThreeIsland_Text_Biker2Intro:
 	.string "You want a battle or what?$"
 
 SE_ThreeIsland_Text_Biker2Defeat:
-	.string "Ugh… My POKéMON ran out of gas.$"
+	.string "Ugh… My Pokémon ran out of gas.$"
 
 SE_ThreeIsland_Text_Biker2PostBattle:
 	.string "This island's quiet, but the sea\n"
@@ -603,7 +603,7 @@ SE_ThreeIsland_Text_Biker3Defeat:
 	.string "Wiped out!$"
 
 SE_ThreeIsland_Text_Biker3PostBattle:
-	.string "Our boss is up by the POKéMON\n"
+	.string "Our boss is up by the Pokémon\n"
 	.string "CENTER. He's tougher than me.$"
 
 SE_ThreeIsland_Text_PaxtonIntro:
@@ -616,4 +616,4 @@ SE_ThreeIsland_Text_PaxtonDefeat:
 
 SE_ThreeIsland_Text_PaxtonPostBattle:
 	.string "We'll keep it down on Three Island.\n"
-	.string "A TRAINER like you earns respect.$"
+	.string "A trainer like you earns respect.$"

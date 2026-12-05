@@ -13,7 +13,7 @@ PastoriaCity_House2_EventScript_SNScarfGuy::
 
 PastoriaCity_House2_Text_SNScarf::
 	.string "Howdy, there!\p"
-	.string "Let me examine your POKéMON to see if\n"
+	.string "Let me examine your Pokémon to see if\n"
 	.string "it's worthy of a scarf!$"
 
 PastoriaCity_House2_EventScript_PtNpc2::
@@ -26,7 +26,7 @@ PastoriaCity_House2_EventScript_PtNpc2::
 PastoriaCity_House2_Text_PtNpc2_0::
 	.string "My brother's girlfriend is the Massage\n"
 	.string "Girl in Veilstone City.\p"
-	.string "They stay in touch by having POKéMON\n"
+	.string "They stay in touch by having Pokémon\n"
 	.string "hold Mail for each other.$"
 
 PastoriaCity_House2_EventScript_PtNpc3::
@@ -38,4 +38,4 @@ PastoriaCity_House2_EventScript_PtNpc3::
 	end
 
 PastoriaCity_House2_Text_PtNpc3_0::
-	.string "Pachirisu: Suuu pasuu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Suuu pasuu!$"

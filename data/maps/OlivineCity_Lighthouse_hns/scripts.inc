@@ -10,10 +10,10 @@ OlivineLighthouse_EventScript_1FPokefanF::
 	end
 
 OlivineLighthouse_Text_1FPokefanF::
-	.string "In the past, POKéMON used to light\n"
+	.string "In the past, Pokémon used to light\n"
 	.string "the sea around Olivine at night.\p"
 	.string "The LIGHTHOUSE was built in honor\n"
-	.string "of those noble POKéMON.$"
+	.string "of those noble Pokémon.$"
 
 @2nd floor==============================================================================================================================
 
@@ -28,7 +28,7 @@ OlivineLighthouse_EventScript_1FSailor::
 OlivineLighthouse_Text_1FSailor::
 	.string "People train at this LIGHTHOUSE.\p"
 	.string "It's not easy to climb with all\n"
-	.string "the TRAINERS waiting inside.$"
+	.string "the trainers waiting inside.$"
 
 OlivineLighthouse_EventScript_Huey::
 	trainerbattle_single TRAINER_HUEY_HNS, OlivineLighthouse_Text_SailorHueySeen, OlivineLighthouse_Text_SailorHueyBeaten, OlivineLighthouse_EventScript_RegisterHuey
@@ -104,8 +104,8 @@ OlivineLighthouse_EventScript_SailorTerrell::
 
 OlivineLighthouse_Text_SailorTerrellAfter::
 	.string "Every time I return to Olivine,\n"
-	.string "I visit the GYM.\p"
-	.string "The GYM LEADER's POKéMON type\n"
+	.string "I visit the gym.\p"
+	.string "The gym LEADER's Pokémon type\n"
 	.string "changed without me noticing.$"
 
 OlivineLighthouse_Text_SailorTerrellBeaten::
@@ -139,7 +139,7 @@ OlivineLighthouse_EventScript_GentlemanPreston::
 
 OlivineLighthouse_Text_GentlemanPrestonAfter::
 	.string "Jasmine used to use ROCK-type\n"
-	.string "POKéMON like Onix.$"
+	.string "Pokémon like Onix.$"
 
 @4th floor==============================================================================================================================
 
@@ -148,7 +148,7 @@ OlivineLighthouse_Text_GentlemanPrestonBeaten::
 
 OlivineLighthouse_Text_GentlemanPrestonSeen::
 	.string "I travel the world to train my\n"
-	.string "POKéMON. I wish to battle you.$"
+	.string "Pokémon. I wish to battle you.$"
 
 OlivineLighthouse_EventScript_SailorKent::
     trainerbattle_single TRAINER_KENT_HNS, OlivineLighthouse_Text_SailorKentSeen, OlivineLighthouse_Text_SailorKentBeaten
@@ -165,7 +165,7 @@ OlivineLighthouse_Text_SailorKentBeaten::
 OlivineLighthouse_Text_SailorKentSeen::
 	.string "Jasmine used to spend whole nights\n"
 	.string "here looking after Amphy.\p"
-	.string "I'd do the same for my POKéMON!$"
+	.string "I'd do the same for my Pokémon!$"
 
 OlivineLighthouse_EventScript_LassConnie::
     trainerbattle_single TRAINER_CONNIE_HNS, OlivineLighthouse_Text_LassConnieSeen, OlivineLighthouse_Text_LassConnieBeaten
@@ -175,12 +175,12 @@ OlivineLighthouse_EventScript_LassConnie::
 OlivineLighthouse_Text_LassConnieAfter::
 	.string "I'm glad Amphy is well enough to\n"
 	.string "light the sea again.\p"
-	.string "Jasmine can get back to her GYM.$"
+	.string "Jasmine can get back to her gym.$"
 
 @5th floor==============================================================================================================================
 
 OlivineLighthouse_Text_LassConnieBeaten::
-	.string "Aaack! My POKéMON!$"
+	.string "Aaack! My Pokémon!$"
 
 OlivineLighthouse_Text_LassConnieSeen::
 	.string "I'm heading upstairs to see Amphy.\p"
@@ -192,7 +192,7 @@ OlivineLighthouse_EventScript_BirdKeeperDenis::
     end
 
 OlivineLighthouse_Text_BirdKeeperDenisAfter::
-	.string "My POKéMON learned how to use FLY in\n"
+	.string "My Pokémon learned how to use FLY in\n"
 	.string "Cianwood.\p"
 	.string "Well, since I'm a loser, I'll FLY\n"
 	.string "across the sea…$"
@@ -204,7 +204,7 @@ OlivineLighthouse_Text_BirdKeeperDenisBeaten::
 
 OlivineLighthouse_Text_BirdKeeperDenisSeen::
 	.string "We're pretty high up here. My bird\n"
-	.string "POKéMON are in prime form.$"
+	.string "Pokémon are in prime form.$"
 
 OlivineLighthouse_EventScript_SailorErnest::
     trainerbattle_single TRAINER_ERNEST_HNS, OlivineLighthouse_Text_SailorErnestSeen, OlivineLighthouse_Text_SailorErnestBeaten
@@ -212,9 +212,9 @@ OlivineLighthouse_EventScript_SailorErnest::
     end
 
 OlivineLighthouse_Text_SailorErnestAfter::
-	.string "A GYM LEADER isn't just about being\n"
+	.string "A gym leader isn't just about being\n"
 	.string "strong.\p"
-	.string "A LEADER also needs to be\n"
+	.string "A leader also needs to be\n"
 	.string "compassionate.$"
 
 OlivineLighthouse_Text_SailorErnestBeaten::
@@ -222,11 +222,11 @@ OlivineLighthouse_Text_SailorErnestBeaten::
 
 OlivineLighthouse_Text_SailorErnestSeen::
 	.string "I was going to challenge Jasmine\n"
-	.string "at the GYM after my shift.\p"
+	.string "at the gym after my shift.\p"
 	.string "Care to help me warm up?$"
 
 OlivineLighthouse_Text_AmphyPaluPalulu::
-	.string "Amphy: Palu! Palulu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Palu! Palulu!$"
 
 SE_J_OlivineCity_Lighthouse_hns_OlivineLighthouse_EventScript_Ampharos::
 	msgbox OlivineLighthouse_Text_AmphyPaluPalulu, MSGBOX_NPC

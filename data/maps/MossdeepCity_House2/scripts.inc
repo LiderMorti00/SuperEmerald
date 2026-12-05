@@ -58,11 +58,11 @@ MossdeepCity_House2_Text_SisterMailsBoyfriendInFortree:
 
 MossdeepCity_House2_Text_PokemonCarriesMailBackAndForth:
 	.string "Even though I can't see my friend in\n"
-	.string "Fortree, my POKéMON carries MAIL\l"
+	.string "Fortree, my Pokémon carries MAIL\l"
 	.string "back and forth for us.\p"
 	.string "I'm not lonesome, even though we're\n"
 	.string "apart.$"
 
 MossdeepCity_House2_Text_Wingull:
-	.string "Wingull: Pihyoh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wingull:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pihyoh!$"
 

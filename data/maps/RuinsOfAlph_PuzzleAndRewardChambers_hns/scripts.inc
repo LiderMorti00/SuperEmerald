@@ -35,11 +35,11 @@ RuinsOfAlph_PuzzleAndRewardChambers_EventScript_Receptionist::
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist1::
 	.string "Welcome to this chamber.\p"
 	.string "There are sliding panels that depict\n"
-	.string "a POKéMON drawn by the ancients.\p"
+	.string "a Pokémon drawn by the ancients.\p"
 	.string "Slide the panels around to form\n"
 	.string "the picture.\p"
 	.string "To the left is a description of\n"
-	.string "the POKéMON.\p"
+	.string "the Pokémon.\p"
 	.string "Scientists in the lab are examin-\n"
 	.string "-ing some newly found patterns.$"
 
@@ -140,7 +140,7 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScript_HoohDescription::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Hooh::
-	.string "A POKéMON that flew gracefully on\n"
+	.string "A Pokémon that flew gracefully on\n"
 	.string "rainbow-colored wings.$"
 
 @==========================================================================================================================================================
@@ -153,7 +153,7 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScript_KabutoDescripton::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Kabuto::
-	.string "A POKéMON that hid on the sea floor.\n"
+	.string "A Pokémon that hid on the sea floor.\n"
 	.string "Eyes on its back scanned the area.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_MapScript_OmanyteDescription::
@@ -163,7 +163,7 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScript_OmanyteDescription::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Omanyte::
-	.string "This POKéMON drifted in the sea\n"
+	.string "This Pokémon drifted in the sea\n"
 	.string "by twisting its ten tentacles.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_MapScript_AerodactylDescription::
@@ -173,7 +173,7 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScript_AerodactylDescription::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Aerodactyl::
-	.string "This flying POKéMON attacked its\n"
+	.string "This flying Pokémon attacked its\n"
 	.string "prey with saw-like fangs.$"
 
 SE_J_RuinsOfAlph_PuzzleAndRewardChambers_hns_RuinsOfAlph_PuzzleAndRewardChambers_EventScript_HooHPuzzle::

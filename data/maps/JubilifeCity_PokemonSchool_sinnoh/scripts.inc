@@ -6,8 +6,8 @@ JubilifeCity_PokemonSchool_EventScript_PtNpc1::
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc1::
-	.string "It's perfectly fine for TRAINERS and\n"
-	.string "POKéMON to develop at their own pace.\p"
+	.string "It's perfectly fine for trainers and\n"
+	.string "Pokémon to develop at their own pace.\p"
 	.string "If there is anything you're not\n"
 	.string "familiar with, you can look it up here.$"
 
@@ -16,7 +16,7 @@ JubilifeCity_PokemonSchool_EventScript_PtNpc2::
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc2::
-	.string "We learned about POKéMON types\n"
+	.string "We learned about Pokémon types\n"
 	.string "today. Umm…\p"
 	.string "Grass is weak to Fire, Fire is weak to\n"
 	.string "Water, and Water is weak to Grass!$"
@@ -26,7 +26,7 @@ JubilifeCity_PokemonSchool_EventScript_PtNpc3::
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc3::
-	.string "POKéMON are smart enough to use items\n"
+	.string "Pokémon are smart enough to use items\n"
 	.string "they're holding.\p"
 	.string "But they won't know what to do with\n"
 	.string "man-made items like Potions and\l"
@@ -38,7 +38,7 @@ JubilifeCity_PokemonSchool_EventScript_PtNpc4::
 
 JubilifeCity_PokemonSchool_Text_PtNpc4::
 	.string "I wrote an essay in my notebook on\n"
-	.string "what makes a true POKéMON TRAINER.$"
+	.string "what makes a true Pokémon trainer.$"
 
 JubilifeCity_PokemonSchool_EventScript_PtNpc5::
 	lock
@@ -50,7 +50,7 @@ JubilifeCity_PokemonSchool_EventScript_PtNpc5::
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc5_Yes::
-	.string "Go! My POKéMON, go!\p"
+	.string "Go! My Pokémon, go!\p"
 	.string "…Huh? The teacher says no battling\n"
 	.string "at our desks.\p"
 	.string "Battle the students over there\n"
@@ -63,7 +63,7 @@ JubilifeCity_PokemonSchool_EventScript_PtNpc5_No::
 
 JubilifeCity_PokemonSchool_Text_PtNpc5_No::
 	.string "Aww! But battling is the best way to\n"
-	.string "learn about POKéMON!$"
+	.string "learn about Pokémon!$"
 
 JubilifeCity_PokemonSchool_Text_PtNpc5::
 	.string "Doing it is the best way to learn! Can\n"
@@ -96,7 +96,7 @@ JubilifeCity_PokemonSchool_Text_PtNpc6_No::
 
 JubilifeCity_PokemonSchool_Text_PtNpc6::
 	.string "I just became friends with my\n"
-	.string "POKéMON.\p"
+	.string "Pokémon.\p"
 	.string "I'm not sure if we can do this\n"
 	.string "properly, but may we battle?$"
 

@@ -200,4 +200,4 @@ GoldenrodCity_DepartmentStoreBasement_EventScript_Machoke::
 	end
 
 GoldenrodDeptStore_Text_B1FMachoke::
-    .string "Machoke: Maaacho!$"
+    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machoke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Maaacho!$"

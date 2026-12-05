@@ -45,8 +45,8 @@ BattlePark_Text_TowerSign:
 	.string "Gather, All Ye Greatest!$"
 
 BattlePark_Text_AceTrainerM:
-	.string "In the BATTLE ROOMS, the seventh\n"
-	.string "TRAINER you face is the room's boss.\p"
+	.string "In the battle ROOMS, the seventh\n"
+	.string "trainer you face is the room's boss.\p"
 	.string "You'll need to stay focused if you\n"
 	.string "want to win!$"
 
@@ -65,7 +65,7 @@ BattlePark_Text_Kid:
 	.string "Aah.$"
 
 BattlePark_Text_Babysitter:
-	.string "I'm a babysitting TRAINER!\p"
+	.string "I'm a babysitting trainer!\p"
 	.string "I'm off to the Battle Tower\n"
 	.string "with my beloved son!$"
 
@@ -76,7 +76,7 @@ BattlePark_Text_BattleGirl:
 	.string "fame and recognition!$"
 
 BattlePark_Text_Maniac:
-	.string "The types of POKéMON!\p"
+	.string "The types of Pokémon!\p"
 	.string "The moves to be taught and used!\p"
 	.string "The items to be held!\p"
 	.string "To become number one here, there is\n"
@@ -84,6 +84,6 @@ BattlePark_Text_Maniac:
 
 BattlePark_Text_Gentleman:
 	.string "I'd love to team up with a BEAUTY\n"
-	.string "for a MULTI BATTLE.\p"
+	.string "for a Multi Battle.\p"
 	.string "But this TOWER only has SINGLE\n"
-	.string "and DOUBLE BATTLES… How sad.$"
+	.string "and Double Battles… How sad.$"

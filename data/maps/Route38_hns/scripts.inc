@@ -10,7 +10,7 @@ Route38_EventScript_Harry::
 Route38_Text_SailorHarryAfter::
 	.string "All kinds of people around\n"
 	.string "the world live happily with\l"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 
 Route38_Text_SailorHarryBeaten::
 	.string "Your skill is world class!$"
@@ -18,11 +18,11 @@ Route38_Text_SailorHarryBeaten::
 Route38_Text_SailorHarrySeen::
 	.string "I've been overseas, so I\n"
 	.string "know about all sorts of\l"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 
 Route38_Text_LassDana1Seen::
 	.string "You seem to be good at\n"
-	.string "POKéMON.\p"
+	.string "Pokémon.\p"
 	.string "If you are, how about\n"
 	.string "giving me some advice?$"
 
@@ -64,7 +64,7 @@ Route38_Text_BeautyOliviaBeaten::
 	.string "day.$"
 
 Route38_Text_BeautyOliviaSeen::
-	.string "Don't you think my POKéMON\n"
+	.string "Don't you think my Pokémon\n"
 	.string "and I are beautiful?$"
 
 Route38_EventScript_Toby::
@@ -74,7 +74,7 @@ Route38_EventScript_Toby::
 
 Route38_Text_BirdKeeperTobyAfter::
 	.string "I plan to train in Cianwood City\n"
-	.string "to teach my POKéMON how to FLY.$"
+	.string "to teach my Pokémon how to FLY.$"
 
 Route38_Text_BirdKeeperTobyBeaten::
 	.string "I feel like just flying\n"
@@ -82,7 +82,7 @@ Route38_Text_BirdKeeperTobyBeaten::
 
 Route38_Text_BirdKeeperTobySeen::
 	.string "Fly high into the sky,\n"
-	.string "my beloved bird POKéMON!$"
+	.string "my beloved bird Pokémon!$"
 
 Route38_EventScript_Chad::
 	trainerbattle_single TRAINER_CHAD_HNS, Route38_Text_SchoolboyChad1Seen, Route38_Text_SchoolboyChad1Beaten, Route38_EventScript_RegisterChad
@@ -94,7 +94,7 @@ Route38_EventScript_Chad::
 Route38_Text_SchoolboyChadAfter::
 	.string "I have to take so many\n"
 	.string "tests, I don't have much\l"
-	.string "time for POKéMON.\p"
+	.string "time for Pokémon.\p"
 	.string "So when I do get to play,\n"
 	.string "I really concentrate.$"
 
@@ -106,7 +106,7 @@ Route38_EventScript_RematchChad::
 Route38_Text_ChadPostRematch::
 	.string "I have to take so many\n"
 	.string "tests, I don't have much\l"
-	.string "time for POKéMON.\p"
+	.string "time for Pokémon.\p"
 	.string "So when I do get to play,\n"
 	.string "I really concentrate.$"
 
@@ -129,7 +129,7 @@ Route38_EventScript_RegisterChad::
 Route38_Text_ChadRegister::
 	.string "I have to take so many\n"
 	.string "tests, I don't have much\l"
-	.string "time for POKéMON.\p"
+	.string "time for Pokémon.\p"
 	.string "So when I do get to play,\n"
 	.string "I really concentrate.$"
 
@@ -147,17 +147,17 @@ Route38_EventScript_Valerie::
 	end
 
 Route38_Text_BeautyValerieAfter::
-	.string "When I see POKéMON, it\n"
+	.string "When I see Pokémon, it\n"
 	.string "seems to soothe my nerves.$"
 
 Route38_Text_BeautyValerieBeaten::
 	.string "I'm glad I got to see\n"
-	.string "your POKéMON!$"
+	.string "your Pokémon!$"
 
 Route38_Text_BeautyValerieSeen::
 	.string "Hi! Aren't you a cute\n"
 	.string "trainer!\p"
-	.string "May I see your POKéMON?$"
+	.string "May I see your Pokémon?$"
 
 Route38_EventScript_Item_LaxIncense::
 	finditem ITEM_LAX_INCENSE

@@ -8,7 +8,7 @@ FloaromaTown_House1_EventScript_PtNpc1::
 
 FloaromaTown_House1_Text_PtNpc1::
 	.string "Floaroma Town was a barren, desolate\n"
-	.string "hill long ago, avoided even by POKéMON.\p"
+	.string "hill long ago, avoided even by Pokémon.\p"
 	.string "People started planting flowers on it\n"
 	.string "because it was such a sad place.\p"
 	.string "But nothing would grow… People didn't\n"
@@ -28,7 +28,7 @@ FloaromaTown_House1_EventScript_PtNpc2::
 
 FloaromaTown_House1_Text_PtNpc2_Yes::
 	.string "Yes! You agreed!\p"
-	.string "POKéMON look so happy when they\n"
+	.string "Pokémon look so happy when they\n"
 	.string "pluck Berries off the trees!$"
 
 FloaromaTown_House1_EventScript_PtNpc2_No::
@@ -40,7 +40,7 @@ FloaromaTown_House1_Text_PtNpc2_No::
 	.string "Oh… I guess I just like weird things…$"
 
 FloaromaTown_House1_Text_PtNpc2::
-	.string "Do you think it's cute how POKéMON\n"
+	.string "Do you think it's cute how Pokémon\n"
 	.string "pluck Berries?$"
 
 FloaromaTown_House1_EventScript_PtNpc3::
@@ -54,7 +54,7 @@ FloaromaTown_House1_EventScript_PtNpc3::
 	end
 
 FloaromaTown_House1_Text_PtNpc3::
-	.string "Clefairy: Rii?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Rii?$"
 
 FloaromaTown_House1_EventScript_TMGirl::
 	lock
@@ -71,8 +71,8 @@ FloaromaTown_House1_EventScript_TMGirl::
 
 FloaromaTown_House1_Text_TMGirlYes::
 	.string "Yay! Then you should have this!\n"
-	.string "Flying POKéMON love pecking at\l"
-	.string "BERRIES!$"
+	.string "Flying Pokémon love pecking at\l"
+	.string "berries!$"
 
 FloaromaTown_House1_EventScript_TMGirlNo::
 	msgbox FloaromaTown_House1_Text_TMGirlNo, MSGBOX_DEFAULT
@@ -80,11 +80,11 @@ FloaromaTown_House1_EventScript_TMGirlNo::
 	end
 
 FloaromaTown_House1_Text_TMGirlNo::
-	.string "Aww… BERRIES are the best,\n"
+	.string "Aww… Berries are the best,\n"
 	.string "though!$"
 
 FloaromaTown_House1_Text_TMGirl::
-	.string "Do you like BERRIES? I love them!\n"
+	.string "Do you like berries? I love them!\n"
 	.string "They're so sweet!$"
 
 FloaromaTown_House1_EventScript_TMGirlAfter::
@@ -93,5 +93,5 @@ FloaromaTown_House1_EventScript_TMGirlAfter::
 	end
 
 FloaromaTown_House1_Text_TMGirlAfter::
-	.string "Plant BERRIES and they'll grow\n"
-	.string "into big BERRY trees!$"
+	.string "Plant berries and they'll grow\n"
+	.string "into big berry trees!$"

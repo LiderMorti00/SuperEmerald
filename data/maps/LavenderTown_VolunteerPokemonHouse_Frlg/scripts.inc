@@ -97,23 +97,23 @@ LavenderTown_VolunteerPokemonHouse_Text_MrFujiLooksAfterOrphanedMons::
 	.string "This is really Mr. Fuji's house.\p"
 	.string "He's really kind.\p"
 	.string "He looks after abandoned and\n"
-	.string "orphaned POKéMON.$"
+	.string "orphaned Pokémon.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MonsNiceToHug::
 	.string "It's so warm!\n"
-	.string "POKéMON are so nice to hug.$"
+	.string "Pokémon are so nice to hug.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_Nidorino::
-	.string "Nidorino: Gaoo!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Nidorino:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gaoo!$"
 
 LavenderTown_VolunteerPokemonHouse_Text_Psyduck::
-	.string "Psyduck: Gwappa!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwappa!$"
 
 LavenderTown_VolunteerPokemonHouse_Text_IdLikeYouToHaveThis::
-	.string "Mr. Fuji: {PLAYER}…\p"
-	.string "Your POKéDEX quest is one that\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Mr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}…\p"
+	.string "Your Pokédex quest is one that\n"
 	.string "requires strong dedication.\p"
-	.string "Without deep love for POKéMON,\n"
+	.string "Without deep love for Pokémon,\n"
 	.string "your quest may fail.\p"
 	.string "I'm not sure if this will help you,\n"
 	.string "but I'd like you to have it.$"
@@ -124,19 +124,19 @@ LavenderTown_VolunteerPokemonHouse_Text_ReceivedPokeFluteFromMrFuji::
 
 LavenderTown_VolunteerPokemonHouse_Text_ExplainPokeFlute::
 	.string "Upon hearing the POKé FLUTE,\n"
-	.string "sleeping POKéMON will spring awake.\p"
-	.string "Try using it on POKéMON that are\n"
+	.string "sleeping Pokémon will spring awake.\p"
+	.string "Try using it on Pokémon that are\n"
 	.string "sleeping obstacles.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MustMakeRoomForThis::
 	.string "You must make room for this!$"
 
 LavenderTown_VolunteerPokemonHouse_Text_HasPokeFluteHelpedYou::
-	.string "Mr. Fuji: Has my POKé FLUTE\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Mr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Has my POKé FLUTE\n"
 	.string "helped you?$"
 
 LavenderTown_VolunteerPokemonHouse_Text_GrandPrizeDrawingClipped::
-	.string "POKéMON FAN MAGAZINE\n"
+	.string "Pokémon FAN MAGAZINE\n"
 	.string "Monthly Grand Prize Drawing!\p"
 	.string "The application form is…\p"
 	.string "Gone! It's been clipped out.\n"

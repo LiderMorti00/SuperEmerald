@@ -22,7 +22,7 @@ Route223_Text_WesleyDefeat::
 	.string "Blblblblugh…$"
 
 Route223_Text_WesleyIntro::
-	.string "I've decided! I'm off to the POKéMON\n"
+	.string "I've decided! I'm off to the Pokémon\n"
 	.string "LEAGUE if I win!$"
 
 Route223_EventScript_Ricardo::
@@ -51,8 +51,8 @@ Route223_EventScript_Francisco::
 	end
 
 Route223_Text_FranciscoPost::
-	.string "What? You've got that many GYM\n"
-	.string "BADGES? No wonder you're so tough…$"
+	.string "What? You've got that many gym\n"
+	.string "badges? No wonder you're so tough…$"
 
 Route223_EventScript_Francisco_Rematch::
 	trainerbattle_rematch TRAINER_MARTHA_SINNOH, Route223_Text_FranciscoIntro, Route223_Text_FranciscoDefeat
@@ -105,7 +105,7 @@ Route223_EventScript_Oscar::
 	end
 
 Route223_Text_OscarPost::
-	.string "What to do… Train at the GYM again, or\n"
+	.string "What to do… Train at the gym again, or\n"
 	.string "train by myself…$"
 
 Route223_Text_OscarDefeat::
@@ -113,7 +113,7 @@ Route223_Text_OscarDefeat::
 	.string "sorry!$"
 
 Route223_Text_OscarIntro::
-	.string "I train at a POKéMON GYM, too.\p"
+	.string "I train at a Pokémon gym, too.\p"
 	.string "Don't think you're going to win easily!$"
 
 Route223_EventScript_Miranda::
@@ -138,7 +138,7 @@ Route223_Text_MirandaDefeat::
 	.string "Th-this is so hard…$"
 
 Route223_Text_MirandaIntro::
-	.string "I'm determined to go to the POKéMON\n"
+	.string "I'm determined to go to the Pokémon\n"
 	.string "LEAGUE, no matter how hard it is.$"
 
 Route223_EventScript_Aubree::
@@ -148,7 +148,7 @@ Route223_EventScript_Aubree::
 
 Route223_Text_AubreePost::
 	.string "When I'm in my bikini, I'm at a loss\n"
-	.string "about where to carry my POKé BALLS!$"
+	.string "about where to carry my Poké Balls!$"
 
 Route223_Text_AubreeDefeat::
 	.string "Was I multitasking too much, battling\n"
@@ -197,7 +197,7 @@ Route223_Text_CrystalDefeat::
 	.string "out!$"
 
 Route223_Text_CrystalIntro::
-	.string "Your POKéMON doesn't seem to be\n"
+	.string "Your Pokémon doesn't seem to be\n"
 	.string "tiring at all from carrying you on its\l"
 	.string "back.\p"
 	.string "Let me see how strong it is!$"
@@ -211,7 +211,7 @@ Route223_Text_CassandraPost::
 	.string "I shouldn't be worried about what\n"
 	.string "bikini to wear.\p"
 	.string "The first thing to do is consider what\n"
-	.string "POKéMON I should be using!$"
+	.string "Pokémon I should be using!$"
 
 Route223_Text_CassandraDefeat::
 	.string "I'm speechless! I never lose when I'm\n"
@@ -221,7 +221,7 @@ Route223_Text_CassandraIntro::
 	.string "Did you know, I was crowned the\n"
 	.string "champion of a swimsuit contest!\p"
 	.string "So now, I'm trying to win a title at a\n"
-	.string "POKéMON CONTEST!$"
+	.string "Pokémon contest!$"
 
 Route223_EventScript_Gabrielle::
 	trainerbattle_single TRAINER_DUNCAN_SINNOH, Route223_Text_GabrielleIntro, Route223_Text_GabrielleDefeat
@@ -232,7 +232,7 @@ Route223_Text_GabriellePost::
 	.string "Don't get me wrong, it's not as if I\n"
 	.string "don't like mountain men.\p"
 	.string "But, you know, my most favorite kind\n"
-	.string "of guy looks great with POKéMON!$"
+	.string "of guy looks great with Pokémon!$"
 
 Route223_Text_GabrielleDefeat::
 	.string "The tide is going out…$"
@@ -251,7 +251,7 @@ Route223_EventScript_Zachariah::
 Route223_Text_ZachariahPost::
 	.string "The way I battle now, well, I can only\n"
 	.string "look at the Pokémon League!\p"
-	.string "You, go on! You go to the POKéMON\n"
+	.string "You, go on! You go to the Pokémon\n"
 	.string "LEAGUE for me, too!$"
 
 Route223_EventScript_Zachariah_Rematch::

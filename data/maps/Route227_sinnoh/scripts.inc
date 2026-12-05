@@ -33,7 +33,7 @@ Route227_EventScript_Felicia::
 Route227_Text_FeliciaPost::
 	.string "Look around you at this wildly\n"
 	.string "contorted terrain.\p"
-	.string "It's no wonder that POKéMON would\n"
+	.string "It's no wonder that Pokémon would\n"
 	.string "grow tough in a place like this.$"
 
 Route227_Text_FeliciaDefeat::
@@ -69,18 +69,18 @@ Route227_EventScript_Mikayla::
 
 Route227_Text_MikaylaPost::
 	.string "There is always something to like\n"
-	.string "about any POKéMON.\p"
+	.string "about any Pokémon.\p"
 	.string "It's so hard to decide which ones I\n"
 	.string "should raise.$"
 
 Route227_Text_MikaylaDefeat::
-	.string "Wow, there are POKéMON that\n"
+	.string "Wow, there are Pokémon that\n"
 	.string "wonderful!$"
 
 Route227_Text_MikaylaIntro::
 	.string "The world is huge, and there are so\n"
-	.string "many different POKéMON!\p"
-	.string "What kinds of POKéMON are with you?\n"
+	.string "many different Pokémon!\p"
+	.string "What kinds of Pokémon are with you?\n"
 	.string "Please, I want to have a look!$"
 
 Route227_EventScript_PtSign1::

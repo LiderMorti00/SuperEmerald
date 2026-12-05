@@ -167,7 +167,7 @@ PokemonLeague_LancesRoom_Movement_LanceMoveOutOfWayRight::
 PokemonLeague_LancesRoom_Text_Intro::
 	.string "I'm Karen of the Elite Four.\p"
 	.string "You're {PLAYER}? How amusing.\p"
-	.string "I love dark-type POKéMON.\p"
+	.string "I love dark-type Pokémon.\p"
 	.string "I find their wild, tough image\n"
 	.string "so appealing. And they're so\l"
 	.string "strong.\p"
@@ -176,24 +176,24 @@ PokemonLeague_LancesRoom_Text_Intro::
 
 PokemonLeague_LancesRoom_Text_RematchIntro::
 	.string "Well, well. {PLAYER} again.\p"
-	.string "Strong POKéMON. Weak POKéMON.\n"
+	.string "Strong Pokémon. Weak Pokémon.\n"
 	.string "That is only the selfish\l"
 	.string "perception of people.\p"
-	.string "Truly skilled TRAINERS should try\n"
+	.string "Truly skilled trainers should try\n"
 	.string "to win with their favorites.\p"
 	.string "Show me how far you have come!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LancesRoom_Text_Defeat::
 	.string "Well, aren't you good.\n"
-	.string "I like that in a TRAINER.$"
+	.string "I like that in a trainer.$"
 
 PokemonLeague_LancesRoom_Text_PostBattle::
-	.string "Strong POKéMON. Weak POKéMON.\n"
+	.string "Strong Pokémon. Weak Pokémon.\n"
 	.string "That is only the selfish\l"
 	.string "perception of people.\p"
-	.string "Truly skilled TRAINERS should try\n"
+	.string "Truly skilled trainers should try\n"
 	.string "to win with their favorites.\p"
 	.string "I like your style. You understand\n"
 	.string "what's important.\p"
-	.string "Go on--the CHAMPION is waiting.$"
+	.string "Go on--the champion is waiting.$"
 

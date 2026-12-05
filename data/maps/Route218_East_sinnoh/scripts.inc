@@ -31,6 +31,6 @@ Route218_East_EventScript_SNFisher_Ask::
 Route218_East_EventScript_SNFisher_After::
 	.string "First, you face any body of water, then\n"
 	.string "you use your fishing rod.\p"
-	.string "Next, you focus! If a POKéMON bites,\n"
+	.string "Next, you focus! If a Pokémon bites,\n"
 	.string "“!” appears.\p"
 	.string "That's your cue to reel it in!$"

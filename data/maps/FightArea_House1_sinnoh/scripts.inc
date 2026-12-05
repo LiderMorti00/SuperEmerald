@@ -42,4 +42,4 @@ FightArea_House1_Text_PtNpc3_0::
 	.string "reveals things about yourself\l"
 	.string "sometimes, too.\p"
 	.string "That's why battling lots of different\n"
-	.string "TRAINERS is so much fun.$"
+	.string "trainers is so much fun.$"

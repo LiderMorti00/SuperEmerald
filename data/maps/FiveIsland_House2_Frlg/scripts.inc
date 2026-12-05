@@ -26,7 +26,7 @@ FiveIsland_House2_Text_ThugsAreGone::
 	.string "That MEADOW has belonged to our\n"
 	.string "family for generations.\p"
 	.string "Those thugs are gone at last.\n"
-	.string "Thank you, young TRAINER!$"
+	.string "Thank you, young trainer!$"
 
 FiveIsland_House2_Text_MeadowBelongedToFamily::
 	.string "That MEADOW has belonged to our\n"

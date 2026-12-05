@@ -40,7 +40,7 @@ AzaleaTown_Text_Youngster::
 	.string "in Ilex Forest.\p"
 	.string "But these skinny trees make it\n"
 	.string "impossible to get through.\p"
-	.string "The CHARCOAL MAN's POKéMON\n"
+	.string "The CHARCOAL MAN's Pokémon\n"
 	.string "can CUT down trees.$"
 
 AzaleaTown_EventScript_Lass::

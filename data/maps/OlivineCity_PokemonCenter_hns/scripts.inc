@@ -16,7 +16,7 @@ OlivineCity_EventScript_Fisher::
 	end
 
 OlivineCity_Text_PokecenterFisher::
-	.string "The SAILOR in the Olivine Cafe\n"
+	.string "The sailor in the Olivine Cafe\n"
 	.string "next door is really generous.\p"
 	.string "He showed me how to use STRENGTH.\p"
 	.string "Now it can move big boulders\n"
@@ -34,4 +34,4 @@ OlivineCity_Text_PokecenterTeacher::
 	.string "There's a person in Cianwood\n"
 	.string "CITY across the sea.\p"
 	.string "I heard him bragging about his\n"
-	.string "rare POKéMON all the time.$"
+	.string "rare Pokémon all the time.$"

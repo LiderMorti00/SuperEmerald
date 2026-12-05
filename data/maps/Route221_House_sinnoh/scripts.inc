@@ -20,7 +20,7 @@ Route221_House_Text_BeltAfter::
 	.string "are super effective. Use it well!$"
 
 Route221_House_Text_PtNpc1::
-	.string "Oh! What splendid POKéMON you have!\p"
+	.string "Oh! What splendid Pokémon you have!\p"
 	.string "I'll thank you for that visual treat\n"
 	.string "with this item.$"
 

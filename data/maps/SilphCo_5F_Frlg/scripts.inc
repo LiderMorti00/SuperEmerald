@@ -69,6 +69,6 @@ SilphCo_5F_Text_RocketBossLookingForStrongMons::
 	.string "Those thugs that took over our\n"
 	.string "building…\p"
 	.string "Their BOSS said he was looking for\n"
-	.string "strong POKéMON.\p"
+	.string "strong Pokémon.\p"
 	.string "I'm glad our PRESIDENT came through\n"
 	.string "it all safely.$"

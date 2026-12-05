@@ -235,7 +235,7 @@ BattleFrontier_BattlePyramidTop_Text_ChiefBeatYouHere:
 	.string "Our chief has already conquered\n"
 	.string "the PYRAMID ahead of you.\p"
 	.string "However, my young explorer…\n"
-	.string "You are a TRAINER!\p"
+	.string "You are a trainer!\p"
 	.string "Assert your power and take the glory\n"
 	.string "of the pinnacle from our chief!\p"
 	.string "Now, please! When you are ready,\n"
@@ -247,7 +247,7 @@ BattleFrontier_BattlePyramidTop_Text_ExplorationsAreGrandestAdventure:
 	.string "are the grandest of adventures?\p"
 	.string "Your own wits!\p"
 	.string "Your own strength!\p"
-	.string "Your own POKéMON!\p"
+	.string "Your own Pokémon!\p"
 	.string "And, above all, only your own courage\n"
 	.string "to lead you through unknown worlds…$"
 
@@ -269,7 +269,7 @@ BattleFrontier_BattlePyramidTop_Text_BringCourageToOurBattle:
 	.string "Bring your courage to our battle!$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonFrontierPassPlease:
-	.string "Brandon: Hahahah! Grand it was!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brandon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hahahah! Grand it was!\n"
 	.string "Grand, yes, indeed!\p"
 	.string "Well done! You've earned recognition!\n"
 	.string "Your FRONTIER PASS, please!$"
@@ -283,7 +283,7 @@ BattleFrontier_BattlePyramidTop_Text_LookForwardToNextMeeting:
 	.string "I look forward to our next meeting!$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonYouveReturned:
-	.string "Brandon: …You've finally returned,\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brandon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …You've finally returned,\n"
 	.string "young explorer…\p"
 	.string "Your love of adventure seems to come\n"
 	.string "deep from within your heart…\p"
@@ -306,7 +306,7 @@ BattleFrontier_BattlePyramidTop_Text_EverythingYouHave:
 	.string "I'm braced for it all!$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonRemarkableHaveThis:
-	.string "Brandon: Hahahah!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brandon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hahahah!\n"
 	.string "Remarkable!\l"
 	.string "Yes, it's grand, indeed!\p"
 	.string "Young explorer!\p"

@@ -31,9 +31,9 @@ GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
 
 GraniteCave_1F_Text_ExplainFlash:
 	.string "FLASH lights up dark caves.\p"
-	.string "Bring a POKéMON that can learn it.\n"
+	.string "Bring a Pokémon that can learn it.\n"
 	.string "You can use it from FIELD MOVES\l"
 	.string "without teaching it the move.\p"
-	.string "You'll need the BADGE from\n"
-	.string "Dewford's GYM first.$"
+	.string "You'll need the badge from\n"
+	.string "Dewford's gym first.$"
 

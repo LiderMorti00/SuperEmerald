@@ -8,7 +8,7 @@ JubilifeCity_Flat2_F2_EventScript_PtNpc1::
 
 JubilifeCity_Flat2_F2_Text_PtNpc1::
 	.string "Did you know?\p"
-	.string "Some kinds of POKéMON evolve when\n"
+	.string "Some kinds of Pokémon evolve when\n"
 	.string "they get stronger from battling!\p"
 	.string "When they evolve, they can take on\n"
 	.string "completely different forms!$"
@@ -18,7 +18,7 @@ JubilifeCity_Flat2_F2_EventScript_PtNpc2::
 	end
 
 JubilifeCity_Flat2_F2_Text_PtNpc2::
-	.string "Evolution makes POKéMON just that\n"
+	.string "Evolution makes Pokémon just that\n"
 	.string "much more fascinating.\p"
 	.string "The mysteries of evolution… Can that\n"
 	.string "dandy Prof. Rowan unravel them?$"

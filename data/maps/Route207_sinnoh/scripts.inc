@@ -9,13 +9,13 @@ Route207_EventScript_Anthony::
 Route207_Text_AnthonyPost::
 	.string "Dig for Fossils in the UNDERGROUND.\p"
 	.string "The mining museum might be able to\n"
-	.string "bring back the ancient POKéMON!$"
+	.string "bring back the ancient Pokémon!$"
 
 Route207_Text_AnthonyDefeat::
 	.string "Oh… We lost…$"
 
 Route207_Text_AnthonyIntro::
-	.string "Go for it, my POKéMON! I'll do my best,\n"
+	.string "Go for it, my Pokémon! I'll do my best,\n"
 	.string "too!$"
 
 Route207_EventScript_Lauren::
@@ -33,7 +33,7 @@ Route207_Text_LaurenDefeat::
 	.string "Oh… We lost…$"
 
 Route207_Text_LaurenIntro::
-	.string "Go do it, my POKéMON! I'll work hard,\n"
+	.string "Go do it, my Pokémon! I'll work hard,\n"
 	.string "too!$"
 
 Route207_EventScript_Austin::
@@ -42,7 +42,7 @@ Route207_EventScript_Austin::
 	end
 
 Route207_Text_AustinPost::
-	.string "POKéMON don't wear clothes. I worry\n"
+	.string "Pokémon don't wear clothes. I worry\n"
 	.string "about them getting cold.$"
 
 Route207_Text_AustinDefeat::
@@ -104,7 +104,7 @@ Route207_EventScript_Helen_Rematch::
 
 Route207_Text_HelenDefeat::
 	.string "Oh, yeah? Let's do this again! …Oops.\n"
-	.string "I'm out of POKéMON!$"
+	.string "I'm out of Pokémon!$"
 
 Route207_Text_HelenIntro::
 	.string "OK, OK! Let's be quick about this!$"

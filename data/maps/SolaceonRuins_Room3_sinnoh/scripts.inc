@@ -10,7 +10,7 @@ SolaceonRuins_Room3_EventScript_Karl::
 SolaceonRuins_Room3_Text_KarlPost::
 	.string "The significance of the ancient\n"
 	.string "ruins…\p"
-	.string "Only POKéMON that look like the\n"
+	.string "Only Pokémon that look like the\n"
 	.string "letters of some strange language…\p"
 	.string "Can they be trying to convey a message\n"
 	.string "to us?$"

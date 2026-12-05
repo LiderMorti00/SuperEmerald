@@ -10,9 +10,9 @@ Route210_Cafe_EventScript_Fernando::
 Route210_Cafe_Text_FernandoPost::
 	.string "I'm more knowledgeable than anyone\n"
 	.string "else!\p"
-	.string "I have a rare POKéMON!\p"
+	.string "I have a rare Pokémon!\p"
 	.string "But, I'm weak at battling… That's a\n"
-	.string "POKéMON Collector for you…$"
+	.string "Pokémon Collector for you…$"
 
 Route210_Cafe_Text_FernandoDefeat::
 	.string "Knowledge alone isn't everything, you\n"
@@ -20,7 +20,7 @@ Route210_Cafe_Text_FernandoDefeat::
 
 Route210_Cafe_Text_FernandoIntro::
 	.string "We were having a heated discussion\n"
-	.string "over POKéMON the way Collectors do.$"
+	.string "over Pokémon the way Collectors do.$"
 
 Route210_Cafe_EventScript_Edwin::
 	trainerbattle_single TRAINER_GRUNT_AQUA_HIDEOUT_3_SINNOH, Route210_Cafe_Text_EdwinIntro, Route210_Cafe_Text_EdwinDefeat
@@ -29,12 +29,12 @@ Route210_Cafe_EventScript_Edwin::
 
 Route210_Cafe_Text_EdwinPost::
 	.string "I went through a lot of bother to\n"
-	.string "catch my POKéMON.\p"
+	.string "catch my Pokémon.\p"
 	.string "But since I've not raised it, it's as\n"
 	.string "weak as when I caught it.$"
 
 Route210_Cafe_Text_EdwinDefeat::
-	.string "What've you done to my POKéMON?!\p"
+	.string "What've you done to my Pokémon?!\p"
 	.string "It took me forever to catch it using\n"
 	.string "Honey!$"
 
@@ -138,4 +138,4 @@ Route210_Cafe_Text_PtNpc3_1::
 	.string "Psyduck of their headaches.\p"
 	.string "The person who gave you the\n"
 	.string "SecretPotion must be quite the\l"
-	.string "TRAINER!$"
+	.string "trainer!$"

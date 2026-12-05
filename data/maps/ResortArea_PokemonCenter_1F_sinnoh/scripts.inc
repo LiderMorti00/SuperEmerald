@@ -34,7 +34,7 @@ ResortArea_PokemonCenter_1F_EventScript_PtNpc2::
 ResortArea_PokemonCenter_1F_Text_PtNpc2_0::
 	.string "Wherever you are in the world!\p"
 	.string "Whoever it is in the world!\p"
-	.string "Everyone knows POKéMON! That's\n"
+	.string "Everyone knows Pokémon! That's\n"
 	.string "fabulously fantastic!$"
 
 SE_ResortArea_PC_OnTransition::

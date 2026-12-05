@@ -19,7 +19,7 @@ CinnabarIsland_PokemonLab_ResearchRoom_EventScript_AmberPipe::
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_EeveeCanEvolveIntroThreeMons::
 	.string "Eevee can evolve into many different\n"
-	.string "kinds of POKéMON. We keep finding\l"
+	.string "kinds of Pokémon. We keep finding\l"
 	.string "new ones!$"
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_LegendaryBirdEmail::

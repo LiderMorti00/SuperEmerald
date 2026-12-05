@@ -5,13 +5,13 @@ TinTower_1F_hns_MapScripts::
 
 TinTower_1F_Sage2_Text::
 	.string "When the BRASS TOWER burned down,\n"
-	.string "three nameless POKéMON were said\l"
+	.string "three nameless Pokémon were said\l"
 	.string "to have perished. It was tragic.\p"
 	.string "However…\p"
-	.string "A rainbow-colored POKéMON…\n"
+	.string "A rainbow-colored Pokémon…\n"
 	.string "In other words…\p"
 	.string "Ho-Oh descended from the sky and\n"
-	.string "gave new life to the three POKéMON.\p"
+	.string "gave new life to the three Pokémon.\p"
 	.string "They are…\n"
 	.string "Suicune, Entei and Raikou.\p"
 	.string "That is what they say.$"
@@ -21,7 +21,7 @@ SE_J_TinTower_1F_hns_TinTower_1F_EventScript_SageB::
 	end
 
 TinTower_1F_Sage4_Text2::
-	.string "The legendary POKéMON are said\n"
+	.string "The legendary Pokémon are said\n"
 	.string "to embody three powers…\p"
 	.string "The lightning that struck the TOWER.\n"
 	.string "The fire that burned the TOWER.\p"
@@ -32,7 +32,7 @@ SE_J_TinTower_1F_hns_TinTower_1F_EventScript_SageA::
 	end
 
 TinTower_1F_Sage6_Text2::
-	.string "Of the legendary POKéMON, Suicune\n"
+	.string "Of the legendary Pokémon, Suicune\n"
 	.string "is said to be the closest to Ho-Oh.\p"
 	.string "Keep an eye on the path to the tower.\n"
 	.string "Suicune moves like the north wind.$"

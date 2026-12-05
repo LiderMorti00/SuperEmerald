@@ -241,11 +241,11 @@ VermilionCity_Text_SSAnneHasDepartedForYear::
 VermilionCity_Text_BuildingOnThisLand::
 	.string "I'm putting up a building on this\n"
 	.string "plot of land. I own it all.\p"
-	.string "My POKéMON is tamping the land\n"
+	.string "My Pokémon is tamping the land\n"
 	.string "to lay the foundation.$"
 
 VermilionCity_Text_Machop::
-	.string "Machop: Guoh! Gogogoh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Guoh! Gogogoh!$"
 
 VermilionCity_Text_MachopStompingLandFlat::
 	.string "A Machop is stomping the land flat.$"

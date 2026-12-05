@@ -7,7 +7,7 @@ GoldenrodCity_FlowerShop_Text_Owner1::
 	.string "tree on Route 36.\p"
 	.string "They say it danced when someone\n"
 	.string "watered it…\p"
-	.string "It turned out to be a POKéMON!\n"
+	.string "It turned out to be a Pokémon!\n"
 	.string "Can you believe it?$"
 
 SE_J_GoldenrodCity_FlowerShop_hns_GoldenrodCity_FlowerShop_EventScript_Owner::
@@ -113,4 +113,4 @@ GoldenrodCity_FlowerShop_EventScript_Floria3::
 	end
 
 GoldenrodCity_FlowerShop_Text_FloriaItWasAMon::
-    .string "So it really was a POKéMON!$"
+    .string "So it really was a Pokémon!$"

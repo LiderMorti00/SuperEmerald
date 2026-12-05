@@ -258,14 +258,14 @@ BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead:
 	.string "your heart and your body, understand?\p"
 	.string "I'll take you on under the same\n"
 	.string "conditions as you.\p"
-	.string "I'll be using rental POKéMON, too!$"
+	.string "I'll be using rental Pokémon, too!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn:
 	.string "Shake out every last bit of your\n"
 	.string "knowledge and bring it on!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NolandLetsSeeFrontierPass:
-	.string "Noland: Smart going!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Noland:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Smart going!\n"
 	.string "Let's see your FRONTIER PASS.$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedKnowledgeSymbol:
@@ -280,7 +280,7 @@ BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred:
 	.string "You keep up your studies!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_HarderLookThanLastTime:
-	.string "Noland: Hey, hey! How's it going?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Noland:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, hey! How's it going?\n"
 	.string "You keeping up with your studies?\p"
 	.string "…Oh?\p"
 	.string "You've taken on a harder look than\n"
@@ -293,7 +293,7 @@ BattleFrontier_BattleFactoryBattleRoom_Text_AllRightBringItOn:
 	.string "Bring it on!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_OutOfMyLeagueLetsSeePass:
-	.string "Noland: What the…\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Noland:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What the…\n"
 	.string "You're getting out of my league!\p"
 	.string "Sheesh!\n"
 	.string "Let's see that FRONTIER PASS!$"

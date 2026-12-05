@@ -7,7 +7,7 @@ SSAqua_1F_EventScript_Sailor3::
 	end
 
 SSAqua_1F_Text_Sailor3::
-    .string "The passengers are all TRAINERS.\p"
+    .string "The passengers are all trainers.\p"
     .string "They're all itching to battle in\n"
     .string "their cabins.$"
 
@@ -17,7 +17,7 @@ SSAqua_1F_EventScript_RoomSailor::
 
 SSAqua_1F_Text_Sailor2_FirstTime::
     .string "Here's your cabin.\p"
-    .string "If your POKéMON are hurt, take a\n"
+    .string "If your Pokémon are hurt, take a\n"
     .string "nap in the bed.\p"
     .string "That will heal them.$"
 

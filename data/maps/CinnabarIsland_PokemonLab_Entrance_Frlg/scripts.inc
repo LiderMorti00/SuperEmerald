@@ -37,9 +37,9 @@ CinnabarIsland_Gym_Text_PhotoOfBlaineAndFuji::
 	.string "shoulder with big grins.$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_StudyMonsExtensively::
-	.string "We study POKéMON extensively\n"
+	.string "We study Pokémon extensively\n"
 	.string "every day.\p"
-	.string "People often bring us rare POKéMON\n"
+	.string "People often bring us rare Pokémon\n"
 	.string "for examination.$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_PhotoOfLabFounderDrFuji::

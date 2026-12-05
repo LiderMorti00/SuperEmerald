@@ -8,14 +8,14 @@ Route35_EventScript_PicnickerKim::
 	end
 
 Route35_Text_PicnickerKimAfter::
-	.string "The GYM BADGES are pretty. I collect\n"
+	.string "The gym badges are pretty. I collect\n"
 	.string "them.$"
 
 Route35_Text_PicnickerKimBeaten::
 	.string "Oh. I couldn't win…$"
 
 Route35_Text_PicnickerKimSeen::
-	.string "Are you going to the GYM? Me too!$"
+	.string "Are you going to the gym? Me too!$"
 
 Route35_EventScript_BirdKeeperBryan::
 	trainerbattle_single TRAINER_BRYAN_HNS, Route35_Text_BirdKeeperBryanSeen, Route35_Text_BirdKeeperBryanBeaten
@@ -23,10 +23,10 @@ Route35_EventScript_BirdKeeperBryan::
 	end
 
 Route35_Text_BirdKeeperBryanAfter::
-	.string "Some POKéMON flee right away.\p"
+	.string "Some Pokémon flee right away.\p"
 	.string "Try catching them with Kurt's\n"
 	.string "FAST BALL.\p"
-	.string "Whenever I find a ASPEAR BERRY, I\n"
+	.string "Whenever I find a Aspear Berry, I\n"
 	.string "take it to Kurt.\p"
 	.string "He turns it into a custom BALL.$"
 
@@ -42,7 +42,7 @@ Route35_EventScript_PicnickerBrooke::
 	end
 
 Route35_Text_PicnickerBrookeAfter::
-	.string "I can count on my POKéMON more than\n"
+	.string "I can count on my Pokémon more than\n"
 	.string "my boyfriend.$"
 
 Route35_Text_PicnickerBrookeBeaten::
@@ -75,13 +75,13 @@ Route35_EventScript_CamperIvan::
 
 Route35_Text_CamperIvanAfter::
 	.string "Music on the radio changes the\n"
-	.string "moods of wild POKéMON.$"
+	.string "moods of wild Pokémon.$"
 
 Route35_Text_CamperIvanBeaten::
 	.string "I give!$"
 
 Route35_Text_CamperIvanSeen::
-	.string "I've been getting POKéMON data off\n"
+	.string "I've been getting Pokémon data off\n"
 	.string "my radio. I think I'm good.$"
 
 Route35_EventScript_FirebreatherWalt::
@@ -90,8 +90,8 @@ Route35_EventScript_FirebreatherWalt::
 	end
 
 Route35_Text_FirebreatherWaltAfter::
-	.string "The POKéMON March on the radio\n"
-	.string "lures wild POKéMON.$"
+	.string "The Pokémon March on the radio\n"
+	.string "lures wild Pokémon.$"
 
 Route35_Text_FirebreatherWaltBeaten::
 	.string "Ow! I scorched the tip of my nose!$"
@@ -108,7 +108,7 @@ Route35_EventScript_JugglerIrwin::
 
 Route35_Text_JugglerIrwinAfter::
 	.string "I was going to dazzle you with my\n"
-	.string "prize POKéMON.\p"
+	.string "prize Pokémon.\p"
 	.string "But your prowess electrified me!$"
 
 Route35_EventScript_RematchIrwin::
@@ -132,7 +132,7 @@ Route35_EventScript_RegisterIrwin::
 
 Route35_Text_IrwinRegister::
 	.string "I was going to dazzle you with my\n"
-	.string "prize POKéMON.\p"
+	.string "prize Pokémon.\p"
 	.string "But your prowess electrified me!$"
 
 Route35_EventScript_PolicemanDirk::
@@ -175,7 +175,7 @@ Route35_Text_ArnieRematchDefeat::
 	.string "Huh? I shouldn't have lost that…$"
 
 Route35_Text_ArnieRematchIntro::
-	.string "I'll go anywhere if bug POKéMON\n"
+	.string "I'll go anywhere if bug Pokémon\n"
 	.string "appear there.$"
 
 Route35_EventScript_RegisterArnie::
@@ -194,7 +194,7 @@ Route35_Text_BugCatcherArnieBeaten::
 	.string "Huh? I shouldn't have lost that…$"
 
 Route35_Text_BugCatcherArnieSeen::
-	.string "I'll go anywhere if bug POKéMON\n"
+	.string "I'll go anywhere if bug Pokémon\n"
 	.string "appear there.$"
 
 SE_J_Route35_hns_Route35_EventScript_Item_Payback::

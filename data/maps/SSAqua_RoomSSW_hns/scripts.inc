@@ -24,7 +24,7 @@ SSAqua_RoomSSW_EventScript_Ken::
 	end
 
 SSAqua_RoomSSW_Text_BugCatcherKenAfterBattle::
-    .string "You can find lots of POKéMON\n"
+    .string "You can find lots of Pokémon\n"
     .string "in the trees of Johto!$"
 
 SSAqua_RoomSSW_Text_BugCatcherKenBeaten::

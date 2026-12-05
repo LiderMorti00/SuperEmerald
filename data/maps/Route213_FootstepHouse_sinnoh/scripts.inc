@@ -11,8 +11,8 @@ Route213_FootstepHouse_EventScript_PtNpc1::
 
 Route213_FootstepHouse_Text_PtNpc1::
 	.string "Dr. Footstep: Do you want to know the\n"
-	.string "feelings of your POKéMON?\p"
-	.string "Let your lead POKéMON walk in front\n"
+	.string "feelings of your Pokémon?\p"
+	.string "Let your lead Pokémon walk in front\n"
 	.string "of me…\p"
 	.string "From its footprints, I can tell how\n"
 	.string "it feels about you!$"

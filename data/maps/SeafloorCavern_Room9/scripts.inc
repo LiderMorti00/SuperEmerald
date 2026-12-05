@@ -216,21 +216,21 @@ SeafloorCavern_Room9_Movement_Delay32:
 	step_end
 
 SeafloorCavern_Room9_Text_ArchieHoldItRightThere:
-	.string "Archie: Hold it right there.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hold it right there.$"
 
 SeafloorCavern_Room9_Text_ArchieSoItWasYou:
-	.string "Archie: Fufufu…\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufu…\n"
 	.string "So it was you, after all.$"
 
 SeafloorCavern_Room9_Text_ArchieBeholdKyogre:
-	.string "Archie: Behold!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Behold!\p"
 	.string "See how beautiful it is, the sleeping\n"
-	.string "form of the ancient POKéMON Kyogre!\p"
+	.string "form of the ancient Pokémon Kyogre!\p"
 	.string "I have waited so long for this day to\n"
 	.string "come…$"
 
 SeafloorCavern_Room9_Text_ArchieYouMustDisappear:
-	.string "Archie: It surprises me, how you've\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It surprises me, how you've\n"
 	.string "managed to chase me here.\p"
 	.string "But that's all over now.\p"
 	.string "For the realization of my dream,\n"
@@ -241,7 +241,7 @@ SeafloorCavern_Room9_Text_ArchieDefeat:
 	.string "I lost to a mere child like you?!$"
 
 SeafloorCavern_Room9_Text_ArchieWithThisRedOrb:
-	.string "Archie: Fufufu…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufu…\p"
 	.string "I commend you. I must recognize that\n"
 	.string "you are truly gifted.\p"
 	.string "But!\n"
@@ -253,17 +253,17 @@ SeafloorCavern_Room9_Text_RedOrbShinesByItself:
 	.string "by itself!$"
 
 SeafloorCavern_Room9_Text_ArchieWhereDidKyogreGo:
-	.string "Archie: What?!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What?!\p"
 	.string "I didn't do anything.\n"
 	.string "Why did the RED ORB…\p"
 	.string "Where did Kyogre go?$"
 
 SeafloorCavern_Room9_Text_ArchieAMessageFromOutside:
-	.string "Archie: Hm? It's a message from our\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hm? It's a message from our\n"
 	.string "members outside…$"
 
 SeafloorCavern_Room9_Text_ArchieWhatRainingTooHard:
-	.string "Archie: Yes, what is it?\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yes, what is it?\p"
 	.string "Hm…\n"
 	.string "It's raining heavily?\p"
 	.string "Good… That should have happened.\n"
@@ -279,7 +279,7 @@ SeafloorCavern_Room9_Text_ArchieWhatRainingTooHard:
 	.string "the situation!$"
 
 SeafloorCavern_Room9_Text_ArchieWhyDidKyogreDisappear:
-	.string "Archie: There's something wrong…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There's something wrong…\p"
 	.string "The RED ORB is supposed to awaken\n"
 	.string "and control Kyogre…\p"
 	.string "But… Why?\n"
@@ -287,7 +287,7 @@ SeafloorCavern_Room9_Text_ArchieWhyDidKyogreDisappear:
 	.string "Why?!$"
 
 SeafloorCavern_Room9_Text_MaxieWhatHaveYouWrought:
-	.string "Maxie: What have you wrought?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What have you wrought?\p"
 	.string "Archie… You've finally awoken Kyogre,\n"
 	.string "haven't you?\p"
 	.string "What will happen to the world if this\n"
@@ -296,7 +296,7 @@ SeafloorCavern_Room9_Text_MaxieWhatHaveYouWrought:
 	.string "the deepening sea…$"
 
 SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty:
-	.string "Archie: W-what?!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} W-what?!\n"
 	.string "Don't get all high and mighty with me!\p"
 	.string "Wasn't it you, Team Magma, that\n"
 	.string "infuriated Groudon?\p"
@@ -305,12 +305,12 @@ SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty:
 	.string "I should be able to control it…$"
 
 SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue:
-	.string "Maxie: We don't have the time to\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We don't have the time to\n"
 	.string "argue about it here!\p"
 	.string "Get outside and see for yourself!\p"
 	.string "See if what you've wrought is the\n"
 	.string "world that we desired!$"
 
 SeafloorCavern_Room9_Text_MaxieComeOnPlayer:
-	.string "Maxie: {PLAYER}, come on, you have\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, come on, you have\n"
 	.string "to get out of here, too!$"

@@ -15,7 +15,7 @@ VioletCity_Text_Lass::
 	.string "in Sprout Tower.\p"
 	.string "They say that GHOST-type\n"
 	.string "moves can bypass the defenses\p"
-	.string "of tough POKéMON like Onix\n"
+	.string "of tough Pokémon like Onix\n"
 	.string "and Geodude.$"
 
 VioletCity_EventScript_Boy::
@@ -27,7 +27,7 @@ VioletCity_EventScript_Boy::
 	end
 
 VioletCity_Text_Boy::
-	.string "Hey, you're a POKéMON TRAINER?\p"
+	.string "Hey, you're a Pokémon trainer?\p"
 	.string "If you head to the ACADEMY,\n"
 	.string "you might learn something new!$"
 
@@ -41,15 +41,15 @@ VioletCity_EventScript_Gramps::
 
 VioletCity_Text_Gramps::
 	.string "Falkner, from the Violet\n"
-	.string "POKéMON GYM, is a fine TRAINER!\p"
+	.string "Pokémon gym, is a fine trainer!\p"
 	.string "He inherited his father's gym\n"
 	.string "and has done a great job with\l"
 	.string "it.$"
 
 VioletCity_Text_EarlAsksIfYouBeatFalkner::
 	.string "Hello!\n"
-	.string "You are TRAINER?\p"
-	.string "Battle GYM LEADER,\n"
+	.string "You are trainer?\p"
+	.string "Battle gym leader,\n"
 	.string "win you did?$"
 
 SE_J_VioletCity_hns_VioletCity_EventScript_Earl::
@@ -68,7 +68,7 @@ VioletCity_Text_Youngster::
 	.string "There used to be a wiggly tree on\n"
 	.string "Route 36.\p"
 	.string "When someone watered it, it jumped\n"
-	.string "up! It was a POKéMON all along!$"
+	.string "up! It was a Pokémon all along!$"
 
 VioletCity_EventScript_ItemPechaBerry::
 	finditem ITEM_PECHA_BERRY
@@ -89,7 +89,7 @@ VioletCity_EventScript_Bellsprout::
 	end
 
 VioletCity_Text_Bellsprout::
-	.string "Bellsprout: Sprouuuut.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bellsprout:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sprouuuut.$"
 
 VioletCity_EventScript_Pichu::
 	lock
@@ -102,7 +102,7 @@ VioletCity_EventScript_Pichu::
 	end
 
 VioletCity_Text_Pichu::
-	.string "Pichu: Chuuuu!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pichu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chuuuu!$"
 
 VioletCity_EventScript_Rattata::
 	lock
@@ -115,7 +115,7 @@ VioletCity_EventScript_Rattata::
 	end
 
 VioletCity_Text_Rattata::
-	.string "Rattata: RATTATARATTA!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Rattata:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} RATTATARATTA!$"
 
 VioletCity_EventScript_ItemRareCandy::
 	finditem ITEM_RARE_CANDY
@@ -136,7 +136,7 @@ VioletCity_EventScript_LiquidJustice::
 
 VioletCity_Text_LiquidJustice::
 	.string "Look around!\p"
-	.string "It's easy to see what POKéMON\n"
+	.string "It's easy to see what Pokémon\n"
 	.string "you can catch in an area without\l"
 	.string "having to run around in tall\l"
 	.string "grass all day!$"

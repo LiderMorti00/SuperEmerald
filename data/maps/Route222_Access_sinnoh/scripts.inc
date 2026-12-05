@@ -7,7 +7,7 @@ Route222_Access_EventScript_PtNpc1::
 	end
 
 Route222_Access_Text_PtNpc1::
-	.string "If I had to describe Sunyshore GYM in\n"
+	.string "If I had to describe Sunyshore Gym in\n"
 	.string "a word, it'd be…\p"
 	.string "Shockingly electric!\p"
 	.string "Whoops, that's two words!$"
@@ -17,7 +17,7 @@ Route222_Access_EventScript_PtNpc2::
 	end
 
 Route222_Access_Text_PtNpc2::
-	.string "Sunyshore's GYM LEADER Volkner's\n"
+	.string "Sunyshore's gym leader Volkner's\n"
 	.string "been bored lately, I hear.\p"
 	.string "We need tough challengers to visit so\n"
 	.string "he doesn't get bored.\p"

@@ -20,5 +20,5 @@ RustboroCity_Flat2_1F_Text_DevonWorkersLiveHere:
 	.string "this building.$"
 
 RustboroCity_Flat2_1F_Text_Skitty:
-	.string "Skitty: Gyaaaah!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gyaaaah!$"
 

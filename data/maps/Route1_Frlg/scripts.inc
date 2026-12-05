@@ -36,7 +36,7 @@ Route1_EventScript_RouteSign::
 
 Route1_Text_WorkAtPokeMartTakeSample::
 	.string "Hi!\n"
-	.string "I work at a POKéMON MART.\p"
+	.string "I work at a Pokémon MART.\p"
 	.string "It's part of a convenient chain\n"
 	.string "selling all sorts of items.\p"
 	.string "Please, visit us in Viridian City.\p"
@@ -45,11 +45,11 @@ Route1_Text_WorkAtPokeMartTakeSample::
 
 Route1_Text_ComeSeeUsIfYouNeedPokeBalls::
 	.string "Please come see us if you need\n"
-	.string "POKé BALLS for catching POKéMON.$"
+	.string "Poké Balls for catching Pokémon.$"
 
 Route1_Text_PutPotionAway::
 	.string "{PLAYER} put the POTION away in\n"
-	.string "the BAG's ITEMS POCKET.$"
+	.string "the Bag's items POCKET.$"
 
 Route1_Text_CanJumpFromLedges::
 	.string "See those ledges along the road?\p"

@@ -60,14 +60,14 @@ LavenderTown_Text_JustImaginingWhiteHand::
 
 LavenderTown_Text_TownKnownAsMonGraveSite::
 	.string "This town is known as the grave\n"
-	.string "site of POKéMON.\p"
+	.string "site of Pokémon.\p"
 	.string "Memorial services are held in\n"
 	.string "Pokémon Tower.$"
 
 LavenderTown_Text_GhostsAppearedInTower::
 	.string "Ghosts appeared in Pokémon Tower.\p"
 	.string "I think they're the spirits of\n"
-	.string "POKéMON that the ROCKETS killed.$"
+	.string "Pokémon that the ROCKETS killed.$"
 
 LavenderTown_Text_TownSign::
 	.string "Lavender Town\n"

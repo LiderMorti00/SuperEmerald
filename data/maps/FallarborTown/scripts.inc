@@ -69,16 +69,16 @@ FallarborTown_Text_MyPreciousAzurill:
 	.string "It's slick and smooth and plushy, too!$"
 
 FallarborTown_Text_Azurill:
-	.string "Azurill: Rooreelooo.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azurill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Rooreelooo.$"
 
 FallarborTown_Text_HaveYouChallengedFlannery:
 	.string "Have you already challenged Flannery,\n"
-	.string "the LEADER of Lavaridge GYM?\p"
+	.string "the leader of Lavaridge Gym?\p"
 	.string "The girl's grandfather was famous.\n"
 	.string "He was one of the Elite Four in the\l"
 	.string "Pokémon League at one point.\p"
 	.string "It wouldn't surprise me to see Flannery\n"
-	.string "become a great TRAINER in her own\l"
+	.string "become a great trainer in her own\l"
 	.string "right.$"
 
 FallarborTown_Text_BattleTentSign:

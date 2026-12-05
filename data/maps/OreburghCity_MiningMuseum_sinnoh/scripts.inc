@@ -23,7 +23,7 @@ OreburghCity_MiningMuseum_EventScript_PtNpc2::
 	end
 
 OreburghCity_MiningMuseum_Text_PtNpc2_0::
-	.string "Wow! The POKéMON that carried this\n"
+	.string "Wow! The Pokémon that carried this\n"
 	.string "must be terribly strong!$"
 
 OreburghCity_MiningMuseum_EventScript_PtNpc3::
@@ -103,7 +103,7 @@ OreburghCity_MiningMuseum_EventScript_SNFossil_Full::
 	end
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_FullT::
-	.string "You have no room for another POKéMON!\n"
+	.string "You have no room for another Pokémon!\n"
 	.string "Make some room, please.$"
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_No::
@@ -256,7 +256,7 @@ OreburghCity_MiningMuseum_EventScript_SNFossil_SKULL_FOSSIL::
 OreburghCity_MiningMuseum_EventScript_SNFossil_Hello::
 	.string "I am the one who brings Fossils back to\n"
 	.string "life! Show me a Fossil, and I will\l"
-	.string "extract the POKéMON within it, yes!$"
+	.string "extract the Pokémon within it, yes!$"
 
 OreburghCity_MiningMuseum_EventScript_PtNpc5::
 	lock
@@ -393,7 +393,7 @@ OreburghCity_MiningMuseum_Text_PtNpc8_0::
 	.string "The history of Oreburgh Mine…\p"
 	.string "You could call it a history of effort\n"
 	.string "and friendship between people and\l"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 
 OreburghCity_MiningMuseum_EventScript_SNRocket::
 	msgbox OreburghCity_MiningMuseum_Text_SNRocket, MSGBOX_SIGN

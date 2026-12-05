@@ -8,7 +8,7 @@ EternaCity_HerbShop_EventScript_PtNpc1::
 
 EternaCity_HerbShop_Text_PtNpc1::
 	.string "Herbal meds work most impressively.\n"
-	.string "But your POKéMON won't like them.\p"
+	.string "But your Pokémon won't like them.\p"
 	.string "They're horribly bitter and smelly!$"
 
 EternaCity_HerbShop_EventScript_PtNpc2::

@@ -20,8 +20,8 @@ HearthomeCity_PokemonFanClub_EventScript_PtNpc2::
 	end
 
 HearthomeCity_PokemonFanClub_Text_PtNpc2::
-	.string "Welcome to the POKéMON Fan Club! Oh,\n"
-	.string "your POKéMON…$"
+	.string "Welcome to the Pokémon Fan Club! Oh,\n"
+	.string "your Pokémon…$"
 
 HearthomeCity_PokemonFanClub_EventScript_PtNpc3::
 	lock
@@ -32,7 +32,7 @@ HearthomeCity_PokemonFanClub_EventScript_PtNpc3::
 	end
 
 HearthomeCity_PokemonFanClub_Text_PtNpc3_0::
-	.string "Psyduck: Gua gwah?!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua gwah?!$"
 
 HearthomeCity_PokemonFanClub_EventScript_PtNpc4::
 	lock
@@ -43,7 +43,7 @@ HearthomeCity_PokemonFanClub_EventScript_PtNpc4::
 	end
 
 HearthomeCity_PokemonFanClub_Text_PtNpc4_0::
-	.string "Buneary: Kukuuh.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kukuuh.$"
 
 HearthomeCity_PokemonFanClub_EventScript_PtNpc5::
 	lock
@@ -54,4 +54,4 @@ HearthomeCity_PokemonFanClub_EventScript_PtNpc5::
 	end
 
 HearthomeCity_PokemonFanClub_Text_PtNpc5_0::
-	.string "Clefairy: Pip piiih!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pip piiih!$"

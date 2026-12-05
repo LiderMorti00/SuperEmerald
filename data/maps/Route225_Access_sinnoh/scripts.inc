@@ -23,8 +23,8 @@ Route225_Access_EventScript_PtNpc2::
 	end
 
 Route225_Access_Text_PtNpc2_0::
-	.string "Are you stocked up on POKé BALLS?\p"
+	.string "Are you stocked up on Poké Balls?\p"
 	.string "In the tall grass past here, you'll find\n"
-	.string "interesting POKéMON.\p"
-	.string "Like, POKéMON you never see anywhere\n"
+	.string "interesting Pokémon.\p"
+	.string "Like, Pokémon you never see anywhere\n"
 	.string "else in Sinnoh!$"

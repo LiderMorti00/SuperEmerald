@@ -26,16 +26,16 @@ Route221_EventScript_Vanessa::
 
 Route221_Text_VanessaPost::
 	.string "Sure I lost, but watch me! I'll get\n"
-	.string "tougher with water POKéMON.$"
+	.string "tougher with water Pokémon.$"
 
 Route221_Text_VanessaDefeat::
 	.string "I can't boast when I lose… I'm so\n"
 	.string "disappointed…$"
 
 Route221_Text_VanessaIntro::
-	.string "One thing about Water-type POKéMON:\n"
+	.string "One thing about Water-type Pokémon:\n"
 	.string "There's a huge variety!\p"
-	.string "I'll show you the Water-type POKéMON\n"
+	.string "I'll show you the Water-type Pokémon\n"
 	.string "I chose and why I'm so proud of them!$"
 
 Route221_EventScript_Cory::
@@ -46,7 +46,7 @@ Route221_EventScript_Cory::
 Route221_Text_CoryPost::
 	.string "If you don't know how to fish, you're\n"
 	.string "missing half of life's enjoyment.\p"
-	.string "If you don't know POKéMON… You're\n"
+	.string "If you don't know Pokémon… You're\n"
 	.string "missing out on all of it!$"
 
 Route221_Text_CoryDefeat::
@@ -65,7 +65,7 @@ Route221_EventScript_Ivan::
 
 Route221_Text_IvanPost::
 	.string "Pal Park, huh? I wonder what kinds of\n"
-	.string "POKéMON you can see there?$"
+	.string "Pokémon you can see there?$"
 
 Route221_EventScript_Ivan_Rematch::
 	trainerbattle_rematch TRAINER_NIKKI_SINNOH, Route221_Text_IvanIntro, Route221_Text_IvanDefeat
@@ -74,12 +74,12 @@ Route221_EventScript_Ivan_Rematch::
 
 Route221_Text_IvanDefeat::
 	.string "So? Hot stuff, huh? That's why I'm so\n"
-	.string "proud of my POKéMON!$"
+	.string "proud of my Pokémon!$"
 
 Route221_Text_IvanIntro::
 	.string "Are you going to the Pal Park, too?\p"
 	.string "For you, I'm willing to show off my\n"
-	.string "prized POKéMON!$"
+	.string "prized Pokémon!$"
 
 Route221_EventScript_Jake::
 	trainerbattle_single TRAINER_BRENDA_SINNOH, Route221_Text_JakeIntro, Route221_Text_JakeDefeat
@@ -102,7 +102,7 @@ Route221_Text_JakeDefeat::
 	.string "raw talent!$"
 
 Route221_Text_JakeIntro::
-	.string "They call me an Ace TRAINER.\p"
+	.string "They call me an Ace trainer.\p"
 	.string "Allow me to demonstrate the talent\n"
 	.string "that makes me so!$"
 
@@ -115,7 +115,7 @@ Route221_EventScript_Shannon::
 
 Route221_Text_ShannonPost::
 	.string "Beaten in battle, but not in spirit.\n"
-	.string "That's the mark of a real Ace TRAINER.$"
+	.string "That's the mark of a real Ace trainer.$"
 
 Route221_EventScript_Shannon_Rematch::
 	trainerbattle_rematch TRAINER_KATIE_SINNOH, Route221_Text_ShannonIntro, Route221_Text_ShannonDefeat
@@ -127,7 +127,7 @@ Route221_Text_ShannonDefeat::
 
 Route221_Text_ShannonIntro::
 	.string "Really? So you think you can beat me?\n"
-	.string "I'm an Ace TRAINER, you do realize?$"
+	.string "I'm an Ace trainer, you do realize?$"
 
 Route221_EventScript_SNHoneyTree::
 	lock

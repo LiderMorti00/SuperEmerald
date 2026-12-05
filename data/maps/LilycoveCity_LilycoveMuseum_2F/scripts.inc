@@ -252,12 +252,12 @@ LilycoveCity_LilycoveMuseum_2F_Text_PleaseObtainPaintingsForExhibit:
 LilycoveCity_LilycoveMuseum_2F_Text_WishToFillExhibit:
 	.string "I wish to fill this exhibit hall with\n"
 	.string "modern and vibrant paintings of\l"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ThanksAddedNewPainting:
 	.string "Thanks to you, we've added a new\n"
 	.string "painting to our collection!\p"
-	.string "I've heard it depicts your POKéMON.\n"
+	.string "I've heard it depicts your Pokémon.\n"
 	.string "Truly magnificent!\p"
 	.string "Thank you so very, very much!$"
 
@@ -315,18 +315,18 @@ LilycoveCity_LilycoveMuseum_2F_Text_ItsPaintingOfPokemon:
 LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsSurprisedMe:
 	.string "I've been away awhile, so the new\n"
 	.string "paintings up here surprised me.\p"
-	.string "I wish someone would paint my POKéMON\n"
+	.string "I wish someone would paint my Pokémon\n"
 	.string "this pretty.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsRatherAmusing:
 	.string "Well… So this is where they show\n"
-	.string "the topical POKéMON paintings.\p"
+	.string "the topical Pokémon paintings.\p"
 	.string "I see, these new paintings are indeed\n"
 	.string "rather amusing.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ThesePaintingsOfYourPokemon:
 	.string "Wow, is that right?\n"
-	.string "These paintings are of your POKéMON.\p"
+	.string "These paintings are of your Pokémon.\p"
 	.string "Isn't that just the ultimate joy for\n"
-	.string "a TRAINER?$"
+	.string "a trainer?$"
 

@@ -7,8 +7,8 @@ OreburghCity_House1_EventScript_PtNpc1::
 	end
 
 OreburghCity_House1_Text_PtNpc1::
-	.string "Roark is a user of Rock-type POKéMON.\p"
-	.string "Don't you think Rock-type POKéMON\n"
+	.string "Roark is a user of Rock-type Pokémon.\p"
+	.string "Don't you think Rock-type Pokémon\n"
 	.string "are nice? I like how lumpy they are!$"
 
 OreburghCity_House1_EventScript_PtNpc2::
@@ -16,6 +16,6 @@ OreburghCity_House1_EventScript_PtNpc2::
 	end
 
 OreburghCity_House1_Text_PtNpc2::
-	.string "Roark is our town's GYM LEADER.\p"
+	.string "Roark is our town's gym leader.\p"
 	.string "He may be young, but he keeps the mine\n"
 	.string "running safely and efficiently.$"

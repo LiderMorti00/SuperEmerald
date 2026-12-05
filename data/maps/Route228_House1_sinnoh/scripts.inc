@@ -44,7 +44,7 @@ Route228_House1_EventScript_SNUltimate_ByeT::
 	.string "Come back anytime.$"
 
 Route228_House1_EventScript_SNUltimate_WhichMon::
-	.string "Which POKéMON should learn it?$"
+	.string "Which Pokémon should learn it?$"
 
 Route228_House1_EventScript_SNUltimate_M1::
 	msgbox Route228_House1_EventScript_SNUltimate_WhichMon, MSGBOX_DEFAULT
@@ -85,15 +85,15 @@ Route228_House1_EventScript_SNUltimate_NotFriendly::
 	end
 
 Route228_House1_EventScript_SNUltimate_Friend::
-	.string "Hmm… The POKéMON at the head of your\n"
+	.string "Hmm… The Pokémon at the head of your\n"
 	.string "party doesn't trust you completely\l"
 	.string "yet. Come back when your bond is\l"
 	.string "perfect.$"
 
 Route228_House1_EventScript_SNUltimate_Hello::
 	.string "The ultimate moves! Shall I teach them\n"
-	.string "to your POKéMON? Only a fully evolved\l"
-	.string "starter POKéMON that trusts you\l"
+	.string "to your Pokémon? Only a fully evolved\l"
+	.string "starter Pokémon that trusts you\l"
 	.string "completely can learn them.$"
 
 Route228_House1_EventScript_PtSign1::

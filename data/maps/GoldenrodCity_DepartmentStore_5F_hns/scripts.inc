@@ -4,7 +4,7 @@ GoldenrodCity_DepartmentStore_5F_hns_MapScripts::
 
 
 GoldenrodDeptStore_Text_5FReceptionistOhYourMon::
-    .string "Hello. Oh, your POKéMON…$"
+    .string "Hello. Oh, your Pokémon…$"
 
 SE_J_GoldenrodCity_DepartmentStore_5F_hns_GoldenrodDeptStore5_EventScript_Receptionist::
 	lock
@@ -55,7 +55,7 @@ GoldenrodDeptStore_Text_5FReceptionistUnhappy::
 	.string "Maybe this TM suits it better.$"
 
 GoldenrodDeptStore_Text_5FReceptionistDone::
-	.string "I hope you and your POKéMON\n"
+	.string "I hope you and your Pokémon\n"
 	.string "grow even closer.$"
 
 GoldenrodDeptStore5_EventScript_Girl::
@@ -68,7 +68,7 @@ GoldenrodDeptStore5_EventScript_Girl::
 
 GoldenrodDeptStore_Text_Girl::
 	.string "The lady gave me RETURN!\n"
-	.string "My POKéMON must really like me!$"
+	.string "My Pokémon must really like me!$"
 
 GoldenrodDeptStore5_EventScript_Lass::
 	lock
@@ -80,7 +80,7 @@ GoldenrodDeptStore5_EventScript_Lass::
 
 GoldenrodDeptStore_Text_5FLass::
     .string "During the day, a lady comes to check\n"
-    .string "out POKéMON.\p"
+    .string "out Pokémon.\p"
     .string "She even gives away TMs!$"
 
 GoldenrodDeptStore5_EventScript_PokefanM::
@@ -92,7 +92,7 @@ GoldenrodDeptStore5_EventScript_PokefanM::
 	end
 
 GoldenrodDeptStore_Text_5FPokefanM::
-    .string "You can't rename a POKéMON you get\n"
+    .string "You can't rename a Pokémon you get\n"
     .string "in a trade.\p"
     .string "The name is a reflection of the\n"
     .string "original TRAINER's feelings for it.$"

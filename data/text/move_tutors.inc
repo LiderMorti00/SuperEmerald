@@ -21,7 +21,7 @@ MoveTutor_Text_SwaggerWhichMon:
 	.string "learn how to SWAGGER?$"
 
 MoveTutor_Text_SwaggerTaught:
-	.string "I'll just praise my POKéMON from now\n"
+	.string "I'll just praise my Pokémon from now\n"
 	.string "on without the swagger.$"
 
 MoveTutor_Text_RolloutTeach:
@@ -77,7 +77,7 @@ MoveTutor_MimicTeach:
 
 MoveTutor_MimicDeclined:
 	.string "Oh, boo! I wanted to teach MIMIC\n"
-	.string "to your POKéMON!$"
+	.string "to your Pokémon!$"
 
 MoveTutor_Text_MimicWhichMon:
 	.string "Fwofwo! And so I shall!\n"
@@ -109,7 +109,7 @@ MoveTutor_Text_MetronomeWhichMon:
 	.string "Which POKéMON should I teach?$"
 
 MoveTutor_Text_MetronomeTaught:
-	.string "When a POKéMON waggles its finger\n"
+	.string "When a Pokémon waggles its finger\n"
 	.string "like a METRONOME, all sorts of nice\l"
 	.string "things happen.\p"
 	.string "Wouldn't it be nice if we could\n"
@@ -150,7 +150,7 @@ MoveTutor_Text_SubstituteTeach:
 
 MoveTutor_Text_SubstituteDeclined:
 	.string "Oh, no?\p"
-	.string "A POKéMON can make a copy of\n"
+	.string "A Pokémon can make a copy of\n"
 	.string "itself using it, you know.$"
 
 MoveTutor_Text_SubstituteWhichMon:
@@ -185,7 +185,7 @@ MoveTutor_Text_DynamicPunchWhichMon:
 	.string "Which POKéMON should I teach?$"
 
 MoveTutor_Text_DynamicPunchTaught:
-	.string "I want you to win at the Mossdeep GYM\n"
+	.string "I want you to win at the Mossdeep Gym\n"
 	.string "using that DYNAMICPUNCH!$"
 
 MoveTutor_Text_DoubleEdgeTeach:
@@ -230,7 +230,7 @@ MoveTutor_Text_ExplosionWhichMon:
 	.string "Which POKéMON wants to blow up?$"
 
 MoveTutor_Text_ExplosionTaught:
-	.string "For a long time, I've taught POKéMON\n"
+	.string "For a long time, I've taught Pokémon\n"
 	.string "how to use EXPLOSION, but I've yet\l"
 	.string "to ignite my own EXPLOSION…\p"
 	.string "Maybe it's because deep down,\n"

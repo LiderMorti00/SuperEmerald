@@ -27,7 +27,7 @@ Route222_House2_EventScript_PtNpc1::
 	end
 
 Route222_House2_Text_PtNpc1_0::
-	.string "Pikachu: Pikachuu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikachuu!$"
 
 Route222_House2_EventScript_PtNpc2::
 	lock
@@ -38,7 +38,7 @@ Route222_House2_EventScript_PtNpc2::
 	end
 
 Route222_House2_Text_PtNpc2_0::
-	.string "Pikachu: Pikachuu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikachuu!$"
 
 Route222_House2_EventScript_PtNpc3::
 	lock
@@ -49,7 +49,7 @@ Route222_House2_EventScript_PtNpc3::
 	end
 
 Route222_House2_Text_PtNpc3_0::
-	.string "Pikachu: Pikachuu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikachuu!$"
 
 Route222_House2_EventScript_PtNpc4::
 	lock
@@ -60,7 +60,7 @@ Route222_House2_EventScript_PtNpc4::
 	end
 
 Route222_House2_Text_PtNpc4_0::
-	.string "Pikachu: Pikachuu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikachuu!$"
 
 Route222_House2_EventScript_PtNpc5::
 	lock
@@ -71,7 +71,7 @@ Route222_House2_EventScript_PtNpc5::
 	end
 
 Route222_House2_Text_PtNpc5_0::
-	.string "Pikachu: Pikachuu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikachuu!$"
 
 Route222_House2_EventScript_PtNpc6::
 	lock
@@ -81,5 +81,5 @@ Route222_House2_EventScript_PtNpc6::
 	end
 
 Route222_House2_Text_PtNpc6_0::
-	.string "Eehehe! I'm going for the POKéMON\n"
+	.string "Eehehe! I'm going for the Pokémon\n"
 	.string "Championship with only Pikachu!$"

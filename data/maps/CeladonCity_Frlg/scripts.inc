@@ -96,7 +96,7 @@ CeladonCity_Text_GotMyKoffingInCinnabar::
 	.string "poison when it's angry.$"
 
 CeladonCity_Text_GymIsGreatFullOfWomen::
-	.string "Heheh! This GYM is great!\n"
+	.string "Heheh! This gym is great!\n"
 	.string "It's full of women!$"
 
 CeladonCity_Text_GameCornerIsBadForCitysImage::
@@ -117,7 +117,7 @@ CeladonCity_Text_MyTrustedPalPoliwrath::
 	.string "I used a WATER STONE.$"
 
 CeladonCity_Text_Poliwrath::
-	.string "Poliwrath: Ribi ribit!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwrath:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ribi ribit!$"
 
 CeladonCity_Text_ExplainXAccuracyDireHit::
 	.string "TRAINER TIPS\p"
@@ -183,7 +183,7 @@ Text_SoftboiledDeclined::
 	.string "I hope we can chat again.$"
 
 Text_SoftboiledWhichMon::
-	.string "So, who's the POKéMON that gets\n"
+	.string "So, who's the Pokémon that gets\n"
 	.string "the chance to learn SOFTBOILED?$"
 
 Text_SoftboiledTaught::

@@ -53,7 +53,7 @@ MtPyre_2F_Text_TumbledFromFloorAbove:
 	.string "the floor above.$"
 
 MtPyre_2F_Text_MarkIntro:
-	.string "Hey! Are you searching for POKéMON?\n"
+	.string "Hey! Are you searching for Pokémon?\n"
 	.string "You came along after me! You're rude!$"
 
 MtPyre_2F_Text_MarkDefeat:
@@ -62,26 +62,26 @@ MtPyre_2F_Text_MarkDefeat:
 
 MtPyre_2F_Text_MarkPostBattle:
 	.string "People don't come here often, so\n"
-	.string "I thought there'd be rare POKéMON.$"
+	.string "I thought there'd be rare Pokémon.$"
 
 MtPyre_2F_Text_LukeIntro:
-	.string "Luke: We're here on a dare.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're here on a dare.\p"
 	.string "Heheh, if I show her how cool I am,\n"
 	.string "she'll fall for me. I know it!\p"
 	.string "I know! I'll cream you and show her\n"
 	.string "how cool I am!$"
 
 MtPyre_2F_Text_LukeDefeat:
-	.string "Luke: Whoopsie!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Whoopsie!$"
 
 MtPyre_2F_Text_LukePostBattle:
-	.string "Luke: Well, we lost but that's okay!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, we lost but that's okay!\n"
 	.string "I'm right here by your side.\l"
 	.string "We'll make it through this dare!$"
 
 MtPyre_2F_Text_LukeNotEnoughMons:
-	.string "Luke: If you want to take me on,\n"
-	.string "bring some more POKéMON.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to take me on,\n"
+	.string "bring some more Pokémon.\p"
 	.string "If you don't, I won't be able to show\n"
 	.string "off to my girl how cool I am!$"
 
@@ -102,9 +102,9 @@ MtPyre_2F_Text_DezPostBattle:
 
 MtPyre_2F_Text_DezNotEnoughMons:
 	.string "Dez: If you want to challenge us, you\n"
-	.string "should bring at least two POKéMON.\p"
+	.string "should bring at least two Pokémon.\p"
 	.string "My boyfriend's strong.\n"
-	.string "Just one POKéMON won't do at all.$"
+	.string "Just one Pokémon won't do at all.$"
 
 MtPyre_2F_Text_LeahIntro:
 	.string "You are an unfamiliar sight…\n"
@@ -115,7 +115,7 @@ MtPyre_2F_Text_LeahDefeat:
 	.string "You're durable.$"
 
 MtPyre_2F_Text_LeahPostBattle:
-	.string "Our family has been TRAINERS here\n"
+	.string "Our family has been trainers here\n"
 	.string "since my great-grandmother's time…\p"
 	.string "It is my duty to protect this\n"
 	.string "mountain…$"

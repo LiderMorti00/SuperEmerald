@@ -14,9 +14,9 @@ PokemonMansion_MaidsRoom_EventScript_PtNpc1::
 	end
 
 PokemonMansion_MaidsRoom_Text_PtNpc1_0::
-	.string "You know how you can catch POKéMON in\n"
+	.string "You know how you can catch Pokémon in\n"
 	.string "the trophy garden?\p"
-	.string "If you put this on a caught POKéMON, it\n"
+	.string "If you put this on a caught Pokémon, it\n"
 	.string "warms up to you faster.\p"
 	.string "I'll share one with you, so give it a try.$"
 
@@ -26,8 +26,8 @@ PokemonMansion_MaidsRoom_EventScript_PtNpc1_TrainerThatPokemonLove::
 	end
 
 PokemonMansion_MaidsRoom_Text_PtNpc1_1::
-	.string "I hope you become a TRAINER that\n"
-	.string "POKéMON can love and trust.$"
+	.string "I hope you become a trainer that\n"
+	.string "Pokémon can love and trust.$"
 
 PokemonMansion_MaidsRoom_EventScript_PtNpc2::
 	lock

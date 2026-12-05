@@ -31,7 +31,7 @@ GalacticHQ_4F_EventScript_SNCyrus::
 	end
 
 GalacticHQ_4F_Text_SNWarpPanel::
-	.string "If you wish to save the POKéMON from\n"
+	.string "If you wish to save the Pokémon from\n"
 	.string "the lakes, take the warp panel ahead.\p"
 	.string "I am off to Mt. Coronet.\p"
 	.string "I will ascend the mountain to its peak\n"
@@ -40,22 +40,22 @@ GalacticHQ_4F_Text_SNWarpPanel::
 	.string "world…$"
 
 GalacticHQ_4F_EventScript_SNCyrus_Post2::
-	.string "Cyrus: The MASTER BALL is the ultimate\n"
-	.string "POKé BALL.\p"
-	.string "It will unfailingly catch any POKéMON\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cyrus:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Master Ball is the ultimate\n"
+	.string "Poké Ball.\p"
+	.string "It will unfailingly catch any Pokémon\n"
 	.string "in the wild.\p"
 	.string "But it is not anything that I require.\p"
-	.string "Unlike you TRAINERS, I do not make\n"
-	.string "POKéMON my friends or partners.\p"
+	.string "Unlike you trainers, I do not make\n"
+	.string "Pokémon my friends or partners.\p"
 	.string "Unlike other Team Galactic members, I\n"
-	.string "don't use POKéMON as tools.\p"
-	.string "Instead, I make the power of POKéMON\n"
+	.string "don't use Pokémon as tools.\p"
+	.string "Instead, I make the power of Pokémon\n"
 	.string "my own.$"
 
 GalacticHQ_4F_EventScript_SNCyrus_Post::
-	.string "Cyrus: I see. You are indeed strong.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cyrus:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I see. You are indeed strong.\p"
 	.string "And the basis of your power is your\n"
-	.string "compassion toward POKéMON.\p"
+	.string "compassion toward Pokémon.\p"
 	.string "…How wasteful… Such emotions are but\n"
 	.string "mere illusions.\p"
 	.string "And, like all illusions, they fade over\n"
@@ -85,7 +85,7 @@ GalacticHQ_4F_Text_SNIKnowWhy::
 	.string "disposing of them.\p"
 	.string "But, I must say… You are a remarkable\n"
 	.string "specimen.\p"
-	.string "Those POKéMON have nothing to do with\n"
+	.string "Those Pokémon have nothing to do with\n"
 	.string "you, do they?\p"
 	.string "But still you came to rescue them out\n"
 	.string "of pity?\p"
@@ -99,7 +99,7 @@ GalacticHQ_4F_Text_SNIKnowWhy::
 	.string "your heart!$"
 
 GalacticHQ_4F_EventScript_SNCyrus_Intro::
-	.string "Cyrus: …So, you've come. You heard my\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cyrus:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …So, you've come. You heard my\n"
 	.string "speech, I take it.\p"
 	.string "Snicker… A big lie, of course.\p"
 	.string "It's true insofar as my intention is to\n"

@@ -39,7 +39,7 @@ MountMortar2_Text_SupernerdMarkusAfter::
 	.string "I came to explore Mt. Mortar,\n"
 	.string "but I got separated from my\l"
 	.string "partner…\p"
-	.string "Did you run into a TRAINER\n"
+	.string "Did you run into a trainer\n"
 	.string "who uses a Seadra that knows\l"
 	.string "WATERFALL?$"
 

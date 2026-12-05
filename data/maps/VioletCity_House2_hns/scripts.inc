@@ -14,7 +14,7 @@ VioletCity_NicknameHouse_Text_Teacher::
 	.string "She uses the names of her\n"
 	.string "favorite things to eat.\p"
 	.string "For the nicknames she gives to\n"
-	.string "her POKéMON, I mean.$"
+	.string "her Pokémon, I mean.$"
 
 VioletCity_House2_EventScript_Lass::
 	lock

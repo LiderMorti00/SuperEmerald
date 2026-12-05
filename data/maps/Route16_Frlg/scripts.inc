@@ -86,7 +86,7 @@ Route16_Text_CamronDefeat::
 	.string "Bad, bad, bad!$"
 
 Route16_Text_CamronPostBattle::
-	.string "If I'm going to have POKéMON, they\n"
+	.string "If I'm going to have Pokémon, they\n"
 	.string "may as well be ferocious.\p"
 	.string "I'd use them to leave my enemies\n"
 	.string "in tatters.$"
@@ -100,7 +100,7 @@ Route16_Text_RubenDefeat::
 
 Route16_Text_RubenPostBattle::
 	.string "I get my kicks by harassing people\n"
-	.string "with my stinking POKéMON.\p"
+	.string "with my stinking Pokémon.\p"
 	.string "They're great for startling people.\n"
 	.string "And, they bite, too.$"
 
@@ -113,35 +113,35 @@ Route16_Text_RouteSign::
 	.string "Celadon City - Fuchsia City$"
 
 Route16_Text_JedIntro::
-	.string "Jed: Our love knows no bounds.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Our love knows no bounds.\n"
 	.string "We're in love and we show it!$"
 
 Route16_Text_JedDefeat::
-	.string "Jed: Oh, no!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, no!\n"
 	.string "My love has seen me as a loser!$"
 
 Route16_Text_JedPostBattle::
-	.string "Jed: Listen, Lea.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Listen, Lea.\n"
 	.string "You need to focus less on me.$"
 
 Route16_Text_JedNotEnoughMons::
-	.string "Jed: You have just one POKéMON?\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You have just one Pokémon?\n"
 	.string "Is there no love in your heart?$"
 
 Route16_Text_LeaIntro::
-	.string "Lea: Sometimes, the intensity of\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sometimes, the intensity of\n"
 	.string "our love scares me.$"
 
 Route16_Text_LeaDefeat::
-	.string "Lea: Ohh! But Jed looks cool\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohh! But Jed looks cool\n"
 	.string "even in a loss!$"
 
 Route16_Text_LeaPostBattle::
-	.string "Lea: Ehehe, I'm sorry.\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ehehe, I'm sorry.\n"
 	.string "Jed is so cool.$"
 
 Route16_Text_LeaNotEnoughMons::
-	.string "Lea: Oh, you don't have two\n"
-	.string "POKéMON with you?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, you don't have two\n"
+	.string "Pokémon with you?\p"
 	.string "Doesn't it feel lonely for you or\n"
-	.string "your POKéMON?$"
+	.string "your Pokémon?$"

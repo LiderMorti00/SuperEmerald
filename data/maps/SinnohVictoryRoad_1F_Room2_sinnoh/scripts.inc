@@ -8,17 +8,17 @@ SinnohVictoryRoad_1F_Room2_EventScript_Micah::
 
 SinnohVictoryRoad_1F_Room2_Text_MicahPost::
 	.string "Whether you're talking to people or\n"
-	.string "POKéMON, it's important to always look\p"
+	.string "Pokémon, it's important to always look\p"
 	.string "them square in the eyes.$"
 
 SinnohVictoryRoad_1F_Room2_Text_MicahDefeat::
-	.string "Your POKéMON have a real peppy feel to\n"
+	.string "Your Pokémon have a real peppy feel to\n"
 	.string "them!$"
 
 SinnohVictoryRoad_1F_Room2_Text_MicahIntro::
-	.string "When TRAINERS lock eyes…\p"
+	.string "When trainers lock eyes…\p"
 	.string "That's right! It's time to let their\n"
-	.string "POKéMON go wild!$"
+	.string "Pokémon go wild!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Brandi::
 	trainerbattle_single TRAINER_STEVE_3_SINNOH, SinnohVictoryRoad_1F_Room2_Text_BrandiIntro, SinnohVictoryRoad_1F_Room2_Text_BrandiDefeat
@@ -89,7 +89,7 @@ SinnohVictoryRoad_1F_Room2_Text_EddieDefeat::
 	.string "D n i o e n…$"
 
 SinnohVictoryRoad_1F_Room2_Text_EddieIntro::
-	.string "I trained all of my gnarly POKéMON at\n"
+	.string "I trained all of my gnarly Pokémon at\n"
 	.string "the Fighting Dojo in Kanto!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Terrell::
@@ -115,7 +115,7 @@ SinnohVictoryRoad_1F_Room2_EventScript_Arthur::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_ArthurPost::
-	.string "I'm sorry, my POKéMON team…\p"
+	.string "I'm sorry, my Pokémon team…\p"
 	.string "I promise, I'll get better at this so\n"
 	.string "you can get a taste of victory!$"
 
@@ -124,7 +124,7 @@ SinnohVictoryRoad_1F_Room2_Text_ArthurDefeat::
 	.string "tears…$"
 
 SinnohVictoryRoad_1F_Room2_Text_ArthurIntro::
-	.string "I want my POKéMON to get a taste of\n"
+	.string "I want my Pokémon to get a taste of\n"
 	.string "the sweetness that is victory.\p"
 	.string "I can't afford to lose this one!$"
 
@@ -186,13 +186,13 @@ SinnohVictoryRoad_1F_Room2_EventScript_Autumn::
 
 SinnohVictoryRoad_1F_Room2_Text_AutumnPost::
 	.string "I want to become stronger, but only\n"
-	.string "with my favorite POKéMON.$"
+	.string "with my favorite Pokémon.$"
 
 SinnohVictoryRoad_1F_Room2_Text_AutumnDefeat::
 	.string "Don't you have an Achilles' heel?$"
 
 SinnohVictoryRoad_1F_Room2_Text_AutumnIntro::
-	.string "The sharp vision of my bird POKéMON\n"
+	.string "The sharp vision of my bird Pokémon\n"
 	.string "will see through your weaknesses!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Joe::
@@ -201,14 +201,14 @@ SinnohVictoryRoad_1F_Room2_EventScript_Joe::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_JoePost::
-	.string "Getting the best out of any POKéMON…\n"
-	.string "That's what makes a good TRAINER…$"
+	.string "Getting the best out of any Pokémon…\n"
+	.string "That's what makes a good trainer…$"
 
 SinnohVictoryRoad_1F_Room2_Text_JoeDefeat::
 	.string "I lost? But how is that possible?!$"
 
 SinnohVictoryRoad_1F_Room2_Text_JoeIntro::
-	.string "Learning how to manage tough POKéMON\n"
+	.string "Learning how to manage tough Pokémon\n"
 	.string "is the shortcut to getting tough.$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Willie::
@@ -225,7 +225,7 @@ SinnohVictoryRoad_1F_Room2_Text_WillieDefeat::
 	.string "Wrroar! Judo chop defeated!$"
 
 SinnohVictoryRoad_1F_Room2_Text_WillieIntro::
-	.string "Judo chop! POKéMON battle!$"
+	.string "Judo chop! Pokémon battle!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Brenden::
 	trainerbattle_single TRAINER_NOB_5_SINNOH, SinnohVictoryRoad_1F_Room2_Text_BrendenIntro, SinnohVictoryRoad_1F_Room2_Text_BrendenDefeat
@@ -234,12 +234,12 @@ SinnohVictoryRoad_1F_Room2_EventScript_Brenden::
 
 SinnohVictoryRoad_1F_Room2_Text_BrendenPost::
 	.string "I don't see what my age has to do with\n"
-	.string "playing with POKéMON, frankly.$"
+	.string "playing with Pokémon, frankly.$"
 
 SinnohVictoryRoad_1F_Room2_Text_BrendenDefeat::
 	.string "All I can manage now is to wheeze out a\n"
 	.string "few meek sighs…$"
 
 SinnohVictoryRoad_1F_Room2_Text_BrendenIntro::
-	.string "I'll wheel out some wicked POKéMON and\n"
+	.string "I'll wheel out some wicked Pokémon and\n"
 	.string "even wickeder moves!$"

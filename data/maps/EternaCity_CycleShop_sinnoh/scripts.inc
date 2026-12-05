@@ -20,7 +20,7 @@ EternaCity_CycleShop_EventScript_ClerkAfter::
 
 EternaCity_CycleShop_Text_ClerkAfter::
 	.string "What was Team Galactic trying to do\n"
-	.string "with other people's POKéMON?$"
+	.string "with other people's Pokémon?$"
 
 EternaCity_CycleShop_EventScript_PtNpc1::
 	goto_if_set FLAG_HIDE_ETERNA_GALACTIC, EternaCity_CycleShop_EventScript_PtNpc1After
@@ -63,7 +63,7 @@ EternaCity_CycleShop_EventScript_OwnerBagFull::
 EternaCity_CycleShop_Text_OwnerManual::
 	.string "You can ride this BIKE on roads\n"
 	.string "and paths.\p"
-	.string "Register it from your BAG to use\n"
+	.string "Register it from your Bag to use\n"
 	.string "it without opening the menu.$"
 
 EternaCity_CycleShop_Text_OwnerThanks::
@@ -87,4 +87,4 @@ EternaCity_CycleShop_EventScript_Clefairy::
 	end
 
 EternaCity_CycleShop_Text_Clefairy::
-	.string "Clefairy: Pip piih!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pip piih!$"

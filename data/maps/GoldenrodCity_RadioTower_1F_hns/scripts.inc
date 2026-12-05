@@ -10,7 +10,7 @@ RadioTower1F_EventScript_Youngster::
 	end
 
 RadioTower1F_Text_Youngster::
-    .string "I love Mary, from POKéMON TALK.\p"
+    .string "I love Mary, from Pokémon TALK.\p"
     .string "I only know what she sounds like,\n"
     .string "though.$"
 
@@ -27,11 +27,11 @@ RadioTower1F_Text_Lass::
     .string "His sweet voice makes me melt!$"
 
 GoldenrodCity_RadioTower_1F_Text_LotteryCornerDrawTicket::
-	.string "This is the POKéMON LOTTERY CORNER.\p"
+	.string "This is the Pokémon LOTTERY CORNER.\p"
 	.string "If the LOTO TICKET's number matches\n"
-	.string "the ID number of any of your POKéMON,\l"
+	.string "the ID number of any of your Pokémon,\l"
 	.string "you will receive a fabulous gift.\p"
-	.string "Would you like to draw a POKéMON\n"
+	.string "Would you like to draw a Pokémon\n"
 	.string "LOTO TICKET?$"
 
 SE_J_GoldenrodCity_RadioTower_1F_hns_GoldenrodCity_RadioTower_1F_EventScript_LotteryClerk::

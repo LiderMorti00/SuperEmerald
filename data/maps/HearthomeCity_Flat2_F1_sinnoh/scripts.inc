@@ -10,7 +10,7 @@ HearthomeCity_Flat2_F1_EventScript_PtNpc1::
 	end
 
 HearthomeCity_Flat2_F1_Text_PtNpc1_0::
-	.string "There are the CONTESTS! Then, we have\n"
+	.string "There are the contests! Then, we have\n"
 	.string "Amity Square!\p"
 	.string "Hearthome gets visitors from all over,\n"
 	.string "so things have to be nice and clean!$"
@@ -24,7 +24,7 @@ HearthomeCity_Flat2_F1_EventScript_PtNpc2::
 
 HearthomeCity_Flat2_F1_Text_PtNpc2_0::
 	.string "People all over the world follow\n"
-	.string "POKéMON CONTESTS.\p"
+	.string "Pokémon contests.\p"
 	.string "What should I do? I could captivate\n"
 	.string "the whole world!$"
 
@@ -37,7 +37,7 @@ HearthomeCity_Flat2_F1_EventScript_PtNpc3::
 	end
 
 HearthomeCity_Flat2_F1_Text_PtNpc3_0::
-	.string "Shroomish: Pofwaaah!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Shroomish:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pofwaaah!$"
 
 HearthomeCity_Flat2_F1_EventScript_PtNpc4::
 	lock

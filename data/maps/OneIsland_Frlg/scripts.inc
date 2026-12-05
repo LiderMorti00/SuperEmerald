@@ -106,7 +106,7 @@ OneIsland_EventScript_PokemonNetCenterSign::
 	end
 
 OneIsland_Text_BillLetsGoSeeCelio::
-	.string "Bill: Here we are!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Here we are!\n"
 	.string "This is One Island.\p"
 	.string "There are several islands around\n"
 	.string "here, and this is one of them.\p"

@@ -2811,4 +2811,4 @@ SevenIsland_TanobyRuins_EventScript_CliffordRematch::
 @ seen and start a 2-on-1 battle when spoken to.
 SE_Text_DoubleTrainerNeedTwo::
 	.string "We battle as a pair!\n"
-	.string "Come back with two POKéMON.$"
+	.string "Come back with two Pokémon.$"

@@ -31,7 +31,7 @@ VeilstoneCity_DepartmentStore_5F_EventScript_PtNpc3::
 
 VeilstoneCity_DepartmentStore_5F_Text_PtNpc3::
 	.string "That STICKY BARB is a hold item. If the\n"
-	.string "POKéMON holding it is hit…\p"
+	.string "Pokémon holding it is hit…\p"
 	.string "The STICKY BARB sticks to the foe and\n"
 	.string "inflicts damage!$"
 

@@ -52,7 +52,7 @@ FloaromaTown_EventScript_PtNpc4::
 
 FloaromaTown_Text_SNHaveGracidea::
 	.string "Oh, a Shaymin?\p"
-	.string "If you have that POKéMON, then you\n"
+	.string "If you have that Pokémon, then you\n"
 	.string "also should have some GRACIDEA\l"
 	.string "flowers.\p"
 	.string "I've got a whole bunch, so you can have\n"
@@ -87,11 +87,11 @@ FloaromaTown_EventScript_PtNpc5::
 
 FloaromaTown_Text_PtNpc5::
 	.string "The Berries you pick can be used as\n"
-	.string "food for POKéMON.\p"
+	.string "food for Pokémon.\p"
 	.string "You can also trade them in at the\n"
 	.string "florist's.\p"
 	.string "They'll exchange Berries for\n"
-	.string "Accessories to dress up your POKéMON.$"
+	.string "Accessories to dress up your Pokémon.$"
 
 FloaromaTown_EventScript_PtNpc6::
 	msgbox FloaromaTown_Text_PtNpc6, MSGBOX_NPC
@@ -101,7 +101,7 @@ FloaromaTown_Text_PtNpc6::
 	.string "I got drawn here by the sweet scent\n"
 	.string "of HONEY…\p"
 	.string "Seriously, what's that? What am I? A\n"
-	.string "POKéMON or something? Mmm… Honey.$"
+	.string "Pokémon or something? Mmm… Honey.$"
 
 FloaromaTown_EventScript_Sign1::
 	msgbox FloaromaTown_Text_Sign1, MSGBOX_SIGN

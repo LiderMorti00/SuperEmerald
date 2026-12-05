@@ -11,8 +11,8 @@ AzaleaTown_Mart_EventScriptBugCatcher::
 	end
 
 AzaleaMart_Text_BugCatcher::
-	.string "A GREAT BALL is better for catch-\n"
-	.string "ing POKéMON than a POKé BALL.\p"
+	.string "A Great Ball is better for catch-\n"
+	.string "ing Pokémon than a Poké Ball.\p"
 	.string "But Kurt's might be better some-\n"
 	.string "times.$"
 
@@ -25,11 +25,11 @@ AzaleaTown_Mart_EventScriptCooltrainerM::
 	end
 
 AzaleaMart_Text_CooltrainerM::
-	.string "Are you able to buy a GREAT BALL?\n"
-	.string "All I can buy are POKé BALLS.\p"
+	.string "Are you able to buy a Great Ball?\n"
+	.string "All I can buy are Poké Balls.\p"
 	.string "I heard that more items become\n"
 	.string "available to buy when you earn\l"
-	.string "GYM BADGES!\p"
+	.string "gym badges!\p"
 	.string "I wish Kurt would make me some\n"
 	.string "of his custom BALLS.$"
 

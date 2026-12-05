@@ -11,7 +11,7 @@ GalacticHQ_B1F_EventScript_PtNpc1::
 
 GalacticHQ_B1F_Text_PtNpc1_0::
 	.string "I'm a Team Galactic member. But I don't\n"
-	.string "even have a POKéMON!\p"
+	.string "even have a Pokémon!\p"
 	.string "I'm the gruntiest of the grunts!\p"
 	.string "It's my fault, though. I still don't\n"
 	.string "know how the warp panels connect.$"

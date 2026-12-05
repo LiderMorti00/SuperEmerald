@@ -18,11 +18,11 @@ JubilifeCity_JubilifeTV_F3_EventScript_PtNpc2::
 
 JubilifeCity_JubilifeTV_F3_Text_PtNpc2::
 	.string "I just realized something awesome! I\n"
-	.string "should be trading POKéMON more!\p"
+	.string "should be trading Pokémon more!\p"
 	.string "The more trades I make, the better my\n"
-	.string "odds of winning the POKéMON Lottery!\p"
-	.string "Why? Because the ID No. of a POKéMON\n"
-	.string "is different from TRAINER to TRAINER!$"
+	.string "odds of winning the Pokémon Lottery!\p"
+	.string "Why? Because the ID No. of a Pokémon\n"
+	.string "is different from trainer to trainer!$"
 
 JubilifeCity_JubilifeTV_F3_EventScript_PtNpc3::
 	msgbox JubilifeCity_JubilifeTV_F3_Text_PtNpc3, MSGBOX_NPC
@@ -89,7 +89,7 @@ JubilifeCity_JubilifeTV_F3_Text_PtNpc8_0::
 	.string "I really don't win many battles… But it\n"
 	.string "doesn't get me down.\p"
 	.string "I'm trying for the world record at\n"
-	.string "POKéMON fishing!$"
+	.string "Pokémon fishing!$"
 
 JubilifeCity_JubilifeTV_F3_EventScript_PtNpc9::
 	lock
@@ -99,7 +99,7 @@ JubilifeCity_JubilifeTV_F3_EventScript_PtNpc9::
 	end
 
 JubilifeCity_JubilifeTV_F3_Text_PtNpc9_0::
-	.string "Someone broke my POKéMON-catching\n"
+	.string "Someone broke my Pokémon-catching\n"
 	.string "record!\p"
 	.string "I'll reclaim my record and regain my\n"
 	.string "place in the standings!$"
@@ -111,5 +111,5 @@ JubilifeCity_JubilifeTV_F3_EventScript_SNPtCOLLECTOR::
 JubilifeCity_JubilifeTV_F3_EventScript_SNPtCOLLECTOR_Text::
 	.string "I bet it'd feel great if I could be\n"
 	.string "number one here!\p"
-	.string "Maybe I'll enter some CONTESTS with my\n"
+	.string "Maybe I'll enter some contests with my\n"
 	.string "partner.$"

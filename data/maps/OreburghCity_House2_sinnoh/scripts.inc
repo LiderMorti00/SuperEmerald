@@ -8,7 +8,7 @@ OreburghCity_House2_EventScript_PtNpc1::
 
 OreburghCity_House2_Text_PtNpc1::
 	.string "Have you ever seen or heard about\n"
-	.string "differently colored POKéMON?\p"
+	.string "differently colored Pokémon?\p"
 	.string "For instance, a regular Pikachu has a\n"
 	.string "yellow body, correct?\p"
 	.string "Well, the different-colored Pikachu\n"
@@ -19,10 +19,10 @@ OreburghCity_House2_EventScript_PtNpc2::
 	end
 
 OreburghCity_House2_Text_PtNpc2::
-	.string "You know how POKéMON have different\n"
+	.string "You know how Pokémon have different\n"
 	.string "natures like we have personalities?\p"
 	.string "I don't think it's surprising to see\n"
-	.string "POKéMON in different colors.$"
+	.string "Pokémon in different colors.$"
 
 OreburghCity_House2_EventScript_PtNpc3::
 	lock
@@ -35,4 +35,4 @@ OreburghCity_House2_EventScript_PtNpc3::
 	end
 
 OreburghCity_House2_Text_PtNpc3::
-	.string "Pikachu: Pikaaah!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikaaah!$"

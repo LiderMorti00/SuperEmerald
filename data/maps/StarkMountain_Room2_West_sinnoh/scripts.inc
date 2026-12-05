@@ -9,7 +9,7 @@ StarkMountain_Room2_EventScript_Keenan::
 StarkMountain_Room2_Text_KeenanPost::
 	.string "Perhaps there is no meaning to victory,\n"
 	.string "but still I will battle!\p"
-	.string "That is what makes me a TRAINER!$"
+	.string "That is what makes me a trainer!$"
 
 StarkMountain_Room2_Text_KeenanDefeat::
 	.string "I grow less certain still…$"
@@ -25,7 +25,7 @@ StarkMountain_Room2_EventScript_Kassandra::
 	end
 
 StarkMountain_Room2_Text_KassandraPost::
-	.string "The POKéMON here must battle each\n"
+	.string "The Pokémon here must battle each\n"
 	.string "other all the time.\p"
 	.string "That must be why they are so strong in\n"
 	.string "this area.$"
@@ -34,7 +34,7 @@ StarkMountain_Room2_Text_KassandraDefeat::
 	.string "Your dedication won out.$"
 
 StarkMountain_Room2_Text_KassandraIntro::
-	.string "You've come all this way for POKéMON?\n"
+	.string "You've come all this way for Pokémon?\n"
 	.string "You must be dedicated.$"
 
 StarkMountain_Room2_EventScript_Stefan::
@@ -76,7 +76,7 @@ StarkMountain_Room2_EventScript_Drake::
 	end
 
 StarkMountain_Room2_Text_DrakePost::
-	.string "My POKéMON seem to like it here a lot.$"
+	.string "My Pokémon seem to like it here a lot.$"
 
 StarkMountain_Room2_Text_DrakeDefeat::
 	.string "Losing isn't a happy occasion…$"
@@ -91,12 +91,12 @@ StarkMountain_Room2_EventScript_Jarrett::
 	end
 
 StarkMountain_Room2_Text_JarrettPost::
-	.string "I love seeing people who love POKéMON\n"
+	.string "I love seeing people who love Pokémon\n"
 	.string "more than anything!$"
 
 StarkMountain_Room2_Text_JarrettDefeat::
 	.string "Losing made it clear to me. You're crazy\n"
-	.string "about POKéMON!$"
+	.string "about Pokémon!$"
 
 StarkMountain_Room2_Text_JarrettIntro::
 	.string "Hear the howl of my iron fists! Howdy!\n"
@@ -111,7 +111,7 @@ StarkMountain_Room2_Text_SkylarPost::
 	.string "You can level all you want, but that\n"
 	.string "won't guarantee you any wins.\p"
 	.string "But we keep trying to get better.\n"
-	.string "That's what makes us TRAINERS.$"
+	.string "That's what makes us trainers.$"
 
 StarkMountain_Room2_Text_SkylarDefeat::
 	.string "We went down… We couldn't stick it\n"
@@ -205,7 +205,7 @@ StarkMountain_Room2_Text_RayDefeat::
 	.string "We weren't up to the task!$"
 
 StarkMountain_Room2_Text_RayIntro::
-	.string "My POKéMON can destroy anything. And\n"
+	.string "My Pokémon can destroy anything. And\n"
 	.string "you think you can win?!$"
 
 StarkMountain_Room2_EventScript_Abel::
@@ -214,15 +214,15 @@ StarkMountain_Room2_EventScript_Abel::
 	end
 
 StarkMountain_Room2_Text_AbelPost::
-	.string "The POKéMON you'll meet here won't\n"
+	.string "The Pokémon you'll meet here won't\n"
 	.string "make it easy for you to move onward.$"
 
 StarkMountain_Room2_Text_AbelDefeat::
-	.string "You're not a TRAINER that can be taken\n"
+	.string "You're not a trainer that can be taken\n"
 	.string "lightly!$"
 
 StarkMountain_Room2_Text_AbelIntro::
-	.string "The TRAINERS and POKéMON that gather\n"
+	.string "The trainers and Pokémon that gather\n"
 	.string "here aren't pushovers.\p"
 	.string "They all have tricks up their sleeves!$"
 
@@ -254,7 +254,7 @@ StarkMountain_Room2_Text_HarlanPost::
 
 StarkMountain_Room2_Text_HarlanDefeat::
 	.string "You've earned the right to be here.\n"
-	.string "Both you and your POKéMON.$"
+	.string "Both you and your Pokémon.$"
 
 StarkMountain_Room2_Text_HarlanIntro::
 	.string "What do you expect to achieve here?\n"
@@ -266,13 +266,13 @@ StarkMountain_Room2_EventScript_Kenny::
 	end
 
 StarkMountain_Room2_Text_KennyPost::
-	.string "The mythical POKéMON that sleeps deep\n"
+	.string "The mythical Pokémon that sleeps deep\n"
 	.string "in a volcano…\p"
-	.string "Could it be a dragon POKéMON?$"
+	.string "Could it be a dragon Pokémon?$"
 
 StarkMountain_Room2_Text_KennyDefeat::
 	.string "There's nothing left…$"
 
 StarkMountain_Room2_Text_KennyIntro::
-	.string "Are you seeking the mythical POKéMON,\n"
+	.string "Are you seeking the mythical Pokémon,\n"
 	.string "too? Let's battle, then!$"

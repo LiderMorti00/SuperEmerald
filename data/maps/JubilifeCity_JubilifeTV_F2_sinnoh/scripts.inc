@@ -36,14 +36,14 @@ JubilifeCity_JubilifeTV_F2_EventScript_PtNpc4::
 JubilifeCity_JubilifeTV_F2_Text_PtNpc4::
 	.string "That's a fine look!\p"
 	.string "I hope you get into collecting\n"
-	.string "Accessories for your POKéMON!$"
+	.string "Accessories for your Pokémon!$"
 
 JubilifeCity_JubilifeTV_F2_EventScript_PtNpc5::
 	msgbox JubilifeCity_JubilifeTV_F2_Text_PtNpc5, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F2_Text_PtNpc5::
-	.string "Ooh, your POKéMON are so very\n"
+	.string "Ooh, your Pokémon are so very\n"
 	.string "charming! How enchanting!\p"
 	.string "I would love to dress them up in my\n"
 	.string "boudoir and snap a photo…\p"
@@ -58,7 +58,7 @@ JubilifeCity_JubilifeTV_F2_EventScript_PtNpc6::
 	end
 
 JubilifeCity_JubilifeTV_F2_Text_PtNpc6_0::
-	.string "They display photos from TRAINERS you\n"
+	.string "They display photos from trainers you\n"
 	.string "been mixin' records with, right?\p"
 	.string "I hope you collect yerself some good\n"
-	.string "photos of dressed-up POKéMON!$"
+	.string "photos of dressed-up Pokémon!$"

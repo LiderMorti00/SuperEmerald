@@ -28,21 +28,21 @@ Route206_North_EventScript_SNDawnFather_G_N::
 	goto Route206_North_EventScript_SNDawnFather_End
 
 Route206_North_EventScript_SNDawnFather_T3::
-	.string "A POKéMON holding an EXP. SHARE will\n"
+	.string "A Pokémon holding an EXP. SHARE will\n"
 	.string "get some of the Exp. Points from\l"
 	.string "battle.\p"
 	.string "It will get Exp. Points even if it didn't\n"
 	.string "actually battle.\p"
 	.string "Therefore, it should be held by a\n"
-	.string "POKéMON you want to raise quickly.\p"
-	.string "Also, a POKéMON you get in a trade may\n"
+	.string "Pokémon you want to raise quickly.\p"
+	.string "Also, a Pokémon you get in a trade may\n"
 	.string "disobey you if it is too high in level.\p"
 	.string "Don't worry, though. It will obey if you\n"
-	.string "have enough GYM BADGES.$"
+	.string "have enough gym badges.$"
 
 Route206_North_EventScript_SNDawnFather_T2::
-	.string "Oh, my! You've met {STR_VAR_1} POKéMON!\p"
-	.string "Wonderful! Yes, bravo! PROFESSOR Rowan\n"
+	.string "Oh, my! You've met {STR_VAR_1} Pokémon!\p"
+	.string "Wonderful! Yes, bravo! Professor Rowan\n"
 	.string "should be delighted!\p"
 	.string "Here is something for you!$"
 
@@ -52,20 +52,20 @@ Route206_North_EventScript_SNDawnFather_NotYet::
 	end
 
 Route206_North_EventScript_SNDawnFather_NotYetT::
-	.string "You've met only {STR_VAR_1} POKéMON?\p"
+	.string "You've met only {STR_VAR_1} Pokémon?\p"
 	.string "Hmm… You've got to find at least 35.\p"
 	.string "If you can't, it will be tough to\n"
-	.string "complete the Sinnoh POKéDEX.$"
+	.string "complete the Sinnoh Pokédex.$"
 
 Route206_North_EventScript_SNDawnFather_T1::
 	.string "Hello! You must be {PLAYER}, the\n"
-	.string "TRAINER from Hoenn.\p"
-	.string "I'm PROFESSOR Rowan's assistant and\n"
+	.string "trainer from Hoenn.\p"
+	.string "I'm professor Rowan's assistant and\n"
 	.string "Dawn's father.\p"
 	.string "The professor asked me to help\n"
-	.string "TRAINERS on their adventures.\p"
+	.string "trainers on their adventures.\p"
 	.string "{PLAYER}, let me ask you, how many\n"
-	.string "POKéMON have you met?$"
+	.string "Pokémon have you met?$"
 
 Route206_North_EventScript_SNDawnFather_G_L::
 	msgbox Route206_North_EventScript_SNDawnFather_T1L, MSGBOX_DEFAULT
@@ -73,13 +73,13 @@ Route206_North_EventScript_SNDawnFather_G_L::
 
 Route206_North_EventScript_SNDawnFather_T1L::
 	.string "Hello! You must be {PLAYER}, the\n"
-	.string "TRAINER from Hoenn.\p"
-	.string "I'm PROFESSOR Rowan's assistant and\n"
+	.string "trainer from Hoenn.\p"
+	.string "I'm professor Rowan's assistant and\n"
 	.string "Lucas's father.\p"
 	.string "The professor asked me to help\n"
-	.string "TRAINERS on their adventures.\p"
+	.string "trainers on their adventures.\p"
 	.string "{PLAYER}, let me ask you, how many\n"
-	.string "POKéMON have you met?$"
+	.string "Pokémon have you met?$"
 
 Route206_North_EventScript_SNDawnFather_After::
 	msgbox Route206_North_EventScript_SNDawnFather_T3, MSGBOX_DEFAULT

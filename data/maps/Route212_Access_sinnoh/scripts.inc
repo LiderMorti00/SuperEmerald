@@ -8,7 +8,7 @@ Route212_Access_EventScript_PtNpc1::
 
 Route212_Access_Text_PtNpc1::
 	.string "I traveled a long way to take part in\n"
-	.string "these CONTESTS.$"
+	.string "these contests.$"
 
 Route212_Access_EventScript_PtNpc2::
 	lock
@@ -18,7 +18,7 @@ Route212_Access_EventScript_PtNpc2::
 	end
 
 Route212_Access_Text_PtNpc2_0::
-	.string "I've given my POKéMON lots of\n"
+	.string "I've given my Pokémon lots of\n"
 	.string "POKéBLOCKS.\p"
 	.string "I'm confident that we'll win our share\n"
-	.string "of CONTESTS.$"
+	.string "of contests.$"

@@ -10,7 +10,7 @@ FuegoIronworks_Inside_EventScript_Dillan::
 FuegoIronworks_Inside_Text_DillanPost::
 	.string "I toughened up my muscles from honest\n"
 	.string "work.\p"
-	.string "POKéMON have nothing on me!$"
+	.string "Pokémon have nothing on me!$"
 
 FuegoIronworks_Inside_Text_DillanDefeat::
 	.string "I burned out…$"

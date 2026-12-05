@@ -54,7 +54,7 @@ SafariZoneGate_EventScript_SlowpokeLady::
 	end
 
 SafariZone_Text_SlowpokeFan::
-	.string "There are many POKéMON to choose from,\n"
+	.string "There are many Pokémon to choose from,\n"
 	.string "but nothing beats the cuteness of\l"
 	.string "Slowpoke.\p"
 	.string "People often say that I look like one!$"
@@ -83,7 +83,7 @@ SafariZoneGate_EventScript_Girl::
 
 SafariZone_Text_FirstCatch::
 	.string "I have always wanted to catch my first\n"
-	.string "POKéMON at the Safari Zone.$"
+	.string "Pokémon at the Safari Zone.$"
 
 SafariZoneGate_EventScript_Kangaskhan::
 	lock
@@ -96,7 +96,7 @@ SafariZoneGate_EventScript_Kangaskhan::
 	end
 
 SafariZone_Text_Kangaskhan::
-	.string "Kangaskhan: ………………$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kangaskhan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ………………$"
 
 SafariZoneGate_EventScript_Engineer::
 	lock
@@ -108,5 +108,5 @@ SafariZoneGate_EventScript_Engineer::
 
 SafariZone_Text_JigglypuffTrainer::
 	.string "This Safari Zone is great!\n"
-	.string "I just kept going after POKéMON!\p"
+	.string "I just kept going after Pokémon!\p"
 	.string "That made my Jigglypuff upset though.$"

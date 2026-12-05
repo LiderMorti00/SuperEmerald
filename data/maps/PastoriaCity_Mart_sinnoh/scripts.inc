@@ -10,7 +10,7 @@ PastoriaCity_Mart_EventScript_PtNpc1::
 	end
 
 PastoriaCity_Mart_Text_PtNpc1_0::
-	.string "The POKéMON Croagunk is the city's\n"
+	.string "The Pokémon Croagunk is the city's\n"
 	.string "official mascot.\p"
 	.string "Croagunk sure is purdy--we're hopin'\n"
 	.string "it'll get popular 'round the world.$"
@@ -24,8 +24,8 @@ PastoriaCity_Mart_EventScript_PtNpc2::
 
 PastoriaCity_Mart_Text_PtNpc2_0::
 	.string "Put Seals on the Capsule, then put it\n"
-	.string "on a POKé BALL…\p"
-	.string "And done! Another POKé BALL made by\n"
+	.string "on a Poké Ball…\p"
+	.string "And done! Another Poké Ball made by\n"
 	.string "me! It's one of a kind!\p"
 	.string "Giggle… Are you using Ball Capsules?$"
 

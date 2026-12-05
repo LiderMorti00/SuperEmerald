@@ -22,7 +22,7 @@ OlivineCity_PortOutside_EventScript_AquaAvailable::
 	end
 
 OlivineCity_PortOutside_Text_AquaAvailable::
-	.string "Heading for Kanto, CHAMPION?\p"
+	.string "Heading for Kanto, champion?\p"
 	.string "The S.S. Aqua sails to Vermilion.\n"
 	.string "Ask the sailor inside about it.$"
 

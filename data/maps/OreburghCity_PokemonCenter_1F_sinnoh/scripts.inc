@@ -16,7 +16,7 @@ OreburghCity_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc1::
-	.string "I sense a strong TRAINER… Could\n"
+	.string "I sense a strong trainer… Could\n"
 	.string "it be you?$"
 
 OreburghCity_PokemonCenter_1F_EventScript_PtNpc2::
@@ -24,19 +24,19 @@ OreburghCity_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc2::
-	.string "Switch on the PC at any POKéMON\n"
+	.string "Switch on the PC at any Pokémon\n"
 	.string "CENTER.\p"
 	.string "Connect to “Someone's PC” and access\n"
-	.string "the POKéMON Storage System.\p"
+	.string "the Pokémon Storage System.\p"
 	.string "That's all you need to do to store or\n"
-	.string "bring out your POKéMON.$"
+	.string "bring out your Pokémon.$"
 
 OreburghCity_PokemonCenter_1F_EventScript_PtNpc3::
 	msgbox OreburghCity_PokemonCenter_1F_Text_PtNpc3, MSGBOX_NPC
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc3::
-	.string "Yay! I traded with a TRAINER from\n"
+	.string "Yay! I traded with a trainer from\n"
 	.string "Johto in the Union Room upstairs!$"
 
 OreburghCity_PokemonCenter_1F_EventScript_PtNpc4::
@@ -52,7 +52,7 @@ OreburghCity_PokemonCenter_1F_Text_PtNpc4::
 	.string "Galactic?!\p"
 	.string "They make wonderful claims of a dream\n"
 	.string "energy source on one hand…\p"
-	.string "But rumor has it, they steal POKéMON\n"
+	.string "But rumor has it, they steal Pokémon\n"
 	.string "from others by force.\p"
 	.string "It's a mystery! They're mysterious!\n"
 	.string "Isn't anyone investigating them?$"
@@ -66,7 +66,7 @@ OreburghCity_PokemonCenter_1F_Text_PtNpc4_SNVar0::
 	.string "Hmmm! What, or who, is this Team\n"
 	.string "Galactic?!\p"
 	.string "Lately, they've renounced such acts as\n"
-	.string "stealing POKéMON.\p"
+	.string "stealing Pokémon.\p"
 	.string "They're still involved in developing\n"
 	.string "dream energies, but ethically now.$"
 

@@ -20,7 +20,7 @@ Text_DoubleEdgeTeach::
 	.string "technique?$"
 
 Text_DoubleEdgeWhichMon::
-	.string "Which POKéMON should I teach\n"
+	.string "Which Pokémon should I teach\n"
 	.string "DOUBLE-EDGE?$"
 
 Text_DoubleEdgeDeclined::

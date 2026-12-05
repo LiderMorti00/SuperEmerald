@@ -46,13 +46,13 @@ SinnohVictoryRoad_2F_EventScript_Clayton::
 SinnohVictoryRoad_2F_Text_ClaytonPost::
 	.string "Rather than navigating Victory Road, I\n"
 	.string "have a much better time putting\p"
-	.string "young TRAINERS like you to the test.$"
+	.string "young trainers like you to the test.$"
 
 SinnohVictoryRoad_2F_Text_ClaytonDefeat::
 	.string "Brilliant!$"
 
 SinnohVictoryRoad_2F_Text_ClaytonIntro::
-	.string "Let me see how well your POKéMON can\n"
+	.string "Let me see how well your Pokémon can\n"
 	.string "battle!$"
 
 SinnohVictoryRoad_2F_EventScript_AlKay::
@@ -64,7 +64,7 @@ SinnohVictoryRoad_2F_Text_AlKayPost::
 	.string "That was a good battle.$"
 
 SinnohVictoryRoad_2F_Text_AlKayNotEnough::
-	.string "You need two POKéMON to battle us!$"
+	.string "You need two Pokémon to battle us!$"
 
 SinnohVictoryRoad_2F_Text_AlKayDefeat::
 	.string "I lost!$"

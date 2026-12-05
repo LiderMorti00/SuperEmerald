@@ -17,7 +17,7 @@ VeilstoneCity_PrizeExchange_EventScript_PtNpc2::
 
 VeilstoneCity_PrizeExchange_Text_PtNpc2::
 	.string "I used to be able to tell what type\n"
-	.string "a POKéMON's Hidden Power would be.\p"
+	.string "a Pokémon's Hidden Power would be.\p"
 	.string "…But lately my own hidden power has\n"
 	.string "gone quiet. How sad!$"
 

@@ -19,7 +19,7 @@ ThreeIsland_House5_Text_ImNotLostelle::
 	.string "I'm not Lostelle.\p"
 	.string "She's probably gone to the\n"
 	.string "Berry Forest, I think.\p"
-	.string "She picks BERRIES there for making\n"
+	.string "She picks berries there for making\n"
 	.string "lunch.$"
 
 ThreeIsland_House5_Text_IllGoPlayWithLostelle::

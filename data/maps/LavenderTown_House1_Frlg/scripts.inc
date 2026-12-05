@@ -31,7 +31,7 @@ LavenderTown_House1_EventScript_Cubone::
 	end
 
 LavenderTown_House1_Text_Cubone::
-	.string "Cubone: Kyarugoo!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cubone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kyarugoo!$"
 
 LavenderTown_House1_Text_RocketsKilledCubonesMother::
 	.string "Those horrible ROCKETS!\n"

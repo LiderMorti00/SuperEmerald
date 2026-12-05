@@ -47,22 +47,22 @@ ValorLakefront_EventScript_SNCynthia_Potion::
 	end
 
 ValorLakefront_EventScript_SNCynthia_T3::
-	.string "Cynthia: I went on a big adventure with\n"
-	.string "a POKéDEX when I was younger.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I went on a big adventure with\n"
+	.string "a Pokédex when I was younger.\p"
 	.string "I hope you get to meet every kind of\n"
-	.string "POKéMON there is to see.\p"
+	.string "Pokémon there is to see.\p"
 	.string "It may help you with the secret of the\n"
-	.string "mirage POKéMON.\p"
+	.string "mirage Pokémon.\p"
 	.string "See you later!$"
 
 ValorLakefront_EventScript_SNCynthia_T2::
 	.string "Anyway, what you should do is use this\n"
 	.string "medicine on the Psyduck.\p"
-	.string "You're working on a POKéDEX, so it\n"
+	.string "You're working on a Pokédex, so it\n"
 	.string "would be worthwhile for you.$"
 
 ValorLakefront_Text_SNHaventSeen::
-	.string "Cynthia: You haven't seen them? By the\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You haven't seen them? By the\n"
 	.string "café on Route 210.\p"
 	.string "There's a group of Psyduck huddled\n"
 	.string "with their heads in their, uh,\p"
@@ -73,20 +73,20 @@ ValorLakefront_EventScript_SNCynthia_Seen::
 	goto ValorLakefront_EventScript_SNCynthia_Potion
 
 ValorLakefront_EventScript_SNCynthia_T1::
-	.string "Cynthia: Yes, that's right. By the café\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yes, that's right. By the café\n"
 	.string "on Route 210.\p"
 	.string "You've seen that group of Psyduck\n"
 	.string "huddled with their heads in their,\p"
 	.string "uh, hands…?$"
 
 ValorLakefront_Text_SNPsyduck::
-	.string "Cynthia: So, getting back to what I\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So, getting back to what I\n"
 	.string "started saying earlier…\p"
 	.string "Have you seen the group of Psyduck on\n"
 	.string "Route 210?$"
 
 ValorLakefront_Text_SNHesYourFriend::
-	.string "Cynthia: He's your friend?\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} He's your friend?\p"
 	.string "He's more impatient than he is\n"
 	.string "energetic, isn't he?$"
 
@@ -107,12 +107,12 @@ ValorLakefront_Text_SNSister::
 	.string "Oh, OK.$"
 
 ValorLakefront_Text_SNBarry0::
-	.string "{RIVAL}: Hey, {PLAYER}!\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, {PLAYER}!\n"
 	.string "Where'd that Galactic goon run off to?$"
 
 ValorLakefront_Text_SNIHadToTalk::
-	.string "Cynthia: Oh, hello, long time no see! How\n"
-	.string "is your POKéDEX filling up?\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hello, long time no see! How\n"
+	.string "is your Pokédex filling up?\p"
 	.string "I came to research the folklore about\n"
 	.string "the lake, but…\p"
 	.string "Well, it doesn't appear as if the lake is\n"
@@ -121,9 +121,9 @@ ValorLakefront_Text_SNIHadToTalk::
 	.string "They say there is an island inside the\n"
 	.string "lake.\p"
 	.string "And inside that island is a mirage of a\n"
-	.string "POKéMON.\p"
+	.string "Pokémon.\p"
 	.string "No one must enter the chamber of that\n"
-	.string "POKéMON…\p"
+	.string "Pokémon…\p"
 	.string "Oh, that's right! I had to talk to you\n"
 	.string "about something else…$"
 

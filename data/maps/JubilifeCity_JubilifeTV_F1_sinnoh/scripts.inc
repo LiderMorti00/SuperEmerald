@@ -10,7 +10,7 @@ JubilifeCity_JubilifeTV_F1_Text_PtNpc1::
 	.string "They keep track of official records\n"
 	.string "here.\p"
 	.string "Things like winning streaks, or how\n"
-	.string "many POKéMON you've caught.\p"
+	.string "many Pokémon you've caught.\p"
 	.string "You can check everyone's records up\n"
 	.string "on the third floor.$"
 
@@ -28,11 +28,11 @@ JubilifeCity_JubilifeTV_F1_EventScript_PtNpc3::
 
 JubilifeCity_JubilifeTV_F1_Text_PtNpc3::
 	.string "The TV station interviews all sorts of\n"
-	.string "TRAINERS for its shows.\p"
+	.string "trainers for its shows.\p"
 	.string "After all, people want to know about\n"
-	.string "good TRAINERS and what they say.\p"
+	.string "good trainers and what they say.\p"
 	.string "Personally, I'd like to learn more\n"
-	.string "about GYM LEADERS.\p"
+	.string "about gym leaders.\p"
 	.string "I'd also like to hear about the tough\n"
 	.string "Elite Four of the Pokémon League.$"
 
@@ -49,7 +49,7 @@ JubilifeCity_JubilifeTV_F1_EventScript_PtNpc5::
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_PtNpc5::
-	.string "I heard a famous TRAINER is being\n"
+	.string "I heard a famous trainer is being\n"
 	.string "interviewed today!$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_PtNpc6::
@@ -61,7 +61,7 @@ JubilifeCity_JubilifeTV_F1_EventScript_PtNpc6::
 
 JubilifeCity_JubilifeTV_F1_Text_PtNpc6_0::
 	.string "We have a Fitting Room on the second\n"
-	.string "floor for dressing up POKéMON.\p"
+	.string "floor for dressing up Pokémon.\p"
 	.string "It's being redecorated right now,\n"
 	.string "though. Sorry about that!$"
 
@@ -184,10 +184,10 @@ JubilifeCity_JubilifeTV_F1_Text_SNLotMiss::
 JubilifeCity_JubilifeTV_F1_Text_SNLotNumber::
 	.string "Your Loto Ticket number is {STR_VAR_1}.\p"
 	.string "Now, let's see if it matches the ID No.\n"
-	.string "of any of your POKéMON.$"
+	.string "of any of your Pokémon.$"
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotLookUp::
-	.string "First, I'll look up today's POKéMON\n"
+	.string "First, I'll look up today's Pokémon\n"
 	.string "Lottery Corner lucky number.\p"
 	.string "…$"
 
@@ -200,10 +200,10 @@ JubilifeCity_JubilifeTV_F1_Text_SNLotNoT::
 	.string "Oh. I see. Please do visit us again.$"
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotIntro::
-	.string "This is the POKéMON Lottery Corner. I'm\n"
+	.string "This is the Pokémon Lottery Corner. I'm\n"
 	.string "FELICITY, your attendant today.\p"
 	.string "If your drawn number matches the ID\n"
-	.string "No. of any of your POKéMON,\p"
+	.string "No. of any of your Pokémon,\p"
 	.string "you could win fabulous gifts.\p"
 	.string "Would you like to check today's lucky\n"
 	.string "number?$"

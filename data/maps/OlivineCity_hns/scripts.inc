@@ -11,7 +11,7 @@ OlivineCity_EventScript_Youngster::
 
 OlivineCity_Text_YoungsterPokegear::
 	.string "That thing you have--\n"
-	.string "it's a POKéNAV, right?\l"
+	.string "it's a PokéNav, right?\l"
 	.string "Wow, that's cool.$"
 
 OlivineCity_EventScript_Sailor2::
@@ -25,11 +25,11 @@ OlivineCity_EventScript_Sailor2::
 OlivineCity_Text_Sailor2::
 	.string "The league has Jasmine\n"
 	.string "pegged as the sixth\l"
-	.string "strongest GYM LEADER!\p"
+	.string "strongest gym leader!\p"
 	.string "Hah! That's a load of crud.\p"
 	.string "There's no way Pryce could\n"
 	.string "hurt Jasmine's STEEL-type\l"
-	.string "POKéMON!\p"
+	.string "Pokémon!\p"
 	.string "Bureaucracy if you ask me.\p"
 	.string "She's something to be feared,\n"
 	.string "that's for sure!$"
@@ -63,7 +63,7 @@ OlivineCity_EventScript_Machoke::
 	end
 
 OlivineCity_Text_Machoke::
-	.string "Machoke: CHO!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machoke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} CHO!$"
 
 SE_J_OlivineCity_hns_OlivineCity_EventScript_Item_ChargeBeam::
 	finditem ITEM_TM_SHOCK_WAVE

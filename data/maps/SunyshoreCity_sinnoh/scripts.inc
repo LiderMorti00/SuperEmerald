@@ -7,7 +7,7 @@ SunyshoreCity_EventScript_PtNpc1::
 
 SunyshoreCity_Text_PtNpc1::
 	.string "That giant rock… Isn't it really a\n"
-	.string "POKéMON?$"
+	.string "Pokémon?$"
 
 SunyshoreCity_EventScript_PtNpc2::
 	msgbox SunyshoreCity_Text_PtNpc2, MSGBOX_NPC
@@ -15,7 +15,7 @@ SunyshoreCity_EventScript_PtNpc2::
 
 SunyshoreCity_Text_PtNpc2::
 	.string "The city uses a lot of electricity,\n"
-	.string "especially the lighthouse and the GYM.\p"
+	.string "especially the lighthouse and the gym.\p"
 	.string "They finally decided to turn all the\n"
 	.string "city's roads into giant solar panels.\p"
 	.string "Sunyshore is the Sunshine City, so\n"
@@ -27,7 +27,7 @@ SunyshoreCity_EventScript_PtNpc3::
 
 SunyshoreCity_Text_PtNpc3::
 	.string "This is a major port town. And…\p"
-	.string "It's the gateway to the POKéMON\n"
+	.string "It's the gateway to the Pokémon\n"
 	.string "LEAGUE.$"
 
 SunyshoreCity_EventScript_PtNpc4::
@@ -35,7 +35,7 @@ SunyshoreCity_EventScript_PtNpc4::
 	end
 
 SunyshoreCity_Text_PtNpc4::
-	.string "The GYM LEADER uses too much\n"
+	.string "The gym leader uses too much\n"
 	.string "electricity!\p"
 	.string "He needs to think about the city's\n"
 	.string "power needs, too!$"
@@ -46,7 +46,7 @@ SunyshoreCity_EventScript_PtNpc5::
 
 SunyshoreCity_Text_PtNpc5::
 	.string "Whatever the environment, people and\n"
-	.string "POKéMON adapt to live there.\p"
+	.string "Pokémon adapt to live there.\p"
 	.string "That's what we all do to survive.$"
 
 SunyshoreCity_EventScript_PtSign1::

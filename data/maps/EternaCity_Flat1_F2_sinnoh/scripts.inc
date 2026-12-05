@@ -15,7 +15,7 @@ EternaCity_Flat1_F2_EventScript_PtNpc2::
 	end
 
 EternaCity_Flat1_F2_Text_PtNpc2::
-	.string "Gardenia, our GYM LEADER, goes out to\n"
+	.string "Gardenia, our gym leader, goes out to\n"
 	.string "Eterna Forest every so often.\p"
 	.string "I always wonder what she does there.$"
 
@@ -26,5 +26,5 @@ EternaCity_Flat1_F2_EventScript_PtNpc3::
 EternaCity_Flat1_F2_Text_PtNpc3::
 	.string "The move RECYCLE is to be used during\n"
 	.string "battle.\p"
-	.string "When you use RECYCLE, a POKéMON can\n"
+	.string "When you use RECYCLE, a Pokémon can\n"
 	.string "use its item once again.$"

@@ -14,7 +14,7 @@ GoldenrodDeptStore3_EventScript_Nerd::
 GoldenrodDeptStore_Text_3FSuperNerd::
     .string "I, I, I'm really impatient!\p"
     .string "I use X SPEED in battle to speed up\n"
-    .string "my POKéMON.$"
+    .string "my Pokémon.$"
 
 GoldenrodDeptStore3_EventScript_Rocker::
 	lock

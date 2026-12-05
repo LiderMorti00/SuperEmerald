@@ -43,10 +43,10 @@ IronIsland_EventScript_SNRiley_Leave::
 	end
 
 IronIsland_EventScript_SNRiley_T2::
-	.string "Riley: That Hidden Machine contains\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That Hidden Machine contains\n"
 	.string "the move STRENGTH.\p"
 	.string "To use it out of battle, you need the\n"
-	.string "Mine BADGE from Canalave GYM.\p"
+	.string "Mine badge from Canalave Gym.\p"
 	.string "I'll be training inside. You can join me\n"
 	.string "if you'd like.$"
 
@@ -55,19 +55,19 @@ IronIsland_EventScript_SNRiley_HasBadge::
 	goto IronIsland_EventScript_SNRiley_Leave
 
 IronIsland_EventScript_SNRiley_T3::
-	.string "Riley: That Hidden Machine contains\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That Hidden Machine contains\n"
 	.string "the move STRENGTH.\p"
 	.string "To use it out of battle, you need the\n"
-	.string "BADGE from Canalave GYM…\p"
+	.string "badge from Canalave Gym…\p"
 	.string "Oh, never mind, you've already got the\n"
-	.string "Mine BADGE. My bad.\p"
+	.string "Mine badge. My bad.\p"
 	.string "I'll be training inside. You can join me\n"
 	.string "if you'd like.$"
 
 IronIsland_EventScript_SNRiley_T1::
 	.string "…You are?\p"
 	.string "OK, you're {PLAYER}. I'm Riley.\p"
-	.string "I'm a TRAINER, and yes, it is a bit odd\n"
+	.string "I'm a trainer, and yes, it is a bit odd\n"
 	.string "that I would be training here.\p"
 	.string "Anyway, it's always nice to meet\n"
-	.string "another TRAINER. Here's a gift.$"
+	.string "another trainer. Here's a gift.$"

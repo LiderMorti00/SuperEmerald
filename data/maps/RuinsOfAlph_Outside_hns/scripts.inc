@@ -25,7 +25,7 @@ RuinsOfAlph_Outside_Text_SuperNerdStan_After::
 	.string "The RUINS are from about 1500\n"
 	.string "years ago.\p"
 	.string "Nobody knows who built them.\p"
-	.string "It's also not known if the POKéMON\n"
+	.string "It's also not known if the Pokémon\n"
 	.string "statues have any meaning.\p"
 	.string "It's all one big mystery…$"
 
@@ -49,7 +49,7 @@ RuinsOfAlph_Outside_EventScript_Quagsire::
 	end
 
 RuinsOfAlph_Outside_Text_Quagsire::
-	.string "Quagsire: Quag Quag$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Quagsire:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quag Quag$"
 
 RuinsOfAlph_Outside_EventScript_Youngster1::
 	lock

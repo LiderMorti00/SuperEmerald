@@ -12,7 +12,7 @@ GoldenrodCity_EventScript_Lass::
 
 GoldenrodCity_Text_Lass::
 	.string "That man inside rates your\n"
-	.string "POKéMON nicknames.\p"
+	.string "Pokémon nicknames.\p"
 	.string "He can even rename them.$"
 
 GoldenrodCity_EventScript_Hiker::
@@ -115,7 +115,7 @@ GoldenrodCity_EventScript_Snubbull::
 	end
 
 GoldenrodCity_Text_Snubbull::
-	.string "Snubbull: SNUUUBUUUULL!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Snubbull:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} SNUUUBUUUULL!$"
 
 GoldenrodCity_EventScript_Mime::
 	lock
@@ -139,7 +139,7 @@ GoldenrodCity_EventScript_Woman::
 	end
 
 GoldenrodCity_Text_Woman::
-	.string "I used to train in Whitney's GYM,\n"
+	.string "I used to train in Whitney's gym,\n"
 	.string "but all her crying gave me a\l"
 	.string "headache.$"
 
@@ -152,9 +152,9 @@ GoldenrodCity_EventScript_Beauty::
 	end
 
 GoldenrodCity_Text_Beauty::
-	.string "This is the Goldenrod GYM!\p"
+	.string "This is the Goldenrod Gym!\p"
 	.string "Our leader Whitney is the cutest\n"
-	.string "GYM LEADER in all of Johto!$"
+	.string "gym leader in all of Johto!$"
 
 GoldenrodCity_EventScript_SignRadio::
 	lock

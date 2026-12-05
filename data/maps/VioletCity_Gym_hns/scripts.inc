@@ -3,15 +3,15 @@ VioletCity_Gym_hns_MapScripts::
 
 
 VioletGym_Text_Falkner_Intro::
-	.string "I'm Falkner, the Violet POKéMON\n"
-	.string "GYM leader!\p"
+	.string "I'm Falkner, the Violet Pokémon\n"
+	.string "gym leader!\p"
 	.string "People say you can clip\n"
-	.string "FLYING-type POKéMON's wings\p"
+	.string "FLYING-type Pokémon's wings\p"
 	.string "with a jolt of electricity…\n"
 	.string "I won't allow such insults to bird\l"
-	.string "POKéMON!\p"
+	.string "Pokémon!\p"
 	.string "I'll show you the real power\n"
-	.string "of the magnificent bird POKéMON!$"
+	.string "of the magnificent bird Pokémon!$"
 
 SE_J_VioletCity_Gym_hns_VioletCity_Gym_EventScript_Falkner::
 	msgbox VioletGym_Text_Falkner_Intro, MSGBOX_NPC
@@ -24,7 +24,7 @@ VioletCity_Gym_EventScript_Abe::
 
 VioletGym_Text_BirdKeeperAbe_After::
 	.string "This is pathetic, losing to some\n"
-	.string "rookie TRAINER…$"
+	.string "rookie trainer…$"
 
 VioletGym_Text_BirdKeeperAbe_Beaten::
 	.string "This can't be true!$"
@@ -49,7 +49,7 @@ VioletGym_Text_BirdKeeperRod_Beaten::
 VioletGym_Text_BirdKeeperRod_Seen::
 	.string "The keyword is guts!\p"
 	.string "Those here are training night and\n"
-	.string "day to become bird POKéMON masters.\p"
+	.string "day to become bird Pokémon masters.\p"
 	.string "Come on!$"
 
 VioletCity_Gym_EventScript_GymGuy::
@@ -64,7 +64,7 @@ VioletCity_Gym_EventScript_GymGuy::
 VioletGym_Text_GymGuide_Intro::
 	.string "Falkner's birds can swoop in fast.\p"
 	.string "Save an ELECTRIC or ROCK move for\n"
-	.string "his Pidgeot. It's holding a BERRY!$"
+	.string "his Pidgeot. It's holding a berry!$"
 
 VioletCity_Gym_EventScript_GymGuy2::
 	msgbox VioletGym_Text_GymGuide_Win, MSGBOX_DEFAULT

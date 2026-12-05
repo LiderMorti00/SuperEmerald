@@ -1673,7 +1673,7 @@ static const struct MatchCallText *GetGeneralMatchCallText(int matchCallId, u8 *
 static void BuildMatchCallString(int matchCallId, const struct MatchCallText *matchCallText, u8 *str)
 {
     PopulateMatchCallStringVars(matchCallId, matchCallText->stringVarFuncIds);
-    StringExpandPlaceholders(str, matchCallText->text);
+    StringExpandDialogue(str, matchCallText->text);
 }
 
 static void PopulateMatchCallStringVars(int matchCallId, const s8 *stringVarFuncIds)

@@ -10,7 +10,7 @@ Route209_EventScript_Albert::
 	end
 
 Route209_Text_AlbertPost::
-	.string "It's obvious you raise your POKéMON\n"
+	.string "It's obvious you raise your Pokémon\n"
 	.string "with a lot of love.$"
 
 Route209_EventScript_Albert_Rematch::
@@ -19,12 +19,12 @@ Route209_EventScript_Albert_Rematch::
 	end
 
 Route209_Text_AlbertDefeat::
-	.string "Good stuff! Your POKéMON are in\n"
+	.string "Good stuff! Your Pokémon are in\n"
 	.string "impeccable condition.$"
 
 Route209_Text_AlbertIntro::
 	.string "Let me see how much you've raised your\n"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 
 Route209_EventScript_Jennifer::
 	trainerbattle_single TRAINER_SHIRLEY_SINNOH, Route209_Text_JenniferIntro, Route209_Text_JenniferDefeat
@@ -34,7 +34,7 @@ Route209_EventScript_Jennifer::
 	end
 
 Route209_Text_JenniferPost::
-	.string "Raise your POKéMON with lots of love,\n"
+	.string "Raise your Pokémon with lots of love,\n"
 	.string "and they'll bond closely with you.$"
 
 Route209_EventScript_Jennifer_Rematch::
@@ -47,7 +47,7 @@ Route209_Text_JenniferDefeat::
 	.string "care!$"
 
 Route209_Text_JenniferIntro::
-	.string "Please, let me battle the POKéMON\n"
+	.string "Please, let me battle the Pokémon\n"
 	.string "you've raised!$"
 
 Route209_EventScript_Shelley::
@@ -57,16 +57,16 @@ Route209_EventScript_Shelley::
 
 Route209_Text_ShelleyPost::
 	.string "While working the ranch, I get to raise\n"
-	.string "my POKéMON, too.\p"
+	.string "my Pokémon, too.\p"
 	.string "I'd say it's the best of both worlds!$"
 
 Route209_Text_ShelleyDefeat::
 	.string "Fancy folks like you have fancy\n"
-	.string "POKéMON too, it looks like.$"
+	.string "Pokémon too, it looks like.$"
 
 Route209_Text_ShelleyIntro::
 	.string "Say, honey, where'd you come from?\n"
-	.string "What kinds of POKéMON are you with?$"
+	.string "What kinds of Pokémon are you with?$"
 
 Route209_EventScript_Richard::
 	trainerbattle_single TRAINER_GARRET_SINNOH, Route209_Text_RichardIntro, Route209_Text_RichardDefeat
@@ -83,7 +83,7 @@ Route209_Text_RichardDefeat::
 
 Route209_Text_RichardIntro::
 	.string "I jog every morning to keep my\n"
-	.string "POKéMON fit.$"
+	.string "Pokémon fit.$"
 
 Route209_EventScript_Raul::
 	trainerbattle_single TRAINER_MARK_SINNOH, Route209_Text_RaulIntro, Route209_Text_RaulDefeat
@@ -109,8 +109,8 @@ Route209_EventScript_Danielle::
 	end
 
 Route209_Text_DaniellePost::
-	.string "I don't want to be a TRAINER. I want to\n"
-	.string "be a POKéMON!$"
+	.string "I don't want to be a trainer. I want to\n"
+	.string "be a Pokémon!$"
 
 Route209_EventScript_Danielle_Rematch::
 	trainerbattle_rematch TRAINER_GRUNT_MT_CHIMNEY_1_SINNOH, Route209_Text_DanielleIntro, Route209_Text_DanielleDefeat
@@ -121,7 +121,7 @@ Route209_Text_DanielleDefeat::
 	.string "So sad… So bitter…$"
 
 Route209_Text_DanielleIntro::
-	.string "Hi, hi! I'm a POKéMON!$"
+	.string "Hi, hi! I'm a Pokémon!$"
 
 Route209_EventScript_EmmaLil::
 	trainerbattle_double TRAINER_LUIS_SINNOH, Route209_Text_EmmaLilIntro, Route209_Text_EmmaLilDefeat, Route209_Text_EmmaLilNotEnough
@@ -129,19 +129,19 @@ Route209_EventScript_EmmaLil::
 	end
 
 Route209_Text_EmmaLilPost::
-	.string "Emma: That was awesome! Are you maybe\n"
-	.string "a POKéMON genius?\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That was awesome! Are you maybe\n"
+	.string "a Pokémon genius?\p"
 	.string "You're well deserving of respect!$"
 
 Route209_Text_EmmaLilNotEnough::
 	.string "We won't talk to people who have only\n"
-	.string "one POKéMON!$"
+	.string "one Pokémon!$"
 
 Route209_Text_EmmaLilDefeat::
-	.string "Emma: Waaah!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Waaah!$"
 
 Route209_Text_EmmaLilIntro::
-	.string "Emma: We're tough because we battle\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're tough because we battle\n"
 	.string "together!$"
 
 Route209_EventScript_TySue::
@@ -150,20 +150,20 @@ Route209_EventScript_TySue::
 	end
 
 Route209_Text_TySuePost::
-	.string "Ty: Sue, even in defeat, you're so\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sue, even in defeat, you're so\n"
 	.string "beautiful…!$"
 
 Route209_Text_TySueNotEnough::
-	.string "Ty: I don't want to do anything\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I don't want to do anything\n"
 	.string "without Sue…\p"
-	.string "Bring two POKéMON at least, OK?$"
+	.string "Bring two Pokémon at least, OK?$"
 
 Route209_Text_TySueDefeat::
-	.string "Ty: I only have eyes for Sue. Maybe\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I only have eyes for Sue. Maybe\n"
 	.string "that's why we lost?$"
 
 Route209_Text_TySueIntro::
-	.string "Ty: You're not supposed to intrude on\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're not supposed to intrude on\n"
 	.string "my time with Sue!$"
 
 Route209_EventScript_PtNpc1::
@@ -171,7 +171,7 @@ Route209_EventScript_PtNpc1::
 	end
 
 Route209_Text_PtNpc1::
-	.string "Where departed POKéMON sleep… This\n"
+	.string "Where departed Pokémon sleep… This\n"
 	.string "is the Lost Tower.$"
 
 Route209_EventScript_SNFisher_Done::
@@ -196,7 +196,7 @@ Route209_EventScript_SNFisher_Ask::
 Route209_EventScript_SNFisher_After::
 	.string "First, you face any body of water, then\n"
 	.string "you use your fishing rod.\p"
-	.string "Next, you must focus! If a POKéMON\n"
+	.string "Next, you must focus! If a Pokémon\n"
 	.string "bites, “!” appears.\p"
 	.string "That's your cue to reel it in!$"
 

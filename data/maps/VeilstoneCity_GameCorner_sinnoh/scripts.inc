@@ -41,8 +41,8 @@ VeilstoneCity_GameCorner_EventScript_Girl::
 
 VeilstoneCity_GameCorner_Text_SNNothingGoingMyWay::
 	.string "Sigh… Nothing's going my way today…\p"
-	.string "Are you a TRAINER? Did you battle the\n"
-	.string "GYM LEADER?\p"
+	.string "Are you a trainer? Did you battle the\n"
+	.string "gym leader?\p"
 	.string "She happens to be my daughter. She's\n"
 	.string "some kind of tough!$"
 
@@ -115,12 +115,12 @@ VeilstoneCity_GameCorner_EventScript_Cook::
 	end
 
 VeilstoneCity_GameCorner_Text_EasyToLoseTrackOfTime::
-	.string "When a POKé BALL appears, it's a chance\n"
+	.string "When a Poké Ball appears, it's a chance\n"
 	.string "to line up slot marks.\p"
 	.string "Replays and Pikachu line up even if\n"
 	.string "you don't make an effort.\p"
 	.string "But you need to aim for better marks,\n"
-	.string "like POKé BALLS and Moon Stones.$"
+	.string "like Poké Balls and Moon Stones.$"
 
 SE_S_VeilstoneCity_GameCorner_VeilstoneCity_GameCorner_EventScript_PrizeCornerTMs::
 	msgbox VeilstoneCity_GameCorner_Text_ExchangeCoinsForPrizes, MSGBOX_NPC

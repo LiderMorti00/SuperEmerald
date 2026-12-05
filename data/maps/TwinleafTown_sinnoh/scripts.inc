@@ -7,9 +7,9 @@ TwinleafTown_EventScript_PtNpc1::
 	end
 
 TwinleafTown_Text_PtNpc1::
-	.string "It's true that wild POKéMON do attack\n"
+	.string "It's true that wild Pokémon do attack\n"
 	.string "people sometimes…\p"
-	.string "But, POKéMON also open their hearts\n"
+	.string "But, Pokémon also open their hearts\n"
 	.string "to you, so you can become friends.$"
 
 TwinleafTown_EventScript_PtNpc2::

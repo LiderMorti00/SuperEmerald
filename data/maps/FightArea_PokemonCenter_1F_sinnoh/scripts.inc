@@ -32,9 +32,9 @@ FightArea_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 FightArea_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "The best TRAINERS from around the\n"
+	.string "The best trainers from around the\n"
 	.string "country…\p"
-	.string "No, the best TRAINERS from around the\n"
+	.string "No, the best trainers from around the\n"
 	.string "world gather at the Battle Zone.$"
 
 FightArea_PokemonCenter_1F_EventScript_PtNpc3::
@@ -46,7 +46,7 @@ FightArea_PokemonCenter_1F_EventScript_PtNpc3::
 
 FightArea_PokemonCenter_1F_Text_PtNpc3_0::
 	.string "To toughen myself! To toughen my\n"
-	.string "POKéMON!\p"
+	.string "Pokémon!\p"
 	.string "For that alone, I have come!$"
 
 SE_FightArea_PC_OnTransition::

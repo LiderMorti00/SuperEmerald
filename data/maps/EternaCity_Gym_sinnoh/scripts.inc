@@ -57,7 +57,7 @@ EternaCity_Gym_EventScript_Caroline::
 	end
 
 EternaCity_Gym_Text_CarolinePost::
-	.string "Gardenia loves GRASS-type POKéMON\n"
+	.string "Gardenia loves GRASS-type Pokémon\n"
 	.string "more than anything.$"
 
 EternaCity_Gym_Text_CarolineDefeat::
@@ -73,13 +73,13 @@ EternaCity_Gym_EventScript_Jenna::
 
 EternaCity_Gym_Text_JennaPost::
 	.string "FIRE and FLYING moves are strong\n"
-	.string "against GRASS POKéMON.$"
+	.string "against GRASS Pokémon.$"
 
 EternaCity_Gym_Text_JennaDefeat::
 	.string "Wilted…$"
 
 EternaCity_Gym_Text_JennaIntro::
-	.string "My Grass-type POKéMON can dole out\n"
+	.string "My Grass-type Pokémon can dole out\n"
 	.string "some serious special attacks…\p"
 	.string "I won't let you win…easily!$"
 
@@ -90,14 +90,14 @@ EternaCity_Gym_EventScript_Angela::
 
 EternaCity_Gym_Text_AngelaPost::
 	.string "Gardenia's Roserade is her\n"
-	.string "strongest POKéMON.$"
+	.string "strongest Pokémon.$"
 
 EternaCity_Gym_Text_AngelaDefeat::
 	.string "You're really strong!$"
 
 EternaCity_Gym_Text_AngelaIntro::
 	.string "You can't win when you're distracted by\n"
-	.string "the lovely aromas of POKéMON!$"
+	.string "the lovely aromas of Pokémon!$"
 
 EternaCity_Gym_EventScript_Gardenia::
 	goto_if_set FLAG_SYS_GAME_CLEAR, EternaCity_Gym_EventScript_SNRematch
@@ -110,7 +110,7 @@ EternaCity_Gym_EventScript_Gardenia::
 EternaCity_Gym_Text_GardeniaPost::
 	.string "Yup! If there's one thing I can tell\n"
 	.string "about you, it's this!\p"
-	.string "You and your POKéMON are gonna get\n"
+	.string "You and your Pokémon are gonna get\n"
 	.string "even tougher, and I mean seriously!$"
 
 EternaCity_Gym_EventScript_GiveTM::
@@ -130,7 +130,7 @@ EternaCity_Gym_Text_TMInfo::
 	.string "this move will cause.$"
 
 EternaCity_Gym_Text_GiveTM::
-	.string "With the Forest BADGE, your POKéMON\n"
+	.string "With the Forest badge, your Pokémon\n"
 	.string "can use the hidden move CUT outside\p"
 	.string "of battle.\p"
 	.string "I've also got something else. It's a\n"
@@ -146,22 +146,22 @@ EternaCity_Gym_EventScript_GardeniaDefeated::
 	end
 
 EternaCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Forest BADGE\n"
+	.string "{PLAYER} received the Forest badge\n"
 	.string "from Gardenia!$"
 
 EternaCity_Gym_Text_GardeniaDefeat::
 	.string "I might've said it before, but you're\n"
 	.string "really tough!\p"
 	.string "Wasn't it hard for you to raise your\n"
-	.string "POKéMON to be so good?\p"
+	.string "Pokémon to be so good?\p"
 	.string "I guess that's a measure of how much\n"
-	.string "you love your POKéMON.\p"
+	.string "you love your Pokémon.\p"
 	.string "In recognition of that, I proudly grant\n"
 	.string "you this!$"
 
 EternaCity_Gym_Text_GardeniaIntro::
 	.string "You kept me waiting!\p"
-	.string "I'm Eterna's GYM LEADER, Gardenia, the\n"
+	.string "I'm Eterna's gym leader, Gardenia, the\n"
 	.string "Grass-type master!\p"
 	.string "When I first saw you, I was convinced\n"
 	.string "you'd find your way to me.\p"
@@ -201,7 +201,7 @@ EternaCity_Gym_EventScript_SNRematch_NoT::
 	.string "Come back whenever you're ready!$"
 
 EternaCity_Gym_EventScript_SNRematch_Ask::
-	.string "Gardenia: You became the CHAMPION!\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
 	.string "Welcome back!\p"
 	.string "I've been training even harder since\n"
 	.string "our last battle.\p"
@@ -217,11 +217,11 @@ EternaCity_Gym_EventScript_Guide::
 	end
 
 EternaCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this GYM!\p"
-	.string "The GYM LEADER is Gardenia, the\n"
-	.string "Grass-Type Lover. Her GYM is a big\l"
+	.string "Let me tell you about this gym!\p"
+	.string "The gym leader is Gardenia, the\n"
+	.string "Grass-Type Lover. Her gym is a big\l"
 	.string "greenhouse of glass and iron.\p"
-	.string "She uses Grass-type POKéMON like\n"
+	.string "She uses Grass-type Pokémon like\n"
 	.string "Turtwig, Cherrim and Roserade.\p"
 	.string "Grass types are weak to Fire, Flying,\n"
 	.string "Ice, Poison and Bug moves!\p"
@@ -238,9 +238,9 @@ EternaCity_Gym_Text_SNGuideInfo::
 
 EternaCity_Gym_Text_Guide::
 	.string "Hey, there! How's it going,\n"
-	.string "CHAMPION?\p"
-	.string "I'm the GYM guide! I help out TRAINERS\n"
-	.string "who come to challenge the GYM LEADER.$"
+	.string "champion?\p"
+	.string "I'm the gym guide! I help out trainers\n"
+	.string "who come to challenge the gym leader.$"
 
 EternaCity_Gym_EventScript_GuideWon::
 	msgbox EternaCity_Gym_Text_GuideWon, MSGBOX_DEFAULT
@@ -248,9 +248,9 @@ EternaCity_Gym_EventScript_GuideWon::
 	end
 
 EternaCity_Gym_Text_GuideWon::
-	.string "Oh! {PLAYER}! You've beaten the GYM\n"
-	.string "LEADER!\p"
-	.string "Your POKéMON look much tougher than\n"
+	.string "Oh! {PLAYER}! You've beaten the gym\n"
+	.string "leader!\p"
+	.string "Your Pokémon look much tougher than\n"
 	.string "when they went in, too!\p"
 	.string "At least that's how I see it!$"
 

@@ -55,7 +55,7 @@ Route24_Text_AliPostBattle::
 
 Route24_Text_CaleIntro::
 	.string "People call this the NUGGET BRIDGE!\p"
-	.string "Beat all five of us TRAINERS in a\n"
+	.string "Beat all five of us trainers in a\n"
 	.string "row, if you think you've got what\l"
 	.string "it takes!$"
 

@@ -12,11 +12,11 @@ OlivineCity_EventScript_Cook::
 OlivineCity_Text_CafeFishingGuru::
 	.string "Olivine Cafe's menu is packed\n"
 	.string "with hearty fare for beefy\l"
-	.string "SAILORS like me!$"
+	.string "sailors like me!$"
 
 OlivineCity_Text_CafeSailorStrength::
 	.string "See a boulder blocking the way?\p"
-	.string "A POKéMON with STRENGTH can push\n"
+	.string "A Pokémon with STRENGTH can push\n"
 	.string "it aside.$"
 
 SE_J_OlivineCity_Cafe_hns_OlivineCity_EventScript_SailorA::

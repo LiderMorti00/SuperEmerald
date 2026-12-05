@@ -91,4 +91,4 @@ ResortArea_RibbonSyndicate_F2_EventScript_PtNpc4::
 ResortArea_RibbonSyndicate_F2_Text_PtNpc4_0::
 	.string "We've developed a reputation for\n"
 	.string "bringing our members closer to\p"
-	.string "their POKéMON.$"
+	.string "their Pokémon.$"

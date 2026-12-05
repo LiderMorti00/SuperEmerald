@@ -30,5 +30,5 @@ SaffronCity_CopycatsHouse_1F_Text_DaughterLikesToMimicPeople::
 	.string "nickname COPYCAT around here.$"
 
 SaffronCity_CopycatsHouse_1F_Text_Chansey::
-	.string "Chansey: Chaan! Sii!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chansey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chaan! Sii!$"
 
