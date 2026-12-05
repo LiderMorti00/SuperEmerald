@@ -6308,7 +6308,15 @@ static void Cmd_trygivecaughtmonnick(void)
     case 3:
         if (gMain.callback2 == BattleMainCB2 && !gPaletteFade.active)
         {
-            SetMonData(GetBattlerMon(gBattlerTarget), MON_DATA_NICKNAME, gBattleResults.caughtMonNick);
+            struct Pokemon *caughtMon = GetBattlerMon(gBattlerTarget);
+
+            // The naming screen can return an empty string if the player erases the
+            // default name and confirms. Keep the species name as the default instead.
+            gBattleResults.caughtMonNick[POKEMON_NAME_LENGTH] = EOS;
+            if (gBattleResults.caughtMonNick[0] == EOS || gBattleResults.caughtMonNick[0] == 0)
+                StringCopy(gBattleResults.caughtMonNick, GetSpeciesName(GetMonData(caughtMon, MON_DATA_SPECIES)));
+
+            SetMonData(caughtMon, MON_DATA_NICKNAME, gBattleResults.caughtMonNick);
             gBattleCommunication[MULTIUSE_STATE]++;
         }
         break;
