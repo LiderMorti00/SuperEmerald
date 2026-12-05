@@ -5,7 +5,9 @@ on:
     branches:
       - master
       - upcoming
+      - custom-features
   pull_request:
+  workflow_dispatch:
 
 env:
   GAME_REVISION: 0
@@ -51,6 +53,14 @@ jobs:
         env:
           GAME_VERSION: EMERALD
         run: make -j$(nproc) -O all
+
+      - name: Upload playable GBA ROM
+        uses: actions/upload-artifact@v4
+        with:
+          name: super-emerald-gba
+          path: pokeemerald.gba
+          if-no-files-found: error
+          retention-days: 14
 
   release:
     if: github.actor != 'allcontributors[bot]'
