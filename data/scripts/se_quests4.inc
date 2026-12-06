@@ -7,7 +7,7 @@
 @  Looker's last case goes on after Charon (VAR_SE_GALACTIC_QUEST):
 @   6 the Eterna Galactic Building: two grunts and a Galactic scientist
 @   7 Cyrus in the Galactic HQ of Veilstone
-@   8 done
+@   8 report back to Looker, 9 closed
 @ The characters use FLAG_SE_QUEST_MAHOGANY..FLAG_SE_QUEST_CYRUS (sSEQuestObjects).
 
 @ ===========================================================================

@@ -362,6 +362,7 @@ SE_EventScript_LookerCase::
 	case 6, SE_EventScript_LookerCase6
 	case 7, SE_EventScript_LookerCase7
 	case 8, SE_EventScript_LookerCase8
+	case 9, SE_EventScript_LookerCaseClosed
 	release
 	end
 SE_EventScript_LookerMars::
@@ -403,6 +404,11 @@ SE_EventScript_LookerCase7::
 	end
 SE_EventScript_LookerCase8::
 	msgbox SE_Text_LookerBye, MSGBOX_DEFAULT
+	setvar VAR_SE_GALACTIC_QUEST, 9
+	release
+	end
+SE_EventScript_LookerCaseClosed::
+	msgbox SE_Text_LookerClosed, MSGBOX_DEFAULT
 	release
 	end
 
@@ -846,8 +852,13 @@ SE_Text_LookerBye:
 	.string "The machines, the readings and\n"
 	.string "Charon's plans are with the police\l"
 	.string "now. The LAKE trio is safe.\p"
-	.string "Now I must go. Another region needs\n"
-	.string "Looker! Farewell, my friend!$"
+	.string "I'll send my report before I leave.\n"
+	.string "Thank you for seeing this through.$"
+
+SE_Text_LookerClosed:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My report is on its way.\p"
+	.string "If you visit the lakes again, I hope\n"
+	.string "it's to enjoy the scenery.$"
 
 SE_Text_MarsIntro:
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mars:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The champion, here?\n"

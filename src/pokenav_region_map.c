@@ -42,6 +42,7 @@ struct Pokenav_RegionMapGfx
     bool32 (*isTaskActiveCB)(void);
     u32 loopTaskId;
     u16 infoWindowId;
+    u8 worldHintWindowId;
     bool8 regionGfxLoaded;
     struct Sprite *cityZoomTextSprites[3];
     u8 ALIGNED(2) tilemapBuffer[BG_SCREEN_SIZE];
@@ -90,6 +91,8 @@ static u32 LoopedTask_WorldMapMoved(s32);
 static u32 LoopedTask_OpenRegionFromWorld(s32);
 static u32 LoopedTask_BackToWorldMap(s32);
 static u32 LoopedTask_SeToggleCard(s32);
+static u32 LoopedTask_ToggleWorldHint(s32);
+static void CloseWorldHint(struct Pokenav_RegionMapGfx *);
 static u32 SeTryCardInput(void);
 static void DrawSeCard(struct Pokenav_RegionMapGfx *, struct RegionMap *);
 static bool32 CanFlyFromPokenavMap(struct RegionMap *regionMap);
@@ -150,6 +153,7 @@ static const LoopedTask sRegionMapLoopTaskFuncs[] =
     [POKENAV_MAP_FUNC_OPEN_REGION]  = LoopedTask_OpenRegionFromWorld,
     [POKENAV_MAP_FUNC_BACK_TO_WORLD] = LoopedTask_BackToWorldMap,
     [POKENAV_MAP_FUNC_SE_CARD]      = LoopedTask_SeToggleCard,
+    [POKENAV_MAP_FUNC_WORLD_HINT]   = LoopedTask_ToggleWorldHint,
 };
 
 static const struct CompressedSpriteSheet sCityZoomTextSpriteSheet[1] =
@@ -499,7 +503,18 @@ static bool32 CanFlyFromPokenavMap(struct RegionMap *regionMap)
 
 static u32 HandleWorldMapInput(struct Pokenav_RegionMapMenu *state)
 {
+    struct Pokenav_RegionMapGfx *gfx = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP_ZOOM);
     u32 dir, next;
+
+    if (JOY_NEW(SELECT_BUTTON))
+        return POKENAV_MAP_FUNC_WORLD_HINT;
+
+    if (gfx->worldHintWindowId != WINDOW_NONE)
+    {
+        if (JOY_NEW(A_BUTTON | B_BUTTON))
+            return POKENAV_MAP_FUNC_WORLD_HINT;
+        return POKENAV_MAP_FUNC_NONE;
+    }
 
     if (JOY_NEW(A_BUTTON))
     {
@@ -552,6 +567,7 @@ bool32 OpenPokenavRegionMap(void)
         return FALSE;
 
     state->regionGfxLoaded = FALSE;
+    state->worldHintWindowId = WINDOW_NONE;
     state->loopTaskId = CreateLoopedTask(LoopedTask_OpenWorldMap, 1);
     state->isTaskActiveCB = GetCurrentLoopedTaskActive;
     return TRUE;
@@ -574,6 +590,7 @@ void FreeRegionMapSubstruct2(void)
 {
     struct Pokenav_RegionMapGfx *state = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP_ZOOM);
     StopWorldMapPulse();
+    CloseWorldHint(state);
     if (state->regionGfxLoaded)
     {
         if (!GetZoomDisabled())
@@ -764,6 +781,144 @@ static u32 LoopedTask_WorldMapMoved(s32 taskState)
     PlaySE(SE_DEX_SCROLL);
     LoadWorldMapPalettes(menu->worldSel);
     return LT_FINISH;
+}
+
+static const u8 *GetWorldHint(u32 region)
+{
+    switch (region)
+    {
+    case WORLD_HOENN:
+        if (!FlagGet(FLAG_SYS_GAME_CLEAR))
+            return COMPOUND_STRING("Earn Hoenn's eight Gym Badges.\nThen challenge the Pokémon League.");
+        if (!SeIsShipRouteOpen(SE_PORT_SLATEPORT, SE_PORT_OLIVINE))
+            return COMPOUND_STRING("Ask Norman at Petalburg Gym\nfor a ticket to Olivine.");
+        return COMPOUND_STRING("Sail from Slateport Harbor to Johto.\nAsk the sailor for Olivine.");
+    case WORLD_JOHTO:
+        if (!SeIsShipRouteOpen(SE_PORT_SLATEPORT, SE_PORT_OLIVINE))
+            return COMPOUND_STRING("After the Hoenn League, visit Norman\nat Petalburg Gym for the Johto Ticket.");
+        if (!FlagGet(FLAG_SE_JOHTO_LEAGUE_CLEARED))
+            return COMPOUND_STRING("Earn Johto's eight Gym Badges.\nThen challenge the Indigo League.");
+        switch (VarGet(VAR_SE_ROCKET_QUEST))
+        {
+        case 0: return COMPOUND_STRING("Kanto is open from Olivine Port.\nCheck Slowpoke Well for Team Rocket.");
+        case 1: return COMPOUND_STRING("Find Petrel at the Lake of Rage.");
+        case 2: return COMPOUND_STRING("Find Ariana in Goldenrod Underground.");
+        case 3: return COMPOUND_STRING("Find Archer at Goldenrod Radio Tower.");
+        case 4: return COMPOUND_STRING("Enter the Rocket hideout under\nMahogany Town's souvenir shop.");
+        case 5: return COMPOUND_STRING("Follow Team Rocket to the warehouse\non Five Island in the Sevii Islands.");
+        case 6: return COMPOUND_STRING("Find Giovanni below the Game Corner\nin Celadon City.");
+        default:
+            if (!FlagGet(FLAG_SE_SILPH_GIFT))
+                return COMPOUND_STRING("The Rocket case is closed. Visit the\nSilph Co. president in Saffron City.");
+            return COMPOUND_STRING("Team Rocket is gone. Check in with\nthe officer in Goldenrod City.");
+        }
+    case WORLD_KANTO:
+        if (!SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_VERMILION))
+            return COMPOUND_STRING("Win the Johto League first. Then sail\nfrom Olivine to Vermilion.");
+        if (VarGet(VAR_SE_KANTO_ARRIVAL) != 2)
+            return COMPOUND_STRING("Meet Prof. Oak at Vermilion Harbor.");
+        if (!FlagGet(FLAG_SE_KANTO_COMPLETE))
+            return COMPOUND_STRING("Earn Kanto's eight Gym Badges\nto unlock the Indigo League rematch.");
+        if (!FlagGet(FLAG_SE_KANTO_CHAMPION))
+            return COMPOUND_STRING("Return to Indigo Plateau for the\nKanto League rematch.");
+        return COMPOUND_STRING("Visit Prof. Oak in Pallet Town, or\nlook for Red at the top of Mt. Silver.");
+    case WORLD_SINNOH:
+        if (!FlagGet(FLAG_SE_JOHTO_LEAGUE_CLEARED) && !SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_CANALAVE))
+            return COMPOUND_STRING("Win the Johto League to unlock\nProf. Birch's invitation to Sinnoh.");
+        if (!SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_CANALAVE))
+            return COMPOUND_STRING("Ask Prof. Birch at his Littleroot lab\nfor the Canalave Ticket.");
+        if (!FlagGet(FLAG_SE_RECEIVED_SINNOH_STARTER))
+            return COMPOUND_STRING("Sail to Canalave, then visit Prof.\nRowan in Sandgem Town.");
+        if (!FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED))
+            return COMPOUND_STRING("Earn Sinnoh's eight Gym Badges.\nThen challenge the Pokémon League.");
+        switch (VarGet(VAR_SE_GALACTIC_QUEST))
+        {
+        case 0: return COMPOUND_STRING("Meet Looker in Veilstone City.");
+        case 1: return COMPOUND_STRING("Find Mars at Lake Verity.");
+        case 2: return COMPOUND_STRING("Find Jupiter at Lake Acuity.");
+        case 3: return COMPOUND_STRING("Find Saturn at Lake Valor.");
+        case 4: return COMPOUND_STRING("Find Charon in Veilstone's\nGalactic Warehouse.");
+        case 5: return COMPOUND_STRING("Report back to Looker in Veilstone.");
+        case 6: return COMPOUND_STRING("Visit the old Galactic Building\nin Eterna City.");
+        case 7: return COMPOUND_STRING("Find Cyrus at Galactic HQ\nin Veilstone City.");
+        case 8: return COMPOUND_STRING("Tell Looker in Veilstone that\nCyrus has given up.");
+        default: return COMPOUND_STRING("The Galactic case is closed.\nVisit the Battle Zone or Pal Park.");
+        }
+    default:
+        if (!SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_VERMILION))
+            return COMPOUND_STRING("Reach Kanto after the Johto League\nto unlock the ferry to the islands.");
+        if (!SeIsShipRouteOpen(SE_PORT_VERMILION, SE_PORT_SEVII))
+            return COMPOUND_STRING("Ask Bill for a Rainbow Pass at\nCerulean Cape, north of Cerulean.");
+        if (VarGet(VAR_SE_ROCKET_QUEST) == 5)
+            return COMPOUND_STRING("Look for Proton in the old\nRocket Warehouse on Five Island.");
+        if (VarGet(VAR_SE_ROCKET_QUEST) == 6)
+            return COMPOUND_STRING("Take the ferry back to Vermilion.\nGiovanni is hiding in Celadon.");
+        return COMPOUND_STRING("The Seagallop leaves from Vermilion.\nChoose an island at the harbor.");
+    }
+}
+
+static void CloseWorldHint(struct Pokenav_RegionMapGfx *state)
+{
+    if (state->worldHintWindowId == WINDOW_NONE)
+        return;
+
+    HideBg(1);
+    RemoveWindow(state->worldHintWindowId);
+    state->worldHintWindowId = WINDOW_NONE;
+}
+
+static u32 LoopedTask_ToggleWorldHint(s32 taskState)
+{
+    static const struct WindowTemplate sWindow =
+    {
+        .bg = 1,
+        .tilemapLeft = 1,
+        .tilemapTop = 11,
+        .width = 28,
+        .height = 6,
+        .paletteNum = 1,
+        .baseBlock = 0x10,
+    };
+    struct Pokenav_RegionMapMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP_STATE);
+    struct Pokenav_RegionMapGfx *state = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP_ZOOM);
+    u8 id;
+
+    if (taskState != 0)
+    {
+        if (IsDma3ManagerBusyWithBgCopy())
+            return LT_PAUSE;
+        if (state->worldHintWindowId != WINDOW_NONE)
+            ShowBg(1);
+        return LT_FINISH;
+    }
+    PlaySE(SE_SELECT);
+    if (state->worldHintWindowId != WINDOW_NONE)
+    {
+        CloseWorldHint(state);
+        PrintHelpBarText(HELPBAR_MAP_WORLD);
+        return LT_INC_AND_PAUSE;
+    }
+
+    InitBgFromTemplate(&sRegionMapBgTemplates[0]);
+    ChangeBgX(1, 0, BG_COORD_SET);
+    ChangeBgY(1, 0, BG_COORD_SET);
+    CpuFill16(0, state->tilemapBuffer, sizeof(state->tilemapBuffer));
+    SetBgTilemapBuffer(1, state->tilemapBuffer);
+    id = AddWindow(&sWindow);
+    if (id == WINDOW_NONE)
+        return LT_FINISH;
+    state->worldHintWindowId = id;
+    BgDmaFill(1, PIXEL_FILL(0), 0, 1);
+    LoadPalette(sMapSecInfoWindow_Pal, BG_PLTT_ID(1), sizeof(sMapSecInfoWindow_Pal));
+    LoadUserWindowBorderGfx_(id, 1, BG_PLTT_ID(4));
+    DrawTextBorderOuter(id, 1, 4);
+    FillWindowPixelBuffer(id, PIXEL_FILL(1));
+    PutWindowTilemap(id);
+    AddTextPrinterParameterized(id, FONT_NARROW, COMPOUND_STRING("Next step"), 5, 1, TEXT_SKIP_DRAW, NULL);
+    AddTextPrinterParameterized(id, FONT_NORMAL, GetWorldHint(menu->worldSel), 5, 15, TEXT_SKIP_DRAW, NULL);
+    CopyWindowToVram(id, COPYWIN_FULL);
+    PrintHelpBarString(COMPOUND_STRING("{SELECT_BUTTON}CLOSE HINT"));
+    return LT_INC_AND_PAUSE;
 }
 
 static u32 LoopedTask_OpenRegionFromWorld(s32 taskState)
@@ -1235,7 +1390,7 @@ void UpdateRegionMapHelpBarText(void)
         return;
     }
 
-    if (IsRegionMapShowingKanto()) // Super Fire Red: no zoom on the Kanto map
+    if (GetZoomDisabled())
     {
         if (CanFlyFromPokenavMap(regionMap))
             PrintRegionMapHelpBar(HELPBAR_MAP_NO_ZOOM_CANFLY);

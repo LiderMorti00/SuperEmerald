@@ -9,6 +9,8 @@ FourIsland_LoreleisHouse_OnTransition::
 FourIsland_LoreleisHouse_EventScript_Lorelei::
 	lock
 	faceplayer
+	goto_if_ge VAR_SE_ROCKET_QUEST, 7, FourIsland_LoreleisHouse_EventScript_LoreleiAfterGiovanni
+	goto_if_eq VAR_SE_ROCKET_QUEST, 6, FourIsland_LoreleisHouse_EventScript_LoreleiAfterProton
 	goto_if_eq VAR_SE_ROCKET_QUEST, 5, FourIsland_LoreleisHouse_EventScript_LoreleiRocketsBack
 	goto_if_set FLAG_TALKED_TO_LORELEI_AFTER_WAREHOUSE, FourIsland_LoreleisHouse_EventScript_Lorelei3
 	goto_if_set FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, FourIsland_LoreleisHouse_EventScript_Lorelei2
@@ -29,6 +31,16 @@ FourIsland_LoreleisHouse_EventScript_Lorelei3::
 
 FourIsland_LoreleisHouse_EventScript_LoreleiRocketsBack::
 	msgbox FourIsland_LoreleisHouse_Text_RocketsAtWarehouse
+	release
+	end
+
+FourIsland_LoreleisHouse_EventScript_LoreleiAfterProton::
+	msgbox FourIsland_LoreleisHouse_Text_AfterProton
+	release
+	end
+
+FourIsland_LoreleisHouse_EventScript_LoreleiAfterGiovanni::
+	msgbox FourIsland_LoreleisHouse_Text_AfterGiovanni
 	release
 	end
 
@@ -65,6 +77,19 @@ FourIsland_LoreleisHouse_Text_RocketsAtWarehouse::
 	.string "on Five Island.\p"
 	.string "I thought we were rid of them…\p"
 	.string "If you're going there, be careful.$"
+
+FourIsland_LoreleisHouse_Text_AfterProton::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The warehouse is quiet again.\p"
+	.string "Celio says the crates were meant\n"
+	.string "for Giovanni in Celadon.\p"
+	.string "I'll keep watch here while you head\n"
+	.string "back to Kanto.$"
+
+FourIsland_LoreleisHouse_Text_AfterGiovanni::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I heard about Giovanni.\p"
+	.string "The children can play in the meadow\n"
+	.string "again without anyone watching over\l"
+	.string "them. Thank you.$"
 
 FourIsland_LoreleisHouse_Text_StuffedMonDollsGalore::
 	.string "Stuffed Pokémon dolls galore!$"

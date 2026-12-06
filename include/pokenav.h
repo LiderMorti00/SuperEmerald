@@ -306,6 +306,7 @@ enum
     POKENAV_MAP_FUNC_OPEN_REGION,
     POKENAV_MAP_FUNC_BACK_TO_WORLD,
     POKENAV_MAP_FUNC_SE_CARD,       // Super Emerald: SELECT card (ships, rematches)
+    POKENAV_MAP_FUNC_WORLD_HINT,
 };
 
 // Modes for PokenavFadeScreen
