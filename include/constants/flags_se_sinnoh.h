@@ -19,6 +19,8 @@
 #define FLAG_SE_RECEIVED_SINNOH_TM8          0x3217
 #define FLAG_SE_DONE_MESPRIT                 0x3206
 #define FLAG_SE_DONE_CRESSELIA               0x3207
+#define FLAG_SE_CRESSELIA_LEFT_LUNAR_WING    0x3218
+#define FLAG_SE_HIDE_LUNAR_WING              0x3219
 // Navel Rock (Mystic Ticket): Solgaleo at the summit, Lunala in the lower chamber. New flags, so saves that
 // already finished the old Ho-Oh/Lugia encounters there still meet both.
 #define FLAG_SE_CAUGHT_SOLGALEO              0x3208

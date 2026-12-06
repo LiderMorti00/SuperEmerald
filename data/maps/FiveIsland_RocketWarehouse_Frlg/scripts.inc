@@ -11,7 +11,12 @@ FiveIsland_RocketWarehouse_OnTransition::
 	end
 
 FiveIsland_RocketWarehouse_OnLoad::
+	goto_if_ge VAR_SE_ROCKET_QUEST, 6, FiveIsland_RocketWarehouse_OnLoadReEntry
 	call_if_defeated TRAINER_TEAM_ROCKET_ADMIN, FiveIsland_RocketWarehouse_EventScript_SetArrowsForReEntry
+	end
+
+FiveIsland_RocketWarehouse_OnLoadReEntry::
+	call FiveIsland_RocketWarehouse_EventScript_SetArrowsForReEntry
 	end
 
 FiveIsland_RocketWarehouse_EventScript_SetArrowsForReEntry::

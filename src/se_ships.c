@@ -108,10 +108,13 @@ const u8 *SeGetShipRequirement(u32 from, u32 to)
 {
     switch (to)
     {
-    case SE_PORT_OLIVINE:   return COMPOUND_STRING("Needs JOHTO TICKET");
+    case SE_PORT_OLIVINE:   return COMPOUND_STRING("Ask Norman");
     case SE_PORT_VERMILION: return COMPOUND_STRING("After JOHTO LEAGUE");
-    case SE_PORT_CANALAVE:  return COMPOUND_STRING("Needs CANALAVE TCKT");
-    case SE_PORT_SEVII:     return COMPOUND_STRING("Needs RAINBOW PASS");
+    case SE_PORT_CANALAVE:
+        if (FlagGet(FLAG_SE_JOHTO_LEAGUE_CLEARED))
+            return COMPOUND_STRING("Ask Prof. Birch");
+        return COMPOUND_STRING("After JOHTO LEAGUE");
+    case SE_PORT_SEVII:     return COMPOUND_STRING("Pass from Bill");
     case SE_PORT_FRONTIER:
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
             return COMPOUND_STRING("Meet Scott aboard"); // the card adds "the S.S. Tidal"

@@ -1,13 +1,16 @@
 @ Super Emerald: Sinnoh (post-story free world, maps from LiderMorti00's Sinnoh repo)
 
 @ ---------------------------------------------------------------------------
-@ Norman's Canalave Ticket (after the Johto League) and the ship from Slateport
+@ Birch's Canalave Ticket (after the Johto League) and the ship from Slateport
 SE_EventScript_BirchCanalaveTicket::
 	goto_if_unset FLAG_SE_JOHTO_LEAGUE_CLEARED, Common_EventScript_NopReturn
 	goto_if_set FLAG_SE_RECEIVED_CANALAVE_TICKET, Common_EventScript_NopReturn
+	checkitem ITEM_CANALAVE_TICKET
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_BirchCanalaveTicketReceived
 	msgbox SE_Text_BirchCanalaveTicket, MSGBOX_DEFAULT
 	giveitem ITEM_CANALAVE_TICKET
 	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_BirchCanalaveTicketBagFull
+SE_EventScript_BirchCanalaveTicketReceived::
 	setflag FLAG_SE_RECEIVED_CANALAVE_TICKET
 	msgbox SE_Text_BirchCanalaveTicketExplain, MSGBOX_DEFAULT
 	release
@@ -30,11 +33,11 @@ SE_Text_BirchCanalaveTicket:
 	.string "So I got you this. Here!$"
 
 SE_Text_BirchCanalaveTicketExplain:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Birch:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That CANALAVE TICKET\n"
-	.string "is for the ship from Slateport to\l"
-	.string "Canalave City, in Sinnoh.\p"
-	.string "Prof. Rowan's lab is in Sandgem\n"
-	.string "TOWN. He looks stern, but he's a\l"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Birch:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That Canalave Ticket\n"
+	.string "gets you to Sinnoh. You can sail\l"
+	.string "from Slateport, Olivine or Vermilion.\p"
+	.string "Prof. Rowan's lab is in Sandgem Town.\n"
+	.string "He looks stern, but he's a\l"
 	.string "great researcher. Say hi for me!\p"
 	.string "And don't worry about Kanto. It'll\n"
 	.string "still be there when you get back.$"

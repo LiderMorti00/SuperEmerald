@@ -136,6 +136,7 @@ SE_EventScript_StaticCresselia::
 	playmoncry SPECIES_CRESSELIA, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
+	setflag FLAG_SE_CRESSELIA_LEFT_LUNAR_WING
 	setwildbattle SPECIES_CRESSELIA, 65
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special BattleSetup_StartLegendaryBattle
@@ -145,8 +146,10 @@ SE_EventScript_StaticCresselia::
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SE_EventScript_StaticCresseliaRan
 	setflag FLAG_SE_DONE_CRESSELIA
 	setflag FLAG_SN_HIDE_CRESSELIA
+	call FullmoonIsland_Forest_EventScript_SpawnLunarWing
 	goto Common_EventScript_RemoveStaticPokemon
 
 SE_EventScript_StaticCresseliaRan::
+	call FullmoonIsland_Forest_EventScript_SpawnLunarWing
 	setvar VAR_0x8004, SPECIES_CRESSELIA
 	goto Common_EventScript_LegendaryFlewAway

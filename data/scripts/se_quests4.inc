@@ -100,24 +100,24 @@ SE_EventScript_WarehouseProton::
 	trainerbattle_no_intro TRAINER_SE_WAREHOUSE_ADMIN, SE_Text_WarehouseProtonDefeat
 SE_EventScript_WarehouseProton_Reward::
 	msgbox SE_Text_WarehouseProtonAfter, MSGBOX_DEFAULT
-	call_if_unset FLAG_CAN_USE_ROCKET_HIDEOUT_LIFT, SE_EventScript_WarehouseProtonCheckKeySpace
+	checkitemspace ITEM_CHOICE_SCARF
+	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_QuestBagFull
+	call_if_unset FLAG_CAN_USE_ROCKET_HIDEOUT_LIFT, SE_EventScript_WarehouseProtonGiveKey
 	giveitem ITEM_CHOICE_SCARF
 	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_QuestBagFull
 	msgbox SE_Text_WarehouseProtonBye, MSGBOX_DEFAULT
-	@ the Celadon hideout was never opened in this save (Kanto starts after its story): open it,
-	@ and give the LIFT KEY, since its grunt is gone
 	setflag FLAG_OPENED_ROCKET_HIDEOUT
-	goto_if_set FLAG_CAN_USE_ROCKET_HIDEOUT_LIFT, SE_EventScript_WarehouseProtonDone
-	giveitem ITEM_LIFT_KEY
-	setflag FLAG_CAN_USE_ROCKET_HIDEOUT_LIFT
-	setflag FLAG_HIDE_LIFT_KEY
-SE_EventScript_WarehouseProtonDone::
 	setvar VAR_SE_ROCKET_QUEST, 6
 	goto SE_EventScript_QuestLeave
 
-SE_EventScript_WarehouseProtonCheckKeySpace::
-	checkitemspace ITEM_LIFT_KEY
+SE_EventScript_WarehouseProtonGiveKey::
+	checkitem ITEM_LIFT_KEY
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_WarehouseProtonUnlockLift
+	giveitem ITEM_LIFT_KEY
 	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_QuestBagFull
+SE_EventScript_WarehouseProtonUnlockLift::
+	setflag FLAG_CAN_USE_ROCKET_HIDEOUT_LIFT
+	setflag FLAG_HIDE_LIFT_KEY
 	return
 
 @ ===========================================================================

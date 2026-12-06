@@ -41,7 +41,7 @@ CanalaveCity_House3_Text_SNWokeUp::
 CanalaveCity_House3_Text_SNWingGlows::
 	.string "The little boy is thrashing about in his\n"
 	.string "sleep.\p"
-	.string "{PLAYER}'s LUNAR WING began to glow…\p"
+	.string "{PLAYER}'s Lunar Wing began to glow…\p"
 	.string "The boy's sleeping face became\n"
 	.string "untroubled and serene!$"
 
@@ -109,8 +109,8 @@ CanalaveCity_House3_Text_PtNpc2::
 	.string "There were people who never woke up\n"
 	.string "from their nightmares…\p"
 	.string "…That is, until they were awoken using\n"
-	.string "something called the LUNAR WING.\p"
-	.string "My husband went to find a LUNAR WING\n"
+	.string "something called the Lunar Wing.\p"
+	.string "My husband went to find a Lunar Wing\n"
 	.string "on Fullmoon Island, but he failed…\p"
 	.string "Does it take a trainer to do that? We\n"
 	.string "feel so frustrated by this…$"

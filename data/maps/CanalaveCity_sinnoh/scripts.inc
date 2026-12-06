@@ -222,28 +222,27 @@ CanalaveCity_Text_DestIronIsland::
 	.string "Iron Island$"
 
 CanalaveCity_Text_DoYouWannaSetSail::
-	.string "Ahoy! I'm ELDRITCH, a sailor. Do you\n"
+	.string "Ahoy! I'm Eldritch, a sailor. Do you\n"
 	.string "wanna set sail?$"
 
 CanalaveCity_Text_SNCountingOnYou::
 	.string "We're both counting on you!\p"
 	.string "Only you can awaken my son from his\n"
 	.string "awful nightmare…\p"
-	.string "Please, I need the LUNAR WING from\n"
+	.string "Please, I need the Lunar Wing from\n"
 	.string "Fullmoon Island to awaken him!\p"
 	.string "I went, but I failed to find it…$"
 
 CanalaveCity_Text_SNGoingToFullmoon::
-	.string "…You…. You're going to Fullmoon Island\n"
+	.string "You… You're going to Fullmoon Island\n"
 	.string "for us?$"
 
 CanalaveCity_EventScript_SNEldritchTakeWing::
 	msgbox CanalaveCity_Text_SNTakeLunarWing, MSGBOX_DEFAULT
-	release
-	end
+	goto CanalaveCity_EventScript_SNEldritchMenu
 
 CanalaveCity_Text_SNTakeLunarWing::
-	.string "That LUNAR WING… Please! Take it to my\n"
+	.string "That Lunar Wing… Please! Take it to my\n"
 	.string "son…$"
 
 CanalaveCity_EventScript_SNEldritchWoke::
@@ -253,9 +252,9 @@ CanalaveCity_EventScript_SNEldritchWoke::
 	goto CanalaveCity_EventScript_SNEldritchMenu
 
 CanalaveCity_Text_SNComeSailWithMe::
-	.string "Seeing you back to normal makes me\n"
+	.string "Seeing my boy back to normal makes me\n"
 	.string "feel great!\p"
-	.string "I've regained my spirit as a Sailor!\n"
+	.string "I've regained my spirit as a sailor!\n"
 	.string "Come sail with me later!$"
 
 CanalaveCity_EventScript_PtNpc6::

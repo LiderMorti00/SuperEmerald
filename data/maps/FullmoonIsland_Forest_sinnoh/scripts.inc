@@ -1,12 +1,34 @@
 FullmoonIsland_Forest_sinnoh_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, FullmoonIsland_Forest_OnTransition
 	.byte 0
 
+FullmoonIsland_Forest_OnTransition::
+	call FullmoonIsland_Forest_EventScript_UpdateLunarWing
+	end
 
-FullmoonIsland_Forest_EventScript_SNCRESSELIA_TFled::
-	.string "Cresselia fled!\p"
-	.string "It seems to be wandering all over\n"
-	.string "Sinnoh!$"
+FullmoonIsland_Forest_EventScript_UpdateLunarWing::
+	setflag FLAG_SE_HIDE_LUNAR_WING
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Common_EventScript_NopReturn
+	goto_if_set FLAG_SN_ELDRITCH_SON_WOKE, Common_EventScript_NopReturn
+	checkitem ITEM_LUNAR_WING
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_NopReturn
+	goto_if_set FLAG_SE_CRESSELIA_LEFT_LUNAR_WING, FullmoonIsland_Forest_EventScript_ShowLunarWing
+	@ Saves from before the wing was obtainable still have the encounter's original flag.
+	goto_if_set FLAG_SE_DONE_CRESSELIA, FullmoonIsland_Forest_EventScript_ShowLunarWing
+	return
 
-SE_S_FullmoonIsland_Forest_FullmoonIsland_Forest_EventScript_SNCRESSELIA::
-	msgbox FullmoonIsland_Forest_EventScript_SNCRESSELIA_TFled, MSGBOX_NPC
+FullmoonIsland_Forest_EventScript_ShowLunarWing::
+	clearflag FLAG_SE_HIDE_LUNAR_WING
+	return
+
+FullmoonIsland_Forest_EventScript_SpawnLunarWing::
+	call FullmoonIsland_Forest_EventScript_UpdateLunarWing
+	goto_if_set FLAG_SE_HIDE_LUNAR_WING, Common_EventScript_NopReturn
+	addobject LOCALID_FULLMOON_LUNAR_WING
+	return
+
+FullmoonIsland_Forest_EventScript_LunarWing::
+	lock
+	finditem ITEM_LUNAR_WING
+	release
 	end

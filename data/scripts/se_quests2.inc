@@ -354,11 +354,30 @@ SE_EventScript_LookerCase::
 	faceplayer
 	switch VAR_SE_GALACTIC_QUEST
 	case 0, SE_EventScript_LookerCase0
+	case 1, SE_EventScript_LookerMars
+	case 2, SE_EventScript_LookerJupiter
+	case 3, SE_EventScript_LookerSaturn
+	case 4, SE_EventScript_LookerCharon
 	case 5, SE_EventScript_LookerCase5
 	case 6, SE_EventScript_LookerCase6
 	case 7, SE_EventScript_LookerCase7
 	case 8, SE_EventScript_LookerCase8
-	msgbox SE_Text_LookerHunting, MSGBOX_DEFAULT
+	release
+	end
+SE_EventScript_LookerMars::
+	msgbox SE_Text_LookerMars, MSGBOX_DEFAULT
+	release
+	end
+SE_EventScript_LookerJupiter::
+	msgbox SE_Text_LookerJupiter, MSGBOX_DEFAULT
+	release
+	end
+SE_EventScript_LookerSaturn::
+	msgbox SE_Text_LookerSaturn, MSGBOX_DEFAULT
+	release
+	end
+SE_EventScript_LookerCharon::
+	msgbox SE_Text_LookerCharon, MSGBOX_DEFAULT
 	release
 	end
 SE_EventScript_LookerCase0::
@@ -775,15 +794,24 @@ SE_Text_Looker0:
 	.string "Mars was last seen at Lake Verity.\n"
 	.string "Will you help me one last time?$"
 
-SE_Text_LookerHunting:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Check all three LAKES:\n"
-	.string "Verity, Acuity and Valor.\p"
-	.string "Mars guards their machines, Jupiter\n"
-	.string "the readings they take, and Saturn\l"
-	.string "knows what it is all for.\p"
-	.string "And their scientist, Charon, may be\n"
-	.string "hiding in the Galactic WAREHOUSE\l"
-	.string "here in Veilstone!$"
+SE_Text_LookerMars:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Start at Lake Verity.\n"
+	.string "Mars was seen near Twinleaf Town.$"
+
+SE_Text_LookerJupiter:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mars pointed us north.\n"
+	.string "Try Lake Acuity near Snowpoint City.\l"
+	.string "Jupiter has the readings.$"
+
+SE_Text_LookerSaturn:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Next is Lake Valor.\n"
+	.string "Look for Saturn off Valor Lakefront.\l"
+	.string "He knows what the readings are for.$"
+
+SE_Text_LookerCharon:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Charon is here in\n"
+	.string "Veilstone, in the Galactic Warehouse.\p"
+	.string "I'll wait here while you go in.$"
 
 SE_Text_Looker5:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You caught Charon! But his\n"
@@ -822,12 +850,12 @@ SE_Text_LookerBye:
 	.string "Looker! Farewell, my friend!$"
 
 SE_Text_MarsIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mars:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, it's you! I've been waiting\n"
-	.string "to pay you back!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mars:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The champion, here?\n"
+	.string "Looker must have sent you.\p"
 	.string "Cyrus is gone, but his dream isn't!$"
 
 SE_Text_MarsDefeat:
-	.string "Ugh! You're even stronger now!$"
+	.string "Ugh! So that's why he sent you!$"
 
 SE_Text_MarsAfter:
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mars:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fine, take the machines. They\n"
