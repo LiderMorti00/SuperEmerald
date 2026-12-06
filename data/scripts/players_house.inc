@@ -299,8 +299,8 @@ PlayersHouse_1F_Movement_MomReturnToSeatFemale:
 PlayersHouse_1F_EventScript_Mom::
 	lock
 	faceplayer
-	goto_if_eq VAR_LITTLEROOT_HOUSES_STATE_MAY, 4, PlayersHouse_1F_EventScript_DontPushYourselfTooHard
-	goto_if_eq VAR_LITTLEROOT_HOUSES_STATE_BRENDAN, 4, PlayersHouse_1F_EventScript_DontPushYourselfTooHard
+	goto_if_eq VAR_LITTLEROOT_HOUSES_STATE_MAY, 4, PlayersHouse_1F_EventScript_CheckSSTicket
+	goto_if_eq VAR_LITTLEROOT_HOUSES_STATE_BRENDAN, 4, PlayersHouse_1F_EventScript_CheckSSTicket
 	goto_if_set FLAG_HAS_MATCH_CALL, PlayersHouse_1F_EventScript_TryRegisterMom
 	goto_if_set FLAG_RESCUED_BIRCH, PlayersHouse_1F_EventScript_MomHealsParty
 	goto_if_eq VAR_TEMP_1, 1, PlayersHouse_1F_EventScript_SeeYouHoney
@@ -308,6 +308,18 @@ PlayersHouse_1F_EventScript_Mom::
 	msgbox PlayersHouse_1F_Text_IsntItNiceInHere, MSGBOX_DEFAULT
 	release
 	end
+
+PlayersHouse_1F_EventScript_CheckSSTicket::
+	checkitem ITEM_SS_TICKET
+	goto_if_eq VAR_RESULT, TRUE, PlayersHouse_1F_EventScript_DontPushYourselfTooHard
+	msgbox PlayersHouse_1F_Text_DadLeftSSTicket, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_TryGiveSSTicket
+	release
+	end
+
+PlayersHouse_1F_Text_DadLeftSSTicket:
+	.string "Your dad left a ferry ticket here\n"
+	.string "for you.$"
 
 PlayersHouse_1F_EventScript_DontPushYourselfTooHard::
 	msgbox PlayersHouse_1F_Text_DontPushYourselfTooHard, MSGBOX_DEFAULT
@@ -431,8 +443,7 @@ PlayersHouse_1F_EventScript_GetSSTicketAndSeeLatiTV::
 	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_DadApproachPlayerMale
 	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_DadApproachPlayerFemale
 	msgbox PlayersHouse_1F_Text_TicketFromBrineyCameForYou, MSGBOX_DEFAULT
-	giveitem ITEM_SS_TICKET
-	msgbox PlayersHouse_1F_Text_PortsInSlateportLilycove, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_TryGiveSSTicket
 	closemessage
 	delay 20
 	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_MomApproachDadMale
@@ -443,7 +454,6 @@ PlayersHouse_1F_EventScript_GetSSTicketAndSeeLatiTV::
 	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_DadExitsFemale
 	playse SE_DOOR
 	removeobject VAR_0x8009
-	setflag FLAG_RECEIVED_SS_TICKET
 	delay 30
 	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_MomApproachPlayerMale
 	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_MomApproachPlayerFemale
@@ -477,6 +487,16 @@ PlayersHouse_1F_EventScript_GetSSTicketAndSeeLatiTV::
 	setvar VAR_LITTLEROOT_HOUSES_STATE_BRENDAN, 4
 	releaseall
 	end
+
+PlayersHouse_1F_EventScript_TryGiveSSTicket::
+	checkitem ITEM_SS_TICKET
+	goto_if_eq VAR_RESULT, TRUE, PlayersHouse_1F_EventScript_ConfirmSSTicket
+	giveitem ITEM_SS_TICKET
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+PlayersHouse_1F_EventScript_ConfirmSSTicket::
+	setflag FLAG_RECEIVED_SS_TICKET
+	msgbox PlayersHouse_1F_Text_PortsInSlateportLilycove, MSGBOX_DEFAULT
+	return
 
 @ Never called.
 PlayersHouse_1F_EventScript_AirLatiBroadcast::

@@ -1,6 +1,8 @@
 # Pokémon Super Emerald
 
-A ROM hack built on [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) 1.17.2. It plays the story of Pokémon Emerald in Hoenn with Omega Ruby / Alpha Sapphire data. After the Hoenn League it opens Johto, then Kanto and the Sevii Islands, and finally Sinnoh.
+A ROM hack built on [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) 1.17.2. It plays the story of Pokémon Emerald in Hoenn with Omega Ruby / Alpha Sapphire data. The Hoenn League opens Johto. After the Johto League, you can pursue Team Rocket through Kanto and the Sevii Islands or take Professor Birch's invitation to Sinnoh.
+
+Kanto, Johto and the Sevii Islands are set after the events of FireRed / LeafGreen and HeartGold / SoulSilver. Sinnoh is set after Diamond / Pearl / Platinum. The new Rocket and Galactic cases follow up on those events.
 
 ## Region order
 
@@ -12,7 +14,7 @@ A ROM hack built on [pokeemerald-expansion](https://github.com/rh-hideout/pokeem
 | 4. Sevii Islands | Seagallop ferry from Vermilion | **Rainbow Pass**, from Bill at his Sea Cottage on Cerulean Cape |
 | 5. Sinnoh (Canalave City) | Ship from Slateport, Olivine or Vermilion | **Canalave Ticket**, from Prof. Birch in Littleroot after the Johto League |
 
-Once a port is unlocked, every ship sails to every other unlocked port.
+Each port serves specific destinations. The PokéNav port card shows which routes are open and what you need for the others.
 
 ## The game
 
@@ -33,7 +35,7 @@ Once a port is unlocked, every ship sails to every other unlocked port.
 - Lugia (Silver Wing, from Jasmine) and Ho-Oh (Rainbow Wing, from Morty) once you have all eight badges.
 - After the Johto League, Team Rocket returns. Their trail runs through Johto, Kanto and the Sevii Islands.
 
-**Kanto (HeartGold / SoulSilver era)**
+**Kanto (after HeartGold / SoulSilver)**
 - Prof. Oak waits for you at the Vermilion City dock with a Kanto starter, whichever way you arrive.
 - Leaders in the HGSS order: Blue leads Viridian and Janine leads Fuchsia.
 - HGSS wild Pokémon by time of day, and HGSS trainers in the FireRed trainer spots, all on a postgame level curve.
@@ -45,6 +47,7 @@ Once a port is unlocked, every ship sails to every other unlocked port.
 **Sinnoh (postgame)**
 - Dawn welcomes you at Canalave. Prof. Rowan gives a Sinnoh starter in Sandgem Town, and Lucas is your rival.
 - Eight Sinnoh Gyms and the Sinnoh League. After the League, the Hall of Origin, Rock Peak Ruins and Iceberg Ruins open.
+- Looker follows leads in Veilstone before the League and asks for your help after it.
 
 ## Building
 

@@ -1037,8 +1037,10 @@ static void BattleAI_DeepPartnerThinking(enum BattlerId battler, enum BattlerId 
     enum Move *allyMoves = GetMovesArray(battlerPartner);
     u32 arrayPos = 0;
 
-    for (u32 allyIndex = 0; allyMoves[allyIndex] != MOVE_NONE; allyIndex++)
+    for (u32 allyIndex = 0; allyIndex < MAX_MON_MOVES; allyIndex++)
     {
+        if (allyMoves[allyIndex] == MOVE_NONE)
+            continue;
         gAiLogicData->partnerMove = allyMoves[allyIndex];
 
         for (enum BattlerId target = B_BATTLER_0; target < MAX_BATTLERS_COUNT; target++)

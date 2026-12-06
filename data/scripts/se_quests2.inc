@@ -352,6 +352,8 @@ SE_EventScript_Spirit3::
 SE_EventScript_LookerCase::
 	lock
 	faceplayer
+	goto_if_unset FLAG_SE_SINNOH_LEAGUE_CLEARED, SE_EventScript_LookerBeforeLeague
+	call_if_set FLAG_SE_LOOKER_OVAL_CHARM_PENDING, SE_EventScript_TryGiveLookerOvalCharm
 	switch VAR_SE_GALACTIC_QUEST
 	case 0, SE_EventScript_LookerCase0
 	case 1, SE_EventScript_LookerMars
@@ -365,6 +367,17 @@ SE_EventScript_LookerCase::
 	case 9, SE_EventScript_LookerCaseClosed
 	release
 	end
+SE_EventScript_LookerBeforeLeague::
+	msgbox SE_Text_LookerBeforeLeague, MSGBOX_DEFAULT
+	release
+	end
+
+SE_Text_LookerBeforeLeague:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm following a lead\n"
+	.string "from Team Galactic's old warehouse.\p"
+	.string "Come see me after the League. I\n"
+	.string "should know more by then.$"
+
 SE_EventScript_LookerMars::
 	msgbox SE_Text_LookerMars, MSGBOX_DEFAULT
 	release
@@ -388,12 +401,30 @@ SE_EventScript_LookerCase0::
 	end
 SE_EventScript_LookerCase5::
 	msgbox SE_Text_Looker5, MSGBOX_DEFAULT
-	giveitem ITEM_OVAL_CHARM
-	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_QuestBagFull
 	setvar VAR_SE_GALACTIC_QUEST, 6
+	setflag FLAG_SE_LOOKER_OVAL_CHARM_PENDING
+	call SE_EventScript_TryGiveLookerOvalCharm
 	msgbox SE_Text_LookerNext, MSGBOX_DEFAULT
 	release
 	end
+
+SE_EventScript_TryGiveLookerOvalCharm::
+	checkitemspace ITEM_OVAL_CHARM
+	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_LookerKeepsOvalCharm
+	giveitem ITEM_OVAL_CHARM
+	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_LookerKeepsOvalCharm
+	clearflag FLAG_SE_LOOKER_OVAL_CHARM_PENDING
+	msgbox SE_Text_LookerOvalCharmEffect, MSGBOX_DEFAULT
+	return
+
+SE_EventScript_LookerKeepsOvalCharm::
+	msgbox SE_Text_LookerKeepsOvalCharm, MSGBOX_DEFAULT
+	return
+
+SE_Text_LookerKeepsOvalCharm:
+	.string "I'll hold on to the Oval Charm until\n"
+	.string "you have space for it.$"
+
 SE_EventScript_LookerCase6::
 	msgbox SE_Text_Looker6, MSGBOX_DEFAULT
 	release
@@ -405,12 +436,29 @@ SE_EventScript_LookerCase7::
 SE_EventScript_LookerCase8::
 	msgbox SE_Text_LookerBye, MSGBOX_DEFAULT
 	setvar VAR_SE_GALACTIC_QUEST, 9
+	call_if_set FLAG_SE_CYRUS_REWARD_PENDING, SE_EventScript_LookerCyrusReward
 	release
 	end
 SE_EventScript_LookerCaseClosed::
+	goto_if_set FLAG_SE_CYRUS_REWARD_PENDING, SE_EventScript_LookerCollectCyrusReward
 	msgbox SE_Text_LookerClosed, MSGBOX_DEFAULT
 	release
 	end
+
+SE_EventScript_LookerCollectCyrusReward::
+	call SE_EventScript_LookerCyrusReward
+	release
+	end
+
+SE_EventScript_LookerCyrusReward::
+	msgbox SE_Text_LookerCyrusReward, MSGBOX_DEFAULT
+	call SE_EventScript_GiveCyrusReward
+	call_if_set FLAG_SE_CYRUS_REWARD_PENDING, Common_EventScript_BagIsFull
+	return
+
+SE_Text_LookerCyrusReward:
+	.string "Cyrus left something for you. I've\n"
+	.string "been keeping it safe.$"
 
 SE_EventScript_Mars::
 	lock
@@ -792,13 +840,13 @@ SE_Text_Spirit3After:
 	.string "Please tell the elder in Lavender.$"
 
 SE_Text_Looker0:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, my friend! The champion\n"
-	.string "from Hoenn, no less!\p"
-	.string "Team Galactic's commanders have\n"
-	.string "escaped. They want to finish Cyrus's\l"
-	.string "plan using the three LAKES.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm with the International\n"
+	.string "Police. I could use your help.\p"
+	.string "Team Galactic fell, but its former\n"
+	.string "commanders escaped. We think they\l"
+	.string "plan to use the three LAKES again.\p"
 	.string "Mars was last seen at Lake Verity.\n"
-	.string "Will you help me one last time?$"
+	.string "That's where I'd start.$"
 
 SE_Text_LookerMars:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Start at Lake Verity.\n"
@@ -825,11 +873,12 @@ SE_Text_Looker5:
 	.string "The INTERNATIONAL POLICE thanks you.\n"
 	.string "Please, accept this.$"
 
+SE_Text_LookerOvalCharmEffect:
+	.string "With that charm, Pokémon eggs will\n"
+	.string "be found more often at the Day Care.$"
+
 SE_Text_LookerNext:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} With that charm, Pokémon\n"
-	.string "eggs will be found more often at the\l"
-	.string "Day Care.\p"
-	.string "Now, Charon's notes speak of a\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Charon's notes mention a\n"
 	.string "scientist working for Cyrus himself!\p"
 	.string "He is hiding in the old Galactic\n"
 	.string "BUILDING of Eterna City. Go!$"

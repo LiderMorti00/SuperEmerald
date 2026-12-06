@@ -115,7 +115,6 @@ Route210_Cafe_Text_PtNpc2::
 Route210_Cafe_EventScript_PtNpc3::
 	lock
 	faceplayer
-	goto_if_set FLAG_SN_USED_SECRETPOTION, Route210_Cafe_EventScript_PtNpc3_RelievedPsyduckOfHeadaches
 	msgbox Route210_Cafe_Text_PtNpc3_0, MSGBOX_DEFAULT
 	release
 	end
@@ -127,15 +126,3 @@ Route210_Cafe_Text_PtNpc3_0::
 	.string "headaches, you know…\p"
 	.string "Thankfully, those ones got better\n"
 	.string "and went on their way.$"
-
-Route210_Cafe_EventScript_PtNpc3_RelievedPsyduckOfHeadaches::
-	msgbox Route210_Cafe_Text_PtNpc3_1, MSGBOX_DEFAULT
-	release
-	end
-
-Route210_Cafe_Text_PtNpc3_1::
-	.string "Well, well! So I hear you've relieved the\n"
-	.string "Psyduck of their headaches.\p"
-	.string "The person who gave you the\n"
-	.string "SecretPotion must be quite the\l"
-	.string "trainer!$"

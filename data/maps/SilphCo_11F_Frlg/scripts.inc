@@ -9,6 +9,7 @@ SilphCo_11F_OnLoad::
 SilphCo_11F_EventScript_President::
 	lock
 	faceplayer
+	goto_if_set FLAG_SE_GIOVANNI_REWARD_PENDING, SilphCo_11F_EventScript_GiovanniReward
 	call SE_EventScript_SilphPresidentGift
 	goto_if_set FLAG_GOT_MASTER_BALL_FROM_SILPH, SilphCo_11F_EventScript_AlreadyGotMasterBall
 	msgbox SilphCo_11F_Text_GiftForVisitingChampion
@@ -20,13 +21,30 @@ SilphCo_11F_EventScript_President::
 	release
 	end
 
+SilphCo_11F_EventScript_GiovanniReward::
+	msgbox SilphCo_11F_Text_GiovanniReward
+	call SE_EventScript_GiveGiovanniReward
+	call_if_set FLAG_SE_GIOVANNI_REWARD_PENDING, Common_EventScript_BagIsFull
+	release
+	end
+
+SilphCo_11F_Text_GiovanniReward:
+	.string "The police returned the crates.\n"
+	.string "Your Master Ball was with them.$"
+
 SilphCo_11F_EventScript_NoRoomForMasterBall::
 	msgbox SilphCo_11F_Text_YouHaveNoRoomForThis
 	release
 	end
 
 SilphCo_11F_EventScript_AlreadyGotMasterBall::
-	msgbox SilphCo_11F_Text_ThatsOurSecretPrototype
+	goto_if_ge VAR_SE_ROCKET_QUEST, 7, SilphCo_11F_EventScript_AfterGiovanni
+	msgbox SilphCo_11F_Text_WelcomeBack
+	release
+	end
+
+SilphCo_11F_EventScript_AfterGiovanni::
+	msgbox SilphCo_11F_Text_AfterGiovanni
 	release
 	end
 
@@ -40,8 +58,6 @@ SilphCo_11F_EventScript_FloorSign::
 
 SilphCo_11F_Text_GiftForVisitingChampion::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome to Silph!\p"
-	.string "Ever since Team Rocket left,\n"
-	.string "we've been busy with our research.\p"
 	.string "I hear you're the champion of\n"
 	.string "Hoenn. I'd like you to have this.$"
 
@@ -61,6 +77,16 @@ SilphCo_11F_Text_ThatsOurSecretPrototype::
 
 SilphCo_11F_Text_YouHaveNoRoomForThis::
 	.string "You have no room for this.$"
+
+SilphCo_11F_Text_WelcomeBack::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome back!\n"
+	.string "Our researchers have been busy.$"
+
+SilphCo_11F_Text_AfterGiovanni::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} With Giovanni gone,\n"
+	.string "Silph's research is back on track.\p"
+	.string "Thank you for bringing our work\n"
+	.string "back from Celadon.$"
 
 SilphCo_11F_Text_SilphOpenToVisitors::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Secretary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome!\p"

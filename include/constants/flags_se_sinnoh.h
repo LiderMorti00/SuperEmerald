@@ -21,6 +21,8 @@
 #define FLAG_SE_DONE_CRESSELIA               0x3207
 #define FLAG_SE_CRESSELIA_LEFT_LUNAR_WING    0x3218
 #define FLAG_SE_HIDE_LUNAR_WING              0x3219
+#define FLAG_SE_HEARD_NORMAN_EPILOGUE        0x321A
+#define FLAG_SE_LOOKER_OVAL_CHARM_PENDING    0x321B
 // Navel Rock (Mystic Ticket): Solgaleo at the summit, Lunala in the lower chamber. New flags, so saves that
 // already finished the old Ho-Oh/Lugia encounters there still meet both.
 #define FLAG_SE_CAUGHT_SOLGALEO              0x3208
@@ -231,5 +233,7 @@
 #define FLAG_SE_HIDE_IRON_ISLAND_BYRON 0x32FB // Iron Island house: BYRON is back at the CANALAVE GYM
 #define FLAG_SE_HIDE_SNOWPOINT_MAYLENE 0x32FC // Snowpoint Center: MAYLENE is back at the VEILSTONE GYM
 #define FLAG_SE_PILLAR_COVE_ITEM     0x32FD // Five Island: item on the sand spit west of the MEMORIAL PILLAR (fisher hint)
+#define FLAG_SE_GIOVANNI_REWARD_PENDING 0x32FE
+#define FLAG_SE_CYRUS_REWARD_PENDING    0x32FF
 
 #endif // GUARD_CONSTANTS_FLAGS_SE_SINNOH_H

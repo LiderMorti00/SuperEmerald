@@ -1,4 +1,5 @@
 #include "global.h"
+#include "battle_setup.h"
 #include "bg.h"
 #include "decompress.h"
 #include "landmark.h"
@@ -20,6 +21,7 @@
 #include "util.h"
 #include "window.h"
 #include "constants/rgb.h"
+#include "constants/opponents.h"
 #include "constants/songs.h"
 #include "constants/region_map_sections.h"
 
@@ -790,8 +792,16 @@ static const u8 *GetWorldHint(u32 region)
     case WORLD_HOENN:
         if (!FlagGet(FLAG_SYS_GAME_CLEAR))
             return COMPOUND_STRING("Earn Hoenn's eight Gym Badges.\nThen challenge the Pokémon League.");
+        if (!FlagGet(FLAG_SE_HEARD_NORMAN_EPILOGUE)
+         && FlagGet(FLAG_SE_KANTO_CHAMPION)
+         && VarGet(VAR_SE_ROCKET_QUEST) >= 7
+         && VarGet(VAR_SE_GALACTIC_QUEST) >= 9
+         && HasTrainerBeenFought(TRAINER_SE_RED))
+            return COMPOUND_STRING("Visit Norman in Petalburg. He wants\nto hear about your journey.");
         if (!SeIsShipRouteOpen(SE_PORT_SLATEPORT, SE_PORT_OLIVINE))
             return COMPOUND_STRING("Ask Norman at Petalburg Gym\nfor a ticket to Olivine.");
+        if (FlagGet(FLAG_SE_JOHTO_LEAGUE_CLEARED))
+            return COMPOUND_STRING("Visit the Battle Frontier, or sail\nfrom Slateport to another region.");
         return COMPOUND_STRING("Sail from Slateport Harbor to Johto.\nAsk the sailor for Olivine.");
     case WORLD_JOHTO:
         if (!SeIsShipRouteOpen(SE_PORT_SLATEPORT, SE_PORT_OLIVINE))
@@ -805,10 +815,13 @@ static const u8 *GetWorldHint(u32 region)
         case 2: return COMPOUND_STRING("Find Ariana in Goldenrod Underground.");
         case 3: return COMPOUND_STRING("Find Archer at Goldenrod Radio Tower.");
         case 4: return COMPOUND_STRING("Enter the Rocket hideout under\nMahogany Town's souvenir shop.");
-        case 5: return COMPOUND_STRING("Follow Team Rocket to the warehouse\non Five Island in the Sevii Islands.");
+        case 5:
+            if (!SeIsShipRouteOpen(SE_PORT_VERMILION, SE_PORT_SEVII))
+                return COMPOUND_STRING("Ask Bill at Cerulean Cape for a pass\nto reach Team Rocket on Five Island.");
+            return COMPOUND_STRING("Follow Team Rocket to the warehouse\non Five Island in the Sevii Islands.");
         case 6: return COMPOUND_STRING("Find Giovanni below the Game Corner\nin Celadon City.");
         default:
-            if (!FlagGet(FLAG_SE_SILPH_GIFT))
+            if (!FlagGet(FLAG_SE_SILPH_GIFT) || FlagGet(FLAG_SE_GIOVANNI_REWARD_PENDING))
                 return COMPOUND_STRING("The Rocket case is closed. Visit the\nSilph Co. president in Saffron City.");
             return COMPOUND_STRING("Team Rocket is gone. Check in with\nthe officer in Goldenrod City.");
         }
@@ -821,7 +834,11 @@ static const u8 *GetWorldHint(u32 region)
             return COMPOUND_STRING("Earn Kanto's eight Gym Badges\nto unlock the Indigo League rematch.");
         if (!FlagGet(FLAG_SE_KANTO_CHAMPION))
             return COMPOUND_STRING("Return to Indigo Plateau for the\nKanto League rematch.");
-        return COMPOUND_STRING("Visit Prof. Oak in Pallet Town, or\nlook for Red at the top of Mt. Silver.");
+        if (!HasTrainerBeenFought(TRAINER_SE_RED))
+            return COMPOUND_STRING("Visit Prof. Oak in Pallet Town, or\nlook for Red at the top of Mt. Silver.");
+        if (!FlagGet(FLAG_SFR_RECEIVED_SINNOH_STARTER) || !FlagGet(FLAG_SFR_RECEIVED_SHINY_CHARM))
+            return COMPOUND_STRING("Visit Prof. Oak in Pallet Town\nfor his Kanto champion rewards.");
+        return COMPOUND_STRING("You've beaten Red at Mt. Silver.\nExplore Cerulean Cave next.");
     case WORLD_SINNOH:
         if (!FlagGet(FLAG_SE_JOHTO_LEAGUE_CLEARED) && !SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_CANALAVE))
             return COMPOUND_STRING("Win the Johto League to unlock\nProf. Birch's invitation to Sinnoh.");
@@ -842,7 +859,10 @@ static const u8 *GetWorldHint(u32 region)
         case 6: return COMPOUND_STRING("Visit the old Galactic Building\nin Eterna City.");
         case 7: return COMPOUND_STRING("Find Cyrus at Galactic HQ\nin Veilstone City.");
         case 8: return COMPOUND_STRING("Tell Looker in Veilstone that\nCyrus has given up.");
-        default: return COMPOUND_STRING("The Galactic case is closed.\nVisit the Battle Zone or Pal Park.");
+        default:
+            if (FlagGet(FLAG_SE_CYRUS_REWARD_PENDING))
+                return COMPOUND_STRING("Looker has your reward.\nFind him in Veilstone City.");
+            return COMPOUND_STRING("The Galactic case is closed.\nVisit the Battle Zone or Pal Park.");
         }
     default:
         if (!SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_VERMILION))

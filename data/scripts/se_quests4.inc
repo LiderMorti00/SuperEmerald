@@ -133,11 +133,26 @@ SE_EventScript_GiovanniFinal::
 	trainerbattle_no_intro TRAINER_SE_GIOVANNI_FINAL, SE_Text_GiovanniFinalDefeat
 SE_EventScript_GiovanniFinal_Reward::
 	msgbox SE_Text_GiovanniFinalAfter, MSGBOX_DEFAULT
-	giveitem ITEM_MASTER_BALL
-	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_QuestBagFull
+	setflag FLAG_SE_GIOVANNI_REWARD_PENDING
+	call SE_EventScript_GiveGiovanniReward
+	call_if_set FLAG_SE_GIOVANNI_REWARD_PENDING, SE_EventScript_GiovanniRewardAtSilph
 	msgbox SE_Text_GiovanniFinalBye, MSGBOX_DEFAULT
 	setvar VAR_SE_ROCKET_QUEST, 7
 	goto SE_EventScript_QuestLeave
+
+SE_EventScript_GiveGiovanniReward::
+	giveitem ITEM_MASTER_BALL
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+	clearflag FLAG_SE_GIOVANNI_REWARD_PENDING
+	return
+
+SE_EventScript_GiovanniRewardAtSilph::
+	msgbox SE_Text_GiovanniRewardAtSilph, MSGBOX_DEFAULT
+	return
+
+SE_Text_GiovanniRewardAtSilph:
+	.string "Your Bag is full. I'll leave the\n"
+	.string "Master Ball with the Silph president.$"
 
 @ Called by the Silph Co. president: once Giovanni is beaten, he gives a Porygon2 (once)
 SE_EventScript_SilphPresidentGift::
@@ -195,11 +210,26 @@ SE_EventScript_CyrusFinal::
 	trainerbattle_no_intro TRAINER_SE_CYRUS_FINAL, SE_Text_CyrusFinalDefeat
 SE_EventScript_CyrusFinal_Reward::
 	msgbox SE_Text_CyrusFinalAfter, MSGBOX_DEFAULT
-	giveitem ITEM_GOLD_BOTTLE_CAP
-	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_QuestBagFull
+	setflag FLAG_SE_CYRUS_REWARD_PENDING
+	call SE_EventScript_GiveCyrusReward
+	call_if_set FLAG_SE_CYRUS_REWARD_PENDING, SE_EventScript_CyrusRewardWithLooker
 	msgbox SE_Text_CyrusFinalBye, MSGBOX_DEFAULT
 	setvar VAR_SE_GALACTIC_QUEST, 8
 	goto SE_EventScript_QuestLeave
+
+SE_EventScript_GiveCyrusReward::
+	giveitem ITEM_GOLD_BOTTLE_CAP
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+	clearflag FLAG_SE_CYRUS_REWARD_PENDING
+	return
+
+SE_EventScript_CyrusRewardWithLooker::
+	msgbox SE_Text_CyrusRewardWithLooker, MSGBOX_DEFAULT
+	return
+
+SE_Text_CyrusRewardWithLooker:
+	.string "Your Bag is full. I'll leave this for\n"
+	.string "you with Looker.$"
 
 @ ===========================================================================
 @ Shared
@@ -348,10 +378,10 @@ SE_Text_CeladonGruntAfter3:
 SE_Text_GiovanniFinalIntro:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Giovanni:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you're the champion who\n"
 	.string "beat my executives in Johto.\p"
-	.string "I left Team Rocket once because a\n"
-	.string "child defeated me.\p"
-	.string "I came back to see if that child was\n"
-	.string "a fluke.\p"
+	.string "Years ago, another young trainer\n"
+	.string "beat me. I disbanded Team Rocket.\p"
+	.string "I came back to see if that defeat\n"
+	.string "was a fluke.\p"
 	.string "With the money from Johto and the\n"
 	.string "machines stolen from Silph, I will\l"
 	.string "rebuild Team Rocket from this room.\p"
@@ -430,8 +460,8 @@ SE_Text_EternaScientistBye:
 	.string "HQ in Veilstone.$"
 
 SE_Text_CyrusFinalIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cyrus:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you are the one who\n"
-	.string "stopped my commanders again.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cyrus:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're the Champion who\n"
+	.string "stopped my commanders this time.\p"
 	.string "I saw a world without spirit,\n"
 	.string "without strife. And yet…\p"
 	.string "I came back. I must know why.\n"

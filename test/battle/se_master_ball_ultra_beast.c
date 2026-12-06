@@ -27,7 +27,7 @@ WILD_BATTLE_TEST("SE: Master Ball catches an Ultra Beast at full HP")
     } THEN {
         EXPECT_GT(catchingChance, 255);
         EXPECT_EQ(gBattleOutcome, B_OUTCOME_CAUGHT);
-        EXPECT_EQ(GetMonData(&gPlayerParty[1], MON_DATA_SPECIES), species);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_SPECIES), species);
     }
 }
 

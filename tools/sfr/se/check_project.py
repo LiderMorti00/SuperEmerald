@@ -3,7 +3,7 @@
 Run from the repo root:  python3 tools/sfr/se/check_project.py
  - layouts without border size (Porymap with 'Custom Border Size' off)
  - heal locations without respawn map/NPC (Porymap with 'Respawn Map/NPC' off)
- - warps to missing maps or to warp ids the destination doesn't have
+ - warps to missing or excluded maps, invalid warp ids, and conflicting destinations on the same tile
  - connections to missing maps / not mirrored
  - objects with unknown graphics
  - duplicate named local object ids and event scripts that do not exist
@@ -18,6 +18,7 @@ Run from the repo root:  python3 tools/sfr/se/check_project.py
  - Super Emerald Pokemon (legendaries...) that the player cannot stand next to
  - script writes to vars that are 0 in this project (FRLG-only vars such as VAR_TEXT_COLOR)
  - double-battle trainers started with a single-battle command
+ - key items and HMs followed by an unconditional flag change without a bag-space check
  - gift Pokemon that can go to the PC without telling the player
  - cycling-bridge rails whose end can't be reached (elevation step at the end of the rail)
  - step-on warps (cave entrances, arrow warps) on tiles the player can't step on
@@ -121,17 +122,34 @@ for h in json.load(open('src/data/heal_locations.json'))['heal_locations']:
 
 # warps
 DYN = {'WARP_ID_DYNAMIC', '0x7F', '127', 'WARP_ID_SECRET_BASE'}
+_inc = set(re.findall(r'\.4byte (\w+)', open('data/maps/groups.inc').read())) if os.path.exists('data/maps/groups.inc') else None
+# The unused FireRed Navel Rock interiors have no entrance from the playable maps.
+unreachable_navel_rock_warps = {
+    ('NavelRock_1F_Frlg', 'NavelRock_B1F_Frlg'),
+    ('NavelRock_1F_Frlg', 'NavelRock_Exterior_Frlg'),
+    ('NavelRock_BasePath_B1F_Frlg', 'NavelRock_Fork_Frlg'),
+    ('NavelRock_SummitPath_2F_Frlg', 'NavelRock_Fork_Frlg'),
+}
 for mid, j in maps.items():
+    warp_destinations = {}
     for i, w in enumerate(j.get('warp_events') or []):
         d = w['dest_map']
+        wid = str(w['dest_warp_id'])
+        tile = (w['x'], w['y'], w['elevation'])
+        previous = warp_destinations.setdefault(tile, (d, wid))
+        if previous != (d, wid):
+            err('warp', '%s warp %d conflicts with another destination at %s' % (j['name'], i, tile))
         if d in ('MAP_DYNAMIC', 'MAP_UNDEFINED'): continue
         if d not in maps:
             err('warp', '%s warp %d (%d,%d) -> missing map %s' % (j['name'], i, w['x'], w['y'], d)); continue
-        wid = str(w['dest_warp_id'])
+        dest_name = maps[d]['name']
+        if _inc is not None and j['name'] in _inc and dest_name not in _inc:
+            if (j['name'], dest_name) not in unreachable_navel_rock_warps:
+                err('warp', '%s warp %d -> %s, which is excluded from the build' % (j['name'], i, dest_name))
         if wid in DYN: continue
         try: n = int(wid, 0)
         except ValueError: continue
-        if n >= len(maps[d].get('warp_events') or []):
+        if not 0 <= n < len(maps[d].get('warp_events') or []):
             err('warp', '%s warp %d (%d,%d) -> %s warp %d, which doesn\'t exist' % (j['name'], i, w['x'], w['y'], d, n))
 
 # one-way warps: A -> B[n] but B[n] leads somewhere else (you appear at the wrong door).
@@ -147,7 +165,7 @@ for mid, j in maps.items():
         try: n = int(str(w['dest_warp_id']), 0)
         except ValueError: continue
         ws = maps[d].get('warp_events') or []
-        if n >= len(ws) or n >= 127: continue
+        if not 0 <= n < min(len(ws), 127): continue
         if ws[n]['dest_map'] not in (mid, 'MAP_DYNAMIC'):
             err('warp', '%s warp %d -> %s warp %d, but that one leads to %s (wrong door?)' % (j['name'], i, d, n, ws[n]['dest_map']))
 
@@ -223,6 +241,37 @@ for f in glob.glob('data/maps/*/scripts.inc') + glob.glob('data/scripts/*.inc'):
         trainers = set(re.findall(r'^\s*trainerbattle_\w+\s+(TRAINER_\w+)\b', scripts.read(), re.M))
     for trainer in sorted(trainers - trainer_parties):
         err('trainer', '%s references %s without a party' % (f, trainer))
+
+# An immediate flag change must not mark a failed key item or HM delivery as complete.
+# Mystery Gift scripts can preflight the same item and quantity instead.
+with open('src/data/items.h') as item_file:
+    key_items = set(re.findall(
+        r'^    \[(ITEM_\w+)\] =\n    \{(?:(?!^    \},).)*?\.pocket = POCKET_KEY_ITEMS\b',
+        item_file.read(), re.M | re.S))
+
+item_command = r'\s+(ITEM_\w+)(?:\s*,\s*(\w+))?'
+for f in glob.glob('data/maps/*/scripts.inc') + glob.glob('data/scripts/*.inc'):
+    with open(f) as script_file:
+        commands = [
+            (line_number, command)
+            for line_number, line in enumerate(script_file, 1)
+            if (command := line.partition('@')[0].strip())
+        ]
+    for index, (line_number, command) in enumerate(commands[:-1]):
+        gift = re.fullmatch('giveitem' + item_command, command)
+        if not gift or not (gift[1] in key_items or gift[1].startswith('ITEM_HM_')):
+            continue
+        following = index + 1
+        while following < len(commands) and re.fullmatch(r'[A-Za-z_]\w*::?', commands[following][1]):
+            following += 1
+        if following == len(commands) or not re.match(r'(?:setflag|clearflag)\s', commands[following][1]):
+            continue
+        if index >= 2:
+            preflight = re.fullmatch('checkitemspace' + item_command, commands[index - 2][1])
+            failure_branch = re.match(r'v?goto_if_eq\s+VAR_RESULT,\s*FALSE,', commands[index - 1][1])
+            if preflight and preflight[1] == gift[1] and (preflight[2] or '1') == (gift[2] or '1') and failure_branch:
+                continue
+        err('item', '%s:%d changes a flag after giving %s without checking delivery' % (f, line_number, gift[1]))
 
 # PWT cups: 7 rivals for the LEADERS cups and the CHAMPIONS CUP, 15 for the WORLD CUP
 sys.path.insert(0, 'tools/sfr/se')
@@ -472,7 +521,6 @@ for j in maps.values():
 # when the player stands on the tile, so the tile must be passable. (Route 204's Ravaged Path
 # entrance, the Pokemon Mansion and Snowpoint Temple doors were solid.) Animated doors (0x69)
 # open from the tile in front and are solid on purpose. Emerald-format layouts only.
-_inc = set(re.findall(r'\.4byte (\w+)', open('data/maps/groups.inc').read())) if os.path.exists('data/maps/groups.inc') else None
 for j in maps.values():
     if not j.get('warp_events') or (_inc is not None and j['name'] not in _inc): continue
     l = _layouts.get(j['layout'])

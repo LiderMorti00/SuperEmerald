@@ -31,15 +31,25 @@ SE_J_NewBarkTown_Lab_hns_NewBarkTown_Lab_EventScript_Elm::
 	giveitem ITEM_PASS
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	msgbox NewBarkTown_Lab_Text_ElmPassAfter, MSGBOX_DEFAULT
-	release
-	end
+	goto NewBarkTown_Lab_EventScript_ElmBirch
 
 @ Super Emerald: after the JOHTO LEAGUE, ELM passes on PROF. BIRCH's message (CANALAVE TICKET)
 NewBarkTown_Lab_EventScript_ElmBirch::
+	call_if_eq VAR_SE_ROCKET_QUEST, 0, NewBarkTown_Lab_EventScript_ElmRocket
 	goto_if_set FLAG_SE_RECEIVED_CANALAVE_TICKET, NewBarkTown_Lab_EventScript_ElmTalk
 	msgbox NewBarkTown_Lab_Text_ElmBirch, MSGBOX_DEFAULT
 	release
 	end
+
+NewBarkTown_Lab_EventScript_ElmRocket::
+	msgbox NewBarkTown_Lab_Text_ElmRocket, MSGBOX_DEFAULT
+	return
+
+NewBarkTown_Lab_Text_ElmRocket:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} An officer in Goldenrod\n"
+	.string "is looking into trouble near Azalea.\p"
+	.string "If you want to help, ask him what\n"
+	.string "he knows about Slowpoke Well.$"
 
 NewBarkTown_Lab_Text_ElmBirch:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prof. Birch called from Hoenn.\n"

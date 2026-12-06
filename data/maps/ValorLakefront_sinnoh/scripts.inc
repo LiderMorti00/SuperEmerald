@@ -36,6 +36,7 @@ ValorLakefront_EventScript_SNCynthia_Answer::
 ValorLakefront_EventScript_SNCynthia_Potion::
 	msgbox ValorLakefront_EventScript_SNCynthia_T2, MSGBOX_DEFAULT
 	giveitem ITEM_SECRET_POTION
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_SN_RECEIVED_SECRET_POTION
 	msgbox ValorLakefront_EventScript_SNCynthia_T3, MSGBOX_DEFAULT
 	closemessage

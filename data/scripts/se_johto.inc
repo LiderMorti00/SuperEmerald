@@ -5,6 +5,7 @@
 SE_EventScript_NormanTickets::
 	checkitem ITEM_JOHTO_TICKET
 	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_NormanJohtoTicket
+	call_if_set FLAG_SE_KANTO_CHAMPION, SE_EventScript_NormanCheckJourney
 	@ farewell once per visit to the Gym, until the player first reaches JOHTO
 	goto_if_set FLAG_SE_JOHTO_INITIALIZED, Common_EventScript_NopReturn
 	goto_if_set FLAG_TEMP_1, Common_EventScript_NopReturn
@@ -26,6 +27,29 @@ SE_EventScript_NormanJohtoTicketBagFull::
 	call Common_EventScript_BagIsFull
 	release
 	end
+
+SE_EventScript_NormanCheckJourney::
+	goto_if_set FLAG_SE_HEARD_NORMAN_EPILOGUE, Common_EventScript_NopReturn
+	goto_if_lt VAR_SE_ROCKET_QUEST, 7, Common_EventScript_NopReturn
+	goto_if_lt VAR_SE_GALACTIC_QUEST, 9, Common_EventScript_NopReturn
+	goto_if_defeated TRAINER_SE_RED, SE_EventScript_NormanJourneyEpilogue
+	return
+
+SE_EventScript_NormanJourneyEpilogue::
+	msgbox SE_Text_NormanJourneyEpilogue, MSGBOX_DEFAULT
+	setflag FLAG_SE_HEARD_NORMAN_EPILOGUE
+	release
+	end
+
+SE_Text_NormanJourneyEpilogue:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Norman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I gave you that ticket\n"
+	.string "so you could see Olivine again.\p"
+	.string "Since then, you've helped people\n"
+	.string "from Azalea all the way to Sinnoh.\p"
+	.string "And word reached me about your\n"
+	.string "battle on Mt. Silver.\p"
+	.string "I'm proud of you, {PLAYER}. There'll\n"
+	.string "always be a place for you in Hoenn.$"
 
 SE_Text_NormanJohtoTicket:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Norman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, you've become the\n"

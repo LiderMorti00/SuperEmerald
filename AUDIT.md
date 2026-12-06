@@ -3,6 +3,22 @@
 The structural checker runs against all registered map data. This log records
 manual source review separately. A map listed here still needs a ROM playtest.
 
+## Continuity and progression review
+
+Kanto, Johto and the Sevii Islands follow FireRed / LeafGreen and
+HeartGold / SoulSilver. Sinnoh follows Diamond / Pearl / Platinum. The new
+Rocket and Galactic cases build on those events. Sinnoh and Kanto can be
+visited in either order after the Johto League.
+
+| Area | Verification |
+| --- | --- |
+| All regions | Checked 1,579 map JSON records and cross-checked 4,525 warps in 1,569 linked maps against the build. The structural checker reports zero problems. This pass did not replay every map or menu from a fresh save. |
+| Kanto and Sevii link rooms | Tested both warp destinations and dynamic returns for all 19 upstairs Pokémon Centers in the mGBA engine. The imported destination maps are excluded from this ROM. Link multiplayer was outside this check. |
+| Regional sea travel | Tested ferry gates and destinations in mGBA from both sides of the progression requirements. |
+| Sinnoh | Checked the post-DPP map flags and Route 210 café with and without the legacy Psyduck flag. Looker can give a lead before the League and start the case afterward. |
+| Quest rewards and ending | Exercised progression, full Bag, recovery, and duplicate prevention for Giovanni's Master Ball, Looker's Oval Charm and Cyrus's Gold Bottle Cap in compiled scripts. Also exercised Norman's final dialogue gate. |
+| Cinnabar mansion | Redesign remains pending the replacement maps. |
+
 ## Kanto · Silph Co.
 
 Reviewed the map events, their scripts and the post-occupation state set on
