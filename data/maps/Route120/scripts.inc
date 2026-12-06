@@ -52,7 +52,14 @@ Route120_EventScript_SetBridgeKecleonMovement::
 Route120_OnTransition:
 	call GabbyAndTy_EventScript_UpdateLocation
 	call Route120_EventScript_SetWeather
+	call_if_set FLAG_RECEIVED_DEVON_SCOPE, Route120_EventScript_CheckMissingDevonScope
 	end
+
+Route120_EventScript_CheckMissingDevonScope::
+	checkitem ITEM_DEVON_SCOPE
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_NopReturn
+	clearflag FLAG_HIDE_ROUTE_120_STEVEN
+	return
 
 Route120_EventScript_SetWeather::
 	getplayerxy VAR_TEMP_0, VAR_TEMP_1
@@ -150,6 +157,7 @@ Route120_EventScript_BerryNotLove::
 Route120_EventScript_Steven::
 	lock
 	faceplayer
+	goto_if_set FLAG_HIDE_ROUTE_120_KECLEON_BRIDGE, Route120_EventScript_TryGiveDevonScope
 	goto_if_set FLAG_NOT_READY_FOR_BATTLE_ROUTE_120, Route120_EventScript_StevenAskReadyForBattle
 	msgbox Route120_Text_StevenGreeting, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route120_EventScript_StevenNotReady
@@ -195,7 +203,7 @@ Route120_EventScript_StevenBattleKecleon::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Route120_EventScript_RemoveBridgeKecleonPostBattle
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Route120_EventScript_RemoveBridgeKecleonPostBattle
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Route120_EventScript_RemoveBridgeKecleonPostBattle
-	goto Route120_EventScript_StevenGiveDeconScope
+	goto Route120_EventScript_StevenGiveDevonScope
 	end
 
 Route120_EventScript_RemoveBridgeKecleonPostBattle::
@@ -203,15 +211,17 @@ Route120_EventScript_RemoveBridgeKecleonPostBattle::
 	removeobject LOCALID_BRIDGE_KECLEON
 	removeobject LOCALID_BRIDGE_KECLEON_SHADOW
 	fadescreenswapbuffers FADE_FROM_BLACK
-	goto Route120_EventScript_StevenGiveDeconScope
+	goto Route120_EventScript_StevenGiveDevonScope
 	end
 
-Route120_EventScript_StevenGiveDeconScope::
+Route120_EventScript_StevenGiveDevonScope::
 	applymovement LOCALID_ROUTE120_STEVEN, Common_Movement_WalkInPlaceFasterDown
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
+Route120_EventScript_TryGiveDevonScope::
 	msgbox Route120_Text_StevenGiveDevonScope, MSGBOX_DEFAULT
 	giveitem ITEM_DEVON_SCOPE
+	goto_if_eq VAR_RESULT, FALSE, Route120_EventScript_DevonScopeBagFull
 	setflag FLAG_RECEIVED_DEVON_SCOPE
 	call SE_EventScript_StevenStarterStoneHint
 	msgbox Route120_Text_StevenGoodbye, MSGBOX_DEFAULT
@@ -231,6 +241,16 @@ Route120_EventScript_StevenGiveDeconScope::
 	special DrawWholeMapView
 	release
 	end
+
+Route120_EventScript_DevonScopeBagFull::
+	call Common_EventScript_BagIsFull
+	msgbox Route120_Text_DevonScopeTryAgain, MSGBOX_DEFAULT
+	release
+	end
+
+Route120_Text_DevonScopeTryAgain:
+	.string "I'll hold on to the Devon Scope.\n"
+	.string "Come back when there's room.$"
 
 Route120_EventScript_PlayerApproachKecleonNorth::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft

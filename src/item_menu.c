@@ -2364,15 +2364,34 @@ static void Task_ChooseHowManyToDeposit(u8 taskId)
     }
 }
 
+static bool32 CanDepositItem(enum Item item)
+{
+    if (!GetItemImportance(item))
+        return TRUE;
+    if (GetItemPocket(item) == POCKET_TM_HM)
+        return !IsMoveHM(GetItemTMHMMoveId(item));
+
+    switch (item)
+    {
+    case ITEM_EXP_CHARM:
+    case ITEM_OVAL_CHARM:
+    case ITEM_SHINY_CHARM:
+    case ITEM_ROTOM_CATALOG:
+        return TRUE;
+    case ITEM_MAGMA_EMBLEM:
+        return VarGet(VAR_JAGGED_PASS_STATE) >= 2;
+    default:
+        return FALSE;
+    }
+}
+
 static void TryDepositItem(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
 
     FillWindowPixelBuffer(WIN_DESCRIPTION, PIXEL_FILL(0));
-    if (GetItemImportance(gSpecialVar_ItemId)
-     && (GetItemPocket(gSpecialVar_ItemId) != POCKET_TM_HM || IsMoveHM(GetItemTMHMMoveId(gSpecialVar_ItemId))))
+    if (!CanDepositItem(gSpecialVar_ItemId))
     {
-        // Reusable TMs can be stored, but HMs and other important items stay in the Bag.
         BagMenu_Print(WIN_DESCRIPTION, FONT_NORMAL, sText_CantStoreImportantItems, 3, 1, 0, 0, 0, COLORID_NORMAL);
         gTasks[taskId].func = WaitDepositErrorMessage;
     }

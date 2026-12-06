@@ -56,12 +56,26 @@ MtPyre_Summit_EventScript_TeamAquaExits::
 	call_if_eq VAR_0x8008, 0, MtPyre_Summit_EventScript_OldLadyApproachPlayer0
 	call_if_eq VAR_0x8008, 1, MtPyre_Summit_EventScript_OldLadyApproachPlayer1
 	call_if_eq VAR_0x8008, 2, MtPyre_Summit_EventScript_OldLadyApproachPlayer2
+	goto MtPyre_Summit_EventScript_GiveMagmaEmblem
+
+MtPyre_Summit_EventScript_GiveMagmaEmblem::
 	msgbox MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis, MSGBOX_DEFAULT
 	giveitem ITEM_MAGMA_EMBLEM
+	goto_if_eq VAR_RESULT, FALSE, MtPyre_Summit_EventScript_MagmaEmblemBagFull
 	setflag FLAG_RECEIVED_RED_OR_BLUE_ORB
 	setflag FLAG_HIDE_JAGGED_PASS_MAGMA_GUARD
 	releaseall
 	end
+
+MtPyre_Summit_EventScript_MagmaEmblemBagFull::
+	call Common_EventScript_BagIsFull
+	msgbox MtPyre_Summit_Text_KeepMagmaEmblem, MSGBOX_DEFAULT
+	releaseall
+	end
+
+MtPyre_Summit_Text_KeepMagmaEmblem:
+	.string "I'll keep the Magma Emblem here.\n"
+	.string "Come back when there's room.$"
 
 MtPyre_Summit_EventScript_ArchieFacePlayer0::
 	applymovement LOCALID_MT_PYRE_SUMMIT_ARCHIE, MtPyre_Summit_Movement_ArchieFacePlayer0
@@ -154,6 +168,14 @@ MtPyre_Summit_EventScript_OldManNewTale::
 MtPyre_Summit_EventScript_OldLady::
 	lock
 	faceplayer
+	goto_if_eq VAR_MT_PYRE_STATE, 1, MtPyre_Summit_EventScript_CheckMagmaEmblem
+	goto MtPyre_Summit_EventScript_OldLadyStory
+
+MtPyre_Summit_EventScript_CheckMagmaEmblem::
+	goto_if_ge VAR_JAGGED_PASS_STATE, 2, MtPyre_Summit_EventScript_OldLadyStory
+	checkitem ITEM_MAGMA_EMBLEM
+	goto_if_eq VAR_RESULT, FALSE, MtPyre_Summit_EventScript_GiveMagmaEmblem
+MtPyre_Summit_EventScript_OldLadyStory::
 	goto_if_set FLAG_RETURNED_RED_OR_BLUE_ORB, MtPyre_Summit_EventScript_OldLadyAfterOrbsReturned
 	call_if_ge VAR_MT_PYRE_STATE, 3, MtPyre_Summit_EventScript_OldLadyOrbsReturned
 	goto_if_set FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, MtPyre_Summit_EventScript_OldLadyLegendariesAwake

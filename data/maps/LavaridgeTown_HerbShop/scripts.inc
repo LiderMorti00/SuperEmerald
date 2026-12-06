@@ -4,12 +4,28 @@ LavaridgeTown_HerbShop_MapScripts::
 LavaridgeTown_HerbShop_EventScript_Clerk::
 	lock
 	faceplayer
+	goto_if_ge VAR_LAVARIDGE_TOWN_STATE, 2, LavaridgeTown_HerbShop_EventScript_CheckGoGoggles
+	goto LavaridgeTown_HerbShop_EventScript_OpenShop
+
+LavaridgeTown_HerbShop_EventScript_CheckGoGoggles::
+	checkitem ITEM_GO_GOGGLES
+	goto_if_eq VAR_RESULT, TRUE, LavaridgeTown_HerbShop_EventScript_OpenShop
+	msgbox LavaridgeTown_HerbShop_Text_GoGoggles, MSGBOX_DEFAULT
+	giveitem ITEM_GO_GOGGLES
+	goto_if_eq VAR_RESULT, FALSE, LavaridgeTown_HerbShop_EventScript_GoGogglesBagFull
+	setflag FLAG_RECEIVED_GO_GOGGLES
+	msgbox LavaridgeTown_HerbShop_Text_GoGogglesExplain, MSGBOX_DEFAULT
+LavaridgeTown_HerbShop_EventScript_OpenShop::
 	message LavaridgeTown_HerbShop_Text_WelcomeToHerbShop
 	waitmessage
 	pokemart LavaridgeTown_HerbShop_Pokemart
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
+
+LavaridgeTown_HerbShop_EventScript_GoGogglesBagFull::
+	call Common_EventScript_BagIsFull
+	goto LavaridgeTown_HerbShop_EventScript_OpenShop
 
 	.align 2
 LavaridgeTown_HerbShop_Pokemart:
@@ -42,6 +58,14 @@ LavaridgeTown_HerbShop_EventScript_ExplainCharcoal::
 LavaridgeTown_HerbShop_Text_WelcomeToHerbShop:
 	.string "Welcome to the HERB SHOP, home of\n"
 	.string "effective and inexpensive medicine!$"
+
+LavaridgeTown_HerbShop_Text_GoGoggles:
+	.string "Your friend left some Go-Goggles\n"
+	.string "here for you.$"
+
+LavaridgeTown_HerbShop_Text_GoGogglesExplain:
+	.string "They'll protect your eyes from\n"
+	.string "sandstorms in the desert.$"
 
 LavaridgeTown_HerbShop_Text_YouveComeToLookAtHerbalMedicine:
 	.string "You've come to look at herbal medicine\n"
