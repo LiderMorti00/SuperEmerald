@@ -2556,4 +2556,24 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Aura Guard"),
         .description = COMPOUND_STRING("Halves damage from contact."),
     },
+
+    [ABILITY_SPECIAL_ORDER] =
+    {
+        .name = _("Special Order"),
+        .description = COMPOUND_STRING("Raises Sp. Atk on entering battle."),
+        .aiRating = 7,
+    },
+
+    [ABILITY_BATTLE_BOND_GEN_9] =
+    {
+        .name = _("Battle Bond 9"),
+        .description = COMPOUND_STRING("Raises Atk, Sp. Atk & Speed after a KO."),
+        .aiRating = 6,
+        .cantBeCopied = TRUE,
+        .cantBeSwapped = TRUE,
+        .cantBeTraced = TRUE,
+        .cantBeSuppressed = TRUE,
+        .cantBeOverwritten = TRUE,
+        .failsOnImposter = TRUE,
+    },
 };
