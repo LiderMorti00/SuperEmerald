@@ -49,6 +49,17 @@ Each port serves specific destinations. The PokéNav port card shows which route
 - Eight Sinnoh Gyms and the Sinnoh League. After the League, the Hall of Origin, Rock Peak Ruins and Iceberg Ruins open.
 - Looker follows leads in Veilstone before the League and asks for your help after it.
 
+## Updating your patch in mGBA
+
+1. Save from the game's menu and close the emulator. Keep a backup of the old
+   ROM and its `.sav` file.
+2. Apply the new BPS patch to a clean Pokémon Emerald (USA/Europe) ROM.
+3. Put a copy of the `.sav` in mGBA's save folder. Give it the same base name
+   as the new `.gba`: for example, `Super Emerald.gba` and `Super Emerald.sav`.
+   If you configured a separate save folder, use that folder.
+4. Open the new ROM and choose **Continue** in the game. Use the in-game save
+   across versions. Emulator save states restore the memory of the old build.
+
 ## Building
 
 Follow [INSTALL.md](INSTALL.md), then run `make`. The ROM is `pokeemerald.gba`.

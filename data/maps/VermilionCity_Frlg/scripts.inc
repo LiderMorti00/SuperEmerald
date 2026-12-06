@@ -78,7 +78,6 @@ VermilionCity_EventScript_FerryNoPassHint::
 @ The SEVII ISLANDS pages; EXIT or B on them goes back to the port menu
 VermilionCity_EventScript_FerrySevii::
 	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
-	goto_if_lt VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, VermilionCity_EventScript_FerryTriPass
 	message VermilionCity_Text_WhichIsland
 	waitmessage
 VermilionCity_EventScript_FerrySeviiPage1::
@@ -106,17 +105,6 @@ VermilionCity_EventScript_FerrySeviiPage2::
 	case SEAGALLOP_SIX_ISLAND,   EventScript_SailToSixIsland
 	case SEAGALLOP_SEVEN_ISLAND, EventScript_SailToSevenIsland
 	case SEAGALLOP_MORE,         VermilionCity_EventScript_FerrySeviiPage1
-	goto VermilionCity_EventScript_FerryMenu
-	end
-
-VermilionCity_EventScript_FerryTriPass::
-	message VermilionCity_Text_WhichIsland
-	waitmessage
-	multichoice 19, 5, MULTI_SEAGALLOP_123, FALSE
-	switch VAR_RESULT
-	case 0, EventScript_SailToOneIsland2
-	case 1, EventScript_SailToTwoIsland2
-	case 2, EventScript_SailToThreeIsland2
 	goto VermilionCity_EventScript_FerryMenu
 	end
 

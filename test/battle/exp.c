@@ -234,3 +234,63 @@ AI_ONE_VS_TWO_BATTLE_TEST("Both opponent's Pokemon give experience in battle aga
         EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_EXP), expectedXp);
     }
 }
+
+AI_DOUBLE_BATTLE_TEST("SE forum: each opposing Pokemon awards experience at the end of a double battle")
+{
+    bool32 simultaneous = FALSE;
+
+    PARAMETRIZE { simultaneous = FALSE; }
+    PARAMETRIZE { simultaneous = TRUE; }
+
+    GIVEN {
+        WITH_CONFIG(B_SCALED_EXP, GEN_3);
+        WITH_CONFIG(B_UNEVOLVED_EXP_MULTIPLIER, GEN_3);
+        WITH_CONFIG(B_TRAINER_EXP_MULTIPLIER, GEN_9);
+        WITH_CONFIG(B_SPLIT_EXP, GEN_6);
+        PLAYER(SPECIES_WOBBUFFET) { Level(50); Speed(200); }
+        PLAYER(SPECIES_WOBBUFFET) { Level(50); Speed(190); }
+        OPPONENT(SPECIES_CATERPIE) { Level(10); HP(1); Speed(10); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_WEEDLE) { Level(10); HP(1); Speed(9); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        if (simultaneous)
+            TURN { MOVE(playerLeft, MOVE_HYPER_VOICE); }
+        else
+            TURN { MOVE(playerLeft, MOVE_SCRATCH, target: opponentLeft); MOVE(playerRight, MOVE_SCRATCH, target: opponentRight); }
+    } THEN {
+        const u32 startExp = gExperienceTables[gSpeciesInfo[SPECIES_WOBBUFFET].growthRate][50];
+        const u32 expectedExp = startExp + gSpeciesInfo[SPECIES_CATERPIE].expYield * 10 / 7
+                                         + gSpeciesInfo[SPECIES_WEEDLE].expYield * 10 / 7;
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_EXP), expectedExp);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_EXP), expectedExp);
+    }
+}
+
+AI_ONE_VS_TWO_BATTLE_TEST("SE forum: both opposing trainers award experience for their final Pokemon")
+{
+    bool32 simultaneous = FALSE;
+
+    PARAMETRIZE { simultaneous = FALSE; }
+    PARAMETRIZE { simultaneous = TRUE; }
+
+    GIVEN {
+        WITH_CONFIG(B_SCALED_EXP, GEN_3);
+        WITH_CONFIG(B_UNEVOLVED_EXP_MULTIPLIER, GEN_3);
+        WITH_CONFIG(B_TRAINER_EXP_MULTIPLIER, GEN_9);
+        WITH_CONFIG(B_SPLIT_EXP, GEN_6);
+        PLAYER(SPECIES_WOBBUFFET) { Level(50); Speed(200); }
+        PLAYER(SPECIES_WOBBUFFET) { Level(50); Speed(190); }
+        OPPONENT_A(SPECIES_CATERPIE) { Level(10); HP(1); Speed(10); Moves(MOVE_CELEBRATE); }
+        OPPONENT_B(SPECIES_WEEDLE) { Level(10); HP(1); Speed(9); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        if (simultaneous)
+            TURN { MOVE(playerLeft, MOVE_HYPER_VOICE); }
+        else
+            TURN { MOVE(playerLeft, MOVE_SCRATCH, target: opponentLeft); MOVE(playerRight, MOVE_SCRATCH, target: opponentRight); }
+    } THEN {
+        const u32 startExp = gExperienceTables[gSpeciesInfo[SPECIES_WOBBUFFET].growthRate][50];
+        const u32 expectedExp = startExp + gSpeciesInfo[SPECIES_CATERPIE].expYield * 10 / 7
+                                         + gSpeciesInfo[SPECIES_WEEDLE].expYield * 10 / 7;
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_EXP), expectedExp);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_EXP), expectedExp);
+    }
+}
