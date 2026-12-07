@@ -2975,6 +2975,6 @@ mGBA (prepared):
 
 ### Honey seller (asked by the user after the first push of this pass)
 
-- The Floaroma Meadow man (after the Galactic grunts are gone) explains the trees, then opens a shop that sells only HONEY, as in DPPt.
+- The Floaroma Meadow man explains the trees, then opens a shop that sells only HONEY, as in DPPt. Sinnoh is visited after its story, so the old "Help! These people want to take all my HONEY!" branch (grunts still there) could never run; it is removed.
 - HONEY costs ₽100 (the DPPt price; the expansion's Gen 8+ price was ₽900). It sells back for ₽50.
 - mGBA (prepared, new_valor save): bought two jars (₽3000 → ₽2800), left the shop, slathered the Floaroma Meadow tree (tree id 16 set).

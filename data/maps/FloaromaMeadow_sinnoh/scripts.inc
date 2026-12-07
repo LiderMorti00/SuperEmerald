@@ -17,19 +17,10 @@ SN_HoneyTree_Text_Ask::
 SN_HoneyTree_Text_Scent::
 	.string "There is a sweet scent in the air…$"
 
+@ Sinnoh is visited after its story: the grunts are gone, so the man always sells.
 FloaromaMeadow_EventScript_HoneyMan::
 	lock
 	faceplayer
-	goto_if_set FLAG_HIDE_MEADOW_GRUNTS, FloaromaMeadow_EventScript_HoneyManNormal
-	msgbox FloaromaMeadow_Text_HoneyHelp, MSGBOX_DEFAULT
-	release
-	end
-
-FloaromaMeadow_Text_HoneyHelp::
-	.string "Help! These people want to take\n"
-	.string "all my HONEY!$"
-
-FloaromaMeadow_EventScript_HoneyManNormal::
 	msgbox FloaromaMeadow_Text_HoneyInfo, MSGBOX_DEFAULT
 	message FloaromaMeadow_Text_HoneySell
 	waitmessage
