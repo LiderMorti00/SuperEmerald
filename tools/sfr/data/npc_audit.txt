@@ -1,7 +1,7 @@
 Super Emerald NPC audit (tools/sfr/npc_audit.py)
 
 Maps checked: Johto 240, Kanto 251, Sevii 159, Sinnoh 402
-Objects checked: 5972; hidden at start: 146; never shown: 26
+Objects checked: 5973; hidden at start: 146; never shown: 26
 Confirmed for removal: 0; doubtful: 26
 
 == Confirmed

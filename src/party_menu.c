@@ -188,7 +188,7 @@ struct PartyMenuInternal
     u32 spriteIdCancelPokeball:7;
     u32 messageId:14;
     u8 windowId[3];
-    u8 actions[9]; // Eight HMs plus Cancel, or four learned moves plus the regular actions.
+    u8 actions[9]; // Up to eight field moves plus Cancel.
     u8 numActions;
     // In vanilla Emerald, only the first 0xB0 hwords (0x160 bytes) are actually used.
     // However, a full 0x100 hwords (0x200 bytes) are allocated.
@@ -2974,37 +2974,50 @@ static bool32 CanUseUnlearnedHm(struct Pokemon *mon, enum FieldMove fieldMove)
         && CanMonUseFieldMove(mon, fieldMove);
 }
 
-static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
+// Fills list (if not NULL) with the field moves this Pokémon can use from the
+// FIELD MOVES submenu: learned field moves first, then usable HMs it has not
+// learned. At most eight, so the submenu and its Cancel fit on screen.
+#define MAX_FIELD_MOVE_ENTRIES 8
+static u32 CountPartyMonFieldMoves(struct Pokemon *mon, u8 *list)
 {
-    u8 i, j;
+    u32 count = 0;
+    u32 i;
+    enum FieldMove j;
 
-    sPartyMenuInternal->numActions = 0;
-    AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_SUMMARY);
-
-    // Add field moves to action list
-    for (i = 0; i < MAX_MON_MOVES; i++)
+    for (i = 0; i < MAX_MON_MOVES && count < MAX_FIELD_MOVE_ENTRIES; i++)
     {
-        for (j = 0; j != FIELD_MOVES_COUNT; j++)
+        enum Move move = GetMonData(mon, MON_DATA_MOVE1 + i);
+        for (j = 0; j < FIELD_MOVES_COUNT; j++)
         {
-            if (!FieldMove_IsVisible(j))
-                continue;
-
-            if (GetMonData(&mons[slotId], i + MON_DATA_MOVE1) == FieldMove_GetMoveId(j))
+            if (FieldMove_IsVisible(j) && move != MOVE_NONE && move == FieldMove_GetMoveId(j))
             {
-                AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, j + MENU_FIELD_MOVES);
+                if (list != NULL)
+                    list[count] = MENU_FIELD_MOVES + j;
+                count++;
                 break;
             }
         }
     }
-
-    for (enum FieldMove fieldMove = 0; fieldMove < FIELD_MOVES_COUNT; fieldMove++)
+    for (j = 0; j < FIELD_MOVES_COUNT && count < MAX_FIELD_MOVE_ENTRIES; j++)
     {
-        if (CanUseUnlearnedHm(&mons[slotId], fieldMove))
+        if (CanUseUnlearnedHm(mon, j))
         {
-            AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_HM_LIST);
-            break;
+            if (list != NULL)
+                list[count] = MENU_FIELD_MOVES + j;
+            count++;
         }
     }
+    return count;
+}
+
+static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
+{
+    sPartyMenuInternal->numActions = 0;
+    AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_SUMMARY);
+
+    // All field moves, learned or usable HMs, are grouped under FIELD MOVES.
+    if (CountPartyMonFieldMoves(&mons[slotId], NULL) != 0)
+        AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_HM_LIST);
 
     if (!InBattlePike())
     {
@@ -3498,12 +3511,7 @@ static void CursorCb_HmList(u8 taskId)
 
     PlaySE(SE_SELECT);
     PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[0]);
-    sPartyMenuInternal->numActions = 0;
-    for (enum FieldMove fieldMove = 0; fieldMove < FIELD_MOVES_COUNT; fieldMove++)
-    {
-        if (CanUseUnlearnedHm(mon, fieldMove))
-            AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_FIELD_MOVES + fieldMove);
-    }
+    sPartyMenuInternal->numActions = CountPartyMonFieldMoves(mon, sPartyMenuInternal->actions);
     AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_CANCEL1);
     DisplaySelectionWindow(SELECTWINDOW_ACTIONS);
     gTasks[taskId].data[0] = 0xFF;

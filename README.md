@@ -49,6 +49,12 @@ Each port serves specific destinations. The PokéNav port card shows which route
 - Eight Sinnoh Gyms and the Sinnoh League. After the League, the Hall of Origin, Rock Peak Ruins and Iceberg Ruins open.
 - Looker follows leads in Veilstone before the League and asks for your help after it.
 
+**Quality of life**
+- Press **L** on the map for a quick menu: PC boxes, Auto Run, Infinite Repel and, when a party member can use Fly, Fly.
+- HMs don't need to be taught: a compatible Pokémon can use any HM you own, from the party menu's FIELD MOVES or by walking up to the obstacle.
+- In a Pokémon's summary, on the skills page, **R** and **L** switch between stats, IVs and EVs.
+- A searchable Pokédex with stats, moves and wild locations is built from the game data by `tools/sfr/se/gen_docs.py` (`docs/se/pokedex.html`).
+
 ## Updating your patch in mGBA
 
 1. Save from the game's menu and close the emulator. Keep a backup of the old

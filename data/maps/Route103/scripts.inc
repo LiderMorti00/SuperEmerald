@@ -39,6 +39,7 @@ Route103_EventScript_RivalMay::
 	case 0, Route103_EventScript_StartMayBattleTreecko
 	case 1, Route103_EventScript_StartMayBattleTorchic
 	case 2, Route103_EventScript_StartMayBattleMudkip
+	goto Route103_EventScript_StartMayBattleTreecko @ Super Emerald: an out-of-range value must not leave the player locked
 	end
 
 Route103_EventScript_RivalBrendan::
@@ -56,6 +57,7 @@ Route103_EventScript_RivalBrendan::
 	case 0, Route103_EventScript_StartBrendanBattleTreecko
 	case 1, Route103_EventScript_StartBrendanBattleTorchic
 	case 2, Route103_EventScript_StartBrendanBattleMudkip
+	goto Route103_EventScript_StartBrendanBattleTreecko @ Super Emerald: an out-of-range value must not leave the player locked
 	end
 
 Route103_EventScript_StartMayBattleTreecko::
@@ -105,6 +107,7 @@ Route103_EventScript_RivalExit::
 	case DIR_NORTH, Route103_EventScript_RivalExitFacingNorth
 	case DIR_WEST, Route103_EventScript_RivalExitFacingEastOrWest
 	case DIR_EAST, Route103_EventScript_RivalExitFacingEastOrWest
+	goto Route103_EventScript_RivalExitFacingSouth
 	end
 
 Route103_EventScript_RivalExitFacingNorth::

@@ -1,7 +1,73 @@
 # Super Emerald audit coverage
 
-The structural checker runs against all registered map data. This log records
-manual source review separately. A map listed here still needs a ROM playtest.
+No test proves a game free of bugs. This file is the audit's working record:
+the method, what each pass covered, how each finding was proven fixed, and the
+next concrete case to test. Start every pass from the latest `master` and read
+"Next case" at the end of the newest pass before doing anything else.
+
+## Method (repeatable)
+
+### 1. Baseline
+
+Record at the start of a pass: the starting commit, whether `make` and
+`make check-se` pass, the latest public BPS and the reports still open.
+
+### 2. Severity
+
+| Level | Meaning | Examples |
+|---|---|---|
+| S1 | Freeze, crash, save corruption, progress blocker | soft lock, script that never ends, save data overwritten, door that is the only way forward |
+| S2 | Reward or content lost, map unreachable, wrong battle or menu | gift that can be missed for good, warp into the void, Pokénav hint that sends the player nowhere |
+| S3 | Wrong but playable | a character that ignores progress, an NPC that stays frozen |
+| S4 | Visual or text | sprite under a pier, wrong colour, wording |
+
+Work in that order. S4 is fixed early only when it hides something the player
+needs (for example, the player sprite disappearing).
+
+### 3. Static coverage (whole game, every pass)
+
+All of these read the game's own data and cost no emulator time.
+
+| Command | Covers |
+|---|---|
+| `make check-se` | `tools/sfr/se/check_project.py`: warps, connections, graphics, flags/vars, trainers, bag-space for key items, gifts to the PC, rails, step-on warps and, since this pass, walkable black cells |
+| `python3 tools/sfr/npc_audit.py` | NPCs left over from imported maps |
+| `python3 tools/sfr/se/audit_scripts.py [--all]` | Walks every object, sign and trigger script through goto/call/branches/switch: scripts that end locked, switches with no case for a stored value, flags tested but never set, values never stored, gifts marked as given before checking the Bag |
+| `python3 tools/sfr/se/audit_void.py [--fix]` | Cells reachable from a warp that draw nothing (the player walks into the void). Also part of `make check-se` |
+| `python3 tools/sfr/se/audit_cover.py` | Reachable cells whose top metatile layer is opaque, so the player vanishes under them. Prints candidates: roofs and bridges you walk under are correct and stay; floors, piers and steps are fixed with `tools/sfr/se/fix_cover_layers.py` |
+| `make check TESTS="SE"`, `make check` | Battle and engine tests, including the regression tests named below |
+
+A static finding is a candidate. It is confirmed in the source or in mGBA
+before it is fixed, and the confirmation goes in the pass log.
+
+### 4. Emulator coverage
+
+Every emulator check is recorded with one of three labels, never mixed:
+
+- **played**: reached in mGBA with normal controls from a real save;
+- **prepared**: started from a save placed with the warp hook and flags/vars
+  set by hand (test ROM only, never committed);
+- **source**: read in code or data only.
+
+Key saves are kept per milestone so a scene can be repeated without replaying
+the game: start of Hoenn (`f9.sav`, Route 102), Vermilion before the Rainbow
+Pass (`old_verm.sav`), Sinnoh after the League (`new_valor.sav`), plus the
+saves listed in each pass. Edge cases to try at every story event: lose the
+battle, refuse the dialogue, leave and re-enter the map, save and reload, and
+receive the reward with a full Bag.
+
+### 5. Fix by cause
+
+For each confirmed bug: steps, expected result, actual result, the change.
+Run the same case before and after, plus one variant that already worked.
+When a pattern is found once, search every use before fixing (the static
+tools above exist for that). Add an automated test when the engine allows it.
+
+### 6. Close the pass
+
+`make`, `make check-se`, tests, commit and push. Record which changes need a
+new public BPS and write the next concrete case.
+
 
 ## Continuity and progression review
 
@@ -2470,3 +2536,104 @@ Hoenn plays the Emerald story; Super Emerald changed 192 of its maps. Status: **
 | VictoryRoad_1F | complete | Super Emerald changes reviewed (objects, scripts, texts naming other regions) |
 | VictoryRoad_B1F | complete | Emerald map, unchanged in Super Emerald. Every text read with its event and appearance condition (pass 5); no contradiction with the four-region story, no missing hint, services work |
 | VictoryRoad_B2F | complete | Emerald map, unchanged in Super Emerald. Every text read with its event and appearance condition (pass 5); no contradiction with the four-region story, no missing hint, services work |
+
+## Pass 7: player reports and the audit tools (start: 6a3e17fa59, 7 Dec 2026)
+
+### Baseline
+
+- Start: `master` at 6a3e17fa59. `make` and `make check-se` passed (0 problems).
+- Public patch: v12 (BPS destination CRC C710B41A). The v16 and v17 patches
+  were built for review and are not public.
+- Open reports at the start: Raja (Discord: field moves menu, Galactic HQ
+  floors, Fight Area pier, Pokénav hint, Eterna house, mart margins), f9nut
+  (suggestions), Fossilmaniac06 (forum: My Boy freezes at the Oldale Potion and
+  after the Route 103 May battle, stray tiles in the dark margins), the
+  exclamation icon colour.
+
+### Static results
+
+| Tool | Result | Action |
+|---|---|---|
+| `audit_void.py` | 18 Hoenn Pokémon Center 2F maps (shared layout) had a walkable black cell at (13,5); New Bark lab's second room (HnS) had no walls, 312 walkable black cells | S2. Black cells now block in both layouts; the check runs in `make check-se` and reports 0 |
+| `audit_cover.py` | 436 candidate cells; reviewed the 75 in Sinnoh by picture and map context | S4 (hides the player). Fixed 7 metatiles: Fight Area pier (Valor 0x2AD, 0x2B5), Galactic HQ floor (Facility 0x29D), Mt. Coronet snow path (Snowpoint 0x213, 0x265), Sendoff Spring / Route 225 log steps (Valor 0x25E, 0x25F). The rest are roofs, trees and bridges walked under |
+| `audit_scripts.py` | 5,024 entry scripts walked. Super Emerald content: 85 scripts end without `release`; 9 flags tested but never set; no switch gaps, no gifts lost to a full Bag | See below |
+
+Confirmed from `audit_scripts.py`:
+
+- **Lost Tower 5F (Sinnoh), S2.** The Spell Tag and Cleanse Tag waited for
+  `FLAG_SN_USED_DEFOG_IN_ROUTE_209_LOST_TOWER_5F`, which nothing sets (the map
+  has no fog). Both gifts were unobtainable. The condition is removed.
+- **Scripts ending without `release`, S3.** Tested in mGBA with the Cherrygrove
+  Pokémon Center Chansey (prepared): the player keeps control; only NPCs stay
+  frozen until the map reloads. Not a soft lock, so the 85 cases stay listed
+  for a later cosmetic pass.
+- **Flags never set, S3/S4.** Canalave and its Library talk about the Lake
+  Valor explosion, the Galactic Key and the Old Charm only in branches that
+  can no longer happen; the default lines are shown. Celio's Ruby and Sapphire
+  branches are skipped by design (the Sevii story is over).
+
+Other source findings:
+
+- **Sinnoh wild tables, open question.** 124 Sinnoh maps have a second
+  `*_PostGame_Sinnoh` table (level 67, extra species such as Deerling,
+  Grafaiai and Sneasler). The game reads only the first table for each map,
+  so these are never used. Switching to them after the Sinnoh League would add
+  species but raise wild levels, against the "keep Sinnoh's levels" decision.
+  Left for the owner to decide.
+- `GetStarterPokemon` accepted index 3 (one past the table). Now `>=`.
+- The 13 `switch VAR_STARTER_MON` blocks (Route 103, Rustboro, Route 104, 110,
+  119, Lilycove, Mauville Game Corner) had no fallback: an out-of-range value
+  ended the script with the player locked. Each now falls back to the first
+  starter. Route 103's rival exit also falls back when `VAR_FACING` is unexpected.
+
+### Reports
+
+| Report | Cause | Fix | Check |
+|---|---|---|---|
+| Field moves taught to a Pokémon appear outside FIELD MOVES (Raja) | Learned field moves were listed in the top menu, usable HMs in the submenu | All field moves, learned first, then usable HMs, are in FIELD MOVES (up to 8, plus Cancel) | prepared, `new_valor.sav`: Torchic shows SUMMARY / FIELD MOVES / SWITCH / ITEM / CANCEL; submenu Surf, Waterfall, Strength; B returns |
+| Player hidden on the Fight Area pier (Raja video) | Planks on the top metatile layer | Layers moved down (see above) | prepared: player visible on the pier at (14,18) |
+| Galactic HQ "floors like this" (Raja video) | Two causes: floor 0x29D on the top layer (fixed); black stepped edges of the floors (map design) | Layer fix; the floor shapes are left to the map author | prepared: Hall (26,6) visible |
+| Pokénav Johto hint "Check in with the officer" after the Rocket case | Final hint pointed to an officer with nothing new to say | Hint now: "Team Rocket is gone for good. Sail to Kanto or Sinnoh to explore more." | source |
+| Exclamation icon dark red with a pink "!" | The icon borrowed May's palette, which now holds the FireRed-style May colours | Own palette with Emerald's white and black (`OBJ_EVENT_PAL_TAG_TRAINER_ICONS`) | prepared, Route 102 Bug Catcher Rick: white box, black "!" |
+| My Boy freezes at the Oldale Potion and after May (Fossilmaniac06) | Not reproduced in mGBA | Starter fallbacks above | prepared, `f9.sav`: Oldale Potion from the south; Route 103 May with starter 1 (lost: white-out to the Pokémon Center, control kept) and with an invalid starter 5 using `new_valor.sav` (battle, exit, control kept). **Report stays open**: needs the player's .sav, patch version and My Boy settings |
+| Stray tiles in the dark margins (Fossilmaniac06, My Boy) | Not seen in mGBA on the same rooms | none | open; ask for a screenshot in mGBA or Pizza Boy |
+| Eterna house and mart margins (Raja screenshots) | No defect found in the pictures; probably a house without an interior | none | open; ask Raja what is wrong |
+
+Regressions rechecked: Vermilion ferry with an old save before the Rainbow
+Pass (`old_verm.sav`, prepared): the dock explains the pass and the S.S. Aqua
+menu offers Slateport and Olivine; boarding for Olivine works. Double-battle
+experience keeps its automated test (`test/battle/exp.c`).
+
+### f9nut's suggestions
+
+- **L button quick menu** (after the first Pokémon; not with the L=A option):
+  PC BOXES (refused in the Battle Frontier, Trainer Hill, Battle Tent, Safari
+  Zone and link rooms), AUTO RUN on/off (needs the Running Shoes; with it on,
+  holding B walks), INF. REPEL on/off (weaker wild Pokémon than the lead never
+  appear), FLY (when a party member can use Fly, learned or through the HM,
+  and Fly is allowed here; B on the map returns to the field). Flags
+  0x32E9-0x32EA, never used before, so old saves start with both off.
+- **IVs and EVs** in the summary: on the skills page, R shows the next of
+  Stats / IVs / EVs and L the previous one (A still cycles). Values are shown
+  as numbers.
+- **HMs without teaching** were already in place (party menu and walking into
+  the obstacle); the quick menu adds Fly from a map.
+- **Documentation**: `tools/sfr/se/gen_docs.py` builds `docs/se/pokedex.html`
+  from the game data (1,168 species, base stats, abilities, evolutions,
+  level-up and teachable moves, wild locations from the tables the game reads).
+
+Prepared checks in mGBA (`new_valor.sav`): summary R/L cycle on Torchic; quick
+menu PC opens and closes; Auto Run on; Fly map opens and B returns to the
+field. Choosing a Fly destination from the quick menu was not completed (the
+test save has no visited Sinnoh towns).
+
+### Next case
+
+1. Fly from the L menu to a visited town on a save that has one (for example
+   a Hoenn save after the sixth badge): choose the town and check the arrival
+   and the Fly animation with the Pokémon that knows Fly and with one that only
+   has the HM.
+2. Ask Fossilmaniac06 for the .sav, the patch version and the emulator; replay
+   their Oldale/May route from that save.
+3. Review the 353 remaining `audit_cover.py` candidates in Johto, Kanto and
+   Hoenn by picture, as done for Sinnoh.

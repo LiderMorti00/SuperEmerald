@@ -557,7 +557,7 @@ SE_Text_RocketOfficer1:
 SE_Text_RocketOfficer2:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Petrel's receipt matches a\n"
 	.string "storage room in Goldenrod's\l"
-	.string "UNDERGROUND. Ariana is guarding the\l"
+	.string "Underground. Ariana is guarding the\l"
 	.string "money there. Be careful!$"
 
 SE_Text_RocketOfficer3:

@@ -232,6 +232,8 @@
 #define FLAG_SE_GOT_ROUTE221_BELT    0x32FA // Route 221 house: EXPERT BELT
 #define FLAG_SE_HIDE_IRON_ISLAND_BYRON 0x32FB // Iron Island house: BYRON is back at the CANALAVE GYM
 #define FLAG_SE_HIDE_SNOWPOINT_MAYLENE 0x32FC // Snowpoint Center: MAYLENE is back at the VEILSTONE GYM
+#define FLAG_SE_AUTO_RUN             0x32E9 // L menu: run without holding B (B then walks)
+#define FLAG_SE_INFINITE_REPEL       0x32EA // L menu: weaker wild Pokemon never appear (like a Repel that never runs out)
 #define FLAG_SE_PILLAR_COVE_ITEM     0x32FD // Five Island: item on the sand spit west of the MEMORIAL PILLAR (fisher hint)
 #define FLAG_SE_GIOVANNI_REWARD_PENDING 0x32FE
 #define FLAG_SE_CYRUS_REWARD_PENDING    0x32FF

@@ -5,7 +5,7 @@ LostTower_5F_sinnoh_MapScripts::
 LostTower_5F_EventScript_PtNpc1::
 	lock
 	faceplayer
-	goto_if_unset FLAG_SN_USED_DEFOG_IN_ROUTE_209_LOST_TOWER_5F, LostTower_5F_EventScript_PtNpc1_ThisFogObscuresEverything
+	@ Super Emerald: the tower has no fog here and nothing sets the Defog flag, so the gift no longer waits for it.
 	goto_if_set FLAG_RECEIVED_SN_ROUTE_209_LOST_TOWER_5F_SPELL_TAG, LostTower_5F_EventScript_PtNpc1_FantinaIsARegularVisitor
 	msgbox LostTower_5F_Text_PtNpc1_0, MSGBOX_DEFAULT
 	giveitem ITEM_SPELL_TAG, 1
@@ -46,7 +46,6 @@ LostTower_5F_Text_PtNpc1_1::
 LostTower_5F_EventScript_PtNpc2::
 	lock
 	faceplayer
-	goto_if_unset FLAG_SN_USED_DEFOG_IN_ROUTE_209_LOST_TOWER_5F, LostTower_5F_EventScript_PtNpc2_ThisFogObscuresEverything2
 	goto_if_set FLAG_RECEIVED_SN_ROUTE_209_LOST_TOWER_5F_CLEANSE_TAG, LostTower_5F_EventScript_PtNpc2_PokemonFindSolaceHere
 	msgbox LostTower_5F_Text_PtNpc2_0, MSGBOX_DEFAULT
 	giveitem ITEM_CLEANSE_TAG, 1

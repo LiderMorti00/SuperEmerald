@@ -821,4 +821,6 @@ extern const u8 SE_EventScript_SinnohOnTransition[];
 
 extern const u8 SE_EventScript_Headbutt[];
 
+extern const u8 SE_EventScript_QuickMenu[];
+
 #endif // GUARD_EVENT_SCRIPTS_H

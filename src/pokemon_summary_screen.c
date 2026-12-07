@@ -1773,6 +1773,17 @@ static void Task_HandleInput(u8 taskId)
         {
             ChangePage(taskId, 1);
         }
+        else if (JOY_NEW(R_BUTTON | L_BUTTON)
+              && sMonSummaryScreen->currPageIndex == PSS_PAGE_SKILLS
+              && ShouldShowIvEvPrompt())
+        {
+            // Super Emerald: R shows the next of Stats/IVs/EVs, L the previous one.
+            u8 mode = IncrementSkillsStatsMode(sMonSummaryScreen->skillsPageMode);
+            if (JOY_NEW(L_BUTTON))
+                mode = IncrementSkillsStatsMode(mode);
+            ShowMonSkillsInfo(taskId, mode);
+            PlaySE(SE_SELECT);
+        }
         else if (JOY_NEW(A_BUTTON))
         {
             if (sMonSummaryScreen->currPageIndex != PSS_PAGE_SKILLS)

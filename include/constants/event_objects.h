@@ -856,6 +856,9 @@ enum
 #define OBJ_EVENT_PAL_TAG_LIGHT_2                 0x8002
 #define OBJ_EVENT_PAL_TAG_EMOTES                  0x8003
 #define OBJ_EVENT_PAL_TAG_NEON_LIGHT              0x8004
+// Super Emerald: the trainer "!" / "?" icons keep Emerald's white-and-black
+// colours instead of borrowing May's (now FireRed-style) palette.
+#define OBJ_EVENT_PAL_TAG_TRAINER_ICONS           0x8005
 // Not a real OW palette tag; used for the white flash applied to followers
 #define OBJ_EVENT_PAL_TAG_WHITE                   (OBJ_EVENT_PAL_TAG_NONE - 1)
 // Super Fire Red: FRHoenn begin

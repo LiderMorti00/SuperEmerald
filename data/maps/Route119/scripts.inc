@@ -73,6 +73,7 @@ Route119_EventScript_BattleMay::
 	case 0, Route119_EventScript_BattleMayTreecko
 	case 1, Route119_EventScript_BattleMayTorchic
 	case 2, Route119_EventScript_BattleMayMudkip
+	goto Route119_EventScript_BattleMayTreecko @ Super Emerald: an out-of-range value must not leave the player locked
 	end
 
 Route119_EventScript_BattleMayTreecko::
@@ -104,6 +105,7 @@ Route119_EventScript_BattleBrendan::
 	case 0, Route119_EventScript_BattleBrendanTreecko
 	case 1, Route119_EventScript_BattleBrendanTorchic
 	case 2, Route119_EventScript_BattleBrendanMudkip
+	goto Route119_EventScript_BattleBrendanTreecko @ Super Emerald: an out-of-range value must not leave the player locked
 	end
 
 Route119_EventScript_BattleBrendanTreecko::

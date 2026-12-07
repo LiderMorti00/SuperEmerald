@@ -22,6 +22,7 @@ Run from the repo root:  python3 tools/sfr/se/check_project.py
  - gift Pokemon that can go to the PC without telling the player
  - cycling-bridge rails whose end can't be reached (elevation step at the end of the rail)
  - step-on warps (cave entrances, arrow warps) on tiles the player can't step on
+ - walkable cells, reachable from a warp, that draw nothing (the player walks into the void)
 """
 import json, re, glob, os, sys
 from collections import defaultdict
@@ -688,6 +689,16 @@ for d, j in _bydir.items():
         top = [int.from_bytes(raw[16 + 2 * n:18 + 2 * n], 'little') & 0x3ff for n in range(4)]
         if not any(top):
             err('rail', '%s: rail metatile 0x%x at (%d,%d) passes over the player but has nothing on the top layer' % (d, mt, x, y))
+
+import io, contextlib, importlib.util
+_spec = importlib.util.spec_from_file_location('audit_void', 'tools/sfr/se/audit_void.py')
+_av = importlib.util.module_from_spec(_spec)
+_buf = io.StringIO()
+with contextlib.redirect_stdout(_buf):
+    _spec.loader.exec_module(_av)
+    _av.main(False)
+for line in _buf.getvalue().splitlines():
+    err('void', line)
 
 for k, m in sorted(bad): print('[%s] %s' % (k, m))
 print('%d problems' % len(bad))

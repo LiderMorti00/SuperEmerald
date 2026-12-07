@@ -823,7 +823,7 @@ static const u8 *GetWorldHint(u32 region)
         default:
             if (!FlagGet(FLAG_SE_SILPH_GIFT) || FlagGet(FLAG_SE_GIOVANNI_REWARD_PENDING))
                 return COMPOUND_STRING("The Rocket case is closed. Visit the\nSilph Co. president in Saffron City.");
-            return COMPOUND_STRING("Team Rocket is gone. Check in with\nthe officer in Goldenrod City.");
+            return COMPOUND_STRING("Team Rocket is gone for good. Sail\nto Kanto or Sinnoh to explore more.");
         }
     case WORLD_KANTO:
         if (!SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_VERMILION))

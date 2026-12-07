@@ -6002,3 +6002,53 @@ bool8 SeBufferStarterMegaStone(void)
     StringCopy(gStringVar2, GetSpeciesName(sSeStarterMegaStones[starter].species));
     return FlagGet(sSeStarterMegaStones[starter].flag);
 }
+
+// Super Emerald: the L-button quick menu's Portable PC. It is refused where a
+// facility controls the party (Battle Frontier, Trainer Hill, Battle Tents,
+// Safari Zone) and in link rooms.
+#include "battle_pike.h"
+#include "battle_pyramid.h"
+#include "safari_zone.h"
+#include "trainer_hill.h"
+#include "battle_tent.h"
+#include "battle_factory.h"
+void SE_CanUsePortablePC(void)
+{
+    u32 mapsec = gMapHeader.regionMapSectionId;
+
+    gSpecialVar_Result = TRUE;
+    if (mapsec == MAPSEC_BATTLE_FRONTIER || mapsec == MAPSEC_TRAINER_HILL
+     || InBattlePyramid() || InBattlePike() || InTrainerHill() || GetSafariZoneFlag()
+     || InUnionRoom() || InSlateportBattleTent() || InBattleFactory())
+        gSpecialVar_Result = FALSE;
+}
+
+// Super Emerald: the quick menu's FLY entry opens the Fly map from the field,
+// using whichever party member can use Fly (learned or through the HM).
+#include "field_move.h"
+#include "region_map.h"
+EWRAM_DATA bool8 gSeFlyMapFromField = FALSE;
+
+void SE_CanQuickFly(void)
+{
+    gSpecialVar_Result = IsFieldMoveUnlocked(FIELD_MOVE_FLY)
+                      && FindFieldMoveUser(FIELD_MOVE_FLY) < PARTY_SIZE
+                      && SetUpFieldMove_Fly();
+}
+
+static void Task_SeQuickFly(u8 taskId)
+{
+    if (!gPaletteFade.active)
+    {
+        gPartyMenu.slotId = FindFieldMoveUser(FIELD_MOVE_FLY);
+        gSeFlyMapFromField = TRUE;
+        SetMainCallback2(CB2_OpenFlyMap);
+        DestroyTask(taskId);
+    }
+}
+
+void SE_QuickFly(void)
+{
+    FadeScreen(FADE_TO_BLACK, 0);
+    CreateTask(Task_SeQuickFly, 8);
+}
