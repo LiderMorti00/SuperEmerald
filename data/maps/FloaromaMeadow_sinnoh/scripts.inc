@@ -31,8 +31,20 @@ FloaromaMeadow_Text_HoneyHelp::
 
 FloaromaMeadow_EventScript_HoneyManNormal::
 	msgbox FloaromaMeadow_Text_HoneyInfo, MSGBOX_DEFAULT
+	message FloaromaMeadow_Text_HoneySell
+	waitmessage
+	pokemart FloaromaMeadow_Pokemart_Honey
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
+
+	.align 2
+FloaromaMeadow_Pokemart_Honey::
+	.2byte ITEM_HONEY
+	pokemartlistend
+
+FloaromaMeadow_Text_HoneySell::
+	.string "Want some of my HONEY?$"
 
 FloaromaMeadow_Text_HoneyInfo::
 	.string "Slather that HONEY on a sweet-smelling\n"

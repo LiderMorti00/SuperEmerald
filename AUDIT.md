@@ -2970,9 +2970,11 @@ mGBA (prepared):
 
 ### Honey: how it works in this ROM
 
-- Not sold. The Floaroma Meadow man only explains the trees. Honey is found as hidden items: Floaroma Meadow ×6, Old Chateau dining room, Lost Tower 2F. (In DPPt that man sells it.)
+- Sold by the Floaroma Meadow man for ₽100 (see below). Also found as hidden items: Floaroma Meadow ×6, Old Chateau dining room, Lost Tower 2F.
 - Slather a tree; after the day changes, the tree gives a wild battle: Beautifly, Dustox, Wormadam, Combee, Vespiquen, Ambipom, Heracross or Mothim at Lv 45-55, Munchlax 1%. Only one tree holds honey at a time.
 
-### Open
+### Honey seller (asked by the user after the first push of this pass)
 
-- Honey seller in Floaroma Meadow: not added; the user decides.
+- The Floaroma Meadow man (after the Galactic grunts are gone) explains the trees, then opens a shop that sells only HONEY, as in DPPt.
+- HONEY costs ₽100 (the DPPt price; the expansion's Gen 8+ price was ₽900). It sells back for ₽50.
+- mGBA (prepared, new_valor save): bought two jars (₽3000 → ₽2800), left the shop, slathered the Floaroma Meadow tree (tree id 16 set).
