@@ -2978,3 +2978,15 @@ mGBA (prepared):
 - The Floaroma Meadow man explains the trees, then opens a shop that sells only HONEY, as in DPPt. Sinnoh is visited after its story, so the old "Help! These people want to take all my HONEY!" branch (grunts still there) could never run; it is removed.
 - HONEY costs ₽100 (the DPPt price; the expansion's Gen 8+ price was ₽900). It sells back for ₽50.
 - mGBA (prepared, new_valor save): bought two jars (₽3000 → ₽2800), left the shop, slathered the Floaroma Meadow tree (tree id 16 set).
+
+## Pass 12: honey trees after the owner's map changes (7 Dec 2026, night)
+
+The owner moved the honey trees to their DPPt spots and edited several Sinnoh maps (commit fea44230de, saved with Porymap: the `type` and `floor_number` fields were dropped; the build reads the maps the same).
+
+Checked for each of the 21 trees (`/tmp/pg/honeycheck.py`, then mGBA):
+
+- Top layer over the tree picture (the 32x48 picture covers half a cell left and right and the two cells above): none of the 21 is covered.
+- Elevation: on Routes 205 North, 205 South and 208 the tree kept elevation 4 from its old cell while the new cell is 3. Elevation 4 draws over the top layer and over a player at elevation 3, so a player standing in front had the tree drawn over the head. Set to 3, the elevation of the cell. The other 18 already matched.
+- Every tree can be reached from at least three sides.
+
+mGBA (prepared, warp hook): for each tree, the player one cell behind it (hidden by the tree, as behind a normal tree) and one cell in front (drawn over the tree's base). All 21 correct after the fix, including the three changed ones.
