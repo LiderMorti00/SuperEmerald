@@ -2995,6 +2995,10 @@ static void TryCreateRedOutlineFlyDestIcons(void)
     mapsec_u16_t mapSecId;
     u8 spriteId;
 
+    // Super Emerald: the Battle Frontier box belongs to the Hoenn map only
+    if (GetRegionMapType(gMapHeader.regionMapSectionId) != REGION_MAP_HOENN)
+        return;
+
     for (i = 0; sRedOutlineFlyDestinations[i][1] != MAPSEC_NONE; i++)
     {
         if (FlagGet(sRedOutlineFlyDestinations[i][0]))

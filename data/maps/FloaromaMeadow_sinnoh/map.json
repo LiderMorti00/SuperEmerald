@@ -94,7 +94,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_CUTTABLE_TREE",
+      "graphics_id": "OBJ_EVENT_GFX_SE_HONEY_TREE",
       "x": 30,
       "y": 30,
       "elevation": 3,
