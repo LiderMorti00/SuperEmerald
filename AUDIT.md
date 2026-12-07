@@ -2879,3 +2879,46 @@ Tests: `make check-se` 0 problems; `npc_audit.py` 0 / 26 doubtful; SE tests 25/2
 Open from this pass:
 - Other Sinnoh maps with bridge cells drawn under the player: Route 207, Route 211 West, Route 225 and part of Sunyshore (found by script, not checked in the game).
 - Match call (Pokénav) texts keep their inline names.
+
+## Pass 10: the other Sinnoh bridges, HMs and Fly (7 Dec 2026, night)
+
+All checks in mGBA are **prepared** (warp hook, flags, party and Bag edited in RAM).
+
+### Bridges: checked before changing anything
+
+| Map | Before | Change | After |
+|---|---|---|---|
+| Route 207 | Walking east-west under the stairs bridge, the player was drawn on the planks | Top-layer copies of the three plank metatiles (Jubilife tileset 0x3E0-0x3E2) on the bridge cells only; the originals stay for Route 205 North | Under: hidden, and the player under the bridge stays on rows 20-23 (cannot reach the top); on top: visible on foot and on the Mach Bike |
+| Route 211 West | Both bridges cross a river that cannot be surfed; nothing passes under | none | Walking across: visible |
+| Route 225 | Under the bridges at (22-23, 52-53), (9-10, 71-72) and (27-28, 71-72) the player was drawn on top; the horizontal bridges at rows 66-67 and 75-76 were already correct; the side bridge at x 15-16 rows 52-63 let the player step onto it from the ground beside it | Top-layer copies of 0x25E/0x25F (Valor tileset 0x3E0/0x3E1) on the crossing cells; the side bridge made top-only (elevation 4); Kubfu, which stands on it, moved to elevation 4 | Under: hidden at the three crossings; from the ground the side bridge is blocked; on top: visible |
+| Sunyshore | Under the walkways the player was already hidden, except on the bottom railing row (0x21F) | 0x21F to the top layer (used only at elevation 4 and on bridge cells) | Under: hidden all the way; on top: visible |
+
+The plank tiles have a few transparent pixels on their edge, so a couple of pixels of hair can show under a bridge. That is in the tile art.
+
+### HMs
+
+- `P_CAN_FORGET_HIDDEN_MOVE` is TRUE: HMs are forgotten or replaced like any move (also level-up, evolution and in battle).
+- mGBA: TM85 on a Mewtwo with four moves; it forgot Rock Smash (HM06) for Dream Eater.
+
+### Fly
+
+- One rule for FIELD MOVES and the L menu: HM02 in the Bag, the Fly badge, and a party Pokémon that knows Fly or can learn it. The map rules of `SetUpFieldMove_Fly` stay (no Fly indoors).
+- mGBA:
+  - Pidgeot that does not know Fly, HM02, badge: L menu FLY to Pastoria, and FIELD MOVES → Fly to Hearthome. Both landed and the player moved.
+  - Without HM02 (a Mewtwo that knows Fly): no FLY in the L menu and no Fly in FIELD MOVES.
+  - Without the badge: no FLY in either.
+  - Without a compatible Pokémon: no FLY in either.
+  - Inside the Hearthome Pokémon Center with everything else met: no FLY.
+- Hoenn fly map from Slateport: the Battle Frontier red box is there.
+
+### Cycling-road state, the ways out checked in pass 9 only in the code
+
+On Route 206 or with the state set by hand, then:
+- Fly from Route 206 to Eterna: flag and var cleared, player on foot.
+- Teleport: cleared.
+- Dig in Rusturf Tunnel (the same reset as the Escape Rope): cleared.
+- Whiteout after a wild battle: cleared.
+
+### Open
+
+- Teleport from Sinnoh goes to the last Pokémon Center used, even in another region (seen with a test save that last healed in Petalburg). This is how the game works now; the user decides.
