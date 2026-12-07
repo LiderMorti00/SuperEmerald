@@ -2854,3 +2854,28 @@ No new S1/S2 found in this pass.
 1. Play both postgame orders from a real Johto League save instead of a
    prepared one, opening the Pokénav world map at each step.
 2. Fossilmaniac06's save, when it arrives.
+
+## Pass 9: bridges, cycling roads, namebox and reports (7 Dec 2026, evening)
+
+Labels as in pass 8 (played / prepared / source).
+
+| Change | Check | Label |
+|---|---|---|
+| Route 210 North: planks moved to the top layer (Celestic tileset), the upper level raised from elevation 5 to 6, the path under the vertical bridge lowered to 3 | Walking, cycling and surfing over and under the three bridges: on top the player shows, underneath the bridge covers the player; from the path or the grass ledge the player can no longer climb onto the bridge | prepared |
+| Route 215: same tileset; the bridge cells with no crossing under them are top-only now | Under the vertical bridge the player is hidden; from the side ground the player cannot step onto it | prepared |
+| Route 206: Cycling Road tiles on the top layer; cyclist James set to the road's elevation; the honey tree moved off the bridge to (8,53) | Walking across under the road: hidden | prepared |
+| Route 208: planks on the top layer (Mauville Sinnoh tileset) | On top: visible; surfing under: hidden | prepared |
+| Route 206 gates: no bicycle, no entry ("Excuse me! Wait up, please!" + "No pedestrians..."), from both gates; with a bicycle the player is put on it and cannot get off until the other gate | No-bike stop at both gates; ride from the north gate to the south gate; flag and var cleared on exit; entry from the south side puts the player back on the bike | prepared |
+| Kanto Cycling Road (Routes 16-18): the dismount check ignored the Kanto flag, so the bike could be put away on Route 17 | Gate stop without a bike; with one, forced onto the bike, "You can't dismount your BIKE here."; Route 17 pulls the bike downhill (Mach Bike too now); Route 18 gate sets and clears the state both ways | prepared |
+| Fly, Teleport, Dig and whiteout clear the cycling-road state | | source |
+| Fly map: the Battle Frontier red box only on the Hoenn map | Sinnoh fly map without the box | prepared (Hoenn: source) |
+| Honey trees: new sprite (`OBJ_EVENT_GFX_SE_HONEY_TREE`, 16 trees) | Route 208 tree | prepared |
+| Sinnoh Pokémon Centers (17): the door warp the town uses is now the tile in line with the nurse (Raja) | Sandgem: the player enters on (7,8) | prepared |
+| Eterna herb shop: the clerk stood on the counter; now behind it, facing down | | prepared |
+| Namebox: "{TEXT_COLORS ..}Name:{TEXT_COLORS ..} " at the start of a message or after \p becomes the namebox above the text box; after \n or \l it stays inline (two speakers on one page); no prefix, no box; Birch's intro has no name now | Prof. Birch in his lab | prepared |
+
+Tests: `make check-se` 0 problems; `npc_audit.py` 0 / 26 doubtful; SE tests 25/25.
+
+Open from this pass:
+- Other Sinnoh maps with bridge cells drawn under the player: Route 207, Route 211 West, Route 225 and part of Sunyshore (found by script, not checked in the game).
+- Match call (Pokénav) texts keep their inline names.
