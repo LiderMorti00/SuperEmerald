@@ -4186,7 +4186,7 @@ static void CursorCb_FieldMove(u8 taskId)
             ChooseMonForSoftboiled(taskId);
             break;
         case FIELD_MOVE_TELEPORT:
-            mapHeader = Overworld_GetMapHeaderByGroupAndId(gSaveBlock1Ptr->lastHealLocation.mapGroup, gSaveBlock1Ptr->lastHealLocation.mapNum);
+            mapHeader = SE_GetTeleportDestinationMapHeader();
             GetMapNameGeneric(gStringVar1, mapHeader->regionMapSectionId);
             StringExpandPlaceholders(gStringVar4, gText_ReturnToHealingSpot);
             DisplayFieldMoveExitAreaMessage(taskId);
@@ -4219,6 +4219,16 @@ static void CursorCb_FieldMove(u8 taskId)
             break;
         case FIELD_MOVE_FLASH:
             DisplayCantUseFlashMessage();
+            break;
+        case FIELD_MOVE_TELEPORT:
+            if (Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) && !SE_HasTeleportDestination())
+            {
+                // Super Emerald: Teleport only goes back to a Pokémon Center of this region
+                DisplayPartyMenuMessage(COMPOUND_STRING("There's no Pokémon Center to\nreturn to in this region yet.{PAUSE_UNTIL_PRESS}"), TRUE);
+                gTasks[taskId].func = Task_ReturnToChooseMonAfterText;
+                return;
+            }
+            DisplayPartyMenuStdMessage(FieldMove_GetPartyMsgID(fieldMove));
             break;
         default:
             DisplayPartyMenuStdMessage(FieldMove_GetPartyMsgID(fieldMove));

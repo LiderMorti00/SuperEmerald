@@ -438,6 +438,11 @@
 #define VAR_SN_TROPHY_SPECIES         0x5048
 #define VAR_SN_SAFARI_START           0x5049 // Pokémon owned when the Great Marsh Safari Game started
 #define VAR_SE_SUNYSHORE_GYM_STATE    0x504A // Sunyshore Gym switch puzzle (was shared with VAR_MAUVILLE_GYM_STATE)
+// Super Emerald: last heal location of each region (heal location id, 0 = none), for Teleport
+#define VAR_SE_HEAL_KANTO             0x504B
+#define VAR_SE_HEAL_JOHTO             0x504C
+#define VAR_SE_HEAL_HOENN             0x504D
+#define VAR_SE_HEAL_SINNOH            0x504E
 
 #define SPECIAL_VARS_START            0x8000
 // special vars

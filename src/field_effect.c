@@ -2769,7 +2769,7 @@ static void TeleportWarpOutFieldEffect_End(struct Task *task)
 
         if (BGMusicStopped() == TRUE)
         {
-            SetWarpDestinationForTeleport();
+            SE_SetWarpDestinationForFieldTeleport(); // Super Emerald: last heal location in this region
             WarpIntoMap();
             SetMainCallback2(CB2_LoadMap);
             gFieldCallback = FieldCallback_TeleportWarpIn;

@@ -22,6 +22,10 @@ bool32 SetUpFieldMove_Teleport(void)
         return FALSE;
     }
 
+    // Super Emerald: no Pokémon Center used in this region yet, so nowhere to go
+    if (!SE_HasTeleportDestination())
+        return FALSE;
+
     if (Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) == TRUE)
     {
         gFieldCallback2 = FieldCallback_PrepareFadeInForTeleport;

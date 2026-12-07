@@ -32,6 +32,7 @@
 #include "follower_npc.h"
 #include "gpu_regs.h"
 #include "heal_location.h"
+#include "constants/heal_locations.h"
 #include "io_reg.h"
 #include "item.h"
 #include "item_icon.h"
@@ -787,11 +788,79 @@ void SetWarpDestinationForTeleport(void)
     sWarpDestination = gSaveBlock1Ptr->lastHealLocation;
 }
 
+// Super Emerald: Teleport outside battle goes back to the last heal location of the region the
+// player is in. Each region keeps its own (VAR_SE_HEAL_*). Saves from before keep working: if the
+// region has none yet, the old lastHealLocation is used when it is in this region.
+static u16 SE_GetHealVarForRegion(enum Region region)
+{
+    switch (region)
+    {
+    case REGION_KANTO:  return VAR_SE_HEAL_KANTO;
+    case REGION_JOHTO:  return VAR_SE_HEAL_JOHTO;
+    case REGION_HOENN:  return VAR_SE_HEAL_HOENN;
+    case REGION_SINNOH: return VAR_SE_HEAL_SINNOH;
+    default:            return 0;
+    }
+}
+
+static enum Region SE_GetHealLocationRegion(u32 healLocationId)
+{
+    const struct HealLocation *loc = GetHealLocation(healLocationId);
+    if (loc == NULL)
+        return REGION_NONE;
+    return GetRegionForSectionId(Overworld_GetMapHeaderByGroupAndId(loc->mapGroup, loc->mapNum)->regionMapSectionId);
+}
+
+static u32 SE_GetRegionHealLocationId(void)
+{
+    enum Region region = GetCurrentRegion();
+    u16 var = SE_GetHealVarForRegion(region);
+    u32 id;
+
+    if (var == 0)
+        return HEAL_LOCATION_NONE;
+    id = VarGet(var);
+    if (id != HEAL_LOCATION_NONE && id < NUM_HEAL_LOCATIONS && SE_GetHealLocationRegion(id) == region)
+        return id;
+    id = GetHealLocationIndexByWarpData(&gSaveBlock1Ptr->lastHealLocation);
+    if (id != HEAL_LOCATION_NONE && id < NUM_HEAL_LOCATIONS && SE_GetHealLocationRegion(id) == region)
+        return id;
+    return HEAL_LOCATION_NONE;
+}
+
+bool32 SE_HasTeleportDestination(void)
+{
+    return SE_GetRegionHealLocationId() != HEAL_LOCATION_NONE;
+}
+
+// Map of the Teleport destination, for the "return to the healing spot in ..." question
+const struct MapHeader *SE_GetTeleportDestinationMapHeader(void)
+{
+    const struct HealLocation *loc = GetHealLocation(SE_GetRegionHealLocationId());
+    if (loc == NULL)
+        return Overworld_GetMapHeaderByGroupAndId(gSaveBlock1Ptr->lastHealLocation.mapGroup, gSaveBlock1Ptr->lastHealLocation.mapNum);
+    return Overworld_GetMapHeaderByGroupAndId(loc->mapGroup, loc->mapNum);
+}
+
+void SE_SetWarpDestinationForFieldTeleport(void)
+{
+    const struct HealLocation *loc = GetHealLocation(SE_GetRegionHealLocationId());
+    if (loc == NULL)
+        sWarpDestination = gSaveBlock1Ptr->lastHealLocation;
+    else
+        SetWarpData(&sWarpDestination, loc->mapGroup, loc->mapNum, WARP_ID_NONE, loc->x, loc->y);
+}
+
 void SetLastHealLocationWarp(u8 healLocationId)
 {
     const struct HealLocation *healLocation = GetHealLocation(healLocationId);
     if (healLocation)
+    {
+        u16 var = SE_GetHealVarForRegion(SE_GetHealLocationRegion(healLocationId));
         SetWarpData(&gSaveBlock1Ptr->lastHealLocation, healLocation->mapGroup, healLocation->mapNum, WARP_ID_NONE, healLocation->x, healLocation->y);
+        if (var != 0)
+            VarSet(var, healLocationId);
+    }
 }
 
 void UpdateEscapeWarp(s16 x, s16 y)
