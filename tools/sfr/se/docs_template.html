@@ -147,7 +147,7 @@ function show(k, scroll = true) {
   const evoLine = (evoFrom.length ? `<div>From ${evoFrom.map(p => `<button data-go="${esc(p.k)}">${esc(p.n)}</button>`).join(' ')}</div>` : '')
     + (s.ev.length ? `<div>Into ${s.ev.map(e => `<button data-go="${esc((byName.get(e[2].toLowerCase()) || {}).k || '')}">${esc(e[2])}</button> <span class="empty">${esc(e[0])}${e[1] && e[1] !== '0' ? ' ' + esc(e[1]) : ''}</span>`).join(' ')}</div>` : '')
     || '<span class="empty">Does not evolve.</span>';
-  const locs = s.loc.length ? `<div class="scroll"><table><thead><tr><th>Region</th><th>Place</th><th>Method</th><th>Levels</th><th>Time</th></tr></thead><tbody>${s.loc.map(l =>
+  const locs = s.loc.length ? `<div class="scroll"><table><thead><tr><th>Region</th><th>Place</th><th>Method</th><th>Levels</th><th>When</th></tr></thead><tbody>${s.loc.map(l =>
     `<tr><td>${esc(l[0])}</td><td>${esc(l[1])}${l[2] && l[2] !== l[1] ? `<br><span class="empty">${esc(l[2])}</span>` : ''}</td><td>${esc(l[3])}</td><td class="r">${l[4] === l[5] ? l[4] : l[4] + '–' + l[5]}</td><td>${esc(l[6] || 'Any')}</td></tr>`).join('')}</tbody></table></div>`
     : '<p class="empty">Not found in the wild. It may be a gift, a trade, an evolution, an egg or a Frontier/Contest Pokémon.</p>';
   $('entry').innerHTML = `
@@ -162,7 +162,7 @@ function show(k, scroll = true) {
     <div class="sec"><h3>Where to find it</h3>${locs}</div>
     <div class="sec"><h3>Level-up moves</h3>${s.lu.length ? `<div class="scroll"><table><thead><tr><th>Lv.</th><th>Move</th><th>Type</th><th>Cat.</th><th>Pow.</th><th>Acc.</th></tr></thead><tbody>${s.lu.map(([l, m]) => moveRow(m, `<td class="r">${l}</td>`)).join('')}</tbody></table></div>` : '<p class="empty">None.</p>'}</div>
     <div class="sec"><h3>TM, HM and tutor moves</h3>${s.tm.length ? `<div class="tmgrid">${s.tm.map(m => `<span class="tm">${esc(DATA.moves[m].n)}</span>`).join('')}</div>` : '<p class="empty">None.</p>'}</div>
-    <p class="note">Wild data lists the encounter table the game reads for each map (Kanto uses the FireRed tables). Gifts, static encounters, trades and Battle Frontier Pokémon are not listed.</p>`;
+    <p class="note">Wild data lists the encounter tables the game reads for each map (Kanto uses the FireRed tables). In Sinnoh, some maps add species after the Sinnoh League; those rows say so. Gifts, static encounters, trades and Battle Frontier Pokémon are not listed.</p>`;
   if (location.hash.slice(1) !== k.toLowerCase().replace(/_/g, '-')) history.replaceState(null, '', '#' + k.toLowerCase().replace(/_/g, '-'));
   if (scroll && window.innerWidth < 760) $('entry').scrollIntoView({behavior: 'smooth'});
 }

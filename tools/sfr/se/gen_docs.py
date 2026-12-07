@@ -7,7 +7,8 @@ Reads the game's own data through the C preprocessor (species, moves,
 abilities, learnsets, evolutions) and src/data/wild_encounters.json, so the
 page matches what the ROM was built from. Only the wild-encounter headers the
 game actually reads are listed (the first header per map; FireRed tables in
-Kanto; time-of-day variants per header).
+Kanto; time-of-day variants per header; the Sinnoh *_PostLeague_Sinnoh tables
+that replace the first one after the Sinnoh League, as 'After Sinnoh League').
 """
 import json, os, re, subprocess, sys, html
 from collections import defaultdict
@@ -74,7 +75,9 @@ def strlit(body, field):
     return ''.join(parts).replace('\\n', ' ').replace('\\', '')
 
 def field(body, name):
-    m = re.search(r'\.%s\s*=\s*([^\n]+?),?\s*\n' % name, body)
+    # values end at the next ", .field" or at the end of the line (macro-made
+    # entries put a whole species on one line)
+    m = re.search(r'\.%s\s*=\s*(.+?)\s*,?\s*(?=,\s*\.\w+\s*=|\n|\}\s*,)' % name, body)
     return m.group(1).strip().rstrip(',') if m else None
 
 def pretty(const, prefix):
@@ -178,12 +181,27 @@ def place_name(mapconst):
     sub = re.sub(r'([a-z])([A-Z0-9])', r'\1 \2', sub).replace('_', ' ')
     return (base or sub), sub, region_of(d)
 
+# Species aliases (SPECIES_SHELLOS = SPECIES_SHELLOS_WEST...): the tables use either name.
+_num, _alias = {}, {}
+for m in re.finditer(r'\b(SPECIES_\w+)\s*=\s*(\d+|SPECIES_\w+)\s*,', open('include/constants/species.h').read()):
+    (_num if m.group(2).isdigit() else _alias)[m.group(1)] = int(m.group(2)) if m.group(2).isdigit() else m.group(2)
+_first = {}
+for k, n in _num.items():
+    _first.setdefault(n, k)
+def canon(k):
+    for _ in range(10):
+        if k in _alias:
+            k = _alias[k]
+    return _first.get(_num.get(k), k)
+
 wild = json.load(open('src/data/wild_encounters.json'))['wild_encounter_groups'][0]
 TIMES = ('_Morning', '_Day', '_Evening', '_Night')
 seen_header = {}
+base_species = {}
 locs = defaultdict(list)   # species -> [ [region, place, map, method, lmin, lmax, time] ]
 METHOD = {'land_mons': 'Grass/Cave', 'water_mons': 'Surfing', 'rock_smash_mons': 'Rock Smash', 'hidden_mons': 'Hidden', 'fishing_mons': 'Fishing'}
 ROD = {}
+SLOTS = {f['type']: len(f['encounter_rates']) for f in wild['fields']}
 for f in wild['fields']:
     if f['type'] == 'fishing_mons':
         for rod, idx in f.get('groups', {}).items():
@@ -198,28 +216,43 @@ for e in wild['encounters']:
         if lab.endswith(t):
             lab = lab[:-len(t)]; time = t[1:]
     m = e['map']
-    if m in seen_header and seen_header[m] != lab and 'ALTERING' not in m and 'PAL_PARK' not in m:
+    post_league = '_PostLeague_' in lab
+    if m in seen_header and seen_header[m] != lab and 'ALTERING' not in m and 'PAL_PARK' not in m and not post_league:
         continue  # the game only reads the first header for a map
-    seen_header[m] = lab
+    if not post_league:
+        seen_header[m] = lab
     region_place = place_name(m)
     for kind, label in METHOD.items():
         if kind not in e:
             continue
-        for i, mon in enumerate(e[kind]['mons']):
+        for i, mon in enumerate(e[kind]['mons'][:SLOTS[kind]]):
+            if mon['species'] == 'SPECIES_NONE':
+                continue
             meth = label if kind != 'fishing_mons' else ROD.get(i, 'Fishing')
-            locs[mon['species']].append([region_place[2], region_place[0], region_place[1], meth, mon['min_level'], mon['max_level'], time])
+            sp = canon(mon['species'])
+            if post_league:
+                # Only what the League adds: species that the normal table lacks.
+                if sp in base_species.get((m, kind), set()):
+                    continue
+                t = 'After Sinnoh League'
+            else:
+                base_species.setdefault((m, kind), set()).add(sp)
+                t = time
+            locs[sp].append([region_place[2], region_place[0], region_place[1], meth, mon['min_level'], mon['max_level'], t, m])
 
 # ---------------------------------------------------------------- output
 def compact_locs(rows):
     agg = {}
-    for r, place, sub, meth, lo, hi, time in rows:
-        k = (r, place, sub, meth)
+    for r, place, sub, meth, lo, hi, time, mapc in rows:
+        k = (r, place, sub, meth, mapc)
         a = agg.setdefault(k, [lo, hi, set()])
         a[0] = min(a[0], lo); a[1] = max(a[1], hi); a[2].add(time)
     out = []
-    for (r, place, sub, meth), (lo, hi, times) in sorted(agg.items()):
+    for (r, place, sub, meth, mapc), (lo, hi, times) in sorted(agg.items()):
         tt = '' if 'Any' in times or len(times) >= 3 else '/'.join(sorted(times))
-        out.append([r, place, sub, meth, lo, hi, tt])
+        if 'After Sinnoh League' in times:
+            tt = 'After Sinnoh League'
+        out.append([r, place, sub, meth, lo, hi, tt, mapc])
     return out
 
 data = {'species': [], 'moves': moves, 'abilities': abilities}

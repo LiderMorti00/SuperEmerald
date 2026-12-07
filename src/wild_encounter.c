@@ -1,4 +1,5 @@
 #include "global.h"
+#include "regions.h"
 #include "sinnoh_specials.h"
 #include "battle_setup.h"
 #include "battle_pike.h"
@@ -464,6 +465,15 @@ u16 GetCurrentMapWildMonHeaderId(void)
             {
                 i += SE_GetPalParkArea();
             }
+            // Super Emerald: some Sinnoh maps have a second table right after the first
+            // (*_PostLeague_Sinnoh: the same slots plus species added after the League).
+            else if (FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED)
+                  && gWildMonHeaders[i + 1].mapGroup == gWildMonHeaders[i].mapGroup
+                  && gWildMonHeaders[i + 1].mapNum == gWildMonHeaders[i].mapNum
+                  && IsInSinnoh())
+            {
+                i++;
+            }
 
             return i;
         }
@@ -579,6 +589,11 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
     case WILD_AREA_HIDDEN:
         break;
     }
+
+    // Super Emerald: an empty slot (SPECIES_NONE, as in the unused Mt. Silver water
+    // tables) gives no encounter instead of a battle with no Pokémon.
+    if (wildMonInfo->wildPokemon[wildMonIndex].species == SPECIES_NONE)
+        return FALSE;
 
     level = ChooseWildMonLevel(wildMonInfo->wildPokemon, wildMonIndex, area);
     if (flags & WILD_CHECK_REPEL && !IsWildLevelAllowedByRepel(level))
