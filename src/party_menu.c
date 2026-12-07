@@ -2991,6 +2991,9 @@ static u32 CountPartyMonFieldMoves(struct Pokemon *mon, u8 *list)
         {
             if (FieldMove_IsVisible(j) && move != MOVE_NONE && move == FieldMove_GetMoveId(j))
             {
+                // Super Emerald: Fly is listed on the same terms as the L menu (HM, badge, Pokémon)
+                if (j == FIELD_MOVE_FLY && !(IsFieldMoveUnlocked(j) && CanMonUseFieldMove(mon, j)))
+                    break;
                 if (list != NULL)
                     list[count] = MENU_FIELD_MOVES + j;
                 count++;

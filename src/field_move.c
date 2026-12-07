@@ -201,6 +201,11 @@ bool32 CanMonUseFieldMove(struct Pokemon *mon, enum FieldMove fieldMove)
 
     if (species == SPECIES_NONE || species == SPECIES_EGG)
         return FALSE;
+    // Super Emerald: HMs can be forgotten, so Fly goes by the HM in the Bag and a Pokémon able
+    // to learn it, whether or not it knows the move. FIELD MOVES and the L menu both use this.
+    if (fieldMove == FIELD_MOVE_FLY)
+        return CheckBagHasItem(GetTMHMItemIdFromMoveId(move), 1)
+            && (MonKnowsMove(mon, move) || CanLearnTeachableMove(species, move));
     if (MonKnowsMove(mon, move))
         return TRUE;
 
