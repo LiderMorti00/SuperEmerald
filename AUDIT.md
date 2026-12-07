@@ -2637,3 +2637,218 @@ test save has no visited Sinnoh towns).
    their Oldale/May route from that save.
 3. Review the 353 remaining `audit_cover.py` candidates in Johto, Kanto and
    Hoenn by picture, as done for Sinnoh.
+
+
+## Pass 8: Sinnoh wild additions, quick menu and the two postgame orders (start: d737931bbd, 7 Dec 2026)
+
+Labels: **played** = real play in mGBA; **prepared** = mGBA with a warp hook or
+flags/vars set by hand; **source** = read in the code or covered by a unit test.
+
+### Sinnoh: the unused PostGame tables
+
+Owner's decision: add the species of the 124 unused `*_PostGame_Sinnoh` tables
+to concrete zones, at the levels each zone already has.
+
+- `tools/sfr/se/sinnoh_wild_additions.py` removes the PostGame tables and puts
+  each missing species once, in a zone that fits its habitat. It only replaces
+  a slot whose species already repeats in the same table, and keeps that slot's
+  levels, so no zone loses a species and no level changes. 84 species: 4 from
+  the start (Vespiquen, Munchlax, Purugly, Skuntank, whose pre-evolutions are
+  already in Sinnoh) and 80 after the Sinnoh League.
+- After the League, `GetCurrentMapWildMonHeaderId` reads a second table for the
+  same map (`*_PostLeague_Sinnoh`) when `FLAG_SE_SINNOH_LEAGUE_CLEARED` is set
+  and the player is in Sinnoh. 69 maps have one.
+- Guard: a wild slot with `SPECIES_NONE` no longer starts a battle.
+- Docs: `gen_docs.py` shows the new rows with "After Sinnoh League";
+  `verify_docs_wild.py` compares the page with `gWildMonHeaders` in the ROM:
+  3,165 rows on both sides, 0 differences in species, map, method or levels.
+
+| Check | Result | Label |
+|---|---|---|
+| DexNav, Maniac Tunnel | 2 grass species before the League, 3 after (Excadrill) | prepared |
+| DexNav, Eterna Forest | 11 before (with Vespiquen), 12 after (Brambleghast) | prepared |
+| Eterna Forest encounters before the League | 14 battles: Vespiquen ×2, no Brambleghast | prepared |
+| Eterna Forest encounters after the League | 10 battles: Budew ×5, Vespiquen, Buneary, Brambleghast, Cascoon, Wurmple | prepared |
+
+Methods: 75 grass, 6 surf, 3 fishing. Rates: 70 at 5%, 9 at 4%, 2 at 10%,
+2 at 15%, 1 at 20%. Levels 46–75 (the zone's own).
+
+| Species | Map | Method | Levels | Rate | Unlock |
+|---|---|---|---|---|---|
+| Vespiquen | Eterna Forest | grass | 51 | 10% | from the start |
+| Munchlax | Route205 North | grass | 53 | 4% | from the start |
+| Purugly | Route222 | grass | 66 | 5% | from the start |
+| Skuntank | Route214 | grass | 58 | 5% | from the start |
+| Simisage | Route205 North | grass | 53 | 4% | after the Sinnoh League |
+| Simipour | Lake Valor | grass | 68 | 5% | after the Sinnoh League |
+| Musharna | Route211 East | grass | 62 | 5% | after the Sinnoh League |
+| Excadrill | Maniac Tunnel | grass | 59 | 5% | after the Sinnoh League |
+| Throh | Mt Coronet 1F Tunnel Room | grass | 65 | 5% | after the Sinnoh League |
+| Sawk | Route226 | grass | 73 | 5% | after the Sinnoh League |
+| Scolipede | Route221 | grass | 62 | 5% | after the Sinnoh League |
+| Basculin Red Striped | Route210 North | surf | 56–67 | 5% | after the Sinnoh League |
+| Maractus | Trophy Garden | grass | 57 | 5% | after the Sinnoh League |
+| Tirtouga | Iron Island B1F Right | grass | 62 | 5% | after the Sinnoh League |
+| Archen | Mt Coronet 5F | grass | 66 | 4% | after the Sinnoh League |
+| Garbodor | Stark Mountain Room2 East | grass | 74 | 5% | after the Sinnoh League |
+| Duosion | Route211 West | grass | 54 | 5% | after the Sinnoh League |
+| Swanna | Lake Valor | surf | 56–67 | 5% | after the Sinnoh League |
+| Emolga | Route209 | grass | 55 | 5% | after the Sinnoh League |
+| Amoonguss | Route212 North | grass | 58 | 5% | after the Sinnoh League |
+| Ferrothorn | Route229 | grass | 71 | 5% | after the Sinnoh League |
+| Stunfisk | Route212 South | grass | 58 | 5% | after the Sinnoh League |
+| Mienfoo | Route210 North | grass | 61 | 5% | after the Sinnoh League |
+| Golurk | Turnback Cave Room2 | grass | 59 | 5% | after the Sinnoh League |
+| Vullaby | Route227 | grass | 74 | 5% | after the Sinnoh League |
+| Larvesta | Stark Mountain | grass | 74 | 5% | after the Sinnoh League |
+| Diggersby | Sendoff Spring | grass | 65 | 5% | after the Sinnoh League |
+| Fletchinder | Route210 South | grass | 57 | 5% | after the Sinnoh League |
+| Pyroar | Route225 | grass | 73 | 5% | after the Sinnoh League |
+| Pangoro | Route215 | grass | 57 | 5% | after the Sinnoh League |
+| Espurr | Route202 | grass | 47 | 5% | after the Sinnoh League |
+| Spritzee | Route224 | grass | 74 | 4% | after the Sinnoh League |
+| Malamar | Mt Coronet Outside North | grass | 65 | 5% | after the Sinnoh League |
+| Barbaracle | Route213 | grass | 58 | 5% | after the Sinnoh League |
+| Dragalge | Route220 | fishing (good rod) | 51–59 | 20% | after the Sinnoh League |
+| Clauncher | Pastoria City | fishing (super rod) | 67–75 | 15% | after the Sinnoh League |
+| Heliolisk | Route222 | grass | 67 | 4% | after the Sinnoh League |
+| Tyrunt | Iron Island B3F | grass | 63 | 5% | after the Sinnoh League |
+| Amaura | Iron Island B1F Left | grass | 62 | 5% | after the Sinnoh League |
+| Hawlucha | Mt Coronet Outside South | grass | 65 | 5% | after the Sinnoh League |
+| Dedenne | Fuego Ironworks | grass | 60 | 5% | after the Sinnoh League |
+| Carbink | Wayward Cave 1F | grass | 55 | 5% | after the Sinnoh League |
+| Pumpkaboo Average | Lost Tower 4F | grass | 56 | 5% | after the Sinnoh League |
+| Noivern | Oreburgh Gate B1F | grass | 51 | 5% | after the Sinnoh League |
+| Oricorio Baile | Valley Windworks | grass | 52 | 5% | after the Sinnoh League |
+| Komala | Route208 | grass | 55 | 5% | after the Sinnoh League |
+| Greedent | Route205 South | grass | 52 | 4% | after the Sinnoh League |
+| Corviknight | Iron Island 1F | grass | 62 | 5% | after the Sinnoh League |
+| Dottler | Route204 | grass | 49 | 5% | after the Sinnoh League |
+| Dubwool | Verity Lakefront | grass | 46–47 | 5% | after the Sinnoh League |
+| Drednaw | Route203 | surf | 56–67 | 5% | after the Sinnoh League |
+| Carkol | Route207 | grass | 49 | 5% | after the Sinnoh League |
+| Sandaconda | Route228 | grass | 74 | 5% | after the Sinnoh League |
+| Cramorant | Route222 | surf | 62–73 | 5% | after the Sinnoh League |
+| Barraskewda | Lake Acuity | surf | 56–67 | 5% | after the Sinnoh League |
+| Toxtricity Amped | Fuego Ironworks | grass | 62 | 5% | after the Sinnoh League |
+| Centiskorch | Stark Mountain Room1 | grass | 73 | 5% | after the Sinnoh League |
+| Polteageist Phony | Old Chateau Dining Room | grass | 53 | 5% | after the Sinnoh League |
+| Hatterene | Route218 | grass | 62 | 5% | after the Sinnoh League |
+| Grimmsnarl | Route214 | grass | 57 | 5% | after the Sinnoh League |
+| Falinks | Route206 | grass | 55 | 5% | after the Sinnoh League |
+| Eiscue Ice | Route216 | grass | 64 | 5% | after the Sinnoh League |
+| Indeedee M | Valor Lakefront | grass | 60 | 5% | after the Sinnoh League |
+| Dracovish | Route212 North | surf | 56–67 | 5% | after the Sinnoh League |
+| Arctovish | Lake Acuity | fishing (super rod) | 67–75 | 15% | after the Sinnoh League |
+| Duraludon | Sinnoh Victory Road 1F Room1 | grass | 72 | 5% | after the Sinnoh League |
+| Drakloak | Turnback Cave Room3 | grass | 66 | 5% | after the Sinnoh League |
+| Maushold Three | Route201 | grass | 46–47 | 5% | after the Sinnoh League |
+| Dolliv | Route204 | grass | 49 | 5% | after the Sinnoh League |
+| Naclstack | Oreburgh Mine B1F | grass | 48 | 5% | after the Sinnoh League |
+| Kilowattrel | Route230 | grass | 71 | 4% | after the Sinnoh League |
+| Mabosstiff | Route217 | grass | 64 | 5% | after the Sinnoh League |
+| Grafaiai | Route229 | grass | 73 | 5% | after the Sinnoh League |
+| Brambleghast | Eterna Forest | grass | 52 | 10% | after the Sinnoh League |
+| Toedscool | Route227 | grass | 73 | 4% | after the Sinnoh League |
+| Klawf | Iron Island B2F Right | grass | 63 | 5% | after the Sinnoh League |
+| Espathra | Mt Coronet 3F | grass | 65 | 5% | after the Sinnoh League |
+| Tinkaton | Mt Coronet 5F | grass | 66 | 4% | after the Sinnoh League |
+| Revavroom | Iron Island B2F Left | grass | 63 | 5% | after the Sinnoh League |
+| Orthworm | Mt Coronet 6F | grass | 66 | 5% | after the Sinnoh League |
+| Glimmet | Stark Mountain Room2 West | grass | 74 | 5% | after the Sinnoh League |
+| Houndstone | Lost Tower 5F | grass | 57 | 5% | after the Sinnoh League |
+| Flamigo | Lake Valor | grass | 66 | 5% | after the Sinnoh League |
+| Dipplin | Sinnoh Victory Road 2F | grass | 69 | 5% | after the Sinnoh League |
+
+
+Open: none of the PostGame species is left out. Sneasler, Deerling and the
+other species that were already somewhere in Sinnoh keep their place.
+
+### L button quick menu (mGBA, `t_new` hook ROM)
+
+| Test | Result | Label |
+|---|---|---|
+| FLY to a visited town (Jubilife, Pastoria) | Map opens on Sinnoh; landing in front of the Pokémon Center; the player moves afterwards | prepared (visited flags set) |
+| FLY cancelled with B | Back on the field in Pastoria, control kept | prepared |
+| Another region | Fly map stays on the current region (L/R does not switch), same as the party menu | prepared |
+| No Fly user (`f9.sav`, early Hoenn) | FLY is not listed: PC BOXES / AUTO RUN / INF. REPEL / EXIT | played save, prepared boot |
+| FIELD MOVES → Fly, same save | Same map; B returns to the party list (unchanged); Pastoria landing identical | prepared |
+| Same conditions in both paths | `SE_CanQuickFly` uses `IsFieldMoveUnlocked`, `FindFieldMoveUser` and `SetUpFieldMove_Fly`, the party menu's own checks | source |
+| PC in a town (Jubilife), and on the Safari Zone map with no Safari game running | Storage menu opens | prepared |
+| PC in the Battle Frontier, Trainer Hill, Safari Zone | "The PC can't be reached from here." | prepared (Safari state set in `sActiveSafari`) |
+| PC in the Union Room | Refused by `InUnionRoom()` | source (warping there without a link shows the communication error) |
+| PC in the cable club rooms | The L menu cannot open: these rooms run `CB1_OverworldLink`, which does not read field input | source |
+| AUTO RUN and INF. REPEL on, in-game save, reload | Both still ON in the menu and in flags 0x32E9/0x32EA; 16 frames of input move 2 tiles (running) | prepared |
+| Both off | Flags 0; 16 frames move 1 tile (walking) | prepared |
+| Summary L/R | Stats / IVs / EVs cycle | prepared (pass 7) |
+
+### The two postgame orders after the Johto League
+
+State for both: `new_valor.sav` with `FLAG_SYS_GAME_CLEAR`,
+`FLAG_SE_JOHTO_LEAGUE_CLEARED` and `VAR_SE_JOHTO_ARRIVAL` = 2 set by hand; the
+trips were sailed in the game, with the step counter moved forward to the end.
+
+**Sinnoh first (prepared):**
+1. Olivine sailor before the ticket: Slateport / Vermilion / EXIT (no Canalave).
+2. Prof. Birch in Littleroot: "champion of Johto" speech, Canalave Ticket to
+   the Key Items pocket, `FLAG_SE_RECEIVED_CANALAVE_TICKET` set; he names the
+   three ports and says Kanto will wait.
+3. Slateport ferry: Lilycove / Olivine / Vermilion / Canalave / EXIT. S.S.
+   Tidal "bound for Canalave City"; arrival message; exit sailor; Canalave
+   dock with Dawn's welcome (`VAR_SE_SINNOH_ARRIVAL` = 2).
+4. Canalave sailor: Slateport / Olivine / Vermilion / EXIT. Back to the
+   Slateport harbor, control kept.
+
+**Kanto and Sevii first (prepared):**
+1. Olivine sailor: Vermilion. S.S. Aqua, `FLAG_SE_KANTO_INITIALIZED` set when
+   boarding; arrival at Vermilion; Oak's welcome and the Kanto starter
+   (`VAR_SE_KANTO_ARRIVAL` = 2).
+2. Bill at the Sea Cottage: Rainbow Pass.
+3. Vermilion sailor: Slateport / Olivine / Sevii Islands / EXIT (Canalave hidden
+   without the ticket). S.S. Aqua back to the Slateport harbor, control kept.
+
+**Unit tests (`test/se_postgame_routes.c`, source):** before the Johto
+League only Olivine and Slateport are linked; both orders open the same routes;
+Canalave needs Birch's ticket from every port; Canalave links back to
+Slateport, Olivine and Vermilion; the route stays open after arrival even if
+the ticket leaves the Bag; the port card says "Ask Prof. Birch".
+
+**Pokénav hints (source):** the Sinnoh page says "Ask Prof. Birch at his
+Littleroot lab for the Canalave Ticket" until the ticket, then "Sail to
+Canalave, then visit Prof. Rowan"; the Kanto page says "Meet Prof. Oak at
+Vermilion Harbor" until the starter; the Sevii page asks for Bill's pass.
+Each hint reads `SeIsShipRouteOpen`, the same function as the sailors, so the
+two cannot disagree. Not opened in mGBA in this pass.
+
+Note: on the first S.S. Tidal trip from Olivine to Slateport, Scott's scene
+plays because the test save never met him. That is the vanilla scene.
+
+### Static tools
+
+| Tool | Result |
+|---|---|
+| `make check-se` | 0 problems |
+| `npc_audit.py` | 0 confirmed for removal; 26 doubtful (unchanged) |
+| `audit_void.py` | 0 |
+| `audit_scripts.py` | 85 lock-end, 9 flag-never-set: same list as pass 7, no new S1/S2 |
+| `audit_cover.py` | Same candidates; Johto, Kanto and Hoenn still to review |
+| `make check TESTS="SE"` | 25/25 pass (new: 4 postgame route tests) |
+
+No new S1/S2 found in this pass.
+
+### Open
+
+- Fossilmaniac06 (My Boy freeze at Oldale / after May; stray margin tiles):
+  open, needs their .sav, patch version and emulator settings.
+- Raja's Eterna house and mart: open until he says what is wrong.
+- Galactic HQ stepped black edges: the owner reviews them in Porymap.
+- 353 `audit_cover.py` candidates in Johto, Kanto and Hoenn.
+- 85 scripts ending without `release` (cosmetic, NPCs stay frozen until the
+  map reloads).
+
+### Next case
+
+1. Play both postgame orders from a real Johto League save instead of a
+   prepared one, opening the Pokénav world map at each step.
+2. Review the remaining `audit_cover.py` candidates by picture.
+3. Fossilmaniac06's save, when it arrives.
