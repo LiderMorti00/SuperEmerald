@@ -349,6 +349,10 @@ static void StandardBikeTransition_Uphill(u8 direction)
 
 static void MovePlayerOnMachBike(enum Direction direction, u16 newKeys, u16 heldKeys)
 {
+    // Super Emerald: Kanto's Cycling Road pulls the Mach Bike downhill too, unless B is held
+    if (direction == DIR_NONE && !(heldKeys & B_BUTTON)
+     && MetatileBehavior_IsCyclingRoadPullDownTile(gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior))
+        direction = DIR_SOUTH;
     sMachBikeTransitions[GetMachBikeTransition(&direction)](direction);
 }
 

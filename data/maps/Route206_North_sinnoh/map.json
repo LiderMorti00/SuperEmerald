@@ -72,6 +72,88 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "Route206_North_EventScript_NeedBike"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 8,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_ROUTE16",
+      "var_value": "0",
+      "script": "EventScript_SetEnteringCyclingRoad"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 2,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_ROUTE16",
+      "var_value": "1",
+      "script": "EventScript_SetExitingCyclingRoad"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "Route206_North_EventScript_NeedBike"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 8,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_ROUTE16",
+      "var_value": "0",
+      "script": "EventScript_SetEnteringCyclingRoad"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 2,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_ROUTE16",
+      "var_value": "1",
+      "script": "EventScript_SetExitingCyclingRoad"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "Route206_North_EventScript_NeedBike"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 8,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_ROUTE16",
+      "var_value": "0",
+      "script": "EventScript_SetEnteringCyclingRoad"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 2,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_ROUTE16",
+      "var_value": "1",
+      "script": "EventScript_SetExitingCyclingRoad"
+    }
+  ],
   "bg_events": []
 }

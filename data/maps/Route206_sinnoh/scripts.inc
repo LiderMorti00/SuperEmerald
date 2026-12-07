@@ -1,5 +1,24 @@
 Route206_sinnoh_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route206_OnTransition
+	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, Route206_OnWarp
 	.byte 0
+
+@ Super Emerald: on Cycling Road the player stays on the bike (see the gates).
+Route206_OnTransition::
+	call_if_eq VAR_MAP_SCENE_ROUTE16, 1, Route206_OnTransitionCyclingRoad
+	end
+
+Route206_OnTransitionCyclingRoad::
+	setflag FLAG_SYS_ON_CYCLING_ROAD
+	return
+
+Route206_OnWarp::
+	map_script_2 VAR_MAP_SCENE_ROUTE16, 1, Route206_OnWarpCyclingRoad
+	.2byte 0
+
+Route206_OnWarpCyclingRoad::
+	special ForcePlayerOntoBike
+	end
 
 
 Route206_EventScript_Axel::
