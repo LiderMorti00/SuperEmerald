@@ -2841,7 +2841,8 @@ No new S1/S2 found in this pass.
 - Fossilmaniac06 (My Boy freeze at Oldale / after May; stray margin tiles):
   open, needs their .sav, patch version and emulator settings.
 - Raja's Eterna house and mart: open until he says what is wrong.
-- Galactic HQ stepped black edges: the owner reviews them in Porymap.
+- Galactic HQ stepped black edges: closed. The owner confirms the black bands
+  are intentional, to separate the rooms.
 - 353 `audit_cover.py` candidates in Johto, Kanto and Hoenn.
 - 85 scripts ending without `release` (cosmetic, NPCs stay frozen until the
   map reloads).
