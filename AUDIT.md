@@ -2922,3 +2922,57 @@ On Route 206 or with the state set by hand, then:
 ### Open
 
 - Teleport from Sinnoh goes to the last Pokémon Center used, even in another region (seen with a test save that last healed in Petalburg). This is how the game works now; the user decides.
+
+## Pass 11: Teleport by region, PokéNav names, Sinnoh honey trees (7 Dec 2026, night)
+
+In mGBA: **prepared** means the warp hook, vars or a test save were used; nothing here was played from a fresh file.
+
+### Teleport outside battle (closes the open point of pass 10)
+
+- Each region keeps the last Pokémon Center used in it (`VAR_SE_HEAL_KANTO`, `_JOHTO`, `_HOENN`, `_SINNOH`, 0x504B-0x504E, set where the last heal location is set). Teleport outside battle goes there.
+- No Center used yet in the region: "There's no Pokémon Center to return to in this region yet." and the player stays.
+- Older saves: the four vars are 0, so the old last heal location is used when it is in the current region.
+- mGBA (prepared, new_valor save, heals at the real nurses):
+  - In Sinnoh with Petalburg as last heal: the warning.
+  - After healing in Hearthome: Teleport from Valor Lakefront asked "Hearthome City?" and landed there.
+  - In Hoenn (Route 102) with Hearthome as last heal: the warning. After healing in Slateport: Teleport landed in Slateport.
+  - Back in Sinnoh: landed in Hearthome.
+  - Saved in game, reloaded: Sinnoh → Hearthome, Hoenn → Slateport.
+  - Older save (Hoenn, vars at 0): Teleport offered Oldale Town and landed there.
+- Source only, not tested again: Teleport in battle and the whiteout respawn (code unchanged).
+
+### PokéNav calls
+
+- The call names stay inside the text, in colour, as the user asked. No namebox for calls; nothing changed.
+
+### Honey trees compared with DPPt (21 trees there)
+
+| Tree | Id | Before | Now |
+|---|---|---|---|
+| Route 207 | 4 | missing | (13,5), north of the slope, by the way up to Route 206 |
+| Route 210 South | 7 | missing | (35,57), below the Café Cabin |
+| Route 210 North | 8 | missing | (91,22), below the move tutor's house, through the tall grass |
+| Route 211 (Celestic side) | 20 | missing | (27,21), east of the tall grass |
+| Route 212 South | 21 | missing | (123,13), west of the Pastoria side |
+| Route 218 | 13 | missing | (12,14), east of the Canalave gate |
+| Route 212 North | 9 | (18,50) in the Pokémon Mansion garden | (5,15), the small enclosure west of the Hearthome gate |
+| Route 213 | 10 | (44,30) on the beach | (11,21), the clearing south of the Pastoria gate, from the west end of the beach |
+| Route 214 | 11 | (19,45) mid-route | (21,81), the south end, north of the way to Valor Lakefront |
+| Valor Lakefront | 20 | a tree (not in DPPt) | removed: the object stays as a hidden placeholder (flag `FLAG_SYS_GAME_CLEAR`) so the local ids of Barry and the TM85 ball do not move for saves made on that map |
+
+The other twelve (205 South and North, 206, 208, 209, 215, 221, 222, Floaroma Meadow, Valley Windworks, Eterna Forest, Fuego Ironworks) already matched the DPPt descriptions. Every tree object has the elevation of its cell.
+
+A save that had honey on the old Valor Lakefront tree (id 20) now has it on the Route 211 tree.
+
+mGBA (prepared):
+- Route 207: the tree is drawn; without Honey it says "There is a sweet scent in the air…" and ends. With the tree id set to 4 and a day passed: "A wild Heracross appeared…" and the battle (Lv 49).
+- 210 South, 210 North, 211, 212 South, 213, 214, 218, 212 North: the tree is drawn at its cell. Valor Lakefront: no tree.
+
+### Honey: how it works in this ROM
+
+- Not sold. The Floaroma Meadow man only explains the trees. Honey is found as hidden items: Floaroma Meadow ×6, Old Chateau dining room, Lost Tower 2F. (In DPPt that man sells it.)
+- Slather a tree; after the day changes, the tree gives a wild battle: Beautifly, Dustox, Wormadam, Combee, Vespiquen, Ambipom, Heracross or Mothim at Lv 45-55, Munchlax 1%. Only one tree holds honey at a time.
+
+### Open
+
+- Honey seller in Floaroma Meadow: not added; the user decides.
