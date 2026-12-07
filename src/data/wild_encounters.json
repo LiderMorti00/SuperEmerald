@@ -75714,7 +75714,7 @@
               {
                 "min_level": 74,
                 "max_level": 74,
-                "species": "SPECIES_RHYDON"
+                "species": "SPECIES_SANDILE"
               },
               {
                 "min_level": 73,
@@ -75729,7 +75729,7 @@
               {
                 "min_level": 73,
                 "max_level": 73,
-                "species": "SPECIES_DUGTRIO"
+                "species": "SPECIES_MARACTUS"
               },
               {
                 "min_level": 72,
@@ -79796,32 +79796,32 @@
               {
                 "min_level": 57,
                 "max_level": 57,
-                "species": "SPECIES_ROSELIA"
+                "species": "SPECIES_BUDEW"
               },
               {
                 "min_level": 57,
                 "max_level": 57,
-                "species": "SPECIES_STARAVIA"
+                "species": "SPECIES_CLEFFA"
               },
               {
                 "min_level": 58,
                 "max_level": 58,
-                "species": "SPECIES_STARAVIA"
+                "species": "SPECIES_IGGLYBUFF"
               },
               {
                 "min_level": 58,
                 "max_level": 58,
-                "species": "SPECIES_ROSELIA"
+                "species": "SPECIES_HAPPINY"
               },
               {
                 "min_level": 58,
                 "max_level": 58,
-                "species": "SPECIES_STARAVIA"
+                "species": "SPECIES_MIME_JR"
               },
               {
                 "min_level": 57,
                 "max_level": 57,
-                "species": "SPECIES_PIKACHU"
+                "species": "SPECIES_ROSELIA"
               },
               {
                 "min_level": 57,
@@ -79865,37 +79865,37 @@
               {
                 "min_level": 57,
                 "max_level": 57,
+                "species": "SPECIES_BUDEW"
+              },
+              {
+                "min_level": 57,
+                "max_level": 57,
+                "species": "SPECIES_CLEFFA"
+              },
+              {
+                "min_level": 58,
+                "max_level": 58,
+                "species": "SPECIES_IGGLYBUFF"
+              },
+              {
+                "min_level": 58,
+                "max_level": 58,
+                "species": "SPECIES_HAPPINY"
+              },
+              {
+                "min_level": 58,
+                "max_level": 58,
+                "species": "SPECIES_MIME_JR"
+              },
+              {
+                "min_level": 57,
+                "max_level": 57,
                 "species": "SPECIES_ROSELIA"
               },
               {
                 "min_level": 57,
                 "max_level": 57,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 58,
-                "max_level": 58,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 58,
-                "max_level": 58,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 58,
-                "max_level": 58,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 57,
-                "max_level": 57,
-                "species": "SPECIES_MARACTUS"
-              },
-              {
-                "min_level": 57,
-                "max_level": 57,
-                "species": "SPECIES_PICHU"
+                "species": "SPECIES_TOXEL"
               },
               {
                 "min_level": 58,
