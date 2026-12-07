@@ -7,6 +7,13 @@
 #define NAME_BOX_BASE_TILE_NUM    (0x194 - (OW_NAME_BOX_DEFAULT_WIDTH * OW_NAME_BOX_DEFAULT_HEIGHT))
 
 extern EWRAM_DATA const u8 *gSpeakerName;
+
+// Super Emerald: speaker names cut from the dialogue text ("Name: " prefixes)
+#define SE_SPEAKER_INLINE_COUNT 4
+#define SE_SPEAKER_NAME_LENGTH  24
+extern EWRAM_DATA u8 gSeSpeakerNameBuffers[SE_SPEAKER_INLINE_COUNT][SE_SPEAKER_NAME_LENGTH + 1];
+extern EWRAM_DATA bool8 gSeSpeakerFromScript;
+void SE_MoveSpeakerNamesToNamebox(u8 *str);
 extern const u8 *const gSpeakerNamesTable[];
 
 void PrepareNamebox(u32 tileNum);

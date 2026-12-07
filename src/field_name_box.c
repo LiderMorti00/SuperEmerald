@@ -15,6 +15,10 @@
 #include "match_call.h"
 #include "malloc.h"
 #include "constants/speaker_names.h"
+
+EWRAM_DATA u8 gSeSpeakerNameBuffers[SE_SPEAKER_INLINE_COUNT][SE_SPEAKER_NAME_LENGTH + 1] = {0};
+EWRAM_DATA bool8 gSeSpeakerFromScript = FALSE;
+
 #include "data/speaker_names.h"
 
 static EWRAM_INIT u8 sNameboxWindowId = WINDOW_NONE;
@@ -191,6 +195,7 @@ void SetSpeaker(struct ScriptContext *ctx)
         speaker = (const u8 *)arg;
 
     gSpeakerName = speaker;
+    gSeSpeakerFromScript = (speaker != NULL);
 }
 
 // useful for other context e.g. match call
@@ -227,4 +232,71 @@ bool32 IsSpeakerBuffered(const u8 *str)
         res = TRUE;
 
     return res;
+}
+
+// Super Emerald: the dialogue used to name the speaker inline, as
+// "{TEXT_COLORS x y z}Name:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} text".
+// When such a prefix opens the message or a new page (after \p), cut it from the text and
+// show the name in the namebox instead. Prefixes after \n or \l stay inline: there two
+// people speak on the same page (Tate and Liza, for example).
+static bool32 SE_IsDefaultTextColors(const u8 *s)
+{
+    return s[0] == EXT_CTRL_CODE_BEGIN && s[1] == EXT_CTRL_CODE_TEXT_COLORS
+        && s[2] == TEXT_COLOR_DARK_GRAY && s[3] == TEXT_COLOR_LIGHT_GRAY && s[4] == TEXT_COLOR_WHITE;
+}
+
+static u32 SE_TryCutSpeakerPrefix(u8 *str, u32 pos, u32 slot)
+{
+    u32 q = pos, nameStart, nameEnd, end, len, i;
+
+    // skip font and similar codes in front of the name
+    while (str[q] == EXT_CTRL_CODE_BEGIN && str[q + 1] != EXT_CTRL_CODE_TEXT_COLORS && str[q + 1] != EXT_CTRL_CODE_SPEAKER)
+        q += 1 + max(1, GetExtCtrlCodeLength(str[q + 1]));
+    if (str[q] != EXT_CTRL_CODE_BEGIN || str[q + 1] != EXT_CTRL_CODE_TEXT_COLORS)
+        return 0;
+    nameStart = q + 5;
+    for (nameEnd = nameStart; nameEnd < nameStart + SE_SPEAKER_NAME_LENGTH; nameEnd++)
+    {
+        u8 c = str[nameEnd];
+        if (c == CHAR_COLON || c == EOS || c == EXT_CTRL_CODE_BEGIN || c == CHAR_NEWLINE
+         || c == CHAR_PROMPT_CLEAR || c == CHAR_PROMPT_SCROLL)
+            break;
+    }
+    if (str[nameEnd] != CHAR_COLON || nameEnd == nameStart || !SE_IsDefaultTextColors(&str[nameEnd + 1]))
+        return 0;
+    end = nameEnd + 6;
+    if (str[end] == CHAR_SPACE)
+        end++;
+
+    len = nameEnd - nameStart;
+    for (i = 0; i < len; i++)
+        gSeSpeakerNameBuffers[slot][i] = str[nameStart + i];
+    gSeSpeakerNameBuffers[slot][len] = EOS;
+
+    // [q, end) becomes {SPEAKER slot}
+    str[q] = EXT_CTRL_CODE_BEGIN;
+    str[q + 1] = EXT_CTRL_CODE_SPEAKER;
+    str[q + 2] = SP_NAME_SE_INLINE_0 + slot;
+    i = q + 3;
+    while (str[end] != EOS)
+        str[i++] = str[end++];
+    str[i] = EOS;
+    return 1;
+}
+
+void SE_MoveSpeakerNamesToNamebox(u8 *str)
+{
+    u32 i, slot = 0;
+
+    if (!gSeSpeakerFromScript)
+        gSpeakerName = NULL;
+    gSeSpeakerFromScript = FALSE;
+
+    for (i = 0; str[i] != EOS && slot < SE_SPEAKER_INLINE_COUNT; i++)
+    {
+        if (i == 0 || str[i - 1] == CHAR_PROMPT_CLEAR)
+            slot += SE_TryCutSpeakerPrefix(str, i, slot);
+        if (str[i] == EXT_CTRL_CODE_BEGIN)
+            i += max(1, GetExtCtrlCodeLength(str[i + 1]));
+    }
 }

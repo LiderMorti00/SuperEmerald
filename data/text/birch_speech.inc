@@ -1,5 +1,5 @@
 gText_Birch_Welcome::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Birch:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi!\n"
+	.string "Hi!\n"
 	.string "Sorry to keep you waiting!\p"
 	.string "Welcome to the world of Pokémon!\p"
 	.string "My name is Birch.\p"
