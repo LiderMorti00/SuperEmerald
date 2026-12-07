@@ -2843,7 +2843,9 @@ No new S1/S2 found in this pass.
 - Raja's Eterna house and mart: open until he says what is wrong.
 - Galactic HQ stepped black edges: closed. The owner confirms the black bands
   are intentional, to separate the rooms.
-- 353 `audit_cover.py` candidates in Johto, Kanto and Hoenn.
+- `audit_cover.py` candidates in Johto, Kanto and Hoenn: closed by the owner.
+  These maps come from the original games or finished ports; only reviewed again
+  if a player reports a hidden player.
 - 85 scripts ending without `release` (cosmetic, NPCs stay frozen until the
   map reloads).
 
@@ -2851,5 +2853,4 @@ No new S1/S2 found in this pass.
 
 1. Play both postgame orders from a real Johto League save instead of a
    prepared one, opening the Pokénav world map at each step.
-2. Review the remaining `audit_cover.py` candidates by picture.
-3. Fossilmaniac06's save, when it arrives.
+2. Fossilmaniac06's save, when it arrives.
