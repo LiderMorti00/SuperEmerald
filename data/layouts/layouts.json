@@ -13069,7 +13069,7 @@
     {
       "id": "LAYOUT_ROUTE222_SINNOH",
       "name": "Route222_Layout_Sinnoh",
-      "width": 92,
+      "width": 94,
       "height": 32,
       "primary_tileset": "gTileset_General_Sinnoh",
       "secondary_tileset": "gTileset_Valor_Sinnoh",
