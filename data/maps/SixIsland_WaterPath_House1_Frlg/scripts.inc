@@ -4,7 +4,7 @@ SixIsland_WaterPath_House1_Frlg_MapScripts::
 SixIsland_WaterPath_House1_EventScript_Beauty::
 	lock
 	faceplayer
-	setvar VAR_0x8004, SPECIES_HERACROSS
+	setvar VAR_0x8004, SPECIES_PINSIR @ Super Emerald: Pinsir lives in Pattern Bush now (Heracross is not Alolan)
 	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
 	goto_if_eq VAR_RESULT, FALSE, SixIsland_WaterPath_House1_EventScript_NoHeracrossInParty
 	special GetHeracrossSizeRecordInfo
@@ -74,13 +74,13 @@ SixIsland_WaterPath_House1_EventScript_SizeRecordNonEmpty::
 	end
 
 SixIsland_WaterPath_House1_Text_LoveItNeedItHeracross::
-	.string "Hera, hera, Heracross!\n"
-	.string "Big and shiny, it's the bug boss!\l"
-	.string "Love it, need it, Heracross!$"
+	.string "Pin, pin, Pinsir!\n"
+	.string "Big strong horns, it's the bug boss!\l"
+	.string "Love it, need it, Pinsir!$"
 
 SixIsland_WaterPath_House1_Text_MayIMeasureHeracross::
 	.string "Eeeeek!\n"
-	.string "That's a Heracross!\p"
+	.string "That's a Pinsir!\p"
 	.string "Please, please, may I measure how\n"
 	.string "big it is?$"
 
@@ -91,9 +91,9 @@ SixIsland_WaterPath_House1_Text_ItsXSizeDeserveReward::
 
 SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne::
 	.string "I want to see a much, much bigger\n"
-	.string "Heracross than that one.\p"
+	.string "Pinsir than that one.\p"
 	.string "Oh, how I adore them, big\n"
-	.string "Heracross!$"
+	.string "Pinsir!$"
 
 SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore::
 	.string "Huh? This {STR_VAR_2} measurement…\n"
@@ -101,21 +101,21 @@ SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore::
 
 SixIsland_WaterPath_House1_Text_ItsXSizeYSizeWasBiggest::
 	.string "Oh, it's just {STR_VAR_2}.\n"
-	.string "The Heracross before was bigger.\p"
+	.string "The Pinsir before was bigger.\p"
 	.string "It was {STR_VAR_3}, the biggest\n"
-	.string "Heracross you've brought me.$"
+	.string "Pinsir you've brought me.$"
 
 SixIsland_WaterPath_House1_Text_ThisWontDo::
 	.string "Oh, no! This won't do!\p"
-	.string "Heracross looks much more macho\n"
-	.string "and cool, and has a lovely horn!$"
+	.string "Pinsir looks much more macho\n"
+	.string "and cool, and has lovely horns!$"
 
 SixIsland_WaterPath_House1_Text_YourBagIsFull::
 	.string "Your Bag is full.\n"
 	.string "My reward won't fit.$"
 
 SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXSize::
-	.string "The biggest Heracross that I have\n"
+	.string "The biggest Pinsir that I have\n"
 	.string "ever seen measured so far is:\p"
 	.string "{STR_VAR_3}!$"
 

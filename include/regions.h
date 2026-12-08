@@ -48,6 +48,18 @@ static inline bool32 IsInSinnoh(void)
     return GetCurrentRegion() == REGION_SINNOH;
 }
 
+// Super Emerald: the Sevii Islands, whose wild Pokémon came from Alola
+static inline bool32 IsInSevii(void)
+{
+    return IsInKanto() && GetKantoSubregion(gMapHeader.regionMapSectionId) != KANTO_SUBREGION_KANTO;
+}
+
+// Super Emerald: evolution conditions "in Alola" (Raichu, Exeggutor, Marowak) apply in the Sevii Islands
+static inline enum Region GetEvolutionRegion(void)
+{
+    return IsInSevii() ? REGION_ALOLA : GetCurrentRegion();
+}
+
 #define IS_FRLG_MAP_LAYOUT (gMapHeader.mapLayout->isFrlg)
 
 #endif // GUARD_REGIONS_H

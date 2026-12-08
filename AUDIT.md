@@ -3247,3 +3247,78 @@ Source checks: `make check-se` 0 problems; `npc_audit.py` 0 / 26 doubtful; `make
 Not tested:
 - mGBA with its RTC turned off. The code then takes the battle path by itself, the same path the explicit option uses.
 - An older save from the release ROM. The flags it uses are the old ones and the new vars start at 0.
+
+## Pass 18: Alola identity in the Sevii Islands (8 Dec 2026)
+
+Correction from the user: the Sevii events happen after Red/FireRed and the Ruby is not obtainable. The One Island Wonder Pokéfan therefore unlocks its larger table once Seven Island has been visited (`FLAG_WORLD_MAP_SEVEN_ISLAND`), not with `FLAG_GOT_RUBY` (commit 02d043d749).
+
+### Arrival story (One Island harbor)
+- Where: `data/maps/OneIsland_Harbor_Frlg/scripts.inc`, the dock sailor (`LOCALID_ONE_ISLAND_HARBOR_SAILOR`).
+- First landing: an OnFrame script plays it once (`VAR_SE_SEVII_ALOLA_STORY` 0 → 1). Alola ships stopped here for generations, their Pokémon stayed, all wild fauna is now Alolan, and even a traveller's Pikachu becomes Alolan Raichu here.
+- Talking to him later: the short "It's not just PIKACHU…" text (Exeggcute, Cubone), then the usual sail menu.
+- Older saves that had already reached One Island (`FLAG_WORLD_MAP_ONE_ISLAND` set): no scene, the var becomes 2, and the full story plays the first time the player talks to him.
+
+### Wild tables
+- `tools/sfr/se/sevii_alola_wild.py` rewrites the species of 50 FireRed Sevii tables (grass, cave, Surf, all three rods) and keeps every level. Only the `_FireRed` labels are compiled; the LeafGreen copies are unused.
+- Unchanged: Tanoby chambers, Altering Cave, and all fixed/gift/legendary/story encounters.
+- Sea and fishing come in three groups: islands 1-3, 4-5, 6-7. Pond tables (Cape Brink, Five Isle Meadow area) and cave water use their own lists.
+
+| Island | Area | Biome | Levels | Species (rare in brackets) |
+| --- | --- | --- | --- | --- |
+| One | Kindle Road | volcanic coast | 60-64, water 50-62 | Yungoos, Salandit, Pikipek, Geodude-A, Mudbray, Oricorio Baile (Turtonator, Salazzle) |
+| One | Treasure Beach | beach | 60-64 | Sandygast, Crabrawler, Exeggcute (Exeggutor-A, Palossand, Drampa) |
+| One | Mt. Ember | volcano | ~57-69 | Salandit, Geodude-A, Graveler-A, Turtonator, Crabominable |
+| Two | Cape Brink | flowers, pond | 60-64 | Cutiefly, Oricorio Pom-Pom, Bounsweet, Petilil, Comfey (Tsareena, Lilligant) |
+| Three | Port | town | 48-64 | Rattata-A (Pikachu) |
+| Three | Bond Bridge | sea bridge | 60-64 | Pikachu, Togedemaru, Grubbin, Passimian |
+| Three | Berry Forest | jungle | 60-64 | Exeggcute, Oranguru, Passimian (Exeggutor-A, Tsareena) |
+| Four | Icefall Cave | ice cave | 60-74 | Vulpix-A, Sandshrew-A, Snorunt, Sneasel, Vanillite (Ninetales-A, Absol, Crabominable) |
+| Five | Meadow | grassland | 62-66 | Rockruff, Stufful, Lillipup, Oricorio Pa'u (Bewear, Lycanroc) |
+| Five | Memorial Pillar | | 48-54 | Comfey, Cottonee |
+| Five | Lost Cave | ghost cave | 53-74 | Sandygast, Gastly, Drifloon (Mimikyu) |
+| Six | Water Path | marsh | 62-66 | Grimer-A, Goomy (Muk-A, Sliggoo) |
+| Six | Ruin Valley | ruins | 60-64 | Cubone, Diglett-A, Oricorio Sensu (Marowak-A, Drampa, Mimikyu) |
+| Six | Pattern Bush | bug forest | 58-62 | Grubbin, Charjabug (Pinsir, Vikavolt) |
+| Seven | Sevault Canyon | canyon | 62-68 | Rockruff, Jangmo-o, Cubone, Marowak-A (Hakamo-o, Lycanroc, Kommo-o, Golem-A) |
+
+Dialogue that named species no longer wild:
+- Water Path house size measurer: Heracross → Pinsir. `src/pokemon_size_record.c` keeps the same var, so the saved record carries over.
+- Pattern Bush trainer line: changed to Pinsir.
+
+### Evolutions
+- `GetEvolutionRegion()` (include/regions.h) returns Alola whenever the player is in a Sevii mapsec. That covers the harbor, interiors, Navel Rock and Birth Island; Vermilion harbor counts as Kanto. The table's `IF_REGION` / `IF_NOT_REGION` checks use it.
+- In Sevii:
+  - Pikachu + Thunder Stone → Alolan Raichu.
+  - Exeggcute + Leaf Stone → Alolan Exeggutor.
+  - Cubone at Lv28+ **at night** → Alolan Marowak. By day it does not evolve in Sevii, as in the base table.
+- Outside Sevii the old rules stay. Alolan forms keep their own evolutions anywhere.
+- What counts is where the evolution triggers, not where the Pokémon was caught.
+- Pokédex: the branch reads "in the Sevii Islands" / "outside the Sevii Islands".
+
+### Tests
+Played (mGBA, prepared starts):
+- First Seagallop arrival from Vermilion: story at the dock, then sailing both ways.
+- Second talk: short text, then the menu.
+- World flag set without the var: no scene; talking gives the full story.
+- Hoenn-OT Pikachu + Thunder Stone inside the One Island PC → Alolan Raichu.
+- Cubone with Rare Candy in Sevii: no evolution by day at Lv28/29; at night at Lv30 → Alolan Marowak.
+- Grass on Kindle Road: Oricorio Baile, Geodude-A 62, Graveler-A 64.
+- Icefall Cave: Vulpix-A 61, Snorunt 60/64.
+- Sevault Canyon: Graveler-A 64, Golem-A 67.
+- Fixed encounter at the Mt. Ember summit: the Blacephalon battle (Lv75) still starts.
+
+Source checks:
+- `test/se_sevii_alola.c`:
+  - Pikachu in Sevii vs Kanto and Hoenn;
+  - Exeggcute;
+  - Alolan forms and normal Vulpix;
+  - Cubone outside Sevii and by day in Sevii;
+  - Kindle Road water, fishing and land tables.
+- `make check TESTS="SE"` 47/47.
+- `make check-se` 0 problems.
+- `npc_audit.py` 0 / 26 doubtful.
+
+Not tested in the emulator:
+- Surf and fishing: the GUI automation kept missing the bite. These are covered by the table unit test only.
+- Exeggcute's and Vulpix-A's evolutions (covered by the unit test).
+- A real save made with the release ROM before this patch.

@@ -114,7 +114,7 @@ SixIsland_PatternBush_Text_GarretDefeat::
 
 SixIsland_PatternBush_Text_GarretPostBattle::
 	.string "There's a girl near the BUSH who\n"
-	.string "measures Heracross for trainers.$"
+	.string "measures Pinsir for trainers.$"
 
 SixIsland_PatternBush_Text_JonahIntro::
 	.string "You know, it just doesn't feel right\n"

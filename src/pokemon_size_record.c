@@ -211,14 +211,14 @@ void GetHeracrossSizeRecordInfo(void)
 {
     u16 *sizeRecord = GetVarPointer(VAR_HERACROSS_SIZE_RECORD);
 
-    GetMonSizeRecordInfo(SPECIES_HERACROSS, sizeRecord);
+    GetMonSizeRecordInfo(SPECIES_PINSIR, sizeRecord); // Super Emerald: Pinsir, the Pattern Bush bug (var kept)
 }
 
 void CompareHeracrossSize(void)
 {
     u16 *sizeRecord = GetVarPointer(VAR_HERACROSS_SIZE_RECORD);
 
-    gSpecialVar_Result = CompareMonSize(SPECIES_HERACROSS, sizeRecord);
+    gSpecialVar_Result = CompareMonSize(SPECIES_PINSIR, sizeRecord);
 }
 
 void GetMagikarpSizeRecordInfo(void)

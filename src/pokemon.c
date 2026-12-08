@@ -4373,12 +4373,12 @@ bool32 DoesMonMeetAdditionalConditions(struct Pokemon *mon, const struct Evoluti
                     *canStopEvo = FALSE;
             }
             break;
-        case IF_REGION:
-            if (GetCurrentRegion() == params[i].arg1)
+        case IF_REGION: // Super Emerald: Alola means the Sevii Islands (see GetEvolutionRegion)
+            if (GetEvolutionRegion() == params[i].arg1)
                 currentCondition = TRUE;
             break;
         case IF_NOT_REGION:
-            if (GetCurrentRegion() != params[i].arg1)
+            if (GetEvolutionRegion() != params[i].arg1)
                 currentCondition = TRUE;
             break;
         case CONDITIONS_END:

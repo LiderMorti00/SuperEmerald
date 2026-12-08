@@ -3311,7 +3311,9 @@ static void Task_HandleEvolutionScreenInput(u8 taskId)
 // Super Emerald: evolution guide helpers
 static bool32 SE_IsRegionInGame(u32 region)
 {
-    return region == REGION_KANTO || region == REGION_JOHTO || region == REGION_HOENN || region == REGION_SINNOH;
+    // Alola stands for the Sevii Islands in evolution conditions (GetEvolutionRegion)
+    return region == REGION_KANTO || region == REGION_JOHTO || region == REGION_HOENN || region == REGION_SINNOH
+        || region == REGION_ALOLA;
 }
 
 // The ", " added before a condition that prints nothing is taken back
@@ -3909,7 +3911,7 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                     if (condition == IF_REGION)
                         StringAppend(gStringVar4, COMPOUND_STRING("in "));
                     else if (condition == IF_NOT_REGION)
-                        StringAppend(gStringVar4, COMPOUND_STRING("out of "));
+                        StringAppend(gStringVar4, COMPOUND_STRING("outside "));
 
                     switch ((enum Region)evolutions[i].params[j].arg1)
                     {
@@ -3923,7 +3925,7 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                     case REGION_SINNOH: StringAppend(gStringVar4, COMPOUND_STRING("Sinnoh")); break;
                     case REGION_UNOVA: StringAppend(gStringVar4, COMPOUND_STRING("Unova")); break;
                     case REGION_KALOS: StringAppend(gStringVar4, COMPOUND_STRING("Kalos")); break;
-                    case REGION_ALOLA: StringAppend(gStringVar4, COMPOUND_STRING("Alola")); break;
+                    case REGION_ALOLA: StringAppend(gStringVar4, COMPOUND_STRING("the Sevii Islands")); break;
                     case REGION_GALAR: StringAppend(gStringVar4, COMPOUND_STRING("Galar")); break;
                     case REGION_HISUI: StringAppend(gStringVar4, COMPOUND_STRING("Hisui")); break;
                     case REGION_PALDEA: StringAppend(gStringVar4, COMPOUND_STRING("Paldea")); break;

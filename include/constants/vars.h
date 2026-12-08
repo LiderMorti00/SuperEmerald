@@ -453,6 +453,7 @@
 #define VAR_SE_WT_BATTLES_0           0x505A // Wonder Trade: VAR_SE_BATTLES_DONE at each Pokéfan's last trade (0x505A-0x505E)
 #define VAR_SE_WT_FLAGS               0x505F // Wonder Trade: bits 0-4 traded once, bits 5-9 last trade without clock, bit 15 no-clock mode chosen
 #define VAR_SE_BATTLES_DONE           0x5060 // battles finished on the field (wraps)
+#define VAR_SE_SEVII_ALOLA_STORY      0x5061 // One Island harbor: 0 not told, 1 told, 2 older save already past the arrival (told on talking)
 
 #define SPECIAL_VARS_START            0x8000
 // special vars
