@@ -4,11 +4,11 @@ Route16_House_Frlg_MapScripts::
 Route16_House_EventScript_Woman::
 	lock
 	faceplayer
+	@ Super Emerald: HMs are only found in Hoenn; she gives a Sharp Beak instead of HM02
 	goto_if_set FLAG_GOT_HM02, Route16_House_EventScript_AlreadyGotHM02
 	msgbox Route16_House_Text_FoundMySecretRetreat
-	checkitemspace ITEM_HM02
+	giveitem ITEM_SHARP_BEAK
 	goto_if_eq VAR_RESULT, FALSE, Route16_House_EventScript_NoRoomForHM02
-	giveitem_msg Route16_House_Text_ReceivedHM02FromGirl, ITEM_HM02
 	msgbox Route16_House_Text_ExplainHM02
 	setflag FLAG_GOT_HM02
 	release
@@ -40,13 +40,9 @@ Route16_House_Text_FoundMySecretRetreat::
 	.string "Please don't tell anyone I'm here.\n"
 	.string "I'll make it up to you with this!$"
 
-Route16_House_Text_ReceivedHM02FromGirl::
-	.string "{PLAYER} received HM02\n"
-	.string "from the girl.$"
-
 Route16_House_Text_ExplainHM02::
-	.string "HM02 is FLY.\n"
-	.string "It's a wonderfully convenient move.\p"
+	.string "My Fearow dropped that feather.\n"
+	.string "It sharpens Flying-type moves.\p"
 	.string "Please, put it to good use.$"
 
 Route16_House_Text_DontHaveAnyRoomForThis::

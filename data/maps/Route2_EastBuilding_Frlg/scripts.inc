@@ -16,9 +16,10 @@ Route2_EastBuilding_EventScript_Aide::
 	call Route2_EastBuilding_EventScript_GetAideRequestInfo
 	goto_if_lt VAR_0x8006, REQUIRED_SEEN_MONS, Aide_EventScript_HaventCaughtEnough
 	msgbox Route2_EastBuilding_Text_GreatHereYouGo
-	checkitemspace ITEM_HM05
+	@ Super Emerald: HMs are only found in Hoenn; the aide gives an Everstone instead of HM05
+	checkitemspace ITEM_EVERSTONE
 	goto_if_eq VAR_RESULT, FALSE, Aide_EventScript_NoRoomForItem
-	giveitem_msg Route2_EastBuilding_Text_ReceivedHM05FromAide, ITEM_HM05
+	giveitem ITEM_EVERSTONE
 	setflag FLAG_GOT_HM05
 	msgbox Route2_EastBuilding_Text_ExplainHM05
 	release
@@ -31,7 +32,7 @@ Route2_EastBuilding_EventScript_AlreadyGotHM05::
 
 Route2_EastBuilding_EventScript_GetAideRequestInfo::
 	buffernumberstring STR_VAR_1, REQUIRED_SEEN_MONS
-	bufferitemname STR_VAR_2, ITEM_HM05
+	bufferitemname STR_VAR_2, ITEM_EVERSTONE
 	return
 
 Route2_EastBuilding_EventScript_Rocker::
@@ -45,7 +46,7 @@ Route2_EastBuilding_Text_GiveHM05IfSeen10Mons::
 	.string "on ten species, I'm supposed to\l"
 	.string "give you a reward.\p"
 	.string "Prof. Oak entrusted me with\n"
-	.string "HM05 for you.\p"
+	.string "an Everstone for you.\p"
 	.string "So, {PLAYER}, let me ask you.\p"
 	.string "Have you gathered data on at least\n"
 	.string "ten kinds of Pokémon?$"
@@ -56,15 +57,9 @@ Route2_EastBuilding_Text_GreatHereYouGo::
 	.string "Congratulations!\n"
 	.string "Here you go!$"
 
-Route2_EastBuilding_Text_ReceivedHM05FromAide::
-	.string "{PLAYER} received HM05\n"
-	.string "from the AIDE.$"
-
 Route2_EastBuilding_Text_ExplainHM05::
-	.string "HM05 contains the hidden move\n"
-	.string "FLASH.\p"
-	.string "FLASH lights up even the darkest\n"
-	.string "of caves and dungeons.$"
+	.string "A Pokémon holding an Everstone\n"
+	.string "won't evolve.$"
 
 Route2_EastBuilding_Text_CanGetThroughRockTunnel::
 	.string "Once a Pokémon learns FLASH, you\n"

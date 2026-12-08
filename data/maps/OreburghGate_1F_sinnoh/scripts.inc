@@ -50,37 +50,17 @@ OreburghGate_1F_Text_PtNpc1::
 	.string "to reach all of it!$"
 
 OreburghGate_1F_EventScript_HikerHM::
-	lock
-	faceplayer
-	goto_if_set FLAG_RECEIVED_OREBURGH_GATE_HM, OreburghGate_1F_EventScript_HikerAfter
-	msgbox OreburghGate_1F_Text_Hiker, MSGBOX_DEFAULT
-	giveitem ITEM_HM_ROCK_SMASH
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_OREBURGH_GATE_HM
-	msgbox OreburghGate_1F_Text_HikerAfter, MSGBOX_DEFAULT
-	release
+	@ Super Emerald: HMs are only found in Hoenn, so the hiker no longer gives ROCK SMASH
+	msgbox OreburghGate_1F_Text_Hiker, MSGBOX_NPC
 	end
-
-OreburghGate_1F_Text_HikerAfter::
-	.string "That Hidden Machine, or HM for short,\n"
-	.string "contains the hidden move ROCK SMASH.\p"
-	.string "A Pokémon learning ROCK SMASH can\n"
-	.string "smash small boulders in the field.\p"
-	.string "With your Hoenn badges, your Pokémon\n"
-	.string "can already use it outside of battle!$"
 
 OreburghGate_1F_Text_Hiker::
 	.string "That PokéNav! That look on your face!\n"
 	.string "You're new around here, aren't you?\p"
-	.string "Hmm… You're still pretty new to\n"
-	.string "Sinnoh, aren't you?\p"
 	.string "But it's all good! You're a new fellow\n"
 	.string "friend of Pokémon!\p"
-	.string "So, let me make a gift of this Hidden\n"
-	.string "Machine to you!$"
-
-OreburghGate_1F_EventScript_HikerAfter::
-	msgbox OreburghGate_1F_Text_HikerAfter, MSGBOX_DEFAULT
-	release
-	end
+	.string "If your Pokémon know ROCK SMASH, the\n"
+	.string "boulders in this gate are no problem.\p"
+	.string "With your Hoenn badges, they can\n"
+	.string "already use it outside of battle!$"
 

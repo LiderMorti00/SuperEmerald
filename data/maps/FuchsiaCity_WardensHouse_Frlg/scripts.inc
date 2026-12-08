@@ -23,9 +23,10 @@ FuchsiaCity_WardensHouse_EventScript_GiveGoldTeeth::
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, FuchsiaCity_WardensHouse_EventScript_WardenThanksMale
 	call_if_eq VAR_RESULT, FEMALE, FuchsiaCity_WardensHouse_EventScript_WardenThanksFemale
-	giveitem_msg FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden, ITEM_HM04
-	setflag FLAG_GOT_HM04
+	@ Super Emerald: HMs are only found in Hoenn; the warden gives a Big Nugget instead of HM04
 	removeitem ITEM_GOLD_TEETH
+	giveitem ITEM_BIG_NUGGET
+	setflag FLAG_GOT_HM04
 	release
 	end
 
@@ -98,15 +99,9 @@ FuchsiaCity_WardensHouse_Text_ThanksLassieGiveYouSomething::
 	.string "Let me give you something for your\n"
 	.string "trouble.$"
 
-FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden::
-	.string "{PLAYER} received HM04\n"
-	.string "from the WARDEN.$"
-
 FuchsiaCity_WardensHouse_Text_ExplainStrength::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Warden:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Inside HM04 you'll find\n"
-	.string "STRENGTH.\p"
-	.string "It lets Pokémon move boulders when\n"
-	.string "you're outside of battle.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Warden:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thanks again for\n"
+	.string "finding my teeth!\p"
 	.string "Oh yes, did you find the SECRET\n"
 	.string "HOUSE in the Safari Zone?$"
 

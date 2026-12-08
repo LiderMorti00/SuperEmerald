@@ -5,38 +5,7 @@ CelesticTown_Ruins_EventScript_SNElder::
 	call CelesticTown_Ruins_EventScript_SNCharm
 	lock
 	faceplayer
-	goto_if_set FLAG_SN_RECEIVED_HM_SURF, CelesticTown_Ruins_EventScript_SNElderDone
-	msgbox CelesticTown_Ruins_Text_SNElder1, MSGBOX_DEFAULT
-	giveitem ITEM_HM_SURF
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_SN_RECEIVED_HM_SURF
-	msgbox CelesticTown_Ruins_Text_SNElder2, MSGBOX_DEFAULT
-	release
-	end
-
-CelesticTown_Ruins_Text_SNElder2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elder:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If a Pokémon learns SURF, it\n"
-	.string "can carry you across water and the\l"
-	.string "sea. Please, use it well.$"
-
-CelesticTown_Ruins_Text_SNElder1::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elder:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That cave painting isn't\n"
-	.string "protected simply because it's old.\p"
-	.string "We've preserved it because we value\n"
-	.string "the memories that it represents.\p"
-	.string "A strange man once came here who\n"
-	.string "failed to understand that.\p"
-	.string "He wanted to change the world…\n"
-	.string "What need is there to change it?\p"
-	.string "The time and space of Sinnoh are\n"
-	.string "filled with the memories of\l"
-	.string "countless people and Pokémon.\p"
-	.string "Oh, yes. You came all the way from\n"
-	.string "Hoenn, didn't you? Take this.\p"
-	.string "It belonged to my granddaughter,\n"
-	.string "but she doesn't use it anymore.$"
-
-CelesticTown_Ruins_EventScript_SNElderDone::
+	@ Super Emerald: HMs are only found in Hoenn, so the elder no longer gives SURF
 	msgbox CelesticTown_Ruins_Text_PtNpc1_0, MSGBOX_DEFAULT
 	release
 	end
