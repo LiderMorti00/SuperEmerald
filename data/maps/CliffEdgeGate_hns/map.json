@@ -60,8 +60,8 @@
   ],
   "warp_events": [
     {
-      "x": 26,
-      "y": 10,
+      "x": 28,
+      "y": 14,
       "elevation": 0,
       "dest_map": "MAP_CIANWOOD_CITY_HNS",
       "dest_warp_id": "1"
