@@ -3668,6 +3668,16 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst, u32 dstSize)
             {
                 while (*toCpy != EOS)
                 {
+                    // Super Emerald: field texts color the speaker's name ("{TEXT_COLORS ..}Name:{TEXT_COLORS ..} ")
+                    // for the field namebox; the battle text box has its own palette, so drop those colors here
+                    if (toCpy[0] == EXT_CTRL_CODE_BEGIN
+                     && (toCpy[1] == EXT_CTRL_CODE_COLOR || toCpy[1] == EXT_CTRL_CODE_HIGHLIGHT
+                      || toCpy[1] == EXT_CTRL_CODE_SHADOW || toCpy[1] == EXT_CTRL_CODE_COLOR_HIGHLIGHT_SHADOW
+                      || toCpy[1] == EXT_CTRL_CODE_TEXT_COLORS))
+                    {
+                        toCpy += (toCpy[1] == EXT_CTRL_CODE_COLOR_HIGHLIGHT_SHADOW || toCpy[1] == EXT_CTRL_CODE_TEXT_COLORS) ? 5 : 3;
+                        continue;
+                    }
                     if (*toCpy == CHAR_SPACE)
                         dst[dstID] = CHAR_NBSP;
                     else

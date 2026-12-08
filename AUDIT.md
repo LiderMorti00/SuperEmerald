@@ -2990,3 +2990,29 @@ Checked for each of the 21 trees (`/tmp/pg/honeycheck.py`, then mGBA):
 - Every tree can be reached from at least three sides.
 
 mGBA (prepared, warp hook): for each tree, the player one cell behind it (hidden by the tree, as behind a normal tree) and one cell in front (drawn over the tree's base). All 21 correct after the fix, including the three changed ones.
+
+## Pass 13: blizzard, battle text colours, PokéNav call names (8 Dec 2026)
+
+In mGBA: **prepared** = warp hook, flags or a test-only wild battle hook; nothing played from a fresh file.
+
+### Route 217 blizzard
+
+- The blizzard had 32 one-flake sprites since the Route 217 lock (64 flakes took every sprite slot and a trainer's "!" never appeared). Now each of the 32 sprites is a 32x32 picture with four flakes (`graphics/weather/blizzard.png`, one sprite sheet shared by all), so about 128 flakes fall with the same 32 sprites. The sheet is freed when the snow ends.
+- Route 216 and Acuity Lakefront (heavy snow) and Snowpoint are unchanged.
+- mGBA (prepared, Route 217): flakes thick on screen, 45 of 64 sprites in use; Skier Colin sees the player, the "!" shows, he walks up, talks and the battle starts; a wild battle and back: the blizzard returns.
+
+### Trainer texts in battle
+
+- Field texts colour the speaker's name with `{TEXT_COLORS ..}` for the namebox. When the same text is a defeat text shown in battle, the battle text box drew the colours of the field palette: white boxes behind the words, red and blue letters (Route 37 twins).
+- The battle string copy now drops colour codes (COLOR, HIGHLIGHT, SHADOW, COLOR_HIGHLIGHT_SHADOW, TEXT_COLORS) from the texts it inserts; the name stays as plain text.
+- mGBA (prepared): Ann & Anne on Route 37 after the battle: "Ann & Anne: Nnn… A little too strong." in the normal battle colours.
+
+### PokéNav calls
+
+- The call window palette had black in the slots the names use, so "Mr. Stone:" was a black smudge. Slots 4-9 now hold the message box's red, green and blue with their shadows.
+- mGBA (prepared, flags for Match Call and Mr. Stone): "Mr. Stone:" in green, the rest in the normal dark text.
+
+### Open
+
+- Giga Drain: the user's screenshot shows grey-purple blocks over the battle background during the move. Not reproduced in mGBA (Torchic vs Snorlax on Route 104 tall grass, single battle): the background turns green and nothing else appears. Needs the place, time of day and battle type of the user's case.
+- Debug menu: the normal `make` build keeps the overworld debug menu (R + START); the owner wants it kept.

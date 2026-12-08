@@ -26,6 +26,8 @@ const u8 gWeatherFogHorizontalTiles[] = INCGFX_U8("graphics/weather/fog_horizont
 const u8 gWeatherCloudTiles[] = INCGFX_U8("graphics/weather/cloud.png", ".4bpp");
 const u8 gWeatherSnow1Tiles[] = INCGFX_U8("graphics/weather/snow0.png", ".4bpp");
 const u8 gWeatherSnow2Tiles[] = INCGFX_U8("graphics/weather/snow1.png", ".4bpp");
+// Super Emerald: blizzard flakes come four to a 32x32 sprite, so the storm is thick with 32 sprites
+const u8 gWeatherBlizzardTiles[] = INCGFX_U8("graphics/weather/blizzard.png", ".4bpp");
 const u8 gWeatherBubbleTiles[] = INCGFX_U8("graphics/weather/bubble.png", ".4bpp");
 const u8 gWeatherAshTiles[] = INCGFX_U8("graphics/weather/ash.png", ".4bpp");
 const u8 gWeatherRainTiles[] = INCGFX_U8("graphics/weather/rain.png", ".4bpp");
@@ -817,6 +819,7 @@ bool8 Snow_Finish(void)
     case 1:
         if (!UpdateVisibleSnowflakeSprites())
         {
+            FreeSpriteTilesByTag(GFXTAG_BLIZZARD);
             gWeatherPtr->finishStep++;
             return FALSE;
         }
@@ -839,7 +842,8 @@ void SnowHeavy_Main(void) { Snow_Main(); }
 bool8 SnowHeavy_Finish(void) { return Snow_Finish(); }
 
 // Super Emerald: 64 snowflakes took every sprite slot (MAX_SPRITES is 64), so a trainer's "!" icon
-// could not be created and the approach waited for it forever (Route 217 lock).
+// could not be created and the approach waited for it forever (Route 217 lock). The blizzard keeps
+// 32 sprites, but each one carries four flakes (gWeatherBlizzardTiles), about 128 flakes.
 void Blizzard_InitVars(void) { Snow_InitVars(); gWeatherPtr->targetColorMapIndex = 3; gWeatherPtr->targetSnowflakeSpriteCount = 32; }
 void Blizzard_InitAll(void) { u16 i; Blizzard_InitVars(); while (!gWeatherPtr->weatherGfxLoaded) { Blizzard_Main(); for (i = 0; i < gWeatherPtr->snowflakeSpriteCount; i++) UpdateSnowflakeSprite(gWeatherPtr->sprites.s1.snowflakeSprites[i]); } }
 void Blizzard_Main(void) { Snow_Main(); }
@@ -922,6 +926,32 @@ static const struct SpriteTemplate sSnowflakeSpriteTemplate =
     .callback = UpdateSnowflakeSprite,
 };
 
+static const struct SpriteSheet sBlizzardSpriteSheet = {gWeatherBlizzardTiles, 32 * 64 / 2, GFXTAG_BLIZZARD};
+
+static const struct OamData sBlizzardSpriteOamData =
+{
+    .affineMode = ST_OAM_AFFINE_OFF,
+    .objMode = ST_OAM_OBJ_NORMAL,
+    .bpp = ST_OAM_4BPP,
+    .shape = SPRITE_SHAPE(32x32),
+    .size = SPRITE_SIZE(32x32),
+    .priority = 1,
+};
+
+static const union AnimCmd sBlizzardAnimCmd0[] = { ANIMCMD_FRAME(0, 16), ANIMCMD_END };
+static const union AnimCmd sBlizzardAnimCmd1[] = { ANIMCMD_FRAME(16, 16), ANIMCMD_END };
+static const union AnimCmd *const sBlizzardAnimCmds[] = { sBlizzardAnimCmd0, sBlizzardAnimCmd1 };
+
+static const struct SpriteTemplate sBlizzardSpriteTemplate =
+{
+    .tileTag = GFXTAG_BLIZZARD,
+    .paletteTag = PALTAG_WEATHER,
+    .oam = &sBlizzardSpriteOamData,
+    .anims = sBlizzardAnimCmds,
+    .images = NULL,
+    .callback = UpdateSnowflakeSprite,
+};
+
 #define tPosY         data[0]
 #define tDeltaY       data[1]
 #define tWaveDelta    data[2]
@@ -933,7 +963,17 @@ static const struct SpriteTemplate sSnowflakeSpriteTemplate =
 
 static bool8 CreateSnowflakeSprite(void)
 {
-    u8 spriteId = CreateSpriteAtEndUnchecked(&sSnowflakeSpriteTemplate, 0, 0, 78);
+    u8 spriteId;
+    if (gWeatherPtr->currWeather == WEATHER_BLIZZARD)
+    {
+        if (GetSpriteTileStartByTag(GFXTAG_BLIZZARD) == TAG_NONE && LoadSpriteSheet(&sBlizzardSpriteSheet) == 0)
+            return FALSE;
+        spriteId = CreateSpriteAtEndUnchecked(&sBlizzardSpriteTemplate, 0, 0, 78);
+    }
+    else
+    {
+        spriteId = CreateSpriteAtEndUnchecked(&sSnowflakeSpriteTemplate, 0, 0, 78);
+    }
     if (spriteId == MAX_SPRITES)
         return FALSE;
 
@@ -1012,7 +1052,14 @@ static void UpdateSnowflakeSprite(struct Sprite *sprite)
     if (x & 0x100)
         x |= -0x100;
 
-    if (x < -3)
+    if (sprite->template == &sBlizzardSpriteTemplate)
+    {
+        if (x < -32)
+            sprite->x = 240 - (gSpriteCoordOffsetX + sprite->centerToCornerVecX);
+        else if (x > 240)
+            sprite->x = -32 - (gSpriteCoordOffsetX + sprite->centerToCornerVecX);
+    }
+    else if (x < -3)
         sprite->x = 242 - (gSpriteCoordOffsetX + sprite->centerToCornerVecX);
     else if (x > 242)
         sprite->x = -3 - (gSpriteCoordOffsetX + sprite->centerToCornerVecX);
