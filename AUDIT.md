@@ -3146,3 +3146,35 @@ Not checked in mGBA:
 - A full ride of Route 110's Cycling Road and of Route 17 to the end (trainers on the road; riding uses the unchanged bike code).
 - The other shop/bike combinations (the same script branches).
 - A save made with the release ROM from before this patch: the prepared "old save" has the same layout, with the new vars at 0.
+
+## Pass 17: evolution guide in the Pokédex, Wonder Trade (8 Dec 2026)
+
+### Part 1: evolution guide
+
+- The HGSS Pokédex already had an evolution page. It is the EVO tab, reached from a Pokémon's entry with ◀ ▶ on the D-pad; the tab bar names every page and shows the arrows. Its methods come from the species' evolution tables and conditions. The page is kept and made right for Super Emerald:
+  - **Linking Cord.** `GetEvolutionTargetSpecies` (outside the tables) lets the Linking Cord act as a trade, with the same conditions but no trade partner. Trade evolutions now read "Trading or Linking Cord". This is skipped when the table already lists the Cord (Kadabra) and for partner trades (Karrablast/Shelmet), where the Cord does nothing.
+  - **Regions.** Only Kanto, Johto, Hoenn and Sinnoh exist here (`GetCurrentRegion`). A condition "in Alola/Galar/Hisui/Paldea" now says "not possible in this game". "Out of Alola"-style conditions are always true here, so they are no longer printed.
+  - **Regional forms.** They carry their region ("Raichu (Alola)"), also as pre-evolutions.
+  - **Exact values.** Friendship and contest conditions give the number used by the game ("friendship 160+", from the table's argument), instead of "↑friendship".
+  - **Discovery.** Unseen Pokémon stay unknown, as in the Pokédex list: "???" and the "?" icon (`HGSS_HIDE_UNSEEN_EVOLUTION_NAMES` TRUE), but their method is always shown. A Pokémon that was not seen cannot be opened from the page.
+  - The method column starts after the name as shown, so "???" and the longer regional names line up.
+- Changes made by Super Emerald show through the tables: Leafeon and Glaceon by stone, Magnezone and Probopass in New Mauville. The Linking Cord is the one rule outside the tables.
+
+mGBA (prepared: new game with the National Pokédex and some species seen and caught):
+
+| Case | Result |
+| --- | --- |
+| Tauros | "Tauros has no evolution." |
+| Golbat (level + friendship) | "Golbat evolves from ???" (Zubat unseen); "Crobat: Lv↑, friendship 160+." |
+| Magneton (level in a place, item) | "Magnezone: Lv↑, in New Mauville." / "Magnezone: Thunder Stone is used." |
+| Gloom (branch by item) | "Vileplume: Leaf Stone is used." / "Bellossom: Sun Stone is used."; A on Bellossom opens its entry, B goes back to the list |
+| Eevee (8 branches, Super Emerald change) | Leafeon (seen) by Leaf Stone; the seven unseen ones as "???" with the "?" icon and their methods ("Lv↑, friendship 160+, Night."…); Glaceon by Ice Stone |
+| Pikachu (regional form) | "Raichu: Thunder Stone is used." / "Raichu (Alola): Thunder Stone is used, not possible in this game." (long line wraps in the smaller font) |
+| Onix (trade + held item) | "Steelix: Trading or Linking Cord, holds Metal Coat." / "Steelix: Metal Coat is used." |
+| Kadabra | "Alakazam: Trading." / "Alakazam: Linking Cord is used." |
+| Sneasel, Tyrogue | "Weavile: Lv↑, Night, holds Razor Claw."; three "Lv↑20, Atk < / > / = Def." lines |
+| Alolan Vulpix (FORMS, START) | its own page: "???: Ice Stone is used." |
+
+An older save opens the same page: it only reads the Pokédex flags, with no new data. Not run with a save from the release ROM.
+
+Source checks: `make check-se` 0 problems.

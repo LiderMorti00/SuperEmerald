@@ -3250,6 +3250,12 @@ static void Task_HandleEvolutionScreenInput(u8 taskId)
         {
             enum Species targetSpecies   = sPokedexView->sEvoScreenData.targetSpecies[sPokedexView->sEvoScreenData.menuPos];
             enum NationalDexOrder dexNum = SpeciesToNationalPokedexNum(targetSpecies);
+            // Super Emerald: the entry of an unseen Pokémon stays closed
+            if (!GetSetPokedexFlag(dexNum, FLAG_GET_SEEN))
+            {
+                PlaySE(SE_FAILURE);
+                return;
+            }
             if (sPokedexView->isSearchResults && sPokedexView->originalSearchSelectionNum == 0)
                 sPokedexView->originalSearchSelectionNum = sPokedexListItem->dexNum;
 
@@ -3302,13 +3308,67 @@ static void Task_HandleEvolutionScreenInput(u8 taskId)
     }
 }
 
+// Super Emerald: evolution guide helpers
+static bool32 SE_IsRegionInGame(u32 region)
+{
+    return region == REGION_KANTO || region == REGION_JOHTO || region == REGION_HOENN || region == REGION_SINNOH;
+}
+
+// The ", " added before a condition that prints nothing is taken back
+static void SE_TrimConditionSeparator(void)
+{
+    u32 len = StringLength(gStringVar4);
+    if (len >= 2 && gStringVar4[len - 2] == CHAR_COMMA && gStringVar4[len - 1] == CHAR_SPACE)
+        gStringVar4[len - 2] = EOS;
+}
+
+static void SE_AppendAtLeast(u32 value)
+{
+    ConvertIntToDecimalStringN(gStringVar2, value, STR_CONV_MODE_LEFT_ALIGN, 3);
+    StringAppend(gStringVar4, gStringVar2);
+    StringAppend(gStringVar4, COMPOUND_STRING("+"));
+}
+
+// GetEvolutionTargetSpecies lets the Linking Cord act as a trade (EVO_MODE_ITEM_USE), with the
+// same conditions but no trade partner. Say so, unless the table already lists the Cord.
+static bool32 SE_LinkingCordAlsoWorks(const struct Evolution *evolutions, u32 index)
+{
+    u32 i;
+    for (i = 0; evolutions[index].params != NULL && evolutions[index].params[i].condition != CONDITIONS_END; i++)
+    {
+        if (evolutions[index].params[i].condition == IF_TRADE_PARTNER_SPECIES)
+            return FALSE;
+    }
+    for (i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        if (evolutions[i].method == EVO_ITEM && evolutions[i].param == ITEM_LINKING_CORD
+         && evolutions[i].targetSpecies == evolutions[index].targetSpecies)
+            return FALSE;
+    }
+    return TRUE;
+}
+
+// Regional forms share their name with the usual form: add the region
+static void SE_CopyEvoSpeciesName(enum Species species, u8 *dst)
+{
+    dst = StringCopy(dst, GetSpeciesName(species));
+    if (gSpeciesInfo[species].isAlolanForm)
+        StringCopy(dst, COMPOUND_STRING(" (Alola)"));
+    else if (gSpeciesInfo[species].isGalarianForm)
+        StringCopy(dst, COMPOUND_STRING(" (Galar)"));
+    else if (gSpeciesInfo[species].isHisuianForm)
+        StringCopy(dst, COMPOUND_STRING(" (Hisui)"));
+    else if (gSpeciesInfo[species].isPaldeanForm)
+        StringCopy(dst, COMPOUND_STRING(" (Paldea)"));
+}
+
 static void HandleTargetSpeciesPrintText(enum Species targetSpecies, u32 base_x, u32 base_y, u32 base_y_offset, u32 base_i, u32 numLines)
 {
     bool32 seen = GetSetPokedexFlag(SpeciesToNationalPokedexNum(targetSpecies), FLAG_GET_SEEN);
     u32 fontId = GetSpeciesNameFontId(GetSpeciesNameWidthInChars(GetSpeciesName(targetSpecies)));
 
     if (seen || !HGSS_HIDE_UNSEEN_EVOLUTION_NAMES)
-        StringCopy(gStringVar3, GetSpeciesName(targetSpecies)); //evolution mon name
+        SE_CopyEvoSpeciesName(targetSpecies, gStringVar3); //evolution mon name, with its region for regional forms
     else
         StringCopy(gStringVar3, gText_ThreeQuestionMarks); //show questionmarks instead of name
     StringExpandPlaceholders(gStringVar3, sText_EVO_Name); //evolution mon name
@@ -3317,7 +3377,11 @@ static void HandleTargetSpeciesPrintText(enum Species targetSpecies, u32 base_x,
 
 static void HandleTargetSpeciesPrintIcon(u8 taskId, enum Species targetSpecies, u8 base_i, u8 iterations)
 {
-    u32 personality = GetPokedexMonPersonality(targetSpecies);
+    u32 personality;
+    // Super Emerald: an unseen Pokémon shows the "?" icon, like its name
+    if (HGSS_HIDE_UNSEEN_EVOLUTION_NAMES && !GetSetPokedexFlag(SpeciesToNationalPokedexNum(targetSpecies), FLAG_GET_SEEN))
+        targetSpecies = SPECIES_NONE;
+    personality = GetPokedexMonPersonality(targetSpecies);
     LoadMonIconPalettePersonality(targetSpecies, personality); //Loads pallete for current mon
     if (iterations > 6) // Print icons closer to each other if there are many evolutions
         gTasks[taskId].data[4+base_i] = CreateMonIcon(targetSpecies, SpriteCB_MonIcon, 45 + 26*base_i, 31, 4, personality);
@@ -3342,7 +3406,7 @@ static void HandlePreEvolutionSpeciesPrint(u8 taskId, enum Species preSpecies, e
 {
     bool32 seen = GetSetPokedexFlag(SpeciesToNationalPokedexNum(preSpecies), FLAG_GET_SEEN);
 
-    StringCopy(gStringVar1, GetSpeciesName(species)); //evolution mon name
+    SE_CopyEvoSpeciesName(species, gStringVar1); //evolution mon name
 
     if (sPokedexView->sEvoScreenData.isMega)
         StringExpandPlaceholders(gStringVar3, sText_EVO_PreEvo_PE_Mega);
@@ -3350,7 +3414,7 @@ static void HandlePreEvolutionSpeciesPrint(u8 taskId, enum Species preSpecies, e
     {
 
         if (seen || !HGSS_HIDE_UNSEEN_EVOLUTION_NAMES)
-            StringCopy(gStringVar2, GetSpeciesName(preSpecies)); //evolution mon name
+            SE_CopyEvoSpeciesName(preSpecies, gStringVar2); //evolution mon name
         else
             StringCopy(gStringVar2, gText_ThreeQuestionMarks); //show questionmarks instead of name
 
@@ -3360,6 +3424,8 @@ static void HandlePreEvolutionSpeciesPrint(u8 taskId, enum Species preSpecies, e
 
     PrintInfoScreenTextSmall(gStringVar3, FONT_SMALL, base_x, base_y + base_y_offset*base_i); //evolution mon name
 
+    if (HGSS_HIDE_UNSEEN_EVOLUTION_NAMES && !seen)
+        preSpecies = SPECIES_NONE; // Super Emerald: "?" icon for an unseen Pokémon
     if (base_i < 3)
     {
         u32 personality = GetPokedexMonPersonality(preSpecies);
@@ -3608,7 +3674,14 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
 
         bool32 isAlcremie = IsSpeciesAlcremie(targetSpecies);
 
-        u32 speciesNameWidthInChars = GetSpeciesNameWidthInChars(GetSpeciesName(targetSpecies));
+        u8 seDisplayName[POKEMON_NAME_LENGTH + 12];
+        u32 speciesNameWidthInChars;
+        // Super Emerald: the method starts after the name as shown ("???", "Raichu (Alola)")
+        if (GetSetPokedexFlag(SpeciesToNationalPokedexNum(targetSpecies), FLAG_GET_SEEN) || !HGSS_HIDE_UNSEEN_EVOLUTION_NAMES)
+            SE_CopyEvoSpeciesName(targetSpecies, seDisplayName);
+        else
+            StringCopy(seDisplayName, gText_ThreeQuestionMarks);
+        speciesNameWidthInChars = GetSpeciesNameWidthInChars(seDisplayName);
         u32 speciesNameCharWidth = GetFontAttribute(GetSpeciesNameFontId(speciesNameWidthInChars), FONTATTR_MAX_LETTER_WIDTH);
 
         u32 speciesNameWidth = (speciesNameWidthInChars * speciesNameCharWidth);
@@ -3658,6 +3731,8 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                 break;
             case EVO_TRADE:
                 StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Trading"));
+                if (SE_LinkingCordAlsoWorks(evolutions, i))
+                    StringAppend(gStringVar4, COMPOUND_STRING(" or Linking Cord"));
                 break;
             case EVO_ITEM:
                 CopyItemName(evolutions[i].param, gStringVar2);
@@ -3705,7 +3780,8 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                     }
                     break;
                 case IF_MIN_FRIENDSHIP:
-                    StringAppend(gStringVar4, COMPOUND_STRING("{UP_ARROW_2}friendship"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("friendship "));
+                    SE_AppendAtLeast(evolutions[i].params[j].arg1);
                     break;
                 case IF_ATK_GT_DEF:
                     StringAppend(gStringVar4, COMPOUND_STRING("Atk > Def"));
@@ -3762,19 +3838,24 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                     StringAppend(gStringVar4, gStringVar2);
                     break;
                 case IF_MIN_BEAUTY:
-                    StringAppend(gStringVar4, COMPOUND_STRING("{UP_ARROW_2}beauty"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("beauty "));
+                    SE_AppendAtLeast(evolutions[i].params[j].arg1);
                     break;
                 case IF_MIN_COOLNESS:
-                    StringAppend(gStringVar4, COMPOUND_STRING("{UP_ARROW_2}coolness"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("coolness "));
+                    SE_AppendAtLeast(evolutions[i].params[j].arg1);
                     break;
                 case IF_MIN_SMARTNESS:
-                    StringAppend(gStringVar4, COMPOUND_STRING("{UP_ARROW_2}smartness"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("smartness "));
+                    SE_AppendAtLeast(evolutions[i].params[j].arg1);
                     break;
                 case IF_MIN_TOUGHNESS:
-                    StringAppend(gStringVar4, COMPOUND_STRING("{UP_ARROW_2}toughness"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("toughness "));
+                    SE_AppendAtLeast(evolutions[i].params[j].arg1);
                     break;
                 case IF_MIN_CUTENESS:
-                    StringAppend(gStringVar4, COMPOUND_STRING("{UP_ARROW_2}cuteness"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("cuteness "));
+                    SE_AppendAtLeast(evolutions[i].params[j].arg1);
                     break;
                 // Gen 4
                 case IF_SPECIES_IN_PARTY:
@@ -3816,6 +3897,15 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                 case IF_REGION:
                 case IF_NOT_REGION:
                 {
+                    // Super Emerald: only Kanto, Johto, Hoenn and Sinnoh exist here
+                    if (!SE_IsRegionInGame(evolutions[i].params[j].arg1))
+                    {
+                        if (condition == IF_REGION)
+                            StringAppend(gStringVar4, COMPOUND_STRING("not possible in this game"));
+                        else
+                            SE_TrimConditionSeparator(); // always true: say nothing
+                        break;
+                    }
                     if (condition == IF_REGION)
                         StringAppend(gStringVar4, COMPOUND_STRING("in "));
                     else if (condition == IF_NOT_REGION)
