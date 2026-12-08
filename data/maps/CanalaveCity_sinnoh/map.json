@@ -204,7 +204,7 @@
       "y": 35,
       "elevation": 0,
       "dest_map": "MAP_CANALAVE_CITY_GYM_SINNOH",
-      "dest_warp_id": "0"
+      "dest_warp_id": "1"
     },
     {
       "x": 28,
@@ -275,8 +275,8 @@
     },
     {
       "type": "sign",
-      "x": 6,
-      "y": 34,
+      "x": 7,
+      "y": 36,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CanalaveCity_EventScript_PtSign2"
