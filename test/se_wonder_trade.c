@@ -81,10 +81,10 @@ TEST("SE Wonder Trade: without a clock a Pokefan waits 10 battles, the others do
     FlagSet(FLAG_SE_VISITED_GOLDENROD_CITY);
     if (!SE_WonderTradeUsesBattles())
         SE_WonderTradeToggleClockMode(); // "my clock is stuck"
-    CreateMon(&gPlayerParty[0], SPECIES_PIKACHU, 30, 0, OTID_STRUCT_PRESET(0));
-    CreateMon(&gPlayerParty[1], SPECIES_ZIGZAGOON, 30, 0, OTID_STRUCT_PRESET(0));
-    CalculateMonStats(&gPlayerParty[0]);
-    CalculateMonStats(&gPlayerParty[1]); // full HP: able to battle
+    CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_PIKACHU, 30, 0, OTID_STRUCT_PRESET(0));
+    CreateMon(&gParties[B_TRAINER_PLAYER][1], SPECIES_ZIGZAGOON, 30, 0, OTID_STRUCT_PRESET(0));
+    CalculateMonStats(&gParties[B_TRAINER_PLAYER][0]);
+    CalculateMonStats(&gParties[B_TRAINER_PLAYER][1]); // full HP: able to battle
     gSpecialVar_0x8000 = SE_WT_SLATEPORT;
     gSpecialVar_0x8004 = 0;
     EXPECT_EQ(SE_WonderTradeState(), SE_WT_STATE_READY);
@@ -108,12 +108,12 @@ TEST("SE Wonder Trade: no eggs, never the last Pokemon able to battle, cancel ke
 {
     FlagSet(FLAG_DELIVERED_DEVON_GOODS);
     ZeroPlayerPartyMons();
-    CreateMon(&gPlayerParty[0], SPECIES_PIKACHU, 30, 0, OTID_STRUCT_PRESET(0));
-    CalculateMonStats(&gPlayerParty[0]);
+    CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_PIKACHU, 30, 0, OTID_STRUCT_PRESET(0));
+    CalculateMonStats(&gParties[B_TRAINER_PLAYER][0]);
     gSpecialVar_0x8000 = SE_WT_SLATEPORT;
     gSpecialVar_0x8004 = 0;
     EXPECT_EQ(SE_WonderTradeCheckMon(), SE_WT_MON_LAST);
-    CreateEgg(&gPlayerParty[1], SPECIES_TORCHIC, TRUE);
+    CreateEgg(&gParties[B_TRAINER_PLAYER][1], SPECIES_TORCHIC, TRUE);
     gSpecialVar_0x8004 = 1;
     EXPECT_EQ(SE_WonderTradeCheckMon(), SE_WT_MON_EGG);
     SE_WonderTradeDone(); // nothing was created: the turn is not used

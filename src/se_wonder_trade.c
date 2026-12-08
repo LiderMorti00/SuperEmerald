@@ -231,13 +231,13 @@ void SE_WonderTradeToggleClockMode(void)
 u16 SE_WonderTradeCheckMon(void)
 {
     u32 i, others = 0;
-    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
 
     if (GetMonData(mon, MON_DATA_IS_EGG))
         return SE_WT_MON_EGG;
     for (i = 0; i < PARTY_SIZE; i++)
     {
-        struct Pokemon *other = &gPlayerParty[i];
+        struct Pokemon *other = &gParties[B_TRAINER_PLAYER][i];
         if (i == gSpecialVar_0x8004 || GetMonData(other, MON_DATA_SPECIES) == SPECIES_NONE)
             continue;
         if (!GetMonData(other, MON_DATA_IS_EGG) && GetMonData(other, MON_DATA_HP) != 0)
@@ -282,7 +282,7 @@ u16 SE_WonderTradeCreate(void)
 
     // the level follows the Pokémon sent, inside the range of the current phase
     p = &sPhases[fan][phase];
-    offered = GetMonData(&gPlayerParty[gSpecialVar_0x8004], MON_DATA_LEVEL);
+    offered = GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004], MON_DATA_LEVEL);
     level = offered;
     if (level < p->minLevel)
         level = p->minLevel;
@@ -327,7 +327,7 @@ void SE_WonderTradeDone(void)
 // For the hint: the received Pokémon's name, after the trade
 void SE_WonderTradeBufferReceived(void)
 {
-    GetMonData(&gPlayerParty[gSpecialVar_0x8004], MON_DATA_NICKNAME, gStringVar2);
+    GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004], MON_DATA_NICKNAME, gStringVar2);
 }
 
 // For tests: the table of a phase
