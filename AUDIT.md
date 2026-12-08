@@ -3322,3 +3322,34 @@ Not tested in the emulator:
 - Surf and fishing: the GUI automation kept missing the bite. These are covered by the table unit test only.
 - Exeggcute's and Vulpix-A's evolutions (covered by the unit test).
 - A real save made with the release ROM before this patch.
+
+## Pass 19: Wallace at the Sootopolis Gym door, HMs only in Hoenn (8 Dec 2026)
+
+### Wallace blocking the Gym door (tester report, screenshot)
+- Report: after Rayquaza, Wallace says "I shall be waiting for you in the gym." but stands in front of the door, so the player cannot enter.
+- That line is the branch for a player who already has HM07. In this state Wallace stands at (31,33), right in front of the door (31,32), and only `GiveWaterfall` hid him. A save that has Waterfall with Wallace still outside (any route to the item other than his gift) had no way past him.
+- Fix (`data/maps/SootopolisCity/scripts.inc`):
+  - Wallace's talk script checks `FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE` first (Maxie and Archie must have left). Then: Waterfall already in the Bag → his line, `FLAG_RECEIVED_HM_WATERFALL` set, and he goes into the Gym (same fade as after the gift); otherwise the gift.
+  - OnTransition: with `FLAG_RECEIVED_HM_WATERFALL` set, `FLAG_HIDE_SOOTOPOLIS_CITY_WALLACE` is set, so Wallace is never at the door after the gift.
+- mGBA (prepared save, state 5, Maxie/Archie flag set by hand): the scene looks like the tester's screenshot. Talking to Wallace gave Waterfall and he left the door; flags 0x138 and 0x330 set. Not played: the branch for a save that already had Waterfall. Entering the door after a real map reload was not checked (the test save kept the door closed because the flag was set in RAM without reloading the map).
+
+### HMs only in Hoenn
+Checked against the HM lists for FireRed/LeafGreen, HeartGold/SoulSilver and Diamond/Pearl/Platinum, and a search of every `ITEM_HM` in the maps.
+
+| Place | Was | Now |
+| --- | --- | --- |
+| Celestic Town ruins, elder (Sinnoh) | HM Surf | no gift; her post-gift lines |
+| Iron Island, Riley (Sinnoh) | HM Strength | no gift; he says he trains inside and leaves |
+| Oreburgh Gate hiker (Sinnoh) | HM Rock Smash | no gift; explains that Hoenn badges allow Rock Smash |
+| Route 217 item ball (Sinnoh) | HM08 (Dive in this game) | PP Up |
+| Solaceon Ruins room 7 ball (Sinnoh) | HM05 (Flash) | Max Revive |
+| Ice Path 1F ball (Johto) | HM Waterfall | Never-Melt Ice |
+| Route 16 house, girl (Kanto) | HM02 Fly | Sharp Beak |
+| Safari Zone Secret House (Kanto) | HM03 Surf | Ability Capsule |
+| Fuchsia warden, Gold Teeth (Kanto) | HM04 Strength | Big Nugget |
+| Route 2 Oak's aide (Kanto) | HM05 Flash | Everstone |
+| S.S. Anne captain (Kanto) | HM01 Cut | unchanged: the ship has left in this game (`VAR_MAP_SCENE_VERMILION_CITY` 3), unreachable |
+
+Already without HMs: Ember Spa (Rock Smash), Icefall Cave, Ilex Forest, Cianwood, Ecruteak, Route 42, Rocket HQ, Route 36, Pallet Town, Eterna, Veilstone, Lost Tower, Great Marsh, Sunyshore. Saves that already got one of these HMs keep it.
+
+Source checks: `make check-se` 0 problems, `npc_audit.py` 0 / 26, no new text over 208 px.

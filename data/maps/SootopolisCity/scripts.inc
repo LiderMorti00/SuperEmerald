@@ -42,7 +42,13 @@ SootopolisCity_OnTransition:
 	call_if_eq VAR_SOOTOPOLIS_CITY_STATE, 4, SootopolisCity_EventScript_SetExitCaveOfOriginObjPos
 	call_if_eq VAR_SOOTOPOLIS_CITY_STATE, 5, SootopolisCity_EventScript_SetOutsideGymObjPos
 	call_if_eq VAR_SOOTOPOLIS_CITY_STATE, 6, SootopolisCity_EventScript_SetExpertBlockCaveEntrance
+	@ Super Emerald: once Waterfall was given, Wallace waits inside his Gym, never at its door
+	call_if_set FLAG_RECEIVED_HM_WATERFALL, SootopolisCity_EventScript_WallaceInsideGym
 	end
+
+SootopolisCity_EventScript_WallaceInsideGym::
+	setflag FLAG_HIDE_SOOTOPOLIS_CITY_WALLACE
+	return
 
 SootopolisCity_EventScript_HideMapNamePopup::
 	setflag FLAG_HIDE_MAP_NAME_POPUP
@@ -1260,9 +1266,12 @@ SootopolisCity_EventScript_Wallace::
 	lock
 	faceplayer
 	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 4, SootopolisCity_EventScript_GoToSkyPillar
+	goto_if_unset FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, SootopolisCity_EventScript_WallaceAquaMagma
 	checkitem ITEM_HM_WATERFALL
 	goto_if_eq VAR_RESULT, TRUE, SootopolisCity_EventScript_GoToGym
-	goto_if_set FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, SootopolisCity_EventScript_GiveWaterfall
+	goto SootopolisCity_EventScript_GiveWaterfall
+
+SootopolisCity_EventScript_WallaceAquaMagma::
 	msgbox SootopolisCity_Text_AquaMagmaDidntMeanHarm, MSGBOX_DEFAULT
 	release
 	end
@@ -1273,6 +1282,7 @@ SootopolisCity_EventScript_GiveWaterfall::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_HM_WATERFALL
 	msgbox SootopolisCity_Text_ExplainWaterfallGoToGym, MSGBOX_DEFAULT
+SootopolisCity_EventScript_WallaceEnterGym::
 	closemessage
 	@ Super Emerald: Wallace is the Gym Leader, so he goes back into his Gym
 	fadescreenspeed FADE_TO_BLACK, 4
@@ -1303,9 +1313,10 @@ SootopolisCity_EventScript_GoToSkyPillar::
 	end
 
 SootopolisCity_EventScript_GoToGym::
+	@ Super Emerald: the player already has Waterfall (older saves); Wallace no longer blocks the Gym door
 	msgbox SootopolisCity_Text_DazzledByMentor, MSGBOX_DEFAULT
-	release
-	end
+	setflag FLAG_RECEIVED_HM_WATERFALL
+	goto SootopolisCity_EventScript_WallaceEnterGym
 
 SootopolisCity_Movement_WallaceMoveFromGym:
 	walk_right
