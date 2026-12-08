@@ -1,5 +1,6 @@
 #include "global.h"
 #include "item_menu.h"
+#include "se_favourites.h"
 #include "battle.h"
 #include "battle_controllers.h"
 #include "battle_pyramid.h"
@@ -574,6 +575,15 @@ static const struct WindowTemplate sContextMenuWindowTemplates[] =
         .paletteNum = 15,
         .baseBlock = 0x231,
     },
+    [ITEMWIN_FAVOURITES] = { // Super Emerald: the four SELECT slots, while registering a key item
+        .bg = 1,
+        .tilemapLeft = 16,
+        .tilemapTop = 2,
+        .width = 13,
+        .height = 8,
+        .paletteNum = 15,
+        .baseBlock = 0x21D,
+    },
 };
 
 EWRAM_DATA struct BagMenu *gBagMenu = 0;
@@ -1024,7 +1034,7 @@ static void BagMenu_ItemPrintCallback(u8 windowId, u32 itemIndex, u8 y)
         else
         {
             // Print registered icon
-            if (gSaveBlock1Ptr->registeredItem != ITEM_NONE && gSaveBlock1Ptr->registeredItem == itemSlot.itemId)
+            if (SE_IsFavourite(itemSlot.itemId))
                 BlitBitmapToWindow(windowId, sRegisteredSelect_Gfx, 96, y - 1, 24, 16);
         }
     }
@@ -1708,7 +1718,7 @@ static void OpenContextMenu(u8 taskId)
                 gBagMenu->contextMenuItemsPtr = gBagMenu->contextMenuItemsBuffer;
                 gBagMenu->contextMenuNumItems = ARRAY_COUNT(sContextMenuItems_KeyItemsPocket);
                 memcpy(&gBagMenu->contextMenuItemsBuffer, &sContextMenuItems_KeyItemsPocket, sizeof(sContextMenuItems_KeyItemsPocket));
-                if (gSaveBlock1Ptr->registeredItem == gSpecialVar_ItemId)
+                if (SE_IsFavourite(gSpecialVar_ItemId))
                     gBagMenu->contextMenuItemsBuffer[1] = ACTION_DESELECT;
                 if (gSpecialVar_ItemId == ITEM_MACH_BIKE || gSpecialVar_ItemId == ITEM_ACRO_BIKE || gSpecialVar_ItemId == ITEM_BICYCLE)
                 {
@@ -2020,21 +2030,64 @@ static void Task_RemoveItemFromBag(u8 taskId)
     }
 }
 
-static void ItemMenu_Register(u8 taskId)
+static void RefreshRegisteredIcons(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
     u16 *scrollPos = &gBagPosition.scrollPosition[gBagPosition.pocket];
     u16 *cursorPos = &gBagPosition.cursorPosition[gBagPosition.pocket];
 
-    if (gSaveBlock1Ptr->registeredItem == gSpecialVar_ItemId)
-        gSaveBlock1Ptr->registeredItem = ITEM_NONE;
-    else
-        gSaveBlock1Ptr->registeredItem = gSpecialVar_ItemId;
     DestroyListMenuTask(tListTaskId, scrollPos, cursorPos);
     LoadBagItemListBuffers(gBagPosition.pocket);
     tListTaskId = ListMenuInit(&gMultiuseListMenuTemplate, *scrollPos, *cursorPos);
     ScheduleBgCopyTilemapToVram(0);
-    ItemMenu_Cancel(taskId);
+}
+
+// Super Emerald: REGISTER asks for one of the four SELECT slots; DESELECT empties the item's slot
+static void Task_ChooseFavouriteSlot(u8 taskId)
+{
+    static const u16 keys[SE_FAVOURITE_COUNT] = {DPAD_UP, DPAD_LEFT, DPAD_RIGHT, DPAD_DOWN};
+    s16 *data = gTasks[taskId].data;
+    u32 i;
+
+    if (MenuHelpers_ShouldWaitForLinkRecv() == TRUE)
+        return;
+    if (JOY_NEW(B_BUTTON))
+    {
+        PlaySE(SE_SELECT);
+        BagMenu_RemoveWindow(ITEMWIN_FAVOURITES);
+        ItemMenu_Cancel(taskId);
+        return;
+    }
+    for (i = 0; i < SE_FAVOURITE_COUNT; i++)
+    {
+        if (JOY_NEW(keys[i]))
+        {
+            PlaySE(SE_SELECT);
+            SE_SetFavourite(i, gSpecialVar_ItemId);
+            BagMenu_RemoveWindow(ITEMWIN_FAVOURITES);
+            RefreshRegisteredIcons(taskId);
+            ItemMenu_Cancel(taskId);
+            return;
+        }
+    }
+    (void)data;
+}
+
+static void ItemMenu_Register(u8 taskId)
+{
+    if (SE_IsFavourite(gSpecialVar_ItemId))
+    {
+        SE_RemoveFavourite(gSpecialVar_ItemId);
+        RefreshRegisteredIcons(taskId);
+        ItemMenu_Cancel(taskId);
+        return;
+    }
+    RemoveContextWindow();
+    FillWindowPixelBuffer(WIN_DESCRIPTION, PIXEL_FILL(0));
+    BagMenu_Print(WIN_DESCRIPTION, FONT_NORMAL, COMPOUND_STRING("Register it to\nwhich SELECT slot?\n{UP_ARROW}{LEFT_ARROW}{RIGHT_ARROW}{DOWN_ARROW} Slot {B_BUTTON} Back"), 3, 1, 0, 0, 0, COLORID_NORMAL);
+    SE_PrintFavouriteSlots(BagMenu_AddWindow(ITEMWIN_FAVOURITES));
+    ScheduleBgCopyTilemapToVram(0);
+    gTasks[taskId].func = Task_ChooseFavouriteSlot;
 }
 
 static void ItemMenu_Give(u8 taskId)
@@ -2159,30 +2212,14 @@ static void Task_ItemContext_GiveToPC(u8 taskId)
 
 bool8 UseRegisteredKeyItemOnField(void)
 {
-    u8 taskId;
 
     if (InUnionRoom() == TRUE || CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE || InBattlePike() || InMultiPartnerRoom() == TRUE)
         return FALSE;
     HideMapNamePopUpWindow();
     ChangeBgY_ScreenOff(0, 0, BG_COORD_SET);
-    if (gSaveBlock1Ptr->registeredItem != ITEM_NONE)
-    {
-        if (CheckBagHasItem(gSaveBlock1Ptr->registeredItem, 1) == TRUE)
-        {
-            LockPlayerFieldControls();
-            FreezeObjectEvents();
-            PlayerFreeze();
-            StopPlayerAvatar();
-            gSpecialVar_ItemId = gSaveBlock1Ptr->registeredItem;
-            taskId = CreateTask(GetItemFieldFunc(gSaveBlock1Ptr->registeredItem), 8);
-            gTasks[taskId].tUsingRegisteredKeyItem = TRUE;
-            return TRUE;
-        }
-        else
-        {
-            gSaveBlock1Ptr->registeredItem = ITEM_NONE;
-        }
-    }
+    // Super Emerald: up to four favourites (se_favourites.c)
+    if (SE_UseFavouritesOnField())
+        return TRUE;
     ScriptContext_SetupScript(EventScript_SelectWithoutRegisteredItem);
     return TRUE;
 }

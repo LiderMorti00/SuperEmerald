@@ -1,5 +1,6 @@
 #include "global.h"
 #include "item.h"
+#include "se_favourites.h"
 #include "berry.h"
 #include "pokeball.h"
 #include "string_util.h"
@@ -534,17 +535,13 @@ void CompactPCItems(void)
     BagPocket_CompactItems(&dummyPocket);
 }
 
+// Super Emerald: whichever favourite slot holds the old bike gets the new one
 void SwapRegisteredBike(void)
 {
-    switch (gSaveBlock1Ptr->registeredItem)
-    {
-    case ITEM_MACH_BIKE:
-        gSaveBlock1Ptr->registeredItem = ITEM_ACRO_BIKE;
-        break;
-    case ITEM_ACRO_BIKE:
-        gSaveBlock1Ptr->registeredItem = ITEM_MACH_BIKE;
-        break;
-    }
+    if (SE_IsFavourite(ITEM_MACH_BIKE))
+        SE_ReplaceFavourite(ITEM_MACH_BIKE, ITEM_ACRO_BIKE);
+    else if (SE_IsFavourite(ITEM_ACRO_BIKE))
+        SE_ReplaceFavourite(ITEM_ACRO_BIKE, ITEM_MACH_BIKE);
 }
 
 void CompactItemsInBagPocket(enum Pocket pocketId)

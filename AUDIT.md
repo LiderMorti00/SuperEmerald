@@ -3075,3 +3075,30 @@ mGBA results (prepared saves: a new game with the party and Bag set by a test-on
 | Played: talking to the Mauville Rollout tutor | `VAR_SE_TUTORS_MET_LO` 0 → 2 |
 
 Source checks: `make check-se` 0 problems; `npc_audit.py` 0 / 26 doubtful; `make check TESTS="SE"` 30/30 (new `test/se_move_lists.c`: 5 tests for TM, egg, tutor met/used, shard/BP price, Sinnoh teachables and friendship).
+
+### Block 2: four favourite key items on SELECT
+
+- Control chosen: SELECT stays the only button. With one favourite it is used at once, exactly as before. With two or more, SELECT opens a small window (top right) with the four slots, ↑ ← → ↓; one press of the D-pad uses that slot's item, B or SELECT closes it, an empty slot only beeps. SELECT + D-pad held together was discarded: SELECT acts on its press (so it would have to wait for the release), holding a direction walks the player, and two buttons at once are awkward on touch screens. SELECT is otherwise only used on the map for the registered item (the PokéNav map hints, R for DexNav, L for the quick menu and R+START for the debug menu are untouched).
+- Slots: ↑ is `gSaveBlock1Ptr->registeredItem`, so a save from before keeps its registered item in the first slot; ←, →, ↓ are `VAR_SE_FAV_ITEM_2..4` (0x5051-0x5053). An item is in one slot at most. Favourites no longer in the Bag are dropped when SELECT is pressed, as the game already did.
+- Bag: REGISTER on a key item now shows the four slots ("Register it to which SELECT slot?"); a direction puts the item there, replacing what was in that slot; B goes back. DESELECT (shown for any favourite) empties its slot. The SELECT mark is shown on every favourite.
+- The item is used through its field function with `tUsingRegisteredKeyItem`, the same path as the old registered item, so every restriction of the Bag applies (Dad's advice indoors, can't dismount on Cycling Road or rails…).
+- Mauville swap: `SwapRegisteredBike` now replaces the old bike in whichever slot holds it.
+
+mGBA results (prepared: new game with the items in the Bag and `registeredItem` set, as an old save would have):
+
+| Case | Result |
+| --- | --- |
+| Only the Mach Bike registered (old save) | SELECT mounts it at once (avatar flags 0x21 → 0x22), no window |
+| Bag: REGISTER Old Rod → ←, Dowsing Machine → → | slot window shown, SELECT marks on the three items |
+| SELECT with three favourites | window ↑ Mach Bike, ← Old Rod, → Dowsing Machine, ↓ ----- |
+| ↓ (empty) | beep, window stays |
+| ← facing water on Route 103 | Old Rod cast, fishing starts |
+| → | "The ITEMFINDER's shaking wildly!" |
+| ↑ | Mach Bike mounted; again ↑ dismounts |
+| REGISTER Super Rod → ← | replaces the Old Rod (no mark on it any more) |
+| DESELECT Dowsing Machine | slot → empty again |
+| In-game SAVE, restart, CONTINUE, SELECT | ↑ Mach Bike, ← Super Rod, → -----, ↓ ----- |
+| Indoors (Brendan's house): ↑ bike, ← rod | Dad's advice "there's a time and place…" for both |
+| B in the window | closes, the player can move |
+
+Source checks: `make check TESTS="SE"` 33/33 (new `test/se_favourites.c`: old registered item in slot ↑, one slot per item / replace / remove, the Mauville bike swap keeps the slot).

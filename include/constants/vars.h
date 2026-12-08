@@ -445,6 +445,9 @@
 #define VAR_SE_HEAL_SINNOH            0x504E
 #define VAR_SE_TUTORS_MET_LO          0x504F // move tutors the player has talked to (bits 0-15, SE_TUTOR_*)
 #define VAR_SE_TUTORS_MET_HI          0x5050 // bits 16-31
+#define VAR_SE_FAV_ITEM_2             0x5051 // favourite key items 2-4 (LEFT, RIGHT, DOWN); the first one (UP)
+#define VAR_SE_FAV_ITEM_3             0x5052 // is gSaveBlock1Ptr->registeredItem, as in old saves
+#define VAR_SE_FAV_ITEM_4             0x5053
 
 #define SPECIAL_VARS_START            0x8000
 // special vars
