@@ -3022,3 +3022,18 @@ In mGBA: **prepared** = warp hook, flags or a test-only wild battle hook; nothin
 - The background mask now covers palettes 1-4 (`GetBattlePalettesMask` and the complex blend in `battle_anim_normal.c`).
 - mGBA (prepared, Route 217 tall grass, test-only wild battle hook): Giga Drain turns the whole background green; the "It's snowing!" animation after the send-out tints the whole background.
 - The sparkles of the snow weather animation are the expansion's own; not changed.
+
+## Pass 14: Hoopa in the Embedded Tower, lamp lights under the player (8 Dec 2026)
+
+### Embedded Tower
+
+- The tower was an empty room (its Rayquaza was hidden because Rayquaza lives on Sky Pillar). The owner asked for a legendary that fits it.
+- Hoopa moved there from Mt. Pyre 6F: its rings join distant places, like the tower that the Route 47 sage says joined the sky, the land and the sea. Same script, level 70 and flag (`FLAG_SE_LEG_HOOPA`), so a save that already caught it does not see it again; like the other added legendaries it appears after the Sinnoh League. Hoopa was the last object of Mt. Pyre 6F, so no other local id moves. `dexfill_plan.py` and `dexfill_pos.json` updated.
+- The sage adds: "Lately, people say a golden ring floats in there… Who knows where it leads?"
+- mGBA (prepared, `FLAG_SE_SINNOH_LEAGUE_CLEARED` set): Hoopa at the back of the tower (14,8); talking to it starts the Lv 70 battle. Mt. Pyre 6F: no Hoopa.
+- Still not obtainable anywhere: Genesect and Ogerpon.
+
+### Lamp lights
+
+- The night glow of lamps and lanterns (`LIGHT_TYPE_BALL` and the other round lights) had OAM priority 1, above the player. It now has priority 2 with the lowest subpriority, so the player, the follower and NPCs are drawn over it. Violet City and Ecruteak City hold all 40 of these lights.
+- mGBA (prepared, Violet City at 22:00): next to the lanterns at (28,14) and (32,14) the player and the follower are drawn over the glow.

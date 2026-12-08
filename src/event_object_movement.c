@@ -3032,7 +3032,10 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
     case LIGHT_TYPE_LAMP_WEST:
         sprite->centerToCornerVecX = -(32 >> 1);
         sprite->centerToCornerVecY = -(32 >> 1);
-        sprite->oam.priority = 1;
+        // Super Emerald: the glow goes behind the player and the NPCs (same priority as them,
+        // lowest subpriority), so walking past a lamp at night the player is drawn over the light
+        sprite->oam.priority = 2;
+        sprite->subpriority = 0xFF;
         sprite->oam.objMode = ST_OAM_OBJ_BLEND;
         sprite->x += 8;
         sprite->y += 22 + sprite->centerToCornerVecY;

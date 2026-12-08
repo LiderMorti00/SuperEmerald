@@ -103,7 +103,10 @@ EmbeddedTower_Text_OldManIntro::
 	.string "Most of the tower is now crumbled,\n"
 	.string "and the only things that remain are\l"
 	.string "the entrance and its interior, where\l"
-	.string "you'll see strange patterns.$"
+	.string "you'll see strange patterns.\p"
+	.string "Lately, people say a golden ring\n"
+	.string "floats in there… Who knows where\l"
+	.string "it leads?$"
 
 Route47_EventScript_Duff::
 	trainerbattle_double TRAINER_DUFF_AND_EDA_HNS, Route47_Text_Couple2Seen, Route47_Text_Couple2Beaten, Route104_Text_GinaNotEnoughMons

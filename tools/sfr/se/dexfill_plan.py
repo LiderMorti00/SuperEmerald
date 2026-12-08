@@ -17,7 +17,7 @@ PLAN={
 'MtPyre_Summit':['YVELTAL'],
 'DesertUnderpass':['ZYGARDE'],
 'GraniteCave_B2F':['DIANCIE'],
-'MtPyre_6F':['HOOPA'],
+'EmbeddedTower_hns':['HOOPA'],  # Super Emerald: moved from Mt. Pyre 6F; its rings fit the tower that linked sky, land and sea
 'FieryPath':['VOLCANION'],
 'MtMortar_1F_North_hns':['KORAIDON'],
 'DragonsDen_Cavern_hns':['MIRAIDON'],
