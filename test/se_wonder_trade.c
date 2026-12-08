@@ -66,7 +66,7 @@ TEST("SE Wonder Trade: the other Pokefans open on arrival and grow at their mile
     EXPECT_EQ(SE_WonderTradeGetPhase(SE_WT_GOLDENROD), 0);
     FlagSet(FLAG_WORLD_MAP_ONE_ISLAND);
     EXPECT_EQ(SE_WonderTradeGetPhase(SE_WT_ONE_ISLAND), 0);
-    FlagSet(FLAG_GOT_RUBY);
+    FlagSet(FLAG_WORLD_MAP_SEVEN_ISLAND);
     EXPECT_EQ(SE_WonderTradeGetPhase(SE_WT_ONE_ISLAND), 1);
     FlagSet(FLAG_SE_VISITED_JUBILIFE_CITY_SINNOH);
     for (u32 b = 0; b < 4; b++)

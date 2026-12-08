@@ -76,7 +76,7 @@ static const u16 sKanto1[] = {
     SPECIES_ONIX, SPECIES_RHYHORN, SPECIES_FARFETCHD,
 };
 
-// --- Sevii Islands (One Island): Alolan Pokémon, as on Kindle Road; more after the Ruby ---
+// --- Sevii Islands (One Island): Alolan Pokémon, as on Kindle Road; more after reaching Seven Island ---
 static const u16 sSevii0[] = {
     SPECIES_PIKIPEK, SPECIES_YUNGOOS, SPECIES_GRUBBIN, SPECIES_CRABRAWLER, SPECIES_ORICORIO_BAILE,
     SPECIES_CUTIEFLY, SPECIES_ROCKRUFF, SPECIES_MAREANIE, SPECIES_MUDBRAY, SPECIES_DEWPIDER, SPECIES_FOMANTIS,
@@ -144,7 +144,8 @@ static s32 GetPhase(u32 fan)
     case SE_WT_ONE_ISLAND:
         if (!FlagGet(FLAG_WORLD_MAP_ONE_ISLAND))
             return -1;
-        return FlagGet(FLAG_GOT_RUBY) ? 1 : 0;
+        // the Sevii story (FireRed's) is already over: reaching Seven Island, the farthest isle
+        return FlagGet(FLAG_WORLD_MAP_SEVEN_ISLAND) ? 1 : 0;
     case SE_WT_JUBILIFE:
         if (!FlagGet(FLAG_SE_VISITED_JUBILIFE_CITY_SINNOH))
             return -1;

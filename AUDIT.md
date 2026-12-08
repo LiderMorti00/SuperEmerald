@@ -3188,7 +3188,7 @@ Source checks: `make check-se` 0 problems.
 | Hoenn | Slateport Pokémon Center (13,4) | after the Oceanic Museum (`FLAG_DELIVERED_DEVON_GOODS`) | any 4 Hoenn badges, in any order; then the League (`FLAG_SYS_GAME_CLEAR`) |
 | Johto | Goldenrod Pokémon Center (18,7) | Goldenrod visited (`FLAG_SE_VISITED_GOLDENROD_CITY`) | any 4 Johto badges |
 | Kanto | Vermilion Pokémon Center (0,4) | Vermilion visited (`FLAG_WORLD_MAP_VERMILION_CITY`) | any 4 Kanto badges (`FLAG_BADGE09-16_GET`) |
-| Sevii | One Island Pokémon Center (18,8) | One Island visited (`FLAG_WORLD_MAP_ONE_ISLAND`) | the Ruby from Mt. Ember (`FLAG_GOT_RUBY`) |
+| Sevii | One Island Pokémon Center (18,8) | One Island visited (`FLAG_WORLD_MAP_ONE_ISLAND`) | Seven Island visited (`FLAG_WORLD_MAP_SEVEN_ISLAND`). The Sevii story is FireRed's and is already over in Super Emerald, so the Ruby is never obtained; the first version used `FLAG_GOT_RUBY` by mistake |
 | Sinnoh | Jubilife Pokémon Center (0,4) | Jubilife visited (`FLAG_SE_VISITED_JUBILIFE_CITY_SINNOH`) | any 4 Sinnoh badges |
 
   All of these flags were already in the saves, so an older save opens each Pokéfan as soon as it talks to them.
@@ -3232,7 +3232,7 @@ mGBA results (prepared starts; badges 1-8 set by the test start, so Slateport wa
 | No-clock mode, trade, then back to clock mode | "after 10 more battles" (no free trade from the clock) |
 | Battle counter at 9 | "after 1 more battles" (now "1 more battle"). Played: a real wild battle on Route 110, fled → counter 10 → the Pokéfan trades again |
 | Slateport used today, Goldenrod | Goldenrod still offers its trade |
-| Goldenrod (4 Johto badges), Vermilion (4 Kanto badges), One Island (Ruby), Jubilife (4 Sinnoh badges) | one real trade each: Miltank, Kangaskhan (from LUNA), Oricorio (ALEX), Snover (KAI), all from the expanded tables; then "already traded today" |
+| Goldenrod (4 Johto badges), Vermilion (4 Kanto badges), One Island (expanded with the Ruby flag in the first build; now Seven Island visited, covered by the unit test), Jubilife (4 Sinnoh badges) | one real trade each: Miltank, Kangaskhan (from LUNA), Oricorio (ALEX), Snover (KAI), all from the expanded tables; then "already traded today" |
 
 Source checks: `make check-se` 0 problems; `npc_audit.py` 0 / 26 doubtful; `make check TESTS="SE"` 42/42.
 - New `test/se_wonder_trade.c` covers:
