@@ -1340,7 +1340,7 @@ u32 GetBattlePalettesMask(bool8 battleBackground, bool8 attacker, bool8 target, 
     if (battleBackground)
     {
         if (!IsContest())
-            selectedPalettes = 0xe; // Palettes 1, 2, and 3
+            selectedPalettes = 0x1e; // Palettes 1-4 (Super Emerald: the environment uses BG palettes 2-4; the Sinnoh snow one needs 4)
         else
             selectedPalettes = 1 << GetBattleBgPaletteNum();
     }

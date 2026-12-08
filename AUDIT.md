@@ -3014,5 +3014,11 @@ In mGBA: **prepared** = warp hook, flags or a test-only wild battle hook; nothin
 
 ### Open
 
-- Giga Drain: the user's screenshot shows grey-purple blocks over the battle background during the move. Not reproduced in mGBA (Torchic vs Snorlax on Route 104 tall grass, single battle): the background turns green and nothing else appears. Needs the place, time of day and battle type of the user's case.
 - Debug menu: the normal `make` build keeps the overworld debug menu (R + START); the owner wants it kept.
+
+### Battle background blends on the Sinnoh snow background (added after the user's report: Route 217)
+
+- Moves and weather that tint the battle background (Giga Drain's green, the snow weather's blue) blend BG palettes 1-3. Emerald's backgrounds only use palettes 2-3, but the Sinnoh snow background also uses palette 4, so a third of it kept its colours and showed as grey-purple blocks.
+- The background mask now covers palettes 1-4 (`GetBattlePalettesMask` and the complex blend in `battle_anim_normal.c`).
+- mGBA (prepared, Route 217 tall grass, test-only wild battle hook): Giga Drain turns the whole background green; the "It's snowing!" animation after the send-out tints the whole background.
+- The sparkles of the snow weather animation are the expansion's own; not changed.
