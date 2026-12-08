@@ -449,6 +449,10 @@
 #define VAR_SE_FAV_ITEM_3             0x5052 // is gSaveBlock1Ptr->registeredItem, as in old saves
 #define VAR_SE_FAV_ITEM_4             0x5053
 #define VAR_SE_RYDEL_BIKE             0x5054 // Rydel's errands and the Combined Bike (SE_RYDEL_* bits, rail steps in bits 8-15)
+#define VAR_SE_WT_DAY_0               0x5055 // Wonder Trade: game day of each Pokéfan's last trade (0x5055-0x5059)
+#define VAR_SE_WT_BATTLES_0           0x505A // Wonder Trade: VAR_SE_BATTLES_DONE at each Pokéfan's last trade (0x505A-0x505E)
+#define VAR_SE_WT_FLAGS               0x505F // Wonder Trade: bits 0-4 traded once, bits 5-9 last trade without clock, bit 15 no-clock mode chosen
+#define VAR_SE_BATTLES_DONE           0x5060 // battles finished on the field (wraps)
 
 #define SPECIAL_VARS_START            0x8000
 // special vars

@@ -1,4 +1,5 @@
 #include "global.h"
+extern bool8 gSeWonderTradeActive;
 #include "malloc.h"
 #include "battle_anim.h"
 #include "battle_interface.h"
@@ -3343,6 +3344,13 @@ static void BufferTradeSceneStrings(void)
         ingameTrade = &sIngameTrades[gSpecialVar_0x8005];
         StringCopy(gStringVar1, ingameTrade->otName);
         StringCopy_Nickname(gStringVar3, ingameTrade->nickname);
+        if (gSeWonderTradeActive) // Super Emerald: Wonder Trade, the partner is the created mon
+        {
+            GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_OT_NAME, name);
+            StringCopy(gStringVar1, name);
+            GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_NICKNAME, name);
+            StringCopy_Nickname(gStringVar3, name);
+        }
         if (gSpecialVar_0x8004 == PC_MON_CHOSEN)
             GetMonData(&gParties[B_TRAINER_OPPONENT_A][TRADEMON_FROM_PC], MON_DATA_NICKNAME, name);
         else

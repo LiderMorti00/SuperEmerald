@@ -7,6 +7,7 @@
 #include "constants/sliding_puzzles.h"
 #include "constants/sinnoh_scene.h"
 #include "constants/se_bikes.h"
+#include "constants/se_wonder_trade.h"
 #include "constants/battle.h"
 #include "constants/battle_arena.h"
 #include "constants/battle_dome.h"
@@ -2436,3 +2437,4 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/PalPark_Lobby_sinnoh/scripts.inc"
 
 	.include "data/maps/PalPark_sinnoh/scripts.inc"
+	.include "data/scripts/se_wonder_trade.inc"

@@ -3178,3 +3178,72 @@ mGBA (prepared: new game with the National Pokédex and some species seen and ca
 An older save opens the same page: it only reads the Pokédex flags, with no new data. Not run with a save from the release ROM.
 
 Source checks: `make check-se` 0 problems.
+
+### Part 2: Wonder Trade with the Wonder Pokéfans
+
+- The game text is English only, so the service is called **Wonder Trade**. Five Wonder Pokéfans use the Sinnoh Pokéfan sprite (`OBJ_EVENT_GFX_SINNOH_POKEFAN_M`, with its own palette) in all five regions. Each stands on a free floor tile against a wall, away from the counter, the doors and the other NPCs:
+
+| Pokéfan | Place | Opens | Table grows |
+| --- | --- | --- | --- |
+| Hoenn | Slateport Pokémon Center (13,4) | after the Oceanic Museum (`FLAG_DELIVERED_DEVON_GOODS`) | any 4 Hoenn badges, in any order; then the League (`FLAG_SYS_GAME_CLEAR`) |
+| Johto | Goldenrod Pokémon Center (18,7) | Goldenrod visited (`FLAG_SE_VISITED_GOLDENROD_CITY`) | any 4 Johto badges |
+| Kanto | Vermilion Pokémon Center (0,4) | Vermilion visited (`FLAG_WORLD_MAP_VERMILION_CITY`) | any 4 Kanto badges (`FLAG_BADGE09-16_GET`) |
+| Sevii | One Island Pokémon Center (18,8) | One Island visited (`FLAG_WORLD_MAP_ONE_ISLAND`) | the Ruby from Mt. Ember (`FLAG_GOT_RUBY`) |
+| Sinnoh | Jubilife Pokémon Center (0,4) | Jubilife visited (`FLAG_SE_VISITED_JUBILIFE_CITY_SINNOH`) | any 4 Sinnoh badges |
+
+  All of these flags were already in the saves, so an older save opens each Pokéfan as soon as it talks to them.
+- **Tables** (`src/se_wonder_trade.c`) are drawn from each region's wild Pokémon:
+
+| Region | Phase 1 | Later phases |
+| --- | --- | --- |
+| Hoenn | 20 common species, Lv15-24 | +23 (Spinda, Trapinch, Swablu, Kecleon, Tropius…) Lv25-38; then Absol, Feebas, Bagon, Snorunt, Spheal, Relicanth… Lv40-55 |
+| Johto | 26 species, Lv45-53 | Larvitar, Skarmory, Sneasel, Smeargle, Miltank… Lv54-62 |
+| Kanto | 39 classics, Lv50-56 | Scyther, Pinsir, Tauros, Kangaskhan, Chansey, Dratini… Lv57-63 |
+| Sevii | the Alolan Pokémon of Kindle Road and Alolan forms, Lv58-63 | Mimikyu, Jangmo-o, Drampa, the other Oricorio styles… Lv64-70 |
+| Sinnoh | 24 species, both Shellos, Lv47-54 | Gible, Munchlax, Mantyke, Sandy and Trash Burmy… Lv55-63 |
+
+  - Every phase unlocked so far can send a Pokémon, the newest one half of the time.
+  - Legendary, mythical, Ultra Beast, Paradox and Totem Pokémon are refused by code too. Gift, fossil and story Pokémon are not in the tables (starters, Beldum, Lapras, Eevee, Porygon, Riolu, Rotom, Spiritomb…).
+  - The level is the sent Pokémon's level, kept inside the current phase's range.
+- **Flow.**
+  1. The Pokéfan explains the trade and gives a hint for the region.
+  2. The player picks a party Pokémon. Eggs are refused, and so is the last Pokémon able to battle.
+  3. "You'll send X. It won't come back. Is that okay?"
+  4. The incoming Pokémon is built and checked, and only then does the normal in-game trade scene run. The partner's name and species come from the built Pokémon. The scene registers the Pokédex entry and runs trade evolutions with the game's rules (Everstone, held items, Linking Cord logic).
+  5. The turn is recorded only after the scene (`SE_WonderTradeDone`). Cancelling, NO, an egg or the last Pokémon leave the turn and the party as they were.
+- **One trade a day per Pokéfan.** Each has its own record (`VAR_SE_WT_DAY_0..4`, `VAR_SE_WT_BATTLES_0..4`, `VAR_SE_WT_FLAGS`):
+  - **Clock trades.** A trade made with a working clock stores the day (`gLocalTime.days`). The turn returns on any later date, not after 24 hours. A date set back does not count until it passes that day again.
+  - **No clock.** The game cannot tell a frozen RTC from a normal session on the same day. So when the RTC reports an error, or when the player answers "Is your clock stuck?" with YES, the save uses battles: the turn returns after 10 finished battles (wild, scripted or trainer, any outcome including fleeing; `VAR_SE_BATTLES_DONE`, counted in the battle-end callbacks). Once a trade is waiting for the next day the Pokéfan asks this question, and once it is waiting for battles he offers to go back to the clock.
+  - **Shared record.** A trade made without a clock always needs its 10 battles, even if the clock works again. A clock trade checked while the save is in no-clock mode also needs 10 battles from that trade. So switching modes, moving the date back or turning the RTC back on never gives an extra trade.
+  - The dialogue says when the next trade is possible ("Come back tomorrow" / "after N more battles").
+
+mGBA results (prepared starts; badges 1-8 set by the test start, so Slateport was in phase 2):
+
+| Case | Result |
+| --- | --- |
+| Slateport before the museum | "I'm a WONDER POKéFAN, but I'm still setting up my trades." |
+| Slateport, full trade with Pikachu Lv100 | hint, party, confirmation, trade scene "Bye-bye, Pikachu!" / "LEO sent over Torkoal." → Torkoal Lv38 (top of its phase); "Come back tomorrow" |
+| Talk again the same day | "We already traded today. Come back tomorrow!" + the stuck-clock question |
+| In-game save, restart, CONTINUE, same day | still "already traded today" |
+| Date one day back (`localTimeOffset`) | still blocked |
+| One day forward | intro again; a second trade gave Mawile Lv38 |
+| B in the party menu, NO at the confirmation, the Egg | "Okay. Come back…", "An EGG? No, no…"; the next talk opens the trade again (turn kept, `VAR_SE_WT_FLAGS` unchanged) |
+| Only one Pokémon in the party | "If you sent that one, you'd have no POKéMON left that can battle!" |
+| No-clock mode, trade, then back to clock mode | "after 10 more battles" (no free trade from the clock) |
+| Battle counter at 9 | "after 1 more battles" (now "1 more battle"). Played: a real wild battle on Route 110, fled → counter 10 → the Pokéfan trades again |
+| Slateport used today, Goldenrod | Goldenrod still offers its trade |
+| Goldenrod (4 Johto badges), Vermilion (4 Kanto badges), One Island (Ruby), Jubilife (4 Sinnoh badges) | one real trade each: Miltank, Kangaskhan (from LUNA), Oricorio (ALEX), Snover (KAI), all from the expanded tables; then "already traded today" |
+
+Source checks: `make check-se` 0 problems; `npc_audit.py` 0 / 26 doubtful; `make check TESTS="SE"` 42/42.
+- New `test/se_wonder_trade.c` covers:
+  - valid tables and level ranges that do not overlap;
+  - Slateport's three phases with badges out of order;
+  - the other unlocks;
+  - nine and ten battles;
+  - another Pokéfan free on the same day;
+  - switching back to the clock;
+  - eggs, the last Pokémon, and Done without a trade.
+
+Not tested:
+- mGBA with its RTC turned off. The code then takes the battle path by itself, the same path the explicit option uses.
+- An older save from the release ROM. The flags it uses are the old ones and the new vars start at 0.

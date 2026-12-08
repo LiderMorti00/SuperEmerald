@@ -153,6 +153,13 @@ gSpecials::
 	def_special SE_RydelOfferErrands
 	def_special SE_RydelGiveCombinedBike
 	def_special SE_GetPlayerBikeKind
+	def_special SE_WonderTradeState
+	def_special SE_WonderTradeUsesBattles
+	def_special SE_WonderTradeToggleClockMode
+	def_special SE_WonderTradeCheckMon
+	def_special SE_WonderTradeCreate
+	def_special SE_WonderTradeDone
+	def_special SE_WonderTradeBufferReceived
 	def_special CalculatePlayerPartyCount
 	def_special CountPartyNonEggMons
 	def_special CountPartyAliveNonEggMons_IgnoreVar0x8004Slot

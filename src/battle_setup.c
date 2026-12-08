@@ -1,4 +1,5 @@
 #include "global.h"
+void SE_CountCompletedBattle(void);
 #include "bug_contest.h"
 #include "data.h"
 #include "main.h"
@@ -736,6 +737,7 @@ static void DowngradeBadPoison(void)
 
 static void CB2_EndWildBattle(void)
 {
+    SE_CountCompletedBattle(); // Super Emerald: Wonder Trade without a clock
     CpuFill16(0, (void *)(BG_PLTT), BG_PLTT_SIZE);
     ResetOamRange(0, 128);
 
@@ -762,6 +764,7 @@ static void CB2_EndWildBattle(void)
 
 static void CB2_EndScriptedWildBattle(void)
 {
+    SE_CountCompletedBattle(); // Super Emerald: Wonder Trade without a clock
     CpuFill16(0, (void *)(BG_PLTT), BG_PLTT_SIZE);
     ResetOamRange(0, 128);
 
@@ -1637,6 +1640,7 @@ static void HandleBattleVariantEndParty(void)
 
 static void CB2_EndTrainerBattle(void)
 {
+    SE_CountCompletedBattle(); // Super Emerald: Wonder Trade without a clock
     HandleBattleVariantEndParty();
 
     gIsDebugBattle = FALSE;
