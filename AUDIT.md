@@ -3037,3 +3037,10 @@ In mGBA: **prepared** = warp hook, flags or a test-only wild battle hook; nothin
 
 - The night glow of lamps and lanterns (`LIGHT_TYPE_BALL` and the other round lights) had OAM priority 1, above the player. It now has priority 2 with the lowest subpriority, so the player, the follower and NPCs are drawn over it. Violet City and Ecruteak City hold all 40 of these lights.
 - mGBA (prepared, Violet City at 22:00): next to the lanterns at (28,14) and (32,14) the player and the follower are drawn over the glow.
+
+## Pass 15: Pastoria City window lights (8 Dec 2026)
+
+- The owner redrew the Pastoria house windows (commit d691f16f73): the glass tile 0x2D0 of metatiles 0x247, 0x24B, 0x24C, 0x255 and 0x256 moved from palette 0 to palette 8 (colour 10, light blue).
+- Night lights in the Lilycove Sinnoh tileset come from `08.pla` (palette 8, colour 2) and `09.pla` (palette 9, colours 9-11). Colour 10 of palette 8 is used only by that glass tile, so it is added to `08.pla`: the new glass lights up at night.
+- Colour 2 of palette 8 is the glass of the other Pastoria buildings, but in these houses it was also the lavender band at the bottom of the wall, which lit up yellow at night. Tiles 0x233, 0x240, 0x250, 0x242 and 0x252 (used only by the house metatiles 0x245-0x257) now draw that band with colour 15 of palette 8, which held an unused orange and now has the same lavender (172,189,246). By day nothing changes; at night only the glass is lit.
+- mGBA (prepared, Pastoria at 12:00 and 22:00): by day the houses look as the owner drew them; at night the window glass is yellow and the wall band dark, on the houses at (24-27,19-22) and (36-39,31-34).
