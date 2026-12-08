@@ -42,18 +42,35 @@ EternaCity_CycleShop_Text_PtNpc1After::
 	.string "I was worried he wouldn't make it\n"
 	.string "out of the Galactic building.$"
 
+@ Super Emerald: the owner no longer gives a BICYCLE; he talks about the player's own bike
 EternaCity_CycleShop_EventScript_Owner::
 	lock
 	faceplayer
-	checkitem ITEM_BICYCLE
-	goto_if_eq VAR_RESULT, TRUE, EternaCity_CycleShop_EventScript_OwnerManual
-	msgbox EternaCity_CycleShop_Text_OwnerThanks, MSGBOX_DEFAULT
-	giveitem ITEM_BICYCLE
-	goto_if_eq VAR_RESULT, FALSE, EternaCity_CycleShop_EventScript_OwnerBagFull
-	setflag FLAG_RECEIVED_BICYCLE
-	msgbox EternaCity_CycleShop_Text_OwnerManual, MSGBOX_DEFAULT
+	specialvar VAR_RESULT, SE_GetPlayerBikeKind
+	goto_if_eq VAR_RESULT, 2, EternaCity_CycleShop_EventScript_OwnerCombined
+	goto_if_eq VAR_RESULT, 1, EternaCity_CycleShop_EventScript_OwnerManual
+	msgbox EternaCity_CycleShop_Text_OwnerNoBike, MSGBOX_DEFAULT
 	release
 	end
+
+EternaCity_CycleShop_EventScript_OwnerCombined::
+	msgbox EternaCity_CycleShop_Text_OwnerCombined, MSGBOX_DEFAULT
+	release
+	end
+
+EternaCity_CycleShop_Text_OwnerNoBike::
+	.string "Welcome to the CYCLE SHOP!\p"
+	.string "No BIKE? They say RYDEL of\n"
+	.string "MAUVILLE in HOENN gives them away.\p"
+	.string "You'll want one for CYCLING ROAD\n"
+	.string "on ROUTE 206.$"
+
+EternaCity_CycleShop_Text_OwnerCombined::
+	.string "Welcome to the CYCLE SHOP!\p"
+	.string "A COMBINED BIKE by RYDEL? Press A\n"
+	.string "to switch MACH and ACRO, right?\p"
+	.string "Even I haven't built one of those.\n"
+	.string "What a machine!$"
 
 EternaCity_CycleShop_EventScript_OwnerBagFull::
 	call Common_EventScript_BagIsFull
@@ -61,8 +78,9 @@ EternaCity_CycleShop_EventScript_OwnerBagFull::
 	end
 
 EternaCity_CycleShop_Text_OwnerManual::
-	.string "You can ride this BIKE on roads\n"
-	.string "and paths.\p"
+	.string "Welcome to the CYCLE SHOP!\p"
+	.string "That's a fine BIKE you have.\n"
+	.string "Ride it on roads and paths.\p"
 	.string "Register it from your Bag to use\n"
 	.string "it without opening the menu.$"
 

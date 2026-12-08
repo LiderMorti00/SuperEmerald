@@ -3102,3 +3102,47 @@ mGBA results (prepared: new game with the items in the Bag and `registeredItem` 
 | B in the window | closes, the player can move |
 
 Source checks: `make check TESTS="SE"` 33/33 (new `test/se_favourites.c`: old registered item in slot ↑, one slot per item / replace / remove, the Mauville bike swap keeps the slot).
+
+### Block 3: Rydel's errands and the Combined Bike
+
+- Rydel still gives the Mach or Acro Bike and swaps them; the player carries one bike at a time.
+- From the next visit on, Rydel asks for two tests, one per bike, in any order. The player may swap bikes between them:
+  - Mach Bike: the Cycling Road challenge on Route 110 (the gatehouse only starts it on the Mach Bike) in under a minute. Checked in `FinishCyclingRoadChallenge`.
+  - Acro Bike: 20 steps on the white rails of Route 119 (any rail tile, on the Acro Bike). Counted on each step; a bell rings when the test is done.
+- Progress is kept in `VAR_SE_RYDEL_BIKE` (0x5054): bit 0 = tests given, bit 1 = Mach test, bit 2 = Acro test, bit 3 = Combined Bike given, bit 4 = Combined Bike in Acro mode, bits 8-15 = rail steps.
+- With both tests done, Rydel takes the Mach or Acro Bike in the Bag and gives the Combined Bike (new key item 886, appended so no item id moves). It goes into the old bike's favourite slot. It starts in the old bike's mode. If the bike is in the PC, he asks the player to bring it; nothing changes and he can be asked again later. After the upgrade he only explains the controls, so there is no second bike.
+- Combined Bike:
+  - Riding uses the normal Mach or Acro code, so the current mode decides speed, slopes, rails and the hops with B (Acro mode).
+  - A with nothing in front switches mode with a bell. Talking, signs and Dive still take A first.
+  - A switch is refused with a beep on Cycling Road (Route 110 challenge, Routes 16-18 and 206), on rails, on muddy or bumpy slopes, while moving, and during a wheelie.
+  - The hook returns without locking the field controls.
+- Cycling Road gates (Route 16, Route 18, both Route 206 gates) let the player through with a Mach, Acro, Combined Bike or an older save's Bicycle. `ForcePlayerOntoBike` puts the player on their own bike type (Combined: its mode). Before, it always used the Acro sprite and code.
+- Goldenrod (Johto), Cerulean (Kanto) and Eterna (Sinnoh) shops no longer give, lend, swap or upgrade bikes. The clerk or owner only comments on the player's bike: none (pointing to Rydel), a basic bike, or the Combined Bike (`SE_GetPlayerBikeKind`). The Cerulean Bike Voucher exchange is gone. No gate checks the shops' flags any more, except Kanto's for old saves that already have `FLAG_GOT_BICYCLE`.
+- Old saves keep whatever bike they have, including a Bicycle from these shops, and its SELECT slot. Rydel offers the tests on the next visit. No earlier Cycling Road record is credited: the test counts from the moment it is given.
+
+mGBA results (prepared starts unless "played"):
+
+| Case | Result |
+| --- | --- |
+| Save with a Mach Bike registered, vars 0 (as an old save), talk to Rydel | the tests are explained; YES → Mach swapped for Acro; the SELECT slot follows (707 → 708); talking again: reminder + swap |
+| Played: Route 119, Acro Bike, errand given | 4 steps on the rail at (18-21,91), a B-hop to the single rail below, then back and forth: 20 steps → var 0x1405 (Acro test done) |
+| Played: Route 110 challenge from 3 tiles before the finish, Mach Bike | "0 time(s)… 30.40 seconds" → Mach test done (var 0x1 → 0x3) |
+| Mach test first (var 0x3) | "Your CYCLING ROAD run was great! Now the ACRO BIKE test…"; swap still offered |
+| Acro test first (var 0x5) | "You rode the rails of ROUTE 119! Now the MACH BIKE test…" |
+| Both done, Acro Bike in the Bag | "You passed both tests!" → Combined Bike, Acro Bike gone, var 0x1F (Acro mode), SELECT slot ↑ = Combined Bike |
+| Both done, Mach Bike in slot → | Combined Bike in slot →, var 0x0F (Mach mode) |
+| In-game save, restart, CONTINUE, talk to Rydel | only the controls explanation, no second bike |
+| Combined Bike in Mauville: SELECT, A, B (hold), A, A, walk | MACH → ACRO → MACH → ACRO, then rides normally |
+| Combined Bike (Acro mode) on Route 119 rails | rides the rail; A on the rail is refused (stays Acro); B-hop onto the single rail works |
+| Route 206 from Eterna's gate with Mach / Acro / Combined | gate lets the player through; on Route 206 the player is on MACH / ACRO / MACH (Combined in Mach mode); A on the road does not switch; Combined rode 12 tiles down the road |
+| Route 16 gate (to Routes 16-17) with Mach / Acro / Combined | through the gate, on MACH / ACRO / ACRO (Combined in Acro mode); riding west along Route 16 until a Biker challenged the player |
+| Goldenrod shop, no bike | "You don't ride a BIKE either? In HOENN, RYDEL of MAUVILLE gives them to travelers." |
+| Cerulean shop, Mach Bike | "Is that your own BIKE? It looks like it rides well!" |
+| Eterna shop, Combined Bike | "A COMBINED BIKE by RYDEL? Press A to switch MACH and ACRO, right?" |
+
+Source checks: `make check-se` 0 problems; `npc_audit.py` 0 / 26 doubtful; `make check TESTS="SE"` 37/37, new `test/se_bikes.c` (tests only count after Rydel asks, under a minute, rail steps only on the Acro Bike, upgrade from Mach and from Acro, slot kept, no second bike, no upgrade without the bike).
+
+Not checked in mGBA:
+- A full ride of Route 110's Cycling Road and of Route 17 to the end (trainers on the road; riding uses the unchanged bike code).
+- The other shop/bike combinations (the same script branches).
+- A save made with the release ROM from before this patch: the prepared "old save" has the same layout, with the new vars at 0.

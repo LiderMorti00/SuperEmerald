@@ -16413,6 +16413,23 @@ const struct ItemInfo gItemsInfo[] =
         .iconPic = gItemIcon_RainbowPass,
         .iconPalette = gItemIconPalette_RainbowPass,
     },
+
+    [ITEM_COMBINED_BIKE] =
+    {
+        .name = ITEM_NAME("Combined Bike"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "Rydel's best bike.\n"
+            "Press A while riding\n"
+            "for Mach/Acro mode."),
+        .importance = 1,
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_Bike,
+        .secondaryId = COMBINED_BIKE,
+        .iconPic = gItemIcon_Bicycle,
+        .iconPalette = gItemIconPalette_Bicycle,
+    },
 };
 
 #undef ITEM_NAME

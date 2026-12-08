@@ -59,6 +59,14 @@ MauvilleCity_BikeShop_EventScript_ComeBackToSwitchBikes::
 	end
 
 MauvilleCity_BikeShop_EventScript_AskSwitchBikes::
+	@ Super Emerald: Rydel's errands (one per bike) and the Combined Bike
+	specialvar VAR_RESULT, SE_GetRydelStatus
+	goto_if_eq VAR_RESULT, SE_RYDEL_STATUS_COMBINED, MauvilleCity_BikeShop_EventScript_CombinedBikeChat
+	goto_if_eq VAR_RESULT, SE_RYDEL_STATUS_READY, MauvilleCity_BikeShop_EventScript_GiveCombinedBike
+	call_if_eq VAR_RESULT, SE_RYDEL_STATUS_NOT_OFFERED, MauvilleCity_BikeShop_EventScript_OfferErrands
+	call_if_eq VAR_RESULT, SE_RYDEL_STATUS_NONE_DONE, MauvilleCity_BikeShop_EventScript_RemindErrands
+	call_if_eq VAR_RESULT, SE_RYDEL_STATUS_MACH_DONE, MauvilleCity_BikeShop_EventScript_MachErrandDone
+	call_if_eq VAR_RESULT, SE_RYDEL_STATUS_ACRO_DONE, MauvilleCity_BikeShop_EventScript_AcroErrandDone
 	msgbox MauvilleCity_BikeShop_Text_WantToSwitchBikes, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, MauvilleCity_BikeShop_EventScript_SwitchBikes
 	goto_if_eq VAR_RESULT, NO, MauvilleCity_BikeShop_EventScript_KeepBike
@@ -72,6 +80,42 @@ MauvilleCity_BikeShop_EventScript_SwitchBikes::
 	checkitem ITEM_MACH_BIKE
 	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_BikeShop_EventScript_SwitchMachForAcro
 	msgbox MauvilleCity_BikeShop_Text_OhYourBikeIsInPC, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_BikeShop_EventScript_OfferErrands::
+	msgbox MauvilleCity_BikeShop_Text_OfferErrands, MSGBOX_DEFAULT
+	special SE_RydelOfferErrands
+	return
+
+MauvilleCity_BikeShop_EventScript_RemindErrands::
+	msgbox MauvilleCity_BikeShop_Text_RemindErrands, MSGBOX_DEFAULT
+	return
+
+MauvilleCity_BikeShop_EventScript_MachErrandDone::
+	msgbox MauvilleCity_BikeShop_Text_MachErrandDone, MSGBOX_DEFAULT
+	return
+
+MauvilleCity_BikeShop_EventScript_AcroErrandDone::
+	msgbox MauvilleCity_BikeShop_Text_AcroErrandDone, MSGBOX_DEFAULT
+	return
+
+MauvilleCity_BikeShop_EventScript_GiveCombinedBike::
+	msgbox MauvilleCity_BikeShop_Text_BothErrandsDone, MSGBOX_DEFAULT
+	specialvar VAR_RESULT, SE_RydelGiveCombinedBike
+	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_BikeShop_EventScript_BringYourBike
+	msgreceiveditem MauvilleCity_BikeShop_Text_GotCombinedBike, ITEM_COMBINED_BIKE, 1, MUS_OBTAIN_ITEM
+	msgbox MauvilleCity_BikeShop_Text_HowCombinedBikeWorks, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_BikeShop_EventScript_BringYourBike::
+	msgbox MauvilleCity_BikeShop_Text_BringYourBike, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_BikeShop_EventScript_CombinedBikeChat::
+	msgbox MauvilleCity_BikeShop_Text_HowCombinedBikeWorks, MSGBOX_DEFAULT
 	release
 	end
 
@@ -320,3 +364,54 @@ MauvilleCity_BikeShop_Text_Jumps:
 	.string "change directions while jumping.\p"
 	.string "Want to read a different page?$"
 
+
+MauvilleCity_BikeShop_Text_OfferErrands:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm building a BIKE that\n"
+	.string "does everything. Help me test it!\p"
+	.string "Ride CYCLING ROAD on ROUTE 110\n"
+	.string "on the MACH BIKE in under a minute.\p"
+	.string "And ride 20 steps along the white\n"
+	.string "rails of ROUTE 119 on the ACRO BIKE.\p"
+	.string "Do them in any order. I'll switch\n"
+	.string "your BIKE whenever you want.$"
+
+MauvilleCity_BikeShop_Text_RemindErrands:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My tests: CYCLING ROAD in\n"
+	.string "under a minute on the MACH BIKE,\p"
+	.string "and 20 steps on the white rails of\n"
+	.string "ROUTE 119 on the ACRO BIKE.$"
+
+MauvilleCity_BikeShop_Text_MachErrandDone:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your CYCLING ROAD run was\n"
+	.string "great! Now the ACRO BIKE test:\p"
+	.string "20 steps on the white rails\n"
+	.string "of ROUTE 119.$"
+
+MauvilleCity_BikeShop_Text_AcroErrandDone:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You rode the rails of\n"
+	.string "ROUTE 119! Now the MACH BIKE test:\p"
+	.string "CYCLING ROAD on ROUTE 110\n"
+	.string "in under a minute.$"
+
+MauvilleCity_BikeShop_Text_BothErrandsDone:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You passed both tests!\n"
+	.string "My new BIKE is ready.\p"
+	.string "Let me take your BIKE and give\n"
+	.string "you the COMBINED BIKE instead!$"
+
+MauvilleCity_BikeShop_Text_GotCombinedBike:
+	.string "{PLAYER} got the COMBINED BIKE!$"
+
+MauvilleCity_BikeShop_Text_HowCombinedBikeWorks:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The COMBINED BIKE has a\n"
+	.string "MACH mode and an ACRO mode.\p"
+	.string "While riding, press A with nothing\n"
+	.string "in front of you to switch modes.\p"
+	.string "Hold B in ACRO mode to hop.\n"
+	.string "Enjoy the ride!$"
+
+MauvilleCity_BikeShop_Text_BringYourBike:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? You don't have your\n"
+	.string "BIKE with you.\p"
+	.string "Bring it from your PC and I'll\n"
+	.string "upgrade it for you.$"

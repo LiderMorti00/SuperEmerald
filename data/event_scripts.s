@@ -6,6 +6,7 @@
 #include "constants/apricorn_tree.h"
 #include "constants/sliding_puzzles.h"
 #include "constants/sinnoh_scene.h"
+#include "constants/se_bikes.h"
 #include "constants/battle.h"
 #include "constants/battle_arena.h"
 #include "constants/battle_dome.h"

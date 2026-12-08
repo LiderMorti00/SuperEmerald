@@ -1,4 +1,5 @@
 #include "global.h"
+#include "se_bikes.h"
 #include "regions.h"
 #include "debug.h"
 #include "malloc.h"
@@ -283,6 +284,7 @@ void FinishCyclingRoadChallenge(void)
 
     DetermineCyclingRoadResults(numFrames, gBikeCollisions);
     RecordCyclingRoadResults(numFrames, gBikeCollisions);
+    SE_CyclingRoadFinished(numFrames);
 }
 
 static void RecordCyclingRoadResults(u32 numFrames, u8 numBikeCollisions)
@@ -5455,7 +5457,7 @@ static void Task_AnimateElevatorWindowView(u8 taskId)
 void ForcePlayerOntoBike(void)
 {
     if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ON_FOOT)
-        SetPlayerAvatarTransitionFlags(PLAYER_AVATAR_FLAG_ACRO_BIKE);
+        SetPlayerAvatarTransitionFlags(SE_GetBikeToForceOn()); // Super Emerald: the player's own bike
     Overworld_SetSavedMusic((IsInSinnoh() ? MUS_DPP_CYCLING : (IsInKanto() ? MUS_RG_CYCLING : MUS_CYCLING)));
     Overworld_ChangeMusicTo((IsInSinnoh() ? MUS_DPP_CYCLING : (IsInKanto() ? MUS_RG_CYCLING : MUS_CYCLING)));
 }

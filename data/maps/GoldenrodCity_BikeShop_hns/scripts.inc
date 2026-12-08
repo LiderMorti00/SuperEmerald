@@ -2,16 +2,45 @@ GoldenrodCity_BikeShop_hns_MapScripts::
 	.byte 0
 
 
+@ Super Emerald: the player brings Rydel's bike from Hoenn; the clerk only talks about it
 GoldenrodCity_BikeShop_EventScript_Clerk::
 	lock
 	faceplayer
-	goto_if_set FLAG_J_RECEIVED_BIKE, GoldenrodCity_BikeShop_EventScript_Clerk_BikeReceived
-	msgbox GoldenrodCity_BikeShop_Text_ClerkIntro, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, TRUE, GoldenrodCity_BikeShop_EventScript_Clerk_BikeAgreed
-	msgbox GoldenrodCity_BikeShop_Text_Refused, MSGBOX_DEFAULT
-	closemessage
+	specialvar VAR_RESULT, SE_GetPlayerBikeKind
+	goto_if_eq VAR_RESULT, 2, GoldenrodCity_BikeShop_EventScript_ClerkCombined
+	goto_if_eq VAR_RESULT, 1, GoldenrodCity_BikeShop_EventScript_ClerkBike
+	msgbox GoldenrodCity_BikeShop_Text_ClerkNoBike, MSGBOX_DEFAULT
 	release
 	end
+
+GoldenrodCity_BikeShop_EventScript_ClerkBike::
+	msgbox GoldenrodCity_BikeShop_Text_ClerkBike, MSGBOX_DEFAULT
+	release
+	end
+
+GoldenrodCity_BikeShop_EventScript_ClerkCombined::
+	msgbox GoldenrodCity_BikeShop_Text_ClerkCombined, MSGBOX_DEFAULT
+	release
+	end
+
+GoldenrodCity_BikeShop_Text_ClerkNoBike::
+	.string "…sigh… I moved here, but I can't\n"
+	.string "sell my BICYCLES. Why is that?\p"
+	.string "You don't ride a BIKE either?\n"
+	.string "In HOENN, RYDEL of MAUVILLE\l"
+	.string "gives them to travelers.$"
+
+GoldenrodCity_BikeShop_Text_ClerkBike::
+	.string "Oh, a BIKE from RYDEL'S CYCLES!\n"
+	.string "He's famous even in JOHTO.\p"
+	.string "Ride it all over town. That's the\n"
+	.string "best advertising for any BIKE!$"
+
+GoldenrodCity_BikeShop_Text_ClerkCombined::
+	.string "Is that RYDEL's COMBINED BIKE?\n"
+	.string "MACH and ACRO in one frame!\p"
+	.string "I could never build that…\n"
+	.string "Take good care of it!$"
 
 GoldenrodCity_BikeShop_Text_Refused::
     .string "…sigh… Oh, for the kindness of\n"

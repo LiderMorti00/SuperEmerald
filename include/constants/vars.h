@@ -448,6 +448,7 @@
 #define VAR_SE_FAV_ITEM_2             0x5051 // favourite key items 2-4 (LEFT, RIGHT, DOWN); the first one (UP)
 #define VAR_SE_FAV_ITEM_3             0x5052 // is gSaveBlock1Ptr->registeredItem, as in old saves
 #define VAR_SE_FAV_ITEM_4             0x5053
+#define VAR_SE_RYDEL_BIKE             0x5054 // Rydel's errands and the Combined Bike (SE_RYDEL_* bits, rail steps in bits 8-15)
 
 #define SPECIAL_VARS_START            0x8000
 // special vars

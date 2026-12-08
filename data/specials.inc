@@ -149,6 +149,10 @@ gSpecials::
 	def_special BufferDeepLinkPhrase
 	def_special GetDewfordHallPaintingNameIndex
 	def_special SwapRegisteredBike
+	def_special SE_GetRydelStatus
+	def_special SE_RydelOfferErrands
+	def_special SE_RydelGiveCombinedBike
+	def_special SE_GetPlayerBikeKind
 	def_special CalculatePlayerPartyCount
 	def_special CountPartyNonEggMons
 	def_special CountPartyAliveNonEggMons_IgnoreVar0x8004Slot

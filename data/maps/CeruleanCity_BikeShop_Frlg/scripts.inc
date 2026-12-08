@@ -4,8 +4,10 @@ CeruleanCity_BikeShop_Frlg_MapScripts::
 CeruleanCity_BikeShop_EventScript_Clerk::
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_BICYCLE, CeruleanCity_BikeShop_EventScript_AlreadyGotBicycle
-	goto_if_set FLAG_GOT_BIKE_VOUCHER, CeruleanCity_BikeShop_EventScript_ExchangeBikeVoucher
+	@ Super Emerald: the shop no longer gives bikes; the clerk talks about the player's own
+	specialvar VAR_RESULT, SE_GetPlayerBikeKind
+	goto_if_eq VAR_RESULT, 2, CeruleanCity_BikeShop_EventScript_ClerkCombined
+	goto_if_eq VAR_RESULT, 1, CeruleanCity_BikeShop_EventScript_AlreadyGotBicycle
 	showmoneybox 0, 0
 	message CeruleanCity_BikeShop_Text_WelcomeToBikeShop
 	waitmessage
@@ -39,6 +41,17 @@ CeruleanCity_BikeShop_EventScript_ExchangeBikeVoucher::
 	msgbox CeruleanCity_BikeShop_Text_ThankYouComeAgain
 	release
 	end
+
+CeruleanCity_BikeShop_EventScript_ClerkCombined::
+	msgbox CeruleanCity_BikeShop_Text_ClerkCombined
+	release
+	end
+
+CeruleanCity_BikeShop_Text_ClerkCombined::
+	.string "Whoa, RYDEL's COMBINED BIKE!\n"
+	.string "MACH and ACRO modes in one!\p"
+	.string "Nothing in this shop comes close.\n"
+	.string "Enjoy CYCLING ROAD with it!$"
 
 CeruleanCity_BikeShop_EventScript_AlreadyGotBicycle::
 	msgbox CeruleanCity_BikeShop_Text_HowDoYouLikeNewBicycle
@@ -97,8 +110,8 @@ CeruleanCity_BikeShop_Text_ThankYouComeAgain::
 	.string "Come back again sometime!$"
 
 CeruleanCity_BikeShop_Text_HowDoYouLikeNewBicycle::
-	.string "How do you like your new BICYCLE?\n"
-	.string "Do you like how it rides?\p"
+	.string "Is that your own BIKE?\n"
+	.string "It looks like it rides well!\p"
 	.string "You can take it out on CYCLING\n"
 	.string "ROAD and even into caves!$"
 

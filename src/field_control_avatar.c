@@ -1,4 +1,5 @@
 #include "global.h"
+#include "se_bikes.h"
 #include "bug_contest.h"
 #include "regions.h"
 #include "battle_setup.h"
@@ -189,6 +190,7 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     {
         IncrementGameStat(GAME_STAT_STEPS);
         IncrementBirthIslandRockStepCount();
+        SE_BikeErrandStep(metatileBehavior);
         DespawnAllOverworldWildEncounters(OWE_GENERATED, WILD_CHECK_REPEL);
         if (FindTaskIdByFunc(Task_FollowerNPCOutOfDoor) == TASK_NONE && TryStartStepBasedScript(&position, metatileBehavior, playerDirection) == TRUE)
             return TRUE;
@@ -228,6 +230,10 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     }
     if (input->pressedAButton && TrySetupDiveDownScript() == TRUE)
         return TRUE;
+    // Super Emerald: A with nothing in front switches the Combined Bike's mode.
+    // No script runs, so the field controls must stay unlocked (FALSE).
+    if (input->pressedAButton && SE_TrySwitchCombinedBikeMode() == TRUE)
+        return FALSE;
     if (input->pressedStartButton)
     {
         FlagSet(FLAG_OPENED_START_MENU);

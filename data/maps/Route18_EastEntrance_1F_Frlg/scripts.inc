@@ -9,6 +9,10 @@ Route18_EastEntrance_1F_OnTransition::
 	call_if_eq VAR_RESULT, TRUE, Route18_EastEntrance_1F_EventScript_DisableNeedBikeTrigger
 	checkitem ITEM_ACRO_BIKE
 	call_if_eq VAR_RESULT, TRUE, Route18_EastEntrance_1F_EventScript_DisableNeedBikeTrigger
+	checkitem ITEM_COMBINED_BIKE @ Super Emerald: Rydel's upgrade
+	call_if_eq VAR_RESULT, TRUE, Route18_EastEntrance_1F_EventScript_DisableNeedBikeTrigger
+	checkitem ITEM_BICYCLE @ a BICYCLE from an older save
+	call_if_eq VAR_RESULT, TRUE, Route18_EastEntrance_1F_EventScript_DisableNeedBikeTrigger
 	end
 
 Route18_EastEntrance_1F_EventScript_DisableNeedBikeTrigger::

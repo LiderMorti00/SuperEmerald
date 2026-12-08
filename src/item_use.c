@@ -1,4 +1,5 @@
 #include "global.h"
+#include "se_bikes.h"
 #include "item_use.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -302,6 +303,8 @@ static void ItemUseOnFieldCB_Bike(u8 taskId)
         GetOnOffBike(PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE);
     else if (GetItemSecondaryId(gSpecialVar_ItemId) == MACH_BIKE)
         GetOnOffBike(PLAYER_AVATAR_FLAG_MACH_BIKE);
+    else if (GetItemSecondaryId(gSpecialVar_ItemId) == COMBINED_BIKE)
+        GetOnOffBike(SE_CombinedBikeModeFlag());
     else // ACRO_BIKE
         GetOnOffBike(PLAYER_AVATAR_FLAG_ACRO_BIKE);
 

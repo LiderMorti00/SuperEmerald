@@ -1063,6 +1063,7 @@ enum __attribute__((packed)) Item
     ITEM_SUITE_KEY = 883, // Super Emerald: Sinnoh key item
     ITEM_GS_BALL = 884, // Super Emerald: Ruins of Alph reward, wakes Celebi at the Ilex Forest shrine
     ITEM_PASS = 885, // Super Emerald: Magnet Train pass, from Prof. Elm after the Johto League
+    ITEM_COMBINED_BIKE = 886, // Super Emerald: Rydel's bike with Mach and Acro modes (A switches)
 
     ITEMS_COUNT,
     ITEM_FIELD_ARROW = ITEMS_COUNT,
@@ -1114,6 +1115,7 @@ enum BerryId
 #define MACH_BIKE 0
 #define ACRO_BIKE 1
 #define STANDARD_BIKE 2
+#define COMBINED_BIKE 3 // Super Emerald: Mach or Acro mode, switched with A while riding
 
 // Item parameters for EXP Candies
 #define EXP_100   1
