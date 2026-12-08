@@ -32,6 +32,46 @@
 #include "constants/rgb.h"
 #include "constants/songs.h"
 #include "data/tutor_moves.h"
+#include "constants/se_move_tutors.h"
+#include "constants/items.h"
+
+// Super Emerald: from the summary screen, the relearner also lists every compatible TM/HM,
+// the egg moves of the species and the moves of the game's tutors, and says why an entry
+// cannot be taught yet. Tutors are paid (or marked as used) only once the move is learned.
+
+struct SeMoveTutor
+{
+    const u8 *place;
+    u16 metFlag;          // 0: the met bit in VAR_SE_TUTORS_MET_* (set by se_tutor_met)
+};
+
+struct SeTutorCost
+{
+    u16 item;
+    u8 count;
+};
+
+struct SeTutorOffer
+{
+    u16 move;
+    u8 tutor;
+    u16 onceFlag;
+    u8 bp;
+    bool8 maxFriendship;
+    struct SeTutorCost cost[4];
+};
+
+#include "data/se_move_tutors.h"
+
+static EWRAM_DATA u8 sSeSelectedOffer = 0; // survives the trip to the move-replace summary screen
+static bool32 SE_HasEntries(struct BoxPokemon *mon, enum MoveRelearnerStates state);
+static void SE_FillEntryNames(void);
+static u8 *SE_AppendCost(u8 *dst, const struct SeTutorOffer *offer);
+static void SE_PayTutorOffer(u32 index);
+
+static bool32 SE_UsingExtendedLists(void);
+static void SE_PrintEntryStatus(s32 index);
+static s32 SE_GetSelectedIndex(void);
 
 // The different versions of hearts are selected using animation
 // commands.
@@ -64,6 +104,9 @@ static EWRAM_DATA struct
     u8 heartSpriteIds[16];
     u16 movesToLearn[MAX_RELEARNER_MOVES];
     struct ListMenuItem menuItems[MAX_RELEARNER_MOVES + 1];
+    u8 seStatus[MAX_RELEARNER_MOVES];        // Super Emerald: can this entry be taught now (SE_ENTRY_*)
+    u16 seAux[MAX_RELEARNER_MOVES];          // TM/HM number or tutor offer index of the entry
+    u8 seNames[MAX_RELEARNER_MOVES][MOVE_NAME_LENGTH + 13];     // entry names, greyed out when they cannot be taught
     u8 mainTask;
     u8 numMenuChoices;
     u8 numToShowAtOnce;
@@ -528,6 +571,8 @@ static void RedrawMoveList(void)
 
 static void UIEndTask(u8 taskId)
 {
+    if (gSpecialVar_Result == TRUE && SE_UsingExtendedLists() && gMoveRelearnerState == MOVE_RELEARNER_TUTOR_MOVES)
+        SE_PayTutorOffer(sSeSelectedOffer);
     if (gSpecialVar_Result == TRUE && ShouldConsumeTmItem(gTasks[taskId].tMove))
     {
         enum Item item = GetTMHMItemIdFromMoveId(gTasks[taskId].tMove);
@@ -695,6 +740,17 @@ static void Task_MoveRelearner_HandleInput(u8 taskId)
         MoveRelearnerPrintMessage(gStringVar4);
         break;
     default:
+        if (SE_UsingExtendedLists())
+        {
+            s32 index = SE_GetSelectedIndex();
+            if (sMoveRelearnerStruct->seStatus[index] != SE_ENTRY_OK)
+            {
+                PlaySE(SE_FAILURE);
+                SE_PrintEntryStatus(index);
+                break;
+            }
+            sSeSelectedOffer = (gMoveRelearnerState == MOVE_RELEARNER_TUTOR_MOVES) ? sMoveRelearnerStruct->seAux[index] : 0;
+        }
         PlaySE(SE_SELECT);
         RemoveScrollArrows();
         StringCopy(gStringVar2, GetMoveName(itemId));
@@ -702,7 +758,25 @@ static void Task_MoveRelearner_HandleInput(u8 taskId)
         gTasks[taskId].tMove = GetCurrentSelectedMove();
         gTasks[taskId].tState = GetLearnMoveStartAfterPromptState();
         const u8 *message = gText_MoveRelearnerTeachMoveConfirm;
-        if (ShouldConsumeTmItem(gTasks[taskId].tMove))
+        if (SE_UsingExtendedLists() && gMoveRelearnerState == MOVE_RELEARNER_TUTOR_MOVES)
+        {
+            const struct SeTutorOffer *offer = &sSeTutorOffers[sSeSelectedOffer];
+            u8 *dst = StringCopy(gStringVar3, COMPOUND_STRING("Teach {STR_VAR_2}?\n"));
+            if (offer->bp != 0)
+            {
+                dst = SE_AppendCost(dst, offer);
+                dst = StringCopy(dst, COMPOUND_STRING(" will be paid."));
+            }
+            else if (offer->cost[0].item != ITEM_NONE)
+                dst = StringCopy(dst, COMPOUND_STRING("The shards shown will be paid."));
+            else if (offer->onceFlag != 0)
+                dst = StringCopy(dst, COMPOUND_STRING("It's free, but only once."));
+            else
+                dst = StringCopy(dst, COMPOUND_STRING("It's free."));
+            *dst = EOS;
+            message = gStringVar3;
+        }
+        else if (ShouldConsumeTmItem(gTasks[taskId].tMove))
         {
             enum Item item = GetTMHMItemIdFromMoveId(gTasks[taskId].tMove);
             StringCopy(gStringVar3, GetItemName(item));
@@ -721,6 +795,11 @@ static s32 GetCurrentSelectedMove(void)
 
 static void ShowTeachMoveText(void)
 {
+    if (SE_UsingExtendedLists())
+    {
+        SE_PrintEntryStatus(SE_GetSelectedIndex());
+        return;
+    }
     StringExpandPlaceholders(gStringVar4, gText_TeachWhichMoveToPkmn);
     FillWindowPixelBuffer(RELEARNERWIN_MSG, 0x11);
     AddTextPrinterParameterized(RELEARNERWIN_MSG, FONT_NORMAL, gStringVar4, 0, 1, 0, NULL);
@@ -786,6 +865,16 @@ static void CreateLearnableMovesList(void)
     s32 i;
 
     struct BoxPokemon *boxmon = GetSelectedBoxMonFromPcOrParty();
+    if (SE_UsingExtendedLists())
+    {
+        sMoveRelearnerStruct->numMenuChoices = SE_BuildList(boxmon, gMoveRelearnerState, sMoveRelearnerStruct->movesToLearn,
+                                                            sMoveRelearnerStruct->seStatus, sMoveRelearnerStruct->seAux);
+        for (i = 0; i < sMoveRelearnerStruct->numMenuChoices; i++)
+            sMoveRelearnerStruct->menuItems[i].id = sMoveRelearnerStruct->movesToLearn[i];
+        SE_FillEntryNames();
+    }
+    else
+    {
     if (gRelearnMode == RELEARN_MODE_SCRIPT || sRelearnTypes[gMoveRelearnerState].isActive())
         sMoveRelearnerStruct->numMenuChoices = sRelearnTypes[gMoveRelearnerState].getMoves(boxmon, sMoveRelearnerStruct->movesToLearn);
 
@@ -796,6 +885,7 @@ static void CreateLearnableMovesList(void)
     {
         sMoveRelearnerStruct->menuItems[i].name = GetMoveName(sMoveRelearnerStruct->movesToLearn[i]);
         sMoveRelearnerStruct->menuItems[i].id = sMoveRelearnerStruct->movesToLearn[i];
+    }
     }
 
     GetBoxMonData(boxmon, MON_DATA_NICKNAME, gStringVar1);
@@ -1060,6 +1150,8 @@ static bool32 HasRelearnerLevelUpMoves(struct BoxPokemon *boxMon)
 
 static bool32 HasRelearnerEggMoves(struct BoxPokemon *boxMon)
 {
+    if (SE_UsingExtendedLists())
+        return SE_HasEntries(boxMon, MOVE_RELEARNER_EGG_MOVES);
     enum Species species = GetBoxMonData(boxMon, MON_DATA_SPECIES);
     while (GetSpeciesPreEvolution(species) != SPECIES_NONE)
         species = GetSpeciesPreEvolution(species);
@@ -1080,6 +1172,8 @@ static bool32 HasRelearnerEggMoves(struct BoxPokemon *boxMon)
 
 static bool32 HasRelearnerTMMoves(struct BoxPokemon *boxMon)
 {
+    if (SE_UsingExtendedLists())
+        return SE_HasEntries(boxMon, MOVE_RELEARNER_TM_MOVES);
     enum Species species = GetBoxMonData(boxMon, MON_DATA_SPECIES);
     for (u32 i = 0; i < NUM_ALL_MACHINES; i++)
     {
@@ -1105,6 +1199,8 @@ static bool32 HasRelearnerTMMoves(struct BoxPokemon *boxMon)
 
 static bool32 HasRelearnerTutorMoves(struct BoxPokemon *boxMon)
 {
+    if (SE_UsingExtendedLists())
+        return SE_HasEntries(boxMon, MOVE_RELEARNER_TUTOR_MOVES);
     enum Species species = GetBoxMonData(boxMon, MON_DATA_SPECIES);
     for (u32 i = 0; gTutorMoves[i] != MOVE_UNAVAILABLE; i++)
     {
@@ -1127,15 +1223,372 @@ static bool32 IsLevelUpMoveRelearnerActive(void)
 
 static bool32 IsEggMoveRelearnerActive(void)
 {
+    if (SE_UsingExtendedLists())
+        return TRUE;
     return (FlagGet(P_FLAG_EGG_MOVES) || P_ENABLE_MOVE_RELEARNERS);
 }
 
 static bool32 IsTMMoveRelearnerActive(void)
 {
+    if (SE_UsingExtendedLists())
+        return TRUE;
     return (P_TM_MOVES_RELEARNER || P_ENABLE_MOVE_RELEARNERS);
 }
 
 static bool32 IsTutorMoveRelearnerActive(void)
 {
+    if (SE_UsingExtendedLists())
+        return TRUE;
     return (FlagGet(P_FLAG_TUTOR_MOVES) || P_ENABLE_MOVE_RELEARNERS);
+}
+
+// ---------------------------------------------------------------------------
+// Super Emerald: summary-screen move lists (TM, egg and tutor moves)
+// ---------------------------------------------------------------------------
+
+static bool32 SE_UsingExtendedLists(void)
+{
+    return gRelearnMode != RELEARN_MODE_SCRIPT;
+}
+
+static bool32 SE_IsTutorMet(u32 tutor)
+{
+    if (sSeMoveTutors[tutor].metFlag != 0)
+        return FlagGet(sSeMoveTutors[tutor].metFlag);
+    if (tutor < 16)
+        return (VarGet(VAR_SE_TUTORS_MET_LO) >> tutor) & 1;
+    return (VarGet(VAR_SE_TUTORS_MET_HI) >> (tutor - 16)) & 1;
+}
+
+// se_tutor_met <id>: the player has talked to that tutor, so the summary screen may use it
+void SE_ScrCmd_TutorMet(struct ScriptContext *ctx)
+{
+    u32 tutor = ScriptReadByte(ctx);
+    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
+    if (tutor < 16)
+        VarSet(VAR_SE_TUTORS_MET_LO, VarGet(VAR_SE_TUTORS_MET_LO) | (1 << tutor));
+    else if (tutor < SE_TUTOR_COUNT)
+        VarSet(VAR_SE_TUTORS_MET_HI, VarGet(VAR_SE_TUTORS_MET_HI) | (1 << (tutor - 16)));
+}
+
+static u32 SE_OfferStatus(u32 index, struct BoxPokemon *mon)
+{
+    const struct SeTutorOffer *offer = &sSeTutorOffers[index];
+    u32 i;
+
+    if (!SE_IsTutorMet(offer->tutor))
+        return SE_ENTRY_LOCKED;
+    if (offer->onceFlag != 0 && FlagGet(offer->onceFlag))
+        return SE_ENTRY_USED;
+    if (offer->maxFriendship && GetBoxMonData(mon, MON_DATA_FRIENDSHIP) < MAX_FRIENDSHIP)
+        return SE_ENTRY_FRIEND;
+    if (offer->bp != 0 && gSaveBlock2Ptr->frontier.battlePoints < offer->bp)
+        return SE_ENTRY_POOR;
+    for (i = 0; i < ARRAY_COUNT(offer->cost); i++)
+    {
+        if (offer->cost[i].item != ITEM_NONE && !CheckBagHasItem(offer->cost[i].item, offer->cost[i].count))
+            return SE_ENTRY_POOR;
+    }
+    return SE_ENTRY_OK;
+}
+
+static u32 SE_StatusRank(u32 status)
+{
+    switch (status)
+    {
+    case SE_ENTRY_OK:      return 0;
+    case SE_ENTRY_POOR:
+    case SE_ENTRY_FRIEND:  return 1;
+    case SE_ENTRY_USED:    return 2;
+    default:               return 3;
+    }
+}
+
+u32 SE_BuildList(struct BoxPokemon *mon, enum MoveRelearnerStates state, u16 *moves, u8 *status, u16 *aux)
+{
+    enum Species species = GetBoxMonData(mon, MON_DATA_SPECIES);
+    u32 n = 0, i, j;
+
+    switch (state)
+    {
+    default:
+    case MOVE_RELEARNER_LEVEL_UP_MOVES:
+        n = GetRelearnerLevelUpMoves(mon, moves);
+        for (i = 0; i < n; i++)
+        {
+            status[i] = SE_ENTRY_OK;
+            aux[i] = 0;
+        }
+        break;
+    case MOVE_RELEARNER_EGG_MOVES:
+    {
+        const u16 *eggMoves;
+        while (GetSpeciesPreEvolution(species) != SPECIES_NONE)
+            species = GetSpeciesPreEvolution(species);
+        eggMoves = GetSpeciesEggMoves(species);
+        for (i = 0; eggMoves[i] != MOVE_UNAVAILABLE && n < MAX_RELEARNER_MOVES; i++)
+        {
+            moves[n] = eggMoves[i];
+            status[n] = BoxMonKnowsMove(mon, eggMoves[i]) ? SE_ENTRY_KNOWN : SE_ENTRY_EGG;
+            aux[n] = 0;
+            n++;
+        }
+        break;
+    }
+    case MOVE_RELEARNER_TM_MOVES:
+        for (i = 0; i < NUM_ALL_MACHINES && n < MAX_RELEARNER_MOVES; i++)
+        {
+            enum Item item = GetTMHMItemId(i + 1);
+            enum Move move = GetTMHMMoveId(i + 1);
+            if (move == MOVE_NONE || !CanLearnTeachableMove(species, move))
+                continue;
+            moves[n] = move;
+            aux[n] = i + 1;
+            if (BoxMonKnowsMove(mon, move))
+                status[n] = SE_ENTRY_KNOWN;
+            else if (!CheckBagHasItem(item, 1))
+                status[n] = SE_ENTRY_TM_MISSING;
+            else
+                status[n] = SE_ENTRY_OK;
+            n++;
+        }
+        break;
+    case MOVE_RELEARNER_TUTOR_MOVES:
+        for (i = 0; i < ARRAY_COUNT(sSeTutorOffers) && n < MAX_RELEARNER_MOVES; i++)
+        {
+            enum Move move = sSeTutorOffers[i].move;
+            u32 st;
+            bool32 seen = FALSE;
+            for (j = 0; j < n; j++)
+            {
+                if (moves[j] == move)
+                    seen = TRUE;
+            }
+            if (seen || !CanLearnTeachableMove(species, move))
+                continue;
+            // the best offer for this move: one that works now, else the closest to working
+            aux[n] = i;
+            st = SE_OfferStatus(i, mon);
+            for (j = i + 1; j < ARRAY_COUNT(sSeTutorOffers); j++)
+            {
+                if (sSeTutorOffers[j].move == move)
+                {
+                    u32 st2 = SE_OfferStatus(j, mon);
+                    if (SE_StatusRank(st2) < SE_StatusRank(st))
+                    {
+                        st = st2;
+                        aux[n] = j;
+                    }
+                }
+            }
+            moves[n] = move;
+            status[n] = BoxMonKnowsMove(mon, move) ? SE_ENTRY_KNOWN : st;
+            n++;
+        }
+        break;
+    }
+    return n;
+}
+
+static bool32 SE_HasEntries(struct BoxPokemon *mon, enum MoveRelearnerStates state)
+{
+    u16 moves[MAX_RELEARNER_MOVES];
+    u8 status[MAX_RELEARNER_MOVES];
+    u16 aux[MAX_RELEARNER_MOVES];
+    if (GetBoxMonData(mon, MON_DATA_IS_EGG))
+        return FALSE;
+    return SE_BuildList(mon, state, moves, status, aux) != 0;
+}
+
+static const u8 sText_SeGrey[] = _("{COLOR LIGHT_GRAY}{SHADOW WHITE}");
+static const u8 sText_SeNormal[] = _("{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}");
+
+static void SE_FillEntryNames(void)
+{
+    u32 i;
+    for (i = 0; i < sMoveRelearnerStruct->numMenuChoices; i++)
+    {
+        u8 *dst = sMoveRelearnerStruct->seNames[i];
+        if (sMoveRelearnerStruct->seStatus[i] != SE_ENTRY_OK)
+            dst = StringCopy(dst, sText_SeGrey);
+        dst = StringCopy(dst, GetMoveName(sMoveRelearnerStruct->movesToLearn[i]));
+        if (sMoveRelearnerStruct->seStatus[i] != SE_ENTRY_OK)
+            StringCopy(dst, sText_SeNormal); // the list cursor is printed after the name
+        sMoveRelearnerStruct->menuItems[i].name = sMoveRelearnerStruct->seNames[i];
+    }
+}
+
+static s32 SE_GetSelectedIndex(void)
+{
+    return sMoveRelearnerScrollState.listRow + sMoveRelearnerScrollState.listOffset;
+}
+
+static u8 *SE_AppendCost(u8 *dst, const struct SeTutorOffer *offer)
+{
+    u32 i;
+    bool32 any = FALSE, shards = TRUE;
+
+    if (offer->bp != 0)
+    {
+        dst = ConvertIntToDecimalStringN(dst, offer->bp, STR_CONV_MODE_LEFT_ALIGN, 3);
+        return StringCopy(dst, COMPOUND_STRING(" BP"));
+    }
+    for (i = 0; i < ARRAY_COUNT(offer->cost); i++)
+    {
+        u16 item = offer->cost[i].item;
+        if (item == ITEM_NONE)
+            continue;
+        if (any)
+            dst = StringCopy(dst, COMPOUND_STRING(", "));
+        any = TRUE;
+        dst = ConvertIntToDecimalStringN(dst, offer->cost[i].count, STR_CONV_MODE_LEFT_ALIGN, 2);
+        *dst++ = CHAR_SPACE;
+        switch (item)
+        {
+        case ITEM_RED_SHARD:    dst = StringCopy(dst, COMPOUND_STRING("Red")); break;
+        case ITEM_BLUE_SHARD:   dst = StringCopy(dst, COMPOUND_STRING("Blue")); break;
+        case ITEM_YELLOW_SHARD: dst = StringCopy(dst, COMPOUND_STRING("Yellow")); break;
+        case ITEM_GREEN_SHARD:  dst = StringCopy(dst, COMPOUND_STRING("Green")); break;
+        default:
+            shards = FALSE;
+            dst = StringCopy(dst, GetItemName(item));
+            break;
+        }
+    }
+    if (any && shards)
+        dst = StringCopy(dst, COMPOUND_STRING(" Shards"));
+    if (!any)
+        dst = StringCopy(dst, offer->onceFlag != 0 ? COMPOUND_STRING("free, only once") : COMPOUND_STRING("free"));
+    return dst;
+}
+
+// The bottom window, for the highlighted entry
+static void SE_PrintEntryStatus(s32 index)
+{
+    u8 buf[96];
+    u8 *dst = buf;
+    u32 status;
+    const struct SeTutorOffer *offer;
+
+    if (index < 0 || index >= sMoveRelearnerStruct->numMenuChoices - 1) // CANCEL
+    {
+        StringExpandPlaceholders(gStringVar4, gText_TeachWhichMoveToPkmn);
+        FillWindowPixelBuffer(RELEARNERWIN_MSG, 0x11);
+        AddTextPrinterParameterized(RELEARNERWIN_MSG, FONT_NORMAL, gStringVar4, 0, 1, 0, NULL);
+        return;
+    }
+    status = sMoveRelearnerStruct->seStatus[index];
+    offer = &sSeTutorOffers[sMoveRelearnerStruct->seAux[index]];
+
+    switch (gMoveRelearnerState)
+    {
+    case MOVE_RELEARNER_LEVEL_UP_MOVES:
+        dst = StringCopy(dst, COMPOUND_STRING("Learned by level: free.\n{SELECT_BUTTON} TM, EGG and TUTOR moves"));
+        break;
+    case MOVE_RELEARNER_EGG_MOVES:
+        if (status == SE_ENTRY_KNOWN)
+            dst = StringCopy(dst, COMPOUND_STRING("{STR_VAR_1} already\nknows this move."));
+        else
+            dst = StringCopy(dst, COMPOUND_STRING("Egg move: hatch an Egg from a\nparent that knows it (Day Care)."));
+        break;
+    case MOVE_RELEARNER_TM_MOVES:
+        dst = StringCopy(dst, GetItemName(GetTMHMItemId(sMoveRelearnerStruct->seAux[index])));
+        if (status == SE_ENTRY_KNOWN)
+            dst = StringCopy(dst, COMPOUND_STRING(": {STR_VAR_1}\nalready knows this move."));
+        else if (status == SE_ENTRY_TM_MISSING)
+            dst = StringCopy(dst, COMPOUND_STRING(" is not in your BAG.\nFind it to teach this move."));
+        else
+            dst = StringCopy(dst, COMPOUND_STRING(" is in your BAG.\n{A_BUTTON} Teach it"));
+        break;
+    case MOVE_RELEARNER_TUTOR_MOVES:
+        if (status == SE_ENTRY_KNOWN)
+        {
+            dst = StringCopy(dst, COMPOUND_STRING("{STR_VAR_1} already\nknows this move."));
+            break;
+        }
+        if (status == SE_ENTRY_LOCKED)
+        {
+            dst = StringCopy(dst, COMPOUND_STRING("Talk to the tutor at\n"));
+            dst = StringCopy(dst, sSeMoveTutors[offer->tutor].place);
+            dst = StringCopy(dst, COMPOUND_STRING(" first."));
+            break;
+        }
+        dst = StringCopy(dst, sSeMoveTutors[offer->tutor].place);
+        if (status == SE_ENTRY_POOR && offer->bp != 0)
+        {
+            dst = StringCopy(dst, COMPOUND_STRING(" (you have "));
+            dst = ConvertIntToDecimalStringN(dst, gSaveBlock2Ptr->frontier.battlePoints, STR_CONV_MODE_LEFT_ALIGN, 5);
+            dst = StringCopy(dst, COMPOUND_STRING(" BP)"));
+        }
+        else if (status == SE_ENTRY_POOR)
+        {
+            dst = StringCopy(dst, COMPOUND_STRING(" (not enough)"));
+        }
+        dst = StringCopy(dst, COMPOUND_STRING(":\n"));
+        if (status == SE_ENTRY_USED)
+            dst = StringCopy(dst, COMPOUND_STRING("taught already (only once)."));
+        else if (status == SE_ENTRY_FRIEND)
+            dst = StringCopy(dst, COMPOUND_STRING("only to a very friendly POKéMON."));
+        else
+        {
+            dst = SE_AppendCost(dst, offer);
+        }
+        break;
+    default:
+        break;
+    }
+    *dst = EOS;
+    StringExpandPlaceholders(gStringVar4, buf);
+    FillWindowPixelBuffer(RELEARNERWIN_MSG, 0x11);
+    AddTextPrinterParameterized(RELEARNERWIN_MSG, FONT_NARROW, gStringVar4, 0, 1, 0, NULL);
+}
+
+// Called by the list's cursor callback (menu_specialized.c)
+void SE_RelearnerCursorMoved(s32 itemId)
+{
+    s32 i;
+    if (sMoveRelearnerStruct == NULL || !SE_UsingExtendedLists() || sMoveRelearnerStruct->numMenuChoices == 0)
+        return;
+    for (i = 0; i < sMoveRelearnerStruct->numMenuChoices - 1; i++)
+    {
+        if (sMoveRelearnerStruct->movesToLearn[i] == itemId)
+            break;
+    }
+    SE_PrintEntryStatus(i); // past the last move: CANCEL
+}
+
+// Title of the battle-move window: which list is shown (SELECT changes it)
+const u8 *SE_RelearnerListTitle(void)
+{
+    if (!SE_UsingExtendedLists())
+        return gText_MoveRelearnerBattleMoves;
+    switch (gMoveRelearnerState)
+    {
+    case MOVE_RELEARNER_EGG_MOVES:   return COMPOUND_STRING("EGG MOVES");
+    case MOVE_RELEARNER_TM_MOVES:    return COMPOUND_STRING("TM MOVES");
+    case MOVE_RELEARNER_TUTOR_MOVES: return COMPOUND_STRING("TUTOR MOVES");
+    default:                         return COMPOUND_STRING("LEVEL MOVES");
+    }
+}
+
+// The move was learned: pay the tutor or mark its once-only lesson
+static void SE_PayTutorOffer(u32 index)
+{
+    const struct SeTutorOffer *offer = &sSeTutorOffers[index];
+    u32 i;
+
+    if (offer->onceFlag != 0)
+        FlagSet(offer->onceFlag);
+    if (offer->bp != 0)
+    {
+        if (gSaveBlock2Ptr->frontier.battlePoints < offer->bp)
+            gSaveBlock2Ptr->frontier.battlePoints = 0;
+        else
+            gSaveBlock2Ptr->frontier.battlePoints -= offer->bp;
+    }
+    for (i = 0; i < ARRAY_COUNT(offer->cost); i++)
+    {
+        if (offer->cost[i].item != ITEM_NONE)
+            RemoveBagItem(offer->cost[i].item, offer->cost[i].count);
+    }
 }

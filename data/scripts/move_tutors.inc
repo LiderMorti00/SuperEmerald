@@ -1,4 +1,5 @@
 SlateportCity_PokemonFanClub_EventScript_SwaggerTutor::
+	se_tutor_met 0 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	move_tutor MOVE_SWAGGER, MoveTutor_Text_SwaggerTeach, MoveTutor_Text_SwaggerWhichMon, MoveTutor_EventScript_SwaggerDeclined, MoveTutor_EventScript_SwaggerTaught, FLAG_MOVE_TUTOR_TAUGHT_SWAGGER
@@ -16,6 +17,7 @@ MoveTutor_EventScript_SwaggerTaught::
 	end
 
 MauvilleCity_EventScript_RolloutTutor::
+	se_tutor_met 1 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	move_tutor MOVE_ROLLOUT, MoveTutor_Text_RolloutTeach, MoveTutor_Text_RolloutWhichMon, MoveTutor_EventScript_RolloutDeclined, MoveTutor_EventScript_RolloutTaught, FLAG_MOVE_TUTOR_TAUGHT_ROLLOUT
@@ -33,6 +35,7 @@ MoveTutor_EventScript_RolloutTaught::
 	end
 
 VerdanturfTown_PokemonCenter_1F_EventScript_FuryCutterTutor::
+	se_tutor_met 2 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	move_tutor MOVE_FURY_CUTTER, MoveTutor_Text_FuryCutterTeach, MoveTutor_Text_FuryCutterWhichMon, MoveTutor_EventScript_FuryCutterDeclined, MoveTutor_EventScript_FuryCutterTaught, FLAG_MOVE_TUTOR_TAUGHT_FURY_CUTTER
@@ -49,6 +52,7 @@ MoveTutor_EventScript_FuryCutterTaught::
 	end
 
 LavaridgeTown_House_EventScript_MimicTutor::
+	se_tutor_met 3 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	move_tutor MOVE_MIMIC, MoveTutor_MimicTeach, MoveTutor_Text_MimicWhichMon, MoveTutor_EventScript_MimicDeclined, MoveTutor_EventScript_MimicTaught, FLAG_MOVE_TUTOR_TAUGHT_MIMIC
@@ -65,6 +69,7 @@ MoveTutor_EventScript_MimicTaught::
 	end
 
 FallarborTown_Mart_EventScript_MetronomeTutor::
+	se_tutor_met 4 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	move_tutor MOVE_METRONOME, MoveTutor_Text_MetronomeTeach, MoveTutor_Text_MetronomeWhichMon, MoveTutor_EventScript_MetronomeDeclined, MoveTutor_EventScript_MetronomeTaught, FLAG_MOVE_TUTOR_TAUGHT_METRONOME
@@ -81,6 +86,7 @@ MoveTutor_EventScript_MetronomeTaught::
 	end
 
 FortreeCity_House2_EventScript_SleepTalkTutor::
+	se_tutor_met 5 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	move_tutor MOVE_SLEEP_TALK, MoveTutor_Text_SleepTalkTeach, MoveTutor_Text_SleepTalkWhichMon, MoveTutor_EventScript_SleepTalkDeclined, MoveTutor_EventScript_SleepTalkTaught, FLAG_MOVE_TUTOR_TAUGHT_SLEEP_TALK
@@ -97,6 +103,7 @@ MoveTutor_EventScript_SleepTalkTaught::
 	end
 
 LilycoveCity_DepartmentStoreRooftop_EventScript_SubstituteTutor::
+	se_tutor_met 6 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	move_tutor MOVE_SUBSTITUTE, MoveTutor_Text_SubstituteTeach, MoveTutor_Text_SubstituteWhichMon, MoveTutor_EventScript_SubstituteDeclined, MoveTutor_EventScript_SubstituteTaught, FLAG_MOVE_TUTOR_TAUGHT_SUBSTITUTE
@@ -113,6 +120,7 @@ MoveTutor_EventScript_SubstituteTaught::
 	end
 
 MossdeepCity_EventScript_DynamicPunchTutor::
+	se_tutor_met 7 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	move_tutor MOVE_DYNAMIC_PUNCH, MoveTutor_Text_DynamicPunchTeach, MoveTutor_Text_DynamicPunchWhichMon, MoveTutor_EventScript_DynamicPunchDeclined, MoveTutor_EventScript_DynamicPunchTaught, FLAG_MOVE_TUTOR_TAUGHT_DYNAMICPUNCH
@@ -129,6 +137,7 @@ MoveTutor_EventScript_DynamicPunchTaught::
 	end
 
 SootopolisCity_PokemonCenter_1F_EventScript_DoubleEdgeTutor::
+	se_tutor_met 8 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	move_tutor MOVE_DOUBLE_EDGE, MoveTutor_Text_DoubleEdgeTeach, MoveTutor_Text_DoubleEdgeWhichMon, MoveTutor_EventScript_DoubleEdgeDeclined, MoveTutor_EventScript_DoubleEdgeTaught, FLAG_MOVE_TUTOR_TAUGHT_DOUBLE_EDGE
@@ -145,6 +154,7 @@ MoveTutor_EventScript_DoubleEdgeTaught::
 	end
 
 PacifidlogTown_PokemonCenter_1F_EventScript_ExplosionTutor::
+	se_tutor_met 9 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	move_tutor MOVE_EXPLOSION, MoveTutor_Text_ExplosionTeach, MoveTutor_Text_ExplosionWhichMon, MoveTutor_EventScript_ExplosionDeclined, MoveTutor_EventScript_ExplosionTaught, FLAG_MOVE_TUTOR_TAUGHT_EXPLOSION

@@ -8,6 +8,7 @@ Route210_House_EventScript_SNDracoMeteor_Bye::
 	end
 
 Route210_House_EventScript_SNDracoMeteor::
+	se_tutor_met 22 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	msgbox Route210_House_EventScript_SNDracoMeteor_Hello, MSGBOX_YESNO

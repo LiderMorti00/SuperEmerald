@@ -443,6 +443,8 @@
 #define VAR_SE_HEAL_JOHTO             0x504C
 #define VAR_SE_HEAL_HOENN             0x504D
 #define VAR_SE_HEAL_SINNOH            0x504E
+#define VAR_SE_TUTORS_MET_LO          0x504F // move tutors the player has talked to (bits 0-15, SE_TUTOR_*)
+#define VAR_SE_TUTORS_MET_HI          0x5050 // bits 16-31
 
 #define SPECIAL_VARS_START            0x8000
 // special vars

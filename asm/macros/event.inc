@@ -2890,6 +2890,12 @@
 	.endm
 
 	@ Sets the move relearner state
+	@ Super Emerald: the player has talked to move tutor <id> (SE_TUTOR_*), so the summary screen can use it
+	.macro se_tutor_met id:req
+	callnative SE_ScrCmd_TutorMet, requests_effects=1
+	.byte \id
+	.endm
+
 	.macro setmoverelearnerstate state:req
 	callnative ScrCmd_setmoverelearnerstate, requests_effects=1
 	.2byte \state

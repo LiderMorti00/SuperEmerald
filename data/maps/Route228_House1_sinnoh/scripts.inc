@@ -8,6 +8,7 @@ Route228_House1_EventScript_SNUltimate_Bye::
 	end
 
 Route228_House1_EventScript_SNUltimate::
+	se_tutor_met 21 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	msgbox Route228_House1_EventScript_SNUltimate_Hello, MSGBOX_YESNO

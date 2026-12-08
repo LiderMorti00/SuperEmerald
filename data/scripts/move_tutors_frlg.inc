@@ -29,6 +29,7 @@ EventScript_DoubleEdgeTaught::
 	end
 
 EventScript_ThunderWaveTutor::
+	se_tutor_met 10 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 .if I_REUSABLE_TMS == FALSE
@@ -179,6 +180,7 @@ EventScript_MegaKickTaught::
 	end
 
 EventScript_DreamEaterTutor::
+	se_tutor_met 11 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 .if I_REUSABLE_TMS == FALSE
@@ -209,6 +211,7 @@ EventScript_DreamEaterTaught::
 	end
 
 EventScript_SoftboiledTutor::
+	se_tutor_met 12 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 .if I_REUSABLE_TMS == FALSE
@@ -329,6 +332,7 @@ EventScript_SeismicTossTaught::
 	end
 
 EventScript_CounterTutor::
+	se_tutor_met 13 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 .if I_REUSABLE_TMS == FALSE
@@ -359,6 +363,7 @@ EventScript_CounterTaught::
 	end
 
 EventScript_MetronomeTutor::
+	se_tutor_met 14 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 .if I_REUSABLE_TMS == FALSE

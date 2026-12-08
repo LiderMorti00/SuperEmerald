@@ -3044,3 +3044,34 @@ In mGBA: **prepared** = warp hook, flags or a test-only wild battle hook; nothin
 - Night lights in the Lilycove Sinnoh tileset come from `08.pla` (palette 8, colour 2) and `09.pla` (palette 9, colours 9-11). Colour 10 of palette 8 is used only by that glass tile, so it is added to `08.pla`: the new glass lights up at night.
 - Colour 2 of palette 8 is the glass of the other Pastoria buildings, but in these houses it was also the lavender band at the bottom of the wall, which lit up yellow at night. Tiles 0x233, 0x240, 0x250, 0x242 and 0x252 (used only by the house metatiles 0x245-0x257) now draw that band with colour 15 of palette 8, which held an unused orange and now has the same lavender (172,189,246). By day nothing changes; at night only the glass is lit.
 - mGBA (prepared, Pastoria at 12:00 and 22:00): by day the houses look as the owner drew them; at night the window glass is yellow and the wall band dark, on the houses at (24-27,19-22) and (36-39,31-34).
+
+## Pass 16: quality-of-life requests from zztung11 and ModernSilver1 (8 Dec 2026)
+
+### Block 1: TM, egg and tutor moves from the summary screen
+
+- START on the moves page still opens the free level-up relearner. SELECT now cycles LEVEL MOVES → EGG MOVES → TM MOVES → TUTOR MOVES (lists with no entries are skipped). The title of the left window names the list; the bottom window explains the highlighted entry.
+- TM MOVES: every TM/HM the species can learn. Moves taught by a TM in the Bag are in black and go through the normal confirm/replace flow; missing TMs and moves already known are grey ("TM01 is not in your BAG.", "already knows this move"). TMs are reusable (`I_REUSABLE_TMS`), so nothing is consumed, as before.
+- EGG MOVES: the egg moves of the first stage of the species, for reference. There is no egg-move service in the game, so the window explains breeding at the Day Care and the entries cannot be selected.
+- TUTOR MOVES: the moves of the game's tutors (`src/data/se_move_tutors.h`, made by `tools/sfr/se/gen_tutor_table.py` from the tutor scripts: 23 tutors, 78 offers). A tutor can be used from the summary once the player has talked to it (`se_tutor_met` at the start of each tutor script; bits in `VAR_SE_TUTORS_MET_LO/HI` 0x504F/0x5050, the Frontier tutors use their own met flags). The window gives the place and the price, or what is missing: "Talk to the tutor at … first", "taught already (only once)", "only to a very friendly POKéMON", "(not enough)", "(you have N BP)". When a move has several tutors, the one that can teach it now is shown.
+- Payment: shards, Poké Doll and BP are taken, and once-only lessons marked, only after "learned X!" (`UIEndTask`, `gSpecialVar_Result`). Cancelling at the YES/NO, at "Stop trying?" or with B on the replace screen keeps everything.
+- Found and fixed while testing: the Sinnoh tutors (Route 212, Snowpoint, Survival Area shards, Route 228 ultimate moves, Route 210 Draco Meteor) open the box through `MoveTutor_EventScript_OpenBox`, which `make_tutors.py` did not recognise, so their moves were missing from the teachable learnsets and nobody could learn Draco Meteor, Frenzy Plant, Sucker Punch, Knock Off… from them. The helper now also looks for that call.
+- Two Island's relearner now resets the list to level-up moves (the summary screen may leave another list selected); Fallarbor and the generic relearner already did.
+
+mGBA results (prepared saves: a new game with the party and Bag set by a test-only start, the summary opened from the party menu):
+
+| Case | Result |
+| --- | --- |
+| Pikachu Lv100, TM23 Iron Tail in the Bag | black, "TM23 is in your BAG. Ⓐ Teach it"; YES → four moves → "Should a move be deleted?" NO → "Stop trying?" YES → not learned, TM still in the Bag; then taught over Light Screen, list rebuilt with Iron Tail grey |
+| Missing TM (TM01, TM32) | grey, "is not in your BAG", A does nothing |
+| Move already known (Thunderbolt) | grey, "Pikachu already knows this move" |
+| Incompatible Pokémon (Magikarp, knows its level moves) | no "START RELEARN" prompt; incompatible TMs never listed |
+| Tutor met (Silph Thunder Wave, Mauville Rollout) | black, "SILPH CO. 2F: free", "MAUVILLE CITY: free, only once" |
+| Tutor not met (Counter, Mimic, Metronome…) | grey, "Talk to the tutor at CELADON DEPT. STORE first." |
+| Rollout cancelled at the replace step | not learned, `FLAG_MOVE_TUTOR_TAUGHT_ROLLOUT` still 0; taught over Discharge → flag 1, the entry turns grey |
+| Snorlax, Rollout already taught, Survival Area not met | "MAUVILLE CITY: taught already (only once)" |
+| Shard tutor, Route 212 met, 2 Red 6 Blue | Ice Punch "2 Red, 6 Blue Shards"; confirm "The shards shown will be paid."; cancelled with NO and with B on the replace screen → shards kept; taught → shards gone, Fire Punch "(not enough)" |
+| BP tutor, 30 BP | Mega Punch "24 BP"; Counter "BATTLE FRONTIER (you have 30 BP): 48 BP"; cancelled with B on the replace screen → BP kept; taught → Seismic Toss (24) turns grey |
+| Draco Meteor (Route 210 met), Dragonite friendship 50 / 255 | "only to a very friendly POKéMON" / "ROUTE 210 HOUSE: free" |
+| Played: talking to the Mauville Rollout tutor | `VAR_SE_TUTORS_MET_LO` 0 → 2 |
+
+Source checks: `make check-se` 0 problems; `npc_audit.py` 0 / 26 doubtful; `make check TESTS="SE"` 30/30 (new `test/se_move_lists.c`: 5 tests for TM, egg, tutor met/used, shard/BP price, Sinnoh teachables and friendship).

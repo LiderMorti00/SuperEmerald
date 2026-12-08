@@ -57,6 +57,7 @@ Route212_House_EventScript_SNShardTutor_Menu::
 	goto Route212_House_EventScript_SNShardTutor_Bye
 
 Route212_House_EventScript_SNShardTutor::
+	se_tutor_met 18 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	msgbox Route212_House_EventScript_SNShardTutor_Hello, MSGBOX_YESNO

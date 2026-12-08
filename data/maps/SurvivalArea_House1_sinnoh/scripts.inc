@@ -51,6 +51,7 @@ SurvivalArea_House1_EventScript_SNShardTutor_Menu::
 	goto SurvivalArea_House1_EventScript_SNShardTutor_Bye
 
 SurvivalArea_House1_EventScript_SNShardTutor::
+	se_tutor_met 20 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_Hello, MSGBOX_YESNO

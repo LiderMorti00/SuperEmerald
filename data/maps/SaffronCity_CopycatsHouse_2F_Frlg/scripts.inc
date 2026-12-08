@@ -18,6 +18,7 @@ SaffronCity_CopycatsHouse_2F_EventScript_Doll::
 	end
 
 SaffronCity_CopycatsHouse_2F_EventScript_Copycat::
+	se_tutor_met 15 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	checkitem ITEM_POKE_DOLL

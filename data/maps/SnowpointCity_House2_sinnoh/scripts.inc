@@ -41,6 +41,7 @@ SnowpointCity_House2_EventScript_SNShardTutor_Menu::
 	goto SnowpointCity_House2_EventScript_SNShardTutor_Bye
 
 SnowpointCity_House2_EventScript_SNShardTutor::
+	se_tutor_met 19 @ SE_TUTOR_* id: the summary screen can use this tutor now
 	lock
 	faceplayer
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_Hello, MSGBOX_YESNO

@@ -46,6 +46,7 @@ TwoIsland_House_EventScript_AskTutorMon::
 
 TwoIsland_House_EventScript_ChooseMonToTutor::
 	msgbox TwoIsland_House_Text_TutorWhichMon
+	setmoverelearnerstate MOVE_RELEARNER_LEVEL_UP_MOVES @ Super Emerald: the summary screen may have left another list
 	special ChooseMonForMoveRelearner
 	goto_if_ge VAR_0x8004, PARTY_SIZE, TwoIsland_House_EventScript_EndTutorMove
 	special IsSelectedMonEgg
