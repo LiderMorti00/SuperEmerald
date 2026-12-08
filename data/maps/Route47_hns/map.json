@@ -11,7 +11,6 @@
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
-  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
@@ -22,7 +21,6 @@
   ],
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_HIKER_HNS",
       "x": 89,
       "y": 39,
@@ -36,7 +34,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CAMPER_HNS",
       "x": 71,
       "y": 37,
@@ -50,7 +47,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL_HNS",
       "x": 72,
       "y": 43,
@@ -64,7 +60,6 @@
       "flag": "FLAG_ITEM_ROUTE47_REVIVE"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F_HNS",
       "x": 86,
       "y": 29,
@@ -78,7 +73,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M_HNS",
       "x": 86,
       "y": 30,
@@ -92,7 +86,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL_HNS",
       "x": 59,
       "y": 33,
@@ -106,7 +99,6 @@
       "flag": "FLAG_ITEM_ROUTE47_WHITE_FLUTE"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAGE_HNS",
       "x": 40,
       "y": 45,
@@ -120,7 +112,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M_HNS",
       "x": 57,
       "y": 15,
@@ -134,7 +125,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_F_HNS",
       "x": 58,
       "y": 15,
@@ -148,7 +138,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL_HNS",
       "x": 82,
       "y": 11,
@@ -162,7 +151,6 @@
       "flag": "FLAG_ITEM_ROUTE47_PEARL"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL_HNS",
       "x": 30,
       "y": 16,
@@ -176,7 +164,6 @@
       "flag": "FLAG_ITEM_ROUTE47_STARDUST"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SEEL",
       "x": 82,
       "y": 58,
@@ -190,7 +177,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SEEL",
       "x": 86,
       "y": 58,
@@ -204,7 +190,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SEEL",
       "x": 84,
       "y": 59,
@@ -218,7 +203,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SEEL",
       "x": 35,
       "y": 59,
@@ -232,7 +216,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SEEL",
       "x": 34,
       "y": 58,
@@ -246,7 +229,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_STARYU",
       "x": 65,
       "y": 55,
@@ -260,7 +242,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_CHINCHOU",
       "x": 54,
       "y": 55,
@@ -274,7 +255,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_CHINCHOU",
       "x": 103,
       "y": 55,
@@ -288,7 +268,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_LANTURN",
       "x": 115,
       "y": 48,
@@ -302,7 +281,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_FEAROW",
       "x": 100,
       "y": 31,
@@ -316,7 +294,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_FEAROW",
       "x": 46,
       "y": 37,
@@ -330,7 +307,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MILTANK",
       "x": 86,
       "y": 4,
@@ -344,7 +320,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MILTANK",
       "x": 84,
       "y": 5,
@@ -358,7 +333,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_CHANSEY",
       "x": 82,
       "y": 4,
@@ -372,7 +346,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_CHANSEY",
       "x": 87,
       "y": 5,
@@ -386,7 +359,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GLOOM",
       "x": 23,
       "y": 21,
@@ -400,7 +372,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_FARFETCHD",
       "x": 24,
       "y": 23,
@@ -414,7 +385,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_RATICATE",
       "x": 37,
       "y": 12,
@@ -428,7 +398,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_DITTO",
       "x": 21,
       "y": 25,
@@ -442,7 +411,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_FARFETCHD",
       "x": 64,
       "y": 24,
@@ -456,7 +424,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
       "x": 51,
       "y": 8,
@@ -470,7 +437,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL_HNS",
       "x": 33,
       "y": 10,
@@ -485,7 +451,6 @@
     },
     {
       "local_id": "LOCALID_SE_LEG_OKIDOGI",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(OKIDOGI)",
       "x": 70,
       "y": 30,
@@ -578,5 +543,6 @@
       "quantity": 0,
       "underfoot": false
     }
-  ]
+  ],
+  "floor_number": 0
 }
