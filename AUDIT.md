@@ -3472,3 +3472,25 @@ Found by the guide generator (`tools/sfr/se/gen_guide.py`): no item ball, gift, 
 Also: the two redundant `waitstate` after `special ChoosePartyMon` in `data/scripts/se_wonder_trade.inc` are removed. The macro already ignored them (build warning), so the ROM is byte-identical for that part.
 
 Status: source and build checked (CRC32 F862F2CB, `make check-se` 0 problems, 52/52 SE tests). Prepared: not yet played in the emulator.
+
+## Pass 24: GitHub issues #4 and #5, Feebas, nature and gender Psychic (9 Dec 2026)
+
+### Issue #5: no experience when a Pokémon faints from poison (ModernSilver)
+- Cause (pokeemerald-expansion): `DoEndTurnEffects` skips to the trainer slides as soon as `gBattleOutcome` is set. Residual damage (poison, Toxic, burn, Leech Seed...) runs `checkteamslost`, which sets `B_OUTCOME_WON` when the last wild Pokémon faints, so `ENDTURN_FAINTED_MON_ACTIONS` (the experience step) never ran.
+- Fix (`src/battle_end_turn.c`): with a decided outcome, the end of turn jumps to `ENDTURN_FAINTED_MON_ACTIONS` first (resetting the per-battler counters, otherwise the loop stepped past it), then to the slides.
+- Tests: `test/se_exp_status.c` (poison, Toxic, burn, Leech Seed in wild battles). The test runner plays trainer battles as recorded battles, which never give experience, so trainer battles are not covered by an automated test; the code path is the same.
+- Full suite: 5679 passed. Two failures not related: "Item descriptions fit" (Rydel's bike text, already failing) and "AI thinking time (doubles, no flags)" (also fails with the previous `battle_end_turn.c`).
+
+### Issue #4: Steven invisible after Petalburg Gym (ModernSilver)
+- Not invisible: after Norman, Wally's dad takes the player into his house for HM03; the Mega Ring scene starts when the player walks out of Wally's house (7,6), but Steven always walked to the Gym door (15,10), off screen.
+- Fix (`data/maps/PetalburgCity/scripts.inc`): at Wally's door Steven starts at (7,10) and walks up to (7,7); at any other place, the old Gym-door scene. Path checked walkable in the layout.
+- Steven now also says that a few stones fell on Route 114 and that the starter's stone may be there (Sceptilite, Blazikenite and Swampertite are there).
+- Prepared: test ROM warping a real save (f9nut's, Route 102) to Wally's door with `VAR_SE_MEGA_RING_STATE` 1: Steven walks up visible and the dialogue starts.
+
+### Feebas (question)
+- Route 119: 1% with the Super Rod anywhere, plus Emerald's six Feebas tiles (50%, any rod). Source.
+
+### Nature and gender Psychic (zztung11's suggestion; one NPC, outside Hoenn)
+- Goldenrod Pokémon Center (10,3), Psychic (`OBJ_EVENT_GFX_PSYCHIC_M_HNS`). Free. Choose a party Pokémon, then Nature (list of the 25 with their effects, like a mint: hidden nature, stats recalculated) or Gender.
+- Gender: `SE_SetBoxMonPersonality` (`src/pokemon.c`) changes the low byte of the personality and moves the four substructures to their new order; shininess and the hidden nature are set again; the checksum is a sum and stays valid. Species with one gender or none are refused; Eggs are refused.
+- Tests: `test/se_trait_changer.c`. Prepared: nature change played in the test ROM (list, message, new nature).

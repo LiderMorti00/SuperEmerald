@@ -157,6 +157,9 @@ gSpecials::
 	def_special SE_WonderTradeUsesBattles
 	def_special SE_WonderTradeToggleClockMode
 	def_special SE_WonderTradeCheckMon
+	def_special SE_TraitCheckMon
+	def_special SE_TraitSetNature
+	def_special SE_TraitSwapGender
 	def_special SE_WonderTradeCreate
 	def_special SE_WonderTradeDone
 	def_special SE_WonderTradeBufferReceived

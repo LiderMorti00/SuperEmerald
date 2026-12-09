@@ -761,14 +761,19 @@ PetalburgCity_Text_ImLookingForTalentedTrainers:
 	.string "I'm sorry to have taken your time.$"
 
 @ Super Emerald: as in ORAS, Steven gives the Mega Ring after Norman's Gym
+@ Super Emerald: Steven comes to the door the player walks out of. After Norman, Wally's dad
+@ takes the player into his house first, so the scene usually starts at Wally's door (7,6)
+@ (issue #4: Steven walked to the Gym, off screen).
 PetalburgCity_EventScript_StevenMegaRing::
 	lockall
-	setobjectxyperm LOCALID_PETALBURG_STEVEN, 15, 14
+	getplayerxy VAR_0x8004, VAR_0x8005
+	call_if_eq VAR_0x8004, 7, PetalburgCity_EventScript_StevenSetWallysDoor
+	call_if_ne VAR_0x8004, 7, PetalburgCity_EventScript_StevenSetGymDoor
 	clearflag FLAG_HIDE_PETALBURG_CITY_STEVEN
 	addobject LOCALID_PETALBURG_STEVEN
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
-	applymovement LOCALID_PETALBURG_STEVEN, PetalburgCity_Movement_StevenApproach
-	waitmovement 0
+	call_if_eq VAR_0x8004, 7, PetalburgCity_EventScript_StevenApproachWallysDoor
+	call_if_ne VAR_0x8004, 7, PetalburgCity_EventScript_StevenApproachGymDoor
 	msgbox PetalburgCity_Text_StevenMegaRing, MSGBOX_DEFAULT
 	giveitem ITEM_MEGA_RING
 	msgbox PetalburgCity_Text_StevenExplainMegaRing, MSGBOX_DEFAULT
@@ -780,6 +785,32 @@ PetalburgCity_EventScript_StevenMegaRing::
 	setvar VAR_SE_MEGA_RING_STATE, 2
 	releaseall
 	end
+
+PetalburgCity_EventScript_StevenSetWallysDoor::
+	setobjectxyperm LOCALID_PETALBURG_STEVEN, 7, 10
+	setobjectxy LOCALID_PETALBURG_STEVEN, 7, 10
+	return
+
+PetalburgCity_EventScript_StevenSetGymDoor::
+	setobjectxyperm LOCALID_PETALBURG_STEVEN, 15, 14
+	setobjectxy LOCALID_PETALBURG_STEVEN, 15, 14
+	return
+
+PetalburgCity_EventScript_StevenApproachWallysDoor::
+	applymovement LOCALID_PETALBURG_STEVEN, PetalburgCity_Movement_StevenApproachShort
+	waitmovement 0
+	return
+
+PetalburgCity_EventScript_StevenApproachGymDoor::
+	applymovement LOCALID_PETALBURG_STEVEN, PetalburgCity_Movement_StevenApproach
+	waitmovement 0
+	return
+
+PetalburgCity_Movement_StevenApproachShort:
+	walk_up
+	walk_up
+	walk_up
+	step_end
 
 PetalburgCity_Movement_StevenApproach:
 	walk_up
@@ -820,5 +851,8 @@ PetalburgCity_Text_StevenExplainMegaRing:
 	.string "it MEGA EVOLVE once per battle.\p"
 	.string "The shower scattered them all over\n"
 	.string "Hoenn. Keep your eyes open!\p"
+	.string "A few fell on Route 114, past\n"
+	.string "Fallarbor Town. The stone for your\l"
+	.string "first partner might be there!\p"
 	.string "Well, I'm off to look for rare\n"
 	.string "stones. See you around, {PLAYER}{KUN}!$"

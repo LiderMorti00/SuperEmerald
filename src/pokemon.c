@@ -1801,6 +1801,30 @@ u8 GetBoxMonGender(struct BoxPokemon *boxMon)
         return MON_MALE;
 }
 
+// Super Emerald: gives a mon a new personality value and keeps what the old one decided
+// apart from gender: the substructures move to their new order, and shininess and the
+// (hidden) nature are set again. The checksum is a sum, so the new order keeps it.
+void SE_SetBoxMonPersonality(struct BoxPokemon *boxMon, u32 personality)
+{
+    union PokemonSubstruct substructs[4];
+    u32 oldPersonality = boxMon->personality;
+    bool32 isShiny = GetBoxMonData(boxMon, MON_DATA_IS_SHINY);
+    u32 nature = GetBoxMonData(boxMon, MON_DATA_HIDDEN_NATURE);
+    u32 i;
+
+    if (personality == oldPersonality)
+        return;
+    DecryptBoxMon(boxMon);
+    for (i = 0; i < 4; i++)
+        substructs[i] = *GetSubstruct(boxMon, oldPersonality, i);
+    boxMon->personality = personality;
+    for (i = 0; i < 4; i++)
+        *GetSubstruct(boxMon, personality, i) = substructs[i];
+    EncryptBoxMon(boxMon);
+    SetBoxMonData(boxMon, MON_DATA_IS_SHINY, &isShiny);
+    SetBoxMonData(boxMon, MON_DATA_HIDDEN_NATURE, &nature);
+}
+
 u8 GetGenderFromSpeciesAndPersonality(enum Species species, u32 personality)
 {
     switch (gSpeciesInfo[species].genderRatio)

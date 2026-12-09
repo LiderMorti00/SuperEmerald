@@ -803,6 +803,7 @@ void DeleteFirstMoveAndGiveMoveToMon(struct Pokemon *mon, enum Move move);
 void DeleteFirstMoveAndGiveMoveToBoxMon(struct BoxPokemon *boxMon, enum Move move);
 u32 CountAliveMonsInBattle(u8 caseId, enum BattlerId battler);
 u8 GetMonGender(struct Pokemon *mon);
+void SE_SetBoxMonPersonality(struct BoxPokemon *boxMon, u32 personality);
 u8 GetBoxMonGender(struct BoxPokemon *boxMon);
 u8 GetGenderFromSpeciesAndPersonality(enum Species species, u32 personality);
 bool32 IsPersonalityFemale(enum Species species, u32 personality);
