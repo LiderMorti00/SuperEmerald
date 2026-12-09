@@ -3365,3 +3365,94 @@ Source checks: `make check-se` 0 problems, `npc_audit.py` 0 / 26, no new text ov
 - DexNav (Maxl8): the Pokémon fled as soon as the player got close. Creeping is holding A while moving, but with Auto Run on, the run branch in `src/field_player_avatar.c` came first, so the player ran even with A held and the Pokémon fled ("moved too fast"). Creeping (DexNav search + A held) is now checked before running.
 - Detector rate (Toonposter): hidden Pokémon are checked every 50 steps with a 40% chance (upstream 100 steps, 25%): about 125 steps on average instead of 400.
 - Source checks: build without warnings, `make check TESTS="SE"` 47/47, `make check-se` 0 problems. Not played in mGBA: the three changes.
+
+## Pass 22: Hisuian forms in Sinnoh (9 Dec 2026)
+Request: Hisuian forms and their evolutions live in Sinnoh as natives, in the places Legends: Arceus has them; fitting trainers use them; Pokémon that evolve in Sinnoh take the Hisuian branch.
+
+### Evolutions
+- `GetEvolutionRegion()` (include/regions.h) returns `REGION_HISUI` in Sinnoh, so the table's "in Hisui" conditions apply there:
+  - Petilil + Sun Stone → Hisuian Lilligant;
+  - Quilava 36 → Hisuian Typhlosion; Dewott 36 → Hisuian Samurott; Dartrix 36 → Hisuian Decidueye;
+  - Rufflet 54 → Hisuian Braviary; Goomy 40 → Hisuian Sliggoo; Bergmite 37 → Hisuian Avalugg.
+- Outside Sinnoh the normal branch applies. Hisuian forms keep their own evolutions anywhere:
+  - Growlithe-H + Fire Stone; Voltorb-H + Leaf Stone; Zorua-H 30;
+  - Sneasel-H with Razor Claw by day → Sneasler; Qwilfish-H knowing Barb Barrage → Overqwil; Sliggoo-H in rain or fog → Goodra-H.
+- New Legends: Arceus evolutions:
+  - Stantler using Psyshield Bash 20 times → Wyrdeer;
+  - Basculin White-Striped taking 294 recoil damage → Basculegion;
+  - Scyther + Black Augurite → Kleavor;
+  - Ursaring + Peat Block at night → Ursaluna.
+  - Black Augurite and Peat Block: Celadon Dept. Store 4F; Razor Claw: Route 224, Victory Road, Galactic HQ.
+- Stantler had no way to learn Psyshield Bash, so Wyrdeer was impossible. It now learns it at Lv 21, as in Legends: Arceus (`gen_9.h`).
+- Pokédex: the Hisui condition reads "in Sinnoh" / "outside Sinnoh".
+
+### Wild (`tools/sfr/se/sinnoh_hisui_wild.py`, from arrival in Sinnoh, normal and post-League tables)
+
+| Legends: Arceus place | Sinnoh map | Species |
+| --- | --- | --- |
+| Obsidian Fieldlands | Route 202 (grass) | Stantler |
+| Fieldlands lakes | Lake Verity (Super Rod) | Basculin White-Striped |
+| Ramanas Island | Route 205 South (Good Rod) | Qwilfish-H |
+| Tranquility Cove | Route 213 (Super Rod) | Qwilfish-H |
+| Cobalt Coastlands | Route 222 (Super Rod) | Basculin White-Striped |
+| Veilstone Cape | Route 214 (grass) | Growlithe-H |
+| Sacred Plaza | Route 210 North (grass) | Voltorb-H |
+| Celestica Trail | Route 211 East (grass) | Sneasel-H |
+| Sonorous Path | Route 211 West (grass) | Teddiursa |
+| Coronet Highlands | Mt. Coronet outside south (grass) | Rufflet |
+| Rainy marsh | Route 212 North (grass) | Goomy |
+| Cottonsedge Prairie | Route 212 South (grass) | Petilil |
+| Bonechill Wastes | Route 217 (grass) | Zorua-H |
+| Avalugg's Legacy | Route 217 (grass) | Avalugg-H |
+| Alabaster Icelands | Route 216 (grass) | Bergmite |
+| Lake Acuity | Acuity Lakefront (grass) | Braviary-H |
+
+- Each species takes a 4-5% slot (Super Rod 15%, Good Rod 20%) whose species also has another slot in that table, at that slot's levels.
+- The Iron Island Qwilfish is now the Hisuian one; normal Qwilfish stays in Johto and Kanto. Normal Sneasel stays on Route 216 and at Lake Acuity, as in Legends: Arceus's Icelands.
+- Wonder Trade (Jubilife, after 4 Sinnoh badges): added Growlithe-H, Voltorb-H, Qwilfish-H, Sneasel-H, Zorua-H, Petilil, Rufflet, Goomy, Bergmite, Basculin White-Striped, Stantler.
+- `sinnoh_wild_additions.py` was not re-run: it rebuilds the post-League tables from the normal ones and would undo later edits (it changed Route 228 and Trophy Garden in a trial run, which was reverted).
+
+### Trainers (`tools/sfr/se/sinnoh_hisui_trainers.py`)
+Gym Leaders and Elite Four, first battle: added before the ace, at the level of the second-strongest Pokémon. Rematch: replaces the weakest non-ace Pokémon, at its level.
+
+| Trainer | Hisuian Pokémon | Rematch replaces |
+| --- | --- | --- |
+| Roark | Arcanine-H 74 | Probopass |
+| Gardenia | Lilligant-H 74 | Jumpluff |
+| Maylene | Sneasler 75 | Hitmontop |
+| Wake | Basculegion 74 | Sharpedo |
+| Fantina | Zoroark-H 74 | Banette |
+| Byron | Goodra-H 74 | Skarmory |
+| Candice | Avalugg-H 74 | Mamoswine |
+| Volkner | Electrode-H 74 | Jolteon |
+| Aaron | Kleavor 79 | Yanmega |
+| Bertha | Ursaluna 80 | Whiscash |
+| Flint | Typhlosion-H 82 | Greninja |
+| Lucian | Braviary-H 83 | Mr. Mime |
+
+Cynthia, Lucas and Team Galactic are unchanged.
+
+Route trainers (37): one Hisuian Pokémon each, chosen by class. Added to teams of 1-2, or replacing the weakest non-last Pokémon in teams of 3+:
+- Black Belt / Ninja Boy: Sneasler, Zoroark-H.
+- Battle Girl, Aroma Lady, Lass: Lilligant-H.
+- Fisherman: Overqwil, Basculegion.
+- Skier: Avalugg-H, Zoroark-H.
+- Hiker: Arcanine-H, Kleavor, Ursaluna.
+- Bird Keeper: Braviary-H.
+- Ruin Maniac: Electrode-H, Kleavor.
+- Psychic: Wyrdeer, Braviary-H.
+- Ranger: Ursaluna, Wyrdeer, Decidueye-H.
+- Dragon Tamer: Goodra-H.
+- Ace Trainer: Kleavor, Decidueye-H, Goodra-H.
+- Veteran: Typhlosion-H, Samurott-H.
+
+Arcanine and Electrode on Sinnoh teams are the Hisuian ones (keeping held items). Moves are written only where the team already lists moves, and every move was checked against the species' learnsets.
+
+### Checks
+- Source: build without warnings; `make check-se` 0 problems; `make check TESTS="SE"` 52/52. New `test/se_sinnoh_hisui.c` covers:
+  - Sinnoh evolving as Hisui;
+  - Petilil in Sinnoh and in Hoenn;
+  - the level branches;
+  - Hisuian forms evolving outside Sinnoh;
+  - Psyshield Bash in Stantler's learnset.
+- Not played in mGBA: wild encounters, trainer battles, evolutions in the field.

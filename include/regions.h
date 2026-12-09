@@ -54,10 +54,15 @@ static inline bool32 IsInSevii(void)
     return IsInKanto() && GetKantoSubregion(gMapHeader.regionMapSectionId) != KANTO_SUBREGION_KANTO;
 }
 
-// Super Emerald: evolution conditions "in Alola" (Raichu, Exeggutor, Marowak) apply in the Sevii Islands
+// Super Emerald: evolution conditions "in Alola" (Raichu, Exeggutor, Marowak) apply in the Sevii Islands,
+// and those "in Hisui" (Lilligant, Typhlosion, Samurott, Decidueye, Braviary, Sliggoo, Avalugg) in Sinnoh
 static inline enum Region GetEvolutionRegion(void)
 {
-    return IsInSevii() ? REGION_ALOLA : GetCurrentRegion();
+    if (IsInSevii())
+        return REGION_ALOLA;
+    if (IsInSinnoh())
+        return REGION_HISUI;
+    return GetCurrentRegion();
 }
 
 #define IS_FRLG_MAP_LAYOUT (gMapHeader.mapLayout->isFrlg)
