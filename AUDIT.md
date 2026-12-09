@@ -3353,3 +3353,9 @@ Checked against the HM lists for FireRed/LeafGreen, HeartGold/SoulSilver and Dia
 Already without HMs: Ember Spa (Rock Smash), Icefall Cave, Ilex Forest, Cianwood, Ecruteak, Route 42, Rocket HQ, Route 36, Pallet Town, Eterna, Veilstone, Lost Tower, Great Marsh, Sunyshore. Saves that already got one of these HMs keep it.
 
 Source checks: `make check-se` 0 problems, `npc_audit.py` 0 / 26, no new text over 208 px.
+
+## Pass 20: DexNav registration can be cleared (9 Dec 2026)
+- Tester report: after registering a species with R in the DexNav there was no way to unregister it; the header kept "Search Tentacruel" in areas where it does not live.
+- Fix (`src/dexnav.c`): in the DexNav, R on the registered species or on an empty slot (X) clears the registration; the header goes back to "R REG. SELECT ITEMS".
+- mGBA (played): registered Tentacool (var set by hand) in Sootopolis, which has no Tentacool; R on an empty land slot → var 0x404E = 0, header reset. Not played: registering then clearing on the same species (the code path for registering is unchanged).
+- Detector mode (question from PokéCommunity): it is always on once the DexNav is obtained (Devon Corp 3F; older saves get it on load). Hidden Pokémon only appear on the 33 Hoenn maps with a hidden table (routes 101-134 with tables, Petalburg Woods, Granite Cave, Fiery Path, Jagged Pass, Meteor Falls, Mt. Pyre, Shoal Cave, Safari Zone South).

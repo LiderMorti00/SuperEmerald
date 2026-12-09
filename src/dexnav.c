@@ -2515,7 +2515,16 @@ static void Task_DexNavMain(u8 taskId)
         // check selection is valid. Play sound if invalid
         species = DexNavGetSpecies();
 
-        if (species != SPECIES_NONE)
+        // Super Emerald: R on the registered species, or on an empty slot, clears the registration
+        if (VarGet(DN_VAR_SPECIES) != 0
+         && (species == SPECIES_NONE
+          || VarGet(DN_VAR_SPECIES) == ((sDexNavUiDataPtr->environment << 14) | species)))
+        {
+            VarSet(DN_VAR_SPECIES, 0);
+            PrintSearchableSpecies(SPECIES_NONE);
+            PlaySE(SE_SELECT);
+        }
+        else if (species != SPECIES_NONE)
         {
             PrintSearchableSpecies(species);
             //PlaySE(SE_DEX_SEARCH);
