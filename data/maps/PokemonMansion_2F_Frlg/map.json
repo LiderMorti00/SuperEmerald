@@ -2,7 +2,7 @@
   "id": "MAP_POKEMON_MANSION_2F",
   "name": "PokemonMansion_2F_Frlg",
   "layout": "LAYOUT_POKEMON_MANSION_2F",
-  "music": "MUS_RG_POKE_MANSION",
+  "music": "MUS_RG_CINNABAR",
   "region_map_section": "MAPSEC_POKEMON_MANSION",
   "requires_flash": false,
   "weather": "WEATHER_SHADE",
@@ -88,15 +88,15 @@
       "dest_warp_id": "1"
     },
     {
-      "x": 6,
-      "y": 14,
+      "x": 13,
+      "y": 13,
       "elevation": 3,
       "dest_map": "MAP_POKEMON_MANSION_1F",
       "dest_warp_id": "3"
     },
     {
-      "x": 9,
-      "y": 14,
+      "x": 18,
+      "y": 13,
       "elevation": 3,
       "dest_map": "MAP_POKEMON_MANSION_3F",
       "dest_warp_id": "2"
