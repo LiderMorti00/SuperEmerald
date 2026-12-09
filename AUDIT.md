@@ -3456,3 +3456,19 @@ Arcanine and Electrode on Sinnoh teams are the Hisuian ones (keeping held items)
   - Hisuian forms evolving outside Sinnoh;
   - Psyshield Bash in Stantler's learnset.
 - Not played in mGBA: wild encounters, trainer battles, evolutions in the field.
+
+## Pass 23: TMs with no source sold in department stores (9 Dec 2026)
+Request: the 27 TMs that had no source anywhere go to the department stores of Celadon, Goldenrod, Lilycove and Veilstone.
+
+Found by the guide generator (`tools/sfr/se/gen_guide.py`): no item ball, gift, hidden item or mart had them. All are reusable and cost the price set in `src/data/items.h` (3000 for most).
+
+| Store | Clerk | TMs added |
+| --- | --- | --- |
+| Celadon Dept. Store 2F (Kanto) | TM clerk (existing list) | TM58 Endure, TM64 Explosion, TM73 Thunder Wave, TM75 Swords Dance, TM77 Psych Up, TM82 Sleep Talk, TM90 Substitute |
+| Goldenrod Dept. Store 5F (Johto) | clerk who only greeted before; now a TM shop | TM52 Focus Blast, TM54 False Swipe, TM56 Fling, TM60 Drain Punch, TM61 Will-O-Wisp, TM65 Shadow Claw, TM66 Payback |
+| Lilycove Dept. Store 4F (Hoenn) | left (attack) and right (defense) clerks | left: TM55 Brine, TM57 Charge Beam, TM68 Giga Impact, TM86 Grass Knot; right: TM51 Roost, TM67 Recycle |
+| Veilstone Dept. Store 3F (Sinnoh) | two clerks that used the generic Sinnoh mart | right: TM72 Avalanche, TM74 Gyro Ball, TM76 Stealth Rock, TM91 Flash Cannon; left: TM78 Captivate, TM83 Natural Gift, TM88 Pluck |
+
+Also: the two redundant `waitstate` after `special ChoosePartyMon` in `data/scripts/se_wonder_trade.inc` are removed. The macro already ignored them (build warning), so the ROM is byte-identical for that part.
+
+Status: source and build checked (CRC32 F862F2CB, `make check-se` 0 problems, 52/52 SE tests). Prepared: not yet played in the emulator.

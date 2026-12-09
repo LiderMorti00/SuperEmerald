@@ -56,6 +56,13 @@ CeladonCity_DepartmentStore_2F_TMs::
 	.2byte ITEM_TM31
 	.2byte ITEM_TM43
 	.2byte ITEM_TM45
+	.2byte ITEM_TM58
+	.2byte ITEM_TM64
+	.2byte ITEM_TM73
+	.2byte ITEM_TM75
+	.2byte ITEM_TM77
+	.2byte ITEM_TM82
+	.2byte ITEM_TM90
 	.2byte ITEM_NONE
 	release
 	end

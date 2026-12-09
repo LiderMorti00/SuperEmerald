@@ -39,16 +39,37 @@ VeilstoneCity_DepartmentStore_3F_Text_PtNpc3_0::
 VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc4::
 	lock
 	faceplayer
-	goto Sinnoh_EventScript_GenericMart
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart VeilstoneDeptStore3_Pokemart_TMs1
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
+
+	.align 2
+VeilstoneDeptStore3_Pokemart_TMs1:
+	.2byte ITEM_TM72
+	.2byte ITEM_TM74
+	.2byte ITEM_TM76
+	.2byte ITEM_TM91
+	pokemartlistend
 
 VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc5::
 	lock
 	faceplayer
-	goto Sinnoh_EventScript_GenericMart
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart VeilstoneDeptStore3_Pokemart_TMs2
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
+
+	.align 2
+VeilstoneDeptStore3_Pokemart_TMs2:
+	.2byte ITEM_TM78
+	.2byte ITEM_TM83
+	.2byte ITEM_TM88
+	pokemartlistend
 
 VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc6::
 	lock

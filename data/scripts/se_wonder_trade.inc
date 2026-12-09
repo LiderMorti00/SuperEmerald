@@ -51,7 +51,6 @@ SE_EventScript_WonderPokefan::
 	goto_if_eq VAR_RESULT, NO, SE_EventScript_WonderBye
 	msgbox SE_Text_WonderChooseMon, MSGBOX_DEFAULT
 	special ChoosePartyMon
-	waitstate
 	goto_if_ge VAR_0x8004, PARTY_SIZE, SE_EventScript_WonderBye
 	specialvar VAR_RESULT, SE_WonderTradeCheckMon
 	goto_if_eq VAR_RESULT, SE_WT_MON_EGG, SE_EventScript_WonderNoEgg
@@ -64,7 +63,6 @@ SE_EventScript_WonderPokefan::
 	setvar VAR_0x8005, 0
 	msgbox SE_Text_WonderSending, MSGBOX_DEFAULT
 	special DoInGameTradeScene
-	waitstate
 	special SE_WonderTradeDone
 	lock
 	faceplayer

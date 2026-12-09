@@ -98,8 +98,25 @@ GoldenrodDeptStore_Text_5FPokefanM::
     .string "original TRAINER's feelings for it.$"
 
 SE_J_GoldenrodCity_DepartmentStore_5F_hns_GoldenrodDeptStore5_EventScript_Clerk::
-	msgbox gText_HowMayIServeYou, MSGBOX_NPC
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart GoldenrodDeptStore5_Pokemart_TMs
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+GoldenrodDeptStore5_Pokemart_TMs:
+	.2byte ITEM_TM52
+	.2byte ITEM_TM54
+	.2byte ITEM_TM56
+	.2byte ITEM_TM60
+	.2byte ITEM_TM61
+	.2byte ITEM_TM65
+	.2byte ITEM_TM66
+	pokemartlistend
 
 GoldenrodDeptStore5_EventScript_Sign::
 	lock
