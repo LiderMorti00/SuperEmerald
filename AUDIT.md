@@ -3498,3 +3498,30 @@ Status: source and build checked (CRC32 F862F2CB, `make check-se` 0 problems, 52
 ### Feebas on Route 119 (ModernSilver's request)
 - Like Omega Ruby and Alpha Sapphire: on Route 119, any rod has a 5% chance of a Feebas (Lv 20–25) anywhere (`SE_IsRoute119FeebasBite`, `src/wild_encounter.c`). Emerald's six Feebas tiles (50%) and the 1% in the Super Rod table stay.
 - Test: `test/se_feebas.c`.
+
+## Pass 25: pokeemerald-expansion 1.18.0 (9 Dec 2026)
+
+Merged tag `expansion/1.18.0` (d3a8882). The repository already had upstream up to 10 Nov 2026 (83dc0468d6, Mining minigame); 71 commits were new.
+
+### Conflicts (4)
+| File | Resolution |
+| --- | --- |
+| `src/battle_script_commands.c` (Master Ball vs Ultra Beasts) | 1.18.0's fix, which is the same as ours (`ballId != BALL_MASTER`). |
+| `src/tv.c` (`DoTVShow`) | Kept the Super Emerald guard (skip a show that is out of range or inactive, never loop); 1.18.0 uses an `assertf` there, which shows a blue screen in our builds. |
+| `data/scripts/tv.inc` | 1.18.0's script: the slot stays in `VAR_0x8004` (same fix as ours); `GetSelectedTVShow` no longer exists. |
+| `src/frontier_util.c` (`GetFrontierTrainerName`) | Kept the PWT names (`SE_PwtCopyTrainerName`); the partner branch moved elsewhere in 1.18.0 ("partner cleanup"). |
+
+### Saves
+- No change to `SaveBlock1`/`SaveBlock2` in the 71 commits (`include/global*.h` untouched; the Safari rework was already merged).
+- Played: a Hoenn save (Route 102), a Sinnoh save (Valor Lakefront) and a Johto save (Goldenrod Pokémon Center) load, walk and open the menu.
+
+### Tests
+- Full suite: 5717 passed of 6138, 60/60 Super Emerald tests. Only failure: "Item descriptions fit" (Rydel's bike text, already failing). "AI thinking time (doubles, no flags)" passes again (1.18.0 speeds up the AI).
+
+### Played in mGBA (test ROMs with a warp or a battle started from a map script)
+- Double battle (Twins Gina & Mia) with status moves: Will-O-Wisp burn, burn damage, Growth, Absorb, sleep from disobedience (Lv 30, no badges: `B_OBEDIENCE_MECHANICS` unchanged).
+- PWT: a paused challenge resumes; save, walk to the room, opponent card, "Ready to start", arena intro, 6-against-6 battle against Lorelei, a faint and the party menu.
+- Hoenn Safari Zone: without a Pokéblock Case the attendant refuses (Emerald behaviour); with one, the player pays and enters the Safari Zone. Not reached: a Safari encounter.
+- TV with no show on the air: "Dad might like this program", then the TV closes. Not reached: a show on the air.
+- Note: an NPC added to a map is missing when a save made inside that same map is loaded (objects come from the save); it appears after leaving and entering again. Goldenrod Pokémon Center's Psychic is in the map file.
+- Test ROMs are not committed. A battle started from a map script with `LOCALID_NONE` shows an `applymovement` error screen (press START to continue); real trainers start from their own object and do not.
