@@ -15,13 +15,8 @@ EventScript_TV::
 EventScript_TryDoTVShow::
 	specialvar VAR_0x8004, GetRandomActiveShowIdx
 	goto_if_eq VAR_0x8004, 255, EventScript_MomDadMightLikeThis2
-	@ Super Emerald: upstream stored the show KIND in VAR_0x8004, so DoTVShow then read
-	@ tvShows[kind] (out of range for most kinds) instead of the chosen slot: garbage shows that
-	@ never finished froze the TV. The slot stays in VAR_0x8004; the kind goes in VAR_RESULT.
-	specialvar VAR_RESULT, GetSelectedTVShow
-	goto_if_ne VAR_RESULT, 0, EventScript_DoTVShow
-	@ An empty slot used to end here without releaseall, leaving the player frozen.
-	goto EventScript_MomDadMightLikeThis2
+	@ Super Emerald: VAR_0x8004 is the show's slot (1.18.0 fixed the old kind/slot mix-up the same way).
+	goto EventScript_DoTVShow
 	end
 
 EventScript_MomDadMightLikeThis1::

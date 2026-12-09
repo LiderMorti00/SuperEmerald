@@ -1355,7 +1355,7 @@ void SetNonVolatileStatus(enum BattlerId battlerAtk, enum BattlerId effectBattle
         gBattlescriptCurrInstr = BattleScript_MoveEffectBurn;
         break;
     case MOVE_EFFECT_FREEZE:
-        GetBattlerPartyState(effectBattler)->freezeTurns = 2;
+        GetBattlerPartyState(effectBattler)->freezeTurns = 0;
         gBattleMons[effectBattler].status1 |= STATUS1_FREEZE;
         gBattlescriptCurrInstr = BattleScript_MoveEffectFreeze;
         break;
@@ -1710,9 +1710,9 @@ static void Cmd_getexp(void)
             s32 viaSentIn = 0;
             s32 viaExpShare = 0;
 
-            for (u32 i = 0; i < PARTY_SIZE; i++)
+            for (enum PartySlot i = 0; i < PARTY_SIZE; i++)
             {
-                if (!IsValidForBattle(&gParties[B_TRAINER_PLAYER][i]))
+                if (!IsMonValidAndAliveForBattle(&gParties[B_TRAINER_PLAYER][i]))
                     continue;
                 if ((1u << i) & sentInBits)
                     viaSentIn++;
@@ -1814,7 +1814,7 @@ static void Cmd_getexp(void)
                     gBattleStruct->wildVictorySong++;
                 }
 
-                if (IsValidForBattle(&gParties[B_TRAINER_PLAYER][*expMonId]))
+                if (IsMonValidAndAliveForBattle(&gParties[B_TRAINER_PLAYER][*expMonId]))
                 {
                     if (wasSentOut)
                         gBattleStruct->battlerExpReward = GetSoftLevelCapExpValue(gParties[B_TRAINER_PLAYER][*expMonId].level, gBattleStruct->expValue);
@@ -1975,12 +1975,8 @@ static u32 CountAliveMonsForBattlerSide(enum BattlerId battler)
 
     for (enum PartySlot slot = 0; slot < PARTY_SIZE; slot++)
     {
-        if (GetMonData(&party[slot], MON_DATA_SPECIES) == SPECIES_NONE
-         || GetMonData(&party[slot], MON_DATA_HP) == 0
-         || GetMonData(&party[slot], MON_DATA_IS_EGG))
-        {
+        if (!IsMonValidAndAliveForBattle(&party[slot]))
             continue;
-        }
         aliveMons++;
     }
 
@@ -1988,14 +1984,10 @@ static u32 CountAliveMonsForBattlerSide(enum BattlerId battler)
     {
         struct Pokemon *partnerParty = GetBattlerParty(GetPartnerBattler(battler));
 
-        for (u32 slot = 0; slot < PARTY_SIZE; slot++)
+        for (enum PartySlot slot = 0; slot < PARTY_SIZE; slot++)
         {
-            if (GetMonData(&partnerParty[slot], MON_DATA_SPECIES) == SPECIES_NONE
-             || GetMonData(&partnerParty[slot], MON_DATA_HP) == 0
-             || GetMonData(&partnerParty[slot], MON_DATA_IS_EGG))
-            {
+            if (!IsMonValidAndAliveForBattle(&partnerParty[slot]))
                 continue;
-            }
             aliveMons++;
         }
     }
@@ -2014,7 +2006,7 @@ static u32 DoesPartyHaveBattleReadyMons(enum BattleTrainer trainer)
     {
         struct Pokemon mon = gParties[trainer][i];
 
-        if (!GetMonData(&mon, MON_DATA_SPECIES) || GetMonData(&mon, MON_DATA_IS_EGG))
+        if (!IsMonValidAndAliveForBattle(&mon))
             continue;
 
         if (HasAnyBattleFlags(BATTLE_TYPE_ARENA))
@@ -2026,8 +2018,7 @@ static u32 DoesPartyHaveBattleReadyMons(enum BattleTrainer trainer)
                 continue;
         }
 
-        if (GetMonData(&mon, MON_DATA_HP) > 0)
-            return TRUE;
+        return TRUE;
     }
 
     return FALSE;
@@ -2051,12 +2042,7 @@ static bool32 WillPlayerWhiteOutIfPartnerWinsAlone()
 
         if (j < PARTY_SIZE) continue;
 
-        struct Pokemon *fullPartyMon = GetSavedPlayerPartyMon(i);
-
-        if (!GetMonData(fullPartyMon, MON_DATA_SPECIES) || GetMonData(fullPartyMon, MON_DATA_IS_EGG))
-            continue;
-
-        if (GetMonData(fullPartyMon, MON_DATA_HP) > 0)
+        if (IsMonValidAndAliveForBattle(GetSavedPlayerPartyMon(i)))
             return FALSE;
     }
     return TRUE;
@@ -2713,7 +2699,7 @@ static bool32 IsValidSwitchIn(enum BattleTrainer trainer, enum PartySlot index)
         return FALSE;
 
     struct Pokemon *party = GetTrainerParty(trainer);
-    if (!IsValidForBattle(&party[index]))
+    if (!IsMonValidAndAliveForBattle(&party[index]))
         return FALSE;
 
     for (enum BattlerId i = 0; i < gBattlersCount; i++)
@@ -2845,7 +2831,9 @@ static void Cmd_switchinanim(void)
 
     gAbsentBattlerFlags &= ~(1u << battler);
 
-    BtlController_EmitSwitchInAnim(battler, B_COMM_TO_CONTROLLER, gBattlerPartyIndexes[battler], cmd->dontClearTransform, cmd->dontClearSubstitute);
+    bool32 shouldClearSub = cmd->dontClearSubstitute && gBattleMons[battler].volatiles.substitute;
+
+    BtlController_EmitSwitchInAnim(battler, B_COMM_TO_CONTROLLER, gBattlerPartyIndexes[battler], cmd->dontClearTransform, shouldClearSub);
     MarkBattlerForControllerExec(battler);
 
     gBattlescriptCurrInstr = cmd->nextInstr;
@@ -2877,9 +2865,7 @@ bool32 HasBattlerViablePartyMonsForSwitch(enum BattlerId battler)
 
     for (u32 mon = 0; mon < lastMonId; mon++)
     {
-        if (GetMonData(&party[mon], MON_DATA_HP) == 0
-         || GetMonData(&party[mon], MON_DATA_SPECIES) == SPECIES_NONE
-         || GetMonData(&party[mon], MON_DATA_IS_EGG)
+        if (!IsMonValidAndAliveForBattle(&party[mon])
          || (mon == gBattlerPartyIndexes[battlerIn1] && BattlersShareParty(battler, battlerIn1))
          || (mon == gBattlerPartyIndexes[battlerIn2] && BattlersShareParty(battler, battlerIn2)))
             continue;
@@ -3629,8 +3615,7 @@ static void Cmd_getmoneyreward(void)
             s32 i, count;
             for (i = 0; i < PARTY_SIZE; i++)
             {
-                if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES_OR_EGG) != SPECIES_NONE
-                && GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES_OR_EGG) != SPECIES_EGG)
+                if (IsMonValidForBattle(&gParties[B_TRAINER_PLAYER][i]))
                 {
                     if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_LEVEL) > sPartyLevel)
                         sPartyLevel = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_LEVEL);
@@ -3717,8 +3702,7 @@ static void Cmd_drawpartystatussummary(void)
 
     for (i = 0; i < PARTY_SIZE; i++)
     {
-        if (GetMonData(&party[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE
-            || GetMonData(&party[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_EGG)
+        if (!IsMonValidForBattle(&party[i]))
         {
             hpStatuses[i].hp = 0xFFFF;
             hpStatuses[i].status = 0;
@@ -3865,7 +3849,7 @@ static bool32 TryCheekPouch(enum BattlerId battler, enum Item itemId, const u8 *
     if (GetItemPocket(itemId) == POCKET_BERRIES
         && GetBattlerAbility(battler) == ABILITY_CHEEK_POUCH
         && !gBattleMons[battler].volatiles.healBlockTimer
-        && GetBattlerPartyState(battler)->ateBerry
+        && gSpecialStatuses[battler].ateBerry
         && !IsBattlerAtMaxHp(battler))
     {
         gBattlerAbility = battler;
@@ -4440,15 +4424,16 @@ static bool32 DefogClearHazards(enum BattleSide side, bool32 clear)
 
 bool32 TryDefogClear(enum BattlerId battlerAtk, bool32 clear)
 {
-    s32 i;
+    enum BattleSide atkSide = GetBattlerSide(battlerAtk);
+    enum BattleSide targetSide = GetBattlerSide(gBattlerTarget);
 
-    for (i = 0; i < NUM_BATTLE_SIDES; i++)
+    for (enum BattleSide side = 0; side < NUM_BATTLE_SIDES; side++)
     {
-        struct SideTimer *sideTimer = &gSideTimers[i];
-        u32 *sideStatuses = &gSideStatuses[i];
-        gBattleScripting.battler = i;
+        struct SideTimer *sideTimer = &gSideTimers[side];
+        u32 *sideStatuses = &gSideStatuses[side];
+        gBattleScripting.battler = (enum BattlerId) side;
 
-        if (GetBattlerSide(battlerAtk) != i)
+        if (targetSide == side)
         {
             DEFOG_CLEAR(SIDE_STATUS_REFLECT, reflectTimer, BattleScript_SideStatusWoreOff, MOVE_REFLECT);
             DEFOG_CLEAR(SIDE_STATUS_LIGHTSCREEN, lightscreenTimer, BattleScript_SideStatusWoreOff, MOVE_LIGHT_SCREEN);
@@ -4456,11 +4441,13 @@ bool32 TryDefogClear(enum BattlerId battlerAtk, bool32 clear)
             DEFOG_CLEAR(SIDE_STATUS_AURORA_VEIL, auroraVeilTimer, BattleScript_SideStatusWoreOff, MOVE_AURORA_VEIL);
             DEFOG_CLEAR(SIDE_STATUS_SAFEGUARD, safeguardTimer, BattleScript_SideStatusWoreOff, MOVE_SAFEGUARD);
         }
-        if (GetConfig(B_DEFOG_EFFECT_CLEARING) >= GEN_6)
+
+        if (GetConfig(B_DEFOG_EFFECT_CLEARING) >= GEN_6 && (atkSide == side || targetSide == side))
         {
-            if (DefogClearHazards(i, clear))
+            if (DefogClearHazards(side, clear))
                 return TRUE;
         }
+
         if (gBattleWeather & B_WEATHER_FOG)
         {
             if (clear)
@@ -4747,9 +4734,7 @@ static void Cmd_forcerandomswitch(void)
 
         for (enum PartySlot slot = 0; slot < PARTY_SIZE; slot++)
         {
-            if (GetMonData(&party[slot], MON_DATA_HP) == 0
-             || GetMonData(&party[slot], MON_DATA_SPECIES) == SPECIES_NONE
-             || GetMonData(&party[slot], MON_DATA_IS_EGG)
+            if (!IsMonValidAndAliveForBattle(&party[slot])
              || (slot == gBattlerPartyIndexes[battlerIn1])
              || (slot == gBattlerPartyIndexes[battlerIn2] && BattlersShareParty(battlerIn1, battlerIn2)))
             {
@@ -5160,7 +5145,6 @@ static void Cmd_tryactivateitem(void)
     case ACTIVATION_ON_STUFF_CHEEKS:
         gLastUsedItem = gBattleMons[battler].item;
         gBattleScripting.overrideBerryRequirements = 1;
-        GetBattlerPartyState(battler)->ateBerry = TRUE;
         ItemBattleEffects(battler, 0, GetItemHoldEffect(gBattleMons[battler].item), IsOnBerryActivation);
         gBattleScripting.overrideBerryRequirements = 0;
         break;
@@ -5540,14 +5524,8 @@ static void ComputeBallData(u32 wildMonBattler, u32 playerBattler, struct BallDa
     ball->flatBonus = 0;
     ball->guaranteedCapture = FALSE;
 
-    // Super Emerald: the Master Ball always catches, Ultra Beasts included (the Ultra Beast
-    // branch below used to return before reaching its case)
-    if (ballId == BALL_MASTER)
-    {
-        ball->guaranteedCapture = TRUE;
-        return;
-    }
-    if (gSpeciesInfo[battleMon->species].isUltraBeast)
+    // Super Emerald: the Master Ball always catches, Ultra Beasts included (1.18.0 fixes it the same way)
+    if (gSpeciesInfo[battleMon->species].isUltraBeast && ballId != BALL_MASTER)
     {
         if (ballId == BALL_BEAST)
             ball->multiplier = 500;
@@ -5558,6 +5536,7 @@ static void ComputeBallData(u32 wildMonBattler, u32 playerBattler, struct BallDa
         }
         return;
     }
+
     switch (ballId)
     {
     case BALL_GREAT:
@@ -7065,13 +7044,8 @@ enum PartySlot GetFirstFaintedPartyIndex(enum BattlerId battler)
     // Loop through to find fainted battler.
     for (enum PartySlot i = PARTY_SLOT_0; i < end; ++i)
     {
-        enum Species species = GetMonData(&party[i], MON_DATA_SPECIES_OR_EGG);
-        if (species != SPECIES_NONE
-            && species != SPECIES_EGG
-            && GetMonData(&party[i], MON_DATA_HP) == 0)
-        {
+        if (IsMonValidForBattle(&party[i]) && GetMonData(&party[i], MON_DATA_HP) == 0)
             return i;
-        }
     }
 
     return PARTY_SLOT_NONE;
@@ -7571,22 +7545,24 @@ void BS_JumpIfCommanderActive(void)
 
 static void UpdatePokeFlutePartyStatus(struct Pokemon* party, enum BattlerPosition position)
 {
-    s32 i;
     enum BattlerId battler;
-    u32 monToCheck, status;
-    enum Species species;
-    u16 abilityNum;
-    monToCheck = 0;
-    for (i = 0; i < PARTY_SIZE; i++)
+    u32 status;
+    u32 abilityNum;
+    u32 monToCheck = 0;
+
+    for (enum PartySlot slot = 0; slot < PARTY_SIZE; slot++)
     {
-        species = GetMonData(&party[i], MON_DATA_SPECIES_OR_EGG);
-        abilityNum = GetMonData(&party[i], MON_DATA_ABILITY_NUM);
-        status = GetMonData(&party[i], MON_DATA_STATUS);
-        if (species != SPECIES_NONE
-            && species != SPECIES_EGG
-            && status & AILMENT_FNT
-            && GetAbilityBySpecies(species, abilityNum) != ABILITY_SOUNDPROOF)
-            monToCheck |= (1 << i);
+        struct Pokemon *mon = &party[slot];
+
+        abilityNum = GetMonData(mon, MON_DATA_ABILITY_NUM);
+        status = GetMonData(mon, MON_DATA_STATUS);
+
+        if (IsMonValidForBattle(mon)
+         && status & AILMENT_FNT
+         && GetAbilityBySpecies(GetMonData(mon, MON_DATA_SPECIES_OR_EGG), abilityNum) != ABILITY_SOUNDPROOF)
+        {
+            monToCheck |= (1 << slot);
+        }
     }
     if (monToCheck)
     {
@@ -7609,6 +7585,7 @@ void BS_CheckPokeFlute(void)
         {
             gBattleMons[i].status1 &= ~STATUS1_SLEEP;
             gBattleMons[i].volatiles.nightmare = FALSE;
+            TryDeactivateSleepClause(i, gBattlerPartyIndexes[i]);
         }
     }
 
@@ -8735,12 +8712,13 @@ void BS_ConsumeBerry(void)
         return;
     }
     gBattleScripting.overrideBerryRequirements = 1;
-    GetBattlerPartyState(battler)->ateBerry = TRUE;
+
     if (ItemBattleEffects(battler, 0, GetItemHoldEffect(gLastUsedItem), IsOnBerryActivation))
     {
         gBattleScripting.overrideBerryRequirements = 2;
         return;
     }
+
     gBattlescriptCurrInstr = cmd->nextInstr;
 }
 
