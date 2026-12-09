@@ -910,7 +910,13 @@ static void PlayerNotOnBikeMoving(enum Direction direction, u16 heldKeys)
         return;
     }
 
-    if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_UNDERWATER)
+    if (FlagGet(DN_FLAG_SEARCHING) && (heldKeys & A_BUTTON))
+    {
+        // Super Emerald: creeping toward a DexNav Pokémon (A held) wins over running, so it also works with Auto Run
+        gPlayerAvatar.creeping = TRUE;
+        PlayerWalkSlow(direction);
+    }
+    else if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_UNDERWATER)
      && (((heldKeys & B_BUTTON) != 0) != (FlagGet(FLAG_SE_AUTO_RUN) != 0)) // Super Emerald: with Auto Run, B walks instead
      && FlagGet(FLAG_SYS_B_DASH)
      && IsRunningDisallowed(gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior) == 0
@@ -924,11 +930,6 @@ static void PlayerNotOnBikeMoving(enum Direction direction, u16 heldKeys)
 
         gPlayerAvatar.flags |= PLAYER_AVATAR_FLAG_DASH;
         return;
-    }
-    else if (FlagGet(DN_FLAG_SEARCHING) && (heldKeys & A_BUTTON))
-    {
-        gPlayerAvatar.creeping = TRUE;
-        PlayerWalkSlow(direction);
     }
     else
     {

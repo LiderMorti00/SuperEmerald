@@ -3359,3 +3359,9 @@ Source checks: `make check-se` 0 problems, `npc_audit.py` 0 / 26, no new text ov
 - Fix (`src/dexnav.c`): in the DexNav, R on the registered species or on an empty slot (X) clears the registration; the header goes back to "R REG. SELECT ITEMS".
 - mGBA (played): registered Tentacool (var set by hand) in Sootopolis, which has no Tentacool; R on an empty land slot → var 0x404E = 0, header reset. Not played: registering then clearing on the same species (the code path for registering is unchanged).
 - Detector mode (question from PokéCommunity): it is always on once the DexNav is obtained (Devon Corp 3F; older saves get it on load). Hidden Pokémon only appear on the 33 Hoenn maps with a hidden table (routes 101-134 with tables, Petalburg Woods, Granite Cave, Fiery Path, Jagged Pass, Meteor Falls, Mt. Pyre, Shoal Cave, Safari Zone South).
+
+## Pass 21: empty nickname, DexNav creeping with Auto Run, detector rate (9 Dec 2026)
+- Empty nickname: deleting the whole name and pressing OK left the Pokémon with a blank name. Upstream (#10942) changed `SaveInputText` to always copy the entry. Restored the vanilla check in `src/naming_screen.c`: an empty or all-space entry keeps the previous name (also for caught Pokémon, eggs, the player and boxes).
+- DexNav (Maxl8): the Pokémon fled as soon as the player got close. Creeping is holding A while moving, but with Auto Run on, the run branch in `src/field_player_avatar.c` came first, so the player ran even with A held and the Pokémon fled ("moved too fast"). Creeping (DexNav search + A held) is now checked before running.
+- Detector rate (Toonposter): hidden Pokémon are checked every 50 steps with a 40% chance (upstream 100 steps, 25%): about 125 steps on average instead of 400.
+- Source checks: build without warnings, `make check TESTS="SE"` 47/47, `make check-se` 0 problems. Not played in mGBA: the three changes.

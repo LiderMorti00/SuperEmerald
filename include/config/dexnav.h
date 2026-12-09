@@ -20,8 +20,8 @@
 #define DEXNAV_CHAIN_MAX                100 // maximum chain value
 
 // hidden Pokémon options - an approximation of values due to lack of available data
-#define HIDDEN_MON_STEP_COUNT       100  // Look for hidden Pokémon every x steps
-#define HIDDEN_MON_SEARCH_RATE      25   // x% chance of finding hidden Pokémon every x steps
+#define HIDDEN_MON_STEP_COUNT       50   // Look for hidden Pokémon every x steps (Super Emerald: 100 upstream)
+#define HIDDEN_MON_SEARCH_RATE      40   // Super Emerald: 25 upstream. x% chance of finding hidden Pokémon every x steps
 #define HIDDEN_MON_PROBABILTY       15   // x% chance of finding hidden mon compared to regular encounter data
 
 //// SEARCH PROBABILITIES
