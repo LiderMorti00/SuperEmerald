@@ -3494,3 +3494,7 @@ Status: source and build checked (CRC32 F862F2CB, `make check-se` 0 problems, 52
 - Goldenrod Pokémon Center (10,3), Psychic (`OBJ_EVENT_GFX_PSYCHIC_M_HNS`). Free. Choose a party Pokémon, then Nature (list of the 25 with their effects, like a mint: hidden nature, stats recalculated) or Gender.
 - Gender: `SE_SetBoxMonPersonality` (`src/pokemon.c`) changes the low byte of the personality and moves the four substructures to their new order; shininess and the hidden nature are set again; the checksum is a sum and stays valid. Species with one gender or none are refused; Eggs are refused.
 - Tests: `test/se_trait_changer.c`. Prepared: nature change played in the test ROM (list, message, new nature).
+
+### Feebas on Route 119 (ModernSilver's request)
+- Like Omega Ruby and Alpha Sapphire: on Route 119, any rod has a 5% chance of a Feebas (Lv 20–25) anywhere (`SE_IsRoute119FeebasBite`, `src/wild_encounter.c`). Emerald's six Feebas tiles (50%) and the 1% in the Super Rod table stay.
+- Test: `test/se_feebas.c`.

@@ -109,6 +109,15 @@ static u16 GetFeebasFishingSpotId(s16 targetX, s16 targetY, u8 section)
     return spotId + 1;
 }
 
+#define SE_FEEBAS_ROUTE119_CHANCE 5
+
+bool32 SE_IsRoute119FeebasBite(void)
+{
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE119)
+        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE119)
+        && Random() % 100 < SE_FEEBAS_ROUTE119_CHANCE;
+}
+
 bool8 CheckFeebasAtCoords(s16 x, s16 y)
 {
     u8 i;
@@ -1032,7 +1041,9 @@ void FishingWildEncounter(u8 rod)
 
     gIsFishingEncounter = TRUE;
     GetXYCoordsOneStepInFrontOfPlayer(&x, &y);
-    if (CheckFeebasAtCoords(x, y) == TRUE)
+    // Super Emerald: like Omega Ruby and Alpha Sapphire, Feebas bites anywhere on Route 119
+    // with any rod (5%), on top of Emerald's six Feebas tiles.
+    if (CheckFeebasAtCoords(x, y) == TRUE || SE_IsRoute119FeebasBite())
     {
         u8 level = ChooseWildMonLevel(&gWildFeebas, 0, WILD_AREA_FISHING);
 
