@@ -3664,4 +3664,4 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
 ### Checks
 - Played (mGBA, test ROM): lobby flow WORLD CUP → format menu → STANDARD and TACTICAL summaries, missing key items listed, confirmation, party entered.
 - Prepared: matches against the new guests; Leon's Gigantamax in the PWT.
-- Source: `test/se_pwt_formats.c` (format var and map; Tactical blocks Dynamax after a Mega Evolution and Free allows it, for the player and for the opponent; Tactical doubles share one gimmick).
+- Source: `test/se_pwt_formats.c` (format var and map; Tactical blocks Dynamax after a Mega Evolution and Free allows it, for the player and for the opponent; Tactical doubles share one gimmick). `make check TESTS="SE"`: 73/73. `make check-se`: 0 problems. ROM 98.92%, CRC32 7128146E.
