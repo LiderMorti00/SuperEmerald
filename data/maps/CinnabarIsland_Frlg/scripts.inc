@@ -525,21 +525,21 @@ CinnabarIsland_Text_SE_FatMan::
 	.string "The Pokémon Center and the Mart\n"
 	.string "are always full of people.$"
 
-CinnabarIsland_EventScript_SE_PierWoman::
-	msgbox CinnabarIsland_Text_SE_PierWoman, MSGBOX_NPC
+CinnabarIsland_EventScript_SE_BeachWoman::
+	msgbox CinnabarIsland_Text_SE_BeachWoman, MSGBOX_NPC
 	end
 
 CinnabarIsland_EventScript_SE_LittleBoy::
 	msgbox CinnabarIsland_Text_SE_LittleBoy, MSGBOX_NPC
 	end
 
-CinnabarIsland_Text_SE_PierWoman::
-	.string "The sea breeze on the pier is the\n"
-	.string "best part of my vacation.\p"
+CinnabarIsland_Text_SE_BeachWoman::
+	.string "The sea breeze on this beach is\n"
+	.string "the best part of my vacation.\p"
 	.string "It's so hot everywhere else on\n"
 	.string "this island!$"
 
 CinnabarIsland_Text_SE_LittleBoy::
-	.string "I saw a Tentacool from the pier!\p"
+	.string "I saw a Tentacool in the waves!\p"
 	.string "Daddy says I can't catch it\n"
 	.string "without a Poké Ball…$"
