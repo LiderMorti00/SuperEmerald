@@ -104,17 +104,17 @@ SE_Pwt_ExplainCups::
 	return
 
 SE_Text_CupKanto:
-	.string "Kanto leaders$"
+	.string "KANTO LEADERS$"
 SE_Text_CupJohto:
-	.string "Johto leaders$"
+	.string "JOHTO LEADERS$"
 SE_Text_CupHoenn:
-	.string "Hoenn leaders$"
+	.string "HOENN LEADERS$"
 SE_Text_CupSinnoh:
-	.string "Sinnoh leaders$"
+	.string "SINNOH LEADERS$"
 SE_Text_CupKalos:
-	.string "Kalos leaders$"
+	.string "KALOS LEADERS$"
 SE_Text_CupChampions:
-	.string "CHAMPIONS$"
+	.string "CHAMPIONS CUP$"
 SE_Text_CupWorld:
 	.string "WORLD CUP$"
 
@@ -125,7 +125,7 @@ SE_Text_FormatTactical:
 SE_Text_FormatFree:
 	.string "FREE$"
 SE_Text_FormatRules:
-	.string "Rules$"
+	.string "RULES$"
 
 SE_Text_PwtWhichFormat:
 	.string "And which rules would you like\n"
@@ -184,10 +184,10 @@ SE_Text_PwtExplainCups:
 	.string "At the Pokémon World Tournament,\n"
 	.string "you face the gym leaders, Elite Four\l"
 	.string "and champions of every region!\p"
-	.string "In the leaders cups you battle seven\n"
+	.string "In the LEADERS CUPS you battle seven\n"
 	.string "gym leaders of Kanto, Johto, Hoenn,\l"
 	.string "Sinnoh or Kalos.\p"
-	.string "The champions CUP gathers seven\n"
+	.string "The CHAMPIONS CUP gathers seven\n"
 	.string "champions.\p"
 	.string "Win three matches to take one\n"
 	.string "of these cups.\p"
