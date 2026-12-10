@@ -11,7 +11,6 @@
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
-  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
@@ -28,7 +27,6 @@
   "object_events": [
     {
       "local_id": "LOCALID_THREE_ISLAND_ANTIBIKER1",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MAN",
       "x": 7,
       "y": 24,
@@ -43,7 +41,6 @@
     },
     {
       "local_id": "LOCALID_THREE_ISLAND_ANTIBIKER2",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MAN",
       "x": 8,
       "y": 23,
@@ -58,7 +55,6 @@
     },
     {
       "local_id": "LOCALID_PAXTON",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
       "x": 10,
       "y": 22,
@@ -73,7 +69,6 @@
     },
     {
       "local_id": "LOCALID_THREE_ISLAND_BIKER3",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
       "x": 9,
       "y": 23,
@@ -88,7 +83,6 @@
     },
     {
       "local_id": "LOCALID_THREE_ISLAND_BIKER1",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
       "x": 8,
       "y": 24,
@@ -103,7 +97,6 @@
     },
     {
       "local_id": "LOCALID_THREE_ISLAND_BIKER4",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
       "x": 10,
       "y": 22,
@@ -118,7 +111,6 @@
     },
     {
       "local_id": "LOCALID_THREE_ISLAND_BIKER2",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
       "x": 11,
       "y": 23,
@@ -133,7 +125,6 @@
     },
     {
       "local_id": "LOCALID_THREE_ISLAND_BIKER5",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
       "x": 11,
       "y": 23,
@@ -147,7 +138,6 @@
       "flag": "FLAG_HIDE_THREE_ISLAND_ANTIBIKERS"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CUTTABLE_TREE_FRLG",
       "x": 20,
       "y": 7,
@@ -161,7 +151,6 @@
       "flag": "FLAG_TEMP_12"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 18,
       "y": 17,
@@ -175,7 +164,6 @@
       "flag": "FLAG_HIDE_THREE_ISLAND_ZINC"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WOMAN_1_FRLG",
       "x": 15,
       "y": 7,
@@ -189,7 +177,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LITTLE_BOY_FRLG",
       "x": 14,
       "y": 14,
@@ -203,7 +190,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_DODUO",
       "x": 15,
       "y": 14,
@@ -218,7 +204,6 @@
     },
     {
       "local_id": "LOCALID_THREE_ISLAND_BIKER6",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
       "x": 15,
       "y": 31,
@@ -395,5 +380,6 @@
       "underfoot": false
     }
   ],
+  "floor_number": 0,
   "region": "REGION_KANTO"
 }

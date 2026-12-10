@@ -209,7 +209,6 @@
     },
     {
       "local_id": "LOCALID_FIGHT_AREA_MAGNOLIA",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SE_MAGNOLIA",
       "x": 49,
       "y": 10,
