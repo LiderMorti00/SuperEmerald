@@ -19,6 +19,7 @@
 #include "constants/battle_move_effects.h"
 #include "constants/battle_string_ids.h"
 #include "constants/flags.h"
+#include "se_pwt.h"
 #include "constants/items.h"
 #include "constants/moves.h"
 
@@ -84,7 +85,8 @@ bool32 CanDynamax(enum BattlerId battler)
     {
         if (!HasPlayerUnlockedGimmick(GIMMICK_DYNAMAX))
             return FALSE;
-        if (B_FLAG_DYNAMAX_BATTLE == 0 || (B_FLAG_DYNAMAX_BATTLE != 0 && !FlagGet(B_FLAG_DYNAMAX_BATTLE)))
+        if ((B_FLAG_DYNAMAX_BATTLE == 0 || (B_FLAG_DYNAMAX_BATTLE != 0 && !FlagGet(B_FLAG_DYNAMAX_BATTLE)))
+         && !SE_PwtDynamaxAllowed()) // Super Emerald: PWT Tactical and Free formats
             return FALSE;
     }
 

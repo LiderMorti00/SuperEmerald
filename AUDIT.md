@@ -3636,3 +3636,32 @@ User's request (block "Dinamax" of three). Characters: Magnolia (overworld only)
 - Played (mGBA, test ROM): Magnolia's scene and the Dynamax Band; Hop's intro and practice battle (the player Dynamaxed: "Time to Dynamax!", Max Quake / Max Flare, HP raised); a Gigantamax Charizard in the player's party: "Time to Gigantamax!", G-Max Wildfire with the Gigantamax sprite; Leon's offer and battle start (Aegislash); the tower counter's new menu and the Dynamax challenge's rules text, then the normal single-battle flow.
 - Prepared: Leon's Gigantamax (same form as above, AI Dynamax via `Dynamax Level`), the challenge's battles and records.
 - Source: `test/se_dynamax.c` (records swap round trip, objects in order). `make check TESTS="SE"`: 69/69. `make check-se`: 0 problems. ROM CRC32 1C555384.
+
+## Pass 28b: Sevii and Dynamax fixes asked after review (10 Dec 2026)
+- Trial captains (Mallow, Lana, Olivia, Mina) are always on their maps now. Before Kukui's introduction (`VAR_SE_ZQ_STATE` < 2: Hau refused or never met) each one explains the Sevii challenge and sends the player to Kukui's house on One Island; no question or battle until then (`SE_ZQ_EventScript_<Captain>NotYet`).
+- Hau's greeting by the harbor: the player and Hau turn to face each other wherever the player came in from (`getdirectiontoface` + `turnobject`).
+- First visit to House2: Kukui (3,5) and Burnet (4,5) stand together in the middle of the room, facing each other, until the player leaves (`setobjectxyperm` in the map's OnTransition while state < 2). From the next visit they stand at their desks as before.
+- Magnolia is not Hop and Leon's grandmother: both are her assistants (Magnolia's, Hop's and Leon's lines).
+- Played (mGBA, test ROM): Hau greeting from the side (both turned), House2 first visit with the professors together, Mallow before the introduction (the whole message). Source: `test/se_zquest.c` updated (captains always shown).
+
+## Pass 29: PWT, Galar and Alola guests and the Standard / Tactical / Free formats (10 Dec 2026)
+User's request (block "PWT" of three). The cup decides who you face, the format decides the gimmick rules.
+
+### Roster (tools/sfr/se/pwt_roster.py, pwt_variants.py; generated src/data/battle_frontier/se_pwt.h)
+- Leon (Champion, region Galar): CHAMPIONS CUP team Aegislash, Dragapult, Haxorus, Seismitoad, Rhyperior, Gigantamax Charizard; WORLD CUP team Mr. Rime, Inteleon, Duraludon, Galarian Weezing, Toxtricity, Gigantamax Charizard. The CHAMPIONS CUP now draws 7 of 9 champions.
+- WORLD CUP guests (rank G): Hop (Galar), Hau (Aloraichium Z), Mallow (Grassium Z), Lana (Waterium Z), Olivia (Rockium Z), Mina (Fairium Z), Gladion (Lucarionite and Darkinium Z). Teams designed for Super Emerald (to review).
+- 8 new trainers appended at the end of `SE_PWT_TRAINER_*` and `FACILITY_CLASS_SE_*` (same order; saved bracket ids unchanged). Regions `SE_PWT_ALOLA` 6 and `SE_PWT_GALAR` 7. `pwt_gen_data.py` gained a 7th field `GMAX` (Gigantamax factor). `check-se` now also checks that both enums follow the roster.
+- 894 PWT sets in total. The chosen cup still picks the team list (`SE_FrontierTrainerList`), so a resumed tournament loads the same teams.
+
+### Formats (VAR_SE_PWT_FORMAT 0x5069)
+- Lobby: cup, then format (STANDARD / TACTICAL / FREE / Rules / Cancel), then a summary with the cup, the format, its rules and the key items the player still lacks (Mega Ring, Z-Power Ring, Dynamax Band), then YES/NO before the party is entered. NO goes back to the format menu.
+- STANDARD = the rules so far (Mega Evolution and Z-Moves, no Dynamax). Old saves in the middle of a tournament read 0 = Standard.
+- TACTICAL: one of Mega Evolution, Z-Move or Dynamax per trainer and battle. In doubles both Pokémon share it: the partner's pending choice already blocks the other (move menu and AI), and at activation the first one to go uses it up (`SE_PwtTacticalGimmickSpent`, `TryActivateGimmick`). Cancelling a choice clears it (engine), so the player can choose again.
+- FREE: one Mega Evolution, one Z-Move and one Dynamax per trainer and battle, on different Pokémon (engine rule: one gimmick per Pokémon).
+- Dynamax in TACTICAL and FREE: the player with the Dynamax Band (`CanDynamax` accepts `SE_PwtDynamaxAllowed`), the AI with its ace (the Gigantamax Pokémon if any, else its last one; `SE_PwtFillOpponentParty`). Same rules for both sides (`HasTrainerUsedGimmick`).
+- The rules come from the map (PWT) and the var: nothing to clear after a battle, they hold after saving and resuming, and the per-battle counters reset with every battle.
+
+### Checks
+- Played (mGBA, test ROM): lobby flow WORLD CUP → format menu → STANDARD and TACTICAL summaries, missing key items listed, confirmation, party entered.
+- Prepared: matches against the new guests; Leon's Gigantamax in the PWT.
+- Source: `test/se_pwt_formats.c` (format var and map; Tactical blocks Dynamax after a Mega Evolution and Free allows it, for the player and for the opponent; Tactical doubles share one gimmick).

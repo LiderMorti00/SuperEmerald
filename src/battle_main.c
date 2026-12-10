@@ -19,6 +19,7 @@
 #include "battle_tower.h"
 #include "battle_z_move.h"
 #include "battle_gimmick.h"
+#include "se_pwt.h"
 #include "berry.h"
 #include "bg.h"
 #include "data.h"
@@ -4849,6 +4850,14 @@ static bool32 TryTrainerSlideGimmick(enum BattlerId battler)
 
 static bool32 TryActivateGimmick(enum BattlerId battler)
 {
+    // Super Emerald: PWT Tactical format, the partner already used the trainer's one gimmick this turn
+    if ((gBattleStruct->gimmick.toActivate & (1u << battler))
+     && SE_PwtTacticalGimmickSpent(battler, gBattleStruct->gimmick.usableGimmick[battler]))
+    {
+        gBattleStruct->gimmick.toActivate &= ~(1u << battler);
+        gBattleStruct->gimmick.usableGimmick[battler] = GIMMICK_NONE;
+        return FALSE;
+    }
     if ((gBattleStruct->gimmick.toActivate & (1u << battler)) && !(gProtectStructs[battler].noValidMoves))
     {
         if (gBattleStruct->gimmick.usableGimmick[battler] != GIMMICK_Z_MOVE && TryTrainerSlideGimmick(battler))

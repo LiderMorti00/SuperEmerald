@@ -5,6 +5,9 @@
 extern bool8 gSEPwtPartyScaled;
 
 bool32 SE_IsPwt(void);
+u32 SE_PwtFormat(void);
+bool32 SE_PwtDynamaxAllowed(void);
+bool32 SE_PwtTacticalRules(void);
 const struct BattleFrontierTrainer *SE_FrontierTrainerList(void);
 const struct TrainerMon *SE_FrontierMonList(void);
 bool32 SE_PwtCopyTrainerName(u8 *dst, u16 trainerId);

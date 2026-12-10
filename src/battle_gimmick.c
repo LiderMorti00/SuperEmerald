@@ -13,6 +13,7 @@
 #include "sprite.h"
 #include "util.h"
 #include "test_runner.h"
+#include "se_pwt.h"
 
 #include "data/gimmicks.h"
 
@@ -85,8 +86,50 @@ bool32 ShouldTrainerBattlerUseGimmick(enum BattlerId battler, enum Gimmick gimmi
 }
 
 // Returns whether a trainer has used a gimmick during a battle.
+static bool32 IsSEPwtTacticalGimmick(enum Gimmick gimmick)
+{
+    return gimmick == GIMMICK_MEGA || gimmick == GIMMICK_Z_MOVE || gimmick == GIMMICK_DYNAMAX;
+}
+
+// Super Emerald: PWT Tactical format. Mega Evolution, Z-Move and Dynamax share one use per trainer and
+// battle: any of them used, or chosen this turn by the partner in doubles, blocks the others.
+static bool32 HasTrainerUsedSEPwtTacticalGimmick(enum BattlerId battler, bool32 countPartnerChoice)
+{
+    enum Gimmick g;
+    enum BattlerId partner;
+
+    for (g = 0; g < GIMMICKS_COUNT; g++)
+    {
+        if (IsSEPwtTacticalGimmick(g) && gBattleStruct->gimmick.activated[battler][g])
+            return TRUE;
+    }
+    if (IsDoubleBattle() && !HasAnyBattleFlags(BATTLE_TYPE_MULTI | BATTLE_TYPE_INGAME_PARTNER))
+    {
+        partner = GetPartnerBattler(battler);
+        for (g = 0; g < GIMMICKS_COUNT; g++)
+        {
+            if (IsSEPwtTacticalGimmick(g) && gBattleStruct->gimmick.activated[partner][g])
+                return TRUE;
+        }
+        if (countPartnerChoice && (gBattleStruct->gimmick.toActivate & (1u << partner))
+         && IsSEPwtTacticalGimmick(gBattleStruct->gimmick.usableGimmick[partner]))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// When the gimmicks activate, the first one to go uses up the trainer's one gimmick (both may have been
+// chosen in the same turn, e.g. by the AI or the test runner)
+bool32 SE_PwtTacticalGimmickSpent(enum BattlerId battler, enum Gimmick gimmick)
+{
+    return IsSEPwtTacticalGimmick(gimmick) && SE_PwtTacticalRules() && HasTrainerUsedSEPwtTacticalGimmick(battler, FALSE);
+}
+
 bool32 HasTrainerUsedGimmick(enum BattlerId battler, enum Gimmick gimmick)
 {
+    if (IsSEPwtTacticalGimmick(gimmick) && SE_PwtTacticalRules() && HasTrainerUsedSEPwtTacticalGimmick(battler, TRUE))
+        return TRUE;
+
     if (IsDoubleBattle() && (IsPartnerMonFromSameTrainer(battler) || (gimmick == GIMMICK_DYNAMAX)))
     {
         enum BattlerId partner = GetPartnerBattler(battler);

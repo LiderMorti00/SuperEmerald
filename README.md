@@ -1,6 +1,6 @@
 # Pokémon Super Emerald
 
-A ROM hack built on [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) 1.17.2. It plays the story of Pokémon Emerald in Hoenn with Omega Ruby / Alpha Sapphire data. The Hoenn League opens Johto. After the Johto League, you can pursue Team Rocket through Kanto and the Sevii Islands or take Professor Birch's invitation to Sinnoh.
+A ROM hack built on [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) 1.18.0. It plays the story of Pokémon Emerald in Hoenn with Omega Ruby / Alpha Sapphire data. The Hoenn League opens Johto. After the Johto League, you can pursue Team Rocket through Kanto and the Sevii Islands or take Professor Birch's invitation to Sinnoh.
 
 Kanto, Johto and the Sevii Islands are set after the events of FireRed / LeafGreen and HeartGold / SoulSilver. Sinnoh is set after Diamond / Pearl / Platinum. The new Rocket and Galactic cases follow up on those events.
 
@@ -40,14 +40,24 @@ Each port serves specific destinations. The PokéNav port card shows which route
 - Leaders in the HGSS order: Blue leads Viridian and Janine leads Fuchsia.
 - HGSS wild Pokémon by time of day, and HGSS trainers in the FireRed trainer spots, all on a postgame level curve.
 - With the eight Kanto badges, the League rematch is stronger and Mt. Silver opens, with Red at the summit. Gym Leader rematches come after Red.
+- The old Pokémon Mansion on Cinnabar Island is now the Pokémon Mansion Hotel, run with Agatha's help: staff, guests, daily Trainers from eight regions on the terraces, and Agatha herself on the top floor.
 
 **Sevii Islands**
 - Bill's Rainbow Pass opens all seven islands. The Bill and Celio story is already over, so the islands are for exploring: Trainer Tower, Lost Cave, the Rocket Warehouse and the legendaries.
+- Ships from Alola stopped here for generations, so the wild Pokémon are Alolan. Professor Kukui and Professor Burnet are studying them from a house on One Island, with Hau.
+- Kukui gives the **Z-Power Ring** and a first Z-Crystal. Four trials with Mallow, Lana, Kahuna Olivia and Mina, Hau's practice battle, a double battle against Kukui and Burnet, and the 18 type Z-Crystals spread over the seven islands.
+- Burnet's report brings out the Tapus and the Ultra Beasts. Lusamine and Gladion wait for a battle too.
 
 **Sinnoh (postgame)**
 - Dawn welcomes you at Canalave. Prof. Rowan gives a Sinnoh starter in Sandgem Town, and Lucas is your rival.
 - Eight Sinnoh Gyms and the Sinnoh League. After the League, the Hall of Origin, Rock Peak Ruins and Iceberg Ruins open.
 - Looker follows leads in Veilstone before the League and asks for your help after it.
+- After the League, Professor Magnolia brings **Dynamax** to the Fight Area: the **Dynamax Band**, a practice battle with her assistant Hop and an exhibition match against Leon and his Gigantamax Charizard in the Battle Park.
+
+**Battle facilities**
+- Hoenn's Battle Frontier, Battle Tents and Trainer Hill; the Trainer Tower on Seven Island.
+- **Pokémon World Tournament** (Johto, Route 40): your whole party, six against six at level 50. Kanto, Johto, Hoenn, Sinnoh and Kalos Leaders cups, a Champions Cup (now with Leon) and a World Cup with Gym Leaders, Elite Four, Champions, rivals and guests from Alola and Galar. Three rule sets: **Standard** (Mega Evolution and Z-Moves), **Tactical** (one Mega Evolution, Z-Move or Dynamax per battle) and **Free** (one of each per battle). Opponents follow the same rules.
+- **Sinnoh Battle Tower** (Fight Area), with a **Dynamax Challenge** that keeps its own streak.
 
 **Quality of life**
 - Press **L** on the map for a quick menu: PC boxes, Auto Run, Infinite Repel and, when a party member can use Fly, Fly.

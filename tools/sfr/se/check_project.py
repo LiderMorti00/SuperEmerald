@@ -292,6 +292,12 @@ if len(set(pwt_variants.CHAMPIONS_CUP)) < 7:
 world = {r[0] for r in pwt_roster.R if r[6] in 'LECG'} | set(pwt_variants.EXTRA_LEADERS)
 if len(world) < 15:
     err('pwt', 'WORLD CUP: only %d trainers' % len(world))
+# The trainer enum and the facility classes follow the roster order (SE_PwtFacilityClassGfx relies on it)
+_keys = [r[0] for r in pwt_roster.R]
+if re.findall(r'SE_PWT_TRAINER_(\w+),', open('include/constants/se_pwt.h').read()) != _keys:
+    err('pwt', 'include/constants/se_pwt.h: SE_PWT_TRAINER_* enum differs from pwt_roster.py')
+if re.findall(r'FACILITY_CLASS_SE_(\w+),', open('include/constants/trainers.h').read()) != _keys:
+    err('pwt', 'include/constants/trainers.h: FACILITY_CLASS_SE_* differ from pwt_roster.py')
 import subprocess, tempfile, shutil
 gen = 'src/data/battle_frontier/se_pwt.h'
 before = open(gen).read()

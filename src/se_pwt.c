@@ -13,6 +13,8 @@
 #include "load_save.h"
 #include "party_menu.h"
 #include "script_pokemon_util.h"
+#include "item.h"
+#include "se_pwt.h"
 #include "battle_frontier.h"
 #include "constants/battle_frontier.h"
 #include "constants/event_objects.h"
@@ -25,6 +27,7 @@
 #include "constants/trainers.h"
 #include "constants/easy_chat.h"
 #include "constants/pokemon.h"
+#include "constants/characters.h"
 
 #include "data/battle_frontier/se_pwt.h"
 
@@ -431,16 +434,85 @@ void SE_PwtRestoreHeldItems(void)
     }
 }
 
-// The opponent's 6 Pokemon, straight from its PWT team
+// The opponent's 6 Pokemon, straight from its PWT team.
+// Formats with Dynamax: the AI keeps it for its ace (the Gigantamax Pokemon if any, else the last one).
 bool32 SE_PwtFillOpponentParty(u16 trainerId, struct Pokemon *party, struct FacilityMonGenerator *generator)
 {
     const u16 *set;
-    u32 i;
+    u32 i, n, ace, level;
 
     if (!SE_IsPwt() || trainerId >= SE_PWT_TRAINERS_COUNT)
         return FALSE;
     set = SE_FrontierTrainerList()[trainerId].monSet;
     for (i = 0; i < PARTY_SIZE && set[i] != 0xFFFF; i++)
         CreateFacilityMon(&party[i], generator, set[i]);
+    n = i;
+    if (n != 0 && SE_PwtDynamaxAllowed())
+    {
+        ace = n - 1;
+        for (i = 0; i < n; i++)
+        {
+            if (GetMonData(&party[i], MON_DATA_GIGANTAMAX_FACTOR))
+                ace = i;
+        }
+        for (i = 0; i < n; i++)
+        {
+            level = (i == ace) ? MAX_DYNAMAX_LEVEL : BLOCK_AI_DYNAMAX;
+            SetMonData(&party[i], MON_DATA_DYNAMAX_LEVEL, &level);
+        }
+    }
     return TRUE;
+}
+
+// --- Formats (apart from the cup's roster) -------------------------------------------
+// STANDARD: the usual rules (Mega Evolution and Z-Moves, no Dynamax). Old saves in the middle
+// of a tournament have VAR_SE_PWT_FORMAT = 0, so they keep these rules.
+// TACTICAL: each trainer uses only one of Mega Evolution, Z-Move or Dynamax in the battle
+// (in doubles both Pokemon share it). FREE: one of each, on different Pokemon.
+// The rules come from the var, so they hold after saving and resuming, and every battle starts afresh.
+
+u32 SE_PwtFormat(void)
+{
+    u32 format = VarGet(VAR_SE_PWT_FORMAT);
+    return format < SE_PWT_FORMATS_COUNT ? format : SE_PWT_FORMAT_STANDARD;
+}
+
+bool32 SE_PwtDynamaxAllowed(void)
+{
+    return SE_IsPwt() && SE_PwtFormat() != SE_PWT_FORMAT_STANDARD;
+}
+
+bool32 SE_PwtTacticalRules(void)
+{
+    return SE_IsPwt() && SE_PwtFormat() == SE_PWT_FORMAT_TACTICAL;
+}
+
+static const u8 *const sFormatNames[SE_PWT_FORMATS_COUNT] =
+{
+    [SE_PWT_FORMAT_STANDARD] = COMPOUND_STRING("STANDARD"),
+    [SE_PWT_FORMAT_TACTICAL] = COMPOUND_STRING("TACTICAL"),
+    [SE_PWT_FORMAT_FREE]     = COMPOUND_STRING("FREE"),
+};
+
+// STR_VAR_1 = name of the format; STR_VAR_2 = the key items the player still lacks for it
+// (Mega Ring, Z-Power Ring, Dynamax Band). VAR_RESULT = how many are missing.
+void SE_PwtBufferFormatInfo(void)
+{
+    static const u16 sItems[] = {ITEM_MEGA_RING, ITEM_Z_POWER_RING, ITEM_DYNAMAX_BAND};
+    u32 i, count = SE_PwtFormat() == SE_PWT_FORMAT_STANDARD ? 2 : 3, missing = 0;
+
+    StringCopy(gStringVar1, sFormatNames[SE_PwtFormat()]);
+    gStringVar2[0] = EOS;
+    for (i = 0; i < count; i++)
+    {
+        if (CheckBagHasItem(sItems[i], 1))
+            continue;
+        if (missing == 2)
+            StringAppend(gStringVar2, COMPOUND_STRING(",\n")); // three names don't fit in one line
+        else if (missing != 0)
+            StringAppend(gStringVar2, COMPOUND_STRING(", "));
+        StringAppend(gStringVar2, GetItemName(sItems[i]));
+        missing++;
+    }
+    gSpecialVar_Result = missing;
 }

@@ -17,10 +17,10 @@
 #
 # DESIGNED TEAMS (to review) are marked with '# designed'.
 
-# Champions of the CHAMPIONS CUP: Red, Blue, Lance, Steven, Wallace, Cynthia, Diantha and Iris
+# Champions of the CHAMPIONS CUP: Red, Blue, Lance, Steven, Wallace, Cynthia, Diantha, Iris and Leon
 # (7 of them drawn each time). Blue is both a Kanto leader and a champion; Giovanni is a Kanto leader
 # (Kanto cup and WORLD CUP, like in B2W2). Alder only enters the WORLD CUP.
-CHAMPIONS_CUP = ['RED', 'BLUE', 'LANCE', 'STEVEN', 'WALLACE', 'CYNTHIA', 'DIANTHA', 'IRIS']
+CHAMPIONS_CUP = ['RED', 'BLUE', 'LANCE', 'STEVEN', 'WALLACE', 'CYNTHIA', 'DIANTHA', 'IRIS', 'LEON']
 EXTRA_LEADERS = {'BLUE': 'K'}
 
 REGIONAL = {
@@ -110,6 +110,15 @@ REGIONAL = {
 }
 
 WORLD = {
+    # designed: Leon's WORLD CUP team (his CHAMPIONS CUP team is in pwt_roster.py). Gigantamax Charizard in both.
+    'LEON': [
+        'MR_RIME|LIGHT_CLAY|MODEST|S|FREEZE_DRY,PSYCHIC,REFLECT,LIGHT_SCREEN',
+        'INTELEON|CHOICE_SCARF|MODEST|S|HYDRO_PUMP,ICE_BEAM,DARK_PULSE,U_TURN',
+        'DURALUDON|ASSAULT_VEST|MODEST|S|DRACO_METEOR,FLASH_CANNON,THUNDERBOLT,BODY_PRESS',
+        'WEEZING_GALAR|BLACK_SLUDGE|BOLD|B|STRANGE_STEAM,SLUDGE_BOMB,WILL_O_WISP,DEFOG',
+        'TOXTRICITY|THROAT_SPRAY|MODEST|S|OVERDRIVE,SLUDGE_BOMB,BOOMBURST,VOLT_SWITCH',
+        'CHARIZARD|HEAVY_DUTY_BOOTS|MODEST|S|FIRE_BLAST,HURRICANE,SOLAR_BEAM,FOCUS_BLAST||GMAX',
+    ],
     # designed: World Cup teams of the champions (B2W2 only has their Champions Tournament teams)
     'RED': [  # HGSS Mt. Silver line-up
         'PIKACHU|LIGHT_BALL|ADAMANT|P|VOLT_TACKLE,IRON_TAIL,QUICK_ATTACK,KNOCK_OFF',

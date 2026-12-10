@@ -32,8 +32,53 @@ SE_Pwt_ChooseCup::
 	goto_if_eq VAR_RESULT, FALSE, SE_Pwt_CupNotEnoughTrainers
 	special SE_PwtBufferCupName
 	msgbox SE_Text_PwtCupChosen, MSGBOX_DEFAULT
+	goto SE_Pwt_ChooseFormat
+
+@ The format (rules for Mega Evolution, Z-Moves and Dynamax), apart from the cup's roster.
+@ The summary of cup, format and requirements comes before the party is entered.
+SE_Pwt_ChooseFormat::
+	message SE_Text_PwtWhichFormat
+	waitmessage
+	dynmultipush SE_Text_FormatStandard, SE_PWT_FORMAT_STANDARD
+	dynmultipush SE_Text_FormatTactical, SE_PWT_FORMAT_TACTICAL
+	dynmultipush SE_Text_FormatFree, SE_PWT_FORMAT_FREE
+	dynmultipush SE_Text_FormatRules, SE_PWT_FORMATS_COUNT
+	dynmultipush gText_Cancel, SE_PWT_FORMATS_COUNT + 1
+	dynmultistack 0, 0, FALSE, 5, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	goto_if_eq VAR_RESULT, SE_PWT_FORMATS_COUNT, SE_Pwt_ExplainFormats
+	goto_if_gt VAR_RESULT, SE_PWT_FORMATS_COUNT, PokemonWorldTournamentLobby_EventScript_CancelChallenge
+	copyvar VAR_SE_PWT_FORMAT, VAR_RESULT
+	special SE_PwtBufferCupName
+	special SE_PwtBufferFormatInfo
+	copyvar VAR_0x8004, VAR_RESULT
+	call_if_eq VAR_SE_PWT_FORMAT, SE_PWT_FORMAT_STANDARD, SE_Pwt_SummaryStandard
+	call_if_eq VAR_SE_PWT_FORMAT, SE_PWT_FORMAT_TACTICAL, SE_Pwt_SummaryTactical
+	call_if_eq VAR_SE_PWT_FORMAT, SE_PWT_FORMAT_FREE, SE_Pwt_SummaryFree
+	call_if_ne VAR_0x8004, 0, SE_Pwt_SummaryMissing
+	msgbox SE_Text_PwtConfirmFormat, MSGBOX_YESNO
+	goto_if_ne VAR_RESULT, YES, SE_Pwt_ChooseFormat
 	setvar VAR_RESULT, FRONTIER_LVL_50
 	goto PokemonWorldTournamentLobby_EventScript_CheckEligible
+
+SE_Pwt_ExplainFormats:
+	msgbox SE_Text_PwtExplainFormats, MSGBOX_DEFAULT
+	goto SE_Pwt_ChooseFormat
+
+SE_Pwt_SummaryStandard:
+	msgbox SE_Text_PwtSummaryStandard, MSGBOX_DEFAULT
+	return
+
+SE_Pwt_SummaryTactical:
+	msgbox SE_Text_PwtSummaryTactical, MSGBOX_DEFAULT
+	return
+
+SE_Pwt_SummaryFree:
+	msgbox SE_Text_PwtSummaryFree, MSGBOX_DEFAULT
+	return
+
+SE_Pwt_SummaryMissing:
+	msgbox SE_Text_PwtSummaryMissing, MSGBOX_DEFAULT
+	return
 
 SE_Pwt_CupNotEnoughTrainers:
 	msgbox SE_Text_PwtCupNotEnoughTrainers, MSGBOX_DEFAULT
@@ -72,6 +117,59 @@ SE_Text_CupChampions:
 	.string "CHAMPIONS$"
 SE_Text_CupWorld:
 	.string "WORLD CUP$"
+
+SE_Text_FormatStandard:
+	.string "STANDARD$"
+SE_Text_FormatTactical:
+	.string "TACTICAL$"
+SE_Text_FormatFree:
+	.string "FREE$"
+SE_Text_FormatRules:
+	.string "Rules$"
+
+SE_Text_PwtWhichFormat:
+	.string "And which rules would you like\n"
+	.string "to battle under?$"
+
+SE_Text_PwtExplainFormats:
+	.string "STANDARD: the usual rules. Mega\n"
+	.string "Evolution and Z-Moves, no Dynamax.\p"
+	.string "TACTICAL: Mega Evolution, Z-Move\n"
+	.string "or Dynamax. Each Trainer may use\l"
+	.string "only one of them per battle.\p"
+	.string "In Double Battles, both your\n"
+	.string "Pokémon share that one use.\p"
+	.string "FREE: one Mega Evolution, one\n"
+	.string "Z-Move and one Dynamax per battle,\l"
+	.string "each on a different Pokémon.\p"
+	.string "Your opponents follow the same\n"
+	.string "rules, and every match starts\l"
+	.string "afresh.$"
+
+SE_Text_PwtSummaryStandard:
+	.string "{STR_VAR_3}, {STR_VAR_1} rules.\p"
+	.string "Mega Evolution and Z-Moves are\n"
+	.string "allowed. Dynamax is not.$"
+
+SE_Text_PwtSummaryTactical:
+	.string "{STR_VAR_3}, {STR_VAR_1} rules.\p"
+	.string "One Mega Evolution, Z-Move or\n"
+	.string "Dynamax per Trainer and battle.\l"
+	.string "Choose wisely!$"
+
+SE_Text_PwtSummaryFree:
+	.string "{STR_VAR_3}, {STR_VAR_1} rules.\p"
+	.string "One Mega Evolution, one Z-Move and\n"
+	.string "one Dynamax per Trainer and battle.$"
+
+SE_Text_PwtSummaryMissing:
+	.string "To use them yourself, you'll\n"
+	.string "need these:\p"
+	.string "{STR_VAR_2}.\p"
+	.string "Your opponents can still use them.$"
+
+SE_Text_PwtConfirmFormat:
+	.string "Enter with these rules?$"
 
 SE_Text_PwtWhichCup:
 	.string "Which tournament would you like\n"

@@ -94,6 +94,14 @@ enum
     SE_PWT_TRAINER_LUCAS,
     SE_PWT_TRAINER_DAWN,
     SE_PWT_TRAINER_BARRY,
+    SE_PWT_TRAINER_LEON,
+    SE_PWT_TRAINER_HOP,
+    SE_PWT_TRAINER_HAU,
+    SE_PWT_TRAINER_MALLOW,
+    SE_PWT_TRAINER_LANA,
+    SE_PWT_TRAINER_OLIVIA,
+    SE_PWT_TRAINER_MINA,
+    SE_PWT_TRAINER_GLADION,
     SE_PWT_TRAINERS_COUNT
 };
 
@@ -104,13 +112,15 @@ enum
 #define SE_PWT_SINNOH  3
 #define SE_PWT_KALOS   4
 #define SE_PWT_UNOVA   5
+#define SE_PWT_ALOLA   6
+#define SE_PWT_GALAR   7
 
 #define SE_PWT_RANK_LEADER    0
 #define SE_PWT_RANK_ELITE     1
 #define SE_PWT_RANK_CHAMPION  2
 #define SE_PWT_RANK_BRAIN     3
 #define SE_PWT_RANK_TRAINER   4 // regional trainers (not in the cups any more)
-#define SE_PWT_RANK_GUEST     5 // protagonists and rivals: WORLD CUP only
+#define SE_PWT_RANK_GUEST     5 // protagonists, rivals and Alola/Galar guests: WORLD CUP only
 
 // Cups (VAR_SE_PWT_CUP)
 #define SE_PWT_CUP_KANTO      0
@@ -121,5 +131,11 @@ enum
 #define SE_PWT_CUP_CHAMPIONS  5
 #define SE_PWT_CUP_WORLD      6
 #define SE_PWT_CUPS_COUNT     7
+
+// Formats (VAR_SE_PWT_FORMAT), apart from the cup's roster
+#define SE_PWT_FORMAT_STANDARD  0 // usual rules: Mega Evolution and Z-Moves, no Dynamax
+#define SE_PWT_FORMAT_TACTICAL  1 // one of Mega Evolution, Z-Move or Dynamax per trainer and battle
+#define SE_PWT_FORMAT_FREE      2 // one Mega Evolution, one Z-Move and one Dynamax per trainer and battle
+#define SE_PWT_FORMATS_COUNT    3
 
 #endif // GUARD_CONSTANTS_SE_PWT_H

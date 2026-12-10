@@ -257,6 +257,7 @@ gSpecials::
 	def_special SE_EnterPwt
 	def_special SE_LeavePwt
 	def_special SE_PwtBufferCupName
+	def_special SE_PwtBufferFormatInfo
 	def_special SE_PwtGetCupPrize
 	def_special SE_PwtEnterWholeParty
 	def_special SE_SetContestHallStaffGfx
