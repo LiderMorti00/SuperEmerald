@@ -1,4 +1,6 @@
 #include "global.h"
+#include "constants/vars.h"
+#include "constants/flags.h"
 #include "bg.h"
 #include "clock.h"
 #include "decompress.h"
@@ -850,9 +852,32 @@ static void Task_SetClock_HandleConfirmInput(u8 taskId)
     }
 }
 
+// Super Emerald: setting the clock again later (wall clock at home) keeps the game's day, even
+// when the cartridge clock was reset (flash carts that lose their time), as the RTC reset screen does
+static void SE_AdjustClockKeepingDay(s32 hours, s32 minutes)
+{
+    struct Time *last = &gSaveBlock2Ptr->lastBerryTreeUpdate;
+    s32 days;
+
+    RtcCalcLocalTime();
+    days = gLocalTime.days;
+    if (days < last->days)
+        days = last->days;
+    RtcCalcLocalTimeOffset(days, hours, minutes, 0);
+    if (gLocalTime.days < last->days
+     || (gLocalTime.days == last->days && (gLocalTime.hours < last->hours
+      || (gLocalTime.hours == last->hours && gLocalTime.minutes < last->minutes))))
+        *last = gLocalTime; // never behind the last update: no negative time for berries
+    if (VarGet(VAR_DAYS) > gLocalTime.days)
+        VarSet(VAR_DAYS, gLocalTime.days);
+}
+
 static void Task_SetClock_Confirmed(u8 taskId)
 {
-    RtcInitLocalTimeOffset(gTasks[taskId].tHours, gTasks[taskId].tMinutes);
+    if (FlagGet(FLAG_SET_WALL_CLOCK))
+        SE_AdjustClockKeepingDay(gTasks[taskId].tHours, gTasks[taskId].tMinutes);
+    else
+        RtcInitLocalTimeOffset(gTasks[taskId].tHours, gTasks[taskId].tMinutes);
     BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
     gTasks[taskId].func = Task_SetClock_Exit;
 }

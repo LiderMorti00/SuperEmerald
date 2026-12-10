@@ -25,7 +25,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SE_DMAX_EventScript_TowerSinglesAttendant",
+      "script": "SE_FMT_EventScript_TowerSinglesAttendant",
       "flag": "0"
     },
     {
@@ -106,7 +106,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SE_DMAX_EventScript_TowerDoublesAttendant",
+      "script": "SE_FMT_EventScript_TowerDoublesAttendant",
       "flag": "0"
     },
     {
@@ -154,7 +154,7 @@
       "y": 5,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "SE_DMAX_EventScript_TowerSinglesResults"
+      "script": "SE_FMT_EventScript_TowerSinglesResults"
     },
     {
       "type": "sign",
@@ -162,7 +162,7 @@
       "y": 5,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "BattleFrontier_BattleTowerLobby_EventScript_ShowDoublesResults"
+      "script": "SE_FMT_EventScript_TowerDoublesResults"
     },
     {
       "type": "sign",

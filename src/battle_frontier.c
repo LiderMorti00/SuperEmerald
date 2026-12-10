@@ -374,6 +374,7 @@ static void FillTrainerParty(u16 trainerId, enum BattleTrainer trainer, u8 monCo
     {
         CreateFacilityMon(&gParties[trainer][i], &generator, gFrontierTempParty[i]);
     }
+    SE_ApplyFormatDynamaxAce(gParties[trainer], generator.partySize); // Super Emerald: TACTICAL and FREE
 }
 
 void CreateFacilityMon(struct Pokemon *dst, struct FacilityMonGenerator *generator, u16 monIndex)
@@ -437,11 +438,7 @@ void CreateFacilityMon(struct Pokemon *dst, struct FacilityMonGenerator *generat
     {
         data = fmon->dynamaxLevel;
     }
-    else if (FlagGet(FLAG_SE_DYNAMAX_BATTLE))
-    {
-        data = MAX_DYNAMAX_LEVEL; // Super Emerald: Dynamax battles (Battle Tower challenge, PWT formats)
-    }
-    else
+    else // Super Emerald: TACTICAL and FREE give MAX_DYNAMAX_LEVEL to the ace (SE_ApplyFormatDynamaxAce)
     {
         data = BLOCK_AI_DYNAMAX;
     }

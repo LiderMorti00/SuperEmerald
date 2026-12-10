@@ -1,4 +1,5 @@
 #include "global.h"
+#include "constants/se_pwt.h"
 #include "se_pwt.h"
 #include "frontier_util.h"
 #include "easy_chat.h"
@@ -3647,30 +3648,186 @@ static void SE_SwapDmaxTowerData(void)
     if (other & (1 << 1)) gSaveBlock2Ptr->frontier.winStreakActiveFlags |= STREAK_TOWER_SINGLES_OPEN;
 }
 
-void SE_UseDmaxTowerData(void)
+// --- TACTICAL and FREE records (gSaveBlock3Ptr->seFormats) ---------------------------
+// The save's frontier fields hold the records of the format in use (towerLive / domeLive);
+// SE_SetTowerFormat / SE_SetDomeFormat swap them with the chosen format's slot.
+
+static const u32 sTowerStreakBits[4] = {STREAK_TOWER_SINGLES_50, STREAK_TOWER_SINGLES_OPEN, STREAK_TOWER_DOUBLES_50, STREAK_TOWER_DOUBLES_OPEN};
+static const u32 sDomeStreakBits[4] = {STREAK_DOME_SINGLES_50, STREAK_DOME_SINGLES_OPEN, STREAK_DOME_DOUBLES_50, STREAK_DOME_DOUBLES_OPEN};
+
+static void SE_SwapU16(u16 *a, u16 *b)
 {
-    if (!FlagGet(FLAG_SE_TOWER_DATA_DMAX))
-    {
-        SE_SwapDmaxTowerData();
-        FlagSet(FLAG_SE_TOWER_DATA_DMAX);
-    }
-    FlagSet(FLAG_SE_DYNAMAX_BATTLE);
+    u16 tmp = *a;
+    *a = *b;
+    *b = tmp;
 }
 
-void SE_UseNormalTowerSlot(void)
+static void SE_SwapStreakBits(const u32 *bits, u8 *packed)
 {
+    u32 i;
+    u8 live = 0;
+    struct BattleFrontier *f = &gSaveBlock2Ptr->frontier;
+
+    for (i = 0; i < 4; i++)
+    {
+        if (f->winStreakActiveFlags & bits[i])
+            live |= 1 << i;
+        f->winStreakActiveFlags &= ~bits[i];
+        if (*packed & (1 << i))
+            f->winStreakActiveFlags |= bits[i];
+    }
+    *packed = live;
+}
+
+static void SE_SwapTowerSlot(struct SEFormatSlot *slot)
+{
+    u32 i, j;
+
+    for (i = 0; i < 2; i++)
+    {
+        for (j = 0; j < FRONTIER_LVL_MODE_COUNT; j++)
+        {
+            SE_SwapU16(&gSaveBlock2Ptr->frontier.towerWinStreaks[i][j], &slot->streaks[i][j]);
+            SE_SwapU16(&gSaveBlock2Ptr->frontier.towerRecordWinStreaks[i][j], &slot->records[i][j]);
+        }
+    }
+    SE_SwapStreakBits(sTowerStreakBits, &slot->active);
+}
+
+static void SE_SwapDomeSlot(struct SEFormatSlot *slot)
+{
+    u32 i, j;
+    u8 live = 0, saved = slot->domeFlags;
+    struct BattleFrontier *f = &gSaveBlock2Ptr->frontier;
+
+    for (i = 0; i < 2; i++)
+    {
+        for (j = 0; j < FRONTIER_LVL_MODE_COUNT; j++)
+        {
+            SE_SwapU16(&f->domeWinStreaks[i][j], &slot->streaks[i][j]);
+            SE_SwapU16(&f->domeRecordWinStreaks[i][j], &slot->records[i][j]);
+        }
+    }
+    SE_SwapStreakBits(sDomeStreakBits, &slot->active);
+    live = (f->domeAttemptedSingles50 << 0) | (f->domeAttemptedSinglesOpen << 1)
+         | (f->domeAttemptedDoubles50 << 2) | (f->domeAttemptedDoublesOpen << 3)
+         | (f->domeHasWonSingles50 << 4) | (f->domeHasWonSinglesOpen << 5)
+         | (f->domeHasWonDoubles50 << 6) | (f->domeHasWonDoublesOpen << 7);
+    f->domeAttemptedSingles50   = (saved >> 0) & 1;
+    f->domeAttemptedSinglesOpen = (saved >> 1) & 1;
+    f->domeAttemptedDoubles50   = (saved >> 2) & 1;
+    f->domeAttemptedDoublesOpen = (saved >> 3) & 1;
+    f->domeHasWonSingles50      = (saved >> 4) & 1;
+    f->domeHasWonSinglesOpen    = (saved >> 5) & 1;
+    f->domeHasWonDoubles50      = (saved >> 6) & 1;
+    f->domeHasWonDoublesOpen    = (saved >> 7) & 1;
+    slot->domeFlags = live;
+}
+
+// The Sinnoh Dynamax challenge (before the formats) becomes Sinnoh's FREE singles records
+static void SE_MigrateDmaxTowerData(void)
+{
+    u32 j;
+    struct SEFormatSlot *slot = &gSaveBlock3Ptr->seFormats.tower[1][SE_PWT_FORMAT_FREE - 1];
+
     if (FlagGet(FLAG_SE_TOWER_DATA_DMAX))
     {
         SE_SwapDmaxTowerData();
         FlagClear(FLAG_SE_TOWER_DATA_DMAX);
     }
     FlagClear(FLAG_SE_DYNAMAX_BATTLE);
+    for (j = 0; j < 5; j++)
+    {
+        if (VarGet(VAR_SE_DMAX_TOWER_DATA + j) != 0)
+            break;
+    }
+    if (j == 5)
+        return;
+    for (j = 0; j < FRONTIER_LVL_MODE_COUNT; j++)
+    {
+        slot->streaks[FRONTIER_MODE_SINGLES][j] = VarGet(VAR_SE_DMAX_TOWER_DATA + j);
+        slot->records[FRONTIER_MODE_SINGLES][j] = VarGet(VAR_SE_DMAX_TOWER_DATA + 2 + j);
+    }
+    slot->active = (slot->active & ~3) | (VarGet(VAR_SE_DMAX_TOWER_DATA + 4) & 3);
+    for (j = 0; j < 5; j++)
+        VarSet(VAR_SE_DMAX_TOWER_DATA + j, 0);
+}
+
+static void SE_TowerFormatTo(u32 format)
+{
+    struct SEFormatRecords *r = &gSaveBlock3Ptr->seFormats;
+    u32 region = FlagGet(FLAG_SE_TOWER_DATA_SINNOH) ? 1 : 0;
+
+    SE_MigrateDmaxTowerData();
+    if (format >= SE_PWT_FORMATS_COUNT)
+        format = SE_PWT_FORMAT_STANDARD;
+    if (r->towerLive >= SE_PWT_FORMATS_COUNT)
+        r->towerLive = SE_PWT_FORMAT_STANDARD;
+    if (r->towerLive == format)
+        return;
+    if (r->towerLive != SE_PWT_FORMAT_STANDARD)
+        SE_SwapTowerSlot(&r->tower[region][r->towerLive - 1]);
+    if (format != SE_PWT_FORMAT_STANDARD)
+        SE_SwapTowerSlot(&r->tower[region][format - 1]);
+    r->towerLive = format;
+}
+
+static void SE_DomeFormatTo(u32 format)
+{
+    struct SEFormatRecords *r = &gSaveBlock3Ptr->seFormats;
+
+    if (format >= SE_PWT_FORMATS_COUNT)
+        format = SE_PWT_FORMAT_STANDARD;
+    if (r->domeLive >= SE_PWT_FORMATS_COUNT)
+        r->domeLive = SE_PWT_FORMAT_STANDARD;
+    if (r->domeLive == format)
+        return;
+    if (r->domeLive != SE_PWT_FORMAT_STANDARD)
+        SE_SwapDomeSlot(&r->dome[r->domeLive - 1]);
+    if (format != SE_PWT_FORMAT_STANDARD)
+        SE_SwapDomeSlot(&r->dome[format - 1]);
+    r->domeLive = format;
+}
+
+// Specials: the counters set VAR_SE_PWT_FORMAT, then load that format's records
+void SE_SetTowerFormat(void)
+{
+    SE_TowerFormatTo(VarGet(VAR_SE_PWT_FORMAT));
+}
+
+void SE_SetDomeFormat(void)
+{
+    SE_DomeFormatTo(VarGet(VAR_SE_PWT_FORMAT));
+}
+
+void SE_TowerFormatToStandard(void)
+{
+    SE_TowerFormatTo(SE_PWT_FORMAT_STANDARD);
+}
+
+void SE_DomeFormatToStandard(void)
+{
+    SE_DomeFormatTo(SE_PWT_FORMAT_STANDARD);
+}
+
+// Old specials, kept for old scripts: the Dynamax challenge is now the FREE format
+void SE_UseDmaxTowerData(void)
+{
+    VarSet(VAR_SE_PWT_FORMAT, SE_PWT_FORMAT_FREE);
+    SE_TowerFormatTo(SE_PWT_FORMAT_FREE);
+}
+
+void SE_UseNormalTowerSlot(void)
+{
+    VarSet(VAR_SE_PWT_FORMAT, SE_PWT_FORMAT_STANDARD);
+    SE_TowerFormatTo(SE_PWT_FORMAT_STANDARD);
 }
 
 void SE_UseSinnohTowerData(void)
 {
     if (!FlagGet(FLAG_SE_TOWER_DATA_SINNOH))
     {
+        SE_TowerFormatTo(SE_PWT_FORMAT_STANDARD);
         SE_SwapTowerData();
         FlagSet(FLAG_SE_TOWER_DATA_SINNOH);
     }
@@ -3678,9 +3835,10 @@ void SE_UseSinnohTowerData(void)
 
 void SE_UseHoennTowerData(void)
 {
-    SE_UseNormalTowerSlot();
+    SE_MigrateDmaxTowerData();
     if (FlagGet(FLAG_SE_TOWER_DATA_SINNOH))
     {
+        SE_TowerFormatTo(SE_PWT_FORMAT_STANDARD);
         SE_SwapTowerData();
         FlagClear(FLAG_SE_TOWER_DATA_SINNOH);
     }

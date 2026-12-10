@@ -14,6 +14,8 @@
 #include "party_menu.h"
 #include "script_pokemon_util.h"
 #include "item.h"
+#include "main.h"
+#include "battle.h"
 #include "se_pwt.h"
 #include "battle_frontier.h"
 #include "constants/battle_frontier.h"
@@ -295,6 +297,7 @@ void SE_EnterPwt(void)
 {
     if (!FlagGet(FLAG_SE_DOME_DATA_PWT))
     {
+        SE_DomeFormatToStandard(); // Hoenn's Dome TACTICAL/FREE records back to their slots
         SE_SwapDomeData();
         FlagSet(FLAG_SE_DOME_DATA_PWT);
     }
@@ -306,6 +309,7 @@ void SE_LeavePwt(void)
     if (FlagGet(FLAG_SE_DOME_DATA_PWT))
     {
         SE_SwapDomeData();
+        gSaveBlock3Ptr->seFormats.domeLive = SE_PWT_FORMAT_STANDARD; // Hoenn's STANDARD records are back
         FlagClear(FLAG_SE_DOME_DATA_PWT);
     }
 }
@@ -439,28 +443,14 @@ void SE_PwtRestoreHeldItems(void)
 bool32 SE_PwtFillOpponentParty(u16 trainerId, struct Pokemon *party, struct FacilityMonGenerator *generator)
 {
     const u16 *set;
-    u32 i, n, ace, level;
+    u32 i;
 
     if (!SE_IsPwt() || trainerId >= SE_PWT_TRAINERS_COUNT)
         return FALSE;
     set = SE_FrontierTrainerList()[trainerId].monSet;
     for (i = 0; i < PARTY_SIZE && set[i] != 0xFFFF; i++)
         CreateFacilityMon(&party[i], generator, set[i]);
-    n = i;
-    if (n != 0 && SE_PwtDynamaxAllowed())
-    {
-        ace = n - 1;
-        for (i = 0; i < n; i++)
-        {
-            if (GetMonData(&party[i], MON_DATA_GIGANTAMAX_FACTOR))
-                ace = i;
-        }
-        for (i = 0; i < n; i++)
-        {
-            level = (i == ace) ? MAX_DYNAMAX_LEVEL : BLOCK_AI_DYNAMAX;
-            SetMonData(&party[i], MON_DATA_DYNAMAX_LEVEL, &level);
-        }
-    }
+    SE_ApplyFormatDynamaxAce(party, i);
     return TRUE;
 }
 
@@ -477,14 +467,49 @@ u32 SE_PwtFormat(void)
     return format < SE_PWT_FORMATS_COUNT ? format : SE_PWT_FORMAT_STANDARD;
 }
 
+// The formats apply in the PWT and in Battle Tower (Hoenn and Sinnoh) and Battle Dome battles.
+// In battle the battle type decides; before it (filling the opponent's party) the facility does.
+static bool32 SE_InFormatFacility(void)
+{
+    u32 facility;
+
+    if (SE_IsPwt())
+        return TRUE;
+    if (gMain.inBattle)
+        return (gBattleTypeFlags & (BATTLE_TYPE_BATTLE_TOWER | BATTLE_TYPE_DOME)) != 0
+            && !(gBattleTypeFlags & BATTLE_TYPE_LINK);
+    facility = VarGet(VAR_FRONTIER_FACILITY);
+    return facility == FRONTIER_FACILITY_TOWER || facility == FRONTIER_FACILITY_DOME;
+}
+
 bool32 SE_PwtDynamaxAllowed(void)
 {
-    return SE_IsPwt() && SE_PwtFormat() != SE_PWT_FORMAT_STANDARD;
+    return SE_InFormatFacility() && SE_PwtFormat() != SE_PWT_FORMAT_STANDARD;
 }
 
 bool32 SE_PwtTacticalRules(void)
 {
-    return SE_IsPwt() && SE_PwtFormat() == SE_PWT_FORMAT_TACTICAL;
+    return SE_InFormatFacility() && SE_PwtFormat() == SE_PWT_FORMAT_TACTICAL;
+}
+
+// Formats with Dynamax: the AI keeps it for its ace (the Gigantamax Pokemon if any, else the last one)
+void SE_ApplyFormatDynamaxAce(struct Pokemon *party, u32 count)
+{
+    u32 i, ace, level;
+
+    if (count == 0 || !SE_PwtDynamaxAllowed())
+        return;
+    ace = count - 1;
+    for (i = 0; i < count; i++)
+    {
+        if (GetMonData(&party[i], MON_DATA_GIGANTAMAX_FACTOR))
+            ace = i;
+    }
+    for (i = 0; i < count; i++)
+    {
+        level = (i == ace) ? MAX_DYNAMAX_LEVEL : BLOCK_AI_DYNAMAX;
+        SetMonData(&party[i], MON_DATA_DYNAMAX_LEVEL, &level);
+    }
 }
 
 static const u8 *const sFormatNames[SE_PWT_FORMATS_COUNT] =

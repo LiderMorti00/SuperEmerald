@@ -251,6 +251,8 @@ gSpecials::
 	def_special SE_UseHoennTowerData
 	def_special SE_UseDmaxTowerData
 	def_special SE_UseNormalTowerSlot
+	def_special SE_SetTowerFormat
+	def_special SE_SetDomeFormat
 	def_special SE_GetDailyType
 	def_special SE_SetDailyTypeDone
 	def_special SE_CheckPartyHasType

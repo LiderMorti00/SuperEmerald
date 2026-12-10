@@ -97,10 +97,22 @@ PlayersHouse_2F_EventScript_MomComesUpstairsFemale::
 
 PlayersHouse_2F_EventScript_CheckWallClock::
 	incrementgamestat GAME_STAT_CHECKED_CLOCK
+	msgbox PlayersHouse_2F_Text_AdjustClock, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PlayersHouse_2F_EventScript_AdjustWallClock
 	fadescreen FADE_TO_BLACK
 	special Special_ViewWallClock
 	releaseall
 	end
+
+@ Super Emerald: the clock can be set again (flash carts may lose the time); the game's day is kept
+PlayersHouse_2F_EventScript_AdjustWallClock::
+	call PlayersHouse_2F_EventScript_SetWallClock
+	releaseall
+	end
+
+PlayersHouse_2F_Text_AdjustClock:
+	.string "It's the clock. Would you like to\n"
+	.string "set the time?$"
 
 PlayersHouse_2F_EventScript_SetWallClock::
 	fadescreen FADE_TO_BLACK

@@ -282,6 +282,26 @@ struct PokeblockFeeder
 
 #include "global.berry.h" // Super Emerald: SaveBlock3 holds the Sinnoh berry trees
 
+// Super Emerald: Battle Tower and Battle Dome records of the TACTICAL and FREE formats.
+// The save's frontier fields hold the format in use; the others wait here (swapped like the
+// Hoenn/Sinnoh tower and Dome/PWT records). Old saves read zeros: no streaks, STANDARD in use.
+struct SEFormatSlot
+{
+    u16 streaks[2][2];  // [singles, doubles][lvl 50, open]
+    u16 records[2][2];
+    u8 active;          // streak active: bit 0 singles 50, 1 singles open, 2 doubles 50, 3 doubles open
+    u8 domeFlags;       // Dome only: bits 0-3 attempted, 4-7 has won (same order)
+};
+
+struct SEFormatRecords
+{
+    struct SEFormatSlot tower[2][2]; // [Hoenn, Sinnoh][TACTICAL, FREE]
+    struct SEFormatSlot dome[2];     // Hoenn's Battle Dome [TACTICAL, FREE]
+    u8 towerLive;                    // format whose records are in the save's tower fields
+    u8 domeLive;
+    u8 unused[2];
+};
+
 struct SaveBlock3
 {
 #if OW_USE_FAKE_RTC
@@ -311,6 +331,7 @@ struct SaveBlock3
     struct PokeblockFeeder pokeblockFeeders[NUM_POKEBLOCK_FEEDERS];
 #endif // !OW_DISABLE_POKEFEEDERS
 #endif // OW_ALLOW_SAFARI_SAVING
+    struct SEFormatRecords seFormats; // Super Emerald: TACTICAL and FREE frontier records (keep last)
 }; /* max size 1624 bytes */
 
 extern struct SaveBlock3 *gSaveBlock3Ptr;
