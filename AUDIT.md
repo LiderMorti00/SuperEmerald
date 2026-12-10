@@ -3665,3 +3665,12 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
 - Played (mGBA, test ROM): lobby flow WORLD CUP → format menu → STANDARD and TACTICAL summaries, missing key items listed, confirmation, party entered.
 - Prepared: matches against the new guests; Leon's Gigantamax in the PWT.
 - Source: `test/se_pwt_formats.c` (format var and map; Tactical blocks Dynamax after a Mega Evolution and Free allows it, for the player and for the opponent; Tactical doubles share one gimmick). `make check TESTS="SE"`: 73/73. `make check-se`: 0 problems. ROM 98.92%, CRC32 7128146E.
+
+## Pass 30: Frontier Pass, BP exchange clerks and the Two Island specialties (10 Dec 2026)
+- FRONTIER PASS: the first PWT receptionist (singles or doubles) or Sinnoh Battle Tower receptionist the player talks to issues it if the player has none (`SE_EventScript_CheckFrontierPass`), and explains that the PWT, the Battle Park and the Battle Frontier are run by the same group and share Battle Points. Saves with BP but no pass get it on the next talk.
+- Battle Frontier reception: with a pass already, the greeter says so ("you've battled at the PWT in Johto or the Battle Park in Sinnoh") instead of issuing it; Scott's scene follows as before.
+- New BP exchange clerks (`data/scripts/se_bpshop.inc`), items that had no source in the game (not key items):
+  - PWT lobby (21,12): the six Power items 16 BP; Ability Shield, Clear Amulet, Covert Cloak, Loaded Dice, Punching Glove 32 BP; Safety Goggles, Protective Pads, Utility Umbrella, Room Service, Eject Pack, Terrain Extender, Adrenaline Orb, Binding Band 24 BP.
+  - Sinnoh Battle Tower lobby (21,5): Exp. Candy S/M/L/XL 2/4/8/16 BP, Dynamax Candy 8, the six feathers 1, Pomeg/Qualot/Hondew Berry 2, Jaboca/Rowap/Enigma Berry 8.
+- Two Island market: the regional specialties (Lava Cookie, Rage Candy Bar, Old Gateau, Casteliacone, Lumiose Galette, Shalour Sable, Big Malasada, Pewter Crunchies, Jubilife Muffin) in every stock level, from the first visit.
+- Played (headless mGBA, test ROMs): PWT receptionist issues the pass and the shared-points text; Frontier greeter with a pass; PWT clerk (BP window, menu, purchase of a Clear Amulet 40 → 8 BP); Battle Tower clerk welcome; Two Island market list with the specialties. `make check-se`: 0 problems. ROM 98.93%, CRC32 47A8094B.

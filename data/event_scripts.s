@@ -2358,6 +2358,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/se_quests2.inc" @ Super Emerald
 	.include "data/scripts/se_zquest.inc" @ Super Emerald
 	.include "data/scripts/se_dynamax.inc" @ Super Emerald
+	.include "data/scripts/se_bpshop.inc" @ Super Emerald
 	.include "data/scripts/se_quick_menu.inc" @ Super Emerald
 	.include "data/scripts/se_quests3.inc" @ Super Emerald
 	.include "data/scripts/se_quests4.inc" @ Super Emerald: villain bases after the story

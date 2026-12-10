@@ -26,8 +26,14 @@ BattleFrontier_ReceptionGate_EventScript_FirstTimeEntering::
 	goto BattleFrontier_ReceptionGate_EventScript_ScottScene
 	end
 
+@ Super Emerald: the pass may come from the PWT or the Sinnoh Battle Park
+BattleFrontier_ReceptionGate_EventScript_AlreadyHasPass::
+	msgbox SE_Text_AlreadyHaveFrontierPass, MSGBOX_DEFAULT
+	goto BattleFrontier_ReceptionGate_EventScript_EnjoyFrontier
+
 BattleFrontier_ReceptionGate_EventScript_ScottScene::
 	msgbox BattleFrontier_ReceptionGate_Text_WelcomeToBattleFrontier, MSGBOX_DEFAULT
+	goto_if_set FLAG_SYS_FRONTIER_PASS, BattleFrontier_ReceptionGate_EventScript_AlreadyHasPass
 	msgbox BattleFrontier_ReceptionGate_Text_IssueFrontierPass, MSGBOX_DEFAULT
 	playfanfare MUS_OBTAIN_ITEM
 	message BattleFrontier_ReceptionGate_Text_ObtainedFrontierPass
@@ -35,6 +41,8 @@ BattleFrontier_ReceptionGate_EventScript_ScottScene::
 	waitmessage
 	msgbox BattleFrontier_ReceptionGate_Text_PlacedTrainerCardInFrontierPass, MSGBOX_DEFAULT
 	setflag FLAG_SYS_FRONTIER_PASS
+	msgbox SE_Text_SameOrganization, MSGBOX_DEFAULT
+BattleFrontier_ReceptionGate_EventScript_EnjoyFrontier::
 	msgbox BattleFrontier_ReceptionGate_Text_EnjoyBattleFrontier, MSGBOX_DEFAULT
 	msgbox BattleFrontier_ReceptionGate_Text_IfItIsntPlayerYouCame, MSGBOX_DEFAULT
 	closemessage

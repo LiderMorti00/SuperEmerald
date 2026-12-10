@@ -125,6 +125,7 @@ PokemonWorldTournamentLobby_EventScript_ResumeChallenge::
 PokemonWorldTournamentLobby_EventScript_SinglesAttendant::
 	lock
 	faceplayer
+	call SE_EventScript_CheckFrontierPass
 	setvar VAR_FRONTIER_FACILITY, FRONTIER_FACILITY_DOME
 	setvar VAR_FRONTIER_BATTLE_MODE, FRONTIER_MODE_SINGLES
 	goto PokemonWorldTournamentLobby_EventScript_AttendantWelcome
@@ -133,6 +134,7 @@ PokemonWorldTournamentLobby_EventScript_SinglesAttendant::
 PokemonWorldTournamentLobby_EventScript_DoublesAttendant::
 	lock
 	faceplayer
+	call SE_EventScript_CheckFrontierPass
 	setvar VAR_FRONTIER_FACILITY, FRONTIER_FACILITY_DOME
 	setvar VAR_FRONTIER_BATTLE_MODE, FRONTIER_MODE_DOUBLES
 	goto PokemonWorldTournamentLobby_EventScript_AttendantWelcome

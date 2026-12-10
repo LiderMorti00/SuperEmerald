@@ -296,6 +296,7 @@ SE_DMAX_Text_LeonLater::
 SE_DMAX_EventScript_TowerSinglesAttendant::
 	lock
 	faceplayer
+	call SE_EventScript_CheckFrontierPass
 	goto_if_unset FLAG_SE_DMAX_GOT_BAND, SE_DMAX_EventScript_TowerNormalSingles
 	msgbox SE_DMAX_Text_TowerWhichChallenge
 	dynmultichoice 0, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, SE_DMAX_Text_ChoiceSingles, SE_DMAX_Text_ChoiceDynamax
@@ -316,6 +317,9 @@ SE_DMAX_EventScript_TowerDmaxSingles::
 	goto BattleFrontier_BattleTowerLobby_EventScript_SinglesAttendant
 
 SE_DMAX_EventScript_TowerDoublesAttendant::
+	lock
+	faceplayer
+	call SE_EventScript_CheckFrontierPass
 	special SE_UseNormalTowerSlot
 	goto BattleFrontier_BattleTowerLobby_EventScript_DoublesAttendant
 
