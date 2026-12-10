@@ -642,6 +642,18 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEValerie;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEViola;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEWulfric;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEKris;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEKukui;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEBurnet;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEHau;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEMallow;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SELana;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEOlivia;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEMina;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEGladion;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SELusamine;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEHop;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SELeon;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEMagnolia;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEHoneyTree;
 // Super Emerald: Sinnoh end
 
@@ -765,6 +777,18 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_SE_VIOLA] = &gObjectEventGraphicsInfo_SEViola,
     [OBJ_EVENT_GFX_SE_WULFRIC] = &gObjectEventGraphicsInfo_SEWulfric,
     [OBJ_EVENT_GFX_SE_KRIS] = &gObjectEventGraphicsInfo_SEKris,
+    [OBJ_EVENT_GFX_SE_KUKUI] = &gObjectEventGraphicsInfo_SEKukui,
+    [OBJ_EVENT_GFX_SE_BURNET] = &gObjectEventGraphicsInfo_SEBurnet,
+    [OBJ_EVENT_GFX_SE_HAU] = &gObjectEventGraphicsInfo_SEHau,
+    [OBJ_EVENT_GFX_SE_MALLOW] = &gObjectEventGraphicsInfo_SEMallow,
+    [OBJ_EVENT_GFX_SE_LANA] = &gObjectEventGraphicsInfo_SELana,
+    [OBJ_EVENT_GFX_SE_OLIVIA] = &gObjectEventGraphicsInfo_SEOlivia,
+    [OBJ_EVENT_GFX_SE_MINA] = &gObjectEventGraphicsInfo_SEMina,
+    [OBJ_EVENT_GFX_SE_GLADION] = &gObjectEventGraphicsInfo_SEGladion,
+    [OBJ_EVENT_GFX_SE_LUSAMINE] = &gObjectEventGraphicsInfo_SELusamine,
+    [OBJ_EVENT_GFX_SE_HOP] = &gObjectEventGraphicsInfo_SEHop,
+    [OBJ_EVENT_GFX_SE_LEON] = &gObjectEventGraphicsInfo_SELeon,
+    [OBJ_EVENT_GFX_SE_MAGNOLIA] = &gObjectEventGraphicsInfo_SEMagnolia,
     [OBJ_EVENT_GFX_SE_HONEY_TREE] = &gObjectEventGraphicsInfo_SEHoneyTree,
     // Super Emerald: Sinnoh end
     // Super Emerald: HnS begin

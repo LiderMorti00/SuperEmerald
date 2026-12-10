@@ -696,6 +696,12 @@ gSpecials::
 	def_special SinnohDayOfWeek
 	def_special SinnohBattlegroundSelect
 	def_special SE_DojoSelectLeaders
+	def_special SE_ZQ_ChooseKukuiCrystal
+	def_special SE_ZQ_PickPrimaCrystal
+	def_special SE_ZQ_MarkPrimaCrystal
+	def_special SE_ZQ_CheckPractice
+	def_special SE_ZQ_CountTrials
+	def_special SE_ZQ_PartyKnowsMoveType
 	def_special SE_HotelSelectGuests
 	def_special SE_HotelGuestBattledToday
 	def_special SE_HotelGuestSetBattled

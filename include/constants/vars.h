@@ -454,6 +454,8 @@
 #define VAR_SE_WT_FLAGS               0x505F // Wonder Trade: bits 0-4 traded once, bits 5-9 last trade without clock, bit 15 no-clock mode chosen
 #define VAR_SE_BATTLES_DONE           0x5060 // battles finished on the field (wraps)
 #define VAR_SE_SEVII_ALOLA_STORY      0x5061 // One Island harbor: 0 not told, 1 told, 2 older save already past the arrival (told on talking)
+#define VAR_SE_ZQ_STATE               0x5062 // Kukui's expedition: 0 not met, 1 Hau met (went ahead), 2 introduction done (Z-Power Ring), 3 four trials reported
+#define VAR_SE_ZQ_KUKUI_CRYSTAL       0x5063 // the crystal Kukui gave (one of the three One Island crystals)
 
 #define SPECIAL_VARS_START            0x8000
 // special vars

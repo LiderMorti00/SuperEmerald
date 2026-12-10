@@ -12116,3 +12116,339 @@ Level: 60
 
 Baxcalibur
 Level: 61
+
+=== TRAINER_HAU_PRACTICE ===
+Name: Hau
+Class: Pkmn Trainer 1
+Pic: SE Hau
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Toucannon
+Level: 57
+- Beak Blast
+- Rock Blast
+- Bullet Seed
+- Roost
+
+Komala
+Level: 57
+- Wood Hammer
+- Sucker Punch
+- Rapid Spin
+- Yawn
+
+Raichu-Alola @ Electrium Z
+Level: 59
+Ability: Surge Surfer
+- Thunderbolt
+- Psychic
+- Grass Knot
+- Nasty Plot
+
+=== TRAINER_CAPTAIN_MALLOW ===
+Name: Mallow
+Class: Captain
+Pic: SE Mallow
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Green
+
+Shiinotic
+Level: 60
+- Spore
+- Moonblast
+- Giga Drain
+- Strength Sap
+
+Tsareena
+Level: 61
+Ability: Queenly Majesty
+- Trop Kick
+- High Jump Kick
+- Triple Axel
+- U-turn
+
+Lurantis @ Grassium Z
+Level: 62
+Ability: Contrary
+- Leaf Blade
+- Superpower
+- X-Scissor
+- Synthesis
+
+=== TRAINER_CAPTAIN_LANA ===
+Name: Lana
+Class: Captain
+Pic: SE Lana
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Blue
+
+Wishiwashi
+Level: 60
+Ability: Schooling
+- Hydro Pump
+- Earthquake
+- Ice Beam
+- Endeavor
+
+Lanturn
+Level: 61
+- Scald
+- Thunderbolt
+- Ice Beam
+- Thunder Wave
+
+Araquanid @ Waterium Z
+Level: 62
+Ability: Water Bubble
+- Liquidation
+- Leech Life
+- Sticky Web
+- Mirror Coat
+
+=== TRAINER_KAHUNA_OLIVIA ===
+Name: Olivia
+Class: Kahuna
+Pic: SE Olivia
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Pink
+
+Golem-Alola
+Level: 61
+Ability: Galvanize
+- Double-Edge
+- Rock Slide
+- Earthquake
+- Stealth Rock
+
+Probopass
+Level: 61
+Ability: Sturdy
+- Power Gem
+- Flash Cannon
+- Earth Power
+- Thunder Wave
+
+Carbink
+Level: 61
+- Diamond Storm
+- Moonblast
+- Reflect
+- Light Screen
+
+Lycanroc-Midnight @ Rockium Z
+Level: 63
+Ability: No Guard
+- Stone Edge
+- Close Combat
+- Crunch
+- Swords Dance
+
+=== TRAINER_CAPTAIN_MINA ===
+Name: Mina
+Class: Captain
+Pic: SE Mina
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Pink
+
+Klefki
+Level: 61
+Ability: Prankster
+- Play Rough
+- Flash Cannon
+- Thunder Wave
+- Spikes
+
+Granbull
+Level: 61
+Ability: Intimidate
+- Play Rough
+- Crunch
+- Close Combat
+- Bulk Up
+
+Ribombee
+Level: 62
+- Moonblast
+- Bug Buzz
+- Quiver Dance
+- Psychic
+
+Wigglytuff @ Fairium Z
+Level: 63
+- Dazzling Gleam
+- Hyper Voice
+- Fire Blast
+- Sing
+
+=== TRAINER_PROF_KUKUI ===
+Name: Kukui
+Class: Pkmn Prof Frlg
+Pic: SE Kukui
+Gender: Male
+Music: Serious
+Items: Full Restore / Full Restore
+Double Battle: Yes
+AI: Smart Trainer
+Mugshot: Yellow
+
+Lycanroc @ Rockium Z
+Level: 66
+Ability: Tough Claws
+- Stone Edge
+- Accelerock
+- Close Combat
+- Fire Fang
+
+Incineroar
+Level: 66
+Ability: Intimidate
+- Flare Blitz
+- Darkest Lariat
+- Fake Out
+- Earthquake
+
+Braviary
+Level: 65
+- Brave Bird
+- Close Combat
+- Rock Slide
+- Tailwind
+
+=== TRAINER_PROF_BURNET ===
+Name: Burnet
+Class: Pkmn Prof Frlg
+Pic: SE Burnet
+Gender: Female
+Music: Serious
+Items: Full Restore
+Double Battle: Yes
+AI: Smart Trainer
+Mugshot: Purple
+
+Musharna @ Mental Herb
+Level: 65
+Ability: Telepathy
+- Trick Room
+- Helping Hand
+- Psychic
+- Reflect
+
+Comfey @ Leftovers
+Level: 65
+Ability: Triage
+- Floral Healing
+- Helping Hand
+- Draining Kiss
+- Light Screen
+
+Ninetales-Alola
+Level: 65
+Ability: Snow Warning
+- Aurora Veil
+- Blizzard
+- Moonblast
+- Encore
+
+=== TRAINER_LUSAMINE_CAPE ===
+Name: Lusamine
+Class: Aether President
+Pic: SE Lusamine
+Gender: Female
+Music: Dangerous
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Yellow
+
+Clefable @ Leftovers
+Level: 67
+Ability: Magic Guard
+- Moonblast
+- Flamethrower
+- Calm Mind
+- Moonlight
+
+Lilligant @ Focus Sash
+Level: 67
+Ability: Own Tempo
+- Quiver Dance
+- Petal Dance
+- Sleep Powder
+- Hidden Power
+
+Mismagius
+Level: 67
+- Shadow Ball
+- Mystical Fire
+- Nasty Plot
+- Will-O-Wisp
+
+Bewear
+Level: 68
+Ability: Fluffy
+- Hammer Arm
+- Double-Edge
+- Shadow Claw
+- Swords Dance
+
+Milotic @ Psychium Z
+Level: 69
+Ability: Marvel Scale
+- Scald
+- Psychic
+- Ice Beam
+- Recover
+
+=== TRAINER_GLADION_FIVE_ISLAND ===
+Name: Gladion
+Class: Pkmn Trainer 1
+Pic: SE Gladion
+Gender: Male
+Music: Male
+Items: Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Purple
+
+Crobat
+Level: 64
+- Brave Bird
+- Cross Poison
+- U-turn
+- Roost
+
+Lucario
+Level: 64
+- Aura Sphere
+- Flash Cannon
+- Dark Pulse
+- Nasty Plot
+
+Zoroark
+Level: 65
+- Night Daze
+- Flamethrower
+- Focus Blast
+- Sludge Bomb
+
+Silvally @ Darkinium Z
+Level: 66
+- Crunch
+- Multi-Attack
+- Flamethrower
+- Swords Dance

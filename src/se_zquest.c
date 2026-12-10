@@ -1,0 +1,199 @@
+#include "global.h"
+#include "event_data.h"
+#include "item.h"
+#include "pokemon.h"
+#include "battle.h"
+#include "battle_main.h"
+#include "move.h"
+#include "string_util.h"
+#include "constants/items.h"
+#include "constants/moves.h"
+#include "constants/pokemon.h"
+
+// Super Emerald: Kukui and Burnet's expedition in Sevii (Z-Moves).
+
+static const u16 sPrimaCrystals[] = {ITEM_NORMALIUM_Z, ITEM_FIRIUM_Z, ITEM_ROCKIUM_Z};
+static const u16 sPrimaFlags[] = {FLAG_SE_ZC_PRIMA_NORMALIUM, FLAG_SE_ZC_PRIMA_FIRIUM, FLAG_SE_ZC_PRIMA_ROCKIUM};
+static const u8 sPrimaTypes[] = {TYPE_NORMAL, TYPE_FIRE, TYPE_ROCK};
+
+// Damaging moves of a type known by the party (Eggs left out)
+static u32 CountPartyMovesOfType(u32 type)
+{
+    u32 i, j, count = 0;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        if (GetMonData(mon, MON_DATA_SPECIES) == SPECIES_NONE || GetMonData(mon, MON_DATA_IS_EGG))
+            continue;
+        for (j = 0; j < MAX_MON_MOVES; j++)
+        {
+            enum Move move = GetMonData(mon, MON_DATA_MOVE1 + j);
+            if (move != MOVE_NONE && GetMoveType(move) == type && !IsBattleMoveStatus(move))
+                count++;
+        }
+    }
+    return count;
+}
+
+// Kukui's gift: of the three One Island crystals, the one that suits the party best (Normal on a tie).
+// Out: VAR_RESULT = item, also kept in VAR_SE_ZQ_KUKUI_CRYSTAL; its "One Island" flag is set.
+void SE_ZQ_ChooseKukuiCrystal(void)
+{
+    u32 i, best = ARRAY_COUNT(sPrimaCrystals), bestCount = 0;
+
+    // Fire and Rock first when the party has moves of them (Normal moves are everywhere);
+    // crystals already found on Mt. Ember are skipped
+    for (i = 1; i < ARRAY_COUNT(sPrimaCrystals); i++)
+    {
+        u32 count = CountPartyMovesOfType(sPrimaTypes[i]);
+        if (!FlagGet(sPrimaFlags[i]) && count > bestCount)
+        {
+            best = i;
+            bestCount = count;
+        }
+    }
+    for (i = 0; best == ARRAY_COUNT(sPrimaCrystals) && i < ARRAY_COUNT(sPrimaCrystals); i++)
+    {
+        if (!FlagGet(sPrimaFlags[i]))
+            best = i;
+    }
+    if (best == ARRAY_COUNT(sPrimaCrystals))
+        best = 0; // cannot happen: three sources for three crystals
+    FlagSet(sPrimaFlags[best]);
+    VarSet(VAR_SE_ZQ_KUKUI_CRYSTAL, sPrimaCrystals[best]);
+    gSpecialVar_Result = sPrimaCrystals[best];
+}
+
+// The other two One Island sources (Mt. Ember's item ball and Olivia's trial).
+// In: VAR_0x8004 = preferred crystal. Out: VAR_RESULT = that crystal if still missing, else the
+// first one still missing (ITEM_NONE if the three are taken). Nothing is marked: the script calls
+// SE_ZQ_MarkPrimaCrystal once the crystal is in the Bag.
+void SE_ZQ_PickPrimaCrystal(void)
+{
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sPrimaCrystals); i++)
+    {
+        if (sPrimaCrystals[i] == gSpecialVar_0x8004 && !FlagGet(sPrimaFlags[i]))
+        {
+            gSpecialVar_Result = sPrimaCrystals[i];
+            return;
+        }
+    }
+    for (i = 0; i < ARRAY_COUNT(sPrimaCrystals); i++)
+    {
+        if (!FlagGet(sPrimaFlags[i]))
+        {
+            gSpecialVar_Result = sPrimaCrystals[i];
+            return;
+        }
+    }
+    gSpecialVar_Result = ITEM_NONE;
+}
+
+// In: VAR_0x8004 = a One Island crystal just received
+void SE_ZQ_MarkPrimaCrystal(void)
+{
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sPrimaCrystals); i++)
+        if (sPrimaCrystals[i] == gSpecialVar_0x8004)
+            FlagSet(sPrimaFlags[i]);
+}
+
+// Hau's practice: some party Pokémon holds a type Z-Crystal and knows a damaging move of that type.
+// Out: VAR_RESULT = 1 ready; 0 no crystal held; 2 a crystal is held but no move matches it.
+// STR_VAR_1 = the crystal's type name when VAR_RESULT is 2.
+void SE_ZQ_CheckPractice(void)
+{
+    u32 i, j;
+    bool32 holding = FALSE;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        enum Item item = GetMonData(mon, MON_DATA_HELD_ITEM);
+        u32 type;
+
+        if (GetMonData(mon, MON_DATA_SPECIES) == SPECIES_NONE || GetMonData(mon, MON_DATA_IS_EGG))
+            continue;
+        if (GetItemHoldEffect(item) != HOLD_EFFECT_Z_CRYSTAL || GetItemSecondaryId(item) >= NUMBER_OF_MON_TYPES)
+            continue;
+        holding = TRUE;
+        type = GetItemSecondaryId(item);
+        for (j = 0; j < MAX_MON_MOVES; j++)
+        {
+            enum Move move = GetMonData(mon, MON_DATA_MOVE1 + j);
+            if (move != MOVE_NONE && GetMoveType(move) == type && !IsBattleMoveStatus(move))
+            {
+                gSpecialVar_Result = 1;
+                return;
+            }
+        }
+        StringCopy(gStringVar1, gTypesInfo[type].name);
+    }
+    gSpecialVar_Result = holding ? 2 : 0;
+}
+
+// Out: VAR_RESULT = number of trials done (0-4)
+void SE_ZQ_CountTrials(void)
+{
+    gSpecialVar_Result = FlagGet(FLAG_SE_ZQ_TRIAL_MALLOW) + FlagGet(FLAG_SE_ZQ_TRIAL_LANA)
+                       + FlagGet(FLAG_SE_ZQ_TRIAL_OLIVIA) + FlagGet(FLAG_SE_ZQ_TRIAL_MINA);
+}
+
+// In: VAR_0x8004 = type. Out: VAR_RESULT = TRUE if a party Pokémon knows a damaging move of it.
+void SE_ZQ_PartyKnowsMoveType(void)
+{
+    gSpecialVar_Result = CountPartyMovesOfType(gSpecialVar_0x8004) > 0;
+}
+
+// Objects of the expedition (FLAG_SE_ZOBJ_*): TRUE if hidden at this point of the quest.
+bool32 SE_ZQ_IsObjectHidden(u16 flagId)
+{
+    u32 state = VarGet(VAR_SE_ZQ_STATE);
+
+    switch (flagId)
+    {
+    case FLAG_SE_ZOBJ_HAU_ARRIVAL:
+        return state != 0;
+    case FLAG_SE_ZOBJ_HAU_HOUSE:
+        return state >= 2;
+    case FLAG_SE_ZOBJ_HAU_OUTSIDE:
+    case FLAG_SE_ZOBJ_TRIAL_CAPTAIN:
+        return state < 2;
+    case FLAG_SE_ZOBJ_LUSAMINE_TOWN:
+        return FlagGet(FLAG_SE_ZQ_REPORTED);
+    case FLAG_SE_ZOBJ_LUSAMINE_CAPE:
+        return !FlagGet(FLAG_SE_ZQ_REPORTED);
+    case FLAG_SE_ZOBJ_GLADION:
+        return VarGet(VAR_SE_ROCKET_QUEST) < 7;
+    }
+    return FALSE;
+}
+
+// The Tapus and the Ultra Beasts of Sevii wait for Burnet's report
+bool32 SE_ZQ_IsGatedLegend(u16 flagId)
+{
+    switch (flagId)
+    {
+    case FLAG_SE_LEG_TAPU_KOKO:
+    case FLAG_SE_LEG_TAPU_LELE:
+    case FLAG_SE_LEG_TAPU_BULU:
+    case FLAG_SE_LEG_TAPU_FINI:
+    case FLAG_SE_LEG_NIHILEGO:
+    case FLAG_SE_LEG_BUZZWOLE:
+    case FLAG_SE_LEG_PHEROMOSA:
+    case FLAG_SE_LEG_XURKITREE:
+    case FLAG_SE_LEG_CELESTEELA:
+    case FLAG_SE_LEG_KARTANA:
+    case FLAG_SE_LEG_GUZZLORD:
+    case FLAG_SE_LEG_POIPOLE:
+    case FLAG_SE_LEG_NAGANADEL:
+    case FLAG_SE_LEG_STAKATAKA:
+    case FLAG_SE_LEG_BLACEPHALON:
+        return !FlagGet(FLAG_SE_ZQ_REPORTED);
+    }
+    return FALSE;
+}

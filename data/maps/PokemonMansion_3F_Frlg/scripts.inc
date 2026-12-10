@@ -95,7 +95,7 @@ PokemonMansion_3F_Text_Book3::
 	.string "it has ever been.$"
 
 PokemonMansion_3F_Text_AgathaStory::
-	.string "Agatha: Hmm? A visitor in my room?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hmm? A visitor in my room?\p"
 	.string "I'm Agatha, the manager of this\n"
 	.string "hotel. I left the Elite Four.\p"
 	.string "When I came to Cinnabar after the\n"
@@ -135,7 +135,7 @@ PokemonMansion_3F_Text_AgathaPostBattle::
 	.string "victory. Go and say hello.$"
 
 PokemonMansion_3F_Text_AgathaAfter::
-	.string "Agatha: The guests love you, you\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The guests love you, you\n"
 	.string "know. Stay as long as you like.\p"
 	.string "And don't forget our little guest\n"
 	.string "in the cellar, near the storeroom.$"

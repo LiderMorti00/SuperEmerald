@@ -1693,6 +1693,7 @@
 #include "constants/flags_se_johto.h"
 #include "constants/flags_sinnoh.h"
 #include "constants/flags_se_sinnoh.h"
+#include "constants/flags_se_sevii.h"
 #if KANTO_FLAGS_START != (DAILY_FLAGS_END + 1)
 #error "Super Fire Red: Emerald flags changed, run tools/sfr/gen_kanto_flags.py"
 #endif

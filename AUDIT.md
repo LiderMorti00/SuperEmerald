@@ -3559,3 +3559,58 @@ The user redrew the four floors (commit cf7e1558d1: layouts, `building_frlg` and
 - Source: searched every Kanto/Sevii map script, `data/text` and `src` for the old mansion ("burned-out", "abandoned", "Pokémon Mansion"). Three texts still described the ruin and now mention the hotel: the Cinnabar Island NPC (`CinnabarIsland_Text_ScientistsExperimentInMansion`), the trainer in the Cinnabar Pokémon Center (`..._Text_CinnabarGymLocked`) and Swimmer Missy on Route 20 (`Route20_Text_MissyPostBattle`). All lines fit 208 px.
 - No other references: the Lab, Mr. Fuji, the Fame Checker and the Sevii islands don't mention the mansion; "Celadon Mansion" is a different building.
 - Played: not yet (text only).
+
+## Pass 27: Kukui's expedition in Sevii, Z-Moves, Tapus and Ultra Beasts (10 Dec 2026)
+User's request (block "Sete" of three). New characters drawn by the user: Kukui, Burnet, Hau, Mallow, Lana, Olivia, Mina, Gladion, Lusamine (plus Hop, Leon and Magnolia for the next blocks).
+
+### Graphics
+- `tools/sfr/se/convert_alola_gfx.py` converts the user's RPG Maker sheets (4x4 frames of 32x48, drawn at 2x; checked: 2x2 blocks match except a few detail pixels) into 9 frames of 16x32 with one 16-colour palette each (`graphics/object_events/pics/people/se/`, `palettes/se/`), and the 80x80 large sprites (Leon's 160x160 is 2x) into 64x64 trainer pics with 16 colours (`graphics/trainers/front_pics/se/`). The user chose to reduce them to 64x64. Magnolia has no large sprite (she doesn't battle).
+- 12 overworlds `OBJ_EVENT_GFX_SE_*` (appended before `NUM_OBJ_EVENT_GFX`, palette tags 0x1277-0x1282) and 11 trainer pics `TRAINER_PIC_SE_*`. New trainer classes: Captain, Kahuna, President.
+- Speaker names go in the namebox: every line starts with the coloured `Name:` prefix that `SE_MoveSpeakerNamesToNamebox` moves into the box. Agatha's hotel lines (pass 26) used a plain prefix and now use the namebox too.
+
+### Save data
+- Flags 0x2600-0x2646 (`include/constants/flags_se_sevii.h`, free part of the Johto extended block, never set by older saves); vars `VAR_SE_ZQ_STATE` 0x5062 and `VAR_SE_ZQ_KUKUI_CRYSTAL` 0x5063 (extended vars). 9 new Kanto trainers 1514-1522 (FRLG numbering 650-658, `TRAINERS_COUNT_FRLG` 659 of 768): no new save space.
+- `B_FLAG_NO_WHITEOUT` = `FLAG_SE_NO_WHITEOUT` (0x2630), set only around Hau's practice and Kukui and Burnet's double battle; the party is healed after both.
+
+### The story
+- One Island: when the player is on the island and hasn't met the expedition (`VAR_SE_ZQ_STATE` 0, not during Bill's first-arrival scene), Hau calls out by the harbor: YES, he leads the player into House2; NO, he runs ahead. The old man by the harbor points at the house until the introduction. The introduction runs on entering House2 whatever the state (direct entry, a save from before this update, or after Hau): Burnet explains how Alolan forms settled in Sevii (ships from Alola, as the harbor sailor says), Kukui explains Z-Moves (crystal held, move of the same type, Z-Power Ring, once per battle, START in the move menu), gives the Z-Power Ring and the first crystal, and Burnet presents the four trials. A full Bag keeps the gift pending with Kukui.
+- Kukui's first crystal is one of the three One Island crystals: Firium Z or Rockium Z if the party has damaging moves of that type (the most moves wins), Normalium Z otherwise. `VAR_SE_ZQ_KUKUI_CRYSTAL` records it; Mt. Ember's item ball and Olivia's reward give the two others (`SE_ZQ_PickPrimaCrystal`/`MarkPrimaCrystal`), in any order.
+- Hau waits by House2's door: he checks that a party Pokémon holds a type Z-Crystal and knows a damaging move of its type (explains how to GIVE it, or which type is missing), then battles with his own Z-Move (Raichu-Alola @ Electrium Z). Can be put off, repeated after a loss (no white-out) and after a win.
+- House2: the lass who lived there now stands outside. Kukui keeps the Alolan starters as an option of his menu (`SE_EventScript_Starters_ALOLA` unchanged: three Pokémon, room check, `FLAG_SE_GIFT_STARTERS_ALOLA`, so a save that already got them keeps them). The wall map and Burnet list the trials left; after the report they show the guardians and anomalies; Burnet's notes on the table add hints.
+- Each trial: a question about the place (Berry, Pokémon, move or painting; a wrong answer can be retried), then a battle (Lv 60-63, the captain's Z-Move on the last Pokémon). The crystal is given after the win; with a full Bag it waits for the next talk. Any order.
+- Report: Burnet, with the four trials done, sets `FLAG_SE_ZQ_REPORTED` (`VAR_SE_ZQ_STATE` 3): the Tapus and the Ultra Beasts appear, Lusamine moves to Cape Brink, and Kukui offers the double battle. Lusamine, Gladion and the double battle are not needed for the report.
+- Kukui and Burnet (`trainerbattle_two_trainers_sn`, no white-out): Kukui attacks with Lycanroc @ Rockium Z, Incineroar (Fake Out, Intimidate) and Braviary (Tailwind); Burnet supports with Musharna (Trick Room, Helping Hand, Reflect), Comfey (Floral Healing, Helping Hand) and Alolan Ninetales (Aurora Veil). Repeatable; the first win gives a Gold Bottle Cap.
+- Lusamine: Two Island, by the market, until the report; then Cape Brink, beside the anomaly where Nihilego now rests, with hints about the other Ultra Beasts and an optional battle (Lv 67-69, Milotic @ Psychium Z); first win: Psychium Z.
+- Gladion: Five Island once Team Rocket's case is closed (`VAR_SE_ROCKET_QUEST` 7); talks about the expedition and Lusamine; optional battle (Lv 64-66, Silvally @ Darkinium Z); first win: Darkinium Z.
+
+### The 18 type Z-Crystals
+| Island | Crystal | Where |
+|---|---|---|
+| One | Normalium / Firium / Rockium | Kukui's gift (suits the party), Mt. Ember exterior item ball (45,27), Olivia's trial (Mt. Ember, 24,32) |
+| Two | Electrium Z | Cape Brink item ball (6,13) |
+| Two | Psychium Z | Lusamine's first win (Cape Brink, after the report) |
+| Three | Grassium Z | Mallow's trial (Berry Forest, 41,36) |
+| Three | Buginium Z | Berry Forest item ball (29,19) |
+| Three | Poisonium Z | Bond Bridge item ball (58,10) |
+| Four | Waterium Z | Lana's trial (by Icefall Cave, 37,13) |
+| Four | Icium Z | Icefall Cave, back room item ball (9,14) |
+| Four | Dragonium Z | Four Island item ball (19,15) |
+| Five | Darkinium Z | Gladion's first win (Five Island, after the Rocket quest) |
+| Five | Ghostium Z | Lost Cave, room 4 item ball (5,5) |
+| Six | Groundium Z | Ruin Valley item ball (35,31) |
+| Six | Steelium Z | Pattern Bush item ball (20,15) |
+| Seven | Fairium Z | Mina's trial (Seven Island, 17,10) |
+| Seven | Flyinium Z | Sevault Canyon item ball (10,50) |
+| Seven | Fightinium Z | Seven Island karate fan (12,10): show a Pokémon that knows a Fighting move |
+No species crystals were added (their moves and animations were not checked).
+
+### Tapus and Ultra Beasts
+- Before: all 4 Tapus and the Ultra Beasts were static encounters from `se_dexfill`, shown after the Sinnoh League (`IsObjectTemplateHidden`). Tapu Koko and Tapu Lele were both at Cape Brink.
+- Now they also need Burnet's report (`SE_ZQ_IsGatedLegend`). A caught one stays caught (its flag hides it everywhere), so older saves keep their captures; those not caught yet wait for the report.
+- Moved: Tapu Koko Cape Brink → Kindle Road (13,51); Tapu Lele Cape Brink → Memorial Pillar (11,45); Nihilego Treasure Beach → Cape Brink (9,35), Lusamine's anomaly. Unchanged: Tapu Bulu (Berry Forest), Tapu Fini (Treasure Beach), Kartana (Berry Forest), Buzzwole and Pheromosa (Pattern Bush), Xurkitree and Celesteela (Water Path), Guzzlord and Stakataka (Sevault Canyon), Naganadel (Sevault Canyon entrance), Poipole (Treasure Beach), Blacephalon (Mt. Ember summit). Cosmog and Necrozma (Ruin Valley) are not part of the gate.
+- Retries: fleeing or knocking one out leaves the object in place (the flag is only set on a catch), so it is there again on re-entering the map; after a catch the object is removed and its flag saved, so it can't come back after saving, loading or changing maps.
+
+### Checks
+- Played (mGBA, new save with a test ROM that sets flags and warps; Lv 90 test party): Hau by the harbor, YES (led into the house) and NO (runs ahead, then direct entry with Hau inside); the full introduction (Z-Power Ring and Firium Z chosen for a party with two Fire moves); Hau's practice with Firium Z held: Garchomp used Inferno Overdrive, Hau's Raichu came next; Mallow's trial: wrong answer, right answer, battle start; Burnet's report; Kukui's menu (four options) and the double battle against Kukui and Burnet; the Mt. Ember ball gave Normalium Z when Firium was Kukui's; visibility tour before and after the report (Lusamine in town then at the cape, Nihilego and Tapu Koko only after, Tapu Lele at the Memorial Pillar, Gladion only with the Rocket quest done, the four captains).
+- Prepared: Lana's, Olivia's and Mina's trials (same script as Mallow's), Lusamine's and Gladion's battles and rewards, the other item balls, full-Bag paths.
+- Source: `test/se_zquest.c` (One Island crystals in every order, trial count, gate, object states).

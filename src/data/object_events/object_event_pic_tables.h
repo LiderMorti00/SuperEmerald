@@ -2996,6 +2996,54 @@ static const struct SpriteFrameImage sPicTable_SEKris[] = {
     overworld_ascending_frames(gObjectEventPic_SEKris, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_SEKukui[] = {
+    overworld_ascending_frames(gObjectEventPic_SEKukui, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SEBurnet[] = {
+    overworld_ascending_frames(gObjectEventPic_SEBurnet, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SEHau[] = {
+    overworld_ascending_frames(gObjectEventPic_SEHau, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SEMallow[] = {
+    overworld_ascending_frames(gObjectEventPic_SEMallow, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SELana[] = {
+    overworld_ascending_frames(gObjectEventPic_SELana, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SEOlivia[] = {
+    overworld_ascending_frames(gObjectEventPic_SEOlivia, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SEMina[] = {
+    overworld_ascending_frames(gObjectEventPic_SEMina, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SEGladion[] = {
+    overworld_ascending_frames(gObjectEventPic_SEGladion, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SELusamine[] = {
+    overworld_ascending_frames(gObjectEventPic_SELusamine, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SEHop[] = {
+    overworld_ascending_frames(gObjectEventPic_SEHop, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SELeon[] = {
+    overworld_ascending_frames(gObjectEventPic_SELeon, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SEMagnolia[] = {
+    overworld_ascending_frames(gObjectEventPic_SEMagnolia, 2, 4),
+};
+
 static const struct SpriteFrameImage sPicTable_SEHoneyTree[] = {
     overworld_frame(gObjectEventPic_SEHoneyTree, 8, 8, 0),
 };

@@ -16,23 +16,24 @@
   "connections": null,
   "object_events": [
     {
+      "local_id": "LOCALID_ONE_ISLAND_HOUSE2_BURNET",
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
-      "x": 9,
-      "y": 4,
+      "graphics_id": "OBJ_EVENT_GFX_SE_BURNET",
+      "x": 2,
+      "y": 3,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
-      "movement_range_x": 1,
-      "movement_range_y": 1,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "OneIsland_House2_EventScript_Lass",
+      "script": "SE_ZQ_EventScript_Burnet",
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_SE_STARTERS_ALOLA",
+      "local_id": "LOCALID_ONE_ISLAND_HOUSE2_KUKUI",
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST_1",
+      "graphics_id": "OBJ_EVENT_GFX_SE_KUKUI",
       "x": 8,
       "y": 2,
       "elevation": 3,
@@ -41,8 +42,23 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SE_EventScript_Starters_ALOLA",
+      "script": "SE_ZQ_EventScript_Kukui",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ONE_ISLAND_HOUSE2_HAU",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SE_HAU",
+      "x": 5,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SE_ZOBJ_HAU_HOUSE"
     }
   ],
   "warp_events": [
@@ -55,6 +71,23 @@
     }
   ],
   "coord_events": [],
-  "bg_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 2,
+      "y": 1,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "SE_ZQ_EventScript_WallMap"
+    },
+    {
+      "type": "sign",
+      "x": 6,
+      "y": 1,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "SE_ZQ_EventScript_Notes"
+    }
+  ],
   "region": "REGION_KANTO"
 }

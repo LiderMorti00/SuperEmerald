@@ -437,6 +437,9 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_VETERAN] = { _("Veteran"), 20 },
     [TRAINER_CLASS_WORKER] = { _("Trainer"), 10 },
     [TRAINER_CLASS_TOWER_TYCOON] = { _("Tower Tycoon"), 5, BALL_ULTRA },
+    [TRAINER_CLASS_CAPTAIN] = { _("Captain"), 15 },
+    [TRAINER_CLASS_KAHUNA] = { _("Kahuna"), 20, BALL_ULTRA },
+    [TRAINER_CLASS_AETHER_PRESIDENT] = { _("President"), 25, BALL_LUXURY },
     // Super Emerald: Sinnoh end
     // Super Emerald: HnS begin
     [TRAINER_CLASS_SAGE] = { _("Sage"), 8 },

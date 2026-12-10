@@ -5,10 +5,17 @@ OneIsland_Frlg_MapScripts::
 
 OneIsland_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_ONE_ISLAND
+	@ Super Emerald: Hau greets the player (not during Bill's first arrival scene)
+	goto_if_ne VAR_SE_ZQ_STATE, 0, OneIsland_EventScript_OnTransitionEnd
+	goto_if_eq VAR_MAP_SCENE_ONE_ISLAND_HARBOR, 1, OneIsland_EventScript_OnTransitionEnd
+	goto_if_eq VAR_MAP_SCENE_ONE_ISLAND_HARBOR, 2, OneIsland_EventScript_OnTransitionEnd
+	setvar VAR_TEMP_1, 1
+OneIsland_EventScript_OnTransitionEnd::
 	end
 
 OneIsland_OnFrame::
 	map_script_2 VAR_MAP_SCENE_ONE_ISLAND_HARBOR, 2, OneIsland_EventScript_EnterOneIslandFirstTime
+	map_script_2 VAR_TEMP_1, 1, SE_ZQ_EventScript_HauArrival
 	.2byte 0
 
 OneIsland_EventScript_EnterOneIslandFirstTime::

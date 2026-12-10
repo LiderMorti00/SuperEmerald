@@ -22,24 +22,24 @@
   ],
   "object_events": [
     {
-      "local_id": "LOCALID_SE_LEG_TAPU_LELE",
+      "local_id": "LOCALID_CAPE_BRINK_LUSAMINE",
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TAPU_LELE)",
-      "x": 7,
-      "y": 14,
+      "graphics_id": "OBJ_EVENT_GFX_SE_LUSAMINE",
+      "x": 8,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SE_EventScript_Leg_TAPU_LELE",
-      "flag": "FLAG_SE_LEG_TAPU_LELE"
+      "script": "SE_ZQ_EventScript_LusamineCape",
+      "flag": "FLAG_SE_ZOBJ_LUSAMINE_CAPE"
     },
     {
-      "local_id": "LOCALID_SE_LEG_TAPU_KOKO",
+      "local_id": "LOCALID_SE_LEG_NIHILEGO",
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TAPU_KOKO)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(NIHILEGO)",
       "x": 9,
       "y": 35,
       "elevation": 3,
@@ -48,8 +48,22 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SE_EventScript_Leg_TAPU_KOKO",
-      "flag": "FLAG_SE_LEG_TAPU_KOKO"
+      "script": "SE_EventScript_Leg_NIHILEGO",
+      "flag": "FLAG_SE_LEG_NIHILEGO"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 6,
+      "y": 13,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SE_ZQ_EventScript_ItemElectrium",
+      "flag": "FLAG_SE_ZC_ELECTRIUM"
     }
   ],
   "warp_events": [

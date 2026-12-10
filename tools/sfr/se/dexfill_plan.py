@@ -46,9 +46,10 @@ PLAN={
 'FloaromaMeadow_sinnoh':['CALYREX'],
 'Route224_sinnoh':['ENAMORUS'],
 'Route230_sinnoh':['MANAPHY'],
-'OneIsland_KindleRoad_Frlg':['BLACEPHALON', 'MARSHADOW'],
-'OneIsland_TreasureBeach_Frlg':['TAPU_FINI', 'NIHILEGO', 'POIPOLE'],
-'TwoIsland_CapeBrink_Frlg':['TAPU_LELE', 'TAPU_KOKO'],
+'OneIsland_KindleRoad_Frlg':['BLACEPHALON', 'MARSHADOW', 'TAPU_KOKO'], # Tapu Koko moved here from Cape Brink (Sevii expedition)
+'OneIsland_TreasureBeach_Frlg':['TAPU_FINI', 'POIPOLE'],
+'TwoIsland_CapeBrink_Frlg':['NIHILEGO'], # Lusamine's anomaly; Tapu Lele went to the Memorial Pillar
+'FiveIsland_MemorialPillar_Frlg':['TAPU_LELE'],
 'ThreeIsland_BerryForest_Frlg':['TAPU_BULU', 'KARTANA'],
 'SixIsland_PatternBush_Frlg':['BUZZWOLE', 'PHEROMOSA'],
 'FiveIsland_Meadow_Frlg':['ZERAORA', 'MAGEARNA'],

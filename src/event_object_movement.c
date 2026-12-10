@@ -623,6 +623,18 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_SEViola, OBJ_EVENT_PAL_TAG_SE_VIOLA},
     {gObjectEventPal_SEWulfric, OBJ_EVENT_PAL_TAG_SE_WULFRIC},
     {gObjectEventPal_SEKris, OBJ_EVENT_PAL_TAG_SE_KRIS},
+    {gObjectEventPal_SEKukui, OBJ_EVENT_PAL_TAG_SE_KUKUI},
+    {gObjectEventPal_SEBurnet, OBJ_EVENT_PAL_TAG_SE_BURNET},
+    {gObjectEventPal_SEHau, OBJ_EVENT_PAL_TAG_SE_HAU},
+    {gObjectEventPal_SEMallow, OBJ_EVENT_PAL_TAG_SE_MALLOW},
+    {gObjectEventPal_SELana, OBJ_EVENT_PAL_TAG_SE_LANA},
+    {gObjectEventPal_SEOlivia, OBJ_EVENT_PAL_TAG_SE_OLIVIA},
+    {gObjectEventPal_SEMina, OBJ_EVENT_PAL_TAG_SE_MINA},
+    {gObjectEventPal_SEGladion, OBJ_EVENT_PAL_TAG_SE_GLADION},
+    {gObjectEventPal_SELusamine, OBJ_EVENT_PAL_TAG_SE_LUSAMINE},
+    {gObjectEventPal_SEHop, OBJ_EVENT_PAL_TAG_SE_HOP},
+    {gObjectEventPal_SELeon, OBJ_EVENT_PAL_TAG_SE_LEON},
+    {gObjectEventPal_SEMagnolia, OBJ_EVENT_PAL_TAG_SE_MAGNOLIA},
     {gObjectEventPal_SEHoneyTree, OBJ_EVENT_PAL_TAG_SE_HONEY_TREE},
 // Super Emerald: Sinnoh end
 // Super Emerald: HnS begin
@@ -3121,6 +3133,9 @@ static const struct { u16 flag; u16 var; u8 minStage; u8 maxStage; u16 reqFlag; 
     { FLAG_SE_QUEST_CYRUS,          VAR_SE_GALACTIC_QUEST, 7, 7, FLAG_SE_SINNOH_LEAGUE_CLEARED },
 };
 
+bool32 SE_ZQ_IsObjectHidden(u16 flagId);
+bool32 SE_ZQ_IsGatedLegend(u16 flagId);
+
 // Super Emerald: the National Dex legendaries only show up once the Sinnoh League is cleared
 static bool32 IsObjectTemplateHidden(u16 flagId)
 {
@@ -3139,6 +3154,11 @@ static bool32 IsObjectTemplateHidden(u16 flagId)
             }
         }
     }
+    // Super Emerald: Kukui's expedition in Sevii
+    if (flagId >= FLAG_SE_ZOBJ_START && flagId <= FLAG_SE_ZOBJ_END)
+        return SE_ZQ_IsObjectHidden(flagId);
+    if (SE_ZQ_IsGatedLegend(flagId) && !FlagGet(flagId))
+        return TRUE;
     if (flagId == FLAG_SE_QUEST_JASMINE_LIGHTHOUSE)
         return !FlagGet(FLAG_JOHTO_BADGE6_GET);
     if (FlagGet(flagId))

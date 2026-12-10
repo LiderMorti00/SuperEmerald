@@ -654,6 +654,18 @@ enum
     OBJ_EVENT_GFX_SE_WULFRIC,
     OBJ_EVENT_GFX_SE_KRIS,
     OBJ_EVENT_GFX_SE_HONEY_TREE,
+    OBJ_EVENT_GFX_SE_KUKUI,
+    OBJ_EVENT_GFX_SE_BURNET,
+    OBJ_EVENT_GFX_SE_HAU,
+    OBJ_EVENT_GFX_SE_MALLOW,
+    OBJ_EVENT_GFX_SE_LANA,
+    OBJ_EVENT_GFX_SE_OLIVIA,
+    OBJ_EVENT_GFX_SE_MINA,
+    OBJ_EVENT_GFX_SE_GLADION,
+    OBJ_EVENT_GFX_SE_LUSAMINE,
+    OBJ_EVENT_GFX_SE_HOP,
+    OBJ_EVENT_GFX_SE_LEON,
+    OBJ_EVENT_GFX_SE_MAGNOLIA,
     // Super Emerald: Sinnoh end
     NUM_OBJ_EVENT_GFX,
 };
@@ -1058,6 +1070,18 @@ enum
 #define OBJ_EVENT_PAL_TAG_SE_WULFRIC              0x1274
 #define OBJ_EVENT_PAL_TAG_SE_KRIS                 0x1275
 #define OBJ_EVENT_PAL_TAG_SE_HONEY_TREE           0x1276
+#define OBJ_EVENT_PAL_TAG_SE_KUKUI                 0x1277
+#define OBJ_EVENT_PAL_TAG_SE_BURNET                0x1278
+#define OBJ_EVENT_PAL_TAG_SE_HAU                   0x1279
+#define OBJ_EVENT_PAL_TAG_SE_MALLOW                0x127A
+#define OBJ_EVENT_PAL_TAG_SE_LANA                  0x127B
+#define OBJ_EVENT_PAL_TAG_SE_OLIVIA                0x127C
+#define OBJ_EVENT_PAL_TAG_SE_MINA                  0x127D
+#define OBJ_EVENT_PAL_TAG_SE_GLADION               0x127E
+#define OBJ_EVENT_PAL_TAG_SE_LUSAMINE              0x127F
+#define OBJ_EVENT_PAL_TAG_SE_HOP                   0x1280
+#define OBJ_EVENT_PAL_TAG_SE_LEON                  0x1281
+#define OBJ_EVENT_PAL_TAG_SE_MAGNOLIA              0x1282
 // Super Emerald: Sinnoh end (tags)
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
 
