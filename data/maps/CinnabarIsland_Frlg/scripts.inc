@@ -361,10 +361,12 @@ CinnabarIsland_Text_BlaineLivedHereSinceBeforeLab::
 	.string "before the LAB was built.$"
 
 CinnabarIsland_Text_ScientistsExperimentInMansion::
-	.string "Scientists conduct experiments \n"
-	.string "in the burned-out building.\p"
-	.string "You know, the one they call the\n"
-	.string "Pokémon Mansion.$"
+	.string "That old burned-out mansion is a\n"
+	.string "fancy hotel now!\p"
+	.string "Trainers from every region stay at\n"
+	.string "the Pokémon Mansion Hotel.\p"
+	.string "They say the manager is Agatha,\n"
+	.string "the old Ghost-type master!$"
 
 CinnabarIsland_Text_IslandSign::
 	.string "Cinnabar Island\n"

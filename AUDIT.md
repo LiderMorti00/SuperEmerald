@@ -3554,3 +3554,8 @@ The user redrew the four floors (commit cf7e1558d1: layouts, `building_frlg` and
 - Played (mGBA, Johto save in Goldenrod with test ROMs that warp): tour of the four floors (NPCs and colours correct), a terrace guest (Carmen of Unova, that day) talks and battles, Agatha's story, question and battle with the boss transition. A missing-object `applymovement` (the old blue screen) now goes on without a screen.
 - Prepared: Lorelei's Four Island battle (same script pattern as Agatha's; needs the Rocket quest done).
 - Source: teams checked from the `.party` files (the test build has no game trainer data). Tests: `test/se_mansion_hotel.c` (five regions per day, guests change over 30 days, once a day, no wild Pokémon); 64/64 SE tests.
+
+### Old mansion references (follow-up, 10 Dec 2026)
+- Source: searched every Kanto/Sevii map script, `data/text` and `src` for the old mansion ("burned-out", "abandoned", "Pokémon Mansion"). Three texts still described the ruin and now mention the hotel: the Cinnabar Island NPC (`CinnabarIsland_Text_ScientistsExperimentInMansion`), the trainer in the Cinnabar Pokémon Center (`..._Text_CinnabarGymLocked`) and Swimmer Missy on Route 20 (`Route20_Text_MissyPostBattle`). All lines fit 208 px.
+- No other references: the Lab, Mr. Fuji, the Fame Checker and the Sevii islands don't mention the mansion; "Celadon Mansion" is a different building.
+- Played: not yet (text only).

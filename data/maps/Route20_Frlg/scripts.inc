@@ -124,10 +124,10 @@ Route20_Text_MissyDefeat::
 	.string "I'm so disappointed!$"
 
 Route20_Text_MissyPostBattle::
-	.string "Pokémon have taken over an\n"
-	.string "abandoned mansion on Cinnabar.\p"
-	.string "They call it the Pokémon Mansion\n"
-	.string "now.$"
+	.string "The old mansion on Cinnabar was\n"
+	.string "rebuilt as a hotel.\p"
+	.string "Strong Trainers battle on its\n"
+	.string "terraces. I want to stay there!$"
 
 Route20_Text_MelissaIntro::
 	.string "Cinnabar, in the west, has a LAB\n"

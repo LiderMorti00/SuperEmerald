@@ -144,7 +144,7 @@ CinnabarIsland_PokemonCenter_1F_Text_CinnabarGymLocked::
 	.string "Blaine quizzes you before you can\l"
 	.string "reach him!\p"
 	.string "They say his old friend used to live\n"
-	.string "in that burned-out mansion.$"
+	.string "in the mansion that's a hotel now.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_VisitUnionRoom::
 	.string "Do you have lots of friends?\p"
