@@ -5,7 +5,7 @@
   "music": "MUS_DPP_ETERNA_FOREST",
   "region_map_section": "MAPSEC_FULLMOON_ISLAND",
   "requires_flash": false,
-  "weather": "WEATHER_NONE",
+  "weather": "WEATHER_SHADE",
   "map_type": "MAP_TYPE_ROUTE",
   "allow_cycling": true,
   "allow_escaping": false,
@@ -15,10 +15,9 @@
   "connections": null,
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_MON_CRESSELIA",
-      "x": 15,
-      "y": 10,
+      "x": 9,
+      "y": 7,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -29,7 +28,6 @@
       "flag": "FLAG_SN_HIDE_CRESSELIA"
     },
     {
-      "type": "object",
       "local_id": "LOCALID_FULLMOON_LUNAR_WING",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 14,

@@ -172,7 +172,6 @@
     },
     {
       "local_id": "LOCALID_SE_LEG_MELTAN",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(MELTAN)",
       "x": 8,
       "y": 13,
@@ -187,7 +186,6 @@
     },
     {
       "local_id": "LOCALID_SE_LEG_MELMETAL",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(MELMETAL)",
       "x": 12,
       "y": 13,
