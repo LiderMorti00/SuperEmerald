@@ -8,8 +8,13 @@ OneIsland_House2_OnTransition::
 	call_if_lt VAR_SE_ZQ_STATE, 2, OneIsland_House2_EventScript_SetIntro
 	end
 
+@ First visit: the professors stand together in the middle of the room, talking
 OneIsland_House2_EventScript_SetIntro::
 	setvar VAR_TEMP_1, 1
+	setobjectxyperm LOCALID_ONE_ISLAND_HOUSE2_KUKUI, 3, 5
+	setobjectmovementtype LOCALID_ONE_ISLAND_HOUSE2_KUKUI, MOVEMENT_TYPE_FACE_RIGHT
+	setobjectxyperm LOCALID_ONE_ISLAND_HOUSE2_BURNET, 4, 5
+	setobjectmovementtype LOCALID_ONE_ISLAND_HOUSE2_BURNET, MOVEMENT_TYPE_FACE_LEFT
 	return
 
 OneIsland_House2_OnFrame::

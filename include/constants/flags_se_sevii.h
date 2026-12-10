@@ -53,7 +53,7 @@
 #define FLAG_SE_ZOBJ_HAU_ARRIVAL         0x2640 // One Island, by the harbor, until the introduction
 #define FLAG_SE_ZOBJ_HAU_HOUSE           0x2641 // inside House2 for the introduction
 #define FLAG_SE_ZOBJ_HAU_OUTSIDE         0x2642 // One Island, by House2's door, after the introduction
-#define FLAG_SE_ZOBJ_TRIAL_CAPTAIN       0x2643 // Mallow, Lana, Olivia and Mina, after the introduction
+#define FLAG_SE_ZOBJ_TRIAL_CAPTAIN       0x2643 // Mallow, Lana, Olivia and Mina (always shown; their trials wait for Kukui's introduction)
 #define FLAG_SE_ZOBJ_LUSAMINE_TOWN       0x2644 // Two Island, by the market, until the report
 #define FLAG_SE_ZOBJ_LUSAMINE_CAPE       0x2645 // Cape Brink, after the report
 #define FLAG_SE_ZOBJ_GLADION             0x2646 // Five Island, after Team Rocket's case is closed

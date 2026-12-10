@@ -161,8 +161,9 @@ bool32 SE_ZQ_IsObjectHidden(u16 flagId)
     case FLAG_SE_ZOBJ_HAU_HOUSE:
         return state >= 2;
     case FLAG_SE_ZOBJ_HAU_OUTSIDE:
-    case FLAG_SE_ZOBJ_TRIAL_CAPTAIN:
         return state < 2;
+    case FLAG_SE_ZOBJ_TRIAL_CAPTAIN:
+        return FALSE; // always there; before Kukui's introduction they send the player to One Island
     case FLAG_SE_ZOBJ_LUSAMINE_TOWN:
         return FlagGet(FLAG_SE_ZQ_REPORTED);
     case FLAG_SE_ZOBJ_LUSAMINE_CAPE:

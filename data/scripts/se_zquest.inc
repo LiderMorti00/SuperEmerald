@@ -10,6 +10,7 @@ SE_ZQ_EventScript_HauArrival::
 	lockall
 	setvar VAR_TEMP_1, 0
 	textcolor NPC_TEXT_COLOR_MALE
+	call SE_ZQ_EventScript_FaceHau
 	playse SE_PIN
 	applymovement LOCALID_ONE_ISLAND_HAU_ARRIVAL, Common_Movement_ExclamationMark
 	waitmovement 0
@@ -36,6 +37,44 @@ SE_ZQ_EventScript_HauExploreFirst::
 	setvar VAR_SE_ZQ_STATE, 1
 	releaseall
 	end
+
+@ The player and Hau turn to face each other, wherever the player came in from
+SE_ZQ_EventScript_FaceHau::
+	getdirectiontoface VAR_0x8005, LOCALID_PLAYER, LOCALID_ONE_ISLAND_HAU_ARRIVAL
+	call_if_eq VAR_0x8005, DIR_NORTH, SE_ZQ_EventScript_PlayerFaceUp
+	call_if_eq VAR_0x8005, DIR_SOUTH, SE_ZQ_EventScript_PlayerFaceDown
+	call_if_eq VAR_0x8005, DIR_WEST, SE_ZQ_EventScript_PlayerFaceLeft
+	call_if_eq VAR_0x8005, DIR_EAST, SE_ZQ_EventScript_PlayerFaceRight
+	getdirectiontoface VAR_0x8005, LOCALID_ONE_ISLAND_HAU_ARRIVAL, LOCALID_PLAYER
+	call_if_eq VAR_0x8005, DIR_NORTH, SE_ZQ_EventScript_HauFaceUp
+	call_if_eq VAR_0x8005, DIR_SOUTH, SE_ZQ_EventScript_HauFaceDown
+	call_if_eq VAR_0x8005, DIR_WEST, SE_ZQ_EventScript_HauFaceLeft
+	call_if_eq VAR_0x8005, DIR_EAST, SE_ZQ_EventScript_HauFaceRight
+	return
+SE_ZQ_EventScript_PlayerFaceUp:
+	turnobject LOCALID_PLAYER, DIR_NORTH
+	return
+SE_ZQ_EventScript_PlayerFaceDown:
+	turnobject LOCALID_PLAYER, DIR_SOUTH
+	return
+SE_ZQ_EventScript_PlayerFaceLeft:
+	turnobject LOCALID_PLAYER, DIR_WEST
+	return
+SE_ZQ_EventScript_PlayerFaceRight:
+	turnobject LOCALID_PLAYER, DIR_EAST
+	return
+SE_ZQ_EventScript_HauFaceUp:
+	turnobject LOCALID_ONE_ISLAND_HAU_ARRIVAL, DIR_NORTH
+	return
+SE_ZQ_EventScript_HauFaceDown:
+	turnobject LOCALID_ONE_ISLAND_HAU_ARRIVAL, DIR_SOUTH
+	return
+SE_ZQ_EventScript_HauFaceLeft:
+	turnobject LOCALID_ONE_ISLAND_HAU_ARRIVAL, DIR_WEST
+	return
+SE_ZQ_EventScript_HauFaceRight:
+	turnobject LOCALID_ONE_ISLAND_HAU_ARRIVAL, DIR_EAST
+	return
 
 SE_ZQ_Movement_HauRunOff::
 	walk_fast_up
@@ -654,12 +693,76 @@ SE_ZQ_Text_HauWrongMove::
 	.string "or teach it a move of that type.$"
 
 @ ---------------------------------------------------------------------------------------------
+@ Before Kukui's introduction, the captains send the player to One Island
+
+SE_ZQ_EventScript_MallowNotYet::
+	msgbox SE_ZQ_Text_MallowNotYet
+	release
+	end
+
+SE_ZQ_Text_MallowNotYet::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! I'm Mallow, a Trial\n"
+	.string "Captain from Alola.\p"
+	.string "Professor Kukui is holding a Sevii\n"
+	.string "Islands challenge: four trials with\l"
+	.string "Z-Crystals as prizes!\p"
+	.string "If you want to take part, talk to\n"
+	.string "him first. He's on One Island, in\l"
+	.string "the house west of the Pokémon Center.$"
+
+SE_ZQ_EventScript_LanaNotYet::
+	msgbox SE_ZQ_Text_LanaNotYet
+	release
+	end
+
+SE_ZQ_Text_LanaNotYet::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Alola. I'm Lana, a Trial\n"
+	.string "Captain from Alola.\p"
+	.string "Professor Kukui is holding a Sevii\n"
+	.string "Islands challenge: four trials with\l"
+	.string "Z-Crystals as prizes!\p"
+	.string "If you want to take part, talk to\n"
+	.string "him first. He's on One Island, in\l"
+	.string "the house west of the Pokémon Center.$"
+
+SE_ZQ_EventScript_OliviaNotYet::
+	msgbox SE_ZQ_Text_OliviaNotYet
+	release
+	end
+
+SE_ZQ_Text_OliviaNotYet::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, hello! I'm Olivia,\n"
+	.string "a Kahuna from Alola.\p"
+	.string "Professor Kukui is holding a Sevii\n"
+	.string "Islands challenge: four trials with\l"
+	.string "Z-Crystals as prizes!\p"
+	.string "If you want to take part, talk to\n"
+	.string "him first. He's on One Island, in\l"
+	.string "the house west of the Pokémon Center.$"
+
+SE_ZQ_EventScript_MinaNotYet::
+	msgbox SE_ZQ_Text_MinaNotYet
+	release
+	end
+
+SE_ZQ_Text_MinaNotYet::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hey. I'm Mina. I paint,\n"
+	.string "and sometimes I give trials.\p"
+	.string "Professor Kukui is holding a Sevii\n"
+	.string "Islands challenge: four trials with\l"
+	.string "Z-Crystals as prizes!\p"
+	.string "If you want to take part, talk to\n"
+	.string "him first. He's on One Island, in\l"
+	.string "the house west of the Pokémon Center.$"
+
+@ ---------------------------------------------------------------------------------------------
 @ The four trials. Each one: a question about the place, then a battle. The crystal is the reward.
 
 SE_ZQ_EventScript_Mallow::
 	lock
 	faceplayer
 	textcolor NPC_TEXT_COLOR_FEMALE
+	goto_if_lt VAR_SE_ZQ_STATE, 2, SE_ZQ_EventScript_MallowNotYet
 	goto_if_set FLAG_SE_ZQ_TRIAL_MALLOW, SE_ZQ_EventScript_MallowDone
 	msgbox SE_ZQ_Text_MallowIntro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_TrialLater
@@ -725,6 +828,7 @@ SE_ZQ_EventScript_Lana::
 	lock
 	faceplayer
 	textcolor NPC_TEXT_COLOR_FEMALE
+	goto_if_lt VAR_SE_ZQ_STATE, 2, SE_ZQ_EventScript_LanaNotYet
 	goto_if_set FLAG_SE_ZQ_TRIAL_LANA, SE_ZQ_EventScript_LanaDone
 	msgbox SE_ZQ_Text_LanaIntro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_TrialLater
@@ -789,6 +893,7 @@ SE_ZQ_EventScript_Olivia::
 	lock
 	faceplayer
 	textcolor NPC_TEXT_COLOR_FEMALE
+	goto_if_lt VAR_SE_ZQ_STATE, 2, SE_ZQ_EventScript_OliviaNotYet
 	goto_if_set FLAG_SE_ZQ_TRIAL_OLIVIA, SE_ZQ_EventScript_OliviaDone
 	msgbox SE_ZQ_Text_OliviaIntro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_TrialLater
@@ -857,6 +962,7 @@ SE_ZQ_EventScript_Mina::
 	lock
 	faceplayer
 	textcolor NPC_TEXT_COLOR_FEMALE
+	goto_if_lt VAR_SE_ZQ_STATE, 2, SE_ZQ_EventScript_MinaNotYet
 	goto_if_set FLAG_SE_ZQ_TRIAL_MINA, SE_ZQ_EventScript_MinaDone
 	msgbox SE_ZQ_Text_MinaIntro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_TrialLater

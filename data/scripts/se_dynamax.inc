@@ -76,7 +76,7 @@ SE_DMAX_Text_MagnoliaDynamax::
 	.string "allows it. You'll need this.$"
 
 SE_DMAX_Text_MagnoliaGoToPark::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magnolia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My grandson Hop is waiting in the\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magnolia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My assistant Hop is waiting in the\n"
 	.string "Battle Park. He'll show you how it\l"
 	.string "works in a real battle.\p"
 	.string "Come along when you're ready, dear.$"
@@ -160,8 +160,9 @@ SE_DMAX_Movement_LeonArrives::
 	step_end
 
 SE_DMAX_Text_HopIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're the one Gran told me about!\n"
-	.string "I'm Hop. Let's have a practice battle!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're the one the Professor told\n"
+	.string "me about! I'm Hop, her assistant.\p"
+	.string "Let's have a practice battle!\p"
 	.string "Here, both of us can Dynamax.\n"
 	.string "Pick a move and press START first.\p"
 	.string "Save it for your strongest Pokémon,\n"
@@ -193,7 +194,9 @@ SE_DMAX_Text_HopWon::
 
 SE_DMAX_Text_LeonArrives::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Leon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I saw that whole battle!\n"
-	.string "I'm Leon, Hop's brother.\p"
+	.string "I'm Leon, Hop's brother. We both\n"
+	.string "help Professor Magnolia with her\l"
+	.string "Dynamax research.\p"
 	.string "In Galar I'm the Champion, and a\n"
 	.string "Champion never misses a good match.\p"
 	.string "Talk to me when you want to see\n"

@@ -73,13 +73,13 @@ TEST("SE Z-quest: trials counted, Tapus and Ultra Beasts wait for Burnet's repor
     EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_LUSAMINE_CAPE));
 }
 
-TEST("SE Z-quest: Hau, the trial characters and Gladion follow the quest state")
+TEST("SE Z-quest: Hau and Gladion follow the quest state, the captains are always there")
 {
     VarSet(VAR_SE_ZQ_STATE, 0);
     EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_HAU_ARRIVAL));
     EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_HAU_HOUSE));
     EXPECT(SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_HAU_OUTSIDE));
-    EXPECT(SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_TRIAL_CAPTAIN));
+    EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_TRIAL_CAPTAIN)); // they send the player to Kukui
     VarSet(VAR_SE_ZQ_STATE, 1);
     EXPECT(SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_HAU_ARRIVAL));
     EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_HAU_HOUSE));
