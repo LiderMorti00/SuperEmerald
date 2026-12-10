@@ -150,6 +150,8 @@ enum BagCounts
     BAG_POKEBALLS_COUNT = 16,
     BAG_TMHM_COUNT = 64,
     BAG_BERRIES_COUNT = 46,
+    SE_BAG_ITEMS_COUNT = 80, // Super Emerald: the Items and Key Items pockets live at the end of SaveBlock1
+    SE_BAG_KEYITEMS_COUNT = 64,
     SE_BAG_TMHM_COUNT = 120, // Super Emerald: the TM/HM pocket lives in SaveBlock3 (all TMs and HMs fit)
 };
 

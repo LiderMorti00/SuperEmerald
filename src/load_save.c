@@ -29,6 +29,10 @@ struct LoadedSaveData
 {
  /*0x0000*/ struct Bag bag;
  /*0x02E8*/ struct Mail mail[MAIL_COUNT];
+    // Super Emerald: the bigger pockets outside `bag`
+    struct ItemSlot seItems[SE_BAG_ITEMS_COUNT];
+    struct ItemSlot seKeyItems[SE_BAG_KEYITEMS_COUNT];
+    struct ItemSlot seTMsHMs[SE_BAG_TMHM_COUNT];
 };
 
 // EWRAM DATA
@@ -262,6 +266,9 @@ void LoadPlayerBag(void)
 
     // load player bag.
     memcpy(&gLoadedSaveData.bag, &gSaveBlock1Ptr->bag, sizeof(struct Bag));
+    memcpy(gLoadedSaveData.seItems, gSaveBlock1Ptr->seItems, sizeof(gLoadedSaveData.seItems)); // Super Emerald
+    memcpy(gLoadedSaveData.seKeyItems, gSaveBlock1Ptr->seKeyItems, sizeof(gLoadedSaveData.seKeyItems));
+    memcpy(gLoadedSaveData.seTMsHMs, gSaveBlock3Ptr->seTMsHMs, sizeof(gLoadedSaveData.seTMsHMs));
 
     // load mail.
     for (i = 0; i < MAIL_COUNT; i++)
@@ -277,6 +284,9 @@ void SavePlayerBag(void)
 
     // save player bag.
     memcpy(&gSaveBlock1Ptr->bag, &gLoadedSaveData.bag, sizeof(struct Bag));
+    memcpy(gSaveBlock1Ptr->seItems, gLoadedSaveData.seItems, sizeof(gLoadedSaveData.seItems)); // Super Emerald
+    memcpy(gSaveBlock1Ptr->seKeyItems, gLoadedSaveData.seKeyItems, sizeof(gLoadedSaveData.seKeyItems));
+    memcpy(gSaveBlock3Ptr->seTMsHMs, gLoadedSaveData.seTMsHMs, sizeof(gLoadedSaveData.seTMsHMs));
 
     // save mail.
     for (i = 0; i < MAIL_COUNT; i++)

@@ -161,10 +161,23 @@ void SE_MoveTMHMPocket(void)
     gSaveBlock3Ptr->seTMsHMsMoved = TRUE;
 }
 
+// Super Emerald: old saves had 30 slots for Items and 30 for Key Items (fewer than the key items the
+// game gives); they move once to the bigger pockets at the end of SaveBlock1. New games start there.
+void SE_MoveItemPockets(void)
+{
+    if (gSaveBlock1Ptr->seItemPocketsMoved)
+        return;
+    memcpy(gSaveBlock1Ptr->seItems, gSaveBlock1Ptr->bag.items, sizeof(gSaveBlock1Ptr->bag.items));
+    memcpy(gSaveBlock1Ptr->seKeyItems, gSaveBlock1Ptr->bag.keyItems, sizeof(gSaveBlock1Ptr->bag.keyItems));
+    memset(gSaveBlock1Ptr->bag.items, 0, sizeof(gSaveBlock1Ptr->bag.items));
+    memset(gSaveBlock1Ptr->bag.keyItems, 0, sizeof(gSaveBlock1Ptr->bag.keyItems));
+    gSaveBlock1Ptr->seItemPocketsMoved = TRUE;
+}
+
 void SetBagItemsPointers(void)
 {
-    InitializeBagPocket(POCKET_ITEMS, BAG_ITEMS_COUNT, gSaveBlock1Ptr->bag.items);
-    InitializeBagPocket(POCKET_KEY_ITEMS, BAG_KEYITEMS_COUNT, gSaveBlock1Ptr->bag.keyItems);
+    InitializeBagPocket(POCKET_ITEMS, SE_BAG_ITEMS_COUNT, gSaveBlock1Ptr->seItems); // Super Emerald
+    InitializeBagPocket(POCKET_KEY_ITEMS, SE_BAG_KEYITEMS_COUNT, gSaveBlock1Ptr->seKeyItems); // Super Emerald
     InitializeBagPocket(POCKET_POKE_BALLS, BAG_POKEBALLS_COUNT, gSaveBlock1Ptr->bag.pokeBalls);
     InitializeBagPocket(POCKET_TM_HM, SE_BAG_TMHM_COUNT, gSaveBlock3Ptr->seTMsHMs); // Super Emerald
     InitializeBagPocket(POCKET_BERRIES, BAG_BERRIES_COUNT, gSaveBlock1Ptr->bag.berries);
@@ -595,6 +608,8 @@ void ClearBag(void)
 {
     CpuFastFill(0, &gSaveBlock1Ptr->bag, sizeof(struct Bag));
     memset(gSaveBlock3Ptr->seTMsHMs, 0, sizeof(gSaveBlock3Ptr->seTMsHMs)); // Super Emerald
+    memset(gSaveBlock1Ptr->seItems, 0, sizeof(gSaveBlock1Ptr->seItems));
+    memset(gSaveBlock1Ptr->seKeyItems, 0, sizeof(gSaveBlock1Ptr->seKeyItems));
 }
 
 static inline u16 NONNULL BagPocket_CountTotalItemQuantity(struct BagPocket *pocket, enum Item itemId)

@@ -33,3 +33,57 @@ TEST("SE bag: an old save's TMs move once to the bigger TM/HM pocket")
     EXPECT(gBagPockets[POCKET_TM_HM].itemSlots == gSaveBlock3Ptr->seTMsHMs);
     memcpy(gSaveBlock3Ptr->seTMsHMs, saved, sizeof(saved));
 }
+
+// Super Emerald: Items (30 -> 80) and Key Items (30 -> 64) moved to the end of SaveBlock1 (AUDIT pass 34)
+TEST("SE bag: an old save's items and key items move once to the bigger pockets")
+{
+    u32 i, cap;
+
+    ClearBag();
+    for (i = 0; i < BAG_ITEMS_COUNT; i++)
+    {
+        gSaveBlock1Ptr->bag.items[i].itemId = ITEM_POTION + i;
+        gSaveBlock1Ptr->bag.items[i].quantity = 0x0101;
+        gSaveBlock1Ptr->bag.keyItems[i].itemId = ITEM_BICYCLE;
+        gSaveBlock1Ptr->bag.keyItems[i].quantity = 0x0202;
+    }
+    gSaveBlock1Ptr->seItemPocketsMoved = FALSE;
+    SE_MoveItemPockets();
+    EXPECT(gSaveBlock1Ptr->seItemPocketsMoved);
+    EXPECT_EQ(gSaveBlock1Ptr->seItems[0].itemId, ITEM_POTION);
+    EXPECT_EQ(gSaveBlock1Ptr->seItems[29].itemId, ITEM_POTION + 29);
+    EXPECT_EQ(gSaveBlock1Ptr->seItems[29].quantity, 0x0101);
+    EXPECT_EQ(gSaveBlock1Ptr->seItems[30].itemId, ITEM_NONE);
+    EXPECT_EQ(gSaveBlock1Ptr->seKeyItems[29].quantity, 0x0202);
+    EXPECT_EQ(gSaveBlock1Ptr->seKeyItems[30].itemId, ITEM_NONE);
+    EXPECT_EQ(gSaveBlock1Ptr->bag.items[0].itemId, ITEM_NONE);
+    EXPECT_EQ(gSaveBlock1Ptr->bag.keyItems[0].itemId, ITEM_NONE);
+    gSaveBlock1Ptr->seItems[0].itemId = ITEM_SUPER_POTION;
+    SE_MoveItemPockets(); // only once
+    EXPECT_EQ(gSaveBlock1Ptr->seItems[0].itemId, ITEM_SUPER_POTION);
+    SetBagItemsPointers();
+    cap = gBagPockets[POCKET_ITEMS].capacity;
+    EXPECT_EQ(cap, SE_BAG_ITEMS_COUNT);
+    cap = gBagPockets[POCKET_KEY_ITEMS].capacity;
+    EXPECT_EQ(cap, SE_BAG_KEYITEMS_COUNT);
+    EXPECT(gBagPockets[POCKET_ITEMS].itemSlots == gSaveBlock1Ptr->seItems);
+    EXPECT(gBagPockets[POCKET_KEY_ITEMS].itemSlots == gSaveBlock1Ptr->seKeyItems);
+    ClearBag();
+}
+
+TEST("SE bag: 64 different key items fit")
+{
+    u32 n = 0;
+    enum Item item;
+
+    ClearBag();
+    for (item = ITEM_NONE + 1; item < ITEMS_COUNT && n < SE_BAG_KEYITEMS_COUNT; item++)
+    {
+        if (GetItemPocket(item) != POCKET_KEY_ITEMS)
+            continue;
+        EXPECT(AddBagItem(item, 1));
+        n++;
+    }
+    EXPECT_EQ(n, SE_BAG_KEYITEMS_COUNT);
+    ClearBag();
+}
