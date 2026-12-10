@@ -436,11 +436,12 @@ const struct TrainerMon gSEPwtMons[] =
         .ball = BALL_POKE
     },
     [54] = {
-        .species = SPECIES_DEWGONG,
-        .moves = {MOVE_ICE_BEAM, MOVE_SURF, MOVE_PERISH_SONG, MOVE_PROTECT},
-        .heldItem = ITEM_LEFTOVERS,
+        .species = SPECIES_NINETALES_ALOLA,
+        .moves = {MOVE_BLIZZARD, MOVE_MOONBLAST, MOVE_AURORA_VEIL, MOVE_FREEZE_DRY},
+        .heldItem = ITEM_LIGHT_CLAY,
+        .ability = ABILITY_SNOW_WARNING,
         .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
+        .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
     [55] = {
@@ -452,11 +453,12 @@ const struct TrainerMon gSEPwtMons[] =
         .ball = BALL_POKE
     },
     [56] = {
-        .species = SPECIES_SLOWBRO,
-        .moves = {MOVE_SCALD, MOVE_PSYCHIC, MOVE_SLACK_OFF, MOVE_CALM_MIND},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
+        .species = SPECIES_SANDSLASH_ALOLA,
+        .moves = {MOVE_ICICLE_CRASH, MOVE_IRON_HEAD, MOVE_EARTHQUAKE, MOVE_RAPID_SPIN},
+        .heldItem = ITEM_LUM_BERRY,
+        .ability = ABILITY_SLUSH_RUSH,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
     [57] = {

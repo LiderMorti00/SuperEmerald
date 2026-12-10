@@ -696,6 +696,9 @@ gSpecials::
 	def_special SinnohDayOfWeek
 	def_special SinnohBattlegroundSelect
 	def_special SE_DojoSelectLeaders
+	def_special SE_HotelSelectGuests
+	def_special SE_HotelGuestBattledToday
+	def_special SE_HotelGuestSetBattled
 	def_special SinnohBattlegroundMsgSet
 	def_special SinnohMaidTarget
 	def_special SinnohAddBattleTurns

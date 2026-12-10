@@ -79,6 +79,11 @@
 #define FLAG_DAILY_SE_SINNOH_LEAGUE              0x3251
 #define FLAG_DAILY_SE_RIVAL_ORO                  0x3252
 #define FLAG_DAILY_SE_RIVAL_LUCAS                0x3253
+#define FLAG_DAILY_SE_HOTEL_GUEST_0              0x3254 // Pokémon Mansion Hotel terrace slot 0
+#define FLAG_DAILY_SE_HOTEL_GUEST_1              0x3255 // Pokémon Mansion Hotel terrace slot 1
+#define FLAG_DAILY_SE_HOTEL_GUEST_2              0x3256 // Pokémon Mansion Hotel terrace slot 2
+#define FLAG_DAILY_SE_HOTEL_GUEST_3              0x3257 // Pokémon Mansion Hotel terrace slot 3
+#define FLAG_DAILY_SE_HOTEL_GUEST_4              0x3258 // Pokémon Mansion Hotel terrace slot 4
 
 // Celebi event at the Ilex Forest shrine (GS Ball from the Ruins of Alph)
 #define FLAG_SE_GS_BALL_PLACED                   0x3260

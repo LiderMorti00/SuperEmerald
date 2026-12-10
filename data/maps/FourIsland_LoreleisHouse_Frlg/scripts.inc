@@ -39,8 +39,27 @@ FourIsland_LoreleisHouse_EventScript_LoreleiAfterProton::
 	release
 	end
 
+@ Super Emerald: after the Rocket quest Lorelei offers a battle with her Sevii team (Alolan ice
+@ Pokémon and her classics), different from her PWT team.
 FourIsland_LoreleisHouse_EventScript_LoreleiAfterGiovanni::
+	goto_if_defeated TRAINER_LORELEI_HOUSE, FourIsland_LoreleisHouse_EventScript_LoreleiAfterBattle
 	msgbox FourIsland_LoreleisHouse_Text_AfterGiovanni
+	msgbox FourIsland_LoreleisHouse_Text_LoreleiAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FourIsland_LoreleisHouse_EventScript_LoreleiDecline
+	msgbox FourIsland_LoreleisHouse_Text_LoreleiIntro
+	closemessage
+	trainerbattle_no_intro TRAINER_LORELEI_HOUSE, FourIsland_LoreleisHouse_Text_LoreleiDefeat
+	msgbox FourIsland_LoreleisHouse_Text_LoreleiPostBattle
+	release
+	end
+
+FourIsland_LoreleisHouse_EventScript_LoreleiDecline::
+	msgbox FourIsland_LoreleisHouse_Text_LoreleiDecline
+	release
+	end
+
+FourIsland_LoreleisHouse_EventScript_LoreleiAfterBattle::
+	msgbox FourIsland_LoreleisHouse_Text_LoreleiAfterBattle
 	release
 	end
 
@@ -94,3 +113,34 @@ FourIsland_LoreleisHouse_Text_AfterGiovanni::
 FourIsland_LoreleisHouse_Text_StuffedMonDollsGalore::
 	.string "Stuffed Pokémon dolls galore!$"
 
+
+FourIsland_LoreleisHouse_Text_LoreleiAsk::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The islands have changed.\n"
+	.string "Alolan Pokémon live here now.\p"
+	.string "I raised a new team with them.\n"
+	.string "Would you like to battle it?$"
+
+FourIsland_LoreleisHouse_Text_LoreleiIntro::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No one can best me\n"
+	.string "when it comes to icy Pokémon.\p"
+	.string "Not even on my own island.\n"
+	.string "Freezing moves are powerful!$"
+
+FourIsland_LoreleisHouse_Text_LoreleiDecline::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come back anytime.\n"
+	.string "My team will be waiting.$"
+
+FourIsland_LoreleisHouse_Text_LoreleiDefeat::
+	.string "You're better than I thought!$"
+
+FourIsland_LoreleisHouse_Text_LoreleiPostBattle::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My Alolan Ninetales\n"
+	.string "was born on this island.\p"
+	.string "The Sevii Islands and Alola have\n"
+	.string "become close friends.\p"
+	.string "Thank you for the battle. Look after\n"
+	.string "Four Island for me, too.$"
+
+FourIsland_LoreleisHouse_Text_LoreleiAfterBattle::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's quiet again.\n"
+	.string "Just me, my Pokémon and my dolls.$"

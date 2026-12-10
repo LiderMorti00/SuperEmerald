@@ -84,6 +84,8 @@ void DoDailyEvents(u32 daysSince)
         FlagClear(sSEDailyFlags[i]);
     for (i = FLAG_DAILY_SE_DOJO_BROCK; i <= FLAG_DAILY_SE_DOJO_CLAIR; i++)
         FlagClear(i);
+    for (i = FLAG_DAILY_SE_HOTEL_GUEST_0; i <= FLAG_DAILY_SE_HOTEL_GUEST_4; i++)
+        FlagClear(i);
 }
 
 static void UpdatePerDay(struct Time *localTime)

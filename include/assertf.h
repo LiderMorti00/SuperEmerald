@@ -91,6 +91,11 @@
 
 #define _FATALASSERTF_FMT(cond, fmt, ...) do { if (!(cond)) _FATALASSERTF_HANDLE("%s:%d: " fmt, __FILE__, __LINE__ __VA_OPT__(,) __VA_ARGS__); } while (0)
 
+// Set SE_ASSERT_SCREENS to 1 (e.g. make CPPFLAGS+=-DSE_ASSERT_SCREENS=1) to see assert screens again.
+#ifndef SE_ASSERT_SCREENS
+#define SE_ASSERT_SCREENS 0
+#endif
+
 #if RELEASE
 #define _ASSERTF_HANDLE(...) (void)0
 #define _FATALASSERTF_HANDLE(fmt, ...) FatalfCrashScreen(__builtin_return_address(0), fmt, __VA_ARGS__)
@@ -98,6 +103,11 @@
 #include "test_result.h"
 #define _ASSERTF_HANDLE(fmt, ...) Test_ExitWithResult(TEST_RESULT_INVALID, 0, fmt, __VA_ARGS__)
 #define _FATALASSERTF_HANDLE(fmt, ...) Test_ExitWithResult(TEST_RESULT_CRASH, 0, fmt, __VA_ARGS__)
+#elif !SE_ASSERT_SCREENS
+// Super Emerald: players never see the resumable assert screen. The game takes the recovery
+// path, as a release build does, and the debug menu stays available. Fatal errors still stop.
+#define _ASSERTF_HANDLE(...) (void)0
+#define _FATALASSERTF_HANDLE(fmt, ...) FatalfCrashScreen(__builtin_return_address(0), fmt, __VA_ARGS__)
 #else
 #define _ASSERTF_HANDLE(fmt, ...) AssertfCrashScreen(__builtin_return_address(0), fmt, __VA_ARGS__)
 #define _FATALASSERTF_HANDLE(fmt, ...) FatalfCrashScreen(__builtin_return_address(0), fmt, __VA_ARGS__)

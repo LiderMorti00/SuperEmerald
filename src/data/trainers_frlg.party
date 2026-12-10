@@ -11530,3 +11530,589 @@ Level: 57
 Muk
 Level: 57
 
+
+=== TRAINER_AROMA_LADY_IVY ===
+Name: Ivy
+Class: Aroma Lady Frlg
+Pic: Aroma Lady Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Cherrim
+Level: 59
+
+Roserade
+Level: 60
+
+Kleavor
+Level: 60
+
+Lilligant-Hisui
+Level: 61
+
+=== TRAINER_LADY_CAMILLE ===
+Name: Camille
+Class: Lady Frlg
+Pic: Lady Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Furfrou
+Level: 59
+
+Meowstic
+Level: 59
+
+Florges
+Level: 60
+
+Aegislash
+Level: 60
+
+=== TRAINER_BEAUTY_MALIA ===
+Name: Malia
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Toucannon
+Level: 60
+
+Lurantis
+Level: 60
+
+Primarina
+Level: 61
+
+=== TRAINER_GENTLEMAN_ALISTAIR ===
+Name: Alistair
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+Polteageist
+Level: 59
+
+Hatterene
+Level: 59
+
+Corviknight
+Level: 60
+
+=== TRAINER_COOLTRAINER_REN ===
+Name: Ren
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Tinkaton
+Level: 60
+
+Garganacl
+Level: 60
+
+Armarouge
+Level: 61
+
+Kingambit
+Level: 61
+
+=== TRAINER_AGATHA_HOTEL ===
+Name: Agatha
+Class: Pkmn Trainer 1
+Pic: Elite Four Agatha Frlg
+Gender: Female
+Music: Serious
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+Mugshot: Purple
+
+Spiritomb @ Leftovers
+Level: 71
+Nature: Careful
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Foul Play
+- Will-O-Wisp
+- Shadow Sneak
+- Pain Split
+
+Banette @ Sitrus Berry
+Level: 71
+Ability: Frisk
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Poltergeist
+- Gunk Shot
+- Shadow Sneak
+- Thunder Wave
+
+Marowak-Alola @ Thick Club
+Level: 72
+Ability: Rock Head
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Bone
+- Flare Blitz
+- Bonemerang
+- Will-O-Wisp
+
+Chandelure @ Choice Specs
+Level: 72
+Ability: Flash Fire
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Flamethrower
+- Energy Ball
+- Psychic
+
+Mimikyu @ Life Orb
+Level: 72
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Play Rough
+- Shadow Claw
+- Swords Dance
+- Shadow Sneak
+
+Gengar @ Black Sludge
+Level: 74
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Sludge Bomb
+- Hypnosis
+- Nasty Plot
+
+=== TRAINER_LORELEI_HOUSE ===
+Name: Lorelei
+Class: Pkmn Trainer 1
+Pic: Elite Four Lorelei Frlg
+Gender: Female
+Music: Serious
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+Mugshot: Blue
+
+Ninetales-Alola @ Light Clay
+Level: 76
+Ability: Snow Warning
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aurora Veil
+- Blizzard
+- Moonblast
+- Encore
+
+Sandslash-Alola @ Life Orb
+Level: 75
+Ability: Slush Rush
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Icicle Crash
+- Iron Head
+- Earthquake
+- Knock Off
+
+Crabominable @ Sitrus Berry
+Level: 75
+Ability: Iron Fist
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Hammer
+- Close Combat
+- Thunder Punch
+- Bulk Up
+
+Dewgong @ Leftovers
+Level: 74
+Ability: Thick Fat
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Beam
+- Surf
+- Perish Song
+- Protect
+
+Slowbro @ Sitrus Berry
+Level: 75
+Ability: Oblivious
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Psychic
+- Ice Beam
+- Slack Off
+
+Lapras @ Expert Belt
+Level: 78
+Ability: Water Absorb
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Freeze-Dry
+- Hydro Pump
+- Thunderbolt
+- Sheer Cold
+
+=== TRAINER_CHANNELER_SAKURA ===
+Name: Sakura
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Espeon
+Level: 60
+
+Umbreon
+Level: 60
+
+Houndoom
+Level: 61
+
+=== TRAINER_BLACK_BELT_KENJI ===
+Name: Kenji
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Hitmontop
+Level: 60
+
+Heracross
+Level: 60
+
+Ursaring
+Level: 61
+
+=== TRAINER_COOLTRAINER_CLARA ===
+Name: Clara
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Skarmory
+Level: 59
+
+Ampharos
+Level: 60
+
+Scizor
+Level: 60
+
+Kingdra
+Level: 61
+
+=== TRAINER_PICNICKER_HANA ===
+Name: Hana
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Swellow
+Level: 59
+
+Breloom
+Level: 60
+
+Gardevoir
+Level: 61
+
+=== TRAINER_HIKER_GUNNAR ===
+Name: Gunnar
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+Torkoal
+Level: 60
+
+Flygon
+Level: 60
+
+Aggron
+Level: 61
+
+=== TRAINER_SWIMMER_MARINA ===
+Name: Marina
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+Pelipper
+Level: 59
+
+Sharpedo
+Level: 60
+
+Ludicolo
+Level: 60
+
+Milotic
+Level: 61
+
+=== TRAINER_PSYCHIC_SELENE ===
+Name: Selene
+Class: Psychic Frlg
+Pic: Psychic F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Bronzong
+Level: 60
+
+Mismagius
+Level: 60
+
+Gallade
+Level: 61
+
+=== TRAINER_RUIN_MANIAC_HECTOR ===
+Name: Hector
+Class: Ruin Maniac Frlg
+Pic: Ruin Maniac Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+Hippowdon
+Level: 60
+
+Rhyperior
+Level: 60
+
+Garchomp
+Level: 61
+
+=== TRAINER_PAINTER_CARMEN ===
+Name: Carmen
+Class: Painter Frlg
+Pic: Painter Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Smeargle
+Level: 59
+
+Lilligant
+Level: 60
+
+Zoroark
+Level: 61
+
+=== TRAINER_ENGINEER_GUS ===
+Name: Gus
+Class: Engineer Frlg
+Pic: Engineer Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Eelektross
+Level: 60
+
+Conkeldurr
+Level: 60
+
+Excadrill
+Level: 61
+
+=== TRAINER_RANGER_AVA ===
+Name: Ava
+Class: Pkmn Ranger Frlg
+Pic: Pokemon Ranger F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Braviary
+Level: 60
+
+Volcarona
+Level: 60
+
+Haxorus
+Level: 61
+
+=== TRAINER_COOLTRAINER_AURELIEN ===
+Name: Aurélien
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Talonflame
+Level: 60
+
+Hawlucha
+Level: 60
+
+Goodra
+Level: 61
+
+=== TRAINER_BEAUTY_SYLVIE ===
+Name: Sylvie
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Gourgeist
+Level: 59
+
+Dragalge
+Level: 60
+
+Sylveon
+Level: 61
+
+=== TRAINER_SWIMMER_KAI ===
+Name: Kai
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+Toxapex
+Level: 59
+
+Wishiwashi
+Level: 60
+
+Golisopod
+Level: 61
+
+=== TRAINER_CAMPER_KEONI ===
+Name: Keoni
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Salazzle
+Level: 60
+
+Mudsdale
+Level: 60
+
+Decidueye
+Level: 61
+
+=== TRAINER_PSYCHIC_OLIVER ===
+Name: Oliver
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Indeedee
+Level: 59
+
+Grimmsnarl
+Level: 60
+
+Dragapult
+Level: 61
+
+=== TRAINER_SAILOR_NIGEL ===
+Name: Nigel
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Barraskewda
+Level: 60
+
+Drednaw
+Level: 60
+
+Copperajah
+Level: 61
+
+=== TRAINER_LASS_NEMI ===
+Name: Nemi
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Lokix
+Level: 59
+
+Pawmot
+Level: 60
+
+Meowscarada
+Level: 61
+
+=== TRAINER_SCIENTIST_JACQ ===
+Name: Jacques
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Farigiraf
+Level: 59
+
+Kilowattrel
+Level: 60
+
+Baxcalibur
+Level: 61

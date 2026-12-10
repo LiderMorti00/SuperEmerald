@@ -1,57 +1,169 @@
+@ Super Emerald: Pokémon Mansion Hotel, top floor. The gallery, the great hall with the book of the
+@ rebuilding, and the room of the manager, Agatha (optional battle, ghost team).
 PokemonMansion_3F_Frlg_MapScripts::
-	map_script MAP_SCRIPT_ON_LOAD, PokemonMansion_3F_OnLoad
 	.byte 0
 
-PokemonMansion_3F_OnLoad::
-	call_if_set FLAG_POKEMON_MANSION_SWITCH_STATE, PokemonMansion_EventScript_PressSwitch_3F
-	end
-
 PokemonMansion_3F_EventScript_Statue::
-	lockall
-	setvar VAR_0x8004, 2
-	call PokemonMansion_EventScript_SecretSwitch
-	playse SE_UNLOCK
-	special DrawWholeMapView
-	waitse
-	releaseall
+	msgbox PokemonMansion_3F_Text_Portrait, MSGBOX_SIGN
 	end
 
 PokemonMansion_3F_EventScript_DiaryFeb6th::
-	msgbox PokemonMansion_1F_Text_MewGaveBirthToMewtwo, MSGBOX_SIGN
+	msgbox PokemonMansion_3F_Text_Book1, MSGBOX_SIGN
+	msgbox PokemonMansion_3F_Text_Book2, MSGBOX_SIGN
+	msgbox PokemonMansion_3F_Text_Book3, MSGBOX_SIGN
 	end
 
-PokemonMansion_3F_EventScript_Simon::
-	trainerbattle_single TRAINER_BURGLAR_SIMON, PokemonMansion_1F_Text_SimonIntro, PokemonMansion_1F_Text_SimonDefeat
-	msgbox PokemonMansion_1F_Text_SimonPostBattle, MSGBOX_AUTOCLOSE
+PokemonMansion_3F_EventScript_Agatha::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_AGATHA_HOTEL, PokemonMansion_3F_EventScript_AgathaAfter
+	msgbox PokemonMansion_3F_Text_AgathaStory, MSGBOX_DEFAULT
+	msgbox PokemonMansion_3F_Text_AgathaAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PokemonMansion_3F_EventScript_AgathaDecline
+	msgbox PokemonMansion_3F_Text_AgathaIntro, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_AGATHA_HOTEL, PokemonMansion_3F_Text_AgathaDefeat
+	msgbox PokemonMansion_3F_Text_AgathaPostBattle, MSGBOX_DEFAULT
+	release
 	end
 
-PokemonMansion_3F_EventScript_Braydon::
-	trainerbattle_single TRAINER_SCIENTIST_BRAYDON, PokemonMansion_1F_Text_BraydonIntro, PokemonMansion_1F_Text_BraydonDefeat
-	msgbox PokemonMansion_1F_Text_BraydonPostBattle, MSGBOX_AUTOCLOSE
+PokemonMansion_3F_EventScript_AgathaDecline::
+	msgbox PokemonMansion_3F_Text_AgathaDecline, MSGBOX_DEFAULT
+	release
 	end
 
-PokemonMansion_1F_Text_SimonIntro::
-	.string "This place is, like, huge!$"
+PokemonMansion_3F_EventScript_AgathaAfter::
+	msgbox PokemonMansion_3F_Text_AgathaAfter, MSGBOX_DEFAULT
+	release
+	end
 
-PokemonMansion_1F_Text_SimonDefeat::
-	.string "Ayah!$"
+PokemonMansion_3F_EventScript_AgathaMaid::
+	msgbox PokemonMansion_3F_Text_AgathaMaid, MSGBOX_NPC
+	end
 
-PokemonMansion_1F_Text_SimonPostBattle::
-	.string "I wonder where my partner went.$"
+PokemonMansion_3F_EventScript_Reader::
+	msgbox PokemonMansion_3F_Text_Reader, MSGBOX_NPC
+	end
 
-PokemonMansion_1F_Text_BraydonIntro::
-	.string "My mentor once lived here.$"
+PokemonMansion_3F_EventScript_Reader2::
+	msgbox PokemonMansion_3F_Text_Reader2, MSGBOX_NPC
+	end
 
-PokemonMansion_1F_Text_BraydonDefeat::
-	.string "Whew!\n"
-	.string "Overwhelming!$"
+PokemonMansion_3F_EventScript_Painter::
+	msgbox PokemonMansion_3F_Text_Painter, MSGBOX_NPC
+	end
 
-PokemonMansion_1F_Text_BraydonPostBattle::
-	.string "So, you're stuck?\n"
-	.string "Try jumping off over there!$"
+PokemonMansion_3F_EventScript_GalleryOldMan::
+	msgbox PokemonMansion_3F_Text_GalleryOldMan, MSGBOX_NPC
+	end
 
-PokemonMansion_1F_Text_MewGaveBirthToMewtwo::
-	.string "Diary: Feb. 6\n"
-	.string "Mew gave birth.\p"
-	.string "We named the newborn Mewtwo.$"
+PokemonMansion_3F_EventScript_Maid::
+	msgbox PokemonMansion_3F_Text_Maid, MSGBOX_NPC
+	end
 
+PokemonMansion_3F_Text_Portrait::
+	.string "A portrait of the mansion's first\n"
+	.string "owner, smiling at the new hotel.$"
+
+PokemonMansion_3F_Text_Book1::
+	.string "“The Rebirth of the Mansion”\p"
+	.string "When the volcano erupted, the old\n"
+	.string "Pokémon Mansion was left in ruins\l"
+	.string "and Cinnabar lost its homes.\p"
+	.string "A woman came to the island: Agatha,\n"
+	.string "who had just left the Elite Four.$"
+
+PokemonMansion_3F_Text_Book2::
+	.string "She walked through the ruins and\n"
+	.string "met the mansion's old owner.\p"
+	.string "He told her of the house's happy\n"
+	.string "years, before the dark ones.\p"
+	.string "Agatha bought the ruin and said,\n"
+	.string "“A house with ghosts needs life.”\p"
+	.string "The rebuilding of Cinnabar began\n"
+	.string "here, with this house.$"
+
+PokemonMansion_3F_Text_Book3::
+	.string "The islanders, the old owner and\n"
+	.string "Agatha's ghost Pokémon worked side\l"
+	.string "by side for many seasons.\p"
+	.string "The Pokémon Mansion Hotel opened\n"
+	.string "on a sunny spring morning.\p"
+	.string "Since then, visitors from all over\n"
+	.string "the world come to Cinnabar.\p"
+	.string "And the island is more alive than\n"
+	.string "it has ever been.$"
+
+PokemonMansion_3F_Text_AgathaStory::
+	.string "Agatha: Hmm? A visitor in my room?\p"
+	.string "I'm Agatha, the manager of this\n"
+	.string "hotel. I left the Elite Four.\p"
+	.string "When I came to Cinnabar after the\n"
+	.string "eruption, I saw this mansion in\l"
+	.string "ruins.\p"
+	.string "I spoke with its old owner, and I\n"
+	.string "decided to help rebuild the island,\l"
+	.string "starting with this house.\p"
+	.string "A ghost lady running a hotel full\n"
+	.string "of life. Funny, isn't it?$"
+
+PokemonMansion_3F_Text_AgathaAsk::
+	.string "My ghosts still need some exercise.\n"
+	.string "Will you battle this old lady?$"
+
+PokemonMansion_3F_Text_AgathaIntro::
+	.string "Hah! I may be retired, but I'm no\n"
+	.string "soft old grandma!\p"
+	.string "Let me show you what my ghosts do\n"
+	.string "when the guests are asleep!$"
+
+PokemonMansion_3F_Text_AgathaDecline::
+	.string "Scared of ghosts? Come back when\n"
+	.string "you've grown a spine.$"
+
+PokemonMansion_3F_Text_AgathaDefeat::
+	.string "Hohoho! You're a special one!$"
+
+PokemonMansion_3F_Text_AgathaPostBattle::
+	.string "That was the most fun I've had\n"
+	.string "since we laid the last brick.\p"
+	.string "By the way, a little guest lives in\n"
+	.string "our cellar, and nobody checked it in.\p"
+	.string "It appeared while we rebuilt. Since\n"
+	.string "then, everything has gone well.\p"
+	.string "They say it's a Pokémon that brings\n"
+	.string "victory. Go and say hello.$"
+
+PokemonMansion_3F_Text_AgathaAfter::
+	.string "Agatha: The guests love you, you\n"
+	.string "know. Stay as long as you like.\p"
+	.string "And don't forget our little guest\n"
+	.string "in the cellar, near the storeroom.$"
+
+PokemonMansion_3F_Text_AgathaMaid::
+	.string "Madam Agatha's room is just here.\p"
+	.string "She looks scary, but she bakes the\n"
+	.string "staff a cake every Sunday.$"
+
+PokemonMansion_3F_Text_Reader::
+	.string "This book tells how the hotel was\n"
+	.string "built. Read it, it's on the table.$"
+
+PokemonMansion_3F_Text_Reader2::
+	.string "The great hall is my favorite room.\n"
+	.string "It's so quiet up here.$"
+
+PokemonMansion_3F_Text_Painter::
+	.string "I'm painting the sea from this\n"
+	.string "window. The light is perfect.$"
+
+PokemonMansion_3F_Text_GalleryOldMan::
+	.string "I was the owner of this mansion.\p"
+	.string "When Agatha came, I gave her the\n"
+	.string "keys and a box of old memories.\p"
+	.string "I still live here. Best room in\n"
+	.string "the house, free of charge!$"
+
+PokemonMansion_3F_Text_Maid::
+	.string "The gallery windows face the sea.\n"
+	.string "Guests come up here at sunset.$"

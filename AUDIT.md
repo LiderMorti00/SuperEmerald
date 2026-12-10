@@ -3525,3 +3525,32 @@ Merged tag `expansion/1.18.0` (d3a8882). The repository already had upstream up 
 - TV with no show on the air: "Dad might like this program", then the TV closes. Not reached: a show on the air.
 - Note: an NPC added to a map is missing when a save made inside that same map is loaded (objects come from the save); it appears after leaving and entering again. Goldenrod Pokémon Center's Psychic is in the map file.
 - Test ROMs are not committed. A battle started from a map script with `LOCALID_NONE` shows an `applymovement` error screen (press START to continue); real trainers start from their own object and do not.
+
+## Pass 26: Pokémon Mansion Hotel, Lorelei's Sevii teams, no assert screens (10 Dec 2026)
+
+### Pokémon Mansion Hotel (Cinnabar Island)
+The user redrew the four floors (commit cf7e1558d1: layouts, `building_frlg` and `pokemon_mansion_frlg` tilesets, warps). The story: Agatha left the Elite Four, came to Cinnabar after the eruption, met the mansion's old owner and turned the ruin into the Pokémon Mansion Hotel, the start of the island's rebuilding.
+- Region map name: "Mansion Hotel" (16-character limit). Dialogue says "Pokémon Mansion Hotel".
+- Removed the old secret-switch `OnLoad` scripts on all floors: with `FLAG_POKEMON_MANSION_SWITCH_STATE` set in an old save they would have drawn the old gates over the new layout. `data/scripts/pokemon_mansion.inc` stays (no map calls it); its texts stay in the 2F script.
+- Removed the seven Burglar/Scientist trainers and all wild Pokémon (8 tables). Every species of those tables is found elsewhere (checked).
+- Kept the item balls and hidden items. Statues and diaries are now a plaque, a vase, a guest book, a postcard, a portrait, crates and a staff roster.
+- Ground floor: bellhop, 12 guests from Kalos, Alola, Galar, Johto, Sinnoh, Paldea, Unova and Cinnabar, a waiter and a waitress in the dining room, and a maid.
+- First floor: 6 guests in the bedrooms, 2 maids and the terrace guests (below).
+- Top floor: the great hall with the book "The Rebirth of the Mansion" (3 pages), readers, a painter, the mansion's old owner, a maid, and Agatha's room.
+- Basement: cook, chef and a second cook in the kitchen, a porter in the storeroom, a maid in the laundry, a waiter and a waitress on break, and a cook who talks about the macarons that vanish from the back storeroom (Victini, `SE_EventScript_Leg_VICTINI`, unchanged).
+- Agatha (`TRAINER_AGATHA_HOTEL`, Lv 71-74): Spiritomb, Banette, Marowak-Alola, Chandelure, Mimikyu, Gengar. Five of six differ from her PWT team (Gengar is her signature). After the battle she mentions the little guest in the cellar.
+- Terrace guests (user's request): 24 trainers, 3 per region (Johto, Hoenn, Sinnoh, Unova, Kalos, Alola, Galar, Paldea), Lv 59-61, 3-4 Pokémon each. Each day `SE_HotelSelectGuests` (`src/se_hotel.c`) draws five regions with the daily seed and one guest of each; the five terrace objects use `OBJ_EVENT_GFX_VAR_0-4`. Each one battles once a day (`FLAG_DAILY_SE_HOTEL_GUEST_0-4`, 0x3254-0x3258, cleared in `DoDailyEvents`). They are talked to, not sight trainers (their trainer changes each day).
+- New Kanto trainer IDs 1488-1513 (FRLG numbering 624-649); `TRAINERS_COUNT_FRLG` 650 of 768, so no new save space.
+- Staff sprites: `SINNOH_WAITER`, `SINNOH_WAITRESS`, `SINNOH_MAID`, `COOK`, `COOK_HNS`, `CHEF`, `SINNOH_WORKER`.
+
+### Lorelei
+- PWT (`tools/sfr/se/pwt_roster.py`, regenerated with `pwt_gen_data.py`, which now accepts an optional ability field): Alolan Ninetales (Snow Warning, Aurora Veil) and Alolan Sandslash (Slush Rush) replace Dewgong and Slowbro; Cloyster, Jynx, Lapras and Walrein stay.
+- Four Island house: after the Rocket quest (`VAR_SE_ROCKET_QUEST` >= 7) she offers a battle once (`TRAINER_LORELEI_HOUSE`, Lv 74-78): Ninetales-Alola, Sandslash-Alola, Crabominable, Dewgong, Slowbro, Lapras. Three of six are not in her PWT team.
+
+### No assert screens
+- `include/assertf.h`: unless `SE_ASSERT_SCREENS` is 1, a resumable `assertf`/`errorf` takes its recovery path silently, as in a release build, and the debug menu stays. Fatal errors still stop. Tests unchanged.
+
+### Checks
+- Played (mGBA, Johto save in Goldenrod with test ROMs that warp): tour of the four floors (NPCs and colours correct), a terrace guest (Carmen of Unova, that day) talks and battles, Agatha's story, question and battle with the boss transition. A missing-object `applymovement` (the old blue screen) now goes on without a screen.
+- Prepared: Lorelei's Four Island battle (same script pattern as Agatha's; needs the Rocket quest done).
+- Source: teams checked from the `.party` files (the test build has no game trainer data). Tests: `test/se_mansion_hotel.c` (five regions per day, guests change over 30 days, once a day, no wild Pokémon); 64/64 SE tests.
