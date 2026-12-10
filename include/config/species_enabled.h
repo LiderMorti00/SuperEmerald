@@ -23,7 +23,8 @@
 #define P_MEGA_EVOLUTIONS                TRUE
 #define P_PRIMAL_REVERSIONS              TRUE // Groudon and Kyogre only.
 #define P_ULTRA_BURST_FORMS              TRUE // Ultra Necrozma only.
-#define P_GIGANTAMAX_FORMS               FALSE // Super Emerald: no Dynamax, saves ROM space
+#define P_GIGANTAMAX_FORMS               FALSE // Super Emerald: no Gigantamax forms, saves ROM space...
+#define SE_GMAX_CHARIZARD                TRUE  // ...except Leon's Charizard (Battle Park exhibition)
 #define P_TERA_FORMS                     TRUE
 
 #define P_GEN_9_MEGA_EVOLUTIONS          P_MEGA_EVOLUTIONS // Mega Evolutions introduced in Z-A and its DLC

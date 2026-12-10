@@ -249,7 +249,7 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS && OW_BATTLE_ONLY_FORMS
 #endif //P_MEGA_EVOLUTIONS
 
-#if P_GIGANTAMAX_FORMS
+#if P_GIGANTAMAX_FORMS || SE_GMAX_CHARIZARD
     const u32 gMonFrontPic_CharizardGmax[] = INCGFX_U32("graphics/pokemon/charizard/gmax/front.png", ".4bpp.smol");
     const u32 gMonBackPic_CharizardGmax[] = INCGFX_U32("graphics/pokemon/charizard/gmax/back.png", ".4bpp.smol");
     const u16 gMonPalette_CharizardGmax[] = INCGFX_U16("graphics/pokemon/charizard/gmax/normal.pal", ".gbapal");

@@ -741,7 +741,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
     },
 #endif //P_MEGA_EVOLUTIONS
 
-#if P_GIGANTAMAX_FORMS
+#if P_GIGANTAMAX_FORMS || SE_GMAX_CHARIZARD
     [SPECIES_CHARIZARD_GMAX] =
     {
         .baseHP        = 78,

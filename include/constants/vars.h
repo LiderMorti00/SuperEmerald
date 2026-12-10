@@ -456,6 +456,7 @@
 #define VAR_SE_SEVII_ALOLA_STORY      0x5061 // One Island harbor: 0 not told, 1 told, 2 older save already past the arrival (told on talking)
 #define VAR_SE_ZQ_STATE               0x5062 // Kukui's expedition: 0 not met, 1 Hau met (went ahead), 2 introduction done (Z-Power Ring), 3 four trials reported
 #define VAR_SE_ZQ_KUKUI_CRYSTAL       0x5063 // the crystal Kukui gave (one of the three One Island crystals)
+#define VAR_SE_DMAX_TOWER_DATA        0x5064 // 0x5064-0x5068: Sinnoh Battle Tower Dynamax challenge records (swapped with the singles slot)
 
 #define SPECIAL_VARS_START            0x8000
 // special vars

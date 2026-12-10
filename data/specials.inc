@@ -249,6 +249,8 @@ gSpecials::
 	def_special SE_SetSinnohElevatorFloor
 	def_special SE_UseSinnohTowerData
 	def_special SE_UseHoennTowerData
+	def_special SE_UseDmaxTowerData
+	def_special SE_UseNormalTowerSlot
 	def_special SE_GetDailyType
 	def_special SE_SetDailyTypeDone
 	def_special SE_CheckPartyHasType

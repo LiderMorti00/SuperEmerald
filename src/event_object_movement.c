@@ -3135,6 +3135,7 @@ static const struct { u16 flag; u16 var; u8 minStage; u8 maxStage; u16 reqFlag; 
 
 bool32 SE_ZQ_IsObjectHidden(u16 flagId);
 bool32 SE_ZQ_IsGatedLegend(u16 flagId);
+bool32 SE_DMAX_IsObjectHidden(u16 flagId);
 
 // Super Emerald: the National Dex legendaries only show up once the Sinnoh League is cleared
 static bool32 IsObjectTemplateHidden(u16 flagId)
@@ -3157,6 +3158,8 @@ static bool32 IsObjectTemplateHidden(u16 flagId)
     // Super Emerald: Kukui's expedition in Sevii
     if (flagId >= FLAG_SE_ZOBJ_START && flagId <= FLAG_SE_ZOBJ_END)
         return SE_ZQ_IsObjectHidden(flagId);
+    if (flagId >= FLAG_SE_DOBJ_START && flagId <= FLAG_SE_DOBJ_END)
+        return SE_DMAX_IsObjectHidden(flagId);
     if (SE_ZQ_IsGatedLegend(flagId) && !FlagGet(flagId))
         return TRUE;
     if (flagId == FLAG_SE_QUEST_JASMINE_LIGHTHOUSE)

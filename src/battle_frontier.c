@@ -437,6 +437,10 @@ void CreateFacilityMon(struct Pokemon *dst, struct FacilityMonGenerator *generat
     {
         data = fmon->dynamaxLevel;
     }
+    else if (FlagGet(FLAG_SE_DYNAMAX_BATTLE))
+    {
+        data = MAX_DYNAMAX_LEVEL; // Super Emerald: Dynamax battles (Battle Tower challenge, PWT formats)
+    }
     else
     {
         data = BLOCK_AI_DYNAMAX;

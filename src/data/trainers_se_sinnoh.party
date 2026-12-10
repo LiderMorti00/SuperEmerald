@@ -2674,3 +2674,136 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 - Earthquake
 - Dragon Dance
+
+=== TRAINER_SE_HOP_BATTLE_PARK ===
+Name: Hop
+Class: Pkmn Trainer 1
+Pic: SE Hop
+Gender: Male
+Music: Male
+Items: Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Purple
+
+Dubwool
+Level: 84
+Ability: Fluffy
+- Double-Edge
+- Zen Headbutt
+- Cotton Guard
+- Body Press
+
+Corviknight
+Level: 84
+Ability: Mirror Armor
+- Brave Bird
+- Iron Head
+- Bulk Up
+- Roost
+
+Trevenant
+Level: 84
+Ability: Natural Cure
+- Wood Hammer
+- Shadow Claw
+- Horn Leech
+- Will-O-Wisp
+
+Pincurchin
+Level: 84
+Ability: Electric Surge
+- Zing Zap
+- Spike Cannon
+- Sucker Punch
+- Recover
+
+Snorlax
+Level: 85
+Ability: Thick Fat
+- Body Slam
+- Heavy Slam
+- High Horsepower
+- Curse
+
+Rillaboom
+Level: 86
+Ability: Grassy Surge
+Dynamax Level: 10
+- Wood Hammer
+- Drum Beating
+- Knock Off
+- U-turn
+
+=== TRAINER_SE_LEON_BATTLE_PARK ===
+Name: Leon
+Class: Champion
+Pic: SE Leon
+Gender: Male
+Music: Serious
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+Mugshot: Yellow
+
+Aegislash @ Weakness Policy
+Level: 92
+Ability: Stance Change
+Nature: Quiet
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Flash Cannon
+- Sacred Sword
+- King's Shield
+
+Dragapult @ Choice Specs
+Level: 92
+Ability: Infiltrator
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Draco Meteor
+- Shadow Ball
+- Flamethrower
+- U-turn
+
+Haxorus @ Life Orb
+Level: 92
+Ability: Mold Breaker
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Dance
+- Outrage
+- Close Combat
+- Poison Jab
+
+Seismitoad @ Leftovers
+Level: 93
+Ability: Water Absorb
+Nature: Relaxed
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earth Power
+- Muddy Water
+- Sludge Bomb
+- Stealth Rock
+
+Mr. Rime @ Light Clay
+Level: 92
+Ability: Screen Cleaner
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Freeze-Dry
+- Psychic
+- Reflect
+- Light Screen
+
+Charizard @ Life Orb
+Level: 95
+Ability: Solar Power
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Dynamax Level: 10
+Gigantamax: Yes
+- Blast Burn
+- Air Slash
+- Solar Beam
+- Focus Blast

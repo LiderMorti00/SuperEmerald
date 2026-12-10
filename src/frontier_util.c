@@ -3613,6 +3613,52 @@ static void SE_SwapTowerData(void)
     if (other & (1 << 7)) FlagSet(FLAG_SYS_TOWER_GOLD);   else FlagClear(FLAG_SYS_TOWER_GOLD);
 }
 
+// Super Emerald: the Sinnoh Battle Tower's Dynamax challenge keeps its records in VAR_SE_DMAX_TOWER_DATA
+// (win streak and record for Lv. 50 and Open, active streak bits) and swaps them into the singles slot while
+// FLAG_SE_TOWER_DATA_DMAX is set. Dynamax is allowed (for both sides) only while they are swapped in.
+static void SE_SwapDmaxTowerData(void)
+{
+    u32 j;
+    u16 tmp, packed = 0, other;
+
+    for (j = 0; j < FRONTIER_LVL_MODE_COUNT; j++)
+    {
+        tmp = gSaveBlock2Ptr->frontier.towerWinStreaks[FRONTIER_MODE_SINGLES][j];
+        gSaveBlock2Ptr->frontier.towerWinStreaks[FRONTIER_MODE_SINGLES][j] = VarGet(VAR_SE_DMAX_TOWER_DATA + j);
+        VarSet(VAR_SE_DMAX_TOWER_DATA + j, tmp);
+        tmp = gSaveBlock2Ptr->frontier.towerRecordWinStreaks[FRONTIER_MODE_SINGLES][j];
+        gSaveBlock2Ptr->frontier.towerRecordWinStreaks[FRONTIER_MODE_SINGLES][j] = VarGet(VAR_SE_DMAX_TOWER_DATA + 2 + j);
+        VarSet(VAR_SE_DMAX_TOWER_DATA + 2 + j, tmp);
+    }
+    if (gSaveBlock2Ptr->frontier.winStreakActiveFlags & STREAK_TOWER_SINGLES_50)   packed |= 1 << 0;
+    if (gSaveBlock2Ptr->frontier.winStreakActiveFlags & STREAK_TOWER_SINGLES_OPEN) packed |= 1 << 1;
+    other = VarGet(VAR_SE_DMAX_TOWER_DATA + 4);
+    VarSet(VAR_SE_DMAX_TOWER_DATA + 4, packed);
+    gSaveBlock2Ptr->frontier.winStreakActiveFlags &= ~(STREAK_TOWER_SINGLES_50 | STREAK_TOWER_SINGLES_OPEN);
+    if (other & (1 << 0)) gSaveBlock2Ptr->frontier.winStreakActiveFlags |= STREAK_TOWER_SINGLES_50;
+    if (other & (1 << 1)) gSaveBlock2Ptr->frontier.winStreakActiveFlags |= STREAK_TOWER_SINGLES_OPEN;
+}
+
+void SE_UseDmaxTowerData(void)
+{
+    if (!FlagGet(FLAG_SE_TOWER_DATA_DMAX))
+    {
+        SE_SwapDmaxTowerData();
+        FlagSet(FLAG_SE_TOWER_DATA_DMAX);
+    }
+    FlagSet(FLAG_SE_DYNAMAX_BATTLE);
+}
+
+void SE_UseNormalTowerSlot(void)
+{
+    if (FlagGet(FLAG_SE_TOWER_DATA_DMAX))
+    {
+        SE_SwapDmaxTowerData();
+        FlagClear(FLAG_SE_TOWER_DATA_DMAX);
+    }
+    FlagClear(FLAG_SE_DYNAMAX_BATTLE);
+}
+
 void SE_UseSinnohTowerData(void)
 {
     if (!FlagGet(FLAG_SE_TOWER_DATA_SINNOH))
@@ -3624,6 +3670,7 @@ void SE_UseSinnohTowerData(void)
 
 void SE_UseHoennTowerData(void)
 {
+    SE_UseNormalTowerSlot();
     if (FlagGet(FLAG_SE_TOWER_DATA_SINNOH))
     {
         SE_SwapTowerData();

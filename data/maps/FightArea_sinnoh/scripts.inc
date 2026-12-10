@@ -1,5 +1,12 @@
 FightArea_sinnoh_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SE_DMAX_EventScript_FightAreaOnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, FightArea_OnFrame
 	.byte 0
+
+@ Super Emerald: Professor Magnolia meets the player after the Sinnoh League (Dynamax)
+FightArea_OnFrame::
+	map_script_2 VAR_TEMP_1, 1, SE_DMAX_EventScript_MagnoliaScene
+	.2byte 0
 
 FightArea_EventScript_PtNpc1::
 	msgbox FightArea_Text_PtNpc1, MSGBOX_NPC

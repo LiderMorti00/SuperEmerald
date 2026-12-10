@@ -396,6 +396,7 @@ static void (*const sMovementStatusHandler[])(struct LinkPlayerObjectEvent *, st
 // code
 void DoWhiteOut(void)
 {
+    FlagClear(FLAG_SE_DYNAMAX_BATTLE); // Super Emerald: Dynamax is allowed per battle only
     if (IS_FRLG)
         RunScriptImmediately(EventScript_ResetEliteFourEnd);
     else

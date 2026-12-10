@@ -206,6 +206,21 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "FightArea_EventScript_SNFisher",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_FIGHT_AREA_MAGNOLIA",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SE_MAGNOLIA",
+      "x": 49,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SE_DMAX_EventScript_MagnoliaTalk",
+      "flag": "FLAG_SE_DOBJ_MAGNOLIA_FIGHT_AREA"
     }
   ],
   "warp_events": [

@@ -3614,3 +3614,25 @@ No species crystals were added (their moves and animations were not checked).
 - Played (mGBA, new save with a test ROM that sets flags and warps; Lv 90 test party): Hau by the harbor, YES (led into the house) and NO (runs ahead, then direct entry with Hau inside); the full introduction (Z-Power Ring and Firium Z chosen for a party with two Fire moves); Hau's practice with Firium Z held: Garchomp used Inferno Overdrive, Hau's Raichu came next; Mallow's trial: wrong answer, right answer, battle start; Burnet's report; Kukui's menu (four options) and the double battle against Kukui and Burnet; the Mt. Ember ball gave Normalium Z when Firium was Kukui's; visibility tour before and after the report (Lusamine in town then at the cape, Nihilego and Tapu Koko only after, Tapu Lele at the Memorial Pillar, Gladion only with the Rocket quest done, the four captains).
 - Prepared: Lana's, Olivia's and Mina's trials (same script as Mallow's), Lusamine's and Gladion's battles and rewards, the other item balls, full-Bag paths.
 - Source: `test/se_zquest.c` (One Island crystals in every order, trial count, gate, object states).
+
+## Pass 28: Dynamax in Sinnoh's Battle Park (10 Dec 2026)
+User's request (block "Dinamax" of three). Characters: Magnolia (overworld only), Hop and Leon (pass 27 graphics).
+
+### Engine
+- `B_FLAG_DYNAMAX_BATTLE` = `FLAG_SE_DYNAMAX_BATTLE` (0x2500): the player can Dynamax only while it is set. Set around Hop's and Leon's battles and while the Battle Tower's Dynamax challenge is loaded; cleared after those battles, when the challenge data is swapped out (talking to the normal counters, leaving to the Battle Park) and on any white-out (`DoWhiteOut`).
+- Opponents: party trainers Dynamax only with `Dynamax Level` in their `.party` entry (unchanged engine rule; Hop's Rillaboom and Leon's Charizard). Facility trainers (`battle_frontier.c`) may Dynamax while the flag is set (Dynamax challenge, PWT formats in the next pass); one per battle, as for the player.
+- Gigantamax: `P_GIGANTAMAX_FORMS` stays FALSE (ROM space); `SE_GMAX_CHARIZARD` enables only Charizard's Gigantamax form (species entry, graphics, form tables). ROM 98.90%.
+- Flags 0x2500-0x2512 (`include/constants/flags_se_galar.h`), vars 0x5064-0x5068 (Dynamax challenge records). Trainers `TRAINER_SE_HOP_BATTLE_PARK` 2703 and `TRAINER_SE_LEON_BATTLE_PARK` 2704 (`SE_SINNOH_TRAINERS_COUNT` 52 of 1024): no new save space.
+
+### Story
+- Fight Area, after the Sinnoh League: Magnolia calls the player near the Battle Park entrance (first visit after the League, or talking to her), explains Dynamax (bigger, more HP, Max Moves for three turns, back to normal when switched out, once per battle, only where the energy allows it), gives the Dynamax Band and walks into the Battle Park.
+- Battle Park: Magnolia (explains again, mentions the Dynamax challenge) and Hop. Hop explains when to use it, Max Guard and switching, then the practice battle (both sides can Dynamax; his Rillaboom does). Can be put off and repeated after a loss (no white-out, party healed). After the first win Leon walks in.
+- Leon's exhibition (Lv 92-95: Aegislash, Dragapult, Haxorus, Seismitoad, Mr. Rime, Gigantamax Charizard). Repeatable; first win: Ability Patch. His PWT teams (next pass) are different.
+
+### Battle Tower Dynamax challenge
+- The singles counter of Sinnoh's Battle Tower asks "Single Battles / Dynamax Challenge" once the player has the Dynamax Band (the records board too). The challenge runs the normal single-battle scripts; its streaks and records (Lv 50 and Open) live in `VAR_SE_DMAX_TOWER_DATA` and are swapped into the singles slot while `FLAG_SE_TOWER_DATA_DMAX` is set (`SE_UseDmaxTowerData`/`SE_UseNormalTowerSlot`, `frontier_util.c`). The doubles counter, the normal singles choice and the Battle Park (before the Sinnoh/Hoenn swap) swap them back. A challenge saved halfway keeps the flag in the save.
+
+### Checks
+- Played (mGBA, test ROM): Magnolia's scene and the Dynamax Band; Hop's intro and practice battle (the player Dynamaxed: "Time to Dynamax!", Max Quake / Max Flare, HP raised); a Gigantamax Charizard in the player's party: "Time to Gigantamax!", G-Max Wildfire with the Gigantamax sprite; Leon's offer and battle start (Aegislash); the tower counter's new menu and the Dynamax challenge's rules text, then the normal single-battle flow.
+- Prepared: Leon's Gigantamax (same form as above, AI Dynamax via `Dynamax Level`), the challenge's battles and records.
+- Source: `test/se_dynamax.c` (records swap round trip, objects in order). `make check TESTS="SE"`: 69/69. `make check-se`: 0 problems. ROM CRC32 1C555384.
