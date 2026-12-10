@@ -687,7 +687,7 @@ static void CreateSearchResultsList(void)
 
     template.list = (struct PokenavListItem *)GetSearchResultsMonDataList();
     template.count = GetSearchResultsMonListCount();
-    template.itemSize = sizeof(struct PokenavListItem);
+    template.itemSize = sizeof(struct PokenavMonListItem); // Super Emerald: the list holds PokenavMonListItem (4 bytes); PokenavListItem is 6 since mapsec is u16
     template.startIndex = GetSearchResultsCurrentListIndex();
     template.item_X = 13;
     template.windowWidth = 17;
