@@ -3691,3 +3691,7 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
 - Also: `SE_InFormatFacility` now also needs a Battle Tower / Dome map outside battle (VAR_FRONTIER_FACILITY is 0, the Tower, everywhere else); `ClearBag` also empties the new pocket.
 - Prepared: the three League ribbons on entering each Hall of Fame (not played through).
 - Source: `test/se_bag.c`; `test/bag.c` (every TM and HM fit). `make check TESTS="SE"`: 78/78. `make check-se`: 0 problems. ROM 98.94%, CRC32 479C9DBD.
+
+## Pass 33: more tourists on Cinnabar Island (11 Dec 2026)
+- Cinnabar is a tourist island because of the Pokémon Mansion Hotel, but only a few people were outside. Ten new NPCs, all on walkable land, none on the routes of the Bill and Seagallop scenes: a sunbather (18,30), a fisherman (34,30) and a Tuber (27,29) on the beach; a camper on the west path (5,13); an old couple on the north path (24,3)/(25,3); a tourist from Hoenn (13,26) and a man on the street (21,26); a lass looking at the hotel (12,11); a youngster on the east path (41,12).
+- Played (headless mGBA, test ROM): the street and the beach with the new people; the man's text. Text widths checked (208 px). `make check-se`: 0 problems. ROM CRC32 4C9BE5E6.
