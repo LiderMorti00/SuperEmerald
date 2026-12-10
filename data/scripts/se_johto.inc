@@ -733,6 +733,10 @@ SE_EventScript_KantoLeagueCleared::
 	setflag FLAG_HIDE_CERULEAN_CAVE_GUARD @ as in HGSS, Cerulean Cave opens after the rematch
 	return
 
+SE_EventScript_KantoRibbonRegion::
+	setvar VAR_0x8004, 1 @ Kanto League ribbon (the rematch after the eight Kanto badges)
+	return
+
 SE_EventScript_HallOfFameRespawn::
 	goto_if_set FLAG_SE_KANTO_COMPLETE, SE_EventScript_HallOfFameRespawnKanto
 	setrespawn HEAL_LOCATION_NEW_BARK_TOWN_HNS

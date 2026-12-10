@@ -146,6 +146,13 @@ struct
 #include "data/text/ribbon_descriptions.h"
 #include "data/text/gift_ribbon_descriptions.h"
 
+static const u8 *const sSELeagueRibbonNames[][2] =
+{
+    {COMPOUND_STRING("JOHTO LEAGUE"),  COMPOUND_STRING("CHAMPION RIBBON")},
+    {COMPOUND_STRING("KANTO LEAGUE"),  COMPOUND_STRING("CHAMPION RIBBON")},
+    {COMPOUND_STRING("SINNOH LEAGUE"), COMPOUND_STRING("CHAMPION RIBBON")},
+};
+
 static const u16 sRibbonIcons1_Pal[] = INCGFX_U16("graphics/pokenav/ribbons/icons1.pal", ".gbapal");
 static const u16 sRibbonIcons2_Pal[] = INCGFX_U16("graphics/pokenav/ribbons/icons2.pal", ".gbapal");
 static const u16 sRibbonIcons3_Pal[] = INCGFX_U16("graphics/pokenav/ribbons/icons3.pal", ".gbapal");
@@ -838,6 +845,14 @@ static void PrintRibbonNameAndDescription(struct Pokenav_RibbonsSummaryMenu *men
         // ribbonId here is one of the 'gift' ribbon slots, used to read
         // its actual value from giftRibbons to determine which specific
         // gift ribbon it is
+        // Super Emerald: the first three gift ribbons are the Johto, Kanto and Sinnoh League ribbons
+        if (ribbonId - FIRST_GIFT_RIBBON < ARRAY_COUNT(sSELeagueRibbonNames))
+        {
+            for (i = 0; i < 2; i++)
+                AddTextPrinterParameterized3(menu->ribbonCountWindowId, FONT_NORMAL, 0, (i * 16) + 1, color, TEXT_SKIP_DRAW, sSELeagueRibbonNames[ribbonId - FIRST_GIFT_RIBBON][i]);
+            CopyWindowToVram(menu->ribbonCountWindowId, COPYWIN_GFX);
+            return;
+        }
         ribbonId = gSaveBlock1Ptr->giftRibbons[ribbonId - FIRST_GIFT_RIBBON];
 
         // If 0, this gift ribbon slot is unoccupied

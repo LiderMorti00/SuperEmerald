@@ -196,6 +196,8 @@ void NewGameInitData(void)
     DeactivateAllRoamers();
     gSaveBlock1Ptr->registeredItem = ITEM_NONE;
     ClearBag();
+    gSaveBlock3Ptr->seTMsHMsMoved = TRUE; // Super Emerald: the TM/HM pocket is in SaveBlock3
+    memset(&gSaveBlock3Ptr->seFormats, 0, sizeof(gSaveBlock3Ptr->seFormats));
     NewGameInitPCItems();
     ClearPokeblocks();
     ClearDecorationInventories();

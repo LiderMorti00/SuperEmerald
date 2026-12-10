@@ -282,6 +282,12 @@ struct PokeblockFeeder
 
 #include "global.berry.h" // Super Emerald: SaveBlock3 holds the Sinnoh berry trees
 
+struct ItemSlot
+{
+    enum Item itemId;
+    u16 quantity;
+};
+
 // Super Emerald: Battle Tower and Battle Dome records of the TACTICAL and FREE formats.
 // The save's frontier fields hold the format in use; the others wait here (swapped like the
 // Hoenn/Sinnoh tower and Dome/PWT records). Old saves read zeros: no streaks, STANDARD in use.
@@ -331,7 +337,9 @@ struct SaveBlock3
     struct PokeblockFeeder pokeblockFeeders[NUM_POKEBLOCK_FEEDERS];
 #endif // !OW_DISABLE_POKEFEEDERS
 #endif // OW_ALLOW_SAFARI_SAVING
-    struct SEFormatRecords seFormats; // Super Emerald: TACTICAL and FREE frontier records (keep last)
+    struct SEFormatRecords seFormats; // Super Emerald: TACTICAL and FREE frontier records
+    struct ItemSlot seTMsHMs[SE_BAG_TMHM_COUNT]; // Super Emerald: the TM/HM pocket (was 64 slots in SaveBlock1)
+    u8 seTMsHMsMoved;                 // TRUE once the old pocket was moved here
 }; /* max size 1624 bytes */
 
 extern struct SaveBlock3 *gSaveBlock3Ptr;
@@ -733,11 +741,6 @@ struct WarpData
     s16 x, y;
 };
 
-struct ItemSlot
-{
-    enum Item itemId;
-    u16 quantity;
-};
 
 struct Roamer
 {

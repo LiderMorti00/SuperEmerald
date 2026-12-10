@@ -467,6 +467,29 @@ u32 SE_PwtFormat(void)
     return format < SE_PWT_FORMATS_COUNT ? format : SE_PWT_FORMAT_STANDARD;
 }
 
+static bool32 SE_InTowerOrDomeMap(void)
+{
+    static const u16 sMaps[] =
+    {
+        MAP_BATTLE_FRONTIER_BATTLE_DOME_BATTLE_ROOM, MAP_BATTLE_FRONTIER_BATTLE_DOME_CORRIDOR,
+        MAP_BATTLE_FRONTIER_BATTLE_DOME_LOBBY, MAP_BATTLE_FRONTIER_BATTLE_DOME_PRE_BATTLE_ROOM,
+        MAP_BATTLE_FRONTIER_BATTLE_TOWER_BATTLE_ROOM, MAP_BATTLE_FRONTIER_BATTLE_TOWER_CORRIDOR,
+        MAP_BATTLE_FRONTIER_BATTLE_TOWER_ELEVATOR, MAP_BATTLE_FRONTIER_BATTLE_TOWER_LOBBY,
+        MAP_BATTLE_FRONTIER_BATTLE_TOWER_MULTI_BATTLE_ROOM, MAP_BATTLE_FRONTIER_BATTLE_TOWER_MULTI_CORRIDOR,
+        MAP_BATTLE_FRONTIER_BATTLE_TOWER_MULTI_PARTNER_ROOM,
+        MAP_BATTLE_TOWER_BATTLE_ROOM_SINNOH, MAP_BATTLE_TOWER_CORRIDOR_SINNOH, MAP_BATTLE_TOWER_SINNOH,
+    };
+    u16 map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sMaps); i++)
+    {
+        if (sMaps[i] == map)
+            return TRUE;
+    }
+    return FALSE;
+}
+
 // The formats apply in the PWT and in Battle Tower (Hoenn and Sinnoh) and Battle Dome battles.
 // In battle the battle type decides; before it (filling the opponent's party) the facility does.
 static bool32 SE_InFormatFacility(void)
@@ -478,6 +501,9 @@ static bool32 SE_InFormatFacility(void)
     if (gMain.inBattle)
         return (gBattleTypeFlags & (BATTLE_TYPE_BATTLE_TOWER | BATTLE_TYPE_DOME)) != 0
             && !(gBattleTypeFlags & BATTLE_TYPE_LINK);
+    // VAR_FRONTIER_FACILITY is 0 (the Tower) outside the Frontier too, so the map must also match.
+    if (!SE_InTowerOrDomeMap())
+        return FALSE;
     facility = VarGet(VAR_FRONTIER_FACILITY);
     return facility == FRONTIER_FACILITY_TOWER || facility == FRONTIER_FACILITY_DOME;
 }

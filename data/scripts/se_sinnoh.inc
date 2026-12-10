@@ -884,6 +884,8 @@ SE_SinnohHallOfFame_Enter::
 	setflag FLAG_SE_SINNOH_LEAGUE_CLEARED
 	setflag FLAG_SN_ENTERED_ELITE_FOUR
 	setrespawn HEAL_LOCATION_SANDGEM_TOWN_SINNOH
+	setvar VAR_0x8004, 2 @ Sinnoh League ribbon
+	special SE_GiveLeagueRibbon
 	fadescreenspeed FADE_TO_BLACK, 24
 	special EnterHallOfFame
 	waitstate

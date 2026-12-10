@@ -53,6 +53,9 @@ PokemonLeague_HallOfFame_EventScript_EnterRoom::
 	setvar VAR_TEMP_1, 1
 	call EventScript_SetDefeatedEliteFourFlagsVars
 	call SE_EventScript_HallOfFameRespawn
+	setvar VAR_0x8004, 0 @ Johto League ribbon
+	call_if_set FLAG_SE_KANTO_COMPLETE, SE_EventScript_KantoRibbonRegion
+	special SE_GiveLeagueRibbon
 	fadescreenspeed FADE_TO_BLACK, 24
 	special EnterHallOfFame
 	waitstate

@@ -2388,6 +2388,7 @@ static void FixSavedPositionsForMapVersion(void)
 
 void CB2_ContinueSavedGame(void)
 {
+    SE_MoveTMHMPocket(); // Super Emerald: the TM/HM pocket moved to SaveBlock3
     FixSavedPositionsForMapVersion();
     u8 trainerHillMapId;
 

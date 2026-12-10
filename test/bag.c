@@ -164,25 +164,20 @@ TEST("Items are correctly sorted and compacted in the bag")
     EXPECT_EQ(pocket->itemSlots[6].itemId, ITEM_NONE);
 }
 
-TEST("SE: Filling the TM pocket leaves room for every HM")
+TEST("SE: Every TM and every HM fit in the TM/HM pocket")
 {
     ClearBag();
 
-    for (enum Item item = ITEM_TM01; item < ITEM_TM01 + BAG_TMHM_COUNT - NUM_HIDDEN_MACHINES; item++)
+    for (enum Item item = ITEM_TM01; item <= ITEM_TM100; item++)
         EXPECT(AddBagItem(item, 1));
-    enum Item extra = ITEM_TM01 + BAG_TMHM_COUNT - NUM_HIDDEN_MACHINES;
-
-    EXPECT(!CheckBagHasSpace(extra, 1));
-    EXPECT(!AddBagItem(extra, 1));
-    EXPECT(AddBagItem(ITEM_TM01, 1));
-
     for (enum Item item = ITEM_HM01; item <= ITEM_HM08; item++)
     {
         EXPECT(CheckBagHasSpace(item, 1));
         EXPECT(AddBagItem(item, 1));
         EXPECT(CheckBagHasItem(item, 1));
     }
-    EXPECT(!CheckBagHasItem(extra, 1));
+    EXPECT(CheckBagHasItem(ITEM_TM01, 1));
+    EXPECT(CheckBagHasItem(ITEM_TM100, 1));
 }
 
 TEST("SE: Machine pocket space reflects the limit of one stack")
