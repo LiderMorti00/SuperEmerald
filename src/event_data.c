@@ -36,6 +36,20 @@ EWRAM_DATA static u16 sTestVars[TEST_VARS_SIZE] = {0};
 
 extern u16 *const gSpecialVars[];
 
+// Super Emerald: the 32 badges of Hoenn, Johto, Kanto and Sinnoh (save window, Continue screen)
+u32 SE_CountAllBadges(void)
+{
+    static const u16 sFirstFlags[] = {FLAG_BADGE01_GET, FLAG_JOHTO_BADGE1_GET, FLAG_BADGE09_GET, FLAG_SINNOH_BADGE1_GET};
+    u32 i, j, n = 0;
+
+    for (i = 0; i < ARRAY_COUNT(sFirstFlags); i++)
+    {
+        for (j = 0; j < NUM_BADGES; j++)
+            n += FlagGet(sFirstFlags[i] + j) != 0;
+    }
+    return n;
+}
+
 const u16 gBadgeFlags[NUM_BADGES] =
 {
     FLAG_BADGE01_GET,

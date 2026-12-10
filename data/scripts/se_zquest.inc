@@ -52,16 +52,20 @@ SE_ZQ_EventScript_FaceHau::
 	call_if_eq VAR_0x8005, DIR_EAST, SE_ZQ_EventScript_HauFaceRight
 	return
 SE_ZQ_EventScript_PlayerFaceUp:
-	turnobject LOCALID_PLAYER, DIR_NORTH
+	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
+	waitmovement 0
 	return
 SE_ZQ_EventScript_PlayerFaceDown:
-	turnobject LOCALID_PLAYER, DIR_SOUTH
+	applymovement LOCALID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
 	return
 SE_ZQ_EventScript_PlayerFaceLeft:
-	turnobject LOCALID_PLAYER, DIR_WEST
+	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
+	waitmovement 0
 	return
 SE_ZQ_EventScript_PlayerFaceRight:
-	turnobject LOCALID_PLAYER, DIR_EAST
+	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
+	waitmovement 0
 	return
 SE_ZQ_EventScript_HauFaceUp:
 	turnobject LOCALID_ONE_ISLAND_HAU_ARRIVAL, DIR_NORTH

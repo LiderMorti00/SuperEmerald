@@ -45,5 +45,6 @@ extern u16 gSpecialVar_MonBoxPos;
 extern u16 gSpecialVar_Unused_0x8014;
 
 extern const u16 gBadgeFlags[NUM_BADGES];
+u32 SE_CountAllBadges(void);
 
 #endif // GUARD_EVENT_DATA_H
