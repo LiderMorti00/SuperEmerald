@@ -144,11 +144,21 @@ void SE_ZQ_CheckPractice(void)
     gSpecialVar_Result = needsRecovery ? 4 : holding ? 2 : 0;
 }
 
-// Out: VAR_RESULT = number of trials done (0-4)
+// Out: VAR_RESULT = number of trials done (0-7). The first four came with the expedition;
+// Ilima, Kiawe and Sophocles joined later (AUDIT pass 39).
 void SE_ZQ_CountTrials(void)
 {
     gSpecialVar_Result = FlagGet(FLAG_SE_ZQ_TRIAL_MALLOW) + FlagGet(FLAG_SE_ZQ_TRIAL_LANA)
-                       + FlagGet(FLAG_SE_ZQ_TRIAL_OLIVIA) + FlagGet(FLAG_SE_ZQ_TRIAL_MINA);
+                       + FlagGet(FLAG_SE_ZQ_TRIAL_OLIVIA) + FlagGet(FLAG_SE_ZQ_TRIAL_MINA)
+                       + FlagGet(FLAG_SE_ZQ_TRIAL_ILIMA) + FlagGet(FLAG_SE_ZQ_TRIAL_KIAWE)
+                       + FlagGet(FLAG_SE_ZQ_TRIAL_SOPHOCLES);
+}
+
+// Out: VAR_RESULT = TRUE once Sophocles' three sensors have been checked
+void SE_ZQ_SensorsChecked(void)
+{
+    gSpecialVar_Result = FlagGet(FLAG_SE_ZQ_SOPH_SENSOR_1) && FlagGet(FLAG_SE_ZQ_SOPH_SENSOR_2)
+                      && FlagGet(FLAG_SE_ZQ_SOPH_SENSOR_3);
 }
 
 // In: VAR_0x8004 = type. Out: VAR_RESULT = TRUE if a party Pokémon knows a damaging move of it.
@@ -178,6 +188,8 @@ bool32 SE_ZQ_IsObjectHidden(u16 flagId)
         return !FlagGet(FLAG_SE_ZQ_REPORTED);
     case FLAG_SE_ZOBJ_GLADION:
         return VarGet(VAR_SE_ROCKET_QUEST) < 7;
+    case FLAG_SE_ZOBJ_KAHILI:
+        return state < 2;
     }
     return FALSE;
 }

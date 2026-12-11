@@ -16,6 +16,10 @@
 #define FLAG_SE_ZQ_GLADION_WON           0x2608 // first win against Gladion on Five Island (reward given)
 #define FLAG_SE_ZQ_CRYSTAL_PENDING       0x2609 // Kukui's first crystal did not fit in the Bag yet
 #define FLAG_SE_ZQ_RING_PENDING          0x260A // the Z-Power Ring did not fit in the Bag yet (never expected)
+// The three trials added later (AUDIT pass 39): Ilima (Five Island), Kiawe (Six Island), Sophocles (Two Island)
+#define FLAG_SE_ZQ_TRIAL_ILIMA           0x260B // Five Island, Normal
+#define FLAG_SE_ZQ_TRIAL_KIAWE           0x260C // Ruin Valley (Six Island), Fire
+#define FLAG_SE_ZQ_TRIAL_SOPHOCLES       0x260D // Cape Brink (Two Island), Electric
 
 // The three One Island crystals: whichever source comes first gives the one it prefers, the others give
 // the ones still missing, so the three always end up obtainable.
@@ -44,6 +48,22 @@
 #define FLAG_SE_ZC_GOT_PSYCHIUM          0x2623 // Lusamine
 #define FLAG_SE_ZC_GOT_DARKINIUM         0x2624 // Gladion
 #define FLAG_SE_ZQ_GOT_DOUBLE_REWARD     0x2625 // Kukui and Burnet's Gold Bottle Cap
+#define FLAG_SE_ZC_GOT_ILIMA             0x2626 // Ilima's reward (Ghostium Z, once Lost Cave's)
+#define FLAG_SE_ZC_GOT_KIAWE             0x2627 // Kiawe's reward (Groundium Z, once Ruin Valley's)
+#define FLAG_SE_ZC_GOT_SOPHOCLES         0x2628 // Sophocles' reward (Electrium Z, once Cape Brink's)
+// Steps of the three new trials
+#define FLAG_SE_ZQ_SOPH_STARTED          0x2629 // Sophocles asked to check his three sensors
+#define FLAG_SE_ZQ_SOPH_SENSOR_1         0x262A // north tip of Cape Brink
+#define FLAG_SE_ZQ_SOPH_SENSOR_2         0x262B // west path
+#define FLAG_SE_ZQ_SOPH_SENSOR_3         0x262C // by the rocks in the middle (the odd one)
+#define FLAG_SE_ZQ_SOPH_EXPLAINED        0x262D // Molayne read the results
+#define FLAG_SE_ZQ_ILIMA_STARTED         0x262E // Ilima asked which Alolan Pokémon settled in the meadow
+#define FLAG_SE_ZQ_ILIMA_ASKED           0x262F // the neighbour told the player about it
+#define FLAG_SE_ZQ_KIAWE_STARTED         0x2631 // Kiawe sent the player to the dancing ground
+#define FLAG_SE_ZQ_KIAWE_SAW_RING        0x2632 // the player saw the ring of scorched stones
+#define FLAG_SE_ZQ_KAHILI_WON            0x2633 // optional battle with Kahili (Bond Bridge)
+#define FLAG_SE_ZQ_MOLAYNE_WON           0x2634 // optional battle with Molayne (Cape Brink)
+#define FLAG_SE_ZQ_SEVEN_THANKED         0x2635 // Burnet's word once the seven trials are done (saves that reported four)
 
 #define FLAG_SE_NO_WHITEOUT              0x2630 // B_FLAG_NO_WHITEOUT: set around the practice battles only
 
@@ -53,10 +73,11 @@
 #define FLAG_SE_ZOBJ_HAU_ARRIVAL         0x2640 // One Island, by the harbor, until the introduction
 #define FLAG_SE_ZOBJ_HAU_HOUSE           0x2641 // inside House2 for the introduction
 #define FLAG_SE_ZOBJ_HAU_OUTSIDE         0x2642 // One Island, by House2's door, after the introduction
-#define FLAG_SE_ZOBJ_TRIAL_CAPTAIN       0x2643 // Mallow, Lana, Olivia and Mina (always shown; their trials wait for Kukui's introduction)
+#define FLAG_SE_ZOBJ_TRIAL_CAPTAIN       0x2643 // the seven trial leaders and Molayne (always shown; their trials wait for Kukui's introduction)
 #define FLAG_SE_ZOBJ_LUSAMINE_TOWN       0x2644 // Two Island, by the market, until the report
 #define FLAG_SE_ZOBJ_LUSAMINE_CAPE       0x2645 // Cape Brink, after the report
 #define FLAG_SE_ZOBJ_GLADION             0x2646 // Five Island, after Team Rocket's case is closed
-#define FLAG_SE_ZOBJ_END                 0x2646
+#define FLAG_SE_ZOBJ_KAHILI              0x2647 // Bond Bridge, after Kukui's introduction
+#define FLAG_SE_ZOBJ_END                 0x2647
 
 #endif // GUARD_CONSTANTS_FLAGS_SE_SEVII_H

@@ -12,6 +12,7 @@
 void SE_ZQ_PickPrimaCrystal(void);
 void SE_ZQ_MarkPrimaCrystal(void);
 void SE_ZQ_CountTrials(void);
+void SE_ZQ_SensorsChecked(void);
 void SE_ZQ_CheckPractice(void);
 bool32 SE_ZQ_IsObjectHidden(u16 flagId);
 bool32 SE_ShouldHideLegend(u16 flagId);
@@ -154,4 +155,60 @@ TEST("SE Z-quest: Hau checks the ring and a healthy crystal holder with PP")
     if (!ringWasInBag)
         EXPECT(RemoveBagItem(ITEM_Z_POWER_RING, 1));
     memcpy(party, saved, sizeof(saved));
+}
+
+// AUDIT pass 39: seven trials (Ilima, Kiawe and Sophocles joined later)
+static void ClearTrials(void)
+{
+    FlagClear(FLAG_SE_ZQ_TRIAL_MALLOW);
+    FlagClear(FLAG_SE_ZQ_TRIAL_LANA);
+    FlagClear(FLAG_SE_ZQ_TRIAL_OLIVIA);
+    FlagClear(FLAG_SE_ZQ_TRIAL_MINA);
+    FlagClear(FLAG_SE_ZQ_TRIAL_ILIMA);
+    FlagClear(FLAG_SE_ZQ_TRIAL_KIAWE);
+    FlagClear(FLAG_SE_ZQ_TRIAL_SOPHOCLES);
+}
+
+TEST("SE Z-quest: the seven trials are counted, in any order")
+{
+    ClearTrials();
+    FlagSet(FLAG_SE_ZQ_TRIAL_SOPHOCLES);
+    FlagSet(FLAG_SE_ZQ_TRIAL_KIAWE);
+    SE_ZQ_CountTrials();
+    EXPECT_EQ(gSpecialVar_Result, 2);
+    FlagSet(FLAG_SE_ZQ_TRIAL_MALLOW);
+    FlagSet(FLAG_SE_ZQ_TRIAL_LANA);
+    FlagSet(FLAG_SE_ZQ_TRIAL_OLIVIA);
+    FlagSet(FLAG_SE_ZQ_TRIAL_MINA);
+    SE_ZQ_CountTrials();
+    EXPECT_EQ(gSpecialVar_Result, 6);
+    FlagSet(FLAG_SE_ZQ_TRIAL_ILIMA);
+    SE_ZQ_CountTrials();
+    EXPECT_EQ(gSpecialVar_Result, 7);
+    ClearTrials();
+}
+
+TEST("SE Z-quest: Sophocles' sensors, Kahili after the introduction, the new captains always there")
+{
+    FlagClear(FLAG_SE_ZQ_SOPH_SENSOR_1);
+    FlagClear(FLAG_SE_ZQ_SOPH_SENSOR_2);
+    FlagClear(FLAG_SE_ZQ_SOPH_SENSOR_3);
+    SE_ZQ_SensorsChecked();
+    EXPECT_EQ(gSpecialVar_Result, FALSE);
+    FlagSet(FLAG_SE_ZQ_SOPH_SENSOR_3);
+    FlagSet(FLAG_SE_ZQ_SOPH_SENSOR_1);
+    SE_ZQ_SensorsChecked();
+    EXPECT_EQ(gSpecialVar_Result, FALSE);
+    FlagSet(FLAG_SE_ZQ_SOPH_SENSOR_2);
+    SE_ZQ_SensorsChecked();
+    EXPECT_EQ(gSpecialVar_Result, TRUE);
+
+    VarSet(VAR_SE_ZQ_STATE, 1);
+    EXPECT(SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_KAHILI));
+    EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_TRIAL_CAPTAIN));
+    VarSet(VAR_SE_ZQ_STATE, 2);
+    EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_KAHILI));
+    VarSet(VAR_SE_ZQ_STATE, 3);
+    EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_KAHILI));
+    VarSet(VAR_SE_ZQ_STATE, 0);
 }

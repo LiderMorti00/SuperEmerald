@@ -3794,3 +3794,38 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
   - Galar: Milo, Nessa, Kabu, Bea, Allister, Opal, Bede, Gordie, Melony, Piers, Marnie, Raihan, Avery, Klara.
   - Paldea: Katy, Brassius, Iono, Kofu, Larry, Ryme, Tulip, Grusha.
 - Not used yet (expedition, PWT and visitors follow). Checked: the converted sheets and front pics, side by side with the art. The ROM grows by about 98 KB, to 99.24%. `make check-se`: 0 problems. ROM CRC32 3BB62665.
+
+## Pass 39: seven trials in Sevii (11 Dec 2026)
+- Seven trials, one per island, in any order after Kukui's introduction:
+
+| Island | Map and place | Leader | What the trial asks | Battle | Reward |
+|---|---|---|---|---|---|
+| One | Mt. Ember | Kahuna Olivia | (as before) | Rock | One Island crystal (Normal/Fire/Rock trio) |
+| Two | Cape Brink, by the beach at the entrance (11,36) | Sophocles, with Molayne (12,36) | Check his three sensors (north tip, west path, by the rocks), Molayne reads the results, then name the Pokémon behind the odd one (Oricorio) | Electric, Vikavolt @ Electrium Z, Lv. 60-63 | Electrium Z (was Cape Brink's item ball) |
+| Three | Berry Forest | Mallow | (as before) | Grass | Grassium Z |
+| Four | by Icefall Cave | Lana | (as before) | Water | Waterium Z |
+| Five | Five Island town, by the harbor (11,13) | Ilima | Ask the lady who looks after the meadow (8,9) which Alolan Pokémon settled there (Rockruff) | Normal, Gumshoos @ Normalium Z, Lv. 60-63 | Ghostium Z (was Lost Cave's item ball) |
+| Six | Ruin Valley, east entrance (45,11) | Kiawe | Look at the ring of scorched stones in the south (35,31), then name the type of the valley's Marowak (Fire and Ghost) | Fire, Alolan Marowak @ Firium Z, Lv. 61-63 | Groundium Z (was Ruin Valley's item ball) |
+| Seven | Seven Island | Mina | (as before) | Fairy | Fairium Z |
+
+- Z-Crystals: the 18 type crystals keep one source each.
+  - Three item balls moved to the new trials: Electrium (Cape Brink) to Sophocles, Ghostium (Lost Cave room 4) to Ilima, Groundium (Ruin Valley) to Kiawe.
+  - A save that already took one of them from its ball (FLAG_SE_ZC_*) gets a Bottle Cap from that trial instead.
+  - A full Bag leaves the prize waiting: the next talk gives it (flags FLAG_SE_ZC_GOT_ILIMA/KIAWE/SOPHOCLES).
+- Losing or leaving the trial keeps its progress (started, sensors checked, neighbour asked, ring seen), and the battle can be fought again.
+- Burnet:
+  - She lists the trials left, seven in all.
+  - Her report, with the Tapus, the Ultra Beasts and Lusamine at Cape Brink, now needs the seven trials.
+  - A save that already reported with four keeps everything it unlocked. Burnet then says three more friends came, lists the new trials left, and once the seven are done gives a closing word (FLAG_SE_ZQ_SEVEN_THANKED).
+  - The wall map counts seven, and the captains' "talk to Kukui first" lines and Kukui's double-battle line no longer say "four".
+- Kahili, of Alola's Elite Four, is on Bond Bridge near Three Island (93,10) after Kukui's introduction. She talks about birds that nest on the bridge pillars and, after the report, offers a battle (Flying, Lv. 66-68, any number of times).
+- Molayne offers a battle (Steel, Lv. 65-67) after Sophocles' trial.
+- New trainers: TRAINER_CAPTAIN_ILIMA/KIAWE/SOPHOCLES and TRAINER_ELITE_FOUR_MOLAYNE/KAHILI (Kanto ids 1523-1527, Smart AI).
+- Played (headless mGBA, test ROMs):
+  - Sophocles' whole trial: intro, the three sensors, Molayne's reading, the question, the battle won, the "done" line that only follows the prize.
+  - Ilima's whole trial: intro, the neighbour's clue, the question, the battle won, the "done" line.
+  - Kiawe's trial: intro and task, the ring's clue, the question, the battle won, the "done" line.
+  - Burnet with four trials left to the report; an old save that reported four (new friends and the list); an old save with seven (closing word); a new save with seven (report).
+  - Sophocles with the Electrium already taken from the old ball (Bottle Cap), and with a full Items pocket (prize waits).
+  - Kahili's talk, offer, NO and battle start. Sophocles before Kukui's introduction (sends the player to One Island).
+- Source: `test/se_zquest.c` (seven trials counted in any order, the sensors, Kahili hidden before the introduction). `make check TESTS="SE"`: 101/101. `make check-se`: 0 problems. ROM CRC32 418A073D.

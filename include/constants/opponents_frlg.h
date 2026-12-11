@@ -672,6 +672,11 @@
 #define TRAINER_PROF_BURNET                        656
 #define TRAINER_LUSAMINE_CAPE                      657
 #define TRAINER_GLADION_FIVE_ISLAND                658
+#define TRAINER_CAPTAIN_ILIMA                      659
+#define TRAINER_CAPTAIN_KIAWE                      660
+#define TRAINER_CAPTAIN_SOPHOCLES                  661
+#define TRAINER_ELITE_FOUR_MOLAYNE                 662
+#define TRAINER_ELITE_FOUR_KAHILI                  663
 #else
 // Super Fire Red: Kanto trainers go after the Emerald ones (KANTO_TRAINER_ID_START = 864)
 #define TRAINER_YOUNGSTER_BEN                      865
@@ -1333,13 +1338,18 @@
 #define TRAINER_PROF_BURNET                        1520
 #define TRAINER_LUSAMINE_CAPE                      1521
 #define TRAINER_GLADION_FIVE_ISLAND                1522
+#define TRAINER_CAPTAIN_ILIMA                      1523
+#define TRAINER_CAPTAIN_KIAWE                      1524
+#define TRAINER_CAPTAIN_SOPHOCLES                  1525
+#define TRAINER_ELITE_FOUR_MOLAYNE                 1526
+#define TRAINER_ELITE_FOUR_KAHILI                  1527
 #endif
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is
 //       only space for 25 additional trainers before trainer flag space overflows.
 //       MAX_TRAINERS_COUNT_FRLG can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_FRLG                      659
+#define TRAINERS_COUNT_FRLG                      664
 #define MAX_TRAINERS_COUNT_FRLG                  768
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_FRLG_H

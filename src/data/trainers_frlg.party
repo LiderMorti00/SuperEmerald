@@ -12452,3 +12452,231 @@ Level: 66
 - Multi-Attack
 - Flamethrower
 - Swords Dance
+
+=== TRAINER_CAPTAIN_ILIMA ===
+Name: Ilima
+Class: Captain
+Pic: SE Ilima
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Yellow
+
+Smeargle
+Level: 60
+Ability: Own Tempo
+- Spore
+- Fake Out
+- Rock Slide
+- Sticky Web
+
+Komala
+Level: 61
+Ability: Comatose
+- Wood Hammer
+- Sucker Punch
+- Earthquake
+- Rapid Spin
+
+Bewear
+Level: 61
+Ability: Fluffy
+- Double-Edge
+- Hammer Arm
+- Shadow Claw
+- Swords Dance
+
+Gumshoos @ Normalium Z
+Level: 63
+Ability: Stakeout
+- Hyper Fang
+- Crunch
+- Earthquake
+- Thunder Fang
+
+=== TRAINER_CAPTAIN_KIAWE ===
+Name: Kiawe
+Class: Captain
+Pic: SE Kiawe
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Yellow
+
+Arcanine
+Level: 61
+Ability: Intimidate
+- Flare Blitz
+- Extreme Speed
+- Wild Charge
+- Close Combat
+
+Turtonator
+Level: 61
+Ability: Shell Armor
+- Flamethrower
+- Dragon Pulse
+- Earth Power
+- Shell Smash
+
+Salazzle
+Level: 61
+Ability: Corrosion
+- Flamethrower
+- Sludge Wave
+- Nasty Plot
+- Toxic
+
+Marowak-Alola @ Firium Z
+Level: 63
+Ability: Lightning Rod
+- Flare Blitz
+- Shadow Bone
+- Bonemerang
+- Swords Dance
+
+=== TRAINER_CAPTAIN_SOPHOCLES ===
+Name: Sophocles
+Class: Captain
+Pic: SE Sophocles
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Yellow
+
+Togedemaru
+Level: 60
+Ability: Sturdy
+- Zing Zap
+- Iron Head
+- U-turn
+- Spiky Shield
+
+Raichu-Alola
+Level: 61
+Ability: Surge Surfer
+- Thunderbolt
+- Psychic
+- Focus Blast
+- Nasty Plot
+
+Magnezone
+Level: 61
+Ability: Sturdy
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Thunder Wave
+
+Vikavolt @ Electrium Z
+Level: 63
+Ability: Levitate
+- Thunderbolt
+- Bug Buzz
+- Energy Ball
+- Sticky Web
+
+=== TRAINER_ELITE_FOUR_MOLAYNE ===
+Name: Molayne
+Class: Elite Four
+Pic: SE Molayne
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Blue
+
+Klefki
+Level: 65
+Ability: Prankster
+- Play Rough
+- Flash Cannon
+- Thunder Wave
+- Reflect
+
+Bisharp
+Level: 65
+Ability: Defiant
+- Iron Head
+- Sucker Punch
+- Knock Off
+- Swords Dance
+
+Metagross
+Level: 66
+Ability: Clear Body
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
+
+Magnezone
+Level: 66
+Ability: Magnet Pull
+- Thunderbolt
+- Flash Cannon
+- Body Press
+- Light Screen
+
+Dugtrio-Alola @ Steelium Z
+Level: 67
+Ability: Tangling Hair
+- Iron Head
+- Earthquake
+- Stone Edge
+- Sucker Punch
+
+=== TRAINER_ELITE_FOUR_KAHILI ===
+Name: Kahili
+Class: Elite Four
+Pic: SE Kahili
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Purple
+
+Skarmory
+Level: 66
+Ability: Sturdy
+- Brave Bird
+- Iron Head
+- Spikes
+- Roost
+
+Crobat
+Level: 66
+Ability: Infiltrator
+- Cross Poison
+- Brave Bird
+- U-turn
+- Roost
+
+Oricorio
+Level: 66
+Ability: Dancer
+- Revelation Dance
+- Hurricane
+- Quiver Dance
+- Roost
+
+Mandibuzz
+Level: 67
+Ability: Overcoat
+- Foul Play
+- Brave Bird
+- Toxic
+- Roost
+
+Toucannon @ Flyinium Z
+Level: 68
+Ability: Skill Link
+- Beak Blast
+- Bullet Seed
+- Rock Blast
+- Brave Bird

@@ -45,7 +45,7 @@ Each port serves specific destinations. The PokéNav port card shows which route
 **Sevii Islands**
 - Bill's Rainbow Pass opens all seven islands. The Bill and Celio story is already over, so the islands are for exploring: Trainer Tower, Lost Cave, the Rocket Warehouse and the legendaries.
 - Ships from Alola stopped here for generations, so the wild Pokémon are Alolan. Professor Kukui and Professor Burnet are studying them from a house on One Island, with Hau.
-- Kukui gives the **Z-Power Ring** and a first Z-Crystal. Four trials with Mallow, Lana, Kahuna Olivia and Mina, Hau's practice battle, a double battle against Kukui and Burnet, and the 18 type Z-Crystals spread over the seven islands.
+- Kukui gives the **Z-Power Ring** and a first Z-Crystal. Seven trials, one per island: Kahuna Olivia, Sophocles (with Molayne), Mallow, Lana, Ilima, Kiawe and Mina; Hau's practice battle, optional battles with Molayne and Kahili, a double battle against Kukui and Burnet, and the 18 type Z-Crystals spread over the seven islands.
 - Burnet's report brings out the Tapus and the Ultra Beasts. Lusamine and Gladion wait for a battle too.
 
 **Sinnoh (postgame)**

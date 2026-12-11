@@ -1,7 +1,8 @@
 @ Super Emerald: Kukui and Burnet's expedition in Sevii.
 @ Hau meets the player on One Island, Kukui gives the Z-Power Ring and a first Z-Crystal in House2,
-@ Hau teaches Z-Moves outside, four trials wait on Three, Four, One and Seven Island, and Burnet's
-@ report brings out the Tapus and the Ultra Beasts. 18 type Z-Crystals are spread over the seven isles.
+@ Hau teaches Z-Moves outside, seven trials wait on the seven isles (Mallow, Lana, Olivia and Mina
+@ came first; Ilima, Kiawe and Sophocles joined later), and Burnet's report brings out the Tapus and
+@ the Ultra Beasts. 18 type Z-Crystals are spread over the seven isles.
 
 @ ---------------------------------------------------------------------------------------------
 @ One Island: Hau by the harbor (VAR_TEMP_1 = 1 set by One Island's OnTransition)
@@ -255,20 +256,24 @@ SE_ZQ_Text_IntroHauPractice::
 
 SE_ZQ_Text_IntroTrials::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} One more thing!\p"
-	.string "Four friends from Alola came along,\n"
-	.string "and each one has a trial for you.\p"
-	.string "Mallow is in Berry Forest,\n"
+	.string "Seven friends from Alola came along,\n"
+	.string "one for each island, and each one\l"
+	.string "has a trial for you.\p"
+	.string "Olivia is on Mt. Ember, right here\n"
+	.string "on One Island.\p"
+	.string "Sophocles is at Cape Brink, on Two\n"
+	.string "Island. Mallow is in Berry Forest,\l"
 	.string "on Three Island.\p"
-	.string "Lana is on Four Island,\n"
-	.string "by Icefall Cave.\p"
-	.string "Olivia is on Mt. Ember,\n"
-	.string "right here on One Island.\p"
-	.string "And Mina is on Seven Island.\p"
+	.string "Lana is by Icefall Cave, on Four\n"
+	.string "Island. Ilima is in the town of\l"
+	.string "Five Island.\p"
+	.string "Kiawe is in Ruin Valley, on Six\n"
+	.string "Island. And Mina is on Seven Island.\p"
 	.string "Our map on the wall shows where\n"
 	.string "they are. You can take them on in\l"
 	.string "any order!\p"
 	.string "Come and tell me once you've\n"
-	.string "cleared all four, okay?$"
+	.string "cleared all seven, okay?$"
 
 SE_ZQ_Text_BagFullComeBack::
 	.string "Oh, your Bag is full!\n"
@@ -403,7 +408,7 @@ SE_ZQ_Text_KukuiBye::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Keep pushing, cousin!$"
 
 SE_ZQ_Text_KukuiDoubleOffer::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared all four trials!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared the trials!\p"
 	.string "Burnet and I make a pretty good\n"
 	.string "team, you know.\p"
 	.string "Want to take us on in a double\n"
@@ -444,7 +449,7 @@ SE_ZQ_EventScript_Burnet::
 	textcolor NPC_TEXT_COLOR_FEMALE
 	goto_if_ge VAR_SE_ZQ_STATE, 3, SE_ZQ_EventScript_BurnetReported
 	special SE_ZQ_CountTrials
-	goto_if_eq VAR_RESULT, 4, SE_ZQ_EventScript_BurnetReport
+	goto_if_eq VAR_RESULT, 7, SE_ZQ_EventScript_BurnetReport
 	msgbox SE_ZQ_Text_BurnetTrialsLeft
 	call SE_ZQ_EventScript_ListTrials
 	release
@@ -453,21 +458,38 @@ SE_ZQ_EventScript_Burnet::
 SE_ZQ_EventScript_BurnetReport::
 	msgbox SE_ZQ_Text_BurnetReport
 	setflag FLAG_SE_ZQ_REPORTED
+	setflag FLAG_SE_ZQ_SEVEN_THANKED
 	setvar VAR_SE_ZQ_STATE, 3
 	msgbox SE_ZQ_Text_BurnetKukuiWantsBattle
 	release
 	end
 
+@ Saves that reported with the first four trials keep their report (Tapus, Ultra Beasts, the
+@ Alola cup); the three new trials are an extra part of the expedition.
 SE_ZQ_EventScript_BurnetReported::
+	goto_if_set FLAG_SE_ZQ_SEVEN_THANKED, SE_ZQ_EventScript_BurnetHints
+	special SE_ZQ_CountTrials
+	goto_if_eq VAR_RESULT, 7, SE_ZQ_EventScript_BurnetSevenDone
+	msgbox SE_ZQ_Text_BurnetNewFriends
+	call SE_ZQ_EventScript_ListTrials
+SE_ZQ_EventScript_BurnetHints::
 	msgbox SE_ZQ_Text_BurnetHints
 	release
 	end
+
+SE_ZQ_EventScript_BurnetSevenDone::
+	msgbox SE_ZQ_Text_BurnetSevenDone
+	setflag FLAG_SE_ZQ_SEVEN_THANKED
+	goto SE_ZQ_EventScript_BurnetHints
 
 SE_ZQ_EventScript_ListTrials::
 	call_if_unset FLAG_SE_ZQ_TRIAL_MALLOW, SE_ZQ_EventScript_ListMallow
 	call_if_unset FLAG_SE_ZQ_TRIAL_LANA, SE_ZQ_EventScript_ListLana
 	call_if_unset FLAG_SE_ZQ_TRIAL_OLIVIA, SE_ZQ_EventScript_ListOlivia
 	call_if_unset FLAG_SE_ZQ_TRIAL_MINA, SE_ZQ_EventScript_ListMina
+	call_if_unset FLAG_SE_ZQ_TRIAL_SOPHOCLES, SE_ZQ_EventScript_ListSophocles
+	call_if_unset FLAG_SE_ZQ_TRIAL_ILIMA, SE_ZQ_EventScript_ListIlima
+	call_if_unset FLAG_SE_ZQ_TRIAL_KIAWE, SE_ZQ_EventScript_ListKiawe
 	return
 
 SE_ZQ_EventScript_ListMallow::
@@ -482,6 +504,15 @@ SE_ZQ_EventScript_ListOlivia::
 SE_ZQ_EventScript_ListMina::
 	msgbox SE_ZQ_Text_ListMina
 	return
+SE_ZQ_EventScript_ListSophocles::
+	msgbox SE_ZQ_Text_ListSophocles
+	return
+SE_ZQ_EventScript_ListIlima::
+	msgbox SE_ZQ_Text_ListIlima
+	return
+SE_ZQ_EventScript_ListKiawe::
+	msgbox SE_ZQ_Text_ListKiawe
+	return
 
 SE_ZQ_EventScript_WallMap::
 	lockall
@@ -489,7 +520,7 @@ SE_ZQ_EventScript_WallMap::
 	goto_if_lt VAR_SE_ZQ_STATE, 2, SE_ZQ_EventScript_WallMapEmpty
 	msgbox SE_ZQ_Text_WallMapTrials
 	special SE_ZQ_CountTrials
-	goto_if_eq VAR_RESULT, 4, SE_ZQ_EventScript_WallMapAllDone
+	goto_if_eq VAR_RESULT, 7, SE_ZQ_EventScript_WallMapAllDone
 	call SE_ZQ_EventScript_ListTrials
 	releaseall
 	end
@@ -536,9 +567,18 @@ SE_ZQ_Text_ListOlivia::
 	.string "One Island.$"
 SE_ZQ_Text_ListMina::
 	.string "Mina, Seven Island.$"
+SE_ZQ_Text_ListSophocles::
+	.string "Sophocles, Cape Brink,\n"
+	.string "Two Island.$"
+SE_ZQ_Text_ListIlima::
+	.string "Ilima, the town of\n"
+	.string "Five Island.$"
+SE_ZQ_Text_ListKiawe::
+	.string "Kiawe, Ruin Valley,\n"
+	.string "Six Island.$"
 
 SE_ZQ_Text_BurnetReport::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared all four trials?\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared all seven trials?\n"
 	.string "That's amazing!\p"
 	.string "And just in time. Our sensors have\n"
 	.string "picked up two things.\p"
@@ -557,6 +597,19 @@ SE_ZQ_Text_BurnetKukuiWantsBattle::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, and Kukui's been itching to\n"
 	.string "battle you. Go say hi!$"
 
+SE_ZQ_Text_BurnetNewFriends::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Three more friends from Alola\n"
+	.string "have come to help: Ilima, Kiawe and\l"
+	.string "Sophocles. Each one has a trial too!\p"
+	.string "These are the ones left:$"
+
+SE_ZQ_Text_BurnetSevenDone::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared all seven trials!\n"
+	.string "One on every island of Sevii.\p"
+	.string "Thanks to you, we know how Alolan\n"
+	.string "Pokémon live on each of them.\l"
+	.string "The expedition is complete!$"
+
 SE_ZQ_Text_BurnetHints::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The guardians like places\n"
 	.string "that feel like home to them.\p"
@@ -572,10 +625,10 @@ SE_ZQ_Text_WallMapEmpty::
 
 SE_ZQ_Text_WallMapTrials::
 	.string "A map of the Sevii Islands.\n"
-	.string "Four pins mark the trials left:$"
+	.string "Pins mark the trials left:$"
 
 SE_ZQ_Text_WallMapAllDone::
-	.string "All four pins have a check mark.\n"
+	.string "All seven pins have a check mark.\n"
 	.string "Better tell Burnet!$"
 
 SE_ZQ_Text_WallMapGuardians::
@@ -731,7 +784,7 @@ SE_ZQ_Text_MallowNotYet::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! I'm Mallow, a Trial\n"
 	.string "Captain from Alola.\p"
 	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: Four trials with\l"
+	.string "Islands challenge: Seven trials with\l"
 	.string "Z-Crystals as prizes!\p"
 	.string "If you want to take part, talk to\n"
 	.string "him first. He's on One Island, in\l"
@@ -746,7 +799,7 @@ SE_ZQ_Text_LanaNotYet::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Alola. I'm Lana, a Trial\n"
 	.string "Captain from Alola.\p"
 	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: Four trials with\l"
+	.string "Islands challenge: Seven trials with\l"
 	.string "Z-Crystals as prizes!\p"
 	.string "If you want to take part, talk to\n"
 	.string "him first. He's on One Island, in\l"
@@ -761,7 +814,7 @@ SE_ZQ_Text_OliviaNotYet::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, hello! I'm Olivia,\n"
 	.string "a Kahuna from Alola.\p"
 	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: Four trials with\l"
+	.string "Islands challenge: Seven trials with\l"
 	.string "Z-Crystals as prizes!\p"
 	.string "If you want to take part, talk to\n"
 	.string "him first. He's on One Island, in\l"
@@ -776,14 +829,14 @@ SE_ZQ_Text_MinaNotYet::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hey. I'm Mina. I paint,\n"
 	.string "and sometimes I give trials.\p"
 	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: Four trials with\l"
+	.string "Islands challenge: Seven trials with\l"
 	.string "Z-Crystals as prizes!\p"
 	.string "If you want to take part, talk to\n"
 	.string "him first. He's on One Island, in\l"
 	.string "the house west of the Pokémon Center.$"
 
 @ ---------------------------------------------------------------------------------------------
-@ The four trials. Each one: a question about the place, then a battle. The crystal is the reward.
+@ The seven trials. Each one: a question about the place, then a battle. The crystal is the reward.
 
 SE_ZQ_EventScript_Mallow::
 	lock
@@ -1096,9 +1149,6 @@ SE_ZQ_EventScript_ItemMtEmber::
 SE_ZQ_EventScript_End::
 	end
 
-SE_ZQ_EventScript_ItemElectrium::
-	finditem ITEM_ELECTRIUM_Z
-	end
 SE_ZQ_EventScript_ItemBuginium::
 	finditem ITEM_BUGINIUM_Z
 	end
@@ -1110,12 +1160,6 @@ SE_ZQ_EventScript_ItemIcium::
 	end
 SE_ZQ_EventScript_ItemDragonium::
 	finditem ITEM_DRAGONIUM_Z
-	end
-SE_ZQ_EventScript_ItemGhostium::
-	finditem ITEM_GHOSTIUM_Z
-	end
-SE_ZQ_EventScript_ItemGroundium::
-	finditem ITEM_GROUNDIUM_Z
 	end
 SE_ZQ_EventScript_ItemSteelium::
 	finditem ITEM_STEELIUM_Z
@@ -1338,3 +1382,653 @@ SE_ZQ_Text_GladionAfter::
 
 SE_ZQ_Text_GladionLater::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tch. Suit yourself.$"
+
+@ ---------------------------------------------------------------------------------------------
+@ The three trials added later (AUDIT pass 39). Each one moves an island crystal to its reward:
+@ Sophocles gives Cape Brink's Electrium Z, Ilima Lost Cave's Ghostium Z and Kiawe Ruin Valley's
+@ Groundium Z. A save that already took that crystal from the old item ball gets a Bottle Cap.
+
+
+@ Before Kukui's introduction they send the player to One Island
+SE_ZQ_EventScript_SophoclesNotYet::
+	msgbox SE_ZQ_Text_SophoclesNotYet
+	release
+	end
+
+SE_ZQ_EventScript_IlimaNotYet::
+	msgbox SE_ZQ_Text_IlimaNotYet
+	release
+	end
+
+SE_ZQ_EventScript_KiaweNotYet::
+	msgbox SE_ZQ_Text_KiaweNotYet
+	release
+	end
+
+SE_ZQ_EventScript_PrizeNoRoom::
+	msgbox SE_ZQ_Text_PrizeNoRoom
+	release
+	end
+
+@ --- Sophocles, Cape Brink (Two Island): a sensor that reads wrong ----------------------------
+
+SE_ZQ_EventScript_Sophocles::
+	lock
+	faceplayer
+	textcolor NPC_TEXT_COLOR_MALE
+	goto_if_lt VAR_SE_ZQ_STATE, 2, SE_ZQ_EventScript_SophoclesNotYet
+	goto_if_set FLAG_SE_ZQ_TRIAL_SOPHOCLES, SE_ZQ_EventScript_SophoclesDone
+	goto_if_set FLAG_SE_ZQ_SOPH_EXPLAINED, SE_ZQ_EventScript_SophoclesQuestion
+	goto_if_set FLAG_SE_ZQ_SOPH_STARTED, SE_ZQ_EventScript_SophoclesWaiting
+	msgbox SE_ZQ_Text_SophoclesIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_TrialLater
+	msgbox SE_ZQ_Text_SophoclesTask
+	setflag FLAG_SE_ZQ_SOPH_STARTED
+	release
+	end
+
+SE_ZQ_EventScript_SophoclesWaiting::
+	special SE_ZQ_SensorsChecked
+	goto_if_eq VAR_RESULT, TRUE, SE_ZQ_EventScript_SophoclesAskMolayne
+	msgbox SE_ZQ_Text_SophoclesSensorsLeft
+	release
+	end
+
+SE_ZQ_EventScript_SophoclesAskMolayne::
+	msgbox SE_ZQ_Text_SophoclesAskMolayne
+	release
+	end
+
+SE_ZQ_EventScript_SophoclesQuestion::
+	msgbox SE_ZQ_Text_SophoclesQuestion
+	dynmultichoice 0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, SE_ZQ_Text_MonTogedemaru, SE_ZQ_Text_MonOricorio, SE_ZQ_Text_MonCharjabug
+	goto_if_ne VAR_RESULT, 1, SE_ZQ_EventScript_TrialWrong
+	msgbox SE_ZQ_Text_SophoclesRight
+	closemessage
+	cleartrainerflag TRAINER_CAPTAIN_SOPHOCLES
+	trainerbattle_no_intro TRAINER_CAPTAIN_SOPHOCLES, SE_ZQ_Text_SophoclesDefeat
+	setflag FLAG_SE_ZQ_TRIAL_SOPHOCLES
+	msgbox SE_ZQ_Text_SophoclesCleared
+SE_ZQ_EventScript_SophoclesReward::
+	goto_if_set FLAG_SE_ZC_ELECTRIUM, SE_ZQ_EventScript_SophoclesBottleCap
+	giveitem ITEM_ELECTRIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_TrialNoRoom
+	setflag FLAG_SE_ZC_ELECTRIUM
+	setflag FLAG_SE_ZC_GOT_SOPHOCLES
+	msgbox SE_ZQ_Text_TrialReturnToBurnet
+	release
+	end
+
+SE_ZQ_EventScript_SophoclesBottleCap::
+	msgbox SE_ZQ_Text_AlreadyHaveCrystal
+	giveitem ITEM_BOTTLE_CAP
+	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_PrizeNoRoom
+	setflag FLAG_SE_ZC_GOT_SOPHOCLES
+	msgbox SE_ZQ_Text_TrialReturnToBurnet
+	release
+	end
+
+SE_ZQ_EventScript_SophoclesDone::
+	goto_if_unset FLAG_SE_ZC_GOT_SOPHOCLES, SE_ZQ_EventScript_SophoclesReward
+	msgbox SE_ZQ_Text_SophoclesDone
+	release
+	end
+
+@ The three sensors (bg events of Cape Brink)
+SE_ZQ_EventScript_Sensor1::
+	lockall
+	call SE_ZQ_EventScript_SensorActive
+	msgbox SE_ZQ_Text_SensorNormal
+	setflag FLAG_SE_ZQ_SOPH_SENSOR_1
+	releaseall
+	end
+
+SE_ZQ_EventScript_Sensor2::
+	lockall
+	call SE_ZQ_EventScript_SensorActive
+	msgbox SE_ZQ_Text_SensorNormal
+	setflag FLAG_SE_ZQ_SOPH_SENSOR_2
+	releaseall
+	end
+
+SE_ZQ_EventScript_Sensor3::
+	lockall
+	call SE_ZQ_EventScript_SensorActive
+	msgbox SE_ZQ_Text_SensorOdd
+	setflag FLAG_SE_ZQ_SOPH_SENSOR_3
+	releaseall
+	end
+
+@ Outside the trial the sensors just hum (the script stops here)
+SE_ZQ_EventScript_SensorActive::
+	goto_if_unset FLAG_SE_ZQ_SOPH_STARTED, SE_ZQ_EventScript_SensorIdle
+	goto_if_set FLAG_SE_ZQ_TRIAL_SOPHOCLES, SE_ZQ_EventScript_SensorIdle
+	return
+
+SE_ZQ_EventScript_SensorIdle::
+	msgbox SE_ZQ_Text_SensorIdle
+	releaseall
+	end
+
+@ --- Molayne, Sophocles' cousin, reads the results ------------------------------------------
+
+SE_ZQ_EventScript_Molayne::
+	lock
+	faceplayer
+	textcolor NPC_TEXT_COLOR_MALE
+	goto_if_set FLAG_SE_ZQ_TRIAL_SOPHOCLES, SE_ZQ_EventScript_MolayneOffer
+	goto_if_set FLAG_SE_ZQ_SOPH_EXPLAINED, SE_ZQ_EventScript_MolayneTellSophocles
+	goto_if_unset FLAG_SE_ZQ_SOPH_STARTED, SE_ZQ_EventScript_MolayneHello
+	special SE_ZQ_SensorsChecked
+	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_MolayneCheckThem
+	msgbox SE_ZQ_Text_MolayneReading
+	setflag FLAG_SE_ZQ_SOPH_EXPLAINED
+	release
+	end
+
+SE_ZQ_EventScript_MolayneHello::
+	msgbox SE_ZQ_Text_MolayneHello
+	release
+	end
+
+SE_ZQ_EventScript_MolayneCheckThem::
+	msgbox SE_ZQ_Text_MolayneCheckThem
+	release
+	end
+
+SE_ZQ_EventScript_MolayneTellSophocles::
+	msgbox SE_ZQ_Text_MolayneTellSophocles
+	release
+	end
+
+SE_ZQ_EventScript_MolayneOffer::
+	msgbox SE_ZQ_Text_MolayneOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_TrialLater
+	msgbox SE_ZQ_Text_MolayneGo
+	closemessage
+	cleartrainerflag TRAINER_ELITE_FOUR_MOLAYNE
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_MOLAYNE, SE_ZQ_Text_MolayneDefeat
+	setflag FLAG_SE_ZQ_MOLAYNE_WON
+	msgbox SE_ZQ_Text_MolayneAfter
+	release
+	end
+
+@ --- Ilima, Five Island: which Alolan Pokémon settled in the meadow ---------------------------
+
+SE_ZQ_EventScript_Ilima::
+	lock
+	faceplayer
+	textcolor NPC_TEXT_COLOR_MALE
+	goto_if_lt VAR_SE_ZQ_STATE, 2, SE_ZQ_EventScript_IlimaNotYet
+	goto_if_set FLAG_SE_ZQ_TRIAL_ILIMA, SE_ZQ_EventScript_IlimaDone
+	goto_if_set FLAG_SE_ZQ_ILIMA_ASKED, SE_ZQ_EventScript_IlimaQuestion
+	goto_if_set FLAG_SE_ZQ_ILIMA_STARTED, SE_ZQ_EventScript_IlimaWaiting
+	msgbox SE_ZQ_Text_IlimaIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_TrialLater
+	msgbox SE_ZQ_Text_IlimaTask
+	setflag FLAG_SE_ZQ_ILIMA_STARTED
+	release
+	end
+
+SE_ZQ_EventScript_IlimaWaiting::
+	msgbox SE_ZQ_Text_IlimaWaiting
+	release
+	end
+
+SE_ZQ_EventScript_IlimaQuestion::
+	msgbox SE_ZQ_Text_IlimaQuestion
+	dynmultichoice 0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, SE_ZQ_Text_MonStufful, SE_ZQ_Text_MonRockruff, SE_ZQ_Text_MonYungoos
+	goto_if_ne VAR_RESULT, 1, SE_ZQ_EventScript_TrialWrong
+	msgbox SE_ZQ_Text_IlimaRight
+	closemessage
+	cleartrainerflag TRAINER_CAPTAIN_ILIMA
+	trainerbattle_no_intro TRAINER_CAPTAIN_ILIMA, SE_ZQ_Text_IlimaDefeat
+	setflag FLAG_SE_ZQ_TRIAL_ILIMA
+	msgbox SE_ZQ_Text_IlimaCleared
+SE_ZQ_EventScript_IlimaReward::
+	goto_if_set FLAG_SE_ZC_GHOSTIUM, SE_ZQ_EventScript_IlimaBottleCap
+	giveitem ITEM_GHOSTIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_TrialNoRoom
+	setflag FLAG_SE_ZC_GHOSTIUM
+	setflag FLAG_SE_ZC_GOT_ILIMA
+	msgbox SE_ZQ_Text_TrialReturnToBurnet
+	release
+	end
+
+SE_ZQ_EventScript_IlimaBottleCap::
+	msgbox SE_ZQ_Text_AlreadyHaveCrystal
+	giveitem ITEM_BOTTLE_CAP
+	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_PrizeNoRoom
+	setflag FLAG_SE_ZC_GOT_ILIMA
+	msgbox SE_ZQ_Text_TrialReturnToBurnet
+	release
+	end
+
+SE_ZQ_EventScript_IlimaDone::
+	goto_if_unset FLAG_SE_ZC_GOT_ILIMA, SE_ZQ_EventScript_IlimaReward
+	msgbox SE_ZQ_Text_IlimaDone
+	release
+	end
+
+@ The neighbour who looks after the meadow
+SE_ZQ_EventScript_FiveIslandNeighbor::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SE_ZQ_ILIMA_STARTED, SE_ZQ_EventScript_NeighborUsual
+	goto_if_set FLAG_SE_ZQ_TRIAL_ILIMA, SE_ZQ_EventScript_NeighborUsual
+	msgbox SE_ZQ_Text_NeighborClue
+	setflag FLAG_SE_ZQ_ILIMA_ASKED
+	release
+	end
+
+SE_ZQ_EventScript_NeighborUsual::
+	msgbox SE_ZQ_Text_NeighborUsual
+	release
+	end
+
+@ --- Kiawe, Ruin Valley (Six Island): the dancing ground of Alolan Marowak --------------------
+
+SE_ZQ_EventScript_Kiawe::
+	lock
+	faceplayer
+	textcolor NPC_TEXT_COLOR_MALE
+	goto_if_lt VAR_SE_ZQ_STATE, 2, SE_ZQ_EventScript_KiaweNotYet
+	goto_if_set FLAG_SE_ZQ_TRIAL_KIAWE, SE_ZQ_EventScript_KiaweDone
+	goto_if_set FLAG_SE_ZQ_KIAWE_SAW_RING, SE_ZQ_EventScript_KiaweQuestion
+	goto_if_set FLAG_SE_ZQ_KIAWE_STARTED, SE_ZQ_EventScript_KiaweWaiting
+	msgbox SE_ZQ_Text_KiaweIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_TrialLater
+	msgbox SE_ZQ_Text_KiaweTask
+	setflag FLAG_SE_ZQ_KIAWE_STARTED
+	release
+	end
+
+SE_ZQ_EventScript_KiaweWaiting::
+	msgbox SE_ZQ_Text_KiaweWaiting
+	release
+	end
+
+SE_ZQ_EventScript_KiaweQuestion::
+	msgbox SE_ZQ_Text_KiaweQuestion
+	dynmultichoice 0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, SE_ZQ_Text_TypeGround, SE_ZQ_Text_TypeFireGhost, SE_ZQ_Text_TypeFireGround
+	goto_if_ne VAR_RESULT, 1, SE_ZQ_EventScript_TrialWrong
+	msgbox SE_ZQ_Text_KiaweRight
+	closemessage
+	cleartrainerflag TRAINER_CAPTAIN_KIAWE
+	trainerbattle_no_intro TRAINER_CAPTAIN_KIAWE, SE_ZQ_Text_KiaweDefeat
+	setflag FLAG_SE_ZQ_TRIAL_KIAWE
+	msgbox SE_ZQ_Text_KiaweCleared
+SE_ZQ_EventScript_KiaweReward::
+	goto_if_set FLAG_SE_ZC_GROUNDIUM, SE_ZQ_EventScript_KiaweBottleCap
+	giveitem ITEM_GROUNDIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_TrialNoRoom
+	setflag FLAG_SE_ZC_GROUNDIUM
+	setflag FLAG_SE_ZC_GOT_KIAWE
+	msgbox SE_ZQ_Text_TrialReturnToBurnet
+	release
+	end
+
+SE_ZQ_EventScript_KiaweBottleCap::
+	msgbox SE_ZQ_Text_AlreadyHaveCrystal
+	giveitem ITEM_BOTTLE_CAP
+	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_PrizeNoRoom
+	setflag FLAG_SE_ZC_GOT_KIAWE
+	msgbox SE_ZQ_Text_TrialReturnToBurnet
+	release
+	end
+
+SE_ZQ_EventScript_KiaweDone::
+	goto_if_unset FLAG_SE_ZC_GOT_KIAWE, SE_ZQ_EventScript_KiaweReward
+	msgbox SE_ZQ_Text_KiaweDone
+	release
+	end
+
+@ The ring of scorched stones (bg event of Ruin Valley, where the Groundium Z lay)
+SE_ZQ_EventScript_DancingGround::
+	lockall
+	goto_if_unset FLAG_SE_ZQ_KIAWE_STARTED, SE_ZQ_EventScript_DancingGroundUsual
+	goto_if_set FLAG_SE_ZQ_TRIAL_KIAWE, SE_ZQ_EventScript_DancingGroundUsual
+	msgbox SE_ZQ_Text_DancingGroundClue
+	setflag FLAG_SE_ZQ_KIAWE_SAW_RING
+	releaseall
+	end
+
+SE_ZQ_EventScript_DancingGroundUsual::
+	msgbox SE_ZQ_Text_DancingGroundUsual
+	releaseall
+	end
+
+@ --- Kahili, Alola's Elite Four, on Bond Bridge (Three Island) -------------------------------
+
+SE_ZQ_EventScript_Kahili::
+	lock
+	faceplayer
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox SE_ZQ_Text_KahiliHello
+	goto_if_unset FLAG_SE_ZQ_REPORTED, SE_ZQ_EventScript_KahiliEnd
+	msgbox SE_ZQ_Text_KahiliOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_KahiliLater
+	msgbox SE_ZQ_Text_KahiliGo
+	closemessage
+	cleartrainerflag TRAINER_ELITE_FOUR_KAHILI
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_KAHILI, SE_ZQ_Text_KahiliDefeat
+	setflag FLAG_SE_ZQ_KAHILI_WON
+	msgbox SE_ZQ_Text_KahiliAfter
+SE_ZQ_EventScript_KahiliEnd::
+	release
+	end
+
+SE_ZQ_EventScript_KahiliLater::
+	msgbox SE_ZQ_Text_KahiliLater
+	release
+	end
+
+@ --- Texts ------------------------------------------------------------------------------------
+
+SE_ZQ_Text_SophoclesNotYet::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh! H-hi. I'm Sophocles,\n"
+	.string "a Trial Captain from Alola.\p"
+	.string "Professor Kukui is holding a Sevii\n"
+	.string "Islands challenge: Seven trials with\l"
+	.string "Z-Crystals as prizes!\p"
+	.string "If you want to take part, talk to\n"
+	.string "him first. He's on One Island, in\l"
+	.string "the house west of the Pokémon Center.$"
+
+SE_ZQ_Text_IlimaNotYet::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! I'm Ilima, a Trial\n"
+	.string "Captain from Alola.\p"
+	.string "Professor Kukui is holding a Sevii\n"
+	.string "Islands challenge: Seven trials with\l"
+	.string "Z-Crystals as prizes!\p"
+	.string "If you want to take part, talk to\n"
+	.string "him first. He's on One Island, in\l"
+	.string "the house west of the Pokémon Center.$"
+
+SE_ZQ_Text_KiaweNotYet::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola. I'm Kiawe, a Trial\n"
+	.string "Captain from Alola.\p"
+	.string "Professor Kukui is holding a Sevii\n"
+	.string "Islands challenge: Seven trials with\l"
+	.string "Z-Crystals as prizes!\p"
+	.string "If you want to take part, talk to\n"
+	.string "him first. He's on One Island, in\l"
+	.string "the house west of the Pokémon Center.$"
+
+SE_ZQ_Text_AlreadyHaveCrystal::
+	.string "This crystal was once lying on the\n"
+	.string "island… and you found it already?\p"
+	.string "Then take this instead!$"
+
+SE_ZQ_Text_PrizeNoRoom::
+	.string "Your Bag is full! Make some room and\n"
+	.string "come back for your prize.$"
+
+SE_ZQ_Text_SophoclesIntro::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're the Trainer doing the\n"
+	.string "trials? Great timing!\p"
+	.string "I built sensors for Burnet's study\n"
+	.string "and set three of them on the cape.\p"
+	.string "But one of them keeps sending crazy\n"
+	.string "numbers, and I can't tell which!\p"
+	.string "Will you take on my trial and help\n"
+	.string "me find out?$"
+
+SE_ZQ_Text_SophoclesTask::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thanks! The sensors are small\n"
+	.string "posts with my sticker on them.\p"
+	.string "One is at the north tip of the cape,\n"
+	.string "one on the west path…\p"
+	.string "…and one in the middle, by the\n"
+	.string "rocks on the way north.\p"
+	.string "Check all three, then show the\n"
+	.string "readings to my cousin Molayne.\l"
+	.string "He's great at reading data!$"
+
+SE_ZQ_Text_SophoclesSensorsLeft::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The sensors are at the north\n"
+	.string "tip, on the west path and by the\l"
+	.string "rocks in the middle of the cape.\p"
+	.string "Check all three, then talk to\n"
+	.string "Molayne!$"
+
+SE_ZQ_Text_SophoclesAskMolayne::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You've got all three readings?\n"
+	.string "Show them to Molayne!$"
+
+SE_ZQ_Text_SophoclesQuestion::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Molayne figured it out? So\n"
+	.string "the sensor isn't broken at all!\p"
+	.string "Then tell me: which Pokémon was\n"
+	.string "behind the crazy numbers?$"
+
+SE_ZQ_Text_MonTogedemaru::
+	.string "Togedemaru$"
+SE_ZQ_Text_MonOricorio::
+	.string "Oricorio$"
+SE_ZQ_Text_MonCharjabug::
+	.string "Charjabug$"
+
+SE_ZQ_Text_SophoclesRight::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Right! A Pom-Pom Oricorio,\n"
+	.string "dancing on my sensor!\p"
+	.string "They came for the flowers, and now\n"
+	.string "they live here. That's real data!\p"
+	.string "Okay… now the battle part of the\n"
+	.string "trial. My Electric types are ready!$"
+
+SE_ZQ_Text_SophoclesDefeat::
+	.string "My calculations were off…$"
+
+SE_ZQ_Text_SophoclesCleared::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared my trial!\n"
+	.string "Here's your prize!$"
+
+SE_ZQ_Text_SophoclesDone::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm adding an Oricorio filter\n"
+	.string "to my sensors. No more crazy numbers!$"
+
+SE_ZQ_Text_SensorIdle::
+	.string "A small post with a sticker that\n"
+	.string "says “Sophocles”. It hums quietly.$"
+
+SE_ZQ_Text_SensorNormal::
+	.string "You checked the sensor.\n"
+	.string "The readings look steady.$"
+
+SE_ZQ_Text_SensorOdd::
+	.string "You checked the sensor.\n"
+	.string "The readings jump up and down!\p"
+	.string "There are bright feathers all\n"
+	.string "around the post…$"
+
+SE_ZQ_Text_MolayneHello::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello. I'm Molayne, of Alola's\n"
+	.string "Elite Four.\p"
+	.string "My cousin Sophocles asked me to\n"
+	.string "help with his sensors. He's a\l"
+	.string "genius, but he worries a lot.$"
+
+SE_ZQ_Text_MolayneCheckThem::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll need the readings of all\n"
+	.string "three sensors to tell what's wrong.$"
+
+SE_ZQ_Text_MolayneReading::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Let's see… Two sensors read\n"
+	.string "steady. The one by the rocks jumps.\p"
+	.string "Jumps of static, bright feathers\n"
+	.string "and a field full of flowers…\p"
+	.string "An Electric Pokémon that dances\n"
+	.string "over flowers, from Alola.\p"
+	.string "The sensor works fine. A Pokémon\n"
+	.string "made this place its home!\p"
+	.string "Go tell Sophocles. He'll be relieved.$"
+
+SE_ZQ_Text_MolayneTellSophocles::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tell Sophocles what we found.\n"
+	.string "The battle part of the trial is his.$"
+
+SE_ZQ_Text_MolayneOffer::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thanks for helping my cousin.\p"
+	.string "His sensors gave me some ideas for\n"
+	.string "my own Steel types. Want to see\l"
+	.string "them in a battle?$"
+
+SE_ZQ_Text_MolayneGo::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then let's run the test!$"
+
+SE_ZQ_Text_MolayneDefeat::
+	.string "The data doesn't lie. You're strong.$"
+
+SE_ZQ_Text_MolayneAfter::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come back for another test\n"
+	.string "whenever you like.$"
+
+SE_ZQ_Text_IlimaIntro::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! I'm Ilima, the Trial\n"
+	.string "Captain of Five Island.\p"
+	.string "My trial is a field study: a good\n"
+	.string "Trainer knows the Pokémon around\l"
+	.string "them.\p"
+	.string "Will you take it on?$"
+
+SE_ZQ_Text_IlimaTask::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Splendid! An Alolan Pokémon\n"
+	.string "has settled in the meadow east of\l"
+	.string "town. Which one is it?\p"
+	.string "The lady who looks after the meadow\n"
+	.string "lives in the west of town, near the\l"
+	.string "fisherman. Ask her!$"
+
+SE_ZQ_Text_IlimaWaiting::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The lady who looks after the\n"
+	.string "meadow is in the west of town.\l"
+	.string "Ask her about the meadow!$"
+
+SE_ZQ_Text_IlimaQuestion::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You talked to her? Then tell\n"
+	.string "me: which Pokémon settled in the\l"
+	.string "meadow?$"
+
+SE_ZQ_Text_MonStufful::
+	.string "Stufful$"
+SE_ZQ_Text_MonRockruff::
+	.string "Rockruff$"
+SE_ZQ_Text_MonYungoos::
+	.string "Yungoos$"
+
+SE_ZQ_Text_IlimaRight::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Exactly! Rockruff, the puppy\n"
+	.string "with a rock collar.\p"
+	.string "Now let's see if you battle as well\n"
+	.string "as you observe!$"
+
+SE_ZQ_Text_IlimaDefeat::
+	.string "Splendid! You truly are strong.$"
+
+SE_ZQ_Text_IlimaCleared::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared my trial! I found\n"
+	.string "this crystal in Lost Cave.\l"
+	.string "It's yours!$"
+
+SE_ZQ_Text_IlimaDone::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm writing down all I learn\n"
+	.string "about this island. Splendid place!$"
+
+SE_ZQ_Text_NeighborClue::
+	.string "The meadow? I walk there every day.\p"
+	.string "Some years ago, puppies with a rock\n"
+	.string "collar came from the harbor.\p"
+	.string "Now there's a whole pack! At dusk,\n"
+	.string "they all howl at the sky.$"
+
+SE_ZQ_Text_NeighborUsual::
+	.string "I look after the meadow east of\n"
+	.string "town. The Pokémon there are like\l"
+	.string "family to me.$"
+
+SE_ZQ_Text_KiaweIntro::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola. I'm Kiawe, a Trial\n"
+	.string "Captain, and a fire dancer.\p"
+	.string "In this valley lives an Alolan\n"
+	.string "Pokémon that dances with fire too.\p"
+	.string "Will you take on my trial?$"
+
+SE_ZQ_Text_KiaweTask::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good! Head to the south of the\n"
+	.string "valley. Near a cave, you'll find\l"
+	.string "the ground where it dances.\p"
+	.string "Look closely at what the fire left\n"
+	.string "behind, then come back to me.$"
+
+SE_ZQ_Text_KiaweWaiting::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The dancing ground is in the\n"
+	.string "south of the valley, near a cave.$"
+
+SE_ZQ_Text_KiaweQuestion::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You saw the dancing ground.\p"
+	.string "Alolan Marowak dance there to honor\n"
+	.string "their lost kin.\p"
+	.string "So, what type is the Marowak of\n"
+	.string "this valley?$"
+
+SE_ZQ_Text_TypeGround::
+	.string "Ground$"
+SE_ZQ_Text_TypeFireGhost::
+	.string "Fire and Ghost$"
+SE_ZQ_Text_TypeFireGround::
+	.string "Fire and Ground$"
+
+SE_ZQ_Text_KiaweRight::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Correct! A bone that burns\n"
+	.string "with a ghostly flame.\p"
+	.string "Now, face the fire of my\n"
+	.string "own Pokémon!$"
+
+SE_ZQ_Text_KiaweDefeat::
+	.string "My flames… burned out.$"
+
+SE_ZQ_Text_KiaweCleared::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared my trial! This was\n"
+	.string "lying by the dancing ground.$"
+
+SE_ZQ_Text_KiaweDone::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} At dusk the Marowak dance.\n"
+	.string "I come to watch them. Their fire is\l"
+	.string "beautiful.$"
+
+SE_ZQ_Text_DancingGroundClue::
+	.string "A ring of scorched stones.\p"
+	.string "Bone marks are carved in the ground,\n"
+	.string "and a few pale green flames still\l"
+	.string "flicker, cold to the touch…$"
+
+SE_ZQ_Text_DancingGroundUsual::
+	.string "A ring of scorched stones.$"
+
+SE_ZQ_Text_KahiliHello::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola. I'm Kahili, of Alola's\n"
+	.string "Elite Four.\p"
+	.string "I flew from island to island with\n"
+	.string "my bird Pokémon to get here.\p"
+	.string "The Pikipek here nest on the bridge\n"
+	.string "pillars. Back home, they use trees.\p"
+	.string "Birds always find a way to make a\n"
+	.string "new place their own.$"
+
+SE_ZQ_Text_KahiliOffer::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Burnet told me about your\n"
+	.string "report. Would you battle me?$"
+
+SE_ZQ_Text_KahiliGo::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then let the wind decide!$"
+
+SE_ZQ_Text_KahiliDefeat::
+	.string "A clean shot. Well played.$"
+
+SE_ZQ_Text_KahiliAfter::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll stay here a while longer.\n"
+	.string "Battle me again anytime.$"
+
+SE_ZQ_Text_KahiliLater::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Another time, then.$"
