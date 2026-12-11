@@ -414,13 +414,25 @@ void DoWhiteOut(void)
     WarpIntoMap();
 }
 
+static void ClearRegionalCruise(void)
+{
+    VarSet(VAR_SE_CRUISE_STATE, 0);
+    VarSet(VAR_SE_CRUISE_DEST, 0);
+}
+
+static void CancelCruise(void)
+{
+    FlagClear(FLAG_SYS_CRUISE_MODE);
+    ClearRegionalCruise();
+}
+
 void Overworld_ResetStateAfterFly(void)
 {
     ResetInitialPlayerAvatarState();
     FlagClear(FLAG_SYS_CYCLING_ROAD);
     FlagClear(FLAG_SYS_ON_CYCLING_ROAD); // Super Emerald: Kanto and Sinnoh cycling roads
     VarSet(VAR_MAP_SCENE_ROUTE16, 0);
-    FlagClear(FLAG_SYS_CRUISE_MODE);
+    CancelCruise();
     FlagClear(FLAG_SYS_USE_STRENGTH);
     FlagClear(FLAG_SYS_USE_FLASH);
     ResetSafariZoneFlag();
@@ -432,7 +444,7 @@ void Overworld_ResetStateAfterTeleport(void)
     FlagClear(FLAG_SYS_CYCLING_ROAD);
     FlagClear(FLAG_SYS_ON_CYCLING_ROAD); // Super Emerald: Kanto and Sinnoh cycling roads
     VarSet(VAR_MAP_SCENE_ROUTE16, 0);
-    FlagClear(FLAG_SYS_CRUISE_MODE);
+    CancelCruise();
     FlagClear(FLAG_SYS_USE_STRENGTH);
     FlagClear(FLAG_SYS_USE_FLASH);
     ResetSafariZoneFlag();
@@ -445,7 +457,7 @@ void Overworld_ResetStateAfterDigEscRope(void)
     FlagClear(FLAG_SYS_CYCLING_ROAD);
     FlagClear(FLAG_SYS_ON_CYCLING_ROAD); // Super Emerald: Kanto and Sinnoh cycling roads
     VarSet(VAR_MAP_SCENE_ROUTE16, 0);
-    FlagClear(FLAG_SYS_CRUISE_MODE);
+    CancelCruise();
     FlagClear(FLAG_SYS_USE_STRENGTH);
     FlagClear(FLAG_SYS_USE_FLASH);
     ResetSafariZoneFlag();
@@ -481,7 +493,7 @@ static void Overworld_ResetStateAfterWhiteOut(void)
     FlagClear(FLAG_SYS_CYCLING_ROAD);
     FlagClear(FLAG_SYS_ON_CYCLING_ROAD); // Super Emerald: Kanto and Sinnoh cycling roads
     VarSet(VAR_MAP_SCENE_ROUTE16, 0);
-    FlagClear(FLAG_SYS_CRUISE_MODE);
+    CancelCruise();
     VarSet(VAR_SAFARI_WARP_STATE, 0);
     FlagClear(FLAG_SYS_USE_STRENGTH);
     FlagClear(FLAG_SYS_USE_FLASH);
@@ -2455,6 +2467,13 @@ void CB2_ContinueSavedGame(void)
         ResetWinStreaks();
 
     LoadSaveblockMapHeader();
+    // Older saves could keep a regional sailing state after leaving the ship.
+    u16 savedMap = ((u8)gSaveBlock1Ptr->location.mapGroup << 8) | (u8)gSaveBlock1Ptr->location.mapNum;
+    if (VarGet(VAR_SE_CRUISE_STATE) != 0
+     && gMapHeader.regionMapSectionId != MAPSEC_SS_AQUA
+     && (VarGet(VAR_SS_TIDAL_STATE) != 0
+      || (savedMap != MAP_SS_TIDAL_CORRIDOR && savedMap != MAP_SS_TIDAL_ROOMS && savedMap != MAP_SS_TIDAL_LOWER_DECK)))
+        ClearRegionalCruise();
     sSpawnRefreshedSavedObjects = FALSE;
     ClearDiveAndHoleWarps();
     trainerHillMapId = GetCurrentTrainerHillMapId();

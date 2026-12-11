@@ -4560,9 +4560,19 @@ u16 GetInGameTradeSpeciesInfo(void)
 
 static void BufferInGameTradeMonName(void)
 {
-    u8 nickname[max(32, POKEMON_NAME_BUFFER_SIZE)];
+    // Wonder Trade prepares its own result message after returning to the field.
+    if (gSeWonderTradeActive)
+        return;
+
     const struct InGameTrade *inGameTrade = &sIngameTrades[gSpecialVar_0x8005];
-    GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8005], MON_DATA_NICKNAME, nickname);
+    struct Pokemon *received;
+    if (gSpecialVar_0x8004 == PC_MON_CHOSEN)
+        received = &gParties[B_TRAINER_OPPONENT_A][TRADEMON_FROM_PC];
+    else
+        received = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
+
+    u8 nickname[POKEMON_NAME_BUFFER_SIZE];
+    GetMonData(received, MON_DATA_NICKNAME, nickname);
     StringCopy_Nickname(gStringVar1, nickname);
     StringCopy(gStringVar2, GetSpeciesName(inGameTrade->species));
 }

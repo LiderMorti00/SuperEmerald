@@ -3933,3 +3933,11 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
 - Fishing checks that a map has an encounter header before reading it. Sweet Scent only starts a battle once a Pokémon has been generated. The land table in Violet City, which has grass and only empty slots, is covered by a regression test.
 - If the second generation in a wild double battle fails, the first Pokémon remains available for a single battle. The check covers the Repel case.
 - ROM CRC32 30E041ED. The 116 SE tests passed. The project checker reported zero problems. The static script audit walked 5,137 entry scripts.
+
+## Pass 45 — Cinnabar trades, fossils and ship state
+
+- Norma uses the shared NPC trade scripts for the Venonat-for-Tangela exchange. The trade table ID stays separate from the selected party slot. The post-trade animation buffers the actual received Pokémon's name, including for a PC selection. Wonder Trade uses its own result message.
+- The Cinnabar scientist checks the Bag before offering to revive the Helix Fossil, Dome Fossil or Old Amber. A fossil already spent at another lab no longer appears as an option.
+- Whiteout and the field-move exits clear the regional voyage state and destination along with the sailing flag. Continuing on land from an older save clears a stale voyage. Continuing aboard a regional ship still keeps the destination.
+- In mGBA, Norma completed the exchange from the first and second party slots. Prepared continue cases covered stale land and local S.S. Tidal states, and a valid regional voyage. The smoke checks also covered the 38 room entrances and the interregional ship unlocks.
+- ROM CRC32 678FDFBF. The link uses 33,339,388 of 33,554,432 ROM bytes, leaving 215,044 bytes. The 118 SE tests passed. The project checker reported zero problems.
