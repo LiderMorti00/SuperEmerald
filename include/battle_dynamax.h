@@ -1,8 +1,11 @@
 #ifndef GUARD_BATTLE_DYNAMAX_H
 #define GUARD_BATTLE_DYNAMAX_H
 
+#include "constants/hold_effects.h"
+
 #define DYNAMAX_TURNS_COUNT 3
 
+bool32 IsDynamaxEligible(enum Species species, enum HoldEffect holdEffect);
 bool32 CanDynamax(enum BattlerId battler);
 bool32 IsGigantamaxed(enum BattlerId battler);
 void ApplyDynamaxHPMultiplier(struct Pokemon *mon);

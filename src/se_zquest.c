@@ -174,8 +174,7 @@ bool32 SE_ZQ_IsObjectHidden(u16 flagId)
     return FALSE;
 }
 
-// The Tapus and the Ultra Beasts of Sevii wait for Burnet's report
-bool32 SE_ZQ_IsGatedLegend(u16 flagId)
+static bool32 IsExpeditionLegend(u16 flagId)
 {
     switch (flagId)
     {
@@ -194,7 +193,17 @@ bool32 SE_ZQ_IsGatedLegend(u16 flagId)
     case FLAG_SE_LEG_NAGANADEL:
     case FLAG_SE_LEG_STAKATAKA:
     case FLAG_SE_LEG_BLACEPHALON:
-        return !FlagGet(FLAG_SE_ZQ_REPORTED);
+        return TRUE;
     }
+    return FALSE;
+}
+
+// Sete's expedition and Sinnoh's other legendary encounters have separate unlocks.
+bool32 SE_ShouldHideLegend(u16 flagId)
+{
+    if (IsExpeditionLegend(flagId))
+        return FlagGet(flagId) || !FlagGet(FLAG_SE_ZQ_REPORTED);
+    if (flagId >= FLAG_SE_LEGENDS_START && flagId <= FLAG_SE_LEGENDS_END)
+        return FlagGet(flagId) || !FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED);
     return FALSE;
 }

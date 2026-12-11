@@ -5,6 +5,7 @@
 // the Battle Points depend on the cup. The PWT keeps its own Dome records (see SE_SwapDomeData).
 #include "global.h"
 #include "battle_frontier.h"
+#include "battle_dynamax.h"
 #include "data.h"
 #include "event_data.h"
 #include "pokemon.h"
@@ -439,7 +440,7 @@ void SE_PwtRestoreHeldItems(void)
 }
 
 // The opponent's 6 Pokemon, straight from its PWT team.
-// Formats with Dynamax: the AI keeps it for its ace (the Gigantamax Pokemon if any, else the last one).
+// Formats with Dynamax: the AI keeps it for its eligible ace.
 bool32 SE_PwtFillOpponentParty(u16 trainerId, struct Pokemon *party, struct FacilityMonGenerator *generator)
 {
     const u16 *set;
@@ -554,18 +555,29 @@ bool32 SE_PwtTacticalRules(void)
     return SE_ActiveFormat() == SE_PWT_FORMAT_TACTICAL;
 }
 
-// Formats with Dynamax: the AI keeps it for its ace (the Gigantamax Pokemon if any, else the last one)
+// Prefer an eligible Gigantamax Pokemon, otherwise choose the last eligible party member.
 void SE_ApplyFormatDynamaxAce(struct Pokemon *party, u32 count)
 {
     u32 i, ace, level;
 
     if (count == 0 || !SE_PwtDynamaxAllowed())
         return;
-    ace = count - 1;
-    for (i = 0; i < count; i++)
+    ace = count;
+    for (i = count; i > 0; i--)
     {
-        if (GetMonData(&party[i], MON_DATA_GIGANTAMAX_FACTOR))
-            ace = i;
+        u32 slot = i - 1;
+        enum Species species = GetMonData(&party[slot], MON_DATA_SPECIES);
+        enum Item item = GetMonData(&party[slot], MON_DATA_HELD_ITEM);
+
+        if (!IsDynamaxEligible(species, GetItemHoldEffect(item)))
+            continue;
+        if (GetMonData(&party[slot], MON_DATA_GIGANTAMAX_FACTOR))
+        {
+            ace = slot;
+            break;
+        }
+        if (ace == count)
+            ace = slot;
     }
     for (i = 0; i < count; i++)
     {

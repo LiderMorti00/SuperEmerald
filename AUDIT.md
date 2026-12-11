@@ -3733,3 +3733,10 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
   - Acro Bike from the top of the west rail (22,17): rides down over the bridge to the lower plateau.
   - From the grass at (21,25), under the bridge, on foot and on the bike: up and down blocked, getting off the bike works, turning and leaving sideways works.
 - `make check TESTS="SE"`: 90/90. `make check-se`: 0 problems. ROM CRC32 59FD0CFA.
+
+## Pass 38: Sevii expedition encounters, Dynamax aces and Magnolia's Battle Tower directions
+- Burnet's report unlocks the four Tapus and the Ultra Beasts in Sevii independently of the Sinnoh League. Captured encounters stay hidden. Other encounters in the Sinnoh League-gated group still need that victory.
+- In TACTICAL and FREE, the PWT, Towers and Dome prefer an eligible Gigantamax Pokémon or the last eligible party member. Mega Stones and Z-Crystals stay equipped and prevent their holders from being picked. A team with no eligible Pokémon has no Dynamax ace.
+- Magnolia now points players to the Battle Tower's FREE rules and that format's separate records.
+- Automated regression coverage: before and after Burnet's report on a save without the Sinnoh League flag, a captured Tapu, and an encounter still gated by the league. Ace selection covers a teammate with a Z-Crystal, eligible Gigantamax priority and a team with no eligible Pokémon.
+- Checks: ROM compiled (98.95%, CRC32 81C1005B), `make check-se` equivalent via `tools/sfr/se/check_project.py`: 0 problems, `make check TESTS=SE`: 91/91. Full in-game routes were not replayed.

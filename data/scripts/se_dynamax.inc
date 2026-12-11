@@ -95,9 +95,9 @@ SE_DMAX_EventScript_MagnoliaPark::
 SE_DMAX_Text_MagnoliaPark::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magnolia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The energy is strongest right here,\n"
 	.string "in the Battle Park.\p"
-	.string "In the Battle Tower, they now hold a\n"
-	.string "Dynamax challenge too. Their own\l"
-	.string "records, kept apart from the others.\p"
+	.string "At the Battle Tower, choose FREE\n"
+	.string "rules to use Dynamax. That format\l"
+	.string "has its own records.\p"
 	.string "Remember: Three turns, once per\n"
 	.string "battle, and a switch ends it.$"
 

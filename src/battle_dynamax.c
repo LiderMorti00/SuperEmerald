@@ -2,6 +2,7 @@
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_controllers.h"
+#include "battle_dynamax.h"
 #include "battle_interface.h"
 #include "battle_scripts.h"
 #include "battle_script_commands.h"
@@ -70,6 +71,13 @@ static const struct GMaxMove sGMaxMoveTable[] =
     {SPECIES_URSHIFU_RAPID_STRIKE_GMAX,       TYPE_WATER,      MOVE_G_MAX_RAPID_FLOW},
 };
 
+bool32 IsDynamaxEligible(enum Species species, enum HoldEffect holdEffect)
+{
+    return !gSpeciesInfo[species].isDynamaxBanned
+        && holdEffect != HOLD_EFFECT_Z_CRYSTAL
+        && holdEffect != HOLD_EFFECT_MEGA_STONE;
+}
+
 // Returns whether a battler can Dynamax.
 bool32 CanDynamax(enum BattlerId battler)
 {
@@ -90,8 +98,8 @@ bool32 CanDynamax(enum BattlerId battler)
             return FALSE;
     }
 
-    // Check if species isn't allowed to Dynamax.
-    if (gSpeciesInfo[species].isDynamaxBanned)
+    // Battle tests check held-item restrictions separately.
+    if (!IsDynamaxEligible(species, TESTING ? HOLD_EFFECT_NONE : holdEffect))
         return FALSE;
 
     // Check if Trainer has already Dynamaxed.
@@ -104,10 +112,6 @@ bool32 CanDynamax(enum BattlerId battler)
 
     // Check if battler has another gimmick active.
     if (GetActiveGimmick(battler) != GIMMICK_NONE)
-        return FALSE;
-
-    // Check if battler is holding a Z-Crystal or Mega Stone.
-    if (!TESTING && (holdEffect == HOLD_EFFECT_Z_CRYSTAL || holdEffect == HOLD_EFFECT_MEGA_STONE))  // tests make this check already
         return FALSE;
 
     // TODO: Cannot Dynamax in a Max Raid if you don't have Dynamax Energy.

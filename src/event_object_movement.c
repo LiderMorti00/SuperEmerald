@@ -3134,10 +3134,9 @@ static const struct { u16 flag; u16 var; u8 minStage; u8 maxStage; u16 reqFlag; 
 };
 
 bool32 SE_ZQ_IsObjectHidden(u16 flagId);
-bool32 SE_ZQ_IsGatedLegend(u16 flagId);
+bool32 SE_ShouldHideLegend(u16 flagId);
 bool32 SE_DMAX_IsObjectHidden(u16 flagId);
 
-// Super Emerald: the National Dex legendaries only show up once the Sinnoh League is cleared
 static bool32 IsObjectTemplateHidden(u16 flagId)
 {
     if ((flagId >= FLAG_SE_QUEST_OBJ_START && flagId <= FLAG_SE_QUEST_OBJ_END)
@@ -3160,14 +3159,9 @@ static bool32 IsObjectTemplateHidden(u16 flagId)
         return SE_ZQ_IsObjectHidden(flagId);
     if (flagId >= FLAG_SE_DOBJ_START && flagId <= FLAG_SE_DOBJ_END)
         return SE_DMAX_IsObjectHidden(flagId);
-    if (SE_ZQ_IsGatedLegend(flagId) && !FlagGet(flagId))
-        return TRUE;
     if (flagId == FLAG_SE_QUEST_JASMINE_LIGHTHOUSE)
         return !FlagGet(FLAG_JOHTO_BADGE6_GET);
-    if (FlagGet(flagId))
-        return TRUE;
-    if (((flagId >= FLAG_SE_LEGENDS_START && flagId <= FLAG_SE_LEGENDS_END) || flagId == FLAG_SE_LEG_NAGANADEL)
-     && !FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED))
+    if (FlagGet(flagId) || SE_ShouldHideLegend(flagId))
         return TRUE;
     // Super Emerald: the Mega Stones fall over Hoenn when Steven gives the Mega Ring
     if (flagId >= FLAG_SFR_ITEM_ABOMASITE && flagId <= FLAG_SFR_ITEM_VENUSAURITE && VarGet(VAR_SE_MEGA_RING_STATE) < 2)

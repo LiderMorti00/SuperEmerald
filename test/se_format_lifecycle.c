@@ -309,6 +309,39 @@ TEST("SE format lifecycle: the first and later opponents get the challenge's Dyn
     ResetAll();
 }
 
+TEST("SE format lifecycle: a crystal holder keeps its Z-Move and an eligible teammate can Dynamax")
+{
+    struct Pokemon party[3];
+    u32 item, gmax = TRUE;
+
+    ResetAll();
+    EnterLobby(HALL_PWT);
+    EnterChallenge(HALL_PWT, FRONTIER_MODE_SINGLES, SE_PWT_FORMAT_FREE);
+    CreateMon(&party[0], SPECIES_CHARIZARD, 50, 0, OTID_STRUCT_PRESET(0));
+    CreateMon(&party[1], SPECIES_WOBBUFFET, 50, 0, OTID_STRUCT_PRESET(0));
+    CreateMon(&party[2], SPECIES_TSAREENA, 50, 0, OTID_STRUCT_PRESET(0));
+    item = ITEM_GRASSIUM_Z;
+    SetMonData(&party[2], MON_DATA_HELD_ITEM, &item);
+    SE_ApplyFormatDynamaxAce(party, ARRAY_COUNT(party));
+    EXPECT_EQ(GetMonData(&party[1], MON_DATA_DYNAMAX_LEVEL), MAX_DYNAMAX_LEVEL);
+    EXPECT_EQ(GetMonData(&party[2], MON_DATA_DYNAMAX_LEVEL), BLOCK_AI_DYNAMAX);
+    EXPECT_EQ(GetMonData(&party[2], MON_DATA_HELD_ITEM), ITEM_GRASSIUM_Z);
+
+    SetMonData(&party[0], MON_DATA_GIGANTAMAX_FACTOR, &gmax);
+    SE_ApplyFormatDynamaxAce(party, ARRAY_COUNT(party));
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_DYNAMAX_LEVEL), MAX_DYNAMAX_LEVEL);
+    EXPECT_EQ(GetMonData(&party[1], MON_DATA_DYNAMAX_LEVEL), BLOCK_AI_DYNAMAX);
+
+    item = ITEM_CHARIZARDITE_X;
+    SetMonData(&party[0], MON_DATA_HELD_ITEM, &item);
+    SetMonData(&party[1], MON_DATA_HELD_ITEM, &item);
+    SE_ApplyFormatDynamaxAce(party, ARRAY_COUNT(party));
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_DYNAMAX_LEVEL), BLOCK_AI_DYNAMAX);
+    EXPECT_EQ(GetMonData(&party[1], MON_DATA_DYNAMAX_LEVEL), BLOCK_AI_DYNAMAX);
+    EXPECT_EQ(GetMonData(&party[2], MON_DATA_DYNAMAX_LEVEL), BLOCK_AI_DYNAMAX);
+    ResetAll();
+}
+
 TEST("SE format lifecycle: a paused challenge from an older save keeps its format and streak")
 {
     ResetAll();

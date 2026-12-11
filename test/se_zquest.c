@@ -10,7 +10,7 @@ void SE_ZQ_PickPrimaCrystal(void);
 void SE_ZQ_MarkPrimaCrystal(void);
 void SE_ZQ_CountTrials(void);
 bool32 SE_ZQ_IsObjectHidden(u16 flagId);
-bool32 SE_ZQ_IsGatedLegend(u16 flagId);
+bool32 SE_ShouldHideLegend(u16 flagId);
 
 static void ClearPrima(void)
 {
@@ -62,13 +62,32 @@ TEST("SE Z-quest: trials counted, Tapus and Ultra Beasts wait for Burnet's repor
     EXPECT_EQ(gSpecialVar_Result, 2);
 
     FlagClear(FLAG_SE_ZQ_REPORTED);
-    EXPECT(SE_ZQ_IsGatedLegend(FLAG_SE_LEG_TAPU_KOKO));
-    EXPECT(SE_ZQ_IsGatedLegend(FLAG_SE_LEG_NIHILEGO));
-    EXPECT(!SE_ZQ_IsGatedLegend(FLAG_SE_LEG_COSMOG));
+    FlagClear(FLAG_SE_SINNOH_LEAGUE_CLEARED);
+    FlagClear(FLAG_SE_LEG_TAPU_KOKO);
+    FlagClear(FLAG_SE_LEG_NIHILEGO);
+    FlagClear(FLAG_SE_LEG_NAGANADEL);
+    FlagClear(FLAG_SE_LEG_COSMOG);
+    EXPECT(SE_ShouldHideLegend(FLAG_SE_LEG_TAPU_KOKO));
+    EXPECT(SE_ShouldHideLegend(FLAG_SE_LEG_NIHILEGO));
+    EXPECT(SE_ShouldHideLegend(FLAG_SE_LEG_NAGANADEL));
+    EXPECT(SE_ShouldHideLegend(FLAG_SE_LEG_COSMOG));
+    FlagSet(FLAG_SE_SINNOH_LEAGUE_CLEARED);
+    EXPECT(SE_ShouldHideLegend(FLAG_SE_LEG_TAPU_KOKO));
+    EXPECT(SE_ShouldHideLegend(FLAG_SE_LEG_NIHILEGO));
+    FlagClear(FLAG_SE_SINNOH_LEAGUE_CLEARED);
     EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_LUSAMINE_TOWN));
     EXPECT(SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_LUSAMINE_CAPE));
     FlagSet(FLAG_SE_ZQ_REPORTED);
-    EXPECT(!SE_ZQ_IsGatedLegend(FLAG_SE_LEG_TAPU_KOKO));
+    EXPECT(!SE_ShouldHideLegend(FLAG_SE_LEG_TAPU_KOKO));
+    EXPECT(!SE_ShouldHideLegend(FLAG_SE_LEG_NIHILEGO));
+    EXPECT(!SE_ShouldHideLegend(FLAG_SE_LEG_NAGANADEL));
+    EXPECT(SE_ShouldHideLegend(FLAG_SE_LEG_COSMOG));
+    FlagSet(FLAG_SE_LEG_TAPU_KOKO);
+    EXPECT(SE_ShouldHideLegend(FLAG_SE_LEG_TAPU_KOKO));
+    FlagSet(FLAG_SE_SINNOH_LEAGUE_CLEARED);
+    EXPECT(!SE_ShouldHideLegend(FLAG_SE_LEG_COSMOG));
+    FlagClear(FLAG_SE_LEG_TAPU_KOKO);
+    FlagClear(FLAG_SE_SINNOH_LEAGUE_CLEARED);
     EXPECT(SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_LUSAMINE_TOWN));
     EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_LUSAMINE_CAPE));
 }
