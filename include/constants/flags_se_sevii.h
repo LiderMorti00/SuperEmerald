@@ -8,7 +8,7 @@
 #define FLAG_SE_ZQ_PRACTICE_WON          0x2600 // beat Hau's Z-Move practice battle outside the house
 #define FLAG_SE_ZQ_TRIAL_MALLOW          0x2601 // Berry Forest (Three Island), Grass
 #define FLAG_SE_ZQ_TRIAL_LANA            0x2602 // Four Island, by Icefall Cave, Water
-#define FLAG_SE_ZQ_TRIAL_OLIVIA          0x2603 // Mt. Ember (One Island), Rock
+#define FLAG_SE_ZQ_TRIAL_OLIVIA          0x2603 // Ruin Valley (Six Island), Rock (Mt. Ember before pass 41)
 #define FLAG_SE_ZQ_TRIAL_MINA            0x2604 // Seven Island, Fairy
 #define FLAG_SE_ZQ_REPORTED              0x2605 // told Burnet the four trials are done: Tapus and Ultra Beasts appear
 #define FLAG_SE_ZQ_KUKUI_BURNET_WON      0x2606 // first win of the double battle in the house (reward given)
@@ -18,7 +18,7 @@
 #define FLAG_SE_ZQ_RING_PENDING          0x260A // the Z-Power Ring did not fit in the Bag yet (never expected)
 // The three trials added later (AUDIT pass 39): Ilima (Five Island), Kiawe (Six Island), Sophocles (Two Island)
 #define FLAG_SE_ZQ_TRIAL_ILIMA           0x260B // Five Island, Normal
-#define FLAG_SE_ZQ_TRIAL_KIAWE           0x260C // Ruin Valley (Six Island), Fire
+#define FLAG_SE_ZQ_TRIAL_KIAWE           0x260C // Mt. Ember summit (One Island), Fire (Ruin Valley before pass 41)
 #define FLAG_SE_ZQ_TRIAL_SOPHOCLES       0x260D // Cape Brink (Two Island), Electric
 
 // The three One Island crystals: whichever source comes first gives the one it prefers, the others give
@@ -27,7 +27,7 @@
 #define FLAG_SE_ZC_PRIMA_FIRIUM          0x2611
 #define FLAG_SE_ZC_PRIMA_ROCKIUM         0x2612
 // Sources of the One Island crystals (Kukui's gift is FLAG_SE_ZQ_INTRO stage of VAR_SE_ZQ_STATE)
-#define FLAG_SE_ZC_MT_EMBER_BALL         0x2613 // Mt. Ember exterior item ball
+#define FLAG_SE_ZC_MT_EMBER_BALL         0x2613 // Mt. Ember's crystal: its item ball before pass 41, now Kiawe's reward
 #define FLAG_SE_ZC_OLIVIA_REWARD         0x2614 // Olivia's trial reward
 // Item balls and gifts of the other islands (hidden once taken)
 #define FLAG_SE_ZC_ELECTRIUM             0x2615 // Two Island, Cape Brink
@@ -36,7 +36,7 @@
 #define FLAG_SE_ZC_ICIUM                 0x2618 // Four Island, Icefall Cave
 #define FLAG_SE_ZC_DRAGONIUM             0x2619 // Four Island, by the Day-Care
 #define FLAG_SE_ZC_GHOSTIUM              0x261A // Five Island, Lost Cave
-#define FLAG_SE_ZC_GROUNDIUM             0x261B // Six Island, Ruin Valley
+#define FLAG_SE_ZC_GROUNDIUM             0x261B // Six Island, Ruin Valley (item ball again since pass 41)
 #define FLAG_SE_ZC_STEELIUM              0x261C // Six Island, Pattern Bush
 #define FLAG_SE_ZC_FLYINIUM              0x261D // Seven Island, Sevault Canyon
 #define FLAG_SE_ZC_FIGHTINIUM            0x261E // Seven Island, the karate fan's errand
@@ -49,7 +49,7 @@
 #define FLAG_SE_ZC_GOT_DARKINIUM         0x2624 // Gladion
 #define FLAG_SE_ZQ_GOT_DOUBLE_REWARD     0x2625 // Kukui and Burnet's Gold Bottle Cap
 #define FLAG_SE_ZC_GOT_ILIMA             0x2626 // Ilima's reward (Ghostium Z, once Lost Cave's)
-#define FLAG_SE_ZC_GOT_KIAWE             0x2627 // Kiawe's reward (Groundium Z, once Ruin Valley's)
+#define FLAG_SE_ZC_GOT_KIAWE             0x2627 // Kiawe's reward (Mt. Ember's crystal; Groundium Z before pass 41)
 #define FLAG_SE_ZC_GOT_SOPHOCLES         0x2628 // Sophocles' reward (Electrium Z, once Cape Brink's)
 // Steps of the three new trials
 #define FLAG_SE_ZQ_SOPH_STARTED          0x2629 // Sophocles asked to check his three sensors
@@ -64,6 +64,12 @@
 #define FLAG_SE_ZQ_KAHILI_WON            0x2633 // optional battle with Kahili (Bond Bridge)
 #define FLAG_SE_ZQ_MOLAYNE_WON           0x2634 // optional battle with Molayne (Cape Brink)
 #define FLAG_SE_ZQ_SEVEN_THANKED         0x2635 // Burnet's word once the seven trials are done (saves that reported four)
+// Olivia in Ruin Valley and Kiawe on Mt. Ember's summit (AUDIT pass 41; KIAWE_STARTED = he showed the
+// order of the vents, KIAWE_SAW_RING belonged to his old Ruin Valley trial and is no longer used)
+#define FLAG_SE_ZQ_OLIVIA_ASKED          0x2636 // Olivia sent the player to the two carved stones
+#define FLAG_SE_ZQ_OLIVIA_MARK_SUN       0x2637 // read the stone with the sun
+#define FLAG_SE_ZQ_OLIVIA_MARK_MOON      0x2638 // read the stone with the moon
+#define FLAG_SE_ZQ_KIAWE_LIT             0x2639 // lit the three vents of the summit in Kiawe's order
 
 #define FLAG_SE_NO_WHITEOUT              0x2630 // B_FLAG_NO_WHITEOUT: set around the practice battles only
 

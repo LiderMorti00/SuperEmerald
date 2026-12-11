@@ -3869,3 +3869,50 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
   - prize flags apart from the L menu;
   - a mon of each team can be drawn at level 50.
 - `make check TESTS="SE"`: 107/107. `make check-se`: 0 problems. ROM 99.34% (about 216 KB free), CRC32 19605734.
+
+## Pass 41: PWT visitors and the Battle Park's plans (11 Dec 2026)
+- Visitors are PWT stars with no gym on the map. Maylene and Crasher Wake were tried first and replaced, since they stand in their own Sinnoh gyms. Each gives a greeting only, no battles. They are always there, in any order of regions, and stand off doors, counters and paths (checked against the collision map).
+  - Kabu (Galar) in Celadon's restaurant (3,4), beside a table: Training on Cycling Road, a big meal after a run.
+  - Kofu (Paldea) in Veilstone's department store 1F (12,6), by the right-hand display: Buying spices from every corner of Sinnoh for his seafood.
+  - Iono (Paldea) outside Hearthome's Contest Hall (31,13), off the door (29,12): A report on Sinnoh's Contests for her channel.
+- PWT line: before the player reaches Olivine City (next to Route 40 and the PWT, FLAG_SE_VISITED_OLIVINE_CITY) they talk of "a tournament in Johto"; after, they name their PWT cup (Galar or Paldea Leaders Cup).
+- Battle Park (Sinnoh): a gentleman (14,24) says there are plans to turn the Battle Park and the PWT site in Johto into Battle Frontiers.
+- Source: `data/scripts/se_visitors.inc`.
+- Played (headless mGBA, test ROMs): the three talks before and after the Olivine flag (all lines, name bar), and the Battle Park gentleman. The Maylene/Wake version was played too before the swap; Kabu and Kofu use the same scripts with new texts (checked for width and colons, not replayed).
+
+## Pass 42: Olivia in Ruin Valley, Kiawe on Mt. Ember's summit (11 Dec 2026)
+- One trial per island is kept: Olivia moves to Six Island (where Kiawe was) and Kiawe to One Island (where Olivia was); the other five trials don't move.
+
+| Island | Map and place | Leader | Trial | Reward |
+|---|---|---|---|---|
+| One | Mt. Ember summit, (10,14) beside the stairs, off the path to the Blacephalon encounter | Kiawe | Trial of flames: Kiawe shows the order of three fire vents (left (6,14), right (12,13), middle (8,13)), the player lights them in that order. A mistake puts them out (start again); the order can be shown again. Then his battle | Mt. Ember's crystal (One Island trio, Firium Z first); a Bottle Cap if it was already taken from the old item ball |
+| Six | Ruin Valley, (21,25) by the Dotted Hole's ruins, off the door and the scientist | Kahuna Olivia | Read the two carved stone pillars beside the Dotted Hole's door (sun (23,24), moon (25,24); reachable with the cave closed), then answer what they show (the sun and the moon). Wrong answer or lost battle: try again | Her One Island crystal, as before (Rockium Z first) |
+
+- Crystals:
+  - Mt. Ember's item ball (45,27) is gone: Kiawe's reward reuses its source and flag (FLAG_SE_ZC_MT_EMBER_BALL).
+  - Ruin Valley's Groundium Z is an item ball again at (35,31), the old dancing-ground sign is gone; a save that got it from Kiawe keeps it (same flag).
+  - A full Bag leaves Kiawe's prize waiting (FLAG_SE_ZC_GOT_KIAWE).
+- Old saves:
+  - Olivia already beaten: She says the trial was passed, without naming another place, and gives a pending crystal.
+  - Kiawe already beaten (Groundium Z): He gives Mt. Ember's crystal too, if its ball was never taken.
+  - The ring-of-stones flag (FLAG_SE_ZQ_KIAWE_SAW_RING) is no longer used.
+- Hints:
+  - Burnet's list of trials and the "trials left" list name the new places.
+  - Kukui adds, after the introduction, that Kiawe's trial on Mt. Ember is the closest, and that any order is fine.
+  - Kiawe before the introduction tells where Kukui's house is (down in One Island town, west of the Pokémon Center).
+- New flags 0x2636-0x2639: Olivia asked, sun read, moon read, vents lit.
+- Played (headless mGBA, test ROMs):
+  - Access: from Water Path into Ruin Valley, and from Mt. Ember's exterior up into the summit.
+  - Kiawe:
+    - Intro and demonstration; a failed sequence (middle vent first: "That wasn't the right order"), then left, right and middle lit (probe: vents 1, 2, 3).
+    - His offer (NO, then YES), the battle won, the Firium Z received (trial, prize and Mt. Ember flags set).
+    - With a full Items pocket: the battle won and the prize waiting.
+    - A defeat with a weak party: whiteout, trial not set, vents still lit.
+    - Before Kukui's introduction: The way to Kukui's house.
+    - An old save that beat him and never took Mt. Ember's ball: Firium Z given.
+  - Olivia:
+    - First talk (go and look), second talk (reminder), sun and moon stones read.
+    - A wrong answer, then the right one; the battle won and the Rockium Z received.
+    - An old save that had beaten her with the prize pending: "You already passed my trial", Rockium Z given.
+  - Not replayed: Kukui's new line in the introduction (checked for width).
+- `make check TESTS="SE"`: 107/107. `make check-se`: 0 problems. ROM 99.35% (about 213 KB free), CRC32 78DA346C.

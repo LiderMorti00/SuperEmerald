@@ -185,6 +185,8 @@ SE_ZQ_EventScript_HouseIntro::
 	removeobject LOCALID_ONE_ISLAND_HOUSE2_HAU
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox SE_ZQ_Text_IntroTrials
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox SE_ZQ_Text_IntroNearestTrial
 	setvar VAR_SE_ZQ_STATE, 2
 	releaseall
 	end
@@ -259,21 +261,28 @@ SE_ZQ_Text_IntroTrials::
 	.string "Seven friends from Alola came along,\n"
 	.string "one for each island, and each one\l"
 	.string "has a trial for you.\p"
-	.string "Olivia is on Mt. Ember, right here\n"
-	.string "on One Island.\p"
+	.string "Kiawe is at the top of Mt. Ember,\n"
+	.string "right here on One Island.\p"
 	.string "Sophocles is at Cape Brink, on Two\n"
 	.string "Island. Mallow is in Berry Forest,\l"
 	.string "on Three Island.\p"
 	.string "Lana is by Icefall Cave, on Four\n"
 	.string "Island. Ilima is in the town of\l"
 	.string "Five Island.\p"
-	.string "Kiawe is in Ruin Valley, on Six\n"
+	.string "Olivia is in Ruin Valley, on Six\n"
 	.string "Island. And Mina is on Seven Island.\p"
 	.string "Our map on the wall shows where\n"
 	.string "they are. You can take them on in\l"
 	.string "any order!\p"
 	.string "Come and tell me once you've\n"
 	.string "cleared all seven, okay?$"
+
+SE_ZQ_Text_IntroNearestTrial::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The closest one is Kiawe's,\n"
+	.string "up on Mt. Ember. The climb is part\l"
+	.string "of his trial!\p"
+	.string "But any order is fine. Go where\n"
+	.string "your heart takes you, yeah!$"
 
 SE_ZQ_Text_BagFullComeBack::
 	.string "Oh, your Bag is full!\n"
@@ -563,8 +572,8 @@ SE_ZQ_Text_ListLana::
 	.string "Lana, by Icefall Cave,\n"
 	.string "Four Island.$"
 SE_ZQ_Text_ListOlivia::
-	.string "Olivia, Mt. Ember,\n"
-	.string "One Island.$"
+	.string "Olivia, Ruin Valley,\n"
+	.string "Six Island.$"
 SE_ZQ_Text_ListMina::
 	.string "Mina, Seven Island.$"
 SE_ZQ_Text_ListSophocles::
@@ -574,8 +583,8 @@ SE_ZQ_Text_ListIlima::
 	.string "Ilima, the town of\n"
 	.string "Five Island.$"
 SE_ZQ_Text_ListKiawe::
-	.string "Kiawe, Ruin Valley,\n"
-	.string "Six Island.$"
+	.string "Kiawe, Mt. Ember's summit,\n"
+	.string "One Island.$"
 
 SE_ZQ_Text_BurnetReport::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared all seven trials?\n"
@@ -975,10 +984,14 @@ SE_ZQ_EventScript_Olivia::
 	textcolor NPC_TEXT_COLOR_FEMALE
 	goto_if_lt VAR_SE_ZQ_STATE, 2, SE_ZQ_EventScript_OliviaNotYet
 	goto_if_set FLAG_SE_ZQ_TRIAL_OLIVIA, SE_ZQ_EventScript_OliviaDone
+	setvar VAR_RESULT, 0
+	call_if_unset FLAG_SE_ZQ_OLIVIA_MARK_SUN, SE_ZQ_EventScript_OliviaNotRead
+	call_if_unset FLAG_SE_ZQ_OLIVIA_MARK_MOON, SE_ZQ_EventScript_OliviaNotRead
+	goto_if_eq VAR_RESULT, 255, SE_ZQ_EventScript_OliviaGoLook
 	msgbox SE_ZQ_Text_OliviaIntro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_TrialLater
 	msgbox SE_ZQ_Text_OliviaQuestion
-	dynmultichoice 0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, SE_ZQ_Text_MoveEarthquake, SE_ZQ_Text_MoveStoneEdge, SE_ZQ_Text_MoveIronHead
+	dynmultichoice 0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, SE_ZQ_Text_MarksFireWater, SE_ZQ_Text_MarksSunMoon, SE_ZQ_Text_MarksTwoStars
 	goto_if_ne VAR_RESULT, 1, SE_ZQ_EventScript_TrialWrong
 	msgbox SE_ZQ_Text_OliviaRight
 	closemessage
@@ -998,30 +1011,87 @@ SE_ZQ_EventScript_OliviaReward::
 	release
 	end
 
+@ Ruin Valley (AUDIT pass 41): Olivia asks about the two carved stones by the Dotted Hole
+SE_ZQ_EventScript_OliviaNotRead::
+	setvar VAR_RESULT, 255
+	return
+
+SE_ZQ_EventScript_OliviaGoLook::
+	goto_if_set FLAG_SE_ZQ_OLIVIA_ASKED, SE_ZQ_EventScript_OliviaGoLookAgain
+	msgbox SE_ZQ_Text_OliviaGoLook
+	setflag FLAG_SE_ZQ_OLIVIA_ASKED
+	release
+	end
+
+SE_ZQ_EventScript_OliviaGoLookAgain::
+	msgbox SE_ZQ_Text_OliviaGoLookAgain
+	release
+	end
+
+SE_ZQ_EventScript_MarkSun::
+	msgbox SE_ZQ_Text_MarkSun, MSGBOX_SIGN
+	goto_if_unset FLAG_SE_ZQ_OLIVIA_ASKED, SE_ZQ_EventScript_End
+	setflag FLAG_SE_ZQ_OLIVIA_MARK_SUN
+	end
+
+SE_ZQ_EventScript_MarkMoon::
+	msgbox SE_ZQ_Text_MarkMoon, MSGBOX_SIGN
+	goto_if_unset FLAG_SE_ZQ_OLIVIA_ASKED, SE_ZQ_EventScript_End
+	setflag FLAG_SE_ZQ_OLIVIA_MARK_MOON
+	end
+
 SE_ZQ_EventScript_OliviaDone::
+	goto_if_unset FLAG_SE_ZQ_OLIVIA_MARK_SUN, SE_ZQ_EventScript_OliviaDoneOld
 	goto_if_unset FLAG_SE_ZC_OLIVIA_REWARD, SE_ZQ_EventScript_OliviaReward
 	msgbox SE_ZQ_Text_OliviaDone
 	release
 	end
 
+@ A save that beat her before pass 41 (when her trial was elsewhere): she only says it was passed, and
+@ gives a pending prize here. Her trial only exists in Ruin Valley now.
+SE_ZQ_EventScript_OliviaDoneOld::
+	msgbox SE_ZQ_Text_OliviaDoneOld
+	goto_if_unset FLAG_SE_ZC_OLIVIA_REWARD, SE_ZQ_EventScript_OliviaReward
+	release
+	end
+
 SE_ZQ_Text_OliviaIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, hello! I'm Olivia,\n"
-	.string "a Kahuna from Alola.\p"
-	.string "Rocks this fine are hard to find,\n"
-	.string "even back home.\p"
-	.string "Shall we see if you're as solid\n"
-	.string "as this mountain?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You read both stones? Then\n"
+	.string "let's see how sharp your eyes are!\p"
+	.string "Shall we start my trial?$"
+
+SE_ZQ_Text_OliviaGoLook::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, hello! I'm Olivia, a\n"
+	.string "Kahuna from Alola.\p"
+	.string "These ruins are as old as the rocks\n"
+	.string "of my island. I love them!\p"
+	.string "Here's my trial: Two stones of this\n"
+	.string "valley bear old carvings.\p"
+	.string "Find them, read them both, and come\n"
+	.string "back to me!$"
+
+SE_ZQ_Text_OliviaGoLookAgain::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Two carved stones, somewhere\n"
+	.string "around these ruins. Look closely!$"
 
 SE_ZQ_Text_OliviaQuestion::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Let's start with an easy one.\n"
-	.string "Which of these is a Rock-type move?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What do the carvings on the two\n"
+	.string "stones show?$"
 
-SE_ZQ_Text_MoveEarthquake::
-	.string "Earthquake$"
-SE_ZQ_Text_MoveStoneEdge::
-	.string "Stone Edge$"
-SE_ZQ_Text_MoveIronHead::
-	.string "Iron Head$"
+SE_ZQ_Text_MarksFireWater::
+	.string "Fire and water$"
+SE_ZQ_Text_MarksSunMoon::
+	.string "The sun and the moon$"
+SE_ZQ_Text_MarksTwoStars::
+	.string "Two stars$"
+
+SE_ZQ_Text_MarkSun::
+	.string "A sun is carved into this stone.\n"
+	.string "Its rays reach for the sky.$"
+
+SE_ZQ_Text_MarkMoon::
+	.string "A crescent moon is carved into\n"
+	.string "this stone, worn smooth by time.$"
 
 SE_ZQ_Text_OliviaRight::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sharp as a gem! Now show me what\n"
@@ -1035,8 +1105,14 @@ SE_ZQ_Text_OliviaCleared::
 	.string "Make it shine!$"
 
 SE_ZQ_Text_OliviaDone::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Up this mountain, things get\n"
-	.string "hot. Something fiery glitters there.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The sun and the moon… Some say\n"
+	.string "two Pokémon of light sleep in\l"
+	.string "this valley.$"
+
+SE_ZQ_Text_OliviaDoneOld::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, it's you! You already\n"
+	.string "passed my trial. Rock solid!\p"
+	.string "These ruins are lovely, aren't they?$"
 
 SE_ZQ_EventScript_Mina::
 	lock
@@ -1136,14 +1212,9 @@ SE_ZQ_Text_TrialReturnToBurnet::
 @ ---------------------------------------------------------------------------------------------
 @ Z-Crystals found on the isles (object flag = FLAG_SE_ZC_*)
 
-SE_ZQ_EventScript_ItemMtEmber::
-	setvar VAR_0x8004, ITEM_FIRIUM_Z
-	special SE_ZQ_PickPrimaCrystal
-	copyvar VAR_TEMP_2, VAR_RESULT
-	finditem VAR_TEMP_2
-	goto_if_ne VAR_0x8007, TRUE, SE_ZQ_EventScript_End
-	copyvar VAR_0x8004, VAR_TEMP_2
-	special SE_ZQ_MarkPrimaCrystal
+@ Ruin Valley's crystal is an item ball again (AUDIT pass 41); Mt. Ember's crystal is Kiawe's reward
+SE_ZQ_EventScript_ItemGroundium::
+	finditem ITEM_GROUNDIUM_Z
 	end
 
 SE_ZQ_EventScript_End::
@@ -1385,8 +1456,9 @@ SE_ZQ_Text_GladionLater::
 
 @ ---------------------------------------------------------------------------------------------
 @ The three trials added later (AUDIT pass 39). Each one moves an island crystal to its reward:
-@ Sophocles gives Cape Brink's Electrium Z, Ilima Lost Cave's Ghostium Z and Kiawe Ruin Valley's
-@ Groundium Z. A save that already took that crystal from the old item ball gets a Bottle Cap.
+@ Sophocles gives Cape Brink's Electrium Z and Ilima Lost Cave's Ghostium Z. Kiawe (on Mt. Ember's
+@ summit since pass 41) gives Mt. Ember's crystal. A save that already took that crystal from the old
+@ item ball gets a Bottle Cap.
 
 
 @ Before Kukui's introduction they send the player to One Island
@@ -1626,7 +1698,11 @@ SE_ZQ_EventScript_NeighborUsual::
 	release
 	end
 
-@ --- Kiawe, Ruin Valley (Six Island): the dancing ground of Alolan Marowak --------------------
+@ --- Kiawe, Mt. Ember summit (One Island): the trial of flames (AUDIT pass 41) ---------------
+@ Kiawe shows the order of the three fire vents of the summit; the player lights them in that order
+@ (a mistake puts them out: start again), then Kiawe offers the battle. His reward is the Mt. Ember
+@ crystal that lay in an item ball on the way up (FLAG_SE_ZC_MT_EMBER_BALL, the One Island trio).
+@ Saves that cleared his Ruin Valley trial keep it, and get that crystal too if they never took the ball.
 
 SE_ZQ_EventScript_Kiawe::
 	lock
@@ -1634,24 +1710,45 @@ SE_ZQ_EventScript_Kiawe::
 	textcolor NPC_TEXT_COLOR_MALE
 	goto_if_lt VAR_SE_ZQ_STATE, 2, SE_ZQ_EventScript_KiaweNotYet
 	goto_if_set FLAG_SE_ZQ_TRIAL_KIAWE, SE_ZQ_EventScript_KiaweDone
-	goto_if_set FLAG_SE_ZQ_KIAWE_SAW_RING, SE_ZQ_EventScript_KiaweQuestion
-	goto_if_set FLAG_SE_ZQ_KIAWE_STARTED, SE_ZQ_EventScript_KiaweWaiting
+	goto_if_set FLAG_SE_ZQ_KIAWE_LIT, SE_ZQ_EventScript_KiaweOffer
+	goto_if_set FLAG_SE_ZQ_KIAWE_STARTED, SE_ZQ_EventScript_KiaweAgain
 	msgbox SE_ZQ_Text_KiaweIntro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_TrialLater
-	msgbox SE_ZQ_Text_KiaweTask
 	setflag FLAG_SE_ZQ_KIAWE_STARTED
+	call SE_ZQ_EventScript_KiaweDemo
 	release
 	end
 
-SE_ZQ_EventScript_KiaweWaiting::
-	msgbox SE_ZQ_Text_KiaweWaiting
+SE_ZQ_EventScript_KiaweAgain::
+	msgbox SE_ZQ_Text_KiaweAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, SE_ZQ_EventScript_KiaweShowAgain
+	msgbox SE_ZQ_Text_KiaweGoOn
 	release
 	end
 
-SE_ZQ_EventScript_KiaweQuestion::
-	msgbox SE_ZQ_Text_KiaweQuestion
-	dynmultichoice 0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, SE_ZQ_Text_TypeGround, SE_ZQ_Text_TypeFireGhost, SE_ZQ_Text_TypeFireGround
-	goto_if_ne VAR_RESULT, 1, SE_ZQ_EventScript_TrialWrong
+SE_ZQ_EventScript_KiaweShowAgain::
+	call SE_ZQ_EventScript_KiaweDemo
+	release
+	end
+
+@ The order: Left vent, right vent, middle vent (VAR_TEMP_4 counts the vents lit, 0 when the map loads)
+SE_ZQ_EventScript_KiaweDemo::
+	setvar VAR_TEMP_4, 0
+	msgbox SE_ZQ_Text_KiaweDemo1
+	playse SE_M_EMBER
+	waitse
+	msgbox SE_ZQ_Text_KiaweDemo2
+	playse SE_M_EMBER
+	waitse
+	msgbox SE_ZQ_Text_KiaweDemo3
+	playse SE_M_EMBER
+	waitse
+	msgbox SE_ZQ_Text_KiaweDemo4
+	return
+
+SE_ZQ_EventScript_KiaweOffer::
+	msgbox SE_ZQ_Text_KiaweOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_TrialLater
 	msgbox SE_ZQ_Text_KiaweRight
 	closemessage
 	cleartrainerflag TRAINER_CAPTAIN_KIAWE
@@ -1659,10 +1756,15 @@ SE_ZQ_EventScript_KiaweQuestion::
 	setflag FLAG_SE_ZQ_TRIAL_KIAWE
 	msgbox SE_ZQ_Text_KiaweCleared
 SE_ZQ_EventScript_KiaweReward::
-	goto_if_set FLAG_SE_ZC_GROUNDIUM, SE_ZQ_EventScript_KiaweBottleCap
-	giveitem ITEM_GROUNDIUM_Z
+	goto_if_set FLAG_SE_ZC_MT_EMBER_BALL, SE_ZQ_EventScript_KiaweBottleCap
+	setvar VAR_0x8004, ITEM_FIRIUM_Z
+	special SE_ZQ_PickPrimaCrystal
+	goto_if_eq VAR_RESULT, ITEM_NONE, SE_ZQ_EventScript_KiaweBottleCap
+	copyvar VAR_0x8004, VAR_RESULT
+	giveitem VAR_0x8004
 	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_TrialNoRoom
-	setflag FLAG_SE_ZC_GROUNDIUM
+	special SE_ZQ_MarkPrimaCrystal
+	setflag FLAG_SE_ZC_MT_EMBER_BALL
 	setflag FLAG_SE_ZC_GOT_KIAWE
 	msgbox SE_ZQ_Text_TrialReturnToBurnet
 	release
@@ -1672,29 +1774,89 @@ SE_ZQ_EventScript_KiaweBottleCap::
 	msgbox SE_ZQ_Text_AlreadyHaveCrystal
 	giveitem ITEM_BOTTLE_CAP
 	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_PrizeNoRoom
+	setflag FLAG_SE_ZC_MT_EMBER_BALL
 	setflag FLAG_SE_ZC_GOT_KIAWE
 	msgbox SE_ZQ_Text_TrialReturnToBurnet
 	release
 	end
 
+@ Saves that cleared his trial before pass 41 (Groundium Z) still find Mt. Ember's crystal with him;
+@ he only says the trial was cleared
 SE_ZQ_EventScript_KiaweDone::
 	goto_if_unset FLAG_SE_ZC_GOT_KIAWE, SE_ZQ_EventScript_KiaweReward
+	goto_if_unset FLAG_SE_ZC_MT_EMBER_BALL, SE_ZQ_EventScript_KiaweEmberCrystal
 	msgbox SE_ZQ_Text_KiaweDone
 	release
 	end
 
-@ The ring of scorched stones (bg event of Ruin Valley, where the Groundium Z lay)
-SE_ZQ_EventScript_DancingGround::
+SE_ZQ_EventScript_KiaweEmberCrystal::
+	setvar VAR_0x8004, ITEM_FIRIUM_Z
+	special SE_ZQ_PickPrimaCrystal
+	goto_if_eq VAR_RESULT, ITEM_NONE, SE_ZQ_EventScript_KiaweEmberNone
+	msgbox SE_ZQ_Text_KiaweFoundOnTheWay
+	copyvar VAR_0x8004, VAR_RESULT
+	giveitem VAR_0x8004
+	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_PrizeNoRoom
+	special SE_ZQ_MarkPrimaCrystal
+SE_ZQ_EventScript_KiaweEmberNone::
+	setflag FLAG_SE_ZC_MT_EMBER_BALL
+	msgbox SE_ZQ_Text_KiaweDone
+	release
+	end
+
+@ The three fire vents of the summit (bg events): 1 left, 2 right, 3 middle
+SE_ZQ_EventScript_VentLeft::
 	lockall
-	goto_if_unset FLAG_SE_ZQ_KIAWE_STARTED, SE_ZQ_EventScript_DancingGroundUsual
-	goto_if_set FLAG_SE_ZQ_TRIAL_KIAWE, SE_ZQ_EventScript_DancingGroundUsual
-	msgbox SE_ZQ_Text_DancingGroundClue
-	setflag FLAG_SE_ZQ_KIAWE_SAW_RING
+	setvar VAR_0x8005, 1
+	goto SE_ZQ_EventScript_Vent
+
+SE_ZQ_EventScript_VentRight::
+	lockall
+	setvar VAR_0x8005, 2
+	goto SE_ZQ_EventScript_Vent
+
+SE_ZQ_EventScript_VentMiddle::
+	lockall
+	setvar VAR_0x8005, 3
+	goto SE_ZQ_EventScript_Vent
+
+SE_ZQ_EventScript_Vent::
+	goto_if_unset FLAG_SE_ZQ_KIAWE_STARTED, SE_ZQ_EventScript_VentUsual
+	goto_if_set FLAG_SE_ZQ_KIAWE_LIT, SE_ZQ_EventScript_VentBurning
+	goto_if_set FLAG_SE_ZQ_TRIAL_KIAWE, SE_ZQ_EventScript_VentUsual
+	@ the expected vent is the next one in the order: 1, 2, 3
+	copyvar VAR_0x8006, VAR_TEMP_4
+	addvar VAR_0x8006, 1
+	goto_if_ne VAR_0x8005, VAR_0x8006, SE_ZQ_EventScript_VentWrong
+	addvar VAR_TEMP_4, 1
+	playse SE_M_EMBER
+	waitse
+	goto_if_eq VAR_TEMP_4, 3, SE_ZQ_EventScript_VentAllLit
+	msgbox SE_ZQ_Text_VentLit
 	releaseall
 	end
 
-SE_ZQ_EventScript_DancingGroundUsual::
-	msgbox SE_ZQ_Text_DancingGroundUsual
+SE_ZQ_EventScript_VentAllLit::
+	setflag FLAG_SE_ZQ_KIAWE_LIT
+	msgbox SE_ZQ_Text_VentAllLit
+	releaseall
+	end
+
+SE_ZQ_EventScript_VentWrong::
+	setvar VAR_TEMP_4, 0
+	playse SE_M_HAZE
+	waitse
+	msgbox SE_ZQ_Text_VentWrong
+	releaseall
+	end
+
+SE_ZQ_EventScript_VentBurning::
+	msgbox SE_ZQ_Text_VentBurning
+	releaseall
+	end
+
+SE_ZQ_EventScript_VentUsual::
+	msgbox SE_ZQ_Text_VentUsual
 	releaseall
 	end
 
@@ -1752,8 +1914,10 @@ SE_ZQ_Text_KiaweNotYet::
 	.string "Islands challenge: Seven trials with\l"
 	.string "Z-Crystals as prizes!\p"
 	.string "If you want to take part, talk to\n"
-	.string "him first. He's on One Island, in\l"
-	.string "the house west of the Pokémon Center.$"
+	.string "him first. He's down in One Island\l"
+	.string "town, in the house west of the\l"
+	.string "Pokémon Center. Get your Z-Power\l"
+	.string "Ring there, then climb back up!$"
 
 SE_ZQ_Text_AlreadyHaveCrystal::
 	.string "This crystal was once lying on the\n"
@@ -1799,7 +1963,7 @@ SE_ZQ_Text_SophoclesAskMolayne::
 SE_ZQ_Text_SophoclesQuestion::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Molayne figured it out? So\n"
 	.string "the sensor isn't broken at all!\p"
-	.string "Then tell me: which Pokémon was\n"
+	.string "Then tell me: Which Pokémon was\n"
 	.string "behind the crazy numbers?$"
 
 SE_ZQ_Text_MonTogedemaru::
@@ -1887,7 +2051,7 @@ SE_ZQ_Text_MolayneAfter::
 SE_ZQ_Text_IlimaIntro::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! I'm Ilima, the Trial\n"
 	.string "Captain of Five Island.\p"
-	.string "My trial is a field study: a good\n"
+	.string "My trial is a field study: A good\n"
 	.string "Trainer knows the Pokémon around\l"
 	.string "them.\p"
 	.string "Will you take it on?$"
@@ -1907,7 +2071,7 @@ SE_ZQ_Text_IlimaWaiting::
 
 SE_ZQ_Text_IlimaQuestion::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You talked to her? Then tell\n"
-	.string "me: which Pokémon settled in the\l"
+	.string "me: Which Pokémon settled in the\l"
 	.string "meadow?$"
 
 SE_ZQ_Text_MonStufful::
@@ -1950,39 +2114,42 @@ SE_ZQ_Text_NeighborUsual::
 SE_ZQ_Text_KiaweIntro::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola. I'm Kiawe, a Trial\n"
 	.string "Captain, and a fire dancer.\p"
-	.string "In this valley lives an Alolan\n"
-	.string "Pokémon that dances with fire too.\p"
-	.string "Will you take on my trial?$"
+	.string "The climb up here was part of the\n"
+	.string "trial. Now comes the trial of flames!\p"
+	.string "Will you take it on?$"
 
-SE_ZQ_Text_KiaweTask::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good! Head to the south of the\n"
-	.string "valley. Near a cave, you'll find\l"
-	.string "the ground where it dances.\p"
-	.string "Look closely at what the fire left\n"
-	.string "behind, then come back to me.$"
+SE_ZQ_Text_KiaweDemo1::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Three fire vents smolder on this\n"
+	.string "summit. Watch the order, closely!\p"
+	.string "First, the vent by the rocks on\n"
+	.string "the left…$"
 
-SE_ZQ_Text_KiaweWaiting::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The dancing ground is in the\n"
-	.string "south of the valley, near a cave.$"
+SE_ZQ_Text_KiaweDemo2::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then, the one on the right…$"
 
-SE_ZQ_Text_KiaweQuestion::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You saw the dancing ground.\p"
-	.string "Alolan Marowak dance there to honor\n"
-	.string "their lost kin.\p"
-	.string "So, what type is the Marowak of\n"
-	.string "this valley?$"
+SE_ZQ_Text_KiaweDemo3::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} And last, the one in the middle!$"
 
-SE_ZQ_Text_TypeGround::
-	.string "Ground$"
-SE_ZQ_Text_TypeFireGhost::
-	.string "Fire and Ghost$"
-SE_ZQ_Text_TypeFireGround::
-	.string "Fire and Ground$"
+SE_ZQ_Text_KiaweDemo4::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Left, right, middle. Light them\n"
+	.string "in that order, and the fire of the\l"
+	.string "mountain will answer you.$"
+
+SE_ZQ_Text_KiaweAgain::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Shall I show you the order of\n"
+	.string "the vents again?$"
+
+SE_ZQ_Text_KiaweGoOn::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Light the three vents in the\n"
+	.string "right order. I'm watching!$"
+
+SE_ZQ_Text_KiaweOffer::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The whole summit is burning!\n"
+	.string "You've got the rhythm of fire.\p"
+	.string "Will you battle me now?$"
 
 SE_ZQ_Text_KiaweRight::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Correct! A bone that burns\n"
-	.string "with a ghostly flame.\p"
-	.string "Now, face the fire of my\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then face the fire of my\n"
 	.string "own Pokémon!$"
 
 SE_ZQ_Text_KiaweDefeat::
@@ -1990,21 +2157,38 @@ SE_ZQ_Text_KiaweDefeat::
 
 SE_ZQ_Text_KiaweCleared::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared my trial! This was\n"
-	.string "lying by the dancing ground.$"
+	.string "on the way up the mountain.$"
+
+SE_ZQ_Text_KiaweFoundOnTheWay::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You already cleared my trial,\n"
+	.string "right?\p"
+	.string "I found this on the way up the\n"
+	.string "mountain. Take it!$"
 
 SE_ZQ_Text_KiaweDone::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} At dusk the Marowak dance.\n"
-	.string "I come to watch them. Their fire is\l"
-	.string "beautiful.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} From up here, you can see all\n"
+	.string "of One Island. The fire of this\l"
+	.string "mountain keeps it warm.$"
 
-SE_ZQ_Text_DancingGroundClue::
-	.string "A ring of scorched stones.\p"
-	.string "Bone marks are carved in the ground,\n"
-	.string "and a few pale green flames still\l"
-	.string "flicker, cold to the touch…$"
+SE_ZQ_Text_VentUsual::
+	.string "Hot air rises from a crack in\n"
+	.string "the rock.$"
 
-SE_ZQ_Text_DancingGroundUsual::
-	.string "A ring of scorched stones.$"
+SE_ZQ_Text_VentLit::
+	.string "Flames shoot up from the vent!$"
+
+SE_ZQ_Text_VentAllLit::
+	.string "Flames shoot up from the vent!\p"
+	.string "The three vents burn together.\n"
+	.string "Kiawe is waiting for you!$"
+
+SE_ZQ_Text_VentWrong::
+	.string "The flames sputter and die out…\p"
+	.string "That wasn't the right order. Start\n"
+	.string "again from the first vent!$"
+
+SE_ZQ_Text_VentBurning::
+	.string "The vent is burning brightly.$"
 
 SE_ZQ_Text_KahiliHello::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola. I'm Kahili, of Alola's\n"
