@@ -654,6 +654,33 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SELusamine;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEHop;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SELeon;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEMagnolia;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEIlima;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEKiawe;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SESophocles;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEMolayne;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEKahili;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEMilo;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SENessa;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEKabu;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEBea;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEAllister;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEOpal;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEBede;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEGordie;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEMelony;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEPiers;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEMarnie;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SERaihan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEAvery;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEKlara;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEKaty;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEBrassius;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEIono;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEKofu;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SELarry;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SERyme;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETulip;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEGrusha;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEHoneyTree;
 // Super Emerald: Sinnoh end
 
@@ -789,6 +816,33 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_SE_HOP] = &gObjectEventGraphicsInfo_SEHop,
     [OBJ_EVENT_GFX_SE_LEON] = &gObjectEventGraphicsInfo_SELeon,
     [OBJ_EVENT_GFX_SE_MAGNOLIA] = &gObjectEventGraphicsInfo_SEMagnolia,
+    [OBJ_EVENT_GFX_SE_ILIMA] = &gObjectEventGraphicsInfo_SEIlima,
+    [OBJ_EVENT_GFX_SE_KIAWE] = &gObjectEventGraphicsInfo_SEKiawe,
+    [OBJ_EVENT_GFX_SE_SOPHOCLES] = &gObjectEventGraphicsInfo_SESophocles,
+    [OBJ_EVENT_GFX_SE_MOLAYNE] = &gObjectEventGraphicsInfo_SEMolayne,
+    [OBJ_EVENT_GFX_SE_KAHILI] = &gObjectEventGraphicsInfo_SEKahili,
+    [OBJ_EVENT_GFX_SE_MILO] = &gObjectEventGraphicsInfo_SEMilo,
+    [OBJ_EVENT_GFX_SE_NESSA] = &gObjectEventGraphicsInfo_SENessa,
+    [OBJ_EVENT_GFX_SE_KABU] = &gObjectEventGraphicsInfo_SEKabu,
+    [OBJ_EVENT_GFX_SE_BEA] = &gObjectEventGraphicsInfo_SEBea,
+    [OBJ_EVENT_GFX_SE_ALLISTER] = &gObjectEventGraphicsInfo_SEAllister,
+    [OBJ_EVENT_GFX_SE_OPAL] = &gObjectEventGraphicsInfo_SEOpal,
+    [OBJ_EVENT_GFX_SE_BEDE] = &gObjectEventGraphicsInfo_SEBede,
+    [OBJ_EVENT_GFX_SE_GORDIE] = &gObjectEventGraphicsInfo_SEGordie,
+    [OBJ_EVENT_GFX_SE_MELONY] = &gObjectEventGraphicsInfo_SEMelony,
+    [OBJ_EVENT_GFX_SE_PIERS] = &gObjectEventGraphicsInfo_SEPiers,
+    [OBJ_EVENT_GFX_SE_MARNIE] = &gObjectEventGraphicsInfo_SEMarnie,
+    [OBJ_EVENT_GFX_SE_RAIHAN] = &gObjectEventGraphicsInfo_SERaihan,
+    [OBJ_EVENT_GFX_SE_AVERY] = &gObjectEventGraphicsInfo_SEAvery,
+    [OBJ_EVENT_GFX_SE_KLARA] = &gObjectEventGraphicsInfo_SEKlara,
+    [OBJ_EVENT_GFX_SE_KATY] = &gObjectEventGraphicsInfo_SEKaty,
+    [OBJ_EVENT_GFX_SE_BRASSIUS] = &gObjectEventGraphicsInfo_SEBrassius,
+    [OBJ_EVENT_GFX_SE_IONO] = &gObjectEventGraphicsInfo_SEIono,
+    [OBJ_EVENT_GFX_SE_KOFU] = &gObjectEventGraphicsInfo_SEKofu,
+    [OBJ_EVENT_GFX_SE_LARRY] = &gObjectEventGraphicsInfo_SELarry,
+    [OBJ_EVENT_GFX_SE_RYME] = &gObjectEventGraphicsInfo_SERyme,
+    [OBJ_EVENT_GFX_SE_TULIP] = &gObjectEventGraphicsInfo_SETulip,
+    [OBJ_EVENT_GFX_SE_GRUSHA] = &gObjectEventGraphicsInfo_SEGrusha,
     [OBJ_EVENT_GFX_SE_HONEY_TREE] = &gObjectEventGraphicsInfo_SEHoneyTree,
     // Super Emerald: Sinnoh end
     // Super Emerald: HnS begin

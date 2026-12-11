@@ -3783,3 +3783,14 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
 - The Solaceon News Press keeps the first species requested that day, even if the player sees new Pokémon, leaves the area or saves and continues. The daily rollover clears the request.
 - All 21 honey tree scripts now track individual trees. Slathering another tree preserves earlier ones. Daily rollover makes the pending trees ready, and triggering an encounter clears that tree only. An older save's pending tree is recovered when revisited.
 - Regression tests cover payment across stacks, the news request's daily reset and independent honey trees, including legacy save state. Hidden item coordinates from passes 40 and 41 are unchanged here.
+
+## Pass 38: graphics of the Alola captains and the Galar and Paldea leaders (11 Dec 2026)
+- New: `tools/sfr/se/convert_pwt_gfx.py` turns Oier's art (Alola, Galar and Paldea folders) into overworlds (9 frames of 16x32, own palette) and 64x64 front pics, with the same quantizer as `convert_alola_gfx.py`.
+  - Overworld sheets drawn at 4x are reduced by 4; the 1x ones with 32x48 frames are halved.
+  - Galar's front pics are cut from the strip of full-body sprites. Leon and the last figure, which has no overworld, are left out.
+  - Paldea's are cut out of their stained-glass cards: the background is whatever can be reached from the card's edge without crossing the thickened dark outline, and the light or golden halo is then peeled off.
+- 27 characters, each with an OBJ_EVENT_GFX_SE_*, a palette tag (0x1283-0x129D) and a TRAINER_PIC_SE_*:
+  - Alola: Ilima, Kiawe, Sophocles, Molayne, Kahili.
+  - Galar: Milo, Nessa, Kabu, Bea, Allister, Opal, Bede, Gordie, Melony, Piers, Marnie, Raihan, Avery, Klara.
+  - Paldea: Katy, Brassius, Iono, Kofu, Larry, Ryme, Tulip, Grusha.
+- Not used yet (expedition, PWT and visitors follow). Checked: the converted sheets and front pics, side by side with the art. The ROM grows by about 98 KB, to 99.24%. `make check-se`: 0 problems. ROM CRC32 3BB62665.

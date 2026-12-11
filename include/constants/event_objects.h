@@ -666,6 +666,34 @@ enum
     OBJ_EVENT_GFX_SE_HOP,
     OBJ_EVENT_GFX_SE_LEON,
     OBJ_EVENT_GFX_SE_MAGNOLIA,
+    // Super Emerald: Alola captains, Galar and Paldea leaders (PWT expansion)
+    OBJ_EVENT_GFX_SE_ILIMA,
+    OBJ_EVENT_GFX_SE_KIAWE,
+    OBJ_EVENT_GFX_SE_SOPHOCLES,
+    OBJ_EVENT_GFX_SE_MOLAYNE,
+    OBJ_EVENT_GFX_SE_KAHILI,
+    OBJ_EVENT_GFX_SE_MILO,
+    OBJ_EVENT_GFX_SE_NESSA,
+    OBJ_EVENT_GFX_SE_KABU,
+    OBJ_EVENT_GFX_SE_BEA,
+    OBJ_EVENT_GFX_SE_ALLISTER,
+    OBJ_EVENT_GFX_SE_OPAL,
+    OBJ_EVENT_GFX_SE_BEDE,
+    OBJ_EVENT_GFX_SE_GORDIE,
+    OBJ_EVENT_GFX_SE_MELONY,
+    OBJ_EVENT_GFX_SE_PIERS,
+    OBJ_EVENT_GFX_SE_MARNIE,
+    OBJ_EVENT_GFX_SE_RAIHAN,
+    OBJ_EVENT_GFX_SE_AVERY,
+    OBJ_EVENT_GFX_SE_KLARA,
+    OBJ_EVENT_GFX_SE_KATY,
+    OBJ_EVENT_GFX_SE_BRASSIUS,
+    OBJ_EVENT_GFX_SE_IONO,
+    OBJ_EVENT_GFX_SE_KOFU,
+    OBJ_EVENT_GFX_SE_LARRY,
+    OBJ_EVENT_GFX_SE_RYME,
+    OBJ_EVENT_GFX_SE_TULIP,
+    OBJ_EVENT_GFX_SE_GRUSHA,
     // Super Emerald: Sinnoh end
     NUM_OBJ_EVENT_GFX,
 };
@@ -1082,6 +1110,33 @@ enum
 #define OBJ_EVENT_PAL_TAG_SE_HOP                   0x1280
 #define OBJ_EVENT_PAL_TAG_SE_LEON                  0x1281
 #define OBJ_EVENT_PAL_TAG_SE_MAGNOLIA              0x1282
+#define OBJ_EVENT_PAL_TAG_SE_ILIMA                    0x1283
+#define OBJ_EVENT_PAL_TAG_SE_KIAWE                    0x1284
+#define OBJ_EVENT_PAL_TAG_SE_SOPHOCLES                0x1285
+#define OBJ_EVENT_PAL_TAG_SE_MOLAYNE                  0x1286
+#define OBJ_EVENT_PAL_TAG_SE_KAHILI                   0x1287
+#define OBJ_EVENT_PAL_TAG_SE_MILO                     0x1288
+#define OBJ_EVENT_PAL_TAG_SE_NESSA                    0x1289
+#define OBJ_EVENT_PAL_TAG_SE_KABU                     0x128A
+#define OBJ_EVENT_PAL_TAG_SE_BEA                      0x128B
+#define OBJ_EVENT_PAL_TAG_SE_ALLISTER                 0x128C
+#define OBJ_EVENT_PAL_TAG_SE_OPAL                     0x128D
+#define OBJ_EVENT_PAL_TAG_SE_BEDE                     0x128E
+#define OBJ_EVENT_PAL_TAG_SE_GORDIE                   0x128F
+#define OBJ_EVENT_PAL_TAG_SE_MELONY                   0x1290
+#define OBJ_EVENT_PAL_TAG_SE_PIERS                    0x1291
+#define OBJ_EVENT_PAL_TAG_SE_MARNIE                   0x1292
+#define OBJ_EVENT_PAL_TAG_SE_RAIHAN                   0x1293
+#define OBJ_EVENT_PAL_TAG_SE_AVERY                    0x1294
+#define OBJ_EVENT_PAL_TAG_SE_KLARA                    0x1295
+#define OBJ_EVENT_PAL_TAG_SE_KATY                     0x1296
+#define OBJ_EVENT_PAL_TAG_SE_BRASSIUS                 0x1297
+#define OBJ_EVENT_PAL_TAG_SE_IONO                     0x1298
+#define OBJ_EVENT_PAL_TAG_SE_KOFU                     0x1299
+#define OBJ_EVENT_PAL_TAG_SE_LARRY                    0x129A
+#define OBJ_EVENT_PAL_TAG_SE_RYME                     0x129B
+#define OBJ_EVENT_PAL_TAG_SE_TULIP                    0x129C
+#define OBJ_EVENT_PAL_TAG_SE_GRUSHA                   0x129D
 // Super Emerald: Sinnoh end (tags)
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
 
