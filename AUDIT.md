@@ -3941,3 +3941,10 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
 - Whiteout and the field-move exits clear the regional voyage state and destination along with the sailing flag. Continuing on land from an older save clears a stale voyage. Continuing aboard a regional ship still keeps the destination.
 - In mGBA, Norma completed the exchange from the first and second party slots. Prepared continue cases covered stale land and local S.S. Tidal states, and a valid regional voyage. The smoke checks also covered the 38 room entrances and the interregional ship unlocks.
 - ROM CRC32 678FDFBF. The link uses 33,339,388 of 33,554,432 ROM bytes, leaving 215,044 bytes. The 118 SE tests passed. The project checker reported zero problems.
+
+## Pass 46 — Sevii expedition hints and Z-Move practice
+
+- Burnet already introduced all seven trials. Kukui now repeats the number when he points to Kiawe, and the remaining trials are listed in island order.
+- A legacy four-trial report still unlocks everything it did before. The wall map now shows any outstanding trials as well as Burnet's post-report sightings. The PWT names Burnet's Sevii report as the Alola cup requirement, and Gladion's hint about Lusamine is accurate both before and after the report.
+- Hau accepts a matching status move with PP for Z-Move practice, as the battle engine does. The existing practice test now checks Z-Thunder Wave as well.
+- Headless mGBA script checks covered fresh and legacy reports, the wall map before and after the remaining trials, and the report flag after all seven. ROM CRC32 A2C792C0. The linker leaves 215,012 bytes free. The project checker reported zero problems.

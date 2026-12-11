@@ -281,8 +281,8 @@ SE_ZQ_Text_IntroNearestTrial::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The closest one is Kiawe's,\n"
 	.string "up on Mt. Ember. The climb is part\l"
 	.string "of his trial!\p"
-	.string "But any order is fine. Go where\n"
-	.string "your heart takes you, yeah!$"
+	.string "All seven trials can be done in\n"
+	.string "any order. Go where you like!$"
 
 SE_ZQ_Text_BagFullComeBack::
 	.string "Oh, your Bag is full!\n"
@@ -492,13 +492,13 @@ SE_ZQ_EventScript_BurnetSevenDone::
 	goto SE_ZQ_EventScript_BurnetHints
 
 SE_ZQ_EventScript_ListTrials::
+	call_if_unset FLAG_SE_ZQ_TRIAL_KIAWE, SE_ZQ_EventScript_ListKiawe
+	call_if_unset FLAG_SE_ZQ_TRIAL_SOPHOCLES, SE_ZQ_EventScript_ListSophocles
 	call_if_unset FLAG_SE_ZQ_TRIAL_MALLOW, SE_ZQ_EventScript_ListMallow
 	call_if_unset FLAG_SE_ZQ_TRIAL_LANA, SE_ZQ_EventScript_ListLana
+	call_if_unset FLAG_SE_ZQ_TRIAL_ILIMA, SE_ZQ_EventScript_ListIlima
 	call_if_unset FLAG_SE_ZQ_TRIAL_OLIVIA, SE_ZQ_EventScript_ListOlivia
 	call_if_unset FLAG_SE_ZQ_TRIAL_MINA, SE_ZQ_EventScript_ListMina
-	call_if_unset FLAG_SE_ZQ_TRIAL_SOPHOCLES, SE_ZQ_EventScript_ListSophocles
-	call_if_unset FLAG_SE_ZQ_TRIAL_ILIMA, SE_ZQ_EventScript_ListIlima
-	call_if_unset FLAG_SE_ZQ_TRIAL_KIAWE, SE_ZQ_EventScript_ListKiawe
 	return
 
 SE_ZQ_EventScript_ListMallow::
@@ -545,9 +545,16 @@ SE_ZQ_EventScript_WallMapEmpty::
 	end
 
 SE_ZQ_EventScript_WallMapReported::
+	special SE_ZQ_CountTrials
+	call_if_lt VAR_RESULT, 7, SE_ZQ_EventScript_WallMapPendingTrials
 	msgbox SE_ZQ_Text_WallMapGuardians
 	releaseall
 	end
+
+SE_ZQ_EventScript_WallMapPendingTrials::
+	msgbox SE_ZQ_Text_WallMapTrials
+	call SE_ZQ_EventScript_ListTrials
+	return
 
 SE_ZQ_EventScript_Notes::
 	lockall
@@ -1448,8 +1455,8 @@ SE_ZQ_Text_GladionReward::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Take it. I don't need two.$"
 
 SE_ZQ_Text_GladionAfter::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you see my mother at the\n"
-	.string "cape, tell her… never mind.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you see my mother on\n"
+	.string "Two Island, tell her… never mind.$"
 
 SE_ZQ_Text_GladionLater::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tch. Suit yourself.$"

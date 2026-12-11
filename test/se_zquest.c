@@ -231,6 +231,11 @@ TEST("SE Z-quest: Hau checks the ring and a healthy crystal holder with PP")
     SE_ZQ_CheckPractice();
     EXPECT_EQ(gSpecialVar_Result, 1);
 
+    const u16 statusMove = MOVE_THUNDER_WAVE;
+    SetMonData(&party[1], MON_DATA_MOVE1, &statusMove);
+    SE_ZQ_CheckPractice();
+    EXPECT_EQ(gSpecialVar_Result, 1); // Z-Thunder Wave also works.
+
     if (!ringWasInBag)
         EXPECT(RemoveBagItem(ITEM_Z_POWER_RING, 1));
     memcpy(party, saved, sizeof(saved));

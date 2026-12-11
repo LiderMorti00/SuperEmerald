@@ -118,7 +118,7 @@ void SE_ZQ_MarkPrimaCrystal(void)
             FlagSet(sPrimaFlags[i]);
 }
 
-// Hau's practice needs the ring and a usable damaging move matching a held type Z-Crystal.
+// Hau's practice needs the ring and a usable move matching a held type Z-Crystal.
 // VAR_RESULT: 0 no held crystal, 1 ready, 2 no matching move, 3 no ring, 4 needs recovery.
 void SE_ZQ_CheckPractice(void)
 {
@@ -146,7 +146,7 @@ void SE_ZQ_CheckPractice(void)
         for (j = 0; j < MAX_MON_MOVES; j++)
         {
             enum Move move = GetMonData(mon, MON_DATA_MOVE1 + j);
-            if (move == MOVE_NONE || GetMoveType(move) != type || IsBattleMoveStatus(move))
+            if (move == MOVE_NONE || GetMoveType(move) != type)
                 continue;
             if (GetMonData(mon, MON_DATA_HP) != 0 && GetMonData(mon, MON_DATA_PP1 + j) != 0)
             {

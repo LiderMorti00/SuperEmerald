@@ -10,7 +10,7 @@
 #define FLAG_SE_ZQ_TRIAL_LANA            0x2602 // Four Island, by Icefall Cave, Water
 #define FLAG_SE_ZQ_TRIAL_OLIVIA          0x2603 // Ruin Valley (Six Island), Rock (Mt. Ember before pass 41)
 #define FLAG_SE_ZQ_TRIAL_MINA            0x2604 // Seven Island, Fairy
-#define FLAG_SE_ZQ_REPORTED              0x2605 // told Burnet the four trials are done: Tapus and Ultra Beasts appear
+#define FLAG_SE_ZQ_REPORTED              0x2605 // Burnet filed her report: Tapus and Ultra Beasts appear
 #define FLAG_SE_ZQ_KUKUI_BURNET_WON      0x2606 // first win of the double battle in the house (reward given)
 #define FLAG_SE_ZQ_LUSAMINE_WON          0x2607 // first win against Lusamine at Cape Brink (reward given)
 #define FLAG_SE_ZQ_GLADION_WON           0x2608 // first win against Gladion on Five Island (reward given)
