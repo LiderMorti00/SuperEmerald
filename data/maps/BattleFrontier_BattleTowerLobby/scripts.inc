@@ -151,6 +151,7 @@ BattleFrontier_EventScript_GetCantRecordBattle::
 	return
 
 BattleFrontier_BattleTowerLobby_EventScript_ResumeChallenge::
+	special SE_ResumeChallengeFormat @ Super Emerald: the paused challenge's format and records
 	lock
 	faceplayer
 	call_if_eq VAR_FRONTIER_BATTLE_MODE, FRONTIER_MODE_SINGLES, BattleFrontier_BattleTowerLobby_EventScript_SetBravoTrainerOn

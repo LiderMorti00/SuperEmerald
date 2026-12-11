@@ -137,5 +137,6 @@ enum
 #define SE_PWT_FORMAT_TACTICAL  1 // one of Mega Evolution, Z-Move or Dynamax per trainer and battle
 #define SE_PWT_FORMAT_FREE      2 // one Mega Evolution, one Z-Move and one Dynamax per trainer and battle
 #define SE_PWT_FORMATS_COUNT    3
+#define SE_PWT_FORMAT_NONE      0xFF // no challenge in progress (SE_ActiveFormat)
 
 #endif // GUARD_CONSTANTS_SE_PWT_H

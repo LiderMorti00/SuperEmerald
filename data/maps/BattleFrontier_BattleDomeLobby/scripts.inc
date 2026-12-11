@@ -106,6 +106,7 @@ BattleFrontier_BattleDomeLobby_EventScript_EndChallenge::
 	end
 
 BattleFrontier_BattleDomeLobby_EventScript_ResumeChallenge::
+	special SE_ResumeChallengeFormat @ Super Emerald: the paused challenge's format and records
 	lockall
 	msgbox BattleFrontier_BattleDomeLobby_Text_WeveBeenWaitingForYou, MSGBOX_DEFAULT
 	message BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge2

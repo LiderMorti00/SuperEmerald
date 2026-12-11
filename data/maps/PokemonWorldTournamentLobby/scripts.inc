@@ -111,6 +111,7 @@ PokemonWorldTournamentLobby_EventScript_EndChallenge::
 	end
 
 PokemonWorldTournamentLobby_EventScript_ResumeChallenge::
+	special SE_ResumeChallengeFormat @ Super Emerald: the paused challenge's format and records
 	lockall
 	msgbox PokemonWorldTournamentLobby_Text_WeveBeenWaitingForYou, MSGBOX_DEFAULT
 	message PokemonWorldTournamentLobby_Text_OkayToSaveBeforeChallenge2

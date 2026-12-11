@@ -3810,6 +3810,73 @@ void SE_DomeFormatToStandard(void)
     SE_DomeFormatTo(SE_PWT_FORMAT_STANDARD);
 }
 
+// --- The format of the challenge entered ---------------------------------------------
+// VAR_SE_PWT_FORMAT is what the counter's menu chose; the challenge takes it when it starts
+// (tower_init / dome_init, before the first opponent is made) and keeps it in VAR_SE_FMT_CHALLENGE.
+// Choosing, previewing, cancelling or looking at records changes neither.
+
+void SE_CommitTowerChallengeFormat(void)
+{
+    u32 format = VarGet(VAR_SE_PWT_FORMAT);
+    u32 mode = VarGet(VAR_FRONTIER_BATTLE_MODE);
+
+    if (format >= SE_PWT_FORMATS_COUNT || mode == FRONTIER_MODE_MULTIS || mode == FRONTIER_MODE_LINK_MULTIS)
+        format = SE_PWT_FORMAT_STANDARD; // Multi battles keep the usual rules
+    SE_TowerFormatTo(format);
+    VarSet(VAR_SE_FMT_CHALLENGE, format + 1);
+}
+
+void SE_CommitDomeChallengeFormat(void)
+{
+    u32 format = VarGet(VAR_SE_PWT_FORMAT);
+
+    if (format >= SE_PWT_FORMATS_COUNT)
+        format = SE_PWT_FORMAT_STANDARD;
+    if (!SE_IsPwt()) // the PWT keeps one set of records for every format
+        SE_DomeFormatTo(format);
+    VarSet(VAR_SE_FMT_CHALLENGE, format + 1);
+}
+
+// Resuming a paused challenge: its format's records are the ones loaded
+void SE_ResumeChallengeFormat(void)
+{
+    u32 format;
+
+    if (!SE_FormatChallengeInProgress() || SE_IsPwt())
+        return;
+    format = SE_ChallengeFormat();
+    if (VarGet(VAR_FRONTIER_FACILITY) == FRONTIER_FACILITY_DOME)
+        SE_DomeFormatTo(format);
+    else
+        SE_TowerFormatTo(format);
+}
+
+// Results boards: VAR_RESULT is the format whose records to show; the format loaded before
+// comes back when the window closes.
+static EWRAM_DATA u8 sSEViewPrevFormat = 0;
+
+void SE_ViewTowerRecords(void)
+{
+    sSEViewPrevFormat = gSaveBlock3Ptr->seFormats.towerLive;
+    SE_TowerFormatTo(gSpecialVar_Result);
+}
+
+void SE_EndViewTowerRecords(void)
+{
+    SE_TowerFormatTo(sSEViewPrevFormat);
+}
+
+void SE_ViewDomeRecords(void)
+{
+    sSEViewPrevFormat = gSaveBlock3Ptr->seFormats.domeLive;
+    SE_DomeFormatTo(gSpecialVar_Result);
+}
+
+void SE_EndViewDomeRecords(void)
+{
+    SE_DomeFormatTo(sSEViewPrevFormat);
+}
+
 // Old specials, kept for old scripts: the Dynamax challenge is now the FREE format
 void SE_UseDmaxTowerData(void)
 {

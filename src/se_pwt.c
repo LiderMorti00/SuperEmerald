@@ -494,28 +494,64 @@ static bool32 SE_InTowerOrDomeMap(void)
 // In battle the battle type decides; before it (filling the opponent's party) the facility does.
 static bool32 SE_InFormatFacility(void)
 {
-    u32 facility;
-
-    if (SE_IsPwt())
-        return TRUE;
     if (gMain.inBattle)
-        return (gBattleTypeFlags & (BATTLE_TYPE_BATTLE_TOWER | BATTLE_TYPE_DOME)) != 0
-            && !(gBattleTypeFlags & BATTLE_TYPE_LINK);
+    {
+        if (gBattleTypeFlags & BATTLE_TYPE_LINK)
+            return FALSE;
+        return SE_IsPwt() || (gBattleTypeFlags & (BATTLE_TYPE_BATTLE_TOWER | BATTLE_TYPE_DOME)) != 0;
+    }
     // VAR_FRONTIER_FACILITY is 0 (the Tower) outside the Frontier too, so the map must also match.
-    if (!SE_InTowerOrDomeMap())
+    return SE_IsPwt() || SE_InTowerOrDomeMap();
+}
+
+// A Tower / Dome / PWT challenge has been entered and hasn't ended: tower_init / dome_init set
+// CHALLENGE_STATUS_SAVING, saving to quit sets PAUSED; winning, losing or retiring sets WON / LOST and
+// the lobby then clears it.
+bool32 SE_FormatChallengeInProgress(void)
+{
+    u32 facility = VarGet(VAR_FRONTIER_FACILITY);
+    u32 status = gSaveBlock2Ptr->frontier.challengeStatus;
+
+    if (facility != FRONTIER_FACILITY_TOWER && facility != FRONTIER_FACILITY_DOME)
         return FALSE;
-    facility = VarGet(VAR_FRONTIER_FACILITY);
-    return facility == FRONTIER_FACILITY_TOWER || facility == FRONTIER_FACILITY_DOME;
+    return status == CHALLENGE_STATUS_SAVING || status == CHALLENGE_STATUS_PAUSED;
+}
+
+// The rules of the challenge entered. Older saves have no VAR_SE_FMT_CHALLENGE: before this
+// change the counters loaded the chosen format's records, so the loaded slot is the challenge's.
+u32 SE_ChallengeFormat(void)
+{
+    u32 format = VarGet(VAR_SE_FMT_CHALLENGE);
+
+    if (format >= 1 && format <= SE_PWT_FORMATS_COUNT)
+        return format - 1;
+    if (SE_IsPwt())
+        return SE_PwtFormat();
+    if (VarGet(VAR_FRONTIER_FACILITY) == FRONTIER_FACILITY_DOME)
+        format = gSaveBlock3Ptr->seFormats.domeLive;
+    else
+        format = gSaveBlock3Ptr->seFormats.towerLive;
+    return format < SE_PWT_FORMATS_COUNT ? format : SE_PWT_FORMAT_STANDARD;
+}
+
+// The rules in force: those of the challenge in progress, in its facility (or its battles);
+// SE_PWT_FORMAT_NONE when no challenge is in progress there. Same rules for the player and the AI.
+u32 SE_ActiveFormat(void)
+{
+    if (!SE_InFormatFacility() || !SE_FormatChallengeInProgress())
+        return SE_PWT_FORMAT_NONE;
+    return SE_ChallengeFormat();
 }
 
 bool32 SE_PwtDynamaxAllowed(void)
 {
-    return SE_InFormatFacility() && SE_PwtFormat() != SE_PWT_FORMAT_STANDARD;
+    u32 format = SE_ActiveFormat();
+    return format == SE_PWT_FORMAT_TACTICAL || format == SE_PWT_FORMAT_FREE;
 }
 
 bool32 SE_PwtTacticalRules(void)
 {
-    return SE_InFormatFacility() && SE_PwtFormat() == SE_PWT_FORMAT_TACTICAL;
+    return SE_ActiveFormat() == SE_PWT_FORMAT_TACTICAL;
 }
 
 // Formats with Dynamax: the AI keeps it for its ace (the Gigantamax Pokemon if any, else the last one)

@@ -457,6 +457,7 @@
 #define VAR_SE_ZQ_STATE               0x5062 // Kukui's expedition: 0 not met, 1 Hau met (went ahead), 2 introduction done (Z-Power Ring), 3 four trials reported
 #define VAR_SE_ZQ_KUKUI_CRYSTAL       0x5063 // the crystal Kukui gave (one of the three One Island crystals)
 #define VAR_SE_PWT_FORMAT             0x5069 // Pokemon World Tournament: chosen format (SE_PWT_FORMAT_*); 0 = Standard (also for old saves)
+#define VAR_SE_FMT_CHALLENGE          0x506A // format of the Tower / Dome / PWT challenge entered (SE_PWT_FORMAT_* + 1); 0 = older save
 #define VAR_SE_DMAX_TOWER_DATA        0x5064 // 0x5064-0x5068: Sinnoh Battle Tower Dynamax challenge records (swapped with the singles slot)
 
 #define SPECIAL_VARS_START            0x8000

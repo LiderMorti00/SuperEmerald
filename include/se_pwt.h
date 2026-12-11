@@ -6,6 +6,16 @@ extern bool8 gSEPwtPartyScaled;
 
 bool32 SE_IsPwt(void);
 u32 SE_PwtFormat(void);
+u32 SE_ActiveFormat(void);
+u32 SE_ChallengeFormat(void);
+bool32 SE_FormatChallengeInProgress(void);
+void SE_CommitTowerChallengeFormat(void);
+void SE_CommitDomeChallengeFormat(void);
+void SE_ResumeChallengeFormat(void);
+void SE_ViewTowerRecords(void);
+void SE_EndViewTowerRecords(void);
+void SE_ViewDomeRecords(void);
+void SE_EndViewDomeRecords(void);
 bool32 SE_PwtDynamaxAllowed(void);
 bool32 SE_PwtTacticalRules(void);
 void SE_ApplyFormatDynamaxAce(struct Pokemon *party, u32 count);

@@ -253,6 +253,11 @@ gSpecials::
 	def_special SE_UseNormalTowerSlot
 	def_special SE_SetTowerFormat
 	def_special SE_SetDomeFormat
+	def_special SE_ViewTowerRecords
+	def_special SE_EndViewTowerRecords
+	def_special SE_ViewDomeRecords
+	def_special SE_EndViewDomeRecords
+	def_special SE_ResumeChallengeFormat
 	def_special SE_GiveLeagueRibbon
 	def_special SE_GetDailyType
 	def_special SE_SetDailyTypeDone

@@ -4,14 +4,20 @@
 #include "se_pwt.h"
 #include "constants/se_pwt.h"
 #include "constants/vars.h"
+#include "constants/battle_frontier.h"
+#include "constants/frontier_util.h"
 
-// Super Emerald: PWT formats (AUDIT pass 29). The rules depend on the map (SE_IsPwt) and VAR_SE_PWT_FORMAT.
+// Super Emerald: PWT formats (AUDIT pass 29). The rules are those of the challenge entered (pass 35):
+// a PWT challenge in progress (VAR_FRONTIER_FACILITY Dome, CHALLENGE_STATUS_SAVING) with its format.
 static void SetPwtFormat(bool32 inPwt, u32 format)
 {
     u16 map = inPwt ? MAP_POKEMON_WORLD_TOURNAMENT_ROOM : MAP_LITTLEROOT_TOWN;
     gSaveBlock1Ptr->location.mapNum = map & 0xFF; // MAP_* = num | (group << 8)
     gSaveBlock1Ptr->location.mapGroup = map >> 8;
     VarSet(VAR_SE_PWT_FORMAT, format);
+    VarSet(VAR_FRONTIER_FACILITY, FRONTIER_FACILITY_DOME);
+    VarSet(VAR_SE_FMT_CHALLENGE, format < SE_PWT_FORMATS_COUNT ? format + 1 : 0);
+    gSaveBlock2Ptr->frontier.challengeStatus = inPwt ? CHALLENGE_STATUS_SAVING : 0;
 }
 
 TEST("SE PWT: the format comes from the var and only applies in the PWT")

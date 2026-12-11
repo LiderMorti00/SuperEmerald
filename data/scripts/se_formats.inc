@@ -3,7 +3,8 @@
 @ (gSaveBlock3Ptr->seFormats, swapped in by SE_SetTowerFormat / SE_SetDomeFormat).
 @ The Sinnoh tower's old Dynamax Challenge became the FREE format (its records move there).
 
-@ VAR_RESULT: TRUE with a format confirmed (in VAR_SE_PWT_FORMAT), FALSE if cancelled
+@ VAR_RESULT: TRUE with a format confirmed (in VAR_SE_PWT_FORMAT), FALSE if cancelled.
+@ This only chooses: the challenge takes the format when it starts (tower_init / dome_init).
 SE_FMT_EventScript_ChooseFormat::
 	message SE_FMT_Text_WhichRules
 	waitmessage
@@ -61,7 +62,6 @@ SE_FMT_EventScript_TowerSinglesAttendant::
 	call SE_EventScript_CheckFrontierPass
 	call SE_FMT_EventScript_ChooseFormat
 	goto_if_eq VAR_RESULT, FALSE, SE_FMT_EventScript_Release
-	special SE_SetTowerFormat
 	release
 	goto BattleFrontier_BattleTowerLobby_EventScript_SinglesAttendant
 
@@ -71,36 +71,39 @@ SE_FMT_EventScript_TowerDoublesAttendant::
 	call SE_EventScript_CheckFrontierPass
 	call SE_FMT_EventScript_ChooseFormat
 	goto_if_eq VAR_RESULT, FALSE, SE_FMT_EventScript_Release
-	special SE_SetTowerFormat
 	release
 	goto BattleFrontier_BattleTowerLobby_EventScript_DoublesAttendant
 
-@ Multi battles keep the usual rules
+@ Multi battles keep the usual rules (tower_init enters them in STANDARD)
 SE_FMT_EventScript_TowerMultisAttendant::
-	setvar VAR_SE_PWT_FORMAT, SE_PWT_FORMAT_STANDARD
-	special SE_SetTowerFormat
 	goto BattleFrontier_BattleTowerLobby_EventScript_MultisAttendant
 
 SE_FMT_EventScript_TowerLinkMultisAttendant::
-	setvar VAR_SE_PWT_FORMAT, SE_PWT_FORMAT_STANDARD
-	special SE_SetTowerFormat
 	goto BattleFrontier_BattleTowerLobby_EventScript_LinkMultisAttendant
 
 SE_FMT_EventScript_TowerSinglesResults::
 	lockall
 	call SE_FMT_EventScript_WhichRecords
-	goto_if_eq VAR_RESULT, FALSE, SE_FMT_EventScript_ReleaseAll
-	special SE_SetTowerFormat
+	goto_if_ge VAR_RESULT, SE_PWT_FORMATS_COUNT, SE_FMT_EventScript_ReleaseAll
+	special SE_ViewTowerRecords
+	frontier_results FRONTIER_FACILITY_TOWER, FRONTIER_MODE_SINGLES
+	waitbuttonpress
+	special RemoveRecordsWindow
+	special SE_EndViewTowerRecords
 	releaseall
-	goto BattleFrontier_BattleTowerLobby_EventScript_ShowSinglesResults
+	end
 
 SE_FMT_EventScript_TowerDoublesResults::
 	lockall
 	call SE_FMT_EventScript_WhichRecords
-	goto_if_eq VAR_RESULT, FALSE, SE_FMT_EventScript_ReleaseAll
-	special SE_SetTowerFormat
+	goto_if_ge VAR_RESULT, SE_PWT_FORMATS_COUNT, SE_FMT_EventScript_ReleaseAll
+	special SE_ViewTowerRecords
+	frontier_results FRONTIER_FACILITY_TOWER, FRONTIER_MODE_DOUBLES
+	waitbuttonpress
+	special RemoveRecordsWindow
+	special SE_EndViewTowerRecords
 	releaseall
-	goto BattleFrontier_BattleTowerLobby_EventScript_ShowDoublesResults
+	end
 
 @ ---------------------------------------------------------------------------------------------
 @ Hoenn's Battle Dome counters
@@ -110,7 +113,6 @@ SE_FMT_EventScript_DomeSinglesAttendant::
 	faceplayer
 	call SE_FMT_EventScript_ChooseFormat
 	goto_if_eq VAR_RESULT, FALSE, SE_FMT_EventScript_Release
-	special SE_SetDomeFormat
 	release
 	goto BattleFrontier_BattleDomeLobby_EventScript_SinglesAttendant
 
@@ -119,27 +121,35 @@ SE_FMT_EventScript_DomeDoublesAttendant::
 	faceplayer
 	call SE_FMT_EventScript_ChooseFormat
 	goto_if_eq VAR_RESULT, FALSE, SE_FMT_EventScript_Release
-	special SE_SetDomeFormat
 	release
 	goto BattleFrontier_BattleDomeLobby_EventScript_DoublesAttendant
 
 SE_FMT_EventScript_DomeSinglesResults::
 	lockall
 	call SE_FMT_EventScript_WhichRecords
-	goto_if_eq VAR_RESULT, FALSE, SE_FMT_EventScript_ReleaseAll
-	special SE_SetDomeFormat
+	goto_if_ge VAR_RESULT, SE_PWT_FORMATS_COUNT, SE_FMT_EventScript_ReleaseAll
+	special SE_ViewDomeRecords
+	frontier_results FRONTIER_FACILITY_DOME, FRONTIER_MODE_SINGLES
+	waitbuttonpress
+	special RemoveRecordsWindow
+	special SE_EndViewDomeRecords
 	releaseall
-	goto BattleFrontier_BattleDomeLobby_EventScript_ShowSinglesResults
+	end
 
 SE_FMT_EventScript_DomeDoublesResults::
 	lockall
 	call SE_FMT_EventScript_WhichRecords
-	goto_if_eq VAR_RESULT, FALSE, SE_FMT_EventScript_ReleaseAll
-	special SE_SetDomeFormat
+	goto_if_ge VAR_RESULT, SE_PWT_FORMATS_COUNT, SE_FMT_EventScript_ReleaseAll
+	special SE_ViewDomeRecords
+	frontier_results FRONTIER_FACILITY_DOME, FRONTIER_MODE_DOUBLES
+	waitbuttonpress
+	special RemoveRecordsWindow
+	special SE_EndViewDomeRecords
 	releaseall
-	goto BattleFrontier_BattleDomeLobby_EventScript_ShowDoublesResults
+	end
 
-@ VAR_RESULT: TRUE with a format chosen (in VAR_SE_PWT_FORMAT)
+@ VAR_RESULT: the format whose records to show, SE_PWT_FORMATS_COUNT if cancelled.
+@ Looking at records doesn't touch the format chosen for a challenge or the one entered.
 SE_FMT_EventScript_WhichRecords:
 	message SE_FMT_Text_WhichRecords
 	waitmessage
@@ -148,9 +158,9 @@ SE_FMT_EventScript_WhichRecords:
 	dynmultipush SE_Text_FormatFree, SE_PWT_FORMAT_FREE
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	closemessage
-	goto_if_ge VAR_RESULT, SE_PWT_FORMATS_COUNT, SE_FMT_EventScript_Cancelled
-	copyvar VAR_SE_PWT_FORMAT, VAR_RESULT
-	setvar VAR_RESULT, TRUE
+	goto_if_lt VAR_RESULT, SE_PWT_FORMATS_COUNT, SE_FMT_EventScript_WhichRecordsEnd
+	setvar VAR_RESULT, SE_PWT_FORMATS_COUNT
+SE_FMT_EventScript_WhichRecordsEnd:
 	return
 
 SE_FMT_EventScript_ReleaseAll:
