@@ -86,7 +86,8 @@ u16 SE_PwtFacilityClassGfx(u8 facilityClass)
 }
 
 // --- Choosing the opponents of the cup ---------------------------------------------
-// LEADERS cups: 7 gym leaders of the region. CHAMPIONS CUP: 7 of its 8 champions.
+// LEADERS cups: 7 gym leaders of the region (Alola: trial captains, kahuna Olivia, Molayne and Kahili).
+// CHAMPIONS CUP: 7 of its 9 champions.
 // WORLD CUP: 15 among every gym leader, Elite Four member and champion, and the protagonists and
 // rivals (Leaf, Gold, Kris, Silver, May or Brendan, Lucas, Dawn, Barry), each one once.
 
@@ -99,6 +100,9 @@ static bool32 IsInRegionCup(u32 id, u32 cup)
     case SE_PWT_CUP_HOENN:  return (gSEPwtLeaderRegions[id] & (1 << SE_PWT_HOENN)) != 0;
     case SE_PWT_CUP_SINNOH: return (gSEPwtLeaderRegions[id] & (1 << SE_PWT_SINNOH)) != 0;
     case SE_PWT_CUP_KALOS:  return (gSEPwtLeaderRegions[id] & (1 << SE_PWT_KALOS)) != 0;
+    case SE_PWT_CUP_GALAR:  return (gSEPwtLeaderRegions[id] & (1 << SE_PWT_GALAR)) != 0;
+    case SE_PWT_CUP_PALDEA: return (gSEPwtLeaderRegions[id] & (1 << SE_PWT_PALDEA)) != 0;
+    case SE_PWT_CUP_ALOLA:  return (gSEPwtLeaderRegions[id] & (1 << SE_PWT_ALOLA)) != 0;
     default:                return FALSE;
     }
 }
@@ -134,6 +138,13 @@ static u32 CountCupTrainers(u32 cup)
     for (i = 0; i < SE_PWT_TRAINERS_COUNT; i++)
         n += IsInCup(i, cup);
     return n;
+}
+
+// VAR_RESULT = TRUE if the Alola trials cup is open: after Burnet's report on the seven trials
+// (old saves that already have the report get it too)
+void SE_PwtAlolaCupOpen(void)
+{
+    gSpecialVar_Result = FlagGet(FLAG_SE_ZQ_REPORTED);
 }
 
 // VAR_RESULT = TRUE if the chosen cup has enough different rivals
@@ -326,6 +337,9 @@ static const u8 sCupPoints[SE_PWT_CUPS_COUNT] =
     [SE_PWT_CUP_KALOS]     = 6,
     [SE_PWT_CUP_CHAMPIONS] = 8,
     [SE_PWT_CUP_WORLD]     = 10,
+    [SE_PWT_CUP_GALAR]     = 6,
+    [SE_PWT_CUP_PALDEA]    = 6,
+    [SE_PWT_CUP_ALOLA]     = 6,
 };
 
 u32 SE_PwtBattlePoints(void)
@@ -345,6 +359,9 @@ static const u8 *const sCupNames[SE_PWT_CUPS_COUNT] =
     [SE_PWT_CUP_KALOS]     = COMPOUND_STRING("KALOS LEADERS CUP"),
     [SE_PWT_CUP_CHAMPIONS] = COMPOUND_STRING("CHAMPIONS CUP"),
     [SE_PWT_CUP_WORLD]     = COMPOUND_STRING("WORLD CUP"),
+    [SE_PWT_CUP_GALAR]     = COMPOUND_STRING("GALAR LEADERS CUP"),
+    [SE_PWT_CUP_PALDEA]    = COMPOUND_STRING("PALDEA LEADERS CUP"),
+    [SE_PWT_CUP_ALOLA]     = COMPOUND_STRING("ALOLA TRIALS CUP"),
 };
 
 // STR_VAR_3 = name of the cup in VAR_SE_PWT_CUP
@@ -367,7 +384,23 @@ static const u16 sCupPrizes[SE_PWT_CUPS_COUNT] =
     [SE_PWT_CUP_KALOS]     = ITEM_LUCARIONITE,     // Mega Evolution, Korrina
     [SE_PWT_CUP_CHAMPIONS] = ITEM_ABILITY_PATCH,
     [SE_PWT_CUP_WORLD]     = ITEM_GOLD_BOTTLE_CAP,
+    [SE_PWT_CUP_GALAR]     = ITEM_GALARICA_WREATH, // Galarian Slowking
+    [SE_PWT_CUP_PALDEA]    = ITEM_BOOSTER_ENERGY,  // paradox Pokemon
+    [SE_PWT_CUP_ALOLA]     = ITEM_N_SOLARIZER,     // Necrozma
 };
+
+static u32 CupPrizeFlag(u32 cup)
+{
+    switch (cup)
+    {
+    case SE_PWT_CUP_JOHTO:  return FLAG_SE_PWT_PRIZE_JOHTO;  // 0x32E9/0x32EA belong to the L menu
+    case SE_PWT_CUP_HOENN:  return FLAG_SE_PWT_PRIZE_HOENN;
+    case SE_PWT_CUP_GALAR:  return FLAG_SE_PWT_PRIZE_GALAR;
+    case SE_PWT_CUP_PALDEA: return FLAG_SE_PWT_PRIZE_PALDEA;
+    case SE_PWT_CUP_ALOLA:  return FLAG_SE_PWT_PRIZE_ALOLA;
+    default:                return FLAG_SE_PWT_PRIZE_KANTO + cup;
+    }
+}
 
 // Out: VAR_RESULT = TRUE if this cup's prize hasn't been given yet, VAR_0x8004 = the item
 void SE_PwtGetCupPrize(void)
@@ -376,7 +409,7 @@ void SE_PwtGetCupPrize(void)
     if (cup >= SE_PWT_CUPS_COUNT)
         cup = SE_PWT_CUP_WORLD;
     gSpecialVar_0x8004 = sCupPrizes[cup];
-    gSpecialVar_Result = !FlagGet(FLAG_SE_PWT_PRIZE_KANTO + cup);
+    gSpecialVar_Result = !FlagGet(CupPrizeFlag(cup));
 }
 
 void SE_PwtSetCupPrizeReceived(void)
@@ -384,7 +417,7 @@ void SE_PwtSetCupPrizeReceived(void)
     u32 cup = VarGet(VAR_SE_PWT_CUP);
     if (cup >= SE_PWT_CUPS_COUNT)
         cup = SE_PWT_CUP_WORLD;
-    FlagSet(FLAG_SE_PWT_PRIZE_KANTO + cup);
+    FlagSet(CupPrizeFlag(cup));
 }
 
 // --- 6 against 6 ------------------------------------------------------------------

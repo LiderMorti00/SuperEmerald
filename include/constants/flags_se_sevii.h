@@ -80,4 +80,6 @@
 #define FLAG_SE_ZOBJ_KAHILI              0x2647 // Bond Bridge, after Kukui's introduction
 #define FLAG_SE_ZOBJ_END                 0x2647
 
+// 0x2660-0x2664: PWT first-win prizes (FLAG_SE_PWT_PRIZE_JOHTO..ALOLA, flags_se_sinnoh.h)
+
 #endif // GUARD_CONSTANTS_FLAGS_SE_SEVII_H

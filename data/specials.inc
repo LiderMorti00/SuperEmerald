@@ -273,6 +273,7 @@ gSpecials::
 	def_special SE_PwtSetCupPrizeReceived
 	def_special SE_PwtIsEightTrainerTourney
 	def_special SE_PwtCupHasEnoughTrainers
+	def_special SE_PwtAlolaCupOpen
 	def_special DoLotteryCornerComputerEffect
 	def_special EndLotteryCornerComputerEffect
 	def_special ChooseMonForMoveRelearner, waitstate=1

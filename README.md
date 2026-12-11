@@ -56,7 +56,7 @@ Each port serves specific destinations. The PokéNav port card shows which route
 
 **Battle facilities**
 - Hoenn's Battle Frontier, Battle Tents and Trainer Hill; the Trainer Tower on Seven Island.
-- **Pokémon World Tournament** (Johto, Route 40): your whole party, six against six at level 50. Kanto, Johto, Hoenn, Sinnoh and Kalos Leaders cups, a Champions Cup (now with Leon) and a World Cup with Gym Leaders, Elite Four, Champions, rivals and guests from Alola and Galar. Three rule sets: **Standard** (Mega Evolution and Z-Moves), **Tactical** (one Mega Evolution, Z-Move or Dynamax per battle) and **Free** (one of each per battle). Opponents follow the same rules.
+- **Pokémon World Tournament** (Johto, Route 40): your whole party, six against six at level 50. Kanto, Johto, Hoenn, Sinnoh, Kalos, Galar and Paldea Leaders cups, the Alola Trials Cup (captains, kahuna Olivia, Molayne and Kahili; after Burnet's report), a Champions Cup (now with Leon) and a World Cup with Gym Leaders, Elite Four, Champions, rivals and guests from Alola, Galar and Paldea. Three rule sets: **Standard** (Mega Evolution and Z-Moves), **Tactical** (one Mega Evolution, Z-Move or Dynamax per battle) and **Free** (one of each per battle). Opponents follow the same rules.
 - **Sinnoh Battle Tower** (Fight Area), with a **Dynamax Challenge** that keeps its own streak.
 
 **Quality of life**

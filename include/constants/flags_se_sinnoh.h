@@ -217,7 +217,14 @@
 #define FLAG_SE_EEVEE_FAN_DONE       0x32E5 // Eevee fan: all eight shown, Ability Patch given
 #define FLAG_SE_SUNYSHORE_GYM_BARRIERS 0x32E6 // Sunyshore Gym barriers state (was shared with Mauville's FLAG_MAUVILLE_GYM_BARRIERS_STATE)
 #define FLAG_SE_DOME_DATA_PWT        0x32E7 // the Battle Dome records loaded in the save are the PWT's (Hoenn's are in VAR_SE_DOME_DATA)
-#define FLAG_SE_PWT_PRIZE_KANTO      0x32E8 // 0x32E8-0x32EE: first-win prize of each PWT cup received (SE_PWT_CUP_* order)
+#define FLAG_SE_PWT_PRIZE_KANTO      0x32E8 // 0x32E8 and 0x32EB-0x32EE: first-win prize of the Kanto, Sinnoh, Kalos,
+                                            // Champions and World cups received (SE_PWT_CUP_* order). 0x32E9 and 0x32EA
+                                            // were shared with FLAG_SE_AUTO_RUN/INFINITE_REPEL: Johto and Hoenn moved below.
+#define FLAG_SE_PWT_PRIZE_JOHTO      0x2660 // (Johto extended block, see flags_se_sevii.h)
+#define FLAG_SE_PWT_PRIZE_HOENN      0x2661
+#define FLAG_SE_PWT_PRIZE_GALAR      0x2662
+#define FLAG_SE_PWT_PRIZE_PALDEA     0x2663
+#define FLAG_SE_PWT_PRIZE_ALOLA      0x2664
 
 // Super Emerald: villain bases after the story (second block of side-quest objects, never set;
 // shown at their quest stage, see sSEQuestObjects in event_object_movement.c)

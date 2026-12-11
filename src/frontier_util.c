@@ -3271,7 +3271,9 @@ u16 GetRandomFrontierMonFromSet(u16 trainerId)
         // "High tier" Pokémon are only allowed on open level mode
         // 20 is not a possible value for level here
         monId = monSet[Random() % numMons];
-    } while ((level == FRONTIER_MAX_LEVEL_50 || level == 20) && monId > FRONTIER_MONS_HIGH_TIER);
+        // Super Emerald: the tiers are indices of gBattleFrontierMons; the PWT list (gSEPwtMons) has none,
+        // and its cup and World teams lie past that index (every one of their mons would be refused)
+    } while (!SE_IsPwt() && (level == FRONTIER_MAX_LEVEL_50 || level == 20) && monId > FRONTIER_MONS_HIGH_TIER);
 
     return monId;
 }

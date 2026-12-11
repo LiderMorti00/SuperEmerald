@@ -209,6 +209,7 @@ static void ReduceDomePlayerPartyToSelectedMons(void);
 static void GetPlayerSeededBeforeOpponent(void);
 static void BufferLastDomeWinnerName(void);
 static void InitRandomTourneyTreeResults(void);
+static const u16 sPwtCardPanelColor = RGB(28, 30, 31); // Super Emerald: sky blue, almost white
 static void InitDomeTrainers(void);
 
 static EWRAM_DATA struct TourneyTreeInfoCard *sInfoCard = {0};
@@ -2678,12 +2679,15 @@ static void Task_ShowTourneyInfoCard(u8 taskId)
         break;
     case 2:
         DecompressAndLoadBgGfxUsingHeap(2, gDomeTourneyInfoCard_Gfx, 0x2000, 0, 0);
-        DecompressAndLoadBgGfxUsingHeap(2, gDomeTourneyInfoCard_Tilemap, 0x2000, 0, 1);
+        // Super Emerald: in the PWT the trainer card shows 6 Pokemon, without the arrows of the Dome's 3
+        DecompressAndLoadBgGfxUsingHeap(2, SE_IsPwt() ? gSEPwtInfoCard_Tilemap : gDomeTourneyInfoCard_Tilemap, 0x2000, 0, 1);
         DecompressAndLoadBgGfxUsingHeap(3, gDomeTourneyInfoCardBg_Tilemap, 0x800, 0, 1);
         LoadCompressedSpriteSheet(sTourneyTreeButtonsSpriteSheet);
         LoadPalette(gDomeTourneyTree_Pal, BG_PLTT_OFFSET, BG_PLTT_SIZE);
         LoadPalette(gDomeTourneyTreeButtons_Pal, OBJ_PLTT_OFFSET, OBJ_PLTT_SIZE);
         LoadPalette(gBattleWindowTextPalette, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
+        if (SE_IsPwt()) // Super Emerald: the plain 6-Pokemon panel of the PWT card (palette 4, color 1)
+            LoadPalette(&sPwtCardPanelColor, BG_PLTT_ID(4) + 1, PLTT_SIZEOF(1));
         if (mode == INFOCARD_MATCH)
             LoadPalette(gDomeTourneyMatchCardBg_Pal, BG_PLTT_ID(5), PLTT_SIZE_4BPP); // Changes the moving info card bg to orange when in match card mode
         CpuFill32(0, gPlttBufferFaded, PLTT_SIZE);

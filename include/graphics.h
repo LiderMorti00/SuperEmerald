@@ -2104,6 +2104,7 @@ extern const u16 gTitleScreenEmeraldVersionPal[];
 // Battle Dome
 extern const u32 gDomeTourneyInfoCard_Gfx[];
 extern const u32 gDomeTourneyInfoCard_Tilemap[];
+extern const u32 gSEPwtInfoCard_Tilemap[];
 extern const u32 gDomeTourneyInfoCardBg_Tilemap[];
 extern const u16 gDomeTourneyTree_Pal[];
 extern const u16 gDomeTourneyTreeButtons_Pal[];

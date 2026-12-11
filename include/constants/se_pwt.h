@@ -102,6 +102,33 @@ enum
     SE_PWT_TRAINER_OLIVIA,
     SE_PWT_TRAINER_MINA,
     SE_PWT_TRAINER_GLADION,
+    SE_PWT_TRAINER_ILIMA,
+    SE_PWT_TRAINER_KIAWE,
+    SE_PWT_TRAINER_SOPHOCLES,
+    SE_PWT_TRAINER_MOLAYNE,
+    SE_PWT_TRAINER_KAHILI,
+    SE_PWT_TRAINER_MILO,
+    SE_PWT_TRAINER_NESSA,
+    SE_PWT_TRAINER_KABU,
+    SE_PWT_TRAINER_BEA,
+    SE_PWT_TRAINER_ALLISTER,
+    SE_PWT_TRAINER_OPAL,
+    SE_PWT_TRAINER_BEDE,
+    SE_PWT_TRAINER_GORDIE,
+    SE_PWT_TRAINER_MELONY,
+    SE_PWT_TRAINER_PIERS,
+    SE_PWT_TRAINER_MARNIE,
+    SE_PWT_TRAINER_RAIHAN,
+    SE_PWT_TRAINER_AVERY,
+    SE_PWT_TRAINER_KLARA,
+    SE_PWT_TRAINER_KATY,
+    SE_PWT_TRAINER_BRASSIUS,
+    SE_PWT_TRAINER_IONO,
+    SE_PWT_TRAINER_KOFU,
+    SE_PWT_TRAINER_LARRY,
+    SE_PWT_TRAINER_RYME,
+    SE_PWT_TRAINER_TULIP,
+    SE_PWT_TRAINER_GRUSHA,
     SE_PWT_TRAINERS_COUNT
 };
 
@@ -114,13 +141,14 @@ enum
 #define SE_PWT_UNOVA   5
 #define SE_PWT_ALOLA   6
 #define SE_PWT_GALAR   7
+#define SE_PWT_PALDEA  8
 
 #define SE_PWT_RANK_LEADER    0
 #define SE_PWT_RANK_ELITE     1
 #define SE_PWT_RANK_CHAMPION  2
 #define SE_PWT_RANK_BRAIN     3
 #define SE_PWT_RANK_TRAINER   4 // regional trainers (not in the cups any more)
-#define SE_PWT_RANK_GUEST     5 // protagonists, rivals and Alola/Galar guests: WORLD CUP only
+#define SE_PWT_RANK_GUEST     5 // protagonists, rivals and Alola/Galar guests: WORLD CUP (and the Alola cup, see EXTRA_LEADERS)
 
 // Cups (VAR_SE_PWT_CUP)
 #define SE_PWT_CUP_KANTO      0
@@ -130,7 +158,10 @@ enum
 #define SE_PWT_CUP_KALOS      4
 #define SE_PWT_CUP_CHAMPIONS  5
 #define SE_PWT_CUP_WORLD      6
-#define SE_PWT_CUPS_COUNT     7
+#define SE_PWT_CUP_GALAR      7 // Copa de los lideres de Galar
+#define SE_PWT_CUP_PALDEA     8 // Copa de los lideres de Paldea
+#define SE_PWT_CUP_ALOLA      9 // Copa de las pruebas de Alola (after Burnet's report, FLAG_SE_ZQ_REPORTED)
+#define SE_PWT_CUPS_COUNT     10
 
 // Formats (VAR_SE_PWT_FORMAT), apart from the cup's roster
 #define SE_PWT_FORMAT_STANDARD  0 // usual rules: Mega Evolution and Z-Moves, no Dynamax

@@ -22,6 +22,10 @@ SE_Pwt_ChooseCup::
 	dynmultipush SE_Text_CupHoenn, SE_PWT_CUP_HOENN
 	dynmultipush SE_Text_CupSinnoh, SE_PWT_CUP_SINNOH
 	dynmultipush SE_Text_CupKalos, SE_PWT_CUP_KALOS
+	dynmultipush SE_Text_CupGalar, SE_PWT_CUP_GALAR
+	dynmultipush SE_Text_CupPaldea, SE_PWT_CUP_PALDEA
+	special SE_PwtAlolaCupOpen
+	call_if_eq VAR_RESULT, TRUE, SE_Pwt_PushAlolaCup
 	dynmultipush SE_Text_CupChampions, SE_PWT_CUP_CHAMPIONS
 	dynmultipush SE_Text_CupWorld, SE_PWT_CUP_WORLD
 	dynmultipush gText_Cancel, SE_PWT_CUPS_COUNT
@@ -99,6 +103,11 @@ SE_Pwt_GiveCupPrizeBagFull:
 	msgbox SE_Text_PwtPrizeBagFull, MSGBOX_DEFAULT
 	return
 
+@ The Alola trials cup opens with Burnet's report on the seven trials
+SE_Pwt_PushAlolaCup:
+	dynmultipush SE_Text_CupAlola, SE_PWT_CUP_ALOLA
+	return
+
 SE_Pwt_ExplainCups::
 	msgbox SE_Text_PwtExplainCups, MSGBOX_DEFAULT
 	return
@@ -113,6 +122,12 @@ SE_Text_CupSinnoh:
 	.string "SINNOH LEADERS$"
 SE_Text_CupKalos:
 	.string "KALOS LEADERS$"
+SE_Text_CupGalar:
+	.string "GALAR LEADERS$"
+SE_Text_CupPaldea:
+	.string "PALDEA LEADERS$"
+SE_Text_CupAlola:
+	.string "ALOLA TRIALS$"
 SE_Text_CupChampions:
 	.string "CHAMPIONS CUP$"
 SE_Text_CupWorld:
@@ -186,7 +201,10 @@ SE_Text_PwtExplainCups:
 	.string "and champions of every region!\p"
 	.string "In the LEADERS CUPS you battle seven\n"
 	.string "gym leaders of Kanto, Johto, Hoenn,\l"
-	.string "Sinnoh or Kalos.\p"
+	.string "Sinnoh, Kalos, Galar or Paldea.\p"
+	.string "Once the trials of Alola are done,\n"
+	.string "the ALOLA TRIALS CUP gathers its\l"
+	.string "captains, kahuna and Elite Four.\p"
 	.string "The CHAMPIONS CUP gathers seven\n"
 	.string "champions.\p"
 	.string "Win three matches to take one\n"

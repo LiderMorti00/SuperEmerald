@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, HERE)
 from pwt_roster import R, EV
-from pwt_variants import REGIONAL, WORLD, CHAMPIONS_CUP, EXTRA_LEADERS
+from pwt_variants import REGIONAL, WORLD, CHAMPIONS_CUP, EXTRA_LEADERS, SPEECH as SPEECH_BY
 
 # Proper-case trainer names in dialogue and on the PWT screens (Brock, not BROCK)
 R = [(r[0], r[1].title()) + tuple(r[2:]) for r in R]
@@ -91,7 +91,7 @@ if errors:
     sys.exit('\n'.join(errors))
 
 REG = {'K': 'SE_PWT_KANTO', 'J': 'SE_PWT_JOHTO', 'H': 'SE_PWT_HOENN', 'S': 'SE_PWT_SINNOH', 'X': 'SE_PWT_KALOS', 'U': 'SE_PWT_UNOVA',
-       'A': 'SE_PWT_ALOLA', 'G': 'SE_PWT_GALAR'}
+       'A': 'SE_PWT_ALOLA', 'G': 'SE_PWT_GALAR', 'P': 'SE_PWT_PALDEA'}
 RANK = {'L': 'SE_PWT_RANK_LEADER', 'E': 'SE_PWT_RANK_ELITE', 'C': 'SE_PWT_RANK_CHAMPION', 'B': 'SE_PWT_RANK_BRAIN', 'T': 'SE_PWT_RANK_TRAINER', 'G': 'SE_PWT_RANK_GUEST'}
 leader_regions = {}
 for r in R:
@@ -102,6 +102,21 @@ for r in R:
         assert r[0] in REGIONAL, 'leader without a regional team: ' + r[0]
 for k in REGIONAL:
     assert leader_regions[k], 'regional team for a non-leader: ' + k
+
+EC = set(re.findall(r'\b(EC_WORD_[A-Z0-9_]+)\b', open(os.path.join(ROOT, 'include/constants/easy_chat.h')).read()))
+def speech(key):
+    if key not in SPEECH_BY:
+        return SPEECH
+    out = []
+    for line in SPEECH_BY[key]:
+        assert len(line) == 6, key
+        words = ['EC_EMPTY_WORD' if w == 'EMPTY' else 'EC_WORD_' + w for w in line]
+        for w in words:
+            assert w == 'EC_EMPTY_WORD' or w in EC, (key, w)
+        out.append(', '.join(words))
+    return tuple(out)
+for k in SPEECH_BY:
+    assert k in KEYS, k
 
 SPEECH = ('EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL',
           'EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD',
@@ -125,7 +140,7 @@ def trainers(name, comment, sets):
         s += ('    [SE_PWT_TRAINER_%s] = {\n        .facilityClass = FACILITY_CLASS_SE_%s,\n        .trainerName = _("%s"),\n'
               '        .speechBefore = {%s},\n        .speechWin = {%s},\n        .speechLose = {%s},\n'
               '        .monSet = (const u16[]){%s, 0xFFFF}\n    },\n') % (
-            r[0], r[0], r[1][:7], SPEECH[0], SPEECH[1], SPEECH[2], ', '.join(map(str, sets.get(r[0], base[r[0]]))))
+            r[0], r[0], r[1][:7], speech(r[0])[0], speech(r[0])[1], speech(r[0])[2], ', '.join(map(str, sets.get(r[0], base[r[0]]))))
     return s + '};\n\n'
 
 o += trainers('gSEPwtTrainers', 'CHAMPIONS CUP and default teams (leaders: World Leaders teams; champions: Champions teams)', {})
@@ -133,13 +148,12 @@ o += trainers('gSEPwtTrainersRegional', 'Regional LEADERS cups: the leaders brin
 o += trainers('gSEPwtTrainersWorld', 'WORLD CUP: the champions bring their World team', world)
 o += 'const u8 *const gSEPwtNames[] =\n{\n' + ''.join('    [SE_PWT_TRAINER_%s] = COMPOUND_STRING("%s"),\n' % (r[0], r[1]) for r in R) + '};\n\n'
 o += 'const u16 gSEPwtGfx[] =\n{\n' + ''.join('    [SE_PWT_TRAINER_%s] = OBJ_EVENT_GFX_%s,\n' % (r[0], r[3]) for r in R) + '};\n\n'
-o += 'const u8 gSEPwtRegions[] =\n{\n' + ''.join('    [SE_PWT_TRAINER_%s] = %s,\n' % (r[0], ' | '.join('(1 << %s)' % REG[c] for c in r[5])) for r in R) + '};\n\n'
+o += 'const u16 gSEPwtRegions[] =\n{\n' + ''.join('    [SE_PWT_TRAINER_%s] = %s,\n' % (r[0], ' | '.join('(1 << %s)' % REG[c] for c in r[5])) for r in R) + '};\n\n'
 o += 'const u8 gSEPwtRanks[] =\n{\n' + ''.join('    [SE_PWT_TRAINER_%s] = %s,\n' % (r[0], RANK[r[6]]) for r in R) + '};\n\n'
-o += '// Regions where the trainer is a gym leader (regional LEADERS cups)\nconst u8 gSEPwtLeaderRegions[SE_PWT_TRAINERS_COUNT] =\n{\n'
+o += '// Regions where the trainer is a gym leader (regional LEADERS cups)\nconst u16 gSEPwtLeaderRegions[SE_PWT_TRAINERS_COUNT] =\n{\n'
 o += ''.join('    [SE_PWT_TRAINER_%s] = %s,\n' % (k, ' | '.join('(1 << %s)' % REG[c] for c in leader_regions[k])) for k in KEYS if leader_regions[k]) + '};\n\n'
 o += '// The champions of the CHAMPIONS CUP\nconst bool8 gSEPwtInChampionsCup[SE_PWT_TRAINERS_COUNT] =\n{\n'
 o += ''.join('    [SE_PWT_TRAINER_%s] = TRUE,\n' % k for k in CHAMPIONS_CUP) + '};\n'
-o = o.replace('\n};\n\nconst u8 gSEPwtLeaderRegions', '\n};\n\nconst u8 gSEPwtLeaderRegions')
 out = os.path.join(ROOT, 'src/data/battle_frontier/se_pwt.h')
 if not os.path.exists(out) or open(out).read() != o:
     open(out, 'w').write(o)
