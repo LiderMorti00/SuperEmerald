@@ -3925,3 +3925,11 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
 - The summit's vents now light during the demonstration and as each correct input is made. A mistake or the end of the demonstration extinguishes them. The map load script reconstructs the saved or completed pattern without changing collision or elevation. The new lit metatile reuses the existing fire graphic.
 - The combined bike description fits in the Bag and Shop. The save size tests now pin the intentional current layouts, with the existing migration tests continuing to cover older pockets. Save structures are unchanged in this pass.
 - The ROM compiled with CRC32 8D390A48. The 111 SE tests passed. The project checker reported zero problems. The static script audit covered 5,137 entry points.
+
+## Pass 44 — Wild encounters and Sinnoh daily sightings
+
+- Great Marsh binoculars now select an actual species from the target area's current land table. The report stays consistent within each time band and can reflect nocturnal species.
+- The Trophy Garden's featured encounter requires Backlot's daily flag. After the date rolls over, the regular table applies until the next announcement.
+- Fishing checks that a map has an encounter header before reading it. Sweet Scent only starts a battle once a Pokémon has been generated. The land table in Violet City, which has grass and only empty slots, is covered by a regression test.
+- If the second generation in a wild double battle fails, the first Pokémon remains available for a single battle. The check covers the Repel case.
+- ROM CRC32 30E041ED. The 116 SE tests passed. The project checker reported zero problems. The static script audit walked 5,137 entry scripts.

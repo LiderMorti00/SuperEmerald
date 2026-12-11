@@ -194,7 +194,7 @@ void SinnohTrophyGardenPick(void)
 u16 SinnohTrophyGardenOverride(void)
 {
     u16 sp = VarGet(VAR_SN_TROPHY_SPECIES);
-    if (sp == SPECIES_NONE
+    if (!FlagGet(FLAG_DAILY_SN_TROPHY) || sp == SPECIES_NONE
      || gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_TROPHY_GARDEN_SINNOH)
      || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_TROPHY_GARDEN_SINNOH))
         return SPECIES_NONE;
@@ -273,17 +273,6 @@ void SinnohHoneyAdvanceDay(void)
         VarSet(VAR_SN_HONEY_READY + i, VarGet(VAR_SN_HONEY_READY + i) | VarGet(VAR_SN_HONEY_PENDING + i));
         VarSet(VAR_SN_HONEY_PENDING + i, 0);
     }
-}
-
-// Prismáticos del Gran Pantano: Pokémon que se ve hoy, en STR_VAR_1.
-static const u16 sMarshMons[] = {
-    SPECIES_BIBAREL, SPECIES_QUAGSIRE, SPECIES_WOOPER, SPECIES_SKORUPI, SPECIES_CARNIVINE, SPECIES_CROAGUNK,
-    SPECIES_YANMA, SPECIES_TANGELA, SPECIES_GULPIN, SPECIES_KECLEON, SPECIES_SHROOMISH, SPECIES_ARBOK,
-    SPECIES_EXEGGCUTE, SPECIES_TOXICROAK, SPECIES_DRAPION, SPECIES_STARAVIA, SPECIES_ROSELIA, SPECIES_MARILL,
-};
-void SinnohMarshBinoculars(void)
-{
-    StringCopy(gStringVar1, GetSpeciesName(sMarshMons[(VarGet(VAR_DAYS) * 5 + Random() % 3) % ARRAY_COUNT(sMarshMons)]));
 }
 
 // VAR_RESULT = día de la semana (0-6) según el contador de días.

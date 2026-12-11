@@ -226,15 +226,24 @@ PastoriaCity_GreatMarshGate_Text_SNFirst::
 PastoriaCity_GreatMarshGate_EventScript_SNBinoculars::
 	lockall
 	msgbox PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T1, MSGBOX_DEFAULT
-	special SinnohMarshBinoculars
+	specialvar VAR_RESULT, SinnohMarshBinoculars
+	goto_if_eq VAR_RESULT, SPECIES_NONE, PastoriaCity_GreatMarshGate_EventScript_SNBinocularsEmpty
 	msgbox PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T2, MSGBOX_DEFAULT
 	releaseall
 	end
 
+PastoriaCity_GreatMarshGate_EventScript_SNBinocularsEmpty::
+	msgbox PastoriaCity_GreatMarshGate_Text_SNBinocularsEmpty, MSGBOX_DEFAULT
+	releaseall
+	end
+
+PastoriaCity_GreatMarshGate_Text_SNBinocularsEmpty::
+	.string "No wild Pokémon in sight yet.$"
+
 PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T2::
 	.string "{PLAYER} looked through the\n"
 	.string "binoculars… A wild {STR_VAR_1} can be\l"
-	.string "seen in the Great Marsh today!$"
+	.string "seen in the Great Marsh right now!$"
 
 PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T1::
 	.string "Use a pair of binoculars to look out\n"

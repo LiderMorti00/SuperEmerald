@@ -23,6 +23,7 @@
 #include "roamer.h"
 #include "safari_zone.h"
 #include "script.h"
+#include "string_util.h"
 #include "tv.h"
 #include "wild_encounter.h"
 #include "battle_debug.h"
@@ -447,7 +448,7 @@ static u32 SE_GetPalParkArea(void)
     return 0;
 }
 
-u16 GetCurrentMapWildMonHeaderId(void)
+static u16 GetMapWildMonHeaderId(u16 map, bool32 isSinnoh)
 {
     u16 i;
 
@@ -457,11 +458,9 @@ u16 GetCurrentMapWildMonHeaderId(void)
         if (wildHeader->mapGroup == MAP_GROUP(MAP_UNDEFINED))
             break;
 
-        if (gWildMonHeaders[i].mapGroup == gSaveBlock1Ptr->location.mapGroup &&
-            gWildMonHeaders[i].mapNum == gSaveBlock1Ptr->location.mapNum)
+        if (wildHeader->mapGroup == MAP_GROUP(map) && wildHeader->mapNum == MAP_NUM(map))
         {
-            if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ALTERING_CAVE) &&
-                gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ALTERING_CAVE))
+            if (map == MAP_ALTERING_CAVE)
             {
                 u16 alteringCaveId = VarGet(VAR_ALTERING_CAVE_WILD_SET);
                 if (alteringCaveId >= NUM_ALTERING_CAVE_TABLES)
@@ -469,17 +468,15 @@ u16 GetCurrentMapWildMonHeaderId(void)
 
                 i += alteringCaveId;
             }
-            else if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_PAL_PARK_SINNOH) &&
-                     gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_PAL_PARK_SINNOH))
+            else if (map == MAP_PAL_PARK_SINNOH)
             {
                 i += SE_GetPalParkArea();
             }
             // Super Emerald: some Sinnoh maps have a second table right after the first
             // (*_PostLeague_Sinnoh: the same slots plus species added after the League).
-            else if (FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED)
+            else if (isSinnoh && FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED)
                   && gWildMonHeaders[i + 1].mapGroup == gWildMonHeaders[i].mapGroup
-                  && gWildMonHeaders[i + 1].mapNum == gWildMonHeaders[i].mapNum
-                  && IsInSinnoh())
+                  && gWildMonHeaders[i + 1].mapNum == gWildMonHeaders[i].mapNum)
             {
                 i++;
             }
@@ -491,12 +488,18 @@ u16 GetCurrentMapWildMonHeaderId(void)
     return HEADER_NONE;
 }
 
+u16 GetCurrentMapWildMonHeaderId(void)
+{
+    u16 map = ((u8)gSaveBlock1Ptr->location.mapGroup << 8) | (u8)gSaveBlock1Ptr->location.mapNum;
+    return GetMapWildMonHeaderId(map, IsInSinnoh());
+}
+
 enum TimeOfDay GetTimeOfDayForEncounters(u32 headerId, enum WildPokemonArea area)
 {
     const struct WildPokemonInfo *wildMonInfo;
     enum TimeOfDay timeOfDay = GetTimeOfDay();
 
-    if (!OW_TIME_OF_DAY_ENCOUNTERS)
+    if (!OW_TIME_OF_DAY_ENCOUNTERS || headerId == HEADER_NONE)
         return TIME_OF_DAY_DEFAULT;
 
     if (InBattlePike() || CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
@@ -556,6 +559,9 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
     u8 wildMonIndex = 0;
     u8 level;
 
+    if (wildMonInfo == NULL)
+        return FALSE;
+
     switch (area)
     {
     case WILD_AREA_LAND:
@@ -610,11 +616,25 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
     if (gMapHeader.mapLayoutId != LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS && flags & WILD_CHECK_KEEN_EYE && !IsAbilityAllowingEncounter(level))
         return FALSE;
 
-    if (area == WILD_AREA_LAND && SinnohTrophyGardenOverride() != SPECIES_NONE) // Super Emerald: Trophy Garden's daily Pokémon
-        CreateWildMon(VarGet(VAR_SN_TROPHY_SPECIES), level);
-    else
-        CreateWildMon(wildMonInfo->wildPokemon[wildMonIndex].species, level);
+    enum Species dailySpecies = area == WILD_AREA_LAND ? SinnohTrophyGardenOverride() : SPECIES_NONE;
+    CreateWildMon(dailySpecies != SPECIES_NONE ? dailySpecies : wildMonInfo->wildPokemon[wildMonIndex].species, level);
     return TRUE;
+}
+
+static void StartGeneratedWildBattle(const struct WildPokemonInfo *wildMonInfo, enum WildPokemonArea area, u8 secondMonFlags)
+{
+    if (TryDoDoubleWildBattle())
+    {
+        struct Pokemon first = gParties[B_TRAINER_OPPONENT_A][0];
+        if (TryGenerateWildMon(wildMonInfo, area, secondMonFlags))
+        {
+            gParties[B_TRAINER_OPPONENT_A][1] = first;
+            BattleSetup_StartDoubleWildBattle();
+            return;
+        }
+    }
+
+    BattleSetup_StartWildBattle();
 }
 
 static u16 GenerateFishingWildMon(const struct WildPokemonInfo *wildMonInfo, u8 rod)
@@ -779,19 +799,10 @@ bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
                 }
 
                 // try a regular wild land encounter
-                if (TryGenerateWildMon(gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo, WILD_AREA_LAND, WILD_CHECK_REPEL | WILD_CHECK_KEEN_EYE) == TRUE)
+                const struct WildPokemonInfo *land = gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo;
+                if (TryGenerateWildMon(land, WILD_AREA_LAND, WILD_CHECK_REPEL | WILD_CHECK_KEEN_EYE))
                 {
-                    if (TryDoDoubleWildBattle())
-                    {
-                        struct Pokemon mon1 = gParties[B_TRAINER_OPPONENT_A][0];
-                        TryGenerateWildMon(gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo, WILD_AREA_LAND, WILD_CHECK_KEEN_EYE);
-                        gParties[B_TRAINER_OPPONENT_A][1] = mon1;
-                        BattleSetup_StartDoubleWildBattle();
-                    }
-                    else
-                    {
-                        BattleSetup_StartWildBattle();
-                    }
+                    StartGeneratedWildBattle(land, WILD_AREA_LAND, WILD_CHECK_KEEN_EYE);
                     return TRUE;
                 }
 
@@ -823,20 +834,11 @@ bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
             }
             else // try a regular surfing encounter
             {
-                if (TryGenerateWildMon(gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo, WILD_AREA_WATER, WILD_CHECK_REPEL | WILD_CHECK_KEEN_EYE) == TRUE)
+                const struct WildPokemonInfo *water = gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo;
+                if (TryGenerateWildMon(water, WILD_AREA_WATER, WILD_CHECK_REPEL | WILD_CHECK_KEEN_EYE))
                 {
                     gIsSurfingEncounter = TRUE;
-                    if (TryDoDoubleWildBattle())
-                    {
-                        struct Pokemon mon1 = gParties[B_TRAINER_OPPONENT_A][0];
-                        TryGenerateWildMon(gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo, WILD_AREA_WATER, WILD_CHECK_KEEN_EYE);
-                        gParties[B_TRAINER_OPPONENT_A][1] = mon1;
-                        BattleSetup_StartDoubleWildBattle();
-                    }
-                    else
-                    {
-                        BattleSetup_StartWildBattle();
-                    }
+                    StartGeneratedWildBattle(water, WILD_AREA_WATER, WILD_CHECK_KEEN_EYE);
                     return TRUE;
                 }
 
@@ -909,29 +911,9 @@ void RockSmashWildEncounter(void)
 
         const struct WildPokemonInfo *wildPokemonInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].rockSmashMonsInfo;
 
-        if (wildPokemonInfo == NULL)
-        {
-            gSpecialVar_Result = FALSE;
-        }
-        else if (TryGenerateWildMon(wildPokemonInfo, WILD_AREA_ROCKS, WILD_CHECK_REPEL | WILD_CHECK_KEEN_EYE) == TRUE)
-        {
-            if (TryDoDoubleWildBattle())
-            {
-                struct Pokemon mon1 = gParties[B_TRAINER_OPPONENT_A][0];
-                TryGenerateWildMon(wildPokemonInfo, WILD_AREA_ROCKS, WILD_CHECK_REPEL | WILD_CHECK_KEEN_EYE);
-                gParties[B_TRAINER_OPPONENT_A][1] = mon1;
-                BattleSetup_StartDoubleWildBattle();
-                gSpecialVar_Result = TRUE;
-            }
-            else {
-                BattleSetup_StartWildBattle();
-                gSpecialVar_Result = TRUE;
-            }
-        }
-        else
-        {
-            gSpecialVar_Result = FALSE;
-        }
+        gSpecialVar_Result = TryGenerateWildMon(wildPokemonInfo, WILD_AREA_ROCKS, WILD_CHECK_REPEL | WILD_CHECK_KEEN_EYE);
+        if (gSpecialVar_Result)
+            StartGeneratedWildBattle(wildPokemonInfo, WILD_AREA_ROCKS, WILD_CHECK_REPEL | WILD_CHECK_KEEN_EYE);
     }
     else
     {
@@ -989,10 +971,9 @@ bool8 SweetScentWildEncounter(void)
                 return TRUE;
             }
 
-            if (DoMassOutbreakEncounterTest() == TRUE)
-                SetUpMassOutbreakEncounter(0);
-            else
-                TryGenerateWildMon(gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo, WILD_AREA_LAND, 0);
+            if (!(DoMassOutbreakEncounterTest() && SetUpMassOutbreakEncounter(0))
+             && !TryGenerateWildMon(gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo, WILD_AREA_LAND, 0))
+                return FALSE;
 
             BattleSetup_StartWildBattle();
             return TRUE;
@@ -1012,7 +993,8 @@ bool8 SweetScentWildEncounter(void)
                 return TRUE;
             }
 
-            TryGenerateWildMon(gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo, WILD_AREA_WATER, 0);
+            if (!TryGenerateWildMon(gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo, WILD_AREA_WATER, 0))
+                return FALSE;
             BattleSetup_StartWildBattle();
             return TRUE;
         }
@@ -1021,15 +1003,32 @@ bool8 SweetScentWildEncounter(void)
     return FALSE;
 }
 
+u16 SinnohMarshBinoculars(void)
+{
+    u16 headerId = GetMapWildMonHeaderId(MAP_GREAT_MARSH_SINNOH, TRUE);
+    if (headerId == HEADER_NONE)
+        return SPECIES_NONE;
+
+    enum TimeOfDay time = GetTimeOfDayForEncounters(headerId, WILD_AREA_LAND);
+    const struct WildPokemonInfo *land = gWildMonHeaders[headerId].encounterTypes[time].landMonsInfo;
+    if (land == NULL)
+        return SPECIES_NONE;
+
+    u32 slot = (VarGet(VAR_DAYS) * 5u + time) % NUM_LAND_MONS_ENCOUNTER_SLOTS;
+    u16 species = land->wildPokemon[slot].species;
+    if (species != SPECIES_NONE)
+        StringCopy(gStringVar1, GetSpeciesName(species));
+    return species;
+}
+
 bool8 DoesCurrentMapHaveFishingMons(void)
 {
     u32 headerId = GetCurrentMapWildMonHeaderId();
-    enum TimeOfDay timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_FISHING);
-
-    if (headerId != HEADER_NONE && gWildMonHeaders[headerId].encounterTypes[timeOfDay].fishingMonsInfo != NULL)
-        return TRUE;
-    else
+    if (headerId == HEADER_NONE)
         return FALSE;
+
+    enum TimeOfDay timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_FISHING);
+    return gWildMonHeaders[headerId].encounterTypes[timeOfDay].fishingMonsInfo != NULL;
 }
 
 void FishingWildEncounter(u8 rod)

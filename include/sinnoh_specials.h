@@ -12,7 +12,7 @@ void SinnohPartyHasSpecies(void);
 void SinnohTrophyGardenPick(void);
 u16 SinnohTrophyGardenOverride(void);
 void SinnohHoneyTreeMon(void);
-void SinnohMarshBinoculars(void);
+u16 SinnohMarshBinoculars(void);
 void SinnohHoneyState(void);
 void SinnohHoneySlather(void);
 void SinnohHoneyClear(void);
