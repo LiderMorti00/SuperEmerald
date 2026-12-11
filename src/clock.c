@@ -12,6 +12,7 @@
 #include "pokerus.h"
 #include "random.h"
 #include "rtc.h"
+#include "sinnoh_specials.h"
 #include "time_events.h"
 #include "tv.h"
 #include "wallclock.h"
@@ -64,6 +65,8 @@ void DoDailyEvents(u32 daysSince)
     u32 i;
     ClearDailyFlags();
     UpdateDailySeed();
+    VarSet(VAR_SN_NEWSPRESS_SPECIES, SPECIES_NONE);
+    SinnohHoneyAdvanceDay();
     UpdateMassOutbreakDaysLeft(daysSince);
     UpdateDewfordTrendPerDay(daysSince);
     UpdateTVShowsPerDay(daysSince);

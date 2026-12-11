@@ -3745,3 +3745,41 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
 - Hau checks for the Z-Power Ring before offering the first practice battle. He directs the player to Kukui when the ring is missing. A Pokémon with a matching damaging move must be conscious and have PP left for that move.
 - Lusamine acknowledges a caught Nihilego at Cape Brink and continues to give hints about the other Ultra Beasts. Her optional battle and reward remain available.
 - Checks: ROM compiled (98.96%, CRC32 CB2C799C), project audit 0 problems, `make check TESTS=SE` 92/92. Regression test covers pending ring, fainted holder, depleted PP and a ready teammate. The two conversations were not replayed manually.
+
+## Pass 40 — Safari Warden and post-Hoenn review
+
+- The Fuchsia Safari Warden checks for Gold Teeth in the Bag and room for the Big Nugget. The exchange consumes the teeth and records completion only after the reward is added. An already completed exchange keeps its saved state.
+- Prepared test in mGBA using the compiled script and Bag routines, with text and fanfares skipped. The pickup flag alone does not grant the reward. A full Items pocket leaves the teeth and the exchange pending. Freeing space allows the player to get exactly one Big Nugget. ROM CRC32 C42115B1. The project checker reported zero problems and all 92 SE tests passed.
+- Repository-wide static coverage included 5,122 map script entry points, 1,579 maps, 4,546 warps, 9,014 object placements and 590 hidden items. The manual review focused on post-Hoenn progression, retryable ferry passes, Kanto and Sevii quest state, and the four Pokémon Mansion Hotel floors and Cinnabar's other maps. All 26 hotel warps had valid configured destination indices. Static coverage did not include a continuous playthrough.
+
+### Findings from this pass
+
+- **Hotel cellar and third floor.** The cook and Agatha direct the player to Victini even if the player visited Kanto first and has yet to beat the Sinnoh League. After capture, the cook updates his dialogue, but Agatha keeps pointing to the cellar. See `PokemonMansion_B1F_Frlg/scripts.inc`, `PokemonMansion_3F_Frlg/scripts.inc` and `SE_ShouldHideLegend` in `src/se_zquest.c`.
+- **Hotel terrace rotation.** On continuing after a date change, the RTC updates the daily seed and clears daily battle flags. The saved map loads with the previous guest selection because the draw runs at the map transition. If the player battles a saved guest before leaving the floor and returning, the guest drawn for the new day can inherit the spent battle for that terrace slot. This path was traced in `src/clock.c`, `src/overworld.c`, `src/fieldmap.c`, the 2F map scripts and `src/se_hotel.c`. A full two-day save and reload in mGBA remains to be run.
+- **Hidden Sinnoh items.** The map and collision data show no ordinary adjacent approach to the following items. Coordinates are zero-based. In-game collection attempts remain to be run.
+
+| Map | Item | Coordinates |
+|---|---|---|
+| Old Chateau dining room | Honey ×3 | (2, 0) |
+| Resort Area | Thunder Stone | (34, 16) |
+| Eterna Forest | Insect Plate | (70, 1) |
+| Route 210 North | Meadow Plate | (45, 3) |
+| Route 214 | Big Mushroom | (32, 40) |
+
+- Further collision candidates were found in Sunyshore City (Zap Plate), Route 208 (Star Piece) and Mt. Coronet 1F North (Energy Powder and Nugget). Verify interactions and access in mGBA before relocating these. The already reported Stark Mountain Ultra Ball remains a map edit for the user.
+
+## Pass 41 — Victini and rotating NPCs
+
+- Agatha and the cellar cook now match Victini's three encounter states. Before the Sinnoh League they continue with hotel dialogue. Once Victini appears, they give the cellar hint. After capture, they acknowledge that the guest is gone.
+- The hotel, Saffron Dojo and Valor Lakefront restaurant now populate their daily rosters when entering or continuing from a save. Active saved objects pick up the freshly selected graphics before their sprites are recreated. The restaurant previously never called its graphics setup, so its visible diners could disagree with the trainers picked for a table.
+- If the date changes while the player stays in one of these rooms, the NPCs direct the player to leave and return for the new roster. A stale hotel battle cannot consume a new day's slot. Returning on the same day preserves each venue's existing battle limits.
+- Prepared checks in mGBA exercised the compiled dialogue branches for all three Victini states and the changeover dialogue at all three venues. Four automated regressions exercise map-load roster and sprite refresh and the hotel's battle flags. All 96 SE tests passed. The project checker reported zero problems. ROM CRC32 BACF6A41.
+- The follow-up repeated the 5,122-entry script scan and screened the 3,205 warps in the imported Johto, Kanto, Sevii and Sinnoh map families for enclosed tiles. The flagged doors included scripted or one-way League and Trainer Tower transitions, dynamic or dummy exits, and elevator entries. No additional progression block was confirmed in that check.
+- Object placements are left for the map-editing pass. In Porymap the additional coordinates are `SunyshoreCity_sinnoh` (63, 50), `Route208_sinnoh` (5, 15), `MtCoronet_1F_North_Room1_sinnoh` (8, 35) and (16, 50), and `StarkMountain_Room2_West_sinnoh` (18, 74).
+
+## Pass 42 — Item payments and daily Sinnoh activities
+
+- Bag removal subtracts the outstanding cost from each stack. Previously it attempted to subtract the original cost from every matching stack, so a charge of three Red Shards from stacks of two and five could consume five. An unaffordable payment still leaves every stack intact.
+- The Solaceon News Press keeps the first species requested that day, even if the player sees new Pokémon, leaves the area or saves and continues. The daily rollover clears the request.
+- All 21 honey tree scripts now track individual trees. Slathering another tree preserves earlier ones. Daily rollover makes the pending trees ready, and triggering an encounter clears that tree only. An older save's pending tree is recovered when revisited.
+- Regression tests cover payment across stacks, the news request's daily reset and independent honey trees, including legacy save state. Hidden item coordinates from passes 40 and 41 are unchanged here.

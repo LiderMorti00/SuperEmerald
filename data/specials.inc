@@ -702,7 +702,7 @@ gSpecials::
 	def_special SinnohTrophyGardenPick
 	def_special SinnohHoneyTreeMon
 	def_special SinnohMarshBinoculars
-	def_special SinnohHoneyReady
+	def_special SinnohHoneyState
 	def_special SinnohHoneySlather
 	def_special SinnohDayOfWeek
 	def_special SinnohBattlegroundSelect
@@ -737,3 +737,4 @@ gSpecials::
 	def_special SE_QuickFly
 	def_special SeBufferStarterMegaStone
 	def_special SeShipRouteOpen
+	def_special SinnohHoneyClear

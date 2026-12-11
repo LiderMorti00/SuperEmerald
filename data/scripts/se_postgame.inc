@@ -1060,7 +1060,7 @@ SE_Text_SeaCottageBillAfterPass:
 @ ---------------------------------------------------------------------------
 @ Saffron City Dojo: four Gym Leaders of Kanto and Johto come to train each day
 @ (after the Kanto League rematch). Each one can be battled once a day, with the rematch team.
-SE_SaffronDojo_OnTransition::
+SE_SaffronDojo_OnLoad::
 	special SE_DojoSelectLeaders
 	end
 
@@ -1089,6 +1089,7 @@ SE_EventScript_DojoSlot3::
 	goto SE_EventScript_DojoLeader
 
 SE_EventScript_DojoLeader::
+	goto_if_ne VAR_TEMP_8, VAR_DAYS, SE_EventScript_DojoChangeover
 	switch VAR_0x8008
 	case 0, SE_EventScript_DojoBrock
 	case 1, SE_EventScript_DojoMisty
@@ -1108,6 +1109,16 @@ SE_EventScript_DojoLeader::
 	case 15, SE_EventScript_DojoClair
 	release
 	end
+
+SE_EventScript_DojoChangeover::
+	msgbox SE_Text_DojoChangeover, MSGBOX_DEFAULT
+	release
+	end
+
+SE_Text_DojoChangeover::
+	.string "My training for the day is done.\n"
+	.string "Step outside and come back to meet\l"
+	.string "today's group.$"
 
 SE_EventScript_DojoBrock::
 	goto_if_set FLAG_DAILY_SE_DOJO_BROCK, SE_EventScript_DojoDoneToday

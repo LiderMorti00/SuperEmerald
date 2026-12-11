@@ -1,5 +1,6 @@
 #include "global.h"
 #include "event_data.h"
+#include "event_object_movement.h"
 #include "pokemon.h"
 #include "pokedex.h"
 #include "constants/pokedex.h"
@@ -142,16 +143,26 @@ void SinnohNewsPressPick(void)
 {
     u16 seen[HOENN_DEX_COUNT];
     u32 count = 0;
-    for (u32 i = 1; i < HOENN_DEX_COUNT; i++)
+    u16 species = VarGet(VAR_SN_NEWSPRESS_SPECIES);
+
+    if (species > SPECIES_NONE && species < NUM_SPECIES)
+    {
+        gSpecialVar_0x8004 = species;
+        return;
+    }
+
+    for (u32 i = 1; i <= HOENN_DEX_COUNT; i++)
     {
         u16 nat = HoennToNationalOrder(i);
         if (GetSetPokedexFlag(nat, FLAG_GET_SEEN))
             seen[count++] = NationalPokedexNumToSpecies(nat);
     }
     if (count == 0)
-        gSpecialVar_0x8004 = SPECIES_BIDOOF;
+        species = SPECIES_BIDOOF;
     else
-        gSpecialVar_0x8004 = seen[(VarGet(VAR_DAYS) * 7 + 3) % count];
+        species = seen[(VarGet(VAR_DAYS) * 7 + 3) % count];
+    VarSet(VAR_SN_NEWSPRESS_SPECIES, species);
+    gSpecialVar_0x8004 = species;
 }
 
 // VAR_RESULT = TRUE si hay un VAR_0x8004 en el equipo.
@@ -209,14 +220,59 @@ void SinnohHoneyTreeMon(void)
     StringCopy(gStringVar1, GetSpeciesName(gSpecialVar_0x8004));
 }
 
-void SinnohHoneyReady(void)
+// Tree indices in map scripts are 1-21. Each pair of variables is a bitset.
+#define HONEY_TREE_COUNT 21
+
+void SinnohHoneyState(void)
 {
-    gSpecialVar_Result = (VarGet(VAR_DAYS) != VarGet(VAR_SN_HONEY_DAY));
+    u32 tree = gSpecialVar_0x8004 - 1u;
+    gSpecialVar_Result = 0;
+    if (tree >= HONEY_TREE_COUNT)
+        return;
+
+    u16 pending = VAR_SN_HONEY_PENDING + tree / 16;
+    u16 ready = VAR_SN_HONEY_READY + tree / 16;
+    u16 bit = 1u << (tree % 16);
+
+    // Older saves stored only one tree. Recover it when the player next checks it.
+    if (VarGet(VAR_SN_HONEY_TREE) == gSpecialVar_0x8004)
+    {
+        u16 target = VarGet(VAR_DAYS) == VarGet(VAR_SN_HONEY_DAY) ? pending : ready;
+        VarSet(target, VarGet(target) | bit);
+        VarSet(VAR_SN_HONEY_TREE, 0);
+    }
+
+    if (VarGet(ready) & bit)
+        gSpecialVar_Result = 2;
+    else if (VarGet(pending) & bit)
+        gSpecialVar_Result = 1;
 }
 
 void SinnohHoneySlather(void)
 {
-    VarSet(VAR_SN_HONEY_DAY, VarGet(VAR_DAYS));
+    u32 tree = gSpecialVar_0x8004 - 1u;
+    if (tree >= HONEY_TREE_COUNT)
+        return;
+    u16 var = VAR_SN_HONEY_PENDING + tree / 16;
+    VarSet(var, VarGet(var) | (1u << (tree % 16)));
+}
+
+void SinnohHoneyClear(void)
+{
+    u32 tree = gSpecialVar_0x8004 - 1u;
+    if (tree >= HONEY_TREE_COUNT)
+        return;
+    u16 var = VAR_SN_HONEY_READY + tree / 16;
+    VarSet(var, VarGet(var) & ~(1u << (tree % 16)));
+}
+
+void SinnohHoneyAdvanceDay(void)
+{
+    for (u32 i = 0; i < (HONEY_TREE_COUNT + 15) / 16; i++)
+    {
+        VarSet(VAR_SN_HONEY_READY + i, VarGet(VAR_SN_HONEY_READY + i) | VarGet(VAR_SN_HONEY_PENDING + i));
+        VarSet(VAR_SN_HONEY_PENDING + i, 0);
+    }
 }
 
 // Prismáticos del Gran Pantano: Pokémon que se ve hoy, en STR_VAR_1.
@@ -453,6 +509,8 @@ void SinnohRestaurantSetup(void)
         VarSet(VAR_OBJ_GFX_ID_0 + 2 * i, sRestaurantGfx[tables[i]][0]);
         VarSet(VAR_OBJ_GFX_ID_0 + 2 * i + 1, sRestaurantGfx[tables[i]][1]);
     }
+    VarSet(VAR_TEMP_6, VarGet(VAR_DAYS));
+    RefreshSavedVariableObjectGraphics();
 }
 
 // VAR_RESULT = pareja sentada en la mesa VAR_0x8004
@@ -514,7 +572,11 @@ void SE_DojoSelectLeaders(void)
         VarSet(VAR_OBJ_GFX_ID_0 + i, sSEDojoLeaderGfx[leaders[i]]);
         if (!FlagGet(FLAG_SE_KANTO_CHAMPION))
             FlagSet(FLAG_TEMP_11 + i);
+        else
+            FlagClear(FLAG_TEMP_11 + i);
     }
+    VarSet(VAR_TEMP_8, VarGet(VAR_DAYS));
+    RefreshSavedVariableObjectGraphics();
 }
 
 // Super Emerald: Common_EventScript_TransferredToPC names VAR_TEMP_TRANSFERRED_SPECIES, which the

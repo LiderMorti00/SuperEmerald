@@ -458,6 +458,9 @@
 #define VAR_SE_ZQ_KUKUI_CRYSTAL       0x5063 // the crystal Kukui gave (one of the three One Island crystals)
 #define VAR_SE_PWT_FORMAT             0x5069 // Pokemon World Tournament: chosen format (SE_PWT_FORMAT_*); 0 = Standard (also for old saves)
 #define VAR_SE_FMT_CHALLENGE          0x506A // format of the Tower / Dome / PWT challenge entered (SE_PWT_FORMAT_* + 1); 0 = older save
+#define VAR_SN_NEWSPRESS_SPECIES      0x506B // Solaceon News Press request, cleared at the next daily reset
+#define VAR_SN_HONEY_PENDING          0x506C // 21 tree bits over two variables: slathered today
+#define VAR_SN_HONEY_READY            0x506E // 21 tree bits over two variables: ready to check
 #define VAR_SE_DMAX_TOWER_DATA        0x5064 // 0x5064-0x5068: Sinnoh Battle Tower Dynamax challenge records (swapped with the singles slot)
 
 #define SPECIAL_VARS_START            0x8000

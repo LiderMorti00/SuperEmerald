@@ -24,8 +24,7 @@ PokemonMansion_3F_EventScript_Agatha::
 	closemessage
 	trainerbattle_no_intro TRAINER_AGATHA_HOTEL, PokemonMansion_3F_Text_AgathaDefeat
 	msgbox PokemonMansion_3F_Text_AgathaPostBattle, MSGBOX_DEFAULT
-	release
-	end
+	goto PokemonMansion_3F_EventScript_AgathaCellarNews
 
 PokemonMansion_3F_EventScript_AgathaDecline::
 	msgbox PokemonMansion_3F_Text_AgathaDecline, MSGBOX_DEFAULT
@@ -34,6 +33,17 @@ PokemonMansion_3F_EventScript_AgathaDecline::
 
 PokemonMansion_3F_EventScript_AgathaAfter::
 	msgbox PokemonMansion_3F_Text_AgathaAfter, MSGBOX_DEFAULT
+
+PokemonMansion_3F_EventScript_AgathaCellarNews::
+	goto_if_set FLAG_SE_LEG_VICTINI, PokemonMansion_3F_EventScript_AgathaVictiniCaught
+	goto_if_unset FLAG_SE_SINNOH_LEAGUE_CLEARED, PokemonMansion_3F_EventScript_AgathaDone
+	msgbox PokemonMansion_3F_Text_AgathaVictiniHint, MSGBOX_DEFAULT
+	goto PokemonMansion_3F_EventScript_AgathaDone
+
+PokemonMansion_3F_EventScript_AgathaVictiniCaught::
+	msgbox PokemonMansion_3F_Text_AgathaVictiniCaught, MSGBOX_DEFAULT
+
+PokemonMansion_3F_EventScript_AgathaDone::
 	release
 	end
 
@@ -126,7 +136,9 @@ PokemonMansion_3F_Text_AgathaDefeat::
 
 PokemonMansion_3F_Text_AgathaPostBattle::
 	.string "That was the most fun I've had\n"
-	.string "since we laid the last brick.\p"
+	.string "since we laid the last brick.$"
+
+PokemonMansion_3F_Text_AgathaVictiniHint::
 	.string "By the way, a little guest lives in\n"
 	.string "our cellar, and nobody checked it in.\p"
 	.string "It appeared while we rebuilt. Since\n"
@@ -136,9 +148,11 @@ PokemonMansion_3F_Text_AgathaPostBattle::
 
 PokemonMansion_3F_Text_AgathaAfter::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The guests love you, you\n"
-	.string "know. Stay as long as you like.\p"
-	.string "And don't forget our little guest\n"
-	.string "in the cellar, near the storeroom.$"
+	.string "know. Stay as long as you like.$"
+
+PokemonMansion_3F_Text_AgathaVictiniCaught::
+	.string "Take good care of our little guest.\n"
+	.string "You're both welcome here anytime.$"
 
 PokemonMansion_3F_Text_AgathaMaid::
 	.string "Madam Agatha's room is just here.\p"

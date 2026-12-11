@@ -87,3 +87,19 @@ TEST("SE bag: 64 different key items fit")
     EXPECT_EQ(n, SE_BAG_KEYITEMS_COUNT);
     ClearBag();
 }
+
+TEST("SE bag: removing a cost across two stacks only removes the requested amount")
+{
+    struct BagPocket *pocket = &gBagPockets[POCKET_ITEMS];
+
+    ClearBag();
+    BagPocket_SetSlotItemIdAndCount(pocket, 0, ITEM_RED_SHARD, 2);
+    BagPocket_SetSlotItemIdAndCount(pocket, 1, ITEM_RED_SHARD, 5);
+
+    EXPECT(!RemoveBagItem(ITEM_RED_SHARD, 8));
+    EXPECT(CheckBagHasItem(ITEM_RED_SHARD, 7));
+    EXPECT(RemoveBagItem(ITEM_RED_SHARD, 3));
+    EXPECT(CheckBagHasItem(ITEM_RED_SHARD, 4));
+    EXPECT(!CheckBagHasItem(ITEM_RED_SHARD, 5));
+    ClearBag();
+}

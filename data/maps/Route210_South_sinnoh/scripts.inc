@@ -204,15 +204,17 @@ Route210_South_Text_PtSign2::
 
 Route210_South_sinnoh_EventScript_SNHoneyTree::
 	lock
-	goto_if_ne VAR_SN_HONEY_TREE, 7, Route210_South_sinnoh_EventScript_SNHoneyTree_Fresh
-	special SinnohHoneyReady
-	goto_if_eq VAR_RESULT, TRUE, Route210_South_sinnoh_EventScript_SNHoneyTree_Battle
+	setvar VAR_0x8004, 7
+	special SinnohHoneyState
+	goto_if_eq VAR_RESULT, 0, Route210_South_sinnoh_EventScript_SNHoneyTree_Fresh
+	goto_if_eq VAR_RESULT, 2, Route210_South_sinnoh_EventScript_SNHoneyTree_Battle
 	msgbox SN_HoneyTree_Text_Wait, MSGBOX_DEFAULT
 	release
 	end
 
 Route210_South_sinnoh_EventScript_SNHoneyTree_Battle::
-	setvar VAR_SN_HONEY_TREE, 0
+	setvar VAR_0x8004, 7
+	special SinnohHoneyClear
 	setwildbattle SPECIES_WURMPLE, 5
 	special SinnohHoneyTreeMon
 	msgbox SN_HoneyTree_Text_Mon, MSGBOX_DEFAULT
@@ -232,7 +234,7 @@ Route210_South_sinnoh_EventScript_SNHoneyTree_Fresh::
 	msgbox SN_HoneyTree_Text_Ask, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route210_South_sinnoh_EventScript_SNHoneyTree_End
 	removeitem ITEM_HONEY
-	setvar VAR_SN_HONEY_TREE, 7
+	setvar VAR_0x8004, 7
 	special SinnohHoneySlather
 	msgbox SN_HoneyTree_Text_Done, MSGBOX_DEFAULT
 	goto Route210_South_sinnoh_EventScript_SNHoneyTree_End

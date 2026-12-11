@@ -3519,6 +3519,22 @@ static void SetObjectEventDynamicGraphicsId(struct ObjectEvent *objectEvent)
         objectEvent->graphicsId = VarGetObjectEventGraphicsId(objectEvent->graphicsId - OBJ_EVENT_GFX_VARS);
 }
 
+// Map load can change a graphics variable before the saved sprites are rebuilt.
+void RefreshSavedVariableObjectGraphics(void)
+{
+    const struct WarpData *location = &gSaveBlock1Ptr->location;
+
+    for (u32 i = 0; i < gMapHeader.events->objectEventCount; i++)
+    {
+        const struct ObjectEventTemplate *template = &gMapHeader.events->objectEvents[i];
+        u8 objectEventId;
+        if (template->graphicsId >= OBJ_EVENT_GFX_VARS
+         && template->graphicsId <= OBJ_EVENT_GFX_VAR_F
+         && !TryGetObjectEventIdByLocalIdAndMap(template->localId, location->mapNum, location->mapGroup, &objectEventId))
+            gObjectEvents[objectEventId].graphicsId = VarGetObjectEventGraphicsId(template->graphicsId - OBJ_EVENT_GFX_VARS);
+    }
+}
+
 void SetObjectInvisibility(u8 localId, u8 mapNum, u8 mapGroup, bool8 invisible)
 {
     u8 objectEventId;

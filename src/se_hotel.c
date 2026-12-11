@@ -1,5 +1,6 @@
 #include "global.h"
 #include "event_data.h"
+#include "event_object_movement.h"
 #include "constants/event_objects.h"
 #include "constants/flags.h"
 #include "constants/opponents.h"
@@ -66,6 +67,9 @@ void SE_HotelSelectGuests(void)
         VarSet(VAR_TEMP_1 + i, guest);
         VarSet(VAR_OBJ_GFX_ID_0 + i, sSEHotelGuestGfx[guest]);
     }
+    VarSet(VAR_TEMP_6, VarGet(VAR_DAYS));
+
+    RefreshSavedVariableObjectGraphics();
 }
 
 // In: VAR_0x8009 = slot (0-4). VAR_RESULT = TRUE if that guest was battled today.
@@ -76,5 +80,6 @@ void SE_HotelGuestBattledToday(void)
 
 void SE_HotelGuestSetBattled(void)
 {
-    FlagSet(FLAG_DAILY_SE_HOTEL_GUEST_0 + gSpecialVar_0x8009);
+    if (VarGet(VAR_TEMP_6) == VarGet(VAR_DAYS))
+        FlagSet(FLAG_DAILY_SE_HOTEL_GUEST_0 + gSpecialVar_0x8009);
 }

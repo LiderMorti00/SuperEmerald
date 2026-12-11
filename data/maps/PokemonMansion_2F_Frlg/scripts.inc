@@ -1,7 +1,7 @@
 @ Super Emerald: Pokémon Mansion Hotel, first floor. Guest rooms and two terraces where guests
 @ challenge the player: different guests from different regions each day.
 PokemonMansion_2F_Frlg_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, PokemonMansion_2F_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, PokemonMansion_2F_OnLoad
 	.byte 0
 
 PokemonMansion_2F_EventScript_Statue::
@@ -110,7 +110,7 @@ PokemonMansion_2F_Text_Maid2::
 	.string "love battling. Watch your step!$"
 
 @ Terrace guests: five of the 24 hotel guests each day (src/se_hotel.c), once a day each.
-PokemonMansion_2F_OnTransition::
+PokemonMansion_2F_OnLoad::
 	special SE_HotelSelectGuests
 	end
 
@@ -150,6 +150,7 @@ PokemonMansion_2F_EventScript_GuestSlot4::
 	goto PokemonMansion_2F_EventScript_Guest
 
 PokemonMansion_2F_EventScript_Guest::
+	goto_if_ne VAR_TEMP_6, VAR_DAYS, PokemonMansion_2F_EventScript_GuestCheckout
 	special SE_HotelGuestBattledToday
 	switch VAR_0x8008
 	case 0, PokemonMansion_2F_EventScript_Guest_CHANNELER_SAKURA
@@ -178,6 +179,15 @@ PokemonMansion_2F_EventScript_Guest::
 	case 23, PokemonMansion_2F_EventScript_Guest_SCIENTIST_JACQ
 	release
 	end
+
+PokemonMansion_2F_EventScript_GuestCheckout::
+	msgbox PokemonMansion_2F_Text_GuestCheckout, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonMansion_2F_Text_GuestCheckout::
+	.string "I'm checking out. Come back to\n"
+	.string "this floor to meet today's guests.$"
 
 PokemonMansion_2F_EventScript_Guest_CHANNELER_SAKURA::
 	goto_if_eq VAR_RESULT, TRUE, PokemonMansion_2F_EventScript_GuestPost_CHANNELER_SAKURA

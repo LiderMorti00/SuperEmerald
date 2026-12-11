@@ -43,7 +43,13 @@ PokemonMansion_B1F_EventScript_CookVictini::
 	lock
 	faceplayer
 	goto_if_set FLAG_SE_LEG_VICTINI, PokemonMansion_B1F_EventScript_CookVictiniGone
+	goto_if_unset FLAG_SE_SINNOH_LEAGUE_CLEARED, PokemonMansion_B1F_EventScript_CookBeforeVictini
 	msgbox PokemonMansion_B1F_Text_CookVictini, MSGBOX_DEFAULT
+	release
+	end
+
+PokemonMansion_B1F_EventScript_CookBeforeVictini::
+	msgbox PokemonMansion_B1F_Text_CookBeforeVictini, MSGBOX_DEFAULT
 	release
 	end
 
@@ -98,6 +104,10 @@ PokemonMansion_B1F_Text_CookVictini::
 	.string "warm feeling, like after a win.\p"
 	.string "Madam Agatha says it's a good-luck\n"
 	.string "guest. Go and see, if you like.$"
+
+PokemonMansion_B1F_Text_CookBeforeVictini::
+	.string "I'm making macarons for the guests.\n"
+	.string "They always go fast upstairs!$"
 
 PokemonMansion_B1F_Text_CookVictiniGone::
 	.string "No more missing macarons since you\n"

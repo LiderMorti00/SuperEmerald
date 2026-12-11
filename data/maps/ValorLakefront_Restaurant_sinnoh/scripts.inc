@@ -1,6 +1,10 @@
 ValorLakefront_Restaurant_sinnoh_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, ValorLakefront_Restaurant_OnLoad
 	.byte 0
 
+ValorLakefront_Restaurant_OnLoad::
+	special SinnohRestaurantSetup
+	end
 
 ValorLakefront_Restaurant_EventScript_SNT0::
 	setvar VAR_0x8004, 0
@@ -8,6 +12,7 @@ ValorLakefront_Restaurant_EventScript_SNT0::
 
 ValorLakefront_Restaurant_EventScript_SNTable::
 	lockall
+	goto_if_ne VAR_TEMP_6, VAR_DAYS, ValorLakefront_Restaurant_EventScript_Changeover
 	special SinnohRestaurantCouple
 	switch VAR_RESULT
 	case 0, ValorLakefront_Restaurant_EventScript_SNC0
@@ -21,6 +26,16 @@ ValorLakefront_Restaurant_EventScript_SNTable::
 	case 8, ValorLakefront_Restaurant_EventScript_SNC8
 	releaseall
 	end
+
+ValorLakefront_Restaurant_EventScript_Changeover::
+	msgbox ValorLakefront_Restaurant_Text_Changeover, MSGBOX_DEFAULT
+	releaseall
+	end
+
+ValorLakefront_Restaurant_Text_Changeover::
+	.string "We've finished our meal.\n"
+	.string "Come back inside to meet\l"
+	.string "today's diners.$"
 
 ValorLakefront_Restaurant_EventScript_SNC8::
 	goto_if_defeated TRAINER_MARLENE_SINNOH, ValorLakefront_Restaurant_EventScript_SNC8_Done
