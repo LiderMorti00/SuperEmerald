@@ -3844,8 +3844,13 @@ void SE_ResumeChallengeFormat(void)
 {
     u32 format;
 
-    if (!SE_FormatChallengeInProgress() || SE_IsPwt())
+    if (!SE_FormatChallengeInProgress())
         return;
+    if (SE_IsPwt())
+    {
+        SE_PwtRefreshSavedMonIds();
+        return;
+    }
     format = SE_ChallengeFormat();
     if (VarGet(VAR_FRONTIER_FACILITY) == FRONTIER_FACILITY_DOME)
         SE_DomeFormatTo(format);

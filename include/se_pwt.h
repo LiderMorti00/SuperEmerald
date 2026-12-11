@@ -12,6 +12,7 @@ bool32 SE_FormatChallengeInProgress(void);
 void SE_CommitTowerChallengeFormat(void);
 void SE_CommitDomeChallengeFormat(void);
 void SE_ResumeChallengeFormat(void);
+void SE_PwtRefreshSavedMonIds(void);
 void SE_ViewTowerRecords(void);
 void SE_EndViewTowerRecords(void);
 void SE_ViewDomeRecords(void);

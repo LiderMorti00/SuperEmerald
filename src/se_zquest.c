@@ -1,5 +1,6 @@
 #include "global.h"
 #include "event_data.h"
+#include "fieldmap.h"
 #include "item.h"
 #include "pokemon.h"
 #include "battle.h"
@@ -7,10 +8,25 @@
 #include "move.h"
 #include "string_util.h"
 #include "constants/items.h"
+#include "constants/metatile_labels.h"
 #include "constants/moves.h"
 #include "constants/pokemon.h"
 
 // Super Emerald: Kukui and Burnet's expedition in Sevii (Z-Moves).
+
+void SE_ZQ_UpdateKiaweVents(void)
+{
+    static const struct Coords16 vents[] = {{6, 14}, {12, 13}, {8, 13}};
+    u16 lit = FlagGet(FLAG_SE_ZQ_KIAWE_LIT) ? ARRAY_COUNT(vents) : VarGet(VAR_TEMP_4);
+
+    for (u32 i = 0; i < ARRAY_COUNT(vents); i++)
+    {
+        s32 x = vents[i].x + MAP_OFFSET;
+        s32 y = vents[i].y + MAP_OFFSET;
+        u16 tile = i < lit ? METATILE_SeviiIslands123_LitFireVent : METATILE_SeviiIslands123_FireVent;
+        MapGridSetMetatileIdAt(x, y, tile | PACK_COLLISION(MapGridGetCollisionAt(x, y)));
+    }
+}
 
 static const u16 sPrimaCrystals[] = {ITEM_NORMALIUM_Z, ITEM_FIRIUM_Z, ITEM_ROCKIUM_Z};
 static const u16 sPrimaFlags[] = {FLAG_SE_ZC_PRIMA_NORMALIUM, FLAG_SE_ZC_PRIMA_FIRIUM, FLAG_SE_ZC_PRIMA_ROCKIUM};

@@ -422,7 +422,7 @@
 #define VAR_SE_DOME_DATA_END          0x5034
 #define VAR_SE_PWT_CUP                0x5035 // Pokemon World Tournament: chosen cup (SE_PWT_CUP_*)
 #define VAR_SE_MAPVIEW_VERSION        0x5036 // Super Emerald: version of the map data the saved screen (mapView) was taken from
-#define SE_MAPVIEW_VERSION            5      // bump when map blocks near save points change, so old saves redraw from the ROM
+#define SE_MAPVIEW_VERSION            6      // refresh objects moved by the expanded Sevii trials and PWT visitors
 
 #define VAR_SE_SINNOH_STATE_VERSION   0x5040 // Super Emerald: bump SE_SINNOH_STATE_VERSION when the Sinnoh state changes
 #define SE_SINNOH_STATE_VERSION       5

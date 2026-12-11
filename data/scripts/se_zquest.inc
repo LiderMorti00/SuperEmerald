@@ -1734,16 +1734,30 @@ SE_ZQ_EventScript_KiaweShowAgain::
 @ The order: Left vent, right vent, middle vent (VAR_TEMP_4 counts the vents lit, 0 when the map loads)
 SE_ZQ_EventScript_KiaweDemo::
 	setvar VAR_TEMP_4, 0
+	call SE_ZQ_EventScript_DrawVents
 	msgbox SE_ZQ_Text_KiaweDemo1
+	setvar VAR_TEMP_4, 1
+	call SE_ZQ_EventScript_DrawVents
 	playse SE_M_EMBER
 	waitse
 	msgbox SE_ZQ_Text_KiaweDemo2
+	setvar VAR_TEMP_4, 2
+	call SE_ZQ_EventScript_DrawVents
 	playse SE_M_EMBER
 	waitse
 	msgbox SE_ZQ_Text_KiaweDemo3
+	setvar VAR_TEMP_4, 3
+	call SE_ZQ_EventScript_DrawVents
 	playse SE_M_EMBER
 	waitse
 	msgbox SE_ZQ_Text_KiaweDemo4
+	setvar VAR_TEMP_4, 0
+	call SE_ZQ_EventScript_DrawVents
+	return
+
+SE_ZQ_EventScript_DrawVents::
+	special SE_ZQ_UpdateKiaweVents
+	special DrawWholeMapView
 	return
 
 SE_ZQ_EventScript_KiaweOffer::
@@ -1829,6 +1843,7 @@ SE_ZQ_EventScript_Vent::
 	addvar VAR_0x8006, 1
 	goto_if_ne VAR_0x8005, VAR_0x8006, SE_ZQ_EventScript_VentWrong
 	addvar VAR_TEMP_4, 1
+	call SE_ZQ_EventScript_DrawVents
 	playse SE_M_EMBER
 	waitse
 	goto_if_eq VAR_TEMP_4, 3, SE_ZQ_EventScript_VentAllLit
@@ -1844,6 +1859,7 @@ SE_ZQ_EventScript_VentAllLit::
 
 SE_ZQ_EventScript_VentWrong::
 	setvar VAR_TEMP_4, 0
+	call SE_ZQ_EventScript_DrawVents
 	playse SE_M_HAZE
 	waitse
 	msgbox SE_ZQ_Text_VentWrong

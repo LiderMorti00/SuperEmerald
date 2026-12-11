@@ -16421,7 +16421,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Rydel's best bike.\n"
             "Press A while riding\n"
-            "for Mach/Acro mode."),
+            "to swap bike modes."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,

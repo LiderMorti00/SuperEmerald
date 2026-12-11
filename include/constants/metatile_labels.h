@@ -881,6 +881,8 @@
 #define METATILE_SeviiIslands123_Door            0x297
 #define METATILE_SeviiIslands123_GameCornerDoor  0x29B
 #define METATILE_SeviiIslands123_PokeCenterDoor  0x2EB
+#define METATILE_SeviiIslands123_FireVent        0x357
+#define METATILE_SeviiIslands123_LitFireVent     0x39D
 
 // gTileset_SeviiIslands45
 #define METATILE_SeviiIslands45_DayCareDoor                   0x2B9

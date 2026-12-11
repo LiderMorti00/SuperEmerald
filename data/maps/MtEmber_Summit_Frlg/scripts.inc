@@ -1,7 +1,12 @@
 MtEmber_Summit_Frlg_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, MtEmber_Summit_OnLoad
 	map_script MAP_SCRIPT_ON_TRANSITION, MtEmber_Summit_OnTransition
 	map_script MAP_SCRIPT_ON_RESUME, MtEmber_Summit_OnResume
 	.byte 0
+
+MtEmber_Summit_OnLoad::
+	special SE_ZQ_UpdateKiaweVents
+	end
 
 MtEmber_Summit_OnResume::
 	call_if_set FLAG_SYS_CTRL_OBJ_DELETE, MtEmber_Summit_EventScript_TryRemoveMoltres

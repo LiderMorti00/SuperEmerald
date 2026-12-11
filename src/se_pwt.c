@@ -69,6 +69,28 @@ const struct TrainerMon *SE_FrontierMonList(void)
     return SE_IsPwt() ? gSEPwtMons : gBattleFrontierMons;
 }
 
+void SE_PwtRefreshSavedMonIds(void)
+{
+    struct BattleFrontier *frontier = &gSaveBlock2Ptr->frontier;
+    const struct BattleFrontierTrainer *trainers = SE_FrontierTrainerList();
+
+    // Both old and current rosters store complete teams in aligned blocks of six.
+    // Recover each saved member's slot in its trainer's team after a roster update.
+    for (u32 i = 0; i < DOME_TOURNAMENT_TRAINERS_COUNT; i++)
+    {
+        u16 trainerId = frontier->domeTrainers[i].trainerId;
+        if (trainerId >= SE_PWT_TRAINERS_COUNT)
+            continue; // player and empty bracket positions
+
+        const u16 *team = trainers[trainerId].monSet;
+        for (u32 j = 0; j < FRONTIER_PARTY_SIZE; j++)
+        {
+            u16 *monId = &frontier->domeMonIds[i][j];
+            *monId = team[*monId % PARTY_SIZE];
+        }
+    }
+}
+
 // Full name of a PWT trainer (the Frontier trainer struct only fits 7 characters)
 bool32 SE_PwtCopyTrainerName(u8 *dst, u16 trainerId)
 {

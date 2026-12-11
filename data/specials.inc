@@ -740,3 +740,4 @@ gSpecials::
 	def_special SeBufferStarterMegaStone
 	def_special SeShipRouteOpen
 	def_special SinnohHoneyClear
+	def_special SE_ZQ_UpdateKiaweVents

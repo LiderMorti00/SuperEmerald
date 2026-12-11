@@ -3916,3 +3916,12 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
     - An old save that had beaten her with the prize pending: "You already passed my trial", Rockium Z given.
   - Not replayed: Kukui's new line in the introduction (checked for width).
 - `make check TESTS="SE"`: 107/107. `make check-se`: 0 problems. ROM 99.35% (about 213 KB free), CRC32 78DA346C.
+
+## Pass 43 — Saved Sevii maps, paused PWT brackets and visible fire vents
+
+- Map version 6 refreshes the templates in the eleven locations changed by the expanded trials and visitors. Removed or replaced objects are dropped before rebuilding their sprites. Unchanged objects keep their saved state and positions. This prevents the old Cape Brink ball from starting Sophocles's dialogue and prevents the old Ruin Valley Kiawe from running the Groundium item script with a captain's flag.
+- The continue path now resolves cloned objects' scripts from their source map. The previous loop replaced those scripts with the clone placeholders and read past the current map's object list. Regression coverage uses the Five Island border tree.
+- When resuming the PWT, each saved simulation Pokémon is resolved against its trainer and cup using its slot within the old six-member team. The bracket, round, opponent selection and player team are kept. Tests cover a pre-expansion Leon World Cup team, repeated resume and the current table's six-member alignment.
+- The summit's vents now light during the demonstration and as each correct input is made. A mistake or the end of the demonstration extinguishes them. The map load script reconstructs the saved or completed pattern without changing collision or elevation. The new lit metatile reuses the existing fire graphic.
+- The combined bike description fits in the Bag and Shop. The save size tests now pin the intentional current layouts, with the existing migration tests continuing to cover older pockets. Save structures are unchanged in this pass.
+- The ROM compiled with CRC32 8D390A48. The 111 SE tests passed. The project checker reported zero problems. The static script audit covered 5,137 entry points.

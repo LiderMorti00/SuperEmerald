@@ -238,6 +238,7 @@ EWRAM_DATA bool8 gDisableMapMusicChangeOnMapLoad = MUSIC_DISABLE_OFF;
 static EWRAM_DATA const struct CreditsOverworldCmd *sCreditsOverworld_Script = NULL;
 static EWRAM_DATA s16 sCreditsOverworld_CmdLength = 0;
 static EWRAM_DATA s16 sCreditsOverworld_CmdIndex = 0;
+static EWRAM_DATA bool8 sSpawnRefreshedSavedObjects = FALSE;
 
 static const struct WarpData sDummyWarpData =
 {
@@ -548,36 +549,39 @@ void ApplyNewEncryptionKeyToGameStats(u32 newKey)
         ApplyNewEncryptionKeyToWord(&gSaveBlock1Ptr->gameStats[i], newKey);
 }
 
+static const struct ObjectEventTemplate *GetMapObjectSource(const struct ObjectEventTemplate *object)
+{
+    if (object->kind != OBJ_KIND_CLONE)
+        return object;
+    const struct MapHeader *target = Overworld_GetMapHeaderByGroupAndId(object->targetMapGroup, object->targetMapNum);
+    const struct ObjectEventTemplate *source = FindObjectEventTemplateByLocalId(
+        object->targetLocalId, target->events->objectEvents, target->events->objectEventCount);
+    return source != NULL ? source : object;
+}
+
+static void CopyMapObjectTemplate(struct ObjectEventTemplate *saved, const struct ObjectEventTemplate *object)
+{
+    *saved = *GetMapObjectSource(object);
+    if (object->kind == OBJ_KIND_CLONE)
+    {
+        saved->localId = object->localId;
+        saved->x = object->x;
+        saved->y = object->y;
+        saved->targetLocalId = object->targetLocalId;
+        saved->targetMapNum = object->targetMapNum;
+        saved->targetMapGroup = object->targetMapGroup;
+        saved->kind = OBJ_KIND_CLONE;
+    }
+}
+
 void LoadObjEventTemplatesFromHeader(void)
 {
     SyncDuplicateItemFlags(); // Super Emerald: old pickups of removed duplicate item balls
     // Clear map object templates
     CpuFill32(0, gSaveBlock1Ptr->objectEventTemplates, sizeof(gSaveBlock1Ptr->objectEventTemplates));
 
-    for (u32 i = 0; i < gMapHeader.events->objectEventCount; i++)
-    {
-        if (gMapHeader.events->objectEvents[i].kind == OBJ_KIND_CLONE)
-        {
-            // load target object from the connecting map
-            u8 localId = gMapHeader.events->objectEvents[i].targetLocalId;
-            u8 mapNum = gMapHeader.events->objectEvents[i].targetMapNum;
-            u8 mapGroup = gMapHeader.events->objectEvents[i].targetMapGroup;
-            const struct MapHeader *connectionMap = Overworld_GetMapHeaderByGroupAndId(mapGroup, mapNum);
-
-            gSaveBlock1Ptr->objectEventTemplates[i] = connectionMap->events->objectEvents[localId - 1];
-            gSaveBlock1Ptr->objectEventTemplates[i].localId = gMapHeader.events->objectEvents[i].localId;
-            gSaveBlock1Ptr->objectEventTemplates[i].x = gMapHeader.events->objectEvents[i].x;
-            gSaveBlock1Ptr->objectEventTemplates[i].y = gMapHeader.events->objectEvents[i].y;
-            gSaveBlock1Ptr->objectEventTemplates[i].targetLocalId = localId;
-            gSaveBlock1Ptr->objectEventTemplates[i].targetMapNum = mapNum;
-            gSaveBlock1Ptr->objectEventTemplates[i].targetMapGroup = mapGroup;
-            gSaveBlock1Ptr->objectEventTemplates[i].kind = OBJ_KIND_CLONE;
-        }
-        else
-        {
-            gSaveBlock1Ptr->objectEventTemplates[i] = gMapHeader.events->objectEvents[i];
-        }
-    }
+    for (u32 i = 0; i < gMapHeader.events->objectEventCount && i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
+        CopyMapObjectTemplate(&gSaveBlock1Ptr->objectEventTemplates[i], &gMapHeader.events->objectEvents[i]);
 }
 
 void LoadSaveblockObjEventScripts(void)
@@ -586,8 +590,8 @@ void LoadSaveblockObjEventScripts(void)
     struct ObjectEventTemplate *savObjTemplates = gSaveBlock1Ptr->objectEventTemplates;
     s32 i;
 
-    for (i = 0; i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
-        savObjTemplates[i].script = mapHeaderObjTemplates[i].script;
+    for (i = 0; i < gMapHeader.events->objectEventCount && i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
+        savObjTemplates[i].script = GetMapObjectSource(&mapHeaderObjTemplates[i])->script;
 }
 
 static struct ObjectEventTemplate *GetObjectEventTemplate(u8 localId)
@@ -2386,6 +2390,58 @@ static void FixSavedPositionsForMapVersion(void)
         gSaveBlock1Ptr->objectEventTemplates[i].y += shift->dy;
 }
 
+// Older saves can have removed objects active, or have a different object at the
+// same local ID. Keep the saved positions of the other objects (e.g. boulders).
+bool32 SE_RefreshSavedMapObjects(void)
+{
+    const struct WarpData *location = &gSaveBlock1Ptr->location;
+    const struct MapEvents *events = gMapHeader.events;
+    struct ObjectEventTemplate *templates = gSaveBlock1Ptr->objectEventTemplates;
+    bool32 changed = FALSE;
+
+    if (VarGet(VAR_SE_MAPVIEW_VERSION) >= 6)
+        return FALSE;
+
+    switch (((u8)location->mapGroup << 8) | (u8)location->mapNum)
+    {
+    case MAP_MT_EMBER_EXTERIOR:
+    case MAP_MT_EMBER_SUMMIT:
+    case MAP_SIX_ISLAND_RUIN_VALLEY:
+    case MAP_TWO_ISLAND_CAPE_BRINK:
+    case MAP_FIVE_ISLAND:
+    case MAP_FIVE_ISLAND_LOST_CAVE_ROOM4:
+    case MAP_THREE_ISLAND_BOND_BRIDGE:
+    case MAP_CELADON_CITY_RESTAURANT:
+    case MAP_VEILSTONE_CITY_DEPARTMENT_STORE_1F_SINNOH:
+    case MAP_HEARTHOME_CITY_SINNOH:
+    case MAP_BATTLE_PARK:
+        break;
+    default:
+        return FALSE;
+    }
+
+    for (u32 i = 0; i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
+    {
+        const struct ObjectEventTemplate *rom = i < events->objectEventCount ? &events->objectEvents[i] : NULL;
+        struct ObjectEventTemplate *saved = &templates[i];
+        u8 objectEventId;
+
+        if (rom == NULL && !saved->localId)
+            continue;
+        if (rom != NULL && saved->localId == rom->localId && saved->kind == rom->kind
+         && (rom->kind == OBJ_KIND_CLONE || (saved->graphicsId == rom->graphicsId && saved->flagId == rom->flagId)))
+            continue;
+        if (saved->localId && !TryGetObjectEventIdByLocalIdAndMap(saved->localId, location->mapNum, location->mapGroup, &objectEventId))
+            gObjectEvents[objectEventId].active = FALSE;
+        if (rom != NULL)
+            CopyMapObjectTemplate(saved, rom);
+        else
+            memset(saved, 0, sizeof(*saved));
+        changed = TRUE;
+    }
+    return changed;
+}
+
 void CB2_ContinueSavedGame(void)
 {
     SE_MoveTMHMPocket(); // Super Emerald: the TM/HM pocket moved to SaveBlock3
@@ -2399,6 +2455,7 @@ void CB2_ContinueSavedGame(void)
         ResetWinStreaks();
 
     LoadSaveblockMapHeader();
+    sSpawnRefreshedSavedObjects = FALSE;
     ClearDiveAndHoleWarps();
     trainerHillMapId = GetCurrentTrainerHillMapId();
     if (gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_FLOOR)
@@ -2407,6 +2464,7 @@ void CB2_ContinueSavedGame(void)
         LoadTrainerHillFloorObjectEventScripts();
     else
     {
+        sSpawnRefreshedSavedObjects = SE_RefreshSavedMapObjects();
         LoadSaveblockObjEventScripts();
         RefreshSavedItemBalls(); // Super Emerald: saves from versions with duplicate item balls
         if (FlagGet(FLAG_SFR_DEXNAV_GET)) // Super Emerald: saves from versions without the DexNav detector
@@ -2430,6 +2488,7 @@ void CB2_ContinueSavedGame(void)
     InitMatchCallCounters();
     if (UseContinueGameWarp() == TRUE)
     {
+        sSpawnRefreshedSavedObjects = FALSE;
         ClearContinueGameWarpStatus();
         SetWarpDestinationToContinueGameWarp();
         WarpIntoMap();
@@ -2915,6 +2974,11 @@ static void InitObjectEventsLocal(void)
 static void InitObjectEventsReturnToField(void)
 {
     SpawnObjectEventsOnReturnToField(0, 0);
+    if (sSpawnRefreshedSavedObjects)
+    {
+        sSpawnRefreshedSavedObjects = FALSE;
+        TrySpawnObjectEvents(0, 0);
+    }
     RotatingGate_InitPuzzleAndGraphics();
     RunOnReturnToFieldMapScript();
 }

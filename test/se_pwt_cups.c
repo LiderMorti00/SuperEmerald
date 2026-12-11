@@ -3,9 +3,11 @@
 #include "battle_frontier.h"
 #include "event_data.h"
 #include "se_pwt.h"
+#include "constants/battle_frontier.h"
 #include "constants/se_pwt.h"
 #include "constants/flags.h"
 #include "constants/items.h"
+#include "constants/trainers.h"
 #include "frontier_util.h"
 #include "constants/frontier_util.h"
 
@@ -139,10 +141,37 @@ TEST("SE PWT: a random mon of each cup and World team can be drawn at level 50")
         for (i = 0; i < SE_PWT_TRAINERS_COUNT; i++)
         {
             const u16 *set = SE_FrontierTrainerList()[i].monSet;
+            for (k = 0; k < PARTY_SIZE; k++)
+                EXPECT_EQ(set[k] % PARTY_SIZE, k);
+            EXPECT_EQ(set[PARTY_SIZE], 0xFFFF);
             monId = GetRandomFrontierMonFromSet(i); // used to hang when every mon lay past the high tier
             for (k = 0; set[k] != 0xFFFF && set[k] != monId; k++)
                 ;
             EXPECT_NE(set[k], 0xFFFF);
         }
     }
+}
+
+TEST("SE PWT: resuming an old tournament preserves each rival's selected team slots")
+{
+    struct BattleFrontier *frontier = &gSaveBlock2Ptr->frontier;
+    EnterPwtCup(SE_PWT_CUP_WORLD);
+    VarSet(VAR_FRONTIER_FACILITY, FRONTIER_FACILITY_DOME);
+    frontier->challengeStatus = CHALLENGE_STATUS_PAUSED;
+    for (u32 i = 0; i < DOME_TOURNAMENT_TRAINERS_COUNT; i++)
+        frontier->domeTrainers[i].trainerId = 0x3FF;
+    frontier->domeTrainers[0].trainerId = TRAINER_PLAYER;
+    frontier->domeTrainers[1].trainerId = SE_PWT_TRAINER_LEON;
+    frontier->domeMonIds[0][0] = 77;
+    frontier->domeMonIds[1][0] = 888;
+    frontier->domeMonIds[1][1] = 893;
+    frontier->domeMonIds[1][2] = 890;
+    const u16 *team = SE_FrontierTrainerList()[SE_PWT_TRAINER_LEON].monSet;
+
+    SE_ResumeChallengeFormat();
+    SE_ResumeChallengeFormat(); // loading the repaired save is idempotent
+    EXPECT_EQ(frontier->domeMonIds[0][0], 77);
+    EXPECT_EQ(frontier->domeMonIds[1][0], team[0]);
+    EXPECT_EQ(frontier->domeMonIds[1][1], team[5]);
+    EXPECT_EQ(frontier->domeMonIds[1][2], team[2]);
 }

@@ -2,10 +2,15 @@
 #include "test/test.h"
 #include "event_data.h"
 #include "battle.h"
+#include "fieldmap.h"
 #include "item.h"
+#include "overworld.h"
 #include "pokemon.h"
+#include "constants/event_objects.h"
 #include "constants/flags.h"
 #include "constants/items.h"
+#include "constants/maps.h"
+#include "constants/metatile_labels.h"
 #include "constants/vars.h"
 
 // Super Emerald: Kukui's expedition in Sevii (AUDIT pass 27)
@@ -14,6 +19,7 @@ void SE_ZQ_MarkPrimaCrystal(void);
 void SE_ZQ_CountTrials(void);
 void SE_ZQ_SensorsChecked(void);
 void SE_ZQ_CheckPractice(void);
+void SE_ZQ_UpdateKiaweVents(void);
 bool32 SE_ZQ_IsObjectHidden(u16 flagId);
 bool32 SE_ShouldHideLegend(u16 flagId);
 
@@ -22,6 +28,79 @@ static void ClearPrima(void)
     FlagClear(FLAG_SE_ZC_PRIMA_NORMALIUM);
     FlagClear(FLAG_SE_ZC_PRIMA_FIRIUM);
     FlagClear(FLAG_SE_ZC_PRIMA_ROCKIUM);
+}
+
+TEST("SE Z-quest: continuing an old Cape Brink save replaces the old item ball with the new NPCs")
+{
+    const u8 group = MAP_GROUP(MAP_TWO_ISLAND_CAPE_BRINK);
+    const u8 num = MAP_NUM(MAP_TWO_ISLAND_CAPE_BRINK);
+    gSaveBlock1Ptr->location.mapGroup = group;
+    gSaveBlock1Ptr->location.mapNum = num;
+    gMapHeader = *Overworld_GetMapHeaderByGroupAndId(group, num);
+    struct ObjectEventTemplate *templates = gSaveBlock1Ptr->objectEventTemplates;
+    LoadObjEventTemplatesFromHeader();
+    const u8 oldBallId = templates[2].localId;
+    templates[0].x = 123;
+    templates[2].graphicsId = OBJ_EVENT_GFX_ITEM_BALL;
+    templates[2].flagId = FLAG_SE_ZC_ELECTRIUM;
+    memset(&templates[3], 0, sizeof(templates[3]));
+    gObjectEvents[0].active = TRUE;
+    gObjectEvents[0].mapGroup = group;
+    gObjectEvents[0].mapNum = num;
+    gObjectEvents[0].localId = oldBallId;
+
+    VarSet(VAR_SE_MAPVIEW_VERSION, 5);
+    EXPECT(SE_RefreshSavedMapObjects());
+    EXPECT(!gObjectEvents[0].active);
+    EXPECT_EQ(templates[0].x, 123);
+    EXPECT_EQ(templates[2].graphicsId, OBJ_EVENT_GFX_SE_SOPHOCLES);
+    EXPECT_EQ(templates[2].flagId, FLAG_SE_ZOBJ_TRIAL_CAPTAIN);
+    EXPECT_EQ(templates[3].graphicsId, OBJ_EVENT_GFX_SE_MOLAYNE);
+    VarSet(VAR_SE_MAPVIEW_VERSION, SE_MAPVIEW_VERSION);
+    EXPECT(!SE_RefreshSavedMapObjects());
+}
+
+TEST("SE map saves: a cloned object keeps the script of its source on continue")
+{
+    gMapHeader = *Overworld_GetMapHeaderByGroupAndId(MAP_GROUP(MAP_FIVE_ISLAND), MAP_NUM(MAP_FIVE_ISLAND));
+    LoadObjEventTemplatesFromHeader();
+    for (u32 i = 0; i < gMapHeader.events->objectEventCount; i++)
+    {
+        struct ObjectEventTemplate *clone = &gSaveBlock1Ptr->objectEventTemplates[i];
+        if (clone->kind != OBJ_KIND_CLONE)
+            continue;
+        const u8 *script = clone->script;
+        EXPECT(script != NULL);
+        clone->script = NULL;
+        LoadSaveblockObjEventScripts();
+        EXPECT(clone->script == script);
+        return;
+    }
+    EXPECT(FALSE);
+}
+
+TEST("SE Z-quest: Kiawe's vents show their saved state and preserve collision and elevation")
+{
+    gBackupMapLayout = (struct BackupMapLayout) { .width = 32, .height = 36, .map = sBackupMapData };
+    const u16 cold = METATILE_SeviiIslands123_FireVent | PACK_COLLISION(1) | PACK_ELEVATION(3);
+    MapGridSetMetatileEntryAt(6 + MAP_OFFSET, 14 + MAP_OFFSET, cold);
+    MapGridSetMetatileEntryAt(12 + MAP_OFFSET, 13 + MAP_OFFSET, cold);
+    MapGridSetMetatileEntryAt(8 + MAP_OFFSET, 13 + MAP_OFFSET, cold);
+
+    FlagClear(FLAG_SE_ZQ_KIAWE_LIT);
+    VarSet(VAR_TEMP_4, 1);
+    SE_ZQ_UpdateKiaweVents();
+    EXPECT_EQ(MapGridGetMetatileIdAt(6 + MAP_OFFSET, 14 + MAP_OFFSET), METATILE_SeviiIslands123_LitFireVent);
+    EXPECT_EQ(MapGridGetMetatileIdAt(12 + MAP_OFFSET, 13 + MAP_OFFSET), METATILE_SeviiIslands123_FireVent);
+    EXPECT_EQ(MapGridGetCollisionAt(6 + MAP_OFFSET, 14 + MAP_OFFSET), 1);
+    EXPECT_EQ(MapGridGetElevationAt(6 + MAP_OFFSET, 14 + MAP_OFFSET), 3);
+
+    VarSet(VAR_TEMP_4, 0);
+    SE_ZQ_UpdateKiaweVents();
+    EXPECT_EQ(MapGridGetMetatileIdAt(6 + MAP_OFFSET, 14 + MAP_OFFSET), METATILE_SeviiIslands123_FireVent);
+    FlagSet(FLAG_SE_ZQ_KIAWE_LIT);
+    SE_ZQ_UpdateKiaweVents();
+    EXPECT_EQ(MapGridGetMetatileIdAt(8 + MAP_OFFSET, 13 + MAP_OFFSET), METATILE_SeviiIslands123_LitFireVent);
 }
 
 static u16 Take(u16 preferred)
