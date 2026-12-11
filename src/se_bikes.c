@@ -55,8 +55,9 @@ bool8 SE_TrySwitchCombinedBikeMode(void)
     if (FlagGet(FLAG_SYS_CYCLING_ROAD) || FlagGet(FLAG_SYS_ON_CYCLING_ROAD)
      || gPlayerAvatar.acroBikeState != ACRO_STATE_NORMAL
      || gPlayerAvatar.tileTransitionState != T_NOT_MOVING
-     || MetatileBehavior_IsVerticalRail(behavior) || MetatileBehavior_IsHorizontalRail(behavior)
-     || MetatileBehavior_IsIsolatedVerticalRail(behavior) || MetatileBehavior_IsIsolatedHorizontalRail(behavior)
+     || ((MetatileBehavior_IsVerticalRail(behavior) || MetatileBehavior_IsHorizontalRail(behavior)
+       || MetatileBehavior_IsIsolatedVerticalRail(behavior) || MetatileBehavior_IsIsolatedHorizontalRail(behavior))
+      && !SE_IsPlayerUnderCyclingBridge())
      || MetatileBehavior_IsMuddySlope(behavior) || MetatileBehavior_IsBumpySlope(behavior))
     {
         PlaySE(SE_FAILURE);

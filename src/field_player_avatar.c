@@ -109,7 +109,7 @@ static enum Collision CheckForObjectEventStaticCollision(struct ObjectEvent *, s
 static bool8 CanStopSurfing(s16, s16, enum Direction);
 static bool8 ShouldJumpLedge(s16, s16, enum Direction);
 static bool8 TryPushBoulder(s16, s16, enum Direction);
-static void CheckAcroBikeCollision(s16, s16, u8, enum Collision *);
+static void CheckAcroBikeCollision(s16, s16, u8, enum Collision *, enum Direction);
 
 static void DoPlayerAvatarTransition(void);
 static void PlayerAvatarTransition_Dummy(struct ObjectEvent *);
@@ -984,7 +984,7 @@ enum Collision CheckForObjectEventCollision(struct ObjectEvent *objectEvent, s16
     {
         if (CheckForRotatingGatePuzzleCollision(direction, x, y))
             return COLLISION_ROTATING_GATE;
-        CheckAcroBikeCollision(x, y, metatileBehavior, &collision);
+        CheckAcroBikeCollision(x, y, metatileBehavior, &collision, direction);
     }
 
     return collision;
@@ -998,7 +998,7 @@ static enum Collision CheckForObjectEventStaticCollision(struct ObjectEvent *obj
     {
         if (CheckForRotatingGatePuzzleCollisionWithoutAnimation(direction, x, y))
             return COLLISION_ROTATING_GATE;
-        CheckAcroBikeCollision(x, y, metatileBehavior, &collision);
+        CheckAcroBikeCollision(x, y, metatileBehavior, &collision, direction);
     }
     return collision;
 }
@@ -1068,16 +1068,37 @@ static bool8 TryPushBoulder(s16 x, s16 y, enum Direction direction)
     return FALSE;
 }
 
-static void CheckAcroBikeCollision(s16 x, s16 y, u8 metatileBehavior, enum Collision *collision)
+// Super Emerald: the player is on the ground under one of Sinnoh's cycling bridges (a multi-level
+// rail tile): its rail isn't ridden from there (turning, getting off the bike and switching modes work)
+bool32 SE_IsPlayerUnderCyclingBridge(void)
+{
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+    s16 x, y;
+
+    PlayerGetDestCoords(&x, &y);
+    return player->currentElevation < 4 && MapGridGetElevationAt(x, y) == ELEVATION_MULTI_LEVEL;
+}
+
+static void CheckAcroBikeCollision(s16 x, s16 y, u8 metatileBehavior, enum Collision *collision, enum Direction direction)
 {
     u8 i;
 
     // Super Emerald (from the Sinnoh project): Sinnoh's cycling bridges are rail tiles on the
     // multi-level elevation, drawn over paths the player walks under (Routes 212, 227 and 228).
     // Underneath a bridge the rails don't count; on top (or on Hoenn's rails) they still do.
+    // Underneath, the bridge can only be crossed: going along it looked like riding the rail
+    // and ended against the raised ends (Route 227, Raja's report). The rails start up top.
     if (MapGridGetElevationAt(x, y) == ELEVATION_MULTI_LEVEL
      && gObjectEvents[gPlayerAvatar.objectEventId].currentElevation < 4)
+    {
+        bool32 vertical = MetatileBehavior_IsVerticalRail(metatileBehavior) || MetatileBehavior_IsIsolatedVerticalRail(metatileBehavior);
+        bool32 horizontal = MetatileBehavior_IsHorizontalRail(metatileBehavior) || MetatileBehavior_IsIsolatedHorizontalRail(metatileBehavior);
+
+        if ((vertical && (direction == DIR_NORTH || direction == DIR_SOUTH))
+         || (horizontal && (direction == DIR_EAST || direction == DIR_WEST)))
+            *collision = COLLISION_IMPASSABLE;
         return;
+    }
 
     for (i = 0; i < NUM_ACRO_BIKE_COLLISIONS; i++)
     {

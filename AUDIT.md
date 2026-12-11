@@ -3719,3 +3719,17 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
 ## Pass 36: a capital letter after a colon (11 Dec 2026)
 - User's rule: after ":" the next word always starts with a capital letter. 44 places in the game's texts (scripts, Canalave Gym lifts, PWT and Battle Frontier rules, Wonder Trade, Z-quest, Pal Park…) and five in C strings (move relearner, save error, Latios/Latias orb description, a Pokédex entry). A word that starts with a placeholder ({STR_VAR_1}, {PLAYER}…) is left as it is. No changed line is wider than 208 px.
 - `make check-se`: 0 problems. ROM CRC32 FC71AC0A.
+
+## Pass 37: under Sinnoh's cycling bridges (Raja's report, Route 227, 11 Dec 2026)
+- Problem (video): from the grass, the player stepped sideways onto the middle of a cycling bridge (multi-level rail tiles), so he was under it. From there he could go along the bridge, which looked like riding the rail, until he hit the raised ends. On the bike he couldn't turn sideways (the vertical rail rule) or get off ("You can't dismount your BIKE here"), so he was stuck. The same happened on both rails of Route 227.
+- Under a bridge (`SE_IsPlayerUnderCyclingBridge`: player below elevation 4 on a multi-level tile):
+  - The bridge can only be crossed, not followed along: `CheckAcroBikeCollision` blocks movement in the rail's direction.
+  - The bike can face any direction (`CanBikeFaceDirOnMetatile`).
+  - The bike can be put away (`ItemUseOutOfBattle_Bike`).
+  - The Combined Bike can switch modes.
+  - On top of the bridge, and on Hoenn's rails, nothing changes.
+- Map check: on Routes 212 South, 227 and 228 no ground area becomes unreachable. Only the bridge tiles themselves can no longer be walked along from below.
+- Played (headless mGBA, test ROMs, Route 227):
+  - Acro Bike from the top of the west rail (22,17): rides down over the bridge to the lower plateau.
+  - From the grass at (21,25), under the bridge, on foot and on the bike: up and down blocked, getting off the bike works, turning and leaving sideways works.
+- `make check TESTS="SE"`: 90/90. `make check-se`: 0 problems. ROM CRC32 59FD0CFA.

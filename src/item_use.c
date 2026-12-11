@@ -282,7 +282,8 @@ void ItemUseOutOfBattle_Bike(u8 taskId)
     u8 behavior;
     PlayerGetDestCoords(&coordsX, &coordsY);
     behavior = MapGridGetMetatileBehaviorAt(coordsX, coordsY);
-    if (((FlagGet(FLAG_SYS_CYCLING_ROAD) == TRUE || FlagGet(FLAG_SYS_ON_CYCLING_ROAD) == TRUE) && TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_BIKE)) || MetatileBehavior_IsVerticalRail(behavior) == TRUE || MetatileBehavior_IsHorizontalRail(behavior) == TRUE || MetatileBehavior_IsIsolatedVerticalRail(behavior) == TRUE || MetatileBehavior_IsIsolatedHorizontalRail(behavior) == TRUE)
+    if (((FlagGet(FLAG_SYS_CYCLING_ROAD) == TRUE || FlagGet(FLAG_SYS_ON_CYCLING_ROAD) == TRUE) && TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_BIKE)) || ((MetatileBehavior_IsVerticalRail(behavior) == TRUE || MetatileBehavior_IsHorizontalRail(behavior) == TRUE || MetatileBehavior_IsIsolatedVerticalRail(behavior) == TRUE || MetatileBehavior_IsIsolatedHorizontalRail(behavior) == TRUE)
+     && !SE_IsPlayerUnderCyclingBridge())) // Super Emerald: under a cycling bridge the bike can be put away
     {
         DisplayCannotDismountBikeMessage(taskId, tUsingRegisteredKeyItem);
     }

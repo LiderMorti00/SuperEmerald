@@ -1226,6 +1226,11 @@ static void Bike_TryAdvanceCyclingRoadCollisions(void)
 
 static bool8 CanBikeFaceDirOnMetatile(enum Direction direction, u8 tile)
 {
+    // Super Emerald: under one of Sinnoh's cycling bridges (multi-level rail tiles, see
+    // CheckAcroBikeCollision) the rail isn't ridden: the bike can turn and leave sideways.
+    if (SE_IsPlayerUnderCyclingBridge())
+        return TRUE;
+
     if (direction == DIR_EAST || direction == DIR_WEST)
     {
         // Bike cannot face east or west on a vertical rail
