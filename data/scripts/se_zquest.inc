@@ -613,6 +613,8 @@ SE_ZQ_EventScript_HauOutside::
 	special SE_ZQ_CheckPractice
 	goto_if_eq VAR_RESULT, 0, SE_ZQ_EventScript_HauGiveCrystalFirst
 	goto_if_eq VAR_RESULT, 2, SE_ZQ_EventScript_HauWrongMove
+	goto_if_eq VAR_RESULT, 3, SE_ZQ_EventScript_HauMissingRing
+	goto_if_eq VAR_RESULT, 4, SE_ZQ_EventScript_HauNeedsRecovery
 	msgbox SE_ZQ_Text_HauReady, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_HauLater
 	goto SE_ZQ_EventScript_HauBattle
@@ -654,6 +656,27 @@ SE_ZQ_EventScript_HauWrongMove::
 	msgbox SE_ZQ_Text_HauWrongMove
 	release
 	end
+
+SE_ZQ_EventScript_HauMissingRing::
+	msgbox SE_ZQ_Text_HauMissingRing
+	release
+	end
+
+SE_ZQ_EventScript_HauNeedsRecovery::
+	msgbox SE_ZQ_Text_HauNeedsRecovery
+	release
+	end
+
+SE_ZQ_Text_HauMissingRing::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You'll need a Z-Power Ring first!\p"
+	.string "Go see Professor Kukui inside.\n"
+	.string "I'll be here when you're ready!$"
+
+SE_ZQ_Text_HauNeedsRecovery::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You've got the right move!\p"
+	.string "Make sure the Pokémon holding the\n"
+	.string "crystal can battle and has PP left\l"
+	.string "for that move. Then let's practice!$"
 
 SE_ZQ_Text_HauReady::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ready for some Z-Move practice?\p"
@@ -1161,7 +1184,9 @@ SE_ZQ_EventScript_LusamineCape::
 	faceplayer
 	textcolor NPC_TEXT_COLOR_FEMALE
 	call_if_set FLAG_SE_ZQ_LUSAMINE_WON, SE_ZQ_EventScript_LusamineCheckReward
-	msgbox SE_ZQ_Text_LusamineCape
+	call_if_unset FLAG_SE_LEG_NIHILEGO, SE_ZQ_EventScript_LusamineNihilegoPresent
+	call_if_set FLAG_SE_LEG_NIHILEGO, SE_ZQ_EventScript_LusamineNihilegoCaught
+	msgbox SE_ZQ_Text_LusamineAnomalyHints
 	msgbox SE_ZQ_Text_LusamineOffer, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SE_ZQ_EventScript_LusamineLater
 	msgbox SE_ZQ_Text_LusamineGo
@@ -1182,6 +1207,14 @@ SE_ZQ_EventScript_LusamineAfter::
 
 SE_ZQ_EventScript_LusamineCheckReward::
 	goto_if_unset FLAG_SE_ZC_GOT_PSYCHIUM, SE_ZQ_EventScript_LusamineReward
+	return
+
+SE_ZQ_EventScript_LusamineNihilegoPresent::
+	msgbox SE_ZQ_Text_LusamineCape
+	return
+
+SE_ZQ_EventScript_LusamineNihilegoCaught::
+	msgbox SE_ZQ_Text_LusamineNihilegoCaught
 	return
 
 SE_ZQ_EventScript_LusamineLater::
@@ -1205,10 +1238,17 @@ SE_ZQ_Text_LusamineCape::
 	.string "way for Ultra Beasts, creatures from\l"
 	.string "another world.\p"
 	.string "One seems to have settled right\n"
-	.string "here, on this cape.\p"
-	.string "Others may be resting where the land\n"
-	.string "feels strange: A summit, a canyon,\l"
-	.string "the open water…$"
+	.string "here, on this cape.$"
+
+SE_ZQ_Text_LusamineNihilegoCaught::
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, you caught the Nihilego here.\p"
+	.string "There's still more to learn about\n"
+	.string "the other anomalies.$"
+
+SE_ZQ_Text_LusamineAnomalyHints::
+	.string "Other Ultra Beasts may be resting\n"
+	.string "where the land feels strange:\l"
+	.string "A summit, a canyon, the open water…$"
 
 SE_ZQ_Text_LusamineOffer::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Before you go looking, show me how\n"

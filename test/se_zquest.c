@@ -1,6 +1,9 @@
 #include "global.h"
 #include "test/test.h"
 #include "event_data.h"
+#include "battle.h"
+#include "item.h"
+#include "pokemon.h"
 #include "constants/flags.h"
 #include "constants/items.h"
 #include "constants/vars.h"
@@ -9,6 +12,7 @@
 void SE_ZQ_PickPrimaCrystal(void);
 void SE_ZQ_MarkPrimaCrystal(void);
 void SE_ZQ_CountTrials(void);
+void SE_ZQ_CheckPractice(void);
 bool32 SE_ZQ_IsObjectHidden(u16 flagId);
 bool32 SE_ShouldHideLegend(u16 flagId);
 
@@ -110,4 +114,44 @@ TEST("SE Z-quest: Hau and Gladion follow the quest state, the captains are alway
     EXPECT(SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_GLADION));
     VarSet(VAR_SE_ROCKET_QUEST, 7);
     EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_GLADION));
+}
+
+TEST("SE Z-quest: Hau checks the ring and a healthy crystal holder with PP")
+{
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    struct Pokemon saved[PARTY_SIZE];
+    const u16 moves[MAX_MON_MOVES] = {MOVE_THUNDERBOLT, MOVE_NONE, MOVE_NONE, MOVE_NONE};
+    const u16 crystal = ITEM_ELECTRIUM_Z, zeroHp = 0;
+    const u8 noPp = 0, usablePp = 1;
+    bool32 ringWasInBag = CheckBagHasItem(ITEM_Z_POWER_RING, 1);
+    u32 i;
+
+    memcpy(saved, party, sizeof(saved));
+    memset(party, 0, sizeof(saved));
+    if (ringWasInBag)
+        EXPECT(RemoveBagItem(ITEM_Z_POWER_RING, 1));
+
+    CreateMonWithIVs(&party[0], SPECIES_PIKACHU, 30, 0, OTID_STRUCT_PRESET(0), 0);
+    for (i = 0; i < MAX_MON_MOVES; i++)
+        SetMonData(&party[0], MON_DATA_MOVE1 + i, &moves[i]);
+    SetMonData(&party[0], MON_DATA_PP1, &usablePp);
+    SetMonData(&party[0], MON_DATA_HELD_ITEM, &crystal);
+    party[1] = party[0];
+
+    SE_ZQ_CheckPractice();
+    EXPECT_EQ(gSpecialVar_Result, 3);
+
+    EXPECT(AddBagItem(ITEM_Z_POWER_RING, 1));
+    SetMonData(&party[0], MON_DATA_HP, &zeroHp);
+    SetMonData(&party[1], MON_DATA_PP1, &noPp);
+    SE_ZQ_CheckPractice();
+    EXPECT_EQ(gSpecialVar_Result, 4);
+
+    SetMonData(&party[1], MON_DATA_PP1, &usablePp);
+    SE_ZQ_CheckPractice();
+    EXPECT_EQ(gSpecialVar_Result, 1);
+
+    if (!ringWasInBag)
+        EXPECT(RemoveBagItem(ITEM_Z_POWER_RING, 1));
+    memcpy(party, saved, sizeof(saved));
 }

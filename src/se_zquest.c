@@ -102,13 +102,18 @@ void SE_ZQ_MarkPrimaCrystal(void)
             FlagSet(sPrimaFlags[i]);
 }
 
-// Hau's practice: some party Pokémon holds a type Z-Crystal and knows a damaging move of that type.
-// Out: VAR_RESULT = 1 ready; 0 no crystal held; 2 a crystal is held but no move matches it.
-// STR_VAR_1 = the crystal's type name when VAR_RESULT is 2.
+// Hau's practice needs the ring and a usable damaging move matching a held type Z-Crystal.
+// VAR_RESULT: 0 no held crystal, 1 ready, 2 no matching move, 3 no ring, 4 needs recovery.
 void SE_ZQ_CheckPractice(void)
 {
     u32 i, j;
-    bool32 holding = FALSE;
+    bool32 holding = FALSE, needsRecovery = FALSE;
+
+    if (!CheckBagHasItem(ITEM_Z_POWER_RING, 1))
+    {
+        gSpecialVar_Result = 3;
+        return;
+    }
 
     for (i = 0; i < PARTY_SIZE; i++)
     {
@@ -125,15 +130,18 @@ void SE_ZQ_CheckPractice(void)
         for (j = 0; j < MAX_MON_MOVES; j++)
         {
             enum Move move = GetMonData(mon, MON_DATA_MOVE1 + j);
-            if (move != MOVE_NONE && GetMoveType(move) == type && !IsBattleMoveStatus(move))
+            if (move == MOVE_NONE || GetMoveType(move) != type || IsBattleMoveStatus(move))
+                continue;
+            if (GetMonData(mon, MON_DATA_HP) != 0 && GetMonData(mon, MON_DATA_PP1 + j) != 0)
             {
                 gSpecialVar_Result = 1;
                 return;
             }
+            needsRecovery = TRUE;
         }
         StringCopy(gStringVar1, gTypesInfo[type].name);
     }
-    gSpecialVar_Result = holding ? 2 : 0;
+    gSpecialVar_Result = needsRecovery ? 4 : holding ? 2 : 0;
 }
 
 // Out: VAR_RESULT = number of trials done (0-4)

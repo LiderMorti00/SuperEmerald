@@ -3740,3 +3740,8 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
 - Magnolia now points players to the Battle Tower's FREE rules and that format's separate records.
 - Automated regression coverage: before and after Burnet's report on a save without the Sinnoh League flag, a captured Tapu, and an encounter still gated by the league. Ace selection covers a teammate with a Z-Crystal, eligible Gigantamax priority and a team with no eligible Pokémon.
 - Checks: ROM compiled (98.95%, CRC32 81C1005B), `make check-se` equivalent via `tools/sfr/se/check_project.py`: 0 problems, `make check TESTS=SE`: 91/91. Full in-game routes were not replayed.
+
+## Pass 39: Hau's Z-Move practice and Lusamine's Nihilego dialogue
+- Hau checks for the Z-Power Ring before offering the first practice battle. He directs the player to Kukui when the ring is missing. A Pokémon with a matching damaging move must be conscious and have PP left for that move.
+- Lusamine acknowledges a caught Nihilego at Cape Brink and continues to give hints about the other Ultra Beasts. Her optional battle and reward remain available.
+- Checks: ROM compiled (98.96%, CRC32 CB2C799C), project audit 0 problems, `make check TESTS=SE` 92/92. Regression test covers pending ring, fainted holder, depleted PP and a ready teammate. The two conversations were not replayed manually.
