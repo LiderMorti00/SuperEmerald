@@ -4766,7 +4766,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
             "It readies itself to face its enemies by\n"
             "focusing its mental energies. Its fighting\n"
             "style can be summed up in a single word:\n"
-            "heartless."),
+            "Heartless."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,

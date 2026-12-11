@@ -36,7 +36,7 @@ EcruteakCity_EventScript_Gramps::
 
 EcruteakCity_Text_Gramps1::
 	.string "Ecruteak used to have two towers:\n"
-	.string "one each in the east and west.$"
+	.string "One each in the east and west.$"
 
 EcruteakCity_EventScript_SageTower::
 	lock

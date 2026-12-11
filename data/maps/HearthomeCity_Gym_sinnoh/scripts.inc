@@ -248,7 +248,7 @@ HearthomeCity_Gym_Text_SNGuideInfo::
 	.string "Each door bears a symbol. Only one\n"
 	.string "of them leads onward.\p"
 	.string "Read the plaque by each room's\n"
-	.string "entrance: it tells you which symbol\l"
+	.string "entrance: It tells you which symbol\l"
 	.string "to choose.\p"
 	.string "A wrong door leads to a side room.\n"
 	.string "Leave it by the door you came in\l"

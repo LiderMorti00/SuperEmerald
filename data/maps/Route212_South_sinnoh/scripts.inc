@@ -196,7 +196,7 @@ Route212_South_EventScript_Shaun_Rematch::
 
 Route212_South_Text_ShaunDefeat::
 	.string "Our research has arrived at this one\n"
-	.string "conclusion: you're a tough one!$"
+	.string "conclusion: You're a tough one!$"
 
 Route212_South_Text_ShaunIntro::
 	.string "Oh? Here comes a nice-looking trainer.\n"

@@ -18,7 +18,7 @@ CelesticTown_House4_EventScript_PtNpc2::
 	end
 
 CelesticTown_House4_Text_PtNpc2::
-	.string "Analog or digital: which kind of watch\n"
+	.string "Analog or digital: Which kind of watch\n"
 	.string "do you prefer?\p"
 	.string "Personally, I like using an hourglass\n"
 	.string "myself.$"

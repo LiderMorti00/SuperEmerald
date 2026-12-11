@@ -392,7 +392,7 @@ SE_ZQ_Text_HereIsYourCrystal::
 
 SE_ZQ_Text_KukuiZMovesAgain::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A Z-Move needs three things:\p"
-	.string "the Z-Power Ring, a Z-Crystal held\n"
+	.string "The Z-Power Ring, a Z-Crystal held\n"
 	.string "by your Pokémon, and a move of the\l"
 	.string "crystal's type.\p"
 	.string "Pick that move, press START, and\n"
@@ -599,7 +599,7 @@ SE_ZQ_Text_NotesAnomalies::
 	.string "strongest at Cape Brink.\p"
 	.string "Lusamine says anomalies come and go\n"
 	.string "where the land feels out of place:\l"
-	.string "a volcano summit, a canyon, a bush\l"
+	.string "A volcano summit, a canyon, a bush\l"
 	.string "in strange patterns, open water…”$"
 
 @ ---------------------------------------------------------------------------------------------
@@ -708,7 +708,7 @@ SE_ZQ_Text_MallowNotYet::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! I'm Mallow, a Trial\n"
 	.string "Captain from Alola.\p"
 	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: four trials with\l"
+	.string "Islands challenge: Four trials with\l"
 	.string "Z-Crystals as prizes!\p"
 	.string "If you want to take part, talk to\n"
 	.string "him first. He's on One Island, in\l"
@@ -723,7 +723,7 @@ SE_ZQ_Text_LanaNotYet::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Alola. I'm Lana, a Trial\n"
 	.string "Captain from Alola.\p"
 	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: four trials with\l"
+	.string "Islands challenge: Four trials with\l"
 	.string "Z-Crystals as prizes!\p"
 	.string "If you want to take part, talk to\n"
 	.string "him first. He's on One Island, in\l"
@@ -738,7 +738,7 @@ SE_ZQ_Text_OliviaNotYet::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, hello! I'm Olivia,\n"
 	.string "a Kahuna from Alola.\p"
 	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: four trials with\l"
+	.string "Islands challenge: Four trials with\l"
 	.string "Z-Crystals as prizes!\p"
 	.string "If you want to take part, talk to\n"
 	.string "him first. He's on One Island, in\l"
@@ -753,7 +753,7 @@ SE_ZQ_Text_MinaNotYet::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hey. I'm Mina. I paint,\n"
 	.string "and sometimes I give trials.\p"
 	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: four trials with\l"
+	.string "Islands challenge: Four trials with\l"
 	.string "Z-Crystals as prizes!\p"
 	.string "If you want to take part, talk to\n"
 	.string "him first. He's on One Island, in\l"
@@ -1207,7 +1207,7 @@ SE_ZQ_Text_LusamineCape::
 	.string "One seems to have settled right\n"
 	.string "here, on this cape.\p"
 	.string "Others may be resting where the land\n"
-	.string "feels strange: a summit, a canyon,\l"
+	.string "feels strange: A summit, a canyon,\l"
 	.string "the open water…$"
 
 SE_ZQ_Text_LusamineOffer::

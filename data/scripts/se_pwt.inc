@@ -132,14 +132,14 @@ SE_Text_PwtWhichFormat:
 	.string "to battle under?$"
 
 SE_Text_PwtExplainFormats:
-	.string "STANDARD: the usual rules. Mega\n"
+	.string "STANDARD: The usual rules. Mega\n"
 	.string "Evolution and Z-Moves, no Dynamax.\p"
 	.string "TACTICAL: Mega Evolution, Z-Move\n"
 	.string "or Dynamax. Each Trainer may use\l"
 	.string "only one of them per battle.\p"
 	.string "In Double Battles, both your\n"
 	.string "Pokémon share that one use.\p"
-	.string "FREE: one Mega Evolution, one\n"
+	.string "FREE: One Mega Evolution, one\n"
 	.string "Z-Move and one Dynamax per battle,\l"
 	.string "each on a different Pokémon.\p"
 	.string "Your opponents follow the same\n"
@@ -202,7 +202,7 @@ SE_Text_PwtExplainCups:
 
 SE_Text_PwtCupNotEnoughTrainers:
 	.string "I'm sorry, this tournament can't be\n"
-	.string "held: there aren't enough trainers.$"
+	.string "held: There aren't enough trainers.$"
 
 SE_Text_PwtFirstWinPrize:
 	.string "This is your first win in the\n"

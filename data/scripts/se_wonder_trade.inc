@@ -148,7 +148,7 @@ SE_EventScript_WonderBye::
 
 SE_Text_WonderIntro:
 	.string "I'm a WONDER POKéFAN! I do\n"
-	.string "WONDER TRADES: you send a POKéMON\l"
+	.string "WONDER TRADES: You send a POKéMON\l"
 	.string "and get a surprise one back.\p"
 	.string "I trade once a day, so choose well!$"
 
@@ -187,7 +187,7 @@ SE_Text_WonderWaitDay:
 
 SE_Text_WonderNowBattles:
 	.string "Okay! From now on I'll count\n"
-	.string "battles: ten after each trade.$"
+	.string "battles: Ten after each trade.$"
 
 SE_Text_WonderWaitBattles:
 	.string "We traded not long ago. Come\n"
@@ -232,7 +232,7 @@ SE_Text_WonderHint_Johto:
 
 SE_Text_WonderHint_Kanto:
 	.string "KANTO trainers send classics:\n"
-	.string "the POKéMON of the old routes.$"
+	.string "The POKéMON of the old routes.$"
 
 SE_Text_WonderHint_Sevii:
 	.string "Out here, people send POKéMON\n"

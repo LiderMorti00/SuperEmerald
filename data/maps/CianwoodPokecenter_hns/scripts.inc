@@ -36,7 +36,7 @@ CianwoodCity_Text_GymGuide::
 	.string "macho bullies.\p"
 	.string "If I stick around, they might\n"
 	.string "come after me.\p"
-	.string "Here's some advice: the gym leader\n"
+	.string "Here's some advice: The gym leader\n"
 	.string "uses the FIGHTING-type.\p"
 	.string "So you should confound him with\n"
 	.string "psychic Pokémon.\p"

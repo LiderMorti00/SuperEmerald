@@ -230,7 +230,7 @@ EternaCity_Gym_Text_SNGuideInfo::
 	.string "It only opens once you've beaten\n"
 	.string "her three gardeners.\p"
 	.string "Each one tends a different corner:\n"
-	.string "the Red roses by the white bench,\l"
+	.string "The Red roses by the white bench,\l"
 	.string "the tall YELLOW sunflowers, and the\l"
 	.string "Blue flowers around the lily pond.\p"
 	.string "The notice in the clearing tells you\n"

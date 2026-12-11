@@ -180,12 +180,12 @@ SE_FMT_Text_SummaryStandard:
 	.string "and Z-Moves. Dynamax is not allowed.$"
 
 SE_FMT_Text_SummaryTactical:
-	.string "{STR_VAR_1} rules: one Mega Evolution,\n"
+	.string "{STR_VAR_1} rules: One Mega Evolution,\n"
 	.string "Z-Move or Dynamax per Trainer and\l"
 	.string "battle. Choose wisely!$"
 
 SE_FMT_Text_SummaryFree:
-	.string "{STR_VAR_1} rules: one Mega Evolution,\n"
+	.string "{STR_VAR_1} rules: One Mega Evolution,\n"
 	.string "one Z-Move and one Dynamax per\l"
 	.string "Trainer and battle.$"
 

@@ -376,7 +376,7 @@ SE_Text_LucasSandgemDefeat:
 
 SE_Text_LucasSandgemAfter:
 	.string "Prof. Rowan gave me a field study:\n"
-	.string "how Pokémon change between the\l"
+	.string "How Pokémon change between the\l"
 	.string "coast, the cities and the mountains.\p"
 	.string "It's just lab homework for now, but\n"
 	.string "I'll fill in the Pokédex on the way.\p"

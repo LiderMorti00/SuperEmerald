@@ -208,7 +208,7 @@ CanalaveCity_Gym_Text_LeaderDefeat::
 	.string "You were strong enough to take down\n"
 	.string "my prized team of Pokémon.\p"
 	.string "In recognition of that power, I give\n"
-	.string "you this: the Mine badge!$"
+	.string "you this: The Mine badge!$"
 
 CanalaveCity_Gym_Text_LeaderIntro::
 	.string "Ah! That's Oreburgh's gym badge!\p"
@@ -274,7 +274,7 @@ CanalaveCity_Gym_Text_SNGuideInfo::
 	.string "Steel types are weak to Fire, Fighting\n"
 	.string "and Ground moves!\p"
 	.string "This gym is a steel workshop on\n"
-	.string "three levels: the floor, the grating\l"
+	.string "three levels: The floor, the grating\l"
 	.string "catwalks and Byron's floor on top.\p"
 	.string "Each lift has the same number at both\n"
 	.string "ends. Not every lift goes somewhere\l"

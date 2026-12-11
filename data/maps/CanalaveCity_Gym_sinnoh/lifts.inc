@@ -9,7 +9,7 @@ CanalaveCity_Gym_EventScript_Lift1A::
 	end
 
 CanalaveCity_Gym_Text_Lift1A::
-	.string "LIFT 1: to the WEST CATWALK.\n"
+	.string "LIFT 1: To the WEST CATWALK.\n"
 	.string "Ride it?$"
 
 CanalaveCity_Gym_EventScript_Lift1B::
@@ -22,7 +22,7 @@ CanalaveCity_Gym_EventScript_Lift1B::
 	end
 
 CanalaveCity_Gym_Text_Lift1B::
-	.string "LIFT 1: to the WORKSHOP FLOOR.\n"
+	.string "LIFT 1: To the WORKSHOP FLOOR.\n"
 	.string "Ride it?$"
 
 CanalaveCity_Gym_EventScript_Lift2A::
@@ -35,7 +35,7 @@ CanalaveCity_Gym_EventScript_Lift2A::
 	end
 
 CanalaveCity_Gym_Text_Lift2A::
-	.string "LIFT 2: to the EAST CATWALK.\n"
+	.string "LIFT 2: To the EAST CATWALK.\n"
 	.string "Ride it?$"
 
 CanalaveCity_Gym_EventScript_Lift2B::
@@ -48,7 +48,7 @@ CanalaveCity_Gym_EventScript_Lift2B::
 	end
 
 CanalaveCity_Gym_Text_Lift2B::
-	.string "LIFT 2: to the WORKSHOP FLOOR.\n"
+	.string "LIFT 2: To the WORKSHOP FLOOR.\n"
 	.string "Ride it?$"
 
 CanalaveCity_Gym_EventScript_Lift3A::
@@ -61,7 +61,7 @@ CanalaveCity_Gym_EventScript_Lift3A::
 	end
 
 CanalaveCity_Gym_Text_Lift3A::
-	.string "LIFT 3: to the BALCONY.\n"
+	.string "LIFT 3: To the BALCONY.\n"
 	.string "Ride it?$"
 
 CanalaveCity_Gym_EventScript_Lift3B::
@@ -74,7 +74,7 @@ CanalaveCity_Gym_EventScript_Lift3B::
 	end
 
 CanalaveCity_Gym_Text_Lift3B::
-	.string "LIFT 3: to the WEST CATWALK.\n"
+	.string "LIFT 3: To the WEST CATWALK.\n"
 	.string "Ride it?$"
 
 CanalaveCity_Gym_EventScript_Lift4A::
@@ -87,7 +87,7 @@ CanalaveCity_Gym_EventScript_Lift4A::
 	end
 
 CanalaveCity_Gym_Text_Lift4A::
-	.string "LIFT 4: to the Byron's FLOOR.\n"
+	.string "LIFT 4: To the Byron's FLOOR.\n"
 	.string "Ride it?$"
 
 CanalaveCity_Gym_EventScript_Lift4B::
@@ -100,7 +100,7 @@ CanalaveCity_Gym_EventScript_Lift4B::
 	end
 
 CanalaveCity_Gym_Text_Lift4B::
-	.string "LIFT 4: to the EAST CATWALK.\n"
+	.string "LIFT 4: To the EAST CATWALK.\n"
 	.string "Ride it?$"
 
 CanalaveCity_Gym_EventScript_Lift5A::
@@ -113,7 +113,7 @@ CanalaveCity_Gym_EventScript_Lift5A::
 	end
 
 CanalaveCity_Gym_Text_Lift5A::
-	.string "LIFT 5: to the EAST CATWALK.\n"
+	.string "LIFT 5: To the EAST CATWALK.\n"
 	.string "Ride it?$"
 
 CanalaveCity_Gym_EventScript_Lift5B::
@@ -126,6 +126,6 @@ CanalaveCity_Gym_EventScript_Lift5B::
 	end
 
 CanalaveCity_Gym_Text_Lift5B::
-	.string "LIFT 5: to the WEST CATWALK.\n"
+	.string "LIFT 5: To the WEST CATWALK.\n"
 	.string "Ride it?$"
 

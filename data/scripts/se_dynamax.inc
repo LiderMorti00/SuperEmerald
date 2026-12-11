@@ -98,7 +98,7 @@ SE_DMAX_Text_MagnoliaPark::
 	.string "In the Battle Tower, they now hold a\n"
 	.string "Dynamax challenge too. Their own\l"
 	.string "records, kept apart from the others.\p"
-	.string "Remember: three turns, once per\n"
+	.string "Remember: Three turns, once per\n"
 	.string "battle, and a switch ends it.$"
 
 SE_DMAX_EventScript_Hop::

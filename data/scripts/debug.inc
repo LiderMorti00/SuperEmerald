@@ -772,7 +772,7 @@ Debug_EventScript_FontTest_Text_8::
 Debug_EventScript_FontTest_Text_9::                 @ Special thanks to Nintendo for this nice pangram to test other glyphs
 	.string "{FONT_SMALL_NARROWER}"                 @ Edit this to test your font
 	.string "42 × 138 = 5796.\n"
-	.string "Mr Jock, TV quiz PhD: bags 20% fewer\l"
+	.string "Mr Jock, TV quiz PhD: Bags 20% fewer\l"
 	.string "lynx at a café; voilà, they're “worth”\l"
 	.string "♂1/♀1 = ¥1. That's 10 + 9 - 8 = 11\l"
 	.string "Nintendo GBA can connect to a Nintendo\l"

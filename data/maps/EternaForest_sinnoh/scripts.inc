@@ -72,7 +72,7 @@ EternaForest_Text_JackDefeat::
 
 EternaForest_Text_JackIntro::
 	.string "What's cool, you might ask? No? I'll\n"
-	.string "tell you anyway: bug Pokémon!$"
+	.string "tell you anyway: Bug Pokémon!$"
 
 EternaForest_EventScript_Briana::
 	trainerbattle_single TRAINER_WENDY_SINNOH, EternaForest_Text_BrianaIntro, EternaForest_Text_BrianaDefeat

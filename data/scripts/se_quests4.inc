@@ -408,7 +408,7 @@ SE_Text_SilphPresidentGift:
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I heard the news!\n"
 	.string "You stopped Giovanni for good!\p"
 	.string "The police brought back every crate\n"
-	.string "from Celadon: our prototype parts,\l"
+	.string "from Celadon: Our prototype parts,\l"
 	.string "and the data that was stolen.\p"
 	.string "Silph can finally work in peace.\n"
 	.string "Please, accept our latest creation!$"

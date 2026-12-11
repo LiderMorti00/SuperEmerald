@@ -8457,7 +8457,7 @@ const struct ItemInfo gItemsInfo[] =
             "Latias' Psychic- &\n"
             "Dragon-type moves."),
         #else
-            "Held item: boosts\n"
+            "Held item: Boosts\n"
             "Sp. Atk & Sp. Def of\n"
             "Latios & Latias."),
         #endif

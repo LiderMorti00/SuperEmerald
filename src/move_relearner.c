@@ -1483,13 +1483,13 @@ static void SE_PrintEntryStatus(s32 index)
     switch (gMoveRelearnerState)
     {
     case MOVE_RELEARNER_LEVEL_UP_MOVES:
-        dst = StringCopy(dst, COMPOUND_STRING("Learned by level: free.\n{SELECT_BUTTON} TM, EGG and TUTOR moves"));
+        dst = StringCopy(dst, COMPOUND_STRING("Learned by level: Free.\n{SELECT_BUTTON} TM, EGG and TUTOR moves"));
         break;
     case MOVE_RELEARNER_EGG_MOVES:
         if (status == SE_ENTRY_KNOWN)
             dst = StringCopy(dst, COMPOUND_STRING("{STR_VAR_1} already\nknows this move."));
         else
-            dst = StringCopy(dst, COMPOUND_STRING("Egg move: hatch an Egg from a\nparent that knows it (Day Care)."));
+            dst = StringCopy(dst, COMPOUND_STRING("Egg move: Hatch an Egg from a\nparent that knows it (Day Care)."));
         break;
     case MOVE_RELEARNER_TM_MOVES:
         dst = StringCopy(dst, GetItemName(GetTMHMItemId(sMoveRelearnerStruct->seAux[index])));
