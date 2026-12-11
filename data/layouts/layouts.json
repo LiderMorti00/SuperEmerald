@@ -13536,7 +13536,7 @@
     {
       "id": "LAYOUT_STARK_MOUNTAIN_SINNOH",
       "name": "StarkMountain_Layout_Sinnoh",
-      "width": 48,
+      "width": 53,
       "height": 32,
       "primary_tileset": "gTileset_General_Sinnoh",
       "secondary_tileset": "gTileset_Lavaridge_Sinnoh",

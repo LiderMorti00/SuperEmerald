@@ -20,7 +20,7 @@
     },
     {
       "map": "MAP_STARK_MOUNTAIN_SINNOH",
-      "offset": 0,
+      "offset": -5,
       "direction": "up"
     }
   ],

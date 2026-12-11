@@ -15,14 +15,14 @@
   "connections": [
     {
       "map": "MAP_ROUTE227_SINNOH",
-      "offset": 0,
+      "offset": 5,
       "direction": "down"
     }
   ],
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_DRAGON_TAMER",
-      "x": 13,
+      "x": 18,
       "y": 24,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT_AND_RIGHT",
@@ -35,7 +35,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 4,
+      "x": 9,
       "y": 24,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -48,8 +48,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 26,
-      "y": 8,
+      "x": 29,
+      "y": 9,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -62,7 +62,7 @@
   ],
   "warp_events": [
     {
-      "x": 14,
+      "x": 19,
       "y": 7,
       "elevation": 0,
       "dest_map": "MAP_STARK_MOUNTAIN_ROOM1_SINNOH",
