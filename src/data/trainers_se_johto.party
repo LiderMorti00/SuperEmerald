@@ -2206,3 +2206,122 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sucker Punch
 - Earthquake
 
+
+=== TRAINER_SE_GEETA_SAFARI ===
+Name: Geeta
+Class: Champion
+Pic: SE Geeta
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Purple
+
+Gogoat
+Level: 56
+Ability: Sap Sipper
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Horn Leech
+- Earthquake
+- Bulk Up
+- Milk Drink
+
+Veluza
+Level: 56
+Ability: Sharpness
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aqua Cutter
+- Psycho Cut
+- Night Slash
+- Aqua Jet
+
+Glimmora @ Sitrus Berry
+Level: 58
+Ability: Toxic Debris
+Tera Type: Rock
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Gem
+- Sludge Wave
+- Earth Power
+- Mortal Spin
+
+=== TRAINER_SE_GEETA_ROUTE26 ===
+Name: Geeta
+Class: Champion
+Pic: SE Geeta
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+Mugshot: Purple
+
+Espathra @ Life Orb
+Level: 66
+Ability: Opportunist
+Timid Nature
+EVs: 252 SpA / 4 SpD / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Lumina Crash
+- Dazzling Gleam
+- Calm Mind
+- Roost
+
+Gogoat @ Sitrus Berry
+Level: 66
+Ability: Sap Sipper
+Adamant Nature
+EVs: 252 HP / 252 Atk / 4 Def
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Horn Leech
+- Earthquake
+- Bulk Up
+- Milk Drink
+
+Veluza @ Choice Band
+Level: 66
+Ability: Sharpness
+Adamant Nature
+EVs: 252 Atk / 4 SpD / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aqua Cutter
+- Psycho Cut
+- Night Slash
+- Aqua Jet
+
+Avalugg @ Rocky Helmet
+Level: 66
+Ability: Sturdy
+Impish Nature
+EVs: 252 HP / 252 Def / 4 SpD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Avalanche
+- Body Press
+- Recover
+- Rapid Spin
+
+Kingambit @ Black Glasses
+Level: 67
+Ability: Supreme Overlord
+Adamant Nature
+EVs: 252 HP / 252 Atk / 4 SpD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Kowtow Cleave
+- Iron Head
+- Sucker Punch
+- Swords Dance
+
+Glimmora @ Focus Sash
+Level: 68
+Ability: Toxic Debris
+Tera Type: Rock
+Timid Nature
+EVs: 252 SpA / 4 SpD / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Gem
+- Sludge Wave
+- Earth Power
+- Mortal Spin

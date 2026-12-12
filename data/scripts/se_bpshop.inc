@@ -30,6 +30,7 @@ SE_BPShop_EventScript_PwtMenu::
 	dynmultipush SE_BPShop_Text_Pwt_TERRAIN_EXTENDER, 16
 	dynmultipush SE_BPShop_Text_Pwt_ADRENALINE_ORB, 17
 	dynmultipush SE_BPShop_Text_Pwt_BINDING_BAND, 18
+	dynmultipush SE_BPShop_Text_Pwt_TERA_SHARDS, 19
 	dynmultipush gText_Cancel, 255
 	dynmultistack 14, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	goto_if_eq VAR_RESULT, 0, SE_BPShop_EventScript_Pwt_POWER_WEIGHT
@@ -51,6 +52,7 @@ SE_BPShop_EventScript_PwtMenu::
 	goto_if_eq VAR_RESULT, 16, SE_BPShop_EventScript_Pwt_TERRAIN_EXTENDER
 	goto_if_eq VAR_RESULT, 17, SE_BPShop_EventScript_Pwt_ADRENALINE_ORB
 	goto_if_eq VAR_RESULT, 18, SE_BPShop_EventScript_Pwt_BINDING_BAND
+	goto_if_eq VAR_RESULT, 19, SE_TERA_EventScript_BPShards
 	goto SE_BPShop_EventScript_Goodbye
 
 SE_BPShop_EventScript_Pwt_POWER_WEIGHT:
@@ -186,6 +188,8 @@ SE_BPShop_Text_Pwt_ADRENALINE_ORB:
 	.string "Adrenaline Orb 24BP$"
 SE_BPShop_Text_Pwt_BINDING_BAND:
 	.string "Binding Band 24BP$"
+SE_BPShop_Text_Pwt_TERA_SHARDS:
+	.string "5 Tera Shards 12BP$"
 
 SE_BPShop_EventScript_TowerClerk::
 	lock

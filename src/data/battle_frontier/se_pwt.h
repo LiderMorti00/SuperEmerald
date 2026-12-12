@@ -3126,102 +3126,6 @@ const struct TrainerMon gSEPwtMons[] =
         .ball = BALL_POKE
     },
     [390] = {
-        .species = SPECIES_NIDOKING,
-        .moves = {MOVE_EARTH_POWER, MOVE_SLUDGE_WAVE, MOVE_ICE_BEAM, MOVE_THUNDERBOLT},
-        .heldItem = ITEM_LIFE_ORB,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [391] = {
-        .species = SPECIES_DODRIO,
-        .moves = {MOVE_BRAVE_BIRD, MOVE_RETURN, MOVE_QUICK_ATTACK, MOVE_PURSUIT},
-        .heldItem = ITEM_CHOICE_BAND,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [392] = {
-        .species = SPECIES_RHYDON,
-        .moves = {MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_MEGAHORN, MOVE_STEALTH_ROCK},
-        .heldItem = ITEM_EVIOLITE,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [393] = {
-        .species = SPECIES_ELECTABUZZ,
-        .moves = {MOVE_THUNDERBOLT, MOVE_CROSS_CHOP, MOVE_ICE_PUNCH, MOVE_PSYCHIC},
-        .heldItem = ITEM_EXPERT_BELT,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_NAIVE,
-        .ball = BALL_POKE
-    },
-    [394] = {
-        .species = SPECIES_TAUROS,
-        .moves = {MOVE_RETURN, MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_ZEN_HEADBUTT},
-        .heldItem = ITEM_CHOICE_SCARF,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [395] = {
-        .species = SPECIES_VICTREEBEL,
-        .moves = {MOVE_LEAF_BLADE, MOVE_SLUDGE_BOMB, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [396] = {
-        .species = SPECIES_CLEFABLE,
-        .moves = {MOVE_MOONBLAST, MOVE_FLAMETHROWER, MOVE_CALM_MIND, MOVE_SOFT_BOILED},
-        .heldItem = ITEM_LEFTOVERS,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [397] = {
-        .species = SPECIES_STARMIE,
-        .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_ICE_BEAM},
-        .heldItem = ITEM_LIFE_ORB,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [398] = {
-        .species = SPECIES_NINETALES,
-        .moves = {MOVE_FLAMETHROWER, MOVE_ENERGY_BALL, MOVE_WILL_O_WISP, MOVE_NASTY_PLOT},
-        .heldItem = ITEM_CHARCOAL,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [399] = {
-        .species = SPECIES_KANGASKHAN,
-        .moves = {MOVE_FAKE_OUT, MOVE_RETURN, MOVE_EARTHQUAKE, MOVE_SUCKER_PUNCH},
-        .heldItem = ITEM_SILK_SCARF,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [400] = {
-        .species = SPECIES_DEWGONG,
-        .moves = {MOVE_ICE_BEAM, MOVE_SURF, MOVE_PERISH_SONG, MOVE_PROTECT},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [401] = {
-        .species = SPECIES_VENOMOTH,
-        .moves = {MOVE_QUIVER_DANCE, MOVE_BUG_BUZZ, MOVE_SLUDGE_BOMB, MOVE_SLEEP_POWDER},
-        .heldItem = ITEM_FOCUS_SASH,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [402] = {
         .species = SPECIES_UMBREON,
         .moves = {MOVE_FOUL_PLAY, MOVE_WISH, MOVE_PROTECT, MOVE_TOXIC},
         .heldItem = ITEM_LEFTOVERS,
@@ -3229,7 +3133,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [403] = {
+    [391] = {
         .species = SPECIES_ESPEON,
         .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_DAZZLING_GLEAM, MOVE_CALM_MIND},
         .heldItem = ITEM_LIFE_ORB,
@@ -3237,7 +3141,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [404] = {
+    [392] = {
         .species = SPECIES_VAPOREON,
         .moves = {MOVE_SCALD, MOVE_ICE_BEAM, MOVE_WISH, MOVE_PROTECT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -3245,7 +3149,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [405] = {
+    [393] = {
         .species = SPECIES_JOLTEON,
         .moves = {MOVE_THUNDERBOLT, MOVE_SHADOW_BALL, MOVE_VOLT_SWITCH, MOVE_SIGNAL_BEAM},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -3253,7 +3157,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [406] = {
+    [394] = {
         .species = SPECIES_FLAREON,
         .moves = {MOVE_FLARE_BLITZ, MOVE_SUPERPOWER, MOVE_QUICK_ATTACK, MOVE_IRON_TAIL},
         .heldItem = ITEM_CHOICE_BAND,
@@ -3261,7 +3165,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [407] = {
+    [395] = {
         .species = SPECIES_LEAFEON,
         .moves = {MOVE_LEAF_BLADE, MOVE_X_SCISSOR, MOVE_SWORDS_DANCE, MOVE_SYNTHESIS},
         .heldItem = ITEM_FOCUS_SASH,
@@ -3269,343 +3173,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [408] = {
-        .species = SPECIES_AMPHAROS,
-        .moves = {MOVE_THUNDERBOLT, MOVE_DRAGON_PULSE, MOVE_FOCUS_BLAST, MOVE_SIGNAL_BEAM},
-        .heldItem = ITEM_LIFE_ORB,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [409] = {
-        .species = SPECIES_HERACROSS,
-        .moves = {MOVE_MEGAHORN, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_EARTHQUAKE},
-        .heldItem = ITEM_CHOICE_SCARF,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [410] = {
-        .species = SPECIES_DONPHAN,
-        .moves = {MOVE_EARTHQUAKE, MOVE_ICE_SHARD, MOVE_RAPID_SPIN, MOVE_STEALTH_ROCK},
-        .heldItem = ITEM_LEFTOVERS,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [411] = {
-        .species = SPECIES_HOUNDOOM,
-        .moves = {MOVE_DARK_PULSE, MOVE_FIRE_BLAST, MOVE_SLUDGE_BOMB, MOVE_NASTY_PLOT},
-        .heldItem = ITEM_FOCUS_SASH,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [412] = {
-        .species = SPECIES_KINGDRA,
-        .moves = {MOVE_HYDRO_PUMP, MOVE_DRACO_METEOR, MOVE_ICE_BEAM, MOVE_FOCUS_ENERGY},
-        .heldItem = ITEM_SCOPE_LENS,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [413] = {
-        .species = SPECIES_SCIZOR,
-        .moves = {MOVE_BULLET_PUNCH, MOVE_U_TURN, MOVE_SUPERPOWER, MOVE_PURSUIT},
-        .heldItem = ITEM_CHOICE_BAND,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [414] = {
-        .species = SPECIES_TOGEKISS,
-        .moves = {MOVE_AIR_SLASH, MOVE_DAZZLING_GLEAM, MOVE_AURA_SPHERE, MOVE_ROOST},
-        .heldItem = ITEM_LEFTOVERS,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [415] = {
-        .species = SPECIES_AZUMARILL,
-        .moves = {MOVE_AQUA_JET, MOVE_WATERFALL, MOVE_PLAY_ROUGH, MOVE_SUPERPOWER},
-        .heldItem = ITEM_CHOICE_BAND,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [416] = {
-        .species = SPECIES_LANTURN,
-        .moves = {MOVE_THUNDERBOLT, MOVE_SCALD, MOVE_ICE_BEAM, MOVE_THUNDER_WAVE},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [417] = {
-        .species = SPECIES_GIRAFARIG,
-        .moves = {MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_SHADOW_BALL, MOVE_CALM_MIND},
-        .heldItem = ITEM_LIFE_ORB,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [418] = {
-        .species = SPECIES_BELLOSSOM,
-        .moves = {MOVE_QUIVER_DANCE, MOVE_GIGA_DRAIN, MOVE_MOONBLAST, MOVE_SLEEP_POWDER},
-        .heldItem = ITEM_FOCUS_SASH,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [419] = {
-        .species = SPECIES_MANTINE,
-        .moves = {MOVE_SURF, MOVE_AIR_SLASH, MOVE_ICE_BEAM, MOVE_HYDRO_PUMP},
-        .heldItem = ITEM_EXPERT_BELT,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [420] = {
-        .species = SPECIES_SWAMPERT,
-        .moves = {MOVE_EARTHQUAKE, MOVE_WATERFALL, MOVE_ICE_PUNCH, MOVE_STEALTH_ROCK},
-        .heldItem = ITEM_LEFTOVERS,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [421] = {
-        .species = SPECIES_BRELOOM,
-        .moves = {MOVE_SPORE, MOVE_MACH_PUNCH, MOVE_SEED_BOMB, MOVE_STONE_EDGE},
-        .heldItem = ITEM_FOCUS_SASH,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [422] = {
-        .species = SPECIES_MANECTRIC,
-        .moves = {MOVE_THUNDERBOLT, MOVE_FLAMETHROWER, MOVE_VOLT_SWITCH, MOVE_SIGNAL_BEAM},
-        .heldItem = ITEM_LIFE_ORB,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [423] = {
-        .species = SPECIES_SALAMENCE,
-        .moves = {MOVE_OUTRAGE, MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_CRUNCH},
-        .heldItem = ITEM_CHOICE_BAND,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [424] = {
-        .species = SPECIES_AGGRON,
-        .moves = {MOVE_HEAD_SMASH, MOVE_IRON_HEAD, MOVE_EARTHQUAKE, MOVE_ICE_PUNCH},
-        .heldItem = ITEM_EXPERT_BELT,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [425] = {
-        .species = SPECIES_CRAWDAUNT,
-        .moves = {MOVE_CRABHAMMER, MOVE_CRUNCH, MOVE_AQUA_JET, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [426] = {
-        .species = SPECIES_GARDEVOIR,
-        .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_SHADOW_BALL},
-        .heldItem = ITEM_CHOICE_SPECS,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [427] = {
-        .species = SPECIES_MILOTIC,
-        .moves = {MOVE_SCALD, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_TOXIC},
-        .heldItem = ITEM_LEFTOVERS,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [428] = {
-        .species = SPECIES_BLAZIKEN,
-        .moves = {MOVE_FLARE_BLITZ, MOVE_HIGH_JUMP_KICK, MOVE_STONE_EDGE, MOVE_THUNDER_PUNCH},
-        .heldItem = ITEM_LIFE_ORB,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [429] = {
-        .species = SPECIES_ALTARIA,
-        .moves = {MOVE_DRAGON_PULSE, MOVE_FLAMETHROWER, MOVE_ROOST, MOVE_COTTON_GUARD},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [430] = {
-        .species = SPECIES_NINJASK,
-        .moves = {MOVE_X_SCISSOR, MOVE_AERIAL_ACE, MOVE_SWORDS_DANCE, MOVE_BATON_PASS},
-        .heldItem = ITEM_FOCUS_SASH,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [431] = {
-        .species = SPECIES_MEDICHAM,
-        .moves = {MOVE_HIGH_JUMP_KICK, MOVE_ZEN_HEADBUTT, MOVE_BULLET_PUNCH, MOVE_ICE_PUNCH},
-        .heldItem = ITEM_CHOICE_BAND,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [432] = {
-        .species = SPECIES_STARAPTOR,
-        .moves = {MOVE_BRAVE_BIRD, MOVE_CLOSE_COMBAT, MOVE_U_TURN, MOVE_QUICK_ATTACK},
-        .heldItem = ITEM_CHOICE_BAND,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [433] = {
-        .species = SPECIES_LUXRAY,
-        .moves = {MOVE_WILD_CHARGE, MOVE_CRUNCH, MOVE_ICE_FANG, MOVE_FIRE_FANG},
-        .heldItem = ITEM_LIFE_ORB,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [434] = {
-        .species = SPECIES_GARCHOMP,
-        .moves = {MOVE_EARTHQUAKE, MOVE_OUTRAGE, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_FOCUS_SASH,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [435] = {
-        .species = SPECIES_WEAVILE,
-        .moves = {MOVE_ICE_PUNCH, MOVE_NIGHT_SLASH, MOVE_ICE_SHARD, MOVE_LOW_KICK},
-        .heldItem = ITEM_EXPERT_BELT,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [436] = {
-        .species = SPECIES_HIPPOWDON,
-        .moves = {MOVE_EARTHQUAKE, MOVE_SLACK_OFF, MOVE_STEALTH_ROCK, MOVE_WHIRLWIND},
-        .heldItem = ITEM_LEFTOVERS,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [437] = {
-        .species = SPECIES_EMPOLEON,
-        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_FLASH_CANNON, MOVE_GRASS_KNOT},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [438] = {
-        .species = SPECIES_TOGEKISS,
-        .moves = {MOVE_AIR_SLASH, MOVE_DAZZLING_GLEAM, MOVE_AURA_SPHERE, MOVE_ROOST},
-        .heldItem = ITEM_LEFTOVERS,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [439] = {
-        .species = SPECIES_ROSERADE,
-        .moves = {MOVE_LEAF_STORM, MOVE_SLUDGE_BOMB, MOVE_SHADOW_BALL, MOVE_SLEEP_POWDER},
-        .heldItem = ITEM_LIFE_ORB,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [440] = {
-        .species = SPECIES_LOPUNNY,
-        .moves = {MOVE_RETURN, MOVE_HIGH_JUMP_KICK, MOVE_ICE_PUNCH, MOVE_FAKE_OUT},
-        .heldItem = ITEM_FOCUS_SASH,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [441] = {
-        .species = SPECIES_MISMAGIUS,
-        .moves = {MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_DAZZLING_GLEAM, MOVE_ENERGY_BALL},
-        .heldItem = ITEM_CHOICE_SPECS,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [442] = {
-        .species = SPECIES_GASTRODON,
-        .moves = {MOVE_SCALD, MOVE_EARTH_POWER, MOVE_RECOVER, MOVE_ICE_BEAM},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [443] = {
-        .species = SPECIES_GLACEON,
-        .moves = {MOVE_ICE_BEAM, MOVE_SHADOW_BALL, MOVE_SIGNAL_BEAM, MOVE_WATER_PULSE},
-        .heldItem = ITEM_EXPERT_BELT,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [444] = {
-        .species = SPECIES_LUCARIO,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_EXTREME_SPEED, MOVE_CRUNCH, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_LIFE_ORB,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [445] = {
-        .species = SPECIES_INFERNAPE,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_FLARE_BLITZ, MOVE_MACH_PUNCH, MOVE_U_TURN},
-        .heldItem = ITEM_FOCUS_SASH,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [446] = {
-        .species = SPECIES_TOXICROAK,
-        .moves = {MOVE_DRAIN_PUNCH, MOVE_POISON_JAB, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_BLACK_SLUDGE,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [447] = {
-        .species = SPECIES_GALLADE,
-        .moves = {MOVE_PSYCHO_CUT, MOVE_CLOSE_COMBAT, MOVE_LEAF_BLADE, MOVE_STONE_EDGE},
-        .heldItem = ITEM_CHOICE_SCARF,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [448] = {
-        .species = SPECIES_MEDICHAM,
-        .moves = {MOVE_HIGH_JUMP_KICK, MOVE_ZEN_HEADBUTT, MOVE_BULLET_PUNCH, MOVE_ICE_PUNCH},
-        .heldItem = ITEM_CHOICE_BAND,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [449] = {
-        .species = SPECIES_HITMONTOP,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_FAKE_OUT, MOVE_SUCKER_PUNCH, MOVE_RAPID_SPIN},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [450] = {
+    [396] = {
         .species = SPECIES_FLORGES,
         .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_SYNTHESIS},
         .heldItem = ITEM_LEFTOVERS,
@@ -3613,7 +3181,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [451] = {
+    [397] = {
         .species = SPECIES_PYROAR,
         .moves = {MOVE_FIRE_BLAST, MOVE_HYPER_VOICE, MOVE_DARK_PULSE, MOVE_SOLAR_BEAM},
         .heldItem = ITEM_LIFE_ORB,
@@ -3621,7 +3189,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [452] = {
+    [398] = {
         .species = SPECIES_CLAWITZER,
         .moves = {MOVE_WATER_PULSE, MOVE_DARK_PULSE, MOVE_AURA_SPHERE, MOVE_DRAGON_PULSE},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -3629,7 +3197,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [453] = {
+    [399] = {
         .species = SPECIES_MALAMAR,
         .moves = {MOVE_PSYCHO_CUT, MOVE_NIGHT_SLASH, MOVE_SUPERPOWER, MOVE_ROCK_SLIDE},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -3637,7 +3205,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [454] = {
+    [400] = {
         .species = SPECIES_DRAGALGE,
         .moves = {MOVE_SLUDGE_BOMB, MOVE_DRAGON_PULSE, MOVE_SCALD, MOVE_TOXIC_SPIKES},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -3645,7 +3213,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [455] = {
+    [401] = {
         .species = SPECIES_TALONFLAME,
         .moves = {MOVE_BRAVE_BIRD, MOVE_FLARE_BLITZ, MOVE_U_TURN, MOVE_ROOST},
         .heldItem = ITEM_FOCUS_SASH,
@@ -3653,55 +3221,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [456] = {
-        .species = SPECIES_AEGISLASH,
-        .moves = {MOVE_SHADOW_BALL, MOVE_FLASH_CANNON, MOVE_KINGS_SHIELD, MOVE_SACRED_SWORD},
-        .heldItem = ITEM_LEFTOVERS,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [457] = {
-        .species = SPECIES_DOUBLADE,
-        .moves = {MOVE_SHADOW_CLAW, MOVE_IRON_HEAD, MOVE_SWORDS_DANCE, MOVE_SACRED_SWORD},
-        .heldItem = ITEM_EVIOLITE,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [458] = {
-        .species = SPECIES_KLEFKI,
-        .moves = {MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE, MOVE_PLAY_ROUGH},
-        .heldItem = ITEM_LIGHT_CLAY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [459] = {
-        .species = SPECIES_PANGORO,
-        .moves = {MOVE_HAMMER_ARM, MOVE_CRUNCH, MOVE_GUNK_SHOT, MOVE_ICE_PUNCH},
-        .heldItem = ITEM_CHOICE_BAND,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [460] = {
-        .species = SPECIES_NOIVERN,
-        .moves = {MOVE_DRACO_METEOR, MOVE_HURRICANE, MOVE_FLAMETHROWER, MOVE_U_TURN},
-        .heldItem = ITEM_CHOICE_SPECS,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [461] = {
-        .species = SPECIES_HELIOLISK,
-        .moves = {MOVE_THUNDERBOLT, MOVE_SURF, MOVE_DARK_PULSE, MOVE_GRASS_KNOT},
-        .heldItem = ITEM_LIFE_ORB,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [462] = {
+    [402] = {
         .species = SPECIES_DELPHOX,
         .moves = {MOVE_FLAMETHROWER, MOVE_PSYCHIC, MOVE_GRASS_KNOT, MOVE_CALM_MIND},
         .heldItem = ITEM_LIFE_ORB,
@@ -3709,7 +3229,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [463] = {
+    [403] = {
         .species = SPECIES_SYLVEON,
         .moves = {MOVE_MOONBLAST, MOVE_HYPER_VOICE, MOVE_CALM_MIND, MOVE_WISH},
         .heldItem = ITEM_LEFTOVERS,
@@ -3717,7 +3237,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [464] = {
+    [404] = {
         .species = SPECIES_MEOWSTIC_M,
         .moves = {MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_PSYCHIC, MOVE_FAKE_OUT},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -3725,7 +3245,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_NAIVE,
         .ball = BALL_POKE
     },
-    [465] = {
+    [405] = {
         .species = SPECIES_AURORUS,
         .moves = {MOVE_FREEZE_DRY, MOVE_ANCIENT_POWER, MOVE_THUNDERBOLT, MOVE_HYPER_VOICE},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -3733,15 +3253,15 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [466] = {
-        .species = SPECIES_PANCHAM,
-        .moves = {MOVE_HAMMER_ARM, MOVE_CRUNCH, MOVE_STONE_EDGE, MOVE_BULK_UP},
-        .heldItem = ITEM_EVIOLITE,
+    [406] = {
+        .species = SPECIES_ABSOL,
+        .moves = {MOVE_KNOCK_OFF, MOVE_SUCKER_PUNCH, MOVE_PLAY_ROUGH, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_ABSOLITE,
         .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
+        .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [467] = {
+    [407] = {
         .species = SPECIES_VIVILLON,
         .moves = {MOVE_QUIVER_DANCE, MOVE_BUG_BUZZ, MOVE_HURRICANE, MOVE_SLEEP_POWDER},
         .heldItem = ITEM_FOCUS_SASH,
@@ -3749,7 +3269,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [468] = {
+    [408] = {
         .species = SPECIES_CHESNAUGHT,
         .moves = {MOVE_WOOD_HAMMER, MOVE_DRAIN_PUNCH, MOVE_SPIKY_SHIELD, MOVE_LEECH_SEED},
         .heldItem = ITEM_LEFTOVERS,
@@ -3757,7 +3277,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [469] = {
+    [409] = {
         .species = SPECIES_GRENINJA,
         .moves = {MOVE_HYDRO_PUMP, MOVE_DARK_PULSE, MOVE_ICE_BEAM, MOVE_U_TURN},
         .heldItem = ITEM_LIFE_ORB,
@@ -3765,7 +3285,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [470] = {
+    [410] = {
         .species = SPECIES_TYRANTRUM,
         .moves = {MOVE_HEAD_SMASH, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_CRUNCH},
         .heldItem = ITEM_CHOICE_BAND,
@@ -3773,7 +3293,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [471] = {
+    [411] = {
         .species = SPECIES_HAWLUCHA,
         .moves = {MOVE_HIGH_JUMP_KICK, MOVE_ACROBATICS, MOVE_SWORDS_DANCE, MOVE_ROOST},
         .heldItem = ITEM_WHITE_HERB,
@@ -3781,7 +3301,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [472] = {
+    [412] = {
         .species = SPECIES_BARBARACLE,
         .moves = {MOVE_SHELL_SMASH, MOVE_STONE_EDGE, MOVE_RAZOR_SHELL, MOVE_CROSS_CHOP},
         .heldItem = ITEM_FOCUS_SASH,
@@ -3789,7 +3309,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [473] = {
+    [413] = {
         .species = SPECIES_GOODRA,
         .moves = {MOVE_DRACO_METEOR, MOVE_FIRE_BLAST, MOVE_THUNDERBOLT, MOVE_SLUDGE_BOMB},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -3797,7 +3317,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [474] = {
+    [414] = {
         .species = SPECIES_GARDEVOIR,
         .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_SHADOW_BALL},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -3805,7 +3325,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [475] = {
+    [415] = {
         .species = SPECIES_GOURGEIST,
         .moves = {MOVE_SEED_BOMB, MOVE_SHADOW_SNEAK, MOVE_WILL_O_WISP, MOVE_LEECH_SEED},
         .heldItem = ITEM_LEFTOVERS,
@@ -3813,7 +3333,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [476] = {
+    [416] = {
         .species = SPECIES_SLURPUFF,
         .moves = {MOVE_PLAY_ROUGH, MOVE_DRAIN_PUNCH, MOVE_BELLY_DRUM, MOVE_RETURN},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -3821,7 +3341,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [477] = {
+    [417] = {
         .species = SPECIES_SIGILYPH,
         .moves = {MOVE_AIR_SLASH, MOVE_PSYCHIC, MOVE_HEAT_WAVE, MOVE_ROOST},
         .heldItem = ITEM_LIFE_ORB,
@@ -3829,7 +3349,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [478] = {
+    [418] = {
         .species = SPECIES_CARBINK,
         .moves = {MOVE_POWER_GEM, MOVE_MOONBLAST, MOVE_STEALTH_ROCK, MOVE_REFLECT},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -3837,7 +3357,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [479] = {
+    [419] = {
         .species = SPECIES_DEDENNE,
         .moves = {MOVE_THUNDERBOLT, MOVE_DAZZLING_GLEAM, MOVE_SUPER_FANG, MOVE_VOLT_SWITCH},
         .heldItem = ITEM_FOCUS_SASH,
@@ -3845,55 +3365,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [480] = {
-        .species = SPECIES_FLOETTE,
-        .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_SYNTHESIS},
-        .heldItem = ITEM_EVIOLITE,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [481] = {
-        .species = SPECIES_FURFROU,
-        .moves = {MOVE_RETURN, MOVE_SUCKER_PUNCH, MOVE_U_TURN, MOVE_THUNDER_WAVE},
-        .heldItem = ITEM_SILK_SCARF,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [482] = {
-        .species = SPECIES_SWIRLIX,
-        .moves = {MOVE_PLAY_ROUGH, MOVE_BELLY_DRUM, MOVE_DRAIN_PUNCH, MOVE_RETURN},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [483] = {
-        .species = SPECIES_SPRITZEE,
-        .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_WISH},
-        .heldItem = ITEM_LEFTOVERS,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [484] = {
-        .species = SPECIES_BISHARP,
-        .moves = {MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_NIGHT_SLASH, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_LIFE_ORB,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [485] = {
-        .species = SPECIES_AMPHAROS,
-        .moves = {MOVE_THUNDERBOLT, MOVE_DRAGON_PULSE, MOVE_FOCUS_BLAST, MOVE_SIGNAL_BEAM},
-        .heldItem = ITEM_EXPERT_BELT,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [486] = {
+    [420] = {
         .species = SPECIES_VENUSAUR,
         .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SLEEP_POWDER, MOVE_LEECH_SEED},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -3901,7 +3373,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [487] = {
+    [421] = {
         .species = SPECIES_CLEFABLE,
         .moves = {MOVE_MOONBLAST, MOVE_FLAMETHROWER, MOVE_THUNDERBOLT, MOVE_CALM_MIND},
         .heldItem = ITEM_LEFTOVERS,
@@ -3909,7 +3381,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [488] = {
+    [422] = {
         .species = SPECIES_NINETALES,
         .moves = {MOVE_FIRE_BLAST, MOVE_ENERGY_BALL, MOVE_PSYSHOCK, MOVE_DARK_PULSE},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -3917,7 +3389,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [489] = {
+    [423] = {
         .species = SPECIES_VAPOREON,
         .moves = {MOVE_SCALD, MOVE_ICE_BEAM, MOVE_WISH, MOVE_PROTECT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -3925,7 +3397,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [490] = {
+    [424] = {
         .species = SPECIES_TAUROS,
         .moves = {MOVE_RETURN, MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_ZEN_HEADBUTT},
         .heldItem = ITEM_LIFE_ORB,
@@ -3933,7 +3405,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [491] = {
+    [425] = {
         .species = SPECIES_GENGAR,
         .moves = {MOVE_SHADOW_BALL, MOVE_SLUDGE_BOMB, MOVE_FOCUS_BLAST, MOVE_THUNDERBOLT},
         .heldItem = ITEM_FOCUS_SASH,
@@ -3941,7 +3413,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [492] = {
+    [426] = {
         .species = SPECIES_TYPHLOSION,
         .moves = {MOVE_ERUPTION, MOVE_FIRE_BLAST, MOVE_FOCUS_BLAST, MOVE_EXTRASENSORY},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -3949,7 +3421,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [493] = {
+    [427] = {
         .species = SPECIES_AMPHAROS,
         .moves = {MOVE_THUNDERBOLT, MOVE_DRAGON_PULSE, MOVE_FOCUS_BLAST, MOVE_POWER_GEM},
         .heldItem = ITEM_LEFTOVERS,
@@ -3957,7 +3429,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [494] = {
+    [428] = {
         .species = SPECIES_TOGEKISS,
         .moves = {MOVE_AIR_SLASH, MOVE_DAZZLING_GLEAM, MOVE_AURA_SPHERE, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -3965,7 +3437,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [495] = {
+    [429] = {
         .species = SPECIES_URSARING,
         .moves = {MOVE_FACADE, MOVE_CLOSE_COMBAT, MOVE_CRUNCH, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_TOXIC_ORB,
@@ -3973,7 +3445,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [496] = {
+    [430] = {
         .species = SPECIES_POLITOED,
         .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_HYPNOSIS, MOVE_FOCUS_BLAST},
         .heldItem = ITEM_EXPERT_BELT,
@@ -3981,7 +3453,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [497] = {
+    [431] = {
         .species = SPECIES_HERACROSS,
         .moves = {MOVE_MEGAHORN, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_EARTHQUAKE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -3989,7 +3461,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [498] = {
+    [432] = {
         .species = SPECIES_MEGANIUM,
         .moves = {MOVE_GIGA_DRAIN, MOVE_DRAGON_TAIL, MOVE_LEECH_SEED, MOVE_LIGHT_SCREEN},
         .heldItem = ITEM_LEFTOVERS,
@@ -3997,7 +3469,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [499] = {
+    [433] = {
         .species = SPECIES_AZUMARILL,
         .moves = {MOVE_AQUA_TAIL, MOVE_PLAY_ROUGH, MOVE_SUPERPOWER, MOVE_AQUA_JET},
         .heldItem = ITEM_CHOICE_BAND,
@@ -4005,7 +3477,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [500] = {
+    [434] = {
         .species = SPECIES_ESPEON,
         .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_DAZZLING_GLEAM, MOVE_CALM_MIND},
         .heldItem = ITEM_LIFE_ORB,
@@ -4013,7 +3485,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [501] = {
+    [435] = {
         .species = SPECIES_MILTANK,
         .moves = {MOVE_BODY_SLAM, MOVE_EARTHQUAKE, MOVE_MILK_DRINK, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4021,7 +3493,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [502] = {
+    [436] = {
         .species = SPECIES_LANTURN,
         .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_EXPERT_BELT,
@@ -4029,7 +3501,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [503] = {
+    [437] = {
         .species = SPECIES_SKARMORY,
         .moves = {MOVE_BRAVE_BIRD, MOVE_SPIKES, MOVE_ROOST, MOVE_WHIRLWIND},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -4037,7 +3509,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [504] = {
+    [438] = {
         .species = SPECIES_WEAVILE,
         .moves = {MOVE_ICE_PUNCH, MOVE_NIGHT_SLASH, MOVE_ICE_SHARD, MOVE_LOW_KICK},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4045,7 +3517,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [505] = {
+    [439] = {
         .species = SPECIES_CROBAT,
         .moves = {MOVE_ACROBATICS, MOVE_CROSS_POISON, MOVE_U_TURN, MOVE_SUPER_FANG},
         .heldItem = ITEM_FLYING_GEM,
@@ -4053,7 +3525,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [506] = {
+    [440] = {
         .species = SPECIES_MAGNEZONE,
         .moves = {MOVE_THUNDERBOLT, MOVE_FLASH_CANNON, MOVE_VOLT_SWITCH, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_AIR_BALLOON,
@@ -4061,7 +3533,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [507] = {
+    [441] = {
         .species = SPECIES_GENGAR,
         .moves = {MOVE_SHADOW_BALL, MOVE_SLUDGE_BOMB, MOVE_FOCUS_BLAST, MOVE_DESTINY_BOND},
         .heldItem = ITEM_LIFE_ORB,
@@ -4069,7 +3541,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [508] = {
+    [442] = {
         .species = SPECIES_ALAKAZAM,
         .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST, MOVE_DAZZLING_GLEAM},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -4077,7 +3549,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [509] = {
+    [443] = {
         .species = SPECIES_FERALIGATR,
         .moves = {MOVE_WATERFALL, MOVE_ICE_FANG, MOVE_CRUNCH, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_LUM_BERRY,
@@ -4085,7 +3557,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [510] = {
+    [444] = {
         .species = SPECIES_BLAZIKEN,
         .moves = {MOVE_FLARE_BLITZ, MOVE_HIGH_JUMP_KICK, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -4093,7 +3565,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [511] = {
+    [445] = {
         .species = SPECIES_GARDEVOIR,
         .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_FOCUS_BLAST},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -4101,7 +3573,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [512] = {
+    [446] = {
         .species = SPECIES_ALTARIA,
         .moves = {MOVE_DRAGON_PULSE, MOVE_FLAMETHROWER, MOVE_ROOST, MOVE_COTTON_GUARD},
         .heldItem = ITEM_LEFTOVERS,
@@ -4109,7 +3581,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [513] = {
+    [447] = {
         .species = SPECIES_WAILORD,
         .moves = {MOVE_WATER_SPOUT, MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_BLIZZARD},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4117,7 +3589,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [514] = {
+    [448] = {
         .species = SPECIES_MANECTRIC,
         .moves = {MOVE_THUNDERBOLT, MOVE_FLAMETHROWER, MOVE_SIGNAL_BEAM, MOVE_VOLT_SWITCH},
         .heldItem = ITEM_EXPERT_BELT,
@@ -4125,7 +3597,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [515] = {
+    [449] = {
         .species = SPECIES_BRELOOM,
         .moves = {MOVE_SPORE, MOVE_MACH_PUNCH, MOVE_SEED_BOMB, MOVE_STONE_EDGE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4133,7 +3605,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [516] = {
+    [450] = {
         .species = SPECIES_SCEPTILE,
         .moves = {MOVE_LEAF_STORM, MOVE_DRAGON_PULSE, MOVE_FOCUS_BLAST, MOVE_GIGA_DRAIN},
         .heldItem = ITEM_LIFE_ORB,
@@ -4141,7 +3613,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [517] = {
+    [451] = {
         .species = SPECIES_SWAMPERT,
         .moves = {MOVE_EARTHQUAKE, MOVE_WATERFALL, MOVE_ICE_PUNCH, MOVE_STEALTH_ROCK},
         .heldItem = ITEM_LEFTOVERS,
@@ -4149,7 +3621,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [518] = {
+    [452] = {
         .species = SPECIES_FLYGON,
         .moves = {MOVE_EARTHQUAKE, MOVE_OUTRAGE, MOVE_STONE_EDGE, MOVE_U_TURN},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -4157,7 +3629,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [519] = {
+    [453] = {
         .species = SPECIES_AGGRON,
         .moves = {MOVE_HEAD_SMASH, MOVE_IRON_HEAD, MOVE_EARTHQUAKE, MOVE_ROCK_POLISH},
         .heldItem = ITEM_CHOPLE_BERRY,
@@ -4165,7 +3637,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [520] = {
+    [454] = {
         .species = SPECIES_SWELLOW,
         .moves = {MOVE_FACADE, MOVE_BRAVE_BIRD, MOVE_QUICK_ATTACK, MOVE_U_TURN},
         .heldItem = ITEM_FLAME_ORB,
@@ -4173,7 +3645,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [521] = {
+    [455] = {
         .species = SPECIES_SHIFTRY,
         .moves = {MOVE_LEAF_BLADE, MOVE_SUCKER_PUNCH, MOVE_FAKE_OUT, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4181,7 +3653,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [522] = {
+    [456] = {
         .species = SPECIES_EMPOLEON,
         .moves = {MOVE_SURF, MOVE_FLASH_CANNON, MOVE_ICE_BEAM, MOVE_GRASS_KNOT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4189,7 +3661,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [523] = {
+    [457] = {
         .species = SPECIES_STARAPTOR,
         .moves = {MOVE_BRAVE_BIRD, MOVE_CLOSE_COMBAT, MOVE_U_TURN, MOVE_QUICK_ATTACK},
         .heldItem = ITEM_CHOICE_BAND,
@@ -4197,7 +3669,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [524] = {
+    [458] = {
         .species = SPECIES_LUXRAY,
         .moves = {MOVE_WILD_CHARGE, MOVE_CRUNCH, MOVE_ICE_FANG, MOVE_SUPERPOWER},
         .heldItem = ITEM_LIFE_ORB,
@@ -4205,7 +3677,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [525] = {
+    [459] = {
         .species = SPECIES_GARCHOMP,
         .moves = {MOVE_EARTHQUAKE, MOVE_OUTRAGE, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4213,7 +3685,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [526] = {
+    [460] = {
         .species = SPECIES_BRONZONG,
         .moves = {MOVE_GYRO_BALL, MOVE_EARTHQUAKE, MOVE_STEALTH_ROCK, MOVE_TRICK_ROOM},
         .heldItem = ITEM_LEFTOVERS,
@@ -4221,7 +3693,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_RELAXED,
         .ball = BALL_POKE
     },
-    [527] = {
+    [461] = {
         .species = SPECIES_GALLADE,
         .moves = {MOVE_CLOSE_COMBAT, MOVE_PSYCHO_CUT, MOVE_LEAF_BLADE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LUM_BERRY,
@@ -4229,7 +3701,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [528] = {
+    [462] = {
         .species = SPECIES_INFERNAPE,
         .moves = {MOVE_CLOSE_COMBAT, MOVE_FLARE_BLITZ, MOVE_MACH_PUNCH, MOVE_U_TURN},
         .heldItem = ITEM_LIFE_ORB,
@@ -4237,7 +3709,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [529] = {
+    [463] = {
         .species = SPECIES_TOGEKISS,
         .moves = {MOVE_AIR_SLASH, MOVE_DAZZLING_GLEAM, MOVE_AURA_SPHERE, MOVE_ROOST},
         .heldItem = ITEM_LEFTOVERS,
@@ -4245,7 +3717,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [530] = {
+    [464] = {
         .species = SPECIES_LOPUNNY,
         .moves = {MOVE_RETURN, MOVE_HIGH_JUMP_KICK, MOVE_ICE_PUNCH, MOVE_FAKE_OUT},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -4253,7 +3725,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [531] = {
+    [465] = {
         .species = SPECIES_GLACEON,
         .moves = {MOVE_ICE_BEAM, MOVE_SHADOW_BALL, MOVE_WATER_PULSE, MOVE_SIGNAL_BEAM},
         .heldItem = ITEM_EXPERT_BELT,
@@ -4261,7 +3733,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [532] = {
+    [466] = {
         .species = SPECIES_ROSERADE,
         .moves = {MOVE_LEAF_STORM, MOVE_SLUDGE_BOMB, MOVE_SHADOW_BALL, MOVE_SLEEP_POWDER},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4269,7 +3741,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [533] = {
+    [467] = {
         .species = SPECIES_GASTRODON,
         .moves = {MOVE_SCALD, MOVE_EARTH_POWER, MOVE_ICE_BEAM, MOVE_RECOVER},
         .heldItem = ITEM_RINDO_BERRY,
@@ -4277,7 +3749,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [534] = {
+    [468] = {
         .species = SPECIES_STARAPTOR,
         .moves = {MOVE_BRAVE_BIRD, MOVE_CLOSE_COMBAT, MOVE_QUICK_ATTACK, MOVE_U_TURN},
         .heldItem = ITEM_LIFE_ORB,
@@ -4285,7 +3757,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [535] = {
+    [469] = {
         .species = SPECIES_HERACROSS,
         .moves = {MOVE_MEGAHORN, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_EARTHQUAKE},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -4293,7 +3765,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [536] = {
+    [470] = {
         .species = SPECIES_FLOATZEL,
         .moves = {MOVE_WATERFALL, MOVE_ICE_PUNCH, MOVE_AQUA_JET, MOVE_BULK_UP},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4301,7 +3773,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [537] = {
+    [471] = {
         .species = SPECIES_ROSERADE,
         .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SHADOW_BALL, MOVE_SLEEP_POWDER},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -4309,7 +3781,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [538] = {
+    [472] = {
         .species = SPECIES_SNORLAX,
         .moves = {MOVE_BODY_SLAM, MOVE_EARTHQUAKE, MOVE_CRUNCH, MOVE_CURSE},
         .heldItem = ITEM_LEFTOVERS,
@@ -4317,7 +3789,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [539] = {
+    [473] = {
         .species = SPECIES_TORTERRA,
         .moves = {MOVE_WOOD_HAMMER, MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_ROCK_POLISH},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4325,7 +3797,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [540] = {
+    [474] = {
         .species = SPECIES_AEGISLASH,
         .moves = {MOVE_SHADOW_BALL, MOVE_FLASH_CANNON, MOVE_KINGS_SHIELD, MOVE_SACRED_SWORD},
         .heldItem = ITEM_LEFTOVERS,
@@ -4333,7 +3805,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [541] = {
+    [475] = {
         .species = SPECIES_DRAGAPULT,
         .moves = {MOVE_DRACO_METEOR, MOVE_SHADOW_BALL, MOVE_FLAMETHROWER, MOVE_THUNDERBOLT},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -4341,7 +3813,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [542] = {
+    [476] = {
         .species = SPECIES_HAXORUS,
         .moves = {MOVE_OUTRAGE, MOVE_EARTHQUAKE, MOVE_POISON_JAB, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_LUM_BERRY,
@@ -4349,7 +3821,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [543] = {
+    [477] = {
         .species = SPECIES_SEISMITOAD,
         .moves = {MOVE_HYDRO_PUMP, MOVE_EARTH_POWER, MOVE_SLUDGE_WAVE, MOVE_STEALTH_ROCK},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4357,7 +3829,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [544] = {
+    [478] = {
         .species = SPECIES_RHYPERIOR,
         .moves = {MOVE_STONE_EDGE, MOVE_HIGH_HORSEPOWER, MOVE_MEGAHORN, MOVE_ROCK_POLISH},
         .heldItem = ITEM_WEAKNESS_POLICY,
@@ -4365,7 +3837,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [545] = {
+    [479] = {
         .species = SPECIES_CHARIZARD,
         .moves = {MOVE_FLAMETHROWER, MOVE_AIR_SLASH, MOVE_FOCUS_BLAST, MOVE_DRAGON_PULSE},
         .heldItem = ITEM_LIFE_ORB,
@@ -4374,7 +3846,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [546] = {
+    [480] = {
         .species = SPECIES_DUBWOOL,
         .moves = {MOVE_DOUBLE_EDGE, MOVE_ZEN_HEADBUTT, MOVE_BODY_PRESS, MOVE_COTTON_GUARD},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4382,7 +3854,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [547] = {
+    [481] = {
         .species = SPECIES_CORVIKNIGHT,
         .moves = {MOVE_BRAVE_BIRD, MOVE_IRON_HEAD, MOVE_BULK_UP, MOVE_ROOST},
         .heldItem = ITEM_LEFTOVERS,
@@ -4390,7 +3862,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [548] = {
+    [482] = {
         .species = SPECIES_TREVENANT,
         .moves = {MOVE_HORN_LEECH, MOVE_SHADOW_CLAW, MOVE_WILL_O_WISP, MOVE_LEECH_SEED},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -4398,7 +3870,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [549] = {
+    [483] = {
         .species = SPECIES_PINCURCHIN,
         .moves = {MOVE_ZING_ZAP, MOVE_POISON_JAB, MOVE_SUCKER_PUNCH, MOVE_SPIKES},
         .heldItem = ITEM_AIR_BALLOON,
@@ -4406,7 +3878,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [550] = {
+    [484] = {
         .species = SPECIES_SNORLAX,
         .moves = {MOVE_BODY_SLAM, MOVE_HEAVY_SLAM, MOVE_REST, MOVE_CURSE},
         .heldItem = ITEM_CHESTO_BERRY,
@@ -4414,7 +3886,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [551] = {
+    [485] = {
         .species = SPECIES_RILLABOOM,
         .moves = {MOVE_WOOD_HAMMER, MOVE_KNOCK_OFF, MOVE_U_TURN, MOVE_DRAIN_PUNCH},
         .heldItem = ITEM_CHOICE_BAND,
@@ -4422,7 +3894,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [552] = {
+    [486] = {
         .species = SPECIES_PRIMARINA,
         .moves = {MOVE_SPARKLING_ARIA, MOVE_MOONBLAST, MOVE_ICE_BEAM, MOVE_CALM_MIND},
         .heldItem = ITEM_LEFTOVERS,
@@ -4430,7 +3902,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [553] = {
+    [487] = {
         .species = SPECIES_TAUROS,
         .moves = {MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_ZEN_HEADBUTT, MOVE_ROCK_SLIDE},
         .heldItem = ITEM_LIFE_ORB,
@@ -4438,7 +3910,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [554] = {
+    [488] = {
         .species = SPECIES_NOIVERN,
         .moves = {MOVE_DRAGON_PULSE, MOVE_HURRICANE, MOVE_FLAMETHROWER, MOVE_BOOMBURST},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -4446,7 +3918,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [555] = {
+    [489] = {
         .species = SPECIES_CRABOMINABLE,
         .moves = {MOVE_ICE_HAMMER, MOVE_CLOSE_COMBAT, MOVE_EARTHQUAKE, MOVE_STONE_EDGE},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4454,7 +3926,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [556] = {
+    [490] = {
         .species = SPECIES_LEAFEON,
         .moves = {MOVE_LEAF_BLADE, MOVE_X_SCISSOR, MOVE_KNOCK_OFF, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4462,7 +3934,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [557] = {
+    [491] = {
         .species = SPECIES_RAICHU_ALOLA,
         .moves = {MOVE_THUNDERBOLT, MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_NASTY_PLOT},
         .heldItem = ITEM_ALORAICHIUM_Z,
@@ -4470,7 +3942,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [558] = {
+    [492] = {
         .species = SPECIES_SHIINOTIC,
         .moves = {MOVE_MOONBLAST, MOVE_GIGA_DRAIN, MOVE_SPORE, MOVE_STRENGTH_SAP},
         .heldItem = ITEM_LEFTOVERS,
@@ -4478,7 +3950,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [559] = {
+    [493] = {
         .species = SPECIES_LURANTIS,
         .moves = {MOVE_LEAF_BLADE, MOVE_X_SCISSOR, MOVE_SUPERPOWER, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4486,7 +3958,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [560] = {
+    [494] = {
         .species = SPECIES_DHELMISE,
         .moves = {MOVE_POWER_WHIP, MOVE_ANCHOR_SHOT, MOVE_EARTHQUAKE, MOVE_SHADOW_CLAW},
         .heldItem = ITEM_LIFE_ORB,
@@ -4494,7 +3966,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [561] = {
+    [495] = {
         .species = SPECIES_EXEGGUTOR_ALOLA,
         .moves = {MOVE_DRAGON_HAMMER, MOVE_WOOD_HAMMER, MOVE_FLAMETHROWER, MOVE_EARTHQUAKE},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -4502,7 +3974,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [562] = {
+    [496] = {
         .species = SPECIES_COMFEY,
         .moves = {MOVE_DRAINING_KISS, MOVE_GIGA_DRAIN, MOVE_CALM_MIND, MOVE_SYNTHESIS},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4510,7 +3982,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [563] = {
+    [497] = {
         .species = SPECIES_TSAREENA,
         .moves = {MOVE_TROP_KICK, MOVE_HIGH_JUMP_KICK, MOVE_KNOCK_OFF, MOVE_U_TURN},
         .heldItem = ITEM_GRASSIUM_Z,
@@ -4518,7 +3990,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [564] = {
+    [498] = {
         .species = SPECIES_WISHIWASHI,
         .moves = {MOVE_WATERFALL, MOVE_EARTHQUAKE, MOVE_ENDEAVOR, MOVE_AQUA_RING},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4526,7 +3998,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [565] = {
+    [499] = {
         .species = SPECIES_LAPRAS,
         .moves = {MOVE_FREEZE_DRY, MOVE_HYDRO_PUMP, MOVE_THUNDERBOLT, MOVE_ICE_SHARD},
         .heldItem = ITEM_LEFTOVERS,
@@ -4534,7 +4006,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [566] = {
+    [500] = {
         .species = SPECIES_CLOYSTER,
         .moves = {MOVE_ICICLE_SPEAR, MOVE_ROCK_BLAST, MOVE_SHELL_SMASH, MOVE_ICE_SHARD},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4542,7 +4014,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [567] = {
+    [501] = {
         .species = SPECIES_GOLISOPOD,
         .moves = {MOVE_FIRST_IMPRESSION, MOVE_LIQUIDATION, MOVE_KNOCK_OFF, MOVE_LEECH_LIFE},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -4550,7 +4022,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [568] = {
+    [502] = {
         .species = SPECIES_BRUXISH,
         .moves = {MOVE_PSYCHIC_FANGS, MOVE_LIQUIDATION, MOVE_CRUNCH, MOVE_ICE_FANG},
         .heldItem = ITEM_LIFE_ORB,
@@ -4558,7 +4030,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [569] = {
+    [503] = {
         .species = SPECIES_ARAQUANID,
         .moves = {MOVE_LIQUIDATION, MOVE_LEECH_LIFE, MOVE_STICKY_WEB, MOVE_MIRROR_COAT},
         .heldItem = ITEM_WATERIUM_Z,
@@ -4566,7 +4038,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [570] = {
+    [504] = {
         .species = SPECIES_PROBOPASS,
         .moves = {MOVE_POWER_GEM, MOVE_EARTH_POWER, MOVE_FLASH_CANNON, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_LEFTOVERS,
@@ -4574,7 +4046,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [571] = {
+    [505] = {
         .species = SPECIES_GOLEM_ALOLA,
         .moves = {MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_EXPLOSION, MOVE_WILD_CHARGE},
         .heldItem = ITEM_CHOICE_BAND,
@@ -4582,7 +4054,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [572] = {
+    [506] = {
         .species = SPECIES_CARBINK,
         .moves = {MOVE_POWER_GEM, MOVE_MOONBLAST, MOVE_REFLECT, MOVE_LIGHT_SCREEN},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -4590,7 +4062,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [573] = {
+    [507] = {
         .species = SPECIES_MINIOR,
         .moves = {MOVE_SHELL_SMASH, MOVE_ACROBATICS, MOVE_STONE_EDGE, MOVE_EARTHQUAKE},
         .heldItem = ITEM_WHITE_HERB,
@@ -4598,7 +4070,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [574] = {
+    [508] = {
         .species = SPECIES_RELICANTH,
         .moves = {MOVE_HEAD_SMASH, MOVE_WATERFALL, MOVE_EARTHQUAKE, MOVE_YAWN},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4606,7 +4078,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [575] = {
+    [509] = {
         .species = SPECIES_LYCANROC_MIDNIGHT,
         .moves = {MOVE_STONE_EDGE, MOVE_CLOSE_COMBAT, MOVE_CRUNCH, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_ROCKIUM_Z,
@@ -4614,7 +4086,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [576] = {
+    [510] = {
         .species = SPECIES_KLEFKI,
         .moves = {MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE, MOVE_FOUL_PLAY},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -4622,7 +4094,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [577] = {
+    [511] = {
         .species = SPECIES_GRANBULL,
         .moves = {MOVE_PLAY_ROUGH, MOVE_CLOSE_COMBAT, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_LIFE_ORB,
@@ -4630,7 +4102,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [578] = {
+    [512] = {
         .species = SPECIES_WIGGLYTUFF,
         .moves = {MOVE_DAZZLING_GLEAM, MOVE_HYPER_VOICE, MOVE_FIRE_BLAST, MOVE_PROTECT},
         .heldItem = ITEM_LEFTOVERS,
@@ -4638,7 +4110,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [579] = {
+    [513] = {
         .species = SPECIES_MIMIKYU,
         .moves = {MOVE_PLAY_ROUGH, MOVE_SHADOW_CLAW, MOVE_SHADOW_SNEAK, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LUM_BERRY,
@@ -4646,7 +4118,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [580] = {
+    [514] = {
         .species = SPECIES_SYLVEON,
         .moves = {MOVE_HYPER_VOICE, MOVE_MOONBLAST, MOVE_SHADOW_BALL, MOVE_PSYSHOCK},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -4654,7 +4126,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [581] = {
+    [515] = {
         .species = SPECIES_RIBOMBEE,
         .moves = {MOVE_MOONBLAST, MOVE_BUG_BUZZ, MOVE_QUIVER_DANCE, MOVE_STICKY_WEB},
         .heldItem = ITEM_FAIRIUM_Z,
@@ -4662,7 +4134,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [582] = {
+    [516] = {
         .species = SPECIES_SILVALLY,
         .moves = {MOVE_MULTI_ATTACK, MOVE_CRUNCH, MOVE_IRON_HEAD, MOVE_U_TURN},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -4670,7 +4142,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [583] = {
+    [517] = {
         .species = SPECIES_LUCARIO,
         .moves = {MOVE_CLOSE_COMBAT, MOVE_METEOR_MASH, MOVE_EXTREME_SPEED, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LUCARIONITE,
@@ -4678,7 +4150,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [584] = {
+    [518] = {
         .species = SPECIES_CROBAT,
         .moves = {MOVE_BRAVE_BIRD, MOVE_CROSS_POISON, MOVE_U_TURN, MOVE_ROOST},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -4686,7 +4158,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [585] = {
+    [519] = {
         .species = SPECIES_WEAVILE,
         .moves = {MOVE_ICICLE_CRASH, MOVE_KNOCK_OFF, MOVE_ICE_SHARD, MOVE_LOW_KICK},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4694,7 +4166,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [586] = {
+    [520] = {
         .species = SPECIES_UMBREON,
         .moves = {MOVE_FOUL_PLAY, MOVE_MOONLIGHT, MOVE_TOXIC, MOVE_WISH},
         .heldItem = ITEM_LEFTOVERS,
@@ -4702,7 +4174,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [587] = {
+    [521] = {
         .species = SPECIES_ZOROARK,
         .moves = {MOVE_NIGHT_DAZE, MOVE_FLAMETHROWER, MOVE_FOCUS_BLAST, MOVE_NASTY_PLOT},
         .heldItem = ITEM_DARKINIUM_Z,
@@ -4710,7 +4182,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [588] = {
+    [522] = {
         .species = SPECIES_PORYGON_Z,
         .moves = {MOVE_TRI_ATTACK, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_SHADOW_BALL},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -4719,7 +4191,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [589] = {
+    [523] = {
         .species = SPECIES_KANGASKHAN,
         .moves = {MOVE_FAKE_OUT, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_SUCKER_PUNCH},
         .heldItem = ITEM_KANGASKHANITE,
@@ -4727,7 +4199,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [590] = {
+    [524] = {
         .species = SPECIES_GUMSHOOS,
         .moves = {MOVE_BODY_SLAM, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_U_TURN},
         .heldItem = ITEM_CHOICE_BAND,
@@ -4736,7 +4208,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [591] = {
+    [525] = {
         .species = SPECIES_BEWEAR,
         .moves = {MOVE_DOUBLE_EDGE, MOVE_CLOSE_COMBAT, MOVE_DRAIN_PUNCH, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4745,7 +4217,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [592] = {
+    [526] = {
         .species = SPECIES_SMEARGLE,
         .moves = {MOVE_SPORE, MOVE_STICKY_WEB, MOVE_STEALTH_ROCK, MOVE_TAUNT},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4754,7 +4226,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [593] = {
+    [527] = {
         .species = SPECIES_SNORLAX,
         .moves = {MOVE_BODY_SLAM, MOVE_CURSE, MOVE_REST, MOVE_SLEEP_TALK},
         .heldItem = ITEM_LEFTOVERS,
@@ -4763,7 +4235,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CAREFUL,
         .ball = BALL_POKE
     },
-    [594] = {
+    [528] = {
         .species = SPECIES_CHARIZARD,
         .moves = {MOVE_FLARE_BLITZ, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_CHARIZARDITE_X,
@@ -4771,7 +4243,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [595] = {
+    [529] = {
         .species = SPECIES_MAROWAK_ALOLA,
         .moves = {MOVE_FLARE_BLITZ, MOVE_SHADOW_BONE, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_THICK_CLUB,
@@ -4780,7 +4252,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BRAVE,
         .ball = BALL_POKE
     },
-    [596] = {
+    [530] = {
         .species = SPECIES_INCINEROAR,
         .moves = {MOVE_FLARE_BLITZ, MOVE_KNOCK_OFF, MOVE_FAKE_OUT, MOVE_PARTING_SHOT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4789,7 +4261,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CAREFUL,
         .ball = BALL_POKE
     },
-    [597] = {
+    [531] = {
         .species = SPECIES_TURTONATOR,
         .moves = {MOVE_SHELL_SMASH, MOVE_FLAMETHROWER, MOVE_DRACO_METEOR, MOVE_EARTH_POWER},
         .heldItem = ITEM_WHITE_HERB,
@@ -4798,7 +4270,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [598] = {
+    [532] = {
         .species = SPECIES_ARCANINE,
         .moves = {MOVE_FLARE_BLITZ, MOVE_EXTREME_SPEED, MOVE_WILD_CHARGE, MOVE_CLOSE_COMBAT},
         .heldItem = ITEM_LIFE_ORB,
@@ -4807,7 +4279,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [599] = {
+    [533] = {
         .species = SPECIES_SALAZZLE,
         .moves = {MOVE_FIRE_BLAST, MOVE_SLUDGE_WAVE, MOVE_NASTY_PLOT, MOVE_DRAGON_PULSE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4816,7 +4288,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [600] = {
+    [534] = {
         .species = SPECIES_VIKAVOLT,
         .moves = {MOVE_BUG_BUZZ, MOVE_THUNDERBOLT, MOVE_ENERGY_BALL, MOVE_AGILITY},
         .heldItem = ITEM_BUGINIUM_Z,
@@ -4825,7 +4297,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [601] = {
+    [535] = {
         .species = SPECIES_MAGNEZONE,
         .moves = {MOVE_THUNDERBOLT, MOVE_FLASH_CANNON, MOVE_VOLT_SWITCH, MOVE_TRI_ATTACK},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -4834,7 +4306,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [602] = {
+    [536] = {
         .species = SPECIES_TOGEDEMARU,
         .moves = {MOVE_ZING_ZAP, MOVE_IRON_HEAD, MOVE_U_TURN, MOVE_FAKE_OUT},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4843,7 +4315,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [603] = {
+    [537] = {
         .species = SPECIES_PORYGON_Z,
         .moves = {MOVE_TRI_ATTACK, MOVE_ICE_BEAM, MOVE_SHADOW_BALL, MOVE_NASTY_PLOT},
         .heldItem = ITEM_LIFE_ORB,
@@ -4852,7 +4324,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [604] = {
+    [538] = {
         .species = SPECIES_ROTOM_HEAT,
         .moves = {MOVE_OVERHEAT, MOVE_VOLT_SWITCH, MOVE_WILL_O_WISP, MOVE_PAIN_SPLIT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4861,7 +4333,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [605] = {
+    [539] = {
         .species = SPECIES_METAGROSS,
         .moves = {MOVE_METEOR_MASH, MOVE_ZEN_HEADBUTT, MOVE_EARTHQUAKE, MOVE_BULLET_PUNCH},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -4870,7 +4342,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [606] = {
+    [540] = {
         .species = SPECIES_STEELIX,
         .moves = {MOVE_HEAVY_SLAM, MOVE_EARTHQUAKE, MOVE_STEALTH_ROCK, MOVE_TOXIC},
         .heldItem = ITEM_STEELIXITE,
@@ -4878,7 +4350,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [607] = {
+    [541] = {
         .species = SPECIES_KLEFKI,
         .moves = {MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE, MOVE_SPIKES},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -4887,7 +4359,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [608] = {
+    [542] = {
         .species = SPECIES_METAGROSS,
         .moves = {MOVE_METEOR_MASH, MOVE_ZEN_HEADBUTT, MOVE_EARTHQUAKE, MOVE_BULLET_PUNCH},
         .heldItem = ITEM_LIFE_ORB,
@@ -4896,7 +4368,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [609] = {
+    [543] = {
         .species = SPECIES_KINGAMBIT,
         .moves = {MOVE_KOWTOW_CLEAVE, MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_BLACK_GLASSES,
@@ -4905,7 +4377,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [610] = {
+    [544] = {
         .species = SPECIES_MAGNEZONE,
         .moves = {MOVE_THUNDERBOLT, MOVE_FLASH_CANNON, MOVE_VOLT_SWITCH, MOVE_BODY_PRESS},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -4914,7 +4386,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [611] = {
+    [545] = {
         .species = SPECIES_DUGTRIO_ALOLA,
         .moves = {MOVE_EARTHQUAKE, MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_MEMENTO},
         .heldItem = ITEM_FOCUS_SASH,
@@ -4923,7 +4395,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [612] = {
+    [546] = {
         .species = SPECIES_PIDGEOT,
         .moves = {MOVE_HURRICANE, MOVE_HEAT_WAVE, MOVE_U_TURN, MOVE_ROOST},
         .heldItem = ITEM_PIDGEOTITE,
@@ -4931,7 +4403,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [613] = {
+    [547] = {
         .species = SPECIES_TOUCANNON,
         .moves = {MOVE_BRAVE_BIRD, MOVE_BULLET_SEED, MOVE_ROCK_BLAST, MOVE_KNOCK_OFF},
         .heldItem = ITEM_CHOICE_BAND,
@@ -4940,7 +4412,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [614] = {
+    [548] = {
         .species = SPECIES_SKARMORY,
         .moves = {MOVE_BRAVE_BIRD, MOVE_SPIKES, MOVE_ROOST, MOVE_WHIRLWIND},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -4949,7 +4421,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [615] = {
+    [549] = {
         .species = SPECIES_CORVIKNIGHT,
         .moves = {MOVE_BRAVE_BIRD, MOVE_BODY_PRESS, MOVE_ROOST, MOVE_BULK_UP},
         .heldItem = ITEM_LEFTOVERS,
@@ -4958,7 +4430,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [616] = {
+    [550] = {
         .species = SPECIES_DRAGONITE,
         .moves = {MOVE_DRAGON_DANCE, MOVE_EXTREME_SPEED, MOVE_EARTHQUAKE, MOVE_FIRE_PUNCH},
         .heldItem = ITEM_LUM_BERRY,
@@ -4967,7 +4439,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [617] = {
+    [551] = {
         .species = SPECIES_HAWLUCHA,
         .moves = {MOVE_SWORDS_DANCE, MOVE_ACROBATICS, MOVE_CLOSE_COMBAT, MOVE_ROOST},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -4976,7 +4448,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [618] = {
+    [552] = {
         .species = SPECIES_RILLABOOM,
         .moves = {MOVE_GRASSY_GLIDE, MOVE_WOOD_HAMMER, MOVE_KNOCK_OFF, MOVE_HIGH_HORSEPOWER},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -4985,7 +4457,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [619] = {
+    [553] = {
         .species = SPECIES_ELDEGOSS,
         .moves = {MOVE_POLLEN_PUFF, MOVE_LEECH_SEED, MOVE_SLEEP_POWDER, MOVE_RAPID_SPIN},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -4994,7 +4466,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [620] = {
+    [554] = {
         .species = SPECIES_FLAPPLE,
         .moves = {MOVE_GRAV_APPLE, MOVE_DRAGON_DANCE, MOVE_OUTRAGE, MOVE_SUCKER_PUNCH},
         .heldItem = ITEM_LIFE_ORB,
@@ -5003,7 +4475,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [621] = {
+    [555] = {
         .species = SPECIES_WHIMSICOTT,
         .moves = {MOVE_MOONBLAST, MOVE_TAILWIND, MOVE_ENCORE, MOVE_ENERGY_BALL},
         .heldItem = ITEM_FOCUS_SASH,
@@ -5012,7 +4484,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [622] = {
+    [556] = {
         .species = SPECIES_BRELOOM,
         .moves = {MOVE_SPORE, MOVE_MACH_PUNCH, MOVE_BULLET_SEED, MOVE_ROCK_TOMB},
         .heldItem = ITEM_TOXIC_ORB,
@@ -5021,7 +4493,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [623] = {
+    [557] = {
         .species = SPECIES_SCEPTILE,
         .moves = {MOVE_LEAF_STORM, MOVE_DRAGON_PULSE, MOVE_FOCUS_BLAST, MOVE_EARTHQUAKE},
         .heldItem = ITEM_SCEPTILITE,
@@ -5029,7 +4501,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [624] = {
+    [558] = {
         .species = SPECIES_PELIPPER,
         .moves = {MOVE_HURRICANE, MOVE_SCALD, MOVE_U_TURN, MOVE_ROOST},
         .heldItem = ITEM_DAMP_ROCK,
@@ -5038,7 +4510,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [625] = {
+    [559] = {
         .species = SPECIES_KINGDRA,
         .moves = {MOVE_HYDRO_PUMP, MOVE_DRACO_METEOR, MOVE_HURRICANE, MOVE_SURF},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -5047,7 +4519,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [626] = {
+    [560] = {
         .species = SPECIES_BARRASKEWDA,
         .moves = {MOVE_LIQUIDATION, MOVE_CLOSE_COMBAT, MOVE_PSYCHIC_FANGS, MOVE_AQUA_JET},
         .heldItem = ITEM_LIFE_ORB,
@@ -5056,7 +4528,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [627] = {
+    [561] = {
         .species = SPECIES_DREDNAW,
         .moves = {MOVE_SHELL_SMASH, MOVE_LIQUIDATION, MOVE_STONE_EDGE, MOVE_EARTHQUAKE},
         .heldItem = ITEM_WHITE_HERB,
@@ -5065,7 +4537,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [628] = {
+    [562] = {
         .species = SPECIES_ARCTOVISH,
         .moves = {MOVE_FISHIOUS_REND, MOVE_ICICLE_CRASH, MOVE_PSYCHIC_FANGS, MOVE_CRUNCH},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -5074,7 +4546,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [629] = {
+    [563] = {
         .species = SPECIES_TOXAPEX,
         .moves = {MOVE_SCALD, MOVE_RECOVER, MOVE_TOXIC, MOVE_HAZE},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -5083,7 +4555,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [630] = {
+    [564] = {
         .species = SPECIES_TORKOAL,
         .moves = {MOVE_ERUPTION, MOVE_EARTH_POWER, MOVE_SOLAR_BEAM, MOVE_WILL_O_WISP},
         .heldItem = ITEM_HEAT_ROCK,
@@ -5092,7 +4564,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [631] = {
+    [565] = {
         .species = SPECIES_CENTISKORCH,
         .moves = {MOVE_FIRE_LASH, MOVE_LEECH_LIFE, MOVE_KNOCK_OFF, MOVE_POWER_WHIP},
         .heldItem = ITEM_CHOICE_BAND,
@@ -5101,7 +4573,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [632] = {
+    [566] = {
         .species = SPECIES_CAMERUPT,
         .moves = {MOVE_FIRE_BLAST, MOVE_EARTH_POWER, MOVE_ANCIENT_POWER, MOVE_PROTECT},
         .heldItem = ITEM_CAMERUPTITE,
@@ -5109,7 +4581,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [633] = {
+    [567] = {
         .species = SPECIES_HOUNDOOM,
         .moves = {MOVE_FIRE_BLAST, MOVE_DARK_PULSE, MOVE_NASTY_PLOT, MOVE_SOLAR_BEAM},
         .heldItem = ITEM_FOCUS_SASH,
@@ -5118,7 +4590,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [634] = {
+    [568] = {
         .species = SPECIES_VOLCARONA,
         .moves = {MOVE_QUIVER_DANCE, MOVE_FIERY_DANCE, MOVE_BUG_BUZZ, MOVE_GIGA_DRAIN},
         .heldItem = ITEM_HEAVY_DUTY_BOOTS,
@@ -5127,7 +4599,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [635] = {
+    [569] = {
         .species = SPECIES_COALOSSAL,
         .moves = {MOVE_HEAT_CRASH, MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_RAPID_SPIN},
         .heldItem = ITEM_WEAKNESS_POLICY,
@@ -5136,7 +4608,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BRAVE,
         .ball = BALL_POKE
     },
-    [636] = {
+    [570] = {
         .species = SPECIES_GALLADE,
         .moves = {MOVE_SACRED_SWORD, MOVE_PSYCHO_CUT, MOVE_LEAF_BLADE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_GALLADITE,
@@ -5144,7 +4616,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [637] = {
+    [571] = {
         .species = SPECIES_HAWLUCHA,
         .moves = {MOVE_SWORDS_DANCE, MOVE_ACROBATICS, MOVE_CLOSE_COMBAT, MOVE_ROOST},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -5153,7 +4625,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [638] = {
+    [572] = {
         .species = SPECIES_CONKELDURR,
         .moves = {MOVE_DRAIN_PUNCH, MOVE_MACH_PUNCH, MOVE_KNOCK_OFF, MOVE_ICE_PUNCH},
         .heldItem = ITEM_FLAME_ORB,
@@ -5162,7 +4634,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [639] = {
+    [573] = {
         .species = SPECIES_MACHAMP,
         .moves = {MOVE_DYNAMIC_PUNCH, MOVE_KNOCK_OFF, MOVE_STONE_EDGE, MOVE_BULLET_PUNCH},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -5171,7 +4643,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [640] = {
+    [574] = {
         .species = SPECIES_SIRFETCHD,
         .moves = {MOVE_METEOR_ASSAULT, MOVE_BRAVE_BIRD, MOVE_CLOSE_COMBAT, MOVE_POISON_JAB},
         .heldItem = ITEM_LEEK,
@@ -5180,7 +4652,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [641] = {
+    [575] = {
         .species = SPECIES_TOXICROAK,
         .moves = {MOVE_DRAIN_PUNCH, MOVE_GUNK_SHOT, MOVE_SUCKER_PUNCH, MOVE_FAKE_OUT},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -5189,7 +4661,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [642] = {
+    [576] = {
         .species = SPECIES_DRAGAPULT,
         .moves = {MOVE_SHADOW_BALL, MOVE_DRACO_METEOR, MOVE_FLAMETHROWER, MOVE_U_TURN},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -5198,7 +4670,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [643] = {
+    [577] = {
         .species = SPECIES_GENGAR,
         .moves = {MOVE_SHADOW_BALL, MOVE_SLUDGE_BOMB, MOVE_FOCUS_BLAST, MOVE_HYPNOSIS},
         .heldItem = ITEM_GENGARITE,
@@ -5206,7 +4678,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [644] = {
+    [578] = {
         .species = SPECIES_AEGISLASH,
         .moves = {MOVE_SHADOW_BALL, MOVE_FLASH_CANNON, MOVE_KINGS_SHIELD, MOVE_SACRED_SWORD},
         .heldItem = ITEM_LEFTOVERS,
@@ -5215,7 +4687,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [645] = {
+    [579] = {
         .species = SPECIES_POLTEAGEIST,
         .moves = {MOVE_SHELL_SMASH, MOVE_SHADOW_BALL, MOVE_GIGA_DRAIN, MOVE_STORED_POWER},
         .heldItem = ITEM_FOCUS_SASH,
@@ -5224,7 +4696,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [646] = {
+    [580] = {
         .species = SPECIES_MIMIKYU,
         .moves = {MOVE_PLAY_ROUGH, MOVE_SHADOW_CLAW, MOVE_SHADOW_SNEAK, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LUM_BERRY,
@@ -5233,7 +4705,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [647] = {
+    [581] = {
         .species = SPECIES_RUNERIGUS,
         .moves = {MOVE_POLTERGEIST, MOVE_EARTHQUAKE, MOVE_TRICK_ROOM, MOVE_WILL_O_WISP},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -5242,7 +4714,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [648] = {
+    [582] = {
         .species = SPECIES_HATTERENE,
         .moves = {MOVE_PSYCHIC, MOVE_DAZZLING_GLEAM, MOVE_MYSTICAL_FIRE, MOVE_CALM_MIND},
         .heldItem = ITEM_LIFE_ORB,
@@ -5252,7 +4724,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [649] = {
+    [583] = {
         .species = SPECIES_MAWILE,
         .moves = {MOVE_PLAY_ROUGH, MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_FIRE_FANG},
         .heldItem = ITEM_MAWILITE,
@@ -5260,7 +4732,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BRAVE,
         .ball = BALL_POKE
     },
-    [650] = {
+    [584] = {
         .species = SPECIES_WEEZING_GALAR,
         .moves = {MOVE_STRANGE_STEAM, MOVE_WILL_O_WISP, MOVE_FLAMETHROWER, MOVE_PAIN_SPLIT},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -5269,7 +4741,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [651] = {
+    [585] = {
         .species = SPECIES_ALCREMIE,
         .moves = {MOVE_DAZZLING_GLEAM, MOVE_MYSTICAL_FIRE, MOVE_CALM_MIND, MOVE_RECOVER},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -5278,7 +4750,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [652] = {
+    [586] = {
         .species = SPECIES_TOGEKISS,
         .moves = {MOVE_AIR_SLASH, MOVE_DAZZLING_GLEAM, MOVE_NASTY_PLOT, MOVE_ROOST},
         .heldItem = ITEM_KINGS_ROCK,
@@ -5287,7 +4759,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [653] = {
+    [587] = {
         .species = SPECIES_GARDEVOIR,
         .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_TRICK},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -5296,7 +4768,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [654] = {
+    [588] = {
         .species = SPECIES_GARDEVOIR,
         .moves = {MOVE_HYPER_VOICE, MOVE_PSYSHOCK, MOVE_MYSTICAL_FIRE, MOVE_CALM_MIND},
         .heldItem = ITEM_GARDEVOIRITE,
@@ -5304,7 +4776,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [655] = {
+    [589] = {
         .species = SPECIES_HATTERENE,
         .moves = {MOVE_DRAINING_KISS, MOVE_PSYCHIC, MOVE_MYSTICAL_FIRE, MOVE_CALM_MIND},
         .heldItem = ITEM_LEFTOVERS,
@@ -5313,7 +4785,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [656] = {
+    [590] = {
         .species = SPECIES_RAPIDASH_GALAR,
         .moves = {MOVE_PLAY_ROUGH, MOVE_ZEN_HEADBUTT, MOVE_HIGH_HORSEPOWER, MOVE_MEGAHORN},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -5322,7 +4794,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [657] = {
+    [591] = {
         .species = SPECIES_SLOWKING_GALAR,
         .moves = {MOVE_SLUDGE_BOMB, MOVE_FUTURE_SIGHT, MOVE_FLAMETHROWER, MOVE_PSYCHIC},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -5331,7 +4803,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [658] = {
+    [592] = {
         .species = SPECIES_GRIMMSNARL,
         .moves = {MOVE_SPIRIT_BREAK, MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -5340,7 +4812,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CAREFUL,
         .ball = BALL_POKE
     },
-    [659] = {
+    [593] = {
         .species = SPECIES_AZUMARILL,
         .moves = {MOVE_AQUA_JET, MOVE_PLAY_ROUGH, MOVE_LIQUIDATION, MOVE_KNOCK_OFF},
         .heldItem = ITEM_CHOICE_BAND,
@@ -5349,7 +4821,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [660] = {
+    [594] = {
         .species = SPECIES_TYRANITAR,
         .moves = {MOVE_STONE_EDGE, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_TYRANITARITE,
@@ -5357,7 +4829,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [661] = {
+    [595] = {
         .species = SPECIES_EXCADRILL,
         .moves = {MOVE_EARTHQUAKE, MOVE_IRON_HEAD, MOVE_ROCK_SLIDE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -5366,7 +4838,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [662] = {
+    [596] = {
         .species = SPECIES_COALOSSAL,
         .moves = {MOVE_STEALTH_ROCK, MOVE_RAPID_SPIN, MOVE_FLAMETHROWER, MOVE_WILL_O_WISP},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -5375,7 +4847,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [663] = {
+    [597] = {
         .species = SPECIES_STONJOURNER,
         .moves = {MOVE_STONE_EDGE, MOVE_HEAT_CRASH, MOVE_HIGH_HORSEPOWER, MOVE_SUPERPOWER},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -5384,7 +4856,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [664] = {
+    [598] = {
         .species = SPECIES_GARCHOMP,
         .moves = {MOVE_EARTHQUAKE, MOVE_OUTRAGE, MOVE_STONE_EDGE, MOVE_FIRE_FANG},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -5393,7 +4865,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [665] = {
+    [599] = {
         .species = SPECIES_BARBARACLE,
         .moves = {MOVE_SHELL_SMASH, MOVE_STONE_EDGE, MOVE_LIQUIDATION, MOVE_EARTHQUAKE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -5402,7 +4874,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [666] = {
+    [600] = {
         .species = SPECIES_NINETALES_ALOLA,
         .moves = {MOVE_BLIZZARD, MOVE_AURORA_VEIL, MOVE_MOONBLAST, MOVE_FREEZE_DRY},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -5411,7 +4883,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [667] = {
+    [601] = {
         .species = SPECIES_ABOMASNOW,
         .moves = {MOVE_BLIZZARD, MOVE_GIGA_DRAIN, MOVE_EARTH_POWER, MOVE_ICE_SHARD},
         .heldItem = ITEM_ABOMASITE,
@@ -5419,7 +4891,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [668] = {
+    [602] = {
         .species = SPECIES_ARCTOZOLT,
         .moves = {MOVE_BOLT_BEAK, MOVE_ICICLE_CRASH, MOVE_LOW_KICK, MOVE_STOMPING_TANTRUM},
         .heldItem = ITEM_LIFE_ORB,
@@ -5428,7 +4900,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [669] = {
+    [603] = {
         .species = SPECIES_CETITAN,
         .moves = {MOVE_ICICLE_CRASH, MOVE_HEAVY_SLAM, MOVE_EARTHQUAKE, MOVE_ICE_SHARD},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -5437,7 +4909,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [670] = {
+    [604] = {
         .species = SPECIES_LAPRAS,
         .moves = {MOVE_FREEZE_DRY, MOVE_SURF, MOVE_THUNDERBOLT, MOVE_PERISH_SONG},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -5446,7 +4918,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [671] = {
+    [605] = {
         .species = SPECIES_FROSMOTH,
         .moves = {MOVE_QUIVER_DANCE, MOVE_ICE_BEAM, MOVE_BUG_BUZZ, MOVE_GIGA_DRAIN},
         .heldItem = ITEM_FOCUS_SASH,
@@ -5455,7 +4927,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [672] = {
+    [606] = {
         .species = SPECIES_TOXTRICITY,
         .moves = {MOVE_OVERDRIVE, MOVE_BOOMBURST, MOVE_SLUDGE_BOMB, MOVE_VOLT_SWITCH},
         .heldItem = ITEM_THROAT_SPRAY,
@@ -5465,7 +4937,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [673] = {
+    [607] = {
         .species = SPECIES_OBSTAGOON,
         .moves = {MOVE_FACADE, MOVE_KNOCK_OFF, MOVE_CLOSE_COMBAT, MOVE_BULK_UP},
         .heldItem = ITEM_FLAME_ORB,
@@ -5474,7 +4946,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [674] = {
+    [608] = {
         .species = SPECIES_HYDREIGON,
         .moves = {MOVE_DARK_PULSE, MOVE_DRACO_METEOR, MOVE_FLAMETHROWER, MOVE_EARTH_POWER},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -5483,7 +4955,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [675] = {
+    [609] = {
         .species = SPECIES_WEAVILE,
         .moves = {MOVE_KNOCK_OFF, MOVE_ICICLE_CRASH, MOVE_ICE_SHARD, MOVE_LOW_KICK},
         .heldItem = ITEM_FOCUS_SASH,
@@ -5492,7 +4964,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [676] = {
+    [610] = {
         .species = SPECIES_SCRAFTY,
         .moves = {MOVE_DRAIN_PUNCH, MOVE_KNOCK_OFF, MOVE_FAKE_OUT, MOVE_BULK_UP},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -5501,7 +4973,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CAREFUL,
         .ball = BALL_POKE
     },
-    [677] = {
+    [611] = {
         .species = SPECIES_KINGAMBIT,
         .moves = {MOVE_KOWTOW_CLEAVE, MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_BLACK_GLASSES,
@@ -5510,7 +4982,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [678] = {
+    [612] = {
         .species = SPECIES_GRIMMSNARL,
         .moves = {MOVE_SPIRIT_BREAK, MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_PARTING_SHOT},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -5519,7 +4991,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [679] = {
+    [613] = {
         .species = SPECIES_MORPEKO,
         .moves = {MOVE_AURA_WHEEL, MOVE_KNOCK_OFF, MOVE_PSYCHIC_FANGS, MOVE_PARTING_SHOT},
         .heldItem = ITEM_CHOICE_BAND,
@@ -5528,7 +5000,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [680] = {
+    [614] = {
         .species = SPECIES_HONCHKROW,
         .moves = {MOVE_SUCKER_PUNCH, MOVE_BRAVE_BIRD, MOVE_SUPERPOWER, MOVE_ROOST},
         .heldItem = ITEM_LIFE_ORB,
@@ -5537,7 +5009,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [681] = {
+    [615] = {
         .species = SPECIES_SABLEYE,
         .moves = {MOVE_FOUL_PLAY, MOVE_WILL_O_WISP, MOVE_RECOVER, MOVE_KNOCK_OFF},
         .heldItem = ITEM_SABLENITE,
@@ -5545,7 +5017,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [682] = {
+    [616] = {
         .species = SPECIES_TOXICROAK,
         .moves = {MOVE_GUNK_SHOT, MOVE_SUCKER_PUNCH, MOVE_DRAIN_PUNCH, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -5554,7 +5026,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [683] = {
+    [617] = {
         .species = SPECIES_KROOKODILE,
         .moves = {MOVE_EARTHQUAKE, MOVE_KNOCK_OFF, MOVE_STONE_EDGE, MOVE_CLOSE_COMBAT},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -5563,7 +5035,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [684] = {
+    [618] = {
         .species = SPECIES_DURALUDON,
         .moves = {MOVE_DRACO_METEOR, MOVE_FLASH_CANNON, MOVE_THUNDERBOLT, MOVE_DARK_PULSE},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -5572,7 +5044,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [685] = {
+    [619] = {
         .species = SPECIES_GARCHOMP,
         .moves = {MOVE_EARTHQUAKE, MOVE_OUTRAGE, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_GARCHOMPITE,
@@ -5580,7 +5052,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [686] = {
+    [620] = {
         .species = SPECIES_TYRANITAR,
         .moves = {MOVE_STONE_EDGE, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_ICE_PUNCH},
         .heldItem = ITEM_CHOPLE_BERRY,
@@ -5589,7 +5061,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [687] = {
+    [621] = {
         .species = SPECIES_DRACOVISH,
         .moves = {MOVE_FISHIOUS_REND, MOVE_OUTRAGE, MOVE_PSYCHIC_FANGS, MOVE_CRUNCH},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -5598,7 +5070,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [688] = {
+    [622] = {
         .species = SPECIES_GOODRA,
         .moves = {MOVE_DRACO_METEOR, MOVE_FIRE_BLAST, MOVE_SLUDGE_BOMB, MOVE_THUNDERBOLT},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -5607,7 +5079,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [689] = {
+    [623] = {
         .species = SPECIES_FLYGON,
         .moves = {MOVE_DRAGON_DANCE, MOVE_EARTHQUAKE, MOVE_OUTRAGE, MOVE_FIRE_PUNCH},
         .heldItem = ITEM_LIFE_ORB,
@@ -5616,7 +5088,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [690] = {
+    [624] = {
         .species = SPECIES_SLOWBRO_GALAR,
         .moves = {MOVE_SHELL_SIDE_ARM, MOVE_PSYCHIC, MOVE_FLAMETHROWER, MOVE_TRICK_ROOM},
         .heldItem = ITEM_QUICK_CLAW,
@@ -5625,7 +5097,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BRAVE,
         .ball = BALL_POKE
     },
-    [691] = {
+    [625] = {
         .species = SPECIES_REUNICLUS,
         .moves = {MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_SHADOW_BALL, MOVE_TRICK_ROOM},
         .heldItem = ITEM_LIFE_ORB,
@@ -5634,7 +5106,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [692] = {
+    [626] = {
         .species = SPECIES_ALAKAZAM,
         .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST, MOVE_DAZZLING_GLEAM},
         .heldItem = ITEM_ALAKAZITE,
@@ -5642,7 +5114,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [693] = {
+    [627] = {
         .species = SPECIES_MR_RIME,
         .moves = {MOVE_FREEZE_DRY, MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_NASTY_PLOT},
         .heldItem = ITEM_LEFTOVERS,
@@ -5651,7 +5123,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [694] = {
+    [628] = {
         .species = SPECIES_METAGROSS,
         .moves = {MOVE_METEOR_MASH, MOVE_ZEN_HEADBUTT, MOVE_EARTHQUAKE, MOVE_BULLET_PUNCH},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -5660,7 +5132,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [695] = {
+    [629] = {
         .species = SPECIES_RAPIDASH_GALAR,
         .moves = {MOVE_PLAY_ROUGH, MOVE_PSYCHO_CUT, MOVE_HIGH_HORSEPOWER, MOVE_MEGAHORN},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -5669,7 +5141,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [696] = {
+    [630] = {
         .species = SPECIES_SLOWKING_GALAR,
         .moves = {MOVE_SLUDGE_BOMB, MOVE_PSYCHIC, MOVE_FLAMETHROWER, MOVE_NASTY_PLOT},
         .heldItem = ITEM_LEFTOVERS,
@@ -5678,7 +5150,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [697] = {
+    [631] = {
         .species = SPECIES_TOXAPEX,
         .moves = {MOVE_SCALD, MOVE_RECOVER, MOVE_TOXIC_SPIKES, MOVE_HAZE},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -5687,7 +5159,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [698] = {
+    [632] = {
         .species = SPECIES_SALAZZLE,
         .moves = {MOVE_SLUDGE_WAVE, MOVE_FIRE_BLAST, MOVE_NASTY_PLOT, MOVE_PROTECT},
         .heldItem = ITEM_FOCUS_SASH,
@@ -5696,7 +5168,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [699] = {
+    [633] = {
         .species = SPECIES_WEEZING_GALAR,
         .moves = {MOVE_STRANGE_STEAM, MOVE_SLUDGE_BOMB, MOVE_WILL_O_WISP, MOVE_DEFOG},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -5705,7 +5177,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [700] = {
+    [634] = {
         .species = SPECIES_ROSERADE,
         .moves = {MOVE_SLUDGE_BOMB, MOVE_GIGA_DRAIN, MOVE_SHADOW_BALL, MOVE_SLEEP_POWDER},
         .heldItem = ITEM_LIFE_ORB,
@@ -5714,7 +5186,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [701] = {
+    [635] = {
         .species = SPECIES_DRAGALGE,
         .moves = {MOVE_SLUDGE_BOMB, MOVE_DRACO_METEOR, MOVE_FOCUS_BLAST, MOVE_SCALD},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -5723,7 +5195,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [702] = {
+    [636] = {
         .species = SPECIES_PINSIR,
         .moves = {MOVE_QUICK_ATTACK, MOVE_CLOSE_COMBAT, MOVE_EARTHQUAKE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_PINSIRITE,
@@ -5731,7 +5203,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [703] = {
+    [637] = {
         .species = SPECIES_LOKIX,
         .moves = {MOVE_FIRST_IMPRESSION, MOVE_SUCKER_PUNCH, MOVE_KNOCK_OFF, MOVE_U_TURN},
         .heldItem = ITEM_LIFE_ORB,
@@ -5740,7 +5212,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [704] = {
+    [638] = {
         .species = SPECIES_SCIZOR,
         .moves = {MOVE_BULLET_PUNCH, MOVE_U_TURN, MOVE_KNOCK_OFF, MOVE_SUPERPOWER},
         .heldItem = ITEM_CHOICE_BAND,
@@ -5749,7 +5221,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [705] = {
+    [639] = {
         .species = SPECIES_VOLCARONA,
         .moves = {MOVE_QUIVER_DANCE, MOVE_FIERY_DANCE, MOVE_BUG_BUZZ, MOVE_GIGA_DRAIN},
         .heldItem = ITEM_HEAVY_DUTY_BOOTS,
@@ -5758,7 +5230,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [706] = {
+    [640] = {
         .species = SPECIES_FORRETRESS,
         .moves = {MOVE_SPIKES, MOVE_RAPID_SPIN, MOVE_VOLT_SWITCH, MOVE_GYRO_BALL},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -5767,7 +5239,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_RELAXED,
         .ball = BALL_POKE
     },
-    [707] = {
+    [641] = {
         .species = SPECIES_URSALUNA,
         .moves = {MOVE_FACADE, MOVE_HEADLONG_RUSH, MOVE_CRUNCH, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_FLAME_ORB,
@@ -5776,7 +5248,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BRAVE,
         .ball = BALL_POKE
     },
-    [708] = {
+    [642] = {
         .species = SPECIES_VENUSAUR,
         .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_EARTH_POWER, MOVE_SYNTHESIS},
         .heldItem = ITEM_VENUSAURITE,
@@ -5784,7 +5256,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [709] = {
+    [643] = {
         .species = SPECIES_SUDOWOODO,
         .moves = {MOVE_WOOD_HAMMER, MOVE_HEAD_SMASH, MOVE_SUCKER_PUNCH, MOVE_EXPLOSION},
         .heldItem = ITEM_FOCUS_SASH,
@@ -5793,7 +5265,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [710] = {
+    [644] = {
         .species = SPECIES_MEOWSCARADA,
         .moves = {MOVE_FLOWER_TRICK, MOVE_KNOCK_OFF, MOVE_U_TURN, MOVE_PLAY_ROUGH},
         .heldItem = ITEM_LIFE_ORB,
@@ -5802,7 +5274,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [711] = {
+    [645] = {
         .species = SPECIES_ARBOLIVA,
         .moves = {MOVE_ENERGY_BALL, MOVE_HYPER_VOICE, MOVE_EARTH_POWER, MOVE_STRENGTH_SAP},
         .heldItem = ITEM_LEFTOVERS,
@@ -5811,7 +5283,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [712] = {
+    [646] = {
         .species = SPECIES_TOEDSCRUEL,
         .moves = {MOVE_EARTH_POWER, MOVE_GIGA_DRAIN, MOVE_SPORE, MOVE_RAPID_SPIN},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -5820,7 +5292,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [713] = {
+    [647] = {
         .species = SPECIES_DECIDUEYE,
         .moves = {MOVE_LEAF_BLADE, MOVE_SPIRIT_SHACKLE, MOVE_BRAVE_BIRD, MOVE_U_TURN},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -5829,7 +5301,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [714] = {
+    [648] = {
         .species = SPECIES_AMPHAROS,
         .moves = {MOVE_THUNDERBOLT, MOVE_DRAGON_PULSE, MOVE_FOCUS_BLAST, MOVE_POWER_GEM},
         .heldItem = ITEM_AMPHAROSITE,
@@ -5837,7 +5309,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [715] = {
+    [649] = {
         .species = SPECIES_BELLIBOLT,
         .moves = {MOVE_THUNDERBOLT, MOVE_MUDDY_WATER, MOVE_ACID_SPRAY, MOVE_VOLT_SWITCH},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -5846,7 +5318,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [716] = {
+    [650] = {
         .species = SPECIES_KILOWATTREL,
         .moves = {MOVE_THUNDERBOLT, MOVE_HURRICANE, MOVE_VOLT_SWITCH, MOVE_AIR_SLASH},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -5855,7 +5327,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [717] = {
+    [651] = {
         .species = SPECIES_MISMAGIUS,
         .moves = {MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_NASTY_PLOT, MOVE_DAZZLING_GLEAM},
         .heldItem = ITEM_LIFE_ORB,
@@ -5864,7 +5336,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [718] = {
+    [652] = {
         .species = SPECIES_ELECTRODE_HISUI,
         .moves = {MOVE_ENERGY_BALL, MOVE_THUNDERBOLT, MOVE_VOLT_SWITCH, MOVE_TAUNT},
         .heldItem = ITEM_FOCUS_SASH,
@@ -5873,7 +5345,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [719] = {
+    [653] = {
         .species = SPECIES_ROTOM_WASH,
         .moves = {MOVE_HYDRO_PUMP, MOVE_VOLT_SWITCH, MOVE_WILL_O_WISP, MOVE_PAIN_SPLIT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -5882,7 +5354,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [720] = {
+    [654] = {
         .species = SPECIES_SWAMPERT,
         .moves = {MOVE_WATERFALL, MOVE_EARTHQUAKE, MOVE_ICE_PUNCH, MOVE_RAIN_DANCE},
         .heldItem = ITEM_SWAMPERTITE,
@@ -5890,7 +5362,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [721] = {
+    [655] = {
         .species = SPECIES_CRABOMINABLE,
         .moves = {MOVE_CRABHAMMER, MOVE_ICE_HAMMER, MOVE_CLOSE_COMBAT, MOVE_EARTHQUAKE},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -5899,7 +5371,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [722] = {
+    [656] = {
         .species = SPECIES_VELUZA,
         .moves = {MOVE_AQUA_JET, MOVE_PSYCHO_CUT, MOVE_NIGHT_SLASH, MOVE_LIQUIDATION},
         .heldItem = ITEM_LIFE_ORB,
@@ -5908,7 +5380,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [723] = {
+    [657] = {
         .species = SPECIES_DONDOZO,
         .moves = {MOVE_WAVE_CRASH, MOVE_EARTHQUAKE, MOVE_REST, MOVE_SLEEP_TALK},
         .heldItem = ITEM_LEFTOVERS,
@@ -5917,7 +5389,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [724] = {
+    [658] = {
         .species = SPECIES_CLOYSTER,
         .moves = {MOVE_ICICLE_SPEAR, MOVE_ROCK_BLAST, MOVE_SHELL_SMASH, MOVE_LIQUIDATION},
         .heldItem = ITEM_FOCUS_SASH,
@@ -5926,7 +5398,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [725] = {
+    [659] = {
         .species = SPECIES_CLAWITZER,
         .moves = {MOVE_WATER_PULSE, MOVE_DARK_PULSE, MOVE_AURA_SPHERE, MOVE_DRAGON_PULSE},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -5935,7 +5407,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [726] = {
+    [660] = {
         .species = SPECIES_ALTARIA,
         .moves = {MOVE_DOUBLE_EDGE, MOVE_DRAGON_DANCE, MOVE_EARTHQUAKE, MOVE_ROOST},
         .heldItem = ITEM_ALTARIANITE,
@@ -5943,7 +5415,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [727] = {
+    [661] = {
         .species = SPECIES_STARAPTOR,
         .moves = {MOVE_BRAVE_BIRD, MOVE_CLOSE_COMBAT, MOVE_U_TURN, MOVE_DOUBLE_EDGE},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -5952,7 +5424,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [728] = {
+    [662] = {
         .species = SPECIES_FLAMIGO,
         .moves = {MOVE_BRAVE_BIRD, MOVE_CLOSE_COMBAT, MOVE_THROAT_CHOP, MOVE_U_TURN},
         .heldItem = ITEM_CHOICE_BAND,
@@ -5961,7 +5433,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [729] = {
+    [663] = {
         .species = SPECIES_ORICORIO,
         .moves = {MOVE_REVELATION_DANCE, MOVE_HURRICANE, MOVE_QUIVER_DANCE, MOVE_ROOST},
         .heldItem = ITEM_HEAVY_DUTY_BOOTS,
@@ -5970,7 +5442,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [730] = {
+    [664] = {
         .species = SPECIES_DUDUNSPARCE,
         .moves = {MOVE_BODY_SLAM, MOVE_GLARE, MOVE_ROOST, MOVE_EARTHQUAKE},
         .heldItem = ITEM_LEFTOVERS,
@@ -5979,7 +5451,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [731] = {
+    [665] = {
         .species = SPECIES_TROPIUS,
         .moves = {MOVE_GIGA_DRAIN, MOVE_AIR_SLASH, MOVE_LEECH_SEED, MOVE_PROTECT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -5988,7 +5460,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [732] = {
+    [666] = {
         .species = SPECIES_TOXTRICITY,
         .moves = {MOVE_OVERDRIVE, MOVE_BOOMBURST, MOVE_SLUDGE_BOMB, MOVE_SHADOW_BALL},
         .heldItem = ITEM_LIFE_ORB,
@@ -5998,7 +5470,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [733] = {
+    [667] = {
         .species = SPECIES_BANETTE,
         .moves = {MOVE_POLTERGEIST, MOVE_KNOCK_OFF, MOVE_SHADOW_SNEAK, MOVE_GUNK_SHOT},
         .heldItem = ITEM_BANETTITE,
@@ -6006,7 +5478,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [734] = {
+    [668] = {
         .species = SPECIES_GHOLDENGO,
         .moves = {MOVE_MAKE_IT_RAIN, MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST, MOVE_TRICK},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -6015,7 +5487,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [735] = {
+    [669] = {
         .species = SPECIES_HOUNDSTONE,
         .moves = {MOVE_PHANTOM_FORCE, MOVE_BODY_PRESS, MOVE_PLAY_ROUGH, MOVE_WILL_O_WISP},
         .heldItem = ITEM_LEFTOVERS,
@@ -6024,7 +5496,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [736] = {
+    [670] = {
         .species = SPECIES_MIMIKYU,
         .moves = {MOVE_PLAY_ROUGH, MOVE_SHADOW_CLAW, MOVE_SHADOW_SNEAK, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LUM_BERRY,
@@ -6033,7 +5505,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [737] = {
+    [671] = {
         .species = SPECIES_DRIFBLIM,
         .moves = {MOVE_SHADOW_BALL, MOVE_AIR_SLASH, MOVE_CALM_MIND, MOVE_WILL_O_WISP},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -6042,7 +5514,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [738] = {
+    [672] = {
         .species = SPECIES_MEDICHAM,
         .moves = {MOVE_HIGH_JUMP_KICK, MOVE_ZEN_HEADBUTT, MOVE_ICE_PUNCH, MOVE_BULLET_PUNCH},
         .heldItem = ITEM_MEDICHAMITE,
@@ -6050,7 +5522,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [739] = {
+    [673] = {
         .species = SPECIES_FLORGES,
         .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_SYNTHESIS},
         .heldItem = ITEM_LEFTOVERS,
@@ -6059,7 +5531,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [740] = {
+    [674] = {
         .species = SPECIES_ESPATHRA,
         .moves = {MOVE_PSYCHIC, MOVE_DAZZLING_GLEAM, MOVE_CALM_MIND, MOVE_ROOST},
         .heldItem = ITEM_LIFE_ORB,
@@ -6068,7 +5540,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [741] = {
+    [675] = {
         .species = SPECIES_FARIGIRAF,
         .moves = {MOVE_PSYCHIC, MOVE_HYPER_VOICE, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -6077,7 +5549,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [742] = {
+    [676] = {
         .species = SPECIES_ESPEON,
         .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_DAZZLING_GLEAM, MOVE_CALM_MIND},
         .heldItem = ITEM_FOCUS_SASH,
@@ -6086,7 +5558,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [743] = {
+    [677] = {
         .species = SPECIES_GARDEVOIR,
         .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_MYSTICAL_FIRE, MOVE_TRICK},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -6095,7 +5567,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [744] = {
+    [678] = {
         .species = SPECIES_GLALIE,
         .moves = {MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_ICE_SHARD, MOVE_EXPLOSION},
         .heldItem = ITEM_GLALITITE,
@@ -6103,7 +5575,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [745] = {
+    [679] = {
         .species = SPECIES_BAXCALIBUR,
         .moves = {MOVE_ICICLE_SPEAR, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -6112,7 +5584,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [746] = {
+    [680] = {
         .species = SPECIES_CETITAN,
         .moves = {MOVE_BELLY_DRUM, MOVE_ICICLE_CRASH, MOVE_EARTHQUAKE, MOVE_ICE_SHARD},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -6121,7 +5593,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [747] = {
+    [681] = {
         .species = SPECIES_ALTARIA,
         .moves = {MOVE_ICE_BEAM, MOVE_DRAGON_PULSE, MOVE_ROOST, MOVE_COTTON_GUARD},
         .heldItem = ITEM_LEFTOVERS,
@@ -6130,7 +5602,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [748] = {
+    [682] = {
         .species = SPECIES_FROSMOTH,
         .moves = {MOVE_QUIVER_DANCE, MOVE_ICE_BEAM, MOVE_BUG_BUZZ, MOVE_GIGA_DRAIN},
         .heldItem = ITEM_FOCUS_SASH,
@@ -6139,7 +5611,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [749] = {
+    [683] = {
         .species = SPECIES_NINETALES_ALOLA,
         .moves = {MOVE_BLIZZARD, MOVE_AURORA_VEIL, MOVE_MOONBLAST, MOVE_FREEZE_DRY},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -6148,2050 +5620,35 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [750] = {
-        .species = SPECIES_ONIX,
-        .moves = {MOVE_SAND_TOMB, MOVE_PROTECT, MOVE_STEALTH_ROCK, MOVE_SANDSTORM},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [751] = {
-        .species = SPECIES_GOLEM,
-        .moves = {MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_SUCKER_PUNCH, MOVE_IRON_DEFENSE},
-        .heldItem = ITEM_DARK_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [752] = {
-        .species = SPECIES_KABUTOPS,
-        .moves = {MOVE_STONE_EDGE, MOVE_AQUA_JET, MOVE_SUPERPOWER, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [753] = {
-        .species = SPECIES_OMASTAR,
-        .moves = {MOVE_HYDRO_PUMP, MOVE_ANCIENT_POWER, MOVE_EARTH_POWER, MOVE_ICE_BEAM},
-        .heldItem = ITEM_RINDO_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [754] = {
-        .species = SPECIES_AERODACTYL,
-        .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_THUNDER_FANG, MOVE_TAILWIND},
-        .heldItem = ITEM_CHARTI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [755] = {
-        .species = SPECIES_RELICANTH,
-        .moves = {MOVE_ROCK_SLIDE, MOVE_WATERFALL, MOVE_ROCK_POLISH, MOVE_YAWN},
-        .heldItem = ITEM_ROCK_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [756] = {
-        .species = SPECIES_STARMIE,
-        .moves = {MOVE_HYDRO_PUMP, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_ICE_BEAM},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [757] = {
-        .species = SPECIES_GOLDUCK,
-        .moves = {MOVE_AQUA_JET, MOVE_BLIZZARD, MOVE_FOCUS_BLAST, MOVE_HONE_CLAWS},
-        .heldItem = ITEM_WATER_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [758] = {
-        .species = SPECIES_SEAKING,
-        .moves = {MOVE_WATERFALL, MOVE_MEGAHORN, MOVE_POISON_JAB, MOVE_AGILITY},
-        .heldItem = ITEM_WACAN_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [759] = {
-        .species = SPECIES_LAPRAS,
-        .moves = {MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_CONFUSE_RAY},
-        .heldItem = ITEM_GANLON_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [760] = {
-        .species = SPECIES_SLOWBRO,
-        .moves = {MOVE_SCALD, MOVE_PSYSHOCK, MOVE_SLACK_OFF, MOVE_YAWN},
-        .heldItem = ITEM_APICOT_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [761] = {
-        .species = SPECIES_BLASTOISE,
-        .moves = {MOVE_HYDRO_PUMP, MOVE_IRON_TAIL, MOVE_AVALANCHE, MOVE_IRON_DEFENSE},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [762] = {
-        .species = SPECIES_RAICHU,
-        .moves = {MOVE_THUNDERBOLT, MOVE_FOCUS_BLAST, MOVE_SIGNAL_BEAM, MOVE_THUNDER_WAVE},
-        .heldItem = ITEM_ELECTRIC_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [763] = {
-        .species = SPECIES_ELECTRODE,
-        .moves = {MOVE_RAIN_DANCE, MOVE_THUNDER, MOVE_MIRROR_COAT, MOVE_MAGNET_RISE},
-        .heldItem = ITEM_LUM_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [764] = {
-        .species = SPECIES_MAGNEZONE,
-        .moves = {MOVE_DISCHARGE, MOVE_FLASH_CANNON, MOVE_SIGNAL_BEAM, MOVE_BARRIER},
-        .heldItem = ITEM_AIR_BALLOON,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [765] = {
-        .species = SPECIES_ELECTIVIRE,
-        .moves = {MOVE_WILD_CHARGE, MOVE_LOW_KICK, MOVE_ROCK_TOMB, MOVE_FIRE_PUNCH},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [766] = {
-        .species = SPECIES_JOLTEON,
-        .moves = {MOVE_THUNDER, MOVE_SHADOW_BALL, MOVE_SIGNAL_BEAM, MOVE_RAIN_DANCE},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [767] = {
-        .species = SPECIES_AMPHAROS,
-        .moves = {MOVE_DISCHARGE, MOVE_POWER_GEM, MOVE_CHARGE, MOVE_COTTON_GUARD},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [768] = {
-        .species = SPECIES_VILEPLUME,
-        .moves = {MOVE_PETAL_DANCE, MOVE_SLEEP_POWDER, MOVE_MOONLIGHT, MOVE_SUNNY_DAY},
-        .heldItem = ITEM_GRASS_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [769] = {
-        .species = SPECIES_VENUSAUR,
-        .moves = {MOVE_PETAL_DANCE, MOVE_TOXIC, MOVE_LIGHT_SCREEN, MOVE_SYNTHESIS},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [770] = {
-        .species = SPECIES_VICTREEBEL,
-        .moves = {MOVE_LEAF_BLADE, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE, MOVE_REFLECT},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [771] = {
-        .species = SPECIES_EXEGGUTOR,
-        .moves = {MOVE_SOLAR_BEAM, MOVE_PSYSHOCK, MOVE_HYPNOSIS, MOVE_SUNNY_DAY},
-        .heldItem = ITEM_TANGA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [772] = {
-        .species = SPECIES_TANGROWTH,
-        .moves = {MOVE_POWER_WHIP, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [773] = {
-        .species = SPECIES_BELLOSSOM,
-        .moves = {MOVE_LEAF_BLADE, MOVE_DRAIN_PUNCH, MOVE_SWORDS_DANCE, MOVE_SUNNY_DAY},
-        .heldItem = ITEM_FIGHTING_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [774] = {
-        .species = SPECIES_VENOMOTH,
-        .moves = {MOVE_SLUDGE_BOMB, MOVE_BUG_BUZZ, MOVE_GIGA_DRAIN, MOVE_QUIVER_DANCE},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [775] = {
-        .species = SPECIES_WEEZING,
-        .moves = {MOVE_SLUDGE_BOMB, MOVE_FIRE_BLAST, MOVE_SHADOW_BALL, MOVE_PAIN_SPLIT},
-        .heldItem = ITEM_FIRE_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [776] = {
-        .species = SPECIES_ARIADOS,
-        .moves = {MOVE_POISON_JAB, MOVE_STRUGGLE_BUG, MOVE_ELECTROWEB, MOVE_SUCKER_PUNCH},
-        .heldItem = ITEM_PAYAPA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [777] = {
-        .species = SPECIES_CROBAT,
-        .moves = {MOVE_TOXIC, MOVE_SUPER_FANG, MOVE_HEAT_WAVE, MOVE_TAILWIND},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [778] = {
-        .species = SPECIES_ARBOK,
-        .moves = {MOVE_GUNK_SHOT, MOVE_SUCKER_PUNCH, MOVE_COIL, MOVE_DRAGON_TAIL},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [779] = {
-        .species = SPECIES_TENTACRUEL,
-        .moves = {MOVE_TOXIC_SPIKES, MOVE_SCALD, MOVE_GIGA_DRAIN, MOVE_BARRIER},
-        .heldItem = ITEM_APICOT_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [780] = {
-        .species = SPECIES_ALAKAZAM,
-        .moves = {MOVE_PSYSHOCK, MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST, MOVE_CHARGE_BEAM},
-        .heldItem = ITEM_COLBUR_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [781] = {
-        .species = SPECIES_HYPNO,
-        .moves = {MOVE_DREAM_EATER, MOVE_SHADOW_BALL, MOVE_HYPNOSIS, MOVE_CALM_MIND},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [782] = {
-        .species = SPECIES_MR_MIME,
-        .moves = {MOVE_PSYCHIC, MOVE_CHARGE_BEAM, MOVE_LIGHT_SCREEN, MOVE_REFLECT},
-        .heldItem = ITEM_KASIB_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [783] = {
-        .species = SPECIES_SLOWKING,
-        .moves = {MOVE_PSYSHOCK, MOVE_ICE_BEAM, MOVE_SLACK_OFF, MOVE_CALM_MIND},
-        .heldItem = ITEM_GANLON_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [784] = {
-        .species = SPECIES_ESPEON,
-        .moves = {MOVE_PSYSHOCK, MOVE_SHADOW_BALL, MOVE_YAWN, MOVE_REFLECT},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [785] = {
-        .species = SPECIES_JYNX,
-        .moves = {MOVE_DREAM_EATER, MOVE_FROST_BREATH, MOVE_ENERGY_BALL, MOVE_LOVELY_KISS},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [786] = {
-        .species = SPECIES_ARCANINE,
-        .moves = {MOVE_FLARE_BLITZ, MOVE_WILD_CHARGE, MOVE_CLOSE_COMBAT, MOVE_EXTREME_SPEED},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [787] = {
-        .species = SPECIES_NINETALES,
-        .moves = {MOVE_HEAT_WAVE, MOVE_ENERGY_BALL, MOVE_HYPNOSIS, MOVE_NASTY_PLOT},
-        .heldItem = ITEM_CHARTI_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [788] = {
-        .species = SPECIES_CHARIZARD,
-        .moves = {MOVE_INFERNO, MOVE_DRAGON_RUSH, MOVE_FOCUS_BLAST, MOVE_HONE_CLAWS},
-        .heldItem = ITEM_DRAGON_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [789] = {
-        .species = SPECIES_MAGMORTAR,
-        .moves = {MOVE_FIRE_BLAST, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_FOCUS_BLAST},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [790] = {
-        .species = SPECIES_FLAREON,
-        .moves = {MOVE_FLAME_CHARGE, MOVE_SUPERPOWER, MOVE_FLAIL, MOVE_YAWN},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [791] = {
-        .species = SPECIES_RAPIDASH,
-        .moves = {MOVE_FLARE_BLITZ, MOVE_MEGAHORN, MOVE_WILD_CHARGE, MOVE_HYPNOSIS},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [792] = {
-        .species = SPECIES_RHYPERIOR,
-        .moves = {MOVE_DRILL_RUN, MOVE_STONE_EDGE, MOVE_MEGAHORN, MOVE_HAMMER_ARM},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [793] = {
-        .species = SPECIES_GOLEM,
-        .moves = {MOVE_EARTHQUAKE, MOVE_STEALTH_ROCK, MOVE_ROCK_BLAST, MOVE_ROAR},
-        .heldItem = ITEM_RINDO_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [794] = {
-        .species = SPECIES_MAROWAK,
-        .moves = {MOVE_BONEMERANG, MOVE_STONE_EDGE, MOVE_OUTRAGE, MOVE_THUNDER_PUNCH},
-        .heldItem = ITEM_YACHE_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [795] = {
-        .species = SPECIES_SANDSLASH,
-        .moves = {MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_BRICK_BREAK, MOVE_SANDSTORM},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [796] = {
-        .species = SPECIES_NIDOKING,
-        .moves = {MOVE_EARTH_POWER, MOVE_SLUDGE_WAVE, MOVE_MEGAHORN, MOVE_BLIZZARD},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [797] = {
-        .species = SPECIES_NIDOQUEEN,
-        .moves = {MOVE_EARTH_POWER, MOVE_POISON_JAB, MOVE_SUPERPOWER, MOVE_THUNDER},
-        .heldItem = ITEM_PASSHO_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [798] = {
-        .species = SPECIES_PIDGEOT,
-        .moves = {MOVE_BRAVE_BIRD, MOVE_RETURN, MOVE_U_TURN, MOVE_ROOST},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [799] = {
-        .species = SPECIES_ALAKAZAM,
-        .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST, MOVE_CALM_MIND},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [800] = {
-        .species = SPECIES_RHYDON,
-        .moves = {MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_MEGAHORN, MOVE_ROCK_POLISH},
-        .heldItem = ITEM_CHOPLE_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [801] = {
-        .species = SPECIES_GYARADOS,
-        .moves = {MOVE_WATERFALL, MOVE_ICE_FANG, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
-        .heldItem = ITEM_WACAN_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [802] = {
-        .species = SPECIES_EXEGGUTOR,
-        .moves = {MOVE_ENERGY_BALL, MOVE_PSYCHIC, MOVE_SLEEP_POWDER, MOVE_LEECH_SEED},
-        .heldItem = ITEM_OCCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [803] = {
-        .species = SPECIES_ARCANINE,
-        .moves = {MOVE_FLARE_BLITZ, MOVE_EXTREME_SPEED, MOVE_WILD_CHARGE, MOVE_CRUNCH},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [804] = {
-        .species = SPECIES_PIDGEOT,
-        .moves = {MOVE_BRAVE_BIRD, MOVE_HEAT_WAVE, MOVE_U_TURN, MOVE_TAILWIND},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [805] = {
-        .species = SPECIES_FEAROW,
-        .moves = {MOVE_DRILL_PECK, MOVE_DRILL_RUN, MOVE_HEAT_WAVE, MOVE_U_TURN},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [806] = {
-        .species = SPECIES_DODRIO,
-        .moves = {MOVE_BRAVE_BIRD, MOVE_THRASH, MOVE_PURSUIT, MOVE_ACUPRESSURE},
-        .heldItem = ITEM_WACAN_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [807] = {
-        .species = SPECIES_HONCHKROW,
-        .moves = {MOVE_AIR_CUTTER, MOVE_DARK_PULSE, MOVE_ICY_WIND, MOVE_NASTY_PLOT},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [808] = {
-        .species = SPECIES_XATU,
-        .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_HEAT_WAVE, MOVE_CALM_MIND},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [809] = {
-        .species = SPECIES_NOCTOWL,
-        .moves = {MOVE_AIR_SLASH, MOVE_DREAM_EATER, MOVE_HYPNOSIS, MOVE_REFLECT},
-        .heldItem = ITEM_GANLON_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [810] = {
-        .species = SPECIES_SCIZOR,
-        .moves = {MOVE_BULLET_PUNCH, MOVE_X_SCISSOR, MOVE_AERIAL_ACE, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_OCCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [811] = {
-        .species = SPECIES_SHUCKLE,
-        .moves = {MOVE_STRUGGLE_BUG, MOVE_GYRO_BALL, MOVE_SUBSTITUTE, MOVE_POWER_SPLIT},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [812] = {
-        .species = SPECIES_HERACROSS,
-        .moves = {MOVE_MEGAHORN, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_COBA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [813] = {
-        .species = SPECIES_PINSIR,
-        .moves = {MOVE_X_SCISSOR, MOVE_SUPERPOWER, MOVE_EARTHQUAKE, MOVE_BULK_UP},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [814] = {
-        .species = SPECIES_FORRETRESS,
-        .moves = {MOVE_STRUGGLE_BUG, MOVE_GYRO_BALL, MOVE_PAIN_SPLIT, MOVE_STEALTH_ROCK},
-        .heldItem = ITEM_APICOT_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [815] = {
-        .species = SPECIES_YANMEGA,
-        .moves = {MOVE_BUG_BUZZ, MOVE_PSYCHIC, MOVE_PROTECT, MOVE_HYPNOSIS},
-        .heldItem = ITEM_CHARTI_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [816] = {
-        .species = SPECIES_GRANBULL,
-        .moves = {MOVE_PLAY_ROUGH, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_BULK_UP},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [817] = {
-        .species = SPECIES_CLEFABLE,
-        .moves = {MOVE_MOONBLAST, MOVE_FLAMETHROWER, MOVE_THUNDERBOLT, MOVE_COSMIC_POWER},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [818] = {
-        .species = SPECIES_WIGGLYTUFF,
-        .moves = {MOVE_HYPER_VOICE, MOVE_DAZZLING_GLEAM, MOVE_FIRE_BLAST, MOVE_PERISH_SONG},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [819] = {
-        .species = SPECIES_AZUMARILL,
-        .moves = {MOVE_PLAY_ROUGH, MOVE_AQUA_TAIL, MOVE_SUPERPOWER, MOVE_AQUA_JET},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [820] = {
-        .species = SPECIES_TOGEKISS,
-        .moves = {MOVE_DAZZLING_GLEAM, MOVE_AIR_SLASH, MOVE_AURA_SPHERE, MOVE_THUNDER_WAVE},
-        .heldItem = ITEM_WACAN_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [821] = {
-        .species = SPECIES_MR_MIME,
-        .moves = {MOVE_PSYCHIC, MOVE_DAZZLING_GLEAM, MOVE_LIGHT_SCREEN, MOVE_REFLECT},
-        .heldItem = ITEM_KASIB_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [822] = {
-        .species = SPECIES_GENGAR,
-        .moves = {MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST, MOVE_DARK_PULSE, MOVE_HYPNOSIS},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [823] = {
-        .species = SPECIES_MISMAGIUS,
-        .moves = {MOVE_SHADOW_BALL, MOVE_POWER_GEM, MOVE_PERISH_SONG, MOVE_PAIN_SPLIT},
-        .heldItem = ITEM_KASIB_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [824] = {
-        .species = SPECIES_BANETTE,
-        .moves = {MOVE_SHADOW_CLAW, MOVE_SUCKER_PUNCH, MOVE_CURSE, MOVE_WILL_O_WISP},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [825] = {
-        .species = SPECIES_DUSKNOIR,
-        .moves = {MOVE_SHADOW_PUNCH, MOVE_BULLDOZE, MOVE_THUNDER_PUNCH, MOVE_PAIN_SPLIT},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [826] = {
-        .species = SPECIES_SABLEYE,
-        .moves = {MOVE_OMINOUS_WIND, MOVE_FOUL_PLAY, MOVE_CALM_MIND, MOVE_RECOVER},
-        .heldItem = ITEM_GANLON_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [827] = {
-        .species = SPECIES_FROSLASS,
-        .moves = {MOVE_SHADOW_BALL, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_CONFUSE_RAY},
-        .heldItem = ITEM_ICE_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [828] = {
-        .species = SPECIES_POLIWRATH,
-        .moves = {MOVE_WATERFALL, MOVE_FOCUS_PUNCH, MOVE_HYPNOSIS, MOVE_BULK_UP},
-        .heldItem = ITEM_WATER_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [829] = {
-        .species = SPECIES_MACHAMP,
-        .moves = {MOVE_DYNAMIC_PUNCH, MOVE_ROCK_SLIDE, MOVE_DUAL_CHOP, MOVE_BULLDOZE},
-        .heldItem = ITEM_PAYAPA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [830] = {
-        .species = SPECIES_HITMONTOP,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_BULLET_PUNCH, MOVE_DRILL_RUN, MOVE_BULK_UP},
-        .heldItem = ITEM_GROUND_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [831] = {
-        .species = SPECIES_HITMONCHAN,
-        .moves = {MOVE_MACH_PUNCH, MOVE_ICE_PUNCH, MOVE_THUNDER_PUNCH, MOVE_BULK_UP},
-        .heldItem = ITEM_ICE_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [832] = {
-        .species = SPECIES_HITMONLEE,
-        .moves = {MOVE_JUMP_KICK, MOVE_SUCKER_PUNCH, MOVE_BLAZE_KICK, MOVE_BULK_UP},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [833] = {
-        .species = SPECIES_PRIMEAPE,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_OUTRAGE, MOVE_STONE_EDGE, MOVE_U_TURN},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [834] = {
-        .species = SPECIES_STEELIX,
-        .moves = {MOVE_GYRO_BALL, MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_CURSE},
-        .heldItem = ITEM_STEEL_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [835] = {
-        .species = SPECIES_MAGNEZONE,
-        .moves = {MOVE_FLASH_CANNON, MOVE_ZAP_CANNON, MOVE_THUNDER_WAVE, MOVE_GRAVITY},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [836] = {
-        .species = SPECIES_FORRETRESS,
-        .moves = {MOVE_GYRO_BALL, MOVE_EARTHQUAKE, MOVE_ZAP_CANNON, MOVE_GRAVITY},
-        .heldItem = ITEM_OCCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [837] = {
-        .species = SPECIES_SKARMORY,
-        .moves = {MOVE_BRAVE_BIRD, MOVE_STEALTH_ROCK, MOVE_ROOST, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [838] = {
-        .species = SPECIES_METAGROSS,
-        .moves = {MOVE_METEOR_MASH, MOVE_EARTHQUAKE, MOVE_BULLET_PUNCH, MOVE_GRAVITY},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [839] = {
-        .species = SPECIES_MAWILE,
-        .moves = {MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_SUPER_FANG, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_DARK_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [840] = {
-        .species = SPECIES_MAMOSWINE,
-        .moves = {MOVE_ICICLE_CRASH, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_DOUBLE_EDGE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [841] = {
-        .species = SPECIES_JYNX,
-        .moves = {MOVE_BLIZZARD, MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_SHADOW_BALL},
-        .heldItem = ITEM_PSYCHIC_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [842] = {
-        .species = SPECIES_DEWGONG,
-        .moves = {MOVE_BLIZZARD, MOVE_BRINE, MOVE_PERISH_SONG, MOVE_HAIL},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [843] = {
-        .species = SPECIES_CLOYSTER,
-        .moves = {MOVE_ICICLE_SPEAR, MOVE_RAZOR_SHELL, MOVE_ROCK_BLAST, MOVE_SHELL_SMASH},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [844] = {
-        .species = SPECIES_LAPRAS,
-        .moves = {MOVE_BLIZZARD, MOVE_HYDRO_PUMP, MOVE_PSYCHIC, MOVE_HAIL},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [845] = {
-        .species = SPECIES_WEAVILE,
-        .moves = {MOVE_ICE_SHARD, MOVE_NIGHT_SLASH, MOVE_X_SCISSOR, MOVE_FAKE_OUT},
-        .heldItem = ITEM_DARK_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [846] = {
-        .species = SPECIES_KINGDRA,
-        .moves = {MOVE_DRAGON_PULSE, MOVE_HYDRO_PUMP, MOVE_YAWN, MOVE_AGILITY},
-        .heldItem = ITEM_HABAN_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [847] = {
-        .species = SPECIES_DRAGONITE,
-        .moves = {MOVE_DRAGON_RUSH, MOVE_HURRICANE, MOVE_STONE_EDGE, MOVE_HONE_CLAWS},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [848] = {
-        .species = SPECIES_ALTARIA,
-        .moves = {MOVE_DRAGON_BREATH, MOVE_FIRE_BLAST, MOVE_PERISH_SONG, MOVE_COTTON_GUARD},
-        .heldItem = ITEM_FIRE_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [849] = {
-        .species = SPECIES_SALAMENCE,
-        .moves = {MOVE_DRAGON_PULSE, MOVE_HEAT_WAVE, MOVE_HYDRO_PUMP, MOVE_EARTHQUAKE},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [850] = {
-        .species = SPECIES_DRUDDIGON,
-        .moves = {MOVE_DRAGON_TAIL, MOVE_CRUNCH, MOVE_SUPERPOWER, MOVE_GLARE},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [851] = {
-        .species = SPECIES_GARCHOMP,
-        .moves = {MOVE_DUAL_CHOP, MOVE_EARTHQUAKE, MOVE_AQUA_TAIL, MOVE_ROCK_SLIDE},
-        .heldItem = ITEM_YACHE_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [852] = {
-        .species = SPECIES_PROBOPASS,
-        .moves = {MOVE_POWER_GEM, MOVE_FLASH_CANNON, MOVE_THUNDER_WAVE, MOVE_SANDSTORM},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [853] = {
-        .species = SPECIES_ARMALDO,
-        .moves = {MOVE_STONE_EDGE, MOVE_X_SCISSOR, MOVE_AQUA_TAIL, MOVE_CURSE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [854] = {
-        .species = SPECIES_CRADILY,
-        .moves = {MOVE_ANCIENT_POWER, MOVE_GIGA_DRAIN, MOVE_STOCKPILE, MOVE_STEALTH_ROCK},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [855] = {
-        .species = SPECIES_AGGRON,
-        .moves = {MOVE_STONE_EDGE, MOVE_IRON_TAIL, MOVE_OUTRAGE, MOVE_THUNDER_WAVE},
-        .heldItem = ITEM_CHOPLE_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [856] = {
-        .species = SPECIES_RELICANTH,
-        .moves = {MOVE_STONE_EDGE, MOVE_AQUA_TAIL, MOVE_AMNESIA, MOVE_YAWN},
-        .heldItem = ITEM_RINDO_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [857] = {
-        .species = SPECIES_GOLEM,
-        .moves = {MOVE_ROCK_SLIDE, MOVE_IRON_HEAD, MOVE_STEAMROLLER, MOVE_ROCK_POLISH},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [858] = {
-        .species = SPECIES_HARIYAMA,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_BULLET_PUNCH, MOVE_EARTHQUAKE, MOVE_BULK_UP},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [859] = {
-        .species = SPECIES_MEDICHAM,
-        .moves = {MOVE_BRICK_BREAK, MOVE_PSYCHO_CUT, MOVE_THUNDER_PUNCH, MOVE_ICE_PUNCH},
-        .heldItem = ITEM_PSYCHIC_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [860] = {
-        .species = SPECIES_BRELOOM,
-        .moves = {MOVE_FOCUS_PUNCH, MOVE_SPORE, MOVE_STONE_EDGE, MOVE_MACH_PUNCH},
-        .heldItem = ITEM_COBA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [861] = {
-        .species = SPECIES_MACHAMP,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_BULK_UP},
-        .heldItem = ITEM_LUM_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [862] = {
-        .species = SPECIES_HITMONTOP,
-        .moves = {MOVE_TRIPLE_KICK, MOVE_DRILL_RUN, MOVE_ROCK_SLIDE, MOVE_AGILITY},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [863] = {
-        .species = SPECIES_HERACROSS,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_MEGAHORN, MOVE_AERIAL_ACE, MOVE_ROCK_SLIDE},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [864] = {
-        .species = SPECIES_MANECTRIC,
-        .moves = {MOVE_THUNDERBOLT, MOVE_FLAMETHROWER, MOVE_SIGNAL_BEAM, MOVE_CHARGE},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [865] = {
-        .species = SPECIES_MAGNEZONE,
-        .moves = {MOVE_DISCHARGE, MOVE_TRI_ATTACK, MOVE_MAGNET_RISE, MOVE_METAL_SOUND},
-        .heldItem = ITEM_AIR_BALLOON,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [866] = {
-        .species = SPECIES_ELECTRODE,
-        .moves = {MOVE_CHARGE_BEAM, MOVE_SIGNAL_BEAM, MOVE_LIGHT_SCREEN, MOVE_DOUBLE_TEAM},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [867] = {
-        .species = SPECIES_PLUSLE,
-        .moves = {MOVE_DISCHARGE, MOVE_AGILITY, MOVE_NASTY_PLOT, MOVE_BATON_PASS},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [868] = {
-        .species = SPECIES_MINUN,
-        .moves = {MOVE_VOLT_SWITCH, MOVE_CHARM, MOVE_FAKE_TEARS, MOVE_THUNDER_WAVE},
-        .heldItem = ITEM_ELECTRIC_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [869] = {
-        .species = SPECIES_RAICHU,
-        .moves = {MOVE_WILD_CHARGE, MOVE_BRICK_BREAK, MOVE_RETURN, MOVE_KNOCK_OFF},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [870] = {
-        .species = SPECIES_TORKOAL,
-        .moves = {MOVE_FIRE_BLAST, MOVE_STONE_EDGE, MOVE_GYRO_BALL, MOVE_YAWN},
-        .heldItem = ITEM_FIRE_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [871] = {
-        .species = SPECIES_CAMERUPT,
-        .moves = {MOVE_FIRE_BLAST, MOVE_EARTH_POWER, MOVE_ROCK_SLIDE, MOVE_YAWN},
-        .heldItem = ITEM_PASSHO_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [872] = {
-        .species = SPECIES_MAGCARGO,
-        .moves = {MOVE_LAVA_PLUME, MOVE_ANCIENT_POWER, MOVE_EARTH_POWER, MOVE_SHELL_SMASH},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [873] = {
-        .species = SPECIES_BLAZIKEN,
-        .moves = {MOVE_FLARE_BLITZ, MOVE_SKY_UPPERCUT, MOVE_BRAVE_BIRD, MOVE_BULK_UP},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [874] = {
-        .species = SPECIES_HOUNDOOM,
-        .moves = {MOVE_FIRE_BLAST, MOVE_DARK_PULSE, MOVE_WILL_O_WISP, MOVE_NASTY_PLOT},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [875] = {
-        .species = SPECIES_MAGMORTAR,
-        .moves = {MOVE_FIRE_BLAST, MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_THUNDER_PUNCH},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [876] = {
-        .species = SPECIES_SLAKING,
-        .moves = {MOVE_GIGA_IMPACT, MOVE_HAMMER_ARM, MOVE_EARTHQUAKE, MOVE_SLACK_OFF},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [877] = {
-        .species = SPECIES_SPINDA,
-        .moves = {MOVE_THRASH, MOVE_SUCKER_PUNCH, MOVE_TEETER_DANCE, MOVE_ASSIST},
-        .heldItem = ITEM_DARK_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [878] = {
-        .species = SPECIES_KECLEON,
-        .moves = {MOVE_FAKE_OUT, MOVE_SHADOW_CLAW, MOVE_RECOVER, MOVE_SKILL_SWAP},
-        .heldItem = ITEM_GANLON_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [879] = {
-        .species = SPECIES_CASTFORM,
-        .moves = {MOVE_FIRE_BLAST, MOVE_HYDRO_PUMP, MOVE_ICY_WIND, MOVE_DISABLE},
-        .heldItem = ITEM_ICE_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [880] = {
-        .species = SPECIES_EXPLOUD,
-        .moves = {MOVE_HYPER_VOICE, MOVE_FOCUS_BLAST, MOVE_FIRE_BLAST, MOVE_ICE_BEAM},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [881] = {
-        .species = SPECIES_ZANGOOSE,
-        .moves = {MOVE_RETURN, MOVE_CLOSE_COMBAT, MOVE_ROCK_SLIDE, MOVE_NIGHT_SLASH},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [882] = {
-        .species = SPECIES_ALTARIA,
-        .moves = {MOVE_ROOST, MOVE_DREAM_EATER, MOVE_SING, MOVE_COTTON_GUARD},
-        .heldItem = ITEM_APICOT_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [883] = {
-        .species = SPECIES_PELIPPER,
-        .moves = {MOVE_HURRICANE, MOVE_SCALD, MOVE_ICE_BEAM, MOVE_TAILWIND},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [884] = {
-        .species = SPECIES_SWELLOW,
-        .moves = {MOVE_BRAVE_BIRD, MOVE_ENDEAVOR, MOVE_DOUBLE_TEAM, MOVE_U_TURN},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [885] = {
-        .species = SPECIES_SKARMORY,
-        .moves = {MOVE_BRAVE_BIRD, MOVE_ROOST, MOVE_WHIRLWIND, MOVE_STEALTH_ROCK},
-        .heldItem = ITEM_WACAN_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [886] = {
-        .species = SPECIES_TROPIUS,
-        .moves = {MOVE_AIR_SLASH, MOVE_LEECH_SEED, MOVE_SUBSTITUTE, MOVE_ROOST},
-        .heldItem = ITEM_YACHE_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [887] = {
-        .species = SPECIES_HONCHKROW,
-        .moves = {MOVE_BRAVE_BIRD, MOVE_NIGHT_SLASH, MOVE_HEAT_WAVE, MOVE_ICY_WIND},
-        .heldItem = ITEM_CHARTI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [888] = {
-        .species = SPECIES_SOLROCK,
-        .moves = {MOVE_ZEN_HEADBUTT, MOVE_ROCK_SLIDE, MOVE_FIRE_BLAST, MOVE_TRICK_ROOM},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [889] = {
-        .species = SPECIES_XATU,
-        .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_FEATHER_DANCE, MOVE_TRICK_ROOM},
-        .heldItem = ITEM_WACAN_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [890] = {
-        .species = SPECIES_CHIMECHO,
-        .moves = {MOVE_DREAM_EATER, MOVE_ENERGY_BALL, MOVE_HYPNOSIS, MOVE_TRICK_ROOM},
-        .heldItem = ITEM_COLBUR_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [891] = {
-        .species = SPECIES_GRUMPIG,
-        .moves = {MOVE_PSYSHOCK, MOVE_REST, MOVE_SLEEP_TALK, MOVE_CALM_MIND},
-        .heldItem = ITEM_GANLON_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [892] = {
-        .species = SPECIES_GALLADE,
-        .moves = {MOVE_PSYCHO_CUT, MOVE_STONE_EDGE, MOVE_NIGHT_SLASH, MOVE_LEAF_BLADE},
-        .heldItem = ITEM_KASIB_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [893] = {
-        .species = SPECIES_CLAYDOL,
-        .moves = {MOVE_PSYCHIC, MOVE_EARTH_POWER, MOVE_COSMIC_POWER, MOVE_TRICK_ROOM},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [894] = {
-        .species = SPECIES_LUNATONE,
-        .moves = {MOVE_DREAM_EATER, MOVE_HYPNOSIS, MOVE_ICE_BEAM, MOVE_COSMIC_POWER},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [895] = {
-        .species = SPECIES_XATU,
-        .moves = {MOVE_PSYSHOCK, MOVE_HEAT_WAVE, MOVE_THUNDER_WAVE, MOVE_TAILWIND},
-        .heldItem = ITEM_CHARTI_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [896] = {
-        .species = SPECIES_CHIMECHO,
-        .moves = {MOVE_PSYCHIC, MOVE_YAWN, MOVE_LIGHT_SCREEN, MOVE_REFLECT},
-        .heldItem = ITEM_COLBUR_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [897] = {
-        .species = SPECIES_GRUMPIG,
-        .moves = {MOVE_PSYSHOCK, MOVE_FOCUS_BLAST, MOVE_POWER_GEM, MOVE_CALM_MIND},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [898] = {
-        .species = SPECIES_GARDEVOIR,
-        .moves = {MOVE_DREAM_EATER, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_HYPNOSIS},
-        .heldItem = ITEM_GHOST_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [899] = {
-        .species = SPECIES_CLAYDOL,
-        .moves = {MOVE_ZEN_HEADBUTT, MOVE_STONE_EDGE, MOVE_COSMIC_POWER, MOVE_BULLDOZE},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [900] = {
-        .species = SPECIES_KINGDRA,
-        .moves = {MOVE_MUDDY_WATER, MOVE_DRAGON_PULSE, MOVE_ICE_BEAM, MOVE_RAIN_DANCE},
-        .heldItem = ITEM_HABAN_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [901] = {
-        .species = SPECIES_WALREIN,
-        .moves = {MOVE_SURF, MOVE_BLIZZARD, MOVE_AQUA_RING, MOVE_STOCKPILE},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [902] = {
-        .species = SPECIES_CRAWDAUNT,
-        .moves = {MOVE_CRABHAMMER, MOVE_NIGHT_SLASH, MOVE_SUPERPOWER, MOVE_DRAGON_DANCE},
-        .heldItem = ITEM_WACAN_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [903] = {
-        .species = SPECIES_WHISCASH,
-        .moves = {MOVE_WATERFALL, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_DRAGON_DANCE},
-        .heldItem = ITEM_RINDO_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [904] = {
-        .species = SPECIES_HUNTAIL,
-        .moves = {MOVE_AQUA_TAIL, MOVE_ICE_FANG, MOVE_CRUNCH, MOVE_SHELL_SMASH},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [905] = {
-        .species = SPECIES_GOREBYSS,
-        .moves = {MOVE_HYDRO_PUMP, MOVE_ICY_WIND, MOVE_PSYCHIC, MOVE_SHELL_SMASH},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [906] = {
-        .species = SPECIES_RAMPARDOS,
-        .moves = {MOVE_STONE_EDGE, MOVE_ZEN_HEADBUTT, MOVE_EARTHQUAKE, MOVE_OUTRAGE},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [907] = {
-        .species = SPECIES_PROBOPASS,
-        .moves = {MOVE_POWER_GEM, MOVE_EARTH_POWER, MOVE_SANDSTORM, MOVE_STEALTH_ROCK},
-        .heldItem = ITEM_CHOPLE_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [908] = {
-        .species = SPECIES_SUDOWOODO,
-        .moves = {MOVE_STONE_EDGE, MOVE_HAMMER_ARM, MOVE_WOOD_HAMMER, MOVE_SUCKER_PUNCH},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [909] = {
-        .species = SPECIES_ONIX,
-        .moves = {MOVE_STONE_EDGE, MOVE_ROAR, MOVE_SANDSTORM, MOVE_STEALTH_ROCK},
-        .heldItem = ITEM_RINDO_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [910] = {
-        .species = SPECIES_GOLEM,
-        .moves = {MOVE_STONE_EDGE, MOVE_GYRO_BALL, MOVE_HAMMER_ARM, MOVE_CURSE},
-        .heldItem = ITEM_PASSHO_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [911] = {
-        .species = SPECIES_RELICANTH,
-        .moves = {MOVE_ROCK_SLIDE, MOVE_AMNESIA, MOVE_SLEEP_TALK, MOVE_REST},
-        .heldItem = ITEM_GANLON_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [912] = {
-        .species = SPECIES_ROSERADE,
-        .moves = {MOVE_PETAL_DANCE, MOVE_SHADOW_BALL, MOVE_WEATHER_BALL, MOVE_SUNNY_DAY},
-        .heldItem = ITEM_LUM_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [913] = {
-        .species = SPECIES_CARNIVINE,
-        .moves = {MOVE_POWER_WHIP, MOVE_CRUNCH, MOVE_BUG_BITE, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [914] = {
-        .species = SPECIES_CHERRIM,
-        .moves = {MOVE_GIGA_DRAIN, MOVE_LEECH_SEED, MOVE_SUBSTITUTE, MOVE_SUNNY_DAY},
-        .heldItem = ITEM_GRASS_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [915] = {
-        .species = SPECIES_TANGROWTH,
-        .moves = {MOVE_POWER_WHIP, MOVE_FOCUS_BLAST, MOVE_ANCIENT_POWER, MOVE_EARTHQUAKE},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [916] = {
-        .species = SPECIES_LEAFEON,
-        .moves = {MOVE_LEAF_BLADE, MOVE_X_SCISSOR, MOVE_QUICK_ATTACK, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_OCCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [917] = {
-        .species = SPECIES_TORTERRA,
-        .moves = {MOVE_WOOD_HAMMER, MOVE_EARTHQUAKE, MOVE_OUTRAGE, MOVE_CURSE},
-        .heldItem = ITEM_YACHE_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [918] = {
-        .species = SPECIES_LUCARIO,
-        .moves = {MOVE_CROSS_CHOP, MOVE_BONE_RUSH, MOVE_EXTREME_SPEED, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [919] = {
-        .species = SPECIES_INFERNAPE,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_FIRE_PUNCH, MOVE_MACH_PUNCH, MOVE_BULK_UP},
-        .heldItem = ITEM_FIRE_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [920] = {
-        .species = SPECIES_TOXICROAK,
-        .moves = {MOVE_DRAIN_PUNCH, MOVE_SUCKER_PUNCH, MOVE_TORMENT, MOVE_BULK_UP},
-        .heldItem = ITEM_PAYAPA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [921] = {
-        .species = SPECIES_GALLADE,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_PSYCHO_CUT, MOVE_SLASH, MOVE_BULK_UP},
-        .heldItem = ITEM_COBA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [922] = {
-        .species = SPECIES_MEDICHAM,
-        .moves = {MOVE_BRICK_BREAK, MOVE_ZEN_HEADBUTT, MOVE_BULLET_PUNCH, MOVE_BULK_UP},
-        .heldItem = ITEM_KASIB_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [923] = {
-        .species = SPECIES_MACHAMP,
-        .moves = {MOVE_CROSS_CHOP, MOVE_STONE_EDGE, MOVE_ICE_PUNCH, MOVE_FOCUS_ENERGY},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [924] = {
-        .species = SPECIES_FLOATZEL,
-        .moves = {MOVE_AQUA_JET, MOVE_ICE_PUNCH, MOVE_FOCUS_BLAST, MOVE_BULK_UP},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [925] = {
-        .species = SPECIES_EMPOLEON,
-        .moves = {MOVE_SURF, MOVE_BLIZZARD, MOVE_GRASS_KNOT, MOVE_FEATHER_DANCE},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [926] = {
-        .species = SPECIES_LUMINEON,
-        .moves = {MOVE_SCALD, MOVE_ICY_WIND, MOVE_U_TURN, MOVE_RAIN_DANCE},
-        .heldItem = ITEM_ICE_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [927] = {
-        .species = SPECIES_GASTRODON,
-        .moves = {MOVE_MUDDY_WATER, MOVE_EARTH_POWER, MOVE_STOCKPILE, MOVE_RECOVER},
-        .heldItem = ITEM_APICOT_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [928] = {
-        .species = SPECIES_QUAGSIRE,
-        .moves = {MOVE_AQUA_TAIL, MOVE_EARTHQUAKE, MOVE_RAIN_DANCE, MOVE_CURSE},
-        .heldItem = ITEM_RINDO_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [929] = {
-        .species = SPECIES_GYARADOS,
-        .moves = {MOVE_AQUA_TAIL, MOVE_STONE_EDGE, MOVE_OUTRAGE, MOVE_DRAGON_DANCE},
-        .heldItem = ITEM_WACAN_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [930] = {
-        .species = SPECIES_MISMAGIUS,
-        .moves = {MOVE_SHADOW_BALL, MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_POWER_GEM},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [931] = {
-        .species = SPECIES_DRIFBLIM,
-        .moves = {MOVE_SHADOW_BALL, MOVE_THUNDER, MOVE_ACROBATICS, MOVE_TAILWIND},
-        .heldItem = ITEM_FLYING_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [932] = {
-        .species = SPECIES_SPIRITOMB,
-        .moves = {MOVE_SHADOW_BALL, MOVE_DARK_PULSE, MOVE_WILL_O_WISP, MOVE_CALM_MIND},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [933] = {
-        .species = SPECIES_DUSKNOIR,
-        .moves = {MOVE_SHADOW_SNEAK, MOVE_CURSE, MOVE_PAIN_SPLIT, MOVE_CONFUSE_RAY},
-        .heldItem = ITEM_APICOT_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [934] = {
-        .species = SPECIES_ROTOM,
-        .moves = {MOVE_SHADOW_BALL, MOVE_CHARGE_BEAM, MOVE_SUBSTITUTE, MOVE_PAIN_SPLIT},
-        .heldItem = ITEM_ELECTRIC_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [935] = {
-        .species = SPECIES_GENGAR,
-        .moves = {MOVE_HEX, MOVE_DREAM_EATER, MOVE_NIGHTMARE, MOVE_HYPNOSIS},
-        .heldItem = ITEM_PSYCHIC_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [936] = {
-        .species = SPECIES_BASTIODON,
-        .moves = {MOVE_METAL_BURST, MOVE_FIRE_BLAST, MOVE_STEALTH_ROCK, MOVE_IRON_DEFENSE},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [937] = {
-        .species = SPECIES_STEELIX,
-        .moves = {MOVE_GYRO_BALL, MOVE_DRAGON_TAIL, MOVE_CURSE, MOVE_STEALTH_ROCK},
-        .heldItem = ITEM_PASSHO_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [938] = {
-        .species = SPECIES_BRONZONG,
-        .moves = {MOVE_GYRO_BALL, MOVE_HYPNOSIS, MOVE_ZEN_HEADBUTT, MOVE_TRICK_ROOM},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [939] = {
-        .species = SPECIES_MAGNEZONE,
-        .moves = {MOVE_FLASH_CANNON, MOVE_CHARGE_BEAM, MOVE_BARRIER, MOVE_LIGHT_SCREEN},
-        .heldItem = ITEM_AIR_BALLOON,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [940] = {
-        .species = SPECIES_AGGRON,
-        .moves = {MOVE_IRON_HEAD, MOVE_ROCK_SLIDE, MOVE_OUTRAGE, MOVE_AUTOTOMIZE},
-        .heldItem = ITEM_CHOPLE_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [941] = {
-        .species = SPECIES_FORRETRESS,
-        .moves = {MOVE_GYRO_BALL, MOVE_LIGHT_SCREEN, MOVE_IRON_DEFENSE, MOVE_SPIKES},
-        .heldItem = ITEM_OCCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [942] = {
-        .species = SPECIES_FROSLASS,
-        .moves = {MOVE_BLIZZARD, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_HAIL},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [943] = {
-        .species = SPECIES_ABOMASNOW,
-        .moves = {MOVE_BLIZZARD, MOVE_GRASS_KNOT, MOVE_EARTHQUAKE, MOVE_INGRAIN},
-        .heldItem = ITEM_OCCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [944] = {
-        .species = SPECIES_WEAVILE,
-        .moves = {MOVE_ICE_PUNCH, MOVE_NIGHT_SLASH, MOVE_REVENGE, MOVE_TORMENT},
-        .heldItem = ITEM_CHOPLE_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [945] = {
-        .species = SPECIES_GLACEON,
-        .moves = {MOVE_ICY_WIND, MOVE_SHADOW_BALL, MOVE_SIGNAL_BEAM, MOVE_YAWN},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [946] = {
-        .species = SPECIES_MAMOSWINE,
-        .moves = {MOVE_ICICLE_CRASH, MOVE_BULLDOZE, MOVE_SUPERPOWER, MOVE_ROCK_TOMB},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [947] = {
-        .species = SPECIES_GLALIE,
-        .moves = {MOVE_ICE_BEAM, MOVE_CRUNCH, MOVE_ROLLOUT, MOVE_HAIL},
-        .heldItem = ITEM_ROCK_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [948] = {
-        .species = SPECIES_ELECTIVIRE,
-        .moves = {MOVE_WILD_CHARGE, MOVE_BRICK_BREAK, MOVE_ICE_PUNCH, MOVE_BULLDOZE},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [949] = {
-        .species = SPECIES_LUXRAY,
-        .moves = {MOVE_WILD_CHARGE, MOVE_CRUNCH, MOVE_SUPERPOWER, MOVE_THUNDER_WAVE},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [950] = {
-        .species = SPECIES_RAICHU,
-        .moves = {MOVE_CHARGE_BEAM, MOVE_FOCUS_BLAST, MOVE_GRASS_KNOT, MOVE_CHARGE},
-        .heldItem = ITEM_GRASS_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [951] = {
-        .species = SPECIES_ROTOM,
-        .moves = {MOVE_DISCHARGE, MOVE_HEX, MOVE_PAIN_SPLIT, MOVE_WILL_O_WISP},
-        .heldItem = ITEM_COLBUR_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [952] = {
-        .species = SPECIES_JOLTEON,
-        .moves = {MOVE_THUNDERBOLT, MOVE_SHADOW_BALL, MOVE_CHARM, MOVE_WISH},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [953] = {
-        .species = SPECIES_ELECTRODE,
-        .moves = {MOVE_ELECTRO_BALL, MOVE_SIGNAL_BEAM, MOVE_TAUNT, MOVE_TORMENT},
-        .heldItem = ITEM_ELECTRIC_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [954] = {
-        .species = SPECIES_VIVILLON,
-        .moves = {MOVE_HURRICANE, MOVE_BUG_BUZZ, MOVE_SLEEP_POWDER, MOVE_QUIVER_DANCE},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [955] = {
-        .species = SPECIES_MASQUERAIN,
-        .moves = {MOVE_BUG_BUZZ, MOVE_AIR_SLASH, MOVE_ICE_BEAM, MOVE_STICKY_WEB},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [956] = {
-        .species = SPECIES_BEEDRILL,
-        .moves = {MOVE_POISON_JAB, MOVE_X_SCISSOR, MOVE_DRILL_RUN, MOVE_U_TURN},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [957] = {
-        .species = SPECIES_PINSIR,
-        .moves = {MOVE_X_SCISSOR, MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [958] = {
-        .species = SPECIES_BUTTERFREE,
-        .moves = {MOVE_BUG_BUZZ, MOVE_PSYCHIC, MOVE_SLEEP_POWDER, MOVE_QUIVER_DANCE},
-        .heldItem = ITEM_BUG_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [959] = {
-        .species = SPECIES_HERACROSS,
-        .moves = {MOVE_MEGAHORN, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_BULK_UP},
-        .heldItem = ITEM_COBA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [960] = {
-        .species = SPECIES_TYRANTRUM,
-        .moves = {MOVE_HEAD_SMASH, MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_EARTHQUAKE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [961] = {
-        .species = SPECIES_AURORUS,
-        .moves = {MOVE_ANCIENT_POWER, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [962] = {
-        .species = SPECIES_BARBARACLE,
-        .moves = {MOVE_STONE_EDGE, MOVE_RAZOR_SHELL, MOVE_CROSS_CHOP, MOVE_SHELL_SMASH},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [963] = {
-        .species = SPECIES_CARBINK,
-        .moves = {MOVE_POWER_GEM, MOVE_MOONBLAST, MOVE_STEALTH_ROCK, MOVE_REFLECT},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(252,0,252,0,0,6),
-        .nature = NATURE_BOLD,
-        .ball = BALL_POKE
-    },
-    [964] = {
-        .species = SPECIES_GIGALITH,
-        .moves = {MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_IRON_HEAD, MOVE_SANDSTORM},
-        .heldItem = ITEM_CHOPLE_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [965] = {
-        .species = SPECIES_PROBOPASS,
-        .moves = {MOVE_POWER_GEM, MOVE_EARTH_POWER, MOVE_FLASH_CANNON, MOVE_THUNDER_WAVE},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [966] = {
-        .species = SPECIES_LUCARIO,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_EXTREME_SPEED, MOVE_BONE_RUSH, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [967] = {
-        .species = SPECIES_HAWLUCHA,
-        .moves = {MOVE_HIGH_JUMP_KICK, MOVE_ACROBATICS, MOVE_X_SCISSOR, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_FLYING_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [968] = {
-        .species = SPECIES_MACHAMP,
-        .moves = {MOVE_CROSS_CHOP, MOVE_STONE_EDGE, MOVE_ICE_PUNCH, MOVE_BULK_UP},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [969] = {
-        .species = SPECIES_MIENSHAO,
-        .moves = {MOVE_HIGH_JUMP_KICK, MOVE_U_TURN, MOVE_FAKE_OUT, MOVE_STONE_EDGE},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [970] = {
-        .species = SPECIES_PANGORO,
-        .moves = {MOVE_HAMMER_ARM, MOVE_CRUNCH, MOVE_GUNK_SHOT, MOVE_BULK_UP},
-        .heldItem = ITEM_DARK_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [971] = {
-        .species = SPECIES_HARIYAMA,
-        .moves = {MOVE_CLOSE_COMBAT, MOVE_BULLET_PUNCH, MOVE_EARTHQUAKE, MOVE_FAKE_OUT},
-        .heldItem = ITEM_PAYAPA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [972] = {
-        .species = SPECIES_GOGOAT,
-        .moves = {MOVE_HORN_LEECH, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_BULK_UP},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [973] = {
-        .species = SPECIES_VICTREEBEL,
-        .moves = {MOVE_LEAF_BLADE, MOVE_POISON_JAB, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [974] = {
-        .species = SPECIES_JUMPLUFF,
-        .moves = {MOVE_ACROBATICS, MOVE_SEED_BOMB, MOVE_SLEEP_POWDER, MOVE_U_TURN},
-        .heldItem = ITEM_FLYING_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [975] = {
-        .species = SPECIES_TREVENANT,
-        .moves = {MOVE_WOOD_HAMMER, MOVE_SHADOW_CLAW, MOVE_WILL_O_WISP, MOVE_LEECH_SEED},
-        .heldItem = ITEM_OCCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [976] = {
-        .species = SPECIES_AMOONGUSS,
-        .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SPORE, MOVE_CLEAR_SMOG},
-        .heldItem = ITEM_PAYAPA_BERRY,
-        .ev = TRAINER_PARTY_EVS(252,0,252,0,0,6),
-        .nature = NATURE_BOLD,
-        .ball = BALL_POKE
-    },
-    [977] = {
-        .species = SPECIES_SCEPTILE,
-        .moves = {MOVE_LEAF_STORM, MOVE_FOCUS_BLAST, MOVE_DRAGON_PULSE, MOVE_GIGA_DRAIN},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [978] = {
-        .species = SPECIES_HELIOLISK,
-        .moves = {MOVE_THUNDERBOLT, MOVE_SURF, MOVE_GRASS_KNOT, MOVE_DARK_PULSE},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [979] = {
-        .species = SPECIES_MAGNEZONE,
-        .moves = {MOVE_DISCHARGE, MOVE_FLASH_CANNON, MOVE_MAGNET_RISE, MOVE_THUNDER_WAVE},
-        .heldItem = ITEM_AIR_BALLOON,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [980] = {
-        .species = SPECIES_EMOLGA,
-        .moves = {MOVE_THUNDERBOLT, MOVE_AIR_SLASH, MOVE_ENCORE, MOVE_THUNDER_WAVE},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [981] = {
-        .species = SPECIES_AMPHAROS,
-        .moves = {MOVE_THUNDERBOLT, MOVE_POWER_GEM, MOVE_FOCUS_BLAST, MOVE_COTTON_GUARD},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [982] = {
-        .species = SPECIES_DEDENNE,
-        .moves = {MOVE_THUNDERBOLT, MOVE_DAZZLING_GLEAM, MOVE_SUPER_FANG, MOVE_PARABOLIC_CHARGE},
-        .heldItem = ITEM_ELECTRIC_GEM,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [983] = {
-        .species = SPECIES_LUXRAY,
-        .moves = {MOVE_WILD_CHARGE, MOVE_CRUNCH, MOVE_ICE_FANG, MOVE_FIRE_FANG},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [984] = {
-        .species = SPECIES_SYLVEON,
-        .moves = {MOVE_MOONBLAST, MOVE_HYPER_VOICE, MOVE_SHADOW_BALL, MOVE_CALM_MIND},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [985] = {
-        .species = SPECIES_MAWILE,
-        .moves = {MOVE_PLAY_ROUGH, MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [986] = {
-        .species = SPECIES_MR_MIME,
-        .moves = {MOVE_PSYCHIC, MOVE_DAZZLING_GLEAM, MOVE_LIGHT_SCREEN, MOVE_REFLECT},
-        .heldItem = ITEM_KASIB_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [987] = {
-        .species = SPECIES_AROMATISSE,
-        .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_CALM_MIND},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [988] = {
-        .species = SPECIES_SLURPUFF,
-        .moves = {MOVE_PLAY_ROUGH, MOVE_DRAIN_PUNCH, MOVE_RETURN, MOVE_BELLY_DRUM},
-        .heldItem = ITEM_SALAC_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [989] = {
-        .species = SPECIES_KLEFKI,
-        .moves = {MOVE_FLASH_CANNON, MOVE_DAZZLING_GLEAM, MOVE_THUNDER_WAVE, MOVE_SPIKES},
-        .heldItem = ITEM_SHUCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(252,0,252,0,0,6),
-        .nature = NATURE_BOLD,
-        .ball = BALL_POKE
-    },
-    [990] = {
-        .species = SPECIES_MEOWSTIC_M,
-        .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_LIGHT_SCREEN, MOVE_REFLECT},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [991] = {
-        .species = SPECIES_SIGILYPH,
-        .moves = {MOVE_PSYCHIC, MOVE_AIR_SLASH, MOVE_ICE_BEAM, MOVE_COSMIC_POWER},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [992] = {
-        .species = SPECIES_SLOWKING,
-        .moves = {MOVE_PSYCHIC, MOVE_SURF, MOVE_ICE_BEAM, MOVE_CALM_MIND},
-        .heldItem = ITEM_RINDO_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [993] = {
-        .species = SPECIES_ESPEON,
-        .moves = {MOVE_PSYSHOCK, MOVE_SHADOW_BALL, MOVE_DAZZLING_GLEAM, MOVE_CALM_MIND},
-        .heldItem = ITEM_COLBUR_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [994] = {
-        .species = SPECIES_GALLADE,
-        .moves = {MOVE_PSYCHO_CUT, MOVE_CLOSE_COMBAT, MOVE_LEAF_BLADE, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [995] = {
-        .species = SPECIES_MALAMAR,
-        .moves = {MOVE_PSYCHO_CUT, MOVE_NIGHT_SLASH, MOVE_SUPERPOWER, MOVE_ROCK_SLIDE},
-        .heldItem = ITEM_DARK_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [996] = {
-        .species = SPECIES_AVALUGG,
-        .moves = {MOVE_AVALANCHE, MOVE_EARTHQUAKE, MOVE_CRUNCH, MOVE_CURSE},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [997] = {
-        .species = SPECIES_ABOMASNOW,
-        .moves = {MOVE_BLIZZARD, MOVE_GIGA_DRAIN, MOVE_FOCUS_BLAST, MOVE_HAIL},
-        .heldItem = ITEM_OCCA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [998] = {
-        .species = SPECIES_CRYOGONAL,
-        .moves = {MOVE_ICE_BEAM, MOVE_FLASH_CANNON, MOVE_RECOVER, MOVE_REFLECT},
-        .heldItem = ITEM_PETAYA_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
-        .ball = BALL_POKE
-    },
-    [999] = {
-        .species = SPECIES_BEARTIC,
-        .moves = {MOVE_ICICLE_CRASH, MOVE_SUPERPOWER, MOVE_AQUA_JET, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_LIECHI_BERRY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [1000] = {
-        .species = SPECIES_MAMOSWINE,
-        .moves = {MOVE_ICICLE_CRASH, MOVE_EARTHQUAKE, MOVE_ICE_SHARD, MOVE_STONE_EDGE},
-        .heldItem = ITEM_ICE_GEM,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [1001] = {
-        .species = SPECIES_WALREIN,
-        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_YAWN, MOVE_STOCKPILE},
-        .heldItem = ITEM_CHOPLE_BERRY,
+    [684] = {
+        .species = SPECIES_GLIMMORA,
+        .moves = {MOVE_POWER_GEM, MOVE_SLUDGE_WAVE, MOVE_EARTH_POWER, MOVE_STEALTH_ROCK},
+        .heldItem = ITEM_FOCUS_SASH,
+        .ability = ABILITY_TOXIC_DEBRIS,
+        .teraType = TYPE_ROCK,
         .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
+        .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1002] = {
-        .species = SPECIES_LURANTIS,
-        .moves = {MOVE_LEAF_BLADE, MOVE_X_SCISSOR, MOVE_SUPERPOWER, MOVE_SWORDS_DANCE},
-        .heldItem = ITEM_GRASSIUM_Z,
-        .ability = ABILITY_CONTRARY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+    [685] = {
+        .species = SPECIES_KINGAMBIT,
+        .moves = {MOVE_KOWTOW_CLEAVE, MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_BLACK_GLASSES,
+        .ability = ABILITY_SUPREME_OVERLORD,
+        .ev = TRAINER_PARTY_EVS(252,252,0,0,0,6),
         .nature = NATURE_ADAMANT,
-        .ball = BALL_POKE
-    },
-    [1003] = {
-        .species = SPECIES_SHIINOTIC,
-        .moves = {MOVE_MOONBLAST, MOVE_GIGA_DRAIN, MOVE_SPORE, MOVE_STRENGTH_SAP},
-        .heldItem = ITEM_LEFTOVERS,
-        .ability = ABILITY_EFFECT_SPORE,
-        .ev = TRAINER_PARTY_EVS(252,0,6,0,0,252),
-        .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [1004] = {
-        .species = SPECIES_TSAREENA,
-        .moves = {MOVE_TROP_KICK, MOVE_HIGH_JUMP_KICK, MOVE_KNOCK_OFF, MOVE_U_TURN},
+    [686] = {
+        .species = SPECIES_ESPATHRA,
+        .moves = {MOVE_PSYCHIC, MOVE_DAZZLING_GLEAM, MOVE_CALM_MIND, MOVE_ROOST},
         .heldItem = ITEM_LIFE_ORB,
-        .ability = ABILITY_QUEENLY_MAJESTY,
-        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
-        .nature = NATURE_JOLLY,
+        .ability = ABILITY_OPPORTUNIST,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1005] = {
+    [687] = {
         .species = SPECIES_GOGOAT,
         .moves = {MOVE_HORN_LEECH, MOVE_EARTHQUAKE, MOVE_MILK_DRINK, MOVE_BULK_UP},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -8200,7 +5657,2077 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1006] = {
+    [688] = {
+        .species = SPECIES_VELUZA,
+        .moves = {MOVE_AQUA_JET, MOVE_PSYCHO_CUT, MOVE_NIGHT_SLASH, MOVE_LIQUIDATION},
+        .heldItem = ITEM_LUM_BERRY,
+        .ability = ABILITY_SHARPNESS,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [689] = {
+        .species = SPECIES_AVALUGG,
+        .moves = {MOVE_AVALANCHE, MOVE_BODY_PRESS, MOVE_RECOVER, MOVE_RAPID_SPIN},
+        .heldItem = ITEM_ROCKY_HELMET,
+        .ability = ABILITY_STURDY,
+        .ev = TRAINER_PARTY_EVS(252,0,252,0,0,6),
+        .nature = NATURE_IMPISH,
+        .ball = BALL_POKE
+    },
+    [690] = {
+        .species = SPECIES_ONIX,
+        .moves = {MOVE_SAND_TOMB, MOVE_PROTECT, MOVE_STEALTH_ROCK, MOVE_SANDSTORM},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [691] = {
+        .species = SPECIES_GOLEM,
+        .moves = {MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_SUCKER_PUNCH, MOVE_IRON_DEFENSE},
+        .heldItem = ITEM_DARK_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [692] = {
+        .species = SPECIES_KABUTOPS,
+        .moves = {MOVE_STONE_EDGE, MOVE_AQUA_JET, MOVE_SUPERPOWER, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [693] = {
+        .species = SPECIES_OMASTAR,
+        .moves = {MOVE_HYDRO_PUMP, MOVE_ANCIENT_POWER, MOVE_EARTH_POWER, MOVE_ICE_BEAM},
+        .heldItem = ITEM_RINDO_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [694] = {
+        .species = SPECIES_AERODACTYL,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_THUNDER_FANG, MOVE_TAILWIND},
+        .heldItem = ITEM_CHARTI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [695] = {
+        .species = SPECIES_RELICANTH,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_WATERFALL, MOVE_ROCK_POLISH, MOVE_YAWN},
+        .heldItem = ITEM_ROCK_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [696] = {
+        .species = SPECIES_STARMIE,
+        .moves = {MOVE_HYDRO_PUMP, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_ICE_BEAM},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [697] = {
+        .species = SPECIES_GOLDUCK,
+        .moves = {MOVE_AQUA_JET, MOVE_BLIZZARD, MOVE_FOCUS_BLAST, MOVE_HONE_CLAWS},
+        .heldItem = ITEM_WATER_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [698] = {
+        .species = SPECIES_SEAKING,
+        .moves = {MOVE_WATERFALL, MOVE_MEGAHORN, MOVE_POISON_JAB, MOVE_AGILITY},
+        .heldItem = ITEM_WACAN_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [699] = {
+        .species = SPECIES_LAPRAS,
+        .moves = {MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_CONFUSE_RAY},
+        .heldItem = ITEM_GANLON_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [700] = {
+        .species = SPECIES_SLOWBRO,
+        .moves = {MOVE_SCALD, MOVE_PSYSHOCK, MOVE_SLACK_OFF, MOVE_YAWN},
+        .heldItem = ITEM_APICOT_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [701] = {
+        .species = SPECIES_BLASTOISE,
+        .moves = {MOVE_HYDRO_PUMP, MOVE_IRON_TAIL, MOVE_AVALANCHE, MOVE_IRON_DEFENSE},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [702] = {
+        .species = SPECIES_RAICHU,
+        .moves = {MOVE_THUNDERBOLT, MOVE_FOCUS_BLAST, MOVE_SIGNAL_BEAM, MOVE_THUNDER_WAVE},
+        .heldItem = ITEM_ELECTRIC_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [703] = {
+        .species = SPECIES_ELECTRODE,
+        .moves = {MOVE_RAIN_DANCE, MOVE_THUNDER, MOVE_MIRROR_COAT, MOVE_MAGNET_RISE},
+        .heldItem = ITEM_LUM_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [704] = {
+        .species = SPECIES_MAGNEZONE,
+        .moves = {MOVE_DISCHARGE, MOVE_FLASH_CANNON, MOVE_SIGNAL_BEAM, MOVE_BARRIER},
+        .heldItem = ITEM_AIR_BALLOON,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [705] = {
+        .species = SPECIES_ELECTIVIRE,
+        .moves = {MOVE_WILD_CHARGE, MOVE_LOW_KICK, MOVE_ROCK_TOMB, MOVE_FIRE_PUNCH},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [706] = {
+        .species = SPECIES_JOLTEON,
+        .moves = {MOVE_THUNDER, MOVE_SHADOW_BALL, MOVE_SIGNAL_BEAM, MOVE_RAIN_DANCE},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [707] = {
+        .species = SPECIES_AMPHAROS,
+        .moves = {MOVE_DISCHARGE, MOVE_POWER_GEM, MOVE_CHARGE, MOVE_COTTON_GUARD},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [708] = {
+        .species = SPECIES_VILEPLUME,
+        .moves = {MOVE_PETAL_DANCE, MOVE_SLEEP_POWDER, MOVE_MOONLIGHT, MOVE_SUNNY_DAY},
+        .heldItem = ITEM_GRASS_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [709] = {
+        .species = SPECIES_VENUSAUR,
+        .moves = {MOVE_PETAL_DANCE, MOVE_TOXIC, MOVE_LIGHT_SCREEN, MOVE_SYNTHESIS},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [710] = {
+        .species = SPECIES_VICTREEBEL,
+        .moves = {MOVE_LEAF_BLADE, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE, MOVE_REFLECT},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [711] = {
+        .species = SPECIES_EXEGGUTOR,
+        .moves = {MOVE_SOLAR_BEAM, MOVE_PSYSHOCK, MOVE_HYPNOSIS, MOVE_SUNNY_DAY},
+        .heldItem = ITEM_TANGA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [712] = {
+        .species = SPECIES_TANGROWTH,
+        .moves = {MOVE_POWER_WHIP, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [713] = {
+        .species = SPECIES_BELLOSSOM,
+        .moves = {MOVE_LEAF_BLADE, MOVE_DRAIN_PUNCH, MOVE_SWORDS_DANCE, MOVE_SUNNY_DAY},
+        .heldItem = ITEM_FIGHTING_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [714] = {
+        .species = SPECIES_VENOMOTH,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_BUG_BUZZ, MOVE_GIGA_DRAIN, MOVE_QUIVER_DANCE},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [715] = {
+        .species = SPECIES_WEEZING,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_FIRE_BLAST, MOVE_SHADOW_BALL, MOVE_PAIN_SPLIT},
+        .heldItem = ITEM_FIRE_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [716] = {
+        .species = SPECIES_ARIADOS,
+        .moves = {MOVE_POISON_JAB, MOVE_STRUGGLE_BUG, MOVE_ELECTROWEB, MOVE_SUCKER_PUNCH},
+        .heldItem = ITEM_PAYAPA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [717] = {
+        .species = SPECIES_CROBAT,
+        .moves = {MOVE_TOXIC, MOVE_SUPER_FANG, MOVE_HEAT_WAVE, MOVE_TAILWIND},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [718] = {
+        .species = SPECIES_ARBOK,
+        .moves = {MOVE_GUNK_SHOT, MOVE_SUCKER_PUNCH, MOVE_COIL, MOVE_DRAGON_TAIL},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [719] = {
+        .species = SPECIES_TENTACRUEL,
+        .moves = {MOVE_TOXIC_SPIKES, MOVE_SCALD, MOVE_GIGA_DRAIN, MOVE_BARRIER},
+        .heldItem = ITEM_APICOT_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [720] = {
+        .species = SPECIES_ALAKAZAM,
+        .moves = {MOVE_PSYSHOCK, MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST, MOVE_CHARGE_BEAM},
+        .heldItem = ITEM_COLBUR_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [721] = {
+        .species = SPECIES_HYPNO,
+        .moves = {MOVE_DREAM_EATER, MOVE_SHADOW_BALL, MOVE_HYPNOSIS, MOVE_CALM_MIND},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [722] = {
+        .species = SPECIES_MR_MIME,
+        .moves = {MOVE_PSYCHIC, MOVE_CHARGE_BEAM, MOVE_LIGHT_SCREEN, MOVE_REFLECT},
+        .heldItem = ITEM_KASIB_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [723] = {
+        .species = SPECIES_SLOWKING,
+        .moves = {MOVE_PSYSHOCK, MOVE_ICE_BEAM, MOVE_SLACK_OFF, MOVE_CALM_MIND},
+        .heldItem = ITEM_GANLON_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [724] = {
+        .species = SPECIES_ESPEON,
+        .moves = {MOVE_PSYSHOCK, MOVE_SHADOW_BALL, MOVE_YAWN, MOVE_REFLECT},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [725] = {
+        .species = SPECIES_JYNX,
+        .moves = {MOVE_DREAM_EATER, MOVE_FROST_BREATH, MOVE_ENERGY_BALL, MOVE_LOVELY_KISS},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [726] = {
+        .species = SPECIES_ARCANINE,
+        .moves = {MOVE_FLARE_BLITZ, MOVE_WILD_CHARGE, MOVE_CLOSE_COMBAT, MOVE_EXTREME_SPEED},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [727] = {
+        .species = SPECIES_NINETALES,
+        .moves = {MOVE_HEAT_WAVE, MOVE_ENERGY_BALL, MOVE_HYPNOSIS, MOVE_NASTY_PLOT},
+        .heldItem = ITEM_CHARTI_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [728] = {
+        .species = SPECIES_CHARIZARD,
+        .moves = {MOVE_INFERNO, MOVE_DRAGON_RUSH, MOVE_FOCUS_BLAST, MOVE_HONE_CLAWS},
+        .heldItem = ITEM_DRAGON_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [729] = {
+        .species = SPECIES_MAGMORTAR,
+        .moves = {MOVE_FIRE_BLAST, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_FOCUS_BLAST},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [730] = {
+        .species = SPECIES_FLAREON,
+        .moves = {MOVE_FLAME_CHARGE, MOVE_SUPERPOWER, MOVE_FLAIL, MOVE_YAWN},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [731] = {
+        .species = SPECIES_RAPIDASH,
+        .moves = {MOVE_FLARE_BLITZ, MOVE_MEGAHORN, MOVE_WILD_CHARGE, MOVE_HYPNOSIS},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [732] = {
+        .species = SPECIES_RHYPERIOR,
+        .moves = {MOVE_DRILL_RUN, MOVE_STONE_EDGE, MOVE_MEGAHORN, MOVE_HAMMER_ARM},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [733] = {
+        .species = SPECIES_GOLEM,
+        .moves = {MOVE_EARTHQUAKE, MOVE_STEALTH_ROCK, MOVE_ROCK_BLAST, MOVE_ROAR},
+        .heldItem = ITEM_RINDO_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [734] = {
+        .species = SPECIES_MAROWAK,
+        .moves = {MOVE_BONEMERANG, MOVE_STONE_EDGE, MOVE_OUTRAGE, MOVE_THUNDER_PUNCH},
+        .heldItem = ITEM_YACHE_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [735] = {
+        .species = SPECIES_SANDSLASH,
+        .moves = {MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_BRICK_BREAK, MOVE_SANDSTORM},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [736] = {
+        .species = SPECIES_NIDOKING,
+        .moves = {MOVE_EARTH_POWER, MOVE_SLUDGE_WAVE, MOVE_MEGAHORN, MOVE_BLIZZARD},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [737] = {
+        .species = SPECIES_NIDOQUEEN,
+        .moves = {MOVE_EARTH_POWER, MOVE_POISON_JAB, MOVE_SUPERPOWER, MOVE_THUNDER},
+        .heldItem = ITEM_PASSHO_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [738] = {
+        .species = SPECIES_PIDGEOT,
+        .moves = {MOVE_BRAVE_BIRD, MOVE_RETURN, MOVE_U_TURN, MOVE_ROOST},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [739] = {
+        .species = SPECIES_ALAKAZAM,
+        .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST, MOVE_CALM_MIND},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [740] = {
+        .species = SPECIES_RHYDON,
+        .moves = {MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_MEGAHORN, MOVE_ROCK_POLISH},
+        .heldItem = ITEM_CHOPLE_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [741] = {
+        .species = SPECIES_GYARADOS,
+        .moves = {MOVE_WATERFALL, MOVE_ICE_FANG, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
+        .heldItem = ITEM_WACAN_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [742] = {
+        .species = SPECIES_EXEGGUTOR,
+        .moves = {MOVE_ENERGY_BALL, MOVE_PSYCHIC, MOVE_SLEEP_POWDER, MOVE_LEECH_SEED},
+        .heldItem = ITEM_OCCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [743] = {
+        .species = SPECIES_ARCANINE,
+        .moves = {MOVE_FLARE_BLITZ, MOVE_EXTREME_SPEED, MOVE_WILD_CHARGE, MOVE_CRUNCH},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [744] = {
+        .species = SPECIES_PIDGEOT,
+        .moves = {MOVE_BRAVE_BIRD, MOVE_HEAT_WAVE, MOVE_U_TURN, MOVE_TAILWIND},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [745] = {
+        .species = SPECIES_FEAROW,
+        .moves = {MOVE_DRILL_PECK, MOVE_DRILL_RUN, MOVE_HEAT_WAVE, MOVE_U_TURN},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [746] = {
+        .species = SPECIES_DODRIO,
+        .moves = {MOVE_BRAVE_BIRD, MOVE_THRASH, MOVE_PURSUIT, MOVE_ACUPRESSURE},
+        .heldItem = ITEM_WACAN_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [747] = {
+        .species = SPECIES_HONCHKROW,
+        .moves = {MOVE_AIR_CUTTER, MOVE_DARK_PULSE, MOVE_ICY_WIND, MOVE_NASTY_PLOT},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [748] = {
+        .species = SPECIES_XATU,
+        .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_HEAT_WAVE, MOVE_CALM_MIND},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [749] = {
+        .species = SPECIES_NOCTOWL,
+        .moves = {MOVE_AIR_SLASH, MOVE_DREAM_EATER, MOVE_HYPNOSIS, MOVE_REFLECT},
+        .heldItem = ITEM_GANLON_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [750] = {
+        .species = SPECIES_SCIZOR,
+        .moves = {MOVE_BULLET_PUNCH, MOVE_X_SCISSOR, MOVE_AERIAL_ACE, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_OCCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [751] = {
+        .species = SPECIES_SHUCKLE,
+        .moves = {MOVE_STRUGGLE_BUG, MOVE_GYRO_BALL, MOVE_SUBSTITUTE, MOVE_POWER_SPLIT},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [752] = {
+        .species = SPECIES_HERACROSS,
+        .moves = {MOVE_MEGAHORN, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_COBA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [753] = {
+        .species = SPECIES_PINSIR,
+        .moves = {MOVE_X_SCISSOR, MOVE_SUPERPOWER, MOVE_EARTHQUAKE, MOVE_BULK_UP},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [754] = {
+        .species = SPECIES_FORRETRESS,
+        .moves = {MOVE_STRUGGLE_BUG, MOVE_GYRO_BALL, MOVE_PAIN_SPLIT, MOVE_STEALTH_ROCK},
+        .heldItem = ITEM_APICOT_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [755] = {
+        .species = SPECIES_YANMEGA,
+        .moves = {MOVE_BUG_BUZZ, MOVE_PSYCHIC, MOVE_PROTECT, MOVE_HYPNOSIS},
+        .heldItem = ITEM_CHARTI_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [756] = {
+        .species = SPECIES_GRANBULL,
+        .moves = {MOVE_PLAY_ROUGH, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_BULK_UP},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [757] = {
+        .species = SPECIES_CLEFABLE,
+        .moves = {MOVE_MOONBLAST, MOVE_FLAMETHROWER, MOVE_THUNDERBOLT, MOVE_COSMIC_POWER},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [758] = {
+        .species = SPECIES_WIGGLYTUFF,
+        .moves = {MOVE_HYPER_VOICE, MOVE_DAZZLING_GLEAM, MOVE_FIRE_BLAST, MOVE_PERISH_SONG},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [759] = {
+        .species = SPECIES_AZUMARILL,
+        .moves = {MOVE_PLAY_ROUGH, MOVE_AQUA_TAIL, MOVE_SUPERPOWER, MOVE_AQUA_JET},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [760] = {
+        .species = SPECIES_TOGEKISS,
+        .moves = {MOVE_DAZZLING_GLEAM, MOVE_AIR_SLASH, MOVE_AURA_SPHERE, MOVE_THUNDER_WAVE},
+        .heldItem = ITEM_WACAN_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [761] = {
+        .species = SPECIES_MR_MIME,
+        .moves = {MOVE_PSYCHIC, MOVE_DAZZLING_GLEAM, MOVE_LIGHT_SCREEN, MOVE_REFLECT},
+        .heldItem = ITEM_KASIB_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [762] = {
+        .species = SPECIES_GENGAR,
+        .moves = {MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST, MOVE_DARK_PULSE, MOVE_HYPNOSIS},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [763] = {
+        .species = SPECIES_MISMAGIUS,
+        .moves = {MOVE_SHADOW_BALL, MOVE_POWER_GEM, MOVE_PERISH_SONG, MOVE_PAIN_SPLIT},
+        .heldItem = ITEM_KASIB_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [764] = {
+        .species = SPECIES_BANETTE,
+        .moves = {MOVE_SHADOW_CLAW, MOVE_SUCKER_PUNCH, MOVE_CURSE, MOVE_WILL_O_WISP},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [765] = {
+        .species = SPECIES_DUSKNOIR,
+        .moves = {MOVE_SHADOW_PUNCH, MOVE_BULLDOZE, MOVE_THUNDER_PUNCH, MOVE_PAIN_SPLIT},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [766] = {
+        .species = SPECIES_SABLEYE,
+        .moves = {MOVE_OMINOUS_WIND, MOVE_FOUL_PLAY, MOVE_CALM_MIND, MOVE_RECOVER},
+        .heldItem = ITEM_GANLON_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [767] = {
+        .species = SPECIES_FROSLASS,
+        .moves = {MOVE_SHADOW_BALL, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_CONFUSE_RAY},
+        .heldItem = ITEM_ICE_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [768] = {
+        .species = SPECIES_POLIWRATH,
+        .moves = {MOVE_WATERFALL, MOVE_FOCUS_PUNCH, MOVE_HYPNOSIS, MOVE_BULK_UP},
+        .heldItem = ITEM_WATER_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [769] = {
+        .species = SPECIES_MACHAMP,
+        .moves = {MOVE_DYNAMIC_PUNCH, MOVE_ROCK_SLIDE, MOVE_DUAL_CHOP, MOVE_BULLDOZE},
+        .heldItem = ITEM_PAYAPA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [770] = {
+        .species = SPECIES_HITMONTOP,
+        .moves = {MOVE_CLOSE_COMBAT, MOVE_BULLET_PUNCH, MOVE_DRILL_RUN, MOVE_BULK_UP},
+        .heldItem = ITEM_GROUND_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [771] = {
+        .species = SPECIES_HITMONCHAN,
+        .moves = {MOVE_MACH_PUNCH, MOVE_ICE_PUNCH, MOVE_THUNDER_PUNCH, MOVE_BULK_UP},
+        .heldItem = ITEM_ICE_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [772] = {
+        .species = SPECIES_HITMONLEE,
+        .moves = {MOVE_JUMP_KICK, MOVE_SUCKER_PUNCH, MOVE_BLAZE_KICK, MOVE_BULK_UP},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [773] = {
+        .species = SPECIES_PRIMEAPE,
+        .moves = {MOVE_CLOSE_COMBAT, MOVE_OUTRAGE, MOVE_STONE_EDGE, MOVE_U_TURN},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [774] = {
+        .species = SPECIES_STEELIX,
+        .moves = {MOVE_GYRO_BALL, MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_CURSE},
+        .heldItem = ITEM_STEEL_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [775] = {
+        .species = SPECIES_MAGNEZONE,
+        .moves = {MOVE_FLASH_CANNON, MOVE_ZAP_CANNON, MOVE_THUNDER_WAVE, MOVE_GRAVITY},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [776] = {
+        .species = SPECIES_FORRETRESS,
+        .moves = {MOVE_GYRO_BALL, MOVE_EARTHQUAKE, MOVE_ZAP_CANNON, MOVE_GRAVITY},
+        .heldItem = ITEM_OCCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [777] = {
+        .species = SPECIES_SKARMORY,
+        .moves = {MOVE_BRAVE_BIRD, MOVE_STEALTH_ROCK, MOVE_ROOST, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [778] = {
+        .species = SPECIES_METAGROSS,
+        .moves = {MOVE_METEOR_MASH, MOVE_EARTHQUAKE, MOVE_BULLET_PUNCH, MOVE_GRAVITY},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [779] = {
+        .species = SPECIES_MAWILE,
+        .moves = {MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_SUPER_FANG, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_DARK_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [780] = {
+        .species = SPECIES_MAMOSWINE,
+        .moves = {MOVE_ICICLE_CRASH, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_DOUBLE_EDGE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [781] = {
+        .species = SPECIES_JYNX,
+        .moves = {MOVE_BLIZZARD, MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_SHADOW_BALL},
+        .heldItem = ITEM_PSYCHIC_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [782] = {
+        .species = SPECIES_DEWGONG,
+        .moves = {MOVE_BLIZZARD, MOVE_BRINE, MOVE_PERISH_SONG, MOVE_HAIL},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [783] = {
+        .species = SPECIES_CLOYSTER,
+        .moves = {MOVE_ICICLE_SPEAR, MOVE_RAZOR_SHELL, MOVE_ROCK_BLAST, MOVE_SHELL_SMASH},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [784] = {
+        .species = SPECIES_LAPRAS,
+        .moves = {MOVE_BLIZZARD, MOVE_HYDRO_PUMP, MOVE_PSYCHIC, MOVE_HAIL},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [785] = {
+        .species = SPECIES_WEAVILE,
+        .moves = {MOVE_ICE_SHARD, MOVE_NIGHT_SLASH, MOVE_X_SCISSOR, MOVE_FAKE_OUT},
+        .heldItem = ITEM_DARK_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [786] = {
+        .species = SPECIES_KINGDRA,
+        .moves = {MOVE_DRAGON_PULSE, MOVE_HYDRO_PUMP, MOVE_YAWN, MOVE_AGILITY},
+        .heldItem = ITEM_HABAN_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [787] = {
+        .species = SPECIES_DRAGONITE,
+        .moves = {MOVE_DRAGON_RUSH, MOVE_HURRICANE, MOVE_STONE_EDGE, MOVE_HONE_CLAWS},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [788] = {
+        .species = SPECIES_ALTARIA,
+        .moves = {MOVE_DRAGON_BREATH, MOVE_FIRE_BLAST, MOVE_PERISH_SONG, MOVE_COTTON_GUARD},
+        .heldItem = ITEM_FIRE_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [789] = {
+        .species = SPECIES_SALAMENCE,
+        .moves = {MOVE_DRAGON_PULSE, MOVE_HEAT_WAVE, MOVE_HYDRO_PUMP, MOVE_EARTHQUAKE},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [790] = {
+        .species = SPECIES_DRUDDIGON,
+        .moves = {MOVE_DRAGON_TAIL, MOVE_CRUNCH, MOVE_SUPERPOWER, MOVE_GLARE},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [791] = {
+        .species = SPECIES_GARCHOMP,
+        .moves = {MOVE_DUAL_CHOP, MOVE_EARTHQUAKE, MOVE_AQUA_TAIL, MOVE_ROCK_SLIDE},
+        .heldItem = ITEM_YACHE_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [792] = {
+        .species = SPECIES_PROBOPASS,
+        .moves = {MOVE_POWER_GEM, MOVE_FLASH_CANNON, MOVE_THUNDER_WAVE, MOVE_SANDSTORM},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [793] = {
+        .species = SPECIES_ARMALDO,
+        .moves = {MOVE_STONE_EDGE, MOVE_X_SCISSOR, MOVE_AQUA_TAIL, MOVE_CURSE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [794] = {
+        .species = SPECIES_CRADILY,
+        .moves = {MOVE_ANCIENT_POWER, MOVE_GIGA_DRAIN, MOVE_STOCKPILE, MOVE_STEALTH_ROCK},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [795] = {
+        .species = SPECIES_AGGRON,
+        .moves = {MOVE_STONE_EDGE, MOVE_IRON_TAIL, MOVE_OUTRAGE, MOVE_THUNDER_WAVE},
+        .heldItem = ITEM_CHOPLE_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [796] = {
+        .species = SPECIES_RELICANTH,
+        .moves = {MOVE_STONE_EDGE, MOVE_AQUA_TAIL, MOVE_AMNESIA, MOVE_YAWN},
+        .heldItem = ITEM_RINDO_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [797] = {
+        .species = SPECIES_GOLEM,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_IRON_HEAD, MOVE_STEAMROLLER, MOVE_ROCK_POLISH},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [798] = {
+        .species = SPECIES_HARIYAMA,
+        .moves = {MOVE_CLOSE_COMBAT, MOVE_BULLET_PUNCH, MOVE_EARTHQUAKE, MOVE_BULK_UP},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [799] = {
+        .species = SPECIES_MEDICHAM,
+        .moves = {MOVE_BRICK_BREAK, MOVE_PSYCHO_CUT, MOVE_THUNDER_PUNCH, MOVE_ICE_PUNCH},
+        .heldItem = ITEM_PSYCHIC_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [800] = {
+        .species = SPECIES_BRELOOM,
+        .moves = {MOVE_FOCUS_PUNCH, MOVE_SPORE, MOVE_STONE_EDGE, MOVE_MACH_PUNCH},
+        .heldItem = ITEM_COBA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [801] = {
+        .species = SPECIES_MACHAMP,
+        .moves = {MOVE_CLOSE_COMBAT, MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_BULK_UP},
+        .heldItem = ITEM_LUM_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [802] = {
+        .species = SPECIES_HITMONTOP,
+        .moves = {MOVE_TRIPLE_KICK, MOVE_DRILL_RUN, MOVE_ROCK_SLIDE, MOVE_AGILITY},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [803] = {
+        .species = SPECIES_HERACROSS,
+        .moves = {MOVE_CLOSE_COMBAT, MOVE_MEGAHORN, MOVE_AERIAL_ACE, MOVE_ROCK_SLIDE},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [804] = {
+        .species = SPECIES_MANECTRIC,
+        .moves = {MOVE_THUNDERBOLT, MOVE_FLAMETHROWER, MOVE_SIGNAL_BEAM, MOVE_CHARGE},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [805] = {
+        .species = SPECIES_MAGNEZONE,
+        .moves = {MOVE_DISCHARGE, MOVE_TRI_ATTACK, MOVE_MAGNET_RISE, MOVE_METAL_SOUND},
+        .heldItem = ITEM_AIR_BALLOON,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [806] = {
+        .species = SPECIES_ELECTRODE,
+        .moves = {MOVE_CHARGE_BEAM, MOVE_SIGNAL_BEAM, MOVE_LIGHT_SCREEN, MOVE_DOUBLE_TEAM},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [807] = {
+        .species = SPECIES_PLUSLE,
+        .moves = {MOVE_DISCHARGE, MOVE_AGILITY, MOVE_NASTY_PLOT, MOVE_BATON_PASS},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [808] = {
+        .species = SPECIES_MINUN,
+        .moves = {MOVE_VOLT_SWITCH, MOVE_CHARM, MOVE_FAKE_TEARS, MOVE_THUNDER_WAVE},
+        .heldItem = ITEM_ELECTRIC_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [809] = {
+        .species = SPECIES_RAICHU,
+        .moves = {MOVE_WILD_CHARGE, MOVE_BRICK_BREAK, MOVE_RETURN, MOVE_KNOCK_OFF},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [810] = {
+        .species = SPECIES_TORKOAL,
+        .moves = {MOVE_FIRE_BLAST, MOVE_STONE_EDGE, MOVE_GYRO_BALL, MOVE_YAWN},
+        .heldItem = ITEM_FIRE_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [811] = {
+        .species = SPECIES_CAMERUPT,
+        .moves = {MOVE_FIRE_BLAST, MOVE_EARTH_POWER, MOVE_ROCK_SLIDE, MOVE_YAWN},
+        .heldItem = ITEM_PASSHO_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [812] = {
+        .species = SPECIES_MAGCARGO,
+        .moves = {MOVE_LAVA_PLUME, MOVE_ANCIENT_POWER, MOVE_EARTH_POWER, MOVE_SHELL_SMASH},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [813] = {
+        .species = SPECIES_BLAZIKEN,
+        .moves = {MOVE_FLARE_BLITZ, MOVE_SKY_UPPERCUT, MOVE_BRAVE_BIRD, MOVE_BULK_UP},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [814] = {
+        .species = SPECIES_HOUNDOOM,
+        .moves = {MOVE_FIRE_BLAST, MOVE_DARK_PULSE, MOVE_WILL_O_WISP, MOVE_NASTY_PLOT},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [815] = {
+        .species = SPECIES_MAGMORTAR,
+        .moves = {MOVE_FIRE_BLAST, MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_THUNDER_PUNCH},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [816] = {
+        .species = SPECIES_SLAKING,
+        .moves = {MOVE_GIGA_IMPACT, MOVE_HAMMER_ARM, MOVE_EARTHQUAKE, MOVE_SLACK_OFF},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [817] = {
+        .species = SPECIES_SPINDA,
+        .moves = {MOVE_THRASH, MOVE_SUCKER_PUNCH, MOVE_TEETER_DANCE, MOVE_ASSIST},
+        .heldItem = ITEM_DARK_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [818] = {
+        .species = SPECIES_KECLEON,
+        .moves = {MOVE_FAKE_OUT, MOVE_SHADOW_CLAW, MOVE_RECOVER, MOVE_SKILL_SWAP},
+        .heldItem = ITEM_GANLON_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [819] = {
+        .species = SPECIES_CASTFORM,
+        .moves = {MOVE_FIRE_BLAST, MOVE_HYDRO_PUMP, MOVE_ICY_WIND, MOVE_DISABLE},
+        .heldItem = ITEM_ICE_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [820] = {
+        .species = SPECIES_EXPLOUD,
+        .moves = {MOVE_HYPER_VOICE, MOVE_FOCUS_BLAST, MOVE_FIRE_BLAST, MOVE_ICE_BEAM},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [821] = {
+        .species = SPECIES_ZANGOOSE,
+        .moves = {MOVE_RETURN, MOVE_CLOSE_COMBAT, MOVE_ROCK_SLIDE, MOVE_NIGHT_SLASH},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [822] = {
+        .species = SPECIES_ALTARIA,
+        .moves = {MOVE_ROOST, MOVE_DREAM_EATER, MOVE_SING, MOVE_COTTON_GUARD},
+        .heldItem = ITEM_APICOT_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [823] = {
+        .species = SPECIES_PELIPPER,
+        .moves = {MOVE_HURRICANE, MOVE_SCALD, MOVE_ICE_BEAM, MOVE_TAILWIND},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [824] = {
+        .species = SPECIES_SWELLOW,
+        .moves = {MOVE_BRAVE_BIRD, MOVE_ENDEAVOR, MOVE_DOUBLE_TEAM, MOVE_U_TURN},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [825] = {
+        .species = SPECIES_SKARMORY,
+        .moves = {MOVE_BRAVE_BIRD, MOVE_ROOST, MOVE_WHIRLWIND, MOVE_STEALTH_ROCK},
+        .heldItem = ITEM_WACAN_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [826] = {
+        .species = SPECIES_TROPIUS,
+        .moves = {MOVE_AIR_SLASH, MOVE_LEECH_SEED, MOVE_SUBSTITUTE, MOVE_ROOST},
+        .heldItem = ITEM_YACHE_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [827] = {
+        .species = SPECIES_HONCHKROW,
+        .moves = {MOVE_BRAVE_BIRD, MOVE_NIGHT_SLASH, MOVE_HEAT_WAVE, MOVE_ICY_WIND},
+        .heldItem = ITEM_CHARTI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [828] = {
+        .species = SPECIES_SOLROCK,
+        .moves = {MOVE_ZEN_HEADBUTT, MOVE_ROCK_SLIDE, MOVE_FIRE_BLAST, MOVE_TRICK_ROOM},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [829] = {
+        .species = SPECIES_XATU,
+        .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_FEATHER_DANCE, MOVE_TRICK_ROOM},
+        .heldItem = ITEM_WACAN_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [830] = {
+        .species = SPECIES_CHIMECHO,
+        .moves = {MOVE_DREAM_EATER, MOVE_ENERGY_BALL, MOVE_HYPNOSIS, MOVE_TRICK_ROOM},
+        .heldItem = ITEM_COLBUR_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [831] = {
+        .species = SPECIES_GRUMPIG,
+        .moves = {MOVE_PSYSHOCK, MOVE_REST, MOVE_SLEEP_TALK, MOVE_CALM_MIND},
+        .heldItem = ITEM_GANLON_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [832] = {
+        .species = SPECIES_GALLADE,
+        .moves = {MOVE_PSYCHO_CUT, MOVE_STONE_EDGE, MOVE_NIGHT_SLASH, MOVE_LEAF_BLADE},
+        .heldItem = ITEM_KASIB_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [833] = {
+        .species = SPECIES_CLAYDOL,
+        .moves = {MOVE_PSYCHIC, MOVE_EARTH_POWER, MOVE_COSMIC_POWER, MOVE_TRICK_ROOM},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [834] = {
+        .species = SPECIES_LUNATONE,
+        .moves = {MOVE_DREAM_EATER, MOVE_HYPNOSIS, MOVE_ICE_BEAM, MOVE_COSMIC_POWER},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [835] = {
+        .species = SPECIES_XATU,
+        .moves = {MOVE_PSYSHOCK, MOVE_HEAT_WAVE, MOVE_THUNDER_WAVE, MOVE_TAILWIND},
+        .heldItem = ITEM_CHARTI_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [836] = {
+        .species = SPECIES_CHIMECHO,
+        .moves = {MOVE_PSYCHIC, MOVE_YAWN, MOVE_LIGHT_SCREEN, MOVE_REFLECT},
+        .heldItem = ITEM_COLBUR_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [837] = {
+        .species = SPECIES_GRUMPIG,
+        .moves = {MOVE_PSYSHOCK, MOVE_FOCUS_BLAST, MOVE_POWER_GEM, MOVE_CALM_MIND},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [838] = {
+        .species = SPECIES_GARDEVOIR,
+        .moves = {MOVE_DREAM_EATER, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_HYPNOSIS},
+        .heldItem = ITEM_GHOST_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [839] = {
+        .species = SPECIES_CLAYDOL,
+        .moves = {MOVE_ZEN_HEADBUTT, MOVE_STONE_EDGE, MOVE_COSMIC_POWER, MOVE_BULLDOZE},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [840] = {
+        .species = SPECIES_KINGDRA,
+        .moves = {MOVE_MUDDY_WATER, MOVE_DRAGON_PULSE, MOVE_ICE_BEAM, MOVE_RAIN_DANCE},
+        .heldItem = ITEM_HABAN_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [841] = {
+        .species = SPECIES_WALREIN,
+        .moves = {MOVE_SURF, MOVE_BLIZZARD, MOVE_AQUA_RING, MOVE_STOCKPILE},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [842] = {
+        .species = SPECIES_CRAWDAUNT,
+        .moves = {MOVE_CRABHAMMER, MOVE_NIGHT_SLASH, MOVE_SUPERPOWER, MOVE_DRAGON_DANCE},
+        .heldItem = ITEM_WACAN_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [843] = {
+        .species = SPECIES_WHISCASH,
+        .moves = {MOVE_WATERFALL, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_DRAGON_DANCE},
+        .heldItem = ITEM_RINDO_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [844] = {
+        .species = SPECIES_HUNTAIL,
+        .moves = {MOVE_AQUA_TAIL, MOVE_ICE_FANG, MOVE_CRUNCH, MOVE_SHELL_SMASH},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [845] = {
+        .species = SPECIES_GOREBYSS,
+        .moves = {MOVE_HYDRO_PUMP, MOVE_ICY_WIND, MOVE_PSYCHIC, MOVE_SHELL_SMASH},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [846] = {
+        .species = SPECIES_RAMPARDOS,
+        .moves = {MOVE_STONE_EDGE, MOVE_ZEN_HEADBUTT, MOVE_EARTHQUAKE, MOVE_OUTRAGE},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [847] = {
+        .species = SPECIES_PROBOPASS,
+        .moves = {MOVE_POWER_GEM, MOVE_EARTH_POWER, MOVE_SANDSTORM, MOVE_STEALTH_ROCK},
+        .heldItem = ITEM_CHOPLE_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [848] = {
+        .species = SPECIES_SUDOWOODO,
+        .moves = {MOVE_STONE_EDGE, MOVE_HAMMER_ARM, MOVE_WOOD_HAMMER, MOVE_SUCKER_PUNCH},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [849] = {
+        .species = SPECIES_ONIX,
+        .moves = {MOVE_STONE_EDGE, MOVE_ROAR, MOVE_SANDSTORM, MOVE_STEALTH_ROCK},
+        .heldItem = ITEM_RINDO_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [850] = {
+        .species = SPECIES_GOLEM,
+        .moves = {MOVE_STONE_EDGE, MOVE_GYRO_BALL, MOVE_HAMMER_ARM, MOVE_CURSE},
+        .heldItem = ITEM_PASSHO_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [851] = {
+        .species = SPECIES_RELICANTH,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_AMNESIA, MOVE_SLEEP_TALK, MOVE_REST},
+        .heldItem = ITEM_GANLON_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [852] = {
+        .species = SPECIES_ROSERADE,
+        .moves = {MOVE_PETAL_DANCE, MOVE_SHADOW_BALL, MOVE_WEATHER_BALL, MOVE_SUNNY_DAY},
+        .heldItem = ITEM_LUM_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [853] = {
+        .species = SPECIES_CARNIVINE,
+        .moves = {MOVE_POWER_WHIP, MOVE_CRUNCH, MOVE_BUG_BITE, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [854] = {
+        .species = SPECIES_CHERRIM,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_LEECH_SEED, MOVE_SUBSTITUTE, MOVE_SUNNY_DAY},
+        .heldItem = ITEM_GRASS_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [855] = {
+        .species = SPECIES_TANGROWTH,
+        .moves = {MOVE_POWER_WHIP, MOVE_FOCUS_BLAST, MOVE_ANCIENT_POWER, MOVE_EARTHQUAKE},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [856] = {
+        .species = SPECIES_LEAFEON,
+        .moves = {MOVE_LEAF_BLADE, MOVE_X_SCISSOR, MOVE_QUICK_ATTACK, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_OCCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [857] = {
+        .species = SPECIES_TORTERRA,
+        .moves = {MOVE_WOOD_HAMMER, MOVE_EARTHQUAKE, MOVE_OUTRAGE, MOVE_CURSE},
+        .heldItem = ITEM_YACHE_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [858] = {
+        .species = SPECIES_LUCARIO,
+        .moves = {MOVE_CROSS_CHOP, MOVE_BONE_RUSH, MOVE_EXTREME_SPEED, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [859] = {
+        .species = SPECIES_INFERNAPE,
+        .moves = {MOVE_CLOSE_COMBAT, MOVE_FIRE_PUNCH, MOVE_MACH_PUNCH, MOVE_BULK_UP},
+        .heldItem = ITEM_FIRE_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [860] = {
+        .species = SPECIES_TOXICROAK,
+        .moves = {MOVE_DRAIN_PUNCH, MOVE_SUCKER_PUNCH, MOVE_TORMENT, MOVE_BULK_UP},
+        .heldItem = ITEM_PAYAPA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [861] = {
+        .species = SPECIES_GALLADE,
+        .moves = {MOVE_CLOSE_COMBAT, MOVE_PSYCHO_CUT, MOVE_SLASH, MOVE_BULK_UP},
+        .heldItem = ITEM_COBA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [862] = {
+        .species = SPECIES_MEDICHAM,
+        .moves = {MOVE_BRICK_BREAK, MOVE_ZEN_HEADBUTT, MOVE_BULLET_PUNCH, MOVE_BULK_UP},
+        .heldItem = ITEM_KASIB_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [863] = {
+        .species = SPECIES_MACHAMP,
+        .moves = {MOVE_CROSS_CHOP, MOVE_STONE_EDGE, MOVE_ICE_PUNCH, MOVE_FOCUS_ENERGY},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [864] = {
+        .species = SPECIES_FLOATZEL,
+        .moves = {MOVE_AQUA_JET, MOVE_ICE_PUNCH, MOVE_FOCUS_BLAST, MOVE_BULK_UP},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [865] = {
+        .species = SPECIES_EMPOLEON,
+        .moves = {MOVE_SURF, MOVE_BLIZZARD, MOVE_GRASS_KNOT, MOVE_FEATHER_DANCE},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [866] = {
+        .species = SPECIES_LUMINEON,
+        .moves = {MOVE_SCALD, MOVE_ICY_WIND, MOVE_U_TURN, MOVE_RAIN_DANCE},
+        .heldItem = ITEM_ICE_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [867] = {
+        .species = SPECIES_GASTRODON,
+        .moves = {MOVE_MUDDY_WATER, MOVE_EARTH_POWER, MOVE_STOCKPILE, MOVE_RECOVER},
+        .heldItem = ITEM_APICOT_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [868] = {
+        .species = SPECIES_QUAGSIRE,
+        .moves = {MOVE_AQUA_TAIL, MOVE_EARTHQUAKE, MOVE_RAIN_DANCE, MOVE_CURSE},
+        .heldItem = ITEM_RINDO_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [869] = {
+        .species = SPECIES_GYARADOS,
+        .moves = {MOVE_AQUA_TAIL, MOVE_STONE_EDGE, MOVE_OUTRAGE, MOVE_DRAGON_DANCE},
+        .heldItem = ITEM_WACAN_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [870] = {
+        .species = SPECIES_MISMAGIUS,
+        .moves = {MOVE_SHADOW_BALL, MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_POWER_GEM},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [871] = {
+        .species = SPECIES_DRIFBLIM,
+        .moves = {MOVE_SHADOW_BALL, MOVE_THUNDER, MOVE_ACROBATICS, MOVE_TAILWIND},
+        .heldItem = ITEM_FLYING_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [872] = {
+        .species = SPECIES_SPIRITOMB,
+        .moves = {MOVE_SHADOW_BALL, MOVE_DARK_PULSE, MOVE_WILL_O_WISP, MOVE_CALM_MIND},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [873] = {
+        .species = SPECIES_DUSKNOIR,
+        .moves = {MOVE_SHADOW_SNEAK, MOVE_CURSE, MOVE_PAIN_SPLIT, MOVE_CONFUSE_RAY},
+        .heldItem = ITEM_APICOT_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [874] = {
+        .species = SPECIES_ROTOM,
+        .moves = {MOVE_SHADOW_BALL, MOVE_CHARGE_BEAM, MOVE_SUBSTITUTE, MOVE_PAIN_SPLIT},
+        .heldItem = ITEM_ELECTRIC_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [875] = {
+        .species = SPECIES_GENGAR,
+        .moves = {MOVE_HEX, MOVE_DREAM_EATER, MOVE_NIGHTMARE, MOVE_HYPNOSIS},
+        .heldItem = ITEM_PSYCHIC_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [876] = {
+        .species = SPECIES_BASTIODON,
+        .moves = {MOVE_METAL_BURST, MOVE_FIRE_BLAST, MOVE_STEALTH_ROCK, MOVE_IRON_DEFENSE},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [877] = {
+        .species = SPECIES_STEELIX,
+        .moves = {MOVE_GYRO_BALL, MOVE_DRAGON_TAIL, MOVE_CURSE, MOVE_STEALTH_ROCK},
+        .heldItem = ITEM_PASSHO_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [878] = {
+        .species = SPECIES_BRONZONG,
+        .moves = {MOVE_GYRO_BALL, MOVE_HYPNOSIS, MOVE_ZEN_HEADBUTT, MOVE_TRICK_ROOM},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [879] = {
+        .species = SPECIES_MAGNEZONE,
+        .moves = {MOVE_FLASH_CANNON, MOVE_CHARGE_BEAM, MOVE_BARRIER, MOVE_LIGHT_SCREEN},
+        .heldItem = ITEM_AIR_BALLOON,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [880] = {
+        .species = SPECIES_AGGRON,
+        .moves = {MOVE_IRON_HEAD, MOVE_ROCK_SLIDE, MOVE_OUTRAGE, MOVE_AUTOTOMIZE},
+        .heldItem = ITEM_CHOPLE_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [881] = {
+        .species = SPECIES_FORRETRESS,
+        .moves = {MOVE_GYRO_BALL, MOVE_LIGHT_SCREEN, MOVE_IRON_DEFENSE, MOVE_SPIKES},
+        .heldItem = ITEM_OCCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [882] = {
+        .species = SPECIES_FROSLASS,
+        .moves = {MOVE_BLIZZARD, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_HAIL},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [883] = {
+        .species = SPECIES_ABOMASNOW,
+        .moves = {MOVE_BLIZZARD, MOVE_GRASS_KNOT, MOVE_EARTHQUAKE, MOVE_INGRAIN},
+        .heldItem = ITEM_OCCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [884] = {
+        .species = SPECIES_WEAVILE,
+        .moves = {MOVE_ICE_PUNCH, MOVE_NIGHT_SLASH, MOVE_REVENGE, MOVE_TORMENT},
+        .heldItem = ITEM_CHOPLE_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [885] = {
+        .species = SPECIES_GLACEON,
+        .moves = {MOVE_ICY_WIND, MOVE_SHADOW_BALL, MOVE_SIGNAL_BEAM, MOVE_YAWN},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [886] = {
+        .species = SPECIES_MAMOSWINE,
+        .moves = {MOVE_ICICLE_CRASH, MOVE_BULLDOZE, MOVE_SUPERPOWER, MOVE_ROCK_TOMB},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [887] = {
+        .species = SPECIES_GLALIE,
+        .moves = {MOVE_ICE_BEAM, MOVE_CRUNCH, MOVE_ROLLOUT, MOVE_HAIL},
+        .heldItem = ITEM_ROCK_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [888] = {
+        .species = SPECIES_ELECTIVIRE,
+        .moves = {MOVE_WILD_CHARGE, MOVE_BRICK_BREAK, MOVE_ICE_PUNCH, MOVE_BULLDOZE},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [889] = {
+        .species = SPECIES_LUXRAY,
+        .moves = {MOVE_WILD_CHARGE, MOVE_CRUNCH, MOVE_SUPERPOWER, MOVE_THUNDER_WAVE},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [890] = {
+        .species = SPECIES_RAICHU,
+        .moves = {MOVE_CHARGE_BEAM, MOVE_FOCUS_BLAST, MOVE_GRASS_KNOT, MOVE_CHARGE},
+        .heldItem = ITEM_GRASS_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [891] = {
+        .species = SPECIES_ROTOM,
+        .moves = {MOVE_DISCHARGE, MOVE_HEX, MOVE_PAIN_SPLIT, MOVE_WILL_O_WISP},
+        .heldItem = ITEM_COLBUR_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [892] = {
+        .species = SPECIES_JOLTEON,
+        .moves = {MOVE_THUNDERBOLT, MOVE_SHADOW_BALL, MOVE_CHARM, MOVE_WISH},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [893] = {
+        .species = SPECIES_ELECTRODE,
+        .moves = {MOVE_ELECTRO_BALL, MOVE_SIGNAL_BEAM, MOVE_TAUNT, MOVE_TORMENT},
+        .heldItem = ITEM_ELECTRIC_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [894] = {
+        .species = SPECIES_VIVILLON,
+        .moves = {MOVE_HURRICANE, MOVE_BUG_BUZZ, MOVE_SLEEP_POWDER, MOVE_QUIVER_DANCE},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [895] = {
+        .species = SPECIES_MASQUERAIN,
+        .moves = {MOVE_BUG_BUZZ, MOVE_AIR_SLASH, MOVE_ICE_BEAM, MOVE_STICKY_WEB},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [896] = {
+        .species = SPECIES_BEEDRILL,
+        .moves = {MOVE_POISON_JAB, MOVE_X_SCISSOR, MOVE_DRILL_RUN, MOVE_U_TURN},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [897] = {
+        .species = SPECIES_PINSIR,
+        .moves = {MOVE_X_SCISSOR, MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [898] = {
+        .species = SPECIES_BUTTERFREE,
+        .moves = {MOVE_BUG_BUZZ, MOVE_PSYCHIC, MOVE_SLEEP_POWDER, MOVE_QUIVER_DANCE},
+        .heldItem = ITEM_BUG_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [899] = {
+        .species = SPECIES_HERACROSS,
+        .moves = {MOVE_MEGAHORN, MOVE_CLOSE_COMBAT, MOVE_STONE_EDGE, MOVE_BULK_UP},
+        .heldItem = ITEM_COBA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [900] = {
+        .species = SPECIES_TYRANTRUM,
+        .moves = {MOVE_HEAD_SMASH, MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_EARTHQUAKE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [901] = {
+        .species = SPECIES_AURORUS,
+        .moves = {MOVE_ANCIENT_POWER, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [902] = {
+        .species = SPECIES_BARBARACLE,
+        .moves = {MOVE_STONE_EDGE, MOVE_RAZOR_SHELL, MOVE_CROSS_CHOP, MOVE_SHELL_SMASH},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [903] = {
+        .species = SPECIES_CARBINK,
+        .moves = {MOVE_POWER_GEM, MOVE_MOONBLAST, MOVE_STEALTH_ROCK, MOVE_REFLECT},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(252,0,252,0,0,6),
+        .nature = NATURE_BOLD,
+        .ball = BALL_POKE
+    },
+    [904] = {
+        .species = SPECIES_GIGALITH,
+        .moves = {MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_IRON_HEAD, MOVE_SANDSTORM},
+        .heldItem = ITEM_CHOPLE_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [905] = {
+        .species = SPECIES_PROBOPASS,
+        .moves = {MOVE_POWER_GEM, MOVE_EARTH_POWER, MOVE_FLASH_CANNON, MOVE_THUNDER_WAVE},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [906] = {
+        .species = SPECIES_LUCARIO,
+        .moves = {MOVE_CLOSE_COMBAT, MOVE_EXTREME_SPEED, MOVE_BONE_RUSH, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [907] = {
+        .species = SPECIES_HAWLUCHA,
+        .moves = {MOVE_HIGH_JUMP_KICK, MOVE_ACROBATICS, MOVE_X_SCISSOR, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_FLYING_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [908] = {
+        .species = SPECIES_MACHAMP,
+        .moves = {MOVE_CROSS_CHOP, MOVE_STONE_EDGE, MOVE_ICE_PUNCH, MOVE_BULK_UP},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [909] = {
+        .species = SPECIES_MIENSHAO,
+        .moves = {MOVE_HIGH_JUMP_KICK, MOVE_U_TURN, MOVE_FAKE_OUT, MOVE_STONE_EDGE},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [910] = {
+        .species = SPECIES_PANGORO,
+        .moves = {MOVE_HAMMER_ARM, MOVE_CRUNCH, MOVE_GUNK_SHOT, MOVE_BULK_UP},
+        .heldItem = ITEM_DARK_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [911] = {
+        .species = SPECIES_HARIYAMA,
+        .moves = {MOVE_CLOSE_COMBAT, MOVE_BULLET_PUNCH, MOVE_EARTHQUAKE, MOVE_FAKE_OUT},
+        .heldItem = ITEM_PAYAPA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [912] = {
+        .species = SPECIES_GOGOAT,
+        .moves = {MOVE_HORN_LEECH, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_BULK_UP},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [913] = {
+        .species = SPECIES_VICTREEBEL,
+        .moves = {MOVE_LEAF_BLADE, MOVE_POISON_JAB, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [914] = {
+        .species = SPECIES_JUMPLUFF,
+        .moves = {MOVE_ACROBATICS, MOVE_SEED_BOMB, MOVE_SLEEP_POWDER, MOVE_U_TURN},
+        .heldItem = ITEM_FLYING_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [915] = {
+        .species = SPECIES_TREVENANT,
+        .moves = {MOVE_WOOD_HAMMER, MOVE_SHADOW_CLAW, MOVE_WILL_O_WISP, MOVE_LEECH_SEED},
+        .heldItem = ITEM_OCCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [916] = {
+        .species = SPECIES_AMOONGUSS,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SPORE, MOVE_CLEAR_SMOG},
+        .heldItem = ITEM_PAYAPA_BERRY,
+        .ev = TRAINER_PARTY_EVS(252,0,252,0,0,6),
+        .nature = NATURE_BOLD,
+        .ball = BALL_POKE
+    },
+    [917] = {
+        .species = SPECIES_SCEPTILE,
+        .moves = {MOVE_LEAF_STORM, MOVE_FOCUS_BLAST, MOVE_DRAGON_PULSE, MOVE_GIGA_DRAIN},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [918] = {
+        .species = SPECIES_HELIOLISK,
+        .moves = {MOVE_THUNDERBOLT, MOVE_SURF, MOVE_GRASS_KNOT, MOVE_DARK_PULSE},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [919] = {
+        .species = SPECIES_MAGNEZONE,
+        .moves = {MOVE_DISCHARGE, MOVE_FLASH_CANNON, MOVE_MAGNET_RISE, MOVE_THUNDER_WAVE},
+        .heldItem = ITEM_AIR_BALLOON,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [920] = {
+        .species = SPECIES_EMOLGA,
+        .moves = {MOVE_THUNDERBOLT, MOVE_AIR_SLASH, MOVE_ENCORE, MOVE_THUNDER_WAVE},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [921] = {
+        .species = SPECIES_AMPHAROS,
+        .moves = {MOVE_THUNDERBOLT, MOVE_POWER_GEM, MOVE_FOCUS_BLAST, MOVE_COTTON_GUARD},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [922] = {
+        .species = SPECIES_DEDENNE,
+        .moves = {MOVE_THUNDERBOLT, MOVE_DAZZLING_GLEAM, MOVE_SUPER_FANG, MOVE_PARABOLIC_CHARGE},
+        .heldItem = ITEM_ELECTRIC_GEM,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [923] = {
+        .species = SPECIES_LUXRAY,
+        .moves = {MOVE_WILD_CHARGE, MOVE_CRUNCH, MOVE_ICE_FANG, MOVE_FIRE_FANG},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [924] = {
+        .species = SPECIES_SYLVEON,
+        .moves = {MOVE_MOONBLAST, MOVE_HYPER_VOICE, MOVE_SHADOW_BALL, MOVE_CALM_MIND},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [925] = {
+        .species = SPECIES_MAWILE,
+        .moves = {MOVE_PLAY_ROUGH, MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [926] = {
+        .species = SPECIES_MR_MIME,
+        .moves = {MOVE_PSYCHIC, MOVE_DAZZLING_GLEAM, MOVE_LIGHT_SCREEN, MOVE_REFLECT},
+        .heldItem = ITEM_KASIB_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [927] = {
+        .species = SPECIES_AROMATISSE,
+        .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_CALM_MIND},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [928] = {
+        .species = SPECIES_SLURPUFF,
+        .moves = {MOVE_PLAY_ROUGH, MOVE_DRAIN_PUNCH, MOVE_RETURN, MOVE_BELLY_DRUM},
+        .heldItem = ITEM_SALAC_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [929] = {
+        .species = SPECIES_KLEFKI,
+        .moves = {MOVE_FLASH_CANNON, MOVE_DAZZLING_GLEAM, MOVE_THUNDER_WAVE, MOVE_SPIKES},
+        .heldItem = ITEM_SHUCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(252,0,252,0,0,6),
+        .nature = NATURE_BOLD,
+        .ball = BALL_POKE
+    },
+    [930] = {
+        .species = SPECIES_MEOWSTIC_M,
+        .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_LIGHT_SCREEN, MOVE_REFLECT},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [931] = {
+        .species = SPECIES_SIGILYPH,
+        .moves = {MOVE_PSYCHIC, MOVE_AIR_SLASH, MOVE_ICE_BEAM, MOVE_COSMIC_POWER},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [932] = {
+        .species = SPECIES_SLOWKING,
+        .moves = {MOVE_PSYCHIC, MOVE_SURF, MOVE_ICE_BEAM, MOVE_CALM_MIND},
+        .heldItem = ITEM_RINDO_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [933] = {
+        .species = SPECIES_ESPEON,
+        .moves = {MOVE_PSYSHOCK, MOVE_SHADOW_BALL, MOVE_DAZZLING_GLEAM, MOVE_CALM_MIND},
+        .heldItem = ITEM_COLBUR_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [934] = {
+        .species = SPECIES_GALLADE,
+        .moves = {MOVE_PSYCHO_CUT, MOVE_CLOSE_COMBAT, MOVE_LEAF_BLADE, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [935] = {
+        .species = SPECIES_MALAMAR,
+        .moves = {MOVE_PSYCHO_CUT, MOVE_NIGHT_SLASH, MOVE_SUPERPOWER, MOVE_ROCK_SLIDE},
+        .heldItem = ITEM_DARK_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [936] = {
+        .species = SPECIES_AVALUGG,
+        .moves = {MOVE_AVALANCHE, MOVE_EARTHQUAKE, MOVE_CRUNCH, MOVE_CURSE},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [937] = {
+        .species = SPECIES_ABOMASNOW,
+        .moves = {MOVE_BLIZZARD, MOVE_GIGA_DRAIN, MOVE_FOCUS_BLAST, MOVE_HAIL},
+        .heldItem = ITEM_OCCA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [938] = {
+        .species = SPECIES_CRYOGONAL,
+        .moves = {MOVE_ICE_BEAM, MOVE_FLASH_CANNON, MOVE_RECOVER, MOVE_REFLECT},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [939] = {
+        .species = SPECIES_BEARTIC,
+        .moves = {MOVE_ICICLE_CRASH, MOVE_SUPERPOWER, MOVE_AQUA_JET, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_LIECHI_BERRY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [940] = {
+        .species = SPECIES_MAMOSWINE,
+        .moves = {MOVE_ICICLE_CRASH, MOVE_EARTHQUAKE, MOVE_ICE_SHARD, MOVE_STONE_EDGE},
+        .heldItem = ITEM_ICE_GEM,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [941] = {
+        .species = SPECIES_WALREIN,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_YAWN, MOVE_STOCKPILE},
+        .heldItem = ITEM_CHOPLE_BERRY,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [942] = {
+        .species = SPECIES_LURANTIS,
+        .moves = {MOVE_LEAF_BLADE, MOVE_X_SCISSOR, MOVE_SUPERPOWER, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_GRASSIUM_Z,
+        .ability = ABILITY_CONTRARY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [943] = {
+        .species = SPECIES_SHIINOTIC,
+        .moves = {MOVE_MOONBLAST, MOVE_GIGA_DRAIN, MOVE_SPORE, MOVE_STRENGTH_SAP},
+        .heldItem = ITEM_LEFTOVERS,
+        .ability = ABILITY_EFFECT_SPORE,
+        .ev = TRAINER_PARTY_EVS(252,0,6,0,0,252),
+        .nature = NATURE_CALM,
+        .ball = BALL_POKE
+    },
+    [944] = {
+        .species = SPECIES_TSAREENA,
+        .moves = {MOVE_TROP_KICK, MOVE_HIGH_JUMP_KICK, MOVE_KNOCK_OFF, MOVE_U_TURN},
+        .heldItem = ITEM_LIFE_ORB,
+        .ability = ABILITY_QUEENLY_MAJESTY,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_JOLLY,
+        .ball = BALL_POKE
+    },
+    [945] = {
+        .species = SPECIES_GOGOAT,
+        .moves = {MOVE_HORN_LEECH, MOVE_EARTHQUAKE, MOVE_MILK_DRINK, MOVE_BULK_UP},
+        .heldItem = ITEM_SITRUS_BERRY,
+        .ability = ABILITY_SAP_SIPPER,
+        .ev = TRAINER_PARTY_EVS(252,252,0,0,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [946] = {
         .species = SPECIES_DECIDUEYE,
         .moves = {MOVE_SPIRIT_SHACKLE, MOVE_LEAF_BLADE, MOVE_BRAVE_BIRD, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -8209,7 +7736,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1007] = {
+    [947] = {
         .species = SPECIES_EXEGGUTOR_ALOLA,
         .moves = {MOVE_DRAGON_HAMMER, MOVE_WOOD_HAMMER, MOVE_FLAMETHROWER, MOVE_EARTHQUAKE},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -8218,7 +7745,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [1008] = {
+    [948] = {
         .species = SPECIES_WISHIWASHI,
         .moves = {MOVE_LIQUIDATION, MOVE_EARTHQUAKE, MOVE_ENDEAVOR, MOVE_AQUA_RING},
         .heldItem = ITEM_WATERIUM_Z,
@@ -8227,7 +7754,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1009] = {
+    [949] = {
         .species = SPECIES_ARAQUANID,
         .moves = {MOVE_LIQUIDATION, MOVE_LEECH_LIFE, MOVE_STICKY_WEB, MOVE_MIRROR_COAT},
         .heldItem = ITEM_LEFTOVERS,
@@ -8236,7 +7763,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1010] = {
+    [950] = {
         .species = SPECIES_TOXAPEX,
         .moves = {MOVE_SCALD, MOVE_RECOVER, MOVE_TOXIC_SPIKES, MOVE_HAZE},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -8245,7 +7772,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1011] = {
+    [951] = {
         .species = SPECIES_PRIMARINA,
         .moves = {MOVE_SPARKLING_ARIA, MOVE_MOONBLAST, MOVE_ENERGY_BALL, MOVE_PSYCHIC},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -8254,7 +7781,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1012] = {
+    [952] = {
         .species = SPECIES_GOLISOPOD,
         .moves = {MOVE_FIRST_IMPRESSION, MOVE_LIQUIDATION, MOVE_KNOCK_OFF, MOVE_LEECH_LIFE},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -8263,7 +7790,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1013] = {
+    [953] = {
         .species = SPECIES_PELIPPER,
         .moves = {MOVE_HURRICANE, MOVE_SCALD, MOVE_U_TURN, MOVE_ROOST},
         .heldItem = ITEM_DAMP_ROCK,
@@ -8272,7 +7799,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1014] = {
+    [954] = {
         .species = SPECIES_GOLEM_ALOLA,
         .moves = {MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_EXPLOSION, MOVE_WILD_CHARGE},
         .heldItem = ITEM_ROCKIUM_Z,
@@ -8281,7 +7808,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1015] = {
+    [955] = {
         .species = SPECIES_PROBOPASS,
         .moves = {MOVE_POWER_GEM, MOVE_EARTH_POWER, MOVE_FLASH_CANNON, MOVE_STEALTH_ROCK},
         .heldItem = ITEM_LEFTOVERS,
@@ -8290,7 +7817,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [1016] = {
+    [956] = {
         .species = SPECIES_LYCANROC_MIDNIGHT,
         .moves = {MOVE_STONE_EDGE, MOVE_CLOSE_COMBAT, MOVE_CRUNCH, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -8299,7 +7826,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1017] = {
+    [957] = {
         .species = SPECIES_CARBINK,
         .moves = {MOVE_POWER_GEM, MOVE_MOONBLAST, MOVE_REFLECT, MOVE_LIGHT_SCREEN},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -8308,7 +7835,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1018] = {
+    [958] = {
         .species = SPECIES_MUDSDALE,
         .moves = {MOVE_HIGH_HORSEPOWER, MOVE_HEAVY_SLAM, MOVE_ROCK_SLIDE, MOVE_CLOSE_COMBAT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -8317,7 +7844,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1019] = {
+    [959] = {
         .species = SPECIES_MINIOR,
         .moves = {MOVE_SHELL_SMASH, MOVE_ACROBATICS, MOVE_STONE_EDGE, MOVE_EARTHQUAKE},
         .heldItem = ITEM_WHITE_HERB,
@@ -8326,7 +7853,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1020] = {
+    [960] = {
         .species = SPECIES_GRANBULL,
         .moves = {MOVE_PLAY_ROUGH, MOVE_CLOSE_COMBAT, MOVE_EARTHQUAKE, MOVE_BULK_UP},
         .heldItem = ITEM_FAIRIUM_Z,
@@ -8335,7 +7862,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1021] = {
+    [961] = {
         .species = SPECIES_KLEFKI,
         .moves = {MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE, MOVE_FOUL_PLAY},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -8344,7 +7871,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1022] = {
+    [962] = {
         .species = SPECIES_RIBOMBEE,
         .moves = {MOVE_MOONBLAST, MOVE_BUG_BUZZ, MOVE_QUIVER_DANCE, MOVE_STICKY_WEB},
         .heldItem = ITEM_FOCUS_SASH,
@@ -8353,7 +7880,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1023] = {
+    [963] = {
         .species = SPECIES_WIGGLYTUFF,
         .moves = {MOVE_DAZZLING_GLEAM, MOVE_HYPER_VOICE, MOVE_FIRE_BLAST, MOVE_PROTECT},
         .heldItem = ITEM_LEFTOVERS,
@@ -8362,7 +7889,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1024] = {
+    [964] = {
         .species = SPECIES_SLURPUFF,
         .moves = {MOVE_BELLY_DRUM, MOVE_PLAY_ROUGH, MOVE_DRAIN_PUNCH, MOVE_FACADE},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -8371,7 +7898,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1025] = {
+    [965] = {
         .species = SPECIES_COMFEY,
         .moves = {MOVE_DRAINING_KISS, MOVE_GIGA_DRAIN, MOVE_CALM_MIND, MOVE_SYNTHESIS},
         .heldItem = ITEM_LIFE_ORB,
@@ -8380,7 +7907,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1026] = {
+    [966] = {
         .species = SPECIES_GUMSHOOS,
         .moves = {MOVE_BODY_SLAM, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_U_TURN},
         .heldItem = ITEM_NORMALIUM_Z,
@@ -8389,7 +7916,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1027] = {
+    [967] = {
         .species = SPECIES_SMEARGLE,
         .moves = {MOVE_SPORE, MOVE_STICKY_WEB, MOVE_STEALTH_ROCK, MOVE_TAUNT},
         .heldItem = ITEM_FOCUS_SASH,
@@ -8398,7 +7925,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1028] = {
+    [968] = {
         .species = SPECIES_KOMALA,
         .moves = {MOVE_WOOD_HAMMER, MOVE_SUCKER_PUNCH, MOVE_EARTHQUAKE, MOVE_U_TURN},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -8407,7 +7934,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1029] = {
+    [969] = {
         .species = SPECIES_BEWEAR,
         .moves = {MOVE_DOUBLE_EDGE, MOVE_CLOSE_COMBAT, MOVE_SHADOW_CLAW, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -8416,7 +7943,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1030] = {
+    [970] = {
         .species = SPECIES_ORANGURU,
         .moves = {MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_TRICK_ROOM, MOVE_NASTY_PLOT},
         .heldItem = ITEM_COLBUR_BERRY,
@@ -8425,7 +7952,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [1031] = {
+    [971] = {
         .species = SPECIES_TAUROS,
         .moves = {MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_ZEN_HEADBUTT, MOVE_STONE_EDGE},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -8434,7 +7961,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1032] = {
+    [972] = {
         .species = SPECIES_MAROWAK_ALOLA,
         .moves = {MOVE_FLARE_BLITZ, MOVE_SHADOW_BONE, MOVE_BONEMERANG, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_THICK_CLUB,
@@ -8443,7 +7970,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1033] = {
+    [973] = {
         .species = SPECIES_ARCANINE,
         .moves = {MOVE_FLARE_BLITZ, MOVE_EXTREME_SPEED, MOVE_WILD_CHARGE, MOVE_CLOSE_COMBAT},
         .heldItem = ITEM_CHOICE_BAND,
@@ -8452,7 +7979,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1034] = {
+    [974] = {
         .species = SPECIES_TURTONATOR,
         .moves = {MOVE_SHELL_SMASH, MOVE_FLAMETHROWER, MOVE_DRAGON_PULSE, MOVE_EARTH_POWER},
         .heldItem = ITEM_WHITE_HERB,
@@ -8461,7 +7988,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1035] = {
+    [975] = {
         .species = SPECIES_SALAZZLE,
         .moves = {MOVE_FLAMETHROWER, MOVE_SLUDGE_BOMB, MOVE_NASTY_PLOT, MOVE_PROTECT},
         .heldItem = ITEM_FOCUS_SASH,
@@ -8470,7 +7997,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1036] = {
+    [976] = {
         .species = SPECIES_ORICORIO,
         .moves = {MOVE_REVELATION_DANCE, MOVE_HURRICANE, MOVE_QUIVER_DANCE, MOVE_ROOST},
         .heldItem = ITEM_LEFTOVERS,
@@ -8479,7 +8006,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1037] = {
+    [977] = {
         .species = SPECIES_INCINEROAR,
         .moves = {MOVE_FLARE_BLITZ, MOVE_DARKEST_LARIAT, MOVE_FAKE_OUT, MOVE_U_TURN},
         .heldItem = ITEM_FIRIUM_Z,
@@ -8488,7 +8015,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1038] = {
+    [978] = {
         .species = SPECIES_TOGEDEMARU,
         .moves = {MOVE_ZING_ZAP, MOVE_IRON_HEAD, MOVE_U_TURN, MOVE_SPIKY_SHIELD},
         .heldItem = ITEM_ELECTRIUM_Z,
@@ -8497,7 +8024,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1039] = {
+    [979] = {
         .species = SPECIES_VIKAVOLT,
         .moves = {MOVE_THUNDERBOLT, MOVE_BUG_BUZZ, MOVE_ENERGY_BALL, MOVE_VOLT_SWITCH},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -8506,7 +8033,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1040] = {
+    [980] = {
         .species = SPECIES_MAGNEZONE,
         .moves = {MOVE_THUNDERBOLT, MOVE_FLASH_CANNON, MOVE_VOLT_SWITCH, MOVE_MIRROR_COAT},
         .heldItem = ITEM_AIR_BALLOON,
@@ -8515,7 +8042,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1041] = {
+    [981] = {
         .species = SPECIES_RAICHU_ALOLA,
         .moves = {MOVE_THUNDERBOLT, MOVE_PSYCHIC, MOVE_NASTY_PLOT, MOVE_FOCUS_BLAST},
         .heldItem = ITEM_FOCUS_SASH,
@@ -8524,7 +8051,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1042] = {
+    [982] = {
         .species = SPECIES_ELECTIVIRE,
         .moves = {MOVE_WILD_CHARGE, MOVE_EARTHQUAKE, MOVE_CROSS_CHOP, MOVE_ICE_PUNCH},
         .heldItem = ITEM_LIFE_ORB,
@@ -8533,7 +8060,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1043] = {
+    [983] = {
         .species = SPECIES_PORYGON2,
         .moves = {MOVE_TRI_ATTACK, MOVE_THUNDERBOLT, MOVE_RECOVER, MOVE_TOXIC},
         .heldItem = ITEM_EVIOLITE,
@@ -8542,7 +8069,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1044] = {
+    [984] = {
         .species = SPECIES_KLEFKI,
         .moves = {MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE, MOVE_FOUL_PLAY},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -8551,7 +8078,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1045] = {
+    [985] = {
         .species = SPECIES_BISHARP,
         .moves = {MOVE_SUCKER_PUNCH, MOVE_IRON_HEAD, MOVE_KNOCK_OFF, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -8560,7 +8087,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1046] = {
+    [986] = {
         .species = SPECIES_METAGROSS,
         .moves = {MOVE_METEOR_MASH, MOVE_ZEN_HEADBUTT, MOVE_EARTHQUAKE, MOVE_BULLET_PUNCH},
         .heldItem = ITEM_STEELIUM_Z,
@@ -8569,7 +8096,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1047] = {
+    [987] = {
         .species = SPECIES_MAGNEZONE,
         .moves = {MOVE_THUNDERBOLT, MOVE_FLASH_CANNON, MOVE_VOLT_SWITCH, MOVE_BODY_PRESS},
         .heldItem = ITEM_AIR_BALLOON,
@@ -8578,7 +8105,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1048] = {
+    [988] = {
         .species = SPECIES_DUGTRIO_ALOLA,
         .moves = {MOVE_EARTHQUAKE, MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_STEALTH_ROCK},
         .heldItem = ITEM_FOCUS_SASH,
@@ -8587,7 +8114,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1049] = {
+    [989] = {
         .species = SPECIES_EXCADRILL,
         .moves = {MOVE_EARTHQUAKE, MOVE_IRON_HEAD, MOVE_ROCK_SLIDE, MOVE_RAPID_SPIN},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -8596,7 +8123,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1050] = {
+    [990] = {
         .species = SPECIES_TOUCANNON,
         .moves = {MOVE_BEAK_BLAST, MOVE_BULLET_SEED, MOVE_ROCK_BLAST, MOVE_KNOCK_OFF},
         .heldItem = ITEM_FLYINIUM_Z,
@@ -8605,7 +8132,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1051] = {
+    [991] = {
         .species = SPECIES_SKARMORY,
         .moves = {MOVE_BRAVE_BIRD, MOVE_SPIKES, MOVE_ROOST, MOVE_WHIRLWIND},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -8614,7 +8141,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [1052] = {
+    [992] = {
         .species = SPECIES_CROBAT,
         .moves = {MOVE_BRAVE_BIRD, MOVE_CROSS_POISON, MOVE_U_TURN, MOVE_ROOST},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -8623,7 +8150,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1053] = {
+    [993] = {
         .species = SPECIES_ORICORIO,
         .moves = {MOVE_REVELATION_DANCE, MOVE_HURRICANE, MOVE_QUIVER_DANCE, MOVE_ROOST},
         .heldItem = ITEM_LEFTOVERS,
@@ -8632,7 +8159,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1054] = {
+    [994] = {
         .species = SPECIES_MANDIBUZZ,
         .moves = {MOVE_FOUL_PLAY, MOVE_ROOST, MOVE_TOXIC, MOVE_DEFOG},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -8641,7 +8168,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1055] = {
+    [995] = {
         .species = SPECIES_HAWLUCHA,
         .moves = {MOVE_SWORDS_DANCE, MOVE_ACROBATICS, MOVE_CLOSE_COMBAT, MOVE_ROOST},
         .heldItem = ITEM_LUM_BERRY,
@@ -8650,7 +8177,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1056] = {
+    [996] = {
         .species = SPECIES_ELDEGOSS,
         .moves = {MOVE_COTTON_SPORE, MOVE_GIGA_DRAIN, MOVE_LEECH_SEED, MOVE_PROTECT},
         .heldItem = ITEM_LEFTOVERS,
@@ -8659,7 +8186,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [1057] = {
+    [997] = {
         .species = SPECIES_FLAPPLE,
         .moves = {MOVE_GRAV_APPLE, MOVE_DRAGON_DANCE, MOVE_OUTRAGE, MOVE_U_TURN},
         .heldItem = ITEM_LIFE_ORB,
@@ -8668,7 +8195,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1058] = {
+    [998] = {
         .species = SPECIES_APPLETUN,
         .moves = {MOVE_APPLE_ACID, MOVE_DRAGON_PULSE, MOVE_RECOVER, MOVE_LEECH_SEED},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -8677,7 +8204,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1059] = {
+    [999] = {
         .species = SPECIES_FERROTHORN,
         .moves = {MOVE_POWER_WHIP, MOVE_GYRO_BALL, MOVE_LEECH_SEED, MOVE_STEALTH_ROCK},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -8686,7 +8213,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_RELAXED,
         .ball = BALL_POKE
     },
-    [1060] = {
+    [1000] = {
         .species = SPECIES_SHIFTRY,
         .moves = {MOVE_LEAF_BLADE, MOVE_SUCKER_PUNCH, MOVE_FAKE_OUT, MOVE_KNOCK_OFF},
         .heldItem = ITEM_FOCUS_SASH,
@@ -8695,7 +8222,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1061] = {
+    [1001] = {
         .species = SPECIES_RILLABOOM,
         .moves = {MOVE_WOOD_HAMMER, MOVE_GRASSY_GLIDE, MOVE_KNOCK_OFF, MOVE_U_TURN},
         .heldItem = ITEM_CHOICE_BAND,
@@ -8704,7 +8231,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1062] = {
+    [1002] = {
         .species = SPECIES_DREDNAW,
         .moves = {MOVE_SHELL_SMASH, MOVE_LIQUIDATION, MOVE_ROCK_SLIDE, MOVE_CRUNCH},
         .heldItem = ITEM_WHITE_HERB,
@@ -8714,7 +8241,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1063] = {
+    [1003] = {
         .species = SPECIES_PELIPPER,
         .moves = {MOVE_HURRICANE, MOVE_SCALD, MOVE_TAILWIND, MOVE_ROOST},
         .heldItem = ITEM_DAMP_ROCK,
@@ -8723,7 +8250,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1064] = {
+    [1004] = {
         .species = SPECIES_BARRASKEWDA,
         .moves = {MOVE_LIQUIDATION, MOVE_CLOSE_COMBAT, MOVE_PSYCHIC_FANGS, MOVE_AQUA_JET},
         .heldItem = ITEM_CHOICE_BAND,
@@ -8732,7 +8259,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1065] = {
+    [1005] = {
         .species = SPECIES_SEAKING,
         .moves = {MOVE_WATERFALL, MOVE_MEGAHORN, MOVE_DRILL_RUN, MOVE_KNOCK_OFF},
         .heldItem = ITEM_LIFE_ORB,
@@ -8741,7 +8268,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1066] = {
+    [1006] = {
         .species = SPECIES_GOLDUCK,
         .moves = {MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_CALM_MIND},
         .heldItem = ITEM_WACAN_BERRY,
@@ -8750,7 +8277,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1067] = {
+    [1007] = {
         .species = SPECIES_QUAGSIRE,
         .moves = {MOVE_SCALD, MOVE_EARTHQUAKE, MOVE_RECOVER, MOVE_TOXIC},
         .heldItem = ITEM_LEFTOVERS,
@@ -8759,7 +8286,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_RELAXED,
         .ball = BALL_POKE
     },
-    [1068] = {
+    [1008] = {
         .species = SPECIES_CENTISKORCH,
         .moves = {MOVE_FIRE_LASH, MOVE_LEECH_LIFE, MOVE_POWER_WHIP, MOVE_COIL},
         .heldItem = ITEM_LIFE_ORB,
@@ -8769,7 +8296,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1069] = {
+    [1009] = {
         .species = SPECIES_NINETALES,
         .moves = {MOVE_FLAMETHROWER, MOVE_SOLAR_BEAM, MOVE_NASTY_PLOT, MOVE_EXTRASENSORY},
         .heldItem = ITEM_HEAT_ROCK,
@@ -8778,7 +8305,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1070] = {
+    [1010] = {
         .species = SPECIES_TORKOAL,
         .moves = {MOVE_LAVA_PLUME, MOVE_RAPID_SPIN, MOVE_YAWN, MOVE_STEALTH_ROCK},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -8787,7 +8314,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1071] = {
+    [1011] = {
         .species = SPECIES_COALOSSAL,
         .moves = {MOVE_FLARE_BLITZ, MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_WILL_O_WISP},
         .heldItem = ITEM_WEAKNESS_POLICY,
@@ -8796,7 +8323,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1072] = {
+    [1012] = {
         .species = SPECIES_MAGMORTAR,
         .moves = {MOVE_FIRE_BLAST, MOVE_THUNDERBOLT, MOVE_FOCUS_BLAST, MOVE_PSYCHIC},
         .heldItem = ITEM_EXPERT_BELT,
@@ -8805,7 +8332,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1073] = {
+    [1013] = {
         .species = SPECIES_CHANDELURE,
         .moves = {MOVE_SHADOW_BALL, MOVE_FLAMETHROWER, MOVE_ENERGY_BALL, MOVE_TRICK},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -8814,7 +8341,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1074] = {
+    [1014] = {
         .species = SPECIES_MACHAMP,
         .moves = {MOVE_DYNAMIC_PUNCH, MOVE_KNOCK_OFF, MOVE_STONE_EDGE, MOVE_BULLET_PUNCH},
         .heldItem = ITEM_LIFE_ORB,
@@ -8824,7 +8351,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1075] = {
+    [1015] = {
         .species = SPECIES_SIRFETCHD,
         .moves = {MOVE_METEOR_ASSAULT, MOVE_BRAVE_BIRD, MOVE_KNOCK_OFF, MOVE_CLOSE_COMBAT},
         .heldItem = ITEM_LEEK,
@@ -8833,7 +8360,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1076] = {
+    [1016] = {
         .species = SPECIES_GRAPPLOCT,
         .moves = {MOVE_DRAIN_PUNCH, MOVE_OCTOLOCK, MOVE_ROCK_TOMB, MOVE_BULK_UP},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -8842,7 +8369,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1077] = {
+    [1017] = {
         .species = SPECIES_FALINKS,
         .moves = {MOVE_NO_RETREAT, MOVE_CLOSE_COMBAT, MOVE_IRON_HEAD, MOVE_ROCK_SLIDE},
         .heldItem = ITEM_LUM_BERRY,
@@ -8851,7 +8378,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1078] = {
+    [1018] = {
         .species = SPECIES_HITMONTOP,
         .moves = {MOVE_FAKE_OUT, MOVE_CLOSE_COMBAT, MOVE_SUCKER_PUNCH, MOVE_RAPID_SPIN},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -8860,7 +8387,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [1079] = {
+    [1019] = {
         .species = SPECIES_PANGORO,
         .moves = {MOVE_CLOSE_COMBAT, MOVE_KNOCK_OFF, MOVE_GUNK_SHOT, MOVE_BULLET_PUNCH},
         .heldItem = ITEM_CHOICE_BAND,
@@ -8869,7 +8396,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1080] = {
+    [1020] = {
         .species = SPECIES_GENGAR,
         .moves = {MOVE_SHADOW_BALL, MOVE_SLUDGE_BOMB, MOVE_FOCUS_BLAST, MOVE_DESTINY_BOND},
         .heldItem = ITEM_FOCUS_SASH,
@@ -8879,7 +8406,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1081] = {
+    [1021] = {
         .species = SPECIES_MIMIKYU,
         .moves = {MOVE_PLAY_ROUGH, MOVE_SHADOW_CLAW, MOVE_SHADOW_SNEAK, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -8888,7 +8415,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1082] = {
+    [1022] = {
         .species = SPECIES_CURSOLA,
         .moves = {MOVE_SHADOW_BALL, MOVE_STRENGTH_SAP, MOVE_HEX, MOVE_WILL_O_WISP},
         .heldItem = ITEM_LEFTOVERS,
@@ -8897,7 +8424,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1083] = {
+    [1023] = {
         .species = SPECIES_POLTEAGEIST,
         .moves = {MOVE_SHELL_SMASH, MOVE_SHADOW_BALL, MOVE_GIGA_DRAIN, MOVE_STORED_POWER},
         .heldItem = ITEM_WHITE_HERB,
@@ -8906,7 +8433,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1084] = {
+    [1024] = {
         .species = SPECIES_RUNERIGUS,
         .moves = {MOVE_POLTERGEIST, MOVE_EARTHQUAKE, MOVE_TOXIC_SPIKES, MOVE_WILL_O_WISP},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -8915,7 +8442,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_RELAXED,
         .ball = BALL_POKE
     },
-    [1085] = {
+    [1025] = {
         .species = SPECIES_DUSKNOIR,
         .moves = {MOVE_SHADOW_PUNCH, MOVE_EARTHQUAKE, MOVE_ICE_PUNCH, MOVE_PAIN_SPLIT},
         .heldItem = ITEM_SPELL_TAG,
@@ -8924,7 +8451,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1086] = {
+    [1026] = {
         .species = SPECIES_ALCREMIE,
         .moves = {MOVE_DAZZLING_GLEAM, MOVE_MYSTICAL_FIRE, MOVE_RECOVER, MOVE_CALM_MIND},
         .heldItem = ITEM_LEFTOVERS,
@@ -8934,7 +8461,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1087] = {
+    [1027] = {
         .species = SPECIES_WEEZING_GALAR,
         .moves = {MOVE_STRANGE_STEAM, MOVE_WILL_O_WISP, MOVE_PAIN_SPLIT, MOVE_SLUDGE_BOMB},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -8943,7 +8470,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1088] = {
+    [1028] = {
         .species = SPECIES_TOGEKISS,
         .moves = {MOVE_AIR_SLASH, MOVE_DAZZLING_GLEAM, MOVE_THUNDER_WAVE, MOVE_ROOST},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -8952,7 +8479,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1089] = {
+    [1029] = {
         .species = SPECIES_MR_RIME,
         .moves = {MOVE_FREEZE_DRY, MOVE_PSYCHIC, MOVE_RAPID_SPIN, MOVE_DAZZLING_GLEAM},
         .heldItem = ITEM_FOCUS_SASH,
@@ -8961,7 +8488,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1090] = {
+    [1030] = {
         .species = SPECIES_MAWILE,
         .moves = {MOVE_PLAY_ROUGH, MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -8970,7 +8497,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1091] = {
+    [1031] = {
         .species = SPECIES_HATTERENE,
         .moves = {MOVE_PSYCHIC, MOVE_DAZZLING_GLEAM, MOVE_MYSTICAL_FIRE, MOVE_TRICK_ROOM},
         .heldItem = ITEM_WEAKNESS_POLICY,
@@ -8979,7 +8506,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [1092] = {
+    [1032] = {
         .species = SPECIES_HATTERENE,
         .moves = {MOVE_DAZZLING_GLEAM, MOVE_PSYSHOCK, MOVE_MYSTICAL_FIRE, MOVE_CALM_MIND},
         .heldItem = ITEM_LIFE_ORB,
@@ -8989,7 +8516,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1093] = {
+    [1033] = {
         .species = SPECIES_GARDEVOIR,
         .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_SHADOW_BALL},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -8998,7 +8525,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1094] = {
+    [1034] = {
         .species = SPECIES_RAPIDASH_GALAR,
         .moves = {MOVE_PLAY_ROUGH, MOVE_PSYCHO_CUT, MOVE_HIGH_HORSEPOWER, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -9007,7 +8534,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1095] = {
+    [1035] = {
         .species = SPECIES_MAWILE,
         .moves = {MOVE_PLAY_ROUGH, MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9016,7 +8543,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1096] = {
+    [1036] = {
         .species = SPECIES_MR_MIME,
         .moves = {MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_DAZZLING_GLEAM, MOVE_PSYCHIC},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -9025,7 +8552,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1097] = {
+    [1037] = {
         .species = SPECIES_REUNICLUS,
         .moves = {MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_SHADOW_BALL, MOVE_RECOVER},
         .heldItem = ITEM_LEFTOVERS,
@@ -9034,7 +8561,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1098] = {
+    [1038] = {
         .species = SPECIES_COALOSSAL,
         .moves = {MOVE_HEAT_CRASH, MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_STEALTH_ROCK},
         .heldItem = ITEM_WEAKNESS_POLICY,
@@ -9044,7 +8571,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1099] = {
+    [1039] = {
         .species = SPECIES_BARBARACLE,
         .moves = {MOVE_SHELL_SMASH, MOVE_STONE_EDGE, MOVE_LIQUIDATION, MOVE_CROSS_CHOP},
         .heldItem = ITEM_WHITE_HERB,
@@ -9053,7 +8580,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1100] = {
+    [1040] = {
         .species = SPECIES_STONJOURNER,
         .moves = {MOVE_STONE_EDGE, MOVE_HEAT_CRASH, MOVE_HIGH_HORSEPOWER, MOVE_WOOD_HAMMER},
         .heldItem = ITEM_CHOICE_BAND,
@@ -9062,7 +8589,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1101] = {
+    [1041] = {
         .species = SPECIES_TYRANITAR,
         .moves = {MOVE_STONE_EDGE, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_CHOPLE_BERRY,
@@ -9071,7 +8598,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1102] = {
+    [1042] = {
         .species = SPECIES_GIGALITH,
         .moves = {MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_EXPLOSION, MOVE_ROCK_POLISH},
         .heldItem = ITEM_LEFTOVERS,
@@ -9080,7 +8607,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1103] = {
+    [1043] = {
         .species = SPECIES_LYCANROC,
         .moves = {MOVE_ACCELEROCK, MOVE_CLOSE_COMBAT, MOVE_PSYCHIC_FANGS, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9089,7 +8616,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1104] = {
+    [1044] = {
         .species = SPECIES_LAPRAS,
         .moves = {MOVE_FREEZE_DRY, MOVE_HYDRO_PUMP, MOVE_THUNDERBOLT, MOVE_PSYCHIC},
         .heldItem = ITEM_LEFTOVERS,
@@ -9099,7 +8626,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1105] = {
+    [1045] = {
         .species = SPECIES_FROSMOTH,
         .moves = {MOVE_QUIVER_DANCE, MOVE_ICE_BEAM, MOVE_BUG_BUZZ, MOVE_GIGA_DRAIN},
         .heldItem = ITEM_HEAVY_DUTY_BOOTS,
@@ -9108,7 +8635,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1106] = {
+    [1046] = {
         .species = SPECIES_DARMANITAN_GALAR,
         .moves = {MOVE_ICICLE_CRASH, MOVE_FLARE_BLITZ, MOVE_U_TURN, MOVE_EARTHQUAKE},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -9117,7 +8644,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1107] = {
+    [1047] = {
         .species = SPECIES_EISCUE,
         .moves = {MOVE_BELLY_DRUM, MOVE_ICICLE_CRASH, MOVE_LIQUIDATION, MOVE_ZEN_HEADBUTT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -9126,7 +8653,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1108] = {
+    [1048] = {
         .species = SPECIES_MR_RIME,
         .moves = {MOVE_FREEZE_DRY, MOVE_PSYCHIC, MOVE_DAZZLING_GLEAM, MOVE_RAPID_SPIN},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9135,7 +8662,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1109] = {
+    [1049] = {
         .species = SPECIES_ABOMASNOW,
         .moves = {MOVE_BLIZZARD, MOVE_AURORA_VEIL, MOVE_GIGA_DRAIN, MOVE_ICE_SHARD},
         .heldItem = ITEM_ICY_ROCK,
@@ -9144,7 +8671,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [1110] = {
+    [1050] = {
         .species = SPECIES_OBSTAGOON,
         .moves = {MOVE_FACADE, MOVE_KNOCK_OFF, MOVE_CLOSE_COMBAT, MOVE_PARTING_SHOT},
         .heldItem = ITEM_FLAME_ORB,
@@ -9153,7 +8680,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1111] = {
+    [1051] = {
         .species = SPECIES_TOXTRICITY,
         .moves = {MOVE_OVERDRIVE, MOVE_BOOMBURST, MOVE_SLUDGE_BOMB, MOVE_SHADOW_BALL},
         .heldItem = ITEM_THROAT_SPRAY,
@@ -9162,7 +8689,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1112] = {
+    [1052] = {
         .species = SPECIES_SCRAFTY,
         .moves = {MOVE_DRAIN_PUNCH, MOVE_KNOCK_OFF, MOVE_FAKE_OUT, MOVE_BULK_UP},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -9171,7 +8698,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CAREFUL,
         .ball = BALL_POKE
     },
-    [1113] = {
+    [1053] = {
         .species = SPECIES_SKUNTANK,
         .moves = {MOVE_GUNK_SHOT, MOVE_SUCKER_PUNCH, MOVE_FIRE_BLAST, MOVE_TAUNT},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -9180,7 +8707,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1114] = {
+    [1054] = {
         .species = SPECIES_MALAMAR,
         .moves = {MOVE_SUPERPOWER, MOVE_KNOCK_OFF, MOVE_PSYCHO_CUT, MOVE_NIGHT_SLASH},
         .heldItem = ITEM_LIFE_ORB,
@@ -9189,7 +8716,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1115] = {
+    [1055] = {
         .species = SPECIES_KROOKODILE,
         .moves = {MOVE_EARTHQUAKE, MOVE_KNOCK_OFF, MOVE_STONE_EDGE, MOVE_CLOSE_COMBAT},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -9198,7 +8725,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1116] = {
+    [1056] = {
         .species = SPECIES_GRIMMSNARL,
         .moves = {MOVE_SPIRIT_BREAK, MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -9208,7 +8735,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [1117] = {
+    [1057] = {
         .species = SPECIES_MORPEKO,
         .moves = {MOVE_AURA_WHEEL, MOVE_CRUNCH, MOVE_PSYCHIC_FANGS, MOVE_PARTING_SHOT},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -9217,7 +8744,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1118] = {
+    [1058] = {
         .species = SPECIES_LIEPARD,
         .moves = {MOVE_FAKE_OUT, MOVE_KNOCK_OFF, MOVE_U_TURN, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9226,7 +8753,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1119] = {
+    [1059] = {
         .species = SPECIES_TOXICROAK,
         .moves = {MOVE_GUNK_SHOT, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE, MOVE_DRAIN_PUNCH},
         .heldItem = ITEM_LIFE_ORB,
@@ -9235,7 +8762,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1120] = {
+    [1060] = {
         .species = SPECIES_KROOKODILE,
         .moves = {MOVE_EARTHQUAKE, MOVE_KNOCK_OFF, MOVE_STONE_EDGE, MOVE_BULK_UP},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -9244,7 +8771,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1121] = {
+    [1061] = {
         .species = SPECIES_SCRAFTY,
         .moves = {MOVE_DRAIN_PUNCH, MOVE_KNOCK_OFF, MOVE_BULK_UP, MOVE_FAKE_OUT},
         .heldItem = ITEM_LEFTOVERS,
@@ -9253,7 +8780,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [1122] = {
+    [1062] = {
         .species = SPECIES_DURALUDON,
         .moves = {MOVE_FLASH_CANNON, MOVE_DRACO_METEOR, MOVE_THUNDERBOLT, MOVE_BODY_PRESS},
         .heldItem = ITEM_WEAKNESS_POLICY,
@@ -9263,7 +8790,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1123] = {
+    [1063] = {
         .species = SPECIES_FLYGON,
         .moves = {MOVE_EARTHQUAKE, MOVE_OUTRAGE, MOVE_U_TURN, MOVE_STONE_EDGE},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -9272,7 +8799,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1124] = {
+    [1064] = {
         .species = SPECIES_GIGALITH,
         .moves = {MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_EXPLOSION, MOVE_STEALTH_ROCK},
         .heldItem = ITEM_SMOOTH_ROCK,
@@ -9281,7 +8808,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1125] = {
+    [1065] = {
         .species = SPECIES_SANDACONDA,
         .moves = {MOVE_EARTHQUAKE, MOVE_COIL, MOVE_GLARE, MOVE_STONE_EDGE},
         .heldItem = ITEM_LEFTOVERS,
@@ -9290,7 +8817,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [1126] = {
+    [1066] = {
         .species = SPECIES_GOODRA,
         .moves = {MOVE_DRACO_METEOR, MOVE_FIRE_BLAST, MOVE_SLUDGE_BOMB, MOVE_THUNDERBOLT},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -9299,7 +8826,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1127] = {
+    [1067] = {
         .species = SPECIES_TORKOAL,
         .moves = {MOVE_ERUPTION, MOVE_EARTH_POWER, MOVE_SOLAR_BEAM, MOVE_YAWN},
         .heldItem = ITEM_HEAT_ROCK,
@@ -9308,16 +8835,17 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [1128] = {
+    [1068] = {
         .species = SPECIES_URSARING,
         .moves = {MOVE_FACADE, MOVE_CLOSE_COMBAT, MOVE_CRUNCH, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_FLAME_ORB,
         .ability = ABILITY_GUTS,
+        .teraType = TYPE_BUG,
         .ev = TRAINER_PARTY_EVS(252,252,0,0,0,6),
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1129] = {
+    [1069] = {
         .species = SPECIES_LOKIX,
         .moves = {MOVE_FIRST_IMPRESSION, MOVE_SUCKER_PUNCH, MOVE_LEECH_LIFE, MOVE_U_TURN},
         .heldItem = ITEM_CHOICE_BAND,
@@ -9326,7 +8854,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1130] = {
+    [1070] = {
         .species = SPECIES_SPIDOPS,
         .moves = {MOVE_U_TURN, MOVE_STICKY_WEB, MOVE_TOXIC, MOVE_LEECH_LIFE},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -9335,7 +8863,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [1131] = {
+    [1071] = {
         .species = SPECIES_RABSCA,
         .moves = {MOVE_BUG_BUZZ, MOVE_PSYCHIC, MOVE_TRICK_ROOM, MOVE_ENERGY_BALL},
         .heldItem = ITEM_LEFTOVERS,
@@ -9344,7 +8872,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_QUIET,
         .ball = BALL_POKE
     },
-    [1132] = {
+    [1072] = {
         .species = SPECIES_SCIZOR,
         .moves = {MOVE_BULLET_PUNCH, MOVE_U_TURN, MOVE_KNOCK_OFF, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_METAL_COAT,
@@ -9353,7 +8881,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1133] = {
+    [1073] = {
         .species = SPECIES_GALVANTULA,
         .moves = {MOVE_THUNDER, MOVE_BUG_BUZZ, MOVE_ENERGY_BALL, MOVE_VOLT_SWITCH},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9362,16 +8890,17 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1134] = {
+    [1074] = {
         .species = SPECIES_SUDOWOODO,
         .moves = {MOVE_WOOD_HAMMER, MOVE_HEAD_SMASH, MOVE_SUCKER_PUNCH, MOVE_STEALTH_ROCK},
         .heldItem = ITEM_SITRUS_BERRY,
         .ability = ABILITY_ROCK_HEAD,
+        .teraType = TYPE_GRASS,
         .ev = TRAINER_PARTY_EVS(252,252,0,0,0,6),
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1135] = {
+    [1075] = {
         .species = SPECIES_ARBOLIVA,
         .moves = {MOVE_ENERGY_BALL, MOVE_HYPER_VOICE, MOVE_EARTH_POWER, MOVE_LEECH_SEED},
         .heldItem = ITEM_LEFTOVERS,
@@ -9380,7 +8909,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1136] = {
+    [1076] = {
         .species = SPECIES_LILLIGANT,
         .moves = {MOVE_QUIVER_DANCE, MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_ENERGY_BALL},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9389,7 +8918,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1137] = {
+    [1077] = {
         .species = SPECIES_SCOVILLAIN,
         .moves = {MOVE_FLAMETHROWER, MOVE_ENERGY_BALL, MOVE_SLUDGE_BOMB, MOVE_LEECH_SEED},
         .heldItem = ITEM_LIFE_ORB,
@@ -9398,7 +8927,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1138] = {
+    [1078] = {
         .species = SPECIES_TOEDSCRUEL,
         .moves = {MOVE_EARTH_POWER, MOVE_GIGA_DRAIN, MOVE_KNOCK_OFF, MOVE_RAPID_SPIN},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -9407,7 +8936,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1139] = {
+    [1079] = {
         .species = SPECIES_MEOWSCARADA,
         .moves = {MOVE_FLOWER_TRICK, MOVE_KNOCK_OFF, MOVE_U_TURN, MOVE_PLAY_ROUGH},
         .heldItem = ITEM_CHOICE_BAND,
@@ -9416,16 +8945,17 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1140] = {
+    [1080] = {
         .species = SPECIES_BELLIBOLT,
         .moves = {MOVE_DISCHARGE, MOVE_MUDDY_WATER, MOVE_SLACK_OFF, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_LEFTOVERS,
         .ability = ABILITY_ELECTROMORPHOSIS,
+        .teraType = TYPE_ELECTRIC,
         .ev = TRAINER_PARTY_EVS(252,0,0,0,252,6),
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1141] = {
+    [1081] = {
         .species = SPECIES_KILOWATTREL,
         .moves = {MOVE_THUNDERBOLT, MOVE_HURRICANE, MOVE_VOLT_SWITCH, MOVE_ROOST},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -9434,7 +8964,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1142] = {
+    [1082] = {
         .species = SPECIES_LUXRAY,
         .moves = {MOVE_WILD_CHARGE, MOVE_CRUNCH, MOVE_ICE_FANG, MOVE_PLAY_ROUGH},
         .heldItem = ITEM_LIFE_ORB,
@@ -9443,7 +8973,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1143] = {
+    [1083] = {
         .species = SPECIES_MISMAGIUS,
         .moves = {MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_NASTY_PLOT, MOVE_DAZZLING_GLEAM},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9452,7 +8982,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1144] = {
+    [1084] = {
         .species = SPECIES_PAWMOT,
         .moves = {MOVE_WILD_CHARGE, MOVE_CLOSE_COMBAT, MOVE_MACH_PUNCH, MOVE_ICE_PUNCH},
         .heldItem = ITEM_LUM_BERRY,
@@ -9461,7 +8991,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1145] = {
+    [1085] = {
         .species = SPECIES_ROTOM_WASH,
         .moves = {MOVE_HYDRO_PUMP, MOVE_VOLT_SWITCH, MOVE_WILL_O_WISP, MOVE_THUNDERBOLT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -9470,16 +9000,17 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1146] = {
+    [1086] = {
         .species = SPECIES_CRABOMINABLE,
         .moves = {MOVE_CRABHAMMER, MOVE_ICE_HAMMER, MOVE_CLOSE_COMBAT, MOVE_BULK_UP},
         .heldItem = ITEM_SITRUS_BERRY,
         .ability = ABILITY_IRON_FIST,
+        .teraType = TYPE_WATER,
         .ev = TRAINER_PARTY_EVS(252,252,0,0,0,6),
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1147] = {
+    [1087] = {
         .species = SPECIES_VELUZA,
         .moves = {MOVE_AQUA_JET, MOVE_PSYCHO_CUT, MOVE_NIGHT_SLASH, MOVE_LIQUIDATION},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9488,7 +9019,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1148] = {
+    [1088] = {
         .species = SPECIES_WUGTRIO,
         .moves = {MOVE_LIQUIDATION, MOVE_SUCKER_PUNCH, MOVE_MEMENTO, MOVE_THROAT_CHOP},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -9497,7 +9028,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1149] = {
+    [1089] = {
         .species = SPECIES_CLAWITZER,
         .moves = {MOVE_WATER_PULSE, MOVE_DARK_PULSE, MOVE_AURA_SPHERE, MOVE_DRAGON_PULSE},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -9506,7 +9037,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1150] = {
+    [1090] = {
         .species = SPECIES_KINGLER,
         .moves = {MOVE_CRABHAMMER, MOVE_KNOCK_OFF, MOVE_SWORDS_DANCE, MOVE_SUPERPOWER},
         .heldItem = ITEM_LIFE_ORB,
@@ -9515,7 +9046,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1151] = {
+    [1091] = {
         .species = SPECIES_DONDOZO,
         .moves = {MOVE_WAVE_CRASH, MOVE_EARTHQUAKE, MOVE_REST, MOVE_SLEEP_TALK},
         .heldItem = ITEM_LEFTOVERS,
@@ -9524,16 +9055,17 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [1152] = {
+    [1092] = {
         .species = SPECIES_STARAPTOR,
         .moves = {MOVE_BRAVE_BIRD, MOVE_CLOSE_COMBAT, MOVE_U_TURN, MOVE_QUICK_ATTACK},
         .heldItem = ITEM_CHOICE_BAND,
         .ability = ABILITY_RECKLESS,
+        .teraType = TYPE_NORMAL,
         .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1153] = {
+    [1093] = {
         .species = SPECIES_KOMALA,
         .moves = {MOVE_WOOD_HAMMER, MOVE_SUCKER_PUNCH, MOVE_EARTHQUAKE, MOVE_U_TURN},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -9542,7 +9074,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1154] = {
+    [1094] = {
         .species = SPECIES_DUDUNSPARCE,
         .moves = {MOVE_BODY_SLAM, MOVE_GLARE, MOVE_ROOST, MOVE_EARTHQUAKE},
         .heldItem = ITEM_LEFTOVERS,
@@ -9551,7 +9083,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CAREFUL,
         .ball = BALL_POKE
     },
-    [1155] = {
+    [1095] = {
         .species = SPECIES_SNORLAX,
         .moves = {MOVE_BODY_SLAM, MOVE_EARTHQUAKE, MOVE_REST, MOVE_CURSE},
         .heldItem = ITEM_CHESTO_BERRY,
@@ -9560,7 +9092,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1156] = {
+    [1096] = {
         .species = SPECIES_TROPIUS,
         .moves = {MOVE_DRAGON_DANCE, MOVE_LEAF_BLADE, MOVE_EARTHQUAKE, MOVE_AIR_SLASH},
         .heldItem = ITEM_LUM_BERRY,
@@ -9569,7 +9101,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1157] = {
+    [1097] = {
         .species = SPECIES_ALTARIA,
         .moves = {MOVE_DRAGON_DANCE, MOVE_OUTRAGE, MOVE_EARTHQUAKE, MOVE_ROOST},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9578,16 +9110,17 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1158] = {
+    [1098] = {
         .species = SPECIES_TOXTRICITY,
         .moves = {MOVE_OVERDRIVE, MOVE_BOOMBURST, MOVE_SLUDGE_BOMB, MOVE_SHADOW_BALL},
         .heldItem = ITEM_THROAT_SPRAY,
         .ability = ABILITY_PUNK_ROCK,
+        .teraType = TYPE_GHOST,
         .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1159] = {
+    [1099] = {
         .species = SPECIES_BANETTE,
         .moves = {MOVE_POLTERGEIST, MOVE_KNOCK_OFF, MOVE_SHADOW_SNEAK, MOVE_GUNK_SHOT},
         .heldItem = ITEM_LIFE_ORB,
@@ -9596,7 +9129,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1160] = {
+    [1100] = {
         .species = SPECIES_HOUNDSTONE,
         .moves = {MOVE_PHANTOM_FORCE, MOVE_BODY_PRESS, MOVE_PLAY_ROUGH, MOVE_WILL_O_WISP},
         .heldItem = ITEM_LEFTOVERS,
@@ -9605,7 +9138,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [1161] = {
+    [1101] = {
         .species = SPECIES_MIMIKYU,
         .moves = {MOVE_PLAY_ROUGH, MOVE_SHADOW_CLAW, MOVE_SHADOW_SNEAK, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9614,7 +9147,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_JOLLY,
         .ball = BALL_POKE
     },
-    [1162] = {
+    [1102] = {
         .species = SPECIES_SPIRITOMB,
         .moves = {MOVE_FOUL_PLAY, MOVE_WILL_O_WISP, MOVE_PAIN_SPLIT, MOVE_SHADOW_SNEAK},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -9623,7 +9156,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [1163] = {
+    [1103] = {
         .species = SPECIES_GHOLDENGO,
         .moves = {MOVE_MAKE_IT_RAIN, MOVE_SHADOW_BALL, MOVE_TRICK, MOVE_FOCUS_BLAST},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -9632,16 +9165,17 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1164] = {
+    [1104] = {
         .species = SPECIES_FLORGES,
         .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_SYNTHESIS},
         .heldItem = ITEM_LEFTOVERS,
         .ability = ABILITY_FLOWER_VEIL,
+        .teraType = TYPE_PSYCHIC,
         .ev = TRAINER_PARTY_EVS(252,0,6,0,0,252),
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [1165] = {
+    [1105] = {
         .species = SPECIES_ESPATHRA,
         .moves = {MOVE_PSYCHIC, MOVE_DAZZLING_GLEAM, MOVE_CALM_MIND, MOVE_ROOST},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9650,7 +9184,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1166] = {
+    [1106] = {
         .species = SPECIES_FARIGIRAF,
         .moves = {MOVE_PSYCHIC, MOVE_HYPER_VOICE, MOVE_SHADOW_BALL, MOVE_NASTY_PLOT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -9659,7 +9193,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1167] = {
+    [1107] = {
         .species = SPECIES_GARDEVOIR,
         .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_TRICK},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -9668,7 +9202,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1168] = {
+    [1108] = {
         .species = SPECIES_GALLADE,
         .moves = {MOVE_PSYCHO_CUT, MOVE_CLOSE_COMBAT, MOVE_LEAF_BLADE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -9677,7 +9211,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1169] = {
+    [1109] = {
         .species = SPECIES_MEOWSTIC,
         .moves = {MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_PSYSHOCK, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -9686,16 +9220,17 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1170] = {
+    [1110] = {
         .species = SPECIES_ALTARIA,
         .moves = {MOVE_ICE_BEAM, MOVE_DRAGON_PULSE, MOVE_ROOST, MOVE_COTTON_GUARD},
         .heldItem = ITEM_SITRUS_BERRY,
         .ability = ABILITY_NATURAL_CURE,
+        .teraType = TYPE_ICE,
         .ev = TRAINER_PARTY_EVS(252,0,0,0,252,6),
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1171] = {
+    [1111] = {
         .species = SPECIES_CETITAN,
         .moves = {MOVE_ICICLE_CRASH, MOVE_HEAVY_SLAM, MOVE_EARTHQUAKE, MOVE_ICE_SHARD},
         .heldItem = ITEM_CHOICE_BAND,
@@ -9704,7 +9239,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1172] = {
+    [1112] = {
         .species = SPECIES_BEARTIC,
         .moves = {MOVE_ICICLE_CRASH, MOVE_SUPERPOWER, MOVE_AQUA_JET, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -9713,7 +9248,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1173] = {
+    [1113] = {
         .species = SPECIES_FROSMOTH,
         .moves = {MOVE_QUIVER_DANCE, MOVE_ICE_BEAM, MOVE_BUG_BUZZ, MOVE_GIGA_DRAIN},
         .heldItem = ITEM_HEAVY_DUTY_BOOTS,
@@ -9722,7 +9257,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_TIMID,
         .ball = BALL_POKE
     },
-    [1174] = {
+    [1114] = {
         .species = SPECIES_BAXCALIBUR,
         .moves = {MOVE_ICICLE_SPEAR, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_ICE_SHARD},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9731,7 +9266,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1175] = {
+    [1115] = {
         .species = SPECIES_GLACEON,
         .moves = {MOVE_ICE_BEAM, MOVE_BLIZZARD, MOVE_SHADOW_BALL, MOVE_WATER_PULSE},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -9740,7 +9275,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1176] = {
+    [1116] = {
         .species = SPECIES_PIDGEOT,
         .moves = {MOVE_BRAVE_BIRD, MOVE_RETURN, MOVE_U_TURN, MOVE_QUICK_ATTACK},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -9748,7 +9283,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1177] = {
+    [1117] = {
         .species = SPECIES_ALAKAZAM,
         .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST, MOVE_DAZZLING_GLEAM},
         .heldItem = ITEM_LIFE_ORB,
@@ -9756,7 +9291,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1178] = {
+    [1118] = {
         .species = SPECIES_RHYPERIOR,
         .moves = {MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_MEGAHORN, MOVE_ROCK_POLISH},
         .heldItem = ITEM_WEAKNESS_POLICY,
@@ -9764,7 +9299,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1179] = {
+    [1119] = {
         .species = SPECIES_GYARADOS,
         .moves = {MOVE_WATERFALL, MOVE_ICE_FANG, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_LEFTOVERS,
@@ -9772,7 +9307,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1180] = {
+    [1120] = {
         .species = SPECIES_EXEGGUTOR,
         .moves = {MOVE_ENERGY_BALL, MOVE_PSYCHIC, MOVE_SLEEP_POWDER, MOVE_LEECH_SEED},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -9780,7 +9315,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1181] = {
+    [1121] = {
         .species = SPECIES_TYRANITAR,
         .moves = {MOVE_STONE_EDGE, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_CHOPLE_BERRY,
@@ -9788,7 +9323,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1182] = {
+    [1122] = {
         .species = SPECIES_DRAGONITE,
         .moves = {MOVE_OUTRAGE, MOVE_EXTREME_SPEED, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_LUM_BERRY,
@@ -9796,7 +9331,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1183] = {
+    [1123] = {
         .species = SPECIES_GYARADOS,
         .moves = {MOVE_WATERFALL, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_LEFTOVERS,
@@ -9804,7 +9339,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1184] = {
+    [1124] = {
         .species = SPECIES_AERODACTYL,
         .moves = {MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_AQUA_TAIL, MOVE_STEALTH_ROCK},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9812,7 +9347,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1185] = {
+    [1125] = {
         .species = SPECIES_CHARIZARD,
         .moves = {MOVE_FIRE_BLAST, MOVE_AIR_SLASH, MOVE_DRAGON_PULSE, MOVE_FOCUS_BLAST},
         .heldItem = ITEM_LIFE_ORB,
@@ -9820,7 +9355,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1186] = {
+    [1126] = {
         .species = SPECIES_KINGDRA,
         .moves = {MOVE_HYDRO_PUMP, MOVE_DRACO_METEOR, MOVE_ICE_BEAM, MOVE_DRAGON_PULSE},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -9828,7 +9363,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1187] = {
+    [1127] = {
         .species = SPECIES_SALAMENCE,
         .moves = {MOVE_DRACO_METEOR, MOVE_FLAMETHROWER, MOVE_HYDRO_PUMP, MOVE_ROOST},
         .heldItem = ITEM_WHITE_HERB,
@@ -9836,7 +9371,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1188] = {
+    [1128] = {
         .species = SPECIES_PIKACHU,
         .moves = {MOVE_VOLT_TACKLE, MOVE_IRON_TAIL, MOVE_QUICK_ATTACK, MOVE_KNOCK_OFF},
         .heldItem = ITEM_LIGHT_BALL,
@@ -9844,7 +9379,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1189] = {
+    [1129] = {
         .species = SPECIES_ESPEON,
         .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_DAZZLING_GLEAM, MOVE_CALM_MIND},
         .heldItem = ITEM_LIFE_ORB,
@@ -9852,7 +9387,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1190] = {
+    [1130] = {
         .species = SPECIES_SNORLAX,
         .moves = {MOVE_BODY_SLAM, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_CURSE},
         .heldItem = ITEM_LEFTOVERS,
@@ -9860,7 +9395,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1191] = {
+    [1131] = {
         .species = SPECIES_VENUSAUR,
         .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SLEEP_POWDER, MOVE_SYNTHESIS},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -9868,7 +9403,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1192] = {
+    [1132] = {
         .species = SPECIES_CHARIZARD,
         .moves = {MOVE_FLAMETHROWER, MOVE_AIR_SLASH, MOVE_DRAGON_PULSE, MOVE_SOLAR_BEAM},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -9876,7 +9411,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1193] = {
+    [1133] = {
         .species = SPECIES_BLASTOISE,
         .moves = {MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_AURA_SPHERE, MOVE_SHELL_SMASH},
         .heldItem = ITEM_WHITE_HERB,
@@ -9884,7 +9419,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1194] = {
+    [1134] = {
         .species = SPECIES_MILOTIC,
         .moves = {MOVE_SCALD, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_TOXIC},
         .heldItem = ITEM_LEFTOVERS,
@@ -9892,7 +9427,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1195] = {
+    [1135] = {
         .species = SPECIES_GYARADOS,
         .moves = {MOVE_WATERFALL, MOVE_ICE_FANG, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_LUM_BERRY,
@@ -9900,7 +9435,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1196] = {
+    [1136] = {
         .species = SPECIES_LUDICOLO,
         .moves = {MOVE_HYDRO_PUMP, MOVE_GIGA_DRAIN, MOVE_ICE_BEAM, MOVE_RAIN_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -9908,7 +9443,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1197] = {
+    [1137] = {
         .species = SPECIES_TENTACRUEL,
         .moves = {MOVE_SCALD, MOVE_SLUDGE_BOMB, MOVE_TOXIC_SPIKES, MOVE_RAPID_SPIN},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -9916,7 +9451,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [1198] = {
+    [1138] = {
         .species = SPECIES_WHISCASH,
         .moves = {MOVE_WATERFALL, MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -9924,7 +9459,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1199] = {
+    [1139] = {
         .species = SPECIES_WAILORD,
         .moves = {MOVE_WATER_SPOUT, MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_BLIZZARD},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -9932,7 +9467,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1200] = {
+    [1140] = {
         .species = SPECIES_METAGROSS,
         .moves = {MOVE_METEOR_MASH, MOVE_ZEN_HEADBUTT, MOVE_EARTHQUAKE, MOVE_BULLET_PUNCH},
         .heldItem = ITEM_LIFE_ORB,
@@ -9940,7 +9475,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1201] = {
+    [1141] = {
         .species = SPECIES_SKARMORY,
         .moves = {MOVE_BRAVE_BIRD, MOVE_SPIKES, MOVE_ROOST, MOVE_WHIRLWIND},
         .heldItem = ITEM_LEFTOVERS,
@@ -9948,7 +9483,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_IMPISH,
         .ball = BALL_POKE
     },
-    [1202] = {
+    [1142] = {
         .species = SPECIES_CLAYDOL,
         .moves = {MOVE_EARTH_POWER, MOVE_PSYCHIC, MOVE_STEALTH_ROCK, MOVE_ICE_BEAM},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -9956,7 +9491,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1203] = {
+    [1143] = {
         .species = SPECIES_AGGRON,
         .moves = {MOVE_HEAD_SMASH, MOVE_IRON_HEAD, MOVE_EARTHQUAKE, MOVE_AQUA_TAIL},
         .heldItem = ITEM_CHOICE_BAND,
@@ -9964,7 +9499,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1204] = {
+    [1144] = {
         .species = SPECIES_CRADILY,
         .moves = {MOVE_GIGA_DRAIN, MOVE_ROCK_SLIDE, MOVE_RECOVER, MOVE_TOXIC},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -9972,7 +9507,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CAREFUL,
         .ball = BALL_POKE
     },
-    [1205] = {
+    [1145] = {
         .species = SPECIES_ARMALDO,
         .moves = {MOVE_X_SCISSOR, MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_FOCUS_SASH,
@@ -9980,7 +9515,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1206] = {
+    [1146] = {
         .species = SPECIES_GARCHOMP,
         .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -9988,7 +9523,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1207] = {
+    [1147] = {
         .species = SPECIES_SPIRITOMB,
         .moves = {MOVE_SHADOW_BALL, MOVE_DARK_PULSE, MOVE_CALM_MIND, MOVE_PAIN_SPLIT},
         .heldItem = ITEM_LEFTOVERS,
@@ -9996,7 +9531,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_CALM,
         .ball = BALL_POKE
     },
-    [1208] = {
+    [1148] = {
         .species = SPECIES_MILOTIC,
         .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_MIRROR_COAT},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -10004,7 +9539,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1209] = {
+    [1149] = {
         .species = SPECIES_LUCARIO,
         .moves = {MOVE_AURA_SPHERE, MOVE_FLASH_CANNON, MOVE_DARK_PULSE, MOVE_NASTY_PLOT},
         .heldItem = ITEM_FOCUS_SASH,
@@ -10012,7 +9547,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1210] = {
+    [1150] = {
         .species = SPECIES_GASTRODON,
         .moves = {MOVE_MUDDY_WATER, MOVE_EARTH_POWER, MOVE_SLUDGE_BOMB, MOVE_RECOVER},
         .heldItem = ITEM_RINDO_BERRY,
@@ -10020,7 +9555,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1211] = {
+    [1151] = {
         .species = SPECIES_TOGEKISS,
         .moves = {MOVE_AIR_SLASH, MOVE_DAZZLING_GLEAM, MOVE_AURA_SPHERE, MOVE_FLAMETHROWER},
         .heldItem = ITEM_EXPERT_BELT,
@@ -10028,7 +9563,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1212] = {
+    [1152] = {
         .species = SPECIES_GARDEVOIR,
         .moves = {MOVE_MOONBLAST, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_SHADOW_BALL},
         .heldItem = ITEM_CHOICE_SPECS,
@@ -10036,7 +9571,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1213] = {
+    [1153] = {
         .species = SPECIES_HAWLUCHA,
         .moves = {MOVE_ACROBATICS, MOVE_HIGH_JUMP_KICK, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE},
         .heldItem = ITEM_FLYING_GEM,
@@ -10044,7 +9579,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1214] = {
+    [1154] = {
         .species = SPECIES_TYRANTRUM,
         .moves = {MOVE_HEAD_SMASH, MOVE_OUTRAGE, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_LIFE_ORB,
@@ -10052,7 +9587,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1215] = {
+    [1155] = {
         .species = SPECIES_AURORUS,
         .moves = {MOVE_BLIZZARD, MOVE_FREEZE_DRY, MOVE_ANCIENT_POWER, MOVE_THUNDER_WAVE},
         .heldItem = ITEM_SITRUS_BERRY,
@@ -10060,7 +9595,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1216] = {
+    [1156] = {
         .species = SPECIES_GOODRA,
         .moves = {MOVE_DRAGON_PULSE, MOVE_SLUDGE_BOMB, MOVE_FIRE_BLAST, MOVE_THUNDERBOLT},
         .heldItem = ITEM_LEFTOVERS,
@@ -10068,7 +9603,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1217] = {
+    [1157] = {
         .species = SPECIES_GOURGEIST,
         .moves = {MOVE_PHANTOM_FORCE, MOVE_SEED_BOMB, MOVE_ROCK_SLIDE, MOVE_WILL_O_WISP},
         .heldItem = ITEM_ROCKY_HELMET,
@@ -10076,7 +9611,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1218] = {
+    [1158] = {
         .species = SPECIES_HAXORUS,
         .moves = {MOVE_DUAL_CHOP, MOVE_EARTHQUAKE, MOVE_SWORDS_DANCE, MOVE_POISON_JAB},
         .heldItem = ITEM_LIFE_ORB,
@@ -10084,7 +9619,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1219] = {
+    [1159] = {
         .species = SPECIES_DRAGONITE,
         .moves = {MOVE_OUTRAGE, MOVE_EXTREME_SPEED, MOVE_FIRE_PUNCH, MOVE_DRAGON_DANCE},
         .heldItem = ITEM_WEAKNESS_POLICY,
@@ -10092,7 +9627,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1220] = {
+    [1160] = {
         .species = SPECIES_SALAMENCE,
         .moves = {MOVE_OUTRAGE, MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_CRUNCH},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -10100,7 +9635,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1221] = {
+    [1161] = {
         .species = SPECIES_LAPRAS,
         .moves = {MOVE_ICE_BEAM, MOVE_SURF, MOVE_THUNDERBOLT, MOVE_PERISH_SONG},
         .heldItem = ITEM_LEFTOVERS,
@@ -10108,7 +9643,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1222] = {
+    [1162] = {
         .species = SPECIES_HYDREIGON,
         .moves = {MOVE_DRAGON_PULSE, MOVE_DARK_PULSE, MOVE_FLAMETHROWER, MOVE_EARTH_POWER},
         .heldItem = ITEM_EXPERT_BELT,
@@ -10116,7 +9651,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1223] = {
+    [1163] = {
         .species = SPECIES_ARCHEOPS,
         .moves = {MOVE_ACROBATICS, MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW},
         .heldItem = ITEM_FOCUS_SASH,
@@ -10124,7 +9659,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
-    [1224] = {
+    [1164] = {
         .species = SPECIES_MR_RIME,
         .moves = {MOVE_FREEZE_DRY, MOVE_PSYCHIC, MOVE_REFLECT, MOVE_LIGHT_SCREEN},
         .heldItem = ITEM_LIGHT_CLAY,
@@ -10132,7 +9667,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1225] = {
+    [1165] = {
         .species = SPECIES_INTELEON,
         .moves = {MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_DARK_PULSE, MOVE_U_TURN},
         .heldItem = ITEM_CHOICE_SCARF,
@@ -10140,7 +9675,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1226] = {
+    [1166] = {
         .species = SPECIES_DURALUDON,
         .moves = {MOVE_DRACO_METEOR, MOVE_FLASH_CANNON, MOVE_THUNDERBOLT, MOVE_BODY_PRESS},
         .heldItem = ITEM_ASSAULT_VEST,
@@ -10148,7 +9683,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1227] = {
+    [1167] = {
         .species = SPECIES_WEEZING_GALAR,
         .moves = {MOVE_STRANGE_STEAM, MOVE_SLUDGE_BOMB, MOVE_WILL_O_WISP, MOVE_DEFOG},
         .heldItem = ITEM_BLACK_SLUDGE,
@@ -10156,7 +9691,7 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
-    [1228] = {
+    [1168] = {
         .species = SPECIES_TOXTRICITY,
         .moves = {MOVE_OVERDRIVE, MOVE_SLUDGE_BOMB, MOVE_BOOMBURST, MOVE_VOLT_SWITCH},
         .heldItem = ITEM_THROAT_SPRAY,
@@ -10164,13 +9699,68 @@ const struct TrainerMon gSEPwtMons[] =
         .nature = NATURE_MODEST,
         .ball = BALL_POKE
     },
-    [1229] = {
+    [1169] = {
         .species = SPECIES_CHARIZARD,
         .moves = {MOVE_FIRE_BLAST, MOVE_HURRICANE, MOVE_SOLAR_BEAM, MOVE_FOCUS_BLAST},
         .heldItem = ITEM_HEAVY_DUTY_BOOTS,
         .gigantamaxFactor = TRUE,
         .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
         .nature = NATURE_MODEST,
+        .ball = BALL_POKE
+    },
+    [1170] = {
+        .species = SPECIES_KINGAMBIT,
+        .moves = {MOVE_KOWTOW_CLEAVE, MOVE_IRON_HEAD, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE},
+        .heldItem = ITEM_BLACK_GLASSES,
+        .ability = ABILITY_SUPREME_OVERLORD,
+        .teraType = TYPE_DARK,
+        .ev = TRAINER_PARTY_EVS(252,252,0,0,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [1171] = {
+        .species = SPECIES_GLIMMORA,
+        .moves = {MOVE_POWER_GEM, MOVE_SLUDGE_WAVE, MOVE_EARTH_POWER, MOVE_SPIKES},
+        .heldItem = ITEM_FOCUS_SASH,
+        .ability = ABILITY_TOXIC_DEBRIS,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_TIMID,
+        .ball = BALL_POKE
+    },
+    [1172] = {
+        .species = SPECIES_GARGANACL,
+        .moves = {MOVE_SALT_CURE, MOVE_RECOVER, MOVE_PROTECT, MOVE_BODY_PRESS},
+        .heldItem = ITEM_LEFTOVERS,
+        .ability = ABILITY_PURIFYING_SALT,
+        .ev = TRAINER_PARTY_EVS(252,0,6,0,0,252),
+        .nature = NATURE_CAREFUL,
+        .ball = BALL_POKE
+    },
+    [1173] = {
+        .species = SPECIES_ESPATHRA,
+        .moves = {MOVE_PSYCHIC, MOVE_DAZZLING_GLEAM, MOVE_CALM_MIND, MOVE_ROOST},
+        .heldItem = ITEM_HEAVY_DUTY_BOOTS,
+        .ability = ABILITY_SPEED_BOOST,
+        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
+        .nature = NATURE_TIMID,
+        .ball = BALL_POKE
+    },
+    [1174] = {
+        .species = SPECIES_VELUZA,
+        .moves = {MOVE_AQUA_JET, MOVE_PSYCHO_CUT, MOVE_NIGHT_SLASH, MOVE_LIQUIDATION},
+        .heldItem = ITEM_CHOICE_BAND,
+        .ability = ABILITY_SHARPNESS,
+        .ev = TRAINER_PARTY_EVS(0,252,0,252,0,6),
+        .nature = NATURE_ADAMANT,
+        .ball = BALL_POKE
+    },
+    [1175] = {
+        .species = SPECIES_GOGOAT,
+        .moves = {MOVE_HORN_LEECH, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_ZEN_HEADBUTT},
+        .heldItem = ITEM_ASSAULT_VEST,
+        .ability = ABILITY_SAP_SIPPER,
+        .ev = TRAINER_PARTY_EVS(252,252,0,0,0,6),
+        .nature = NATURE_ADAMANT,
         .ball = BALL_POKE
     },
 };
@@ -10704,7 +10294,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){390, 391, 392, 393, 394, 395, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_KT_MARY] = {
         .facilityClass = FACILITY_CLASS_SE_KT_MARY,
@@ -10712,7 +10302,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){396, 397, 398, 399, 400, 401, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_JT_ZUKI] = {
         .facilityClass = FACILITY_CLASS_SE_JT_ZUKI,
@@ -10720,7 +10310,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){402, 403, 404, 405, 406, 407, 0xFFFF}
+        .monSet = (const u16[]){390, 391, 392, 393, 394, 395, 0xFFFF}
     },
     [SE_PWT_TRAINER_JT_GAVEN] = {
         .facilityClass = FACILITY_CLASS_SE_JT_GAVEN,
@@ -10728,7 +10318,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){408, 409, 410, 411, 412, 413, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_JT_BETH] = {
         .facilityClass = FACILITY_CLASS_SE_JT_BETH,
@@ -10736,7 +10326,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){414, 415, 416, 417, 418, 419, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_HT_ALBERT] = {
         .facilityClass = FACILITY_CLASS_SE_HT_ALBERT,
@@ -10744,7 +10334,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){420, 421, 422, 423, 424, 425, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_HT_JESSICA] = {
         .facilityClass = FACILITY_CLASS_SE_HT_JESSICA,
@@ -10752,7 +10342,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){426, 427, 428, 429, 430, 431, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_ST_ALLEN] = {
         .facilityClass = FACILITY_CLASS_SE_ST_ALLEN,
@@ -10760,7 +10350,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){432, 433, 434, 435, 436, 437, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_ST_LAURA] = {
         .facilityClass = FACILITY_CLASS_SE_ST_LAURA,
@@ -10768,7 +10358,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){438, 439, 440, 441, 442, 443, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_ST_KELSEY] = {
         .facilityClass = FACILITY_CLASS_SE_ST_KELSEY,
@@ -10776,7 +10366,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){444, 445, 446, 447, 448, 449, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_EMMA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_EMMA,
@@ -10784,7 +10374,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){450, 451, 452, 453, 454, 455, 0xFFFF}
+        .monSet = (const u16[]){396, 397, 398, 399, 400, 401, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_XT_LUCAS,
@@ -10792,7 +10382,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){456, 457, 458, 459, 460, 461, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_SERENA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SERENA,
@@ -10800,7 +10390,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){462, 463, 464, 465, 466, 467, 0xFFFF}
+        .monSet = (const u16[]){402, 403, 404, 405, 406, 407, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_CALEM] = {
         .facilityClass = FACILITY_CLASS_SE_XT_CALEM,
@@ -10808,7 +10398,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){468, 469, 470, 471, 472, 473, 0xFFFF}
+        .monSet = (const u16[]){408, 409, 410, 411, 412, 413, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_SINA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SINA,
@@ -10816,7 +10406,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){474, 475, 476, 477, 478, 479, 0xFFFF}
+        .monSet = (const u16[]){414, 415, 416, 417, 418, 419, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_MIETTE] = {
         .facilityClass = FACILITY_CLASS_SE_XT_MIETTE,
@@ -10824,7 +10414,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){480, 481, 482, 483, 484, 485, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_LEAF] = {
         .facilityClass = FACILITY_CLASS_SE_LEAF,
@@ -10832,7 +10422,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){486, 487, 488, 489, 490, 491, 0xFFFF}
+        .monSet = (const u16[]){420, 421, 422, 423, 424, 425, 0xFFFF}
     },
     [SE_PWT_TRAINER_GOLD] = {
         .facilityClass = FACILITY_CLASS_SE_GOLD,
@@ -10840,7 +10430,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){492, 493, 494, 495, 496, 497, 0xFFFF}
+        .monSet = (const u16[]){426, 427, 428, 429, 430, 431, 0xFFFF}
     },
     [SE_PWT_TRAINER_KRIS] = {
         .facilityClass = FACILITY_CLASS_SE_KRIS,
@@ -10848,7 +10438,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){498, 499, 500, 501, 502, 503, 0xFFFF}
+        .monSet = (const u16[]){432, 433, 434, 435, 436, 437, 0xFFFF}
     },
     [SE_PWT_TRAINER_SILVER] = {
         .facilityClass = FACILITY_CLASS_SE_SILVER,
@@ -10856,7 +10446,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){504, 505, 506, 507, 508, 509, 0xFFFF}
+        .monSet = (const u16[]){438, 439, 440, 441, 442, 443, 0xFFFF}
     },
     [SE_PWT_TRAINER_MAY] = {
         .facilityClass = FACILITY_CLASS_SE_MAY,
@@ -10864,7 +10454,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){510, 511, 512, 513, 514, 515, 0xFFFF}
+        .monSet = (const u16[]){444, 445, 446, 447, 448, 449, 0xFFFF}
     },
     [SE_PWT_TRAINER_BRENDAN] = {
         .facilityClass = FACILITY_CLASS_SE_BRENDAN,
@@ -10872,7 +10462,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){516, 517, 518, 519, 520, 521, 0xFFFF}
+        .monSet = (const u16[]){450, 451, 452, 453, 454, 455, 0xFFFF}
     },
     [SE_PWT_TRAINER_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_LUCAS,
@@ -10880,7 +10470,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){522, 523, 524, 525, 526, 527, 0xFFFF}
+        .monSet = (const u16[]){456, 457, 458, 459, 460, 461, 0xFFFF}
     },
     [SE_PWT_TRAINER_DAWN] = {
         .facilityClass = FACILITY_CLASS_SE_DAWN,
@@ -10888,7 +10478,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){528, 529, 530, 531, 532, 533, 0xFFFF}
+        .monSet = (const u16[]){462, 463, 464, 465, 466, 467, 0xFFFF}
     },
     [SE_PWT_TRAINER_BARRY] = {
         .facilityClass = FACILITY_CLASS_SE_BARRY,
@@ -10896,7 +10486,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){534, 535, 536, 537, 538, 539, 0xFFFF}
+        .monSet = (const u16[]){468, 469, 470, 471, 472, 473, 0xFFFF}
     },
     [SE_PWT_TRAINER_LEON] = {
         .facilityClass = FACILITY_CLASS_SE_LEON,
@@ -10904,7 +10494,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){540, 541, 542, 543, 544, 545, 0xFFFF}
+        .monSet = (const u16[]){474, 475, 476, 477, 478, 479, 0xFFFF}
     },
     [SE_PWT_TRAINER_HOP] = {
         .facilityClass = FACILITY_CLASS_SE_HOP,
@@ -10912,7 +10502,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){546, 547, 548, 549, 550, 551, 0xFFFF}
+        .monSet = (const u16[]){480, 481, 482, 483, 484, 485, 0xFFFF}
     },
     [SE_PWT_TRAINER_HAU] = {
         .facilityClass = FACILITY_CLASS_SE_HAU,
@@ -10920,7 +10510,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){552, 553, 554, 555, 556, 557, 0xFFFF}
+        .monSet = (const u16[]){486, 487, 488, 489, 490, 491, 0xFFFF}
     },
     [SE_PWT_TRAINER_MALLOW] = {
         .facilityClass = FACILITY_CLASS_SE_MALLOW,
@@ -10928,7 +10518,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){558, 559, 560, 561, 562, 563, 0xFFFF}
+        .monSet = (const u16[]){492, 493, 494, 495, 496, 497, 0xFFFF}
     },
     [SE_PWT_TRAINER_LANA] = {
         .facilityClass = FACILITY_CLASS_SE_LANA,
@@ -10936,7 +10526,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){564, 565, 566, 567, 568, 569, 0xFFFF}
+        .monSet = (const u16[]){498, 499, 500, 501, 502, 503, 0xFFFF}
     },
     [SE_PWT_TRAINER_OLIVIA] = {
         .facilityClass = FACILITY_CLASS_SE_OLIVIA,
@@ -10944,7 +10534,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){570, 571, 572, 573, 574, 575, 0xFFFF}
+        .monSet = (const u16[]){504, 505, 506, 507, 508, 509, 0xFFFF}
     },
     [SE_PWT_TRAINER_MINA] = {
         .facilityClass = FACILITY_CLASS_SE_MINA,
@@ -10952,7 +10542,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){576, 577, 578, 579, 580, 581, 0xFFFF}
+        .monSet = (const u16[]){510, 511, 512, 513, 514, 515, 0xFFFF}
     },
     [SE_PWT_TRAINER_GLADION] = {
         .facilityClass = FACILITY_CLASS_SE_GLADION,
@@ -10960,7 +10550,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){582, 583, 584, 585, 586, 587, 0xFFFF}
+        .monSet = (const u16[]){516, 517, 518, 519, 520, 521, 0xFFFF}
     },
     [SE_PWT_TRAINER_ILIMA] = {
         .facilityClass = FACILITY_CLASS_SE_ILIMA,
@@ -10968,7 +10558,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_NORMAL, EC_WORD_TYPE, EC_WORD_STRATEGY, EC_WORD_IS, EC_WORD_PERFECT},
         .speechWin = {EC_WORD_THAT_WAS, EC_WORD_A, EC_WORD_PERFECT, EC_WORD_TEST, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_A, EC_WORD_SKILLED, EC_WORD_TRAINER, EC_WORD_EXCL},
-        .monSet = (const u16[]){588, 589, 590, 591, 592, 593, 0xFFFF}
+        .monSet = (const u16[]){522, 523, 524, 525, 526, 527, 0xFFFF}
     },
     [SE_PWT_TRAINER_KIAWE] = {
         .facilityClass = FACILITY_CLASS_SE_KIAWE,
@@ -10976,7 +10566,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FIERY, EC_WORD_DANCE, EC_WORD_IS, EC_WORD_READY, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THE, EC_WORD_FLAME, EC_WORD_IN, EC_WORD_MY, EC_WORD_HEART, EC_WORD_EXCL},
         .speechLose = {EC_WORD_YOUR, EC_WORD_SPIRIT, EC_WORD_IS, EC_WORD_HOT, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){594, 595, 596, 597, 598, 599, 0xFFFF}
+        .monSet = (const u16[]){528, 529, 530, 531, 532, 533, 0xFFFF}
     },
     [SE_PWT_TRAINER_SOPHOCLES] = {
         .facilityClass = FACILITY_CLASS_SE_SOPHOCLES,
@@ -10984,7 +10574,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_MACHINE, EC_WORD_IS, EC_WORD_A, EC_WORD_GENIUS, EC_WORD_EXCL},
         .speechWin = {EC_WORD_JUST, EC_WORD_AS, EC_WORD_MY, EC_WORD_SYSTEM, EC_WORD_SAID, EC_WORD_EXCL},
         .speechLose = {EC_WORD_MY, EC_WORD_SYSTEM, EC_WORD_HAS, EC_WORD_A, EC_WORD_MISTAKE, EC_WORD_ELLIPSIS},
-        .monSet = (const u16[]){600, 601, 602, 603, 604, 605, 0xFFFF}
+        .monSet = (const u16[]){534, 535, 536, 537, 538, 539, 0xFFFF}
     },
     [SE_PWT_TRAINER_MOLAYNE] = {
         .facilityClass = FACILITY_CLASS_SE_MOLAYNE,
@@ -10992,7 +10582,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_STEEL, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_ROCK_SOLID, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_A, EC_WORD_SIMPLE, EC_WORD_STRATEGY, EC_WORD_WORKS, EC_WORD_WELL, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_STRONG, EC_WORD_EXCL, EC_WORD_CONGRATS, EC_WORD_EXCL},
-        .monSet = (const u16[]){606, 607, 608, 609, 610, 611, 0xFFFF}
+        .monSet = (const u16[]){540, 541, 542, 543, 544, 545, 0xFFFF}
     },
     [SE_PWT_TRAINER_KAHILI] = {
         .facilityClass = FACILITY_CLASS_SE_KAHILI,
@@ -11000,7 +10590,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FLYING, EC_WORD_POKEMON, EC_WORD_AIM, EC_WORD_HIGH, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_A, EC_WORD_PERFECT, EC_WORD_HIT, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_NICE, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_WON, EC_WORD_THIS, EC_WORD_MATCH},
-        .monSet = (const u16[]){612, 613, 614, 615, 616, 617, 0xFFFF}
+        .monSet = (const u16[]){546, 547, 548, 549, 550, 551, 0xFFFF}
     },
     [SE_PWT_TRAINER_MILO] = {
         .facilityClass = FACILITY_CLASS_SE_MILO,
@@ -11008,7 +10598,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_LET_S, EC_WORD_ENJOY, EC_WORD_A, EC_WORD_NICE, EC_WORD_GRASS, EC_WORD_BATTLE},
         .speechWin = {EC_WORD_MY, EC_WORD_GRASS, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_HEALTHY, EC_WORD_EXCL},
         .speechLose = {EC_WORD_YOU, EC_WORD_REALLY, EC_WORD_ARE, EC_WORD_STRONG, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){618, 619, 620, 621, 622, 623, 0xFFFF}
+        .monSet = (const u16[]){552, 553, 554, 555, 556, 557, 0xFFFF}
     },
     [SE_PWT_TRAINER_NESSA] = {
         .facilityClass = FACILITY_CLASS_SE_NESSA,
@@ -11016,7 +10606,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_WATER, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_READY, EC_WORD_EXCL},
         .speechWin = {EC_WORD_YOU, EC_WORD_SINK, EC_WORD_IN, EC_WORD_DEEP, EC_WORD_WATER, EC_WORD_EXCL},
         .speechLose = {EC_WORD_WOW, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_WERE, EC_WORD_FABULOUS, EC_WORD_EXCL},
-        .monSet = (const u16[]){624, 625, 626, 627, 628, 629, 0xFFFF}
+        .monSet = (const u16[]){558, 559, 560, 561, 562, 563, 0xFFFF}
     },
     [SE_PWT_TRAINER_KABU] = {
         .facilityClass = FACILITY_CLASS_SE_KABU,
@@ -11024,7 +10614,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FIERY, EC_WORD_SPIRIT, EC_WORD_IS, EC_WORD_HOT, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THAT_WAS, EC_WORD_A, EC_WORD_HOT, EC_WORD_MATCH, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_GUTS, EC_WORD_ARE, EC_WORD_EXCELLENT, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){630, 631, 632, 633, 634, 635, 0xFFFF}
+        .monSet = (const u16[]){564, 565, 566, 567, 568, 569, 0xFFFF}
     },
     [SE_PWT_TRAINER_BEA] = {
         .facilityClass = FACILITY_CLASS_SE_BEA,
@@ -11032,7 +10622,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_WILL, EC_WORD_FIGHT, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_MY, EC_WORD_TRAINS, EC_WORD_WERE, EC_WORD_PERFECT, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_NEED, EC_WORD_TO, EC_WORD_TRAIN, EC_WORD_MORE},
-        .monSet = (const u16[]){636, 637, 638, 639, 640, 641, 0xFFFF}
+        .monSet = (const u16[]){570, 571, 572, 573, 574, 575, 0xFFFF}
     },
     [SE_PWT_TRAINER_ALLISTER] = {
         .facilityClass = FACILITY_CLASS_SE_ALLISTER,
@@ -11040,7 +10630,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_ELLIPSIS, EC_WORD_MY, EC_WORD_GHOST, EC_WORD_FRIEND, EC_WORD_IS, EC_WORD_HERE},
         .speechWin = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_DID, EC_WORD_IT, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_ELLIPSIS, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_SCARY, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){642, 643, 644, 645, 646, 647, 0xFFFF}
+        .monSet = (const u16[]){576, 577, 578, 579, 580, 581, 0xFFFF}
     },
     [SE_PWT_TRAINER_OPAL] = {
         .facilityClass = FACILITY_CLASS_SE_OPAL,
@@ -11048,7 +10638,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_LET_S, EC_WORD_SEE, EC_WORD_YOUR, EC_WORD_CUTENESS, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_TOO, EC_WORD_WEAK, EC_WORD_EXCL, EC_WORD_NOT, EC_WORD_CUTE, EC_WORD_ENOUGH},
         .speechLose = {EC_WORD_HOHOHO, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_QUITE, EC_WORD_PRETTY},
-        .monSet = (const u16[]){648, 649, 650, 651, 652, 653, 0xFFFF}
+        .monSet = (const u16[]){582, 583, 584, 585, 586, 587, 0xFFFF}
     },
     [SE_PWT_TRAINER_BEDE] = {
         .facilityClass = FACILITY_CLASS_SE_BEDE,
@@ -11056,7 +10646,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_I, EC_WORD_AM, EC_WORD_THE, EC_WORD_BEST, EC_WORD_LEADER, EC_WORD_EXCL},
         .speechWin = {EC_WORD_HUMPH, EC_WORD_EXCL, EC_WORD_AS, EC_WORD_I, EC_WORD_SAID, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_TCH, EC_WORD_ELLIPSIS, EC_WORD_THIS, EC_WORD_ISN_T, EC_WORD_OVER, EC_WORD_EXCL},
-        .monSet = (const u16[]){654, 655, 656, 657, 658, 659, 0xFFFF}
+        .monSet = (const u16[]){588, 589, 590, 591, 592, 593, 0xFFFF}
     },
     [SE_PWT_TRAINER_GORDIE] = {
         .facilityClass = FACILITY_CLASS_SE_GORDIE,
@@ -11064,7 +10654,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_ROCK, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_TOUGH, EC_WORD_EXCL},
         .speechWin = {EC_WORD_ROCK_SOLID, EC_WORD_AS, EC_WORD_ALWAYS, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_THAT_WAS, EC_WORD_COOL, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_WIN, EC_WORD_EXCL},
-        .monSet = (const u16[]){660, 661, 662, 663, 664, 665, 0xFFFF}
+        .monSet = (const u16[]){594, 595, 596, 597, 598, 599, 0xFFFF}
     },
     [SE_PWT_TRAINER_MELONY] = {
         .facilityClass = FACILITY_CLASS_SE_MELONY,
@@ -11072,7 +10662,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_ICE, EC_WORD_TYPE, EC_WORD_IS, EC_WORD_COLD, EC_WORD_EXCL},
         .speechWin = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_TOO, EC_WORD_COLD, EC_WORD_QUES, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_MY, EC_WORD_MY, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_HOT},
-        .monSet = (const u16[]){666, 667, 668, 669, 670, 671, 0xFFFF}
+        .monSet = (const u16[]){600, 601, 602, 603, 604, 605, 0xFFFF}
     },
     [SE_PWT_TRAINER_PIERS] = {
         .facilityClass = FACILITY_CLASS_SE_PIERS,
@@ -11080,7 +10670,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_LET_S, EC_WORD_MAKE, EC_WORD_SOME, EC_WORD_NOISY, EC_WORD_MUSIC, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THAT_S, EC_WORD_MY, EC_WORD_SONG, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_ELLIPSIS, EC_WORD_YOUR, EC_WORD_SONG, EC_WORD_WAS, EC_WORD_NOISY, EC_WORD_ELLIPSIS},
-        .monSet = (const u16[]){672, 673, 674, 675, 676, 677, 0xFFFF}
+        .monSet = (const u16[]){606, 607, 608, 609, 610, 611, 0xFFFF}
     },
     [SE_PWT_TRAINER_MARNIE] = {
         .facilityClass = FACILITY_CLASS_SE_MARNIE,
@@ -11088,7 +10678,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FRIEND, EC_WORD_IS, EC_WORD_WITH, EC_WORD_ME, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THAT_S, EC_WORD_HOW, EC_WORD_I, EC_WORD_WIN, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_REALLY, EC_WORD_STRONG, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){678, 679, 680, 681, 682, 683, 0xFFFF}
+        .monSet = (const u16[]){612, 613, 614, 615, 616, 617, 0xFFFF}
     },
     [SE_PWT_TRAINER_RAIHAN] = {
         .facilityClass = FACILITY_CLASS_SE_RAIHAN,
@@ -11096,7 +10686,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_DRAGON, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_READY, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THIS, EC_WORD_IS, EC_WORD_FOR, EC_WORD_MY, EC_WORD_CAMERA, EC_WORD_EXCL},
         .speechLose = {EC_WORD_I, EC_WORD_WILL, EC_WORD_BEAT, EC_WORD_YOU, EC_WORD_NEXT, EC_WORD_TIME},
-        .monSet = (const u16[]){684, 685, 686, 687, 688, 689, 0xFFFF}
+        .monSet = (const u16[]){618, 619, 620, 621, 622, 623, 0xFFFF}
     },
     [SE_PWT_TRAINER_AVERY] = {
         .facilityClass = FACILITY_CLASS_SE_AVERY,
@@ -11104,7 +10694,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_PSYCHIC, EC_WORD_POWER, EC_WORD_IS, EC_WORD_OVERWHELMING, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_PERFECT, EC_WORD_WIN, EC_WORD_FOR, EC_WORD_ME, EC_WORD_EXCL},
         .speechLose = {EC_WORD_UNBELIEVABLE, EC_WORD_EXCL, EC_WORD_I, EC_WORD_LOST, EC_WORD_QUES, EC_EMPTY_WORD},
-        .monSet = (const u16[]){690, 691, 692, 693, 694, 695, 0xFFFF}
+        .monSet = (const u16[]){624, 625, 626, 627, 628, 629, 0xFFFF}
     },
     [SE_PWT_TRAINER_KLARA] = {
         .facilityClass = FACILITY_CLASS_SE_KLARA,
@@ -11112,7 +10702,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_HEY_THERE, EC_WORD_EXCL, EC_WORD_I, EC_WORD_AM, EC_WORD_YOUR, EC_WORD_IDOL},
         .speechWin = {EC_WORD_EHEHE, EC_WORD_EXCL, EC_WORD_I, EC_WORD_AM, EC_WORD_SO, EC_WORD_CUTE},
         .speechLose = {EC_WORD_NO, EC_WORD_WAY, EC_WORD_EXCL, EC_WORD_THAT_S, EC_WORD_NOT, EC_WORD_RIGHT},
-        .monSet = (const u16[]){696, 697, 698, 699, 700, 701, 0xFFFF}
+        .monSet = (const u16[]){630, 631, 632, 633, 634, 635, 0xFFFF}
     },
     [SE_PWT_TRAINER_KATY] = {
         .facilityClass = FACILITY_CLASS_SE_KATY,
@@ -11120,7 +10710,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_BUG, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_SWEETS, EC_WORD_EXCL},
         .speechWin = {EC_WORD_TASTY, EC_WORD_EXCL, EC_WORD_THANK_YOU, EC_WORD_FOR, EC_WORD_THE, EC_WORD_BATTLE},
         .speechLose = {EC_WORD_OH_DEAR, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_STRONG, EC_WORD_EXCL},
-        .monSet = (const u16[]){702, 703, 704, 705, 706, 707, 0xFFFF}
+        .monSet = (const u16[]){636, 637, 638, 639, 640, 641, 0xFFFF}
     },
     [SE_PWT_TRAINER_BRASSIUS] = {
         .facilityClass = FACILITY_CLASS_SE_BRASSIUS,
@@ -11128,7 +10718,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_GRASS, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_AVANT_GARDE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_BEAUTIFUL, EC_WORD_DESIGN, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_DESIGN, EC_WORD_IS, EC_WORD_FABULOUS, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){708, 709, 710, 711, 712, 713, 0xFFFF}
+        .monSet = (const u16[]){642, 643, 644, 645, 646, 647, 0xFFFF}
     },
     [SE_PWT_TRAINER_IONO] = {
         .facilityClass = FACILITY_CLASS_SE_IONO,
@@ -11136,7 +10726,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_HEY_THERE, EC_WORD_EXCL, EC_WORD_MY, EC_WORD_CHANNEL, EC_WORD_IS, EC_WORD_ON},
         .speechWin = {EC_WORD_YAY, EC_WORD_EXCL, EC_WORD_MY, EC_WORD_CHANNEL, EC_WORD_IS, EC_WORD_POPULAR},
         .speechLose = {EC_WORD_OH_DEAR, EC_WORD_EXCL, EC_WORD_MY, EC_WORD_CHANNEL, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){714, 715, 716, 717, 718, 719, 0xFFFF}
+        .monSet = (const u16[]){648, 649, 650, 651, 652, 653, 0xFFFF}
     },
     [SE_PWT_TRAINER_KOFU] = {
         .facilityClass = FACILITY_CLASS_SE_KOFU,
@@ -11144,7 +10734,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_WATER, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_REFRESHING, EC_WORD_EXCL},
         .speechWin = {EC_WORD_TASTY, EC_WORD_EXCL, EC_WORD_A, EC_WORD_GOURMET, EC_WORD_VICTORY, EC_WORD_EXCL},
         .speechLose = {EC_WORD_GWAHAHAHA, EC_WORD_EXCL, EC_WORD_WHAT, EC_WORD_A, EC_WORD_MATCH, EC_WORD_EXCL},
-        .monSet = (const u16[]){720, 721, 722, 723, 724, 725, 0xFFFF}
+        .monSet = (const u16[]){654, 655, 656, 657, 658, 659, 0xFFFF}
     },
     [SE_PWT_TRAINER_LARRY] = {
         .facilityClass = FACILITY_CLASS_SE_LARRY,
@@ -11152,7 +10742,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_WELL, EC_WORD_ELLIPSIS, EC_WORD_LET_S, EC_WORD_JUST, EC_WORD_BATTLE, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_WANT, EC_WORD_A, EC_WORD_NAP, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WIN, EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_AM, EC_WORD_TIRED},
-        .monSet = (const u16[]){726, 727, 728, 729, 730, 731, 0xFFFF}
+        .monSet = (const u16[]){660, 661, 662, 663, 664, 665, 0xFFFF}
     },
     [SE_PWT_TRAINER_RYME] = {
         .facilityClass = FACILITY_CLASS_SE_RYME,
@@ -11160,7 +10750,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_YO, EC_WORD_EXCL, EC_WORD_HEAR, EC_WORD_MY, EC_WORD_GHOST, EC_WORD_SONG},
         .speechWin = {EC_WORD_YEAH_YEAH, EC_WORD_EXCL, EC_WORD_THAT_S, EC_WORD_MY, EC_WORD_MUSIC, EC_WORD_EXCL},
         .speechLose = {EC_WORD_YO, EC_WORD_EXCL, EC_WORD_YOUR, EC_WORD_SONG, EC_WORD_WAS, EC_WORD_COOL},
-        .monSet = (const u16[]){732, 733, 734, 735, 736, 737, 0xFFFF}
+        .monSet = (const u16[]){666, 667, 668, 669, 670, 671, 0xFFFF}
     },
     [SE_PWT_TRAINER_TULIP] = {
         .facilityClass = FACILITY_CLASS_SE_TULIP,
@@ -11168,7 +10758,7 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_PSYCHIC, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_BEAUTIFUL, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_BEAUTIFUL, EC_WORD_VICTORY, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_BEAUTIFUL, EC_WORD_TOO, EC_WORD_EXCL},
-        .monSet = (const u16[]){738, 739, 740, 741, 742, 743, 0xFFFF}
+        .monSet = (const u16[]){672, 673, 674, 675, 676, 677, 0xFFFF}
     },
     [SE_PWT_TRAINER_GRUSHA] = {
         .facilityClass = FACILITY_CLASS_SE_GRUSHA,
@@ -11176,7 +10766,15 @@ const struct BattleFrontierTrainer gSEPwtTrainers[] =
         .speechBefore = {EC_WORD_ELLIPSIS, EC_WORD_A, EC_WORD_COLD, EC_WORD_BATTLE, EC_WORD_IS, EC_WORD_NEAR},
         .speechWin = {EC_WORD_TOO, EC_WORD_COLD, EC_WORD_FOR, EC_WORD_YOU, EC_WORD_QUES, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_SPIRIT, EC_WORD_IS, EC_WORD_HOT, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){744, 745, 746, 747, 748, 749, 0xFFFF}
+        .monSet = (const u16[]){678, 679, 680, 681, 682, 683, 0xFFFF}
+    },
+    [SE_PWT_TRAINER_GEETA] = {
+        .facilityClass = FACILITY_CLASS_SE_GEETA,
+        .trainerName = _("Geeta"),
+        .speechBefore = {EC_WORD_LET_S, EC_WORD_SEE, EC_WORD_YOUR, EC_WORD_TOP, EC_WORD_STRATEGY, EC_WORD_EXCL},
+        .speechWin = {EC_WORD_THAT_WAS, EC_WORD_A, EC_WORD_PERFECT, EC_WORD_STRATEGY, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_THE, EC_WORD_BEST, EC_WORD_TRAINER, EC_WORD_EXCL},
+        .monSet = (const u16[]){684, 685, 686, 687, 688, 689, 0xFFFF}
     },
 };
 
@@ -11189,7 +10787,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){750, 751, 752, 753, 754, 755, 0xFFFF}
+        .monSet = (const u16[]){690, 691, 692, 693, 694, 695, 0xFFFF}
     },
     [SE_PWT_TRAINER_MISTY] = {
         .facilityClass = FACILITY_CLASS_SE_MISTY,
@@ -11197,7 +10795,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){756, 757, 758, 759, 760, 761, 0xFFFF}
+        .monSet = (const u16[]){696, 697, 698, 699, 700, 701, 0xFFFF}
     },
     [SE_PWT_TRAINER_SURGE] = {
         .facilityClass = FACILITY_CLASS_SE_SURGE,
@@ -11205,7 +10803,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){762, 763, 764, 765, 766, 767, 0xFFFF}
+        .monSet = (const u16[]){702, 703, 704, 705, 706, 707, 0xFFFF}
     },
     [SE_PWT_TRAINER_ERIKA] = {
         .facilityClass = FACILITY_CLASS_SE_ERIKA,
@@ -11213,7 +10811,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){768, 769, 770, 771, 772, 773, 0xFFFF}
+        .monSet = (const u16[]){708, 709, 710, 711, 712, 713, 0xFFFF}
     },
     [SE_PWT_TRAINER_JANINE] = {
         .facilityClass = FACILITY_CLASS_SE_JANINE,
@@ -11221,7 +10819,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){774, 775, 776, 777, 778, 779, 0xFFFF}
+        .monSet = (const u16[]){714, 715, 716, 717, 718, 719, 0xFFFF}
     },
     [SE_PWT_TRAINER_SABRINA] = {
         .facilityClass = FACILITY_CLASS_SE_SABRINA,
@@ -11229,7 +10827,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){780, 781, 782, 783, 784, 785, 0xFFFF}
+        .monSet = (const u16[]){720, 721, 722, 723, 724, 725, 0xFFFF}
     },
     [SE_PWT_TRAINER_BLAINE] = {
         .facilityClass = FACILITY_CLASS_SE_BLAINE,
@@ -11237,7 +10835,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){786, 787, 788, 789, 790, 791, 0xFFFF}
+        .monSet = (const u16[]){726, 727, 728, 729, 730, 731, 0xFFFF}
     },
     [SE_PWT_TRAINER_GIOVANNI] = {
         .facilityClass = FACILITY_CLASS_SE_GIOVANNI,
@@ -11245,7 +10843,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){792, 793, 794, 795, 796, 797, 0xFFFF}
+        .monSet = (const u16[]){732, 733, 734, 735, 736, 737, 0xFFFF}
     },
     [SE_PWT_TRAINER_BLUE] = {
         .facilityClass = FACILITY_CLASS_SE_BLUE,
@@ -11253,7 +10851,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){798, 799, 800, 801, 802, 803, 0xFFFF}
+        .monSet = (const u16[]){738, 739, 740, 741, 742, 743, 0xFFFF}
     },
     [SE_PWT_TRAINER_LORELEI] = {
         .facilityClass = FACILITY_CLASS_SE_LORELEI,
@@ -11317,7 +10915,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){804, 805, 806, 807, 808, 809, 0xFFFF}
+        .monSet = (const u16[]){744, 745, 746, 747, 748, 749, 0xFFFF}
     },
     [SE_PWT_TRAINER_BUGSY] = {
         .facilityClass = FACILITY_CLASS_SE_BUGSY,
@@ -11325,7 +10923,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){810, 811, 812, 813, 814, 815, 0xFFFF}
+        .monSet = (const u16[]){750, 751, 752, 753, 754, 755, 0xFFFF}
     },
     [SE_PWT_TRAINER_WHITNEY] = {
         .facilityClass = FACILITY_CLASS_SE_WHITNEY,
@@ -11333,7 +10931,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){816, 817, 818, 819, 820, 821, 0xFFFF}
+        .monSet = (const u16[]){756, 757, 758, 759, 760, 761, 0xFFFF}
     },
     [SE_PWT_TRAINER_MORTY] = {
         .facilityClass = FACILITY_CLASS_SE_MORTY,
@@ -11341,7 +10939,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){822, 823, 824, 825, 826, 827, 0xFFFF}
+        .monSet = (const u16[]){762, 763, 764, 765, 766, 767, 0xFFFF}
     },
     [SE_PWT_TRAINER_CHUCK] = {
         .facilityClass = FACILITY_CLASS_SE_CHUCK,
@@ -11349,7 +10947,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){828, 829, 830, 831, 832, 833, 0xFFFF}
+        .monSet = (const u16[]){768, 769, 770, 771, 772, 773, 0xFFFF}
     },
     [SE_PWT_TRAINER_JASMINE] = {
         .facilityClass = FACILITY_CLASS_SE_JASMINE,
@@ -11357,7 +10955,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){834, 835, 836, 837, 838, 839, 0xFFFF}
+        .monSet = (const u16[]){774, 775, 776, 777, 778, 779, 0xFFFF}
     },
     [SE_PWT_TRAINER_PRYCE] = {
         .facilityClass = FACILITY_CLASS_SE_PRYCE,
@@ -11365,7 +10963,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){840, 841, 842, 843, 844, 845, 0xFFFF}
+        .monSet = (const u16[]){780, 781, 782, 783, 784, 785, 0xFFFF}
     },
     [SE_PWT_TRAINER_CLAIR] = {
         .facilityClass = FACILITY_CLASS_SE_CLAIR,
@@ -11373,7 +10971,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){846, 847, 848, 849, 850, 851, 0xFFFF}
+        .monSet = (const u16[]){786, 787, 788, 789, 790, 791, 0xFFFF}
     },
     [SE_PWT_TRAINER_WILL] = {
         .facilityClass = FACILITY_CLASS_SE_WILL,
@@ -11389,7 +10987,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){852, 853, 854, 855, 856, 857, 0xFFFF}
+        .monSet = (const u16[]){792, 793, 794, 795, 796, 797, 0xFFFF}
     },
     [SE_PWT_TRAINER_BRAWLY] = {
         .facilityClass = FACILITY_CLASS_SE_BRAWLY,
@@ -11397,7 +10995,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){858, 859, 860, 861, 862, 863, 0xFFFF}
+        .monSet = (const u16[]){798, 799, 800, 801, 802, 803, 0xFFFF}
     },
     [SE_PWT_TRAINER_WATTSON] = {
         .facilityClass = FACILITY_CLASS_SE_WATTSON,
@@ -11405,7 +11003,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){864, 865, 866, 867, 868, 869, 0xFFFF}
+        .monSet = (const u16[]){804, 805, 806, 807, 808, 809, 0xFFFF}
     },
     [SE_PWT_TRAINER_FLANNERY] = {
         .facilityClass = FACILITY_CLASS_SE_FLANNERY,
@@ -11413,7 +11011,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){870, 871, 872, 873, 874, 875, 0xFFFF}
+        .monSet = (const u16[]){810, 811, 812, 813, 814, 815, 0xFFFF}
     },
     [SE_PWT_TRAINER_NORMAN] = {
         .facilityClass = FACILITY_CLASS_SE_NORMAN,
@@ -11421,7 +11019,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){876, 877, 878, 879, 880, 881, 0xFFFF}
+        .monSet = (const u16[]){816, 817, 818, 819, 820, 821, 0xFFFF}
     },
     [SE_PWT_TRAINER_WINONA] = {
         .facilityClass = FACILITY_CLASS_SE_WINONA,
@@ -11429,7 +11027,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){882, 883, 884, 885, 886, 887, 0xFFFF}
+        .monSet = (const u16[]){822, 823, 824, 825, 826, 827, 0xFFFF}
     },
     [SE_PWT_TRAINER_TATE] = {
         .facilityClass = FACILITY_CLASS_SE_TATE,
@@ -11437,7 +11035,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){888, 889, 890, 891, 892, 893, 0xFFFF}
+        .monSet = (const u16[]){828, 829, 830, 831, 832, 833, 0xFFFF}
     },
     [SE_PWT_TRAINER_LIZA] = {
         .facilityClass = FACILITY_CLASS_SE_LIZA,
@@ -11445,7 +11043,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){894, 895, 896, 897, 898, 899, 0xFFFF}
+        .monSet = (const u16[]){834, 835, 836, 837, 838, 839, 0xFFFF}
     },
     [SE_PWT_TRAINER_JUAN] = {
         .facilityClass = FACILITY_CLASS_SE_JUAN,
@@ -11453,7 +11051,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){900, 901, 902, 903, 904, 905, 0xFFFF}
+        .monSet = (const u16[]){840, 841, 842, 843, 844, 845, 0xFFFF}
     },
     [SE_PWT_TRAINER_SIDNEY] = {
         .facilityClass = FACILITY_CLASS_SE_SIDNEY,
@@ -11509,7 +11107,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){906, 907, 908, 909, 910, 911, 0xFFFF}
+        .monSet = (const u16[]){846, 847, 848, 849, 850, 851, 0xFFFF}
     },
     [SE_PWT_TRAINER_GARDENIA] = {
         .facilityClass = FACILITY_CLASS_SE_GARDENIA,
@@ -11517,7 +11115,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){912, 913, 914, 915, 916, 917, 0xFFFF}
+        .monSet = (const u16[]){852, 853, 854, 855, 856, 857, 0xFFFF}
     },
     [SE_PWT_TRAINER_MAYLENE] = {
         .facilityClass = FACILITY_CLASS_SE_MAYLENE,
@@ -11525,7 +11123,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){918, 919, 920, 921, 922, 923, 0xFFFF}
+        .monSet = (const u16[]){858, 859, 860, 861, 862, 863, 0xFFFF}
     },
     [SE_PWT_TRAINER_WAKE] = {
         .facilityClass = FACILITY_CLASS_SE_WAKE,
@@ -11533,7 +11131,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){924, 925, 926, 927, 928, 929, 0xFFFF}
+        .monSet = (const u16[]){864, 865, 866, 867, 868, 869, 0xFFFF}
     },
     [SE_PWT_TRAINER_FANTINA] = {
         .facilityClass = FACILITY_CLASS_SE_FANTINA,
@@ -11541,7 +11139,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){930, 931, 932, 933, 934, 935, 0xFFFF}
+        .monSet = (const u16[]){870, 871, 872, 873, 874, 875, 0xFFFF}
     },
     [SE_PWT_TRAINER_BYRON] = {
         .facilityClass = FACILITY_CLASS_SE_BYRON,
@@ -11549,7 +11147,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){936, 937, 938, 939, 940, 941, 0xFFFF}
+        .monSet = (const u16[]){876, 877, 878, 879, 880, 881, 0xFFFF}
     },
     [SE_PWT_TRAINER_CANDICE] = {
         .facilityClass = FACILITY_CLASS_SE_CANDICE,
@@ -11557,7 +11155,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){942, 943, 944, 945, 946, 947, 0xFFFF}
+        .monSet = (const u16[]){882, 883, 884, 885, 886, 887, 0xFFFF}
     },
     [SE_PWT_TRAINER_VOLKNER] = {
         .facilityClass = FACILITY_CLASS_SE_VOLKNER,
@@ -11565,7 +11163,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){948, 949, 950, 951, 952, 953, 0xFFFF}
+        .monSet = (const u16[]){888, 889, 890, 891, 892, 893, 0xFFFF}
     },
     [SE_PWT_TRAINER_AARON] = {
         .facilityClass = FACILITY_CLASS_SE_AARON,
@@ -11621,7 +11219,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){954, 955, 956, 957, 958, 959, 0xFFFF}
+        .monSet = (const u16[]){894, 895, 896, 897, 898, 899, 0xFFFF}
     },
     [SE_PWT_TRAINER_GRANT] = {
         .facilityClass = FACILITY_CLASS_SE_GRANT,
@@ -11629,7 +11227,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){960, 961, 962, 963, 964, 965, 0xFFFF}
+        .monSet = (const u16[]){900, 901, 902, 903, 904, 905, 0xFFFF}
     },
     [SE_PWT_TRAINER_KORRINA] = {
         .facilityClass = FACILITY_CLASS_SE_KORRINA,
@@ -11637,7 +11235,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){966, 967, 968, 969, 970, 971, 0xFFFF}
+        .monSet = (const u16[]){906, 907, 908, 909, 910, 911, 0xFFFF}
     },
     [SE_PWT_TRAINER_RAMOS] = {
         .facilityClass = FACILITY_CLASS_SE_RAMOS,
@@ -11645,7 +11243,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){972, 973, 974, 975, 976, 977, 0xFFFF}
+        .monSet = (const u16[]){912, 913, 914, 915, 916, 917, 0xFFFF}
     },
     [SE_PWT_TRAINER_CLEMONT] = {
         .facilityClass = FACILITY_CLASS_SE_CLEMONT,
@@ -11653,7 +11251,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){978, 979, 980, 981, 982, 983, 0xFFFF}
+        .monSet = (const u16[]){918, 919, 920, 921, 922, 923, 0xFFFF}
     },
     [SE_PWT_TRAINER_VALERIE] = {
         .facilityClass = FACILITY_CLASS_SE_VALERIE,
@@ -11661,7 +11259,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){984, 985, 986, 987, 988, 989, 0xFFFF}
+        .monSet = (const u16[]){924, 925, 926, 927, 928, 929, 0xFFFF}
     },
     [SE_PWT_TRAINER_OLYMPIA] = {
         .facilityClass = FACILITY_CLASS_SE_OLYMPIA,
@@ -11669,7 +11267,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){990, 991, 992, 993, 994, 995, 0xFFFF}
+        .monSet = (const u16[]){930, 931, 932, 933, 934, 935, 0xFFFF}
     },
     [SE_PWT_TRAINER_WULFRIC] = {
         .facilityClass = FACILITY_CLASS_SE_WULFRIC,
@@ -11677,7 +11275,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){996, 997, 998, 999, 1000, 1001, 0xFFFF}
+        .monSet = (const u16[]){936, 937, 938, 939, 940, 941, 0xFFFF}
     },
     [SE_PWT_TRAINER_DIANTHA] = {
         .facilityClass = FACILITY_CLASS_SE_DIANTHA,
@@ -11709,7 +11307,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){390, 391, 392, 393, 394, 395, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_KT_MARY] = {
         .facilityClass = FACILITY_CLASS_SE_KT_MARY,
@@ -11717,7 +11315,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){396, 397, 398, 399, 400, 401, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_JT_ZUKI] = {
         .facilityClass = FACILITY_CLASS_SE_JT_ZUKI,
@@ -11725,7 +11323,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){402, 403, 404, 405, 406, 407, 0xFFFF}
+        .monSet = (const u16[]){390, 391, 392, 393, 394, 395, 0xFFFF}
     },
     [SE_PWT_TRAINER_JT_GAVEN] = {
         .facilityClass = FACILITY_CLASS_SE_JT_GAVEN,
@@ -11733,7 +11331,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){408, 409, 410, 411, 412, 413, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_JT_BETH] = {
         .facilityClass = FACILITY_CLASS_SE_JT_BETH,
@@ -11741,7 +11339,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){414, 415, 416, 417, 418, 419, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_HT_ALBERT] = {
         .facilityClass = FACILITY_CLASS_SE_HT_ALBERT,
@@ -11749,7 +11347,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){420, 421, 422, 423, 424, 425, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_HT_JESSICA] = {
         .facilityClass = FACILITY_CLASS_SE_HT_JESSICA,
@@ -11757,7 +11355,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){426, 427, 428, 429, 430, 431, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_ST_ALLEN] = {
         .facilityClass = FACILITY_CLASS_SE_ST_ALLEN,
@@ -11765,7 +11363,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){432, 433, 434, 435, 436, 437, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_ST_LAURA] = {
         .facilityClass = FACILITY_CLASS_SE_ST_LAURA,
@@ -11773,7 +11371,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){438, 439, 440, 441, 442, 443, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_ST_KELSEY] = {
         .facilityClass = FACILITY_CLASS_SE_ST_KELSEY,
@@ -11781,7 +11379,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){444, 445, 446, 447, 448, 449, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_EMMA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_EMMA,
@@ -11789,7 +11387,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){450, 451, 452, 453, 454, 455, 0xFFFF}
+        .monSet = (const u16[]){396, 397, 398, 399, 400, 401, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_XT_LUCAS,
@@ -11797,7 +11395,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){456, 457, 458, 459, 460, 461, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_SERENA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SERENA,
@@ -11805,7 +11403,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){462, 463, 464, 465, 466, 467, 0xFFFF}
+        .monSet = (const u16[]){402, 403, 404, 405, 406, 407, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_CALEM] = {
         .facilityClass = FACILITY_CLASS_SE_XT_CALEM,
@@ -11813,7 +11411,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){468, 469, 470, 471, 472, 473, 0xFFFF}
+        .monSet = (const u16[]){408, 409, 410, 411, 412, 413, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_SINA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SINA,
@@ -11821,7 +11419,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){474, 475, 476, 477, 478, 479, 0xFFFF}
+        .monSet = (const u16[]){414, 415, 416, 417, 418, 419, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_MIETTE] = {
         .facilityClass = FACILITY_CLASS_SE_XT_MIETTE,
@@ -11829,7 +11427,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){480, 481, 482, 483, 484, 485, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_LEAF] = {
         .facilityClass = FACILITY_CLASS_SE_LEAF,
@@ -11837,7 +11435,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){486, 487, 488, 489, 490, 491, 0xFFFF}
+        .monSet = (const u16[]){420, 421, 422, 423, 424, 425, 0xFFFF}
     },
     [SE_PWT_TRAINER_GOLD] = {
         .facilityClass = FACILITY_CLASS_SE_GOLD,
@@ -11845,7 +11443,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){492, 493, 494, 495, 496, 497, 0xFFFF}
+        .monSet = (const u16[]){426, 427, 428, 429, 430, 431, 0xFFFF}
     },
     [SE_PWT_TRAINER_KRIS] = {
         .facilityClass = FACILITY_CLASS_SE_KRIS,
@@ -11853,7 +11451,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){498, 499, 500, 501, 502, 503, 0xFFFF}
+        .monSet = (const u16[]){432, 433, 434, 435, 436, 437, 0xFFFF}
     },
     [SE_PWT_TRAINER_SILVER] = {
         .facilityClass = FACILITY_CLASS_SE_SILVER,
@@ -11861,7 +11459,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){504, 505, 506, 507, 508, 509, 0xFFFF}
+        .monSet = (const u16[]){438, 439, 440, 441, 442, 443, 0xFFFF}
     },
     [SE_PWT_TRAINER_MAY] = {
         .facilityClass = FACILITY_CLASS_SE_MAY,
@@ -11869,7 +11467,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){510, 511, 512, 513, 514, 515, 0xFFFF}
+        .monSet = (const u16[]){444, 445, 446, 447, 448, 449, 0xFFFF}
     },
     [SE_PWT_TRAINER_BRENDAN] = {
         .facilityClass = FACILITY_CLASS_SE_BRENDAN,
@@ -11877,7 +11475,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){516, 517, 518, 519, 520, 521, 0xFFFF}
+        .monSet = (const u16[]){450, 451, 452, 453, 454, 455, 0xFFFF}
     },
     [SE_PWT_TRAINER_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_LUCAS,
@@ -11885,7 +11483,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){522, 523, 524, 525, 526, 527, 0xFFFF}
+        .monSet = (const u16[]){456, 457, 458, 459, 460, 461, 0xFFFF}
     },
     [SE_PWT_TRAINER_DAWN] = {
         .facilityClass = FACILITY_CLASS_SE_DAWN,
@@ -11893,7 +11491,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){528, 529, 530, 531, 532, 533, 0xFFFF}
+        .monSet = (const u16[]){462, 463, 464, 465, 466, 467, 0xFFFF}
     },
     [SE_PWT_TRAINER_BARRY] = {
         .facilityClass = FACILITY_CLASS_SE_BARRY,
@@ -11901,7 +11499,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){534, 535, 536, 537, 538, 539, 0xFFFF}
+        .monSet = (const u16[]){468, 469, 470, 471, 472, 473, 0xFFFF}
     },
     [SE_PWT_TRAINER_LEON] = {
         .facilityClass = FACILITY_CLASS_SE_LEON,
@@ -11909,7 +11507,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){540, 541, 542, 543, 544, 545, 0xFFFF}
+        .monSet = (const u16[]){474, 475, 476, 477, 478, 479, 0xFFFF}
     },
     [SE_PWT_TRAINER_HOP] = {
         .facilityClass = FACILITY_CLASS_SE_HOP,
@@ -11917,7 +11515,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){546, 547, 548, 549, 550, 551, 0xFFFF}
+        .monSet = (const u16[]){480, 481, 482, 483, 484, 485, 0xFFFF}
     },
     [SE_PWT_TRAINER_HAU] = {
         .facilityClass = FACILITY_CLASS_SE_HAU,
@@ -11925,7 +11523,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){552, 553, 554, 555, 556, 557, 0xFFFF}
+        .monSet = (const u16[]){486, 487, 488, 489, 490, 491, 0xFFFF}
     },
     [SE_PWT_TRAINER_MALLOW] = {
         .facilityClass = FACILITY_CLASS_SE_MALLOW,
@@ -11933,7 +11531,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1002, 1003, 1004, 1005, 1006, 1007, 0xFFFF}
+        .monSet = (const u16[]){942, 943, 944, 945, 946, 947, 0xFFFF}
     },
     [SE_PWT_TRAINER_LANA] = {
         .facilityClass = FACILITY_CLASS_SE_LANA,
@@ -11941,7 +11539,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1008, 1009, 1010, 1011, 1012, 1013, 0xFFFF}
+        .monSet = (const u16[]){948, 949, 950, 951, 952, 953, 0xFFFF}
     },
     [SE_PWT_TRAINER_OLIVIA] = {
         .facilityClass = FACILITY_CLASS_SE_OLIVIA,
@@ -11949,7 +11547,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1014, 1015, 1016, 1017, 1018, 1019, 0xFFFF}
+        .monSet = (const u16[]){954, 955, 956, 957, 958, 959, 0xFFFF}
     },
     [SE_PWT_TRAINER_MINA] = {
         .facilityClass = FACILITY_CLASS_SE_MINA,
@@ -11957,7 +11555,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1020, 1021, 1022, 1023, 1024, 1025, 0xFFFF}
+        .monSet = (const u16[]){960, 961, 962, 963, 964, 965, 0xFFFF}
     },
     [SE_PWT_TRAINER_GLADION] = {
         .facilityClass = FACILITY_CLASS_SE_GLADION,
@@ -11965,7 +11563,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){582, 583, 584, 585, 586, 587, 0xFFFF}
+        .monSet = (const u16[]){516, 517, 518, 519, 520, 521, 0xFFFF}
     },
     [SE_PWT_TRAINER_ILIMA] = {
         .facilityClass = FACILITY_CLASS_SE_ILIMA,
@@ -11973,7 +11571,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_NORMAL, EC_WORD_TYPE, EC_WORD_STRATEGY, EC_WORD_IS, EC_WORD_PERFECT},
         .speechWin = {EC_WORD_THAT_WAS, EC_WORD_A, EC_WORD_PERFECT, EC_WORD_TEST, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_A, EC_WORD_SKILLED, EC_WORD_TRAINER, EC_WORD_EXCL},
-        .monSet = (const u16[]){1026, 1027, 1028, 1029, 1030, 1031, 0xFFFF}
+        .monSet = (const u16[]){966, 967, 968, 969, 970, 971, 0xFFFF}
     },
     [SE_PWT_TRAINER_KIAWE] = {
         .facilityClass = FACILITY_CLASS_SE_KIAWE,
@@ -11981,7 +11579,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FIERY, EC_WORD_DANCE, EC_WORD_IS, EC_WORD_READY, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THE, EC_WORD_FLAME, EC_WORD_IN, EC_WORD_MY, EC_WORD_HEART, EC_WORD_EXCL},
         .speechLose = {EC_WORD_YOUR, EC_WORD_SPIRIT, EC_WORD_IS, EC_WORD_HOT, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){1032, 1033, 1034, 1035, 1036, 1037, 0xFFFF}
+        .monSet = (const u16[]){972, 973, 974, 975, 976, 977, 0xFFFF}
     },
     [SE_PWT_TRAINER_SOPHOCLES] = {
         .facilityClass = FACILITY_CLASS_SE_SOPHOCLES,
@@ -11989,7 +11587,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_MACHINE, EC_WORD_IS, EC_WORD_A, EC_WORD_GENIUS, EC_WORD_EXCL},
         .speechWin = {EC_WORD_JUST, EC_WORD_AS, EC_WORD_MY, EC_WORD_SYSTEM, EC_WORD_SAID, EC_WORD_EXCL},
         .speechLose = {EC_WORD_MY, EC_WORD_SYSTEM, EC_WORD_HAS, EC_WORD_A, EC_WORD_MISTAKE, EC_WORD_ELLIPSIS},
-        .monSet = (const u16[]){1038, 1039, 1040, 1041, 1042, 1043, 0xFFFF}
+        .monSet = (const u16[]){978, 979, 980, 981, 982, 983, 0xFFFF}
     },
     [SE_PWT_TRAINER_MOLAYNE] = {
         .facilityClass = FACILITY_CLASS_SE_MOLAYNE,
@@ -11997,7 +11595,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_STEEL, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_ROCK_SOLID, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_A, EC_WORD_SIMPLE, EC_WORD_STRATEGY, EC_WORD_WORKS, EC_WORD_WELL, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_STRONG, EC_WORD_EXCL, EC_WORD_CONGRATS, EC_WORD_EXCL},
-        .monSet = (const u16[]){1044, 1045, 1046, 1047, 1048, 1049, 0xFFFF}
+        .monSet = (const u16[]){984, 985, 986, 987, 988, 989, 0xFFFF}
     },
     [SE_PWT_TRAINER_KAHILI] = {
         .facilityClass = FACILITY_CLASS_SE_KAHILI,
@@ -12005,7 +11603,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FLYING, EC_WORD_POKEMON, EC_WORD_AIM, EC_WORD_HIGH, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_A, EC_WORD_PERFECT, EC_WORD_HIT, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_NICE, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_WON, EC_WORD_THIS, EC_WORD_MATCH},
-        .monSet = (const u16[]){1050, 1051, 1052, 1053, 1054, 1055, 0xFFFF}
+        .monSet = (const u16[]){990, 991, 992, 993, 994, 995, 0xFFFF}
     },
     [SE_PWT_TRAINER_MILO] = {
         .facilityClass = FACILITY_CLASS_SE_MILO,
@@ -12013,7 +11611,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_LET_S, EC_WORD_ENJOY, EC_WORD_A, EC_WORD_NICE, EC_WORD_GRASS, EC_WORD_BATTLE},
         .speechWin = {EC_WORD_MY, EC_WORD_GRASS, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_HEALTHY, EC_WORD_EXCL},
         .speechLose = {EC_WORD_YOU, EC_WORD_REALLY, EC_WORD_ARE, EC_WORD_STRONG, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){1056, 1057, 1058, 1059, 1060, 1061, 0xFFFF}
+        .monSet = (const u16[]){996, 997, 998, 999, 1000, 1001, 0xFFFF}
     },
     [SE_PWT_TRAINER_NESSA] = {
         .facilityClass = FACILITY_CLASS_SE_NESSA,
@@ -12021,7 +11619,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_WATER, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_READY, EC_WORD_EXCL},
         .speechWin = {EC_WORD_YOU, EC_WORD_SINK, EC_WORD_IN, EC_WORD_DEEP, EC_WORD_WATER, EC_WORD_EXCL},
         .speechLose = {EC_WORD_WOW, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_WERE, EC_WORD_FABULOUS, EC_WORD_EXCL},
-        .monSet = (const u16[]){1062, 1063, 1064, 1065, 1066, 1067, 0xFFFF}
+        .monSet = (const u16[]){1002, 1003, 1004, 1005, 1006, 1007, 0xFFFF}
     },
     [SE_PWT_TRAINER_KABU] = {
         .facilityClass = FACILITY_CLASS_SE_KABU,
@@ -12029,7 +11627,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FIERY, EC_WORD_SPIRIT, EC_WORD_IS, EC_WORD_HOT, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THAT_WAS, EC_WORD_A, EC_WORD_HOT, EC_WORD_MATCH, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_GUTS, EC_WORD_ARE, EC_WORD_EXCELLENT, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){1068, 1069, 1070, 1071, 1072, 1073, 0xFFFF}
+        .monSet = (const u16[]){1008, 1009, 1010, 1011, 1012, 1013, 0xFFFF}
     },
     [SE_PWT_TRAINER_BEA] = {
         .facilityClass = FACILITY_CLASS_SE_BEA,
@@ -12037,7 +11635,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_WILL, EC_WORD_FIGHT, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_MY, EC_WORD_TRAINS, EC_WORD_WERE, EC_WORD_PERFECT, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_NEED, EC_WORD_TO, EC_WORD_TRAIN, EC_WORD_MORE},
-        .monSet = (const u16[]){1074, 1075, 1076, 1077, 1078, 1079, 0xFFFF}
+        .monSet = (const u16[]){1014, 1015, 1016, 1017, 1018, 1019, 0xFFFF}
     },
     [SE_PWT_TRAINER_ALLISTER] = {
         .facilityClass = FACILITY_CLASS_SE_ALLISTER,
@@ -12045,7 +11643,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_ELLIPSIS, EC_WORD_MY, EC_WORD_GHOST, EC_WORD_FRIEND, EC_WORD_IS, EC_WORD_HERE},
         .speechWin = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_DID, EC_WORD_IT, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_ELLIPSIS, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_SCARY, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){1080, 1081, 1082, 1083, 1084, 1085, 0xFFFF}
+        .monSet = (const u16[]){1020, 1021, 1022, 1023, 1024, 1025, 0xFFFF}
     },
     [SE_PWT_TRAINER_OPAL] = {
         .facilityClass = FACILITY_CLASS_SE_OPAL,
@@ -12053,7 +11651,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_LET_S, EC_WORD_SEE, EC_WORD_YOUR, EC_WORD_CUTENESS, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_TOO, EC_WORD_WEAK, EC_WORD_EXCL, EC_WORD_NOT, EC_WORD_CUTE, EC_WORD_ENOUGH},
         .speechLose = {EC_WORD_HOHOHO, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_QUITE, EC_WORD_PRETTY},
-        .monSet = (const u16[]){1086, 1087, 1088, 1089, 1090, 1091, 0xFFFF}
+        .monSet = (const u16[]){1026, 1027, 1028, 1029, 1030, 1031, 0xFFFF}
     },
     [SE_PWT_TRAINER_BEDE] = {
         .facilityClass = FACILITY_CLASS_SE_BEDE,
@@ -12061,7 +11659,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_I, EC_WORD_AM, EC_WORD_THE, EC_WORD_BEST, EC_WORD_LEADER, EC_WORD_EXCL},
         .speechWin = {EC_WORD_HUMPH, EC_WORD_EXCL, EC_WORD_AS, EC_WORD_I, EC_WORD_SAID, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_TCH, EC_WORD_ELLIPSIS, EC_WORD_THIS, EC_WORD_ISN_T, EC_WORD_OVER, EC_WORD_EXCL},
-        .monSet = (const u16[]){1092, 1093, 1094, 1095, 1096, 1097, 0xFFFF}
+        .monSet = (const u16[]){1032, 1033, 1034, 1035, 1036, 1037, 0xFFFF}
     },
     [SE_PWT_TRAINER_GORDIE] = {
         .facilityClass = FACILITY_CLASS_SE_GORDIE,
@@ -12069,7 +11667,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_ROCK, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_TOUGH, EC_WORD_EXCL},
         .speechWin = {EC_WORD_ROCK_SOLID, EC_WORD_AS, EC_WORD_ALWAYS, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_THAT_WAS, EC_WORD_COOL, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_WIN, EC_WORD_EXCL},
-        .monSet = (const u16[]){1098, 1099, 1100, 1101, 1102, 1103, 0xFFFF}
+        .monSet = (const u16[]){1038, 1039, 1040, 1041, 1042, 1043, 0xFFFF}
     },
     [SE_PWT_TRAINER_MELONY] = {
         .facilityClass = FACILITY_CLASS_SE_MELONY,
@@ -12077,7 +11675,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_ICE, EC_WORD_TYPE, EC_WORD_IS, EC_WORD_COLD, EC_WORD_EXCL},
         .speechWin = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_TOO, EC_WORD_COLD, EC_WORD_QUES, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_MY, EC_WORD_MY, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_HOT},
-        .monSet = (const u16[]){1104, 1105, 1106, 1107, 1108, 1109, 0xFFFF}
+        .monSet = (const u16[]){1044, 1045, 1046, 1047, 1048, 1049, 0xFFFF}
     },
     [SE_PWT_TRAINER_PIERS] = {
         .facilityClass = FACILITY_CLASS_SE_PIERS,
@@ -12085,7 +11683,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_LET_S, EC_WORD_MAKE, EC_WORD_SOME, EC_WORD_NOISY, EC_WORD_MUSIC, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THAT_S, EC_WORD_MY, EC_WORD_SONG, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_ELLIPSIS, EC_WORD_YOUR, EC_WORD_SONG, EC_WORD_WAS, EC_WORD_NOISY, EC_WORD_ELLIPSIS},
-        .monSet = (const u16[]){1110, 1111, 1112, 1113, 1114, 1115, 0xFFFF}
+        .monSet = (const u16[]){1050, 1051, 1052, 1053, 1054, 1055, 0xFFFF}
     },
     [SE_PWT_TRAINER_MARNIE] = {
         .facilityClass = FACILITY_CLASS_SE_MARNIE,
@@ -12093,7 +11691,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FRIEND, EC_WORD_IS, EC_WORD_WITH, EC_WORD_ME, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THAT_S, EC_WORD_HOW, EC_WORD_I, EC_WORD_WIN, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_REALLY, EC_WORD_STRONG, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){1116, 1117, 1118, 1119, 1120, 1121, 0xFFFF}
+        .monSet = (const u16[]){1056, 1057, 1058, 1059, 1060, 1061, 0xFFFF}
     },
     [SE_PWT_TRAINER_RAIHAN] = {
         .facilityClass = FACILITY_CLASS_SE_RAIHAN,
@@ -12101,7 +11699,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_DRAGON, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_READY, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THIS, EC_WORD_IS, EC_WORD_FOR, EC_WORD_MY, EC_WORD_CAMERA, EC_WORD_EXCL},
         .speechLose = {EC_WORD_I, EC_WORD_WILL, EC_WORD_BEAT, EC_WORD_YOU, EC_WORD_NEXT, EC_WORD_TIME},
-        .monSet = (const u16[]){1122, 1123, 1124, 1125, 1126, 1127, 0xFFFF}
+        .monSet = (const u16[]){1062, 1063, 1064, 1065, 1066, 1067, 0xFFFF}
     },
     [SE_PWT_TRAINER_AVERY] = {
         .facilityClass = FACILITY_CLASS_SE_AVERY,
@@ -12109,7 +11707,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_PSYCHIC, EC_WORD_POWER, EC_WORD_IS, EC_WORD_OVERWHELMING, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_PERFECT, EC_WORD_WIN, EC_WORD_FOR, EC_WORD_ME, EC_WORD_EXCL},
         .speechLose = {EC_WORD_UNBELIEVABLE, EC_WORD_EXCL, EC_WORD_I, EC_WORD_LOST, EC_WORD_QUES, EC_EMPTY_WORD},
-        .monSet = (const u16[]){690, 691, 692, 693, 694, 695, 0xFFFF}
+        .monSet = (const u16[]){624, 625, 626, 627, 628, 629, 0xFFFF}
     },
     [SE_PWT_TRAINER_KLARA] = {
         .facilityClass = FACILITY_CLASS_SE_KLARA,
@@ -12117,7 +11715,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_HEY_THERE, EC_WORD_EXCL, EC_WORD_I, EC_WORD_AM, EC_WORD_YOUR, EC_WORD_IDOL},
         .speechWin = {EC_WORD_EHEHE, EC_WORD_EXCL, EC_WORD_I, EC_WORD_AM, EC_WORD_SO, EC_WORD_CUTE},
         .speechLose = {EC_WORD_NO, EC_WORD_WAY, EC_WORD_EXCL, EC_WORD_THAT_S, EC_WORD_NOT, EC_WORD_RIGHT},
-        .monSet = (const u16[]){696, 697, 698, 699, 700, 701, 0xFFFF}
+        .monSet = (const u16[]){630, 631, 632, 633, 634, 635, 0xFFFF}
     },
     [SE_PWT_TRAINER_KATY] = {
         .facilityClass = FACILITY_CLASS_SE_KATY,
@@ -12125,7 +11723,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_BUG, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_SWEETS, EC_WORD_EXCL},
         .speechWin = {EC_WORD_TASTY, EC_WORD_EXCL, EC_WORD_THANK_YOU, EC_WORD_FOR, EC_WORD_THE, EC_WORD_BATTLE},
         .speechLose = {EC_WORD_OH_DEAR, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_STRONG, EC_WORD_EXCL},
-        .monSet = (const u16[]){1128, 1129, 1130, 1131, 1132, 1133, 0xFFFF}
+        .monSet = (const u16[]){1068, 1069, 1070, 1071, 1072, 1073, 0xFFFF}
     },
     [SE_PWT_TRAINER_BRASSIUS] = {
         .facilityClass = FACILITY_CLASS_SE_BRASSIUS,
@@ -12133,7 +11731,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_GRASS, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_AVANT_GARDE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_BEAUTIFUL, EC_WORD_DESIGN, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_DESIGN, EC_WORD_IS, EC_WORD_FABULOUS, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){1134, 1135, 1136, 1137, 1138, 1139, 0xFFFF}
+        .monSet = (const u16[]){1074, 1075, 1076, 1077, 1078, 1079, 0xFFFF}
     },
     [SE_PWT_TRAINER_IONO] = {
         .facilityClass = FACILITY_CLASS_SE_IONO,
@@ -12141,7 +11739,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_HEY_THERE, EC_WORD_EXCL, EC_WORD_MY, EC_WORD_CHANNEL, EC_WORD_IS, EC_WORD_ON},
         .speechWin = {EC_WORD_YAY, EC_WORD_EXCL, EC_WORD_MY, EC_WORD_CHANNEL, EC_WORD_IS, EC_WORD_POPULAR},
         .speechLose = {EC_WORD_OH_DEAR, EC_WORD_EXCL, EC_WORD_MY, EC_WORD_CHANNEL, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){1140, 1141, 1142, 1143, 1144, 1145, 0xFFFF}
+        .monSet = (const u16[]){1080, 1081, 1082, 1083, 1084, 1085, 0xFFFF}
     },
     [SE_PWT_TRAINER_KOFU] = {
         .facilityClass = FACILITY_CLASS_SE_KOFU,
@@ -12149,7 +11747,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_WATER, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_REFRESHING, EC_WORD_EXCL},
         .speechWin = {EC_WORD_TASTY, EC_WORD_EXCL, EC_WORD_A, EC_WORD_GOURMET, EC_WORD_VICTORY, EC_WORD_EXCL},
         .speechLose = {EC_WORD_GWAHAHAHA, EC_WORD_EXCL, EC_WORD_WHAT, EC_WORD_A, EC_WORD_MATCH, EC_WORD_EXCL},
-        .monSet = (const u16[]){1146, 1147, 1148, 1149, 1150, 1151, 0xFFFF}
+        .monSet = (const u16[]){1086, 1087, 1088, 1089, 1090, 1091, 0xFFFF}
     },
     [SE_PWT_TRAINER_LARRY] = {
         .facilityClass = FACILITY_CLASS_SE_LARRY,
@@ -12157,7 +11755,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_WELL, EC_WORD_ELLIPSIS, EC_WORD_LET_S, EC_WORD_JUST, EC_WORD_BATTLE, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_WANT, EC_WORD_A, EC_WORD_NAP, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WIN, EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_AM, EC_WORD_TIRED},
-        .monSet = (const u16[]){1152, 1153, 1154, 1155, 1156, 1157, 0xFFFF}
+        .monSet = (const u16[]){1092, 1093, 1094, 1095, 1096, 1097, 0xFFFF}
     },
     [SE_PWT_TRAINER_RYME] = {
         .facilityClass = FACILITY_CLASS_SE_RYME,
@@ -12165,7 +11763,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_YO, EC_WORD_EXCL, EC_WORD_HEAR, EC_WORD_MY, EC_WORD_GHOST, EC_WORD_SONG},
         .speechWin = {EC_WORD_YEAH_YEAH, EC_WORD_EXCL, EC_WORD_THAT_S, EC_WORD_MY, EC_WORD_MUSIC, EC_WORD_EXCL},
         .speechLose = {EC_WORD_YO, EC_WORD_EXCL, EC_WORD_YOUR, EC_WORD_SONG, EC_WORD_WAS, EC_WORD_COOL},
-        .monSet = (const u16[]){1158, 1159, 1160, 1161, 1162, 1163, 0xFFFF}
+        .monSet = (const u16[]){1098, 1099, 1100, 1101, 1102, 1103, 0xFFFF}
     },
     [SE_PWT_TRAINER_TULIP] = {
         .facilityClass = FACILITY_CLASS_SE_TULIP,
@@ -12173,7 +11771,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_PSYCHIC, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_BEAUTIFUL, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_BEAUTIFUL, EC_WORD_VICTORY, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_BEAUTIFUL, EC_WORD_TOO, EC_WORD_EXCL},
-        .monSet = (const u16[]){1164, 1165, 1166, 1167, 1168, 1169, 0xFFFF}
+        .monSet = (const u16[]){1104, 1105, 1106, 1107, 1108, 1109, 0xFFFF}
     },
     [SE_PWT_TRAINER_GRUSHA] = {
         .facilityClass = FACILITY_CLASS_SE_GRUSHA,
@@ -12181,7 +11779,15 @@ const struct BattleFrontierTrainer gSEPwtTrainersRegional[] =
         .speechBefore = {EC_WORD_ELLIPSIS, EC_WORD_A, EC_WORD_COLD, EC_WORD_BATTLE, EC_WORD_IS, EC_WORD_NEAR},
         .speechWin = {EC_WORD_TOO, EC_WORD_COLD, EC_WORD_FOR, EC_WORD_YOU, EC_WORD_QUES, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_SPIRIT, EC_WORD_IS, EC_WORD_HOT, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){1170, 1171, 1172, 1173, 1174, 1175, 0xFFFF}
+        .monSet = (const u16[]){1110, 1111, 1112, 1113, 1114, 1115, 0xFFFF}
+    },
+    [SE_PWT_TRAINER_GEETA] = {
+        .facilityClass = FACILITY_CLASS_SE_GEETA,
+        .trainerName = _("Geeta"),
+        .speechBefore = {EC_WORD_LET_S, EC_WORD_SEE, EC_WORD_YOUR, EC_WORD_TOP, EC_WORD_STRATEGY, EC_WORD_EXCL},
+        .speechWin = {EC_WORD_THAT_WAS, EC_WORD_A, EC_WORD_PERFECT, EC_WORD_STRATEGY, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_THE, EC_WORD_BEST, EC_WORD_TRAINER, EC_WORD_EXCL},
+        .monSet = (const u16[]){684, 685, 686, 687, 688, 689, 0xFFFF}
     },
 };
 
@@ -12258,7 +11864,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1176, 1177, 1178, 1179, 1180, 1181, 0xFFFF}
+        .monSet = (const u16[]){1116, 1117, 1118, 1119, 1120, 1121, 0xFFFF}
     },
     [SE_PWT_TRAINER_LORELEI] = {
         .facilityClass = FACILITY_CLASS_SE_LORELEI,
@@ -12306,7 +11912,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1182, 1183, 1184, 1185, 1186, 1187, 0xFFFF}
+        .monSet = (const u16[]){1122, 1123, 1124, 1125, 1126, 1127, 0xFFFF}
     },
     [SE_PWT_TRAINER_RED] = {
         .facilityClass = FACILITY_CLASS_SE_RED,
@@ -12314,7 +11920,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1188, 1189, 1190, 1191, 1192, 1193, 0xFFFF}
+        .monSet = (const u16[]){1128, 1129, 1130, 1131, 1132, 1133, 0xFFFF}
     },
     [SE_PWT_TRAINER_FALKNER] = {
         .facilityClass = FACILITY_CLASS_SE_FALKNER,
@@ -12498,7 +12104,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1194, 1195, 1196, 1197, 1198, 1199, 0xFFFF}
+        .monSet = (const u16[]){1134, 1135, 1136, 1137, 1138, 1139, 0xFFFF}
     },
     [SE_PWT_TRAINER_STEVEN] = {
         .facilityClass = FACILITY_CLASS_SE_STEVEN,
@@ -12506,7 +12112,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1200, 1201, 1202, 1203, 1204, 1205, 0xFFFF}
+        .monSet = (const u16[]){1140, 1141, 1142, 1143, 1144, 1145, 0xFFFF}
     },
     [SE_PWT_TRAINER_ROARK] = {
         .facilityClass = FACILITY_CLASS_SE_ROARK,
@@ -12610,7 +12216,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1206, 1207, 1208, 1209, 1210, 1211, 0xFFFF}
+        .monSet = (const u16[]){1146, 1147, 1148, 1149, 1150, 1151, 0xFFFF}
     },
     [SE_PWT_TRAINER_PALMER] = {
         .facilityClass = FACILITY_CLASS_SE_PALMER,
@@ -12690,7 +12296,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1212, 1213, 1214, 1215, 1216, 1217, 0xFFFF}
+        .monSet = (const u16[]){1152, 1153, 1154, 1155, 1156, 1157, 0xFFFF}
     },
     [SE_PWT_TRAINER_ALDER] = {
         .facilityClass = FACILITY_CLASS_SE_ALDER,
@@ -12706,7 +12312,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1218, 1219, 1220, 1221, 1222, 1223, 0xFFFF}
+        .monSet = (const u16[]){1158, 1159, 1160, 1161, 1162, 1163, 0xFFFF}
     },
     [SE_PWT_TRAINER_KT_GRANT] = {
         .facilityClass = FACILITY_CLASS_SE_KT_GRANT,
@@ -12714,7 +12320,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){390, 391, 392, 393, 394, 395, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_KT_MARY] = {
         .facilityClass = FACILITY_CLASS_SE_KT_MARY,
@@ -12722,7 +12328,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){396, 397, 398, 399, 400, 401, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_JT_ZUKI] = {
         .facilityClass = FACILITY_CLASS_SE_JT_ZUKI,
@@ -12730,7 +12336,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){402, 403, 404, 405, 406, 407, 0xFFFF}
+        .monSet = (const u16[]){390, 391, 392, 393, 394, 395, 0xFFFF}
     },
     [SE_PWT_TRAINER_JT_GAVEN] = {
         .facilityClass = FACILITY_CLASS_SE_JT_GAVEN,
@@ -12738,7 +12344,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){408, 409, 410, 411, 412, 413, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_JT_BETH] = {
         .facilityClass = FACILITY_CLASS_SE_JT_BETH,
@@ -12746,7 +12352,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){414, 415, 416, 417, 418, 419, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_HT_ALBERT] = {
         .facilityClass = FACILITY_CLASS_SE_HT_ALBERT,
@@ -12754,7 +12360,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){420, 421, 422, 423, 424, 425, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_HT_JESSICA] = {
         .facilityClass = FACILITY_CLASS_SE_HT_JESSICA,
@@ -12762,7 +12368,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){426, 427, 428, 429, 430, 431, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_ST_ALLEN] = {
         .facilityClass = FACILITY_CLASS_SE_ST_ALLEN,
@@ -12770,7 +12376,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){432, 433, 434, 435, 436, 437, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_ST_LAURA] = {
         .facilityClass = FACILITY_CLASS_SE_ST_LAURA,
@@ -12778,7 +12384,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){438, 439, 440, 441, 442, 443, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_ST_KELSEY] = {
         .facilityClass = FACILITY_CLASS_SE_ST_KELSEY,
@@ -12786,7 +12392,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){444, 445, 446, 447, 448, 449, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_EMMA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_EMMA,
@@ -12794,7 +12400,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){450, 451, 452, 453, 454, 455, 0xFFFF}
+        .monSet = (const u16[]){396, 397, 398, 399, 400, 401, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_XT_LUCAS,
@@ -12802,7 +12408,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){456, 457, 458, 459, 460, 461, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_SERENA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SERENA,
@@ -12810,7 +12416,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){462, 463, 464, 465, 466, 467, 0xFFFF}
+        .monSet = (const u16[]){402, 403, 404, 405, 406, 407, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_CALEM] = {
         .facilityClass = FACILITY_CLASS_SE_XT_CALEM,
@@ -12818,7 +12424,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){468, 469, 470, 471, 472, 473, 0xFFFF}
+        .monSet = (const u16[]){408, 409, 410, 411, 412, 413, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_SINA] = {
         .facilityClass = FACILITY_CLASS_SE_XT_SINA,
@@ -12826,7 +12432,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){474, 475, 476, 477, 478, 479, 0xFFFF}
+        .monSet = (const u16[]){414, 415, 416, 417, 418, 419, 0xFFFF}
     },
     [SE_PWT_TRAINER_XT_MIETTE] = {
         .facilityClass = FACILITY_CLASS_SE_XT_MIETTE,
@@ -12834,7 +12440,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){480, 481, 482, 483, 484, 485, 0xFFFF}
+        .monSet = (const u16[]){0, 1, 2, 3, 4, 5, 0xFFFF}
     },
     [SE_PWT_TRAINER_LEAF] = {
         .facilityClass = FACILITY_CLASS_SE_LEAF,
@@ -12842,7 +12448,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){486, 487, 488, 489, 490, 491, 0xFFFF}
+        .monSet = (const u16[]){420, 421, 422, 423, 424, 425, 0xFFFF}
     },
     [SE_PWT_TRAINER_GOLD] = {
         .facilityClass = FACILITY_CLASS_SE_GOLD,
@@ -12850,7 +12456,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){492, 493, 494, 495, 496, 497, 0xFFFF}
+        .monSet = (const u16[]){426, 427, 428, 429, 430, 431, 0xFFFF}
     },
     [SE_PWT_TRAINER_KRIS] = {
         .facilityClass = FACILITY_CLASS_SE_KRIS,
@@ -12858,7 +12464,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){498, 499, 500, 501, 502, 503, 0xFFFF}
+        .monSet = (const u16[]){432, 433, 434, 435, 436, 437, 0xFFFF}
     },
     [SE_PWT_TRAINER_SILVER] = {
         .facilityClass = FACILITY_CLASS_SE_SILVER,
@@ -12866,7 +12472,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){504, 505, 506, 507, 508, 509, 0xFFFF}
+        .monSet = (const u16[]){438, 439, 440, 441, 442, 443, 0xFFFF}
     },
     [SE_PWT_TRAINER_MAY] = {
         .facilityClass = FACILITY_CLASS_SE_MAY,
@@ -12874,7 +12480,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){510, 511, 512, 513, 514, 515, 0xFFFF}
+        .monSet = (const u16[]){444, 445, 446, 447, 448, 449, 0xFFFF}
     },
     [SE_PWT_TRAINER_BRENDAN] = {
         .facilityClass = FACILITY_CLASS_SE_BRENDAN,
@@ -12882,7 +12488,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){516, 517, 518, 519, 520, 521, 0xFFFF}
+        .monSet = (const u16[]){450, 451, 452, 453, 454, 455, 0xFFFF}
     },
     [SE_PWT_TRAINER_LUCAS] = {
         .facilityClass = FACILITY_CLASS_SE_LUCAS,
@@ -12890,7 +12496,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){522, 523, 524, 525, 526, 527, 0xFFFF}
+        .monSet = (const u16[]){456, 457, 458, 459, 460, 461, 0xFFFF}
     },
     [SE_PWT_TRAINER_DAWN] = {
         .facilityClass = FACILITY_CLASS_SE_DAWN,
@@ -12898,7 +12504,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){528, 529, 530, 531, 532, 533, 0xFFFF}
+        .monSet = (const u16[]){462, 463, 464, 465, 466, 467, 0xFFFF}
     },
     [SE_PWT_TRAINER_BARRY] = {
         .facilityClass = FACILITY_CLASS_SE_BARRY,
@@ -12906,7 +12512,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){534, 535, 536, 537, 538, 539, 0xFFFF}
+        .monSet = (const u16[]){468, 469, 470, 471, 472, 473, 0xFFFF}
     },
     [SE_PWT_TRAINER_LEON] = {
         .facilityClass = FACILITY_CLASS_SE_LEON,
@@ -12914,7 +12520,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){1224, 1225, 1226, 1227, 1228, 1229, 0xFFFF}
+        .monSet = (const u16[]){1164, 1165, 1166, 1167, 1168, 1169, 0xFFFF}
     },
     [SE_PWT_TRAINER_HOP] = {
         .facilityClass = FACILITY_CLASS_SE_HOP,
@@ -12922,7 +12528,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){546, 547, 548, 549, 550, 551, 0xFFFF}
+        .monSet = (const u16[]){480, 481, 482, 483, 484, 485, 0xFFFF}
     },
     [SE_PWT_TRAINER_HAU] = {
         .facilityClass = FACILITY_CLASS_SE_HAU,
@@ -12930,7 +12536,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){552, 553, 554, 555, 556, 557, 0xFFFF}
+        .monSet = (const u16[]){486, 487, 488, 489, 490, 491, 0xFFFF}
     },
     [SE_PWT_TRAINER_MALLOW] = {
         .facilityClass = FACILITY_CLASS_SE_MALLOW,
@@ -12938,7 +12544,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){558, 559, 560, 561, 562, 563, 0xFFFF}
+        .monSet = (const u16[]){492, 493, 494, 495, 496, 497, 0xFFFF}
     },
     [SE_PWT_TRAINER_LANA] = {
         .facilityClass = FACILITY_CLASS_SE_LANA,
@@ -12946,7 +12552,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){564, 565, 566, 567, 568, 569, 0xFFFF}
+        .monSet = (const u16[]){498, 499, 500, 501, 502, 503, 0xFFFF}
     },
     [SE_PWT_TRAINER_OLIVIA] = {
         .facilityClass = FACILITY_CLASS_SE_OLIVIA,
@@ -12954,7 +12560,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){570, 571, 572, 573, 574, 575, 0xFFFF}
+        .monSet = (const u16[]){504, 505, 506, 507, 508, 509, 0xFFFF}
     },
     [SE_PWT_TRAINER_MINA] = {
         .facilityClass = FACILITY_CLASS_SE_MINA,
@@ -12962,7 +12568,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){576, 577, 578, 579, 580, 581, 0xFFFF}
+        .monSet = (const u16[]){510, 511, 512, 513, 514, 515, 0xFFFF}
     },
     [SE_PWT_TRAINER_GLADION] = {
         .facilityClass = FACILITY_CLASS_SE_GLADION,
@@ -12970,7 +12576,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_WIN, EC_WORD_IS, EC_WORD_JUST, EC_WORD_AWESOME, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WON, EC_WORD_EXCL, EC_WORD_MOVE, EC_WORD_ON, EC_WORD_EXCL},
-        .monSet = (const u16[]){582, 583, 584, 585, 586, 587, 0xFFFF}
+        .monSet = (const u16[]){516, 517, 518, 519, 520, 521, 0xFFFF}
     },
     [SE_PWT_TRAINER_ILIMA] = {
         .facilityClass = FACILITY_CLASS_SE_ILIMA,
@@ -12978,7 +12584,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_NORMAL, EC_WORD_TYPE, EC_WORD_STRATEGY, EC_WORD_IS, EC_WORD_PERFECT},
         .speechWin = {EC_WORD_THAT_WAS, EC_WORD_A, EC_WORD_PERFECT, EC_WORD_TEST, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_A, EC_WORD_SKILLED, EC_WORD_TRAINER, EC_WORD_EXCL},
-        .monSet = (const u16[]){588, 589, 590, 591, 592, 593, 0xFFFF}
+        .monSet = (const u16[]){522, 523, 524, 525, 526, 527, 0xFFFF}
     },
     [SE_PWT_TRAINER_KIAWE] = {
         .facilityClass = FACILITY_CLASS_SE_KIAWE,
@@ -12986,7 +12592,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FIERY, EC_WORD_DANCE, EC_WORD_IS, EC_WORD_READY, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THE, EC_WORD_FLAME, EC_WORD_IN, EC_WORD_MY, EC_WORD_HEART, EC_WORD_EXCL},
         .speechLose = {EC_WORD_YOUR, EC_WORD_SPIRIT, EC_WORD_IS, EC_WORD_HOT, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){594, 595, 596, 597, 598, 599, 0xFFFF}
+        .monSet = (const u16[]){528, 529, 530, 531, 532, 533, 0xFFFF}
     },
     [SE_PWT_TRAINER_SOPHOCLES] = {
         .facilityClass = FACILITY_CLASS_SE_SOPHOCLES,
@@ -12994,7 +12600,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_MACHINE, EC_WORD_IS, EC_WORD_A, EC_WORD_GENIUS, EC_WORD_EXCL},
         .speechWin = {EC_WORD_JUST, EC_WORD_AS, EC_WORD_MY, EC_WORD_SYSTEM, EC_WORD_SAID, EC_WORD_EXCL},
         .speechLose = {EC_WORD_MY, EC_WORD_SYSTEM, EC_WORD_HAS, EC_WORD_A, EC_WORD_MISTAKE, EC_WORD_ELLIPSIS},
-        .monSet = (const u16[]){600, 601, 602, 603, 604, 605, 0xFFFF}
+        .monSet = (const u16[]){534, 535, 536, 537, 538, 539, 0xFFFF}
     },
     [SE_PWT_TRAINER_MOLAYNE] = {
         .facilityClass = FACILITY_CLASS_SE_MOLAYNE,
@@ -13002,7 +12608,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_STEEL, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_ROCK_SOLID, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_A, EC_WORD_SIMPLE, EC_WORD_STRATEGY, EC_WORD_WORKS, EC_WORD_WELL, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_STRONG, EC_WORD_EXCL, EC_WORD_CONGRATS, EC_WORD_EXCL},
-        .monSet = (const u16[]){606, 607, 608, 609, 610, 611, 0xFFFF}
+        .monSet = (const u16[]){540, 541, 542, 543, 544, 545, 0xFFFF}
     },
     [SE_PWT_TRAINER_KAHILI] = {
         .facilityClass = FACILITY_CLASS_SE_KAHILI,
@@ -13010,7 +12616,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FLYING, EC_WORD_POKEMON, EC_WORD_AIM, EC_WORD_HIGH, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_A, EC_WORD_PERFECT, EC_WORD_HIT, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_NICE, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_WON, EC_WORD_THIS, EC_WORD_MATCH},
-        .monSet = (const u16[]){612, 613, 614, 615, 616, 617, 0xFFFF}
+        .monSet = (const u16[]){546, 547, 548, 549, 550, 551, 0xFFFF}
     },
     [SE_PWT_TRAINER_MILO] = {
         .facilityClass = FACILITY_CLASS_SE_MILO,
@@ -13018,7 +12624,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_LET_S, EC_WORD_ENJOY, EC_WORD_A, EC_WORD_NICE, EC_WORD_GRASS, EC_WORD_BATTLE},
         .speechWin = {EC_WORD_MY, EC_WORD_GRASS, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_HEALTHY, EC_WORD_EXCL},
         .speechLose = {EC_WORD_YOU, EC_WORD_REALLY, EC_WORD_ARE, EC_WORD_STRONG, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){618, 619, 620, 621, 622, 623, 0xFFFF}
+        .monSet = (const u16[]){552, 553, 554, 555, 556, 557, 0xFFFF}
     },
     [SE_PWT_TRAINER_NESSA] = {
         .facilityClass = FACILITY_CLASS_SE_NESSA,
@@ -13026,7 +12632,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_WATER, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_READY, EC_WORD_EXCL},
         .speechWin = {EC_WORD_YOU, EC_WORD_SINK, EC_WORD_IN, EC_WORD_DEEP, EC_WORD_WATER, EC_WORD_EXCL},
         .speechLose = {EC_WORD_WOW, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_WERE, EC_WORD_FABULOUS, EC_WORD_EXCL},
-        .monSet = (const u16[]){624, 625, 626, 627, 628, 629, 0xFFFF}
+        .monSet = (const u16[]){558, 559, 560, 561, 562, 563, 0xFFFF}
     },
     [SE_PWT_TRAINER_KABU] = {
         .facilityClass = FACILITY_CLASS_SE_KABU,
@@ -13034,7 +12640,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FIERY, EC_WORD_SPIRIT, EC_WORD_IS, EC_WORD_HOT, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THAT_WAS, EC_WORD_A, EC_WORD_HOT, EC_WORD_MATCH, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_GUTS, EC_WORD_ARE, EC_WORD_EXCELLENT, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){630, 631, 632, 633, 634, 635, 0xFFFF}
+        .monSet = (const u16[]){564, 565, 566, 567, 568, 569, 0xFFFF}
     },
     [SE_PWT_TRAINER_BEA] = {
         .facilityClass = FACILITY_CLASS_SE_BEA,
@@ -13042,7 +12648,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_WILL, EC_WORD_FIGHT, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_MY, EC_WORD_TRAINS, EC_WORD_WERE, EC_WORD_PERFECT, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_NEED, EC_WORD_TO, EC_WORD_TRAIN, EC_WORD_MORE},
-        .monSet = (const u16[]){636, 637, 638, 639, 640, 641, 0xFFFF}
+        .monSet = (const u16[]){570, 571, 572, 573, 574, 575, 0xFFFF}
     },
     [SE_PWT_TRAINER_ALLISTER] = {
         .facilityClass = FACILITY_CLASS_SE_ALLISTER,
@@ -13050,7 +12656,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_ELLIPSIS, EC_WORD_MY, EC_WORD_GHOST, EC_WORD_FRIEND, EC_WORD_IS, EC_WORD_HERE},
         .speechWin = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_DID, EC_WORD_IT, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_ELLIPSIS, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_SCARY, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){642, 643, 644, 645, 646, 647, 0xFFFF}
+        .monSet = (const u16[]){576, 577, 578, 579, 580, 581, 0xFFFF}
     },
     [SE_PWT_TRAINER_OPAL] = {
         .facilityClass = FACILITY_CLASS_SE_OPAL,
@@ -13058,7 +12664,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_LET_S, EC_WORD_SEE, EC_WORD_YOUR, EC_WORD_CUTENESS, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_TOO, EC_WORD_WEAK, EC_WORD_EXCL, EC_WORD_NOT, EC_WORD_CUTE, EC_WORD_ENOUGH},
         .speechLose = {EC_WORD_HOHOHO, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_QUITE, EC_WORD_PRETTY},
-        .monSet = (const u16[]){648, 649, 650, 651, 652, 653, 0xFFFF}
+        .monSet = (const u16[]){582, 583, 584, 585, 586, 587, 0xFFFF}
     },
     [SE_PWT_TRAINER_BEDE] = {
         .facilityClass = FACILITY_CLASS_SE_BEDE,
@@ -13066,7 +12672,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_I, EC_WORD_AM, EC_WORD_THE, EC_WORD_BEST, EC_WORD_LEADER, EC_WORD_EXCL},
         .speechWin = {EC_WORD_HUMPH, EC_WORD_EXCL, EC_WORD_AS, EC_WORD_I, EC_WORD_SAID, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_TCH, EC_WORD_ELLIPSIS, EC_WORD_THIS, EC_WORD_ISN_T, EC_WORD_OVER, EC_WORD_EXCL},
-        .monSet = (const u16[]){654, 655, 656, 657, 658, 659, 0xFFFF}
+        .monSet = (const u16[]){588, 589, 590, 591, 592, 593, 0xFFFF}
     },
     [SE_PWT_TRAINER_GORDIE] = {
         .facilityClass = FACILITY_CLASS_SE_GORDIE,
@@ -13074,7 +12680,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_ROCK, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_TOUGH, EC_WORD_EXCL},
         .speechWin = {EC_WORD_ROCK_SOLID, EC_WORD_AS, EC_WORD_ALWAYS, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_THAT_WAS, EC_WORD_COOL, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_WIN, EC_WORD_EXCL},
-        .monSet = (const u16[]){660, 661, 662, 663, 664, 665, 0xFFFF}
+        .monSet = (const u16[]){594, 595, 596, 597, 598, 599, 0xFFFF}
     },
     [SE_PWT_TRAINER_MELONY] = {
         .facilityClass = FACILITY_CLASS_SE_MELONY,
@@ -13082,7 +12688,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_ICE, EC_WORD_TYPE, EC_WORD_IS, EC_WORD_COLD, EC_WORD_EXCL},
         .speechWin = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_TOO, EC_WORD_COLD, EC_WORD_QUES, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_MY, EC_WORD_MY, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_HOT},
-        .monSet = (const u16[]){666, 667, 668, 669, 670, 671, 0xFFFF}
+        .monSet = (const u16[]){600, 601, 602, 603, 604, 605, 0xFFFF}
     },
     [SE_PWT_TRAINER_PIERS] = {
         .facilityClass = FACILITY_CLASS_SE_PIERS,
@@ -13090,7 +12696,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_LET_S, EC_WORD_MAKE, EC_WORD_SOME, EC_WORD_NOISY, EC_WORD_MUSIC, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THAT_S, EC_WORD_MY, EC_WORD_SONG, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_ELLIPSIS, EC_WORD_YOUR, EC_WORD_SONG, EC_WORD_WAS, EC_WORD_NOISY, EC_WORD_ELLIPSIS},
-        .monSet = (const u16[]){672, 673, 674, 675, 676, 677, 0xFFFF}
+        .monSet = (const u16[]){606, 607, 608, 609, 610, 611, 0xFFFF}
     },
     [SE_PWT_TRAINER_MARNIE] = {
         .facilityClass = FACILITY_CLASS_SE_MARNIE,
@@ -13098,7 +12704,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_FRIEND, EC_WORD_IS, EC_WORD_WITH, EC_WORD_ME, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THAT_S, EC_WORD_HOW, EC_WORD_I, EC_WORD_WIN, EC_WORD_EXCL, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_REALLY, EC_WORD_STRONG, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){678, 679, 680, 681, 682, 683, 0xFFFF}
+        .monSet = (const u16[]){612, 613, 614, 615, 616, 617, 0xFFFF}
     },
     [SE_PWT_TRAINER_RAIHAN] = {
         .facilityClass = FACILITY_CLASS_SE_RAIHAN,
@@ -13106,7 +12712,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_DRAGON, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_READY, EC_WORD_EXCL},
         .speechWin = {EC_WORD_THIS, EC_WORD_IS, EC_WORD_FOR, EC_WORD_MY, EC_WORD_CAMERA, EC_WORD_EXCL},
         .speechLose = {EC_WORD_I, EC_WORD_WILL, EC_WORD_BEAT, EC_WORD_YOU, EC_WORD_NEXT, EC_WORD_TIME},
-        .monSet = (const u16[]){684, 685, 686, 687, 688, 689, 0xFFFF}
+        .monSet = (const u16[]){618, 619, 620, 621, 622, 623, 0xFFFF}
     },
     [SE_PWT_TRAINER_AVERY] = {
         .facilityClass = FACILITY_CLASS_SE_AVERY,
@@ -13114,7 +12720,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_PSYCHIC, EC_WORD_POWER, EC_WORD_IS, EC_WORD_OVERWHELMING, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_PERFECT, EC_WORD_WIN, EC_WORD_FOR, EC_WORD_ME, EC_WORD_EXCL},
         .speechLose = {EC_WORD_UNBELIEVABLE, EC_WORD_EXCL, EC_WORD_I, EC_WORD_LOST, EC_WORD_QUES, EC_EMPTY_WORD},
-        .monSet = (const u16[]){690, 691, 692, 693, 694, 695, 0xFFFF}
+        .monSet = (const u16[]){624, 625, 626, 627, 628, 629, 0xFFFF}
     },
     [SE_PWT_TRAINER_KLARA] = {
         .facilityClass = FACILITY_CLASS_SE_KLARA,
@@ -13122,7 +12728,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_HEY_THERE, EC_WORD_EXCL, EC_WORD_I, EC_WORD_AM, EC_WORD_YOUR, EC_WORD_IDOL},
         .speechWin = {EC_WORD_EHEHE, EC_WORD_EXCL, EC_WORD_I, EC_WORD_AM, EC_WORD_SO, EC_WORD_CUTE},
         .speechLose = {EC_WORD_NO, EC_WORD_WAY, EC_WORD_EXCL, EC_WORD_THAT_S, EC_WORD_NOT, EC_WORD_RIGHT},
-        .monSet = (const u16[]){696, 697, 698, 699, 700, 701, 0xFFFF}
+        .monSet = (const u16[]){630, 631, 632, 633, 634, 635, 0xFFFF}
     },
     [SE_PWT_TRAINER_KATY] = {
         .facilityClass = FACILITY_CLASS_SE_KATY,
@@ -13130,7 +12736,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_BUG, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_SWEETS, EC_WORD_EXCL},
         .speechWin = {EC_WORD_TASTY, EC_WORD_EXCL, EC_WORD_THANK_YOU, EC_WORD_FOR, EC_WORD_THE, EC_WORD_BATTLE},
         .speechLose = {EC_WORD_OH_DEAR, EC_WORD_EXCL, EC_WORD_YOU, EC_WORD_ARE, EC_WORD_STRONG, EC_WORD_EXCL},
-        .monSet = (const u16[]){702, 703, 704, 705, 706, 707, 0xFFFF}
+        .monSet = (const u16[]){636, 637, 638, 639, 640, 641, 0xFFFF}
     },
     [SE_PWT_TRAINER_BRASSIUS] = {
         .facilityClass = FACILITY_CLASS_SE_BRASSIUS,
@@ -13138,7 +12744,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_GRASS, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_AVANT_GARDE, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_BEAUTIFUL, EC_WORD_DESIGN, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_DESIGN, EC_WORD_IS, EC_WORD_FABULOUS, EC_WORD_EXCL, EC_EMPTY_WORD},
-        .monSet = (const u16[]){708, 709, 710, 711, 712, 713, 0xFFFF}
+        .monSet = (const u16[]){642, 643, 644, 645, 646, 647, 0xFFFF}
     },
     [SE_PWT_TRAINER_IONO] = {
         .facilityClass = FACILITY_CLASS_SE_IONO,
@@ -13146,7 +12752,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_HEY_THERE, EC_WORD_EXCL, EC_WORD_MY, EC_WORD_CHANNEL, EC_WORD_IS, EC_WORD_ON},
         .speechWin = {EC_WORD_YAY, EC_WORD_EXCL, EC_WORD_MY, EC_WORD_CHANNEL, EC_WORD_IS, EC_WORD_POPULAR},
         .speechLose = {EC_WORD_OH_DEAR, EC_WORD_EXCL, EC_WORD_MY, EC_WORD_CHANNEL, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){714, 715, 716, 717, 718, 719, 0xFFFF}
+        .monSet = (const u16[]){648, 649, 650, 651, 652, 653, 0xFFFF}
     },
     [SE_PWT_TRAINER_KOFU] = {
         .facilityClass = FACILITY_CLASS_SE_KOFU,
@@ -13154,7 +12760,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_WATER, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_REFRESHING, EC_WORD_EXCL},
         .speechWin = {EC_WORD_TASTY, EC_WORD_EXCL, EC_WORD_A, EC_WORD_GOURMET, EC_WORD_VICTORY, EC_WORD_EXCL},
         .speechLose = {EC_WORD_GWAHAHAHA, EC_WORD_EXCL, EC_WORD_WHAT, EC_WORD_A, EC_WORD_MATCH, EC_WORD_EXCL},
-        .monSet = (const u16[]){720, 721, 722, 723, 724, 725, 0xFFFF}
+        .monSet = (const u16[]){654, 655, 656, 657, 658, 659, 0xFFFF}
     },
     [SE_PWT_TRAINER_LARRY] = {
         .facilityClass = FACILITY_CLASS_SE_LARRY,
@@ -13162,7 +12768,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_WELL, EC_WORD_ELLIPSIS, EC_WORD_LET_S, EC_WORD_JUST, EC_WORD_BATTLE, EC_EMPTY_WORD},
         .speechWin = {EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_WANT, EC_WORD_A, EC_WORD_NAP, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOU, EC_WORD_WIN, EC_WORD_ELLIPSIS, EC_WORD_I, EC_WORD_AM, EC_WORD_TIRED},
-        .monSet = (const u16[]){726, 727, 728, 729, 730, 731, 0xFFFF}
+        .monSet = (const u16[]){660, 661, 662, 663, 664, 665, 0xFFFF}
     },
     [SE_PWT_TRAINER_RYME] = {
         .facilityClass = FACILITY_CLASS_SE_RYME,
@@ -13170,7 +12776,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_YO, EC_WORD_EXCL, EC_WORD_HEAR, EC_WORD_MY, EC_WORD_GHOST, EC_WORD_SONG},
         .speechWin = {EC_WORD_YEAH_YEAH, EC_WORD_EXCL, EC_WORD_THAT_S, EC_WORD_MY, EC_WORD_MUSIC, EC_WORD_EXCL},
         .speechLose = {EC_WORD_YO, EC_WORD_EXCL, EC_WORD_YOUR, EC_WORD_SONG, EC_WORD_WAS, EC_WORD_COOL},
-        .monSet = (const u16[]){732, 733, 734, 735, 736, 737, 0xFFFF}
+        .monSet = (const u16[]){666, 667, 668, 669, 670, 671, 0xFFFF}
     },
     [SE_PWT_TRAINER_TULIP] = {
         .facilityClass = FACILITY_CLASS_SE_TULIP,
@@ -13178,7 +12784,7 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_MY, EC_WORD_PSYCHIC, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_BEAUTIFUL, EC_WORD_EXCL},
         .speechWin = {EC_WORD_A, EC_WORD_BEAUTIFUL, EC_WORD_VICTORY, EC_WORD_EXCL, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_POKEMON, EC_WORD_ARE, EC_WORD_BEAUTIFUL, EC_WORD_TOO, EC_WORD_EXCL},
-        .monSet = (const u16[]){738, 739, 740, 741, 742, 743, 0xFFFF}
+        .monSet = (const u16[]){672, 673, 674, 675, 676, 677, 0xFFFF}
     },
     [SE_PWT_TRAINER_GRUSHA] = {
         .facilityClass = FACILITY_CLASS_SE_GRUSHA,
@@ -13186,7 +12792,15 @@ const struct BattleFrontierTrainer gSEPwtTrainersWorld[] =
         .speechBefore = {EC_WORD_ELLIPSIS, EC_WORD_A, EC_WORD_COLD, EC_WORD_BATTLE, EC_WORD_IS, EC_WORD_NEAR},
         .speechWin = {EC_WORD_TOO, EC_WORD_COLD, EC_WORD_FOR, EC_WORD_YOU, EC_WORD_QUES, EC_EMPTY_WORD},
         .speechLose = {EC_WORD_YOUR, EC_WORD_SPIRIT, EC_WORD_IS, EC_WORD_HOT, EC_WORD_ELLIPSIS, EC_EMPTY_WORD},
-        .monSet = (const u16[]){744, 745, 746, 747, 748, 749, 0xFFFF}
+        .monSet = (const u16[]){678, 679, 680, 681, 682, 683, 0xFFFF}
+    },
+    [SE_PWT_TRAINER_GEETA] = {
+        .facilityClass = FACILITY_CLASS_SE_GEETA,
+        .trainerName = _("Geeta"),
+        .speechBefore = {EC_WORD_LET_S, EC_WORD_SEE, EC_WORD_YOUR, EC_WORD_TOP, EC_WORD_STRATEGY, EC_WORD_EXCL},
+        .speechWin = {EC_WORD_THAT_WAS, EC_WORD_A, EC_WORD_PERFECT, EC_WORD_STRATEGY, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_YOU, EC_WORD_ARE, EC_WORD_THE, EC_WORD_BEST, EC_WORD_TRAINER, EC_WORD_EXCL},
+        .monSet = (const u16[]){1170, 1171, 1172, 1173, 1174, 1175, 0xFFFF}
     },
 };
 
@@ -13317,6 +12931,7 @@ const u8 *const gSEPwtNames[] =
     [SE_PWT_TRAINER_RYME] = COMPOUND_STRING("Ryme"),
     [SE_PWT_TRAINER_TULIP] = COMPOUND_STRING("Tulip"),
     [SE_PWT_TRAINER_GRUSHA] = COMPOUND_STRING("Grusha"),
+    [SE_PWT_TRAINER_GEETA] = COMPOUND_STRING("Geeta"),
 };
 
 const u16 gSEPwtGfx[] =
@@ -13446,6 +13061,7 @@ const u16 gSEPwtGfx[] =
     [SE_PWT_TRAINER_RYME] = OBJ_EVENT_GFX_SE_RYME,
     [SE_PWT_TRAINER_TULIP] = OBJ_EVENT_GFX_SE_TULIP,
     [SE_PWT_TRAINER_GRUSHA] = OBJ_EVENT_GFX_SE_GRUSHA,
+    [SE_PWT_TRAINER_GEETA] = OBJ_EVENT_GFX_SE_GEETA,
 };
 
 const u16 gSEPwtRegions[] =
@@ -13575,6 +13191,7 @@ const u16 gSEPwtRegions[] =
     [SE_PWT_TRAINER_RYME] = (1 << SE_PWT_PALDEA),
     [SE_PWT_TRAINER_TULIP] = (1 << SE_PWT_PALDEA),
     [SE_PWT_TRAINER_GRUSHA] = (1 << SE_PWT_PALDEA),
+    [SE_PWT_TRAINER_GEETA] = (1 << SE_PWT_PALDEA),
 };
 
 const u8 gSEPwtRanks[] =
@@ -13632,7 +13249,7 @@ const u8 gSEPwtRanks[] =
     [SE_PWT_TRAINER_FLINT] = SE_PWT_RANK_ELITE,
     [SE_PWT_TRAINER_LUCIAN] = SE_PWT_RANK_ELITE,
     [SE_PWT_TRAINER_CYNTHIA] = SE_PWT_RANK_CHAMPION,
-    [SE_PWT_TRAINER_PALMER] = SE_PWT_RANK_BRAIN,
+    [SE_PWT_TRAINER_PALMER] = SE_PWT_RANK_GUEST,
     [SE_PWT_TRAINER_VIOLA] = SE_PWT_RANK_LEADER,
     [SE_PWT_TRAINER_GRANT] = SE_PWT_RANK_LEADER,
     [SE_PWT_TRAINER_KORRINA] = SE_PWT_RANK_LEADER,
@@ -13644,22 +13261,22 @@ const u8 gSEPwtRanks[] =
     [SE_PWT_TRAINER_DIANTHA] = SE_PWT_RANK_CHAMPION,
     [SE_PWT_TRAINER_ALDER] = SE_PWT_RANK_CHAMPION,
     [SE_PWT_TRAINER_IRIS] = SE_PWT_RANK_CHAMPION,
-    [SE_PWT_TRAINER_KT_GRANT] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_KT_MARY] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_JT_ZUKI] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_JT_GAVEN] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_JT_BETH] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_HT_ALBERT] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_HT_JESSICA] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_ST_ALLEN] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_ST_LAURA] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_ST_KELSEY] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_XT_EMMA] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_XT_LUCAS] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_XT_SERENA] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_XT_CALEM] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_XT_SINA] = SE_PWT_RANK_TRAINER,
-    [SE_PWT_TRAINER_XT_MIETTE] = SE_PWT_RANK_TRAINER,
+    [SE_PWT_TRAINER_KT_GRANT] = SE_PWT_RANK_RETIRED,
+    [SE_PWT_TRAINER_KT_MARY] = SE_PWT_RANK_RETIRED,
+    [SE_PWT_TRAINER_JT_ZUKI] = SE_PWT_RANK_GUEST,
+    [SE_PWT_TRAINER_JT_GAVEN] = SE_PWT_RANK_RETIRED,
+    [SE_PWT_TRAINER_JT_BETH] = SE_PWT_RANK_RETIRED,
+    [SE_PWT_TRAINER_HT_ALBERT] = SE_PWT_RANK_RETIRED,
+    [SE_PWT_TRAINER_HT_JESSICA] = SE_PWT_RANK_RETIRED,
+    [SE_PWT_TRAINER_ST_ALLEN] = SE_PWT_RANK_RETIRED,
+    [SE_PWT_TRAINER_ST_LAURA] = SE_PWT_RANK_RETIRED,
+    [SE_PWT_TRAINER_ST_KELSEY] = SE_PWT_RANK_RETIRED,
+    [SE_PWT_TRAINER_XT_EMMA] = SE_PWT_RANK_GUEST,
+    [SE_PWT_TRAINER_XT_LUCAS] = SE_PWT_RANK_RETIRED,
+    [SE_PWT_TRAINER_XT_SERENA] = SE_PWT_RANK_GUEST,
+    [SE_PWT_TRAINER_XT_CALEM] = SE_PWT_RANK_GUEST,
+    [SE_PWT_TRAINER_XT_SINA] = SE_PWT_RANK_GUEST,
+    [SE_PWT_TRAINER_XT_MIETTE] = SE_PWT_RANK_RETIRED,
     [SE_PWT_TRAINER_LEAF] = SE_PWT_RANK_GUEST,
     [SE_PWT_TRAINER_GOLD] = SE_PWT_RANK_GUEST,
     [SE_PWT_TRAINER_KRIS] = SE_PWT_RANK_GUEST,
@@ -13704,6 +13321,7 @@ const u8 gSEPwtRanks[] =
     [SE_PWT_TRAINER_RYME] = SE_PWT_RANK_LEADER,
     [SE_PWT_TRAINER_TULIP] = SE_PWT_RANK_LEADER,
     [SE_PWT_TRAINER_GRUSHA] = SE_PWT_RANK_LEADER,
+    [SE_PWT_TRAINER_GEETA] = SE_PWT_RANK_CHAMPION,
 };
 
 // Regions where the trainer is a gym leader (regional LEADERS cups)
@@ -13792,6 +13410,8 @@ const bool8 gSEPwtInChampionsCup[SE_PWT_TRAINERS_COUNT] =
     [SE_PWT_TRAINER_WALLACE] = TRUE,
     [SE_PWT_TRAINER_CYNTHIA] = TRUE,
     [SE_PWT_TRAINER_DIANTHA] = TRUE,
+    [SE_PWT_TRAINER_ALDER] = TRUE,
     [SE_PWT_TRAINER_IRIS] = TRUE,
     [SE_PWT_TRAINER_LEON] = TRUE,
+    [SE_PWT_TRAINER_GEETA] = TRUE,
 };

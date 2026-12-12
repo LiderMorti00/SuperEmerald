@@ -26,6 +26,7 @@
 #include "constants/rgb.h"
 #include "constants/songs.h"
 #include "constants/trainers.h"
+#include "constants/opponents.h"
 #include "constants/battle_anim.h"
 #include "constants/battle_partner.h"
 #include "data/battle_environment.h"
@@ -919,6 +920,21 @@ static void LoadBattleEnvironmentEntryGfx(u16 environment)
     DecompressDataWithHeaderVram(gBattleEnvironmentInfo[environment].entry.tilemap, (void *)BG_SCREEN_ADDR(28));
 }
 
+// Super Emerald: Geeta's battles in Johto (Safari Zone gate, Route 26) use the place's background
+static bool32 SE_IsGeetaJohtoBattle(void)
+{
+    return IsTrainerBattle()
+        && (TRAINER_BATTLE_PARAM.opponentA == TRAINER_SE_GEETA_SAFARI || TRAINER_BATTLE_PARAM.opponentA == TRAINER_SE_GEETA_ROUTE26);
+}
+
+// Super Emerald: Hop's practice battle and Leon's exhibition match in Sinnoh's Battle Park use the
+// Battle Frontier's stage, not Hoenn's Champion room
+static bool32 SE_IsBattleParkExhibition(void)
+{
+    return IsTrainerBattle()
+        && (TRAINER_BATTLE_PARAM.opponentA == TRAINER_SE_LEON_BATTLE_PARK || TRAINER_BATTLE_PARAM.opponentA == TRAINER_SE_HOP_BATTLE_PARK);
+}
+
 static u8 GetBattleEnvironmentOverride(void)
 {
     u8 battleScene = GetCurrentMapBattleScene();
@@ -948,6 +964,10 @@ static u8 GetBattleEnvironmentOverride(void)
     else if (IsTrainerBattle())
     {
         u32 trainerClass = GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA);
+        if (SE_IsBattleParkExhibition())
+            return BATTLE_ENVIRONMENT_FRONTIER;
+        if (SE_IsGeetaJohtoBattle()) // Super Emerald: where she stands, not in Hoenn's Champion room
+            trainerClass = TRAINER_CLASS_PKMN_TRAINER_1;
         if (trainerClass == TRAINER_CLASS_LEADER)
             return BATTLE_ENVIRONMENT_LEADER;
         else if (trainerClass == TRAINER_CLASS_CHAMPION)
@@ -1337,7 +1357,12 @@ void DrawBattleEntryBackground(void)
         if (IsTrainerBattle())
         {
             enum TrainerClassID trainerClass = GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA);
-            if (trainerClass == TRAINER_CLASS_LEADER || trainerClass == TRAINER_CLASS_CHAMPION)
+            if (SE_IsBattleParkExhibition())
+            {
+                LoadBattleEnvironmentEntryGfx(BATTLE_ENVIRONMENT_BUILDING); // as in the Frontier's battles
+                return;
+            }
+            if ((trainerClass == TRAINER_CLASS_LEADER || trainerClass == TRAINER_CLASS_CHAMPION) && !SE_IsGeetaJohtoBattle())
             {
                 LoadBattleEnvironmentEntryGfx(GetBattleEnvironmentOverride());
                 return;

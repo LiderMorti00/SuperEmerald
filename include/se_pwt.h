@@ -19,6 +19,7 @@ void SE_ViewDomeRecords(void);
 void SE_EndViewDomeRecords(void);
 bool32 SE_PwtDynamaxAllowed(void);
 bool32 SE_PwtTacticalRules(void);
+bool32 SE_PwtTeraAllowed(void);
 void SE_ApplyFormatDynamaxAce(struct Pokemon *party, u32 count);
 void SE_SetTowerFormat(void);
 void SE_SetDomeFormat(void);

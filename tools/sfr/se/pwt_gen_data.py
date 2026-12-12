@@ -17,6 +17,7 @@ def consts(path, prefix):
 SPECIES = consts('include/constants/species.h', 'SPECIES_')
 ITEMS = consts('include/constants/items.h', 'ITEM_')
 MOVES = consts('include/constants/moves.h', 'MOVE_')
+TYPES = consts('include/constants/pokemon.h', 'TYPE_')
 
 # move categories, for the natures and EVs of the B2W2 teams
 CAT = {}
@@ -68,9 +69,10 @@ def add_team(owner, team):
         parts = m.split('|')
         sp, it, na, e, ms = parts[:5]
         ab = parts[5] if len(parts) > 5 else ''  # optional ability (Super Emerald)
-        fl = parts[6] if len(parts) > 6 else ''  # optional flags: GMAX (Gigantamax factor)
-        if fl not in ('', 'GMAX'):
-            errors.append('%s: unknown flag %s' % (owner, fl))
+        fl = parts[6] if len(parts) > 6 else ''  # optional flags, '+' between them: GMAX (Gigantamax
+        for f in fl.split('+') if fl else []:      # factor), TERA_<TYPE> (Tera Type: the AI Terastallizes it)
+            if f != 'GMAX' and not (f.startswith('TERA_') and 'TYPE_' + f[5:] in TYPES):
+                errors.append('%s: unknown flag %s' % (owner, f))
         for c in ['SPECIES_' + sp] + ['MOVE_' + x for x in ms.split(',')]:
             if c not in SPECIES and c not in MOVES:
                 errors.append('%s: unknown %s' % (owner, c))
@@ -84,7 +86,13 @@ def add_team(owner, team):
         mons.append((sp, it, na, e, ms, ab, fl))
     return ids
 
-base = {r[0]: add_team(r[0], r[7]) for r in R}            # keeps the old indices: 0..N-1 in roster order
+# Retired trainers (rank X, pass 43): their slot stays (saved tournaments keep their ids), their team is gone;
+# they are in no cup, and point at Brock's team just in case.
+base = {r[0]: add_team(r[0], r[7]) for r in R if r[6] != 'X'}  # keeps the old indices: 0..N-1 in roster order
+for r in R:
+    if r[6] == 'X':
+        assert not r[7], 'retired trainer with a team: ' + r[0]
+        base[r[0]] = base['BROCK']
 regional = {k: add_team(k + '/regional', REGIONAL[k]) for k in KEYS if k in REGIONAL}
 world = {k: add_team(k + '/world', WORLD[k]) for k in KEYS if k in WORLD}
 if errors:
@@ -92,7 +100,7 @@ if errors:
 
 REG = {'K': 'SE_PWT_KANTO', 'J': 'SE_PWT_JOHTO', 'H': 'SE_PWT_HOENN', 'S': 'SE_PWT_SINNOH', 'X': 'SE_PWT_KALOS', 'U': 'SE_PWT_UNOVA',
        'A': 'SE_PWT_ALOLA', 'G': 'SE_PWT_GALAR', 'P': 'SE_PWT_PALDEA'}
-RANK = {'L': 'SE_PWT_RANK_LEADER', 'E': 'SE_PWT_RANK_ELITE', 'C': 'SE_PWT_RANK_CHAMPION', 'B': 'SE_PWT_RANK_BRAIN', 'T': 'SE_PWT_RANK_TRAINER', 'G': 'SE_PWT_RANK_GUEST'}
+RANK = {'L': 'SE_PWT_RANK_LEADER', 'E': 'SE_PWT_RANK_ELITE', 'C': 'SE_PWT_RANK_CHAMPION', 'B': 'SE_PWT_RANK_BRAIN', 'T': 'SE_PWT_RANK_TRAINER', 'G': 'SE_PWT_RANK_GUEST', 'X': 'SE_PWT_RANK_RETIRED'}
 leader_regions = {}
 for r in R:
     regs = r[5] if r[6] == 'L' else ''
@@ -128,8 +136,11 @@ o += 'const struct TrainerMon gSEPwtMons[] =\n{\n'
 for i, (sp, it, na, e, ms, ab, fl) in enumerate(mons):
     mv = ', '.join('MOVE_' + x for x in ms.split(','))
     abl = ('        .ability = ABILITY_%s,\n' % ab) if ab else ''
-    if fl == 'GMAX':
-        abl += '        .gigantamaxFactor = TRUE,\n'
+    for f in fl.split('+') if fl else []:
+        if f == 'GMAX':
+            abl += '        .gigantamaxFactor = TRUE,\n'
+        else:
+            abl += '        .teraType = TYPE_%s,\n' % f[5:]
     o += ('    [%d] = {\n        .species = SPECIES_%s,\n        .moves = {%s},\n        .heldItem = ITEM_%s,\n%s'
           '        .ev = TRAINER_PARTY_EVS(%s),\n        .nature = NATURE_%s,\n        .ball = BALL_POKE\n    },\n') % (i, sp, mv, it, abl, EV[e], na)
 o += '};\n\n'

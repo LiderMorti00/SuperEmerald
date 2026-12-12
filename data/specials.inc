@@ -714,6 +714,10 @@ gSpecials::
 	def_special SE_ZQ_CheckPractice
 	def_special SE_ZQ_CountTrials
 	def_special SE_ZQ_SensorsChecked
+	def_special SE_TERA_ShardItem
+	def_special SE_TERA_BufferTeraType
+	def_special SE_TERA_SetTeraType
+	def_special SE_TERA_CannotChange
 	def_special SE_ZQ_PartyKnowsMoveType
 	def_special SE_HotelSelectGuests
 	def_special SE_HotelGuestBattledToday

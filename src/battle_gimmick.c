@@ -88,10 +88,10 @@ bool32 ShouldTrainerBattlerUseGimmick(enum BattlerId battler, enum Gimmick gimmi
 // Returns whether a trainer has used a gimmick during a battle.
 static bool32 IsSEPwtTacticalGimmick(enum Gimmick gimmick)
 {
-    return gimmick == GIMMICK_MEGA || gimmick == GIMMICK_Z_MOVE || gimmick == GIMMICK_DYNAMAX;
+    return gimmick == GIMMICK_MEGA || gimmick == GIMMICK_Z_MOVE || gimmick == GIMMICK_DYNAMAX || gimmick == GIMMICK_TERA;
 }
 
-// Super Emerald: PWT Tactical format. Mega Evolution, Z-Move and Dynamax share one use per trainer and
+// Super Emerald: PWT Tactical format. Mega Evolution, Z-Move, Dynamax and Terastallization share one use per trainer and
 // battle: any of them used, or chosen this turn by the partner in doubles, blocks the others.
 static bool32 HasTrainerUsedSEPwtTacticalGimmick(enum BattlerId battler, bool32 countPartnerChoice)
 {

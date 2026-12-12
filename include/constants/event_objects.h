@@ -694,6 +694,8 @@ enum
     OBJ_EVENT_GFX_SE_RYME,
     OBJ_EVENT_GFX_SE_TULIP,
     OBJ_EVENT_GFX_SE_GRUSHA,
+    // Super Emerald: Geeta, Paldea's Champion (Terastallization)
+    OBJ_EVENT_GFX_SE_GEETA,
     // Super Emerald: Sinnoh end
     NUM_OBJ_EVENT_GFX,
 };
@@ -1137,6 +1139,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_SE_RYME                     0x129B
 #define OBJ_EVENT_PAL_TAG_SE_TULIP                    0x129C
 #define OBJ_EVENT_PAL_TAG_SE_GRUSHA                   0x129D
+#define OBJ_EVENT_PAL_TAG_SE_GEETA                      0x129E
 // Super Emerald: Sinnoh end (tags)
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
 

@@ -148,15 +148,18 @@ SE_Text_PwtWhichFormat:
 
 SE_Text_PwtExplainFormats:
 	.string "STANDARD: The usual rules. Mega\n"
-	.string "Evolution and Z-Moves, no Dynamax.\p"
-	.string "TACTICAL: Mega Evolution, Z-Move\n"
-	.string "or Dynamax. Each Trainer may use\l"
-	.string "only one of them per battle.\p"
+	.string "Evolution and Z-Moves, no Dynamax\l"
+	.string "or Terastallization.\p"
+	.string "TACTICAL: Mega Evolution, Z-Move,\n"
+	.string "Dynamax or Terastallization. Each\l"
+	.string "Trainer may use only one of them\l"
+	.string "per battle.\p"
 	.string "In Double Battles, both your\n"
 	.string "Pokémon share that one use.\p"
 	.string "FREE: One Mega Evolution, one\n"
-	.string "Z-Move and one Dynamax per battle,\l"
-	.string "each on a different Pokémon.\p"
+	.string "Z-Move, one Dynamax and one\l"
+	.string "Terastallization per battle, each\l"
+	.string "on a different Pokémon.\p"
 	.string "Your opponents follow the same\n"
 	.string "rules, and every match starts\l"
 	.string "afresh.$"
@@ -164,18 +167,20 @@ SE_Text_PwtExplainFormats:
 SE_Text_PwtSummaryStandard:
 	.string "{STR_VAR_3}, {STR_VAR_1} rules.\p"
 	.string "Mega Evolution and Z-Moves are\n"
-	.string "allowed. Dynamax is not.$"
+	.string "allowed. Dynamax and\l"
+	.string "Terastallization are not.$"
 
 SE_Text_PwtSummaryTactical:
 	.string "{STR_VAR_3}, {STR_VAR_1} rules.\p"
-	.string "One Mega Evolution, Z-Move or\n"
-	.string "Dynamax per Trainer and battle.\l"
-	.string "Choose wisely!$"
+	.string "One Mega Evolution, Z-Move,\n"
+	.string "Dynamax or Terastallization per\l"
+	.string "Trainer and battle. Choose wisely!$"
 
 SE_Text_PwtSummaryFree:
 	.string "{STR_VAR_3}, {STR_VAR_1} rules.\p"
-	.string "One Mega Evolution, one Z-Move and\n"
-	.string "one Dynamax per Trainer and battle.$"
+	.string "One Mega Evolution, one Z-Move,\n"
+	.string "one Dynamax and one Terastallization\l"
+	.string "per Trainer and battle.$"
 
 SE_Text_PwtSummaryMissing:
 	.string "To use them yourself, you'll\n"

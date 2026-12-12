@@ -177,17 +177,20 @@ SE_FMT_Text_WhichRecords:
 
 SE_FMT_Text_SummaryStandard:
 	.string "{STR_VAR_1} rules: Mega Evolution\n"
-	.string "and Z-Moves. Dynamax is not allowed.$"
+	.string "and Z-Moves. Dynamax and\l"
+	.string "Terastallization are not allowed.$"
 
 SE_FMT_Text_SummaryTactical:
 	.string "{STR_VAR_1} rules: One Mega Evolution,\n"
-	.string "Z-Move or Dynamax per Trainer and\l"
-	.string "battle. Choose wisely!$"
+	.string "Z-Move, Dynamax or Terastallization\l"
+	.string "per Trainer and battle. Choose\l"
+	.string "wisely!$"
 
 SE_FMT_Text_SummaryFree:
 	.string "{STR_VAR_1} rules: One Mega Evolution,\n"
-	.string "one Z-Move and one Dynamax per\l"
-	.string "Trainer and battle.$"
+	.string "one Z-Move, one Dynamax and one\l"
+	.string "Terastallization per Trainer and\l"
+	.string "battle.$"
 
 SE_FMT_Text_Confirm:
 	.string "These rules have their own records.\n"

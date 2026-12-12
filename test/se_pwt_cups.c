@@ -78,6 +78,23 @@ TEST("SE PWT: the new cups gather their own stars")
         EXPECT(Picked(ids, n, i));
     EXPECT(Picked(ids, n, SE_PWT_TRAINER_LEON));
     EXPECT(Picked(ids, n, SE_PWT_TRAINER_HAU));
+
+    // Pass 43: the X/Y rivals and characters and Palmer join the World Cup; the generic trainers are gone
+    EXPECT(Picked(ids, n, SE_PWT_TRAINER_XT_SERENA));
+    EXPECT(Picked(ids, n, SE_PWT_TRAINER_XT_CALEM));
+    EXPECT(Picked(ids, n, SE_PWT_TRAINER_PALMER));
+    EXPECT(!Picked(ids, n, SE_PWT_TRAINER_KT_GRANT));
+    EXPECT(!Picked(ids, n, SE_PWT_TRAINER_XT_MIETTE));
+
+    // CHAMPIONS CUP: Alder and Geeta join the nine champions (pass 43)
+    EnterPwtCup(SE_PWT_CUP_CHAMPIONS);
+    n = SE_PwtPickTrainers(ids, SE_PWT_TRAINERS_COUNT);
+    EXPECT_EQ(n, 11);
+    EXPECT(Picked(ids, n, SE_PWT_TRAINER_ALDER));
+    EXPECT(Picked(ids, n, SE_PWT_TRAINER_GEETA));
+    EnterPwtCup(SE_PWT_CUP_PALDEA);
+    n = SE_PwtPickTrainers(ids, SE_PWT_TRAINERS_COUNT);
+    EXPECT(!Picked(ids, n, SE_PWT_TRAINER_GEETA));
 }
 
 TEST("SE PWT: cup and World Cup teams of the new stars are different")
@@ -86,7 +103,7 @@ TEST("SE PWT: cup and World Cup teams of the new stars are different")
     const u16 *cupSet, *worldSet;
     for (i = SE_PWT_TRAINER_ILIMA; i < SE_PWT_TRAINERS_COUNT; i++)
     {
-        if (i == SE_PWT_TRAINER_AVERY || i == SE_PWT_TRAINER_KLARA)
+        if (i == SE_PWT_TRAINER_AVERY || i == SE_PWT_TRAINER_KLARA || i == SE_PWT_TRAINER_GEETA)
             continue;
         EnterPwtCup(SE_PWT_CUP_GALAR); // any LEADERS cup: regional teams
         cupSet = SE_FrontierTrainerList()[i].monSet;

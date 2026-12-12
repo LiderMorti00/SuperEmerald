@@ -3948,3 +3948,37 @@ User's request (block "PWT" of three). The cup decides who you face, the format 
 - A legacy four-trial report still unlocks everything it did before. The wall map now shows any outstanding trials as well as Burnet's post-report sightings. The PWT names Burnet's Sevii report as the Alola cup requirement, and Gladion's hint about Lusamine is accurate both before and after the report.
 - Hau accepts a matching status move with PP for Z-Move practice, as the battle engine does. The existing practice test now checks Z-Thunder Wave as well.
 - Headless mGBA script checks covered fresh and legacy reports, the wall map before and after the remaining trials, and the report flag after all seven. ROM CRC32 A2C792C0. The linker leaves 215,012 bytes free. The project checker reported zero problems.
+
+## Pass 47: PWT, Terastallization rules, Geeta, Alder and a trainer clean-up (12 Dec 2026)
+
+- Rules:
+  - Terastallization is allowed under **Tactical** (it is the battle's one gimmick, with Mega Evolution, Z-Moves and Dynamax) and **Free**; **Standard** forbids it (`SE_PwtTeraAllowed`, `CanTerastallize`).
+  - In a PWT or format battle the Tera Orb always counts as charged; outside, it uses FLAG_SE_TERA_ORB_CHARGED (B_FLAG_TERA_ORB_CHARGED), recharged by HealPlayerParty.
+  - The rules texts at the PWT desk and in the formats NPC name Terastallization; the rules screen lists the Tera Orb with the other three items.
+- Trainers:
+  - Geeta joins the Champions Cup (Glimmora with Tera Rock) and the World Cup (Kingambit with Tera Dark); the Paldea Leaders cup aces get a Tera Type too.
+  - Alder joins the Champions Cup (now 11 champions, 7 per cup).
+  - The roster keeps only champions, gym leaders, captains, kahunas, Elite Four, game characters and rivals. Retired (rank X, never picked, entries kept so saved brackets still resolve): Grant, Mary, Gaven, Beth, Albert, Jessica, Allen, Laura, Kelsey, Lucas (Kalos expert) and Miette.
+  - Moved to the World Cup: Serena and Calem (X and Y rivals; Serena's Pancham is now an Absol with Absolite), Emma, Sina, Zuki and Palmer.
+  - The generator accepts `TERA_<TYPE>` in a Pokémon's flags (`.teraType`); the PWT opponents without it never Terastallize.
+- PWT clerk: 5 Tera Shards for 12 BP.
+- Source: `test/se_pwt_formats.c` (Tera allowed outside Standard; Standard blocks it, Tactical counts it as the one gimmick, Free allows both) and `test/se_pwt_cups.c` (11 champions with Alder and Geeta, Geeta outside the Paldea cup, the World Cup with Serena, Calem and Palmer and without Grant or Miette).
+- Not played: a PWT cup with Geeta or Alder, an opponent Terastallizing in a cup.
+
+## Pass 48: Terastallization in Johto, Geeta and the Tera Shards researcher (12 Dec 2026)
+
+- Geeta (her own overworld and battle sprites, by the author):
+  - Johto Safari Zone gate (11,10): She came to see how the Paldean Pokémon the Academy donated are doing. She gives the Tera Orb (charged), explains Terastallization and offers a battle: Gogoat, Veluza, Glimmora (Tera Rock), levels 56-58. No whiteout; after a loss she asks for another try. A win sets FLAG_SE_TERA_GEETA_MET and she leaves the gate.
+  - Blackthorn City (29,15), after the gate: A talk (FLAG_SE_TERA_GEETA_BLACKTHORN), then she leaves.
+  - Route 26 (14,7), after the gate: A rematch (six Pokémon, Glimmora with Tera Rock, levels 66-68), then she leaves.
+  - Her Johto battles use the place's own background, not the Champion room.
+- Researcher at the gate (2,12), once the player has the Tera Orb: 10 Tera Shards of a chosen type as a gift, then a Tera Type change for 10 shards of the new type (eggs and fixed Tera Types refused).
+- Battle Park: Leon's and Hop's exhibition battles use the Battle Frontier background instead of the Champion room.
+- Flags 0x2670-0x2676, object flags 0x2680-0x2683. Trainers TRAINER_SE_GEETA_SAFARI (1919) and TRAINER_SE_GEETA_ROUTE26 (1920).
+- Played (headless mGBA, test ROMs):
+  - Gate: Geeta's whole intro with the new Academy lines, the Tera Orb given (probe: orb and charged), NO and then YES; the battle with her sprite, the gate's background, a Terastallized Mewtwo (Psychic). A win (MET); a loss with a weak party (no whiteout, LOST, "Ready for another try?").
+  - Blackthorn talk (all pages, flag set).
+  - Route 26: The rematch accepted, the battle on the route's background.
+  - Researcher: Intro, the gift (10 Normal shards), Mewtwo's Tera Type changed from Psychic to Normal (probe), the same type again ("That's already its Tera Type"), cancel in the type menu ("Come back anytime", the gift kept for later).
+  - Battle Park: Leon's battle and Hop's battle on the Frontier background.
+- `make check TESTS="SE"`: 120/120. `make check-se`: 0 problems. ROM 99.37% (211,484 bytes free), CRC32 FE7E9678.

@@ -109,9 +109,10 @@ u16 SE_PwtFacilityClassGfx(u8 facilityClass)
 
 // --- Choosing the opponents of the cup ---------------------------------------------
 // LEADERS cups: 7 gym leaders of the region (Alola: trial captains, kahuna Olivia, Molayne and Kahili).
-// CHAMPIONS CUP: 7 of its 9 champions.
+// CHAMPIONS CUP: 7 of its 11 champions (Alder and Geeta since pass 43).
 // WORLD CUP: 15 among every gym leader, Elite Four member and champion, and the protagonists and
-// rivals (Leaf, Gold, Kris, Silver, May or Brendan, Lucas, Dawn, Barry), each one once.
+// rivals (Leaf, Gold, Kris, Silver, May or Brendan, Lucas, Dawn, Barry, Serena, Calem), plus
+// game characters such as Emma, Sina, Zuki and Palmer, each one once.
 
 static bool32 IsInRegionCup(u32 id, u32 cup)
 {
@@ -511,9 +512,9 @@ bool32 SE_PwtFillOpponentParty(u16 trainerId, struct Pokemon *party, struct Faci
 }
 
 // --- Formats (apart from the cup's roster) -------------------------------------------
-// STANDARD: the usual rules (Mega Evolution and Z-Moves, no Dynamax). Old saves in the middle
+// STANDARD: the usual rules (Mega Evolution and Z-Moves, no Dynamax or Terastallization). Old saves in the middle
 // of a tournament have VAR_SE_PWT_FORMAT = 0, so they keep these rules.
-// TACTICAL: each trainer uses only one of Mega Evolution, Z-Move or Dynamax in the battle
+// TACTICAL: each trainer uses only one of Mega Evolution, Z-Move, Dynamax or Terastallization in the battle
 // (in doubles both Pokemon share it). FREE: one of each, on different Pokemon.
 // The rules come from the var, so they hold after saving and resuming, and every battle starts afresh.
 
@@ -605,6 +606,12 @@ bool32 SE_PwtDynamaxAllowed(void)
     return format == SE_PWT_FORMAT_TACTICAL || format == SE_PWT_FORMAT_FREE;
 }
 
+// Terastallization: everywhere once the Tera Orb is obtained, except under the STANDARD rules
+bool32 SE_PwtTeraAllowed(void)
+{
+    return SE_ActiveFormat() != SE_PWT_FORMAT_STANDARD;
+}
+
 bool32 SE_PwtTacticalRules(void)
 {
     return SE_ActiveFormat() == SE_PWT_FORMAT_TACTICAL;
@@ -649,11 +656,11 @@ static const u8 *const sFormatNames[SE_PWT_FORMATS_COUNT] =
 };
 
 // STR_VAR_1 = name of the format; STR_VAR_2 = the key items the player still lacks for it
-// (Mega Ring, Z-Power Ring, Dynamax Band). VAR_RESULT = how many are missing.
+// (Mega Ring, Z-Power Ring, Dynamax Band, Tera Orb). VAR_RESULT = how many are missing.
 void SE_PwtBufferFormatInfo(void)
 {
-    static const u16 sItems[] = {ITEM_MEGA_RING, ITEM_Z_POWER_RING, ITEM_DYNAMAX_BAND};
-    u32 i, count = SE_PwtFormat() == SE_PWT_FORMAT_STANDARD ? 2 : 3, missing = 0;
+    static const u16 sItems[] = {ITEM_MEGA_RING, ITEM_Z_POWER_RING, ITEM_DYNAMAX_BAND, ITEM_TERA_ORB};
+    u32 i, count = SE_PwtFormat() == SE_PWT_FORMAT_STANDARD ? 2 : 4, missing = 0;
 
     StringCopy(gStringVar1, sFormatNames[SE_PwtFormat()]);
     gStringVar2[0] = EOS;
@@ -662,7 +669,7 @@ void SE_PwtBufferFormatInfo(void)
         if (CheckBagHasItem(sItems[i], 1))
             continue;
         if (missing == 2)
-            StringAppend(gStringVar2, COMPOUND_STRING(",\n")); // three names don't fit in one line
+            StringAppend(gStringVar2, COMPOUND_STRING(",\n")); // two names per line
         else if (missing != 0)
             StringAppend(gStringVar2, COMPOUND_STRING(", "));
         StringAppend(gStringVar2, GetItemName(sItems[i]));

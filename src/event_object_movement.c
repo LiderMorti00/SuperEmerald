@@ -662,6 +662,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_SERyme, OBJ_EVENT_PAL_TAG_SE_RYME},
     {gObjectEventPal_SETulip, OBJ_EVENT_PAL_TAG_SE_TULIP},
     {gObjectEventPal_SEGrusha, OBJ_EVENT_PAL_TAG_SE_GRUSHA},
+    {gObjectEventPal_SEGeeta, OBJ_EVENT_PAL_TAG_SE_GEETA},
     {gObjectEventPal_SEHoneyTree, OBJ_EVENT_PAL_TAG_SE_HONEY_TREE},
 // Super Emerald: Sinnoh end
 // Super Emerald: HnS begin
@@ -3163,6 +3164,7 @@ static const struct { u16 flag; u16 var; u8 minStage; u8 maxStage; u16 reqFlag; 
 bool32 SE_ZQ_IsObjectHidden(u16 flagId);
 bool32 SE_ShouldHideLegend(u16 flagId);
 bool32 SE_DMAX_IsObjectHidden(u16 flagId);
+bool32 SE_TERA_IsObjectHidden(u16 flagId);
 
 static bool32 IsObjectTemplateHidden(u16 flagId)
 {
@@ -3186,6 +3188,9 @@ static bool32 IsObjectTemplateHidden(u16 flagId)
         return SE_ZQ_IsObjectHidden(flagId);
     if (flagId >= FLAG_SE_DOBJ_START && flagId <= FLAG_SE_DOBJ_END)
         return SE_DMAX_IsObjectHidden(flagId);
+    // Super Emerald: Geeta and Terastallization in Johto
+    if (flagId >= FLAG_SE_TOBJ_START && flagId <= FLAG_SE_TOBJ_END)
+        return SE_TERA_IsObjectHidden(flagId);
     if (flagId == FLAG_SE_QUEST_JASMINE_LIGHTHOUSE)
         return !FlagGet(FLAG_JOHTO_BADGE6_GET);
     if (FlagGet(flagId) || SE_ShouldHideLegend(flagId))

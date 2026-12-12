@@ -6,6 +6,7 @@
 #include "constants/vars.h"
 #include "constants/battle_frontier.h"
 #include "constants/frontier_util.h"
+#include "battle_terastal.h"
 
 // Super Emerald: PWT formats (AUDIT pass 29). The rules are those of the challenge entered (pass 35):
 // a PWT challenge in progress (VAR_FRONTIER_FACILITY Dome, CHALLENGE_STATUS_SAVING) with its format.
@@ -115,6 +116,52 @@ DOUBLE_BATTLE_TEST("SE PWT: in Tactical doubles both Pokemon share the one gimmi
         } else {
             NOT ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_DYNAMAX_GROWTH, playerRight);
             MESSAGE("Wobbuffet used Scratch!");
+        }
+    } THEN {
+        SetPwtFormat(FALSE, SE_PWT_FORMAT_STANDARD);
+    }
+}
+
+// Terastallization (AUDIT pass 43): not under STANDARD; TACTICAL counts it as the one gimmick; the Tera Orb
+// is always charged during a challenge
+TEST("SE PWT: Terastallization is allowed everywhere but under the STANDARD rules")
+{
+    SetPwtFormat(TRUE, SE_PWT_FORMAT_STANDARD);
+    EXPECT(!SE_PwtTeraAllowed());
+    EXPECT(IsTeraOrbCharged());
+    SetPwtFormat(TRUE, SE_PWT_FORMAT_TACTICAL);
+    EXPECT(SE_PwtTeraAllowed());
+    SetPwtFormat(TRUE, SE_PWT_FORMAT_FREE);
+    EXPECT(SE_PwtTeraAllowed());
+    SetPwtFormat(FALSE, SE_PWT_FORMAT_STANDARD); // outside the facilities: the Orb's own charge
+    EXPECT(SE_PwtTeraAllowed());
+    FlagClear(FLAG_SE_TERA_ORB_CHARGED);
+    EXPECT(!IsTeraOrbCharged());
+}
+
+SINGLE_BATTLE_TEST("SE PWT: Standard blocks Terastallization, Tactical counts it as the one gimmick")
+{
+    u32 format;
+    PARAMETRIZE { format = SE_PWT_FORMAT_STANDARD; }
+    PARAMETRIZE { format = SE_PWT_FORMAT_TACTICAL; }
+    PARAMETRIZE { format = SE_PWT_FORMAT_FREE; }
+    SetPwtFormat(TRUE, format);
+    GIVEN {
+        PLAYER(SPECIES_VENUSAUR) { Item(ITEM_VENUSAURITE); }
+        PLAYER(SPECIES_WOBBUFFET) { TeraType(TYPE_FLYING); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE, gimmick: GIMMICK_MEGA); MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { SWITCH(player, 1); MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_CELEBRATE, gimmick: GIMMICK_TERA); MOVE(opponent, MOVE_EARTHQUAKE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_MEGA_EVOLUTION, player);
+        if (format == SE_PWT_FORMAT_FREE) {
+            ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_TERA_ACTIVATE, player);
+            MESSAGE("It doesn't affect Wobbuffet…");
+        } else {
+            NOT ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_TERA_ACTIVATE, player);
+            HP_BAR(player);
         }
     } THEN {
         SetPwtFormat(FALSE, SE_PWT_FORMAT_STANDARD);

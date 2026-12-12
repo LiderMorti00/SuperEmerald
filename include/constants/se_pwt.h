@@ -129,6 +129,7 @@ enum
     SE_PWT_TRAINER_RYME,
     SE_PWT_TRAINER_TULIP,
     SE_PWT_TRAINER_GRUSHA,
+    SE_PWT_TRAINER_GEETA,
     SE_PWT_TRAINERS_COUNT
 };
 
@@ -149,6 +150,7 @@ enum
 #define SE_PWT_RANK_BRAIN     3
 #define SE_PWT_RANK_TRAINER   4 // regional trainers (not in the cups any more)
 #define SE_PWT_RANK_GUEST     5 // protagonists, rivals and Alola/Galar guests: WORLD CUP (and the Alola cup, see EXTRA_LEADERS)
+#define SE_PWT_RANK_RETIRED   6 // generic trainers removed in pass 43 (slot kept for saved tournaments; no team, no cup)
 
 // Cups (VAR_SE_PWT_CUP)
 #define SE_PWT_CUP_KANTO      0
