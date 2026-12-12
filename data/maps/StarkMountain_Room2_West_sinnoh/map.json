@@ -210,7 +210,7 @@
   "bg_events": [
     {
       "type": "hidden_item",
-      "x": 5,
+      "x": 6,
       "y": 49,
       "elevation": 3,
       "item": "ITEM_FLAME_PLATE",
@@ -218,7 +218,7 @@
     },
     {
       "type": "hidden_item",
-      "x": 18,
+      "x": 15,
       "y": 74,
       "elevation": 3,
       "item": "ITEM_ULTRA_BALL",

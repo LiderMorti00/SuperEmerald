@@ -23,7 +23,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_BEAUTY",
       "x": 14,
-      "y": 22,
+      "y": 24,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 3,
@@ -194,8 +194,8 @@
     },
     {
       "type": "hidden_item",
-      "x": 34,
-      "y": 16,
+      "x": 2,
+      "y": 1,
       "elevation": 3,
       "item": "ITEM_THUNDER_STONE",
       "flag": "FLAG_HIDDEN_ITEM_RESORTAREA_THUNDER_STONE"
