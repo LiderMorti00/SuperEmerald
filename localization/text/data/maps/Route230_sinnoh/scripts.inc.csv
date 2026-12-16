@@ -1,20 +1,20 @@
 key,en,es,status,notes
-Route230_Text_GlennPost,You ride atop the waves while riding\non a Pokémon!\pAnd you rode right over me!$,,,
-Route230_Text_GlennDefeat,Awesome! You're a real wild child!$,,,
-Route230_Text_GlennIntro,A trainer riding a Pokémon! I like\nthat! Let's battle it out!$,,,
-Route230_Text_JoannaPost,"I wanted to be alone, but swatting\naway immature boys on the prowl…\pWell, my Pokémon grew tough without me\nreally even trying.$",,,
-Route230_Text_JoannaDefeat,"OK, we lost.$",,,
-Route230_Text_JoannaIntro,People keep coming to us for battles.\nI really don't know why! Teehee!$,,,
-Route230_Text_KurtPost,Seeing a Pokémon use SURF to carry\nyou out on the sea…\pIt strikes an emotional chord with me\nsomewhere deep down.$,,,
-Route230_Text_KurtDefeat,"I've got a muscular physique, but\nthere's no strength behind it…$",,,
-Route230_Text_KurtIntro,Check out my physique! The rough seas\nsculpted this awesome body!$,,,
-Route230_Text_SophiaPost,"I've grown with my Pokémon, too. My\nswimsuit's getting a little tight…$",,,
-Route230_Text_SophiaDefeat,Maybe too grown up!$,,,
-Route230_Text_SophiaIntro,Are your Pokémon growing properly?$,,,
-Route230_Text_SamPost,Being a good swimmer doesn't make me\nany better as a trainer…$,,,
-Route230_Text_SamDefeat,Oh. That's how it is.$,,,
-Route230_Text_SamIntro,Check out my dynamic form! Victory is\nassured!$,,,
-Route230_Text_MalloryPost,A mermaid's tears are so salty…$,,,
-Route230_Text_MalloryDefeat,Losing… Makes my tears well up.$,,,
-Route230_Text_MalloryIntro,I'm a mermaid drifting among the\nwaves…\pAnd a high-spirited gal who battles\nwith Pokémon!$,,,
-Route230_Text_PtSign1,Rt. 230 Fight Area$,,,
+Route230_Text_GlennPost,You ride atop the waves while riding\non a Pokémon!\pAnd you rode right over me!$,¡Cabalgas las olas a lomos de un\nPokémon!\p¡Y me has pasado por encima!$,,SE
+Route230_Text_GlennDefeat,Awesome! You're a real wild child!$,¡Genial! ¡Qué espíritu tan salvaje!$,,SE
+Route230_Text_GlennIntro,A trainer riding a Pokémon! I like\nthat! Let's battle it out!$,¡Alguien a lomos de un Pokémon! ¡Eso me\ngusta! ¡Luchemos!$,,SE
+Route230_Text_JoannaPost,"I wanted to be alone, but swatting\naway immature boys on the prowl…\pWell, my Pokémon grew tough without me\nreally even trying.$","Quería estar sola, pero espantando a\nchicos inmaduros al acecho…\pBueno, mis Pokémon se hicieron fuertes\nsin que yo me esforzara siquiera.$",,SE
+Route230_Text_JoannaDefeat,"OK, we lost.$","Vale, hemos perdido.$",,SE
+Route230_Text_JoannaIntro,People keep coming to us for battles.\nI really don't know why! Teehee!$,La gente no para de venir a pedirnos\ncombates. ¡No sé por qué! ¡Jiji!$,,SE
+Route230_Text_KurtPost,Seeing a Pokémon use SURF to carry\nyou out on the sea…\pIt strikes an emotional chord with me\nsomewhere deep down.$,Ver a un Pokémon usar SURF para\nllevarte por el mar…\pMe toca la fibra sensible en algún lugar\nprofundo.$,,SE
+Route230_Text_KurtDefeat,"I've got a muscular physique, but\nthere's no strength behind it…$","Tengo un físico musculoso, pero no hay\nfuerza detrás…$",,SE
+Route230_Text_KurtIntro,Check out my physique! The rough seas\nsculpted this awesome body!$,¡Mira mi físico! ¡Los mares bravos\nesculpieron este cuerpazo!$,,SE
+Route230_Text_SophiaPost,"I've grown with my Pokémon, too. My\nswimsuit's getting a little tight…$",Yo también he crecido con mis Pokémon.\nEl bañador empieza a quedarme justo…$,,SE
+Route230_Text_SophiaDefeat,Maybe too grown up!$,¡Quizá demasiado!$,,SE
+Route230_Text_SophiaIntro,Are your Pokémon growing properly?$,¿Tus Pokémon crecen como es debido?$,,SE
+Route230_Text_SamPost,Being a good swimmer doesn't make me\nany better as a trainer…$,Nadar bien no me hace mejor\nEntrenador…$,,SE
+Route230_Text_SamDefeat,Oh. That's how it is.$,Oh. Así son las cosas.$,,SE
+Route230_Text_SamIntro,Check out my dynamic form! Victory is\nassured!$,¡Mira mi forma dinámica! ¡La victoria\nestá asegurada!$,,SE
+Route230_Text_MalloryPost,A mermaid's tears are so salty…$,Las lágrimas de una sirena son tan\nsaladas…$,,SE
+Route230_Text_MalloryDefeat,Losing… Makes my tears well up.$,Perder… Hace que se me salten las\nlágrimas.$,,SE
+Route230_Text_MalloryIntro,I'm a mermaid drifting among the\nwaves…\pAnd a high-spirited gal who battles\nwith Pokémon!$,Soy una sirena a la deriva entre las\nolas…\p¡Y una chica con mucho brío que lucha\ncon Pokémon!$,,SE
+Route230_Text_PtSign1,Rt. 230 Fight Area$,Ruta 230 Área Lucha$,,SE

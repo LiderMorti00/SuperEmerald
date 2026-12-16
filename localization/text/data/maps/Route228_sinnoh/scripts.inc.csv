@@ -1,27 +1,27 @@
 key,en,es,status,notes
-Route228_Text_JosePost,Pokémon and numbers… Who cares\nabout that stuff?\pWinning is what's important. Numbers\naren't everything.$,,,
-Route228_Text_JoseDefeat,Hmm. I like how you attack.$,,,
-Route228_Text_JoseIntro,"Have you any knowledge of levels or\nthe stats of Pokémon? Well, I do!$",,,
-Route228_Text_MoiraPost,"I feel invigorated from that battle,\neven though we lost.\pAfter all, we gave it everything we\nhad.$",,,
-Route228_Text_MoiraDefeat,Hmm…$,,,
-Route228_Text_MoiraIntro,Please don't hold anything back.$,,,
-Route228_Text_KylerPost,Protecting Pokémon and nature. Think\nof what that means.$,,,
-Route228_Text_KylerDefeat,You're A-OK!$,,,
-Route228_Text_KylerIntro,People! Nature! Pokémon! Harmony is\nessential!$,,,
-Route228_Text_KristaPost,The world is full of Pokémon and all\nsorts of trainers.$,,,
-Route228_Text_KristaDefeat,You're not tired at all?!$,,,
-Route228_Text_KristaIntro,Are you getting worn out from all the\nrunning you've done?$,,,
-Route228_Text_KeeganPost,It's not good enough for a Pokémon to\njust be tough.\pIt's not good enough for a trainer to\njust work hard.\pBoth have to grow together!$,,,
-Route228_Text_KeeganDefeat,Not good enough! We're still not\nstrong enough!$,,,
-Route228_Text_KeeganIntro,Dragon Pokémon are sacred beings…\nThat's what my master taught me.\pAnd now I'll prove it to you!$,,,
-Route228_Text_CorbinPost,"I lost, but my vision of the future\ncame true…$",,,
-Route228_Text_CorbinDefeat,What I saw in the future turned out to\nbe true…$,,,
-Route228_Text_CorbinIntro,You're going to win! That's the future\nI saw!$,,,
-Route228_Text_MeaganPost,I heard that somewhere there's\nsomeone who teaches Pokémon moves.$,,,
-Route228_Text_MeaganDefeat,Yowch!$,,,
-Route228_Text_MeaganIntro,What sort of moves have you taught?\nThat tells me how good you are!$,,,
-Route228_Text_DavonPost,I thought I couldn't win before it\nbecame a fact…\pI've let down my Pokémon…\pThey go to battle with faith in their\ntrainer…$,,,
-Route228_Text_DavonDefeat,My spirit is broken…$,,,
-Route228_Text_DavonIntro,My quest for power brought me here.\pIt was beneath the desert sand that I\ntoughened my body and soul.\pAccept my challenge! Uraah!$,,,
-Route228_Text_PtSign1,Rt. 228 Rt. 226$,,,
-Route228_Text_PtSign2,Rt. 228 Rt. 229$,,,
+Route228_Text_JosePost,Pokémon and numbers… Who cares\nabout that stuff?\pWinning is what's important. Numbers\naren't everything.$,Pokémon y números… ¿A quién le importa\neso?\pLo importante es ganar. Los números\nno lo son todo.$,,SE
+Route228_Text_JoseDefeat,Hmm. I like how you attack.$,Mmm. Me gusta cómo atacas.$,,SE
+Route228_Text_JoseIntro,"Have you any knowledge of levels or\nthe stats of Pokémon? Well, I do!$",¿Sabes algo de niveles o de las\ncaracterísticas de los Pokémon? ¡Pues\lyo sí!$,,SE
+Route228_Text_MoiraPost,"I feel invigorated from that battle,\neven though we lost.\pAfter all, we gave it everything we\nhad.$","Me siento revitalizado tras ese\ncombate, aunque hayamos perdido.\pAl fin y al cabo, lo dimos todo.$",,SE
+Route228_Text_MoiraDefeat,Hmm…$,Mmm…$,,SE
+Route228_Text_MoiraIntro,Please don't hold anything back.$,"No te contengas, por favor.$",,SE
+Route228_Text_KylerPost,Protecting Pokémon and nature. Think\nof what that means.$,Proteger a los Pokémon y la naturaleza.\nPiensa en lo que significa.$,,SE
+Route228_Text_KylerDefeat,You're A-OK!$,¡Estás genial!$,,SE
+Route228_Text_KylerIntro,People! Nature! Pokémon! Harmony is\nessential!$,¡Personas! ¡Naturaleza! ¡Pokémon! ¡La\narmonía es esencial!$,,SE
+Route228_Text_KristaPost,The world is full of Pokémon and all\nsorts of trainers.$,El mundo está lleno de Pokémon y de\ntodo tipo de Entrenadores.$,,SE
+Route228_Text_KristaDefeat,You're not tired at all?!$,¿¡No estás nada cansad{OA}!?$,,SE
+Route228_Text_KristaIntro,Are you getting worn out from all the\nrunning you've done?$,¿Te estás agotando de tanto correr?$,,SE
+Route228_Text_KeeganPost,It's not good enough for a Pokémon to\njust be tough.\pIt's not good enough for a trainer to\njust work hard.\pBoth have to grow together!$,No basta con que un Pokémon sea duro.\pNo basta con que un Entrenador se\nesfuerce.\p¡Los dos tienen que crecer juntos!$,,SE
+Route228_Text_KeeganDefeat,Not good enough! We're still not\nstrong enough!$,¡No basta! ¡Aún no somos lo bastante\nfuertes!$,,SE
+Route228_Text_KeeganIntro,Dragon Pokémon are sacred beings…\nThat's what my master taught me.\pAnd now I'll prove it to you!$,Los Pokémon dragón son seres\nsagrados… Eso me enseñó mi maestro.\p¡Y ahora te lo demostraré!$,,SE
+Route228_Text_CorbinPost,"I lost, but my vision of the future\ncame true…$","He perdido, pero mi visión del futuro\nse ha cumplido…$",,SE
+Route228_Text_CorbinDefeat,What I saw in the future turned out to\nbe true…$,Lo que vi en el futuro resultó ser\nverdad…$,,SE
+Route228_Text_CorbinIntro,You're going to win! That's the future\nI saw!$,¡Vas a ganar tú! ¡Ese es el futuro que\nvi!$,,SE
+Route228_Text_MeaganPost,I heard that somewhere there's\nsomeone who teaches Pokémon moves.$,Dicen que en algún sitio hay alguien\nque enseña movimientos a los Pokémon.$,,SE
+Route228_Text_MeaganDefeat,Yowch!$,¡Ay!$,,SE
+Route228_Text_MeaganIntro,What sort of moves have you taught?\nThat tells me how good you are!$,¿Qué movimientos has enseñado? ¡Eso me\ndice tu nivel!$,,SE
+Route228_Text_DavonPost,I thought I couldn't win before it\nbecame a fact…\pI've let down my Pokémon…\pThey go to battle with faith in their\ntrainer…$,Creí que no podía ganar antes de que\nfuera un hecho…\pHe decepcionado a mis Pokémon…\pLuchan con fe en su Entrenador…$,,SE
+Route228_Text_DavonDefeat,My spirit is broken…$,Tengo el espíritu roto…$,,SE
+Route228_Text_DavonIntro,My quest for power brought me here.\pIt was beneath the desert sand that I\ntoughened my body and soul.\pAccept my challenge! Uraah!$,Mi búsqueda de poder me trajo aquí.\pBajo la arena del desierto fortalecí\ncuerpo y alma.\p¡Acepta mi desafío! ¡Uraah!$,,SE
+Route228_Text_PtSign1,Rt. 228 Rt. 226$,Ruta 228 Ruta 226$,,SE
+Route228_Text_PtSign2,Rt. 228 Rt. 229$,Ruta 228 Ruta 229$,,SE

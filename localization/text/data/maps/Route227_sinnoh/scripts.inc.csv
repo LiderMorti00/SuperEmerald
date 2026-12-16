@@ -1,14 +1,14 @@
 key,en,es,status,notes
-Route227_Text_SaulPost,"So long as my partner's alongside me,\nI'm willing to take on the world!$",,,
-Route227_Text_SaulDefeat,I shouldn't have paid attention to my\nurge…$,,,
-Route227_Text_SaulIntro,I've got the urge to battle with you.\nHope you're willing to oblige!$,,,
-Route227_Text_FeliciaPost,Look around you at this wildly\ncontorted terrain.\pIt's no wonder that Pokémon would\ngrow tough in a place like this.$,,,
-Route227_Text_FeliciaDefeat,"You're really tough, aren't you?!$",,,
-Route227_Text_FeliciaIntro,We've grown strong together in nature\nand in the concrete jungle.\pWe make everywhere we go our\nplayground!$,,,
-Route227_Text_GriffinPost,All that time under the waterfall…\nSeems I've caught a cold.$,,,
-Route227_Text_GriffinDefeat,Ha-choo! Sniffle…$,,,
-Route227_Text_GriffinIntro,I have meditated under a waterfall to\ntemper my spirit.\pAllow me to demonstrate its strength!$,,,
-Route227_Text_MikaylaPost,There is always something to like\nabout any Pokémon.\pIt's so hard to decide which ones I\nshould raise.$,,,
-Route227_Text_MikaylaDefeat,"Wow, there are Pokémon that\nwonderful!$",,,
-Route227_Text_MikaylaIntro,"The world is huge, and there are so\nmany different Pokémon!\pWhat kinds of Pokémon are with you?\nPlease, I want to have a look!$",,,
-Route227_Text_PtSign1,Rt. 227 Stark Mountain$,,,
+Route227_Text_SaulPost,"So long as my partner's alongside me,\nI'm willing to take on the world!$","¡Mientras mi compañero esté a mi lado,\nestoy dispuesto a enfrentarme al\lmundo!$",,SE
+Route227_Text_SaulDefeat,I shouldn't have paid attention to my\nurge…$,No debería haber hecho caso a mi\nimpulso…$,,SE
+Route227_Text_SaulIntro,I've got the urge to battle with you.\nHope you're willing to oblige!$,Me han entrado ganas de luchar contigo.\n¡Espero que estés dispuest{OA}!$,,SE
+Route227_Text_FeliciaPost,Look around you at this wildly\ncontorted terrain.\pIt's no wonder that Pokémon would\ngrow tough in a place like this.$,Mira a tu alrededor este terreno tan\nretorcido.\pNo me extraña que los Pokémon se\nhagan duros en un sitio así.$,,SE
+Route227_Text_FeliciaDefeat,"You're really tough, aren't you?!$",¡Qué dureza la tuya!$,,SE
+Route227_Text_FeliciaIntro,We've grown strong together in nature\nand in the concrete jungle.\pWe make everywhere we go our\nplayground!$,Nos hemos fortalecido juntos en la\nnaturaleza y en la jungla de asfalto.\p¡Hacemos de cualquier sitio nuestro\npatio de recreo!$,,SE
+Route227_Text_GriffinPost,All that time under the waterfall…\nSeems I've caught a cold.$,Tanto tiempo bajo la cascada…\nParece que me he resfriado.$,,SE
+Route227_Text_GriffinDefeat,Ha-choo! Sniffle…$,¡Achís! Snif…$,,SE
+Route227_Text_GriffinIntro,I have meditated under a waterfall to\ntemper my spirit.\pAllow me to demonstrate its strength!$,He meditado bajo una cascada para\ntemplar mi espíritu.\p¡Deja que te demuestre su fuerza!$,,SE
+Route227_Text_MikaylaPost,There is always something to like\nabout any Pokémon.\pIt's so hard to decide which ones I\nshould raise.$,Siempre hay algo que gusta de cualquier\nPokémon.\pCuesta mucho decidir cuáles criar.$,,SE
+Route227_Text_MikaylaDefeat,"Wow, there are Pokémon that\nwonderful!$","¡Hala, hay Pokémon tan maravillosos!$",,SE
+Route227_Text_MikaylaIntro,"The world is huge, and there are so\nmany different Pokémon!\pWhat kinds of Pokémon are with you?\nPlease, I want to have a look!$","¡El mundo es enorme y hay muchísimos\nPokémon distintos!\p¿Qué Pokémon llevas? ¡Por favor, quiero\nverlos!$",,SE
+Route227_Text_PtSign1,Rt. 227 Stark Mountain$,Ruta 227 Monte Abrupto$,,SE

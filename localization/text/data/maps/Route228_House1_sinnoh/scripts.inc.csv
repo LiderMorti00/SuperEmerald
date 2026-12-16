@@ -1,12 +1,12 @@
 key,en,es,status,notes
-Route228_House1_EventScript_SNUltimate_Done,Splendid! Use that move well.$,,,
-Route228_House1_EventScript_SNUltimate_ByeT,Come back anytime.$,,,
+Route228_House1_EventScript_SNUltimate_Done,Splendid! Use that move well.$,¡Espléndido! Usa bien ese movimiento.$,,SE
+Route228_House1_EventScript_SNUltimate_ByeT,Come back anytime.$,Vuelve cuando quieras.$,,SE
 Route228_House1_EventScript_SNUltimate_WhichMon,Which Pokémon should learn it?$,¿Qué Pokémon quieres que lo aprenda?\p$,,HnS adapted
-Route228_House1_EventScript_SNUltimate_Cancel,CANCEL$,,,
-Route228_House1_EventScript_SNUltimate_N2,HYDRO CANNON$,,,no-PBH
-Route228_House1_EventScript_SNUltimate_N1,BLAST BURN$,,,no-PBH
-Route228_House1_EventScript_SNUltimate_N0,FRENZY PLANT$,,,no-PBH
-Route228_House1_EventScript_SNUltimate_Which,Which move shall I teach?$,,,
-Route228_House1_EventScript_SNUltimate_Friend,Hmm… The Pokémon at the head of your\nparty doesn't trust you completely\lyet. Come back when your bond is\lperfect.$,,,
-Route228_House1_EventScript_SNUltimate_Hello,The ultimate moves! Shall I teach them\nto your Pokémon? Only a fully evolved\lstarter Pokémon that trusts you\lcompletely can learn them.$,,,
-Route228_House1_Text_PtSign1,"To the POKéMON listed here, the\nultimate moves may be taught!\pThe blazing fire POKéMON Charizard\nTyphlosion\pBlaziken Infernape\pThe restless water POKéMON Blastoise\nFeraligatr\pSwampert Empoleon\pThe quiet grass POKéMON Venusaur\nMeganium\pSceptile Torterra$",,,
+Route228_House1_EventScript_SNUltimate_Cancel,CANCEL$,CANCELAR$,,SE
+Route228_House1_EventScript_SNUltimate_N2,HYDRO CANNON$,HIDROCAÑÓN$,,SE
+Route228_House1_EventScript_SNUltimate_N1,BLAST BURN$,ANILLO ÍGNEO$,,SE
+Route228_House1_EventScript_SNUltimate_N0,FRENZY PLANT$,PLANTA FEROZ$,,SE
+Route228_House1_EventScript_SNUltimate_Which,Which move shall I teach?$,¿Qué movimiento te enseño?$,,SE
+Route228_House1_EventScript_SNUltimate_Friend,Hmm… The Pokémon at the head of your\nparty doesn't trust you completely\lyet. Come back when your bond is\lperfect.$,Mmm… El Pokémon que encabeza tu equipo\naún no confía del todo en ti. Vuelve\lcuando vuestro vínculo sea perfecto.$,,SE
+Route228_House1_EventScript_SNUltimate_Hello,The ultimate moves! Shall I teach them\nto your Pokémon? Only a fully evolved\lstarter Pokémon that trusts you\lcompletely can learn them.$,¡Los movimientos definitivos! ¿Se los\nenseño a tus Pokémon? Solo un Pokémon\linicial totalmente evolucionado que\lconfíe del todo en ti puede\laprenderlos.$,,SE
+Route228_House1_Text_PtSign1,"To the POKéMON listed here, the\nultimate moves may be taught!\pThe blazing fire POKéMON Charizard\nTyphlosion\pBlaziken Infernape\pThe restless water POKéMON Blastoise\nFeraligatr\pSwampert Empoleon\pThe quiet grass POKéMON Venusaur\nMeganium\pSceptile Torterra$","¡A los POKéMON de esta lista se les\npueden enseñar los movimientos\ldefinitivos!\pLos POKéMON del fuego ardiente:\nCharizard, Typhlosion\pBlaziken, Infernape\pLos POKéMON del agua inquieta:\nBlastoise, Feraligatr\pSwampert, Empoleon\pLos POKéMON de la planta serena:\nVenusaur, Meganium\pSceptile, Torterra$",,SE

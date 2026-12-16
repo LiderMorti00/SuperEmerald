@@ -1,18 +1,18 @@
 key,en,es,status,notes
-Route226_Text_LydiaPost,"I thought that everyone would be all\ndedicated to training out here.\pBut most people are really laid back.\nIt's not like what I imagined.\pI guess being with Pokémon, people\nget all mellowed out.$",,,
-Route226_Text_LydiaDefeat,Glub glub… I'm sinking…$,,,
-Route226_Text_LydiaIntro,I want to be with my water Pokémon!\nThat's why I swim!$,,,
-Route226_Text_GrahamPost,My Pokémon…\pThey're the first friends I ever\ncaught. They mean everything to me!$,,,
-Route226_Text_GrahamDefeat,It needs to be leveled more?!$,,,
-Route226_Text_GrahamIntro,I took great pains raising my\npartners. I'll show you how strong I\lmade them!$,,,
-Route226_Text_GenevaPost,"Most of the time, my Pokémon return to\ntheir Poké Balls right away.\pBut sometimes, they just fall asleep\non top of my head. That gets messy.$",,,
-Route226_Text_GenevaDefeat,How could you be tougher than Mother\nNature?$,,,
-Route226_Text_GenevaIntro,My Pokémon grew up in the arms of\nMother Nature. They're tough!$,,,
-Route226_Text_StanleyPost,"It seems to me, there's this certain\nimage that goes with a Dragon Tamer.\pBut me, I'd much sooner take it easy,\ntake it slow, and take it my own way.\pI figure there's more than my style\nthat I need to work on first.$",,,
-Route226_Text_StanleyDefeat,"Victory! That is, victory for you…$",,,
-Route226_Text_StanleyIntro,"How do you do? I'm Stanley, and I'm a\nDragon Tamer.\pWhat do you say we let our Pokémon\nhave it out? Sound OK to you?$",,,
-Route226_Text_WadePost,Overwhelm with our dazzling\nphysiques! That was our game plan…$,,,
-Route226_Text_WadeDefeat,Our muscles are deflating…$,,,
-Route226_Text_WadeIntro,Me and my Pokémon are pumped up and\nready to go all out!$,,,
-Route226_Text_PtSign1,Rt. 226 Survival Area$,,,
-Route226_Text_PtSign2,Rt. 227 Rt. 228$,,,
+Route226_Text_LydiaPost,"I thought that everyone would be all\ndedicated to training out here.\pBut most people are really laid back.\nIt's not like what I imagined.\pI guess being with Pokémon, people\nget all mellowed out.$",Pensaba que aquí todo el mundo estaría\nentregado al entrenamiento.\pPero casi todos están muy relajados. No\nes lo que imaginaba.\pSupongo que estar con Pokémon hace\nque la gente se relaje.$,,SE
+Route226_Text_LydiaDefeat,Glub glub… I'm sinking…$,Glu glu… Me hundo…$,,SE
+Route226_Text_LydiaIntro,I want to be with my water Pokémon!\nThat's why I swim!$,¡Quiero estar con mis Pokémon de agua!\n¡Por eso nado!$,,SE
+Route226_Text_GrahamPost,My Pokémon…\pThey're the first friends I ever\ncaught. They mean everything to me!$,Mis Pokémon…\pSon los primeros amigos que capturé.\n¡Lo son todo para mí!$,,SE
+Route226_Text_GrahamDefeat,It needs to be leveled more?!$,¿¡Necesita subir más de nivel!?$,,SE
+Route226_Text_GrahamIntro,I took great pains raising my\npartners. I'll show you how strong I\lmade them!$,Me esforcé mucho en criar a mis\ncompañeros. ¡Te enseñaré lo fuertes\lque los he hecho!$,,SE
+Route226_Text_GenevaPost,"Most of the time, my Pokémon return to\ntheir Poké Balls right away.\pBut sometimes, they just fall asleep\non top of my head. That gets messy.$","Casi siempre, mis Pokémon vuelven\nenseguida a sus Poké Balls.\pPero a veces se quedan dormidos encima\nde mi cabeza. Eso es un lío.$",,SE
+Route226_Text_GenevaDefeat,How could you be tougher than Mother\nNature?$,¿Cómo puedes ser más fuerte que la\nmadre naturaleza?$,,SE
+Route226_Text_GenevaIntro,My Pokémon grew up in the arms of\nMother Nature. They're tough!$,Mis Pokémon crecieron en brazos de la\nmadre naturaleza. ¡Son duros!$,,SE
+Route226_Text_StanleyPost,"It seems to me, there's this certain\nimage that goes with a Dragon Tamer.\pBut me, I'd much sooner take it easy,\ntake it slow, and take it my own way.\pI figure there's more than my style\nthat I need to work on first.$","Me parece que hay cierta imagen\nasociada a los domadragones.\pPero yo prefiero tomármelo con calma,\ndespacio y a mi manera.\pCreo que tengo que trabajar en algo más\nque mi estilo primero.$",,SE
+Route226_Text_StanleyDefeat,"Victory! That is, victory for you…$","¡Victoria! Es decir, victoria para ti…$",,SE
+Route226_Text_StanleyIntro,"How do you do? I'm Stanley, and I'm a\nDragon Tamer.\pWhat do you say we let our Pokémon\nhave it out? Sound OK to you?$","¿Qué tal? Soy Stanley, domadragones.\p¿Qué te parece si dejamos que nuestros\nPokémon se enfrenten? ¿Te parece\lbien?$",,SE
+Route226_Text_WadePost,Overwhelm with our dazzling\nphysiques! That was our game plan…$,Arrollar con nuestros físicos\ndeslumbrantes. Ese era nuestro plan…$,,SE
+Route226_Text_WadeDefeat,Our muscles are deflating…$,Nuestros músculos se desinflan…$,,SE
+Route226_Text_WadeIntro,Me and my Pokémon are pumped up and\nready to go all out!$,¡Mis Pokémon y yo estamos a tope y\nlistos para darlo todo!$,,SE
+Route226_Text_PtSign1,Rt. 226 Survival Area$,Ruta 226 Área Supervivencia$,,SE
+Route226_Text_PtSign2,Rt. 227 Rt. 228$,Ruta 227 Ruta 228$,,SE

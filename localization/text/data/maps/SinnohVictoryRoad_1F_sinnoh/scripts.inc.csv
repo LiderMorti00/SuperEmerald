@@ -1,14 +1,14 @@
 key,en,es,status,notes
-SinnohVictoryRoad_1F_Text_BrycePost,I see it now!\pYou will battle the Elite Four of the\nPokémon League!$,,,
-SinnohVictoryRoad_1F_Text_BryceDefeat,So be it! I will now divulge what I know\nof your future… Hmm!$,,,
-SinnohVictoryRoad_1F_Text_BryceIntro,I am a PSYCHIC! I can see your future!$,,,
-SinnohVictoryRoad_1F_Text_MilesPost,I've made it this far in life using the\nkarate I learned on the Internet!$,,,
-SinnohVictoryRoad_1F_Text_MilesDefeat,I've met my match in strength!$,,,
-SinnohVictoryRoad_1F_Text_MilesIntro,"My Pokémon knows karate! I'm warning\nyou, it's a tough one!$",,,
-SinnohVictoryRoad_1F_Text_HanaPost,The wings of freedom…\pI know I'll find them if I can win my way\nthrough the Pokémon League…$,,,
-SinnohVictoryRoad_1F_Text_HanaDefeat,It seems I've been grounded…$,,,
-SinnohVictoryRoad_1F_Text_HanaIntro,I keep battling so I can soar ever\nhigher into the skies!$,,,
-SinnohVictoryRoad_1F_Text_MariahPost,"Once you emerge from Victory Road, the\nPokémon League lies directly\pahead…\pBut many trainers fail to ever find\ntheir way on Victory Road…$",,,
+SinnohVictoryRoad_1F_Text_BrycePost,I see it now!\pYou will battle the Elite Four of the\nPokémon League!$,¡Ahora lo veo!\p¡Lucharás contra el Alto Mando de la\nLiga Pokémon!$,,SE
+SinnohVictoryRoad_1F_Text_BryceDefeat,So be it! I will now divulge what I know\nof your future… Hmm!$,¡Que así sea! Ahora revelaré lo que sé\nde tu futuro… ¡Mmm!$,,SE
+SinnohVictoryRoad_1F_Text_BryceIntro,I am a PSYCHIC! I can see your future!$,¡Soy MÉDIUM! ¡Puedo ver tu futuro!$,,SE
+SinnohVictoryRoad_1F_Text_MilesPost,I've made it this far in life using the\nkarate I learned on the Internet!$,¡He llegado hasta aquí en la vida con el\nkárate que aprendí en Internet!$,,SE
+SinnohVictoryRoad_1F_Text_MilesDefeat,I've met my match in strength!$,¡He encontrado la horma de mi zapato!$,,SE
+SinnohVictoryRoad_1F_Text_MilesIntro,"My Pokémon knows karate! I'm warning\nyou, it's a tough one!$","¡Mi Pokémon sabe kárate! ¡Te aviso, es\nduro de pelar!$",,SE
+SinnohVictoryRoad_1F_Text_HanaPost,The wings of freedom…\pI know I'll find them if I can win my way\nthrough the Pokémon League…$,Las alas de la libertad…\pSé que las encontraré si consigo\nsuperar la Liga Pokémon…$,,SE
+SinnohVictoryRoad_1F_Text_HanaDefeat,It seems I've been grounded…$,Parece que me han hecho aterrizar…$,,SE
+SinnohVictoryRoad_1F_Text_HanaIntro,I keep battling so I can soar ever\nhigher into the skies!$,¡Sigo luchando para volar cada vez más\nalto en el cielo!$,,SE
+SinnohVictoryRoad_1F_Text_MariahPost,"Once you emerge from Victory Road, the\nPokémon League lies directly\pahead…\pBut many trainers fail to ever find\ntheir way on Victory Road…$","Cuando salgas de la Calle Victoria, la\nLiga Pokémon estará justo\pdelante…\pPero muchos Entrenadores nunca\nconsiguen encontrar el camino en la\lCalle Victoria…$",,SE
 SinnohVictoryRoad_1F_Text_MariahDefeat,"So, that's how you battled…?$",,,
 SinnohVictoryRoad_1F_Text_MariahIntro,Show me how you've battled to get\nhere! Let's do this!$,,,
 SinnohVictoryRoad_1F_Text_EdgarPost,Neither Pokémon nor people live\nforever.\pBut it is the very frailty of life that\nallows us to shine!$,,,

@@ -1,27 +1,27 @@
 key,en,es,status,notes
-Route225_Text_RodolfoPost,Battling you was an eye-opener.\pI learned something very important in\nthat short time.$,,,
-Route225_Text_RodolfoDefeat,I see it now… I know what I lack.$,,,
-Route225_Text_RodolfoIntro,There is something missing in the way\nI battle…\pI've come here to find it.$,,,
-Route225_Text_AshleePost,It doesn't matter where they grow.\pPokémon can be made tougher anywhere\nif you set your mind to it.$,,,
-Route225_Text_AshleeDefeat,Your Pokémon are so muscular. It\nmakes me sigh seeing them…$,,,
-Route225_Text_AshleeIntro,"In the embrace of Mother Nature,\npeople and Pokémon grow strong!$",,,
-Route225_Text_AudreyPost,I was born in the Hoenn region. I've\nonly just recently flown here.$,,,
-Route225_Text_AudreyDefeat,"Sheesh… I arrive in a new place, and it\nturns out to be the Battle Zone…$",,,
-Route225_Text_AudreyIntro,"I let my bird Pokémon carry me to\nwherever. And so, here I am!$",,,
-Route225_Text_DaisyPost,What will you do after this?\pWhy don't you decide for yourself? It\nwould be much more fun that way!$,,,
-Route225_Text_DaisyDefeat,"After this, I will reluctantly hand\nover the prize money to you…$",,,
-Route225_Text_DaisyIntro,"Right after this, you will send out\nyour Pokémon to do battle!$",,,
-Route225_Text_GeoffreyPost,A Dragon Tamer champion…\pI'll need to train so much more to even\ncome close to coming close…$,,,
-Route225_Text_GeoffreyDefeat,Potential doesn't mean I can win…$,,,
-Route225_Text_GeoffreyIntro,See the potential of dragon Pokémon!\nThe Championship is within my sights!$,,,
-Route225_Text_DeannaPost,How much you believe in your Pokémon…\pThat's a critical factor in how a\nbattle will turn out.$,,,
-Route225_Text_DeannaDefeat,I've certainly found a tough\nadversary in you…$,,,
-Route225_Text_DeannaIntro,Worthy opponents… The search for\nthem drives me to travel far.$,,,
-Route225_Text_DwaynePost,"Using the Pokémon ability Pickup for\ngathering dropped items is a good\lthing.\pI think it's ecological, even. I am\ncleaning up the environment!$",,,
-Route225_Text_DwayneDefeat,Thanks much!$,,,
-Route225_Text_DwayneIntro,"We go on patrol to make sure there's\nnothing strange going on.\pAnd occasionally, we battle!$",,,
-Route225_Text_QuinnPost,"I fed my gang PROTEIN, CARBOS… You\nname it, I pumped 'em full of it.$",,,
-Route225_Text_QuinnDefeat,"My bunch got schooled, and how!$",,,
-Route225_Text_QuinnIntro,I've pumped up my gang till they can't\nget pumped no more.\pThey're going to school your Pokémon!$,,,
-Route225_Text_PtSign1,Rt. 225 Fight Area$,,,
-Route225_Text_PtSign2,Rt. 225 Survival Area$,,,
+Route225_Text_RodolfoPost,Battling you was an eye-opener.\pI learned something very important in\nthat short time.$,Luchar contigo me ha abierto los ojos.\pHe aprendido algo muy importante en\nese rato.$,,SE
+Route225_Text_RodolfoDefeat,I see it now… I know what I lack.$,Ahora lo veo… Sé lo que me falta.$,,SE
+Route225_Text_RodolfoIntro,There is something missing in the way\nI battle…\pI've come here to find it.$,Algo falla en mi forma de luchar…\pHe venido aquí a encontrarlo.$,,SE
+Route225_Text_AshleePost,It doesn't matter where they grow.\pPokémon can be made tougher anywhere\nif you set your mind to it.$,Da igual dónde crezcan.\pLos Pokémon pueden fortalecerse en\ncualquier sitio si te lo propones.$,,SE
+Route225_Text_AshleeDefeat,Your Pokémon are so muscular. It\nmakes me sigh seeing them…$,Tus Pokémon son tan musculosos. Me\nhace suspirar verlos…$,,SE
+Route225_Text_AshleeIntro,"In the embrace of Mother Nature,\npeople and Pokémon grow strong!$","¡En el abrazo de la madre naturaleza,\npersonas y Pokémon se fortalecen!$",,SE
+Route225_Text_AudreyPost,I was born in the Hoenn region. I've\nonly just recently flown here.$,Nací en la región de Hoenn. Acabo de\nllegar volando.$,,SE
+Route225_Text_AudreyDefeat,"Sheesh… I arrive in a new place, and it\nturns out to be the Battle Zone…$",Vaya… Llego a un sitio nuevo y resulta\nque es la Zona Batalla…$,,SE
+Route225_Text_AudreyIntro,"I let my bird Pokémon carry me to\nwherever. And so, here I am!$",Dejo que mi Pokémon pájaro me lleve\nadonde sea. ¡Y aquí estoy!$,,SE
+Route225_Text_DaisyPost,What will you do after this?\pWhy don't you decide for yourself? It\nwould be much more fun that way!$,¿Qué harás después de esto?\p¿Por qué no lo decides tú? ¡Será mucho\nmás divertido!$,,SE
+Route225_Text_DaisyDefeat,"After this, I will reluctantly hand\nover the prize money to you…$","Después de esto, te entregaré a\nregañadientes el dinero del premio…$",,SE
+Route225_Text_DaisyIntro,"Right after this, you will send out\nyour Pokémon to do battle!$","¡Justo después de esto, sacarás a tus\nPokémon a luchar!$",,SE
+Route225_Text_GeoffreyPost,A Dragon Tamer champion…\pI'll need to train so much more to even\ncome close to coming close…$,Un Campeón domadragones…\pTendré que entrenar mucho más solo\npara acercarme a acercarme…$,,SE
+Route225_Text_GeoffreyDefeat,Potential doesn't mean I can win…$,El potencial no significa que pueda\nganar…$,,SE
+Route225_Text_GeoffreyIntro,See the potential of dragon Pokémon!\nThe Championship is within my sights!$,¡Contempla el potencial de los Pokémon\ndragón! ¡Tengo el campeonato a la\lvista!$,,SE
+Route225_Text_DeannaPost,How much you believe in your Pokémon…\pThat's a critical factor in how a\nbattle will turn out.$,Cuánto crees en tus Pokémon…\pEs un factor decisivo en cómo acabará\nun combate.$,,SE
+Route225_Text_DeannaDefeat,I've certainly found a tough\nadversary in you…$,"Sin duda, en ti he encontrado un rival\nduro…$",,SE
+Route225_Text_DeannaIntro,Worthy opponents… The search for\nthem drives me to travel far.$,Rivales dignos… Buscarlos me lleva a\nviajar lejos.$,,SE
+Route225_Text_DwaynePost,"Using the Pokémon ability Pickup for\ngathering dropped items is a good\lthing.\pI think it's ecological, even. I am\ncleaning up the environment!$",Usar la habilidad Pokémon Recogida para\nreunir objetos perdidos es algo bueno.\pIncluso creo que es ecológico.\n¡Limpio el medio ambiente!$,,SE
+Route225_Text_DwayneDefeat,Thanks much!$,¡Muchas gracias!$,,SE
+Route225_Text_DwayneIntro,"We go on patrol to make sure there's\nnothing strange going on.\pAnd occasionally, we battle!$",Patrullamos para asegurarnos de que no\npasa nada raro.\p¡Y de vez en cuando luchamos!$,,SE
+Route225_Text_QuinnPost,"I fed my gang PROTEIN, CARBOS… You\nname it, I pumped 'em full of it.$","A mi pandilla le di PROTEÍNA,\nCARBURANTE… Lo que se te ocurra, se lo\lmetí hasta arriba.$",,SE
+Route225_Text_QuinnDefeat,"My bunch got schooled, and how!$",¡A mi pandilla le han dado una lección\nde las buenas!$,,SE
+Route225_Text_QuinnIntro,I've pumped up my gang till they can't\nget pumped no more.\pThey're going to school your Pokémon!$,He potenciado a mi pandilla hasta no\npoder más.\p¡Van a darle una lección a tus Pokémon!$,,SE
+Route225_Text_PtSign1,Rt. 225 Fight Area$,Ruta 225 Área Lucha$,,SE
+Route225_Text_PtSign2,Rt. 225 Survival Area$,Ruta 225 Área Supervivencia$,,SE

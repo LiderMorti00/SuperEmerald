@@ -1,25 +1,25 @@
 key,en,es,status,notes
-Route224_Text_RubenPost,You've won countless times… That has\nmade you very powerful.$,,,
-Route224_Text_RubenDefeat,You're at a different level of\nexpertise for sure!$,,,
-Route224_Text_RubenIntro,There's something about you… You're\nnot just anybody.\pI challenge you!$,,,
-Route224_Text_MaxwellPost,I feel… I feel some sort of a mystic\npresence emanating from here…$,,,
-Route224_Text_MaxwellDefeat,I see…\pSo that's what it means…$,,,
-Route224_Text_MaxwellIntro,"For some reason I was drawn here, and\nit is here that I met you…\pI want to know what all this means!$",,,
-Route224_Text_CarlPost,Hmm…\pGazing out over the sea doesn't do a\nthing for toughening up my Pokémon!$,,,
-Route224_Text_CarlDefeat,The squad failed to hit its stride…$,,,
-Route224_Text_CarlIntro,"All right, my Pokémon squad! Get out\nthere and kick up a storm!$",,,
-Route224_Text_ArmandoPost,"I've seen countless trainers and even\nmore Pokémon.\pYou're a strong trainer. Moreover,\nyour heart is strong.$",,,
-Route224_Text_ArmandoDefeat,I see… Simply outstanding.$,,,
-Route224_Text_ArmandoIntro,"I've seen countless trainers and even\nmore Pokémon!\pSo, what kind of a trainer are you?$",,,
-Route224_Text_BrittneyPost,A place where nothing else exists…\pA place such as that is better suited\nto awaken the power within.$,,,
-Route224_Text_BrittneyDefeat,The power that slumbers within you…\nIt is rather marvelous indeed…$,,,
-Route224_Text_BrittneyIntro,"There is nothing here… And yet there\nis a power lurking…\pWere you drawn by it, as well?$",,,
-Route224_Text_JamiePost,"I had a lot of fun battling with you,\nthough.\pI wonder if I can analyze the battle\ndata properly?\pI could use a rematch to get some\nadditional data.$",,,
-Route224_Text_JamieDefeat,…Things don't always work out\naccording to my calculations…$,,,
-Route224_Text_JamieIntro,I constantly analyze Pokémon and\nvarious battles on my laptop.$,,,
-Route224_Text_LarryPost,"I heard there's an intriguing stone\nmonument around, so I came running.$",,,
-Route224_Text_LarryDefeat,My Pokémon! My treasures!$,,,
-Route224_Text_LarryIntro,I don't care who you are--no one\ninterferes with my treasure hunting!$,,,
-Route224_Text_HaydenPost,"It's been several years since I left\nthe Dragon's Den.\pI've got to say, your Pokémon are in\nthe top class for toughness.$",,,
-Route224_Text_HaydenDefeat,Your battle style… So savage…$,,,
-Route224_Text_HaydenIntro,My dragon Pokémon chose to become\npowerful here. They sure like it!$,,,
+Route224_Text_RubenPost,You've won countless times… That has\nmade you very powerful.$,Has ganado incontables veces… Eso te\nha hecho muy poderos{OA}.$,,SE
+Route224_Text_RubenDefeat,You're at a different level of\nexpertise for sure!$,"¡Estás en otro nivel de pericia, sin\nduda!$",,SE
+Route224_Text_RubenIntro,There's something about you… You're\nnot just anybody.\pI challenge you!$,Hay algo en ti… No eres cualquiera.\p¡Te desafío!$,,SE
+Route224_Text_MaxwellPost,I feel… I feel some sort of a mystic\npresence emanating from here…$,Noto… Noto una especie de presencia\nmística que emana de aquí…$,,SE
+Route224_Text_MaxwellDefeat,I see…\pSo that's what it means…$,Ya veo…\pAsí que eso significa…$,,SE
+Route224_Text_MaxwellIntro,"For some reason I was drawn here, and\nit is here that I met you…\pI want to know what all this means!$","Por alguna razón me sentí atraído\nhasta aquí, y aquí te conocí…\p¡Quiero saber qué significa todo esto!$",,SE
+Route224_Text_CarlPost,Hmm…\pGazing out over the sea doesn't do a\nthing for toughening up my Pokémon!$,Mmm…\p¡Contemplar el mar no sirve de nada\npara fortalecer a mis Pokémon!$,,SE
+Route224_Text_CarlDefeat,The squad failed to hit its stride…$,El escuadrón no ha cogido el ritmo…$,,SE
+Route224_Text_CarlIntro,"All right, my Pokémon squad! Get out\nthere and kick up a storm!$","¡Muy bien, escuadrón Pokémon! ¡Salid\nahí y armad un buen jaleo!$",,SE
+Route224_Text_ArmandoPost,"I've seen countless trainers and even\nmore Pokémon.\pYou're a strong trainer. Moreover,\nyour heart is strong.$","He visto a incontables Entrenadores y\naún más Pokémon.\pEntrenas con fuerza. Y además, tienes\nun corazón fuerte.$",,SE
+Route224_Text_ArmandoDefeat,I see… Simply outstanding.$,Ya veo… Sencillamente excepcional.$,,SE
+Route224_Text_ArmandoIntro,"I've seen countless trainers and even\nmore Pokémon!\pSo, what kind of a trainer are you?$","¡He visto a incontables Entrenadores y\naún más Pokémon!\pY tú, ¿qué clase de Entrenador eres?$",,SE
+Route224_Text_BrittneyPost,A place where nothing else exists…\pA place such as that is better suited\nto awaken the power within.$,Un lugar donde no existe nada más…\pUn lugar así es más adecuado para\ndespertar el poder interior.$,,SE
+Route224_Text_BrittneyDefeat,The power that slumbers within you…\nIt is rather marvelous indeed…$,El poder que duerme en ti… Es\nverdaderamente maravilloso…$,,SE
+Route224_Text_BrittneyIntro,"There is nothing here… And yet there\nis a power lurking…\pWere you drawn by it, as well?$",Aquí no hay nada… Y aun así acecha un\npoder…\p¿A ti también te atrajo?$,,SE
+Route224_Text_JamiePost,"I had a lot of fun battling with you,\nthough.\pI wonder if I can analyze the battle\ndata properly?\pI could use a rematch to get some\nadditional data.$","Aun así, me he divertido mucho luchando\ncontigo.\p¿Podré analizar bien los datos del\ncombate?\pMe vendría bien una revancha para\nconseguir más datos.$",,SE
+Route224_Text_JamieDefeat,…Things don't always work out\naccording to my calculations…$,…Las cosas no siempre salen según mis\ncálculos…$,,SE
+Route224_Text_JamieIntro,I constantly analyze Pokémon and\nvarious battles on my laptop.$,Analizo constantemente Pokémon y\ncombates en mi portátil.$,,SE
+Route224_Text_LarryPost,"I heard there's an intriguing stone\nmonument around, so I came running.$","Oí que por aquí hay un monumento de\npiedra interesante, así que vine\lcorriendo.$",,SE
+Route224_Text_LarryDefeat,My Pokémon! My treasures!$,¡Mis Pokémon! ¡Mis tesoros!$,,SE
+Route224_Text_LarryIntro,I don't care who you are--no one\ninterferes with my treasure hunting!$,¡Me da igual quién seas: nadie se mete\nen mi búsqueda de tesoros!$,,SE
+Route224_Text_HaydenPost,"It's been several years since I left\nthe Dragon's Den.\pI've got to say, your Pokémon are in\nthe top class for toughness.$",Hace varios años que dejé la Guarida\nDragón.\pTengo que decir que tus Pokémon son\nde los más duros que hay.$,,SE
+Route224_Text_HaydenDefeat,Your battle style… So savage…$,Tu estilo de combate… Tan salvaje…$,,SE
+Route224_Text_HaydenIntro,My dragon Pokémon chose to become\npowerful here. They sure like it!$,Mis Pokémon dragón eligieron hacerse\npoderosos aquí. ¡Les encanta!$,,SE

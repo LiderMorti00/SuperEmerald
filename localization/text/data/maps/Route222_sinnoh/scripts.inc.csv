@@ -3,37 +3,37 @@ Route222_Text_BrettPost,I've gone down in defeat. Whatever\nmore is there to say
 Route222_Text_BrettDefeat,A bittersweet smile is on my lips.$,Tengo una sonrisa agridulce en los\nlabios.$,,SE
 Route222_Text_BrettIntro,"Well, I am fishing, but…\pVery well! I accept your challenge!$","Bueno, estoy pescando, pero…\p¡Muy bien! ¡Acepto tu desafío!$",,SE
 Route222_Text_AlecPost,"I like to fish. You're a traveler.\pFarewell, until we meet again!$","Me gusta pescar. Tú estás de viaje.\p¡Adiós, hasta que volvamos a vernos!$",,SE
-Route222_Text_AlecDefeat,You've bested this fisherman\ntraveler.$,,,
-Route222_Text_AlecIntro,"Hi, traveler! How would you like to\nbattle?$",,,
-Route222_Text_GeorgePost,Thanks for that! It was a good change\nof pace for me.$,,,
-Route222_Text_GeorgeDefeat,I've been done in…$,,,
-Route222_Text_GeorgeIntro,I'm getting bored of fishing. Let's\nhave a quick battle!$,,,
-Route222_Text_ColePost,"Oh, right… I was fishing, wasn't I?$",,,
-Route222_Text_ColeDefeat,"I don't know how, but I lost!$",,,
-Route222_Text_ColeIntro,"If I stare at the water's surface for\ntoo long, I begin to forget what I was\ldoing in the first place.$",,,
-Route222_Text_NicolaPost,"Personally, I would much rather pamper\nPokémon than make them battle.$",,,
-Route222_Text_NicolaDefeat,Enchanting.$,,,
-Route222_Text_NicolaIntro,"After enjoying a meal at the hotel\nrestaurant, one has a battle.\pThat's the social etiquette.$",,,
-Route222_Text_ConnerPost,"Pools are OK, but I like the sea\nbecause Pokémon live there.$",,,
-Route222_Text_ConnerDefeat,Wowee! I had to hold on tight to my\ninflatable tube!$,,,
-Route222_Text_ConnerIntro,"Look, look! Look at my Pokémon! It's\nreally cool!$",,,
-Route222_Text_TreyPost,I'm going back to the hotel to rest! I\nfind you exceedingly tiresome!$,,,
-Route222_Text_TreyDefeat,"That did liberate me from the\ndoldrums, but at what price…$",,,
-Route222_Text_TreyIntro,I need to escape these doldrums… You\ncan keep me company.$,,,
-Route222_Text_LutherPost,"Listen, you! Whatever happens, never\nlose sight of your dream!$",,,
-Route222_Text_LutherDefeat,"I lost, but I am one step closer to\nrealizing my dream!$",,,
-Route222_Text_LutherIntro,My dream's a big one!\pI want to battle every kind of\nPokémon from around the world!$,,,
-Route222_Text_ThomasPost,"I'm easy to scare, and yet here I am on\npatrol. Funny how things go.$",,,
-Route222_Text_ThomasDefeat,"I happen to be rather jumpy, so\neveryone looks suspicious to me.$",,,
-Route222_Text_ThomasIntro,Who's there?! What do you think you're\ndoing?!$,,,
-Route222_Text_HollyPost,I want to hang on to a Buizel and just\nbob around.$,,,
-Route222_Text_HollyDefeat,You're so tough. I'm stunned…$,,,
-Route222_Text_HollyIntro,"Listen, listen! Can you tell me what\nkind of Pokémon you have?$",,,
-Route222_Text_MarcPost,You ought to think about becoming a\nSailor yourself.\pIt's been great to be able to visit\ndifferent places around the world.$,,,
-Route222_Text_MarcDefeat,Your Pokémon… They're looking good!$,,,
-Route222_Text_MarcIntro,"Oh, we'll ride upon the sea, in a boat,\njust you and me!\pThat's the way of the Sailor! Way of\nthe Sailor. Sing it!$",,,
-Route222_Text_PtNpc1,"When I first started fishing, catching\nanything made me happy.\pBut those days are long gone now…\pNow I get annoyed if I can't beat my\nrecord by even an inch…$",,,
-Route222_Text_PtSign1,Rt. 222 Sunyshore City$,,,
-Route222_Text_PtSign2,Rt. 222 Hotel Grand Lake$,,,
-Route222_Text_PtSign3,Pikachu Fan Club Pikapikapikah!\nPikapika?$,,,
-Route222_Text_PtSign4,POKéMON Size CONTEST Big POKéMON\nWanted!$,,,
+Route222_Text_AlecDefeat,You've bested this fisherman\ntraveler.$,Has superado a este pescador viajero.$,,SE
+Route222_Text_AlecIntro,"Hi, traveler! How would you like to\nbattle?$","¡Hola, viajero! ¿Qué te parece un\ncombate?$",,SE
+Route222_Text_GeorgePost,Thanks for that! It was a good change\nof pace for me.$,¡Gracias! Ha sido un buen cambio de\nritmo para mí.$,,SE
+Route222_Text_GeorgeDefeat,I've been done in…$,Me han vencido…$,,SE
+Route222_Text_GeorgeIntro,I'm getting bored of fishing. Let's\nhave a quick battle!$,Me aburro de pescar. ¡Tengamos un\ncombate rápido!$,,SE
+Route222_Text_ColePost,"Oh, right… I was fishing, wasn't I?$","Ah, claro… Estaba pescando, ¿no?$",,SE
+Route222_Text_ColeDefeat,"I don't know how, but I lost!$","¡No sé cómo, pero he perdido!$",,SE
+Route222_Text_ColeIntro,"If I stare at the water's surface for\ntoo long, I begin to forget what I was\ldoing in the first place.$","Si miro demasiado rato la superficie del\nagua, empiezo a olvidar lo que estaba\lhaciendo.$",,SE
+Route222_Text_NicolaPost,"Personally, I would much rather pamper\nPokémon than make them battle.$","Personalmente, prefiero mimar a los\nPokémon antes que hacerlos luchar.$",,SE
+Route222_Text_NicolaDefeat,Enchanting.$,Encantador.$,,SE
+Route222_Text_NicolaIntro,"After enjoying a meal at the hotel\nrestaurant, one has a battle.\pThat's the social etiquette.$","Después de disfrutar de una comida en\nel restaurante del hotel, se lucha.\pEs la etiqueta social.$",,SE
+Route222_Text_ConnerPost,"Pools are OK, but I like the sea\nbecause Pokémon live there.$","Las piscinas están bien, pero me gusta\nel mar porque viven Pokémon en él.$",,SE
+Route222_Text_ConnerDefeat,Wowee! I had to hold on tight to my\ninflatable tube!$,¡Uau! ¡He tenido que agarrarme fuerte al\nflotador!$,,SE
+Route222_Text_ConnerIntro,"Look, look! Look at my Pokémon! It's\nreally cool!$","¡Mira, mira! ¡Mira mi Pokémon! ¡Es muy\nguay!$",,SE
+Route222_Text_TreyPost,I'm going back to the hotel to rest! I\nfind you exceedingly tiresome!$,¡Me vuelvo al hotel a descansar! ¡Me\nresultas agotador en extremo!$,,SE
+Route222_Text_TreyDefeat,"That did liberate me from the\ndoldrums, but at what price…$","Eso me ha sacado del aburrimiento, pero\n¿a qué precio…?$",,SE
+Route222_Text_TreyIntro,I need to escape these doldrums… You\ncan keep me company.$,Necesito salir de este aburrimiento…\nPuedes hacerme compañía.$,,SE
+Route222_Text_LutherPost,"Listen, you! Whatever happens, never\nlose sight of your dream!$","¡Escucha! ¡Pase lo que pase, nunca\npierdas de vista tu sueño!$",,SE
+Route222_Text_LutherDefeat,"I lost, but I am one step closer to\nrealizing my dream!$","¡He perdido, pero estoy un paso más\ncerca de cumplir mi sueño!$",,SE
+Route222_Text_LutherIntro,My dream's a big one!\pI want to battle every kind of\nPokémon from around the world!$,¡Mi sueño es enorme!\p¡Quiero luchar contra todas las clases\nde Pokémon del mundo!$,,SE
+Route222_Text_ThomasPost,"I'm easy to scare, and yet here I am on\npatrol. Funny how things go.$",Me asusto con facilidad y aun así estoy\nde patrulla. Qué cosas.$,,SE
+Route222_Text_ThomasDefeat,"I happen to be rather jumpy, so\neveryone looks suspicious to me.$","Resulta que soy bastante asustadizo,\nasí que todo el mundo me parece\lsospechoso.$",,SE
+Route222_Text_ThomasIntro,Who's there?! What do you think you're\ndoing?!$,¿¡Quién anda ahí!? ¿¡Qué crees que\nestás haciendo!?$,,SE
+Route222_Text_HollyPost,I want to hang on to a Buizel and just\nbob around.$,Quiero agarrarme a un Buizel y flotar\nsin más.$,,SE
+Route222_Text_HollyDefeat,You're so tough. I'm stunned…$,Eres tan fuerte. Me he quedado\nboquiabierta…$,,SE
+Route222_Text_HollyIntro,"Listen, listen! Can you tell me what\nkind of Pokémon you have?$","¡Escucha, escucha! ¿Me dices qué clase\nde Pokémon tienes?$",,SE
+Route222_Text_MarcPost,You ought to think about becoming a\nSailor yourself.\pIt's been great to be able to visit\ndifferent places around the world.$,Deberías pensar en hacerte marinero.\pHa sido genial poder visitar sitios\ndistintos por todo el mundo.$,,SE
+Route222_Text_MarcDefeat,Your Pokémon… They're looking good!$,Tus Pokémon… ¡Tienen muy buen aspecto!$,,SE
+Route222_Text_MarcIntro,"Oh, we'll ride upon the sea, in a boat,\njust you and me!\pThat's the way of the Sailor! Way of\nthe Sailor. Sing it!$","¡Oh, navegaremos por el mar, en un\nbarco, solos tú y yo!\p¡Así es la vida del marinero! La vida\ndel marinero. ¡Canta!$",,SE
+Route222_Text_PtNpc1,"When I first started fishing, catching\nanything made me happy.\pBut those days are long gone now…\pNow I get annoyed if I can't beat my\nrecord by even an inch…$","Cuando empecé a pescar, pescar\ncualquier cosa me hacía feliz.\pPero esos días han quedado muy atrás…\pAhora me enfado si no supero mi récord\nni por un centímetro…$",,SE
+Route222_Text_PtSign1,Rt. 222 Sunyshore City$,Ruta 222 Ciudad Marina$,,SE
+Route222_Text_PtSign2,Rt. 222 Hotel Grand Lake$,Ruta 222 Hotel Gran Lago$,,SE
+Route222_Text_PtSign3,Pikachu Fan Club Pikapikapikah!\nPikapika?$,Club de Fans de Pikachu ¡Pikapikapikah!\n¿Pikapika?$,,SE
+Route222_Text_PtSign4,POKéMON Size CONTEST Big POKéMON\nWanted!$,CONCURSO DE TAMAÑO POKéMON ¡Se buscan\nPOKéMON grandes!$,,SE
