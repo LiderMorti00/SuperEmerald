@@ -1,4 +1,4 @@
 key,en,es,status,notes
-CeladonCity_DepartmentStore_5F_Text_ExplainStatEnhancers,Pokémon stat enhancers can be\nbought only here.\pHP UP increases the base HP of a\nPokémon.\pCALCIUM raises the base SP. ATK\nstat of one Pokémon.\pZINC boosts the base SP. DEF stat\nof one Pokémon.\pCARBOS enhances the base SPEED\nstat.$,,,
-CeladonCity_DepartmentStore_5F_Text_HereForStatEnhancers,I'm here for Pokémon stat\nenhancers.\pPROTEIN increases the base ATTACK\npower.\pIron increases the base DEFENSE\nstat.$,,,
-CeladonCity_DepartmentStore_5F_Text_Drugstore,5F: DRUGSTORE$,,,
+CeladonCity_DepartmentStore_5F_Text_ExplainStatEnhancers,Pokémon stat enhancers can be\nbought only here.\pHP UP increases the base HP of a\nPokémon.\pCALCIUM raises the base SP. ATK\nstat of one Pokémon.\pZINC boosts the base SP. DEF stat\nof one Pokémon.\pCARBOS enhances the base SPEED\nstat.$,Los potenciadores de características\nsolo se venden aquí.\pEl MÁS PS aumenta los PS base de un\nPokémon.\pEl CALCIO sube el AT. ESP. base de\nun Pokémon.\pEl ZINC aumenta la DEF. ESP. base de\nun Pokémon.\pEl CARBURANTE mejora la VELOCIDAD\nbase.$,,SE
+CeladonCity_DepartmentStore_5F_Text_HereForStatEnhancers,I'm here for Pokémon stat\nenhancers.\pPROTEIN increases the base ATTACK\npower.\pIron increases the base DEFENSE\nstat.$,Vengo por potenciadores de\ncaracterísticas.\pLa PROTEÍNA aumenta el ATAQUE base.\pEl HIERRO aumenta la DEFENSA base.$,,SE
+CeladonCity_DepartmentStore_5F_Text_Drugstore,5F: DRUGSTORE$,5.ª P.: DROGUERÍA$,,SE

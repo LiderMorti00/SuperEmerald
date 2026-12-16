@@ -1,13 +1,13 @@
 key,en,es,status,notes
-CeruleanCity_BikeShop_Text_ClerkCombined,"Whoa, RYDEL's COMBINED BIKE!\nMACH and ACRO modes in one!\pNothing in this shop comes close.\nEnjoy CYCLING ROAD with it!$",,,
-CeruleanCity_BikeShop_Text_WelcomeToBikeShop,Hi!\nWelcome to our BIKE SHOP.\pHave we got just the BIKE for\nyou!$,,,
-CeruleanCity_BikeShop_Text_SorryYouCantAffordIt,Sorry!\nYou can't afford it!$,,,
-CeruleanCity_BikeShop_Text_OhBikeVoucherHereYouGo,"Oh, that's…\pA BIKE VOUCHER!\pOkay!\nHere you go!$",,,
-CeruleanCity_BikeShop_Text_ExchangedVoucherForBicycle,{PLAYER} exchanged the\nBIKE VOUCHER for a BICYCLE.$,,,
-CeruleanCity_BikeShop_Text_ThankYouComeAgain,Thank you!\nCome back again sometime!$,,,
-CeruleanCity_BikeShop_Text_HowDoYouLikeNewBicycle,Is that your own BIKE?\nIt looks like it rides well!\pYou can take it out on CYCLING\nROAD and even into caves!$,,,
-CeruleanCity_BikeShop_Text_MakeRoomForBicycle,You better make room for your\nBICYCLE!$,,,
-CeruleanCity_BikeShop_Text_CityBikeGoodEnoughForMe,"A plain city bike is good enough\nfor me.\pAfter all, you can't put a shopping\nbasket on a mountain bike.$",,,
-CeruleanCity_BikeShop_Text_BikesCoolButExpensive,"These bikes are cool, but they're\nway expensive!$",,,
-CeruleanCity_BikeShop_Text_WowYourBikeIsCool,Wow.\nYour BIKE is really cool!$,,,
-CeruleanCity_BikeShop_Text_ShinyNewBicycle,A shiny new BICYCLE!$,,,
+CeruleanCity_BikeShop_Text_ClerkCombined,"Whoa, RYDEL's COMBINED BIKE!\nMACH and ACRO modes in one!\pNothing in this shop comes close.\nEnjoy CYCLING ROAD with it!$","¡Hala, la BICI COMBINADA de ANACLETO!\n¡Modo CARRERA y ACROBÁTICA en una!\pNada en esta tienda se le acerca.\n¡Disfruta de la RUTA DE BICIS con ella!$",,SE
+CeruleanCity_BikeShop_Text_WelcomeToBikeShop,Hi!\nWelcome to our BIKE SHOP.\pHave we got just the BIKE for\nyou!$,¡Hola!\nTe damos la bienvenida a nuestra\lTIENDA DE BICIS.\p¡Tenemos la BICI perfecta para ti!$,,SE
+CeruleanCity_BikeShop_Text_SorryYouCantAffordIt,Sorry!\nYou can't afford it!$,¡Lo siento!\n¡No te la puedes permitir!$,,SE
+CeruleanCity_BikeShop_Text_OhBikeVoucherHereYouGo,"Oh, that's…\pA BIKE VOUCHER!\pOkay!\nHere you go!$","Oh, eso es…\p¡Un BONO BICI!\p¡Vale!\n¡Aquí tienes!$",,SE
+CeruleanCity_BikeShop_Text_ExchangedVoucherForBicycle,{PLAYER} exchanged the\nBIKE VOUCHER for a BICYCLE.$,{PLAYER} cambió el BONO BICI\npor una BICI.$,,SE
+CeruleanCity_BikeShop_Text_ThankYouComeAgain,Thank you!\nCome back again sometime!$,¡Gracias!\n¡Vuelve cuando quieras!$,,SE
+CeruleanCity_BikeShop_Text_HowDoYouLikeNewBicycle,Is that your own BIKE?\nIt looks like it rides well!\pYou can take it out on CYCLING\nROAD and even into caves!$,¿Es tu propia BICI?\n¡Parece que va muy bien!\p¡Puedes llevarla por la RUTA DE BICIS\ne incluso por cuevas!$,,SE
+CeruleanCity_BikeShop_Text_MakeRoomForBicycle,You better make room for your\nBICYCLE!$,¡Más te vale hacer sitio para tu\nBICI!$,,SE
+CeruleanCity_BikeShop_Text_CityBikeGoodEnoughForMe,"A plain city bike is good enough\nfor me.\pAfter all, you can't put a shopping\nbasket on a mountain bike.$","A mí me basta con una bici de paseo.\pAl fin y al cabo, no puedes poner una\ncesta en una bici de montaña.$",,SE
+CeruleanCity_BikeShop_Text_BikesCoolButExpensive,"These bikes are cool, but they're\nway expensive!$","Estas bicis son chulas, ¡pero son\ncarísimas!$",,SE
+CeruleanCity_BikeShop_Text_WowYourBikeIsCool,Wow.\nYour BIKE is really cool!$,Hala.\n¡Tu BICI es chulísima!$,,SE
+CeruleanCity_BikeShop_Text_ShinyNewBicycle,A shiny new BICYCLE!$,¡Una BICI nueva y reluciente!$,,SE

@@ -1,17 +1,17 @@
 key,en,es,status,notes
-CeruleanCity_Gym_Text_MistyIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Misty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, you're a new face!\pOnly those trainers who have a\npolicy about Pokémon can turn pro.\pWhat is your approach when you\ncatch and train Pokémon?\pMy policy is an all-out offensive\nwith WATER-type Pokémon!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
-CeruleanCity_Gym_Text_ExplainTM03,TM03 teaches WATER PULSE.\pUse it on an aquatic Pokémon!$,,,
-CeruleanCity_Gym_Text_ExplainCascadeBadge,"The CASCADEBADGE makes all\nPokémon up to Lv. 30 obey.\pThat includes even outsiders you\ngot in trades.\pThere's more. You can now use CUT\nanytime, even out of battle.\pYou can CUT down small trees to\nopen new pathways.\pYou can also have my favorite TM.$",,,
-CeruleanCity_Gym_Text_ReceivedTM03FromMisty,{PLAYER} received TM03\nfrom Misty.$,,,
-CeruleanCity_Gym_Text_BetterMakeRoomForThis,You better make room for this!$,,,
-CeruleanCity_Gym_Text_MistyDefeat,Wow!\nYou're too much!\pAll right!\pYou can have the CASCADEBADGE to\nshow you beat me.$,,,
-CeruleanCity_Gym_Text_DianaIntro,What? You?\nI'm more than good enough for you!\pMisty won't have to be bothered.$,,,
-CeruleanCity_Gym_Text_DianaDefeat,You overwhelmed me!$,,,
-CeruleanCity_Gym_Text_DianaPostBattle,You have to face other trainers\nto see how good you really are.$,,,
-CeruleanCity_Gym_Text_LuisIntro,Splash!\pI'm first up!\nLet's do it!$,,,
-CeruleanCity_Gym_Text_LuisDefeat,That can't be!$,,,
-CeruleanCity_Gym_Text_LuisPostBattle,Misty is a trainer who's going to\nkeep improving.\pShe won't lose to someone like you!$,,,
-CeruleanCity_Gym_Text_GymGuyAdvice,"Yo!\nHey there, champion!\pLet me give you some advice!\pThe leader, Misty, is a pro who\nuses WATER-type Pokémon.\pYou can drain all their water with\nGRASS-type Pokémon.\pOr, you might use ELECTRIC-type\nPokémon and zap them!$",,,
-CeruleanCity_Gym_Text_WeMakePrettyGoodTeam,"You beat Misty!\nSee, what'd I tell ya?\pYou and me, kid, we make a pretty\ndarn-good team!$",,,
-CeruleanCity_Gym_Text_GymStatue,"Cerulean POKéMON GYM\nLeader: Misty\pWinning Trainers:\nRed, {RIVAL}$",,,
-CeruleanCity_Gym_Text_GymStatuePlayerWon,"Cerulean POKéMON GYM\nLeader: Misty\pWinning Trainers:\nRed, {RIVAL}, {PLAYER}$",,,
+CeruleanCity_Gym_Text_MistyIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Misty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, you're a new face!\pOnly those trainers who have a\npolicy about Pokémon can turn pro.\pWhat is your approach when you\ncatch and train Pokémon?\pMy policy is an all-out offensive\nwith WATER-type Pokémon!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$","{TEXT_COLORS RED LIGHT_RED WHITE}Misty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, una cara nueva!\pSolo quien tiene una filosofía sobre\nlos Pokémon puede hacerse profesional.\p¿Cuál es tu forma de capturar y\nentrenar Pokémon?\p¡Mi filosofía es una ofensiva total\ncon Pokémon de tipo AGUA!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,SE
+CeruleanCity_Gym_Text_ExplainTM03,TM03 teaches WATER PULSE.\pUse it on an aquatic Pokémon!$,La MT03 enseña HIDROPULSO.\p¡Úsala con un Pokémon acuático!$,,SE
+CeruleanCity_Gym_Text_ExplainCascadeBadge,"The CASCADEBADGE makes all\nPokémon up to Lv. 30 obey.\pThat includes even outsiders you\ngot in trades.\pThere's more. You can now use CUT\nanytime, even out of battle.\pYou can CUT down small trees to\nopen new pathways.\pYou can also have my favorite TM.$","La MEDALLA CASCADA hace que te\nobedezcan los Pokémon hasta el Nv. 30.\pIncluso los de fuera que consigas\nen intercambios.\pY hay más. Ahora puedes usar CORTE\nen cualquier momento, incluso fuera\lde los combates.\pPuedes CORTAR arbolitos para abrir\nnuevos caminos.\pTambién puedes quedarte con mi MT\nfavorita.$",,SE
+CeruleanCity_Gym_Text_ReceivedTM03FromMisty,{PLAYER} received TM03\nfrom Misty.$,{PLAYER} recibió la MT03\nde Misty.$,,SE
+CeruleanCity_Gym_Text_BetterMakeRoomForThis,You better make room for this!$,¡Más te vale hacer sitio para esto!$,,SE
+CeruleanCity_Gym_Text_MistyDefeat,Wow!\nYou're too much!\pAll right!\pYou can have the CASCADEBADGE to\nshow you beat me.$,¡Hala!\n¡Eres demasiado!\p¡Muy bien!\pTe doy la MEDALLA CASCADA como prueba\nde que me has vencido.$,,SE
+CeruleanCity_Gym_Text_DianaIntro,What? You?\nI'm more than good enough for you!\pMisty won't have to be bothered.$,¿Qué? ¿Tú?\n¡Yo me basto y me sobro contigo!\pMisty no tendrá que molestarse.$,,SE
+CeruleanCity_Gym_Text_DianaDefeat,You overwhelmed me!$,¡Me has arrollado!$,,SE
+CeruleanCity_Gym_Text_DianaPostBattle,You have to face other trainers\nto see how good you really are.$,Tienes que enfrentarte a otros\nEntrenadores para ver tu nivel\lde verdad.$,,SE
+CeruleanCity_Gym_Text_LuisIntro,Splash!\pI'm first up!\nLet's do it!$,¡Chof!\p¡Soy el primero!\n¡Adelante!$,,SE
+CeruleanCity_Gym_Text_LuisDefeat,That can't be!$,¡No puede ser!$,,SE
+CeruleanCity_Gym_Text_LuisPostBattle,Misty is a trainer who's going to\nkeep improving.\pShe won't lose to someone like you!$,Misty es una Entrenadora que no deja\nde mejorar.\p¡No perderá contra alguien como tú!$,,SE
+CeruleanCity_Gym_Text_GymGuyAdvice,"Yo!\nHey there, champion!\pLet me give you some advice!\pThe leader, Misty, is a pro who\nuses WATER-type Pokémon.\pYou can drain all their water with\nGRASS-type Pokémon.\pOr, you might use ELECTRIC-type\nPokémon and zap them!$","¡Eh!\n¡Hola!\p¡Deja que te dé un consejo!\pLa Líder, Misty, es una profesional\nque usa Pokémon de tipo AGUA.\pPuedes absorber toda su agua con\nPokémon de tipo PLANTA.\pO usar Pokémon de tipo ELÉCTRICO\n¡y electrocutarlos!$",,SE
+CeruleanCity_Gym_Text_WeMakePrettyGoodTeam,"You beat Misty!\nSee, what'd I tell ya?\pYou and me, kid, we make a pretty\ndarn-good team!$",¡Has vencido a Misty!\n¿Ves? ¿Qué te dije?\p¡Tú y yo formamos un equipo de lo\nmás apañado!$,,SE
+CeruleanCity_Gym_Text_GymStatue,"Cerulean POKéMON GYM\nLeader: Misty\pWinning Trainers:\nRed, {RIVAL}$","GIMNASIO POKéMON DE CELESTE\nLíder: Misty\pEntrenadores vencedores:\nRojo, {RIVAL}$",,SE
+CeruleanCity_Gym_Text_GymStatuePlayerWon,"Cerulean POKéMON GYM\nLeader: Misty\pWinning Trainers:\nRed, {RIVAL}, {PLAYER}$","GIMNASIO POKéMON DE CELESTE\nLíder: Misty\pEntrenadores vencedores:\nRojo, {RIVAL}, {PLAYER}$",,SE

@@ -1,4 +1,4 @@
 key,en,es,status,notes
-CeladonCity_DepartmentStore_1F_Text_WelcomeToDeptStore,Hello!\nWelcome to Celadon Dept. Store.\pThe board on the right describes\nthe store layout.$,,,
-CeladonCity_DepartmentStore_1F_Text_FloorDescriptions,1F: SERVICE COUNTER\p2F: TRAINER'S MARKET\p3F: TV GAME SHOP\p4F: WISE MAN GIFTS\p5F: DRUGSTORE\pROOFTOP SQUARE: VENDING MACHINES$,,,
-CeladonCity_DepartmentStore_1F_Text_ServiceCounter,1F: SERVICE COUNTER$,,,
+CeladonCity_DepartmentStore_1F_Text_WelcomeToDeptStore,Hello!\nWelcome to Celadon Dept. Store.\pThe board on the right describes\nthe store layout.$,¡Hola!\nTe damos la bienvenida al Centro\lComercial de Azulona.\pEl panel de la derecha describe la\ndistribución de la tienda.$,,SE
+CeladonCity_DepartmentStore_1F_Text_FloorDescriptions,1F: SERVICE COUNTER\p2F: TRAINER'S MARKET\p3F: TV GAME SHOP\p4F: WISE MAN GIFTS\p5F: DRUGSTORE\pROOFTOP SQUARE: VENDING MACHINES$,1.ª P.: ATENCIÓN AL CLIENTE\p2.ª P.: MERCADO DEL ENTRENADOR\p3.ª P.: TIENDA DE VIDEOJUEGOS\p4.ª P.: REGALOS DEL SABIO\p5.ª P.: DROGUERÍA\pAZOTEA: MÁQUINAS EXPENDEDORAS$,,SE
+CeladonCity_DepartmentStore_1F_Text_ServiceCounter,1F: SERVICE COUNTER$,1.ª P.: ATENCIÓN AL CLIENTE$,,SE

@@ -1,20 +1,20 @@
 key,en,es,status,notes
-CeladonCity_Text_GotMyKoffingInCinnabar,"I got my Koffing in Cinnabar.\pIt's usually nice, but it breathes\npoison when it's angry.$",,,
-CeladonCity_Text_GymIsGreatFullOfWomen,Heheh! This gym is great!\nIt's full of women!$,,,
-CeladonCity_Text_GameCornerIsBadForCitysImage,Celadon takes pride in its efforts\nto keep the city beautiful.\pThat's why I think the Game Corner\nis bad for our city's image.$,,,
-CeladonCity_Text_BlewItAllAtSlots,Moan…\nI blew it all at the slots!\pI knew I should have cashed in my\nCOINS for prizes!$,,,
-CeladonCity_Text_MyTrustedPalPoliwrath,"This is my trusted pal, Poliwrath.\pIt evolved from a Poliwhirl when\nI used a WATER STONE.$",,,
-CeladonCity_Text_Poliwrath,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwrath:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ribi ribit!$,,,
-CeladonCity_Text_ExplainXAccuracyDireHit,TRAINER TIPS\pX ACCURACY boosts the accuracy of\ntechniques.\pDIRE HIT jacks up the likelihood\nof critical hits.\pGet your items at the Celadon\nDept. Store!$,,,
-CeladonCity_Text_CitySign,Celadon City\nThe City of Rainbow Dreams$,,,
-CeladonCity_Text_GymSign,Celadon City POKéMON GYM\nLeader: Erika\lThe Nature-Loving Princess!$,,,
-CeladonCity_Text_MansionSign,Celadon Mansion$,,,
-CeladonCity_Text_DeptStoreSign,Find what you need at the\nCeladon Dept. Store!$,,,
-CeladonCity_Text_GuardSpecProtectsFromStatus,TRAINER TIPS\pGUARD SPEC. protects POKéMON\nfrom status-reduction moves during\lbattle.\pGet your items at the\nCeladon Dept. Store!$,,,
-CeladonCity_Text_PrizeExchangeSign,COINS exchanged for prizes!\nPRIZE EXCHANGE$,,,
-CeladonCity_Text_GameCornerSign,Celadon Game Corner\nThe playground for grown-ups!$,,,
-CeladonCity_Text_ScaldedTongueOnTea,"Aaaagh, ow…\nI scalded my tongue!\pThis nice old lady in the MANSION\ngave me some TEA.\pBut it was boiling hot!\nGotta cool it to drink it.$",,,
-Text_SoftboiledTeach,"Hello, there!\pI've seen you about, but I never\nhad a chance to chat.\pIt must be good luck that brought\nus together finally.\pI'd like to celebrate by teaching\nyou the move SOFTBOILED.$",,,
-Text_SoftboiledDeclined,I'll always be keeping an eye out\nfor you.\pI hope we can chat again.$,,,
-Text_SoftboiledWhichMon,"So, who's the Pokémon that gets\nthe chance to learn SOFTBOILED?$",,,
-Text_SoftboiledTaught,I wish you the best of luck!$,,,
+CeladonCity_Text_GotMyKoffingInCinnabar,"I got my Koffing in Cinnabar.\pIt's usually nice, but it breathes\npoison when it's angry.$","Conseguí mi Koffing en Canela.\pNormalmente es bueno, pero cuando se\nenfada echa veneno.$",,SE
+CeladonCity_Text_GymIsGreatFullOfWomen,Heheh! This gym is great!\nIt's full of women!$,¡Jejeje! ¡Este Gimnasio es genial!\n¡Está lleno de mujeres!$,,SE
+CeladonCity_Text_GameCornerIsBadForCitysImage,Celadon takes pride in its efforts\nto keep the city beautiful.\pThat's why I think the Game Corner\nis bad for our city's image.$,Azulona se enorgullece de sus\nesfuerzos por mantener bonita la\lciudad.\pPor eso creo que el Casino es malo\npara la imagen de la ciudad.$,,SE
+CeladonCity_Text_BlewItAllAtSlots,Moan…\nI blew it all at the slots!\pI knew I should have cashed in my\nCOINS for prizes!$,Ay…\n¡Lo he perdido todo en las\ltragaperras!\p¡Sabía que tenía que haber cambiado\nlas FICHAS por premios!$,,SE
+CeladonCity_Text_MyTrustedPalPoliwrath,"This is my trusted pal, Poliwrath.\pIt evolved from a Poliwhirl when\nI used a WATER STONE.$","Este es mi fiel compañero, Poliwrath.\pEvolucionó de Poliwhirl cuando usé\nuna PIEDRA AGUA.$",,SE
+CeladonCity_Text_Poliwrath,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwrath:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ribi ribit!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwrath:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ribi ribit!$,,SE
+CeladonCity_Text_ExplainXAccuracyDireHit,TRAINER TIPS\pX ACCURACY boosts the accuracy of\ntechniques.\pDIRE HIT jacks up the likelihood\nof critical hits.\pGet your items at the Celadon\nDept. Store!$,CONSEJOS PARA ENTRENADORES\pEl PRECISIÓN X aumenta la precisión\nde los movimientos.\pEl CRÍTICO X dispara la probabilidad\nde golpes críticos.\p¡Consigue tus objetos en el Centro\nComercial de Azulona!$,,SE
+CeladonCity_Text_CitySign,Celadon City\nThe City of Rainbow Dreams$,Ciudad Azulona\nLa ciudad de los sueños del arcoíris$,,SE
+CeladonCity_Text_GymSign,Celadon City POKéMON GYM\nLeader: Erika\lThe Nature-Loving Princess!$,GIMNASIO POKéMON DE CIUDAD AZULONA\nLíder: Erika\l¡La princesa amante de la naturaleza!$,,SE
+CeladonCity_Text_MansionSign,Celadon Mansion$,Mansión Azulona$,,SE
+CeladonCity_Text_DeptStoreSign,Find what you need at the\nCeladon Dept. Store!$,¡Encuentra lo que necesitas en el\nCentro Comercial de Azulona!$,,SE
+CeladonCity_Text_GuardSpecProtectsFromStatus,TRAINER TIPS\pGUARD SPEC. protects POKéMON\nfrom status-reduction moves during\lbattle.\pGet your items at the\nCeladon Dept. Store!$,CONSEJOS PARA ENTRENADORES\pEl PROTECCIÓN X protege a los POKéMON\nde los movimientos que bajan\lcaracterísticas en combate.\p¡Consigue tus objetos en el\nCentro Comercial de Azulona!$,,SE
+CeladonCity_Text_PrizeExchangeSign,COINS exchanged for prizes!\nPRIZE EXCHANGE$,¡FICHAS a cambio de premios!\nCANJE DE PREMIOS$,,SE
+CeladonCity_Text_GameCornerSign,Celadon Game Corner\nThe playground for grown-ups!$,Casino de Azulona\n¡El parque de juegos de los adultos!$,,SE
+CeladonCity_Text_ScaldedTongueOnTea,"Aaaagh, ow…\nI scalded my tongue!\pThis nice old lady in the MANSION\ngave me some TEA.\pBut it was boiling hot!\nGotta cool it to drink it.$",Aaaay…\n¡Me he quemado la lengua!\pUna señora muy amable de la MANSIÓN\nme dio TÉ.\p¡Pero estaba hirviendo!\nTengo que enfriarlo para beberlo.$,,SE
+Text_SoftboiledTeach,"Hello, there!\pI've seen you about, but I never\nhad a chance to chat.\pIt must be good luck that brought\nus together finally.\pI'd like to celebrate by teaching\nyou the move SOFTBOILED.$","¡Hola!\pTe había visto por aquí, pero nunca\npude charlar contigo.\pDebe de ser la buena suerte lo que\npor fin nos ha reunido.\pMe gustaría celebrarlo enseñándote el\nmovimiento AMORTIGUADOR.$",,SE
+Text_SoftboiledDeclined,I'll always be keeping an eye out\nfor you.\pI hope we can chat again.$,Siempre estaré pendiente de ti.\pEspero que podamos volver a charlar.$,,SE
+Text_SoftboiledWhichMon,"So, who's the Pokémon that gets\nthe chance to learn SOFTBOILED?$",¿Qué Pokémon tendrá la oportunidad\nde aprender AMORTIGUADOR?$,,SE
+Text_SoftboiledTaught,I wish you the best of luck!$,¡Te deseo mucha suerte!$,,SE

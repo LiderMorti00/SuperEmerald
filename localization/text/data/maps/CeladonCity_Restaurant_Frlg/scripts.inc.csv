@@ -1,9 +1,9 @@
 key,en,es,status,notes
-CeladonCity_Restaurant_Text_TakingBreakRightNow,"Hi!\pSorry, but we're taking a break\nright now.$",,,
-CeladonCity_Restaurant_Text_OftenGoToDrugstore,"My Pokémon are weak, so I often\nhave to go to the DRUGSTORE.$",,,
-CeladonCity_Restaurant_Text_PsstBasementUnderGameCorner,"Psst! There's a basement under the\nGame Corner, I hear.$",,,
-CeladonCity_Restaurant_Text_ManLostItAllAtSlots,Munch…\pThe man at that table lost it all\nat the slots.$,,,
-CeladonCity_Restaurant_Text_TakeThisImBusted,Go ahead! Laugh!\nI'm flat-out busted!\pNo more slots for me!\nI'm going straight!\pHere!\nI won't be needing this anymore!$,,,
-CeladonCity_Restaurant_Text_ReceivedCoinCaseFromMan,{PLAYER} received a COIN CASE\nfrom the man.$,,,
-CeladonCity_Restaurant_Text_MakeRoomForThis,Make room for this!$,,,
-CeladonCity_Restaurant_Text_ThoughtIdWinItBack,I always thought I was going to\nwin it back…$,,,
+CeladonCity_Restaurant_Text_TakingBreakRightNow,"Hi!\pSorry, but we're taking a break\nright now.$","¡Hola!\pLo siento, pero ahora mismo estamos\nen el descanso.$",,SE
+CeladonCity_Restaurant_Text_OftenGoToDrugstore,"My Pokémon are weak, so I often\nhave to go to the DRUGSTORE.$","Mis Pokémon son débiles, así que voy\na menudo a la DROGUERÍA.$",,SE
+CeladonCity_Restaurant_Text_PsstBasementUnderGameCorner,"Psst! There's a basement under the\nGame Corner, I hear.$",¡Psst! Dicen que hay un sótano debajo\ndel Casino.$,,SE
+CeladonCity_Restaurant_Text_ManLostItAllAtSlots,Munch…\pThe man at that table lost it all\nat the slots.$,Ñam…\pEl hombre de esa mesa lo perdió todo\nen las tragaperras.$,,SE
+CeladonCity_Restaurant_Text_TakeThisImBusted,Go ahead! Laugh!\nI'm flat-out busted!\pNo more slots for me!\nI'm going straight!\pHere!\nI won't be needing this anymore!$,¡Venga! ¡Ríete!\n¡Estoy sin blanca!\p¡Se acabaron las tragaperras!\n¡Me reformo!\p¡Toma!\n¡Ya no voy a necesitar esto!$,,SE
+CeladonCity_Restaurant_Text_ReceivedCoinCaseFromMan,{PLAYER} received a COIN CASE\nfrom the man.$,{PLAYER} recibió un MONEDERO\ndel hombre.$,,SE
+CeladonCity_Restaurant_Text_MakeRoomForThis,Make room for this!$,¡Haz sitio para esto!$,,SE
+CeladonCity_Restaurant_Text_ThoughtIdWinItBack,I always thought I was going to\nwin it back…$,Siempre pensé que lo recuperaría…$,,SE

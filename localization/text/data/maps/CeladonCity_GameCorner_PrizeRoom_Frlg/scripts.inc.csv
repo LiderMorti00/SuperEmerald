@@ -1,9 +1,9 @@
 key,en,es,status,notes
-CeladonCity_GameCorner_PrizeRoom_Text_FancyThatPorygon,"I sure do fancy that Porygon!\nBut, it's hard to win at slots!$",,,
-CeladonCity_GameCorner_PrizeRoom_Text_RakedItInToday,Gahaha! I raked it in today!\nIf only every day were like this…$,,,
-CeladonCity_GameCorner_PrizeRoom_Text_CoinCaseRequired,A COIN CASE is required…$,,,
-CeladonCity_GameCorner_PrizeRoom_Text_WeExchangeCoinsForPrizes,We exchange your COINS for prizes.$,,,
+CeladonCity_GameCorner_PrizeRoom_Text_FancyThatPorygon,"I sure do fancy that Porygon!\nBut, it's hard to win at slots!$",¡Cómo me gusta ese Porygon!\n¡Pero es difícil ganar en las\ltragaperras!$,,SE
+CeladonCity_GameCorner_PrizeRoom_Text_RakedItInToday,Gahaha! I raked it in today!\nIf only every day were like this…$,¡Juajaja! ¡Hoy me he forrado!\nSi todos los días fueran así…$,,SE
+CeladonCity_GameCorner_PrizeRoom_Text_CoinCaseRequired,A COIN CASE is required…$,Hace falta un MONEDERO…$,,SE
+CeladonCity_GameCorner_PrizeRoom_Text_WeExchangeCoinsForPrizes,We exchange your COINS for prizes.$,Cambiamos tus FICHAS por premios.$,,SE
 CeladonCity_GameCorner_PrizeRoom_Text_WhichPrize,Which prize would you like?$,¿Qué premio te gustaría?$,,PBH adapted
-CeladonCity_GameCorner_PrizeRoom_Text_YouWantPrize,"So, you want the {STR_VAR_1}?$",,,
-CeladonCity_GameCorner_PrizeRoom_Text_YouWantTM,"Okay, a TM of {STR_VAR_2}\nis what you want?$",,,
-CeladonCity_GameCorner_PrizeRoom_Text_NeedMoreCoins,"Sorry, you'll need more COINS\nthan that.$",,,
+CeladonCity_GameCorner_PrizeRoom_Text_YouWantPrize,"So, you want the {STR_VAR_1}?$",¿Así que quieres {STR_VAR_1}?$,,SE
+CeladonCity_GameCorner_PrizeRoom_Text_YouWantTM,"Okay, a TM of {STR_VAR_2}\nis what you want?$",¿Quieres una MT de\n{STR_VAR_2}?$,,SE
+CeladonCity_GameCorner_PrizeRoom_Text_NeedMoreCoins,"Sorry, you'll need more COINS\nthan that.$","Lo siento, necesitarás más FICHAS.$",,SE

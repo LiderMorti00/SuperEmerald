@@ -1,20 +1,20 @@
 key,en,es,status,notes
-CeladonCity_DepartmentStore_Roof_Text_ImThirstyGiveHerDrink,I'm thirsty!\nI want something to drink!\p{FONT_NORMAL}Give her a drink?$,,,
-CeladonCity_DepartmentStore_Roof_Text_GiveWhichDrink,Give her which drink?$,,,
-CeladonCity_DepartmentStore_Roof_Text_YayFreshWaterHaveThis,Yay!\pFRESH WATER!\pThank you!\nYou can have this from me!$,,,
-Text_ReceivedItemFromLittleGirl,{PLAYER} received a {STR_VAR_2}\nfrom the little girl.$,,,
-CeladonCity_DepartmentStore_Roof_Text_ExplainTM16,TM16 contains LIGHT SCREEN.\pIt's a move that weakens the power\nof special attacks by your foe.$,,,
-CeladonCity_DepartmentStore_Roof_Text_YaySodaPopHaveThis,Yay!\pSODA POP!\pThank you!\nYou can have this from me!$,,,
-CeladonCity_DepartmentStore_Roof_Text_ExplainTM20,TM20 contains SAFEGUARD.\pIt's a move that prevents status\nproblems among your Pokémon.$,,,
-CeladonCity_DepartmentStore_Roof_Text_YayLemonadeHaveThis,Yay!\pLEMONADE!\pThank you!\nYou can have this from me!$,,,
-CeladonCity_DepartmentStore_Roof_Text_ExplainTM33,TM33 contains REFLECT.\pIt's a move that weakens the power\nof physical attacks by your foe.$,,,
-CeladonCity_DepartmentStore_Roof_Text_DontHaveSpaceForThis,You don't have space for this!$,,,
-CeladonCity_DepartmentStore_Roof_Text_ImNotThirstyAfterAll,"No, thank you!\nI'm not thirsty after all!$",,,
-CeladonCity_DepartmentStore_Roof_Text_MySisterIsImmature,"My sister is a trainer, believe it\nor not.\pBut, she's so immature, she drives\nme nuts!$",,,
-CeladonCity_DepartmentStore_Roof_Text_ImThirstyIWantDrink,I'm thirsty!\nI want something to drink!$,,,
-CeladonCity_DepartmentStore_Roof_Text_FloorSign,ROOFTOP SQUARE:\nVENDING MACHINES$,,,
-CeladonCity_DepartmentStore_Roof_Text_VendingMachineWhatDoesItHave,A vending machine!\nWhat does it have?$,,,
-CeladonCity_DepartmentStore_Roof_Text_NotEnoughMoney,"Oops, not enough money!$",,,
-CeladonCity_DepartmentStore_Roof_Text_DrinkCanPoppedOut,A can of {STR_VAR_1} popped out!$,,,
-CeladonCity_DepartmentStore_Roof_Text_NoMoreRoomForStuff,There's no more room for stuff!$,,,
-CeladonCity_DepartmentStore_Roof_Text_NotThirsty,Not thirsty!$,,,
+CeladonCity_DepartmentStore_Roof_Text_ImThirstyGiveHerDrink,I'm thirsty!\nI want something to drink!\p{FONT_NORMAL}Give her a drink?$,¡Tengo sed!\n¡Quiero beber algo!\p{FONT_NORMAL}¿Darle una bebida?$,,SE
+CeladonCity_DepartmentStore_Roof_Text_GiveWhichDrink,Give her which drink?$,¿Qué bebida le das?$,,SE
+CeladonCity_DepartmentStore_Roof_Text_YayFreshWaterHaveThis,Yay!\pFRESH WATER!\pThank you!\nYou can have this from me!$,¡Bien!\p¡AGUA FRESCA!\p¡Gracias!\n¡Toma esto de mi parte!$,,SE
+Text_ReceivedItemFromLittleGirl,{PLAYER} received a {STR_VAR_2}\nfrom the little girl.$,{PLAYER} recibió {STR_VAR_2}\nde la niña.$,,SE
+CeladonCity_DepartmentStore_Roof_Text_ExplainTM16,TM16 contains LIGHT SCREEN.\pIt's a move that weakens the power\nof special attacks by your foe.$,La MT16 contiene PANTALLA DE LUZ.\pEs un movimiento que reduce la\npotencia de los ataques especiales\ldel rival.$,,SE
+CeladonCity_DepartmentStore_Roof_Text_YaySodaPopHaveThis,Yay!\pSODA POP!\pThank you!\nYou can have this from me!$,¡Bien!\p¡REFRESCO!\p¡Gracias!\n¡Toma esto de mi parte!$,,SE
+CeladonCity_DepartmentStore_Roof_Text_ExplainTM20,TM20 contains SAFEGUARD.\pIt's a move that prevents status\nproblems among your Pokémon.$,La MT20 contiene VELO SAGRADO.\pEs un movimiento que evita los\nproblemas de estado de tus Pokémon.$,,SE
+CeladonCity_DepartmentStore_Roof_Text_YayLemonadeHaveThis,Yay!\pLEMONADE!\pThank you!\nYou can have this from me!$,¡Bien!\p¡LIMONADA!\p¡Gracias!\n¡Toma esto de mi parte!$,,SE
+CeladonCity_DepartmentStore_Roof_Text_ExplainTM33,TM33 contains REFLECT.\pIt's a move that weakens the power\nof physical attacks by your foe.$,La MT33 contiene REFLEJO.\pEs un movimiento que reduce la\npotencia de los ataques físicos\ldel rival.$,,SE
+CeladonCity_DepartmentStore_Roof_Text_DontHaveSpaceForThis,You don't have space for this!$,¡No tienes sitio para esto!$,,SE
+CeladonCity_DepartmentStore_Roof_Text_ImNotThirstyAfterAll,"No, thank you!\nI'm not thirsty after all!$","¡No, gracias!\n¡Al final no tengo sed!$",,SE
+CeladonCity_DepartmentStore_Roof_Text_MySisterIsImmature,"My sister is a trainer, believe it\nor not.\pBut, she's so immature, she drives\nme nuts!$","Aunque no te lo creas, mi hermana\nentrena Pokémon.\p¡Pero es tan inmadura que me saca\nde quicio!$",,SE
+CeladonCity_DepartmentStore_Roof_Text_ImThirstyIWantDrink,I'm thirsty!\nI want something to drink!$,¡Tengo sed!\n¡Quiero beber algo!$,,SE
+CeladonCity_DepartmentStore_Roof_Text_FloorSign,ROOFTOP SQUARE:\nVENDING MACHINES$,AZOTEA:\nMÁQUINAS EXPENDEDORAS$,,SE
+CeladonCity_DepartmentStore_Roof_Text_VendingMachineWhatDoesItHave,A vending machine!\nWhat does it have?$,¡Una máquina expendedora!\n¿Qué tendrá?$,,SE
+CeladonCity_DepartmentStore_Roof_Text_NotEnoughMoney,"Oops, not enough money!$","¡Uy, no tienes suficiente dinero!$",,SE
+CeladonCity_DepartmentStore_Roof_Text_DrinkCanPoppedOut,A can of {STR_VAR_1} popped out!$,¡Ha salido una lata de {STR_VAR_1}!$,,SE
+CeladonCity_DepartmentStore_Roof_Text_NoMoreRoomForStuff,There's no more room for stuff!$,¡No queda sitio para más cosas!$,,SE
+CeladonCity_DepartmentStore_Roof_Text_NotThirsty,Not thirsty!$,¡No tengo sed!$,,SE

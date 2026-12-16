@@ -1,33 +1,33 @@
 key,en,es,status,notes
-CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor,Welcome!\pYou can exchange your COINS for\nfabulous prizes next door.$,,,
-CeladonCity_GameCorner_Text_WelcomeBuySomeCoins,Welcome to the Game Corner!\pDo you need some game COINS?\nWould you like to buy some?$,,,
-CeladonCity_GameCorner_Text_ComePlaySometime,No?\nPlease come play sometime!$,,,
-CeladonCity_GameCorner_Text_SorryDontHaveCoinCase,"Oh, I'm sorry.\nYou don't have a COIN CASE.$",,,
-CeladonCity_GameCorner_Text_CoinCaseIsFull,Whoops!\nYour COIN CASE is full.$,,,
-CeladonCity_GameCorner_Text_CantAffordCoins,You can't afford the COINS.$,,,
-CeladonCity_GameCorner_Text_HereAreYourCoins,Thank you.\nHere are your COINS!$,,,
-CeladonCity_GameCorner_Text_RumoredTeamRocketRunsThisPlace,"Keep this quiet.\pThey say this place used to be run\nby Team Rocket, a long time ago.$",,,
-CeladonCity_GameCorner_Text_ThinkMachinesHaveDifferentOdds,I think these machines have\ndifferent odds.$,,,
-CeladonCity_GameCorner_Text_DoYouWantToPlay,"Kid, do you want to play?$",,,
-CeladonCity_GameCorner_Text_Received10CoinsFromMan,{PLAYER} received 10 COINS\nfrom the man.$,,,
-CeladonCity_GameCorner_Text_DontNeedMyCoins,You don't need my COINS!$,,,
-CeladonCity_GameCorner_Text_WinsComeAndGo,Wins seem to come and go.\nNothing's a sure thing.$,,,
-CeladonCity_GameCorner_Text_WinOrLoseItsOnlyLuck,"These slot games…\nWin or lose, it's only by luck.$",,,
-CeladonCity_GameCorner_Text_GymGuyAdvice,"Hey!\pYou have better things to do,\nchampion!\pCeladon GYM's leader is Erika.\pShe is a user of GRASS-type\nPokémon, and at one with nature.\pShe might appear docile because of\nher flower arranging…\pBut she's not one to be taken\nlightly!$",,,
-CeladonCity_GameCorner_Text_RareMonsForCoins,"They offer rare Pokémon that can\nbe exchanged for your COINS.\pBut, I just can't seem to win!$",,,
-CeladonCity_GameCorner_Text_SoEasyToGetHooked,Games are scary!\nIt's so easy to get hooked!$,,,
-CeladonCity_GameCorner_Text_WantSomeCoins,What's up?\nWant some COINS?$,,,
-CeladonCity_GameCorner_Text_Received20CoinsFromNiceGuy,{PLAYER} received 20 COINS\nfrom the nice guy.$,,,
-CeladonCity_GameCorner_Text_YouHaveLotsOfCoins,You have lots of COINS!$,,,
-CeladonCity_GameCorner_Text_NeedMoreCoinsForMonIWant,Darn! I need more COINS for the\nPokémon I want!$,,,
-CeladonCity_GameCorner_Text_HereAreSomeCoinsShoo,"Hey, what? You're throwing me off!\nHere are some COINS, so shoo!$",,,
-CeladonCity_GameCorner_Text_Received20CoinsFromMan,{PLAYER} received 20 COINS\nfrom the man.$,,,
-CeladonCity_GameCorner_Text_YouveGotPlentyCoins,You've got plenty of your own\nCOINS!$,,,
-CeladonCity_GameCorner_Text_WatchReelsClosely,The trick is to watch the reels\nclosely.$,,,
-CeladonCity_GameCorner_Text_SwitchBehindPosterPushIt,Hey!\pA switch behind the poster!?\nLet's push it!$,,,
-CeladonCity_GameCorner_Text_CoinCaseIsRequired,A COIN CASE is required…$,,,
-CeladonCity_GameCorner_Text_DontHaveCoinCase,Oops!\nDon't have the COIN CASE!$,,,
-CeladonCity_GameCorner_Text_SlotMachineWantToPlay,A slot machine!\nWant to play?$,,,
-CeladonCity_GameCorner_Text_OutOfOrder,OUT OF ORDER\nThis is broken.$,,,
-CeladonCity_GameCorner_Text_OutToLunch,OUT TO LUNCH\nThis is reserved.$,,,
-CeladonCity_GameCorner_Text_SomeonesKeys,Someone's keys!\nThey'll be back.$,,,
+CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor,Welcome!\pYou can exchange your COINS for\nfabulous prizes next door.$,¡Hola!\pEn la puerta de al lado puedes\ncambiar tus FICHAS por premios\lfabulosos.$,,SE
+CeladonCity_GameCorner_Text_WelcomeBuySomeCoins,Welcome to the Game Corner!\pDo you need some game COINS?\nWould you like to buy some?$,¡Te damos la bienvenida al Casino!\p¿Necesitas FICHAS?\n¿Quieres comprar unas cuantas?$,,SE
+CeladonCity_GameCorner_Text_ComePlaySometime,No?\nPlease come play sometime!$,¿No?\n¡Vuelve a jugar cuando quieras!$,,SE
+CeladonCity_GameCorner_Text_SorryDontHaveCoinCase,"Oh, I'm sorry.\nYou don't have a COIN CASE.$","Oh, lo siento.\nNo tienes MONEDERO.$",,SE
+CeladonCity_GameCorner_Text_CoinCaseIsFull,Whoops!\nYour COIN CASE is full.$,¡Uy!\nTu MONEDERO está lleno.$,,SE
+CeladonCity_GameCorner_Text_CantAffordCoins,You can't afford the COINS.$,No puedes pagar las FICHAS.$,,SE
+CeladonCity_GameCorner_Text_HereAreYourCoins,Thank you.\nHere are your COINS!$,Gracias.\n¡Aquí tienes tus FICHAS!$,,SE
+CeladonCity_GameCorner_Text_RumoredTeamRocketRunsThisPlace,"Keep this quiet.\pThey say this place used to be run\nby Team Rocket, a long time ago.$",Que no salga de aquí.\pDicen que hace mucho este sitio lo\nllevaba el Team Rocket.$,,SE
+CeladonCity_GameCorner_Text_ThinkMachinesHaveDifferentOdds,I think these machines have\ndifferent odds.$,Creo que estas máquinas tienen\nprobabilidades distintas.$,,SE
+CeladonCity_GameCorner_Text_DoYouWantToPlay,"Kid, do you want to play?$","Oye, ¿quieres jugar?$",,SE
+CeladonCity_GameCorner_Text_Received10CoinsFromMan,{PLAYER} received 10 COINS\nfrom the man.$,{PLAYER} recibió 10 FICHAS\ndel hombre.$,,SE
+CeladonCity_GameCorner_Text_DontNeedMyCoins,You don't need my COINS!$,¡No necesitas mis FICHAS!$,,SE
+CeladonCity_GameCorner_Text_WinsComeAndGo,Wins seem to come and go.\nNothing's a sure thing.$,Las victorias vienen y van.\nNada es seguro.$,,SE
+CeladonCity_GameCorner_Text_WinOrLoseItsOnlyLuck,"These slot games…\nWin or lose, it's only by luck.$","Estas tragaperras…\nGanes o pierdas, todo es cuestión\lde suerte.$",,SE
+CeladonCity_GameCorner_Text_GymGuyAdvice,"Hey!\pYou have better things to do,\nchampion!\pCeladon GYM's leader is Erika.\pShe is a user of GRASS-type\nPokémon, and at one with nature.\pShe might appear docile because of\nher flower arranging…\pBut she's not one to be taken\nlightly!$",¡Eh!\p¡Tienes cosas mejores que hacer!\pLa Líder del GIMNASIO de Azulona es\nErika.\pUsa Pokémon de tipo PLANTA y vive en\narmonía con la naturaleza.\pPuede parecer dócil por los arreglos\nflorales…\p¡Pero no hay que tomarla a la ligera!$,,SE
+CeladonCity_GameCorner_Text_RareMonsForCoins,"They offer rare Pokémon that can\nbe exchanged for your COINS.\pBut, I just can't seem to win!$",Ofrecen Pokémon raros que se pueden\ncanjear por FICHAS.\p¡Pero es que no consigo ganar!$,,SE
+CeladonCity_GameCorner_Text_SoEasyToGetHooked,Games are scary!\nIt's so easy to get hooked!$,¡Los juegos dan miedo!\n¡Es facilísimo engancharse!$,,SE
+CeladonCity_GameCorner_Text_WantSomeCoins,What's up?\nWant some COINS?$,¿Qué tal?\n¿Quieres FICHAS?$,,SE
+CeladonCity_GameCorner_Text_Received20CoinsFromNiceGuy,{PLAYER} received 20 COINS\nfrom the nice guy.$,{PLAYER} recibió 20 FICHAS\ndel chico simpático.$,,SE
+CeladonCity_GameCorner_Text_YouHaveLotsOfCoins,You have lots of COINS!$,¡Tienes muchas FICHAS!$,,SE
+CeladonCity_GameCorner_Text_NeedMoreCoinsForMonIWant,Darn! I need more COINS for the\nPokémon I want!$,¡Rayos! ¡Necesito más FICHAS para el\nPokémon que quiero!$,,SE
+CeladonCity_GameCorner_Text_HereAreSomeCoinsShoo,"Hey, what? You're throwing me off!\nHere are some COINS, so shoo!$","¿Eh, qué? ¡Me desconcentras!\n¡Toma unas FICHAS y largo!$",,SE
+CeladonCity_GameCorner_Text_Received20CoinsFromMan,{PLAYER} received 20 COINS\nfrom the man.$,{PLAYER} recibió 20 FICHAS\ndel hombre.$,,SE
+CeladonCity_GameCorner_Text_YouveGotPlentyCoins,You've got plenty of your own\nCOINS!$,¡Ya tienes FICHAS de sobra!$,,SE
+CeladonCity_GameCorner_Text_WatchReelsClosely,The trick is to watch the reels\nclosely.$,El truco está en mirar bien los\nrodillos.$,,SE
+CeladonCity_GameCorner_Text_SwitchBehindPosterPushIt,Hey!\pA switch behind the poster!?\nLet's push it!$,¡Eh!\p¿¡Un interruptor detrás del póster!?\n¡Vamos a pulsarlo!$,,SE
+CeladonCity_GameCorner_Text_CoinCaseIsRequired,A COIN CASE is required…$,Hace falta un MONEDERO…$,,SE
+CeladonCity_GameCorner_Text_DontHaveCoinCase,Oops!\nDon't have the COIN CASE!$,¡Uy!\n¡No tienes MONEDERO!$,,SE
+CeladonCity_GameCorner_Text_SlotMachineWantToPlay,A slot machine!\nWant to play?$,¡Una tragaperras!\n¿Quieres jugar?$,,SE
+CeladonCity_GameCorner_Text_OutOfOrder,OUT OF ORDER\nThis is broken.$,AVERIADA\nEstá estropeada.$,,SE
+CeladonCity_GameCorner_Text_OutToLunch,OUT TO LUNCH\nThis is reserved.$,HE IDO A COMER\nEstá reservada.$,,SE
+CeladonCity_GameCorner_Text_SomeonesKeys,Someone's keys!\nThey'll be back.$,¡Las llaves de alguien!\nVolverá enseguida.$,,SE

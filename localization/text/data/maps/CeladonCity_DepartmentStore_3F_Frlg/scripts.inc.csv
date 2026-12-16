@@ -1,16 +1,16 @@
 key,en,es,status,notes
-CeladonCity_DepartmentStore_3F_Text_OTStandsForOriginalTrainer,Captured Pokémon are registered\nwith an ID No. and the OT.\pOT stands for “Original trainer” -\nthe trainer that caught it first.$,,,
-CeladonCity_DepartmentStore_3F_Text_BuddyTradingKangaskhanForHaunter,All right!\pMy buddy's going to trade me his\nKangaskhan for my Haunter!$,,,
-CeladonCity_DepartmentStore_3F_Text_HaunterEvolvedOnTrade,"Come on, Haunter!\pI love Haunter!\nI collect them!\pHuh?\pHaunter turned into a different\nPokémon while being traded!$",,,
-CeladonCity_DepartmentStore_3F_Text_CanIdentifyTradeMonsByID,You can identify Pokémon you get\nin trades by their ID Numbers.$,,,
-CeladonCity_DepartmentStore_3F_Text_ItsSuperNES,It's a Super NES.$,,,
-CeladonCity_DepartmentStore_3F_Text_AnRPG,An RPG!\nThere's no time for that!$,,,
-CeladonCity_DepartmentStore_3F_Text_SportsGame,A sports game!\nDad'll like that!$,,,
-CeladonCity_DepartmentStore_3F_Text_PuzzleGame,A puzzle game!\nLooks addictive!$,,,
-CeladonCity_DepartmentStore_3F_Text_FightingGame,A fighting game!\nLooks tough!$,,,
-CeladonCity_DepartmentStore_3F_Text_TVGameShop,3F: TV GAME SHOP$,,,
-CeladonCity_DepartmentStore_3F_Text_RedGreenBothArePokemon,Red and Green!\nBoth are POKéMON!$,,,
-Text_CounterTeach,"Oh, hi!\nI finally finished Pokémon.\pNot done yet? How about I teach\nyou a good move?\pThe move I have in mind is\nCOUNTER.\pNot like the one I'm leaning on,\nmind you!$",,,
-Text_CounterDeclined,You're not interested? Come see\nme if you change your mind.$,,,
-Text_CounterWhichMon,Which Pokémon should I teach\nCOUNTER to?$,,,
-Text_CounterTaught,Are you using that COUNTER move\nI taught your Pokémon?$,,,
+CeladonCity_DepartmentStore_3F_Text_OTStandsForOriginalTrainer,Captured Pokémon are registered\nwith an ID No. and the OT.\pOT stands for “Original trainer” -\nthe trainer that caught it first.$,Los Pokémon capturados se registran\ncon un N.º ID y un EO.\pEO significa “Entrenador original”:\nquien lo capturó primero.$,,SE
+CeladonCity_DepartmentStore_3F_Text_BuddyTradingKangaskhanForHaunter,All right!\pMy buddy's going to trade me his\nKangaskhan for my Haunter!$,¡Genial!\p¡Mi colega me va a cambiar su\nKangaskhan por mi Haunter!$,,SE
+CeladonCity_DepartmentStore_3F_Text_HaunterEvolvedOnTrade,"Come on, Haunter!\pI love Haunter!\nI collect them!\pHuh?\pHaunter turned into a different\nPokémon while being traded!$","¡Vamos, Haunter!\p¡Me encanta Haunter!\n¡Los colecciono!\p¿Eh?\p¡Haunter se ha convertido en otro\nPokémon durante el intercambio!$",,SE
+CeladonCity_DepartmentStore_3F_Text_CanIdentifyTradeMonsByID,You can identify Pokémon you get\nin trades by their ID Numbers.$,Puedes identificar los Pokémon que\nconsigues en intercambios por su\lnúmero ID.$,,SE
+CeladonCity_DepartmentStore_3F_Text_ItsSuperNES,It's a Super NES.$,Es una Super NES.$,,SE
+CeladonCity_DepartmentStore_3F_Text_AnRPG,An RPG!\nThere's no time for that!$,¡Un RPG!\n¡No hay tiempo para eso!$,,SE
+CeladonCity_DepartmentStore_3F_Text_SportsGame,A sports game!\nDad'll like that!$,¡Un juego de deportes!\n¡A papá le gustará!$,,SE
+CeladonCity_DepartmentStore_3F_Text_PuzzleGame,A puzzle game!\nLooks addictive!$,¡Un juego de puzles!\n¡Parece adictivo!$,,SE
+CeladonCity_DepartmentStore_3F_Text_FightingGame,A fighting game!\nLooks tough!$,¡Un juego de lucha!\n¡Parece duro!$,,SE
+CeladonCity_DepartmentStore_3F_Text_TVGameShop,3F: TV GAME SHOP$,3.ª P.: TIENDA DE VIDEOJUEGOS$,,SE
+CeladonCity_DepartmentStore_3F_Text_RedGreenBothArePokemon,Red and Green!\nBoth are POKéMON!$,¡Rojo y Verde!\n¡Los dos son POKéMON!$,,SE
+Text_CounterTeach,"Oh, hi!\nI finally finished Pokémon.\pNot done yet? How about I teach\nyou a good move?\pThe move I have in mind is\nCOUNTER.\pNot like the one I'm leaning on,\nmind you!$","¡Oh, hola!\nPor fin me he pasado Pokémon.\p¿Tú aún no? ¿Y si te enseño un buen\nmovimiento?\pEl movimiento que tengo en mente es\nCONTRAATAQUE.\p¡Y no me refiero al mostrador en el\nque me apoyo!$",,SE
+Text_CounterDeclined,You're not interested? Come see\nme if you change your mind.$,¿No te interesa? Ven a verme si\ncambias de idea.$,,SE
+Text_CounterWhichMon,Which Pokémon should I teach\nCOUNTER to?$,¿A qué Pokémon le enseño\nCONTRAATAQUE?$,,SE
+Text_CounterTaught,Are you using that COUNTER move\nI taught your Pokémon?$,¿Usas el CONTRAATAQUE que le enseñé\na tu Pokémon?$,,SE

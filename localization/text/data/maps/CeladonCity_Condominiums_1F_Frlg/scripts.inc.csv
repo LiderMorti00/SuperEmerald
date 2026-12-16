@@ -1,9 +1,9 @@
 key,en,es,status,notes
-CeladonCity_Condominiums_1F_Text_Meowth,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meowth:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Meow!$,,,
-CeladonCity_Condominiums_1F_Text_TryThisDrinkInstead,You shouldn't spend all your money\non drinks.\pTry this instead.$,,,
-CeladonCity_Condominiums_1F_Text_NothingBeatsThirstLikeTea,Nothing beats thirst like some hot\nTEA.\pIt really is the best.$,,,
-CeladonCity_Condominiums_1F_Text_MyDearMonsKeepMeCompany,My dear Pokémon keep me company.\nMeowth even brings money home!$,,,
-CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea,"Oh, hello, dearie.\pIf you visit Pallet Town, tell\nDaisy I've got a new blend.\pShe comes to the Celadon DEPT.\nSTORE to buy TEA for her family.$",,,
-CeladonCity_Condominiums_1F_Text_Clefairy,{TEXT_COLORS RED LIGHT_RED WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pi pippippi!$,,,
-CeladonCity_Condominiums_1F_Text_Nidoran,Nidoran♀: Kya kyaoo!$,,,
-CeladonCity_Condominiums_1F_Text_ManagersSuite,Celadon Mansion\nManager's Suite$,,,
+CeladonCity_Condominiums_1F_Text_Meowth,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meowth:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Meow!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meowth:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Miau!$,,SE
+CeladonCity_Condominiums_1F_Text_TryThisDrinkInstead,You shouldn't spend all your money\non drinks.\pTry this instead.$,No deberías gastarte todo el dinero\nen bebidas.\pPrueba esto.$,,SE
+CeladonCity_Condominiums_1F_Text_NothingBeatsThirstLikeTea,Nothing beats thirst like some hot\nTEA.\pIt really is the best.$,No hay nada mejor para la sed que\nun buen TÉ caliente.\pDe verdad que es lo mejor.$,,SE
+CeladonCity_Condominiums_1F_Text_MyDearMonsKeepMeCompany,My dear Pokémon keep me company.\nMeowth even brings money home!$,Mis queridos Pokémon me hacen\ncompañía. ¡Meowth hasta trae dinero\la casa!$,,SE
+CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea,"Oh, hello, dearie.\pIf you visit Pallet Town, tell\nDaisy I've got a new blend.\pShe comes to the Celadon DEPT.\nSTORE to buy TEA for her family.$","Oh, hola, cielo.\pSi vas a Pueblo Paleta, dile a Daisy\nque tengo una mezcla nueva.\pViene al CENTRO COMERCIAL de Azulona a\ncomprar TÉ para su familia.$",,SE
+CeladonCity_Condominiums_1F_Text_Clefairy,{TEXT_COLORS RED LIGHT_RED WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pi pippippi!$,{TEXT_COLORS RED LIGHT_RED WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pi pippippi!$,,SE
+CeladonCity_Condominiums_1F_Text_Nidoran,Nidoran♀: Kya kyaoo!$,Nidoran♀: ¡Kya kyaoo!$,,SE
+CeladonCity_Condominiums_1F_Text_ManagersSuite,Celadon Mansion\nManager's Suite$,Mansión Azulona\nSuite del administrador$,,SE

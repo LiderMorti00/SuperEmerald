@@ -1,33 +1,33 @@
 key,en,es,status,notes
-CeruleanCity_Text_RivalIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yo! {PLAYER}!\pYou're still struggling along back\nhere?\pI'm doing great! I caught a bunch\nof strong and smart Pokémon!\pHere, let me see what you caught,\n{PLAYER}!$",,,
-CeruleanCity_Text_RivalDefeat,Hey!\nTake it easy!\lYou won already!$,,,
-CeruleanCity_Text_RivalPostBattle,"{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, guess what?\pI went to Bill's and got him to\nshow me his rare Pokémon.\pThat added a lot of pages to my\nPokédex!\pAfter all, Bill's world famous as a\nPOKéMANIAC.\pHe invented the Pokémon Storage\nSystem on PC, too.\pSince you're using his system,\nyou should go thank him.\pWell, I better get rolling!\nSmell ya later!$",,,
-CeruleanCity_Text_OhRightLittlePresentAsFavor,"Oh, yeah, right.\pI feel sorry for you. No, really.\nYou're always plodding behind me.\pSo here, I'll give you a little\npresent as a favor.$",,,
-CeruleanCity_Text_ExplainFameCheckerSmellYa,"A chatty gossip like you…\nThat thing's perfect.\pI don't need it because I don't\ngive a hoot about others.\pAll right, this time I really am\ngone. Smell ya!$",,,
-CeruleanCity_Text_GruntIntro,Hey! Stay out!\nIt's not your yard!\p…Huh?\nMe?\pI'm an innocent bystander!\nDon't you believe me?{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$,,,
-CeruleanCity_Text_GruntDefeat,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Grunt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Stop! I give up!\nI'll leave quietly!$,,,
-CeruleanCity_Text_OkayIllReturnStolenTM,…Okay.\nI'll return the TM I stole.$,,,
-CeruleanCity_Text_RecoveredTM28FromGrunt,{PLAYER} recovered TM28 from\nthe Team Rocket GRUNT.$,,,
-CeruleanCity_Text_BetterGetMovingBye,I better get moving!\nBye!$,,,
-CeruleanCity_Text_MakeRoomForThisCantRun,Make room for this!\nI can't run until I give it to you!$,,,
-CeruleanCity_Text_TrainerLifeIsToughIsntIt,"You're a trainer, too?\pCollecting, battling…\nIt's a tough life, isn't it?$",,,
-CeruleanCity_Text_YouCanCutDownSmallTrees,"Did you know that you can CUT down\nsmall trees?\pEven that small tree in front of\nthe shop can be CUT down.\pI think there's a way around it,\nthough.$",,,
-CeruleanCity_Text_IfSlowbroWasntThereCouldCutTree,"If that Slowbro wasn't there, you\ncould CUT down the small tree.\pThat way, you could get to the\nother side.\pI think there's a way around it,\nthough.$",,,
-CeruleanCity_Text_PokemonEncyclopediaAmusing,You're making an encyclopedia on\nPokémon? That sounds amusing.$,,,
-CeruleanCity_Text_PeopleHereWereRobbed,A house here was robbed by TEAM\nRocket a few years back.\pEven our POLICE FORCE had trouble\nwith the ROCKETS back then!$,,,
-CeruleanCity_Text_SlowbroUseSonicboom,Okay! Slowbro!\nUse SONICBOOM!$,,,
-CeruleanCity_Text_SlowbroPayAttention,"Come on, Slowbro, pay attention!$",,,
-CeruleanCity_Text_SlowbroPunch,"Slowbro, punch!$",,,
-CeruleanCity_Text_NoYouBlewItAgain,No!\nYou blew it again!$,,,
-CeruleanCity_Text_SlowbroWithdraw,"Slowbro, WITHDRAW!$",,,
-CeruleanCity_Text_HardToControlMonsObedience,No! That's wrong!\nIt's so hard to control Pokémon!\pYour Pokémon's obedience depends\non your abilities as a trainer.$,,,
-CeruleanCity_Text_SlowbroTookSnooze,Slowbro took a snooze…$,,,
-CeruleanCity_Text_SlowbroLoafingAround,Slowbro is loafing around…$,,,
-CeruleanCity_Text_SlowbroTurnedAway,Slowbro turned away…$,,,
-CeruleanCity_Text_SlowbroIgnoredOrders,Slowbro ignored orders…$,,,
-CeruleanCity_Text_WantBrightRedBicycle,"I want a bright red bicycle.\pI'll keep it at home, so it won't\nget dirty.$",,,
-CeruleanCity_Text_ThisIsCeruleanCave,"This is Cerulean Cave.\pHorribly strong Pokémon live inside\nthere.\pIt takes a very special trainer to\nbe allowed inside there.\pYou'd have to be strong enough to\nbecome the Pokémon League\lchampion for starters.\pAnd, you would have to have\nmade a great achievement.$",,,
-CeruleanCity_Text_CitySign,"Cerulean City\nA Mysterious, Blue Aura Surrounds\lIt$",,,
-CeruleanCity_Text_TrainerTipsHeldItems,TRAINER TIPS\pA POKéMON can be made to hold\nan item.\pSome items can even be used by\nthe holding POKéMON in battle.$,,,
-CeruleanCity_Text_BikeShopSign,Grass and caves handled easily!\nBIKE SHOP$,,,
-CeruleanCity_Text_GymSign,Cerulean City POKéMON GYM\nLeader: Misty\lThe Tomboyish Mermaid!$,,,
+CeruleanCity_Text_RivalIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yo! {PLAYER}!\pYou're still struggling along back\nhere?\pI'm doing great! I caught a bunch\nof strong and smart Pokémon!\pHere, let me see what you caught,\n{PLAYER}!$","{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh! ¡{PLAYER}!\p¿Todavía andas por aquí atrás?\p¡A mí me va genial! ¡He capturado un\nmontón de Pokémon fuertes y listos!\p¡A ver qué has capturado tú,\n{PLAYER}!$",,SE
+CeruleanCity_Text_RivalDefeat,Hey!\nTake it easy!\lYou won already!$,¡Eh!\n¡Tranqui!\l¡Ya has ganado!$,,SE
+CeruleanCity_Text_RivalPostBattle,"{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, guess what?\pI went to Bill's and got him to\nshow me his rare Pokémon.\pThat added a lot of pages to my\nPokédex!\pAfter all, Bill's world famous as a\nPOKéMANIAC.\pHe invented the Pokémon Storage\nSystem on PC, too.\pSince you're using his system,\nyou should go thank him.\pWell, I better get rolling!\nSmell ya later!$","{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eh, ¿sabes qué?\pFui a casa de Bill y le pedí que me\nenseñara sus Pokémon raros.\p¡Eso añadió muchas páginas a mi\nPokédex!\pAl fin y al cabo, Bill es un\nPOKéMANÍACO famoso en todo el mundo.\pTambién inventó el Sistema de\nAlmacenamiento Pokémon del PC.\pYa que usas su sistema, deberías ir\na darle las gracias.\p¡Bueno, me piro!\n¡Nos vemos!$",,SE
+CeruleanCity_Text_OhRightLittlePresentAsFavor,"Oh, yeah, right.\pI feel sorry for you. No, really.\nYou're always plodding behind me.\pSo here, I'll give you a little\npresent as a favor.$","Ah, sí, claro.\pMe das pena. No, en serio.\nSiempre vas a remolque detrás de mí.\pAsí que toma, te hago un pequeño\nregalo como favor.$",,SE
+CeruleanCity_Text_ExplainFameCheckerSmellYa,"A chatty gossip like you…\nThat thing's perfect.\pI don't need it because I don't\ngive a hoot about others.\pAll right, this time I really am\ngone. Smell ya!$","Para alguien tan cotilla como tú…\nEsto es perfecto.\pYo no lo necesito porque los demás\nme importan un pimiento.\pVale, esta vez sí que me voy.\n¡Hasta luego!$",,SE
+CeruleanCity_Text_GruntIntro,Hey! Stay out!\nIt's not your yard!\p…Huh?\nMe?\pI'm an innocent bystander!\nDon't you believe me?{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$,¡Eh! ¡Fuera de aquí!\n¡No es tu jardín!\p…¿Eh?\n¿Yo?\p¡Solo soy un transeúnte inocente!\n¿No me crees?{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$,,SE
+CeruleanCity_Text_GruntDefeat,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Grunt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Stop! I give up!\nI'll leave quietly!$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Recluta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Para! ¡Me rindo!\n¡Me iré sin hacer ruido!$,,SE
+CeruleanCity_Text_OkayIllReturnStolenTM,…Okay.\nI'll return the TM I stole.$,…Vale.\nDevolveré la MT que robé.$,,SE
+CeruleanCity_Text_RecoveredTM28FromGrunt,{PLAYER} recovered TM28 from\nthe Team Rocket GRUNT.$,{PLAYER} recuperó la MT28 del\nRECLUTA del Team Rocket.$,,SE
+CeruleanCity_Text_BetterGetMovingBye,I better get moving!\nBye!$,¡Mejor me largo!\n¡Adiós!$,,SE
+CeruleanCity_Text_MakeRoomForThisCantRun,Make room for this!\nI can't run until I give it to you!$,¡Haz sitio para esto!\n¡No puedo huir hasta dártelo!$,,SE
+CeruleanCity_Text_TrainerLifeIsToughIsntIt,"You're a trainer, too?\pCollecting, battling…\nIt's a tough life, isn't it?$","¿Tú también entrenas?\pColeccionar, luchar…\nEs una vida dura, ¿verdad?$",,SE
+CeruleanCity_Text_YouCanCutDownSmallTrees,"Did you know that you can CUT down\nsmall trees?\pEven that small tree in front of\nthe shop can be CUT down.\pI think there's a way around it,\nthough.$",¿Sabías que se pueden CORTAR los\narbolitos?\pIncluso el arbolito de delante de la\ntienda se puede CORTAR.\pAunque creo que hay una forma de\nrodearlo.$,,SE
+CeruleanCity_Text_IfSlowbroWasntThereCouldCutTree,"If that Slowbro wasn't there, you\ncould CUT down the small tree.\pThat way, you could get to the\nother side.\pI think there's a way around it,\nthough.$","Si ese Slowbro no estuviera ahí,\npodrías CORTAR el arbolito.\pAsí podrías llegar al otro lado.\pAunque creo que hay una forma de\nrodearlo.$",,SE
+CeruleanCity_Text_PokemonEncyclopediaAmusing,You're making an encyclopedia on\nPokémon? That sounds amusing.$,¿Estás haciendo una enciclopedia de\nPokémon? Suena divertido.$,,SE
+CeruleanCity_Text_PeopleHereWereRobbed,A house here was robbed by TEAM\nRocket a few years back.\pEven our POLICE FORCE had trouble\nwith the ROCKETS back then!$,"Hace unos años, el TEAM Rocket robó\nen una casa de aquí.\p¡Hasta la POLICÍA tuvo problemas con\nlos ROCKET en aquella época!$",,SE
+CeruleanCity_Text_SlowbroUseSonicboom,Okay! Slowbro!\nUse SONICBOOM!$,¡Vale! ¡Slowbro!\n¡Usa BOMBA SÓNICA!$,,SE
+CeruleanCity_Text_SlowbroPayAttention,"Come on, Slowbro, pay attention!$","¡Venga, Slowbro, presta atención!$",,SE
+CeruleanCity_Text_SlowbroPunch,"Slowbro, punch!$","¡Slowbro, puñetazo!$",,SE
+CeruleanCity_Text_NoYouBlewItAgain,No!\nYou blew it again!$,¡No!\n¡Otra vez la has fastidiado!$,,SE
+CeruleanCity_Text_SlowbroWithdraw,"Slowbro, WITHDRAW!$","¡Slowbro, REFUGIO!$",,SE
+CeruleanCity_Text_HardToControlMonsObedience,No! That's wrong!\nIt's so hard to control Pokémon!\pYour Pokémon's obedience depends\non your abilities as a trainer.$,¡No! ¡Eso no!\n¡Qué difícil es controlar a los\lPokémon!\pLa obediencia de tus Pokémon depende\nde tu destreza como Entrenador.$,,SE
+CeruleanCity_Text_SlowbroTookSnooze,Slowbro took a snooze…$,Slowbro se echó una siesta…$,,SE
+CeruleanCity_Text_SlowbroLoafingAround,Slowbro is loafing around…$,Slowbro está holgazaneando…$,,SE
+CeruleanCity_Text_SlowbroTurnedAway,Slowbro turned away…$,Slowbro se dio la vuelta…$,,SE
+CeruleanCity_Text_SlowbroIgnoredOrders,Slowbro ignored orders…$,Slowbro ignoró las órdenes…$,,SE
+CeruleanCity_Text_WantBrightRedBicycle,"I want a bright red bicycle.\pI'll keep it at home, so it won't\nget dirty.$",Quiero una bici de color rojo vivo.\pLa tendré en casa para que no se\nensucie.$,,SE
+CeruleanCity_Text_ThisIsCeruleanCave,"This is Cerulean Cave.\pHorribly strong Pokémon live inside\nthere.\pIt takes a very special trainer to\nbe allowed inside there.\pYou'd have to be strong enough to\nbecome the Pokémon League\lchampion for starters.\pAnd, you would have to have\nmade a great achievement.$","Esta es la Cueva Celeste.\pDentro viven Pokémon terriblemente\nfuertes.\pHace falta alguien muy especial para\nque le dejen entrar.\pPara empezar, tendrías que tener la\nfuerza para ser campeón de la Liga\lPokémon.\pY además, haber logrado una gran\nhazaña.$",,SE
+CeruleanCity_Text_CitySign,"Cerulean City\nA Mysterious, Blue Aura Surrounds\lIt$",Ciudad Celeste\nUna misteriosa aura azul la rodea$,,SE
+CeruleanCity_Text_TrainerTipsHeldItems,TRAINER TIPS\pA POKéMON can be made to hold\nan item.\pSome items can even be used by\nthe holding POKéMON in battle.$,CONSEJOS PARA ENTRENADORES\pSe puede hacer que un POKéMON lleve\nun objeto.\pEl POKéMON que lo lleva puede incluso\nusar algunos objetos en combate.$,,SE
+CeruleanCity_Text_BikeShopSign,Grass and caves handled easily!\nBIKE SHOP$,"¡La hierba y las cuevas, pan comido!\nTIENDA DE BICIS$",,SE
+CeruleanCity_Text_GymSign,Cerulean City POKéMON GYM\nLeader: Misty\lThe Tomboyish Mermaid!$,GIMNASIO POKéMON DE CIUDAD CELESTE\nLíder: Misty\l¡La sirena marimacho!$,,SE
