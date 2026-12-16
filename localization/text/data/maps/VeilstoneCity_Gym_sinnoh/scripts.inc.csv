@@ -1,35 +1,35 @@
 key,en,es,status,notes
-VeilstoneCity_Gym_Text_PushPanel,It's a sliding screen on a floor rail.\nGive it a push?$,,,
-VeilstoneCity_Gym_Text_PushPanelBack,The screen can slide back along its\nrail. Push it back?$,,,
-VeilstoneCity_Gym_Text_PanelSlidBack,The screen slid back to its stop!$,,,
-VeilstoneCity_Gym_Text_PanelSlid,The screen slid along its rail!$,,,
-VeilstoneCity_Gym_Text_PanelWontBudge,The screen won't budge from this side.\pThere's a stop at this end of its\nrail. Push it from the other side!$,,,
-VeilstoneCity_Gym_Text_PanelNoFurther,The screen is at the end of its rail.\nIt won't move any further.$,,,
-VeilstoneCity_Gym_Text_ColbyPost,Your Pokémon sure are tough!\pBut our gym leader Maylene will break\nyou like a stack of bricks!$,,,
-VeilstoneCity_Gym_Text_ColbyDefeat,Argh! Crunched!$,,,
-VeilstoneCity_Gym_Text_ColbyIntro,"We're the Karate Quads!\pI will strike a blow for love with my\nfist! Hiyah, looooooooove!$",,,
-VeilstoneCity_Gym_Text_DarrenPost,"To overwhelm by force… That is my\nideal beat-down style.\pIt doesn't seem to work that way with\nPokémon, however.$",,,
-VeilstoneCity_Gym_Text_DarrenDefeat,I couldn't force my way to victory…$,,,
-VeilstoneCity_Gym_Text_DarrenIntro,"We're the Karate Quads!\pI will strike a blow for courage with my\nfist! Hiyah, couraaaaaaaaaaage!$",,,
-VeilstoneCity_Gym_Text_JefferyPost,I lost because I didn't eat enough\npizza.\p…No. Anything I say will sound like I'm\nmaking excuses.$,,,
-VeilstoneCity_Gym_Text_JefferyDefeat,"I'm so hungry, kid… I don't have any\nstrength left…$",,,
-VeilstoneCity_Gym_Text_JefferyIntro,"We're the Karate Quads!\pI will strike a blow for tears with my\nfist! Hiyah, teeeeeeaaaaaaaaars!$",,,
-VeilstoneCity_Gym_Text_RafaelPost,"I'll have to redo my training, though.\nMaylene's gonna trample me again…$",,,
-VeilstoneCity_Gym_Text_RafaelDefeat,"We came up short, but not by much.$",,,
-VeilstoneCity_Gym_Text_RafaelIntro,"We're the Karate Quads!\pI will strike a blow for hope with my\nfist! Hiyah, hoooooooooooooope!$",,,
-VeilstoneCity_Gym_Text_LeaderPostBattle,"Gee, I'm hungry…\pOh, sorry, it's nothing. I didn't say\nanything.\p{PLAYER}, I can't explain what it means\nto be strong.\pI don't know how much effort goes into\nbeing strong…\pBut being with Pokémon lets us keep\nmaking the effort, doesn't it?$",,,
-VeilstoneCity_Gym_Text_ExplainTM,"That TM60 contains the move DRAIN\nPUNCH.\pUm… That move inflicts damage, and it\nrobs the target's HP.$",,,
-VeilstoneCity_Gym_Text_ExplainBadge,"Um… I should explain about that\nofficial Pokémon League gym badge.\pWith it, you can use the hidden move\nFly outside of battle.\pOh, and please take this as well.$",,,
-VeilstoneCity_Gym_Text_ReceivedBadge,{PLAYER} received the Cobble badge\nfrom Maylene.$,,,
-VeilstoneCity_Gym_Text_LeaderDefeat,"…OK. You win.\pThat was a tough loss. I learned a lot\nfrom it.\pPlease, accept this gym badge.$",,,
-VeilstoneCity_Gym_Text_LeaderIntro,"Hello. I'm pleased to meet you.\pI'm Maylene, and I'm the gym leader.\pI don't really know what it means to be\nstrong, or how I got to be the\pgym leader.\pBut I will do the best I can as the gym\nleader.\pI take battling very seriously.\nWhenever you're ready!$",,,
-VeilstoneCity_Gym_EventScript_SNRematch_After,That was a great battle! Come back\nanytime for another match!$,,,
-VeilstoneCity_Gym_EventScript_SNRematch_Defeat,Amazing… You really are the CHAMPION!$,,,
-VeilstoneCity_Gym_EventScript_SNRematch_Go,Then I won't hold back this time!$,,,
-VeilstoneCity_Gym_EventScript_SNRematch_NoT,Come back whenever you're ready!$,,,
-VeilstoneCity_Gym_EventScript_SNRematch_Ask,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\nWelcome back!\pI've been training even harder since\nour last battle.\pWill you battle me again?$,,,
-VeilstoneCity_Gym_Text_SNGuideInfo,"Let me tell you about this gym!\pThe gym leader is Maylene, a young\ngenius of Fighting-type battles who\ltrains barefoot.\pShe uses Pokémon like Meditite,\nMachoke and her partner Lucario.\pFighting types are weak to Flying,\nPsychic and Fairy moves!\pThis gym is a training hall. Sliding\nscreens on floor rails close the way.\pPush the sliding screens along\ntheir rails.\pEach screen runs toward the red\narrows on its rail, so push it\lfrom the other side!\pThe last one stands in front of\nMaylene's corridor. It only slides\lone way, so think about which side\lto push it from!\pIf you get it wrong, just walk\naround and try the other side.\lThe screens reset when you leave.$",,,
-VeilstoneCity_Gym_Text_PtGymGuide,"Hey, there! How's it going,\nchampion?\pI'm the gym guide! I help out trainers\nwho come to challenge the gym leader.$",,,
-VeilstoneCity_Gym_Text_PtGymGuideAfter,"Oh! {PLAYER}! You've beaten the gym\nleader!\pOf course, I thought you'd win.$",,,
-VeilstoneCity_Gym_Text_PtGymStatue,"Veilstone City POKéMON GYM\nLeader: Maylene\pCertified TRAINERS:\nBarry, Lucas$",,,
-VeilstoneCity_Gym_Text_PtGymStatueWon,"Veilstone City POKéMON GYM\nLeader: Maylene\pCertified TRAINERS:\nBarry, Lucas, {PLAYER}$",,,
+VeilstoneCity_Gym_Text_PushPanel,It's a sliding screen on a floor rail.\nGive it a push?$,Es un biombo sobre un raíl en el suelo.\n¿Empujarlo?$,,SE
+VeilstoneCity_Gym_Text_PushPanelBack,The screen can slide back along its\nrail. Push it back?$,El biombo puede volver por su raíl.\n¿Empujarlo de vuelta?$,,SE
+VeilstoneCity_Gym_Text_PanelSlidBack,The screen slid back to its stop!$,¡El biombo ha vuelto a su tope!$,,SE
+VeilstoneCity_Gym_Text_PanelSlid,The screen slid along its rail!$,¡El biombo se ha deslizado por su raíl!$,,SE
+VeilstoneCity_Gym_Text_PanelWontBudge,The screen won't budge from this side.\pThere's a stop at this end of its\nrail. Push it from the other side!$,El biombo no se mueve desde este lado.\pHay un tope en este extremo del raíl.\n¡Empújalo desde el otro lado!$,,SE
+VeilstoneCity_Gym_Text_PanelNoFurther,The screen is at the end of its rail.\nIt won't move any further.$,El biombo está al final de su raíl.\nNo se moverá más.$,,SE
+VeilstoneCity_Gym_Text_ColbyPost,Your Pokémon sure are tough!\pBut our gym leader Maylene will break\nyou like a stack of bricks!$,¡Tus Pokémon sí que son duros!\p¡Pero nuestra Líder Brega te romperá\ncomo una pila de ladrillos!$,,SE
+VeilstoneCity_Gym_Text_ColbyDefeat,Argh! Crunched!$,¡Argh! ¡Aplastado!$,,SE
+VeilstoneCity_Gym_Text_ColbyIntro,"We're the Karate Quads!\pI will strike a blow for love with my\nfist! Hiyah, looooooooove!$","¡Somos los Cuatrillizos Kárate!\p¡Golpearé con mi puño por el amor!\n¡Jiaa, amooooooooor!$",,SE
+VeilstoneCity_Gym_Text_DarrenPost,"To overwhelm by force… That is my\nideal beat-down style.\pIt doesn't seem to work that way with\nPokémon, however.$",Arrollar con la fuerza… Ese es mi estilo\nideal de paliza.\pPero parece que con los Pokémon no\nfunciona así.$,,SE
+VeilstoneCity_Gym_Text_DarrenDefeat,I couldn't force my way to victory…$,No he podido abrirme paso a la victoria\npor la fuerza…$,,SE
+VeilstoneCity_Gym_Text_DarrenIntro,"We're the Karate Quads!\pI will strike a blow for courage with my\nfist! Hiyah, couraaaaaaaaaaage!$","¡Somos los Cuatrillizos Kárate!\p¡Golpearé con mi puño por el valor!\n¡Jiaa, valooooooooor!$",,SE
+VeilstoneCity_Gym_Text_JefferyPost,I lost because I didn't eat enough\npizza.\p…No. Anything I say will sound like I'm\nmaking excuses.$,"He perdido porque no he comido\nsuficiente pizza.\p…No. Diga lo que diga, sonará a excusa.$",,SE
+VeilstoneCity_Gym_Text_JefferyDefeat,"I'm so hungry, kid… I don't have any\nstrength left…$",Tengo tanta hambre… No me quedan\nfuerzas…$,,SE
+VeilstoneCity_Gym_Text_JefferyIntro,"We're the Karate Quads!\pI will strike a blow for tears with my\nfist! Hiyah, teeeeeeaaaaaaaaars!$","¡Somos los Cuatrillizos Kárate!\p¡Golpearé con mi puño por las lágrimas!\n¡Jiaa, lágrimaaaaaaas!$",,SE
+VeilstoneCity_Gym_Text_RafaelPost,"I'll have to redo my training, though.\nMaylene's gonna trample me again…$",Aunque tendré que repetir mi\nentrenamiento. Brega me va a volver a\lpisotear…$,,SE
+VeilstoneCity_Gym_Text_RafaelDefeat,"We came up short, but not by much.$","Nos hemos quedado cortos, pero por\npoco.$",,SE
+VeilstoneCity_Gym_Text_RafaelIntro,"We're the Karate Quads!\pI will strike a blow for hope with my\nfist! Hiyah, hoooooooooooooope!$","¡Somos los Cuatrillizos Kárate!\p¡Golpearé con mi puño por la esperanza!\n¡Jiaa, esperanzaaaaaaaa!$",,SE
+VeilstoneCity_Gym_Text_LeaderPostBattle,"Gee, I'm hungry…\pOh, sorry, it's nothing. I didn't say\nanything.\p{PLAYER}, I can't explain what it means\nto be strong.\pI don't know how much effort goes into\nbeing strong…\pBut being with Pokémon lets us keep\nmaking the effort, doesn't it?$","Vaya, qué hambre…\pOh, perdona, no es nada. No he dicho\nnada.\p{PLAYER}, no sé explicar qué significa\nser fuerte.\pNo sé cuánto esfuerzo hace falta para\nser fuerte…\pPero estar con los Pokémon nos permite\nseguir esforzándonos, ¿verdad?$",,SE
+VeilstoneCity_Gym_Text_ExplainTM,"That TM60 contains the move DRAIN\nPUNCH.\pUm… That move inflicts damage, and it\nrobs the target's HP.$",La MT60 contiene el movimiento PUÑO\nDRENAJE.\pEh… Ese movimiento causa daño y roba\nPS al objetivo.$,,SE
+VeilstoneCity_Gym_Text_ExplainBadge,"Um… I should explain about that\nofficial Pokémon League gym badge.\pWith it, you can use the hidden move\nFly outside of battle.\pOh, and please take this as well.$","Eh… Debería explicarte lo de esa\nmedalla oficial de la Liga Pokémon.\pCon ella puedes usar el movimiento\noculto Vuelo fuera de los combates.\pAh, y llévate también esto, por favor.$",,SE
+VeilstoneCity_Gym_Text_ReceivedBadge,{PLAYER} received the Cobble badge\nfrom Maylene.$,{PLAYER} recibió la Medalla Adoquín\nde Brega.$,,SE
+VeilstoneCity_Gym_Text_LeaderDefeat,"…OK. You win.\pThat was a tough loss. I learned a lot\nfrom it.\pPlease, accept this gym badge.$","…Vale. Has ganado.\pHa sido una derrota dura. He aprendido\nmucho con ella.\pPor favor, acepta esta medalla.$",,SE
+VeilstoneCity_Gym_Text_LeaderIntro,"Hello. I'm pleased to meet you.\pI'm Maylene, and I'm the gym leader.\pI don't really know what it means to be\nstrong, or how I got to be the\pgym leader.\pBut I will do the best I can as the gym\nleader.\pI take battling very seriously.\nWhenever you're ready!$","Hola. Encantada de conocerte.\pSoy Brega, la Líder del Gimnasio.\pNo sé muy bien qué significa ser fuerte\nni cómo llegué a ser\pLíder de Gimnasio.\pPero lo haré lo mejor que pueda como\nLíder.\pMe tomo los combates muy en serio.\n¡Cuando quieras!$",,SE
+VeilstoneCity_Gym_EventScript_SNRematch_After,That was a great battle! Come back\nanytime for another match!$,¡Ha sido un gran combate! ¡Vuelve\ncuando quieras para otro!$,,SE
+VeilstoneCity_Gym_EventScript_SNRematch_Defeat,Amazing… You really are the CHAMPION!$,Increíble… ¡De verdad conquistaste la\nLiga!$,,SE
+VeilstoneCity_Gym_EventScript_SNRematch_Go,Then I won't hold back this time!$,¡Entonces esta vez no me contendré!$,,SE
+VeilstoneCity_Gym_EventScript_SNRematch_NoT,Come back whenever you're ready!$,¡Vuelve cuando estés list{OA}!$,,SE
+VeilstoneCity_Gym_EventScript_SNRematch_Ask,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\nWelcome back!\pI've been training even harder since\nour last battle.\pWill you battle me again?$,{TEXT_COLORS RED LIGHT_RED WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has conquistado la Liga!\n¡Bienvenid{OA}!\pDesde nuestro último combate he\nentrenado aún más duro.\p¿Lucharás otra vez conmigo?$,,SE
+VeilstoneCity_Gym_Text_SNGuideInfo,"Let me tell you about this gym!\pThe gym leader is Maylene, a young\ngenius of Fighting-type battles who\ltrains barefoot.\pShe uses Pokémon like Meditite,\nMachoke and her partner Lucario.\pFighting types are weak to Flying,\nPsychic and Fairy moves!\pThis gym is a training hall. Sliding\nscreens on floor rails close the way.\pPush the sliding screens along\ntheir rails.\pEach screen runs toward the red\narrows on its rail, so push it\lfrom the other side!\pThe last one stands in front of\nMaylene's corridor. It only slides\lone way, so think about which side\lto push it from!\pIf you get it wrong, just walk\naround and try the other side.\lThe screens reset when you leave.$","¡Deja que te hable de este Gimnasio!\pLa Líder es Brega, una joven genio de\nlos combates de tipo Lucha que entrena\ldescalza.\pUsa Pokémon como Meditite, Machoke y\nsu compañero Lucario.\p¡El tipo Lucha es débil contra los\nmovimientos Volador, Psíquico y Hada!\pEste Gimnasio es una sala de\nentrenamiento. Biombos sobre raíles\lcierran el paso.\pEmpuja los biombos por sus raíles.\pCada biombo avanza hacia las flechas\nrojas de su raíl, ¡así que empújalo\ldesde el otro lado!\pEl último está delante del pasillo de\nBrega. Solo se desliza en un sentido,\l¡así que piensa desde qué lado\lempujarlo!\pSi te equivocas, rodea y prueba el otro\nlado. Los biombos se reinician al salir.$",,SE
+VeilstoneCity_Gym_Text_PtGymGuide,"Hey, there! How's it going,\nchampion?\pI'm the gym guide! I help out trainers\nwho come to challenge the gym leader.$","¡Eh, hola! ¿Qué tal?\p¡Soy el guía del Gimnasio! Ayudo a los\nEntrenadores que vienen a desafiar al\lLíder.$",,SE
+VeilstoneCity_Gym_Text_PtGymGuideAfter,"Oh! {PLAYER}! You've beaten the gym\nleader!\pOf course, I thought you'd win.$",¡Oh! ¡{PLAYER}! ¡Has vencido a la Líder!\pClaro que pensaba que ganarías.$,,SE
+VeilstoneCity_Gym_Text_PtGymStatue,"Veilstone City POKéMON GYM\nLeader: Maylene\pCertified TRAINERS:\nBarry, Lucas$","GIMNASIO POKéMON DE CIUDAD ROCAVELO\nLíder: Brega\pENTRENADORES certificados:\nIsrael, León$",,SE
+VeilstoneCity_Gym_Text_PtGymStatueWon,"Veilstone City POKéMON GYM\nLeader: Maylene\pCertified TRAINERS:\nBarry, Lucas, {PLAYER}$","GIMNASIO POKéMON DE CIUDAD ROCAVELO\nLíder: Brega\pENTRENADORES certificados:\nIsrael, León, {PLAYER}$",,SE

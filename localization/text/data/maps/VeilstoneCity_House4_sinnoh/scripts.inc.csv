@@ -1,10 +1,10 @@
 key,en,es,status,notes
-VeilstoneCity_House4_Text_SNWin,"Bravo! A winner is you!\pFor our winner, I have here… A Coin\nCase!$",,,
-VeilstoneCity_House4_Text_SNLose,Boo! Poor show! I challenge you to\nchallenge it again!$,,,
-VeilstoneCity_House4_Text_SNRight,RIGHT$,,,no-PBH
-VeilstoneCity_House4_Text_SNLeft,LEFT$,,,no-PBH
-VeilstoneCity_House4_Text_SNWhich,"Now, which hand is that Coin in? My left\nor right?$",,,
-VeilstoneCity_House4_Text_SNSpin,"Spin, spin, spin, spin, spin…$",,,
-VeilstoneCity_House4_Text_SNWatch,You there. Watch this Coin.$,,,
-VeilstoneCity_House4_Text_PtNpc1,"Me, I am but a tearful clown. Though I\nsmile, I cry inside.$",,,
-VeilstoneCity_House4_Text_PtNpc2_0,"There are many magicians in the world.\nYou know, the performance artists?\pDon't you think that maybe, say, five\npercent are actually psychics?$",,,
+VeilstoneCity_House4_Text_SNWin,"Bravo! A winner is you!\pFor our winner, I have here… A Coin\nCase!$",¡Bravo! ¡Has ganado!\pPara quien gana tengo aquí… ¡Un\nMonedero!$,,SE
+VeilstoneCity_House4_Text_SNLose,Boo! Poor show! I challenge you to\nchallenge it again!$,¡Buuu! ¡Qué pena! ¡Te reto a volver a\nintentarlo!$,,SE
+VeilstoneCity_House4_Text_SNRight,RIGHT$,DERECHA$,,SE
+VeilstoneCity_House4_Text_SNLeft,LEFT$,IZQUIERDA$,,SE
+VeilstoneCity_House4_Text_SNWhich,"Now, which hand is that Coin in? My left\nor right?$","Bien, ¿en qué mano está la ficha? ¿En la\nizquierda o en la derecha?$",,SE
+VeilstoneCity_House4_Text_SNSpin,"Spin, spin, spin, spin, spin…$","Gira, gira, gira, gira, gira…$",,SE
+VeilstoneCity_House4_Text_SNWatch,You there. Watch this Coin.$,Tú. Mira esta ficha.$,,SE
+VeilstoneCity_House4_Text_PtNpc1,"Me, I am but a tearful clown. Though I\nsmile, I cry inside.$","Yo no soy más que un payaso lloroso.\nAunque sonrío, lloro por dentro.$",,SE
+VeilstoneCity_House4_Text_PtNpc2_0,"There are many magicians in the world.\nYou know, the performance artists?\pDon't you think that maybe, say, five\npercent are actually psychics?$","En el mundo hay muchos magos. Ya sabes,\nartistas del espectáculo.\p¿No crees que quizá, digamos, el cinco\npor ciento sean psíquicos de verdad?$",,SE

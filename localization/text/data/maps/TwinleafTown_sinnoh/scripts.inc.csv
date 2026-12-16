@@ -1,7 +1,7 @@
 key,en,es,status,notes
-TwinleafTown_Text_PtNpc1,"It's true that wild Pokémon do attack\npeople sometimes…\pBut, Pokémon also open their hearts\nto you, so you can become friends.$",,,
-TwinleafTown_Text_PtNpc2,"Technology just blows me away!\pI mean, now you can play with people\nfrom Kanto, Johto and Hoenn!$",,,
-TwinleafTown_Text_PtNpc3,"When Barry heads out on a trip,\nyou can hear his door slam from here!$",,,
-TwinleafTown_Text_Sign1,Twinleaf Town\pFresh and free!$,,,
-TwinleafTown_Text_SNMailboxPlayer,Lucas's House$,,,
-TwinleafTown_Text_SNMailboxRival,{RIVAL}'s House$,,,
+TwinleafTown_Text_PtNpc1,"It's true that wild Pokémon do attack\npeople sometimes…\pBut, Pokémon also open their hearts\nto you, so you can become friends.$","Es verdad que a veces los Pokémon\nsalvajes atacan a la gente…\pPero los Pokémon también te abren su\ncorazón, así que podéis haceros amigos.$",,SE
+TwinleafTown_Text_PtNpc2,"Technology just blows me away!\pI mean, now you can play with people\nfrom Kanto, Johto and Hoenn!$","¡La tecnología me deja alucinado!\p¡Ahora puedes jugar con gente de Kanto,\nJohto y Hoenn!$",,SE
+TwinleafTown_Text_PtNpc3,"When Barry heads out on a trip,\nyou can hear his door slam from here!$","¡Cuando Israel sale de viaje, se oye el\nportazo desde aquí!$",,SE
+TwinleafTown_Text_Sign1,Twinleaf Town\pFresh and free!$,Pueblo Hojaverde\p¡Fresco y libre!$,,SE
+TwinleafTown_Text_SNMailboxPlayer,Lucas's House$,Casa de León$,,SE
+TwinleafTown_Text_SNMailboxRival,{RIVAL}'s House$,Casa de {RIVAL}$,,SE

@@ -1,22 +1,22 @@
 key,en,es,status,notes
-VeilstoneCity_Text_PtNpc1,"Yeah, Team Galactic is hiding all\nsorts of good stuff in their\lwarehouse.\pI hear they even have a Hidden\nMachine in there!$",,,
-VeilstoneCity_Text_PtNpc2,"The Game Corner is dangerous!\pWhy is it dangerous? It's so fun, I\nlose track of time!$",,,
-VeilstoneCity_Text_PtNpc3,I got a TM as a prize from the Game\nCorner.\pI used it on my Pokémon right away!$,,,
-VeilstoneCity_Text_PtNpc4,"I came to this city just so I could go\nshopping at the department store.\pBut with all these rock walls around,\nthis place feels kind of cold.$",,,
-VeilstoneCity_Text_PtNpc5,"I bought a new parasol.\pBut I don't want it to get rained on,\nso I watch the TV weather reports.$",,,
-VeilstoneCity_Text_PtNpc6,"Maylene is Veilstone's gym leader.\nThen, there's Wake in Pastoria…\pThey're way too tough for me. I can't\neven come close to them.$",,,
-VeilstoneCity_Text_PtNpc7,"Do you know where one might find a\nCoin Case?\pI heard that there's a clown giving 'em\naway, but…$",,,
-VeilstoneCity_Text_PtNpc8,A man spoke to me in a foreign\nlanguage. He really surprised me!\pI think he was asking if I liked\nPokémon or something.$,,,
-VeilstoneCity_Text_PtNpc9_Yes,Moi aussi! C'est génial!$,,,
-VeilstoneCity_Text_PtNpc9_No,J'ai du mal à te croire… Il n'y a qu'à\nvous regarder!$,,,
-VeilstoneCity_Text_PtNpc9,"Salut, trainer! Tu aimes les Pokémon?$",,,
-VeilstoneCity_Text_PtNpc10_1,"If someone uses EMBARGO on your\nPokémon, it becomes impossible to\puse any items on it.\pAnyway, enjoy your visit to Veilstone,\nthe city of…well, stone.$",,,
-VeilstoneCity_Text_PtNpc10_0,"Veilstone is the city of stone. We even\nhave meteorites!\pThis has nothing to do with anything,\nbut take this Technical Machine!$",,,
-VeilstoneCity_Text_PtSign1,Veilstone City Hewn from Rock$,,,
-VeilstoneCity_Text_PtSign2,Galactic Warehouse NO TRESPASSING!$,,,
-VeilstoneCity_Text_PtSign3,Galactic Veilstone Building We Dream\nof the Universe!$,,,
-VeilstoneCity_Text_PtSign4,Veilstone Department Store A Shop\nFull of Dreams!$,,,
-VeilstoneCity_Text_PtSign5,"Veilstone City POKéMON GYM LEADER:\nMaylene The Barefoot, Fighting\lGenius!$",,,
-VeilstoneCity_Text_PtSign6,Veilstone Game Corner Aim for an\nExplosion of Luck!$,,,
-VeilstoneCity_Text_PtSign7,Prize Exchange Coins Exchanged for\nPrizes!$,,,
-VeilstoneCity_Text_PtSign8,Visit Beautiful Lake Valor! Right off\nRt. 214!$,,,
+VeilstoneCity_Text_PtNpc1,"Yeah, Team Galactic is hiding all\nsorts of good stuff in their\lwarehouse.\pI hear they even have a Hidden\nMachine in there!$","Sí, el Equipo Galaxia esconde todo tipo\nde cosas buenas en su almacén.\p¡Dicen que incluso tienen una Máquina\nOculta ahí dentro!$",,SE
+VeilstoneCity_Text_PtNpc2,"The Game Corner is dangerous!\pWhy is it dangerous? It's so fun, I\nlose track of time!$",¡El Casino es peligroso!\p¿Por qué es peligroso? ¡Es tan\ndivertido que pierdes la noción del\ltiempo!$,,SE
+VeilstoneCity_Text_PtNpc3,I got a TM as a prize from the Game\nCorner.\pI used it on my Pokémon right away!$,Gané una MT como premio en el Casino.\p¡La usé con mi Pokémon enseguida!$,,SE
+VeilstoneCity_Text_PtNpc4,"I came to this city just so I could go\nshopping at the department store.\pBut with all these rock walls around,\nthis place feels kind of cold.$","Vine a esta ciudad solo para ir de\ncompras al centro comercial.\pPero con tantas paredes de roca, este\nsitio parece un poco frío.$",,SE
+VeilstoneCity_Text_PtNpc5,"I bought a new parasol.\pBut I don't want it to get rained on,\nso I watch the TV weather reports.$","Me he comprado una sombrilla nueva.\pPero no quiero que se moje, así que\nveo el tiempo en la tele.$",,SE
+VeilstoneCity_Text_PtNpc6,"Maylene is Veilstone's gym leader.\nThen, there's Wake in Pastoria…\pThey're way too tough for me. I can't\neven come close to them.$",Brega es la Líder de Rocavelo. Luego\nestá Mananti en Pradera…\pSon demasiado duros para mí. Ni siquiera\nme acerco a ellos.$,,SE
+VeilstoneCity_Text_PtNpc7,"Do you know where one might find a\nCoin Case?\pI heard that there's a clown giving 'em\naway, but…$","¿Sabes dónde se puede encontrar un\nMonedero?\pHe oído que hay un payaso que los\nregala, pero…$",,SE
+VeilstoneCity_Text_PtNpc8,A man spoke to me in a foreign\nlanguage. He really surprised me!\pI think he was asking if I liked\nPokémon or something.$,Un hombre me habló en otro idioma.\n¡Me dio un susto!\pCreo que me preguntaba si me gustaban\nlos Pokémon o algo así.$,,SE
+VeilstoneCity_Text_PtNpc9_Yes,Moi aussi! C'est génial!$,Moi aussi! C'est génial!$,,SE
+VeilstoneCity_Text_PtNpc9_No,J'ai du mal à te croire… Il n'y a qu'à\nvous regarder!$,J'ai du mal à te croire… Il n'y a qu'à\nvous regarder!$,,SE
+VeilstoneCity_Text_PtNpc9,"Salut, trainer! Tu aimes les Pokémon?$",Salut! Tu aimes les Pokémon?$,,SE
+VeilstoneCity_Text_PtNpc10_1,"If someone uses EMBARGO on your\nPokémon, it becomes impossible to\puse any items on it.\pAnyway, enjoy your visit to Veilstone,\nthe city of…well, stone.$","Si alguien usa EMBARGO contra tu\nPokémon, no podrás\pusarle ningún objeto.\pEn fin, disfruta de tu visita a\nRocavelo, la ciudad de… bueno, la roca.$",,SE
+VeilstoneCity_Text_PtNpc10_0,"Veilstone is the city of stone. We even\nhave meteorites!\pThis has nothing to do with anything,\nbut take this Technical Machine!$","Rocavelo es la ciudad de la roca.\n¡Incluso tenemos meteoritos!\pNo tiene nada que ver, ¡pero toma esta\nMáquina Técnica!$",,SE
+VeilstoneCity_Text_PtSign1,Veilstone City Hewn from Rock$,Ciudad Rocavelo: Tallada en la roca$,,SE
+VeilstoneCity_Text_PtSign2,Galactic Warehouse NO TRESPASSING!$,Almacén Galaxia ¡PROHIBIDO EL PASO!$,,SE
+VeilstoneCity_Text_PtSign3,Galactic Veilstone Building We Dream\nof the Universe!$,Edificio Galaxia de Rocavelo ¡Soñamos\ncon el universo!$,,SE
+VeilstoneCity_Text_PtSign4,Veilstone Department Store A Shop\nFull of Dreams!$,Centro Comercial de Rocavelo ¡Una\ntienda llena de sueños!$,,SE
+VeilstoneCity_Text_PtSign5,"Veilstone City POKéMON GYM LEADER:\nMaylene The Barefoot, Fighting\lGenius!$",LÍDER DEL GIMNASIO POKéMON DE CIUDAD\nROCAVELO: Brega ¡La genio descalza de\lla lucha!$,,SE
+VeilstoneCity_Text_PtSign6,Veilstone Game Corner Aim for an\nExplosion of Luck!$,Casino de Rocavelo ¡Busca una\nexplosión de suerte!$,,SE
+VeilstoneCity_Text_PtSign7,Prize Exchange Coins Exchanged for\nPrizes!$,Canje de Premios ¡Fichas a cambio de\npremios!$,,SE
+VeilstoneCity_Text_PtSign8,Visit Beautiful Lake Valor! Right off\nRt. 214!$,¡Visita el precioso Lago Valor! ¡Junto\na la Ruta 214!$,,SE

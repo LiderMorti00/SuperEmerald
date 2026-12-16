@@ -1,3 +1,3 @@
 key,en,es,status,notes
-ValleyWindoworks_Indoor_Text_WorkerHelp,Please… stop them!$,,,
-ValleyWindoworks_Indoor_Text_WorkerAfter,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Papa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, yes, a balloon Pokémon\nappears in front of the windworks.\pIt's always a certain day of the week,\nbut I'm not sure which day.\pCould its appearance have something\nto do with this windworks using\pwind-generated energy?$",,,
+ValleyWindoworks_Indoor_Text_WorkerHelp,Please… stop them!$,Por favor… ¡Detenlos!$,,SE
+ValleyWindoworks_Indoor_Text_WorkerAfter,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Papa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, yes, a balloon Pokémon\nappears in front of the windworks.\pIt's always a certain day of the week,\nbut I'm not sure which day.\pCould its appearance have something\nto do with this windworks using\pwind-generated energy?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Papá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, sí, delante del Valle Eólico\naparece un Pokémon globo.\pSiempre es un día concreto de la\nsemana, pero no sé cuál.\p¿Tendrá algo que ver su aparición con\nque el Valle Eólico use\penergía del viento?$",,SE

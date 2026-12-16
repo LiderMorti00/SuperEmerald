@@ -1,94 +1,94 @@
 key,en,es,status,notes
-ValorLakefront_Restaurant_Text_Changeover,We've finished our meal.\nCome back inside to meet\ltoday's diners.$,,,
-ValorLakefront_Restaurant_Text_SNRKayleeDef2,"Oh, dear, if we take in too many\ncalories, we can always work them off\pby battling!$",,,
-ValorLakefront_Restaurant_Text_SNREmilioDef1,"I feel compelled to analyze that which\nis unknown to me.\pBy defining its composition, I feel\nreassured in my knowledge.$",,,
-ValorLakefront_Restaurant_Text_SNRKayleeLose,Oh!$,,,
-ValorLakefront_Restaurant_Text_SNREmilioDef0,The results of that battle are\ninsignificant. Let's drink up.$,,,
-ValorLakefront_Restaurant_Text_SNREmilioAsk0,"What is it? You are?\p… …Oh, yes, a trainer.$",,,
-ValorLakefront_Restaurant_Text_SNREmilioIntro0,"Hmm… This beverage's coloration\nborders on the positively toxic…\pHowever, my analysis indicates that it\nis composed of natural ingredients.$",,,
-ValorLakefront_Restaurant_Text_SNRKayleeAsk2,"Oh, what good timing!\pWould you join us for a quick battle?$",,,
-ValorLakefront_Restaurant_Text_SNRKayleeIntro2,"There isn't any point getting\nimpatient over the food, dear.\pIsn't this the sort of situation that\nyou brought your Pokémon for?$",,,
-ValorLakefront_Restaurant_Text_SNREmilioAsk1,What is it now? Do you want me to\nanalyze your skill level?$,,,
-ValorLakefront_Restaurant_Text_SNREmilioIntro1,"Interesting… These hors d'oeuvres are\nfascinating.\pPlant fiber 20%, iron 5%, protein 35%.\nCurious and curiouser…$",,,
-ValorLakefront_Restaurant_Text_SNREmilioNeed,One Pokémon is insufficient if you\nwant to battle against us.$,,,
-ValorLakefront_Restaurant_Text_SNRGabriellaDef2,"If it's not premonition, did you… Maybe\ncome from the future?$",,,
-ValorLakefront_Restaurant_Text_SNRKendrickDef1,I had a bad feeling about this\ntrainer…$,,,
-ValorLakefront_Restaurant_Text_SNRKendrickDef0,This is just a minor setback. I can\neasily make up for this!$,,,
-ValorLakefront_Restaurant_Text_SNRKendrickAsk0,"Since I've been with her, I've been\nriding a hot streak on the markets.\pI'm surfing on a wave of good luck!\nYou're sure you want to battle us?$",,,
-ValorLakefront_Restaurant_Text_SNRKendrickIntro0,And another brilliant day on the\nmarkets! A toast to my Lady Luck!$,,,
-ValorLakefront_Restaurant_Text_SNRGabriellaAsk2,I'm convinced that he has some\nextrasensory power or something.\pI'm teaming up with a guy like that. Are\nyou sure you want to do this?$,,,
-ValorLakefront_Restaurant_Text_SNRGabriellaIntro2,How can you guess right about\neverything all the time?\pDo you really have the power of\npremonition?$,,,
-ValorLakefront_Restaurant_Text_SNRKendrickAsk1,"When I say “heart,” I don't mean what\nthat person's thinking.\pIt's about how they want to be\nperceived.\pDo you… Would you like me to think of\nyou as a tough trainer?$",,,
-ValorLakefront_Restaurant_Text_SNRKendrickIntro1,There's no need for technique.\pYou just have to read what's in your\nopponent's heart.$,,,
-ValorLakefront_Restaurant_Text_SNRKendrickNeed,"I'll only say this once, so listen\nclosely. I'll even say it slowly.\pTo battle against two trainers, you\nneed two or more Pokémon.\pNow if you were to bring more Pokémon,\nI could consider a battle…$",,,
-ValorLakefront_Restaurant_Text_SNRValerieDef2,Do you know what the most important\nthing is for gourmet reporting?\pIt's a…thesaurus-like vocabulary!$,,,
-ValorLakefront_Restaurant_Text_SNRDarrylDef1,Photographing food isn't easy. It's\nactually very technical.$,,,
-ValorLakefront_Restaurant_Text_SNRDarrylDef0,"Oh, man… Our drinks are lukewarm now.$",,,
-ValorLakefront_Restaurant_Text_SNRDarrylAsk0,Hunh? You're inviting us to battle at a\ntime like this?$,,,
-ValorLakefront_Restaurant_Text_SNRDarrylIntro0,Let's start with a shot of the drinks\nas a camera test.$,,,
-ValorLakefront_Restaurant_Text_SNRValerieAsk2,It's not easy trying to describe food\nwhile you're eating.\pBut I can battle anytime during\nfilming!$,,,
-ValorLakefront_Restaurant_Text_SNRValerieIntro2,"Chomp!\pMmm… This is… Light, and yet rich\nflavored…\pIt delectably melts away…\pA hint of an aftertaste, yet crisp…\pNeither too sweet nor too bitter…\pMy words can't do this justice!$",,,
-ValorLakefront_Restaurant_Text_SNRDarrylAsk1,"Thanks, that was quick!\p…Wait, where's the mist spray? Oh, you\nwant a battle?\pWhatever, then. I'm up for your\nchallenge!$",,,
-ValorLakefront_Restaurant_Text_SNRDarrylIntro1,"Hey, these appetizers sure do look\ndelicious.\pWill someone bring me a mist spray so\nthey look even fresher?$",,,
-ValorLakefront_Restaurant_Text_SNRDarrylNeed,"Yeah? What's up? Did you want to be on\nTV, too?\pOh, right, sorry! You wanted to battle!\pYou'll be battling the two of us. You\nneed at least two Pokémon.$",,,
-ValorLakefront_Restaurant_Text_SNRBlytheDef2,"Next time, let's come with everyone.\nThe baby, too!$",,,
-ValorLakefront_Restaurant_Text_SNREmanuelDef1,Let's get over the sting of this loss\nby enjoying this delicious meal!$,,,
-ValorLakefront_Restaurant_Text_SNREmanuelDef0,The house will be a lot noisier when the\nbaby comes home with Mommy.$,,,
-ValorLakefront_Restaurant_Text_SNREmanuelAsk0,"My wife's in the hospital waiting for\nthe baby to arrive.\pSince I can't cook, I came here with my\ndaughter.\pHow would you like a battle with us\nbefore we eat?$",,,
-ValorLakefront_Restaurant_Text_SNREmanuelIntro0,Here's a toast for Mom. May she always\nbe healthy!$,,,
-ValorLakefront_Restaurant_Text_SNRBlytheAsk2,Mommy gave me my Pokémon. Want to see\nhow tough they are?$,,,
-ValorLakefront_Restaurant_Text_SNRBlytheIntro2,I wish Mommy were here to eat with us…$,,,
-ValorLakefront_Restaurant_Text_SNREmanuelAsk1,"I'm no cook, I'll admit that freely.\pBut battling Pokémon… There's\nsomething I'm comfortable with.$",,,
-ValorLakefront_Restaurant_Text_SNREmanuelIntro1,Wow… Look at these appetizers. This is\njust so extravagant.$,,,
-ValorLakefront_Restaurant_Text_SNREmanuelNeed,"My daughter and I always battle\ntogether, none of that one-on-one.$",,,
-ValorLakefront_Restaurant_Text_SNRMeredithDef2,Is the dessert coming soon?$,,,
-ValorLakefront_Restaurant_Text_SNREstebanDef1,We're going to eat this delicious stuff\nnow. Bye-bye!$,,,
-ValorLakefront_Restaurant_Text_SNREstebanDef0,I don't get it. Grown-ups always have a\ntoast before eating.\pWhat's that for? And I don't see any\nbread?$,,,
-ValorLakefront_Restaurant_Text_SNREstebanAsk0,"Oh, hi, trainer!\pWant to battle Pokémon with us before\nwe have a yummy meal?$",,,
-ValorLakefront_Restaurant_Text_SNREstebanIntro0,"What should I have today? Juice, ice\ncream, cake, and, and…$",,,
-ValorLakefront_Restaurant_Text_SNRMeredithAsk2,"Oh? A battle, you say? Well, certainly.\nWhy not?$",,,
-ValorLakefront_Restaurant_Text_SNRMeredithIntro2,"This is a special occasion, Esteban.\pThis is to celebrate your great grades!$",,,
-ValorLakefront_Restaurant_Text_SNREstebanAsk1,I do my homework while eating. I can\nbattle anytime!$,,,
-ValorLakefront_Restaurant_Text_SNREstebanIntro1,"Wow, they bring out things one dish at\na time!\pIt's not like how it is at home!$",,,
-ValorLakefront_Restaurant_Text_SNREstebanNeed,"If you have two Pokémon, I'll take you\non with my mom.$",,,
-ValorLakefront_Restaurant_Text_SNRAlisonDef2,"The meal was delicious, and our battle\nwas so much fun.\pI really insist that we split the bill.$",,,
-ValorLakefront_Restaurant_Text_SNREugeneDef1,"Alison, seeing your smiling face…\pI can't tell if these appetizers are\ndelicious or not!$",,,
-ValorLakefront_Restaurant_Text_SNREugeneDef0,"Oh, no, I'm sorry we lost. Alison, you're\nnot upset?$",,,
-ValorLakefront_Restaurant_Text_SNREugeneAsk0,She's the girl from the Pokémon-goods\nshop I go to all the time.\pWe're incredibly happy together. Would\nyou like to battle us?$,,,
-ValorLakefront_Restaurant_Text_SNREugeneIntro0,"Alison, um, I, er… Thank you for coming\ntoday…\pShould we make a toast?$",,,
-ValorLakefront_Restaurant_Text_SNRAlisonAsk2,"If I team up with my date, it could be\nan interesting combination.\pI think we could battle in an intriguing\nmanner. Do you?$",,,
-ValorLakefront_Restaurant_Text_SNRAlisonIntro2,"Eugene, I think you're a little awkward,\nbut you're very earnest.$",,,
-ValorLakefront_Restaurant_Text_SNREugeneAsk1,"Are you Alison's fan, too?$",,,
-ValorLakefront_Restaurant_Text_SNREugeneIntro1,"If my Pokémon buddies hear I went on a\ndate with you, Alison…\pThey're probably going to hate me for\nit…$",,,
-ValorLakefront_Restaurant_Text_SNREugeneNeed,"If you want to battle us, you have to\nhave two Pokémon.$",,,
-ValorLakefront_Restaurant_Text_SNRRebeccaDef2,"Battling is fine, of course.\pBut for me, I would rather be out\nenjoying good meals.$",,,
-ValorLakefront_Restaurant_Text_SNRLeonardoDef1,"Well, so much for that.\pWe'll keep a stiff upper lip and look\nforward to enjoying the main course.$",,,
-ValorLakefront_Restaurant_Text_SNRLeonardoDef0,"Well, so much for that. Let's try to\nenjoy the rest of our meal.$",,,
-ValorLakefront_Restaurant_Text_SNRLeonardoAsk0,"Since I took my retirement, I've been\ntraveling with my wife.\pWe both enjoy searching for delicious\ndining experiences.\pYou seem to enjoy battling with\nPokémon. Am I right?$",,,
-ValorLakefront_Restaurant_Text_SNRLeonardoIntro0,Let me propose a toast to many more\nhappy years together.$,,,
-ValorLakefront_Restaurant_Text_SNRRebeccaAsk2,"Would you like to sample a bite?\p… Oh, right. Pokémon?$",,,
-ValorLakefront_Restaurant_Text_SNRRebeccaIntro2,…! This sauce!\pIt's a spicy sauce in Hoenn style made\nfrom grated Cheri Berries!$,,,
-ValorLakefront_Restaurant_Text_SNRLeonardoAsk1,"When you get to be an accomplished\ngourmet like myself, one can tell at\pa glance if a dish is delicious or not.\pYou would battle against such a\ndiscerning gourmet?$",,,
-ValorLakefront_Restaurant_Text_SNRLeonardoIntro1,"Hmm! Now, this is special!\pIt appears as if it were only grazed\nwith fire, but in reality, much\pcare has gone into its preparation!$",,,
-ValorLakefront_Restaurant_Text_SNRLeonardoNeed,"If your intention is to test your skill\non us, I daresay you ought to\pbring at least another Pokémon.$",,,
-ValorLakefront_Restaurant_Text_SNRKylieDef2,Your father's cooking has a very\nmagical quality to it.\pIt seems to perk people up with energy.$,,,
-ValorLakefront_Restaurant_Text_SNRRomanDef1,Finally. Now we can go about enjoying\nour meal without disruption.$,,,
-ValorLakefront_Restaurant_Text_SNRRomanDef0,"We've lost, but let's make a toast to\nour future together anyway!$",,,
-ValorLakefront_Restaurant_Text_SNRRomanAsk0,What is it? A battle? Bahaha… You\nthink you can beat me?$,,,
-ValorLakefront_Restaurant_Text_SNRRomanIntro0,"Actually, my father happens to be the\nchef here.$",,,
-ValorLakefront_Restaurant_Text_SNRKylieAsk2,Eating this fabulous meal has really\nlifted my spirits.\pJoin us for a battle?$,,,
-ValorLakefront_Restaurant_Text_SNRKylieIntro2,This succulent flavor! It reminds me of\na world trip I took.\pMy father and I traveled everywhere\ndining at only the best restaurants.$,,,
-ValorLakefront_Restaurant_Text_SNRRomanAsk1,"…Are you maybe asking me for a battle?\pWell, certainly! I never back down from\na challenge!$",,,
-ValorLakefront_Restaurant_Text_SNRRomanIntro1,I have to hand it to my father-- these\nhors d'oeuvres are delicious!$,,,
-ValorLakefront_Restaurant_Text_SNRRomanNeed,"If you want to challenge us, bring some\nmore Pokémon.$",,,
-ValorLakefront_Restaurant_Text_SNRHarleyDef2,The models of great paintings were\noften rather plump.\pThat means I can keep eating without\nobsessing over my figure!$,,,
-ValorLakefront_Restaurant_Text_SNRIsmaelDef1,My hors d'oeuvres have gone cold…$,,,
-ValorLakefront_Restaurant_Text_SNRIsmaelDef0,"Though we lost our battle… A toast to\nyour beauty, that no\ppainting could ever hope to capture!$",,,
-ValorLakefront_Restaurant_Text_SNRIsmaelAsk0,What is it? Do you wish for a battle?$,,,
-ValorLakefront_Restaurant_Text_SNRIsmaelIntro0,"With someone as beautiful as you for\nmy model, I am sure to paint\pa masterpiece!$",,,
-ValorLakefront_Restaurant_Text_SNRHarleyAsk2,"I feel guilty just eating all this\ndelicious food like this.\pI'll join in the battle, too!$",,,
-ValorLakefront_Restaurant_Text_SNRHarleyIntro2,"Today's main dish is scrumptiously\ndelicious!\pIf I can keep eating this food, I'll\nmodel anytime I can!$",,,
-ValorLakefront_Restaurant_Text_SNRIsmaelAsk1,"What is it? Are you feeling hungry,\ntoo?\pOh, I see, that's not it! You wanted a\nbattle!$",,,
-ValorLakefront_Restaurant_Text_SNRIsmaelIntro1,"There is no price too high for the sake\nof my art…\pThat said, my oh my, these meals look\nawfully pricey…$",,,
-ValorLakefront_Restaurant_Text_SNRIsmaelNeed,"Before we make our toast, I'd hoped for\na battle…\pHowever, you seem to be short a\nPokémon for that.$",,,
-ValorLakefront_Restaurant_Text_SNRWaiter,"At our restaurant, you can enjoy more\nthan just exquisite dining.\pYou may also partake in battles. Bon\nappetit!$",,,
+ValorLakefront_Restaurant_Text_Changeover,We've finished our meal.\nCome back inside to meet\ltoday's diners.$,Hemos terminado de comer.\nVuelve a entrar para conocer\la los comensales de hoy.$,,SE
+ValorLakefront_Restaurant_Text_SNRKayleeDef2,"Oh, dear, if we take in too many\ncalories, we can always work them off\pby battling!$","Ay, cielo, si comemos demasiadas\ncalorías, siempre podemos quemarlas\pluchando.$",,SE
+ValorLakefront_Restaurant_Text_SNREmilioDef1,"I feel compelled to analyze that which\nis unknown to me.\pBy defining its composition, I feel\nreassured in my knowledge.$","Siento la necesidad de analizar lo que\ndesconozco.\pAl definir su composición, me siento\nseguro de lo que sé.$",,SE
+ValorLakefront_Restaurant_Text_SNRKayleeLose,Oh!$,¡Oh!$,,SE
+ValorLakefront_Restaurant_Text_SNREmilioDef0,The results of that battle are\ninsignificant. Let's drink up.$,El resultado de ese combate es\ninsignificante. Brindemos.$,,SE
+ValorLakefront_Restaurant_Text_SNREmilioAsk0,"What is it? You are?\p… …Oh, yes, a trainer.$","¿Qué pasa? ¿Eres…?\p… …Ah, sí, alguien que entrena.$",,SE
+ValorLakefront_Restaurant_Text_SNREmilioIntro0,"Hmm… This beverage's coloration\nborders on the positively toxic…\pHowever, my analysis indicates that it\nis composed of natural ingredients.$","Mmm… El color de esta bebida roza lo\nclaramente tóxico…\pSin embargo, mi análisis indica que está\nhecha con ingredientes naturales.$",,SE
+ValorLakefront_Restaurant_Text_SNRKayleeAsk2,"Oh, what good timing!\pWould you join us for a quick battle?$","¡Oh, qué buen momento!\p¿Nos acompañas en un combate rápido?$",,SE
+ValorLakefront_Restaurant_Text_SNRKayleeIntro2,"There isn't any point getting\nimpatient over the food, dear.\pIsn't this the sort of situation that\nyou brought your Pokémon for?$","No sirve de nada impacientarse por la\ncomida, cielo.\p¿No es esta la clase de situación para\nla que trajiste a tus Pokémon?$",,SE
+ValorLakefront_Restaurant_Text_SNREmilioAsk1,What is it now? Do you want me to\nanalyze your skill level?$,¿Qué pasa ahora? ¿Quieres que analice\ntu nivel?$,,SE
+ValorLakefront_Restaurant_Text_SNREmilioIntro1,"Interesting… These hors d'oeuvres are\nfascinating.\pPlant fiber 20%, iron 5%, protein 35%.\nCurious and curiouser…$","Interesante… Estos entremeses son\nfascinantes.\pFibra vegetal 20 %, hierro 5 %, proteína\n35 %. Cada vez más curioso…$",,SE
+ValorLakefront_Restaurant_Text_SNREmilioNeed,One Pokémon is insufficient if you\nwant to battle against us.$,Un Pokémon no basta si quieres luchar\ncontra nosotros.$,,SE
+ValorLakefront_Restaurant_Text_SNRGabriellaDef2,"If it's not premonition, did you… Maybe\ncome from the future?$","Si no es premonición, ¿será que…\nvienes del futuro?$",,SE
+ValorLakefront_Restaurant_Text_SNRKendrickDef1,I had a bad feeling about this\ntrainer…$,Esta persona me daba mala espina…$,,SE
+ValorLakefront_Restaurant_Text_SNRKendrickDef0,This is just a minor setback. I can\neasily make up for this!$,Es solo un pequeño contratiempo.\n¡Puedo compensarlo fácilmente!$,,SE
+ValorLakefront_Restaurant_Text_SNRKendrickAsk0,"Since I've been with her, I've been\nriding a hot streak on the markets.\pI'm surfing on a wave of good luck!\nYou're sure you want to battle us?$","Desde que estoy con ella, tengo una\nracha de suerte en la bolsa.\p¡Surfeo una ola de buena suerte!\n¿Seguro que quieres luchar con\lnosotros?$",,SE
+ValorLakefront_Restaurant_Text_SNRKendrickIntro0,And another brilliant day on the\nmarkets! A toast to my Lady Luck!$,¡Y otro día brillante en la bolsa! ¡Un\nbrindis por mi diosa de la fortuna!$,,SE
+ValorLakefront_Restaurant_Text_SNRGabriellaAsk2,I'm convinced that he has some\nextrasensory power or something.\pI'm teaming up with a guy like that. Are\nyou sure you want to do this?$,Estoy convencida de que tiene algún\npoder extrasensorial o algo así.\pVoy en equipo con alguien así. ¿Seguro\nque quieres hacerlo?$,,SE
+ValorLakefront_Restaurant_Text_SNRGabriellaIntro2,How can you guess right about\neverything all the time?\pDo you really have the power of\npremonition?$,¿Cómo aciertas siempre en todo?\p¿De verdad tienes el poder de la\npremonición?$,,SE
+ValorLakefront_Restaurant_Text_SNRKendrickAsk1,"When I say “heart,” I don't mean what\nthat person's thinking.\pIt's about how they want to be\nperceived.\pDo you… Would you like me to think of\nyou as a tough trainer?$","Cuando digo “corazón”, no me refiero a\nlo que piensa esa persona.\pSe trata de cómo quiere que la vean.\p¿Tú… Quieres que te vea como alguien\nque entrena con fuerza?$",,SE
+ValorLakefront_Restaurant_Text_SNRKendrickIntro1,There's no need for technique.\pYou just have to read what's in your\nopponent's heart.$,No hace falta técnica.\pSolo tienes que leer el corazón de tu\nrival.$,,SE
+ValorLakefront_Restaurant_Text_SNRKendrickNeed,"I'll only say this once, so listen\nclosely. I'll even say it slowly.\pTo battle against two trainers, you\nneed two or more Pokémon.\pNow if you were to bring more Pokémon,\nI could consider a battle…$","Solo lo diré una vez, así que escucha.\nIncluso lo diré despacio.\pPara luchar contra dos Entrenadores,\nnecesitas dos o más Pokémon.\pSi trajeras más Pokémon, podría\nplantearme un combate…$",,SE
+ValorLakefront_Restaurant_Text_SNRValerieDef2,Do you know what the most important\nthing is for gourmet reporting?\pIt's a…thesaurus-like vocabulary!$,¿Sabes qué es lo más importante en la\ncrítica gastronómica?\p¡Un vocabulario… digno de diccionario!$,,SE
+ValorLakefront_Restaurant_Text_SNRDarrylDef1,Photographing food isn't easy. It's\nactually very technical.$,Fotografiar comida no es fácil. En\nrealidad es muy técnico.$,,SE
+ValorLakefront_Restaurant_Text_SNRDarrylDef0,"Oh, man… Our drinks are lukewarm now.$",Vaya… Las bebidas ya están tibias.$,,SE
+ValorLakefront_Restaurant_Text_SNRDarrylAsk0,Hunh? You're inviting us to battle at a\ntime like this?$,¿Eh? ¿Nos invitas a luchar en un\nmomento así?$,,SE
+ValorLakefront_Restaurant_Text_SNRDarrylIntro0,Let's start with a shot of the drinks\nas a camera test.$,Empecemos con una toma de las bebidas\ncomo prueba de cámara.$,,SE
+ValorLakefront_Restaurant_Text_SNRValerieAsk2,It's not easy trying to describe food\nwhile you're eating.\pBut I can battle anytime during\nfilming!$,No es fácil describir la comida mientras\ncomes.\p¡Pero puedo luchar en cualquier momento\ndel rodaje!$,,SE
+ValorLakefront_Restaurant_Text_SNRValerieIntro2,"Chomp!\pMmm… This is… Light, and yet rich\nflavored…\pIt delectably melts away…\pA hint of an aftertaste, yet crisp…\pNeither too sweet nor too bitter…\pMy words can't do this justice!$","¡Ñam!\pMmm… Esto es… Ligero y, aun así, de\nsabor intenso…\pSe deshace deliciosamente…\pUn ligero regusto, pero fresco…\pNi demasiado dulce ni demasiado amargo…\p¡Mis palabras no le hacen justicia!$",,SE
+ValorLakefront_Restaurant_Text_SNRDarrylAsk1,"Thanks, that was quick!\p…Wait, where's the mist spray? Oh, you\nwant a battle?\pWhatever, then. I'm up for your\nchallenge!$","¡Gracias, qué rapidez!\p…Espera, ¿dónde está el pulverizador?\n¿Ah, quieres luchar?\pBueno, vale. ¡Acepto tu desafío!$",,SE
+ValorLakefront_Restaurant_Text_SNRDarrylIntro1,"Hey, these appetizers sure do look\ndelicious.\pWill someone bring me a mist spray so\nthey look even fresher?$","Eh, estos aperitivos tienen una pinta\ndeliciosa.\p¿Alguien me trae un pulverizador para\nque parezcan aún más frescos?$",,SE
+ValorLakefront_Restaurant_Text_SNRDarrylNeed,"Yeah? What's up? Did you want to be on\nTV, too?\pOh, right, sorry! You wanted to battle!\pYou'll be battling the two of us. You\nneed at least two Pokémon.$","¿Sí? ¿Qué pasa? ¿Tú también querías\nsalir en la tele?\p¡Ah, claro, perdona! ¡Querías luchar!\pLucharás contra los dos. Necesitas al\nmenos dos Pokémon.$",,SE
+ValorLakefront_Restaurant_Text_SNRBlytheDef2,"Next time, let's come with everyone.\nThe baby, too!$",La próxima vez vengamos con todos.\n¡También con el bebé!$,,SE
+ValorLakefront_Restaurant_Text_SNREmanuelDef1,Let's get over the sting of this loss\nby enjoying this delicious meal!$,¡Superemos el mal trago de esta derrota\ndisfrutando de esta comida deliciosa!$,,SE
+ValorLakefront_Restaurant_Text_SNREmanuelDef0,The house will be a lot noisier when the\nbaby comes home with Mommy.$,La casa será mucho más ruidosa cuando\nel bebé vuelva a casa con mamá.$,,SE
+ValorLakefront_Restaurant_Text_SNREmanuelAsk0,"My wife's in the hospital waiting for\nthe baby to arrive.\pSince I can't cook, I came here with my\ndaughter.\pHow would you like a battle with us\nbefore we eat?$","Mi mujer está en el hospital esperando\nal bebé.\pComo no sé cocinar, he venido aquí con\nmi hija.\p¿Qué te parece un combate con nosotros\nantes de comer?$",,SE
+ValorLakefront_Restaurant_Text_SNREmanuelIntro0,Here's a toast for Mom. May she always\nbe healthy!$,Un brindis por mamá. ¡Que tenga siempre\nsalud!$,,SE
+ValorLakefront_Restaurant_Text_SNRBlytheAsk2,Mommy gave me my Pokémon. Want to see\nhow tough they are?$,Mamá me dio mis Pokémon. ¿Quieres ver lo\nduros que son?$,,SE
+ValorLakefront_Restaurant_Text_SNRBlytheIntro2,I wish Mommy were here to eat with us…$,Ojalá mamá estuviera aquí comiendo con\nnosotros…$,,SE
+ValorLakefront_Restaurant_Text_SNREmanuelAsk1,"I'm no cook, I'll admit that freely.\pBut battling Pokémon… There's\nsomething I'm comfortable with.$","No sé cocinar, lo admito sin problema.\pPero los combates Pokémon… Eso sí que\nlo domino.$",,SE
+ValorLakefront_Restaurant_Text_SNREmanuelIntro1,Wow… Look at these appetizers. This is\njust so extravagant.$,Hala… Mira estos aperitivos. Es tan\nextravagante.$,,SE
+ValorLakefront_Restaurant_Text_SNREmanuelNeed,"My daughter and I always battle\ntogether, none of that one-on-one.$","Mi hija y yo siempre luchamos juntos,\nnada de uno contra uno.$",,SE
+ValorLakefront_Restaurant_Text_SNRMeredithDef2,Is the dessert coming soon?$,¿Va a llegar pronto el postre?$,,SE
+ValorLakefront_Restaurant_Text_SNREstebanDef1,We're going to eat this delicious stuff\nnow. Bye-bye!$,Ahora vamos a comernos estas cosas\nricas. ¡Adiós!$,,SE
+ValorLakefront_Restaurant_Text_SNREstebanDef0,I don't get it. Grown-ups always have a\ntoast before eating.\pWhat's that for? And I don't see any\nbread?$,No lo entiendo. Los mayores siempre\nbrindan antes de comer.\p¿Para qué es? ¿Y por qué no veo pan?$,,SE
+ValorLakefront_Restaurant_Text_SNREstebanAsk0,"Oh, hi, trainer!\pWant to battle Pokémon with us before\nwe have a yummy meal?$","¡Oh, hola!\p¿Quieres tener un combate Pokémon con\nnosotros antes de una comida rica?$",,SE
+ValorLakefront_Restaurant_Text_SNREstebanIntro0,"What should I have today? Juice, ice\ncream, cake, and, and…$","¿Qué tomo hoy? Zumo, helado, tarta y,\ny…$",,SE
+ValorLakefront_Restaurant_Text_SNRMeredithAsk2,"Oh? A battle, you say? Well, certainly.\nWhy not?$","¿Oh? ¿Un combate, dices? Bueno, claro.\n¿Por qué no?$",,SE
+ValorLakefront_Restaurant_Text_SNRMeredithIntro2,"This is a special occasion, Esteban.\pThis is to celebrate your great grades!$","Es una ocasión especial, Esteban.\p¡Es para celebrar tus notazas!$",,SE
+ValorLakefront_Restaurant_Text_SNREstebanAsk1,I do my homework while eating. I can\nbattle anytime!$,Hago los deberes mientras como. ¡Puedo\nluchar cuando quieras!$,,SE
+ValorLakefront_Restaurant_Text_SNREstebanIntro1,"Wow, they bring out things one dish at\na time!\pIt's not like how it is at home!$","¡Hala, traen las cosas plato a plato!\p¡No es como en casa!$",,SE
+ValorLakefront_Restaurant_Text_SNREstebanNeed,"If you have two Pokémon, I'll take you\non with my mom.$","Si tienes dos Pokémon, me enfrentaré a\nti con mi madre.$",,SE
+ValorLakefront_Restaurant_Text_SNRAlisonDef2,"The meal was delicious, and our battle\nwas so much fun.\pI really insist that we split the bill.$",La comida estaba deliciosa y nuestro\ncombate ha sido muy divertido.\pInsisto en que paguemos a medias.$,,SE
+ValorLakefront_Restaurant_Text_SNREugeneDef1,"Alison, seeing your smiling face…\pI can't tell if these appetizers are\ndelicious or not!$","Alison, al ver tu cara sonriente…\p¡No sé si estos aperitivos están ricos\no no!$",,SE
+ValorLakefront_Restaurant_Text_SNREugeneDef0,"Oh, no, I'm sorry we lost. Alison, you're\nnot upset?$","Oh, no, siento que hayamos perdido.\nAlison, ¿no estás enfadada?$",,SE
+ValorLakefront_Restaurant_Text_SNREugeneAsk0,She's the girl from the Pokémon-goods\nshop I go to all the time.\pWe're incredibly happy together. Would\nyou like to battle us?$,Es la chica de la tienda de artículos\nPokémon a la que voy siempre.\pSomos increíblemente felices juntos.\n¿Quieres luchar con nosotros?$,,SE
+ValorLakefront_Restaurant_Text_SNREugeneIntro0,"Alison, um, I, er… Thank you for coming\ntoday…\pShould we make a toast?$","Alison, eh, yo, eh… Gracias por venir\nhoy…\p¿Brindamos?$",,SE
+ValorLakefront_Restaurant_Text_SNRAlisonAsk2,"If I team up with my date, it could be\nan interesting combination.\pI think we could battle in an intriguing\nmanner. Do you?$","Si formo equipo con mi cita, podría ser\nuna combinación interesante.\pCreo que podríamos luchar de forma\nintrigante. ¿Tú no?$",,SE
+ValorLakefront_Restaurant_Text_SNRAlisonIntro2,"Eugene, I think you're a little awkward,\nbut you're very earnest.$","Eugene, creo que eres un poco torpe,\npero muy sincero.$",,SE
+ValorLakefront_Restaurant_Text_SNREugeneAsk1,"Are you Alison's fan, too?$",¿Tú también eres fan de Alison?$,,SE
+ValorLakefront_Restaurant_Text_SNREugeneIntro1,"If my Pokémon buddies hear I went on a\ndate with you, Alison…\pThey're probably going to hate me for\nit…$","Si mis colegas de los Pokémon se\nenteran de que he tenido una cita\lcontigo, Alison…\pSeguro que me van a odiar…$",,SE
+ValorLakefront_Restaurant_Text_SNREugeneNeed,"If you want to battle us, you have to\nhave two Pokémon.$","Si quieres luchar contra nosotros,\nnecesitas dos Pokémon.$",,SE
+ValorLakefront_Restaurant_Text_SNRRebeccaDef2,"Battling is fine, of course.\pBut for me, I would rather be out\nenjoying good meals.$","Luchar está bien, claro.\pPero yo prefiero salir a disfrutar de\nbuenas comidas.$",,SE
+ValorLakefront_Restaurant_Text_SNRLeonardoDef1,"Well, so much for that.\pWe'll keep a stiff upper lip and look\nforward to enjoying the main course.$","Bueno, ya está.\pMantendremos el tipo y esperaremos con\nilusión el plato principal.$",,SE
+ValorLakefront_Restaurant_Text_SNRLeonardoDef0,"Well, so much for that. Let's try to\nenjoy the rest of our meal.$","Bueno, ya está. Intentemos disfrutar\ndel resto de la comida.$",,SE
+ValorLakefront_Restaurant_Text_SNRLeonardoAsk0,"Since I took my retirement, I've been\ntraveling with my wife.\pWe both enjoy searching for delicious\ndining experiences.\pYou seem to enjoy battling with\nPokémon. Am I right?$","Desde que me jubilé, viajo con mi mujer.\pA los dos nos encanta buscar\nexperiencias gastronómicas deliciosas.\pPareces disfrutar luchando con\nPokémon. ¿Me equivoco?$",,SE
+ValorLakefront_Restaurant_Text_SNRLeonardoIntro0,Let me propose a toast to many more\nhappy years together.$,Permíteme proponer un brindis por\nmuchos más años felices juntos.$,,SE
+ValorLakefront_Restaurant_Text_SNRRebeccaAsk2,"Would you like to sample a bite?\p… Oh, right. Pokémon?$","¿Quieres probar un bocado?\p… Ah, claro. ¿Pokémon?$",,SE
+ValorLakefront_Restaurant_Text_SNRRebeccaIntro2,…! This sauce!\pIt's a spicy sauce in Hoenn style made\nfrom grated Cheri Berries!$,…¡! ¡Esta salsa!\p¡Es una salsa picante al estilo de\nHoenn hecha con Bayas Zreza ralladas!$,,SE
+ValorLakefront_Restaurant_Text_SNRLeonardoAsk1,"When you get to be an accomplished\ngourmet like myself, one can tell at\pa glance if a dish is delicious or not.\pYou would battle against such a\ndiscerning gourmet?$","Cuando llegas a ser un gourmet tan\nconsumado como yo, se sabe\pa simple vista si un plato está\ndelicioso o no.\p¿Lucharías contra un gourmet tan\nexigente?$",,SE
+ValorLakefront_Restaurant_Text_SNRLeonardoIntro1,"Hmm! Now, this is special!\pIt appears as if it were only grazed\nwith fire, but in reality, much\pcare has gone into its preparation!$","¡Mmm! ¡Esto sí que es especial!\pParece que apenas haya tocado el\nfuego, pero en realidad se ha puesto\pmucho cuidado en su preparación.$",,SE
+ValorLakefront_Restaurant_Text_SNRLeonardoNeed,"If your intention is to test your skill\non us, I daresay you ought to\pbring at least another Pokémon.$","Si tu intención es poner a prueba tu\ndestreza con nosotros, diría que\pdeberías traer al menos otro Pokémon.$",,SE
+ValorLakefront_Restaurant_Text_SNRKylieDef2,Your father's cooking has a very\nmagical quality to it.\pIt seems to perk people up with energy.$,La cocina de tu padre tiene algo\nmágico.\pParece que llena de energía a la gente.$,,SE
+ValorLakefront_Restaurant_Text_SNRRomanDef1,Finally. Now we can go about enjoying\nour meal without disruption.$,Por fin. Ahora podemos disfrutar de la\ncomida sin interrupciones.$,,SE
+ValorLakefront_Restaurant_Text_SNRRomanDef0,"We've lost, but let's make a toast to\nour future together anyway!$","Hemos perdido, ¡pero brindemos igual por\nnuestro futuro juntos!$",,SE
+ValorLakefront_Restaurant_Text_SNRRomanAsk0,What is it? A battle? Bahaha… You\nthink you can beat me?$,¿Qué pasa? ¿Un combate? Jajaja…\n¿Crees que puedes vencerme?$,,SE
+ValorLakefront_Restaurant_Text_SNRRomanIntro0,"Actually, my father happens to be the\nchef here.$","En realidad, mi padre es el chef de\naquí.$",,SE
+ValorLakefront_Restaurant_Text_SNRKylieAsk2,Eating this fabulous meal has really\nlifted my spirits.\pJoin us for a battle?$,Comer esta comida fabulosa me ha\nlevantado mucho el ánimo.\p¿Nos acompañas en un combate?$,,SE
+ValorLakefront_Restaurant_Text_SNRKylieIntro2,This succulent flavor! It reminds me of\na world trip I took.\pMy father and I traveled everywhere\ndining at only the best restaurants.$,¡Qué sabor tan suculento! Me recuerda a\nun viaje alrededor del mundo.\pMi padre y yo viajamos por todas partes\ncomiendo solo en los mejores\lrestaurantes.$,,SE
+ValorLakefront_Restaurant_Text_SNRRomanAsk1,"…Are you maybe asking me for a battle?\pWell, certainly! I never back down from\na challenge!$",…¿Me estás pidiendo un combate?\p¡Pues claro! ¡Nunca me echo atrás ante\nun desafío!$,,SE
+ValorLakefront_Restaurant_Text_SNRRomanIntro1,I have to hand it to my father-- these\nhors d'oeuvres are delicious!$,Tengo que reconocérselo a mi padre:\n¡estos entremeses están deliciosos!$,,SE
+ValorLakefront_Restaurant_Text_SNRRomanNeed,"If you want to challenge us, bring some\nmore Pokémon.$","Si quieres desafiarnos, trae más\nPokémon.$",,SE
+ValorLakefront_Restaurant_Text_SNRHarleyDef2,The models of great paintings were\noften rather plump.\pThat means I can keep eating without\nobsessing over my figure!$,Los modelos de los grandes cuadros\nsolían ser bastante rellenitos.\p¡Así que puedo seguir comiendo sin\nobsesionarme con mi figura!$,,SE
+ValorLakefront_Restaurant_Text_SNRIsmaelDef1,My hors d'oeuvres have gone cold…$,Mis entremeses se han enfriado…$,,SE
+ValorLakefront_Restaurant_Text_SNRIsmaelDef0,"Though we lost our battle… A toast to\nyour beauty, that no\ppainting could ever hope to capture!$","Aunque hayamos perdido… ¡Un brindis por\ntu belleza, que ningún\pcuadro podría captar jamás!$",,SE
+ValorLakefront_Restaurant_Text_SNRIsmaelAsk0,What is it? Do you wish for a battle?$,¿Qué pasa? ¿Deseas un combate?$,,SE
+ValorLakefront_Restaurant_Text_SNRIsmaelIntro0,"With someone as beautiful as you for\nmy model, I am sure to paint\pa masterpiece!$","¡Con alguien tan bella como tú de\nmodelo, seguro que pinto\puna obra maestra!$",,SE
+ValorLakefront_Restaurant_Text_SNRHarleyAsk2,"I feel guilty just eating all this\ndelicious food like this.\pI'll join in the battle, too!$",Me siento culpable solo de comer toda\nesta comida deliciosa así.\p¡Yo también me uno al combate!$,,SE
+ValorLakefront_Restaurant_Text_SNRHarleyIntro2,"Today's main dish is scrumptiously\ndelicious!\pIf I can keep eating this food, I'll\nmodel anytime I can!$","¡El plato principal de hoy está\nbuenísimo!\p¡Si puedo seguir comiendo esto, posaré\ncuando haga falta!$",,SE
+ValorLakefront_Restaurant_Text_SNRIsmaelAsk1,"What is it? Are you feeling hungry,\ntoo?\pOh, I see, that's not it! You wanted a\nbattle!$","¿Qué pasa? ¿Tú también tienes hambre?\p¡Oh, ya veo, no es eso! ¡Querías un\ncombate!$",,SE
+ValorLakefront_Restaurant_Text_SNRIsmaelIntro1,"There is no price too high for the sake\nof my art…\pThat said, my oh my, these meals look\nawfully pricey…$","No hay precio demasiado alto para mi\narte…\pDicho esto, madre mía, estas comidas\nparecen carísimas…$",,SE
+ValorLakefront_Restaurant_Text_SNRIsmaelNeed,"Before we make our toast, I'd hoped for\na battle…\pHowever, you seem to be short a\nPokémon for that.$","Antes de brindar, esperaba un\ncombate…\pPero parece que te falta un Pokémon\npara eso.$",,SE
+ValorLakefront_Restaurant_Text_SNRWaiter,"At our restaurant, you can enjoy more\nthan just exquisite dining.\pYou may also partake in battles. Bon\nappetit!$",En nuestro restaurante puedes\ndisfrutar de algo más que una cocina\lexquisita.\pTambién puedes participar en combates.\n¡Bon appétit!$,,SE

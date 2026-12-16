@@ -1,31 +1,31 @@
 key,en,es,status,notes
-WaywardCave_1F_Text_DiegoPost,"I'm not lost, I tell you! I'm camping!\nThat's my story!$",,,
-WaywardCave_1F_Text_DiegoDefeat,You didn't really have to win! I'm not\ngoing to guide you now!$,,,
-WaywardCave_1F_Text_DiegoIntro,"Humph! You're lost, aren't you? I'll\nguide you if you can beat me.$",,,
-WaywardCave_1F_Text_ToriPost,I just wanted to have a picnic under\nthe Cycling Road.\pI didn't think I would get lost in a\nplace like this…$,,,
-WaywardCave_1F_Text_ToriDefeat,"OK, so we're both trainers. That's a\nstart, right?$",,,
-WaywardCave_1F_Text_ToriIntro,Where am I? Am I lost? Who are you? Are\nyou a Pokémon trainer?$,,,
-WaywardCave_1F_Text_CassidyPost,"Speaking of crying, I'm positive I\nheard crying from deeper in the cave.$",,,
-WaywardCave_1F_Text_CassidyDefeat,Sniffle… W-who's crying now?$,,,
-WaywardCave_1F_Text_CassidyIntro,"Hush now, lost little Pokémon, don't\nyou cry.\pI'm here to take care of you!$",,,
-WaywardCave_1F_Text_WaynePost,"I'm playing hide-and-seek here. I like\nsome underground tag, too.$",,,
-WaywardCave_1F_Text_WayneDefeat,You were just toying with me!$,,,
-WaywardCave_1F_Text_WayneIntro,"Did you come to play, too? Wanna play\nbattle with me?$",,,
-WaywardCave_1F_Text_ReginaldPost,"Me? No, I'm not lost. I live here!$",,,
-WaywardCave_1F_Text_ReginaldDefeat,I strayed from the battle plan!$,,,
-WaywardCave_1F_Text_ReginaldIntro,Look! A trainer lost in Wayward Cave!$,,,
-WaywardCave_1F_Text_TerryPost,"I'm very picky, so I want to collect\nevery Pokémon without anyone's help.\p…I do have friends, though. No,\nseriously! I do!$",,,
-WaywardCave_1F_Text_TerryDefeat,You didn't have a single Pokémon I\nwanted… You're no Collector!$,,,
-WaywardCave_1F_Text_TerryIntro,You look like you might just have the\nPokémon I've been looking for!$,,,
-WaywardCave_1F_Text_AnaPost,Why have a picnic here? I don't know.\nThere's no deep meaning to it.$,,,
-WaywardCave_1F_Text_AnaDefeat,That wasn't any fun for me!$,,,
-WaywardCave_1F_Text_AnaIntro,"What every good picnic needs is a cute\nsetting, good food, and a fun\pbattle!$",,,
-WaywardCave_1F_Text_ParkerPost,"I got separated from my friends…\pI've got my Pokémon with me, so I'm OK,\nbut…$",,,
-WaywardCave_1F_Text_ParkerDefeat,Lost? There's nothing lost about this\nkid!$,,,
-WaywardCave_1F_Text_ParkerIntro,Huh? Are you lost too? No? It doesn't\nmatter.\pLet's have a quick Pokémon battle!$,,,
-WaywardCave_1F_Text_GeraldPost,"I've scoured every inch of this place…\nMost of it while I was lost.\pAnyway, if there's one thing I can say,\nthis place can't be called ruins!$",,,
-WaywardCave_1F_Text_GeraldDefeat,Your awesome power… It's mystifying.$,,,
-WaywardCave_1F_Text_GeraldIntro,"In deep tunnels and caves, there're a\ncouple things you're sure to see.\pZubat and Ruin Maniacs!$",,,
-WaywardCave_1F_Text_LorenzoPost,"I hear there's a Pokémon that has\nmushrooms growing on its back.\pNot around here, somewhere far away. I\nwonder if they taste any good?$",,,
-WaywardCave_1F_Text_LorenzoDefeat,Bleff! Hurk! I think…I'm getting\nbetter…$,,,
-WaywardCave_1F_Text_LorenzoIntro,"Wandering around, I got hungry, so I\nate some wild mushrooms…\pThey gave me gas, and now I can't stop\nburping! Bluurrf!$",,,
+WaywardCave_1F_Text_DiegoPost,"I'm not lost, I tell you! I'm camping!\nThat's my story!$",¡Que no me he perdido! ¡Estoy\nacampando! ¡Esa es mi versión!$,,SE
+WaywardCave_1F_Text_DiegoDefeat,You didn't really have to win! I'm not\ngoing to guide you now!$,¡No hacía falta que ganaras! ¡Ahora no\nte guiaré!$,,SE
+WaywardCave_1F_Text_DiegoIntro,"Humph! You're lost, aren't you? I'll\nguide you if you can beat me.$","¡Hmpf! Te has perdido, ¿verdad? Te\nguiaré si me vences.$",,SE
+WaywardCave_1F_Text_ToriPost,I just wanted to have a picnic under\nthe Cycling Road.\pI didn't think I would get lost in a\nplace like this…$,Solo quería hacer un pícnic bajo la\nRuta de Bicis.\pNo pensaba que me perdería en un sitio\nasí…$,,SE
+WaywardCave_1F_Text_ToriDefeat,"OK, so we're both trainers. That's a\nstart, right?$","Vale, los dos entrenamos Pokémon. Es un\nbuen comienzo, ¿no?$",,SE
+WaywardCave_1F_Text_ToriIntro,Where am I? Am I lost? Who are you? Are\nyou a Pokémon trainer?$,¿Dónde estoy? ¿Me he perdido? ¿Quién\neres? ¿Entrenas Pokémon?$,,SE
+WaywardCave_1F_Text_CassidyPost,"Speaking of crying, I'm positive I\nheard crying from deeper in the cave.$","Hablando de llorar, juraría que oí\nllorar más adentro en la cueva.$",,SE
+WaywardCave_1F_Text_CassidyDefeat,Sniffle… W-who's crying now?$,Snif… ¿Q-quién llora ahora?$,,SE
+WaywardCave_1F_Text_CassidyIntro,"Hush now, lost little Pokémon, don't\nyou cry.\pI'm here to take care of you!$","Calla, pequeño Pokémon perdido, no\nllores.\p¡Estoy aquí para cuidar de ti!$",,SE
+WaywardCave_1F_Text_WaynePost,"I'm playing hide-and-seek here. I like\nsome underground tag, too.$",Estoy jugando al escondite. También me\ngusta el pillapilla subterráneo.$,,SE
+WaywardCave_1F_Text_WayneDefeat,You were just toying with me!$,¡Solo estabas jugando conmigo!$,,SE
+WaywardCave_1F_Text_WayneIntro,"Did you come to play, too? Wanna play\nbattle with me?$",¿Tú también has venido a jugar?\n¿Quieres jugar a luchar conmigo?$,,SE
+WaywardCave_1F_Text_ReginaldPost,"Me? No, I'm not lost. I live here!$","¿Yo? No, no me he perdido. ¡Vivo aquí!$",,SE
+WaywardCave_1F_Text_ReginaldDefeat,I strayed from the battle plan!$,¡Me he desviado del plan de combate!$,,SE
+WaywardCave_1F_Text_ReginaldIntro,Look! A trainer lost in Wayward Cave!$,¡Mira! ¡Alguien que entrena perdido en\nla Cueva Extravío!$,,SE
+WaywardCave_1F_Text_TerryPost,"I'm very picky, so I want to collect\nevery Pokémon without anyone's help.\p…I do have friends, though. No,\nseriously! I do!$","Soy muy exigente, así que quiero\ncoleccionar todos los Pokémon sin\layuda de nadie.\p…Aunque tengo amigos, ¿eh? ¡No, en\nserio! ¡Que sí!$",,SE
+WaywardCave_1F_Text_TerryDefeat,You didn't have a single Pokémon I\nwanted… You're no Collector!$,No tenías ni un Pokémon que yo\nquisiera… ¡No eres coleccionista!$,,SE
+WaywardCave_1F_Text_TerryIntro,You look like you might just have the\nPokémon I've been looking for!$,¡Parece que tienes justo el Pokémon\nque estaba buscando!$,,SE
+WaywardCave_1F_Text_AnaPost,Why have a picnic here? I don't know.\nThere's no deep meaning to it.$,¿Por qué hacer un pícnic aquí? No lo sé.\nNo tiene ningún significado profundo.$,,SE
+WaywardCave_1F_Text_AnaDefeat,That wasn't any fun for me!$,¡Eso no ha tenido ninguna gracia!$,,SE
+WaywardCave_1F_Text_AnaIntro,"What every good picnic needs is a cute\nsetting, good food, and a fun\pbattle!$","Lo que necesita todo buen pícnic es un\nsitio mono, buena comida y un\pcombate divertido.$",,SE
+WaywardCave_1F_Text_ParkerPost,"I got separated from my friends…\pI've got my Pokémon with me, so I'm OK,\nbut…$","Me he separado de mis amigos…\pTengo a mis Pokémon conmigo, así que\nestoy bien, pero…$",,SE
+WaywardCave_1F_Text_ParkerDefeat,Lost? There's nothing lost about this\nkid!$,¿Perderme? ¡Aquí nadie se ha perdido!$,,SE
+WaywardCave_1F_Text_ParkerIntro,Huh? Are you lost too? No? It doesn't\nmatter.\pLet's have a quick Pokémon battle!$,¿Eh? ¿Tú también te has perdido? ¿No?\nDa igual.\p¡Tengamos un combate Pokémon rápido!$,,SE
+WaywardCave_1F_Text_GeraldPost,"I've scoured every inch of this place…\nMost of it while I was lost.\pAnyway, if there's one thing I can say,\nthis place can't be called ruins!$","He recorrido cada centímetro de este\nsitio… Casi todo mientras me perdía.\pEn fin, si hay algo que puedo decir, ¡es\nque esto no se puede llamar ruinas!$",,SE
+WaywardCave_1F_Text_GeraldDefeat,Your awesome power… It's mystifying.$,Tu impresionante poder… Es\ndesconcertante.$,,SE
+WaywardCave_1F_Text_GeraldIntro,"In deep tunnels and caves, there're a\ncouple things you're sure to see.\pZubat and Ruin Maniacs!$",En los túneles y cuevas profundas hay\nun par de cosas que verás seguro.\p¡Zubat y maníacos de las ruinas!$,,SE
+WaywardCave_1F_Text_LorenzoPost,"I hear there's a Pokémon that has\nmushrooms growing on its back.\pNot around here, somewhere far away. I\nwonder if they taste any good?$","He oído que hay un Pokémon al que le\ncrecen setas en la espalda.\pNo por aquí, en algún sitio lejano.\n¿Estarán buenas?$",,SE
+WaywardCave_1F_Text_LorenzoDefeat,Bleff! Hurk! I think…I'm getting\nbetter…$,¡Bleff! ¡Urk! Creo… que me encuentro\nmejor…$,,SE
+WaywardCave_1F_Text_LorenzoIntro,"Wandering around, I got hungry, so I\nate some wild mushrooms…\pThey gave me gas, and now I can't stop\nburping! Bluurrf!$","Dando vueltas me entró hambre, así que\ncomí setas silvestres…\p¡Me dieron gases y ahora no paro de\neructar! ¡Bluurrf!$",,SE
