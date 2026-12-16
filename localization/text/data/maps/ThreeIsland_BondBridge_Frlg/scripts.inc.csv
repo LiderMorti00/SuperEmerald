@@ -14,13 +14,13 @@ ThreeIsland_BondBridge_Text_AlexisPostBattle,Did I just win?\nOr did I lose?$,¿
 ThreeIsland_BondBridge_Text_TishaIntro,"Oh, no, don't come here!\nPlease, stay away from me!$","¡Oh, no, no vengas!\n¡Por favor, aléjate de mí!$",,HnS
 ThreeIsland_BondBridge_Text_TishaDefeat,"Okay, you've won!\nNow will you please go away?$","Vale, has ganado, ¿te irás ahora?$",,HnS
 ThreeIsland_BondBridge_Text_TishaPostBattle,A Pokémon bit through my \nswimsuit.\pI can't get out of the water!$,¡Un Pokémon me ha mordido el\nbañador!\p¡No puedo salir del agua!$,,HnS adapted
-ThreeIsland_BondBridge_Text_JoyIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We'll teach you what our\nfavorite Pokémon is!$,,,
-ThreeIsland_BondBridge_Text_JoyDefeat,Joy: Ohh…\nMeg!$,,,
-ThreeIsland_BondBridge_Text_JoyPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wasn't that fun?\nI hope we can battle again!$,,,
-ThreeIsland_BondBridge_Text_JoyNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I really want to battle with\nMeg.\pOne Pokémon isn't enough.$,,,
-ThreeIsland_BondBridge_Text_MegIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We'll show you our favorite\nPokémon.$,,,
-ThreeIsland_BondBridge_Text_MegDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohh…\nJOY!$,,,
-ThreeIsland_BondBridge_Text_MegPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} JOY, wasn't that fun?$",,,
-ThreeIsland_BondBridge_Text_MegNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I want to battle together\nwith JOY.\pOne Pokémon isn't enough.$,,,
+ThreeIsland_BondBridge_Text_JoyIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We'll teach you what our\nfavorite Pokémon is!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Te enseñaremos cuál es\nnuestro Pokémon favorito!$,,SE
+ThreeIsland_BondBridge_Text_JoyDefeat,Joy: Ohh…\nMeg!$,Joy: Ohh…\n¡Meg!$,,SE
+ThreeIsland_BondBridge_Text_JoyPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wasn't that fun?\nI hope we can battle again!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿A que ha sido divertido?\n¡Espero que volvamos a luchar!$,,SE
+ThreeIsland_BondBridge_Text_JoyNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I really want to battle with\nMeg.\pOne Pokémon isn't enough.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quiero luchar junto a Meg.\pCon un Pokémon no basta.$,,SE
+ThreeIsland_BondBridge_Text_MegIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We'll show you our favorite\nPokémon.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Te enseñaremos nuestro\nPokémon favorito.$,,SE
+ThreeIsland_BondBridge_Text_MegDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohh…\nJOY!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohh…\n¡JOY!$,,SE
+ThreeIsland_BondBridge_Text_MegPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} JOY, wasn't that fun?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} JOY, ¿a que ha sido divertido?$",,SE
+ThreeIsland_BondBridge_Text_MegNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I want to battle together\nwith JOY.\pOne Pokémon isn't enough.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quiero luchar junto a JOY.\pCon un Pokémon no basta.$,,SE
 ThreeIsland_BondBridge_Text_BerryForestAhead,Berry Forest AHEAD$,Hacia el Bosque Baya$,,HnS adapted
 ThreeIsland_BondBridge_Text_BondBridgeSign,Bond Bridge\nPlease be quiet when crossing.\pBerry Forest AHEAD$,Puente Unión\nCrucen con cuidado.\pHacia el Bosque Baya$,,HnS adapted

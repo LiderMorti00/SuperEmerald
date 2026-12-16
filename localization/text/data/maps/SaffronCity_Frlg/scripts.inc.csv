@@ -1,17 +1,17 @@
 key,en,es,status,notes
-SE_KH_SaffronCity_Frlg_Lass1A_Text,The COPYCAT girl loves POKé DOLLS.\pShe says her favorite one is\nClefairy.$,,,
+SE_KH_SaffronCity_Frlg_Lass1A_Text,The COPYCAT girl loves POKé DOLLS.\pShe says her favorite one is\nClefairy.$,A la IMITADORA le encantan las\nPOKéMUÑECAS.\pDice que su favorita es la de\nClefairy.$,,SE
 SE_KH_SaffronCity_Frlg_Lass2_Text,"Our city was featured on a radio\nprogram.\pIt's nice to hear praise for your\ncity, but it's a bit embarrassing\ltoo.$","Nuestra ciudad salió en un programa\nde radio.\pEstá bien que alaben tu ciudad, pero\ntambién da un poco de vergüenza.$",,HnS adapted
-SE_KH_SaffronCity_Frlg_Youngster2_Text,There's a Fighting Dojo right next\nto the gym.\pTrainers gather there from all\nover the place.$,,,
-SE_KH_SaffronCity_Frlg_PokefanM_Text,You came over from Johto?\pYou can zip back there by hopping\non the Magnet Train.$,,,
+SE_KH_SaffronCity_Frlg_Youngster2_Text,There's a Fighting Dojo right next\nto the gym.\pTrainers gather there from all\nover the place.$,Justo al lado del Gimnasio hay un\nDojo Kárate.\pAllí se reúne gente de todas partes.$,,SE
+SE_KH_SaffronCity_Frlg_PokefanM_Text,You came over from Johto?\pYou can zip back there by hopping\non the Magnet Train.$,¿Vienes de Johto?\pPuedes volver allí en un momento\nsubiendo al Magnetotrén.$,,SE
 SE_KH_SaffronCity_Frlg_CooltrainerF_Text,"This is Silph Co., famous for\nPokémon merchandise.\pIn the past, Team Rocket wanted\nthe company because of that.$","Es Silph S.a., famosa por sus\nartículos Pokémon.\pEn el pasado, el Team Rocket quiso\nhacerse con esta compañía por esa\lmisma razón.$",,HnS adapted
 SE_KH_SaffronCity_Frlg_Youngster1_Text,Going into an alley for the first\ntime makes me sorta anxious.$,Entrar por primera vez en un callejón\nme pone un poco nervioso.$,,HnS adapted
-SE_KH_SaffronCity_Frlg_Fisher_Text,"Chew… Chew…\pI hear a powerful ELECTRIC Pokémon\nnests at the Power Plant.\pChew… Chew… Haaah, I'm full!$",,,
-SE_KH_SaffronCity_Frlg_CooltrainerM_Text,"I went to the gym, raring for\nbattles against trainers…\pIt turns out, I stumbled into the\nFighting Dojo next door.\pBoy, I was pretty embarrassed.$",,,
-SE_KH_SaffronCity_Frlg_Elli_Text,I love Vulpix! :D$,,,
-SE_KH_SaffronCity_Frlg_Vulpix_Text,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vulpix:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vullll Pix!$,,,
+SE_KH_SaffronCity_Frlg_Fisher_Text,"Chew… Chew…\pI hear a powerful ELECTRIC Pokémon\nnests at the Power Plant.\pChew… Chew… Haaah, I'm full!$","Ñam… Ñam…\pDicen que en la Central de Energía\nanida un poderoso Pokémon ELÉCTRICO.\pÑam… Ñam… ¡Aaah, estoy lleno!$",,SE
+SE_KH_SaffronCity_Frlg_CooltrainerM_Text,"I went to the gym, raring for\nbattles against trainers…\pIt turns out, I stumbled into the\nFighting Dojo next door.\pBoy, I was pretty embarrassed.$","Fui al Gimnasio con ganas de luchar\ncontra Entrenadores…\pY resultó que me metí en el Dojo\nKárate de al lado.\pMadre mía, qué vergüenza pasé.$",,SE
+SE_KH_SaffronCity_Frlg_Elli_Text,I love Vulpix! :D$,¡Me encanta Vulpix! :D$,,SE
+SE_KH_SaffronCity_Frlg_Vulpix_Text,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vulpix:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vullll Pix!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vulpix:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vullll Pix!$,,SE
 SE_KH_SaffronCity_Frlg_MagnetTrainSign_Text,Saffron City\nMagnet Train STATION$,Estación del Magnetotrén de Ciudad\nAzafrán$,,HnS adapted
-SE_KH_SaffronCity_Frlg_MrPsychicSign_Text,Mr. Psychic's\nHOUSE$,,,
-SE_KH_SaffronCity_Frlg_SilphCoSign_Text,Silph Co. Office BUILDING$,,,
-SE_KH_SaffronCity_Frlg_DojoSign_Text,Fighting Dojo$,,,
-SE_KH_SaffronCity_Frlg_GymSign_Text,Saffron City POKéMON GYM\nLeader: Sabrina\lThe Master of PSYCHIC POKéMON!$,,,
+SE_KH_SaffronCity_Frlg_MrPsychicSign_Text,Mr. Psychic's\nHOUSE$,CASA DEL\nSr. Psíquico$,,SE
+SE_KH_SaffronCity_Frlg_SilphCoSign_Text,Silph Co. Office BUILDING$,EDIFICIO de oficinas de Silph S.A.$,,SE
+SE_KH_SaffronCity_Frlg_DojoSign_Text,Fighting Dojo$,Dojo Kárate$,,SE
+SE_KH_SaffronCity_Frlg_GymSign_Text,Saffron City POKéMON GYM\nLeader: Sabrina\lThe Master of PSYCHIC POKéMON!$,GIMNASIO POKéMON DE CIUDAD AZAFRÁN\nLíder: Sabrina\l¡La maestra de los POKéMON\lPSÍQUICOS!$,,SE
 SE_KH_SaffronCity_Frlg_CitySign_Text,"Saffron City\nShining, Golden Land of Commerce$",Ciudad Azafrán\pLa brillante y dorada tierra del\ncomercio$,,HnS adapted

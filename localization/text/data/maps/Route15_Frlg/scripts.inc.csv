@@ -30,11 +30,11 @@ Route15_Text_YazminIntro,Want to play with my Pokémon?$,¿Quieres jugar con mis
 Route15_Text_YazminDefeat,I was too impatient!$,¡Estaba demasiado impaciente!$,,HnS
 Route15_Text_YazminPostBattle,I'll go train with weaker people.$,¡Me entrenaré con gente más débil!$,,HnS
 Route15_Text_RouteSign,Route 15\nWest to Fuchsia City$,"Ruta 15:\nCiudad Fucsia, al oeste$",,HnS adapted
-Route15_Text_MyaIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're perfect.\nHelp me train my little brother?$,,,
-Route15_Text_MyaDefeat,"Mya: Ron, you have to focus!\nConcentrate on what you're doing!$",,,
-Route15_Text_MyaPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, we'll turn it up.\nI'll add to our training menu!$",,,
-Route15_Text_MyaNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you want to challenge us?\nYou'll need two Pokémon, though.$",,,
-Route15_Text_RonIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My sister gets scary when we\nlose.$,,,
-Route15_Text_RonDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, no, no…\nSis, I'm sorry!$",,,
-Route15_Text_RonPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, bleah…\nI wish I had a nice sister…$",,,
-Route15_Text_RonNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Did you want to battle with\nmy sister and me?\pYou need two Pokémon, then.$",,,
+Route15_Text_MyaIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're perfect.\nHelp me train my little brother?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Justo lo que buscaba.\n¿Me ayudas a entrenar a mi hermano?$,,SE
+Route15_Text_MyaDefeat,"Mya: Ron, you have to focus!\nConcentrate on what you're doing!$","Mya: ¡Ron, tienes que centrarte!\n¡Concéntrate en lo que haces!$",,SE
+Route15_Text_MyaPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, we'll turn it up.\nI'll add to our training menu!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vale, subiremos el ritmo.\n¡Añadiré más entrenamiento!$",,SE
+Route15_Text_MyaNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you want to challenge us?\nYou'll need two Pokémon, though.$",{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Quieres desafiarnos?\nAunque necesitarás dos Pokémon.$,,SE
+Route15_Text_RonIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My sister gets scary when we\nlose.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi hermana da miedo cuando\nperdemos.$,,SE
+Route15_Text_RonDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, no, no…\nSis, I'm sorry!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, no, no…\n¡Lo siento, hermana!$",,SE
+Route15_Text_RonPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, bleah…\nI wish I had a nice sister…$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, puaj…\nOjalá tuviera una hermana amable…$",,SE
+Route15_Text_RonNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Did you want to battle with\nmy sister and me?\pYou need two Pokémon, then.$",{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Querías luchar con mi\nhermana y conmigo?\pEntonces necesitas dos Pokémon.$,,SE

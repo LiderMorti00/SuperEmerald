@@ -14,11 +14,11 @@ Route21_South_Text_ClaudePostBattle,"Sheesh, I haven't caught a thing.\nCould th
 Route21_South_Text_NolanIntro,Keep me company till I get a hit.$,Hazme compañía hasta que pique algo.$,,HnS
 Route21_South_Text_NolanDefeat,That burned some time.$,Qué forma de matar el tiempo...$,,HnS
 Route21_South_Text_NolanPostBattle,Oh wait!\nI got a bite! Yeah!$,¡Eh!\n¡Algo ha picado! ¡Sí!$,,HnS
-Route21_North_Text_LilIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lil:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Huh? A battle?\nIan, can't you do it alone?$",,,
-Route21_North_Text_LilDefeat,"Lil: Oh, see?\nWe lost. Happy now?$",,,
-Route21_North_Text_LilPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lil:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm tired.\nCan't we go home already?$,,,
-Route21_North_Text_LilNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lil:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Huh? A battle?\nI can't be bothered to do it alone.\lBring two Pokémon, won't you?$",,,
-Route21_North_Text_IanIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My sis doesn't get enough\nexercise, so I made her come.$",,,
-Route21_North_Text_IanDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Awww, Sis!\nGet it together!$",,,
-Route21_North_Text_IanPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come on, Sis!\pYou're not going to lose weight\nlike this!$",,,
-Route21_North_Text_IanNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We want a two-on-two battle.\nSo can you bring two Pokémon?$,,,
+Route21_North_Text_LilIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lil:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Huh? A battle?\nIan, can't you do it alone?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lil:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Eh? ¿Un combate?\nIan, ¿no puedes hacerlo tú solo?$",,SE
+Route21_North_Text_LilDefeat,"Lil: Oh, see?\nWe lost. Happy now?$",Lil: ¿Ves?\nHemos perdido. ¿Contento?$,,SE
+Route21_North_Text_LilPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lil:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm tired.\nCan't we go home already?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lil:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Estoy cansada.\n¿No podemos irnos ya a casa?$,,SE
+Route21_North_Text_LilNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lil:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Huh? A battle?\nI can't be bothered to do it alone.\lBring two Pokémon, won't you?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lil:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Eh? ¿Un combate?\nNo me apetece hacerlo sola.\lTrae dos Pokémon, ¿vale?$",,SE
+Route21_North_Text_IanIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My sis doesn't get enough\nexercise, so I made her come.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi hermana no hace suficiente\nejercicio, así que la he traído.$",,SE
+Route21_North_Text_IanDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Awww, Sis!\nGet it together!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Jo, hermana!\n¡Espabila!$",,SE
+Route21_North_Text_IanPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come on, Sis!\pYou're not going to lose weight\nlike this!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Venga, hermana!\p¡Así no vas a perder peso!$",,SE
+Route21_North_Text_IanNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We want a two-on-two battle.\nSo can you bring two Pokémon?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Queremos un combate dos contra\ndos. ¿Puedes traer dos Pokémon?$,,SE

@@ -24,11 +24,11 @@ Route12_Text_AndrewDefeat,Lost it!$,¡He perdido!$,,HnS
 Route12_Text_AndrewPostBattle,"What, Magikarp?\pI catch them all the time, sure.\nBut, boy are they wimpy.$","Es fácil pescar Magikarp,\n¡son tan débiles!$",,HnS adapted
 Route12_Text_RouteSign,Route 12 \nNorth to Lavender$,"Ruta 12:\nLavanda, al norte$",,HnS adapted
 Route12_Text_SportfishingArea,SPORTFISHING AREA$,ZONA DE PESCA$,,HnS
-Route12_Text_JesIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If I win, I'm going to\npropose to Gia.$",,,
-Route12_Text_JesDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, please, why couldn't you\nlet us win?$",,,
-Route12_Text_JesPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, Gia, forgive me,\nmy love!$",,,
-Route12_Text_JesNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gia and I, we'll be\ntogether forever.\pWe won't battle unless you have\ntwo Pokémon of your own.$",,,
-Route12_Text_GiaIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, Jes…\pIf we win, I'll marry you!$",,,
-Route12_Text_GiaDefeat,"{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, but why?$",,,
-Route12_Text_GiaPostBattle,"{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jes, you silly!\nYou ruined this!$",,,
-Route12_Text_GiaNotEnoughMons,{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can't bear to battle\nwithout my Jes!\pDon't you have one more Pokémon?$,,,
+Route12_Text_JesIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If I win, I'm going to\npropose to Gia.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si gano, le pediré matrimonio\na Gia.$",,SE
+Route12_Text_JesDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, please, why couldn't you\nlet us win?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, por favor, ¿por qué no nos\nhas dejado ganar?$",,SE
+Route12_Text_JesPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, Gia, forgive me,\nmy love!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, Gia, perdóname, amor mío!$",,SE
+Route12_Text_JesNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gia and I, we'll be\ntogether forever.\pWe won't battle unless you have\ntwo Pokémon of your own.$",{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gia y yo estaremos juntos para\nsiempre.\pNo lucharemos a menos que tengas\ndos Pokémon.$,,SE
+Route12_Text_GiaIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, Jes…\pIf we win, I'll marry you!$","{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eh, Jes…\p¡Si ganamos, me casaré contigo!$",,SE
+Route12_Text_GiaDefeat,"{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, but why?$","{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Oh, pero por qué?$",,SE
+Route12_Text_GiaPostBattle,"{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jes, you silly!\nYou ruined this!$","{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Jes, tontorrón!\n¡Lo has estropeado!$",,SE
+Route12_Text_GiaNotEnoughMons,{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can't bear to battle\nwithout my Jes!\pDon't you have one more Pokémon?$,{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡No soporto luchar sin mi Jes!\p¿No tienes otro Pokémon?$,,SE

@@ -12,5 +12,5 @@ Route24_Text_TimmyIntro,Here's No. 3!\nI won't be easy!$,¡Yo soy el 3.º!\n¡Te
 Route24_Text_TimmyDefeat,Ow!\nStomped flat!$,¡Ay!\n¡Aplastado!$,,HnS
 Route24_Text_AliIntro,I'm second!\nNow it's serious!$,¡Soy el segundo!\n¡Ahora va en serio!$,,HnS
 Route24_Text_AliDefeat,How could I lose?$,¿Cómo he podido perder?$,,HnS
-Route24_Text_CaleIntro,"People call this the NUGGET BRIDGE!\pBeat all five of us trainers in a\nrow, if you think you've got what\lit takes!$",,,
+Route24_Text_CaleIntro,"People call this the NUGGET BRIDGE!\pBeat all five of us trainers in a\nrow, if you think you've got what\lit takes!$","¡A esto lo llaman el PUENTE PEPITA!\p¡Vence a los cinco seguidos, si crees\nque tienes lo que hay que tener!$",,SE
 Route24_Text_CaleDefeat,Whoo!\nGood stuff!$,¡Uau!\n¡Buen trabajo!$,,HnS

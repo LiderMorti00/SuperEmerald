@@ -4,4 +4,4 @@ SevenIsland_SevaultCanyon_House_Text_WouldYouLikeToDance,Would you like to dance
 SevenIsland_SevaultCanyon_House_Text_ComeOnDance,"Come on, dance!$","¡Venga, baila!$",,HnS
 SevenIsland_SevaultCanyon_House_Text_DancedChanseyDance,{PLAYER} danced the Chansey Dance!$,{PLAYER} bailó el baile de Chansey.$,,HnS adapted
 SevenIsland_SevaultCanyon_House_Text_YoureAllChipperNow,"Ahahahaha!\pThere, you're all chipper now!\nLucky!$","¡Ja, ja, ja!\p¡Ahora estáis más animados!\n¡Qué bien!$",,HnS
-SevenIsland_SevaultCanyon_House_Text_Chansey,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chansey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chansi! Chansi!$,,,
+SevenIsland_SevaultCanyon_House_Text_Chansey,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chansey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chansi! Chansi!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chansey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Chansi! ¡Chansi!$,,SE

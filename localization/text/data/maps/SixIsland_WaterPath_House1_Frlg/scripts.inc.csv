@@ -1,11 +1,11 @@
 key,en,es,status,notes
-SixIsland_WaterPath_House1_Text_LoveItNeedItHeracross,"Pin, pin, Pinsir!\nBig strong horns, it's the bug boss!\lLove it, need it, Pinsir!$",,,
-SixIsland_WaterPath_House1_Text_MayIMeasureHeracross,"Eeeeek!\nThat's a Pinsir!\pPlease, please, may I measure how\nbig it is?$",,,
-SixIsland_WaterPath_House1_Text_ItsXSizeDeserveReward,"Eeeek, it's {STR_VAR_2}!\nI've never seen anything like this!\lYou deserve a reward!$",,,
-SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne,"I want to see a much, much bigger\nPinsir than that one.\pOh, how I adore them, big\nPinsir!$",,,
-SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore,"Huh? This {STR_VAR_2} measurement…\nOh, boo! It's the same as before.$",,,
-SixIsland_WaterPath_House1_Text_ItsXSizeYSizeWasBiggest,"Oh, it's just {STR_VAR_2}.\nThe Pinsir before was bigger.\pIt was {STR_VAR_3}, the biggest\nPinsir you've brought me.$",,,
-SixIsland_WaterPath_House1_Text_ThisWontDo,"Oh, no! This won't do!\pPinsir looks much more macho\nand cool, and has lovely horns!$",,,
+SixIsland_WaterPath_House1_Text_LoveItNeedItHeracross,"Pin, pin, Pinsir!\nBig strong horns, it's the bug boss!\lLove it, need it, Pinsir!$","¡Pin, pin, Pinsir!\n¡Cuernos grandes y fuertes, el rey\lbicho! ¡Lo quiero, Pinsir!$",,SE
+SixIsland_WaterPath_House1_Text_MayIMeasureHeracross,"Eeeeek!\nThat's a Pinsir!\pPlease, please, may I measure how\nbig it is?$","¡Iiiiih!\n¡Es un Pinsir!\p¿Puedo medirlo, por favor, por favor?$",,SE
+SixIsland_WaterPath_House1_Text_ItsXSizeDeserveReward,"Eeeek, it's {STR_VAR_2}!\nI've never seen anything like this!\lYou deserve a reward!$","¡Iiiih, mide {STR_VAR_2}!\n¡Nunca había visto nada igual!\l¡Te mereces un premio!$",,SE
+SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne,"I want to see a much, much bigger\nPinsir than that one.\pOh, how I adore them, big\nPinsir!$","Quiero ver un Pinsir mucho, muchísimo\nmás grande que ese.\p¡Cómo me encantan los Pinsir grandes!$",,SE
+SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore,"Huh? This {STR_VAR_2} measurement…\nOh, boo! It's the same as before.$","¿Eh? Esta medida de {STR_VAR_2}…\n¡Oh, jo! Es igual que la de antes.$",,SE
+SixIsland_WaterPath_House1_Text_ItsXSizeYSizeWasBiggest,"Oh, it's just {STR_VAR_2}.\nThe Pinsir before was bigger.\pIt was {STR_VAR_3}, the biggest\nPinsir you've brought me.$","Oh, solo mide {STR_VAR_2}.\nEl Pinsir de antes era más grande.\pMedía {STR_VAR_3}, el Pinsir más grande\nque me has traído.$",,SE
+SixIsland_WaterPath_House1_Text_ThisWontDo,"Oh, no! This won't do!\pPinsir looks much more macho\nand cool, and has lovely horns!$","¡Oh, no! ¡Así no vale!\p¡Pinsir es mucho más macho y chulo,\ny tiene unos cuernos preciosos!$",,SE
 SixIsland_WaterPath_House1_Text_YourBagIsFull,Your Bag is full.\nMy reward won't fit.$,Tienes la Mochila hasta arriba.\nNo hay sitio para mi premio.$,,HnS adapted
-SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXSize,The biggest Pinsir that I have\never seen measured so far is:\p{STR_VAR_3}!$,,,
+SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXSize,The biggest Pinsir that I have\never seen measured so far is:\p{STR_VAR_3}!$,El Pinsir más grande que he medido\nhasta ahora es de:\p¡{STR_VAR_3}!$,,SE
 SixIsland_WaterPath_House1_Text_BlankChartOfSomeSort,It's a blank chart of some sort.\pIt has spaces for writing in\nrecords of some kind.$,Es una especie de cuadro y\nestá en blanco.\pTiene casillas para anotar cosas.$,,HnS

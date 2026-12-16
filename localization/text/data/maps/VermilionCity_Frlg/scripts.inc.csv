@@ -1,14 +1,14 @@
 key,en,es,status,notes
-VermilionCity_Text_WhichIsland,Which island would you like\nto visit?$,,,
-VermilionCity_Text_NeedRainbowPass,"The Seagallop ferries sail to the\nSevii Islands from here.\pYou'll need a RAINBOW PASS to board.\nBill, up on Cerulean Cape, has them.$",,,
+VermilionCity_Text_WhichIsland,Which island would you like\nto visit?$,¿Qué isla quieres visitar?$,,SE
+VermilionCity_Text_NeedRainbowPass,"The Seagallop ferries sail to the\nSevii Islands from here.\pYou'll need a RAINBOW PASS to board.\nBill, up on Cerulean Cape, has them.$","Desde aquí, los ferris Surcamar zarpan\nhacia las Islas Sete.\pPara embarcar necesitas un\nIRIS-TICKET. Bill, en el Cabo Celeste,\llos tiene.$",,SE
 VermilionCity_Text_GrimerMultipliesInSludge,We're careful about pollution here.\pWe've heard Grimer multiplies in\ntoxic sludge.$,Aquí cuidamos mucho la contaminación.\pDicen que Grimer se multiplica\nen el lodo tóxico.$,,HnS adapted
-VermilionCity_Text_SSAnneHasDepartedForYear,The S.S. Anne has already set sail.\pShe only visits Vermilion about\nonce every year.$,,,
+VermilionCity_Text_SSAnneHasDepartedForYear,The S.S. Anne has already set sail.\pShe only visits Vermilion about\nonce every year.$,El M.S. Anne ya ha zarpado.\pSolo visita Carmín más o menos una\nvez al año.$,,SE
 VermilionCity_Text_BuildingOnThisLand,I'm putting up a building on this\nplot of land. I own it all.\pMy Pokémon is tamping the land\nto lay the foundation.$,Estoy levantando un edificio en este\nsolar. Todo es mío.\pMi Pokémon está apisonando el\nterreno para los cimientos.$,,HnS adapted
-VermilionCity_Text_Machop,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Guoh! Gogogoh!$,,,
+VermilionCity_Text_Machop,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Guoh! Gogogoh!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Guoh! ¡Gogogoh!$,,SE
 VermilionCity_Text_MachopStompingLandFlat,A Machop is stomping the land flat.$,Un Machop está aplanando el terreno.$,,HnS adapted
 VermilionCity_Text_SSAnneVisitsOnceAYear,The S.S. Anne is a famous luxury\ncruise ship.\pIt visits Vermilion once a year.$,El S.S. Lin es un famoso crucero\nde lujo.\pVisita Ciudad Carmín una vez al año.$,,HnS adapted
 VermilionCity_Text_CitySign,Vermilion City\nThe Port of Exquisite Sunsets$,Ciudad Carmín\pEl puerto de los ocasos exquisitos$,,HnS adapted
-VermilionCity_Text_SnorlaxBlockingRoute12,"NOTICE!\pSleeping POKéMON have blocked roads\naround Vermilion before.\pIf Route 12 is blocked, detour\nthrough Rock Tunnel to Lavender.\pVermilion POLICE$",,,
+VermilionCity_Text_SnorlaxBlockingRoute12,"NOTICE!\pSleeping POKéMON have blocked roads\naround Vermilion before.\pIf Route 12 is blocked, detour\nthrough Rock Tunnel to Lavender.\pVermilion POLICE$","¡AVISO!\pYa ha habido POKéMON dormidos\nbloqueando caminos cerca de Carmín.\pSi la Ruta 12 está bloqueada, da un\nrodeo por el Túnel Roca hasta Lavanda.\pPOLICÍA de Carmín$",,SE
 VermilionCity_Text_PokemonFanClubSign,Pokémon Fan Club\nAll POKéMON fans welcome!$,Club de Fans de Pokémon ¡Todos los\nfans de Pokémon son bienvenidos!$,,HnS adapted
 VermilionCity_Text_GymSign,Vermilion City POKéMON GYM\nLeader: Lt. Surge\lThe Lightning American!$,Gimnasio Pokémon de Ciudad Carmín\nLíder: Lt. Surge\l¡El Americano Relámpago!$,,HnS adapted
 VermilionCity_Text_VermilionHarbor,Vermilion Harbor$,Puerto de Ciudad Carmín$,,HnS adapted

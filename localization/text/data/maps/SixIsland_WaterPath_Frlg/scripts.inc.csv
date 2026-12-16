@@ -14,13 +14,13 @@ SixIsland_WaterPath_Text_DenisePostBattle,"When I can't be with my boyfriend,\nI
 SixIsland_WaterPath_Text_EarlIntro,"Tell me, where are the mountains\naround these parts?$","Oye, ¿dónde están las montañas\nde esta zona?$",,HnS
 SixIsland_WaterPath_Text_EarlDefeat,I lost my way while I was busy\nbattling!$,¡Me he perdido con tanta lucha!$,,HnS
 SixIsland_WaterPath_Text_EarlPostBattle,Aren't there any mountains around\nthese parts?$,¿Hay montañas por aquí o no?$,,HnS
-SixIsland_WaterPath_Text_MiuIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, Pokémon!\nIt's time to play!$",,,
-SixIsland_WaterPath_Text_MiuDefeat,"Miu: Oh, no!\nMommy!$",,,
-SixIsland_WaterPath_Text_MiuPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It makes me all sad inside\nwhen we lose…$,,,
-SixIsland_WaterPath_Text_MiuNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mia and I are TWINS.\nWe want to battle together.$,,,
-SixIsland_WaterPath_Text_MiaIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, Pokémon!\nIt's time to battle!$",,,
-SixIsland_WaterPath_Text_MiaDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're mean!\nYou're bad for winning!$,,,
-SixIsland_WaterPath_Text_MiaPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohh…\nI'm sorry, my Pokémon…$",,,
-SixIsland_WaterPath_Text_MiaNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, you only have one\nPokémon?\pDon't you feel lonesome?$",,,
+SixIsland_WaterPath_Text_MiuIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, Pokémon!\nIt's time to play!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, Pokémon!\n¡Hora de jugar!$",,SE
+SixIsland_WaterPath_Text_MiuDefeat,"Miu: Oh, no!\nMommy!$","Miu: ¡Oh, no!\n¡Mamá!$",,SE
+SixIsland_WaterPath_Text_MiuPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It makes me all sad inside\nwhen we lose…$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me pongo muy triste por dentro\ncuando perdemos…$,,SE
+SixIsland_WaterPath_Text_MiuNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mia and I are TWINS.\nWe want to battle together.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mia y yo somos GEMELAS.\nQueremos luchar juntas.$,,SE
+SixIsland_WaterPath_Text_MiaIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, Pokémon!\nIt's time to battle!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, Pokémon!\n¡Hora de luchar!$",,SE
+SixIsland_WaterPath_Text_MiaDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're mean!\nYou're bad for winning!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Qué malvado!\n¡Ganar está muy mal!$,,SE
+SixIsland_WaterPath_Text_MiaPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohh…\nI'm sorry, my Pokémon…$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohh…\nLo siento, mis Pokémon…$",,SE
+SixIsland_WaterPath_Text_MiaNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, you only have one\nPokémon?\pDon't you feel lonesome?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, ¿solo tienes un Pokémon?\p¿No te sientes sin compañía?$",,SE
 SixIsland_WaterPath_Text_WantedUltimateHorn,Wanted!\nThe Ultimate Horn!$,¡Se busca!\n¡El cuerno definitivo!$,,HnS
 SixIsland_WaterPath_Text_RouteSign,Water Path\nLeads to Ruin Valley$,Vía Acuática\nLleva al Valle de las Ruinas$,,HnS adapted

@@ -6,11 +6,11 @@ Route12_FishingHouse_Text_IfYouCatchBigMagikarpShowMe,"Fishing is a way of life!
 Route12_FishingHouse_Text_OhThatsDisappointing,Oh…\nThat's so disappointing…$,Oh... Estoy tan decepcionado...$,,HnS
 Route12_FishingHouse_Text_TryFishingBringMeMagikarp,"Hello there, {PLAYER}!\nHave you been fishing?\pTry fishing with the SUPER ROD in\nany body of water.\pYou'll find different Pokémon in\ndifferent places.\pOh, and don't forget to bring me\ngigantic Magikarp.$","¡Hola, {PLAYER}!\n¿Has estado pescando?\pPrueba a pescar con la Supercaña\nen cualquier masa de agua.\pEncontrarás Pokémon distintos\nen lugares distintos.\pAh, y no olvides traerme\nunos Magikarp gigantes.$",,HnS adapted
 Route12_FishingHouse_Text_OhMagikarpAllowMeToSee,"Oh? {PLAYER}?\nWhy, if it isn't a Magikarp!\pAllow me to see it, quick!$","¡Hola, {PLAYER}!\n¡Anda, un Magikarp!\p¡Deja, deja que lo vea!$",,HnS adapted
-Route12_FishingHouse_Text_WhoaXSizeTakeThis,"… … …Whoa!\n{STR_VAR_2}!\pYou have a rare appreciation for\nthe fine, poetic aspects of fishing!\pYou must take this.\nI insist!$",,,
+Route12_FishingHouse_Text_WhoaXSizeTakeThis,"… … …Whoa!\n{STR_VAR_2}!\pYou have a rare appreciation for\nthe fine, poetic aspects of fishing!\pYou must take this.\nI insist!$",… … …¡Hala!\n¡{STR_VAR_2}!\p¡Sabes apreciar como nadie la poesía\nde la pesca!\pTienes que aceptar esto.\n¡Insisto!$,,SE
 Route12_FishingHouse_Text_LookForwardToGreaterRecords,I'll look forward to seeing greater\nrecords from you!$,¡Espero ver de ti récords aún\nmayores!$,,HnS
-Route12_FishingHouse_Text_HuhXSizeSameSizeAsLast,Huh?\n{STR_VAR_2}?\pThis is the same size as the one\nI saw before.$,,,
-Route12_FishingHouse_Text_HmmXSizeDoesntMeasureUp,Hmm…\nThis one is {STR_VAR_2} long.\pIt doesn't measure up to the\n{STR_VAR_3} one you brought before.$,,,
+Route12_FishingHouse_Text_HuhXSizeSameSizeAsLast,Huh?\n{STR_VAR_2}?\pThis is the same size as the one\nI saw before.$,¿Eh?\n¿{STR_VAR_2}?\pEs del mismo tamaño que el que vi\nla otra vez.$,,SE
+Route12_FishingHouse_Text_HmmXSizeDoesntMeasureUp,Hmm…\nThis one is {STR_VAR_2} long.\pIt doesn't measure up to the\n{STR_VAR_3} one you brought before.$,Mmm…\nEste mide {STR_VAR_2}.\pNo está a la altura del de\n{STR_VAR_3} que trajiste antes.$,,SE
 Route12_FishingHouse_Text_DoesntLookLikeMagikarp,Uh… That doesn't look much like\na Magikarp.$,Eh... me parece a mí que eso\nno es un Magikarp.$,,HnS adapted
 Route12_FishingHouse_Text_NoRoomForGift,"Oh, no!\pI had a gift for you, but you have\nno room for it.$","¡Oh, no!\p¡Tenía un regalo para ti, pero no\ntienes sitio!$",,HnS
-Route12_FishingHouse_Text_MostGiganticMagikarpXSize,The most gigantic Magikarp\nI have ever witnessed…\p{STR_VAR_3}!$,,,
+Route12_FishingHouse_Text_MostGiganticMagikarpXSize,The most gigantic Magikarp\nI have ever witnessed…\p{STR_VAR_3}!$,El Magikarp más gigantesco que he\nvisto nunca…\p¡{STR_VAR_3}!$,,SE
 Route12_FishingHouse_Text_BlankChartOfSomeSort,It's a blank chart of some sort.\pIt has spaces for writing in\nrecords of some kind.$,Es una especie de cuadro y\nestá en blanco.\pTiene casillas para anotar cosas.$,,HnS

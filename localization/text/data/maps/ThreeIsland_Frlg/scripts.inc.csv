@@ -28,18 +28,18 @@ ThreeIsland_Text_GivenFullRestore,{PLAYER} was given\na FULL RESTORE.$,{PLAYER} 
 ThreeIsland_Text_OhYourBagIsFull,Oh?\nYour Bag is full.$,¿Eh?\nTu Mochila está llena.$,,HnS adapted
 ThreeIsland_Text_YouveGotImpressiveMons,You've got seriously impressive\nPokémon with you.$,Llevas contigo unos Pokémon\nverdaderamente impresionantes.$,,HnS adapted
 ThreeIsland_Text_LostelleWentOffTowardsBondBridge,It'd be fantastic if someone as\nstrong as you lived here.\pI hope you'll at least stay here\na while.\p…I beg your pardon?\nYou're looking for Lostelle?\pLostelle went off towards BOND\nBRIDGE a while ago.$,Sería estupendo que alguien como\ntú viviera aquí.\pEspero que te quedes un tiempo\nal menos.\p¿Cómo?\n¿Que estás buscando a Pedrita?\pPedrita se fue en dirección al\nPuente Unión hace un rato...$,,HnS adapted
-ThreeIsland_Text_WouldntWantToSeeBikersHereAgain,"Three Island is actually the most\npopulous of the islands here.\pStill, it could be less sleepy.\pThose BIKERS were awful when they\nfirst showed up. At least they've\lcalmed down now.$",,,
+ThreeIsland_Text_WouldntWantToSeeBikersHereAgain,"Three Island is actually the most\npopulous of the islands here.\pStill, it could be less sleepy.\pThose BIKERS were awful when they\nfirst showed up. At least they've\lcalmed down now.$","En realidad, Isla Tera es la más\npoblada de estas islas.\pAun así, podría estar menos dormida.\pEsos MOTORISTAS eran horribles cuando\nllegaron. Al menos ahora se han\lcalmado.$",,SE
 ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame,"I'm going to train my Doduo in the\nBerry Forest.\pWhen it evolves, I'm going to play\na game on Two Island.$","Voy a entrenar a mi Doduo en el\nBosque Baya.\pCuando evolucione, participaré\nen algún juego en Isla Secunda.$",,HnS adapted
-ThreeIsland_Text_Doduo,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Doduo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gigiih!$,,,
-SE_ThreeIsland_Text_Biker1Intro,We ride all the way from Kanto\njust to race on these roads!\pYou look like a tough one.\nLet's see what you've got!$,,,
-SE_ThreeIsland_Text_Biker1Defeat,Whoa! You're the real deal!$,,,
-SE_ThreeIsland_Text_Biker1PostBattle,The folks here weren't happy to see\nus at first. We're behaving now.$,,,
-SE_ThreeIsland_Text_Biker2Intro,"Hey, quit staring at my bike!\nYou want a battle or what?$",,,
-SE_ThreeIsland_Text_Biker2Defeat,Ugh… My Pokémon ran out of gas.$,,,
-SE_ThreeIsland_Text_Biker2PostBattle,"This island's quiet, but the sea\nbreeze is great for riding.$",,,
-SE_ThreeIsland_Text_Biker3Intro,Out of the way!\n…Unless you want to battle!$,,,
-SE_ThreeIsland_Text_Biker3Defeat,Wiped out!$,,,
-SE_ThreeIsland_Text_Biker3PostBattle,Our boss is up by the Pokémon\nCENTER. He's tougher than me.$,,,
-SE_ThreeIsland_Text_PaxtonIntro,"I'm Paxton, leader of this gang.\pYou beat my boys? Then you'll\nhave to deal with me!$",,,
-SE_ThreeIsland_Text_PaxtonDefeat,Hmph… Fine. You win this time.$,,,
-SE_ThreeIsland_Text_PaxtonPostBattle,We'll keep it down on Three Island.\nA trainer like you earns respect.$,,,
+ThreeIsland_Text_Doduo,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Doduo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gigiih!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Doduo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gigiih!$,,SE
+SE_ThreeIsland_Text_Biker1Intro,We ride all the way from Kanto\njust to race on these roads!\pYou look like a tough one.\nLet's see what you've got!$,¡Venimos desde Kanto solo para\ncorrer por estas carreteras!\pSe te ve dur{OA} de pelar.\n¡A ver qué sabes hacer!$,,SE
+SE_ThreeIsland_Text_Biker1Defeat,Whoa! You're the real deal!$,¡Hala! ¡Eres de verdad!$,,SE
+SE_ThreeIsland_Text_Biker1PostBattle,The folks here weren't happy to see\nus at first. We're behaving now.$,Al principio a la gente de aquí no\nle gustó vernos. Ahora nos portamos\lbien.$,,SE
+SE_ThreeIsland_Text_Biker2Intro,"Hey, quit staring at my bike!\nYou want a battle or what?$","¡Eh, deja de mirar mi moto!\n¿Quieres luchar o qué?$",,SE
+SE_ThreeIsland_Text_Biker2Defeat,Ugh… My Pokémon ran out of gas.$,Uf… Mis Pokémon se han quedado sin\ngasolina.$,,SE
+SE_ThreeIsland_Text_Biker2PostBattle,"This island's quiet, but the sea\nbreeze is great for riding.$","Esta isla es tranquila, pero la brisa\nmarina es genial para rodar.$",,SE
+SE_ThreeIsland_Text_Biker3Intro,Out of the way!\n…Unless you want to battle!$,¡Aparta!\n…¡A menos que quieras luchar!$,,SE
+SE_ThreeIsland_Text_Biker3Defeat,Wiped out!$,¡Fundido!$,,SE
+SE_ThreeIsland_Text_Biker3PostBattle,Our boss is up by the Pokémon\nCENTER. He's tougher than me.$,"Nuestro jefe está arriba, junto al\nCENTRO Pokémon. Es más duro que yo.$",,SE
+SE_ThreeIsland_Text_PaxtonIntro,"I'm Paxton, leader of this gang.\pYou beat my boys? Then you'll\nhave to deal with me!$","Soy Paxton, el jefe de esta banda.\p¿Has vencido a mis chicos? ¡Entonces\ntendrás que vértelas conmigo!$",,SE
+SE_ThreeIsland_Text_PaxtonDefeat,Hmph… Fine. You win this time.$,Hmpf… Vale. Esta vez ganas tú.$,,SE
+SE_ThreeIsland_Text_PaxtonPostBattle,We'll keep it down on Three Island.\nA trainer like you earns respect.$,Nos portaremos bien en Isla Tera.\nAlguien como tú se gana el respeto.$,,SE
