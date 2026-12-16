@@ -1,10 +1,10 @@
 key,en,es,status,notes
-CherrygroveCity_Text_MysticWaterGuyAfter,"Back to fishing for me, then.$",,,
-CherrygroveCity_Text_MysticWaterGuyBefore,"A Pokémon I caught had an\nitem.\pI think it's MYSTIC WATER.\pI don't need it, so do you\nwant it?$",,,
-CherrygroveCity_Text_YoungsterNoPokedex,Mr. Pokémon's house is still\nfarther up ahead.$,,,
-CherrygroveCity_Text_YoungsterHavePokedex,I battled the trainers on the\nroad.\pMy Pokémon lost. They're a\nmess! I must take them to a\lPokémon CENTER.$,,,
-CherrygroveCity_Text_TeacherHaveMapCard,"When you're with Pokémon,\ngoing anywhere is fun.$",,,
-CherryGroveCity_Text_Corsola,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Corsola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Corsola! La!$,,,
-CherryGroveCity_Text_Staryu,{TEXT_COLORS RED LIGHT_RED WHITE}Staryu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yuuuuuuuu.$,,,
-CherryGroveCity_Text_Krabby,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Krabby:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} KOOOOKEEE!$,,,
-CherrygroveCity_Text_CitySign,"Cherrygrove City\pThe City of Cute, Fragrant\nFlowers$",,,
+CherrygroveCity_Text_MysticWaterGuyAfter,"Back to fishing for me, then.$","Pues nada, vuelvo a pescar.$",,SE
+CherrygroveCity_Text_MysticWaterGuyBefore,"A Pokémon I caught had an\nitem.\pI think it's MYSTIC WATER.\pI don't need it, so do you\nwant it?$","Un Pokémon que capturé llevaba un\nobjeto.\pCreo que es AGUA MÍSTICA.\pNo la necesito, ¿la quieres?$",,SE
+CherrygroveCity_Text_YoungsterNoPokedex,Mr. Pokémon's house is still\nfarther up ahead.$,La casa del Sr. Pokémon está\nmás adelante.$,,SE
+CherrygroveCity_Text_YoungsterHavePokedex,I battled the trainers on the\nroad.\pMy Pokémon lost. They're a\nmess! I must take them to a\lPokémon CENTER.$,He luchado con los Entrenadores del\ncamino.\pMis Pokémon han perdido. ¡Están hechos\nun desastre! Tengo que llevarlos a un\lCENTRO Pokémon.$,,SE
+CherrygroveCity_Text_TeacherHaveMapCard,"When you're with Pokémon,\ngoing anywhere is fun.$","Con los Pokémon, ir a cualquier sitio\nes divertido.$",,SE
+CherryGroveCity_Text_Corsola,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Corsola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Corsola! La!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Corsola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Corsola! ¡La!$,,SE
+CherryGroveCity_Text_Staryu,{TEXT_COLORS RED LIGHT_RED WHITE}Staryu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yuuuuuuuu.$,{TEXT_COLORS RED LIGHT_RED WHITE}Staryu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yuuuuuuuu.$,,SE
+CherryGroveCity_Text_Krabby,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Krabby:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} KOOOOKEEE!$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Krabby:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡KOOOOKEEE!$,,SE
+CherrygroveCity_Text_CitySign,"Cherrygrove City\pThe City of Cute, Fragrant\nFlowers$",Ciudad Cerezo\pLa ciudad de las flores bonitas\ny fragantes$,,SE

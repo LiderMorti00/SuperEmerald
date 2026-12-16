@@ -1,15 +1,15 @@
 key,en,es,status,notes
-CianwoodGym_Text_ChuckIntro1,"WAHAHAH!\pSo you've come this far!\pLet me tell you, I'm tough!\pMy Pokémon will crush stones and\nshatter bones!\pWatch this!$",,,
-CianwoodGym_Text_BlackbeltNobAfter,I lost! I'm speechless!$,,,
-CianwoodGym_Text_BlackbeltNobSeen,Words are useless.\nLet your fists do the talking!$,,,
-CianwoodGym_Text_BlackbeltYoshiAfter,You seem to have a strong bond\nwith your Pokémon too!$,,,
-CianwoodGym_Text_BlackbeltYoshiBeaten,This isn't real!$,,,
-CianwoodGym_Text_BlackbeltYoshiSeen,My Pokémon and I are bound togeth-\ner by friendship.\pOur bond will never be broken!$,,,
-CianwoodGym_Text_BlackbeltLaoAfter,Fighting Pokémon are afraid of\npsychics…$,,,
-CianwoodGym_Text_BlackbeltLaoBeaten,That's shocking!$,,,
-CianwoodGym_Text_BlackbeltLaoSeen,We martial artists fear nothing!$,,,
-CianwoodGym_Text_BlackbeltLungAfter,My Pokémon lost…\nMy… my pride is shattered…$,,,
-CianwoodGym_Text_BlackbeltLungBeaten,I got shattered!$,,,
-CianwoodGym_Text_BlackbeltLungSeen,My raging fists will shatter your\nPokémon!$,,,
-CianwoodGym_Text_GymStatue,Cianwood City POKéMON GYM\pChuck's Certified Trainers:\nGold$,,,
-CianwoodGym_Text_GymStatueCertified,"Cianwood City POKéMON GYM\pChuck's Certified Trainers:\nGold, {PLAYER}$",,,
+CianwoodGym_Text_ChuckIntro1,"WAHAHAH!\pSo you've come this far!\pLet me tell you, I'm tough!\pMy Pokémon will crush stones and\nshatter bones!\pWatch this!$",¡JUAJAJAJA!\p¡Así que has llegado hasta aquí!\p¡Te diré una cosa: soy duro!\p¡Mis Pokémon machacan piedras y\nrompen huesos!\p¡Mira esto!$,,SE
+CianwoodGym_Text_BlackbeltNobAfter,I lost! I'm speechless!$,¡He perdido! ¡Me he quedado sin\npalabras!$,,SE
+CianwoodGym_Text_BlackbeltNobSeen,Words are useless.\nLet your fists do the talking!$,Las palabras no sirven.\n¡Que hablen los puños!$,,SE
+CianwoodGym_Text_BlackbeltYoshiAfter,You seem to have a strong bond\nwith your Pokémon too!$,¡Tú también pareces tener un vínculo\nfuerte con tus Pokémon!$,,SE
+CianwoodGym_Text_BlackbeltYoshiBeaten,This isn't real!$,¡Esto no puede ser real!$,,SE
+CianwoodGym_Text_BlackbeltYoshiSeen,My Pokémon and I are bound togeth-\ner by friendship.\pOur bond will never be broken!$,Mis Pokémon y yo estamos unidos por\nla amistad.\p¡Nuestro vínculo nunca se romperá!$,,SE
+CianwoodGym_Text_BlackbeltLaoAfter,Fighting Pokémon are afraid of\npsychics…$,Los Pokémon de lucha temen a los\npsíquicos…$,,SE
+CianwoodGym_Text_BlackbeltLaoBeaten,That's shocking!$,¡Qué fuerte!$,,SE
+CianwoodGym_Text_BlackbeltLaoSeen,We martial artists fear nothing!$,¡Los artistas marciales no tememos\na nada!$,,SE
+CianwoodGym_Text_BlackbeltLungAfter,My Pokémon lost…\nMy… my pride is shattered…$,Mis Pokémon han perdido…\nMi… mi orgullo está hecho añicos…$,,SE
+CianwoodGym_Text_BlackbeltLungBeaten,I got shattered!$,¡Me han hecho añicos!$,,SE
+CianwoodGym_Text_BlackbeltLungSeen,My raging fists will shatter your\nPokémon!$,¡Mis puños furiosos harán añicos\na tus Pokémon!$,,SE
+CianwoodGym_Text_GymStatue,Cianwood City POKéMON GYM\pChuck's Certified Trainers:\nGold$,GIMNASIO POKéMON DE CIUDAD ORQUÍDEA\pEntrenadores certificados por Aníbal:\nGold$,,SE
+CianwoodGym_Text_GymStatueCertified,"Cianwood City POKéMON GYM\pChuck's Certified Trainers:\nGold, {PLAYER}$","GIMNASIO POKéMON DE CIUDAD ORQUÍDEA\pEntrenadores certificados por Aníbal:\nGold, {PLAYER}$",,SE

@@ -1,13 +1,13 @@
 key,en,es,status,notes
-BlackthornYoungsterText,Dragon masters all come from the city\nof Blackthorn.$,,,
-BlackthornCity_Text_ClairUnbeaten,Clair is the gym leader here.\pI've never heard of her losing to\nanyone other than Lance.$,,,
-BlackthornCity_Text_ClairIsBeaten,You defeated Clair?\pThat's amazing!\pI've never heard of her losing to\nanyone other than Lance.$,,,
-BlackthornCity_MeetSantosText,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Santos:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …\pI'm Santos of the weekday family.\pTake a guess.$,,,
-BlackthornCooltrainerF2Text,"Wow, you came through the Ice Path?\pYou must be a real hotshot trainer!$",,,
-BlackthornCooltrainerF1Text,Are you going to make your Pokémon\nremember some moves?$,,,
-BlackBeltText_VoicesInMyHead,Arooo! Voices in my head!\pHuh? I'm listening to my radio!$,,,
-BlackthornGrampsGrantsEntryText,"If Clair allows it, her grand-\nfather--our MASTER--will also.\pYou may enter.$",,,
-BlackthornCity_Text_DragonDenSign,Dragon's Den AHEAD$,,,
-BlackthornGymSignText,Blackthorn City POKéMON GYM\nLeader: Clair\pThe Blessed User of Dragon POKéMON$,,,
-BlackthornCity_Text_MoveDeletersHouseSign,MOVE BROS' HOUSE$,,,
-BlackthornCitySignText,Blackthorn City\pA Quiet Mountain Retreat$,,,
+BlackthornYoungsterText,Dragon masters all come from the city\nof Blackthorn.$,Todos los maestros dragón vienen\nde Ciudad Endrino.$,,SE
+BlackthornCity_Text_ClairUnbeaten,Clair is the gym leader here.\pI've never heard of her losing to\nanyone other than Lance.$,Débora es la Líder del Gimnasio.\pNunca he oído que haya perdido contra\nnadie que no sea Lance.$,,SE
+BlackthornCity_Text_ClairIsBeaten,You defeated Clair?\pThat's amazing!\pI've never heard of her losing to\nanyone other than Lance.$,¿Has vencido a Débora?\p¡Es increíble!\pNunca había oído que perdiera contra\nnadie que no fuera Lance.$,,SE
+BlackthornCity_MeetSantosText,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Santos:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …\pI'm Santos of the weekday family.\pTake a guess.$,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Santos:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …\pSoy Santos, de la familia de los días\nde la semana.\pAdivina.$",,SE
+BlackthornCooltrainerF2Text,"Wow, you came through the Ice Path?\pYou must be a real hotshot trainer!$",¡Hala! ¿Has venido por la Ruta Helada?\p¡Debes de entrenar muy bien!$,,SE
+BlackthornCooltrainerF1Text,Are you going to make your Pokémon\nremember some moves?$,¿Vas a hacer que tus Pokémon recuerden\nalgún movimiento?$,,SE
+BlackBeltText_VoicesInMyHead,Arooo! Voices in my head!\pHuh? I'm listening to my radio!$,¡Auuu! ¡Voces en mi cabeza!\p¿Eh? ¡Si es mi radio!$,,SE
+BlackthornGrampsGrantsEntryText,"If Clair allows it, her grand-\nfather--our MASTER--will also.\pYou may enter.$","Si Débora lo permite, su abuelo,\nnuestro MAESTRO, también lo hará.\pPuedes entrar.$",,SE
+BlackthornCity_Text_DragonDenSign,Dragon's Den AHEAD$,Guarida Dragón ADELANTE$,,SE
+BlackthornGymSignText,Blackthorn City POKéMON GYM\nLeader: Clair\pThe Blessed User of Dragon POKéMON$,GIMNASIO POKéMON DE CIUDAD ENDRINO\nLíder: Débora\pLa bendita usuaria de Pokémon DRAGÓN$,,SE
+BlackthornCity_Text_MoveDeletersHouseSign,MOVE BROS' HOUSE$,CASA DE LOS HERMANOS MOVIMIENTO$,,SE
+BlackthornCitySignText,Blackthorn City\pA Quiet Mountain Retreat$,Ciudad Endrino\pUn tranquilo retiro de montaña$,,SE

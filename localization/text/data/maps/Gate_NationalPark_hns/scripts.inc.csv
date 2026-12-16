@@ -1,11 +1,11 @@
 key,en,es,status,notes
-Route35NationalParkGate_Text_OfficerAskToParticipate,"Hello trainer! The Bug-Catching\nContest is on today.\pThe rules are simple.\pUsing one of your Pokémon, catch a\nbug Pokémon to be judged.\pWould you like to give it a try?$",,,
-Route35NationalParkGate_Text_OfficerGiveSportBalls,Any EXP your Pokémon gains during\nthe contest will be reverted when\lyou leave.\pHere are the SPORT BALLS for the\nContest.$,,,
-Route35NationalParkGate_Text_ReceivedSportBalls,{PLAYER} received SPORT BALLS.$,,,
-Route35NationalParkGate_Text_OfficerExplainRules,"The person who gets the strongest\nbug Pokémon is the winner.\pIf you run out of SPORT BALLS,\nyou're done.\pYou can catch up to 5 Pokémon. The\nlast one caught will be the only\lone kept and placed in the contest.\pGo out and catch the strongest bug\nPokémon you can find!$",,,
-Route35NationalParkGate_Text_OfficerAskToUseFirstMon,"If you have more than one Pokémon,\nyou'll have to use the\lfirst Pokémon in your party.\pIs that OK with you?$",,,
-Route35NationalParkGate_Text_OfficerHoldYourMon,"Fine, we'll hold your other Pokémon\nwhile you compete.$",,,
-Route35NationalParkGate_Text_MonLeftWithHelper,{PLAYER}'s Pokémon were left with the\ncontest HELPER.$,,,
+Route35NationalParkGate_Text_OfficerAskToParticipate,"Hello trainer! The Bug-Catching\nContest is on today.\pThe rules are simple.\pUsing one of your Pokémon, catch a\nbug Pokémon to be judged.\pWould you like to give it a try?$","¡Hola! Hoy se celebra el Concurso de\nCaptura de Bichos.\pLas reglas son sencillas.\pCon uno de tus Pokémon, captura un\nPokémon bicho para que lo evalúen.\p¿Quieres probar?$",,SE
+Route35NationalParkGate_Text_OfficerGiveSportBalls,Any EXP your Pokémon gains during\nthe contest will be reverted when\lyou leave.\pHere are the SPORT BALLS for the\nContest.$,La EXP que ganen tus Pokémon durante\nel concurso se perderá al salir.\pAquí tienes las BALL COMPETICIÓN\npara el concurso.$,,SE
+Route35NationalParkGate_Text_ReceivedSportBalls,{PLAYER} received SPORT BALLS.$,{PLAYER} recibió BALL COMPETICIÓN.$,,SE
+Route35NationalParkGate_Text_OfficerExplainRules,"The person who gets the strongest\nbug Pokémon is the winner.\pIf you run out of SPORT BALLS,\nyou're done.\pYou can catch up to 5 Pokémon. The\nlast one caught will be the only\lone kept and placed in the contest.\pGo out and catch the strongest bug\nPokémon you can find!$","Gana quien consiga el Pokémon bicho\nmás fuerte.\pSi te quedas sin BALL COMPETICIÓN,\nse acabó.\pPuedes capturar hasta 5 Pokémon. Solo\nte quedarás con el último que captures,\ly será el que participe.\p¡Sal a capturar el Pokémon bicho más\nfuerte que encuentres!$",,SE
+Route35NationalParkGate_Text_OfficerAskToUseFirstMon,"If you have more than one Pokémon,\nyou'll have to use the\lfirst Pokémon in your party.\pIs that OK with you?$","Si tienes más de un Pokémon, tendrás\nque usar el primero de tu equipo.\p¿Te parece bien?$",,SE
+Route35NationalParkGate_Text_OfficerHoldYourMon,"Fine, we'll hold your other Pokémon\nwhile you compete.$","Bien, te guardaremos el resto de\nPokémon mientras compites.$",,SE
+Route35NationalParkGate_Text_MonLeftWithHelper,{PLAYER}'s Pokémon were left with the\ncontest HELPER.$,Los Pokémon de {PLAYER} se quedaron\ncon el AYUDANTE del concurso.$,,SE
 Route35NationalParkGate_Text_ChooseMonAndComeBack,"Please choose the Pokémon to be used\nin the Contest, then come see me.$",,,
 Route35NationalParkGate_Text_TakePartInFuture,OK. We hope you'll take part in the\nfuture.$,,,
 Route35NationalParkGate_Text_FirstMonCantBattle,"Uh-oh… The first Pokémon in your\nparty can't battle.\pPlease switch it with the Pokémon\nyou want to use, then come see me.$",,,

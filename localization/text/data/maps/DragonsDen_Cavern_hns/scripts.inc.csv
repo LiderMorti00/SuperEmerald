@@ -1,13 +1,13 @@
 key,en,es,status,notes
-DragonsDen_Cavern_Text_CooltrainermDarinAfter,The SHRINE ahead is home to the\nMASTER of our dragon-user clan.\pYou're not allowed to just go in!$,,,
-DragonsDen_Cavern_Text_CooltrainermDarinBeaten,S-strong!$,,,
-DragonsDen_Cavern_Text_CooltrainermDarinSeen,You! How dare you enter\nuninvited!$,,,
-DragonsDen_Cavern_Text_TwinsLeaandPia2After,We'll tell on you.\pMASTER will be angry with you.$,,,
-DragonsDen_Cavern_Text_TwinsLeaandPia2Beaten,Meanie.$,,,
-DragonsDen_Cavern_Text_TwinsLeaandPia2Seen,Who are you?$,,,
-DragonsDen_Cavern_Text_TwinsLeaandPia1After,It was like having to battle\nLance.$,,,
-DragonsDen_Cavern_Text_TwinsLeaandPia1Beaten,Ouchies.$,,,
-DragonsDen_Cavern_Text_TwinsLeaandPia1Seen,It's a stranger we don't know.$,,,
-DragonsDen_Cavern_Text_CooltrainerfCaraAfter,"Soon I'm going to get permission\nfrom our MASTER to use dragons.\pWhen I do, I'm going to become an\nadmirable dragon trainer and gain\lour MASTER's approval.$",,,
-DragonsDen_Cavern_Text_CooltrainerfCaraBeaten,"Oh yikes, I lost!$",,,
-DragonsDen_Cavern_Text_CooltrainerfCaraSeen,You shouldn't be in here!$,,,
+DragonsDen_Cavern_Text_CooltrainermDarinAfter,The SHRINE ahead is home to the\nMASTER of our dragon-user clan.\pYou're not allowed to just go in!$,El SANTUARIO de más adelante es el\nhogar del MAESTRO de nuestro clan.\p¡No puedes entrar sin más!$,,SE
+DragonsDen_Cavern_Text_CooltrainermDarinBeaten,S-strong!$,¡Q-qué fuerte!$,,SE
+DragonsDen_Cavern_Text_CooltrainermDarinSeen,You! How dare you enter\nuninvited!$,¡Tú! ¿Cómo te atreves a entrar sin\ninvitación?$,,SE
+DragonsDen_Cavern_Text_TwinsLeaandPia2After,We'll tell on you.\pMASTER will be angry with you.$,Te vamos a chivar.\pEl MAESTRO se enfadará contigo.$,,SE
+DragonsDen_Cavern_Text_TwinsLeaandPia2Beaten,Meanie.$,Malvado.$,,SE
+DragonsDen_Cavern_Text_TwinsLeaandPia2Seen,Who are you?$,¿Quién eres?$,,SE
+DragonsDen_Cavern_Text_TwinsLeaandPia1After,It was like having to battle\nLance.$,Ha sido como luchar contra Lance.$,,SE
+DragonsDen_Cavern_Text_TwinsLeaandPia1Beaten,Ouchies.$,Ayayay.$,,SE
+DragonsDen_Cavern_Text_TwinsLeaandPia1Seen,It's a stranger we don't know.$,Es una persona extraña que no\nconocemos.$,,SE
+DragonsDen_Cavern_Text_CooltrainerfCaraAfter,"Soon I'm going to get permission\nfrom our MASTER to use dragons.\pWhen I do, I'm going to become an\nadmirable dragon trainer and gain\lour MASTER's approval.$","Pronto conseguiré el permiso del\nMAESTRO para usar dragones.\pCuando lo tenga, seré un domadragones\nadmirable y me ganaré la aprobación\ldel MAESTRO.$",,SE
+DragonsDen_Cavern_Text_CooltrainerfCaraBeaten,"Oh yikes, I lost!$","¡Ay, madre, he perdido!$",,SE
+DragonsDen_Cavern_Text_CooltrainerfCaraSeen,You shouldn't be in here!$,¡No deberías estar aquí!$,,SE

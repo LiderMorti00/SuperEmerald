@@ -1,17 +1,17 @@
 key,en,es,status,notes
-EcruteakCity_Text_Lass1,I'm going to practice at the DANCE\nTHEATER. Care to join me?$,,,
-EcruteakCity_Text_Gramps2,Have you seen the Kimono Girls dance?\pWatch their feet when the music slows.\nAll five turn as one!$,,,
-EcruteakCity_Text_Gramps1,Ecruteak used to have two towers:\nOne each in the east and west.$,,,
-EcruteakCity_Text_Gramps3,In the distant past…\pThis tower burned in a fire. Three\nnameless Pokémon perished in it.\pA rainbow-colored Pokémon descended\nfrom the sky and resurrected them…\pIt's a legend that has been passed\ndown by Ecruteak Gym leaders.\pMe?\pI was a trainer way back when.\nHohoho!$,,,
-EcruteakCity_Text_Fisher,I heard a rumor about Olivine\nLIGHTHOUSE.\pThe Pokémon that serves as the\nbeacon fell ill. Sounds like they\lare in trouble.$,,,
-EcruteakCity_Text_Fisher_JasmineReturned,The Pokémon at Olivine Lighthouse\nhas been cured.\pBoats can safely sail out to sea at\nnight again.$,,,
-EcruteakCity_Text_Lass2,The tower that used to be here…\pMy grandma told me it used to be\nmuch taller.\pI hear there are ghosts in it now.$,,,
-EcruteakCity_Text_Lass2_ReleasedBeasts,Three big Pokémon ran off in different\ndirections. What were they?$,,,
-EcruteakCity_Text_Vulpix,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vulpix:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vullll Pix!$,,,
-EcruteakCity_Text_Eevee,{TEXT_COLORS RED LIGHT_RED WHITE}Eevee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Veee!$,,,
-EcruteakCity_Text_Youngster,My grandpa saw a red Gyarados at the\nLake of Rage. Imagine seeing that!$,,,
-EcruteakCity_Text_GymSign,Ecruteak City POKéMON GYM\nLeader: Morty\pThe Mystic Seer of the Future$,,,
-EcruteakCity_Text_DanceTheaterSign,Ecruteak DANCE THEATER$,,,
-EcruteakCity_Text_OfficeSign,Barrier Station to Tin Tower\pNo Trespassing by the Unworthy.$,,,
-EcruteakCity_Text_BurnedTowerSign,"Burned Tower\pIt was destroyed by a mysterious\nfire.\pPlease stay away, as it is unsafe.$",,,
-EcruteakCity_Text_Sign,Ecruteak City\nA Historical City\pWhere the Past Meets the PRESENT$,,,
+EcruteakCity_Text_Lass1,I'm going to practice at the DANCE\nTHEATER. Care to join me?$,Voy a practicar al TEATRO DE DANZA.\n¿Te vienes?$,,SE
+EcruteakCity_Text_Gramps2,Have you seen the Kimono Girls dance?\pWatch their feet when the music slows.\nAll five turn as one!$,¿Has visto bailar a las Chicas Kimono?\pFíjate en sus pies cuando la música se\nralentiza. ¡Las cinco giran a la vez!$,,SE
+EcruteakCity_Text_Gramps1,Ecruteak used to have two towers:\nOne each in the east and west.$,Antes Ciudad Iris tenía dos torres:\nuna en el este y otra en el oeste.$,,SE
+EcruteakCity_Text_Gramps3,In the distant past…\pThis tower burned in a fire. Three\nnameless Pokémon perished in it.\pA rainbow-colored Pokémon descended\nfrom the sky and resurrected them…\pIt's a legend that has been passed\ndown by Ecruteak Gym leaders.\pMe?\pI was a trainer way back when.\nHohoho!$,"En un pasado remoto…\pEsta torre ardió en un incendio. Tres\nPokémon sin nombre murieron en él.\pUn Pokémon de los colores del arcoíris\ndescendió del cielo y los resucitó…\pEs una leyenda que han transmitido\nlos Líderes del Gimnasio de Ciudad Iris.\p¿Yo?\pYo entrenaba Pokémon hace muchos\naños. ¡Jo, jo, jo!$",,SE
+EcruteakCity_Text_Fisher,I heard a rumor about Olivine\nLIGHTHOUSE.\pThe Pokémon that serves as the\nbeacon fell ill. Sounds like they\lare in trouble.$,He oído un rumor sobre el FARO de Olivo.\pEl Pokémon que hace de faro se ha\npuesto enfermo. Parece que están en\lapuros.$,,SE
+EcruteakCity_Text_Fisher_JasmineReturned,The Pokémon at Olivine Lighthouse\nhas been cured.\pBoats can safely sail out to sea at\nnight again.$,El Pokémon del Faro de Olivo se ha\ncurado.\pLos barcos ya pueden volver a salir\nal mar de noche sin peligro.$,,SE
+EcruteakCity_Text_Lass2,The tower that used to be here…\pMy grandma told me it used to be\nmuch taller.\pI hear there are ghosts in it now.$,La torre que había aquí…\pMi abuela me contó que antes era\nmucho más alta.\pDicen que ahora hay fantasmas dentro.$,,SE
+EcruteakCity_Text_Lass2_ReleasedBeasts,Three big Pokémon ran off in different\ndirections. What were they?$,Tres Pokémon grandes salieron\ncorriendo en distintas direcciones.\l¿Qué serían?$,,SE
+EcruteakCity_Text_Vulpix,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vulpix:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vullll Pix!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vulpix:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vullll Pix!$,,SE
+EcruteakCity_Text_Eevee,{TEXT_COLORS RED LIGHT_RED WHITE}Eevee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Veee!$,{TEXT_COLORS RED LIGHT_RED WHITE}Eevee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Veee!$,,SE
+EcruteakCity_Text_Youngster,My grandpa saw a red Gyarados at the\nLake of Rage. Imagine seeing that!$,Mi abuelo vio un Gyarados rojo en el\nLago de la Furia. ¡Imagínate!$,,SE
+EcruteakCity_Text_GymSign,Ecruteak City POKéMON GYM\nLeader: Morty\pThe Mystic Seer of the Future$,GIMNASIO POKéMON DE CIUDAD IRIS\nLíder: Morti\pEl místico vidente del futuro$,,SE
+EcruteakCity_Text_DanceTheaterSign,Ecruteak DANCE THEATER$,TEATRO DE DANZA de Ciudad Iris$,,SE
+EcruteakCity_Text_OfficeSign,Barrier Station to Tin Tower\pNo Trespassing by the Unworthy.$,Puesto de control de la Torre Hojalata\pProhibido el paso a quien no sea digno.$,,SE
+EcruteakCity_Text_BurnedTowerSign,"Burned Tower\pIt was destroyed by a mysterious\nfire.\pPlease stay away, as it is unsafe.$","Torre Quemada\pFue destruida por un misterioso\nincendio.\pNo te acerques, es peligrosa.$",,SE
+EcruteakCity_Text_Sign,Ecruteak City\nA Historical City\pWhere the Past Meets the PRESENT$,Ciudad Iris\nUna ciudad histórica\pDonde el pasado se une al PRESENTE$,,SE

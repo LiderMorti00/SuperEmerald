@@ -1,9 +1,9 @@
 key,en,es,status,notes
-CianwoodCity_Text_PokefanM,Boulders to the north of town can\nbe crushed.\pThey may be hiding something.\pYour Pokémon could use ROCK SMASH\nto break them.$,,,
-CianwoodCity_Text_Youngster,"If you use FLY, you can get back\nto Olivine instantly.$",,,
-CianwoodCity_Text_Lass,"Chuck, the gym leader, spars with\nhis fighting Pokémon.$",,,
-CianwoodCity_Text_ChucksWifeEasierToFly,You crossed the sea to get here?\pThat must have been hard.\pIt would be much easier if your\nPokémon knew how to FLY…$,,,
-CianwoodCity_Text_Sign,Cianwood City\pA Port Surrounded by Rough Seas$,,,
-CianwoodCity_Text_PharmacySign,500 Years of Tradition\pCianwood City PHARMACY\pWe Await Your Medicinal Queries$,,,
-CianwoodCity_Text_GymSign,Cianwood City POKéMON GYM\pLeader: Chuck\pHis Roaring Fists Do the Talking$,,,
-CianwoodCity_Text_Safari,CLIFF EDGE CAVE\nRoad to the Safari Zone.$,,,
+CianwoodCity_Text_PokefanM,Boulders to the north of town can\nbe crushed.\pThey may be hiding something.\pYour Pokémon could use ROCK SMASH\nto break them.$,Las rocas al norte del pueblo se\npueden romper.\pPuede que escondan algo.\pTu Pokémon podría usar GOLPE ROCA\npara romperlas.$,,SE
+CianwoodCity_Text_Youngster,"If you use FLY, you can get back\nto Olivine instantly.$","Si usas VUELO, puedes volver a Olivo\nal instante.$",,SE
+CianwoodCity_Text_Lass,"Chuck, the gym leader, spars with\nhis fighting Pokémon.$","Aníbal, el Líder del Gimnasio, entrena\ncon sus Pokémon de lucha.$",,SE
+CianwoodCity_Text_ChucksWifeEasierToFly,You crossed the sea to get here?\pThat must have been hard.\pIt would be much easier if your\nPokémon knew how to FLY…$,¿Has cruzado el mar para llegar aquí?\pDebe de haber sido duro.\pSería mucho más fácil si tu Pokémon\nsupiera usar VUELO…$,,SE
+CianwoodCity_Text_Sign,Cianwood City\pA Port Surrounded by Rough Seas$,Ciudad Orquídea\pUn puerto rodeado de mares bravos$,,SE
+CianwoodCity_Text_PharmacySign,500 Years of Tradition\pCianwood City PHARMACY\pWe Await Your Medicinal Queries$,500 años de tradición\pFARMACIA de Ciudad Orquídea\pAtendemos sus consultas medicinales$,,SE
+CianwoodCity_Text_GymSign,Cianwood City POKéMON GYM\pLeader: Chuck\pHis Roaring Fists Do the Talking$,GIMNASIO POKéMON DE CIUDAD ORQUÍDEA\pLíder: Aníbal\pSus puños rugientes hablan por él$,,SE
+CianwoodCity_Text_Safari,CLIFF EDGE CAVE\nRoad to the Safari Zone.$,CUEVA ACANTILADO\nCamino a la Zona Safari.$,,SE

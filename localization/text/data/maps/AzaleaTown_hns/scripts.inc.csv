@@ -1,12 +1,12 @@
 key,en,es,status,notes
-AzaleaTown_Text_GrampsBefore,The Slowpoke have disappeared\nfrom town…\pI heard their TAILS are being\nsold somewhere.$,,,
-AzaleaTown_Text_GrampsAfter,"The Slowpoke have returned.\pKnowing them, they could've just\nbeen goofing off somewhere.$",,,
-AzaleaTown_Text_Youngster,Cut through Azalea and you'll be\nin Ilex Forest.\pBut these skinny trees make it\nimpossible to get through.\pThe CHARCOAL MAN's Pokémon\ncan CUT down trees.$,,,
-AzaleaTown_Text_Teacher,Did you come to get Kurt to make\nsome BALLS?\pA lot of people do just that.$,,,
-AzaleaTown_Text_Slowpoke1,Slowpoke:……….\p……………YAWN?$,,,
-AzaleaTown_Text_GymSign,Azalea Town\nPOKéMON GYM\pLeader: Bugsy\pThe Walking Bug POKéMON\nEncyclopedia$,,,
-AzaleaTown_Text_KurtsHouseSign,Kurt's HOUSE$,,,
-AzaleaTown_Text_IlexForestSign,Ilex Forest\pEnter through the gate.$,,,
-AzaleaTown_Text_CharcoalKilnSign,CHARCOAL KILN$,,,
-AzaleaTown_Text_SlowpokeWellSign,Slowpoke Well\pAlso known as the RAINMAKER WELL.\pLocals believe that a Slowpoke's\nyawn summons rain.\pRecords show that a Slowpoke's\nyawn ended a drought 400 years ago.$,,,
-AzaleaTown_Text_Sign,Azalea Town\nWhere People and POKéMON Live in\lHappy Harmony.$,,,
+AzaleaTown_Text_GrampsBefore,The Slowpoke have disappeared\nfrom town…\pI heard their TAILS are being\nsold somewhere.$,Los Slowpoke han desaparecido del\npueblo…\pDicen que alguien vende sus COLAS\nen algún sitio.$,,SE
+AzaleaTown_Text_GrampsAfter,"The Slowpoke have returned.\pKnowing them, they could've just\nbeen goofing off somewhere.$","Los Slowpoke han vuelto.\pConociéndolos, puede que solo\nestuvieran holgazaneando por ahí.$",,SE
+AzaleaTown_Text_Youngster,Cut through Azalea and you'll be\nin Ilex Forest.\pBut these skinny trees make it\nimpossible to get through.\pThe CHARCOAL MAN's Pokémon\ncan CUT down trees.$,"Si atraviesas Azalea, llegarás al\nEncinar.\pPero estos árboles tan finos no\ndejan pasar.\pEl Pokémon del CARBONERO puede usar\nCORTE para talar árboles.$",,SE
+AzaleaTown_Text_Teacher,Did you come to get Kurt to make\nsome BALLS?\pA lot of people do just that.$,¿Has venido a que Cruz te haga\nalguna BALL?\pMucha gente viene justo para eso.$,,SE
+AzaleaTown_Text_Slowpoke1,Slowpoke:……….\p……………YAWN?$,Slowpoke:……….\p……………¿BOSTEZO?$,,SE
+AzaleaTown_Text_GymSign,Azalea Town\nPOKéMON GYM\pLeader: Bugsy\pThe Walking Bug POKéMON\nEncyclopedia$,Pueblo Azalea\nGIMNASIO POKéMON\pLíder: Antón\pLa enciclopedia andante de los\nPokémon BICHO$,,SE
+AzaleaTown_Text_KurtsHouseSign,Kurt's HOUSE$,CASA DE Cruz$,,SE
+AzaleaTown_Text_IlexForestSign,Ilex Forest\pEnter through the gate.$,Encinar\pEntrada por la caseta.$,,SE
+AzaleaTown_Text_CharcoalKilnSign,CHARCOAL KILN$,CARBONERÍA$,,SE
+AzaleaTown_Text_SlowpokeWellSign,Slowpoke Well\pAlso known as the RAINMAKER WELL.\pLocals believe that a Slowpoke's\nyawn summons rain.\pRecords show that a Slowpoke's\nyawn ended a drought 400 years ago.$,"Pozo Slowpoke\pTambién llamado POZO DE LA LLUVIA.\pLos lugareños creen que el bostezo de\nun Slowpoke atrae la lluvia.\pSegún los registros, un bostezo de\nSlowpoke acabó con una sequía hace\l400 años.$",,SE
+AzaleaTown_Text_Sign,Azalea Town\nWhere People and POKéMON Live in\lHappy Harmony.$,Pueblo Azalea\nDonde personas y POKéMON viven\len feliz armonía.$,,SE

@@ -1,21 +1,21 @@
 key,en,es,status,notes
-BlackthornGym_Text_CooltrainermMikeAfterBattleText,I know my short-comings now.\pThanks for showing me!$,,,
-BlackthornGym_Text_CooltrainermMikeBeatenText,That's odd.$,,,
-BlackthornGym_Text_CooltrainermMikeSeenText,My chance of losing? Not even one\npercent!$,,,
-BlackthornGym_Text_CooltrainermPaulAfterBattleText,"You know Lance, Clair's cousin?\nDon't think that gets you any\lspecial treatment here!$",,,
-BlackthornGym_Text_CooltrainermPaulBeatenText,My dragon Pokémon lost?$,,,
-BlackthornGym_Text_CooltrainermPaulSeenText,Your first battle against dragons?\pI'll show you how tough they are!$,,,
-BlackthornGym_Text_CooltrainerfLolaAfterBattleText,Dragons are weak against DRAGON-\ntype moves.$,,,
-BlackthornGym_Text_CooltrainerfLolaBeatenText,Way to go!$,,,
-BlackthornGym_Text_CooltrainerfLolaSeenText,"Dragons are sacred Pokémon.\pThey are full of life energy.\pIf you're not serious, you won't\nbe able to beat them.$",,,
-BlackthornGym_Text_ClairIntroText,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clair:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I am Clair.\pThe world's best dragon master.\pI can hold my own against even the\nPokémon League's Elite Four.\pDo you still want to take me on?\p…Fine. Let's do it!\pAs a gym leader, I will use my full\npower against any opponent!$",,,
-BlackthornGym_Text_GuideText,"Clair's dragons come from the sea,\nthe land, and the sky.\pICE moves work well on Garchomp,\nbut Kingdra can take the cold.\pTry a DRAGON or FAIRY move on it!$",,,
-BlackthornGym_Text_GuideWinText,Clair gave you the RISINGBADGE!\pSee that dragon on it? She doesn't\ngive those out lightly.$,,,
-BlackthornGym_Text_CooltrainerfFranAfterBattleText,Uh-oh… Clair is going to be mad…$,,,
-BlackthornGym_Text_CooltrainerfFranBeatenText,Awww… I lost…$,,,
-BlackthornGym_Text_CooltrainerfFranSeenText,I can't allow a nameless trainer\npast me!\pClair would be livid if I did!$,,,
-BlackthornGym_Text_CooltrainermCodyAfterBattleText,Members of our dragon-user clan\ncan use dragon Pokémon only after\lour MASTER allows it.$,,,
-BlackthornGym_Text_CooltrainermCodyBeatenText,Rats! If only I had a Dragonite!$,,,
-BlackthornGym_Text_CooltrainermCodySeenText,I just got access to use DRAGON-\ntype Pokémon!$,,,
-BlackthornGym_Text_GymStatue,Blackthorn City POKéMON GYM\pClair's Certified Trainers:\nGold$,,,
-BlackthornGym_Text_GymStatueCertified,"Blackthorn City POKéMON GYM\pClair's Certified Trainers:\nGold, {PLAYER}$",,,
+BlackthornGym_Text_CooltrainermMikeAfterBattleText,I know my short-comings now.\pThanks for showing me!$,Ahora conozco mis carencias.\p¡Gracias por enseñármelas!$,,SE
+BlackthornGym_Text_CooltrainermMikeBeatenText,That's odd.$,Qué raro.$,,SE
+BlackthornGym_Text_CooltrainermMikeSeenText,My chance of losing? Not even one\npercent!$,¿Mis posibilidades de perder?\n¡Ni un uno por ciento!$,,SE
+BlackthornGym_Text_CooltrainermPaulAfterBattleText,"You know Lance, Clair's cousin?\nDon't think that gets you any\lspecial treatment here!$","¿Conoces a Lance, el primo de Débora?\n¡No creas que eso te da ningún trato\lespecial aquí!$",,SE
+BlackthornGym_Text_CooltrainermPaulBeatenText,My dragon Pokémon lost?$,¿Mis Pokémon dragón han perdido?$,,SE
+BlackthornGym_Text_CooltrainermPaulSeenText,Your first battle against dragons?\pI'll show you how tough they are!$,¿Tu primer combate contra dragones?\p¡Te enseñaré lo duros que son!$,,SE
+BlackthornGym_Text_CooltrainerfLolaAfterBattleText,Dragons are weak against DRAGON-\ntype moves.$,Los dragones son débiles ante los\nmovimientos de tipo DRAGÓN.$,,SE
+BlackthornGym_Text_CooltrainerfLolaBeatenText,Way to go!$,¡Así se hace!$,,SE
+BlackthornGym_Text_CooltrainerfLolaSeenText,"Dragons are sacred Pokémon.\pThey are full of life energy.\pIf you're not serious, you won't\nbe able to beat them.$","Los dragones son Pokémon sagrados.\pEstán llenos de energía vital.\pSi no vas en serio, no podrás\nvencerlos.$",,SE
+BlackthornGym_Text_ClairIntroText,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clair:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I am Clair.\pThe world's best dragon master.\pI can hold my own against even the\nPokémon League's Elite Four.\pDo you still want to take me on?\p…Fine. Let's do it!\pAs a gym leader, I will use my full\npower against any opponent!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Débora:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Soy Débora.\pLa mejor maestra de dragones del mundo.\pPuedo plantar cara incluso al Alto\nMando de la Liga Pokémon.\p¿Todavía quieres enfrentarte a mí?\p…Muy bien. ¡Adelante!\pComo Líder de Gimnasio, ¡usaré todo mi\npoder contra cualquier rival!$",,SE
+BlackthornGym_Text_GuideText,"Clair's dragons come from the sea,\nthe land, and the sky.\pICE moves work well on Garchomp,\nbut Kingdra can take the cold.\pTry a DRAGON or FAIRY move on it!$","Los dragones de Débora vienen del mar,\nla tierra y el cielo.\pLos movimientos de HIELO van bien\ncontra Garchomp, pero Kingdra aguanta\lel frío.\p¡Prueba con un movimiento DRAGÓN\no HADA contra él!$",,SE
+BlackthornGym_Text_GuideWinText,Clair gave you the RISINGBADGE!\pSee that dragon on it? She doesn't\ngive those out lightly.$,¡Débora te ha dado la MEDALLA DRAGÓN!\p¿Ves el dragón que tiene? No las da\nasí como así.$,,SE
+BlackthornGym_Text_CooltrainerfFranAfterBattleText,Uh-oh… Clair is going to be mad…$,Vaya… Débora se va a enfadar…$,,SE
+BlackthornGym_Text_CooltrainerfFranBeatenText,Awww… I lost…$,Jo… He perdido…$,,SE
+BlackthornGym_Text_CooltrainerfFranSeenText,I can't allow a nameless trainer\npast me!\pClair would be livid if I did!$,¡No puedo dejar pasar a un Entrenador\ndesconocido!\p¡Débora se pondría furiosa!$,,SE
+BlackthornGym_Text_CooltrainermCodyAfterBattleText,Members of our dragon-user clan\ncan use dragon Pokémon only after\lour MASTER allows it.$,Los miembros de nuestro clan de\ndomadragones solo pueden usar Pokémon\ldragón cuando el MAESTRO lo permite.$,,SE
+BlackthornGym_Text_CooltrainermCodyBeatenText,Rats! If only I had a Dragonite!$,¡Rayos! ¡Si tuviera un Dragonite!$,,SE
+BlackthornGym_Text_CooltrainermCodySeenText,I just got access to use DRAGON-\ntype Pokémon!$,¡Acaban de permitirme usar Pokémon\nde tipo DRAGÓN!$,,SE
+BlackthornGym_Text_GymStatue,Blackthorn City POKéMON GYM\pClair's Certified Trainers:\nGold$,GIMNASIO POKéMON DE CIUDAD ENDRINO\pEntrenadores certificados por Débora:\nGold$,,SE
+BlackthornGym_Text_GymStatueCertified,"Blackthorn City POKéMON GYM\pClair's Certified Trainers:\nGold, {PLAYER}$","GIMNASIO POKéMON DE CIUDAD ENDRINO\pEntrenadores certificados por Débora:\nGold, {PLAYER}$",,SE

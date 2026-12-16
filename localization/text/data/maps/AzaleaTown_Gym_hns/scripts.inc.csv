@@ -1,20 +1,20 @@
 key,en,es,status,notes
-AzaleaTown_Gym_Text_GymGuide,"Bugsy can tell you all about bugs.\nAsk him about Scizor sometime!\pThat metal shell is tough, but a\nFIRE move can get through it.$",,,
-AzaleaTown_Gym_Text_GymGuideWin,"Well done! That was a great\nclash of talented young trainers.\pWith people like you, the\nfuture of Pokémon is bright!$",,,
-AzaleaTown_Gym_Text_BugsyIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bugsy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Bugsy!\pI never lose when it comes\nto bug Pokémon.\pMy research is going to make me the\nauthority on bug Pokémon!\pLet me demonstrate all I've\nlearned from my studies.$,,,
-AzaleaTown_Gym_Text_TwinsAmyMay1After,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're really strong!\pBut Bugsy's Scizor can strike\nbefore you even get to move!$,,,
-AzaleaTown_Gym_Text_TwinsAmyMay1Beaten,"{TEXT_COLORS RED LIGHT_RED WHITE}Amy & May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, double\ngoodness!$",,,
-AzaleaTown_Gym_Text_TwinsAmyMay1Seen,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! Are you challenging\nthe leader? No way!$,,,
-AzaleaTown_Gym_Text_TwinsAmyMay2After,{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Our bug Pokémon lost!\pWait till you see Bugsy's Pinsir.\nIt can even take on ROCK types!$,,,
-AzaleaTown_Gym_Text_TwinsAmyMay2Seen,{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You want to see the\nleader? Good luck!\pBugsy's Scizor is really fast!$,,,
-AzaleaTown_Gym_Text_BugCatcherBennyAfter,Pokémon become stronger\nif they evolve. Really!$,,,
-AzaleaTown_Gym_Text_BugCatcherBennyBeaten,Just evolving isn't enough!$,,,
-AzaleaTown_Gym_Text_BugCatcherBennySeen,Bug Pokémon evolve young. So they\nget stronger that much faster.$,,,
-AzaleaTown_Gym_Text_BugCatcherJoshAfter,I guess I should teach them\nbetter moves…$,,,
-AzaleaTown_Gym_Text_BugCatcherJoshBeaten,Urrgggh!$,,,
-AzaleaTown_Gym_Text_BugCatcherJoshSeen,You came all the way from Hoenn?\nThen I want to see how you battle!\pBut my grown-up Pokémon are\npretty tough too!$,,,
-AzaleaTown_Gym_Text_BugCatcherAlAfter,"They're so cool, but most girls\ndon't like bug Pokémon.\pI don't know why…$",,,
-AzaleaTown_Gym_Text_BugCatcherAlBeaten,You proved how tough you are…$,,,
-AzaleaTown_Gym_Text_BugCatcherAlSeen,Bug Pokémon are cool and tough!\nI'll prove it to you!$,,,
-AzaleaTown_Gym_Text_GymStatue,Azalea POKéMON GYM\pBugsy's Certified Trainers:\nGold$,,,
-AzaleaTown_Gym_Text_GymStatueCertified,"Azalea Town POKéMON GYM\pBugsy's Certified Trainers:\nGold, {PLAYER}$",,,
+AzaleaTown_Gym_Text_GymGuide,"Bugsy can tell you all about bugs.\nAsk him about Scizor sometime!\pThat metal shell is tough, but a\nFIRE move can get through it.$","Antón te lo puede contar todo sobre\nlos bichos. ¡Pregúntale por Scizor!\pEsa coraza metálica es dura, pero un\nmovimiento de FUEGO puede atravesarla.$",,SE
+AzaleaTown_Gym_Text_GymGuideWin,"Well done! That was a great\nclash of talented young trainers.\pWith people like you, the\nfuture of Pokémon is bright!$","¡Bien hecho! Ha sido un gran choque\nentre jóvenes con talento.\p¡Con gente como tú, el futuro de los\nPokémon es brillante!$",,SE
+AzaleaTown_Gym_Text_BugsyIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bugsy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Bugsy!\pI never lose when it comes\nto bug Pokémon.\pMy research is going to make me the\nauthority on bug Pokémon!\pLet me demonstrate all I've\nlearned from my studies.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Antón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Soy Antón!\pNunca pierdo cuando se trata\nde Pokémon bicho.\p¡Mi investigación me convertirá en la\nautoridad en Pokémon bicho!\pDéjame demostrarte todo lo que he\naprendido con mis estudios.$,,SE
+AzaleaTown_Gym_Text_TwinsAmyMay1After,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're really strong!\pBut Bugsy's Scizor can strike\nbefore you even get to move!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eres muy fuerte!\p¡Pero el Scizor de Antón puede golpear\nantes de que te muevas!$,,SE
+AzaleaTown_Gym_Text_TwinsAmyMay1Beaten,"{TEXT_COLORS RED LIGHT_RED WHITE}Amy & May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, double\ngoodness!$","{TEXT_COLORS RED LIGHT_RED WHITE}Amy y May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, doble\nsorpresa!$",,SE
+AzaleaTown_Gym_Text_TwinsAmyMay1Seen,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! Are you challenging\nthe leader? No way!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! ¿Vas a desafiar al Líder?\n¡Ni hablar!$,,SE
+AzaleaTown_Gym_Text_TwinsAmyMay2After,{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Our bug Pokémon lost!\pWait till you see Bugsy's Pinsir.\nIt can even take on ROCK types!$,{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Nuestros Pokémon bicho han perdido!\pYa verás el Pinsir de Antón.\n¡Puede incluso con los tipo ROCA!$,,SE
+AzaleaTown_Gym_Text_TwinsAmyMay2Seen,{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You want to see the\nleader? Good luck!\pBugsy's Scizor is really fast!$,{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Quieres ver al Líder?\n¡Buena suerte!\p¡El Scizor de Antón es rapidísimo!$,,SE
+AzaleaTown_Gym_Text_BugCatcherBennyAfter,Pokémon become stronger\nif they evolve. Really!$,Los Pokémon se hacen más fuertes\nsi evolucionan. ¡De verdad!$,,SE
+AzaleaTown_Gym_Text_BugCatcherBennyBeaten,Just evolving isn't enough!$,¡Con evolucionar no basta!$,,SE
+AzaleaTown_Gym_Text_BugCatcherBennySeen,Bug Pokémon evolve young. So they\nget stronger that much faster.$,Los Pokémon bicho evolucionan pronto.\nPor eso se hacen fuertes más rápido.$,,SE
+AzaleaTown_Gym_Text_BugCatcherJoshAfter,I guess I should teach them\nbetter moves…$,Creo que debería enseñarles\nmejores movimientos…$,,SE
+AzaleaTown_Gym_Text_BugCatcherJoshBeaten,Urrgggh!$,¡Grrrrr!$,,SE
+AzaleaTown_Gym_Text_BugCatcherJoshSeen,You came all the way from Hoenn?\nThen I want to see how you battle!\pBut my grown-up Pokémon are\npretty tough too!$,¿Has venido desde Hoenn?\n¡Entonces quiero ver cómo luchas!\p¡Pero mis Pokémon ya crecidos también\nson bastante duros!$,,SE
+AzaleaTown_Gym_Text_BugCatcherAlAfter,"They're so cool, but most girls\ndon't like bug Pokémon.\pI don't know why…$","Son muy chulos, pero a la mayoría de\nlas chicas no les gustan los bichos.\pNo sé por qué…$",,SE
+AzaleaTown_Gym_Text_BugCatcherAlBeaten,You proved how tough you are…$,Has demostrado lo fuerte que eres…$,,SE
+AzaleaTown_Gym_Text_BugCatcherAlSeen,Bug Pokémon are cool and tough!\nI'll prove it to you!$,¡Los Pokémon bicho son chulos y duros!\n¡Te lo demostraré!$,,SE
+AzaleaTown_Gym_Text_GymStatue,Azalea POKéMON GYM\pBugsy's Certified Trainers:\nGold$,GIMNASIO POKéMON DE AZALEA\pEntrenadores certificados por Antón:\nGold$,,SE
+AzaleaTown_Gym_Text_GymStatueCertified,"Azalea Town POKéMON GYM\pBugsy's Certified Trainers:\nGold, {PLAYER}$","GIMNASIO POKéMON DE PUEBLO AZALEA\pEntrenadores certificados por Antón:\nGold, {PLAYER}$",,SE

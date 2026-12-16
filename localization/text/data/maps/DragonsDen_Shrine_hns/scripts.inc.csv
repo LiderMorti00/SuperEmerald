@@ -1,4 +1,4 @@
 key,en,es,status,notes
-DragonsDen_Shrine_Text_ComeAgain,"Come again, if you so desire.$",,,
-DragonsDen_Shrine_Text_Elder2,"It's been quite some time since a\ntrainer has gained our MASTER's\lrare approval.\pIn fact, not since Master Lance.$",,,
-DragonsDen_Shrine_Text_Elder3,You know young Master Lance?\pHe looks so much like our MASTER\ndid in his youth.\pIt's in their blood.$,,,
+DragonsDen_Shrine_Text_ComeAgain,"Come again, if you so desire.$",Vuelve cuando lo desees.$,,SE
+DragonsDen_Shrine_Text_Elder2,"It's been quite some time since a\ntrainer has gained our MASTER's\lrare approval.\pIn fact, not since Master Lance.$","Hacía mucho tiempo que nadie se ganaba\nla rara aprobación de nuestro MAESTRO.\pDe hecho, desde el maestro Lance.$",,SE
+DragonsDen_Shrine_Text_Elder3,You know young Master Lance?\pHe looks so much like our MASTER\ndid in his youth.\pIt's in their blood.$,¿Conoces al joven maestro Lance?\pSe parece mucho a nuestro MAESTRO\ncuando era joven.\pLo lleva en la sangre.$,,SE

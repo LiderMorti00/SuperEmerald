@@ -1,18 +1,18 @@
 key,en,es,status,notes
-EcruteakCity_GymGuideText,Watch your step in the dark.\pMorty's Gengar is just as tricky\nas the path through this gym!$,,,
-EcruteakCity_GymGuideWinText,"Whew, {PLAYER}. You did great!\pI was cowering in the corner\nout of pure terror!$",,,
-SageJeffreyAfterBattleText,Where did Pokémon come from?$,,,
-SageJeffreyBeatenText,Wins and losses--I've known\nthem both.$,,,
-SageJeffreySeenText,"I spent the spring with my\nPokémon.\pThen summer, fall, and winter…\pThen spring came again.\nWe've been together a long time.$",,,
-MediumMarthaAfterBattleText,The one who wants to win the\nmost is the one who will!$,,,
-MediumMarthaBeatenText,I… I… I lost!$,,,
-MediumMarthaSeenText,I shall win!$,,,
-SagePingAfterBattleText,We use GHOST-type Pokémon.\pNo NORMAL-type attacks can\nharm them!$,,,
-SagePingBeatenText,Ah! Well done!$,,,
-SagePingSeenText,Can you inflict any damage\non our Pokémon?$,,,
-MediumGraceAfterBattleText,Fine. I'll tell you the secret\nof the shadows.\pThe path is right in front of\nyour eyes!$,,,
-MediumGraceBeatenText,Wha-what?$,,,
-MediumGraceSeenText,Stumped by our dark corridors?\nDefeat me if you want a hint!$,,,
-MortyIntroText,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Morty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good of you to have come.\pHere in Ecruteak, Pokémon have\nalways been revered.\pIt's said that a rainbow-colored\nPokémon will come down to\lappear before a true trainer.\pI believed that tale, so I've\ntrained here in secret.\pAs a result, I can now see what\nothers cannot.\pJust a bit more…\pWith a little more, I could see\na future where I meet the\lrainbow-colored Pokémon.\pYou're going to help me reach\nthat level!$",,,
-EcruteakCity_Gym_Text_GymStatue,Ecruteak City POKéMON GYM\pMorty's Certified Trainers:\nGold$,,,
-EcruteakCity_Gym_Text_GymStatueCertified,"Ecruteak City POKéMON GYM\pMorty's Certified Trainers:\nGold, {PLAYER}$",,,
+EcruteakCity_GymGuideText,Watch your step in the dark.\pMorty's Gengar is just as tricky\nas the path through this gym!$,Cuidado dónde pisas en la oscuridad.\p¡El Gengar de Morti es tan engañoso\ncomo el camino de este Gimnasio!$,,SE
+EcruteakCity_GymGuideWinText,"Whew, {PLAYER}. You did great!\pI was cowering in the corner\nout of pure terror!$","¡Uf, {PLAYER}! ¡Lo has hecho genial!\p¡Yo estaba acurrucado en una esquina\nmuerto de miedo!$",,SE
+SageJeffreyAfterBattleText,Where did Pokémon come from?$,¿De dónde vinieron los Pokémon?$,,SE
+SageJeffreyBeatenText,Wins and losses--I've known\nthem both.$,Victorias y derrotas: las he\nconocido ambas.$,,SE
+SageJeffreySeenText,"I spent the spring with my\nPokémon.\pThen summer, fall, and winter…\pThen spring came again.\nWe've been together a long time.$","Pasé la primavera con mis Pokémon.\pLuego el verano, el otoño y el\ninvierno…\pY volvió la primavera.\nLlevamos mucho tiempo juntos.$",,SE
+MediumMarthaAfterBattleText,The one who wants to win the\nmost is the one who will!$,¡Quien más quiere ganar es quien gana!$,,SE
+MediumMarthaBeatenText,I… I… I lost!$,¡He… he… he perdido!$,,SE
+MediumMarthaSeenText,I shall win!$,¡Ganaré yo!$,,SE
+SagePingAfterBattleText,We use GHOST-type Pokémon.\pNo NORMAL-type attacks can\nharm them!$,Usamos Pokémon de tipo FANTASMA.\p¡Los ataques de tipo NORMAL no les\nhacen nada!$,,SE
+SagePingBeatenText,Ah! Well done!$,¡Ah! ¡Bien hecho!$,,SE
+SagePingSeenText,Can you inflict any damage\non our Pokémon?$,¿Puedes hacer algún daño a nuestros\nPokémon?$,,SE
+MediumGraceAfterBattleText,Fine. I'll tell you the secret\nof the shadows.\pThe path is right in front of\nyour eyes!$,Está bien. Te contaré el secreto\nde las sombras.\p¡El camino está justo delante\nde tus ojos!$,,SE
+MediumGraceBeatenText,Wha-what?$,¿Q-qué?$,,SE
+MediumGraceSeenText,Stumped by our dark corridors?\nDefeat me if you want a hint!$,¿Te has perdido en nuestros pasillos\noscuros? ¡Vénceme si quieres una pista!$,,SE
+MortyIntroText,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Morty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good of you to have come.\pHere in Ecruteak, Pokémon have\nalways been revered.\pIt's said that a rainbow-colored\nPokémon will come down to\lappear before a true trainer.\pI believed that tale, so I've\ntrained here in secret.\pAs a result, I can now see what\nothers cannot.\pJust a bit more…\pWith a little more, I could see\na future where I meet the\lrainbow-colored Pokémon.\pYou're going to help me reach\nthat level!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Morti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me alegra que hayas venido.\pAquí, en Ciudad Iris, siempre se ha\nvenerado a los Pokémon.\pDicen que un Pokémon de los colores\ndel arcoíris desciende para aparecerse\lante quien entrena de verdad.\pCreí en esa leyenda y he entrenado\naquí en secreto.\pGracias a ello, ahora puedo ver lo que\nlos demás no ven.\pSolo un poco más…\pCon un poco más, podría ver un futuro\nen el que conozco al Pokémon de los\lcolores del arcoíris.\p¡Vas a ayudarme a alcanzar ese nivel!$",,SE
+EcruteakCity_Gym_Text_GymStatue,Ecruteak City POKéMON GYM\pMorty's Certified Trainers:\nGold$,GIMNASIO POKéMON DE CIUDAD IRIS\pEntrenadores certificados por Morti:\nGold$,,SE
+EcruteakCity_Gym_Text_GymStatueCertified,"Ecruteak City POKéMON GYM\pMorty's Certified Trainers:\nGold, {PLAYER}$","GIMNASIO POKéMON DE CIUDAD IRIS\pEntrenadores certificados por Morti:\nGold, {PLAYER}$",,SE

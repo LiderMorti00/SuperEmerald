@@ -1,10 +1,10 @@
 key,en,es,status,notes
-EcruteakCity_Theater_Text_KimonoDone,We are rehearsing a dance.$,,,
-EcruteakCity_Theater_Text_Kimono,"For Kimono Girls like me,\ndancing is everything.\pI have never gone a day\nwithout a dance practice.\pPokémon are the same.\nThey grow with you little\lby little each day.$",,,
-EcruteakCity_Theater_Text_Granny,That man's always with his\nPsyduck.\pSays he wants a Pokémon that\ncan SURF and dance.\pIs he trying to make a Pokémon\nthat stars in synchronized\lswimming?$,,,
-EcruteakCity_Theater_Text_SurfGuyAfter,"Not only are the Kimono Girls\ngreat dancers, they're also\lskilled at Pokémon.\pBut they battle only for good\nreasons.\pI don't know if you could beat\nthem if they showed their skill…$",,,
-EcruteakCity_Theater_Text_Boy,"I tried to follow their steps once.\pBy the time I turned around, the\nKimono Girls had finished the dance!$",,,
-EcruteakCity_Theater_Text_Psyduck,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Dau dau!$,,,
-EcruteakCity_Theater_Text_Gramps,"The Kimono Girls are so\nbeautiful…\pBut they have to go through\nrigorous training.\pAnd they have to learn to follow\ncustoms before appearing in\lpublic.\pBut if you love something,\nanything is possible.$",,,
-EcruteakCity_Theater_Text_Girl,The Kimono Girls are my big\nsisters! I'll be like them one\lday!$,,,
-EcruteakCity_Theater_Text_FancyPanel,It's a fancy panel that's\ndecorated with flowers.$,,,
+EcruteakCity_Theater_Text_KimonoDone,We are rehearsing a dance.$,Estamos ensayando un baile.$,,SE
+EcruteakCity_Theater_Text_Kimono,"For Kimono Girls like me,\ndancing is everything.\pI have never gone a day\nwithout a dance practice.\pPokémon are the same.\nThey grow with you little\lby little each day.$","Para las Chicas Kimono como yo,\nbailar lo es todo.\pNunca he pasado un día sin\nensayar.\pLos Pokémon son igual.\nCrecen contigo poco a poco,\lcada día.$",,SE
+EcruteakCity_Theater_Text_Granny,That man's always with his\nPsyduck.\pSays he wants a Pokémon that\ncan SURF and dance.\pIs he trying to make a Pokémon\nthat stars in synchronized\lswimming?$,Ese hombre siempre va con su Psyduck.\pDice que quiere un Pokémon que sepa\nSURF y bailar.\p¿Querrá un Pokémon estrella de la\nnatación sincronizada?$,,SE
+EcruteakCity_Theater_Text_SurfGuyAfter,"Not only are the Kimono Girls\ngreat dancers, they're also\lskilled at Pokémon.\pBut they battle only for good\nreasons.\pI don't know if you could beat\nthem if they showed their skill…$","Las Chicas Kimono no solo bailan de\nmaravilla, también dominan los Pokémon.\pPero solo luchan por buenos motivos.\pNo sé si podrías vencerlas si\nmostraran su destreza…$",,SE
+EcruteakCity_Theater_Text_Boy,"I tried to follow their steps once.\pBy the time I turned around, the\nKimono Girls had finished the dance!$","Una vez intenté seguir sus pasos.\p¡Cuando me di la vuelta, las Chicas\nKimono ya habían terminado el baile!$",,SE
+EcruteakCity_Theater_Text_Psyduck,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Dau dau!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Dau dau!$,,SE
+EcruteakCity_Theater_Text_Gramps,"The Kimono Girls are so\nbeautiful…\pBut they have to go through\nrigorous training.\pAnd they have to learn to follow\ncustoms before appearing in\lpublic.\pBut if you love something,\nanything is possible.$","Las Chicas Kimono son tan bonitas…\pPero tienen que pasar por un\nentrenamiento muy duro.\pY aprender las costumbres antes de\naparecer en público.\pPero si amas algo, todo es posible.$",,SE
+EcruteakCity_Theater_Text_Girl,The Kimono Girls are my big\nsisters! I'll be like them one\lday!$,¡Las Chicas Kimono son mis hermanas\nmayores! ¡Algún día seré como ellas!$,,SE
+EcruteakCity_Theater_Text_FancyPanel,It's a fancy panel that's\ndecorated with flowers.$,Es un elegante panel decorado\ncon flores.$,,SE
