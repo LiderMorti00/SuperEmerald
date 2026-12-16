@@ -1,25 +1,25 @@
 key,en,es,status,notes
-CinnabarIsland_Text_DoorIsLocked,The door is locked…$,,,
-CinnabarIsland_Text_BlaineLivedHereSinceBeforeLab,Cinnabar GYM's Blaine is quite the\nodd fellow.\pHe's lived on the island since way\nbefore the LAB was built.$,,,
-CinnabarIsland_Text_ScientistsExperimentInMansion,"That old burned-out mansion is a\nfancy hotel now!\pTrainers from every region stay at\nthe Pokémon Mansion Hotel.\pThey say the manager is Agatha,\nthe old Ghost-type master!$",,,
-CinnabarIsland_Text_IslandSign,Cinnabar Island\nThe Fiery Town of Burning Desire$,,,
-CinnabarIsland_Text_PokemonLab,POKéMON LAB$,,,
-CinnabarIsland_Text_GymSign,Cinnabar Island POKéMON GYM\nLeader: Blaine\lThe Hotheaded Quiz Master!$,,,
-CinnabarIsland_Text_HeyIfItIsntPlayer,"Huh?\nHey, if it isn't {PLAYER}!$",,,
-CinnabarIsland_Text_ComeWithMeToOneIsland,"Look, it's me, Bill.\nLong time no see!\pI hope you're still using my\nPC system.\pWell, listen, since we met up here,\nhow about spending time with me?\pThere's this little island in the far\nsouth called One Island.\pA friend invited me, so I'm on my\nway out there.\pHow about it?\nDo you feel like coming with me?$",,,
-CinnabarIsland_Text_AllRightLetsGo,"All right, then.\nLet's go!$",,,
-CinnabarIsland_Text_IllBeWaitingInPokeCenter,"What, are you too busy?\pWell, all right.\nThe boat hasn't arrived yet anyway.\pI'll be waiting at the Pokémon\nCENTER over there.\pCome see me when you're done with\nyour business here.$",,,
-CinnabarIsland_Text_MyPalsBoatArrived,"Looks like my pal's boat arrived,\ntoo.\pHe sent it specially here to\nCinnabar to pick me up.$",,,
-CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain,"Hey, wasn't that a long cruise?\pMy buddy Celio seemed to enjoy\nyour company.\pI'm sure he'd welcome you if you\nwere to visit him again.\pIf you have a TRI-PASS, you can\nalways take a ferry there from\lVermilion PORT.\pAll right, thanks for your company!$",,,
-CinnabarIsland_Text_SE_Sunbather,"Ahh, the sand is warm all year.\nIt's the volcano under the island!\pI'm not leaving this beach until\nmy vacation is over.$",,,
-CinnabarIsland_Text_SE_Fisherman,"I came for the hotel, but I stay\nfor the fishing.\pThe water around Cinnabar is warm,\nso the fish bite all day long!$",,,
-CinnabarIsland_Text_SE_Tuber,Mommy said I can swim after lunch!\nIs it lunchtime yet?$,,,
-CinnabarIsland_Text_SE_Camper,"I walked all the way around the\nisland this morning.\pIt's small, but you can see the\nsea from everywhere!$",,,
-CinnabarIsland_Text_SE_OldWoman,My husband and I come back to\nCinnabar every year.\pThe hotel beds are so soft…\nI sleep like a Snorlax!$,,,
-CinnabarIsland_Text_SE_Gentleman,We spent our honeymoon here.\pThe hotel was still a mansion\nback then. We never went inside!$,,,
-CinnabarIsland_Text_SE_HoennTourist,"I'm visiting from Hoenn.\pWe have hot springs in Lavaridge,\nbut a volcano island is something\lelse! I'll tell everyone back home.$",,,
-CinnabarIsland_Text_SE_Youngster,"Trainers from every region stay\nat the hotel.\pI'm going to battle all of them,\none region at a time!$",,,
-CinnabarIsland_Text_SE_Lass,"Wow, look at that hotel!\pI can't believe it was a burned-out\nruin full of wild Pokémon.$",,,
-CinnabarIsland_Text_SE_FatMan,So many tourists this season!\pThe Pokémon Center and the Mart\nare always full of people.$,,,
-CinnabarIsland_Text_SE_BeachWoman,The sea breeze on this beach is\nthe best part of my vacation.\pIt's so hot everywhere else on\nthis island!$,,,
-CinnabarIsland_Text_SE_LittleBoy,I saw a Tentacool in the waves!\pDaddy says I can't catch it\nwithout a Poké Ball…$,,,
+CinnabarIsland_Text_DoorIsLocked,The door is locked…$,La puerta está cerrada con llave…$,,SE
+CinnabarIsland_Text_BlaineLivedHereSinceBeforeLab,Cinnabar GYM's Blaine is quite the\nodd fellow.\pHe's lived on the island since way\nbefore the LAB was built.$,"Blaine, el del GIMNASIO de Canela, es\nun tipo bastante raro.\pVive en la isla desde mucho antes de\nque construyeran el LABORATORIO.$",,SE
+CinnabarIsland_Text_ScientistsExperimentInMansion,"That old burned-out mansion is a\nfancy hotel now!\pTrainers from every region stay at\nthe Pokémon Mansion Hotel.\pThey say the manager is Agatha,\nthe old Ghost-type master!$","¡Esa vieja mansión quemada ahora es\nun hotel de lujo!\pEn el Hotel Mansión Pokémon se aloja\ngente de todas las regiones.\p¡Dicen que la directora es Agatha,\nla veterana maestra del tipo Fantasma!$",,SE
+CinnabarIsland_Text_IslandSign,Cinnabar Island\nThe Fiery Town of Burning Desire$,Isla Canela\nLa ardiente ciudad del deseo$,,SE
+CinnabarIsland_Text_PokemonLab,POKéMON LAB$,LABORATORIO POKéMON$,,SE
+CinnabarIsland_Text_GymSign,Cinnabar Island POKéMON GYM\nLeader: Blaine\lThe Hotheaded Quiz Master!$,GIMNASIO POKéMON DE ISLA CANELA\nLíder: Blaine\l¡El impetuoso maestro del acertijo!$,,SE
+CinnabarIsland_Text_HeyIfItIsntPlayer,"Huh?\nHey, if it isn't {PLAYER}!$","¿Eh?\n¡Eh, si es {PLAYER}!$",,SE
+CinnabarIsland_Text_ComeWithMeToOneIsland,"Look, it's me, Bill.\nLong time no see!\pI hope you're still using my\nPC system.\pWell, listen, since we met up here,\nhow about spending time with me?\pThere's this little island in the far\nsouth called One Island.\pA friend invited me, so I'm on my\nway out there.\pHow about it?\nDo you feel like coming with me?$","Mira, soy yo, Bill.\n¡Cuánto tiempo!\pEspero que sigas usando mi sistema\nde PC.\pBueno, ya que nos hemos encontrado\naquí, ¿por qué no pasas un rato\lconmigo?\pHay una islita muy al sur llamada\nIsla Prima.\pUn amigo me ha invitado y voy\nhacia allí.\p¿Qué te parece?\n¿Te apetece venir conmigo?$",,SE
+CinnabarIsland_Text_AllRightLetsGo,"All right, then.\nLet's go!$",¡Muy bien!\n¡Vamos!$,,SE
+CinnabarIsland_Text_IllBeWaitingInPokeCenter,"What, are you too busy?\pWell, all right.\nThe boat hasn't arrived yet anyway.\pI'll be waiting at the Pokémon\nCENTER over there.\pCome see me when you're done with\nyour business here.$","¿Qué pasa, tienes mucho lío?\pBueno, vale.\nDe todos modos, el barco aún no\lha llegado.\pTe espero en el CENTRO Pokémon de\nallí.\pVen a verme cuando termines lo que\ntengas que hacer aquí.$",,SE
+CinnabarIsland_Text_MyPalsBoatArrived,"Looks like my pal's boat arrived,\ntoo.\pHe sent it specially here to\nCinnabar to pick me up.$","Parece que el barco de mi colega ya\nha llegado.\pLo ha enviado aquí, a Canela,\nespecialmente para recogerme.$",,SE
+CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain,"Hey, wasn't that a long cruise?\pMy buddy Celio seemed to enjoy\nyour company.\pI'm sure he'd welcome you if you\nwere to visit him again.\pIf you have a TRI-PASS, you can\nalways take a ferry there from\lVermilion PORT.\pAll right, thanks for your company!$","Eh, ¿a que ha sido un crucero largo?\pA mi colega Celio le ha gustado mucho\ntu compañía.\pSeguro que te recibe encantado si\nvuelves a visitarlo.\pSi tienes un TRI-PASE, siempre puedes\ncoger un ferri desde el PUERTO de\lCarmín.\p¡Muy bien, gracias por acompañarme!$",,SE
+CinnabarIsland_Text_SE_Sunbather,"Ahh, the sand is warm all year.\nIt's the volcano under the island!\pI'm not leaving this beach until\nmy vacation is over.$","Ahh, la arena está calentita todo el\naño. ¡Es el volcán bajo la isla!\pNo pienso irme de esta playa hasta\nque se acaben mis vacaciones.$",,SE
+CinnabarIsland_Text_SE_Fisherman,"I came for the hotel, but I stay\nfor the fishing.\pThe water around Cinnabar is warm,\nso the fish bite all day long!$","Vine por el hotel, pero me quedo por\nla pesca.\pEl agua alrededor de Canela está\ntemplada, ¡y los peces pican todo\lel día!$",,SE
+CinnabarIsland_Text_SE_Tuber,Mommy said I can swim after lunch!\nIs it lunchtime yet?$,¡Mamá dice que podré nadar después\nde comer! ¿Ya es la hora de comer?$,,SE
+CinnabarIsland_Text_SE_Camper,"I walked all the way around the\nisland this morning.\pIt's small, but you can see the\nsea from everywhere!$","Esta mañana he dado la vuelta a la\nisla andando.\p¡Es pequeña, pero se ve el mar desde\ntodas partes!$",,SE
+CinnabarIsland_Text_SE_OldWoman,My husband and I come back to\nCinnabar every year.\pThe hotel beds are so soft…\nI sleep like a Snorlax!$,Mi marido y yo volvemos a Canela\ntodos los años.\pLas camas del hotel son tan blanditas…\n¡Duermo como un Snorlax!$,,SE
+CinnabarIsland_Text_SE_Gentleman,We spent our honeymoon here.\pThe hotel was still a mansion\nback then. We never went inside!$,Pasamos aquí la luna de miel.\pEntonces el hotel aún era una\nmansión. ¡Nunca entramos!$,,SE
+CinnabarIsland_Text_SE_HoennTourist,"I'm visiting from Hoenn.\pWe have hot springs in Lavaridge,\nbut a volcano island is something\lelse! I'll tell everyone back home.$","Vengo de Hoenn.\pEn Pueblo Lavacalda tenemos aguas\ntermales, ¡pero una isla volcánica es\lotra cosa! Se lo contaré a todos.$",,SE
+CinnabarIsland_Text_SE_Youngster,"Trainers from every region stay\nat the hotel.\pI'm going to battle all of them,\none region at a time!$","En el hotel se aloja gente de todas\nlas regiones.\p¡Voy a luchar contra todos, región\npor región!$",,SE
+CinnabarIsland_Text_SE_Lass,"Wow, look at that hotel!\pI can't believe it was a burned-out\nruin full of wild Pokémon.$","¡Hala, mira ese hotel!\pNo me puedo creer que fuera una ruina\nquemada llena de Pokémon salvajes.$",,SE
+CinnabarIsland_Text_SE_FatMan,So many tourists this season!\pThe Pokémon Center and the Mart\nare always full of people.$,¡Cuántos turistas esta temporada!\pEl Centro Pokémon y la Tienda están\nsiempre llenos de gente.$,,SE
+CinnabarIsland_Text_SE_BeachWoman,The sea breeze on this beach is\nthe best part of my vacation.\pIt's so hot everywhere else on\nthis island!$,La brisa marina de esta playa es lo\nmejor de mis vacaciones.\p¡En el resto de la isla hace\nmuchísimo calor!$,,SE
+CinnabarIsland_Text_SE_LittleBoy,I saw a Tentacool in the waves!\pDaddy says I can't catch it\nwithout a Poké Ball…$,¡He visto un Tentacool en las olas!\pPapá dice que no puedo capturarlo\nsin una Poké Ball…$,,SE

@@ -1,24 +1,24 @@
 key,en,es,status,notes
-FiveIsland_MemorialPillar_Text_MiloIntro,I'm the eldest of the BIRD\nBROTHERS.\pThe best thing about birds…\nIt has to be the beak.$,,,
-FiveIsland_MemorialPillar_Text_MiloDefeat,"Oh, so sharp!$",,,
-FiveIsland_MemorialPillar_Text_MiloPostBattle,You can fly to Four Island from\nhere.$,,,
-FiveIsland_MemorialPillar_Text_ChazIntro,I'm the middle kid of the BIRD\nBROTHERS.\pThe best thing about birds…\nIt has to be the wings.$,,,
-FiveIsland_MemorialPillar_Text_ChazDefeat,"Flap, flap!$",,,
-FiveIsland_MemorialPillar_Text_ChazPostBattle,There was a really somber guy\nover that way.$,,,
-FiveIsland_MemorialPillar_Text_HaroldIntro,I'm the youngest of the BIRD\nBROTHERS.\pThe best thing about birds…\nIt has to be the down.$,,,
-FiveIsland_MemorialPillar_Text_HaroldDefeat,Down is so comfy…\nIt makes me drowsy…$,,,
-FiveIsland_MemorialPillar_Text_HaroldPostBattle,It fills me with happiness when\nbird Pokémon beg playfully…$,,,
-FiveIsland_MemorialPillar_Text_ScrubScrub,"Scrub, scrub…$",,,
-FiveIsland_MemorialPillar_Text_YourMonsLookHealthy,Hello…\nYour Pokémon look healthy…$,,,
-FiveIsland_MemorialPillar_Text_ThisIsWhereIBuriedMyOnix,This is where I buried my Onix…\nIt was named Tectonix…$,,,
-FiveIsland_MemorialPillar_Text_HereLiesTectonixLemonadeOffering,“Here lies Tectonix” is engraved\non a boulder.\pThere is a LEMONADE placed as an\noffering in front of the grave.$,,,
-FiveIsland_MemorialPillar_Text_LeaveAnotherLemonadeOffering,Would you like to leave another\nLEMONADE as an offering?$,,,
-FiveIsland_MemorialPillar_Text_PlacedCanOfLemonade,{PLAYER} placed a can of LEMONADE\nin front of the grave.$,,,
-FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis,"Th-thank you…\pThat was my Tectonix's favorite\ndrink…\pI don't even know you, but your\nact of kindness…\pIt's uplifted me a little.\pCan you please take this as my\nthanks?$",,,
-FiveIsland_MemorialPillar_Text_BeGoodToYourMonsToo,"Please be good to your Pokémon,\ntoo.$",,,
-FiveIsland_MemorialPillar_Text_DontHaveRoomForIt,"If you don't have room for it,\nI'll hold it for you till next time.$",,,
-FiveIsland_MemorialPillar_Text_StillHaveThingAsMyThanks,"Oh, it's you from that time…\pI still have that thing I wanted\nyou to have as my thanks.$",,,
-FiveIsland_MemorialPillar_Text_ScrubScrubTectonix,"Scrub, scrub…\p… … …\nTectonix…$",,,
-FiveIsland_MemorialPillar_Text_HereLiesTectonix,Boulders and rocks are neatly piled\nup as a cairn.\p“Here lies Tectonix” is engraved\non a boulder.$,,,
-FiveIsland_MemorialPillar_Text_SomethingWedged,Something shiny is wedged between\nthe rocks!$,,,
-FiveIsland_MemorialPillar_Text_WavesLapRocks,Waves lap quietly against the rocks.$,,,
+FiveIsland_MemorialPillar_Text_MiloIntro,I'm the eldest of the BIRD\nBROTHERS.\pThe best thing about birds…\nIt has to be the beak.$,Soy el mayor de los HERMANOS PÁJARO.\pLo mejor de los pájaros…\nTiene que ser el pico.$,,SE
+FiveIsland_MemorialPillar_Text_MiloDefeat,"Oh, so sharp!$","¡Oh, qué afilado!$",,SE
+FiveIsland_MemorialPillar_Text_MiloPostBattle,You can fly to Four Island from\nhere.$,Desde aquí puedes volar a Isla\nQuarta.$,,SE
+FiveIsland_MemorialPillar_Text_ChazIntro,I'm the middle kid of the BIRD\nBROTHERS.\pThe best thing about birds…\nIt has to be the wings.$,Soy el mediano de los HERMANOS\nPÁJARO.\pLo mejor de los pájaros…\nTienen que ser las alas.$,,SE
+FiveIsland_MemorialPillar_Text_ChazDefeat,"Flap, flap!$","¡Flap, flap!$",,SE
+FiveIsland_MemorialPillar_Text_ChazPostBattle,There was a really somber guy\nover that way.$,Por ahí había un tipo muy sombrío.$,,SE
+FiveIsland_MemorialPillar_Text_HaroldIntro,I'm the youngest of the BIRD\nBROTHERS.\pThe best thing about birds…\nIt has to be the down.$,Soy el menor de los HERMANOS PÁJARO.\pLo mejor de los pájaros…\nTiene que ser el plumón.$,,SE
+FiveIsland_MemorialPillar_Text_HaroldDefeat,Down is so comfy…\nIt makes me drowsy…$,El plumón es tan cómodo…\nMe da sueño…$,,SE
+FiveIsland_MemorialPillar_Text_HaroldPostBattle,It fills me with happiness when\nbird Pokémon beg playfully…$,Me llena de felicidad que los Pokémon\npájaro me pidan cosas jugando…$,,SE
+FiveIsland_MemorialPillar_Text_ScrubScrub,"Scrub, scrub…$","Frota, frota…$",,SE
+FiveIsland_MemorialPillar_Text_YourMonsLookHealthy,Hello…\nYour Pokémon look healthy…$,Hola…\nTus Pokémon parecen sanos…$,,SE
+FiveIsland_MemorialPillar_Text_ThisIsWhereIBuriedMyOnix,This is where I buried my Onix…\nIt was named Tectonix…$,Aquí enterré a mi Onix…\nSe llamaba Tectonix…$,,SE
+FiveIsland_MemorialPillar_Text_HereLiesTectonixLemonadeOffering,“Here lies Tectonix” is engraved\non a boulder.\pThere is a LEMONADE placed as an\noffering in front of the grave.$,En una roca hay grabado “Aquí yace\nTectonix”.\pDelante de la tumba hay una LIMONADA\ncomo ofrenda.$,,SE
+FiveIsland_MemorialPillar_Text_LeaveAnotherLemonadeOffering,Would you like to leave another\nLEMONADE as an offering?$,¿Quieres dejar otra LIMONADA como\nofrenda?$,,SE
+FiveIsland_MemorialPillar_Text_PlacedCanOfLemonade,{PLAYER} placed a can of LEMONADE\nin front of the grave.$,{PLAYER} dejó una lata de LIMONADA\ndelante de la tumba.$,,SE
+FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis,"Th-thank you…\pThat was my Tectonix's favorite\ndrink…\pI don't even know you, but your\nact of kindness…\pIt's uplifted me a little.\pCan you please take this as my\nthanks?$","G-gracias…\pEra la bebida favorita de mi\nTectonix…\pNi siquiera te conozco, pero tu gesto\nde bondad…\pMe ha animado un poco.\p¿Podrías aceptar esto como\nagradecimiento?$",,SE
+FiveIsland_MemorialPillar_Text_BeGoodToYourMonsToo,"Please be good to your Pokémon,\ntoo.$",Trata bien a tus Pokémon tú también.$,,SE
+FiveIsland_MemorialPillar_Text_DontHaveRoomForIt,"If you don't have room for it,\nI'll hold it for you till next time.$","Si no tienes sitio, te lo guardo hasta\nla próxima vez.$",,SE
+FiveIsland_MemorialPillar_Text_StillHaveThingAsMyThanks,"Oh, it's you from that time…\pI still have that thing I wanted\nyou to have as my thanks.$","Oh, eres quien vino aquella vez…\pAún tengo lo que quería darte como\nagradecimiento.$",,SE
+FiveIsland_MemorialPillar_Text_ScrubScrubTectonix,"Scrub, scrub…\p… … …\nTectonix…$","Frota, frota…\p… … …\nTectonix…$",,SE
+FiveIsland_MemorialPillar_Text_HereLiesTectonix,Boulders and rocks are neatly piled\nup as a cairn.\p“Here lies Tectonix” is engraved\non a boulder.$,Rocas y piedras apiladas con cuidado\nformando un túmulo.\pEn una roca hay grabado “Aquí yace\nTectonix”.$,,SE
+FiveIsland_MemorialPillar_Text_SomethingWedged,Something shiny is wedged between\nthe rocks!$,¡Hay algo brillante encajado entre\nlas rocas!$,,SE
+FiveIsland_MemorialPillar_Text_WavesLapRocks,Waves lap quietly against the rocks.$,Las olas lamen en silencio las rocas.$,,SE

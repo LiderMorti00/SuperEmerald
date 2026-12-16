@@ -1,4 +1,4 @@
 key,en,es,status,notes
-FiveIsland_LostCave_Room1_Text_LawsonIntro,Aiyeeeeeh!\pI thought this was an ancient ruin.\nBut it's teeming with ghosts!$,,,
-FiveIsland_LostCave_Room1_Text_LawsonDefeat,Aiyeeeeeh!\nMercy!$,,,
-FiveIsland_LostCave_Room1_Text_LawsonPostBattle,"I'm trying to get out of here, but\nI always end up at the same spot.\pMaybe the number of boulders is\na hint…$",,,
+FiveIsland_LostCave_Room1_Text_LawsonIntro,Aiyeeeeeh!\pI thought this was an ancient ruin.\nBut it's teeming with ghosts!$,¡Aaaaaaah!\pCreía que esto era una ruina antigua.\n¡Pero está lleno de fantasmas!$,,SE
+FiveIsland_LostCave_Room1_Text_LawsonDefeat,Aiyeeeeeh!\nMercy!$,¡Aaaaaaah!\n¡Piedad!$,,SE
+FiveIsland_LostCave_Room1_Text_LawsonPostBattle,"I'm trying to get out of here, but\nI always end up at the same spot.\pMaybe the number of boulders is\na hint…$","Intento salir de aquí, pero siempre\nacabo en el mismo sitio.\pQuizá el número de rocas sea una\npista…$",,SE

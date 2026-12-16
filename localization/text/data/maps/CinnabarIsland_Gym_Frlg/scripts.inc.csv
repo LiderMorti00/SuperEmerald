@@ -1,42 +1,42 @@
 key,en,es,status,notes
-CinnabarIsland_Gym_Text_BlaineIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hah!\pI am Blaine, the red-hot leader\nof Cinnabar Gym!\pMy fiery Pokémon are all rough\nand ready with intense heat!\pThey incinerate all challengers!\pHah!\nYou better have BURN HEAL!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
-CinnabarIsland_Gym_Text_BlaineDefeat,I have burned down to nothing!\nNot even ashes remain!\pYou have earned the VOLCANOBADGE.$,,,
-CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove,FIRE BLAST is the ultimate fire\ntechnique.\pDon't waste it on WATER Pokémon.$,,,
-CinnabarIsland_Gym_Text_ExplainVolcanoBadge,"Hah!\pThe VOLCANOBADGE heightens the\nSPECIAL stats of your Pokémon.\pHere, you can have this, too!$",,,
-CinnabarIsland_Gym_Text_ReceivedTM38FromBlaine,{PLAYER} received TM38\nfrom Blaine.$,,,
-CinnabarIsland_Gym_Text_BlainePostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} TM38 contains FIRE BLAST.\nTeach it to FIRE-type Pokémon.\pVulpix or Charmeleon would be\nideal for that move.$,,,
-CinnabarIsland_Gym_Text_MakeSpaceForThis,"Make space for this, child!$",,,
-CinnabarIsland_Gym_Text_ErikIntro,Do you know how hot Pokémon fire\nbreath can get?$,,,
-CinnabarIsland_Gym_Text_ErikDefeat,"Yow!\nHot, hot, hot!$",,,
-CinnabarIsland_Gym_Text_ErikPostBattle,"Fire, or to be more precise,\ncombustion…\p…Oxygen in the air…\nBlah, blah, blah, blah…$",,,
-CinnabarIsland_Gym_Text_QuinnIntro,"I was a thief, but I went straight\nas a trainer.$",,,
+CinnabarIsland_Gym_Text_BlaineIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hah!\pI am Blaine, the red-hot leader\nof Cinnabar Gym!\pMy fiery Pokémon are all rough\nand ready with intense heat!\pThey incinerate all challengers!\pHah!\nYou better have BURN HEAL!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ja!\p¡Soy Blaine, el ardiente Líder del\nGimnasio de Canela!\p¡Mis fogosos Pokémon están listos y\nrebosan un calor intenso!\p¡Calcinan a todos los aspirantes!\p¡Ja!\n¡Más te vale tener ANTIQUEMAR!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,SE
+CinnabarIsland_Gym_Text_BlaineDefeat,I have burned down to nothing!\nNot even ashes remain!\pYou have earned the VOLCANOBADGE.$,¡Me he consumido por completo!\n¡No quedan ni las cenizas!\pTe has ganado la MEDALLA VOLCÁN.$,,SE
+CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove,FIRE BLAST is the ultimate fire\ntechnique.\pDon't waste it on WATER Pokémon.$,LLAMARADA es la técnica de fuego\ndefinitiva.\pNo la malgastes con Pokémon de\ntipo AGUA.$,,SE
+CinnabarIsland_Gym_Text_ExplainVolcanoBadge,"Hah!\pThe VOLCANOBADGE heightens the\nSPECIAL stats of your Pokémon.\pHere, you can have this, too!$","¡Ja!\pLa MEDALLA VOLCÁN aumenta las\ncaracterísticas ESPECIALES de tus\lPokémon.\p¡Toma, quédate esto también!$",,SE
+CinnabarIsland_Gym_Text_ReceivedTM38FromBlaine,{PLAYER} received TM38\nfrom Blaine.$,{PLAYER} recibió la MT38\nde Blaine.$,,SE
+CinnabarIsland_Gym_Text_BlainePostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} TM38 contains FIRE BLAST.\nTeach it to FIRE-type Pokémon.\pVulpix or Charmeleon would be\nideal for that move.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} La MT38 contiene LLAMARADA.\nEnséñasela a un Pokémon de tipo FUEGO.\pVulpix o Charmeleon serían ideales\npara ese movimiento.$,,SE
+CinnabarIsland_Gym_Text_MakeSpaceForThis,"Make space for this, child!$",¡Haz sitio para esto!$,,SE
+CinnabarIsland_Gym_Text_ErikIntro,Do you know how hot Pokémon fire\nbreath can get?$,¿Sabes lo caliente que puede ser el\naliento de fuego de un Pokémon?$,,SE
+CinnabarIsland_Gym_Text_ErikDefeat,"Yow!\nHot, hot, hot!$","¡Ay!\n¡Quema, quema, quema!$",,SE
+CinnabarIsland_Gym_Text_ErikPostBattle,"Fire, or to be more precise,\ncombustion…\p…Oxygen in the air…\nBlah, blah, blah, blah…$","El fuego o, para ser más precisos,\nla combustión…\p…El oxígeno del aire…\nBla, bla, bla, bla…$",,SE
+CinnabarIsland_Gym_Text_QuinnIntro,"I was a thief, but I went straight\nas a trainer.$","Era un ladrón, pero me reformé y me\nhice Entrenador.$",,SE
 CinnabarIsland_Gym_Text_QuinnDefeat,I surrender!$,¡Esto no estaba previsto!$,,PBH adapted
-CinnabarIsland_Gym_Text_QuinnPostBattle,I get this uncontrollable urge to\nsteal other people's Pokémon.$,,,
-CinnabarIsland_Gym_Text_AveryIntro,I've studied Pokémon thoroughly.\nYou can't win!$,,,
-CinnabarIsland_Gym_Text_AveryDefeat,Waah!\nMy studies were insufficient!$,,,
-CinnabarIsland_Gym_Text_AveryPostBattle,My theories are too complicated\nfor you to understand.$,,,
-CinnabarIsland_Gym_Text_RamonIntro,I like using FIRE-type Pokémon.\nI just do.$,,,
-CinnabarIsland_Gym_Text_RamonDefeat,Too hot to handle!$,,,
-CinnabarIsland_Gym_Text_RamonPostBattle,I wish there were a thief Pokémon.\nI'd use that!$,,,
-CinnabarIsland_Gym_Text_DerekIntro,I know why Blaine became a\ntrainer.$,,,
-CinnabarIsland_Gym_Text_DerekDefeat,Ow!$,,,
-CinnabarIsland_Gym_Text_DerekPostBattle,"Our leader, Blaine, became lost\nin the mountains but good.\pNight fell when a fiery bird\nPokémon appeared.\pIts light allowed Blaine to find\nhis way down safely.$",,,
-CinnabarIsland_Gym_Text_DustyIntro,"I've been to many gyms, but this\none best suits my style.$",,,
-CinnabarIsland_Gym_Text_DustyDefeat,Yowza!\nToo hot!$,,,
-CinnabarIsland_Gym_Text_DustyPostBattle,"Ponyta, Ninetales…\nThose are popular FIRE Pokémon.$",,,
-CinnabarIsland_Gym_Text_ZacIntro,Fire is weak against H2O.$,,,
-CinnabarIsland_Gym_Text_ZacDefeat,Oh!\nSnuffed out!$,,,
-CinnabarIsland_Gym_Text_ZacPostBattle,"Water beats fire, of course.\pBut fire melts ice, so the FIRE\ntype beats ICE-type Pokémon.$",,,
-CinnabarIsland_Gym_Text_GymGuyAdvice,"Yo!\nHey there, champion!\pThe hotheaded Blaine is a FIRE\nPokémon pro.\pDouse his spirits with water!\pYou'd better take some\nBURN HEALS, too.$",,,
-CinnabarIsland_Gym_Text_GymGuyPostVictory,{PLAYER}!\nYou beat that firebrand!$,,,
-CinnabarIsland_Gym_Text_GymStatue,"Cinnabar POKéMON GYM\nLeader: Blaine\pWinning Trainers:\nRed, {RIVAL}$",,,
-CinnabarIsland_Gym_Text_GymStatuePlayerWon,"Cinnabar POKéMON GYM\nLeader: Blaine\pWinning Trainers:\nRed, {RIVAL}, {PLAYER}$",,,
-CinnabarIsland_Gym_Text_PokemonQuizRules,"Pokémon Quiz!\pGet it right, and the door opens to\nthe next room.\pGet it wrong, and face a trainer!\pIf you want to conserve your\nPokémon for the gym leader…\pThen get it right!\nHere we go!$",,,
-CinnabarIsland_Gym_Text_QuizQuestion1,Caterpie evolves into Metapod?$,,,
-CinnabarIsland_Gym_Text_QuizQuestion2,There are nine certified Pokémon\nLeague badges?$,,,
-CinnabarIsland_Gym_Text_QuizQuestion3,Poliwag evolves three times?$,,,
-CinnabarIsland_Gym_Text_QuizQuestion4,Are electric moves effective\nagainst GROUND-type Pokémon?$,,,
-CinnabarIsland_Gym_Text_QuizQuestion5,Pokémon of the same kind and level\nare not identical?$,,,
-CinnabarIsland_Gym_Text_QuizQuestion6,TM28 contains TOMBSTONY?$,,,
-CinnabarIsland_Gym_Text_CorrectGoOnThrough,You're absolutely correct!\pGo on through!$,,,
-CinnabarIsland_Gym_Text_SorryBadCall,Sorry!\nBad call!$,,,
+CinnabarIsland_Gym_Text_QuinnPostBattle,I get this uncontrollable urge to\nsteal other people's Pokémon.$,Siento unas ganas irrefrenables de\nrobar los Pokémon de los demás.$,,SE
+CinnabarIsland_Gym_Text_AveryIntro,I've studied Pokémon thoroughly.\nYou can't win!$,He estudiado a fondo los Pokémon.\n¡No puedes ganar!$,,SE
+CinnabarIsland_Gym_Text_AveryDefeat,Waah!\nMy studies were insufficient!$,¡Uaah!\n¡Mis estudios no bastaban!$,,SE
+CinnabarIsland_Gym_Text_AveryPostBattle,My theories are too complicated\nfor you to understand.$,Mis teorías son demasiado\ncomplicadas para que las entiendas.$,,SE
+CinnabarIsland_Gym_Text_RamonIntro,I like using FIRE-type Pokémon.\nI just do.$,Me gusta usar Pokémon de tipo FUEGO.\nPorque sí.$,,SE
+CinnabarIsland_Gym_Text_RamonDefeat,Too hot to handle!$,¡Demasiado caliente!$,,SE
+CinnabarIsland_Gym_Text_RamonPostBattle,I wish there were a thief Pokémon.\nI'd use that!$,Ojalá hubiera un Pokémon ladrón.\n¡Lo usaría!$,,SE
+CinnabarIsland_Gym_Text_DerekIntro,I know why Blaine became a\ntrainer.$,Sé por qué Blaine se hizo\nEntrenador.$,,SE
+CinnabarIsland_Gym_Text_DerekDefeat,Ow!$,¡Ay!$,,SE
+CinnabarIsland_Gym_Text_DerekPostBattle,"Our leader, Blaine, became lost\nin the mountains but good.\pNight fell when a fiery bird\nPokémon appeared.\pIts light allowed Blaine to find\nhis way down safely.$","Nuestro Líder, Blaine, se perdió en\nlas montañas de mala manera.\pAl caer la noche apareció un Pokémon\npájaro de fuego.\pSu luz permitió a Blaine bajar sano\ny salvo.$",,SE
+CinnabarIsland_Gym_Text_DustyIntro,"I've been to many gyms, but this\none best suits my style.$","He estado en muchos Gimnasios, pero\neste es el que mejor va con mi estilo.$",,SE
+CinnabarIsland_Gym_Text_DustyDefeat,Yowza!\nToo hot!$,¡Uau!\n¡Qué calor!$,,SE
+CinnabarIsland_Gym_Text_DustyPostBattle,"Ponyta, Ninetales…\nThose are popular FIRE Pokémon.$","Ponyta, Ninetales…\nSon Pokémon de FUEGO populares.$",,SE
+CinnabarIsland_Gym_Text_ZacIntro,Fire is weak against H2O.$,El fuego es débil contra el H2O.$,,SE
+CinnabarIsland_Gym_Text_ZacDefeat,Oh!\nSnuffed out!$,¡Oh!\n¡Apagado!$,,SE
+CinnabarIsland_Gym_Text_ZacPostBattle,"Water beats fire, of course.\pBut fire melts ice, so the FIRE\ntype beats ICE-type Pokémon.$","El agua vence al fuego, claro.\pPero el fuego derrite el hielo, así que\nel tipo FUEGO vence al tipo HIELO.$",,SE
+CinnabarIsland_Gym_Text_GymGuyAdvice,"Yo!\nHey there, champion!\pThe hotheaded Blaine is a FIRE\nPokémon pro.\pDouse his spirits with water!\pYou'd better take some\nBURN HEALS, too.$",¡Eh!\n¡Hola!\pEl impetuoso Blaine es un experto en\nPokémon de FUEGO.\p¡Apágale los ánimos con agua!\pMás te vale llevar también algún\nANTIQUEMAR.$,,SE
+CinnabarIsland_Gym_Text_GymGuyPostVictory,{PLAYER}!\nYou beat that firebrand!$,¡{PLAYER}!\n¡Has vencido a ese exaltado!$,,SE
+CinnabarIsland_Gym_Text_GymStatue,"Cinnabar POKéMON GYM\nLeader: Blaine\pWinning Trainers:\nRed, {RIVAL}$","GIMNASIO POKéMON DE CANELA\nLíder: Blaine\pEntrenadores vencedores:\nRojo, {RIVAL}$",,SE
+CinnabarIsland_Gym_Text_GymStatuePlayerWon,"Cinnabar POKéMON GYM\nLeader: Blaine\pWinning Trainers:\nRed, {RIVAL}, {PLAYER}$","GIMNASIO POKéMON DE CANELA\nLíder: Blaine\pEntrenadores vencedores:\nRojo, {RIVAL}, {PLAYER}$",,SE
+CinnabarIsland_Gym_Text_PokemonQuizRules,"Pokémon Quiz!\pGet it right, and the door opens to\nthe next room.\pGet it wrong, and face a trainer!\pIf you want to conserve your\nPokémon for the gym leader…\pThen get it right!\nHere we go!$","¡Concurso de preguntas Pokémon!\pSi aciertas, se abre la puerta a la\nsiguiente sala.\pSi fallas, ¡te enfrentarás a alguien!\pSi quieres reservar a tus Pokémon\npara el Líder…\p¡acierta!\n¡Allá vamos!$",,SE
+CinnabarIsland_Gym_Text_QuizQuestion1,Caterpie evolves into Metapod?$,¿Caterpie evoluciona en Metapod?$,,SE
+CinnabarIsland_Gym_Text_QuizQuestion2,There are nine certified Pokémon\nLeague badges?$,¿Hay nueve medallas oficiales de la\nLiga Pokémon?$,,SE
+CinnabarIsland_Gym_Text_QuizQuestion3,Poliwag evolves three times?$,¿Poliwag evoluciona tres veces?$,,SE
+CinnabarIsland_Gym_Text_QuizQuestion4,Are electric moves effective\nagainst GROUND-type Pokémon?$,¿Los movimientos eléctricos son\neficaces contra los Pokémon de\ltipo TIERRA?$,,SE
+CinnabarIsland_Gym_Text_QuizQuestion5,Pokémon of the same kind and level\nare not identical?$,¿Los Pokémon de la misma especie y\nnivel no son idénticos?$,,SE
+CinnabarIsland_Gym_Text_QuizQuestion6,TM28 contains TOMBSTONY?$,¿La MT28 contiene TUMBARROCAS?$,,SE
+CinnabarIsland_Gym_Text_CorrectGoOnThrough,You're absolutely correct!\pGo on through!$,¡Correctísimo!\p¡Adelante!$,,SE
+CinnabarIsland_Gym_Text_SorryBadCall,Sorry!\nBad call!$,¡Lo siento!\n¡Has fallado!$,,SE

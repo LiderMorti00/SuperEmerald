@@ -1,24 +1,24 @@
 key,en,es,status,notes
-FiveIsland_ResortGorgeous_Text_DaisyIntro,"With these hands, I will create\nmy victory!$",,,
-FiveIsland_ResortGorgeous_Text_DaisyDefeat,The shame of this…\nI'm red-faced…$,,,
-FiveIsland_ResortGorgeous_Text_DaisyPostBattle,"Uh-oh, my paint tubes have\nscattered everywhere!$",,,
-FiveIsland_ResortGorgeous_Text_CelinaIntro,Excuse me!\nI'm trying to paint.\lPlease keep out of my sight!$,,,
-FiveIsland_ResortGorgeous_Text_CelinaDefeat,This loss…\nI feel like I'm whiting out…$,,,
-FiveIsland_ResortGorgeous_Text_CelinaPostBattle,Gillian?\nPlease tilt your head slightly…\lThere! That's the look I want!$,,,
-FiveIsland_ResortGorgeous_Text_RaynaIntro,"Hmm…\nThe angle, it is not quite there…$",,,
-FiveIsland_ResortGorgeous_Text_RaynaDefeat,"Oh…\nMy feelings, they are blue…$",,,
-FiveIsland_ResortGorgeous_Text_RaynaPostBattle,The sky and the sea…\nThey are so fickle.\pTheir changing expressions make\nthem difficult to capture.$,,,
-FiveIsland_ResortGorgeous_Text_JackiIntro,"I am visiting my friend's retreat,\nif you must know.$",,,
-FiveIsland_ResortGorgeous_Text_JackiDefeat,"Oh, my, so strong.$",,,
-FiveIsland_ResortGorgeous_Text_JackiPostBattle,I find it pleasurable to leisurely\nbattle in the gentle sea breeze.$,,,
-FiveIsland_ResortGorgeous_Text_GillianIntro,I'm thinking of having a pool\nmade specially for Pokémon.$,,,
-FiveIsland_ResortGorgeous_Text_GillianDefeat,"Oh, my goodness gracious!$",,,
-FiveIsland_ResortGorgeous_Text_GillianPostBattle,"A pool would be nice, but I must\nsay, a sun-room may be sublime.$",,,
-FiveIsland_ResortGorgeous_Text_DestinIntro,I'm a good runner.\nI'm really fast!$,,,
-FiveIsland_ResortGorgeous_Text_DestinDefeat,Oops!\nI rushed things!$,,,
-FiveIsland_ResortGorgeous_Text_DestinPostBattle,"When I run with the wind, it feels\nlike I could fly!$",,,
-FiveIsland_ResortGorgeous_Text_TobyIntro,"I say, this marine life here at\nthis resort agrees with me.$",,,
-FiveIsland_ResortGorgeous_Text_TobyDefeat,That's a shocker!\nYou must be joking.$,,,
-FiveIsland_ResortGorgeous_Text_TobyPostBattle,Getting so serious over this…\nHow nonsensical.$,,,
-FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thank you.\pYou may go now.$,,,
-FiveIsland_ResortGorgeous_Text_SelphysHouse,Selphy's HOUSE$,,,
+FiveIsland_ResortGorgeous_Text_DaisyIntro,"With these hands, I will create\nmy victory!$",¡Con estas manos crearé mi victoria!$,,SE
+FiveIsland_ResortGorgeous_Text_DaisyDefeat,The shame of this…\nI'm red-faced…$,Qué vergüenza…\nMe he puesto colorado…$,,SE
+FiveIsland_ResortGorgeous_Text_DaisyPostBattle,"Uh-oh, my paint tubes have\nscattered everywhere!$","¡Vaya, se me han desparramado los\ntubos de pintura!$",,SE
+FiveIsland_ResortGorgeous_Text_CelinaIntro,Excuse me!\nI'm trying to paint.\lPlease keep out of my sight!$,"¡Disculpa!\nEstoy pintando.\l¡Apártate de mi vista, por favor!$",,SE
+FiveIsland_ResortGorgeous_Text_CelinaDefeat,This loss…\nI feel like I'm whiting out…$,Esta derrota…\nSiento que me quedo en blanco…$,,SE
+FiveIsland_ResortGorgeous_Text_CelinaPostBattle,Gillian?\nPlease tilt your head slightly…\lThere! That's the look I want!$,¿Gillian?\nInclina un poco la cabeza…\l¡Eso! ¡Esa es la mirada que quiero!$,,SE
+FiveIsland_ResortGorgeous_Text_RaynaIntro,"Hmm…\nThe angle, it is not quite there…$",Mmm…\nEl ángulo no termina de estar…$,,SE
+FiveIsland_ResortGorgeous_Text_RaynaDefeat,"Oh…\nMy feelings, they are blue…$",Oh…\nMis sentimientos están tristes…$,,SE
+FiveIsland_ResortGorgeous_Text_RaynaPostBattle,The sky and the sea…\nThey are so fickle.\pTheir changing expressions make\nthem difficult to capture.$,El cielo y el mar…\nSon tan caprichosos.\pSus expresiones cambiantes hacen que\nsea difícil captarlos.$,,SE
+FiveIsland_ResortGorgeous_Text_JackiIntro,"I am visiting my friend's retreat,\nif you must know.$","Estoy visitando el retiro de mi amiga,\nsi tanto te interesa.$",,SE
+FiveIsland_ResortGorgeous_Text_JackiDefeat,"Oh, my, so strong.$","Oh, vaya, qué fuerza.$",,SE
+FiveIsland_ResortGorgeous_Text_JackiPostBattle,I find it pleasurable to leisurely\nbattle in the gentle sea breeze.$,Me resulta placentero luchar sin prisa\nbajo la suave brisa marina.$,,SE
+FiveIsland_ResortGorgeous_Text_GillianIntro,I'm thinking of having a pool\nmade specially for Pokémon.$,Estoy pensando en hacer construir una\npiscina especial para Pokémon.$,,SE
+FiveIsland_ResortGorgeous_Text_GillianDefeat,"Oh, my goodness gracious!$","¡Oh, cielo santo!$",,SE
+FiveIsland_ResortGorgeous_Text_GillianPostBattle,"A pool would be nice, but I must\nsay, a sun-room may be sublime.$","Una piscina estaría bien, pero debo\ndecir que un solárium sería sublime.$",,SE
+FiveIsland_ResortGorgeous_Text_DestinIntro,I'm a good runner.\nI'm really fast!$,Corro muy bien.\n¡Soy rapidísimo!$,,SE
+FiveIsland_ResortGorgeous_Text_DestinDefeat,Oops!\nI rushed things!$,¡Uy!\n¡Me he precipitado!$,,SE
+FiveIsland_ResortGorgeous_Text_DestinPostBattle,"When I run with the wind, it feels\nlike I could fly!$","¡Cuando corro con el viento, siento\nque podría volar!$",,SE
+FiveIsland_ResortGorgeous_Text_TobyIntro,"I say, this marine life here at\nthis resort agrees with me.$",Diría que la vida marina de este\ncomplejo me sienta de maravilla.$,,SE
+FiveIsland_ResortGorgeous_Text_TobyDefeat,That's a shocker!\nYou must be joking.$,¡Qué sorpresa!\nDebes de estar de broma.$,,SE
+FiveIsland_ResortGorgeous_Text_TobyPostBattle,Getting so serious over this…\nHow nonsensical.$,Ponerse tan serio por esto…\nQué disparate.$,,SE
+FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thank you.\pYou may go now.$,{TEXT_COLORS RED LIGHT_RED WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gracias.\pYa puedes irte.$,,SE
+FiveIsland_ResortGorgeous_Text_SelphysHouse,Selphy's HOUSE$,CASA DE Selphy$,,SE

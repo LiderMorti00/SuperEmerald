@@ -1,8 +1,8 @@
 key,en,es,status,notes
-Text_BodySlamTeach,"Ready?\nBoing!\pWe're having a BODY SLAM match\nto see who wimps out first.\pIf you were to join us, you'd be\nsquashed like a bug, though…\pHow about I teach BODY SLAM to\na Pokémon of yours instead?$",,,
-Text_BodySlamDeclined,Come again!\nBoing!$,,,
-Text_BodySlamWhichMon,Which Pokémon wants to learn how\nto BODY SLAM?$,,,
-Text_BodySlamTaught,Boioing!$,,,
-FourIsland_PokemonCenter_1F_Text_RareIceMonsInCave,There's a rare kind of ICE Pokémon\nthat lives in the cave.\pWe get a lot of visitors hoping to\nsee that Pokémon.$,,,
-FourIsland_PokemonCenter_1F_Text_DayCarePeopleFoundEggBefore,"Oh? A Pokémon egg?\n…I have no idea.\p…Oh, wait. The DAY-CARE people\nin town were saying something.\pThey said that they'd found eggs\nbefore on their property.$",,,
-FourIsland_PokemonCenter_1F_Text_NewPokemonJournalHasntArrived,What's this?\pThe new Pokémon JOURNAL hasn't\narrived on this island?$,,,
+Text_BodySlamTeach,"Ready?\nBoing!\pWe're having a BODY SLAM match\nto see who wimps out first.\pIf you were to join us, you'd be\nsquashed like a bug, though…\pHow about I teach BODY SLAM to\na Pokémon of yours instead?$","¿Listos?\n¡Boing!\pEstamos haciendo un concurso de\nGOLPE CUERPO para ver quién se\lrinde antes.\pSi te unieras, te aplastaríamos\ncomo a un bicho…\p¿Y si le enseño GOLPE CUERPO a uno\nde tus Pokémon?$",,SE
+Text_BodySlamDeclined,Come again!\nBoing!$,¡Vuelve cuando quieras!\n¡Boing!$,,SE
+Text_BodySlamWhichMon,Which Pokémon wants to learn how\nto BODY SLAM?$,¿Qué Pokémon quiere aprender\nGOLPE CUERPO?$,,SE
+Text_BodySlamTaught,Boioing!$,¡Boioing!$,,SE
+FourIsland_PokemonCenter_1F_Text_RareIceMonsInCave,There's a rare kind of ICE Pokémon\nthat lives in the cave.\pWe get a lot of visitors hoping to\nsee that Pokémon.$,En la cueva vive un tipo raro de\nPokémon de HIELO.\pViene mucha gente con la esperanza\nde ver ese Pokémon.$,,SE
+FourIsland_PokemonCenter_1F_Text_DayCarePeopleFoundEggBefore,"Oh? A Pokémon egg?\n…I have no idea.\p…Oh, wait. The DAY-CARE people\nin town were saying something.\pThey said that they'd found eggs\nbefore on their property.$","¿Oh? ¿Un Huevo Pokémon?\n…No tengo ni idea.\p…Oh, espera. La gente de la GUARDERÍA\ndel pueblo comentaba algo.\pDijeron que ya habían encontrado\nHuevos en su terreno.$",,SE
+FourIsland_PokemonCenter_1F_Text_NewPokemonJournalHasntArrived,What's this?\pThe new Pokémon JOURNAL hasn't\narrived on this island?$,¿Qué es esto?\p¿El nuevo DIARIO Pokémon no ha llegado\na esta isla?$,,SE

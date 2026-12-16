@@ -1,30 +1,30 @@
 key,en,es,status,notes
-FuchsiaCity_Gym_Text_KogaIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufufu…\pI'm sorry to disappoint you…\pI'm only joking!\pI'm the real deal!\pJanine of Fuchsia Gym, that's me!\nMy father, Koga, taught me all\lthe arts of the ninja.\pNow he's one of the Elite Four,\nand I lead this gym in his place!\pPrepare for my POISON-type\nPokémon!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
-FuchsiaCity_Gym_Text_KogaDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …!\nNo! You're too good!\pI still have much to learn.\nHere, take the SOULBADGE!$",,,
-FuchsiaCity_Gym_Text_KogaPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going to train even\nharder with my father.\pOne day, I'll be as strong as him.\nYou'll see!$",,,
-FuchsiaCity_Gym_Text_KogaExplainSoulBadge,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Now that you have the SOULBADGE,\nthe DEFENSE of your Pokémon rises.\pIt also lets you SURF outside of\nbattle.\pAh!\nTake this, too!$",,,
-FuchsiaCity_Gym_Text_ReceivedTM06FromKoga,{PLAYER} received TM06\nfrom Janine.$,,,
-FuchsiaCity_Gym_Text_KogaExplainTM06,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sealed within that TM06 lies\nTOXIC!\pIt is a secret technique dating\nback some four hundred years.$,,,
-FuchsiaCity_Gym_Text_MakeSpaceForThis,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Make space for this, child!$",,,
-FuchsiaCity_Gym_Text_KaydenIntro,Strength isn't the key for Pokémon.\nDo you understand this?\pPokémon is about strategy!\pI'll show you how strategy can\nbeat brute strength.$,,,
-FuchsiaCity_Gym_Text_KaydenDefeat,What?\nExtraordinary!$,,,
-FuchsiaCity_Gym_Text_KaydenPostBattle,"So, you mix brawn with brains?\nGood strategy!\pThat's remarkable for a child\ntrainer.$",,,
-FuchsiaCity_Gym_Text_KirkIntro,"I was a magician once upon a time.\pBut I dreamt of becoming a ninja,\nso I joined this gym.$",,,
-FuchsiaCity_Gym_Text_KirkDefeat,I'm done for!$,,,
-FuchsiaCity_Gym_Text_KirkPostBattle,"Even though I've lost, I will keep\ntraining according to the teachings\lof Janine, my ninja master.$",,,
-FuchsiaCity_Gym_Text_NateIntro,Let's see you beat my special\ntechniques!$,,,
-FuchsiaCity_Gym_Text_NateDefeat,You had me fooled!$,,,
-FuchsiaCity_Gym_Text_NatePostBattle,"I like poison and sleep techniques,\nas they linger after battle!$",,,
-FuchsiaCity_Gym_Text_PhilIntro,Stop right there!\pThe famed invisible walls of\nFuchsia Gym have you frustrated?$,,,
-FuchsiaCity_Gym_Text_PhilDefeat,Whoa!\nYou've got it!$,,,
-FuchsiaCity_Gym_Text_PhilPostBattle,You impressed me!\nHere's a hint!\pLook very closely for gaps in the\ninvisible walls!$,,,
-FuchsiaCity_Gym_Text_EdgarIntro,I also study the way of the ninja\nwith Master Janine!\pNinja have a long history of using\nanimals!$,,,
-FuchsiaCity_Gym_Text_EdgarDefeat,Awoo!$,,,
-FuchsiaCity_Gym_Text_EdgarPostBattle,I still have much to learn.$,,,
-FuchsiaCity_Gym_Text_ShawnIntro,Master Janine comes from a long line\nof ninjas.\pWhat did you descend from?$,,,
-FuchsiaCity_Gym_Text_ShawnDefeat,You're more skilled than I'd\nthought!$,,,
-FuchsiaCity_Gym_Text_ShawnPostBattle,"Where there is light, there is\nshadow!\pLight and shadow!\nWhich do you choose?$",,,
-FuchsiaCity_Gym_Text_GymGuyAdvice,"Yo!\nHey there, champion!\pFuchsia Gym is a tricked-up place.\nIt's riddled with invisible walls!\pJanine might appear close, but she's\nblocked off.\pYou have to find gaps in the walls\nto reach her.$",,,
-FuchsiaCity_Gym_Text_GymGuyPostVictory,"It's amazing how ninja can terrify,\neven now!$",,,
-FuchsiaCity_Gym_Text_GymStatue,"Fuchsia POKéMON GYM\nLeader: Janine\pWinning Trainers:\nRed, {RIVAL}$",,,
-FuchsiaCity_Gym_Text_GymStatuePlayerWon,"Fuchsia POKéMON GYM\nLeader: Janine\pWinning Trainers:\nRed, {RIVAL}, {PLAYER}$",,,
+FuchsiaCity_Gym_Text_KogaIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufufu…\pI'm sorry to disappoint you…\pI'm only joking!\pI'm the real deal!\pJanine of Fuchsia Gym, that's me!\nMy father, Koga, taught me all\lthe arts of the ninja.\pNow he's one of the Elite Four,\nand I lead this gym in his place!\pPrepare for my POISON-type\nPokémon!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$","{TEXT_COLORS RED LIGHT_RED WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufufu…\pSiento decepcionarte…\p¡Es broma!\p¡Soy la auténtica!\p¡Sachiko, del Gimnasio de Fucsia!\nMi padre, Koga, me enseñó todas\llas artes ninja.\pAhora es del Alto Mando, ¡y yo dirijo\neste Gimnasio en su lugar!\p¡Prepárate para mis Pokémon de\ntipo VENENO!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,SE
+FuchsiaCity_Gym_Text_KogaDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …!\nNo! You're too good!\pI still have much to learn.\nHere, take the SOULBADGE!$","{TEXT_COLORS RED LIGHT_RED WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …¡!\n¡No! ¡Tienes demasiado nivel!\pAún tengo mucho que aprender.\n¡Toma, la MEDALLA ALMA!$",,SE
+FuchsiaCity_Gym_Text_KogaPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going to train even\nharder with my father.\pOne day, I'll be as strong as him.\nYou'll see!$",{TEXT_COLORS RED LIGHT_RED WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Voy a entrenar aún más duro\ncon mi padre.\pUn día seré tan fuerte como él.\n¡Ya verás!$,,SE
+FuchsiaCity_Gym_Text_KogaExplainSoulBadge,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Now that you have the SOULBADGE,\nthe DEFENSE of your Pokémon rises.\pIt also lets you SURF outside of\nbattle.\pAh!\nTake this, too!$","{TEXT_COLORS RED LIGHT_RED WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con la MEDALLA ALMA, la\nDEFENSA de tus Pokémon aumenta.\pTambién te permite usar SURF fuera\nde los combates.\p¡Ah!\n¡Toma esto también!$",,SE
+FuchsiaCity_Gym_Text_ReceivedTM06FromKoga,{PLAYER} received TM06\nfrom Janine.$,{PLAYER} recibió la MT06\nde Sachiko.$,,SE
+FuchsiaCity_Gym_Text_KogaExplainTM06,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sealed within that TM06 lies\nTOXIC!\pIt is a secret technique dating\nback some four hundred years.$,{TEXT_COLORS RED LIGHT_RED WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡En la MT06 se esconde\nTÓXICO!\pEs una técnica secreta de hace unos\ncuatrocientos años.$,,SE
+FuchsiaCity_Gym_Text_MakeSpaceForThis,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Make space for this, child!$",{TEXT_COLORS RED LIGHT_RED WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Haz sitio para esto!$,,SE
+FuchsiaCity_Gym_Text_KaydenIntro,Strength isn't the key for Pokémon.\nDo you understand this?\pPokémon is about strategy!\pI'll show you how strategy can\nbeat brute strength.$,La fuerza no es la clave en los\nPokémon. ¿Lo entiendes?\p¡Los Pokémon son cuestión de\nestrategia!\pTe enseñaré cómo la estrategia puede\nvencer a la fuerza bruta.$,,SE
+FuchsiaCity_Gym_Text_KaydenDefeat,What?\nExtraordinary!$,¿Qué?\n¡Extraordinario!$,,SE
+FuchsiaCity_Gym_Text_KaydenPostBattle,"So, you mix brawn with brains?\nGood strategy!\pThat's remarkable for a child\ntrainer.$",¿Así que combinas músculo y cerebro?\n¡Buena estrategia!\pEs notable para alguien tan joven.$,,SE
+FuchsiaCity_Gym_Text_KirkIntro,"I was a magician once upon a time.\pBut I dreamt of becoming a ninja,\nso I joined this gym.$","Hace tiempo fui mago.\pPero soñaba con ser ninja, así que\nme uní a este Gimnasio.$",,SE
+FuchsiaCity_Gym_Text_KirkDefeat,I'm done for!$,¡Estoy acabado!$,,SE
+FuchsiaCity_Gym_Text_KirkPostBattle,"Even though I've lost, I will keep\ntraining according to the teachings\lof Janine, my ninja master.$","Aunque haya perdido, seguiré\nentrenando según las enseñanzas\lde Sachiko, mi maestra ninja.$",,SE
+FuchsiaCity_Gym_Text_NateIntro,Let's see you beat my special\ntechniques!$,¡A ver si superas mis técnicas\nespeciales!$,,SE
+FuchsiaCity_Gym_Text_NateDefeat,You had me fooled!$,¡Me has engañado!$,,SE
+FuchsiaCity_Gym_Text_NatePostBattle,"I like poison and sleep techniques,\nas they linger after battle!$",¡Me gustan las técnicas de veneno y\nsueño porque duran tras el combate!$,,SE
+FuchsiaCity_Gym_Text_PhilIntro,Stop right there!\pThe famed invisible walls of\nFuchsia Gym have you frustrated?$,¡Alto ahí!\p¿Te frustran las famosas paredes\ninvisibles del Gimnasio de Fucsia?$,,SE
+FuchsiaCity_Gym_Text_PhilDefeat,Whoa!\nYou've got it!$,¡Hala!\n¡Lo has pillado!$,,SE
+FuchsiaCity_Gym_Text_PhilPostBattle,You impressed me!\nHere's a hint!\pLook very closely for gaps in the\ninvisible walls!$,¡Me has impresionado!\n¡Te daré una pista!\p¡Busca con atención los huecos de las\nparedes invisibles!$,,SE
+FuchsiaCity_Gym_Text_EdgarIntro,I also study the way of the ninja\nwith Master Janine!\pNinja have a long history of using\nanimals!$,¡Yo también estudio el camino del\nninja con la maestra Sachiko!\p¡Los ninjas usan animales desde hace\nmucho tiempo!$,,SE
+FuchsiaCity_Gym_Text_EdgarDefeat,Awoo!$,¡Auuu!$,,SE
+FuchsiaCity_Gym_Text_EdgarPostBattle,I still have much to learn.$,Aún tengo mucho que aprender.$,,SE
+FuchsiaCity_Gym_Text_ShawnIntro,Master Janine comes from a long line\nof ninjas.\pWhat did you descend from?$,La maestra Sachiko viene de un largo\nlinaje de ninjas.\p¿Y tú de dónde vienes?$,,SE
+FuchsiaCity_Gym_Text_ShawnDefeat,You're more skilled than I'd\nthought!$,¡Tienes más destreza de lo que\npensaba!$,,SE
+FuchsiaCity_Gym_Text_ShawnPostBattle,"Where there is light, there is\nshadow!\pLight and shadow!\nWhich do you choose?$","¡Donde hay luz, hay sombra!\p¡Luz y sombra!\n¿Cuál eliges?$",,SE
+FuchsiaCity_Gym_Text_GymGuyAdvice,"Yo!\nHey there, champion!\pFuchsia Gym is a tricked-up place.\nIt's riddled with invisible walls!\pJanine might appear close, but she's\nblocked off.\pYou have to find gaps in the walls\nto reach her.$","¡Eh!\n¡Hola!\pEl Gimnasio de Fucsia está lleno de\ntrampas. ¡Plagado de paredes\linvisibles!\pSachiko puede parecer cerca, pero el\npaso está bloqueado.\pTienes que encontrar los huecos de\nlas paredes para llegar a ella.$",,SE
+FuchsiaCity_Gym_Text_GymGuyPostVictory,"It's amazing how ninja can terrify,\neven now!$","¡Es increíble el miedo que dan los\nninjas, incluso hoy en día!$",,SE
+FuchsiaCity_Gym_Text_GymStatue,"Fuchsia POKéMON GYM\nLeader: Janine\pWinning Trainers:\nRed, {RIVAL}$","GIMNASIO POKéMON DE FUCSIA\nLíder: Sachiko\pEntrenadores vencedores:\nRojo, {RIVAL}$",,SE
+FuchsiaCity_Gym_Text_GymStatuePlayerWon,"Fuchsia POKéMON GYM\nLeader: Janine\pWinning Trainers:\nRed, {RIVAL}, {PLAYER}$","GIMNASIO POKéMON DE FUCSIA\nLíder: Sachiko\pEntrenadores vencedores:\nRojo, {RIVAL}, {PLAYER}$",,SE

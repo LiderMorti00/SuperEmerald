@@ -1,4 +1,4 @@
 key,en,es,status,notes
-FiveIsland_Meadow_Text_EnteredPasswordAnotherNeeded,{PLAYER} entered a password.\p“Goldeen need log.”\p… …  … …  … …\pAnother password is needed to\nopen the door…$,,,
-FiveIsland_Meadow_Text_EnteredPasswordDoorOpened,"{PLAYER} entered two passwords.\p“Goldeen need log.”\n“Yes, nah, Chansey.”\p… …  … …  … …\pThe WAREHOUSE's door opened!$",,,
-FiveIsland_Meadow_Text_WarehouseDoorAlreadyOpen,The WAREHOUSE's door is already\nopen.$,,,
+FiveIsland_Meadow_Text_EnteredPasswordAnotherNeeded,{PLAYER} entered a password.\p“Goldeen need log.”\p… …  … …  … …\pAnother password is needed to\nopen the door…$,{PLAYER} introdujo una contraseña.\p“Goldeen busca leña”.\p… …  … …  … …\pHace falta otra contraseña para\nabrir la puerta…$,,SE
+FiveIsland_Meadow_Text_EnteredPasswordDoorOpened,"{PLAYER} entered two passwords.\p“Goldeen need log.”\n“Yes, nah, Chansey.”\p… …  … …  … …\pThe WAREHOUSE's door opened!$","{PLAYER} introdujo dos contraseñas.\p“Goldeen busca leña”.\n“Sí, no, Chansey”.\p… …  … …  … …\p¡La puerta del ALMACÉN se abrió!$",,SE
+FiveIsland_Meadow_Text_WarehouseDoorAlreadyOpen,The WAREHOUSE's door is already\nopen.$,La puerta del ALMACÉN ya está\nabierta.$,,SE

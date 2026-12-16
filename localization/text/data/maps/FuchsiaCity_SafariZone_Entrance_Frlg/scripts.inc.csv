@@ -1,7 +1,7 @@
 key,en,es,status,notes
-FuchsiaCity_SafariZone_Entrance_Text_WelcomeToSafariZone,Welcome to the Safari Zone!$,,,
-FuchsiaCity_SafariZone_Entrance_Text_PlaySafariGameFor500,"For just ¥500, you can play the\nSAFARI GAME.\pYou can roam the wide-open safari\nand catch what you like.\pWould you like to play?$",,,
-FuchsiaCity_SafariZone_Entrance_Text_ThatllBe500WeOnlyUseSpecialBalls,"That'll be ¥500, please!\pWe only use a special kind of \nPoké Balls here.$",,,
+FuchsiaCity_SafariZone_Entrance_Text_WelcomeToSafariZone,Welcome to the Safari Zone!$,¡Te damos la bienvenida a la Zona\nSafari!$,,SE
+FuchsiaCity_SafariZone_Entrance_Text_PlaySafariGameFor500,"For just ¥500, you can play the\nSAFARI GAME.\pYou can roam the wide-open safari\nand catch what you like.\pWould you like to play?$",Por solo ¥500 puedes jugar al\nJUEGO SAFARI.\pPuedes recorrer el amplio safari y\ncapturar lo que quieras.\p¿Quieres jugar?$,,SE
+FuchsiaCity_SafariZone_Entrance_Text_ThatllBe500WeOnlyUseSpecialBalls,"That'll be ¥500, please!\pWe only use a special kind of \nPoké Balls here.$","¡Son ¥500, por favor!\pAquí solo usamos un tipo especial\nde Poké Balls.$",,SE
 FuchsiaCity_SafariZone_Entrance_Text_PlayerReceived30SafariBalls,{PLAYER} received 30 SAFARI BALLS\nfrom the attendant.$,,,
 FuchsiaCity_SafariZone_Entrance_Text_CallYouOnPAWhenYouRunOut,"We'll call you on the PA when you\nrun out of time or SAFARI BALLS.\pWell, I'll wish you the best of\nluck!$",,,
 FuchsiaCity_SafariZone_Entrance_Text_OkayPleaseComeAgain,Okay.\nPlease come again!$,,,

@@ -1,13 +1,13 @@
 key,en,es,status,notes
-Text_MetronomeTeach,"Tch-tch-tch!\nI'll teach you a nifty move.\pTeach it to a Pokémon, and watch\nthe fun unfold!\pIt's a move called METRONOME.\nDoes it strike your fancy?$",,,
-Text_MetronomeDeclined,"I tell you, it's a lot of fun!$",,,
-Text_MetronomeWhichMon,Okay!\nWhich Pokémon should I teach?$,,,
-Text_MetronomeTaught,Tch-tch-tch!\nThat's the sound of a METRONOME.\pIt tweaks your Pokémon's brain into\nusing moves it doesn't even know.$,,,
-CinnabarIsland_PokemonLab_ExperimentRoom_Text_HaveYouAFossilForMe,"Hiya!\pI am important doctor.\nYes, very much so, indeed.\pHere, I study rare Pokémon fossils.\nAll the time, I study.\pYou!\nHave you a fossil for me?$",,,
-CinnabarIsland_PokemonLab_ExperimentRoom_Text_NoIsTooBad,No!\nIs too bad!$,,,
-CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilMonBackToLife,You late.\nWhere were you?\pYour fossil is back to life!\nIt was {STR_VAR_1} like I think!$,,,
-CinnabarIsland_PokemonLab_ExperimentRoom_Text_ReceivedMonFromDoctor,{PLAYER} received the {STR_VAR_1}\nfrom the doctor.$,,,
-CinnabarIsland_PokemonLab_ExperimentRoom_Text_ThatFossilIsOfMonMakeItLiveAgain,"Oh!\nThat is {STR_VAR_2}, it is!\pIt is fossil of {STR_VAR_1},\na Pokémon that is already extinct!\pMy Resurrection Machine will make\nthat Pokémon live again!$",,,
-CinnabarIsland_PokemonLab_ExperimentRoom_Text_HandedFossilToWeirdDoctor,So!\nYou hurry and give me that!\p{FONT_NORMAL}{PLAYER} handed over the\n{STR_VAR_2} to the weird doctor.$,,,
-CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalk,I take a little time!\nYou go for walk a little while!$,,,
-CinnabarIsland_PokemonLab_ExperimentRoom_Text_YouComeAgain,Aiyah!\nYou come again!$,,,
+Text_MetronomeTeach,"Tch-tch-tch!\nI'll teach you a nifty move.\pTeach it to a Pokémon, and watch\nthe fun unfold!\pIt's a move called METRONOME.\nDoes it strike your fancy?$","¡Tic-tic-tic!\nTe enseñaré un movimiento genial.\pEnséñaselo a un Pokémon, ¡y verás qué\ndiversión!\pEs un movimiento llamado METRÓNOMO.\n¿Te apetece?$",,SE
+Text_MetronomeDeclined,"I tell you, it's a lot of fun!$","¡Te lo digo yo, es muy divertido!$",,SE
+Text_MetronomeWhichMon,Okay!\nWhich Pokémon should I teach?$,¡Vale!\n¿A qué Pokémon se lo enseño?$,,SE
+Text_MetronomeTaught,Tch-tch-tch!\nThat's the sound of a METRONOME.\pIt tweaks your Pokémon's brain into\nusing moves it doesn't even know.$,¡Tic-tic-tic!\nEse es el sonido de un METRÓNOMO.\pHace que tu Pokémon use movimientos\nque ni siquiera conoce.$,,SE
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_HaveYouAFossilForMe,"Hiya!\pI am important doctor.\nYes, very much so, indeed.\pHere, I study rare Pokémon fossils.\nAll the time, I study.\pYou!\nHave you a fossil for me?$","¡Hola!\pYo ser doctor importante.\nSí, muy importante, de verdad.\pAquí yo estudiar fósiles de Pokémon\nraros. Siempre estudiar.\p¡Tú!\n¿Tienes fósil para mí?$",,SE
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_NoIsTooBad,No!\nIs too bad!$,¡No!\n¡Qué pena!$,,SE
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilMonBackToLife,You late.\nWhere were you?\pYour fossil is back to life!\nIt was {STR_VAR_1} like I think!$,"Tú tarde.\n¿Dónde estar?\p¡Tu fósil volver a la vida!\n¡Ser {STR_VAR_1}, como yo pensar!$",,SE
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_ReceivedMonFromDoctor,{PLAYER} received the {STR_VAR_1}\nfrom the doctor.$,{PLAYER} recibió {STR_VAR_1}\ndel doctor.$,,SE
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_ThatFossilIsOfMonMakeItLiveAgain,"Oh!\nThat is {STR_VAR_2}, it is!\pIt is fossil of {STR_VAR_1},\na Pokémon that is already extinct!\pMy Resurrection Machine will make\nthat Pokémon live again!$","¡Oh!\n¡Eso ser {STR_VAR_2}, sí!\p¡Ser fósil de {STR_VAR_1}, un Pokémon\nque ya extinguido!\p¡Mi máquina de resurrección hará que\nese Pokémon vivir otra vez!$",,SE
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_HandedFossilToWeirdDoctor,So!\nYou hurry and give me that!\p{FONT_NORMAL}{PLAYER} handed over the\n{STR_VAR_2} to the weird doctor.$,¡Bien!\n¡Tú darme eso rápido!\p{FONT_NORMAL}{PLAYER} le dio {STR_VAR_2}\nal extraño doctor.$,,SE
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalk,I take a little time!\nYou go for walk a little while!$,¡Yo tardar un poco!\n¡Tú ir a pasear un rato!$,,SE
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_YouComeAgain,Aiyah!\nYou come again!$,¡Aiyah!\n¡Tú volver otra vez!$,,SE

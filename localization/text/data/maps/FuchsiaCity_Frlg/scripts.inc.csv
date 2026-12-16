@@ -1,23 +1,23 @@
 key,en,es,status,notes
-FuchsiaCity_Text_DidYouTrySafariGame,Did you try the SAFARI GAME?\pThere are some rare Pokémon that\ncan only be caught there.$,,,
-FuchsiaCity_Text_SafariZoneZooInFront,The Safari Zone has a zoo in front\nof the entrance.\pOut back is the SAFARI GAME for\ncatching Pokémon.$,,,
-FuchsiaCity_Text_WheresSara,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Erik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Where's Sara?\nI said I'd meet her here.$,,,
-FuchsiaCity_Text_ItemBallInThere,"That item ball in there…\nWere you wanting that?\pMe, too!\n…Huh? That's a Pokémon?$",,,
-FuchsiaCity_Text_CitySign,Fuchsia City\nBehold! It's Passion Pink!$,,,
-FuchsiaCity_Text_SafariZoneSign,POKéMON PARADISE\nSafari Zone$,,,
-FuchsiaCity_Text_SafariGameSign,SAFARI GAME\nPOKéMON-U-CATCH!$,,,
-FuchsiaCity_Text_WardensHomeSign,Safari Zone\nWARDEN'S HOME$,,,
-FuchsiaCity_Text_SafariZoneOfficeSign,POKéMON PARADISE!\nWelcome to the Safari Zone!\lSafari Zone Office$,,,
-FuchsiaCity_Text_GymSign,Fuchsia City POKéMON GYM\nLeader: Janine\lThe Poisonous Ninja Girl$,,,
-FuchsiaCity_Text_ChanseySign,Name: Chansey\nCatching one is all up to chance.$,,,
-FuchsiaCity_Text_VoltorbSign,Name: Voltorb\nThe very image of a POKé BALL.$,,,
-FuchsiaCity_Text_KangaskhanSign,Name: Kangaskhan\pA maternal POKéMON that raises its\nyoung in a pouch on its belly.$,,,
-FuchsiaCity_Text_SlowpokeSign,Name: Slowpoke\nFriendly and very slow moving.$,,,
-FuchsiaCity_Text_LaprasSign,Name: Lapras\nAKA the king of the seas.$,,,
-FuchsiaCity_Text_OmanyteSign,Name: Omanyte\nAn extremely rare POKéMON that was\lregenerated from a fossil.$,,,
-FuchsiaCity_Text_KabutoSign,Name: Kabuto\nAn extremely rare POKéMON that was\lregenerated from a fossil.$,,,
-Text_SubstituteTeach,"Aww, I wish I was a Kangaskhan\nbaby.\pI'd love to be a substitute for the\nbaby…\pAnd snuggle in the mother\nKangaskhan's belly pouch.\pBut only Pokémon can use the\ntechnique SUBSTITUTE…\pWant me to teach SUBSTITUTE to\none of your Pokémon?$",,,
-Text_SubstituteDeclined,"Oh, really?\nSUBSTITUTE seems so fun…$",,,
-Text_SubstituteWhichMon,Which Pokémon wants to learn\nSUBSTITUTE?$,,,
-Text_SubstituteTaught,"Boy, what I'd give to crawl inside\na Kangaskhan belly pouch…$",,,
-FuchsiaCity_Text_MyFatherIsGymLeader,"My big sister Janine is the gym\nleader of this town now.\pHer father Koga joined the ELITE\nFour, so she took over the gym!$",,,
+FuchsiaCity_Text_DidYouTrySafariGame,Did you try the SAFARI GAME?\pThere are some rare Pokémon that\ncan only be caught there.$,¿Has probado el JUEGO SAFARI?\pAllí se pueden capturar algunos\nPokémon raros que no hay en otro\lsitio.$,,SE
+FuchsiaCity_Text_SafariZoneZooInFront,The Safari Zone has a zoo in front\nof the entrance.\pOut back is the SAFARI GAME for\ncatching Pokémon.$,La Zona Safari tiene un zoo delante\nde la entrada.\pDetrás está el JUEGO SAFARI para\ncapturar Pokémon.$,,SE
+FuchsiaCity_Text_WheresSara,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Erik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Where's Sara?\nI said I'd meet her here.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Erik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Dónde está Sara?\nDije que la vería aquí.$,,SE
+FuchsiaCity_Text_ItemBallInThere,"That item ball in there…\nWere you wanting that?\pMe, too!\n…Huh? That's a Pokémon?$",Esa ball de objeto de ahí…\n¿La querías?\p¡Yo también!\n…¿Eh? ¿Es un Pokémon?$,,SE
+FuchsiaCity_Text_CitySign,Fuchsia City\nBehold! It's Passion Pink!$,Ciudad Fucsia\n¡Contempla el rosa pasión!$,,SE
+FuchsiaCity_Text_SafariZoneSign,POKéMON PARADISE\nSafari Zone$,PARAÍSO POKéMON\nZona Safari$,,SE
+FuchsiaCity_Text_SafariGameSign,SAFARI GAME\nPOKéMON-U-CATCH!$,JUEGO SAFARI\n¡CAPTURA TUS POKéMON!$,,SE
+FuchsiaCity_Text_WardensHomeSign,Safari Zone\nWARDEN'S HOME$,Zona Safari\nCASA DEL GUARDA$,,SE
+FuchsiaCity_Text_SafariZoneOfficeSign,POKéMON PARADISE!\nWelcome to the Safari Zone!\lSafari Zone Office$,¡PARAÍSO POKéMON!\n¡Te damos la bienvenida a la Zona\lSafari!\lOficina de la Zona Safari$,,SE
+FuchsiaCity_Text_GymSign,Fuchsia City POKéMON GYM\nLeader: Janine\lThe Poisonous Ninja Girl$,GIMNASIO POKéMON DE CIUDAD FUCSIA\nLíder: Sachiko\lLa ninja venenosa$,,SE
+FuchsiaCity_Text_ChanseySign,Name: Chansey\nCatching one is all up to chance.$,Nombre: Chansey\nCapturar uno es cuestión de suerte.$,,SE
+FuchsiaCity_Text_VoltorbSign,Name: Voltorb\nThe very image of a POKé BALL.$,Nombre: Voltorb\nLa viva imagen de una POKé BALL.$,,SE
+FuchsiaCity_Text_KangaskhanSign,Name: Kangaskhan\pA maternal POKéMON that raises its\nyoung in a pouch on its belly.$,Nombre: Kangaskhan\pUn POKéMON maternal que cría a su\npequeño en una bolsa en la tripa.$,,SE
+FuchsiaCity_Text_SlowpokeSign,Name: Slowpoke\nFriendly and very slow moving.$,Nombre: Slowpoke\nAmistoso y muy lento.$,,SE
+FuchsiaCity_Text_LaprasSign,Name: Lapras\nAKA the king of the seas.$,Nombre: Lapras\nTambién llamado el rey de los mares.$,,SE
+FuchsiaCity_Text_OmanyteSign,Name: Omanyte\nAn extremely rare POKéMON that was\lregenerated from a fossil.$,Nombre: Omanyte\nUn POKéMON rarísimo regenerado a\lpartir de un fósil.$,,SE
+FuchsiaCity_Text_KabutoSign,Name: Kabuto\nAn extremely rare POKéMON that was\lregenerated from a fossil.$,Nombre: Kabuto\nUn POKéMON rarísimo regenerado a\lpartir de un fósil.$,,SE
+Text_SubstituteTeach,"Aww, I wish I was a Kangaskhan\nbaby.\pI'd love to be a substitute for the\nbaby…\pAnd snuggle in the mother\nKangaskhan's belly pouch.\pBut only Pokémon can use the\ntechnique SUBSTITUTE…\pWant me to teach SUBSTITUTE to\none of your Pokémon?$","Ay, ojalá fuera una cría de\nKangaskhan.\pMe encantaría hacer de sustituto de\nla cría…\pY acurrucarme en la bolsa de la madre\nKangaskhan.\pPero solo los Pokémon pueden usar la\ntécnica SUSTITUTO…\p¿Quieres que le enseñe SUSTITUTO a\nuno de tus Pokémon?$",,SE
+Text_SubstituteDeclined,"Oh, really?\nSUBSTITUTE seems so fun…$","¿Oh, de verdad?\nSUSTITUTO parece tan divertido…$",,SE
+Text_SubstituteWhichMon,Which Pokémon wants to learn\nSUBSTITUTE?$,¿Qué Pokémon quiere aprender\nSUSTITUTO?$,,SE
+Text_SubstituteTaught,"Boy, what I'd give to crawl inside\na Kangaskhan belly pouch…$",Lo que daría por meterme en la bolsa\nde un Kangaskhan…$,,SE
+FuchsiaCity_Text_MyFatherIsGymLeader,"My big sister Janine is the gym\nleader of this town now.\pHer father Koga joined the ELITE\nFour, so she took over the gym!$","Mi hermana mayor Sachiko es ahora la\nLíder del Gimnasio de la ciudad.\p¡Su padre Koga entró en el ALTO\nMANDO, así que ella se quedó con\lel Gimnasio!$",,SE

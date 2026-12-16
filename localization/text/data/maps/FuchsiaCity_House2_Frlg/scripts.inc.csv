@@ -1,8 +1,8 @@
 key,en,es,status,notes
-FuchsiaCity_House2_Text_DoYouLikeToFish,"I'm the FISHING GURU's older\nbrother.\pI simply looove fishing!\nI can't bear to go without.\pTell me, do you like to fish?$",,,
-FuchsiaCity_House2_Text_LikeYourStyleTakeThis,"Grand! I like your style.\nI think we can be friends.\pTake this and fish, young friend!$",,,
-FuchsiaCity_House2_Text_ReceivedGoodRod,{PLAYER} received a GOOD ROD from\nthe FISHING GURU's brother.$,,,
-FuchsiaCity_House2_Text_GoodRodCanCatchBetterMons,"Fishing is a way of life!\nIt is like the finest poetry.\pA crummy OLD ROD could only catch\nMagikarp, yes?\pBut with a GOOD ROD, you can\ncatch much better Pokémon.$",,,
-FuchsiaCity_House2_Text_OhThatsDisappointing,Oh…\nThat's so disappointing…$,,,
-FuchsiaCity_House2_Text_HowAreTheFishBiting,"Hello there, {PLAYER}!\pHow are the fish biting?$",,,
-FuchsiaCity_House2_Text_YouHaveNoRoomForGift,"Oh, no!\pI had a gift for you, but you have\nno room for it!$",,,
+FuchsiaCity_House2_Text_DoYouLikeToFish,"I'm the FISHING GURU's older\nbrother.\pI simply looove fishing!\nI can't bear to go without.\pTell me, do you like to fish?$","Soy el hermano mayor del GURÚ DE LA\nPESCA.\p¡Me encaaanta pescar!\nNo puedo vivir sin ello.\pDime, ¿te gusta pescar?$",,SE
+FuchsiaCity_House2_Text_LikeYourStyleTakeThis,"Grand! I like your style.\nI think we can be friends.\pTake this and fish, young friend!$",¡Estupendo! Me gusta tu estilo.\nCreo que podemos ser amigos.\p¡Toma esto y a pescar!$,,SE
+FuchsiaCity_House2_Text_ReceivedGoodRod,{PLAYER} received a GOOD ROD from\nthe FISHING GURU's brother.$,{PLAYER} recibió una CAÑA BUENA del\nhermano del GURÚ DE LA PESCA.$,,SE
+FuchsiaCity_House2_Text_GoodRodCanCatchBetterMons,"Fishing is a way of life!\nIt is like the finest poetry.\pA crummy OLD ROD could only catch\nMagikarp, yes?\pBut with a GOOD ROD, you can\ncatch much better Pokémon.$","¡La pesca es una forma de vida!\nEs como la mejor poesía.\pCon una CAÑA VIEJA de pacotilla solo\nse pescan Magikarp, ¿verdad?\pPero con una CAÑA BUENA puedes pescar\nPokémon mucho mejores.$",,SE
+FuchsiaCity_House2_Text_OhThatsDisappointing,Oh…\nThat's so disappointing…$,Oh…\nQué decepción…$,,SE
+FuchsiaCity_House2_Text_HowAreTheFishBiting,"Hello there, {PLAYER}!\pHow are the fish biting?$","¡Hola, {PLAYER}!\p¿Qué tal pican los peces?$",,SE
+FuchsiaCity_House2_Text_YouHaveNoRoomForGift,"Oh, no!\pI had a gift for you, but you have\nno room for it!$","¡Oh, no!\pTenía un regalo para ti, ¡pero no\ntienes sitio!$",,SE
