@@ -1,18 +1,18 @@
 key,en,es,status,notes
-PewterCity_Museum_1F_Text_Its50YForChildsTicket,"Yes, yes.\nIt's ¥50 for a child's ticket.\pWould you like to come in?$",,,
-PewterCity_Museum_1F_Text_ComeAgain,Come again!$,,,
-PewterCity_Museum_1F_Text_Right50YThankYou,"Right, ¥50!\nThank you!$",,,
+PewterCity_Museum_1F_Text_Its50YForChildsTicket,"Yes, yes.\nIt's ¥50 for a child's ticket.\pWould you like to come in?$","Sí, sí.\nLa entrada infantil cuesta ¥50.\p¿Quieres entrar?$",,SE
+PewterCity_Museum_1F_Text_ComeAgain,Come again!$,¡Vuelve cuando quieras!$,,SE
+PewterCity_Museum_1F_Text_Right50YThankYou,"Right, ¥50!\nThank you!$","¡Eso es, ¥50!\n¡Gracias!$",,SE
 PewterCity_Museum_1F_Text_DontHaveEnoughMoney,You don't have enough money.$,No tienes suficiente dinero.{PAUSE_UNTIL_PRESS}$,,PBH adapted
 PewterCity_Museum_1F_Text_PleaseEnjoyYourself,Please enjoy yourself.$,Disfruta de la visita.$,,PBH adapted
-PewterCity_Museum_1F_Text_DoYouKnowWhatAmberIs,"You can't sneak in the back way!\nNice try, kid, but no.\pOh, whatever!\nDo you know what Amber is?$",,,
-PewterCity_Museum_1F_Text_AmberContainsGeneticMatter,Amber contains the genetic matter\nof ancient Pokémon.\pThere's a LAB somewhere trying to\nresurrect Pokémon from Amber.$,,,
-PewterCity_Museum_1F_Text_AmberIsFossilizedSap,"Amber is actually sap, that gooey\nstuff that oozes from trees.\pThe ancient sap fossilized over\ntime to become rock-hard Amber.$",,,
-PewterCity_Museum_1F_Text_ShouldBeGratefulForLongLife,I should be grateful for my long\nlife.\pNever did I think I would get to\nsee the bones of a dragon!$,,,
-PewterCity_Museum_1F_Text_WantYouToGetAmberExamined,"Ssh! Listen, I need to share a\nsecret with someone.\pI think that this chunk of Amber\ncontains Pokémon DNA!\pIt would be a shattering scientific\nbreakthrough if Pokémon could be\lresurrected from it.\pBut, my colleagues just ignore\nwhat I have to say.\pSo, I have a favor to ask!\pI want you to get this examined at\na Pokémon LAB somewhere.$",,,
-PewterCity_Museum_1F_Text_ReceivedOldAmberFromMan,{PLAYER} received the OLD AMBER\nfrom the man.$,,,
-PewterCity_Museum_1F_Text_GetOldAmberChecked,Ssh!\nGet the OLD AMBER checked!$,,,
-PewterCity_Museum_1F_Text_DontHaveSpaceForThis,You don't have space for this.$,,,
-PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit,"We have two fossils of rare,\nprehistoric Pokémon on exhibit.$",,,
-PewterCity_Museum_1F_Text_BeautifulPieceOfAmber,There is a beautiful piece of\nAmber in a clear gold color.$,,,
-PewterCity_Museum_1F_Text_AerodactylFossil,Aerodactyl Fossil\nA primitive and rare Pokémon.$,,,
-PewterCity_Museum_1F_Text_KabutopsFossil,Kabutops Fossil\nA primitive and rare Pokémon.$,,,
+PewterCity_Museum_1F_Text_DoYouKnowWhatAmberIs,"You can't sneak in the back way!\nNice try, kid, but no.\pOh, whatever!\nDo you know what Amber is?$","¡No puedes colarte por la puerta de\natrás! Buen intento, pero no.\p¡Oh, bueno, da igual!\n¿Sabes qué es el ámbar?$",,SE
+PewterCity_Museum_1F_Text_AmberContainsGeneticMatter,Amber contains the genetic matter\nof ancient Pokémon.\pThere's a LAB somewhere trying to\nresurrect Pokémon from Amber.$,El ámbar contiene el material genético\nde Pokémon antiguos.\pEn algún sitio hay un LABORATORIO que\nintenta resucitar Pokémon del ámbar.$,,SE
+PewterCity_Museum_1F_Text_AmberIsFossilizedSap,"Amber is actually sap, that gooey\nstuff that oozes from trees.\pThe ancient sap fossilized over\ntime to become rock-hard Amber.$","El ámbar es en realidad savia, esa\ncosa pegajosa que sale de los árboles.\pCon el tiempo, la savia antigua se\nfosilizó y se volvió ámbar duro como\lla roca.$",,SE
+PewterCity_Museum_1F_Text_ShouldBeGratefulForLongLife,I should be grateful for my long\nlife.\pNever did I think I would get to\nsee the bones of a dragon!$,Debería estar agradecido por mi larga\nvida.\p¡Nunca pensé que llegaría a ver los\nhuesos de un dragón!$,,SE
+PewterCity_Museum_1F_Text_WantYouToGetAmberExamined,"Ssh! Listen, I need to share a\nsecret with someone.\pI think that this chunk of Amber\ncontains Pokémon DNA!\pIt would be a shattering scientific\nbreakthrough if Pokémon could be\lresurrected from it.\pBut, my colleagues just ignore\nwhat I have to say.\pSo, I have a favor to ask!\pI want you to get this examined at\na Pokémon LAB somewhere.$","¡Chis! Escucha, tengo que compartir\nun secreto con alguien.\p¡Creo que este trozo de ámbar\ncontiene ADN de Pokémon!\pSería un descubrimiento científico\nrevolucionario si se pudiera resucitar\lun Pokémon con él.\pPero mis colegas no hacen caso a lo\nque digo.\p¡Así que tengo que pedirte un favor!\pQuiero que lo examinen en algún\nLABORATORIO Pokémon.$",,SE
+PewterCity_Museum_1F_Text_ReceivedOldAmberFromMan,{PLAYER} received the OLD AMBER\nfrom the man.$,{PLAYER} recibió el ÁMBAR VIEJO\ndel hombre.$,,SE
+PewterCity_Museum_1F_Text_GetOldAmberChecked,Ssh!\nGet the OLD AMBER checked!$,¡Chis!\n¡Que examinen el ÁMBAR VIEJO!$,,SE
+PewterCity_Museum_1F_Text_DontHaveSpaceForThis,You don't have space for this.$,No tienes sitio para esto.$,,SE
+PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit,"We have two fossils of rare,\nprehistoric Pokémon on exhibit.$",Tenemos expuestos dos fósiles de\nPokémon prehistóricos raros.$,,SE
+PewterCity_Museum_1F_Text_BeautifulPieceOfAmber,There is a beautiful piece of\nAmber in a clear gold color.$,Hay una preciosa pieza de ámbar de\ncolor dorado transparente.$,,SE
+PewterCity_Museum_1F_Text_AerodactylFossil,Aerodactyl Fossil\nA primitive and rare Pokémon.$,Fósil de Aerodactyl\nUn Pokémon primitivo y raro.$,,SE
+PewterCity_Museum_1F_Text_KabutopsFossil,Kabutops Fossil\nA primitive and rare Pokémon.$,Fósil de Kabutops\nUn Pokémon primitivo y raro.$,,SE

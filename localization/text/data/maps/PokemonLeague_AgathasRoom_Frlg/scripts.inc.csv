@@ -1,5 +1,5 @@
 key,en,es,status,notes
-PokemonLeague_AgathasRoom_Text_Intro,"I am Bruno of the Elite Four!\pThrough rigorous training, people\nand Pokémon can become stronger.\pI've weight trained with my\nPokémon for years.\pOur power will crush you!\pHoo hah!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
-PokemonLeague_AgathasRoom_Text_RematchIntro,"So you're back, {PLAYER}!\pMy Pokémon and I never stopped\ntraining after our last battle.\pShow me your power once more!\pHoo hah!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
-PokemonLeague_AgathasRoom_Text_Defeat,Why? How could we lose?$,,,
-PokemonLeague_AgathasRoom_Text_PostBattle,"Having lost, I have no right to\nsay anything…\pGo face your next challenge!$",,,
+PokemonLeague_AgathasRoom_Text_Intro,"I am Bruno of the Elite Four!\pThrough rigorous training, people\nand Pokémon can become stronger.\pI've weight trained with my\nPokémon for years.\pOur power will crush you!\pHoo hah!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$","¡Soy Bruno, del Alto Mando!\pCon un entrenamiento riguroso, las\npersonas y los Pokémon se fortalecen.\pLlevo años entrenando con pesas junto\na mis Pokémon.\p¡Nuestro poder te aplastará!\p¡Ju, ja!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,SE
+PokemonLeague_AgathasRoom_Text_RematchIntro,"So you're back, {PLAYER}!\pMy Pokémon and I never stopped\ntraining after our last battle.\pShow me your power once more!\pHoo hah!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$","¡Así que has vuelto, {PLAYER}!\pMis Pokémon y yo no hemos dejado de\nentrenar desde nuestro último combate.\p¡Muéstrame tu poder una vez más!\p¡Ju, ja!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,SE
+PokemonLeague_AgathasRoom_Text_Defeat,Why? How could we lose?$,¿Por qué? ¿Cómo hemos podido perder?$,,SE
+PokemonLeague_AgathasRoom_Text_PostBattle,"Having lost, I have no right to\nsay anything…\pGo face your next challenge!$","Tras perder, no tengo derecho a decir\nnada…\p¡Ve a por tu siguiente desafío!$",,SE

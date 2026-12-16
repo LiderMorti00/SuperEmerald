@@ -1,88 +1,88 @@
 key,en,es,status,notes
-PokemonMansion_Text_PressSecretSwitch,A secret switch!\pPress it?$,,,
-PokemonMansion_Text_WhoWouldnt,Who wouldn't?$,,,
-PokemonMansion_Text_NotQuiteYet,Not quite yet!$,,,
-PokemonMansion_2F_Text_Vase,A vase of fresh flowers from the\nisland's gardens.$,,,
-PokemonMansion_2F_Text_GuestBook,It's the guest book.\p“Wonderful stay! The ghosts were\nvery polite.” - A guest from Johto$,,,
-PokemonMansion_2F_Text_Postcard,"A postcard on the desk.\p“Dear Mom, the volcano is asleep\nand so am I. Love, Jun.”$",,,
-PokemonMansion_2F_Text_GuestBoy,My room has a bed AND a desk!\nThis is the best trip ever!$,,,
-PokemonMansion_2F_Text_GuestGrandma,"I stayed here when it was still a\nmansion, sixty years ago.\pThe rooms are even nicer now.$",,,
-PokemonMansion_2F_Text_GuestPhotographer,From this window I can photograph\nthe volcano at sunset.$,,,
-PokemonMansion_2F_Text_GuestTrainer,I'm resting before the Cinnabar\nGym. Blaine's quizzes are tough!$,,,
-PokemonMansion_2F_Text_GuestScientist,"I used to work in a lab on this\nisland, before the eruption.\pI'm glad the place has a happier\nstory now.$",,,
-PokemonMansion_2F_Text_GuestHoneymoon,We're on our honeymoon!\pThe terraces are so romantic…\nuntil someone challenges you.$,,,
-PokemonMansion_2F_Text_Maid,"Room service! Oh, sorry, you're not\na guest. Enjoy your visit!$",,,
-PokemonMansion_2F_Text_Maid2,The terraces are for guests who\nlove battling. Watch your step!$,,,
-PokemonMansion_2F_Text_GuestCheckout,I'm checking out. Come back to\nthis floor to meet today's guests.$,,,
-PokemonMansion_2F_Text_Intro_CHANNELER_SAKURA,"I'm from Ecruteak, the city of\ndancers and old towers.$",,,
-PokemonMansion_2F_Text_Defeat_CHANNELER_SAKURA,So graceful… Like a dance!$,,,
-PokemonMansion_2F_Text_Post_CHANNELER_SAKURA,Johto's old traditions and this old\nmansion have a lot in common.$,,,
-PokemonMansion_2F_Text_Intro_BLACK_BELT_KENJI,I train under the waterfall at\nCianwood. Hyaah!$,,,
-PokemonMansion_2F_Text_Defeat_BLACK_BELT_KENJI,Ugh! My training continues!$,,,
-PokemonMansion_2F_Text_Post_BLACK_BELT_KENJI,"Even on holiday, a Black Belt\ndoes a thousand push-ups a day.$",,,
-PokemonMansion_2F_Text_Intro_COOLTRAINER_CLARA,I beat Johto's League twice!\nLet's see how you do.$,,,
-PokemonMansion_2F_Text_Defeat_COOLTRAINER_CLARA,You've got real talent!$,,,
-PokemonMansion_2F_Text_Post_COOLTRAINER_CLARA,My Kingdra loves the sea air\naround Cinnabar.$,,,
-PokemonMansion_2F_Text_Intro_PICNICKER_HANA,I came from Hoenn by ferry!\nLet's battle under the sun!$,,,
-PokemonMansion_2F_Text_Defeat_PICNICKER_HANA,"Oh no, you're so strong!$",,,
-PokemonMansion_2F_Text_Post_PICNICKER_HANA,Cinnabar's volcano is like the\none in Lavaridge. I feel at home.$,,,
-PokemonMansion_2F_Text_Intro_HIKER_GUNNAR,I've climbed Mt. Chimney a hundred\ntimes. This terrace is nothing!$,,,
-PokemonMansion_2F_Text_Defeat_HIKER_GUNNAR,Whoa! Rock-solid battling!$,,,
-PokemonMansion_2F_Text_Post_HIKER_GUNNAR,"Tomorrow I'll climb the Cinnabar\nvolcano. Carefully, of course.$",,,
-PokemonMansion_2F_Text_Intro_SWIMMER_MARINA,"I swam the routes of Hoenn, and\nnow the seas of Kanto!$",,,
-PokemonMansion_2F_Text_Defeat_SWIMMER_MARINA,Glub… You sank me!$,,,
-PokemonMansion_2F_Text_Post_SWIMMER_MARINA,"The hotel pool? No, I swim in\nthe sea. It's the only way.$",,,
-PokemonMansion_2F_Text_Intro_AROMA_LADY_IVY,"My flowers come from Hisui, an old\nname for Sinnoh. Smell this!$",,,
-PokemonMansion_2F_Text_Defeat_AROMA_LADY_IVY,Your battling is in full bloom!$,,,
-PokemonMansion_2F_Text_Post_AROMA_LADY_IVY,I brought seeds for the hotel's\ngarden. Agatha was delighted.$,,,
-PokemonMansion_2F_Text_Intro_PSYCHIC_SELENE,"I foresaw this battle in Sinnoh,\nat the Lake of Truth.$",,,
-PokemonMansion_2F_Text_Defeat_PSYCHIC_SELENE,I didn't foresee that ending!$,,,
-PokemonMansion_2F_Text_Post_PSYCHIC_SELENE,The ghosts in this hotel are calm.\nThey seem happy here.$,,,
-PokemonMansion_2F_Text_Intro_RUIN_MANIAC_HECTOR,I dug through every ruin in\nSinnoh. Now I dig through battles!$,,,
-PokemonMansion_2F_Text_Defeat_RUIN_MANIAC_HECTOR,Buried! Completely buried!$,,,
-PokemonMansion_2F_Text_Post_RUIN_MANIAC_HECTOR,This mansion has old stones under\nthe new ones. Fascinating!$,,,
-PokemonMansion_2F_Text_Intro_PAINTER_CARMEN,I paint in Castelia City. Let me\npaint you a battle!$,,,
-PokemonMansion_2F_Text_Defeat_PAINTER_CARMEN,What a masterpiece of a loss!$,,,
-PokemonMansion_2F_Text_Post_PAINTER_CARMEN,I'm painting the hotel at sunset.\nAgatha wants it for the lobby.$,,,
-PokemonMansion_2F_Text_Intro_ENGINEER_GUS,I built bridges in Unova. Let's see\nif your team holds up!$,,,
-PokemonMansion_2F_Text_Defeat_ENGINEER_GUS,Structural failure! You win!$,,,
-PokemonMansion_2F_Text_Post_ENGINEER_GUS,"I helped plan the hotel's new\nbeams. Solid work, if I say so.$",,,
-PokemonMansion_2F_Text_Intro_RANGER_AVA,I protect the forests of Unova.\nToday I'm on holiday. Battle me!$,,,
-PokemonMansion_2F_Text_Defeat_RANGER_AVA,Nice! You're a natural!$,,,
-PokemonMansion_2F_Text_Post_RANGER_AVA,Volcarona loves the warm rocks of\nCinnabar. It won't stop sunbathing.$,,,
-PokemonMansion_2F_Text_Intro_LADY_CAMILLE,This terrace has the best view in\nKanto. Let's battle in style!$,,,
-PokemonMansion_2F_Text_Defeat_LADY_CAMILLE,Oh là là… How elegant!$,,,
-PokemonMansion_2F_Text_Post_LADY_CAMILLE,In Kalos we say a good battle is\nlike good perfume. It stays.$,,,
-PokemonMansion_2F_Text_Intro_COOLTRAINER_AURELIEN,Bonjour! I'm from Lumiose City.\nShall we battle?$,,,
-PokemonMansion_2F_Text_Defeat_COOLTRAINER_AURELIEN,Formidable! Truly!$,,,
-PokemonMansion_2F_Text_Post_COOLTRAINER_AURELIEN,"The croissants here are good, but\nnot as good as in Lumiose.$",,,
-PokemonMansion_2F_Text_Intro_BEAUTY_SYLVIE,"A beautiful hotel deserves a\nbeautiful battle, non?$",,,
-PokemonMansion_2F_Text_Defeat_BEAUTY_SYLVIE,"Even losing, I look fabulous.$",,,
-PokemonMansion_2F_Text_Post_BEAUTY_SYLVIE,Sylveon wants to stay here forever.\nI can't blame her.$,,,
-PokemonMansion_2F_Text_Intro_BEAUTY_MALIA,Alola! The sea breeze here makes\nme want to battle!$,,,
-PokemonMansion_2F_Text_Defeat_BEAUTY_MALIA,"Wow, you're strong! Mahalo!$",,,
-PokemonMansion_2F_Text_Post_BEAUTY_MALIA,The Sevii Islands are full of\nAlolan Pokémon now. I feel at home.$,,,
-PokemonMansion_2F_Text_Intro_SWIMMER_KAI,I surfed from Alola on a Mantine.\nJust kidding! Let's battle!$,,,
-PokemonMansion_2F_Text_Defeat_SWIMMER_KAI,Wipeout! Nice one!$,,,
-PokemonMansion_2F_Text_Post_SWIMMER_KAI,"The waves here aren't like Alola's,\nbut the people are just as kind.$",,,
-PokemonMansion_2F_Text_Intro_CAMPER_KEONI,I did the island challenge in\nAlola. Bring it on!$,,,
-PokemonMansion_2F_Text_Defeat_CAMPER_KEONI,"Aww, no Z-Move could save me!$",,,
-PokemonMansion_2F_Text_Post_CAMPER_KEONI,Next year I want to do the Sevii\nIslands by boat. Every island!$,,,
-PokemonMansion_2F_Text_Intro_GENTLEMAN_ALISTAIR,"Ah, a young Trainer! In Galar we\nbattle before tea. Shall we?$",,,
-PokemonMansion_2F_Text_Defeat_GENTLEMAN_ALISTAIR,Splendid! Simply splendid!$,,,
-PokemonMansion_2F_Text_Post_GENTLEMAN_ALISTAIR,A battle on a terrace above the\nsea. What a lovely holiday.$,,,
-PokemonMansion_2F_Text_Intro_PSYCHIC_OLIVER,"I'm from Ballonlea, in Galar's\nglowing forest. Ready?$",,,
-PokemonMansion_2F_Text_Defeat_PSYCHIC_OLIVER,Brilliant! Just brilliant!$,,,
-PokemonMansion_2F_Text_Post_PSYCHIC_OLIVER,Galar has Dynamax. Cinnabar has a\nvolcano. Both are a bit much.$,,,
-PokemonMansion_2F_Text_Intro_SAILOR_NIGEL,"Ahoy! I sailed from Hulbury\nHarbor. Let's battle, mate!$",,,
-PokemonMansion_2F_Text_Defeat_SAILOR_NIGEL,Blimey! You sank my ship!$,,,
-PokemonMansion_2F_Text_Post_SAILOR_NIGEL,I'll tell the lads in Galar about\nthis hotel. They'll love it.$,,,
-PokemonMansion_2F_Text_Intro_COOLTRAINER_REN,I came from Paldea to find strong\nTrainers. Are you one of them?$,,,
-PokemonMansion_2F_Text_Defeat_COOLTRAINER_REN,"Yeah, you're the real deal!$",,,
-PokemonMansion_2F_Text_Post_COOLTRAINER_REN,"If you want a real challenge, ask\nthe manager upstairs.$",,,
-PokemonMansion_2F_Text_Intro_LASS_NEMI,"I'm on a school treasure hunt from\nPaldea! Battling counts, right?$",,,
-PokemonMansion_2F_Text_Defeat_LASS_NEMI,Wow! That's going in my notes!$,,,
-PokemonMansion_2F_Text_Post_LASS_NEMI,My teacher said to write about\nKanto. I'll write about you!$,,,
-PokemonMansion_2F_Text_Intro_SCIENTIST_JACQ,I teach biology in Mesagoza.\nField research time!$,,,
-PokemonMansion_2F_Text_Defeat_SCIENTIST_JACQ,Fascinating data! I lost!$,,,
-PokemonMansion_2F_Text_Post_SCIENTIST_JACQ,Cinnabar once had a famous lab.\nI'm glad it's a hotel now.$,,,
+PokemonMansion_Text_PressSecretSwitch,A secret switch!\pPress it?$,¡Un interruptor secreto!\p¿Pulsarlo?$,,SE
+PokemonMansion_Text_WhoWouldnt,Who wouldn't?$,¿Quién no lo haría?$,,SE
+PokemonMansion_Text_NotQuiteYet,Not quite yet!$,¡Aún no!$,,SE
+PokemonMansion_2F_Text_Vase,A vase of fresh flowers from the\nisland's gardens.$,Un jarrón con flores frescas de los\njardines de la isla.$,,SE
+PokemonMansion_2F_Text_GuestBook,It's the guest book.\p“Wonderful stay! The ghosts were\nvery polite.” - A guest from Johto$,Es el libro de visitas.\p“¡Una estancia maravillosa! Los\nfantasmas fueron muy educados”.\l- Un huésped de Johto$,,SE
+PokemonMansion_2F_Text_Postcard,"A postcard on the desk.\p“Dear Mom, the volcano is asleep\nand so am I. Love, Jun.”$","Una postal sobre el escritorio.\p“Querida mamá: el volcán duerme y yo\ntambién. Un beso, Jun”.$",,SE
+PokemonMansion_2F_Text_GuestBoy,My room has a bed AND a desk!\nThis is the best trip ever!$,¡Mi habitación tiene cama Y escritorio!\n¡Es el mejor viaje de mi vida!$,,SE
+PokemonMansion_2F_Text_GuestGrandma,"I stayed here when it was still a\nmansion, sixty years ago.\pThe rooms are even nicer now.$","Me alojé aquí cuando aún era una\nmansión, hace sesenta años.\pAhora las habitaciones son aún más\nbonitas.$",,SE
+PokemonMansion_2F_Text_GuestPhotographer,From this window I can photograph\nthe volcano at sunset.$,Desde esta ventana puedo fotografiar\nel volcán al atardecer.$,,SE
+PokemonMansion_2F_Text_GuestTrainer,I'm resting before the Cinnabar\nGym. Blaine's quizzes are tough!$,Descanso antes del Gimnasio de Canela.\n¡Las preguntas de Blaine son difíciles!$,,SE
+PokemonMansion_2F_Text_GuestScientist,"I used to work in a lab on this\nisland, before the eruption.\pI'm glad the place has a happier\nstory now.$",Trabajaba en un laboratorio de esta\nisla antes de la erupción.\pMe alegra que este sitio tenga ahora\nuna historia más feliz.$,,SE
+PokemonMansion_2F_Text_GuestHoneymoon,We're on our honeymoon!\pThe terraces are so romantic…\nuntil someone challenges you.$,¡Estamos de luna de miel!\pLas terrazas son tan románticas…\nhasta que alguien te reta.$,,SE
+PokemonMansion_2F_Text_Maid,"Room service! Oh, sorry, you're not\na guest. Enjoy your visit!$","¡Servicio de habitaciones! Oh, perdón,\nno te alojas aquí. ¡Disfruta de la\lvisita!$",,SE
+PokemonMansion_2F_Text_Maid2,The terraces are for guests who\nlove battling. Watch your step!$,Las terrazas son para huéspedes a los\nque les encanta luchar. ¡Cuidado!$,,SE
+PokemonMansion_2F_Text_GuestCheckout,I'm checking out. Come back to\nthis floor to meet today's guests.$,Me voy ya. Vuelve a esta planta para\nconocer a los huéspedes de hoy.$,,SE
+PokemonMansion_2F_Text_Intro_CHANNELER_SAKURA,"I'm from Ecruteak, the city of\ndancers and old towers.$","Soy de Ciudad Iris, la ciudad de las\nbailarinas y las torres antiguas.$",,SE
+PokemonMansion_2F_Text_Defeat_CHANNELER_SAKURA,So graceful… Like a dance!$,Qué elegancia… ¡Como un baile!$,,SE
+PokemonMansion_2F_Text_Post_CHANNELER_SAKURA,Johto's old traditions and this old\nmansion have a lot in common.$,Las viejas tradiciones de Johto y esta\nvieja mansión tienen mucho en común.$,,SE
+PokemonMansion_2F_Text_Intro_BLACK_BELT_KENJI,I train under the waterfall at\nCianwood. Hyaah!$,Entreno bajo la cascada de Orquídea.\n¡Jiaaa!$,,SE
+PokemonMansion_2F_Text_Defeat_BLACK_BELT_KENJI,Ugh! My training continues!$,¡Uf! ¡Mi entrenamiento continúa!$,,SE
+PokemonMansion_2F_Text_Post_BLACK_BELT_KENJI,"Even on holiday, a Black Belt\ndoes a thousand push-ups a day.$","Incluso de vacaciones, un karateka\nhace mil flexiones al día.$",,SE
+PokemonMansion_2F_Text_Intro_COOLTRAINER_CLARA,I beat Johto's League twice!\nLet's see how you do.$,¡He superado dos veces la Liga de\nJohto! A ver qué tal te va.$,,SE
+PokemonMansion_2F_Text_Defeat_COOLTRAINER_CLARA,You've got real talent!$,¡Tienes un talento de verdad!$,,SE
+PokemonMansion_2F_Text_Post_COOLTRAINER_CLARA,My Kingdra loves the sea air\naround Cinnabar.$,A mi Kingdra le encanta el aire\nmarino de Canela.$,,SE
+PokemonMansion_2F_Text_Intro_PICNICKER_HANA,I came from Hoenn by ferry!\nLet's battle under the sun!$,¡He venido de Hoenn en ferri!\n¡Luchemos bajo el sol!$,,SE
+PokemonMansion_2F_Text_Defeat_PICNICKER_HANA,"Oh no, you're so strong!$","¡Oh, no, qué fuerte eres!$",,SE
+PokemonMansion_2F_Text_Post_PICNICKER_HANA,Cinnabar's volcano is like the\none in Lavaridge. I feel at home.$,El volcán de Canela es como el de\nLavacalda. Me siento como en casa.$,,SE
+PokemonMansion_2F_Text_Intro_HIKER_GUNNAR,I've climbed Mt. Chimney a hundred\ntimes. This terrace is nothing!$,He subido al Monte Cenizo cien veces.\n¡Esta terraza no es nada!$,,SE
+PokemonMansion_2F_Text_Defeat_HIKER_GUNNAR,Whoa! Rock-solid battling!$,¡Hala! ¡Un combate duro como la roca!$,,SE
+PokemonMansion_2F_Text_Post_HIKER_GUNNAR,"Tomorrow I'll climb the Cinnabar\nvolcano. Carefully, of course.$","Mañana subiré al volcán de Canela.\nCon cuidado, claro.$",,SE
+PokemonMansion_2F_Text_Intro_SWIMMER_MARINA,"I swam the routes of Hoenn, and\nnow the seas of Kanto!$",¡He nadado por las rutas de Hoenn y\nahora por los mares de Kanto!$,,SE
+PokemonMansion_2F_Text_Defeat_SWIMMER_MARINA,Glub… You sank me!$,Glu… ¡Me has hundido!$,,SE
+PokemonMansion_2F_Text_Post_SWIMMER_MARINA,"The hotel pool? No, I swim in\nthe sea. It's the only way.$","¿La piscina del hotel? No, yo nado en\nel mar. Es la única manera.$",,SE
+PokemonMansion_2F_Text_Intro_AROMA_LADY_IVY,"My flowers come from Hisui, an old\nname for Sinnoh. Smell this!$","Mis flores vienen de Hisui, el antiguo\nnombre de Sinnoh. ¡Huele esto!$",,SE
+PokemonMansion_2F_Text_Defeat_AROMA_LADY_IVY,Your battling is in full bloom!$,¡Tu forma de luchar está en plena\nfloración!$,,SE
+PokemonMansion_2F_Text_Post_AROMA_LADY_IVY,I brought seeds for the hotel's\ngarden. Agatha was delighted.$,He traído semillas para el jardín del\nhotel. Agatha estaba encantada.$,,SE
+PokemonMansion_2F_Text_Intro_PSYCHIC_SELENE,"I foresaw this battle in Sinnoh,\nat the Lake of Truth.$","Previ este combate en Sinnoh, en el\nLago Veraz.$",,SE
+PokemonMansion_2F_Text_Defeat_PSYCHIC_SELENE,I didn't foresee that ending!$,¡Ese final no lo vi venir!$,,SE
+PokemonMansion_2F_Text_Post_PSYCHIC_SELENE,The ghosts in this hotel are calm.\nThey seem happy here.$,Los fantasmas de este hotel están\ntranquilos. Parecen felices aquí.$,,SE
+PokemonMansion_2F_Text_Intro_RUIN_MANIAC_HECTOR,I dug through every ruin in\nSinnoh. Now I dig through battles!$,Excavé en todas las ruinas de Sinnoh.\n¡Ahora excavo en los combates!$,,SE
+PokemonMansion_2F_Text_Defeat_RUIN_MANIAC_HECTOR,Buried! Completely buried!$,¡Enterrado! ¡Totalmente enterrado!$,,SE
+PokemonMansion_2F_Text_Post_RUIN_MANIAC_HECTOR,This mansion has old stones under\nthe new ones. Fascinating!$,Esta mansión tiene piedras viejas bajo\nlas nuevas. ¡Fascinante!$,,SE
+PokemonMansion_2F_Text_Intro_PAINTER_CARMEN,I paint in Castelia City. Let me\npaint you a battle!$,Pinto en Ciudad Porcelana. ¡Deja que\nte pinte un combate!$,,SE
+PokemonMansion_2F_Text_Defeat_PAINTER_CARMEN,What a masterpiece of a loss!$,¡Qué obra maestra de derrota!$,,SE
+PokemonMansion_2F_Text_Post_PAINTER_CARMEN,I'm painting the hotel at sunset.\nAgatha wants it for the lobby.$,Estoy pintando el hotel al atardecer.\nAgatha lo quiere para el vestíbulo.$,,SE
+PokemonMansion_2F_Text_Intro_ENGINEER_GUS,I built bridges in Unova. Let's see\nif your team holds up!$,Construí puentes en Teselia. ¡A ver si\ntu equipo aguanta!$,,SE
+PokemonMansion_2F_Text_Defeat_ENGINEER_GUS,Structural failure! You win!$,¡Fallo estructural! ¡Has ganado!$,,SE
+PokemonMansion_2F_Text_Post_ENGINEER_GUS,"I helped plan the hotel's new\nbeams. Solid work, if I say so.$","Ayudé a diseñar las vigas nuevas del\nhotel. Un trabajo sólido, la verdad.$",,SE
+PokemonMansion_2F_Text_Intro_RANGER_AVA,I protect the forests of Unova.\nToday I'm on holiday. Battle me!$,Protejo los bosques de Teselia. Hoy\nestoy de vacaciones. ¡Lucha conmigo!$,,SE
+PokemonMansion_2F_Text_Defeat_RANGER_AVA,Nice! You're a natural!$,¡Genial! ¡Tienes un don!$,,SE
+PokemonMansion_2F_Text_Post_RANGER_AVA,Volcarona loves the warm rocks of\nCinnabar. It won't stop sunbathing.$,A Volcarona le encantan las rocas\ncálidas de Canela. No para de tomar\lel sol.$,,SE
+PokemonMansion_2F_Text_Intro_LADY_CAMILLE,This terrace has the best view in\nKanto. Let's battle in style!$,Esta terraza tiene las mejores vistas\nde Kanto. ¡Luchemos con estilo!$,,SE
+PokemonMansion_2F_Text_Defeat_LADY_CAMILLE,Oh là là… How elegant!$,Oh là là… ¡Qué elegancia!$,,SE
+PokemonMansion_2F_Text_Post_LADY_CAMILLE,In Kalos we say a good battle is\nlike good perfume. It stays.$,En Kalos decimos que un buen combate\nes como un buen perfume. Perdura.$,,SE
+PokemonMansion_2F_Text_Intro_COOLTRAINER_AURELIEN,Bonjour! I'm from Lumiose City.\nShall we battle?$,¡Bonjour! Soy de Ciudad Luminalia.\n¿Luchamos?$,,SE
+PokemonMansion_2F_Text_Defeat_COOLTRAINER_AURELIEN,Formidable! Truly!$,¡Formidable! ¡De verdad!$,,SE
+PokemonMansion_2F_Text_Post_COOLTRAINER_AURELIEN,"The croissants here are good, but\nnot as good as in Lumiose.$","Los cruasanes de aquí están buenos,\npero no tanto como en Luminalia.$",,SE
+PokemonMansion_2F_Text_Intro_BEAUTY_SYLVIE,"A beautiful hotel deserves a\nbeautiful battle, non?$","Un hotel precioso merece un combate\nprecioso, non?$",,SE
+PokemonMansion_2F_Text_Defeat_BEAUTY_SYLVIE,"Even losing, I look fabulous.$","Incluso perdiendo, estoy fabulosa.$",,SE
+PokemonMansion_2F_Text_Post_BEAUTY_SYLVIE,Sylveon wants to stay here forever.\nI can't blame her.$,Sylveon quiere quedarse aquí para\nsiempre. No me extraña.$,,SE
+PokemonMansion_2F_Text_Intro_BEAUTY_MALIA,Alola! The sea breeze here makes\nme want to battle!$,¡Alola! ¡La brisa marina de aquí me\nda ganas de luchar!$,,SE
+PokemonMansion_2F_Text_Defeat_BEAUTY_MALIA,"Wow, you're strong! Mahalo!$","¡Hala, qué fuerte! ¡Mahalo!$",,SE
+PokemonMansion_2F_Text_Post_BEAUTY_MALIA,The Sevii Islands are full of\nAlolan Pokémon now. I feel at home.$,Ahora las Islas Sete están llenas de\nPokémon de Alola. Me siento en casa.$,,SE
+PokemonMansion_2F_Text_Intro_SWIMMER_KAI,I surfed from Alola on a Mantine.\nJust kidding! Let's battle!$,He venido de Alola surfeando en un\nMantine. ¡Es broma! ¡Luchemos!$,,SE
+PokemonMansion_2F_Text_Defeat_SWIMMER_KAI,Wipeout! Nice one!$,¡Revolcón! ¡Muy bien!$,,SE
+PokemonMansion_2F_Text_Post_SWIMMER_KAI,"The waves here aren't like Alola's,\nbut the people are just as kind.$","Las olas de aquí no son como las de\nAlola, pero la gente es igual de amable.$",,SE
+PokemonMansion_2F_Text_Intro_CAMPER_KEONI,I did the island challenge in\nAlola. Bring it on!$,Hice el recorrido insular en Alola.\n¡Adelante!$,,SE
+PokemonMansion_2F_Text_Defeat_CAMPER_KEONI,"Aww, no Z-Move could save me!$","¡Ay, ni un movimiento Z me ha salvado!$",,SE
+PokemonMansion_2F_Text_Post_CAMPER_KEONI,Next year I want to do the Sevii\nIslands by boat. Every island!$,El año que viene quiero recorrer las\nIslas Sete en barco. ¡Todas!$,,SE
+PokemonMansion_2F_Text_Intro_GENTLEMAN_ALISTAIR,"Ah, a young Trainer! In Galar we\nbattle before tea. Shall we?$","¡Ah, alguien joven que entrena! En Galar\nluchamos antes del té. ¿Vamos?$",,SE
+PokemonMansion_2F_Text_Defeat_GENTLEMAN_ALISTAIR,Splendid! Simply splendid!$,¡Espléndido! ¡Sencillamente espléndido!$,,SE
+PokemonMansion_2F_Text_Post_GENTLEMAN_ALISTAIR,A battle on a terrace above the\nsea. What a lovely holiday.$,Un combate en una terraza sobre el\nmar. Qué vacaciones tan bonitas.$,,SE
+PokemonMansion_2F_Text_Intro_PSYCHIC_OLIVER,"I'm from Ballonlea, in Galar's\nglowing forest. Ready?$","Soy de Pueblo Plié, en el bosque\nluminoso de Galar. ¿Preparad{OA}?$",,SE
+PokemonMansion_2F_Text_Defeat_PSYCHIC_OLIVER,Brilliant! Just brilliant!$,¡Brillante! ¡Simplemente brillante!$,,SE
+PokemonMansion_2F_Text_Post_PSYCHIC_OLIVER,Galar has Dynamax. Cinnabar has a\nvolcano. Both are a bit much.$,Galar tiene el Dinamax. Canela tiene un\nvolcán. Los dos son un poco excesivos.$,,SE
+PokemonMansion_2F_Text_Intro_SAILOR_NIGEL,"Ahoy! I sailed from Hulbury\nHarbor. Let's battle, mate!$","¡Ah del barco! Zarpé del puerto de\nPueblo Amura. ¡A luchar, colega!$",,SE
+PokemonMansion_2F_Text_Defeat_SAILOR_NIGEL,Blimey! You sank my ship!$,¡Recórcholis! ¡Me has hundido el barco!$,,SE
+PokemonMansion_2F_Text_Post_SAILOR_NIGEL,I'll tell the lads in Galar about\nthis hotel. They'll love it.$,Les hablaré de este hotel a los\nchicos de Galar. Les encantará.$,,SE
+PokemonMansion_2F_Text_Intro_COOLTRAINER_REN,I came from Paldea to find strong\nTrainers. Are you one of them?$,He venido de Paldea a buscar\nEntrenadores fuertes. ¿Eres uno?$,,SE
+PokemonMansion_2F_Text_Defeat_COOLTRAINER_REN,"Yeah, you're the real deal!$","¡Sí, eres auténtico!$",,SE
+PokemonMansion_2F_Text_Post_COOLTRAINER_REN,"If you want a real challenge, ask\nthe manager upstairs.$","Si quieres un desafío de verdad,\npregunta a la directora de arriba.$",,SE
+PokemonMansion_2F_Text_Intro_LASS_NEMI,"I'm on a school treasure hunt from\nPaldea! Battling counts, right?$","¡Estoy en una búsqueda del tesoro de\nmi escuela de Paldea! Luchar cuenta,\l¿verdad?$",,SE
+PokemonMansion_2F_Text_Defeat_LASS_NEMI,Wow! That's going in my notes!$,¡Hala! ¡Esto va a mis apuntes!$,,SE
+PokemonMansion_2F_Text_Post_LASS_NEMI,My teacher said to write about\nKanto. I'll write about you!$,Mi profe me dijo que escribiera sobre\nKanto. ¡Escribiré sobre ti!$,,SE
+PokemonMansion_2F_Text_Intro_SCIENTIST_JACQ,I teach biology in Mesagoza.\nField research time!$,Doy clase de biología en una academia\nde Paldea. ¡Hora de investigar!$,,SE
+PokemonMansion_2F_Text_Defeat_SCIENTIST_JACQ,Fascinating data! I lost!$,¡Datos fascinantes! ¡He perdido!$,,SE
+PokemonMansion_2F_Text_Post_SCIENTIST_JACQ,Cinnabar once had a famous lab.\nI'm glad it's a hotel now.$,Canela tuvo un laboratorio famoso.\nMe alegra que ahora sea un hotel.$,,SE

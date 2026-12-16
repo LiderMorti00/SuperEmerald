@@ -1,13 +1,13 @@
 key,en,es,status,notes
-PokemonMansion_B1F_Text_Crates,"Crates of fruit, flour and bottles\nof Moomoo Milk.$",,,
-PokemonMansion_B1F_Text_Roster,It's the staff roster.\p“Kitchen: 5 a.m. Dining room: 7 a.m.\nDo NOT leave sweets in storage.”$,,,
-PokemonMansion_B1F_Text_Cook,Breakfast for eighty guests…\nI need more Tauros-sized pans!$,,,
-PokemonMansion_B1F_Text_Chef,I'm the head chef. Our Lava Cookies\nare famous all over Kanto.\pThe secret? A pinch of salt from\nthe volcano. Don't tell anyone!$,,,
-PokemonMansion_B1F_Text_Cook2,"Stew's ready! Out of the way, out\nof the way!$",,,
-PokemonMansion_B1F_Text_Porter,"This storeroom has everything the\nhotel needs, from sheets to soap.$",,,
-PokemonMansion_B1F_Text_Maid,We wash the guests' sheets down\nhere. The laundry never stops!$,,,
-PokemonMansion_B1F_Text_WaitressBreak,Five minutes of rest… The dining\nroom upstairs is packed today.$,,,
-PokemonMansion_B1F_Text_WaiterBreak,Madam Agatha pays well and feeds us\nbetter. Best job on the island!$,,,
-PokemonMansion_B1F_Text_CookVictini,"Macarons keep vanishing from the\nback storeroom.\pAll we find are tiny crumbs and a\nwarm feeling, like after a win.\pMadam Agatha says it's a good-luck\nguest. Go and see, if you like.$",,,
-PokemonMansion_B1F_Text_CookBeforeVictini,I'm making macarons for the guests.\nThey always go fast upstairs!$,,,
-PokemonMansion_B1F_Text_CookVictiniGone,"No more missing macarons since you\nmet our little guest.\pI miss it a bit, to be honest.$",,,
+PokemonMansion_B1F_Text_Crates,"Crates of fruit, flour and bottles\nof Moomoo Milk.$","Cajas de fruta, harina y botellas de\nLeche Mu-mu.$",,SE
+PokemonMansion_B1F_Text_Roster,It's the staff roster.\p“Kitchen: 5 a.m. Dining room: 7 a.m.\nDo NOT leave sweets in storage.”$,Es el horario del personal.\p“Cocina: 5:00. Comedor: 7:00.\nNO dejar dulces en el almacén”.$,,SE
+PokemonMansion_B1F_Text_Cook,Breakfast for eighty guests…\nI need more Tauros-sized pans!$,Desayuno para ochenta huéspedes…\n¡Necesito sartenes del tamaño de un\lTauros!$,,SE
+PokemonMansion_B1F_Text_Chef,I'm the head chef. Our Lava Cookies\nare famous all over Kanto.\pThe secret? A pinch of salt from\nthe volcano. Don't tell anyone!$,Soy el jefe de cocina. Nuestras\nGalletas Lava son famosas en todo\lKanto.\p¿El secreto? Una pizca de sal del\nvolcán. ¡No se lo digas a nadie!$,,SE
+PokemonMansion_B1F_Text_Cook2,"Stew's ready! Out of the way, out\nof the way!$","¡El guiso está listo! ¡Paso, paso!$",,SE
+PokemonMansion_B1F_Text_Porter,"This storeroom has everything the\nhotel needs, from sheets to soap.$","En este almacén hay todo lo que\nnecesita el hotel, de sábanas a jabón.$",,SE
+PokemonMansion_B1F_Text_Maid,We wash the guests' sheets down\nhere. The laundry never stops!$,Aquí abajo lavamos las sábanas de los\nhuéspedes. ¡La colada nunca se acaba!$,,SE
+PokemonMansion_B1F_Text_WaitressBreak,Five minutes of rest… The dining\nroom upstairs is packed today.$,Cinco minutos de descanso… Hoy el\ncomedor de arriba está a rebosar.$,,SE
+PokemonMansion_B1F_Text_WaiterBreak,Madam Agatha pays well and feeds us\nbetter. Best job on the island!$,La señora Agatha paga bien y nos da\nde comer aún mejor. ¡El mejor trabajo\lde la isla!$,,SE
+PokemonMansion_B1F_Text_CookVictini,"Macarons keep vanishing from the\nback storeroom.\pAll we find are tiny crumbs and a\nwarm feeling, like after a win.\pMadam Agatha says it's a good-luck\nguest. Go and see, if you like.$","No paran de desaparecer macarons del\nalmacén del fondo.\pSolo encontramos migas diminutas y\nuna sensación cálida, como tras ganar.\pLa señora Agatha dice que es un\nhuésped de la buena suerte. Ve a\lverlo, si quieres.$",,SE
+PokemonMansion_B1F_Text_CookBeforeVictini,I'm making macarons for the guests.\nThey always go fast upstairs!$,Estoy haciendo macarons para los\nhuéspedes. ¡Arriba vuelan!$,,SE
+PokemonMansion_B1F_Text_CookVictiniGone,"No more missing macarons since you\nmet our little guest.\pI miss it a bit, to be honest.$",Desde que conociste a nuestro pequeño\nhuésped ya no desaparecen macarons.\pLa verdad es que lo echo un poco de\nmenos.$,,SE

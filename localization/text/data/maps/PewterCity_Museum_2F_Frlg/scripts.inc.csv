@@ -1,12 +1,12 @@
 key,en,es,status,notes
-Text_SeismicTossTeach,"The secrets of space…\nThe mysteries of earth…\pThere are so many things about\nwhich we know so little.\pBut that should spur us to study\nharder, not toss in the towel.\pThe only thing you should toss…\pWell, how about SEISMIC TOSS?\nShould I teach that to a Pokémon?$",,,
-Text_SeismicTossDeclined,Is that so?\nI'm sure you'll be back for it.$,,,
-Text_SeismicTossWhichMon,Which Pokémon wants to learn\nSEISMIC TOSS?$,,,
-Text_SeismicTossTaught,I hope you won't toss in the towel.\nKeep it up.$,,,
-PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone,"MOON STONE, huh?\pWhat's so special about it?\nLooks like an ordinary rock to me.$",,,
-PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding,"July 20, 1969!\pHumankind first set foot on the\nmoon that day.\pI bought a color TV just so I\ncould watch that news.$",,,
-PewterCity_Museum_1F_Text_RunningSpaceExhibitThisMonth,"This month, we're running a space\nexhibit.$",,,
-PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu,I want a Pikachu!\nIt's so cute!\pI asked my daddy to catch me one!$,,,
-PewterCity_Museum_1F_Text_PikachuSoonIPromise,"Yeah, a Pikachu soon, I promise!$",,,
-PewterCity_Museum_1F_Text_SpaceShuttle,Space Shuttle$,,,
-PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon,A meteorite that fell on Mt. Moon.\nIt is thought to be a MOON STONE.$,,,
+Text_SeismicTossTeach,"The secrets of space…\nThe mysteries of earth…\pThere are so many things about\nwhich we know so little.\pBut that should spur us to study\nharder, not toss in the towel.\pThe only thing you should toss…\pWell, how about SEISMIC TOSS?\nShould I teach that to a Pokémon?$","Los secretos del espacio…\nLos misterios de la tierra…\pHay tantas cosas de las que sabemos\ntan poco.\pPero eso debería animarnos a estudiar\nmás, no a tirar la toalla.\pLo único que deberías tirar…\pBueno, ¿qué tal MOVIMIENTO SÍSMICO?\n¿Se lo enseño a un Pokémon?$",,SE
+Text_SeismicTossDeclined,Is that so?\nI'm sure you'll be back for it.$,"¿Ah, sí?\nSeguro que volverás a por él.$",,SE
+Text_SeismicTossWhichMon,Which Pokémon wants to learn\nSEISMIC TOSS?$,¿Qué Pokémon quiere aprender\nMOVIMIENTO SÍSMICO?$,,SE
+Text_SeismicTossTaught,I hope you won't toss in the towel.\nKeep it up.$,Espero que no tires la toalla.\nSigue así.$,,SE
+PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone,"MOON STONE, huh?\pWhat's so special about it?\nLooks like an ordinary rock to me.$","PIEDRA LUNAR, ¿eh?\p¿Qué tiene de especial?\nA mí me parece una roca normal.$",,SE
+PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding,"July 20, 1969!\pHumankind first set foot on the\nmoon that day.\pI bought a color TV just so I\ncould watch that news.$",¡20 de julio de 1969!\pEse día la humanidad pisó la luna\npor primera vez.\pMe compré una tele en color solo para\nver esa noticia.$,,SE
+PewterCity_Museum_1F_Text_RunningSpaceExhibitThisMonth,"This month, we're running a space\nexhibit.$",Este mes tenemos una exposición sobre\nel espacio.$,,SE
+PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu,I want a Pikachu!\nIt's so cute!\pI asked my daddy to catch me one!$,¡Quiero un Pikachu!\n¡Es tan mono!\p¡Le he pedido a mi papá que me\ncapture uno!$,,SE
+PewterCity_Museum_1F_Text_PikachuSoonIPromise,"Yeah, a Pikachu soon, I promise!$","¡Sí, pronto tendrás un Pikachu,\nte lo prometo!$",,SE
+PewterCity_Museum_1F_Text_SpaceShuttle,Space Shuttle$,Transbordador espacial$,,SE
+PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon,A meteorite that fell on Mt. Moon.\nIt is thought to be a MOON STONE.$,Un meteorito que cayó en el Monte\nMoon. Se cree que es una PIEDRA LUNAR.$,,SE

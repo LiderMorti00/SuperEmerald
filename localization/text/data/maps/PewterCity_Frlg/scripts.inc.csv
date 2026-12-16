@@ -1,19 +1,19 @@
 key,en,es,status,notes
-Text_DreamEaterTeach,"Yawn!\nI must have dozed off in the sun.\pI had this weird dream about\na Drowzee eating my dream.\pAnd…\nI learned how to eat dreams…\pOogh, this is too spooky!\pLet me teach it to a Pokémon so\nI can forget about it!$",,,
-Text_DreamEaterDeclined,…Snore…$,,,
-Text_DreamEaterWhichMon,Which Pokémon wants to learn\nDREAM EATER?$,,,
-Text_DreamEaterTaught,…ZZZ…\nI…can't eat…anymore…$,,,
-PewterCity_Text_ClefairyCameFromMoon,Clefairy came from the moon.\nThat's what the rumor is.\pThey appeared after MOON STONES\nfell on Mt. Moon.$,,,
-PewterCity_Text_BrockOnlySeriousTrainerHere,"There aren't many serious Pokémon\ntrainers here.\pThey're all like BUG CATCHERS,\nyou know, just hobbyists.\pBut Pewter GYM's Brock isn't like\nthat, not one bit.$",,,
-PewterCity_Text_DidYouCheckOutMuseum,Did you check out the MUSEUM?$,,,
-PewterCity_Text_WerentThoseFossilsAmazing,Weren't those fossils from Mt. Moon\namazing?$,,,
-PewterCity_Text_ReallyYouHaveToGo,Really?\nYou absolutely have to go!$,,,
-PewterCity_Text_ThisIsTheMuseum,"This is it, the MUSEUM.\pYou have to pay to get in, but it's\nworth it. See you around!$",,,
-PewterCity_Text_DoYouKnowWhatImDoing,Psssst!\nDo you know what I'm doing?$,,,
-PewterCity_Text_ThatsRightItsHardWork,That's right!\nIt's hard work!$,,,
-PewterCity_Text_SprayingRepelToKeepWildMonsOut,I'm spraying REPEL to keep wild\nPokémon out of my garden!$,,,
-PewterCity_Text_TrainerTipsEarningEXP,"TRAINER TIPS\pAll POKéMON that appear in battle,\nhowever briefly, earn EXP Points.$",,,
-PewterCity_Text_CallPoliceIfInfoOnThieves,NOTICE!\pThieves have been stealing POKéMON\nfossils from Mt. Moon.\pPlease call the Pewter POLICE if\nyou have any information.$,,,
-PewterCity_Text_MuseumOfScience,Pewter Museum OF SCIENCE$,,,
-PewterCity_Text_GymSign,Pewter City POKéMON GYM\nLeader: Brock\lThe Rock-Solid POKéMON TRAINER!$,,,
-PewterCity_Text_CitySign,Pewter City\nA Stone Gray City$,,,
+Text_DreamEaterTeach,"Yawn!\nI must have dozed off in the sun.\pI had this weird dream about\na Drowzee eating my dream.\pAnd…\nI learned how to eat dreams…\pOogh, this is too spooky!\pLet me teach it to a Pokémon so\nI can forget about it!$","¡Aaah!\nMe he quedado dormido al sol.\pHe tenido un sueño rarísimo en el que\nun Drowzee se comía mi sueño.\pY…\naprendí a comer sueños…\p¡Uf, qué miedo da esto!\p¡Deja que se lo enseñe a un Pokémon\npara olvidarme!$",,SE
+Text_DreamEaterDeclined,…Snore…$,…Zzz…$,,SE
+Text_DreamEaterWhichMon,Which Pokémon wants to learn\nDREAM EATER?$,¿Qué Pokémon quiere aprender\nCOMESUEÑOS?$,,SE
+Text_DreamEaterTaught,…ZZZ…\nI…can't eat…anymore…$,…ZZZ…\nNo… puedo comer… más…$,,SE
+PewterCity_Text_ClefairyCameFromMoon,Clefairy came from the moon.\nThat's what the rumor is.\pThey appeared after MOON STONES\nfell on Mt. Moon.$,Clefairy vino de la luna.\nEso dice el rumor.\pAparecieron después de que cayeran\nPIEDRAS LUNARES en el Monte Moon.$,,SE
+PewterCity_Text_BrockOnlySeriousTrainerHere,"There aren't many serious Pokémon\ntrainers here.\pThey're all like BUG CATCHERS,\nyou know, just hobbyists.\pBut Pewter GYM's Brock isn't like\nthat, not one bit.$","Por aquí no hay muchos Entrenadores\nPokémon serios.\pSon todos como los CAZABICHOS, ya\nsabes, simples aficionados.\pPero Brock, el del GIMNASIO de\nPlateada, no es así para nada.$",,SE
+PewterCity_Text_DidYouCheckOutMuseum,Did you check out the MUSEUM?$,¿Has visitado el MUSEO?$,,SE
+PewterCity_Text_WerentThoseFossilsAmazing,Weren't those fossils from Mt. Moon\namazing?$,¿A que los fósiles del Monte Moon\neran increíbles?$,,SE
+PewterCity_Text_ReallyYouHaveToGo,Really?\nYou absolutely have to go!$,¿De verdad?\n¡Tienes que ir sí o sí!$,,SE
+PewterCity_Text_ThisIsTheMuseum,"This is it, the MUSEUM.\pYou have to pay to get in, but it's\nworth it. See you around!$","Aquí es, el MUSEO.\pHay que pagar para entrar, pero merece\nla pena. ¡Hasta luego!$",,SE
+PewterCity_Text_DoYouKnowWhatImDoing,Psssst!\nDo you know what I'm doing?$,¡Psssst!\n¿Sabes lo que estoy haciendo?$,,SE
+PewterCity_Text_ThatsRightItsHardWork,That's right!\nIt's hard work!$,¡Eso es!\n¡Es un trabajo duro!$,,SE
+PewterCity_Text_SprayingRepelToKeepWildMonsOut,I'm spraying REPEL to keep wild\nPokémon out of my garden!$,¡Estoy echando REPELENTE para que los\nPokémon salvajes no entren en mi\ljardín!$,,SE
+PewterCity_Text_TrainerTipsEarningEXP,"TRAINER TIPS\pAll POKéMON that appear in battle,\nhowever briefly, earn EXP Points.$","CONSEJOS PARA ENTRENADORES\pTodos los POKéMON que salen al combate,\naunque sea un momento, ganan EXP.$",,SE
+PewterCity_Text_CallPoliceIfInfoOnThieves,NOTICE!\pThieves have been stealing POKéMON\nfossils from Mt. Moon.\pPlease call the Pewter POLICE if\nyou have any information.$,"¡AVISO!\pHay ladrones robando fósiles de\nPOKéMON del Monte Moon.\pSi tienes información, llama a la\nPOLICÍA de Plateada.$",,SE
+PewterCity_Text_MuseumOfScience,Pewter Museum OF SCIENCE$,MUSEO DE LA CIENCIA de Plateada$,,SE
+PewterCity_Text_GymSign,Pewter City POKéMON GYM\nLeader: Brock\lThe Rock-Solid POKéMON TRAINER!$,GIMNASIO POKéMON DE CIUDAD PLATEADA\nLíder: Brock\l¡El Entrenador POKéMON duro como\luna roca!$,,SE
+PewterCity_Text_CitySign,Pewter City\nA Stone Gray City$,Ciudad Plateada\nUna ciudad gris piedra$,,SE

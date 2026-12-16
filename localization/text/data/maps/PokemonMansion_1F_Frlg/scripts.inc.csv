@@ -1,18 +1,18 @@
 key,en,es,status,notes
-PokemonMansion_1F_Text_Plaque,"Pokémon Mansion Hotel\p“Rebuilt from the ashes, stone by\nstone, by the people of Cinnabar.”$",,,
-PokemonMansion_1F_Text_Bellhop,"Welcome to the Pokémon Mansion\nHotel!\pThe dining room is on your left.\nThe guest rooms are upstairs.\pOur manager, Madam Agatha, lives on\nthe top floor.$",,,
-PokemonMansion_1F_Text_GuestKalos,I came all the way from Kalos.\pA mansion rebuilt as a hotel on a\nvolcano island… Magnifique!$,,,
-PokemonMansion_1F_Text_GuestHistory,"Before the eruption, this place\nwas a ruin full of scary stories.\pNow look at it! Fresh flowers and\nwarm soup.$",,,
-PokemonMansion_1F_Text_GuestFood,The chef makes Lava Cookies with\nreal volcanic salt.\pI've had six. I regret nothing.$,,,
-PokemonMansion_1F_Text_GuestAlola,"I flew in from Alola for the hot\nsprings of Cinnabar.\pIt feels like home, but with more\nfire Pokémon.$",,,
-PokemonMansion_1F_Text_GuestGirl,Mommy says the hotel has a ghost!\pBut it's the nice lady upstairs.\nShe has lots of Gengar.$,,,
-PokemonMansion_1F_Text_GuestMom,The manager used to be one of the\nElite Four.\pMy daughter thinks she's a ghost.\nI hope she doesn't hear that…$,,,
-PokemonMansion_1F_Text_GuestGalar,I'm from Galar. I came for the\nafternoon tea.\pIt's almost as good as at home.\nAlmost.$,,,
-PokemonMansion_1F_Text_GuestVolcano,"I lived on Cinnabar when the\nvolcano erupted.\pWhen Agatha bought the old ruin,\nthe whole island came to help.\pNow tourists come from all over\nthe world. We're very proud.$",,,
-PokemonMansion_1F_Text_Waitress,"Today's special is Magby curry!\nDon't worry, there's no Magby in it.$",,,
-PokemonMansion_1F_Text_Waiter,"Excuse me, coming through!\pThe dining room is full every day\nsince the reopening.$",,,
-PokemonMansion_1F_Text_GuestJohto,I'm from Goldenrod City.\pMy friends said the rooms upstairs\nhave a view of the volcano!$,,,
-PokemonMansion_1F_Text_GuestSinnoh,I came from Sinnoh by boat.\pThe guests on the terraces love\nbattling. Be careful up there!$,,,
-PokemonMansion_1F_Text_GuestPaldea,"This is my third trip from Paldea.\pEvery time I come back, the island\nlooks a little more alive.$",,,
-PokemonMansion_1F_Text_GuestUnova,"In Unova we have tall buildings,\nbut nothing with this much history.$",,,
-PokemonMansion_1F_Text_Maid,Madam Agatha wants every corner to\nshine. Not one speck of ash!$,,,
+PokemonMansion_1F_Text_Plaque,"Pokémon Mansion Hotel\p“Rebuilt from the ashes, stone by\nstone, by the people of Cinnabar.”$","Hotel Mansión Pokémon\p“Reconstruido de las cenizas, piedra\na piedra, por la gente de Canela”.$",,SE
+PokemonMansion_1F_Text_Bellhop,"Welcome to the Pokémon Mansion\nHotel!\pThe dining room is on your left.\nThe guest rooms are upstairs.\pOur manager, Madam Agatha, lives on\nthe top floor.$","¡Te damos la bienvenida al Hotel\nMansión Pokémon!\pEl comedor está a tu izquierda.\nLas habitaciones, en el piso de arriba.\pNuestra directora, la señora Agatha,\nvive en la última planta.$",,SE
+PokemonMansion_1F_Text_GuestKalos,I came all the way from Kalos.\pA mansion rebuilt as a hotel on a\nvolcano island… Magnifique!$,He venido desde Kalos.\pUna mansión convertida en hotel en una\nisla volcánica… ¡Magnifique!$,,SE
+PokemonMansion_1F_Text_GuestHistory,"Before the eruption, this place\nwas a ruin full of scary stories.\pNow look at it! Fresh flowers and\nwarm soup.$","Antes de la erupción, esto era una\nruina llena de historias de miedo.\p¡Y míralo ahora! Flores frescas y\nsopa caliente.$",,SE
+PokemonMansion_1F_Text_GuestFood,The chef makes Lava Cookies with\nreal volcanic salt.\pI've had six. I regret nothing.$,El chef hace Galletas Lava con sal\nvolcánica de verdad.\pMe he comido seis. No me arrepiento.$,,SE
+PokemonMansion_1F_Text_GuestAlola,"I flew in from Alola for the hot\nsprings of Cinnabar.\pIt feels like home, but with more\nfire Pokémon.$","He venido volando desde Alola por las\naguas termales de Canela.\pMe siento como en casa, pero con más\nPokémon de fuego.$",,SE
+PokemonMansion_1F_Text_GuestGirl,Mommy says the hotel has a ghost!\pBut it's the nice lady upstairs.\nShe has lots of Gengar.$,¡Mamá dice que el hotel tiene un\nfantasma!\pPero es la señora simpática de arriba.\nTiene muchos Gengar.$,,SE
+PokemonMansion_1F_Text_GuestMom,The manager used to be one of the\nElite Four.\pMy daughter thinks she's a ghost.\nI hope she doesn't hear that…$,La directora fue del Alto Mando.\pMi hija cree que es un fantasma.\nEspero que no la oiga…$,,SE
+PokemonMansion_1F_Text_GuestGalar,I'm from Galar. I came for the\nafternoon tea.\pIt's almost as good as at home.\nAlmost.$,Soy de Galar. He venido por el té de\nla tarde.\pEs casi tan bueno como en casa.\nCasi.$,,SE
+PokemonMansion_1F_Text_GuestVolcano,"I lived on Cinnabar when the\nvolcano erupted.\pWhen Agatha bought the old ruin,\nthe whole island came to help.\pNow tourists come from all over\nthe world. We're very proud.$","Vivía en Canela cuando entró en\nerupción el volcán.\pCuando Agatha compró la vieja ruina,\ntoda la isla vino a ayudar.\pAhora vienen turistas de todo el\nmundo. Estamos muy orgullosos.$",,SE
+PokemonMansion_1F_Text_Waitress,"Today's special is Magby curry!\nDon't worry, there's no Magby in it.$","¡El plato del día es curry Magby!\nTranquilidad, no lleva Magby.$",,SE
+PokemonMansion_1F_Text_Waiter,"Excuse me, coming through!\pThe dining room is full every day\nsince the reopening.$","¡Perdón, paso!\pDesde la reapertura, el comedor está\nlleno todos los días.$",,SE
+PokemonMansion_1F_Text_GuestJohto,I'm from Goldenrod City.\pMy friends said the rooms upstairs\nhave a view of the volcano!$,Soy de Ciudad Trigal.\p¡Mis amigos dicen que las habitaciones\nde arriba tienen vistas al volcán!$,,SE
+PokemonMansion_1F_Text_GuestSinnoh,I came from Sinnoh by boat.\pThe guests on the terraces love\nbattling. Be careful up there!$,He venido de Sinnoh en barco.\pA los huéspedes de las terrazas les\nencanta luchar. ¡Cuidado ahí arriba!$,,SE
+PokemonMansion_1F_Text_GuestPaldea,"This is my third trip from Paldea.\pEvery time I come back, the island\nlooks a little more alive.$","Es mi tercer viaje desde Paldea.\pCada vez que vuelvo, la isla parece\nun poco más viva.$",,SE
+PokemonMansion_1F_Text_GuestUnova,"In Unova we have tall buildings,\nbut nothing with this much history.$","En Teselia tenemos edificios altos,\npero nada con tanta historia.$",,SE
+PokemonMansion_1F_Text_Maid,Madam Agatha wants every corner to\nshine. Not one speck of ash!$,La señora Agatha quiere que brille\ncada rincón. ¡Ni una mota de ceniza!$,,SE
