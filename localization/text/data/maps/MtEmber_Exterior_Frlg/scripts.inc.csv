@@ -1,27 +1,27 @@
 key,en,es,status,notes
-Text_ExplosionTeach,"Can you imagine?\nIf this volcano were to erupt?\pThe explosion would be the end of\nus. How terrifying is that?\pWhile we're terrified, would you\nlike me to teach EXPLOSION?$",,,
-Text_ExplosionDeclined,"Yeah, you're right.\nIt is too terrifying.$",,,
-Text_ExplosionWhichMon,You're terribly brave!\pWhich Pokémon should I teach\nEXPLOSION?$,,,
-Text_ExplosionTaught,Using EXPLOSION while on this\nvolcano…\pWhat a terrifying thrill!$,,,
-MtEmber_Exterior_Text_WellTryDiggingHere,Over here.\nWe'll try digging here.\pThat treasure the ADMINS've been\ntalking about should be here.$,,,
-MtEmber_Exterior_Text_YoureInTheWayGetLost,What the…?\nYou're in the way. Get lost.$,,,
-MtEmber_Exterior_Text_PunchedThroughAtLast,"Whew, punched through at last.\nLet's go treasure hunting!$",,,
-MtEmber_Exterior_Text_WhatsPasswordAgain,"Any treasure we find, we haul back\nto the WAREHOUSE, understood?\p…Oh, and what're the passwords?\nAt the Rocket Warehouse, I mean.$",,,
-MtEmber_Exterior_Text_FirstPasswordGoldeen,"What, you forgot the password?\nThere're actually two.\pThe first one's “Goldeen need\nlog.”\pAnd the second one is…$",,,
-MtEmber_Exterior_Text_SnoopsBeenListeningIn,Hey!\nThis snoop's been listening in!$,,,
-MtEmber_Exterior_Text_Grunt1Intro,"You've been eavesdropping on us,\nhaven't you?$",,,
-MtEmber_Exterior_Text_Grunt1Defeat,"Huh, what?$",,,
-MtEmber_Exterior_Text_Grunt1PostBattle,Why'd you have to win?$,,,
-MtEmber_Exterior_Text_Grunt2Intro,Trying to horn in on our treasure?\nDon't bet on it!$,,,
-MtEmber_Exterior_Text_Grunt2Defeat,Wait!\nBut how?$,,,
-MtEmber_Exterior_Text_Grunt2PostBattle,Develop amnesia conveniently and\nforget everything you heard!$,,,
-MtEmber_Exterior_Text_WellRegroupDontStepInsideThere,"What a setback…\nWe'll have to regroup.\pYou! Don't even think about taking\na step inside here!\pIf you know what's good for you,\ndon't even think about this!$",,,
-MtEmber_Exterior_Text_LoganIntro,"An active volcano is one that's\nerupting, or about to.$",,,
-MtEmber_Exterior_Text_LoganDefeat,Whew… That was hot!\nSweat's erupting from me!$,,,
-MtEmber_Exterior_Text_LoganPostBattle,"They say there're over 1,500\nactive volcanoes in the world.\pJust thinking about them makes me\nfeel all hot and gooey inside!$",,,
-MtEmber_Exterior_Text_BethIntro,Do you know how caves form inside\nvolcanoes?$,,,
-MtEmber_Exterior_Text_BethDefeat,Atchah!\nYou're shockingly good!$,,,
-MtEmber_Exterior_Text_BethPostBattle,"When lava at the surface of magma\nhardens, and the magma inside flows\lout, caverns are left behind.$",,,
-MtEmber_Exterior_Text_JocelynIntro,I've been in training so I can mend\nmy broken heart…\pIt toughened me up physically at\nleast! Hi-yah!$,,,
-MtEmber_Exterior_Text_JocelynDefeat,I think I tried to overdo it…$,,,
-MtEmber_Exterior_Text_JocelynPostBattle,"The way you battle, it reminds me\nof the guy who dumped me…$",,,
+Text_ExplosionTeach,"Can you imagine?\nIf this volcano were to erupt?\pThe explosion would be the end of\nus. How terrifying is that?\pWhile we're terrified, would you\nlike me to teach EXPLOSION?$","¿Te imaginas?\n¿Que este volcán entrara en erupción?\pLa explosión acabaría con nosotros.\n¿No es aterrador?\pYa que estamos aterrados, ¿quieres\nque te enseñe EXPLOSIÓN?$",,SE
+Text_ExplosionDeclined,"Yeah, you're right.\nIt is too terrifying.$","Sí, tienes razón.\nEs demasiado aterrador.$",,SE
+Text_ExplosionWhichMon,You're terribly brave!\pWhich Pokémon should I teach\nEXPLOSION?$,¡Qué valentía!\p¿A qué Pokémon le enseño EXPLOSIÓN?$,,SE
+Text_ExplosionTaught,Using EXPLOSION while on this\nvolcano…\pWhat a terrifying thrill!$,Usar EXPLOSIÓN en este volcán…\p¡Qué emoción tan aterradora!$,,SE
+MtEmber_Exterior_Text_WellTryDiggingHere,Over here.\nWe'll try digging here.\pThat treasure the ADMINS've been\ntalking about should be here.$,Aquí.\nProbaremos a excavar aquí.\pEl tesoro del que hablaban los\nADMINISTRADORES debería estar aquí.$,,SE
+MtEmber_Exterior_Text_YoureInTheWayGetLost,What the…?\nYou're in the way. Get lost.$,¿Pero qué…?\nEstorbas. Largo.$,,SE
+MtEmber_Exterior_Text_PunchedThroughAtLast,"Whew, punched through at last.\nLet's go treasure hunting!$","Uf, por fin lo hemos atravesado.\n¡A buscar el tesoro!$",,SE
+MtEmber_Exterior_Text_WhatsPasswordAgain,"Any treasure we find, we haul back\nto the WAREHOUSE, understood?\p…Oh, and what're the passwords?\nAt the Rocket Warehouse, I mean.$","Lo que encontremos lo llevamos al\nALMACÉN, ¿entendido?\p…Ah, ¿y cuáles eran las contraseñas?\nLas del Almacén Rocket, digo.$",,SE
+MtEmber_Exterior_Text_FirstPasswordGoldeen,"What, you forgot the password?\nThere're actually two.\pThe first one's “Goldeen need\nlog.”\pAnd the second one is…$","¿Qué, has olvidado la contraseña?\nEn realidad son dos.\pLa primera es “Goldeen busca leña”.\pY la segunda es…$",,SE
+MtEmber_Exterior_Text_SnoopsBeenListeningIn,Hey!\nThis snoop's been listening in!$,¡Eh!\n¡Este fisgón nos estaba escuchando!$,,SE
+MtEmber_Exterior_Text_Grunt1Intro,"You've been eavesdropping on us,\nhaven't you?$","Nos has estado espiando, ¿verdad?$",,SE
+MtEmber_Exterior_Text_Grunt1Defeat,"Huh, what?$","¿Eh, qué?$",,SE
+MtEmber_Exterior_Text_Grunt1PostBattle,Why'd you have to win?$,¿Por qué has tenido que ganar?$,,SE
+MtEmber_Exterior_Text_Grunt2Intro,Trying to horn in on our treasure?\nDon't bet on it!$,¿Intentas quedarte con nuestro\ntesoro? ¡Ni lo sueñes!$,,SE
+MtEmber_Exterior_Text_Grunt2Defeat,Wait!\nBut how?$,¡Espera!\n¿Pero cómo?$,,SE
+MtEmber_Exterior_Text_Grunt2PostBattle,Develop amnesia conveniently and\nforget everything you heard!$,¡Que te dé una amnesia oportuna y\nolvides todo lo que has oído!$,,SE
+MtEmber_Exterior_Text_WellRegroupDontStepInsideThere,"What a setback…\nWe'll have to regroup.\pYou! Don't even think about taking\na step inside here!\pIf you know what's good for you,\ndon't even think about this!$","Qué contratiempo…\nTendremos que reagruparnos.\p¡Tú! ¡Ni se te ocurra dar un paso\naquí dentro!\pSi sabes lo que te conviene, ¡ni se\nte ocurra!$",,SE
+MtEmber_Exterior_Text_LoganIntro,"An active volcano is one that's\nerupting, or about to.$",Un volcán activo es el que está en\nerupción o a punto de estarlo.$,,SE
+MtEmber_Exterior_Text_LoganDefeat,Whew… That was hot!\nSweat's erupting from me!$,Uf… ¡Qué calor!\n¡Estoy sudando a chorros!$,,SE
+MtEmber_Exterior_Text_LoganPostBattle,"They say there're over 1,500\nactive volcanoes in the world.\pJust thinking about them makes me\nfeel all hot and gooey inside!$",Dicen que en el mundo hay más de\n1500 volcanes activos.\p¡Solo de pensarlo me pongo calentito\ny pegajoso por dentro!$,,SE
+MtEmber_Exterior_Text_BethIntro,Do you know how caves form inside\nvolcanoes?$,¿Sabes cómo se forman las cuevas\ndentro de los volcanes?$,,SE
+MtEmber_Exterior_Text_BethDefeat,Atchah!\nYou're shockingly good!$,¡Ay!\n¡Qué nivel tan impactante!$,,SE
+MtEmber_Exterior_Text_BethPostBattle,"When lava at the surface of magma\nhardens, and the magma inside flows\lout, caverns are left behind.$","Cuando la lava de la superficie se\nendurece y el magma de dentro sale,\lquedan cavernas.$",,SE
+MtEmber_Exterior_Text_JocelynIntro,I've been in training so I can mend\nmy broken heart…\pIt toughened me up physically at\nleast! Hi-yah!$,He estado entrenando para curar mi\ncorazón roto…\p¡Al menos me ha endurecido físicamente!\n¡Hi-yah!$,,SE
+MtEmber_Exterior_Text_JocelynDefeat,I think I tried to overdo it…$,Creo que me he pasado…$,,SE
+MtEmber_Exterior_Text_JocelynPostBattle,"The way you battle, it reminds me\nof the guy who dumped me…$",Tu forma de luchar me recuerda al\nque me dejó…$,,SE

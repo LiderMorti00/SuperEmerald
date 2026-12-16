@@ -1,15 +1,15 @@
 key,en,es,status,notes
-LavenderTown_PokemonCenter_1F_Text_HearMrFujiNotFromAroundHere,"I recently moved to this town.\pI hear that Mr. Fuji's not from\nthese parts originally, either.$",,,
-LavenderTown_VolunteerPokemonHouse_Text_WhereDidMrFujiGo,"That's odd, Mr. Fuji isn't here.\nWhere'd he go?$",,,
-LavenderTown_VolunteerPokemonHouse_Text_MrFujiWasPrayingForCubonesMother,Mr. Fuji had been praying alone\nfor Cubone's mother.$,,,
-LavenderTown_VolunteerPokemonHouse_Text_MrFujiLooksAfterOrphanedMons,This is really Mr. Fuji's house.\pHe's really kind.\pHe looks after abandoned and\norphaned Pokémon.$,,,
-LavenderTown_VolunteerPokemonHouse_Text_MonsNiceToHug,It's so warm!\nPokémon are so nice to hug.$,,,
-LavenderTown_VolunteerPokemonHouse_Text_Nidorino,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Nidorino:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gaoo!$,,,
-LavenderTown_VolunteerPokemonHouse_Text_Psyduck,{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwappa!$,,,
-LavenderTown_VolunteerPokemonHouse_Text_IdLikeYouToHaveThis,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Mr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}…\pYour Pokédex quest is one that\nrequires strong dedication.\pWithout deep love for Pokémon,\nyour quest may fail.\pI'm not sure if this will help you,\nbut I'd like you to have it.$",,,
-LavenderTown_VolunteerPokemonHouse_Text_ReceivedPokeFluteFromMrFuji,{PLAYER} received a POKé FLUTE\nfrom Mr. Fuji.$,,,
-LavenderTown_VolunteerPokemonHouse_Text_ExplainPokeFlute,"Upon hearing the POKé FLUTE,\nsleeping Pokémon will spring awake.\pTry using it on Pokémon that are\nsleeping obstacles.$",,,
-LavenderTown_VolunteerPokemonHouse_Text_MustMakeRoomForThis,You must make room for this!$,,,
-LavenderTown_VolunteerPokemonHouse_Text_HasPokeFluteHelpedYou,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Mr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Has my POKé FLUTE\nhelped you?$,,,
-LavenderTown_VolunteerPokemonHouse_Text_GrandPrizeDrawingClipped,Pokémon FAN MAGAZINE\nMonthly Grand Prize Drawing!\pThe application form is…\pGone! It's been clipped out.\nSomeone must have applied already.$,,,
-LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf,POKéMON magazines line the shelf.\pPOKéMON INSIDER…\pPOKéMON FAN…$,,,
+LavenderTown_PokemonCenter_1F_Text_HearMrFujiNotFromAroundHere,"I recently moved to this town.\pI hear that Mr. Fuji's not from\nthese parts originally, either.$",Me he mudado hace poco a este pueblo.\pDicen que el Sr. Fuji tampoco es de\naquí originalmente.$,,SE
+LavenderTown_VolunteerPokemonHouse_Text_WhereDidMrFujiGo,"That's odd, Mr. Fuji isn't here.\nWhere'd he go?$","Qué raro, el Sr. Fuji no está.\n¿Adónde habrá ido?$",,SE
+LavenderTown_VolunteerPokemonHouse_Text_MrFujiWasPrayingForCubonesMother,Mr. Fuji had been praying alone\nfor Cubone's mother.$,El Sr. Fuji había estado rezando a\nsolas por la madre de Cubone.$,,SE
+LavenderTown_VolunteerPokemonHouse_Text_MrFujiLooksAfterOrphanedMons,This is really Mr. Fuji's house.\pHe's really kind.\pHe looks after abandoned and\norphaned Pokémon.$,En realidad esta es la casa del\nSr. Fuji.\pEs muy amable.\pCuida de Pokémon abandonados y\nhuérfanos.$,,SE
+LavenderTown_VolunteerPokemonHouse_Text_MonsNiceToHug,It's so warm!\nPokémon are so nice to hug.$,¡Qué calentito!\nDa gusto abrazar a los Pokémon.$,,SE
+LavenderTown_VolunteerPokemonHouse_Text_Nidorino,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Nidorino:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gaoo!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Nidorino:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gaoo!$,,SE
+LavenderTown_VolunteerPokemonHouse_Text_Psyduck,{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwappa!$,{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gwappa!$,,SE
+LavenderTown_VolunteerPokemonHouse_Text_IdLikeYouToHaveThis,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Mr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}…\pYour Pokédex quest is one that\nrequires strong dedication.\pWithout deep love for Pokémon,\nyour quest may fail.\pI'm not sure if this will help you,\nbut I'd like you to have it.$","{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}…\pCompletar la Pokédex exige una gran\ndedicación.\pSin un profundo amor por los Pokémon,\npuede que no lo consigas.\pNo sé si esto te ayudará, pero me\ngustaría que te lo quedaras.$",,SE
+LavenderTown_VolunteerPokemonHouse_Text_ReceivedPokeFluteFromMrFuji,{PLAYER} received a POKé FLUTE\nfrom Mr. Fuji.$,{PLAYER} recibió una POKéFLAUTA\ndel Sr. Fuji.$,,SE
+LavenderTown_VolunteerPokemonHouse_Text_ExplainPokeFlute,"Upon hearing the POKé FLUTE,\nsleeping Pokémon will spring awake.\pTry using it on Pokémon that are\nsleeping obstacles.$","Al oír la POKéFLAUTA, los Pokémon\ndormidos se despiertan de un salto.\pPrueba a usarla con los Pokémon\ndormidos que bloqueen el paso.$",,SE
+LavenderTown_VolunteerPokemonHouse_Text_MustMakeRoomForThis,You must make room for this!$,¡Tienes que hacer sitio para esto!$,,SE
+LavenderTown_VolunteerPokemonHouse_Text_HasPokeFluteHelpedYou,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Mr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Has my POKé FLUTE\nhelped you?$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Te ha sido útil mi\nPOKéFLAUTA?$,,SE
+LavenderTown_VolunteerPokemonHouse_Text_GrandPrizeDrawingClipped,Pokémon FAN MAGAZINE\nMonthly Grand Prize Drawing!\pThe application form is…\pGone! It's been clipped out.\nSomeone must have applied already.$,REVISTA Pokémon FAN\n¡Gran sorteo mensual!\pEl formulario de participación…\p¡No está! Lo han recortado.\nAlguien ya habrá participado.$,,SE
+LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf,POKéMON magazines line the shelf.\pPOKéMON INSIDER…\pPOKéMON FAN…$,La estantería está llena de revistas\nde POKéMON.\pPOKéMON AL DÍA…\pPOKéMON FAN…$,,SE

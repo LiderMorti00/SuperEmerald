@@ -1,10 +1,10 @@
 key,en,es,status,notes
-LavenderTown_House2_Text_WantMeToRateNicknames,"Hello, hello!\nI am the official NAME RATER!\pWant me to rate the nicknames of\nyour Pokémon?$",,,
+LavenderTown_House2_Text_WantMeToRateNicknames,"Hello, hello!\nI am the official NAME RATER!\pWant me to rate the nicknames of\nyour Pokémon?$","¡Hola, hola!\n¡Soy el EVALUADOR DE NOMBRES oficial!\p¿Quieres que valore los motes de tus\nPokémon?$",,SE
 LavenderTown_House2_Text_CritiqueWhichMonsNickname,Which Pokémon's nickname should\nI critique?$,¿Qué nombre de Pokémon\nquieres que adivine y evalúe?$,,PBH adapted
-LavenderTown_House2_Text_GiveItANicerName,"{STR_VAR_1}, is it?\nThat is a decent nickname!\pBut, would you like me to give it\na nicer name?\pHow about it?$",,,
+LavenderTown_House2_Text_GiveItANicerName,"{STR_VAR_1}, is it?\nThat is a decent nickname!\pBut, would you like me to give it\na nicer name?\pHow about it?$","{STR_VAR_1}, ¿eh?\n¡Es un mote decente!\p¿Pero quieres que le ponga un nombre\nmejor?\p¿Qué te parece?$",,SE
 LavenderTown_House2_Text_WhatShallNewNicknameBe,"Ah, good. Then, what shall the new\nnickname be?$",Así me gusta. A ver…\n¿Cuál será el nuevo nombre?$,,PBH adapted
 LavenderTown_House2_Text_FromNowOnShallBeKnownAsName,"Done! From now on, this Pokémon\nshall be known as {STR_VAR_1}!\pIt is a better name than before!\nHow fortunate for you!$","¡Ya está! ¡A partir de ahora, el nombre\nde este Pokémon será {STR_VAR_1}!\pEs un nombre mucho mejor que\nel anterior, ¡qué suerte tienes!$",,PBH adapted
 LavenderTown_House2_Text_ISeeComeVisitAgain,I see.\nDo come visit again.$,Entiendo…\nEntonces vuelve cuando quieras.$,,PBH adapted
 LavenderTown_House2_Text_FromNowOnShallBeKnownAsSameName,"Done! From now on, this Pokémon\nshall be known as {STR_VAR_1}!\pIt looks no different from before,\nand yet, this is vastly superior!\pHow fortunate for you!$","¡Ya está! ¡A partir de ahora, el nombre\nde este Pokémon será {STR_VAR_1}!\pNo parece muy diferente del anterior\ny, sin embargo, es muchísimo mejor.\l¡Qué suerte tienes!$",,PBH adapted
-LavenderTown_House2_Text_TrulyImpeccableName,"{STR_VAR_1}, is it?\nThat is a truly impeccable name!\pTake good care of {STR_VAR_1}!$",,,
+LavenderTown_House2_Text_TrulyImpeccableName,"{STR_VAR_1}, is it?\nThat is a truly impeccable name!\pTake good care of {STR_VAR_1}!$","{STR_VAR_1}, ¿eh?\n¡Es un nombre verdaderamente\limpecable!\p¡Cuida bien de {STR_VAR_1}!$",,SE
 LavenderTown_House2_Text_ThatIsMerelyAnEgg,"Now, now.\nThat is merely an egg!$",Pero vamos a ver…\n¡Esto es sólo un Huevo!$,,PBH adapted

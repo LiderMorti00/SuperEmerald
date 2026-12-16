@@ -1,5 +1,5 @@
 key,en,es,status,notes
-LavenderTown_House1_Text_Cubone,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cubone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kyarugoo!$,,,
-LavenderTown_House1_Text_RocketsKilledCubonesMother,Those horrible ROCKETS!\nThey deserve no mercy!\pThat poor Cubone's mother…\pIt was killed trying to escape from\nTeam Rocket.$,,,
-LavenderTown_House1_Text_TowerIsCalmAgain,Pokémon Tower feels peaceful again.\pSomeone must have soothed the\nrestless spirits up there!$,,,
-LavenderTown_House1_Text_GhostOfPokemonTowerIsGone,"The spirits in Pokémon Tower still\ncan't rest, they say.\pEven the CHANNELERS who went up to\ncalm them haven't come back down…$",,,
+LavenderTown_House1_Text_Cubone,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cubone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kyarugoo!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cubone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Kyarugoo!$,,SE
+LavenderTown_House1_Text_RocketsKilledCubonesMother,Those horrible ROCKETS!\nThey deserve no mercy!\pThat poor Cubone's mother…\pIt was killed trying to escape from\nTeam Rocket.$,¡Esos horribles ROCKET!\n¡No merecen piedad!\pLa madre de ese pobre Cubone…\pMurió intentando escapar del Team\nRocket.$,,SE
+LavenderTown_House1_Text_TowerIsCalmAgain,Pokémon Tower feels peaceful again.\pSomeone must have soothed the\nrestless spirits up there!$,La Torre Pokémon vuelve a estar en paz.\p¡Alguien debe de haber calmado a los\nespíritus inquietos de arriba!$,,SE
+LavenderTown_House1_Text_GhostOfPokemonTowerIsGone,"The spirits in Pokémon Tower still\ncan't rest, they say.\pEven the CHANNELERS who went up to\ncalm them haven't come back down…$",Dicen que los espíritus de la Torre\nPokémon siguen sin descansar.\p¡Ni siquiera han vuelto las MÉDIUMS\nque subieron a calmarlos…!$,,SE

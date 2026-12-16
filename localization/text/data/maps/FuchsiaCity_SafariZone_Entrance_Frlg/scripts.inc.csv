@@ -2,14 +2,14 @@ key,en,es,status,notes
 FuchsiaCity_SafariZone_Entrance_Text_WelcomeToSafariZone,Welcome to the Safari Zone!$,¡Te damos la bienvenida a la Zona\nSafari!$,,SE
 FuchsiaCity_SafariZone_Entrance_Text_PlaySafariGameFor500,"For just ¥500, you can play the\nSAFARI GAME.\pYou can roam the wide-open safari\nand catch what you like.\pWould you like to play?$",Por solo ¥500 puedes jugar al\nJUEGO SAFARI.\pPuedes recorrer el amplio safari y\ncapturar lo que quieras.\p¿Quieres jugar?$,,SE
 FuchsiaCity_SafariZone_Entrance_Text_ThatllBe500WeOnlyUseSpecialBalls,"That'll be ¥500, please!\pWe only use a special kind of \nPoké Balls here.$","¡Son ¥500, por favor!\pAquí solo usamos un tipo especial\nde Poké Balls.$",,SE
-FuchsiaCity_SafariZone_Entrance_Text_PlayerReceived30SafariBalls,{PLAYER} received 30 SAFARI BALLS\nfrom the attendant.$,,,
-FuchsiaCity_SafariZone_Entrance_Text_CallYouOnPAWhenYouRunOut,"We'll call you on the PA when you\nrun out of time or SAFARI BALLS.\pWell, I'll wish you the best of\nluck!$",,,
-FuchsiaCity_SafariZone_Entrance_Text_OkayPleaseComeAgain,Okay.\nPlease come again!$,,,
-FuchsiaCity_SafariZone_Entrance_Text_OopsNotEnoughMoney,Oops!\nNot enough money!$,,,
-FuchsiaCity_SafariZone_Entrance_Text_GoingToLeaveSafariZoneEarly,Are you going to leave the\nSafari Zone early?$,,,
-FuchsiaCity_SafariZone_Entrance_Text_PleaseReturnSafariBalls,Please return any SAFARI BALLS\nyou may have left.$,,,
-FuchsiaCity_SafariZone_Entrance_Text_GoodLuck,Good luck!$,,,
-FuchsiaCity_SafariZone_Entrance_Text_CatchFairShareComeAgain,Did you catch your fair share?\nCome again!$,,,
-FuchsiaCity_SafariZone_Entrance_Text_FirstTimeAtSafariZone,Hi! Is it your first time here at\nthe Safari Zone?$,,,
-FuchsiaCity_SafariZone_Entrance_Text_ExplainSafariZone,"The Safari Zone actually has\nfour zones in it.\pEach zone has different kinds of\nPokémon, even some rare ones.\pUse the supplied SAFARI BALLS to\ncatch them.\pYou can also throw BAIT or ROCKS\nbesides the SAFARI BALLS.\pIf you throw BAIT, the Pokémon\nbecomes less likely to flee, but\lharder to catch.\pIf you throw ROCKS, the Pokémon\nbecomes more likely to flee, but\leasier to catch.\pWhen you run out of time or SAFARI\nBALLS, it's game over for you!$",,,
-FuchsiaCity_SafariZone_Entrance_Text_SorryYoureARegularHere,"Sorry, you're a regular here!$",,,
+FuchsiaCity_SafariZone_Entrance_Text_PlayerReceived30SafariBalls,{PLAYER} received 30 SAFARI BALLS\nfrom the attendant.$,{PLAYER} recibió 30 SAFARI BALLS\ndel asistente.$,,SE
+FuchsiaCity_SafariZone_Entrance_Text_CallYouOnPAWhenYouRunOut,"We'll call you on the PA when you\nrun out of time or SAFARI BALLS.\pWell, I'll wish you the best of\nluck!$","Te avisaremos por megafonía cuando se\nte acabe el tiempo o las SAFARI BALLS.\p¡Bueno, te deseo mucha suerte!$",,SE
+FuchsiaCity_SafariZone_Entrance_Text_OkayPleaseComeAgain,Okay.\nPlease come again!$,Vale.\n¡Vuelve cuando quieras!$,,SE
+FuchsiaCity_SafariZone_Entrance_Text_OopsNotEnoughMoney,Oops!\nNot enough money!$,¡Uy!\n¡No tienes suficiente dinero!$,,SE
+FuchsiaCity_SafariZone_Entrance_Text_GoingToLeaveSafariZoneEarly,Are you going to leave the\nSafari Zone early?$,¿Vas a salir antes de la Zona Safari?$,,SE
+FuchsiaCity_SafariZone_Entrance_Text_PleaseReturnSafariBalls,Please return any SAFARI BALLS\nyou may have left.$,"Devuelve las SAFARI BALLS que te\nqueden, por favor.$",,SE
+FuchsiaCity_SafariZone_Entrance_Text_GoodLuck,Good luck!$,¡Buena suerte!$,,SE
+FuchsiaCity_SafariZone_Entrance_Text_CatchFairShareComeAgain,Did you catch your fair share?\nCome again!$,¿Has capturado lo que querías?\n¡Vuelve cuando quieras!$,,SE
+FuchsiaCity_SafariZone_Entrance_Text_FirstTimeAtSafariZone,Hi! Is it your first time here at\nthe Safari Zone?$,¡Hola! ¿Es tu primera vez en la Zona\nSafari?$,,SE
+FuchsiaCity_SafariZone_Entrance_Text_ExplainSafariZone,"The Safari Zone actually has\nfour zones in it.\pEach zone has different kinds of\nPokémon, even some rare ones.\pUse the supplied SAFARI BALLS to\ncatch them.\pYou can also throw BAIT or ROCKS\nbesides the SAFARI BALLS.\pIf you throw BAIT, the Pokémon\nbecomes less likely to flee, but\lharder to catch.\pIf you throw ROCKS, the Pokémon\nbecomes more likely to flee, but\leasier to catch.\pWhen you run out of time or SAFARI\nBALLS, it's game over for you!$","En realidad, la Zona Safari tiene\ncuatro zonas.\pEn cada zona hay distintas clases de\nPokémon, incluso algunos raros.\pUsa las SAFARI BALLS que te damos para\ncapturarlos.\pAdemás de las SAFARI BALLS, puedes\nlanzar CEBO o PIEDRAS.\pSi lanzas CEBO, el Pokémon tendrá\nmenos ganas de huir, pero costará\lmás capturarlo.\pSi lanzas PIEDRAS, el Pokémon tendrá\nmás ganas de huir, pero será más\lfácil capturarlo.\pCuando se te acabe el tiempo o las\nSAFARI BALLS, ¡se acabó el juego!$",,SE
+FuchsiaCity_SafariZone_Entrance_Text_SorryYoureARegularHere,"Sorry, you're a regular here!$","¡Perdona, ya eres cliente habitual!$",,SE

@@ -1,10 +1,10 @@
 key,en,es,status,notes
-MtMoon_B2F_Text_MiguelIntro,"Hey, stop!\pI found these fossils!\nThey're both mine!$",,,
-MtMoon_B2F_Text_MiguelDefeat,Okay!\nI'll share!$,,,
-MtMoon_B2F_Text_WellEachTakeAFossil,We'll each take a fossil!\nNo being greedy!$,,,
-MtMoon_B2F_Text_ThenThisFossilIsMine,All right.\nThen this fossil is mine!$,,,
-MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils,"Far away, on Cinnabar Island,\nthere's a Pokémon LAB.\pThey do research on regenerating\nfossils.$",,,
-MtMoon_B2F_Text_YouWantDomeFossil,Do you want the DOME FOSSIL?$,,,
-MtMoon_B2F_Text_YouWantHelixFossil,Do you want the HELIX FOSSIL?$,,,
-MtMoon_B2F_Text_ObtainedHelixFossil,Obtained the HELIX FOSSIL!$,,,
-MtMoon_B2F_Text_ObtainedDomeFossil,Obtained the DOME FOSSIL!$,,,
+MtMoon_B2F_Text_MiguelIntro,"Hey, stop!\pI found these fossils!\nThey're both mine!$","¡Eh, para!\p¡Yo encontré estos fósiles!\n¡Los dos son míos!$",,SE
+MtMoon_B2F_Text_MiguelDefeat,Okay!\nI'll share!$,¡Vale!\n¡Los compartiré!$,,SE
+MtMoon_B2F_Text_WellEachTakeAFossil,We'll each take a fossil!\nNo being greedy!$,¡Cada uno se lleva un fósil!\n¡Nada de avaricia!$,,SE
+MtMoon_B2F_Text_ThenThisFossilIsMine,All right.\nThen this fossil is mine!$,Muy bien.\n¡Entonces este fósil es mío!$,,SE
+MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils,"Far away, on Cinnabar Island,\nthere's a Pokémon LAB.\pThey do research on regenerating\nfossils.$","Muy lejos, en Isla Canela, hay un\nLABORATORIO Pokémon.\pInvestigan cómo regenerar fósiles.$",,SE
+MtMoon_B2F_Text_YouWantDomeFossil,Do you want the DOME FOSSIL?$,¿Quieres el FÓSIL DOMO?$,,SE
+MtMoon_B2F_Text_YouWantHelixFossil,Do you want the HELIX FOSSIL?$,¿Quieres el FÓSIL HÉLIX?$,,SE
+MtMoon_B2F_Text_ObtainedHelixFossil,Obtained the HELIX FOSSIL!$,¡Has obtenido el FÓSIL HÉLIX!$,,SE
+MtMoon_B2F_Text_ObtainedDomeFossil,Obtained the DOME FOSSIL!$,¡Has obtenido el FÓSIL DOMO!$,,SE

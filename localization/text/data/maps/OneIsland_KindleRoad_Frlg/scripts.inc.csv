@@ -1,44 +1,44 @@
 key,en,es,status,notes
-OneIsland_KindleRoad_Text_MariaIntro,The weather's gorgeous!\nPerfect for a battle!$,,,
+OneIsland_KindleRoad_Text_MariaIntro,The weather's gorgeous!\nPerfect for a battle!$,¡Hace un tiempo precioso!\n¡Perfecto para un combate!$,,SE
 OneIsland_KindleRoad_Text_MariaDefeat,Aiyeeeeh!$,¡La marea me arrastra!$,,PBH adapted
-OneIsland_KindleRoad_Text_MariaPostBattle,Please don't splash my face!\nYou'll ruin the makeup.$,,,
-OneIsland_KindleRoad_Text_AbigailIntro,I'm beginning to get a sunburn…$,,,
-OneIsland_KindleRoad_Text_AbigailDefeat,"Oh, you're so awful.$",,,
-OneIsland_KindleRoad_Text_AbigailPostBattle,"I like that cap you have.\nMaybe I should wear one, too…$",,,
-OneIsland_KindleRoad_Text_FinnIntro,"Seen from here, Mt. Ember towers\ninto the sky.$",,,
-OneIsland_KindleRoad_Text_FinnDefeat,"Well, aren't you tough?$",,,
-OneIsland_KindleRoad_Text_FinnPostBattle,The sky is immense around these\nparts.$,,,
-OneIsland_KindleRoad_Text_GarrettIntro,"I took a break from swimming,\nonly to have you challenge me?$",,,
-OneIsland_KindleRoad_Text_GarrettDefeat,"Hey, what the…\nYou're good, you!$",,,
-OneIsland_KindleRoad_Text_GarrettPostBattle,"Instead of using SURF all the time,\nyou should swim some.$",,,
-OneIsland_KindleRoad_Text_TommyIntro,Wait! Wait a second!\nI think I've hooked a big one!$,,,
-OneIsland_KindleRoad_Text_TommyDefeat,I've lost it all again…$,,,
-OneIsland_KindleRoad_Text_TommyPostBattle,"Not only did I lose, the big one\ngot away from me, too!$",,,
-OneIsland_KindleRoad_Text_SharonIntro,Could you help me out with my\ntraining?$,,,
-OneIsland_KindleRoad_Text_SharonDefeat,You were a cut above me.$,,,
-OneIsland_KindleRoad_Text_SharonPostBattle,It's clear that you're skilled.\nI like you!$,,,
-OneIsland_KindleRoad_Text_TanyaIntro,There isn't a day in which we don't\ntrain!$,,,
-OneIsland_KindleRoad_Text_TanyaDefeat,I'm such a fool!$,,,
-OneIsland_KindleRoad_Text_TanyaPostBattle,I'll train even harder from now on!$,,,
-OneIsland_KindleRoad_Text_SheaIntro,"Every morning, before breakfast,\nI swim around this island.$",,,
-OneIsland_KindleRoad_Text_SheaDefeat,Gasp…\nGasp…$,,,
-OneIsland_KindleRoad_Text_SheaPostBattle,I lost because I'm pooped from all\nthe running I did…$,,,
-OneIsland_KindleRoad_Text_HughIntro,Dress appropriately for battle!\nLose that frivolous outfit!$,,,
-OneIsland_KindleRoad_Text_HughDefeat,Why me?!$,,,
-OneIsland_KindleRoad_Text_HughPostBattle,Even martial artists are becoming\nfashion conscious these days…$,,,
-OneIsland_KindleRoad_Text_BryceIntro,"You know, everything tastes great\nwhen you're out in the wild.$",,,
-OneIsland_KindleRoad_Text_BryceDefeat,"Awww, blown!$",,,
-OneIsland_KindleRoad_Text_BrycePostBattle,The water in volcanic regions is\ndelicious.$,,,
-OneIsland_KindleRoad_Text_ClaireIntro,"My lunch filled us up, so will you\nbattle us for some exercise?$",,,
-OneIsland_KindleRoad_Text_ClaireDefeat,That made me all sweaty.$,,,
-OneIsland_KindleRoad_Text_ClairePostBattle,What should I do?\nI feel famished again.$,,,
-OneIsland_KindleRoad_Text_KiaIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My big brother and I make\nan awesome combination!$,,,
-OneIsland_KindleRoad_Text_KiaDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Huh?!\nI can't believe it!$,,,
-OneIsland_KindleRoad_Text_KiaPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How could there be anyone\nbetter than my big brother?$,,,
-OneIsland_KindleRoad_Text_KiaNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to battle with\nus, you have to bring at least two\lPokémon with you.$",,,
-OneIsland_KindleRoad_Text_MikIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Together with Kia, I'm afraid\nof nothing!$",,,
-OneIsland_KindleRoad_Text_MikDefeat,Mik: Whoa!\nThat's too much!$,,,
-OneIsland_KindleRoad_Text_MikPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How could my combination\nwith Kia fail?$,,,
-OneIsland_KindleRoad_Text_MikNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, do you want to battle\nwith us two?\pBring two or more Pokémon with\nyou, then.$",,,
-OneIsland_KindleRoad_Text_RouteSign,This is Kindle Road.\pGo straight for Mt. Ember.$,,,
-OneIsland_KindleRoad_Text_EmberSpaSign,Light the Fire in Your Heart!\nEmber Spa$,,,
+OneIsland_KindleRoad_Text_MariaPostBattle,Please don't splash my face!\nYou'll ruin the makeup.$,"¡No me salpiques la cara, por favor!\nMe estropearás el maquillaje.$",,SE
+OneIsland_KindleRoad_Text_AbigailIntro,I'm beginning to get a sunburn…$,Me estoy empezando a quemar…$,,SE
+OneIsland_KindleRoad_Text_AbigailDefeat,"Oh, you're so awful.$","Oh, qué horror.$",,SE
+OneIsland_KindleRoad_Text_AbigailPostBattle,"I like that cap you have.\nMaybe I should wear one, too…$",Me gusta la gorra que llevas.\nQuizá debería llevar una…$,,SE
+OneIsland_KindleRoad_Text_FinnIntro,"Seen from here, Mt. Ember towers\ninto the sky.$","Desde aquí, el Monte Ascuas se alza\nhasta el cielo.$",,SE
+OneIsland_KindleRoad_Text_FinnDefeat,"Well, aren't you tough?$","Vaya, ¿qué fuerte eres, no?$",,SE
+OneIsland_KindleRoad_Text_FinnPostBattle,The sky is immense around these\nparts.$,Por aquí el cielo es inmenso.$,,SE
+OneIsland_KindleRoad_Text_GarrettIntro,"I took a break from swimming,\nonly to have you challenge me?$","Me tomo un descanso de nadar, ¿y\nvienes a retarme?$",,SE
+OneIsland_KindleRoad_Text_GarrettDefeat,"Hey, what the…\nYou're good, you!$","Eh, pero qué…\n¡Qué bien lo haces!$",,SE
+OneIsland_KindleRoad_Text_GarrettPostBattle,"Instead of using SURF all the time,\nyou should swim some.$","En vez de usar SURF todo el rato,\ndeberías nadar un poco.$",,SE
+OneIsland_KindleRoad_Text_TommyIntro,Wait! Wait a second!\nI think I've hooked a big one!$,¡Espera! ¡Espera un momento!\n¡Creo que ha picado uno gordo!$,,SE
+OneIsland_KindleRoad_Text_TommyDefeat,I've lost it all again…$,Lo he vuelto a perder todo…$,,SE
+OneIsland_KindleRoad_Text_TommyPostBattle,"Not only did I lose, the big one\ngot away from me, too!$","¡No solo he perdido, también se me ha\nescapado el gordo!$",,SE
+OneIsland_KindleRoad_Text_SharonIntro,Could you help me out with my\ntraining?$,¿Me ayudas con mi entrenamiento?$,,SE
+OneIsland_KindleRoad_Text_SharonDefeat,You were a cut above me.$,Estabas un escalón por encima de mí.$,,SE
+OneIsland_KindleRoad_Text_SharonPostBattle,It's clear that you're skilled.\nI like you!$,Está claro que tienes destreza.\n¡Me caes bien!$,,SE
+OneIsland_KindleRoad_Text_TanyaIntro,There isn't a day in which we don't\ntrain!$,¡No hay día en que no entrenemos!$,,SE
+OneIsland_KindleRoad_Text_TanyaDefeat,I'm such a fool!$,¡Qué tonto soy!$,,SE
+OneIsland_KindleRoad_Text_TanyaPostBattle,I'll train even harder from now on!$,¡A partir de ahora entrenaré aún más!$,,SE
+OneIsland_KindleRoad_Text_SheaIntro,"Every morning, before breakfast,\nI swim around this island.$","Todas las mañanas, antes de\ndesayunar, nado alrededor de esta\lisla.$",,SE
+OneIsland_KindleRoad_Text_SheaDefeat,Gasp…\nGasp…$,Uf…\nUf…$,,SE
+OneIsland_KindleRoad_Text_SheaPostBattle,I lost because I'm pooped from all\nthe running I did…$,He perdido porque estoy molido de\ntanto correr…$,,SE
+OneIsland_KindleRoad_Text_HughIntro,Dress appropriately for battle!\nLose that frivolous outfit!$,¡Vístete como es debido para luchar!\n¡Fuera ese atuendo frívolo!$,,SE
+OneIsland_KindleRoad_Text_HughDefeat,Why me?!$,¡¿Por qué a mí?!$,,SE
+OneIsland_KindleRoad_Text_HughPostBattle,Even martial artists are becoming\nfashion conscious these days…$,Hasta los artistas marciales se\npreocupan ahora por la moda…$,,SE
+OneIsland_KindleRoad_Text_BryceIntro,"You know, everything tastes great\nwhen you're out in the wild.$",¿Sabes? Al aire libre todo sabe\nbuenísimo.$,,SE
+OneIsland_KindleRoad_Text_BryceDefeat,"Awww, blown!$","¡Jo, he perdido!$",,SE
+OneIsland_KindleRoad_Text_BrycePostBattle,The water in volcanic regions is\ndelicious.$,El agua de las regiones volcánicas\nestá deliciosa.$,,SE
+OneIsland_KindleRoad_Text_ClaireIntro,"My lunch filled us up, so will you\nbattle us for some exercise?$","Hemos comido mucho, así que ¿luchas\ncon nosotros para hacer ejercicio?$",,SE
+OneIsland_KindleRoad_Text_ClaireDefeat,That made me all sweaty.$,Me he puesto a sudar.$,,SE
+OneIsland_KindleRoad_Text_ClairePostBattle,What should I do?\nI feel famished again.$,¿Qué hago?\nVuelvo a tener hambre.$,,SE
+OneIsland_KindleRoad_Text_KiaIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My big brother and I make\nan awesome combination!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Mi hermano mayor y yo somos\nuna combinación genial!$,,SE
+OneIsland_KindleRoad_Text_KiaDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Huh?!\nI can't believe it!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿¡Eh!?\n¡No me lo puedo creer!$,,SE
+OneIsland_KindleRoad_Text_KiaPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How could there be anyone\nbetter than my big brother?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cómo puede haber alguien\nmejor que mi hermano mayor?$,,SE
+OneIsland_KindleRoad_Text_KiaNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to battle with\nus, you have to bring at least two\lPokémon with you.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si quieres luchar con\nnosotros, tienes que traer al menos\ldos Pokémon.$",,SE
+OneIsland_KindleRoad_Text_MikIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Together with Kia, I'm afraid\nof nothing!$",{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Con Kia a mi lado no temo\na nada!$,,SE
+OneIsland_KindleRoad_Text_MikDefeat,Mik: Whoa!\nThat's too much!$,Mik: ¡Hala!\n¡Eso es demasiado!$,,SE
+OneIsland_KindleRoad_Text_MikPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How could my combination\nwith Kia fail?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cómo ha podido fallar mi\ncombinación con Kia?$,,SE
+OneIsland_KindleRoad_Text_MikNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, do you want to battle\nwith us two?\pBring two or more Pokémon with\nyou, then.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eh, ¿quieres luchar contra\nnosotros dos?\pEntonces trae dos o más Pokémon.$",,SE
+OneIsland_KindleRoad_Text_RouteSign,This is Kindle Road.\pGo straight for Mt. Ember.$,Este es el Camino Candente.\pSigue recto hasta el Monte Ascuas.$,,SE
+OneIsland_KindleRoad_Text_EmberSpaSign,Light the Fire in Your Heart!\nEmber Spa$,¡Enciende el fuego de tu corazón!\nBalneario Ascuas$,,SE
