@@ -1,2 +1,2 @@
 key,en,es,status,notes
-Debug_FlagsAndVarNotSetBattleConfigMessage_Text,Feature unavailable! Please define a\nusable flag and a usable var in:\l'include/config/battle.h'!$,,,
+Debug_FlagsAndVarNotSetBattleConfigMessage_Text,Feature unavailable! Please define a\nusable flag and a usable var in:\l'include/config/battle.h'!$,¡Función no disponible! Define una\nflag y una var utilizables en:\l'include/config/battle.h'.$,,SE

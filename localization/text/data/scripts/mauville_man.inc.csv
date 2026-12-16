@@ -8,7 +8,7 @@ MauvilleCity_PokemonCenter_1F_Text_OnceBelongedToPlayerDoYouWantIt,That decorati
 MauvilleCity_PokemonCenter_1F_Text_YouDontHaveAnyDecor,Uh… Wait a second. You don't have a\nsingle piece of decoration!$,Eh… Un momento… ¡Si tú no tienes\nni un solo objeto de decoración!$,,PBH
 MauvilleCity_PokemonCenter_1F_Text_PickTheDecorToTrade,"Okay, pick the decoration that you'll\ntrade to me.$","Vale, escoge el adorno que quieres\nintercambiar conmigo…$",,PBH
 MauvilleCity_PokemonCenter_1F_Text_YouDontWantToTrade,You won't trade with me?\nI feel unwanted…$,¡¿Que no quieres intercambiar nada?!\nNadie me quiere…$,,PBH
-MauvilleCity_PokemonCenter_1F_Text_YouveNoRoomForThis,You've got all the {STR_VAR_2}S that can\nbe stored. You've no room for this.$,,,
+MauvilleCity_PokemonCenter_1F_Text_YouveNoRoomForThis,You've got all the {STR_VAR_2}S that can\nbe stored. You've no room for this.$,Ya tienes todos los {STR_VAR_2}S que\nse pueden guardar. No te cabe más.$,,SE
 MauvilleCity_PokemonCenter_1F_Text_SoWellTradeTheseDecor,"Okay, so we'll trade my {STR_VAR_3}\nfor your {STR_VAR_2}?$","Vale, cambiamos mi {STR_VAR_3}\npor tu {STR_VAR_2}, ¿no?$",,PBH
 MauvilleCity_PokemonCenter_1F_Text_ThatDecorIsInUse,That piece of decoration is in use.\nYou can't trade it.$,¡Pero si estás usando ese objeto!\n¡¿Cómo vas a intercambiarlo?!$,,PBH
 MauvilleCity_PokemonCenter_1F_Text_SendDecorToYourPC,Then we'll trade!\nI'll send my decoration to your PC.$,¡Trato hecho!\nTe enviaré el adorno a tu PC.$,,PBH
@@ -19,7 +19,7 @@ MauvilleCity_PokemonCenter_1F_Text_IKnowNoTales,"But, I know of no legendary tra
 MauvilleCity_PokemonCenter_1F_Text_YouDidStatXTimes,What's that?!\nYou… You…\p{STR_VAR_2}\n{STR_VAR_1} time(s)?!\pThat is indeed magnificent!\nIt's the birth of a new legend!$,¡Andaaa!\n¿Tú? ¿De verdad?\p{STR_VAR_2}\n¿Cuántas veces? ¡¿{STR_VAR_1}?!\p¡Es magnífico!\n¡El nacimiento de una leyenda!$,,PBH
 MauvilleCity_PokemonCenter_1F_Text_CouldThereBeOtherLegends,"It gets me thinking, could there be\nother trainers with more impressive\llegends awaiting discovery?$",Ahora que lo pienso… ¿Habrá otros\nEntrenadores con leyendas aún\lmás impresionantes por descubrir?$,,PBH adapted
 MauvilleCity_PokemonCenter_1F_Text_HaveYouAnyLegendaryTales,"Are you a trainer?\pThen tell me, have you any tales that\nare even remotely legendary?$","¿Tú entrenas Pokémon?\pPues dime, ¿tienes alguna historia\nque suene remotamente legendaria?$",,PBH adapted
-MauvilleCity_PokemonCenter_1F_Text_HearAnotherLegendaryTale,Incidentally… Would you care to hear\nanother legendary tale?$,,,
+MauvilleCity_PokemonCenter_1F_Text_HearAnotherLegendaryTale,Incidentally… Would you care to hear\nanother legendary tale?$,Por cierto… ¿Te gustaría oír otra\nhistoria legendaria?$,,SE
 MauvilleCity_PokemonCenter_1F_Text_NotWorthyOfLegend,Hmm…\nI'm not satisfied…\pI wish you would bring me news worthy\nof being called a legend.$,Mmmm…\nNo me gusta del todo…\pEspero que puedas contarme pronto\nalgo mucho más emocionante que eso…$,,PBH
 MauvilleCity_PokemonCenter_1F_Text_IWishMorePeopleWereInterested,I wish more people would be interested\nin hearing my epic tales of legendary\ltrainers.$,Ojalá que la gente se interese cada\nvez más por oír mis épicas historias\lsobre Entrenadores legendarios…$,,PBH adapted
 MauvilleCity_PokemonCenter_1F_Text_SavedGameTitle,The Save-Happy trainer$,“El Entrenador guardador”$,,PBH adapted

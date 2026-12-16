@@ -1,45 +1,45 @@
 key,en,es,status,notes
-SE_BPShop_Text_Pwt_POWER_WEIGHT,Power Weight 16BP$,,,
-SE_BPShop_Text_Pwt_POWER_BRACER,Power Bracer 16BP$,,,
-SE_BPShop_Text_Pwt_POWER_BELT,Power Belt 16BP$,,,
-SE_BPShop_Text_Pwt_POWER_LENS,Power Lens 16BP$,,,
-SE_BPShop_Text_Pwt_POWER_BAND,Power Band 16BP$,,,
-SE_BPShop_Text_Pwt_POWER_ANKLET,Power Anklet 16BP$,,,
-SE_BPShop_Text_Pwt_ABILITY_SHIELD,Ability Shield 32BP$,,,
-SE_BPShop_Text_Pwt_CLEAR_AMULET,Clear Amulet 32BP$,,,
-SE_BPShop_Text_Pwt_COVERT_CLOAK,Covert Cloak 32BP$,,,
-SE_BPShop_Text_Pwt_LOADED_DICE,Loaded Dice 32BP$,,,
-SE_BPShop_Text_Pwt_PUNCHING_GLOVE,Punching Glove 32BP$,,,
-SE_BPShop_Text_Pwt_SAFETY_GOGGLES,Safety Goggles 24BP$,,,
-SE_BPShop_Text_Pwt_PROTECTIVE_PADS,Protective Pads 24BP$,,,
-SE_BPShop_Text_Pwt_UTILITY_UMBRELLA,Utility Umbrella 24BP$,,,
-SE_BPShop_Text_Pwt_ROOM_SERVICE,Room Service 24BP$,,,
-SE_BPShop_Text_Pwt_EJECT_PACK,Eject Pack 24BP$,,,
-SE_BPShop_Text_Pwt_TERRAIN_EXTENDER,Terrain Extender 24BP$,,,
-SE_BPShop_Text_Pwt_ADRENALINE_ORB,Adrenaline Orb 24BP$,,,
-SE_BPShop_Text_Pwt_BINDING_BAND,Binding Band 24BP$,,,
-SE_BPShop_Text_Pwt_TERA_SHARDS,5 Tera Shards 12BP$,,,
-SE_BPShop_Text_Tower_EXP_CANDY_S,Exp. Candy S 2BP$,,,
-SE_BPShop_Text_Tower_EXP_CANDY_M,Exp. Candy M 4BP$,,,
-SE_BPShop_Text_Tower_EXP_CANDY_L,Exp. Candy L 8BP$,,,
-SE_BPShop_Text_Tower_EXP_CANDY_XL,Exp. Candy XL 16BP$,,,
-SE_BPShop_Text_Tower_DYNAMAX_CANDY,Dynamax Candy 8BP$,,,
-SE_BPShop_Text_Tower_HEALTH_FEATHER,Health Feather 1BP$,,,
-SE_BPShop_Text_Tower_MUSCLE_FEATHER,Muscle Feather 1BP$,,,
-SE_BPShop_Text_Tower_RESIST_FEATHER,Resist Feather 1BP$,,,
-SE_BPShop_Text_Tower_GENIUS_FEATHER,Genius Feather 1BP$,,,
-SE_BPShop_Text_Tower_CLEVER_FEATHER,Clever Feather 1BP$,,,
-SE_BPShop_Text_Tower_SWIFT_FEATHER,Swift Feather 1BP$,,,
-SE_BPShop_Text_Tower_POMEG_BERRY,Pomeg Berry 2BP$,,,
-SE_BPShop_Text_Tower_QUALOT_BERRY,Qualot Berry 2BP$,,,
-SE_BPShop_Text_Tower_HONDEW_BERRY,Hondew Berry 2BP$,,,
-SE_BPShop_Text_Tower_JABOCA_BERRY,Jaboca Berry 8BP$,,,
-SE_BPShop_Text_Tower_ROWAP_BERRY,Rowap Berry 8BP$,,,
-SE_BPShop_Text_Tower_ENIGMA_BERRY,Enigma Berry 8BP$,,,
-SE_BPShop_Text_Welcome,"Welcome! I trade Battle Points\nfor rare items.\pYou won't find these anywhere\nelse, not even in the shops!$",,,
-SE_BPShop_Text_WhichPrize,Which item would you like?$,,,
-SE_BPShop_Text_Confirm,The {STR_VAR_1} for {STR_VAR_2} BP.\nIs that correct?$,,,
-SE_BPShop_Text_BagFull,"Oh, your Bag has no room for it.$",,,
-SE_Text_IssueFrontierPass,"Oh, it's your first visit!\nThen you'll need a FRONTIER PASS.\pIt keeps your Battle Points and\nyour recorded battles. Here you are!$",,,
-SE_Text_SameOrganization,"The PWT in Johto, the Battle Park\nin Sinnoh and the Battle Frontier\lin Hoenn are run by the same group.\pThat's why they all share the same\nBattle Points. Use them anywhere!$",,,
-SE_Text_AlreadyHaveFrontierPass,"Oh, I see you already have\na FRONTIER PASS!\pSo you've battled at the PWT in\nJohto or the Battle Park in Sinnoh.\pWe're all part of the same group,\nso your Battle Points count here too.$",,,
+SE_BPShop_Text_Pwt_POWER_WEIGHT,Power Weight 16BP$,Pesa Recia 16PB$,,SE
+SE_BPShop_Text_Pwt_POWER_BRACER,Power Bracer 16BP$,Brazal Recio 16PB$,,SE
+SE_BPShop_Text_Pwt_POWER_BELT,Power Belt 16BP$,Cinto Recio 16PB$,,SE
+SE_BPShop_Text_Pwt_POWER_LENS,Power Lens 16BP$,Lente Recia 16PB$,,SE
+SE_BPShop_Text_Pwt_POWER_BAND,Power Band 16BP$,Banda Recia 16PB$,,SE
+SE_BPShop_Text_Pwt_POWER_ANKLET,Power Anklet 16BP$,Franja Recia 16PB$,,SE
+SE_BPShop_Text_Pwt_ABILITY_SHIELD,Ability Shield 32BP$,Cápsula Habilidad 32PB$,,SE
+SE_BPShop_Text_Pwt_CLEAR_AMULET,Clear Amulet 32BP$,Amuleto Puro 32PB$,,SE
+SE_BPShop_Text_Pwt_COVERT_CLOAK,Covert Cloak 32BP$,Capa Furtiva 32PB$,,SE
+SE_BPShop_Text_Pwt_LOADED_DICE,Loaded Dice 32BP$,Dado Trucado 32PB$,,SE
+SE_BPShop_Text_Pwt_PUNCHING_GLOVE,Punching Glove 32BP$,Guante de Boxeo 32PB$,,SE
+SE_BPShop_Text_Pwt_SAFETY_GOGGLES,Safety Goggles 24BP$,Gafa Protectora 24PB$,,SE
+SE_BPShop_Text_Pwt_PROTECTIVE_PADS,Protective Pads 24BP$,Paracontacto 24PB$,,SE
+SE_BPShop_Text_Pwt_UTILITY_UMBRELLA,Utility Umbrella 24BP$,Parasol Multiuso 24PB$,,SE
+SE_BPShop_Text_Pwt_ROOM_SERVICE,Room Service 24BP$,Servicio Raro 24PB$,,SE
+SE_BPShop_Text_Pwt_EJECT_PACK,Eject Pack 24BP$,Mochila Escape 24PB$,,SE
+SE_BPShop_Text_Pwt_TERRAIN_EXTENDER,Terrain Extender 24BP$,Cubresuelos 24PB$,,SE
+SE_BPShop_Text_Pwt_ADRENALINE_ORB,Adrenaline Orb 24BP$,Nerviosfera 24PB$,,SE
+SE_BPShop_Text_Pwt_BINDING_BAND,Binding Band 24BP$,Banda Atadura 24PB$,,SE
+SE_BPShop_Text_Pwt_TERA_SHARDS,5 Tera Shards 12BP$,5 Teralitos 12PB$,,SE
+SE_BPShop_Text_Tower_EXP_CANDY_S,Exp. Candy S 2BP$,Caramelo Exp. S 2PB$,,SE
+SE_BPShop_Text_Tower_EXP_CANDY_M,Exp. Candy M 4BP$,Caramelo Exp. M 4PB$,,SE
+SE_BPShop_Text_Tower_EXP_CANDY_L,Exp. Candy L 8BP$,Caramelo Exp. L 8PB$,,SE
+SE_BPShop_Text_Tower_EXP_CANDY_XL,Exp. Candy XL 16BP$,Caramelo Exp. XL 16PB$,,SE
+SE_BPShop_Text_Tower_DYNAMAX_CANDY,Dynamax Candy 8BP$,Caramelo Dynamax 8PB$,,SE
+SE_BPShop_Text_Tower_HEALTH_FEATHER,Health Feather 1BP$,Pluma Vigor 1PB$,,SE
+SE_BPShop_Text_Tower_MUSCLE_FEATHER,Muscle Feather 1BP$,Pluma Músculo 1PB$,,SE
+SE_BPShop_Text_Tower_RESIST_FEATHER,Resist Feather 1BP$,Pluma Aguante 1PB$,,SE
+SE_BPShop_Text_Tower_GENIUS_FEATHER,Genius Feather 1BP$,Pluma Intelecto 1PB$,,SE
+SE_BPShop_Text_Tower_CLEVER_FEATHER,Clever Feather 1BP$,Pluma Mente 1PB$,,SE
+SE_BPShop_Text_Tower_SWIFT_FEATHER,Swift Feather 1BP$,Pluma Ímpetu 1PB$,,SE
+SE_BPShop_Text_Tower_POMEG_BERRY,Pomeg Berry 2BP$,Baya Grana 2PB$,,SE
+SE_BPShop_Text_Tower_QUALOT_BERRY,Qualot Berry 2BP$,Baya Ispero 2PB$,,SE
+SE_BPShop_Text_Tower_HONDEW_BERRY,Hondew Berry 2BP$,Baya Meluce 2PB$,,SE
+SE_BPShop_Text_Tower_JABOCA_BERRY,Jaboca Berry 8BP$,Baya Jaboca 8PB$,,SE
+SE_BPShop_Text_Tower_ROWAP_BERRY,Rowap Berry 8BP$,Baya Magua 8PB$,,SE
+SE_BPShop_Text_Tower_ENIGMA_BERRY,Enigma Berry 8BP$,Baya Enigma 8PB$,,SE
+SE_BPShop_Text_Welcome,"Welcome! I trade Battle Points\nfor rare items.\pYou won't find these anywhere\nelse, not even in the shops!$","¡Bienvenida la visita! Cambio Puntos\nde Batalla por objetos raros.\p¡No los encontrarás en ningún\notro sitio, ni siquiera en las tiendas!$",,SE
+SE_BPShop_Text_WhichPrize,Which item would you like?$,¿Qué objeto quieres?$,,SE
+SE_BPShop_Text_Confirm,The {STR_VAR_1} for {STR_VAR_2} BP.\nIs that correct?$,{STR_VAR_1} por {STR_VAR_2} PB.\n¿Es correcto?$,,SE
+SE_BPShop_Text_BagFull,"Oh, your Bag has no room for it.$","Vaya, no te cabe en la Mochila.$",,SE
+SE_Text_IssueFrontierPass,"Oh, it's your first visit!\nThen you'll need a FRONTIER PASS.\pIt keeps your Battle Points and\nyour recorded battles. Here you are!$","¡Oh, es tu primera visita!\nEntonces necesitarás un PASE FRENTE.\pGuarda tus Puntos de Batalla y tus\ncombates grabados. ¡Aquí tienes!$",,SE
+SE_Text_SameOrganization,"The PWT in Johto, the Battle Park\nin Sinnoh and the Battle Frontier\lin Hoenn are run by the same group.\pThat's why they all share the same\nBattle Points. Use them anywhere!$","El PWT de Johto, el Parque Batalla\nde Sinnoh y el Frente Batalla de\lHoenn los dirige el mismo grupo.\pPor eso comparten los mismos Puntos\nde Batalla. ¡Úsalos donde quieras!$",,SE
+SE_Text_AlreadyHaveFrontierPass,"Oh, I see you already have\na FRONTIER PASS!\pSo you've battled at the PWT in\nJohto or the Battle Park in Sinnoh.\pWe're all part of the same group,\nso your Battle Points count here too.$","¡Oh, veo que ya tienes un PASE FRENTE!\pAsí que has luchado en el PWT de Johto\no en el Parque Batalla de Sinnoh.\pSomos todos del mismo grupo, así que\naquí también valen tus Puntos de\lBatalla.$",,SE

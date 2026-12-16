@@ -1,9 +1,9 @@
 key,en,es,status,notes
-SE_Text_CruiseOlivine,Olivine City$,,,
-SE_Text_CruiseSlateport,Slateport City$,,,no-PBH
-SE_Text_CruiseVermilion,Vermilion City$,,,
-SE_Text_CruiseCanalave,Canalave City$,,,
-SE_Text_CruiseDepart,Welcome aboard! This ship is bound\nfor {STR_VAR_1}.\pWe will make an announcement when\nwe arrive. Please enjoy the voyage!$,,,
-SE_Text_CruiseArrived,"Ladies and gentlemen, we have\narrived at {STR_VAR_1}!\pPlease make your way to the exit.$",,,
-SE_Text_CruiseStillSailing,We're still on our way to\n{STR_VAR_1}.\pYou can rest in your cabin until\nwe arrive.$,,,
-SE_Text_CruiseDisembark,We've arrived! Watch your step\non your way out.$,,,
+SE_Text_CruiseOlivine,Olivine City$,Ciudad Olivo$,,SE
+SE_Text_CruiseSlateport,Slateport City$,Ciudad Portual$,,SE
+SE_Text_CruiseVermilion,Vermilion City$,Ciudad Carmín$,,SE
+SE_Text_CruiseCanalave,Canalave City$,Ciudad Canal$,,SE
+SE_Text_CruiseDepart,Welcome aboard! This ship is bound\nfor {STR_VAR_1}.\pWe will make an announcement when\nwe arrive. Please enjoy the voyage!$,¡Te damos la bienvenida a bordo! Este\nbarco se dirige a {STR_VAR_1}.\pAvisaremos cuando lleguemos.\n¡Disfruta del viaje!$,,SE
+SE_Text_CruiseArrived,"Ladies and gentlemen, we have\narrived at {STR_VAR_1}!\pPlease make your way to the exit.$","Damas y caballeros, ¡hemos llegado\na {STR_VAR_1}!\pDiríjanse a la salida, por favor.$",,SE
+SE_Text_CruiseStillSailing,We're still on our way to\n{STR_VAR_1}.\pYou can rest in your cabin until\nwe arrive.$,Todavía vamos de camino a\n{STR_VAR_1}.\pPuedes descansar en tu camarote\nhasta que lleguemos.$,,SE
+SE_Text_CruiseDisembark,We've arrived! Watch your step\non your way out.$,¡Hemos llegado! Cuidado con el\nescalón al salir.$,,SE

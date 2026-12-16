@@ -1,14 +1,14 @@
 key,en,es,status,notes
-Text_IdLoveToHearYourProfile,"Hi, glad to meet you!\p…That's unfriendly of you.\nHow about saying hi back?\pSo, come on, tell me about\nyourself.\pI'd love to hear your profile!$",,,
-Text_TellMeWhatsYourProfile,Tell me something good about\nyourself. What's your profile?$,,,
-Text_ExplainProfile,"A profile is written using four\nwords or phrases.\pThere're plenty of words to choose\nfrom for your profile.\pThe words and phrases are placed\nin several convenient groups.\pFirst, choose a group, then choose\na word or phrase.\p…It's easier than it sounds.\nWhy don't you try it?$",,,
-Text_WhatsYourProfile,What's your profile?$,,,
-Text_DontBeLikeThat,Aww… Don't be like that.\nYou can tell me your profile.$,,,
-Text_DecidedNotTo,"Oh, you've decided not to?\nYou're fickle, aren't you?$",,,
-Text_HiWeMeetAgain,Hi!\nWe meet again!$,,,
-Text_ChangeYourProfile,Would you like to change your\nprofile?$,,,
-Text_WhatAreYouLikeNow,What are you like now?\nI'd really like to know.$,,,
-Text_LikeProfileWayItIs,"Okay, you like your profile the\nway it is.\pI think so, too.$",,,
-Text_ProfileSaysSomethingAboutYou,"Hmhm…\pYour profile really says something\nabout who you are.\pNow that I know you better, it \nmakes us better friends than ever!$",,,
-Text_HeardThatBefore,"Oh, I've heard that before…\pMy cousin, who lives far away,\nalways used to say that, I think.$",,,
-Text_TellMoreNextTime,Please tell me more about\nyourself next time!$,,,
+Text_IdLoveToHearYourProfile,"Hi, glad to meet you!\p…That's unfriendly of you.\nHow about saying hi back?\pSo, come on, tell me about\nyourself.\pI'd love to hear your profile!$","¡Hola, encantado de conocerte!\p…Qué poco simpático por tu parte.\n¿Por qué no me saludas?\pVenga, cuéntame algo sobre ti.\p¡Me encantaría oír tu perfil!$",,SE
+Text_TellMeWhatsYourProfile,Tell me something good about\nyourself. What's your profile?$,Cuéntame algo bueno sobre ti.\n¿Cuál es tu perfil?$,,SE
+Text_ExplainProfile,"A profile is written using four\nwords or phrases.\pThere're plenty of words to choose\nfrom for your profile.\pThe words and phrases are placed\nin several convenient groups.\pFirst, choose a group, then choose\na word or phrase.\p…It's easier than it sounds.\nWhy don't you try it?$",Un perfil se escribe con cuatro\npalabras o frases.\pHay muchas palabras para elegir\nen tu perfil.\pLas palabras y frases están\nordenadas en varios grupos.\pPrimero elige un grupo y luego una\npalabra o frase.\p…Es más fácil de lo que parece.\n¿Por qué no lo pruebas?$,,SE
+Text_WhatsYourProfile,What's your profile?$,¿Cuál es tu perfil?$,,SE
+Text_DontBeLikeThat,Aww… Don't be like that.\nYou can tell me your profile.$,Jo… No seas así.\nPuedes contarme tu perfil.$,,SE
+Text_DecidedNotTo,"Oh, you've decided not to?\nYou're fickle, aren't you?$","¿Has decidido no hacerlo?\nQué inconstante, ¿eh?$",,SE
+Text_HiWeMeetAgain,Hi!\nWe meet again!$,¡Hola!\n¡Volvemos a vernos!$,,SE
+Text_ChangeYourProfile,Would you like to change your\nprofile?$,¿Quieres cambiar tu perfil?$,,SE
+Text_WhatAreYouLikeNow,What are you like now?\nI'd really like to know.$,¿Cómo eres ahora?\nMe gustaría mucho saberlo.$,,SE
+Text_LikeProfileWayItIs,"Okay, you like your profile the\nway it is.\pI think so, too.$","Vale, te gusta tu perfil tal como\nestá.\pA mí también.$",,SE
+Text_ProfileSaysSomethingAboutYou,"Hmhm…\pYour profile really says something\nabout who you are.\pNow that I know you better, it \nmakes us better friends than ever!$","Mmm…\pTu perfil dice mucho de cómo\neres.\p¡Ahora que te conozco mejor,\nsomos más amigos que nunca!$",,SE
+Text_HeardThatBefore,"Oh, I've heard that before…\pMy cousin, who lives far away,\nalways used to say that, I think.$","Oh, eso ya lo he oído…\pCreo que mi primo, que vive lejos,\nsiempre decía eso.$",,SE
+Text_TellMoreNextTime,Please tell me more about\nyourself next time!$,¡La próxima vez cuéntame más\ncosas sobre ti!$,,SE

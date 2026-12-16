@@ -20,7 +20,7 @@ BerryBlender_Text_ExplainBerryBlending2,"Okay!\nLet me explain it to you!\pWhen 
 BerryBlender_Text_DontHaveAnyBerries2,"Oh, but wait a second here…\nYou don't have any berries.\pYou can't make any {POKEBLOCK}S without\nberries…\pWe'll always be around whenever you\nget hold of some berries to blend.$","Eh, pero espera un segundo…\n¡Si no tienes ni una Baya!\pNo puedes hacer {POKEBLOCK}S sin Bayas…\pPero tranqui, aquí estaremos\npara cuando consigas algunas.$",,PBH adapted
 BerryBlender_Text_PokeblockCaseIsFull2,"Oh, but wait a second here…\nYour {POKEBLOCK} CASE is full.\pYou should use some {POKEBLOCK}S and\nthen come back.$",Pero tu Tubo de {POKEBLOCK}S está lleno.\pDeberías usar algunos {POKEBLOCK}S\nantes de volver por aquí.$,,PBH adapted
 BerryBlender_Text_DontHavePokeblockCase2,"Oh, but wait a second here…\nYou don't have a {POKEBLOCK} CASE.\pYou should get a {POKEBLOCK} CASE and\nthen come back.$",Pero si no tienes ningún Tubo\nde {POKEBLOCK}S…\pDeberías conseguir un Tubo de {POKEBLOCK}S\nantes de volver por aquí.$,,PBH adapted
-BerryBlender_Text_MakePokeblocksWithOurGroup,"Oh, hello! Did you want to make some\n{POKEBLOCK}S with our little group?$",,,
+BerryBlender_Text_MakePokeblocksWithOurGroup,"Oh, hello! Did you want to make some\n{POKEBLOCK}S with our little group?$","¡Oh, hola! ¿Quieres preparar\n{POKEBLOCK}S con nuestro grupito?$",,SE
 BerryBlender_Text_OhDear,"Oh, dear!$","¡Ay, ay!$",,PBH
 BerryBlender_Text_LeftUsInShock,"Oh, dear me…\pYou've left us in shock!$",¡Ay de mí!…\p¡Me dejas de piedra!$,,PBH
 BerryBlender_Text_KnowHowToMakePokeblocks3,"Naturally, you know how to make\n{POKEBLOCK}S, don't you?$",¿Sabes cómo hacer {POKEBLOCK}S?$,,PBH

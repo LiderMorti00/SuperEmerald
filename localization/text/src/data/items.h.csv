@@ -208,7 +208,7 @@ key,en,es,status,notes
 [ITEM_EXP_CANDY_L].name,Exp. Candy L,Caramelo Exp. L,,PBH
 [ITEM_EXP_CANDY_L].pluralName,Exp. Candies L,,,
 [ITEM_EXP_CANDY_L].description,Grants a large\namount of Exp. to\na single Pokémon.,,,
-[ITEM_EXP_CANDY_XL].name,Exp. Candy XL,Caramelo Exp. Xl,,PBH adapted
+[ITEM_EXP_CANDY_XL].name,Exp. Candy XL,Caramelo Exp. XL,,PBH adapted
 [ITEM_EXP_CANDY_XL].pluralName,Exp. Candies XL,,,
 [ITEM_EXP_CANDY_XL].description,Grants a very large\namount of Exp. to\na single Pokémon.,,,
 [ITEM_DYNAMAX_CANDY].name,Dynamax Candy,Caramelo Dynamax,,PBH

@@ -1,4 +1,4 @@
 key,en,es,status,notes
-PlayersHouse_2F_Text_AdjustClock,It's the clock. Would you like to\nset the time?$,,,
-PlayersHouse_1F_Text_DadLeftSSTicket,{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your dad left a ferry ticket here\nfor you.$,,,
-PlayersHouse_1F_Text_DadName,Dad$,,,no-PBH
+PlayersHouse_2F_Text_AdjustClock,It's the clock. Would you like to\nset the time?$,Es el reloj. ¿Quieres\nponerlo en hora?$,,SE
+PlayersHouse_1F_Text_DadLeftSSTicket,{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your dad left a ferry ticket here\nfor you.$,{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tu padre te ha dejado aquí\nun billete de ferri.$,,SE
+PlayersHouse_1F_Text_DadName,Dad$,Papá$,,SE

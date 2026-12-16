@@ -23,13 +23,13 @@ BerryTree_Text_BerryLeftUnpicked,{PLAYER} left the {STR_VAR_1}\nunpicked.$,{PLAY
 BerryTree_Text_WantToWater,Want to water the {STR_VAR_1} with the\nWAILMER PAIL?$,¿Quieres regar el {STR_VAR_1} con la\nWailmegadera?$,,PBH
 BerryTree_Text_WateredTheBerry,{PLAYER} watered the {STR_VAR_1}.$,{PLAYER} regó el {STR_VAR_1}.$,,PBH
 BerryTree_Text_PlantIsDelighted,The plant seems to be delighted.$,La planta parece estar encantada.$,,PBH
-BerryTree_Text_WantToPick_Mutation,You found {STR_VAR_2} {STR_VAR_1}\nand 1 {STR_VAR_3}!\pDo you want to pick them?$,,,
-BerryTree_Text_BerryLeftUnpicked_Mutation,{PLAYER} left the {STR_VAR_1}\nand the {STR_VAR_3} unpicked.$,,,
-BerryTree_Text_BerryPocketFull_Mutation,The Bag's berries POCKET is full.\pThe {STR_VAR_1} and the\n{STR_VAR_3} couldn't be taken.$,,,
-BerryTree_Text_PickedTheBerry_Mutation,{PLAYER} picked the {STR_VAR_2} {STR_VAR_1}\nand the {STR_VAR_3}.$,,,
-BerryTree_Text_PutAwayBerry_Mutation,{PLAYER} put away the {STR_VAR_1}\nand the {STR_VAR_3} in the Bag's\lberries POCKET.\pThe soil returned to its soft and\nloamy state.$,,,
-BerryTree_Text_WantToMulch,"It's soft, loamy soil.\nPut down some fertilizer?$",,,
-BerryTree_Text_ScatteredMulch,"{PLAYER} scattered the {STR_VAR_1}\non the soft, loamy soil.$",,,
-BerryTree_Text_WeedIsGrowing,A weed is growing here.\nDo you want to pull it out?$,,,
-BerryTree_Text_PulledOutTheWeed,{PLAYER} pulled out the weed!$,,,
-BerryTree_Text_APokemonAppeared,A Pokémon appeared!$,,,
+BerryTree_Text_WantToPick_Mutation,You found {STR_VAR_2} {STR_VAR_1}\nand 1 {STR_VAR_3}!\pDo you want to pick them?$,¡Has encontrado {STR_VAR_2}\n{STR_VAR_1} y 1 {STR_VAR_3}!\p¿Quieres cogerlos?$,,SE
+BerryTree_Text_BerryLeftUnpicked_Mutation,{PLAYER} left the {STR_VAR_1}\nand the {STR_VAR_3} unpicked.$,{PLAYER} dejó {STR_VAR_1}\ny {STR_VAR_3} sin coger.$,,SE
+BerryTree_Text_BerryPocketFull_Mutation,The Bag's berries POCKET is full.\pThe {STR_VAR_1} and the\n{STR_VAR_3} couldn't be taken.$,El BOLSILLO de bayas de la Mochila\nestá lleno.\pNo se han podido coger {STR_VAR_1}\nni {STR_VAR_3}.$,,SE
+BerryTree_Text_PickedTheBerry_Mutation,{PLAYER} picked the {STR_VAR_2} {STR_VAR_1}\nand the {STR_VAR_3}.$,{PLAYER} cogió {STR_VAR_2} {STR_VAR_1}\ny {STR_VAR_3}.$,,SE
+BerryTree_Text_PutAwayBerry_Mutation,{PLAYER} put away the {STR_VAR_1}\nand the {STR_VAR_3} in the Bag's\lberries POCKET.\pThe soil returned to its soft and\nloamy state.$,{PLAYER} guardó {STR_VAR_1}\ny {STR_VAR_3} en el BOLSILLO\lde bayas de la Mochila.\pLa tierra ha vuelto a quedar blanda\ny fértil.$,,SE
+BerryTree_Text_WantToMulch,"It's soft, loamy soil.\nPut down some fertilizer?$",Es tierra blanda y fértil.\n¿Quieres echar abono?$,,SE
+BerryTree_Text_ScatteredMulch,"{PLAYER} scattered the {STR_VAR_1}\non the soft, loamy soil.$",{PLAYER} esparció {STR_VAR_1}\npor la tierra blanda y fértil.$,,SE
+BerryTree_Text_WeedIsGrowing,A weed is growing here.\nDo you want to pull it out?$,Aquí crece una mala hierba.\n¿Quieres arrancarla?$,,SE
+BerryTree_Text_PulledOutTheWeed,{PLAYER} pulled out the weed!$,¡{PLAYER} arrancó la mala hierba!$,,SE
+BerryTree_Text_APokemonAppeared,A Pokémon appeared!$,¡Ha aparecido un Pokémon!$,,SE

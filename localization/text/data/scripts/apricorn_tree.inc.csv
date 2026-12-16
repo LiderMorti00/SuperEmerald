@@ -1,8 +1,8 @@
 key,en,es,status,notes
-ApricornTree_Text_Intro,It's an Apricorn Tree!$,,,
-ApricornTree_Text_Empty,There are no Apricorns…$,,,
-ApricornTree_Text_WantToPick,…It's {STR_VAR_2} {STR_VAR_1}!\nDo you want to pick the\l{STR_VAR_1}?$,,,
-ApricornTree_Text_PickedTheApricorn,{PLAYER} obtained\n{STR_VAR_2} {STR_VAR_1}.$,,,
-ApricornTree_Text_PutAwayApricorn,{PLAYER} put away the\n{STR_VAR_1} in\lthe Bag's {STR_VAR_3} POCKET.$,,,
-ApricornTree_Text_PocketFull,The Bag's {STR_VAR_3} POCKET is full.\p{PLAYER} gave up on the\n{STR_VAR_1}…$,,,
-ApricornTree_Text_ApricornLeftUnpicked,{PLAYER} gave up on the\n{STR_VAR_1}…$,,,
+ApricornTree_Text_Intro,It's an Apricorn Tree!$,¡Es un árbol de Bonguri!$,,SE
+ApricornTree_Text_Empty,There are no Apricorns…$,No hay Bonguris…$,,SE
+ApricornTree_Text_WantToPick,…It's {STR_VAR_2} {STR_VAR_1}!\nDo you want to pick the\l{STR_VAR_1}?$,…¡Hay {STR_VAR_2} {STR_VAR_1}!\n¿Quieres coger\l{STR_VAR_1}?$,,SE
+ApricornTree_Text_PickedTheApricorn,{PLAYER} obtained\n{STR_VAR_2} {STR_VAR_1}.$,{PLAYER} obtuvo\n{STR_VAR_2} {STR_VAR_1}.$,,SE
+ApricornTree_Text_PutAwayApricorn,{PLAYER} put away the\n{STR_VAR_1} in\lthe Bag's {STR_VAR_3} POCKET.$,{PLAYER} guardó\n{STR_VAR_1} en el\lBOLSILLO {STR_VAR_3} de la Mochila.$,,SE
+ApricornTree_Text_PocketFull,The Bag's {STR_VAR_3} POCKET is full.\p{PLAYER} gave up on the\n{STR_VAR_1}…$,El BOLSILLO {STR_VAR_3} de la Mochila\nestá lleno.\p{PLAYER} renunció a\n{STR_VAR_1}…$,,SE
+ApricornTree_Text_ApricornLeftUnpicked,{PLAYER} gave up on the\n{STR_VAR_1}…$,{PLAYER} renunció a\n{STR_VAR_1}…$,,SE

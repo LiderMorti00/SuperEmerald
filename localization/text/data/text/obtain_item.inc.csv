@@ -9,8 +9,8 @@ gText_NoRoomLeftForAnother,Too bad! There's no room left for\nanother {STR_VAR_2
 gText_TheDecorWasTransferredToThePC,The {STR_VAR_2} was transferred\nto the PC.$,Se envió {STR_VAR_2} al PC.$,,PBH
 gText_ObtainedTheItems,Obtained {STR_VAR_1} {STR_VAR_2}!$,Obtuvo {STR_VAR_1} {STR_VAR_2}!$,,PBH
 gText_PlayerFoundItems,{PLAYER} found {STR_VAR_1} {STR_VAR_2}!$,{PLAYER} encontró {STR_VAR_1}\n{STR_VAR_2}!$,,PBH adapted
-gText_PutCoinsAwayInCoinCase,{PLAYER} put the COINS away in\nthe COIN CASE.$,,,
+gText_PutCoinsAwayInCoinCase,{PLAYER} put the COINS away in\nthe COIN CASE.$,{PLAYER} guardó las FICHAS en\nel MONEDERO.$,,SE
 gText_FoundXCoins,{PLAYER} found\n{STR_VAR_1} {STR_VAR_2}!$,{PLAYER} encontró {STR_VAR_1}\n{STR_VAR_2}!$,,PBH adapted
-gText_FoundXItems,{PLAYER} found\n{STR_VAR_1} {STR_VAR_2}(s)!$,,,
-gText_CoinCaseIsFull,Too bad!\nThe COIN CASE is full…$,,,
-gText_NothingToPutThemIn,Too bad!\nThere's nothing to put them in…$,,,
+gText_FoundXItems,{PLAYER} found\n{STR_VAR_1} {STR_VAR_2}(s)!$,¡{PLAYER} encontró\n{STR_VAR_2} × {STR_VAR_1}!$,,SE
+gText_CoinCaseIsFull,Too bad!\nThe COIN CASE is full…$,¡Qué pena!\nEl MONEDERO está lleno…$,,SE
+gText_NothingToPutThemIn,Too bad!\nThere's nothing to put them in…$,¡Qué pena!\nNo tienes dónde guardarlas…$,,SE

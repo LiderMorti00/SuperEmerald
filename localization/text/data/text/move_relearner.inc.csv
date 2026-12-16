@@ -1,5 +1,5 @@
 key,en,es,status,notes
-MoveRelearner_Text_WouldLearnNewMoves,"Hi, I'm the Move Relearner.\nWould you like to learn new moves?$",,,
+MoveRelearner_Text_WouldLearnNewMoves,"Hi, I'm the Move Relearner.\nWould you like to learn new moves?$","Hola, soy el Recordador de Movimientos.\n¿Quieres aprender movimientos nuevos?$",,SE
 MoveRelearner_Text_LevelUpMoves,Level Up Moves$,Mov. por nivel$,,PBH
 MoveRelearner_Text_EggMoves,Egg Moves$,Mov. Huevo$,,PBH
 MoveRelearner_Text_TMMoves,TM Moves$,Mov. MT$,,PBH
@@ -14,6 +14,6 @@ MoveRelearner_Text_LevelUpMoveLWR,level up move$,Mov. por nivel$,,PBH
 MoveRelearner_Text_EggMoveLWR,egg move$,Mov. Huevo$,,PBH
 MoveRelearner_Text_TMMoveLWR,TM move$,Mov. MT$,,PBH
 MoveRelearner_Text_TutorMoveLWR,tutor move$,Tutor Mov.$,,PBH
-MoveRelearner_Text_MoveLWR,move$,,,
+MoveRelearner_Text_MoveLWR,move$,movimiento$,,SE
 MoveRelearner_Text_WhichXmoveShouldTeach,Which {STR_VAR_3} should I teach?$,¿Qué {STR_VAR_3} debería enseñarle?$,,PBH
 MoveRelearner_Text_ThankYouComeAgain,Thank you for using our services.\nPlease come again!$,Gracias por usar nuestros servicios.\n¡Vuelve pronto!$,,PBH

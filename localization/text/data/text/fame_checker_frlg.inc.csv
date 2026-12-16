@@ -14,7 +14,7 @@ gFameCheckerFlavorText_Brock0,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this pers
 gFameCheckerFlavorText_Brock1,{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My rock-hard willpower is evident\nin even my POKéMON.\pMy POKéMON are all rock hard and\nhave true-grit determination.\pThat's right - my POKéMON are all\nthe ROCK type!$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Pokémon favoritos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Mi voluntad de piedra se nota hasta\nen mis Pokémon.\pMis Pokémon son duros como la roca\ny tienen una determinación férrea.\p¡Así es! ¡Todos mis Pokémon son\nde tipo ROCA!$,,SE
 gFameCheckerFlavorText_Brock2,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}There aren't many serious POKéMON\nTRAINERS here.\pThey're all like BUG CATCHERS,\nyou know, just hobbyists.\pBut Pewter GYM's Brock isn't like\nthat, not one bit.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Aquí no hay muchos Entrenadores\nPokémon serios.\pTodos son como los CAZABICHOS,\nya sabes, aficionados.\pPero Brock, del GIMNASIO de Plateada,\nno es así para nada.$",,SE
 gFameCheckerFlavorText_Brock3,{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Brock is cool. He's not just tough.\nPeople like and respect him.\pI want to become a GYM LEADER\nlike him.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Brock mola. No es solo duro.\nLa gente lo aprecia y lo respeta.\pQuiero ser LÍDER de GIMNASIO\ncomo él.$,,SE
-gFameCheckerFlavorText_Brock4,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hi, I'm excavating for fossils here\nunder Mt. Moon.\pSometimes, Brock of Pewter GYM\nlends me a hand.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿A qué se dedica esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hola, estoy excavando en busca de\nfósiles aquí, bajo el Mt. Moon.\pA veces, Brock, del GIMNASIO de\nPlateada, me echa una mano.$",,SE
+gFameCheckerFlavorText_Brock4,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hi, I'm excavating for fossils here\nunder Mt. Moon.\pSometimes, Brock of Pewter GYM\nlends me a hand.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿A qué se dedica esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hola, estoy excavando en busca de\nfósiles aquí, bajo el Monte Moon.\pA veces, Brock, del GIMNASIO de\nPlateada, me echa una mano.$",,SE
 gFameCheckerFlavorText_Brock5,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Brock rarely laughs, but is said to\nbe unable to stop if he starts.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Brock casi nunca se ríe, pero dicen\nque, si empieza, no puede parar.$",,SE
 gFameCheckerFlavorText_Misty0,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Cerulean City POKéMON GYM\nLeader: Misty\lThe Tomboyish Mermaid!$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿A qué se dedica esta persona?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GIMNASIO POKéMON DE CIUDAD CELESTE\nLíder: Misty\l¡La sirena marimacho!$,,SE
 gFameCheckerFlavorText_Misty1,{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My policy is an all-out offensive\nwith WATER-type POKéMON!$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Pokémon favoritos?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡Mi táctica es atacar a lo bestia\ncon Pokémon de tipo AGUA!$,,SE
@@ -56,170 +56,170 @@ gFameCheckerFlavorText_Lorelei0,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this pe
 gFameCheckerFlavorText_Lorelei1,{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}No one can best me when it comes\nto icy POKéMON.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Pokémon favoritos?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nadie me supera en lo que se refiere\na Pokémon de hielo.$,,SE
 gFameCheckerFlavorText_Lorelei2,{COLOR BLUE}{SHADOW LIGHT_BLUE}Where was this person born?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}We've had a great and powerful\nTRAINER grow up on this island.\pI bet even you'd know her.\nIt's Lorelei of the Elite Four!$,"{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Dónde nació esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}En esta isla se ha criado una\nENTRENADORA grande y poderosa.\pSeguro que hasta tú la conoces.\n¡Es Lorelei, del Alto Mando!$",,SE
 gFameCheckerFlavorText_Lorelei3,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Known for her logical, calculated,\nand cool battling style, Lorelei\lhas a surprising secret!$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Conocida por su estilo de combate\nlógico, calculador y frío, ¡Lorelei\lguarda un secreto sorprendente!$",,SE
-gFameCheckerFlavorText_Lorelei4,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Did you know that Lorelei has lots\nand lots of stuffed dolls?\pEvery time she comes back to\nFour Island, her collection grows!$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¿Sabías que Lorelei tiene muchísimos\nmuñecos de peluche?\p¡Cada vez que vuelve a Isla Cuarta,\nsu colección crece!$",,SE
-gFameCheckerFlavorText_Lorelei5,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The Lapras she has, I imagine it\nto be the one she met as a child.\pI believe it was in Icefall Cave\nthat she caught it.\pPerhaps that POKéMON has been with\nher ever since.$",{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Pokémon favoritos?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Imagino que su Lapras es el que\nconoció de niña.\pCreo que lo capturó en la Cueva\nCascada Hielo.\pQuizá ese Pokémon esté con ella\ndesde entonces.$,,SE
+gFameCheckerFlavorText_Lorelei4,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Did you know that Lorelei has lots\nand lots of stuffed dolls?\pEvery time she comes back to\nFour Island, her collection grows!$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¿Sabías que Lorelei tiene muchísimos\nmuñecos de peluche?\p¡Cada vez que vuelve a Isla Quarta,\nsu colección crece!$",,SE
+gFameCheckerFlavorText_Lorelei5,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The Lapras she has, I imagine it\nto be the one she met as a child.\pI believe it was in Icefall Cave\nthat she caught it.\pPerhaps that POKéMON has been with\nher ever since.$",{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Pokémon favoritos?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Imagino que su Lapras es el que\nconoció de niña.\pCreo que lo capturó en la Cueva\nGlaciada.\pQuizá ese Pokémon esté con ella\ndesde entonces.$,,SE
 gFameCheckerFlavorText_Bruno0,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I am Bruno of the Elite Four!$,"{COLOR BLUE}{SHADOW LIGHT_BLUE}¿A qué se dedica esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡Soy Bruno, del Alto Mando!$",,SE
 gFameCheckerFlavorText_Bruno1,{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I've lived and trained with my\nfighting POKéMON!$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Pokémon favoritos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡He vivido y entrenado con mis\nPokémon de lucha!$,,SE
 gFameCheckerFlavorText_Bruno2,{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bruno apparently joined the ELITE\nFour out of his burning ambition to\lbattle the best TRAINERS.$,"{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Al parecer, Bruno entró en el ALTO Mando\npor su ardiente ambición de luchar\lcontra los mejores ENTRENADORES.$",,SE
 gFameCheckerFlavorText_Bruno3,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bruno, who's a senior ahead of me,\nvisits the SPA on occasion.\pHe comes to rehab injuries, both\nhis own and his POKéMON's.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bruno, que es veterano respecto a mí,\nviene al BALNEARIO de vez en cuando.\pViene a recuperarse de lesiones,\ntanto suyas como de sus Pokémon.$",,SE
 gFameCheckerFlavorText_Bruno4,{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}He's one of the Elite Four.\nHis name is Bruno.\pHe went away disappointed when he\nfound out that they were all sold\lout of Rage Candybars.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Corre un rumor…\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Es del Alto Mando.\nSe llama Bruno.\pSe fue decepcionado al enterarse\nde que se habían agotado los\lCaramelos Furia.$,,SE
 gFameCheckerFlavorText_Bruno5,{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Even Bruno…\nHe trained with a fellow by the\lname of Brawly before.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Familia y amigos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Incluso Bruno…\nEntrenó antes con un tipo llamado\lMarcial.$,,SE
-gFameCheckerFlavorText_Agatha0,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I am Agatha of the Elite Four.$,,,
-gFameCheckerFlavorText_Agatha1,{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Agatha's GHOST-type POKéMON are\nhorrifically terrifying in toughness.$,,,
-gFameCheckerFlavorText_Agatha2,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}That old lady's also got a really\nshort fuse, too.\pIt doesn't take anything to get\nthat scary lady hollering.$",,,
-gFameCheckerFlavorText_Agatha3,"{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}In her youth, Agatha and PROF.\nOak were rivals who vied for\lsupremacy as TRAINERS.$",,,
-gFameCheckerFlavorText_Agatha5,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Take Agatha, for example.\pShe set a record for being the\noldest-ever Elite Four member.$",,,
-gFameCheckerFlavorText_Lance0,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I lead the Elite Four.\pYou can call me Lance the dragon\nTRAINER.$,,,
-gFameCheckerFlavorText_Lance1,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}You know that dragons are\nmythical POKéMON.\pThey're hard to catch and raise,\nbut their powers are superior.\pThey're virtually indestructible.\nThere's no being clever with them.$",,,
-gFameCheckerFlavorText_Lance2,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}He stands for justice!\nHe's cool, and yet passionate!\lHe's the greatest, Lance!$",,,
-gFameCheckerFlavorText_Lance3,"{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}We have a customer, Lance, who\noccasionally comes.\pHe always buys capes.\pI wonder… Does he have many\nidentical capes at home?$",,,
-gFameCheckerFlavorText_Lance4,{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Lance's grandfather is thought to\nbe the elder of a famous clan of\ldragon masters.$,,,
-gFameCheckerFlavorText_Lance5,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}From what I've heard, Lance has\na cousin who's a GYM LEADER\lsomewhere far away.$",,,
-gFameCheckerFlavorText_Bill0,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}After all, Bill's world-famous as a\nPOKéMANIAC.\pHe invented the POKéMON Storage\nSystem on PC, too.$",,,
-gFameCheckerFlavorText_Bill1,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bill has lots of POKéMON!\nHe collects rare ones, too!$",,,
-gFameCheckerFlavorText_Bill2,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}He's my grandson!\pHe always liked collecting things,\neven as a child!$",,,
-gFameCheckerFlavorText_Bill3,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bill is a POKéMANIAC, so he loves\nevery kind.\pApparently, the first one he caught\nwas an Abra.$",,,
-gFameCheckerFlavorText_Bill4,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bill's hometown is Goldenrod City,\nwhere his folks still live.\pI've heard that it's quite the\nfestive, bustling city.$",,,
-gFameCheckerFlavorText_Bill5,"{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Apparently, Bill simply can't\nstomach milk at all.$",,,
-gFameCheckerFlavorText_MrFuji0,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}He's really kind.\pHe looks after abandoned and\norphaned POKéMON.$,,,
-gFameCheckerFlavorText_MrFuji1,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}This old guy marched right up to\nour HIDEOUT.\pThen, he starts ranting about how\nTeam Rocket's abusing POKéMON.\pSo, we're just talking it over as\nadults.$",,,
-gFameCheckerFlavorText_MrFuji2,{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}POKéMON FAN MAGAZINE\nMonthly Grand Prize Drawing!\pThe application form is…\pGone! It's been clipped out.\nSomeone must have applied already.$,,,
-gFameCheckerFlavorText_MrFuji3,"{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I hear that Mr. Fuji's not from\nthese parts originally, either.$",,,
-gFameCheckerFlavorText_MrFuji5,{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Editor: The shy Mr. Fuji turned\ndown our interview requests.\pHe is a kindly man who is adored\nand respected in Lavender Town.$,,,
-gFameCheckerFlavorText_Giovanni0,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Team Rocket captures POKéMON from\naround the world.\pThey're important tools for keeping\nour criminal enterprise going.\pI am the leader, Giovanni!$",,,
-gFameCheckerFlavorText_Giovanni1,{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Those thugs that took over our\nbuilding…\pTheir BOSS said he was looking for\nstrong POKéMON.$,,,
-gFameCheckerFlavorText_Giovanni2,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Team Rocket's BOSS is terribly\ncruel!\pTo him, POKéMON are just tools to\nbe used.$",,,
-gFameCheckerFlavorText_Giovanni3,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Welcome to my hideout!\pIt shall be so until I can restore\nTeam Rocket to its former glory.$,,,
-gFameCheckerFlavorText_Giovanni4,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Blow me away! Giovanni was the\nGYM LEADER of Viridian?$,,,
-gFameCheckerFlavorText_Giovanni5,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}You… You're not Giovanni's kid,\nare you?\pNo, that can't be right.\nGiovanni's kid has red hair.$",,,
-gFameCheckerPersonName_ProfOak,{COLOR BLUE}{SHADOW LIGHT_BLUE}Prof. Oak$,,,
-gFameCheckerPersonQuote_ProfOak,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Prof. Oak\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Why do POKéMON compete and battle\nso hard for you?\pThey do so because they can see\nthe love and trust you have\ltowards POKéMON.\pNever forget that.$,,,
-gFameCheckerPersonName_Daisy,{COLOR BLUE}{SHADOW LIGHT_BLUE}Daisy$,,,
-gFameCheckerPersonQuote_Daisy,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Daisy\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}While I was comfortably enjoying\nmy tea breaks, you've grown very\lskilled and powerful.\pI hope you'll remain a good rival\nto my little brother.$",,,
-gFameCheckerPersonName_Brock,{COLOR BLUE}{SHADOW LIGHT_BLUE}Brock$,,,
-gFameCheckerPersonQuote_Brock,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Brock\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}In this big world of ours, there\nmust be many tough TRAINERS.\pLet's both keep training and\nmaking ourselves stronger!$",,,
-gFameCheckerPersonName_Misty,{COLOR BLUE}{SHADOW LIGHT_BLUE}Misty$,,,
-gFameCheckerPersonQuote_Misty,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Misty\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I'm going to keep training here at\nthis GYM.\pWhen I get better, I'd love to hit\nthe road and travel.$",,,
-gFameCheckerPersonName_LtSurge,{COLOR BLUE}{SHADOW LIGHT_BLUE}Lt. Surge$,,,
-gFameCheckerPersonQuote_LtSurge,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Lt. Surge\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hey, kid!\nYou electrified me in our battle!\pI didn't know that there were\ngutsy TRAINERS like you.\pIt made me change my mind about\nyou!$",,,
-gFameCheckerPersonName_Erika,{COLOR BLUE}{SHADOW LIGHT_BLUE}Erika$,,,
-gFameCheckerPersonQuote_Erika,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Erika\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I am so glad that there are strong\nTRAINERS like you.\pThat awareness alone inspires and\nmotivates me to try harder.\pPlease visit me again.\nZzz…$,,,
-gFameCheckerPersonName_Koga,{COLOR BLUE}{SHADOW LIGHT_BLUE}Koga$,,,
-gFameCheckerPersonQuote_Koga,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Koga\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}You and I, we must both set our\nsights higher and work towards\lmeeting our challenges.\pNow, I must go train my daughter.$",,,
-gFameCheckerPersonName_Sabrina,{COLOR BLUE}{SHADOW LIGHT_BLUE}Sabrina$,,,
-gFameCheckerPersonQuote_Sabrina,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Sabrina\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The love you have towards your\nPOKéMON…\pIt was a power that was never\nbested by my psychic power.$,,,
-gFameCheckerPersonName_Blaine,{COLOR BLUE}{SHADOW LIGHT_BLUE}Blaine$,,,
-gFameCheckerPersonQuote_Blaine,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Blaine\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My fire POKéMON!\nThey'll become even more powerful!\pAnd now, a quiz. How many kinds of\nFIRE-type POKéMON are there?$",,,
-gFameCheckerPersonName_Lorelei,{COLOR BLUE}{SHADOW LIGHT_BLUE}Lorelei$,,,
-gFameCheckerPersonQuote_Lorelei,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Lorelei\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I needed to thank you for your\nhelp.\pBut that has nothing to do with our\nbattles.\pYou'd better watch out next time!$,,,
-gFameCheckerPersonName_Bruno,{COLOR BLUE}{SHADOW LIGHT_BLUE}Bruno$,,,
-gFameCheckerPersonQuote_Bruno,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Bruno\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The super power of your POKéMON\nand you I've experienced myself.\pNext time, maybe I should show you\nhow to train yourself.$",,,
+gFameCheckerFlavorText_Agatha0,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I am Agatha of the Elite Four.$,"{COLOR BLUE}{SHADOW LIGHT_BLUE}¿A qué se dedica esta persona?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Soy Agatha, del Alto Mando.$",,SE
+gFameCheckerFlavorText_Agatha1,{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Agatha's GHOST-type POKéMON are\nhorrifically terrifying in toughness.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Pokémon favoritos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Los Pokémon de tipo FANTASMA de\nAgatha son de una dureza terrorífica.$,,SE
+gFameCheckerFlavorText_Agatha2,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}That old lady's also got a really\nshort fuse, too.\pIt doesn't take anything to get\nthat scary lady hollering.$",{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Esa anciana tiene además muy\nmalas pulgas.\pNo hace falta nada para que esa\nseñora tan temible se ponga a gritar.$,,SE
+gFameCheckerFlavorText_Agatha3,"{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}In her youth, Agatha and PROF.\nOak were rivals who vied for\lsupremacy as TRAINERS.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}Corre un rumor…\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}En su juventud, Agatha y el PROF.\nOak fueron rivales que se disputaban\lla supremacía como ENTRENADORES.$",,SE
+gFameCheckerFlavorText_Agatha5,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Take Agatha, for example.\pShe set a record for being the\noldest-ever Elite Four member.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Fíjate en Agatha, por ejemplo.\pBatió el récord como miembro más\nanciano del Alto Mando.$",,SE
+gFameCheckerFlavorText_Lance0,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I lead the Elite Four.\pYou can call me Lance the dragon\nTRAINER.$,"{COLOR BLUE}{SHADOW LIGHT_BLUE}¿A qué se dedica esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Lidero el Alto Mando.\pPuedes llamarme Lance, el ENTRENADOR\nde dragones.$",,SE
+gFameCheckerFlavorText_Lance1,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}You know that dragons are\nmythical POKéMON.\pThey're hard to catch and raise,\nbut their powers are superior.\pThey're virtually indestructible.\nThere's no being clever with them.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Pokémon favoritos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ya sabes que los dragones son\nPokémon míticos.\pCuesta capturarlos y criarlos,\npero sus poderes son superiores.\pSon prácticamente indestructibles.\nCon ellos no valen trucos.$",,SE
+gFameCheckerFlavorText_Lance2,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}He stands for justice!\nHe's cool, and yet passionate!\lHe's the greatest, Lance!$",{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡Defiende la justicia!\n¡Es frío y a la vez apasionado!\l¡Lance es el mejor!$,,SE
+gFameCheckerFlavorText_Lance3,"{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}We have a customer, Lance, who\noccasionally comes.\pHe always buys capes.\pI wonder… Does he have many\nidentical capes at home?$","{COLOR BLUE}{SHADOW LIGHT_BLUE}Corre un rumor…\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tenemos un cliente, Lance, que\nviene de vez en cuando.\pSiempre compra capas.\p¿Tendrá en casa un montón de\ncapas idénticas?$",,SE
+gFameCheckerFlavorText_Lance4,{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Lance's grandfather is thought to\nbe the elder of a famous clan of\ldragon masters.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Familia y amigos?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Se cree que el abuelo de Lance es\nel patriarca de un famoso clan de\lmaestros dragón.$,,SE
+gFameCheckerFlavorText_Lance5,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}From what I've heard, Lance has\na cousin who's a GYM LEADER\lsomewhere far away.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Familia y amigos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Por lo que he oído, Lance tiene\nuna prima que es LÍDER de GIMNASIO\len algún lugar lejano.$",,SE
+gFameCheckerFlavorText_Bill0,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}After all, Bill's world-famous as a\nPOKéMANIAC.\pHe invented the POKéMON Storage\nSystem on PC, too.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿A qué se dedica esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Al fin y al cabo, Bill es famoso\nen el mundo como POKéMANÍACO.\pTambién inventó el Sistema de\nAlmacenamiento Pokémon del PC.$",,SE
+gFameCheckerFlavorText_Bill1,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bill has lots of POKéMON!\nHe collects rare ones, too!$",{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Pokémon favoritos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡Bill tiene un montón de Pokémon!\n¡También colecciona los raros!$,,SE
+gFameCheckerFlavorText_Bill2,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}He's my grandson!\pHe always liked collecting things,\neven as a child!$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡Es mi nieto!\p¡Siempre le gustó coleccionar cosas,\nincluso de pequeño!$",,SE
+gFameCheckerFlavorText_Bill3,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bill is a POKéMANIAC, so he loves\nevery kind.\pApparently, the first one he caught\nwas an Abra.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Pokémon favoritos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bill es un POKéMANÍACO, así que\nle encantan todos.\pAl parecer, el primero que capturó\nfue un Abra.$",,SE
+gFameCheckerFlavorText_Bill4,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bill's hometown is Goldenrod City,\nwhere his folks still live.\pI've heard that it's quite the\nfestive, bustling city.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Familia y amigos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bill es de Ciudad Trigal, donde\ntodavía vive su familia.\pDicen que es una ciudad muy\nfestiva y bulliciosa.$",,SE
+gFameCheckerFlavorText_Bill5,"{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Apparently, Bill simply can't\nstomach milk at all.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}Corre un rumor…\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Al parecer, Bill no soporta\nla leche en absoluto.$",,SE
+gFameCheckerFlavorText_MrFuji0,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}He's really kind.\pHe looks after abandoned and\norphaned POKéMON.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿A qué se dedica esta persona?\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Es muy amable.\pCuida de Pokémon abandonados\ny huérfanos.$,,SE
+gFameCheckerFlavorText_MrFuji1,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}This old guy marched right up to\nour HIDEOUT.\pThen, he starts ranting about how\nTeam Rocket's abusing POKéMON.\pSo, we're just talking it over as\nadults.$",{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Este viejo se plantó en nuestra\nGUARIDA.\pY se puso a despotricar sobre cómo\nel Team Rocket maltrata a los Pokémon.\pAsí que lo estamos hablando\ncomo adultos.$,,SE
+gFameCheckerFlavorText_MrFuji2,{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}POKéMON FAN MAGAZINE\nMonthly Grand Prize Drawing!\pThe application form is…\pGone! It's been clipped out.\nSomeone must have applied already.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}REVISTA DE FANS POKéMON\n¡Sorteo mensual del gran premio!\pEl cupón de participación…\p¡No está! Lo han recortado.\nAlguien habrá participado ya.$,,SE
+gFameCheckerFlavorText_MrFuji3,"{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I hear that Mr. Fuji's not from\nthese parts originally, either.$",{COLOR BLUE}{SHADOW LIGHT_BLUE}Corre un rumor…\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dicen que el Sr. Fuji tampoco\nes de por aquí.$,,SE
+gFameCheckerFlavorText_MrFuji5,{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Editor: The shy Mr. Fuji turned\ndown our interview requests.\pHe is a kindly man who is adored\nand respected in Lavender Town.$,"{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Redacción: El tímido Sr. Fuji rechazó\nnuestras peticiones de entrevista.\pEs un hombre bondadoso, querido\ny respetado en Pueblo Lavanda.$",,SE
+gFameCheckerFlavorText_Giovanni0,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Team Rocket captures POKéMON from\naround the world.\pThey're important tools for keeping\nour criminal enterprise going.\pI am the leader, Giovanni!$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿A qué se dedica esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}El Team Rocket captura Pokémon de\ntodo el mundo.\pSon herramientas importantes para\nmantener nuestra empresa criminal.\p¡Soy el líder, Giovanni!$",,SE
+gFameCheckerFlavorText_Giovanni1,{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Those thugs that took over our\nbuilding…\pTheir BOSS said he was looking for\nstrong POKéMON.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Pokémon favoritos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Esos matones que tomaron nuestro\nedificio…\pSu JEFE dijo que buscaba Pokémon\nfuertes.$,,SE
+gFameCheckerFlavorText_Giovanni2,"{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Team Rocket's BOSS is terribly\ncruel!\pTo him, POKéMON are just tools to\nbe used.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Cómo es esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡El JEFE del Team Rocket es\nterriblemente cruel!\pPara él, los Pokémon solo son\nherramientas.$",,SE
+gFameCheckerFlavorText_Giovanni3,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Welcome to my hideout!\pIt shall be so until I can restore\nTeam Rocket to its former glory.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿A qué se dedica esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡Te doy la bienvenida a mi guarida!\pAsí será hasta que devuelva al\nTeam Rocket su antigua gloria.$,,SE
+gFameCheckerFlavorText_Giovanni4,{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Blow me away! Giovanni was the\nGYM LEADER of Viridian?$,{COLOR BLUE}{SHADOW LIGHT_BLUE}¿A qué se dedica esta persona?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡Me dejas de piedra! ¿Giovanni era\nel LÍDER del GIMNASIO de Verde?$,,SE
+gFameCheckerFlavorText_Giovanni5,"{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}You… You're not Giovanni's kid,\nare you?\pNo, that can't be right.\nGiovanni's kid has red hair.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}¿Familia y amigos?\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tú… No serás hijo de Giovanni,\n¿verdad?\pNo, no puede ser.\nEl hijo de Giovanni es pelirrojo.$",,SE
+gFameCheckerPersonName_ProfOak,{COLOR BLUE}{SHADOW LIGHT_BLUE}Prof. Oak$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Prof. Oak$,,SE
+gFameCheckerPersonQuote_ProfOak,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Prof. Oak\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Why do POKéMON compete and battle\nso hard for you?\pThey do so because they can see\nthe love and trust you have\ltowards POKéMON.\pNever forget that.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Prof. Oak\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¿Por qué los Pokémon compiten y\nluchan tanto por ti?\pLo hacen porque ven el cariño y la\nconfianza que les tienes.\pNunca lo olvides.$,,SE
+gFameCheckerPersonName_Daisy,{COLOR BLUE}{SHADOW LIGHT_BLUE}Daisy$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Dalia$,,SE
+gFameCheckerPersonQuote_Daisy,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Daisy\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}While I was comfortably enjoying\nmy tea breaks, you've grown very\lskilled and powerful.\pI hope you'll remain a good rival\nto my little brother.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Dalia\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Mientras yo disfrutaba tranquilamente\nde mis tés, tú te has vuelto muy\lhábil y poderoso.\pEspero que sigas siendo un buen\nrival para mi hermanito.$",,SE
+gFameCheckerPersonName_Brock,{COLOR BLUE}{SHADOW LIGHT_BLUE}Brock$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Brock$,,SE
+gFameCheckerPersonQuote_Brock,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Brock\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}In this big world of ours, there\nmust be many tough TRAINERS.\pLet's both keep training and\nmaking ourselves stronger!$","{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Brock\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}En este mundo tan grande, seguro\nque hay muchos ENTRENADORES duros.\p¡Sigamos entrenando los dos para\nhacernos más fuertes!$",,SE
+gFameCheckerPersonName_Misty,{COLOR BLUE}{SHADOW LIGHT_BLUE}Misty$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Misty$,,SE
+gFameCheckerPersonQuote_Misty,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Misty\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I'm going to keep training here at\nthis GYM.\pWhen I get better, I'd love to hit\nthe road and travel.$","{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Misty\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Voy a seguir entrenando aquí,\nen este GIMNASIO.\pCuando mejore, me encantaría\nsalir de viaje.$",,SE
+gFameCheckerPersonName_LtSurge,{COLOR BLUE}{SHADOW LIGHT_BLUE}Lt. Surge$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Teniente Surge$,,SE
+gFameCheckerPersonQuote_LtSurge,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Lt. Surge\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hey, kid!\nYou electrified me in our battle!\pI didn't know that there were\ngutsy TRAINERS like you.\pIt made me change my mind about\nyou!$","{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Teniente Surge\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡Eh, chaval!\n¡Me electrizaste en nuestro combate!\pNo sabía que existieran\nENTRENADORES con tantas agallas.\p¡Me hiciste cambiar de opinión\nsobre ti!$",,SE
+gFameCheckerPersonName_Erika,{COLOR BLUE}{SHADOW LIGHT_BLUE}Erika$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Erika$,,SE
+gFameCheckerPersonQuote_Erika,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Erika\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I am so glad that there are strong\nTRAINERS like you.\pThat awareness alone inspires and\nmotivates me to try harder.\pPlease visit me again.\nZzz…$,"{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Erika\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Me alegra mucho que haya\nENTRENADORES tan fuertes como tú.\pSolo saberlo me inspira y me\nmotiva a esforzarme más.\pVuelve a visitarme, por favor.\nZzz…$",,SE
+gFameCheckerPersonName_Koga,{COLOR BLUE}{SHADOW LIGHT_BLUE}Koga$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Koga$,,SE
+gFameCheckerPersonQuote_Koga,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Koga\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}You and I, we must both set our\nsights higher and work towards\lmeeting our challenges.\pNow, I must go train my daughter.$",{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Koga\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tú y yo debemos apuntar más alto\ny trabajar para superar nuestros\lretos.\pAhora debo ir a entrenar a mi hija.$,,SE
+gFameCheckerPersonName_Sabrina,{COLOR BLUE}{SHADOW LIGHT_BLUE}Sabrina$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Sabrina$,,SE
+gFameCheckerPersonQuote_Sabrina,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Sabrina\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The love you have towards your\nPOKéMON…\pIt was a power that was never\nbested by my psychic power.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Sabrina\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}El cariño que sientes por tus\nPokémon…\pFue un poder que mis poderes\npsíquicos nunca superaron.$,,SE
+gFameCheckerPersonName_Blaine,{COLOR BLUE}{SHADOW LIGHT_BLUE}Blaine$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Blaine$,,SE
+gFameCheckerPersonQuote_Blaine,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Blaine\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My fire POKéMON!\nThey'll become even more powerful!\pAnd now, a quiz. How many kinds of\nFIRE-type POKéMON are there?$","{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Blaine\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡Mis Pokémon de fuego!\n¡Serán aún más poderosos!\pY ahora, un acertijo: ¿cuántas\nclases de Pokémon de tipo FUEGO hay?$",,SE
+gFameCheckerPersonName_Lorelei,{COLOR BLUE}{SHADOW LIGHT_BLUE}Lorelei$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Lorelei$,,SE
+gFameCheckerPersonQuote_Lorelei,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Lorelei\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I needed to thank you for your\nhelp.\pBut that has nothing to do with our\nbattles.\pYou'd better watch out next time!$,{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Lorelei\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tenía que darte las gracias por\ntu ayuda.\pPero eso no tiene nada que ver\ncon nuestros combates.\p¡La próxima vez ten cuidado!$,,SE
+gFameCheckerPersonName_Bruno,{COLOR BLUE}{SHADOW LIGHT_BLUE}Bruno$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Bruno$,,SE
+gFameCheckerPersonQuote_Bruno,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Bruno\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The super power of your POKéMON\nand you I've experienced myself.\pNext time, maybe I should show you\nhow to train yourself.$",{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Bruno\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}He experimentado en persona el gran\npoder de tus Pokémon y el tuyo.\pLa próxima vez quizá debería\nenseñarte a entrenarte.$,,SE
 gFameCheckerPersonName_Agatha,{COLOR BLUE}{SHADOW LIGHT_BLUE}Agatha$,Alicia$,,PBH adapted
-gFameCheckerPersonQuote_Agatha,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Agatha\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}When you grow older, don't you\ndare go soft like that coot Oak!\pBe like me and keep battling on!$",,,
-gFameCheckerPersonName_Lance,{COLOR BLUE}{SHADOW LIGHT_BLUE}Lance$,,,
-gFameCheckerPersonQuote_Lance,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Lance\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I'm considering going back to my\nhometown.\pI want to retrain my DRAGON-type\nPOKéMON and strengthen them.\pI'd like to invite you to my\nhometown one day.$,,,
-gFameCheckerPersonName_Bill,{COLOR BLUE}{SHADOW LIGHT_BLUE}Bill$,,,
-gFameCheckerPersonQuote_Bill,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Bill\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hey, there! Celio had nothing but\npraise for you.\pHearing that makes me happy.\pWhen you catch some rare POKéMON,\ncome show me, okay? Promise!$",,,
-gFameCheckerPersonName_MrFuji,{COLOR BLUE}{SHADOW LIGHT_BLUE}Mr. Fuji$,,,
-gFameCheckerPersonQuote_MrFuji,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Mr. Fuji\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Instead of hoping for the happiness\nof just your POKéMON…\p…Can I get you to wish for the\nhappiness of all POKéMON?$,,,
-gFameCheckerPersonName_Giovanni,{COLOR BLUE}{SHADOW LIGHT_BLUE}Giovanni$,,,
-gFameCheckerPersonQuote_Giovanni,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Giovanni\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}There is nothing that I wish to say\nto you.\pI will concentrate solely on\nbettering myself, and none other.$",,,
-gFameCheckerFlavorTextOriginLocation_ProfOak0,Pallet Town$,,,
-gFameCheckerFlavorTextOriginLocation_ProfOak1,RESEARCH LAB$,,,
-gFameCheckerFlavorTextOriginLocation_ProfOak3,Viridian City$,,,
-gFameCheckerFlavorTextOriginLocation_ProfOak4,Pokémon League$,,,
-gFameCheckerFlavorTextOriginLocation_Daisy1,Vermilion City$,,,
-gFameCheckerFlavorTextOriginLocation_Daisy2,Water Labyrinth$,,,
-gFameCheckerFlavorTextOriginLocation_Daisy4,Celadon Mansion$,,,
-gFameCheckerFlavorTextOriginLocation_Daisy5,Four Island$,,,
-gFameCheckerFlavorTextOriginLocation_Brock0,Pewter City$,,,
-gFameCheckerFlavorTextOriginLocation_Brock1,Pewter GYM$,,,
-gFameCheckerFlavorTextOriginLocation_Brock3,Route 4$,,,
-gFameCheckerFlavorTextOriginLocation_Brock4,Mt. Moon$,,,
-gFameCheckerFlavorTextOriginLocation_Brock5,Pewter Museum$,,,
-gFameCheckerFlavorTextOriginLocation_Misty0,Cerulean City$,,,
-gFameCheckerFlavorTextOriginLocation_Misty1,Cerulean GYM$,,,
-gFameCheckerFlavorTextOriginLocation_Misty3,Seafoam Islands$,,,
-gFameCheckerFlavorTextOriginLocation_Misty4,Cerulean Cape$,,,
-gFameCheckerFlavorTextOriginLocation_LtSurge1,Vermilion GYM$,,,
-gFameCheckerFlavorTextOriginLocation_Erika0,Celadon City$,,,
-gFameCheckerFlavorTextOriginLocation_Erika1,Celadon GYM$,,,
-gFameCheckerFlavorTextOriginLocation_Koga0,Fuchsia City$,,,
-gFameCheckerFlavorTextOriginLocation_Koga1,Fuchsia GYM$,,,
-gFameCheckerFlavorTextOriginLocation_Koga5,Safari Zone$,,,
-gFameCheckerFlavorTextOriginLocation_Sabrina0,Saffron City$,,,
-gFameCheckerFlavorTextOriginLocation_Sabrina1,Three Island$,,,
-gFameCheckerFlavorTextOriginLocation_Sabrina2,Saffron GYM$,,,
-gFameCheckerFlavorTextOriginLocation_Blaine0,Cinnabar Island$,,,
-gFameCheckerFlavorTextOriginLocation_Blaine1,Cinnabar GYM$,,,
-gFameCheckerFlavorTextOriginLocation_Blaine5,Resort Gorgeous$,,,
-gFameCheckerFlavorTextOriginLocation_Lorelei3,Five Island$,,,
-gFameCheckerFlavorTextOriginLocation_Bruno3,Ember Spa$,,,
-gFameCheckerFlavorTextOriginLocation_Bruno4,Two Island$,,,
-gFameCheckerFlavorTextOriginLocation_Bruno5,Sevault Canyon$,,,
-gFameCheckerFlavorTextOriginLocation_Agatha1,Indigo Plateau$,,,
-gFameCheckerFlavorTextOriginLocation_Agatha3,Seven Island$,,,
-gFameCheckerFlavorTextOriginLocation_Agatha5,Six Island$,,,
-gFameCheckerFlavorTextOriginLocation_Lance3,Celadon DEPT.$,,,
-gFameCheckerFlavorTextOriginLocation_Bill3,One Island$,,,
-gFameCheckerFlavorTextOriginLocation_MrFuji0,Lavender Town$,,,
-gFameCheckerFlavorTextOriginLocation_MrFuji1,Pokémon Tower$,,,
-gFameCheckerFlavorTextOriginLocation_Giovanni0,Rocket Hideout$,,,
-gFameCheckerFlavorTextOriginLocation_Giovanni1,Silph Co.$,,,
-gFameCheckerFlavorTextOriginLocation_Giovanni3,Viridian GYM$,,,
-gFameCheckerFlavorTextOriginLocation_Giovanni5,Rocket Warehouse$,,,
-gFameCheckerFlavorTextOriginObjectName_ProfOak0,SIGN$,,,
-gFameCheckerFlavorTextOriginObjectName_ProfOak1,Prof. Oak$,,,
-gFameCheckerFlavorTextOriginObjectName_ProfOak2,AIDE$,,,
-gFameCheckerFlavorTextOriginObjectName_ProfOak3,POKéMON JOURNAL$,,,
+gFameCheckerPersonQuote_Agatha,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Agatha\nTo: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}When you grow older, don't you\ndare go soft like that coot Oak!\pBe like me and keep battling on!$","{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Agatha\nPara: {PLAYER}\p{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Cuando te hagas mayor, ¡ni se te\nocurra ablandarte como ese carcamal\lde Oak!\p¡Haz como yo y sigue luchando!$",,SE
+gFameCheckerPersonName_Lance,{COLOR BLUE}{SHADOW LIGHT_BLUE}Lance$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Lance$,,SE
+gFameCheckerPersonQuote_Lance,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Lance\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I'm considering going back to my\nhometown.\pI want to retrain my DRAGON-type\nPOKéMON and strengthen them.\pI'd like to invite you to my\nhometown one day.$,{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Lance\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Estoy pensando en volver a mi\npueblo natal.\pQuiero volver a entrenar a mis Pokémon\nde tipo DRAGÓN y fortalecerlos.\pMe gustaría invitarte a mi pueblo\nalgún día.$,,SE
+gFameCheckerPersonName_Bill,{COLOR BLUE}{SHADOW LIGHT_BLUE}Bill$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Bill$,,SE
+gFameCheckerPersonQuote_Bill,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Bill\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hey, there! Celio had nothing but\npraise for you.\pHearing that makes me happy.\pWhen you catch some rare POKéMON,\ncome show me, okay? Promise!$","{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Bill\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}¡Hola! Celio no ha parado de\nhablar bien de ti.\pMe alegra mucho oírlo.\pCuando captures algún Pokémon raro,\nven a enseñármelo, ¿vale? ¡Prometido!$",,SE
+gFameCheckerPersonName_MrFuji,{COLOR BLUE}{SHADOW LIGHT_BLUE}Mr. Fuji$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Sr. Fuji$,,SE
+gFameCheckerPersonQuote_MrFuji,{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Mr. Fuji\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Instead of hoping for the happiness\nof just your POKéMON…\p…Can I get you to wish for the\nhappiness of all POKéMON?$,{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Sr. Fuji\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}En lugar de desear solo la felicidad\nde tus Pokémon…\p…¿Podrías desear la felicidad de\ntodos los Pokémon?$,,SE
+gFameCheckerPersonName_Giovanni,{COLOR BLUE}{SHADOW LIGHT_BLUE}Giovanni$,{COLOR BLUE}{SHADOW LIGHT_BLUE}Giovanni$,,SE
+gFameCheckerPersonQuote_Giovanni,"{COLOR BLUE}{SHADOW LIGHT_BLUE}From: Giovanni\nTo: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}There is nothing that I wish to say\nto you.\pI will concentrate solely on\nbettering myself, and none other.$",{COLOR BLUE}{SHADOW LIGHT_BLUE}De: Giovanni\nPara: {PLAYER}\p{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}No tengo nada que decirte.\pMe centraré únicamente en\nsuperarme a mí mismo.$,,SE
+gFameCheckerFlavorTextOriginLocation_ProfOak0,Pallet Town$,Pueblo Paleta$,,SE
+gFameCheckerFlavorTextOriginLocation_ProfOak1,RESEARCH LAB$,LABORATORIO$,,SE
+gFameCheckerFlavorTextOriginLocation_ProfOak3,Viridian City$,Ciudad Verde$,,SE
+gFameCheckerFlavorTextOriginLocation_ProfOak4,Pokémon League$,Liga Pokémon$,,SE
+gFameCheckerFlavorTextOriginLocation_Daisy1,Vermilion City$,Ciudad Carmín$,,SE
+gFameCheckerFlavorTextOriginLocation_Daisy2,Water Labyrinth$,Aquarinto$,,SE
+gFameCheckerFlavorTextOriginLocation_Daisy4,Celadon Mansion$,Edificio Azulona$,,SE
+gFameCheckerFlavorTextOriginLocation_Daisy5,Four Island$,Isla Quarta$,,SE
+gFameCheckerFlavorTextOriginLocation_Brock0,Pewter City$,Ciudad Plateada$,,SE
+gFameCheckerFlavorTextOriginLocation_Brock1,Pewter GYM$,GIM. PLATEADA$,,SE
+gFameCheckerFlavorTextOriginLocation_Brock3,Route 4$,Ruta 4$,,SE
+gFameCheckerFlavorTextOriginLocation_Brock4,Mt. Moon$,Monte Moon$,,SE
+gFameCheckerFlavorTextOriginLocation_Brock5,Pewter Museum$,Museo Plateada$,,SE
+gFameCheckerFlavorTextOriginLocation_Misty0,Cerulean City$,Ciudad Celeste$,,SE
+gFameCheckerFlavorTextOriginLocation_Misty1,Cerulean GYM$,GIM. CELESTE$,,SE
+gFameCheckerFlavorTextOriginLocation_Misty3,Seafoam Islands$,Islas Espuma$,,SE
+gFameCheckerFlavorTextOriginLocation_Misty4,Cerulean Cape$,Cabo Celeste$,,SE
+gFameCheckerFlavorTextOriginLocation_LtSurge1,Vermilion GYM$,GIM. CARMÍN$,,SE
+gFameCheckerFlavorTextOriginLocation_Erika0,Celadon City$,Ciudad Azulona$,,SE
+gFameCheckerFlavorTextOriginLocation_Erika1,Celadon GYM$,GIM. AZULONA$,,SE
+gFameCheckerFlavorTextOriginLocation_Koga0,Fuchsia City$,Ciudad Fucsia$,,SE
+gFameCheckerFlavorTextOriginLocation_Koga1,Fuchsia GYM$,GIM. FUCSIA$,,SE
+gFameCheckerFlavorTextOriginLocation_Koga5,Safari Zone$,Zona Safari$,,SE
+gFameCheckerFlavorTextOriginLocation_Sabrina0,Saffron City$,Ciudad Azafrán$,,SE
+gFameCheckerFlavorTextOriginLocation_Sabrina1,Three Island$,Isla Tera$,,SE
+gFameCheckerFlavorTextOriginLocation_Sabrina2,Saffron GYM$,GIM. AZAFRÁN$,,SE
+gFameCheckerFlavorTextOriginLocation_Blaine0,Cinnabar Island$,Isla Canela$,,SE
+gFameCheckerFlavorTextOriginLocation_Blaine1,Cinnabar GYM$,GIM. CANELA$,,SE
+gFameCheckerFlavorTextOriginLocation_Blaine5,Resort Gorgeous$,Lugar de Recreo$,,SE
+gFameCheckerFlavorTextOriginLocation_Lorelei3,Five Island$,Isla Inta$,,SE
+gFameCheckerFlavorTextOriginLocation_Bruno3,Ember Spa$,Balneario Ascuas$,,SE
+gFameCheckerFlavorTextOriginLocation_Bruno4,Two Island$,Isla Secunda$,,SE
+gFameCheckerFlavorTextOriginLocation_Bruno5,Sevault Canyon$,Cañón Sétano$,,SE
+gFameCheckerFlavorTextOriginLocation_Agatha1,Indigo Plateau$,Meseta Añil$,,SE
+gFameCheckerFlavorTextOriginLocation_Agatha3,Seven Island$,Isla Sétima$,,SE
+gFameCheckerFlavorTextOriginLocation_Agatha5,Six Island$,Isla Exta$,,SE
+gFameCheckerFlavorTextOriginLocation_Lance3,Celadon DEPT.$,C.C. Azulona$,,SE
+gFameCheckerFlavorTextOriginLocation_Bill3,One Island$,Isla Prima$,,SE
+gFameCheckerFlavorTextOriginLocation_MrFuji0,Lavender Town$,Pueblo Lavanda$,,SE
+gFameCheckerFlavorTextOriginLocation_MrFuji1,Pokémon Tower$,Torre Pokémon$,,SE
+gFameCheckerFlavorTextOriginLocation_Giovanni0,Rocket Hideout$,Guarida Rocket$,,SE
+gFameCheckerFlavorTextOriginLocation_Giovanni1,Silph Co.$,Silph S.A.$,,SE
+gFameCheckerFlavorTextOriginLocation_Giovanni3,Viridian GYM$,GIM. VERDE$,,SE
+gFameCheckerFlavorTextOriginLocation_Giovanni5,Rocket Warehouse$,Almacén Rocket$,,SE
+gFameCheckerFlavorTextOriginObjectName_ProfOak0,SIGN$,CARTEL$,,SE
+gFameCheckerFlavorTextOriginObjectName_ProfOak1,Prof. Oak$,Prof. Oak$,,SE
+gFameCheckerFlavorTextOriginObjectName_ProfOak2,AIDE$,AYUDANTE$,,SE
+gFameCheckerFlavorTextOriginObjectName_ProfOak3,POKéMON JOURNAL$,DIARIO POKéMON$,,SE
 gFameCheckerFlavorTextOriginObjectName_ProfOak4,Agatha$,Alicia$,,PBH adapted
-gFameCheckerFlavorTextOriginObjectName_Daisy1,WOMAN$,,,
-gFameCheckerFlavorTextOriginObjectName_Daisy2,MAN$,,,
-gFameCheckerFlavorTextOriginObjectName_Daisy4,OLD LADY$,,,
-gFameCheckerFlavorTextOriginObjectName_Brock1,Brock$,,,
-gFameCheckerFlavorTextOriginObjectName_Brock2,YOUNG MAN$,,,
+gFameCheckerFlavorTextOriginObjectName_Daisy1,WOMAN$,MUJER$,,SE
+gFameCheckerFlavorTextOriginObjectName_Daisy2,MAN$,HOMBRE$,,SE
+gFameCheckerFlavorTextOriginObjectName_Daisy4,OLD LADY$,ANCIANA$,,SE
+gFameCheckerFlavorTextOriginObjectName_Brock1,Brock$,Brock$,,SE
+gFameCheckerFlavorTextOriginObjectName_Brock2,YOUNG MAN$,JOVEN$,,SE
 gFameCheckerFlavorTextOriginObjectName_Brock3,BOY$,Chico$,,PBH adapted
-gFameCheckerFlavorTextOriginObjectName_Misty1,Misty$,,,
-gFameCheckerFlavorTextOriginObjectName_Misty2,Luis$,,,
-gFameCheckerFlavorTextOriginObjectName_Misty4,DAME$,,,
-gFameCheckerFlavorTextOriginObjectName_LtSurge1,Lt. Surge$,,,
-gFameCheckerFlavorTextOriginObjectName_LtSurge2,Tucker$,,,
-gFameCheckerFlavorTextOriginObjectName_LtSurge4,Dwayne$,,,
-gFameCheckerFlavorTextOriginObjectName_Erika1,Erika$,,,
-gFameCheckerFlavorTextOriginObjectName_Erika2,Lola$,,,
-gFameCheckerFlavorTextOriginObjectName_Erika3,Tamia$,,,
-gFameCheckerFlavorTextOriginObjectName_Koga1,Koga$,,,
-gFameCheckerFlavorTextOriginObjectName_Koga2,Kirk$,,,
-gFameCheckerFlavorTextOriginObjectName_Koga3,Charine$,,,
-gFameCheckerFlavorTextOriginObjectName_Sabrina2,Sabrina$,,,
-gFameCheckerFlavorTextOriginObjectName_Sabrina5,Tyron$,,,
-gFameCheckerFlavorTextOriginObjectName_Blaine1,Blaine$,,,
-gFameCheckerFlavorTextOriginObjectName_Blaine2,Derek$,,,
-gFameCheckerFlavorTextOriginObjectName_Blaine4,PHOTO$,,,
-gFameCheckerFlavorTextOriginObjectName_Lorelei0,Lorelei$,,,
-gFameCheckerFlavorTextOriginObjectName_Lorelei2,OLD MAN$,,,
-gFameCheckerFlavorTextOriginObjectName_Lorelei4,LITTLE GIRL$,,,
-gFameCheckerFlavorTextOriginObjectName_Bruno0,Bruno$,,,
-gFameCheckerFlavorTextOriginObjectName_Bruno3,CRUSHER$,,,
-gFameCheckerFlavorTextOriginObjectName_Lance0,Lance$,,,
-gFameCheckerFlavorTextOriginObjectName_Bill1,LITTLE BOY$,,,
-gFameCheckerFlavorTextOriginObjectName_Bill3,Celio$,,,
-gFameCheckerFlavorTextOriginObjectName_MrFuji1,Team Rocket$,,,
-gFameCheckerFlavorTextOriginObjectName_MrFuji2,MAGAZINE$,,,
-gFameCheckerFlavorTextOriginObjectName_Giovanni0,Giovanni$,,,
-gFameCheckerFlavorTextOriginObjectName_Giovanni1,SCIENTIST$,,,
+gFameCheckerFlavorTextOriginObjectName_Misty1,Misty$,Misty$,,SE
+gFameCheckerFlavorTextOriginObjectName_Misty2,Luis$,Luis$,,SE
+gFameCheckerFlavorTextOriginObjectName_Misty4,DAME$,DAMA$,,SE
+gFameCheckerFlavorTextOriginObjectName_LtSurge1,Lt. Surge$,Tte. Surge$,,SE
+gFameCheckerFlavorTextOriginObjectName_LtSurge2,Tucker$,Tucker$,,SE
+gFameCheckerFlavorTextOriginObjectName_LtSurge4,Dwayne$,Dwayne$,,SE
+gFameCheckerFlavorTextOriginObjectName_Erika1,Erika$,Erika$,,SE
+gFameCheckerFlavorTextOriginObjectName_Erika2,Lola$,Lola$,,SE
+gFameCheckerFlavorTextOriginObjectName_Erika3,Tamia$,Tamia$,,SE
+gFameCheckerFlavorTextOriginObjectName_Koga1,Koga$,Koga$,,SE
+gFameCheckerFlavorTextOriginObjectName_Koga2,Kirk$,Kirk$,,SE
+gFameCheckerFlavorTextOriginObjectName_Koga3,Charine$,Charine$,,SE
+gFameCheckerFlavorTextOriginObjectName_Sabrina2,Sabrina$,Sabrina$,,SE
+gFameCheckerFlavorTextOriginObjectName_Sabrina5,Tyron$,Tyron$,,SE
+gFameCheckerFlavorTextOriginObjectName_Blaine1,Blaine$,Blaine$,,SE
+gFameCheckerFlavorTextOriginObjectName_Blaine2,Derek$,Derek$,,SE
+gFameCheckerFlavorTextOriginObjectName_Blaine4,PHOTO$,FOTO$,,SE
+gFameCheckerFlavorTextOriginObjectName_Lorelei0,Lorelei$,Lorelei$,,SE
+gFameCheckerFlavorTextOriginObjectName_Lorelei2,OLD MAN$,ANCIANO$,,SE
+gFameCheckerFlavorTextOriginObjectName_Lorelei4,LITTLE GIRL$,NIÑA$,,SE
+gFameCheckerFlavorTextOriginObjectName_Bruno0,Bruno$,Bruno$,,SE
+gFameCheckerFlavorTextOriginObjectName_Bruno3,CRUSHER$,FORZUDO$,,SE
+gFameCheckerFlavorTextOriginObjectName_Lance0,Lance$,Lance$,,SE
+gFameCheckerFlavorTextOriginObjectName_Bill1,LITTLE BOY$,NIÑO$,,SE
+gFameCheckerFlavorTextOriginObjectName_Bill3,Celio$,Celio$,,SE
+gFameCheckerFlavorTextOriginObjectName_MrFuji1,Team Rocket$,Team Rocket$,,SE
+gFameCheckerFlavorTextOriginObjectName_MrFuji2,MAGAZINE$,REVISTA$,,SE
+gFameCheckerFlavorTextOriginObjectName_Giovanni0,Giovanni$,Giovanni$,,SE
+gFameCheckerFlavorTextOriginObjectName_Giovanni1,SCIENTIST$,CIENTÍFICO$,,SE
 gFameCheckerFlavorTextOriginObjectName_Giovanni5,Gideon$,Gil$,,PBH adapted
-PokemonJournal_Text_SpecialFeatureBrock,"POKéMON JOURNAL\pSpecial Feature: Pewter GYM\nLEADER Brock!\pBrock rarely laughs, but is said to\nbe unable to stop if he starts.$",,,
-PokemonJournal_Text_SpecialFeatureMisty,"POKéMON JOURNAL\pSpecial Feature: Cerulean GYM\nLEADER Misty!\pMisty is said to worship Lorelei,\nwho used to be in the Elite Four.$",,,
-PokemonJournal_Text_SpecialFeatureLtSurge,POKéMON JOURNAL\pSpecial Feature: Vermilion GYM\nLEADER Lt. Surge!\pLt. Surge is rumored to have been\na pilot while home in America.\pHe used the electricity generated\nby POKéMON to power his plane.$,,,
-PokemonJournal_Text_SpecialFeatureErika,"POKéMON JOURNAL\pSpecial Feature: Celadon GYM\nLEADER Erika!\pRumor has it that if you peek into\nCeladon GYM, you can often\lsee Erika snoozing.$",,,
-PokemonJournal_Text_SpecialFeatureKoga,POKéMON JOURNAL\pSpecial Feature: Fuchsia GYM\nLEADER Koga!\pKoga is said to have a thorough\nknowledge of medicine.\pHe even concocts medicine to nurse\nhis POKéMON to health.$,,,
-PokemonJournal_Text_SpecialFeatureSabrina,POKéMON JOURNAL\pSpecial Feature: Saffron GYM\nLEADER Sabrina!\pPeople say that Sabrina can\ncommunicate with her POKéMON\lduring battle without speaking.$,,,
-PokemonJournal_Text_SpecialFeatureBlaine,POKéMON JOURNAL\pSpecial Feature: Cinnabar GYM\nLEADER Blaine!\pBlaine is said to remove his dark\nshades only when he is thinking up\lnew quiz questions.$,,,
-PokemonJournal_Text_SpecialFeatureLorelei,"POKéMON JOURNAL\pSpecial Feature: Lorelei, formerly\nof the Elite Four!\pKnown for her logical, calculated,\nand cool battling style, Lorelei has\la surprising secret!$",,,
-PokemonJournal_Text_SpecialFeatureBruno,POKéMON JOURNAL\pSpecial Feature:\nElite Four's Bruno!\pBruno apparently joined the ELITE\nFour out of his burning ambition to\lbattle the best TRAINERS.$,,,
-PokemonJournal_Text_SpecialFeatureAgatha,"POKéMON JOURNAL\pSpecial Feature: Agatha, formerly\nof the Elite Four!\pIn her youth, Agatha and Prof. Oak\nwere rivals who vied for supremacy\las TRAINERS.$",,,
-PokemonJournal_Text_SpecialFeatureLance,POKéMON JOURNAL\pSpecial Feature: CHAMPION Lance!\pLance's grandfather is thought to\nbe the elder of a famous clan of\ldragon masters.$,,,
-PokemonJournal_Text_SpecialFeatureProfOak,"POKéMON JOURNAL\pSpecial Feature: Prof. Oak,\nthe POKéMON Researcher!\pProf. Oak reportedly lives with his\ngrandchildren Daisy and {RIVAL}.$",,,
-PokemonJournal_Text_SpecialFeatureDaisyOak,This is a POKéMON JOURNAL from\nyears ago…\pPOKéMON JOURNAL\nCONTEST Special!\pThe Spring POKéMON CONTEST's\nGrand Champion is Daisy Oak of\lPallet Town!$,,,
-PokemonJournal_Text_SpecialFeatureMrFuji,POKéMON JOURNAL\pSpecial Feature:\nMr. Fuji of POKéMON HOUSE!\pEditor: The shy Mr. Fuji turned\ndown our interview requests.\pHe is a kindly man who is adored\nand respected in Lavender Town.$,,,
+PokemonJournal_Text_SpecialFeatureBrock,"POKéMON JOURNAL\pSpecial Feature: Pewter GYM\nLEADER Brock!\pBrock rarely laughs, but is said to\nbe unable to stop if he starts.$","DIARIO POKéMON\pEspecial: ¡El LÍDER del GIMNASIO\nde Plateada, Brock!\pBrock casi nunca se ríe, pero dicen\nque, si empieza, no puede parar.$",,SE
+PokemonJournal_Text_SpecialFeatureMisty,"POKéMON JOURNAL\pSpecial Feature: Cerulean GYM\nLEADER Misty!\pMisty is said to worship Lorelei,\nwho used to be in the Elite Four.$","DIARIO POKéMON\pEspecial: ¡La LÍDER del GIMNASIO\nde Celeste, Misty!\pDicen que Misty idolatra a Lorelei,\nque formó parte del Alto Mando.$",,SE
+PokemonJournal_Text_SpecialFeatureLtSurge,POKéMON JOURNAL\pSpecial Feature: Vermilion GYM\nLEADER Lt. Surge!\pLt. Surge is rumored to have been\na pilot while home in America.\pHe used the electricity generated\nby POKéMON to power his plane.$,"DIARIO POKéMON\pEspecial: ¡El LÍDER del GIMNASIO\nde Carmín, el Teniente Surge!\pSe rumorea que el Teniente Surge fue\npiloto cuando vivía en América.\pUsaba la electricidad generada por\nPokémon para propulsar su avión.$",,SE
+PokemonJournal_Text_SpecialFeatureErika,"POKéMON JOURNAL\pSpecial Feature: Celadon GYM\nLEADER Erika!\pRumor has it that if you peek into\nCeladon GYM, you can often\lsee Erika snoozing.$","DIARIO POKéMON\pEspecial: ¡La LÍDER del GIMNASIO\nde Azulona, Erika!\pSe rumorea que si echas un vistazo\nal GIMNASIO de Azulona, a menudo\lverás a Erika echando una siesta.$",,SE
+PokemonJournal_Text_SpecialFeatureKoga,POKéMON JOURNAL\pSpecial Feature: Fuchsia GYM\nLEADER Koga!\pKoga is said to have a thorough\nknowledge of medicine.\pHe even concocts medicine to nurse\nhis POKéMON to health.$,"DIARIO POKéMON\pEspecial: ¡El LÍDER del GIMNASIO\nde Fucsia, Koga!\pDicen que Koga sabe muchísimo\nde medicina.\pIncluso prepara remedios para\ncurar a sus Pokémon.$",,SE
+PokemonJournal_Text_SpecialFeatureSabrina,POKéMON JOURNAL\pSpecial Feature: Saffron GYM\nLEADER Sabrina!\pPeople say that Sabrina can\ncommunicate with her POKéMON\lduring battle without speaking.$,"DIARIO POKéMON\pEspecial: ¡La LÍDER del GIMNASIO\nde Azafrán, Sabrina!\pDicen que Sabrina puede comunicarse\ncon sus Pokémon durante el combate\lsin hablar.$",,SE
+PokemonJournal_Text_SpecialFeatureBlaine,POKéMON JOURNAL\pSpecial Feature: Cinnabar GYM\nLEADER Blaine!\pBlaine is said to remove his dark\nshades only when he is thinking up\lnew quiz questions.$,"DIARIO POKéMON\pEspecial: ¡El LÍDER del GIMNASIO\nde Canela, Blaine!\pDicen que Blaine solo se quita las\ngafas oscuras cuando inventa\lnuevas preguntas de acertijos.$",,SE
+PokemonJournal_Text_SpecialFeatureLorelei,"POKéMON JOURNAL\pSpecial Feature: Lorelei, formerly\nof the Elite Four!\pKnown for her logical, calculated,\nand cool battling style, Lorelei has\la surprising secret!$","DIARIO POKéMON\pEspecial: ¡Lorelei, antes\nmiembro del Alto Mando!\pConocida por su estilo de combate\nlógico, calculador y frío, ¡Lorelei\lguarda un secreto sorprendente!$",,SE
+PokemonJournal_Text_SpecialFeatureBruno,POKéMON JOURNAL\pSpecial Feature:\nElite Four's Bruno!\pBruno apparently joined the ELITE\nFour out of his burning ambition to\lbattle the best TRAINERS.$,"DIARIO POKéMON\pEspecial: ¡Bruno, del Alto Mando!\pAl parecer, Bruno entró en el ALTO Mando\npor su ardiente ambición de luchar\lcontra los mejores ENTRENADORES.$",,SE
+PokemonJournal_Text_SpecialFeatureAgatha,"POKéMON JOURNAL\pSpecial Feature: Agatha, formerly\nof the Elite Four!\pIn her youth, Agatha and Prof. Oak\nwere rivals who vied for supremacy\las TRAINERS.$","DIARIO POKéMON\pEspecial: ¡Agatha, antes\nmiembro del Alto Mando!\pEn su juventud, Agatha y el Prof. Oak\nfueron rivales que se disputaban\lla supremacía como ENTRENADORES.$",,SE
+PokemonJournal_Text_SpecialFeatureLance,POKéMON JOURNAL\pSpecial Feature: CHAMPION Lance!\pLance's grandfather is thought to\nbe the elder of a famous clan of\ldragon masters.$,DIARIO POKéMON\pEspecial: ¡El CAMPEÓN Lance!\pSe cree que el abuelo de Lance es\nel patriarca de un famoso clan de\lmaestros dragón.$,,SE
+PokemonJournal_Text_SpecialFeatureProfOak,"POKéMON JOURNAL\pSpecial Feature: Prof. Oak,\nthe POKéMON Researcher!\pProf. Oak reportedly lives with his\ngrandchildren Daisy and {RIVAL}.$","DIARIO POKéMON\pEspecial: ¡El Prof. Oak,\ninvestigador Pokémon!\pAl parecer, el Prof. Oak vive con\nsus nietos, Dalia y {RIVAL}.$",,SE
+PokemonJournal_Text_SpecialFeatureDaisyOak,This is a POKéMON JOURNAL from\nyears ago…\pPOKéMON JOURNAL\nCONTEST Special!\pThe Spring POKéMON CONTEST's\nGrand Champion is Daisy Oak of\lPallet Town!$,"Es un DIARIO POKéMON de hace\naños…\pDIARIO POKéMON\n¡Especial CONCURSO!\p¡La Gran Campeona del CONCURSO\nPokémon de primavera es Dalia Oak,\lde Pueblo Paleta!$",,SE
+PokemonJournal_Text_SpecialFeatureMrFuji,POKéMON JOURNAL\pSpecial Feature:\nMr. Fuji of POKéMON HOUSE!\pEditor: The shy Mr. Fuji turned\ndown our interview requests.\pHe is a kindly man who is adored\nand respected in Lavender Town.$,"DIARIO POKéMON\pEspecial:\n¡El Sr. Fuji, de la CASA POKéMON!\pRedacción: El tímido Sr. Fuji rechazó\nnuestras peticiones de entrevista.\pEs un hombre bondadoso, querido\ny respetado en Pueblo Lavanda.$",,SE

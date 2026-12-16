@@ -5,4 +5,4 @@ gText_AccessedSomeonesPC,Accessed SOMEONE'S PC.$,Accedió al PC de alguien.$,,PB
 gText_StorageSystemOpened,Pokémon Storage System opened.$,Acceso al Sistema de Almacenamiento\nde Pokémon concedido.$,,PBH adapted
 gText_AccessedPlayersPC,Accessed {PLAYER}'s PC.$,Accedió al PC de {PLAYER}.$,,PBH
 gText_AccessedLanettesPC,Accessed Lanette's PC.$,Accedió al PC de Aredia.$,,PBH adapted
-gText_AccessedBillsPC,Accessed Bill's PC.$,,,
+gText_AccessedBillsPC,Accessed Bill's PC.$,Has accedido al PC de Bill.$,,SE

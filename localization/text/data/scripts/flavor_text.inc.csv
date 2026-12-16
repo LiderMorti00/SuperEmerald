@@ -1,30 +1,30 @@
 key,en,es,status,notes
-Text_Bookshelf,It's crammed full of POKéMON\nbooks.$,,,
-Text_ATownMap,A TOWN MAP.$,,,
-Text_PokeMartShelf,Wow!\nTons of POKéMON stuff!$,,,
-Text_DishesPlatesNeatlyLinedUp,Dishes and plates are neatly\nlined up.$,,,
-Text_Kitchen,It smells delicious!\nSomebody's been cooking here.$,,,
-Text_Dresser,It's a nicely made dresser.\nIt will hold a lot of stuff.$,,,
-Text_Snacks,There's a pile of snacks here.$,,,
-Text_PokemartSign,All your item needs fulfilled!\nPOKéMON MART$,,,
-Text_PokecenterSign,Heal Your POKéMON!\nPOKéMON CENTER$,,,
-Text_Indigo_UltimateGoal,Indigo Plateau\pThe ultimate goal of TRAINERS!\nPokémon League HQ$,,,
-Text_Indigo_HighestAuthority,Indigo Plateau\pThe highest POKéMON authority!\nPokémon League HQ$,,,
-Text_Food,It should be packed with all kinds\nof delicious things to eat.$,,,
-Text_Blueprints,It's a blueprint of some sort.\nIt's filled with diagrams and text.$,,,
-Text_Painting,It's a pretty picture of a POKéMON.\nIt looks like it's feeling good.$,,,
-Text_PowerPlantMachine,What could this machine be?\nBetter not mess around with it!$,,,
-Text_Telephone,It's a telephone.\nBetter not use it.$,,,
-Text_Computer,It's all complicated words and\nnumbers that make no sense…$,,,
-Text_AdvertisingPoster,It's an advertising poster about\nall kinds of products.$,,,
-Text_TastyFood,"Oh, that smells tasty!\nIt might get the stomach growling!$",,,
-Text_TrashBin,Inside this…\n……\pThere's nothing here!$,,,
-Text_Cup,It's a cup with a POKéMON mark\non it.$,,,
-Text_PolishedWindow,The window is very well polished.$,,,
-Text_BeautifulSkyWindow,Outside the window…\pThe sky looks fantastically\nbeautiful.$,,,
-Text_BlinkingLights,Lights in different colors are\nflashing on and off.$,,,
-Text_NeatlyLinedUpTools,All sorts of tools are lined up\nneatly.$,,,
-Text_ImpressiveMachine,It's a machine of some sort.\nIt sure is impressive.$,,,
-Text_VideoGame,It's the latest video game!\nIt sure looks fun!$,,,
-Text_Burglary,There are obvious signs of burglary\nhere…$,,,
-Text_PlayerFacingTVScreen,There's a POKéMON on TV!\nIt looks like it's having fun.$,,,
+Text_Bookshelf,It's crammed full of POKéMON\nbooks.$,Está repleto de libros sobre\nPokémon.$,,SE
+Text_ATownMap,A TOWN MAP.$,Un MAPA de la ciudad.$,,SE
+Text_PokeMartShelf,Wow!\nTons of POKéMON stuff!$,¡Hala!\n¡Toneladas de cosas de Pokémon!$,,SE
+Text_DishesPlatesNeatlyLinedUp,Dishes and plates are neatly\nlined up.$,Los platos están bien colocados\nen fila.$,,SE
+Text_Kitchen,It smells delicious!\nSomebody's been cooking here.$,¡Qué bien huele!\nAlguien ha estado cocinando aquí.$,,SE
+Text_Dresser,It's a nicely made dresser.\nIt will hold a lot of stuff.$,Es una cómoda muy bien hecha.\nCabe un montón de cosas.$,,SE
+Text_Snacks,There's a pile of snacks here.$,Aquí hay un montón de aperitivos.$,,SE
+Text_PokemartSign,All your item needs fulfilled!\nPOKéMON MART$,¡Todo lo que necesitas en objetos!\nTIENDA POKéMON$,,SE
+Text_PokecenterSign,Heal Your POKéMON!\nPOKéMON CENTER$,¡Cura a tus Pokémon!\nCENTRO POKéMON$,,SE
+Text_Indigo_UltimateGoal,Indigo Plateau\pThe ultimate goal of TRAINERS!\nPokémon League HQ$,Meseta Añil\p¡La meta final de los ENTRENADORES!\nSede de la Liga Pokémon$,,SE
+Text_Indigo_HighestAuthority,Indigo Plateau\pThe highest POKéMON authority!\nPokémon League HQ$,Meseta Añil\p¡La máxima autoridad Pokémon!\nSede de la Liga Pokémon$,,SE
+Text_Food,It should be packed with all kinds\nof delicious things to eat.$,Seguro que está llena de todo tipo\nde cosas ricas para comer.$,,SE
+Text_Blueprints,It's a blueprint of some sort.\nIt's filled with diagrams and text.$,Es una especie de plano.\nEstá lleno de diagramas y texto.$,,SE
+Text_Painting,It's a pretty picture of a POKéMON.\nIt looks like it's feeling good.$,Es un bonito cuadro de un Pokémon.\nParece que se encuentra a gusto.$,,SE
+Text_PowerPlantMachine,What could this machine be?\nBetter not mess around with it!$,¿Qué será esta máquina?\n¡Mejor no tocarla!$,,SE
+Text_Telephone,It's a telephone.\nBetter not use it.$,Es un teléfono.\nMejor no usarlo.$,,SE
+Text_Computer,It's all complicated words and\nnumbers that make no sense…$,Son todo palabras complicadas y\nnúmeros que no tienen sentido…$,,SE
+Text_AdvertisingPoster,It's an advertising poster about\nall kinds of products.$,Es un cartel publicitario de todo\ntipo de productos.$,,SE
+Text_TastyFood,"Oh, that smells tasty!\nIt might get the stomach growling!$","¡Oh, qué bien huele!\n¡Te puede rugir la tripa!$",,SE
+Text_TrashBin,Inside this…\n……\pThere's nothing here!$,Aquí dentro…\n……\p¡No hay nada!$,,SE
+Text_Cup,It's a cup with a POKéMON mark\non it.$,Es una taza con el logotipo\nde Pokémon.$,,SE
+Text_PolishedWindow,The window is very well polished.$,La ventana está muy limpia.$,,SE
+Text_BeautifulSkyWindow,Outside the window…\pThe sky looks fantastically\nbeautiful.$,Por la ventana…\pEl cielo se ve fantásticamente\nbonito.$,,SE
+Text_BlinkingLights,Lights in different colors are\nflashing on and off.$,Unas luces de distintos colores\nse encienden y se apagan.$,,SE
+Text_NeatlyLinedUpTools,All sorts of tools are lined up\nneatly.$,Hay todo tipo de herramientas\nbien ordenadas.$,,SE
+Text_ImpressiveMachine,It's a machine of some sort.\nIt sure is impressive.$,Es una especie de máquina.\nImpresiona mucho.$,,SE
+Text_VideoGame,It's the latest video game!\nIt sure looks fun!$,¡Es el último videojuego!\n¡Parece muy divertido!$,,SE
+Text_Burglary,There are obvious signs of burglary\nhere…$,Aquí hay señales claras de\nun robo…$,,SE
+Text_PlayerFacingTVScreen,There's a POKéMON on TV!\nIt looks like it's having fun.$,¡Sale un Pokémon en la tele!\nParece que se lo está pasando bien.$,,SE

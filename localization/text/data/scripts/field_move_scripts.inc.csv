@@ -17,6 +17,6 @@ Text_MonUsedDive,{STR_VAR_1} used DIVE.$,{STR_VAR_1} usó Buceo.$,,PBH adapted
 Text_CantSurface,Light is filtering down from above.\nA Pokémon may be able to surface.$,La luz se filtra desde la superficie.\nUn Pokémon puede emerger aquí.$,,PBH adapted
 Text_WantToSurface,Light is filtering down from above.\nWould you like to use DIVE?$,La luz se filtra desde la superficie.\n¿Usas Buceo?$,,PBH adapted
 Text_FailSweetScent,Looks like there's nothing here…$,Parece que aquí no hay nada…$,,PBH
-Text_WantToRockClimb,The cliff is steep.\nWould you like to use Rock Climb?$,,,
-Text_MonUsedRockClimb,{STR_VAR_1} used Rock Climb!$,,,
-Text_CantRockClimb,The cliff is steep.\nA Pokémon may be able to climb it.$,,,
+Text_WantToRockClimb,The cliff is steep.\nWould you like to use Rock Climb?$,El acantilado es empinado.\n¿Quieres usar Treparrocas?$,,SE
+Text_MonUsedRockClimb,{STR_VAR_1} used Rock Climb!$,¡{STR_VAR_1} usó Treparrocas!$,,SE
+Text_CantRockClimb,The cliff is steep.\nA Pokémon may be able to climb it.$,El acantilado es empinado.\nPuede que un Pokémon logre escalarlo.$,,SE

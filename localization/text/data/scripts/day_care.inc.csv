@@ -7,7 +7,7 @@ Route117_Text_YouHaveNoRoomForIt,You have no room for it…\nCome back when you'
 Route117_Text_ReceivedEgg,{PLAYER} received the egg from\nthe DAY-CARE MAN.$,{PLAYER} recibió el Huevo del\nEncargado de la Guardería.$,,PBH adapted
 Route117_Text_TakeGoodCareOfIt,Take good care of it.$,Cuídalo bien.$,,PBH
 Route117_Text_FriendlyWithOtherTrainersMon,"By the way, about your {STR_VAR_1},\nit seemed to be friendly with\l{STR_VAR_2}'s {STR_VAR_3}.\pI may even have seen it receiving\na piece of MAIL.$","Por cierto, con respecto a tu\n{STR_VAR_1}, parece que se ha hecho\lamigo del {STR_VAR_3} de {STR_VAR_2}.\pEs incluso posible que haya\nrecibido una Carta.$",,PBH adapted
-Route117_Text_SeeWifeIfYouWantToPickUpMon,"If you want to pick up your Pokémon,\nhave a word with my wife.$",,,
+Route117_Text_SeeWifeIfYouWantToPickUpMon,"If you want to pick up your Pokémon,\nhave a word with my wife.$","Si quieres recoger tus Pokémon,\nhabla con mi mujer.$",,SE
 Route117_Text_YourMonsAreDoingFine,"Ah, it's you! Your {STR_VAR_1} and\n{STR_VAR_2} are doing fine.$","¡Ah, eres tú! Tu {STR_VAR_1} y el\n{STR_VAR_2} están muy bien.$",,PBH
 Route117_Text_IWillKeepDoYouWantIt,"I really will keep it.\nYou do want this, yes?$",Yo me lo quedaría.\nPero imagino que lo quieres.$,,PBH
 Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon,I'm the DAY-CARE LADY.\pWe can raise Pokémon for you.\pWould you like us to raise one?$,Soy la Encargada de la Guardería.\pPodemos ocuparnos de tus Pokémon.\p¿Quieres que cuidemos de alguno?$,,PBH adapted
@@ -22,7 +22,7 @@ Route117_PokemonDayCare_Text_ComeAgain,Fine.\nCome again.$,Muy bien.\nVuelve cua
 Route117_PokemonDayCare_Text_GoodToSeeYou,"Ah, it's you! Good to see you.\nYour Pokémon can only be doing good!$","¡Ah, eres tú! Me alegro de verte.\nY tú te alegrarás de saber esto…$",,PBH adapted
 Route117_PokemonDayCare_Text_YourMonHasGrownXLevels,"By level, your {STR_VAR_1} has\ngrown by {STR_VAR_2}.$",Tu {STR_VAR_1} ha crecido\nestos niveles: ¡{STR_VAR_2}!$,,PBH
 Route117_PokemonDayCare_Text_YourTeamIsFull,"Your Pokémon team is full.\nMake room, then come see me.$",Tu equipo Pokémon está lleno.\nHaz un hueco y vuelve a verme.$,,PBH adapted
-Route117_PokemonDayCare_Text_TakeBackWhichMon,Which Pokémon will you take back?$,,,
+Route117_PokemonDayCare_Text_TakeBackWhichMon,Which Pokémon will you take back?$,¿Qué Pokémon quieres recoger?$,,SE
 Route117_PokemonDayCare_Text_ItWillCostX,"If you want your {STR_VAR_1} back,\nit will cost ¥{STR_VAR_2}.$","Si quieres llevarte a tu {STR_VAR_1},\ntendrás que pagar {STR_VAR_2}¥.$",,PBH
 Route117_PokemonDayCare_Text_HeresYourMon,Perfect!\nHere's your Pokémon.$,¡Perfecto!\nAquí tienes a tu Pokémon.$,,PBH adapted
 Route117_PokemonDayCare_Text_TookBackMon,{PLAYER} took back {STR_VAR_1} from\nthe DAY-CARE LADY.$,{PLAYER} recogió a {STR_VAR_1} de\nla Guardería Pokémon.$,,PBH adapted

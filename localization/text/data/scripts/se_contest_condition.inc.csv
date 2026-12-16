@@ -1,5 +1,5 @@
 key,en,es,status,notes
-SE_Text_ContestConditionOffer,Has your Pokémon had its fill of\nPokéblocks? I can give it a fresh\lstart. Shall I help?$,,,
-SE_Text_ContestConditionConfirm,Reset {STR_VAR_1}'s five Contest\nstats and Sheen to zero?\pIts Ribbons will be kept.$,,,
-SE_Text_ContestConditionDone,{STR_VAR_1} can start over with\na fresh batch of Pokéblocks.$,,,
-SE_Text_ContestConditionEgg,Come back when that Egg hatches.$,,,
+SE_Text_ContestConditionOffer,Has your Pokémon had its fill of\nPokéblocks? I can give it a fresh\lstart. Shall I help?$,¿Tu Pokémon se ha hartado de\nPokécubos? Puedo hacer que empiece\lde cero. ¿Te ayudo?$,,SE
+SE_Text_ContestConditionConfirm,Reset {STR_VAR_1}'s five Contest\nstats and Sheen to zero?\pIts Ribbons will be kept.$,¿Pongo a cero las cinco condiciones\nde concurso y el Brillo de {STR_VAR_1}?\pConservará sus cintas.$,,SE
+SE_Text_ContestConditionDone,{STR_VAR_1} can start over with\na fresh batch of Pokéblocks.$,{STR_VAR_1} puede empezar de nuevo\ncon una tanda nueva de Pokécubos.$,,SE
+SE_Text_ContestConditionEgg,Come back when that Egg hatches.$,Vuelve cuando ese Huevo eclosione.$,,SE

@@ -22,7 +22,7 @@ LilycoveCity_PokemonCenter_1F_Text_YoureGoingToQuit,Awww!\nYou're going to quit?
 LilycoveCity_PokemonCenter_1F_Text_TakeTheQuizAnotherTime,Please take the quiz challenge\nanother time!$,"Bueno, ¡pero vuelve otra vez\ncuando te sientas capaz!$",,PBH
 LilycoveCity_PokemonCenter_1F_Text_YouGotItRight,You're amazing! You've got it right!\nYou're one sharp customer!$,¡Impresionante! ¡Has acertado!\n¡Da gusto con gente como tú!$,,PBH
 LilycoveCity_PokemonCenter_1F_Text_YouGotItRightYouveWonPersonsPrize,Congratulations!\nYou've got the quiz right!\pYou've won a prize provided by\n{STR_VAR_1}!$,¡Enhorabuena!\n¡Has acertado la pregunta!\p¡Te has ganado el premio\nofrecido por {STR_VAR_1}!$,,PBH
-LilycoveCity_PokemonCenter_1F_Text_XReceivedOneY,{STR_VAR_1} received\none {STR_VAR_2}!$,,,
+LilycoveCity_PokemonCenter_1F_Text_XReceivedOneY,{STR_VAR_1} received\none {STR_VAR_2}!$,¡{STR_VAR_1} recibió\n{STR_VAR_2}!$,,SE
 LilycoveCity_PokemonCenter_1F_Text_YourBagIsFilledUp,Oh? Your Bag is filled up!\nCome see me when you have room.$,¡Vaya! ¡Tienes la Mochila llena!\nVuelve cuando tengas sitio.$,,PBH adapted
 LilycoveCity_PokemonCenter_1F_Text_WrongTheCorrectAnswerIs,Hmm… Wrong!\nThe correct answer is “{STR_VAR_3}”!$,Mmm… ¡Mal!\p¡La respuesta correcta es:\n“{STR_VAR_3}”!$,,PBH
 LilycoveCity_PokemonCenter_1F_Text_IGetToKeepPrize,Too bad!\pI get to keep the quiz prize\n{STR_VAR_1} now!$,"¡Lo siento mucho!\p¡Vaya, tendré que quedarme yo\ncon el regalo {STR_VAR_1}!$",,PBH
@@ -32,7 +32,7 @@ LilycoveCity_PokemonCenter_1F_Text_PickYourPrize,"Okay, the first thing you have
 LilycoveCity_PokemonCenter_1F_Text_QuitChoosingPrize,"If you don't choose a prize,\nyour quiz can't be made.\pAre you going to quit making\nyour quiz?$","Si no eliges premio,\nno hay concurso.\p¿Prefieres no hacer el concurso?$",,PBH
 LilycoveCity_PokemonCenter_1F_Text_WriteYourQuiz,"Oh, how nice!\nThat's a wonderful prize!\pNext, you need to write your quiz\nquestion and its answer.$","¡Eh, buena idea!\n¡Es un premio muy bueno!\pAhora, tienes que escribir la pregunta\ncon la respuesta correcta.$",,PBH
 LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizQuestion,Are you going to quit writing\nyour quiz question?$,¿Prefieres no hacer el concurso?$,,PBH
-LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer,Are you going to quit choosing\nyour quiz answer?$,,,
+LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer,Are you going to quit choosing\nyour quiz answer?$,¿Dejas de elegir la respuesta\ndel acertijo?$,,SE
 LilycoveCity_PokemonCenter_1F_Text_IllLookForAChallenger,Thank you!\nYou've put together a nice quiz.\pI'll go look for someone who'll take\nyour quiz challenge right away.$,"¡Gracias!\nSerá un concurso breve, pero bonito.\pVoy a buscar ahora mismo a alguien\nque quiera participar en tu concurso.$",,PBH
 LilycoveCity_PokemonCenter_1F_Text_ImTheContestLady,I'm the contest LADY!\nI sure do love contests!$,¡Soy la Srta. Concurso!\n¡Me encantan los Concursos!$,,PBH adapted
 LilycoveCity_PokemonCenter_1F_Text_ThankForPokeblock,Thanks for your {POKEBLOCK} before!$,¡Gracias por el {POKEBLOCK} de antes!$,,PBH

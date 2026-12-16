@@ -1,16 +1,16 @@
 key,en,es,status,notes
-BugContest_Text_Judging0,The contest has now concluded.\nPlease pick the Pokémon you would\llike to keep and have judged.$,,,
-BugContest_Text_Judging1,We will now judge the Pokémon\nyou've caught.\p……………….\n……………….\pWe have chosen the winners! Are\nready for this?$,,,
-BugContest_Text_WrongChoiceMon,Please pick the Pokémon you would\nlike to keep and have judged.$,,,
-BugContest_Text_DidntCatch,Oh no! You didn't catch a Pokémon.\nYou've forfeited the competition.\pYour party will now be returned.$,,,
-BugContest_Text_TimesUp,Ding-dong! Time's up!$,,,
-BugContest_Text_WhiteOut,{PLAYER} is out of useable Pokémon.\n{PLAYER} forfeited the contest.$,,,
-BugContest_Text_First1,"Placing third is the COOLTRAINER\nBelinda, who caught a wriggling\lButterfree!$",,,
-BugContest_Text_First2,"Placing second is the BUGCATCHER\nShaun, who caught a writhing\lPinsir!$",,,
-BugContest_Text_First3,"This Bug-Catching Contest Winner\nis…\p{PLAYER}, who caught a whopping\n{STR_VAR_1}!$",,,
-BugContest_Text_Second2,"Placing second is {PLAYER}, who\ncaught a writhing {STR_VAR_1}!$",,,
-BugContest_Text_Second3,"This Bug-Catching Contest Winner\nis…\pBUGCATCHER Shaun, who caught a\nwhopping Pinsir!$",,,
-BugContest_Text_Third1,"Placing third is {PLAYER}, who\ncaught a wriggling {STR_VAR_1}!$",,,
-BugContest_Text_Third2,"Placing second is the COOLTRAINER\nBelinda, who caught a writhing\lButterfree!$",,,
-BugContest_Text_TakePartInFuture,Thank you for participating!\nWe hope you'll take part in the\lfuture.$,,,
-BugContest_Text_TransferAndReturn,Your chosen BUG Pokémon will now\nbe sent to the PC and your party\lwill be returned to you.$,,,
+BugContest_Text_Judging0,The contest has now concluded.\nPlease pick the Pokémon you would\llike to keep and have judged.$,El concurso ha terminado.\nElige el Pokémon que quieres\lquedarte y presentar al jurado.$,,SE
+BugContest_Text_Judging1,We will now judge the Pokémon\nyou've caught.\p……………….\n……………….\pWe have chosen the winners! Are\nready for this?$,Ahora evaluaremos los Pokémon\nque habéis capturado.\p……………….\n……………….\p¡Ya tenemos a los ganadores!\n¿Todo listo?$,,SE
+BugContest_Text_WrongChoiceMon,Please pick the Pokémon you would\nlike to keep and have judged.$,Elige el Pokémon que quieres\nquedarte y presentar al jurado.$,,SE
+BugContest_Text_DidntCatch,Oh no! You didn't catch a Pokémon.\nYou've forfeited the competition.\pYour party will now be returned.$,"¡Oh, no! No has capturado ningún\nPokémon. Quedas fuera del concurso.\pAhora te devolveremos tu equipo.$",,SE
+BugContest_Text_TimesUp,Ding-dong! Time's up!$,"¡Din, don! ¡Se acabó el tiempo!$",,SE
+BugContest_Text_WhiteOut,{PLAYER} is out of useable Pokémon.\n{PLAYER} forfeited the contest.$,{PLAYER} no tiene Pokémon en\ncondiciones. {PLAYER} abandona\lel concurso.$,,SE
+BugContest_Text_First1,"Placing third is the COOLTRAINER\nBelinda, who caught a wriggling\lButterfree!$","En tercer lugar queda la ENTRENADORA\nGUAY Belinda, que capturó un\lButterfree muy movido.$",,SE
+BugContest_Text_First2,"Placing second is the BUGCATCHER\nShaun, who caught a writhing\lPinsir!$","En segundo lugar queda el CAZABICHOS\nShaun, que capturó un Pinsir\lmuy inquieto.$",,SE
+BugContest_Text_First3,"This Bug-Catching Contest Winner\nis…\p{PLAYER}, who caught a whopping\n{STR_VAR_1}!$","El ganador del Concurso de Captura\nde Bichos es…\p¡{PLAYER}, que capturó un\nimpresionante {STR_VAR_1}!$",,SE
+BugContest_Text_Second2,"Placing second is {PLAYER}, who\ncaught a writhing {STR_VAR_1}!$","En segundo lugar queda {PLAYER}, ¡que\ncapturó un {STR_VAR_1} muy inquieto!$",,SE
+BugContest_Text_Second3,"This Bug-Catching Contest Winner\nis…\pBUGCATCHER Shaun, who caught a\nwhopping Pinsir!$","El ganador del Concurso de Captura\nde Bichos es…\p¡El CAZABICHOS Shaun, que capturó\nun impresionante Pinsir!$",,SE
+BugContest_Text_Third1,"Placing third is {PLAYER}, who\ncaught a wriggling {STR_VAR_1}!$","En tercer lugar queda {PLAYER},\n¡que capturó un {STR_VAR_1} muy movido!$",,SE
+BugContest_Text_Third2,"Placing second is the COOLTRAINER\nBelinda, who caught a writhing\lButterfree!$","En segundo lugar queda la ENTRENADORA\nGUAY Belinda, que capturó un\lButterfree muy inquieto.$",,SE
+BugContest_Text_TakePartInFuture,Thank you for participating!\nWe hope you'll take part in the\lfuture.$,¡Gracias por participar!\nEsperamos que vuelvas a hacerlo\len el futuro.$,,SE
+BugContest_Text_TransferAndReturn,Your chosen BUG Pokémon will now\nbe sent to the PC and your party\lwill be returned to you.$,El Pokémon BICHO que has elegido\nirá al PC y te devolveremos\ltu equipo.$,,SE

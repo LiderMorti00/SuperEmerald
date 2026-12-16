@@ -24,27 +24,27 @@ gBirchDexRatingText_LessThan190,"With a Pokédex this complete,\nyou're a real p
 gBirchDexRatingText_LessThan200,You're very close to completing\nthis Pokédex.\lI can feel it in my bones!$,Estás a punto de acabar la\nPokédex.\lLa cosa se pone emocionante.$,,PBH adapted
 gBirchDexRatingText_DexCompleted,Congratulations!\nYour Pokédex is complete!$,¡Felicidades!\n¡Tu Pokédex está completa!$,,PBH adapted
 gBirchDexRatingText_OnANationwideBasis,"Hmhm…\nOn a nationwide basis…\pYou've seen {STR_VAR_1} Pokémon,\nand you've caught {STR_VAR_2} Pokémon…$",Mmmm…\nA escala nacional…\phas visto {STR_VAR_1} Pokémon y\nhas atrapado {STR_VAR_2} Pokémon.$,,PBH adapted
-PokedexRating_Text_HowIsPokedexComingAlong,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good to see you!\nHow is your Pokédex coming along?\pHere, let me take a look.$",,,
-PokedexRating_Text_SeenXOwnedY,The amount of progress you've made\non your Pokédex is:\p{STR_VAR_1} Pokémon seen and\n{STR_VAR_2} Pokémon owned.\p{FONT_NORMAL}Prof. Oak's rating:$,,,
-PokedexRating_Text_LessThan10,You still have lots to do.\pGo into every patch of grass you\nsee and look for Pokémon!$,,,
-PokedexRating_Text_LessThan20,It looks as if you're getting on\nthe right track!\pI've given one of my AIDES a FLASH\nHM. Make sure you go get it!$,,,
-PokedexRating_Text_LessThan30,Your Pokédex could use a bit more\nvolume still!\pTry to catch other species of\nPokémon!$,,,
-PokedexRating_Text_LessThan40,"Good, it's apparent that you're\ntrying hard!\pI've given one of my AIDES an\nITEMFINDER. Be sure to collect it!$",,,
-PokedexRating_Text_LessThan50,Your Pokédex is coming along quite\nwell!\pI've given one of my AIDES an\nAMULET COIN. Be sure to get it!$,,,
-PokedexRating_Text_LessThan60,"Ah, you've finally topped 50\nspecies!\pI've given one of my AIDES an EXP.\nSHARE. Be sure to go get it!$",,,
-PokedexRating_Text_LessThan70,Hoho! This is turning into quite the\nrespectable Pokédex!$,,,
-PokedexRating_Text_LessThan80,Very good!\pI think you'll collect even more\nPokémon by going fishing!$,,,
-PokedexRating_Text_LessThan90,"Wonderful! Let me guess… You\nlike to collect things, don't you?$",,,
-PokedexRating_Text_LessThan100,I'm impressed!\nIt must have been difficult to do!$,,,
-PokedexRating_Text_LessThan110,You've finally hit 100 species!\nI can't believe how good you are!$,,,
-PokedexRating_Text_LessThan120,You even have the evolved forms\nof Pokémon! Super!$,,,
-PokedexRating_Text_LessThan130,Excellent! Trade with friends to\nget some more!$,,,
-PokedexRating_Text_LessThan140,Outstanding!\nYou've become a real pro at this!$,,,
-PokedexRating_Text_LessThan150,I have nothing left to say!\nYou're the Pokémon professor now!$,,,
-PokedexRating_Text_Complete,Your Pokédex is entirely complete!\nCongratulations!!$,,,
-PokedexRating_Text_NationalDexSeenXOwnedY,And your NATIONAL Pokédex is:\p{STR_VAR_1} Pokémon seen and\n{STR_VAR_2} Pokémon owned.$,,,
-PokedexRating_Text_LookForwardToFilledNationalDex,I'll be looking forward to seeing\nyou fill the NATIONAL Pokédex!$,,,
-PokedexRating_Text_YouveCompletedDex,"Finally…\pYou've finally completed the\nPokédex!\pIt's magnificent!\nTruly, this is a fantastic feat!$",,,
-PokedexRating_Text_Wroooaaarrr,Wroooooooaaaaaarrrr!$,,,
-PokedexRating_Text_ThankYouMadeDreamReality,"Thank you, {PLAYER}!\nSincerely, thank you!\lYou've made my dream a reality!$",,,
-PokedexRating_Text_LoveSeeingYourPokedex,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, welcome!\pTell me, how is your Pokédex\ncoming along?\pWahaha!\pActually, I know how it is, but I\nlove seeing it anyway!\pLet's see…$",,,
+PokedexRating_Text_HowIsPokedexComingAlong,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good to see you!\nHow is your Pokédex coming along?\pHere, let me take a look.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Qué alegría verte!\n¿Qué tal va tu Pokédex?\pA ver, déjame echar un vistazo.$",,SE
+PokedexRating_Text_SeenXOwnedY,The amount of progress you've made\non your Pokédex is:\p{STR_VAR_1} Pokémon seen and\n{STR_VAR_2} Pokémon owned.\p{FONT_NORMAL}Prof. Oak's rating:$,Tu progreso con la Pokédex\nes el siguiente:\p{STR_VAR_1} Pokémon vistos y\n{STR_VAR_2} Pokémon capturados.\p{FONT_NORMAL}Valoración del Prof. Oak:$,,SE
+PokedexRating_Text_LessThan10,You still have lots to do.\pGo into every patch of grass you\nsee and look for Pokémon!$,Aún te queda mucho por hacer.\p¡Métete en cada zona de hierba\nque veas y busca Pokémon!$,,SE
+PokedexRating_Text_LessThan20,It looks as if you're getting on\nthe right track!\pI've given one of my AIDES a FLASH\nHM. Make sure you go get it!$,¡Parece que vas por buen camino!\pLe he dado a uno de mis AYUDANTES\nla MO de DESTELLO. ¡Ve a por ella!$,,SE
+PokedexRating_Text_LessThan30,Your Pokédex could use a bit more\nvolume still!\pTry to catch other species of\nPokémon!$,¡A tu Pokédex aún le falta\nvolumen!\p¡Intenta capturar otras especies\nde Pokémon!$,,SE
+PokedexRating_Text_LessThan40,"Good, it's apparent that you're\ntrying hard!\pI've given one of my AIDES an\nITEMFINDER. Be sure to collect it!$","¡Bien, se nota que te esfuerzas!\pLe he dado a uno de mis AYUDANTES\nun BUSCAOBJETOS. ¡No te olvides!$",,SE
+PokedexRating_Text_LessThan50,Your Pokédex is coming along quite\nwell!\pI've given one of my AIDES an\nAMULET COIN. Be sure to get it!$,¡Tu Pokédex va bastante bien!\pLe he dado a uno de mis AYUDANTES\nuna MONEDA AMULETO. ¡Ve a por ella!$,,SE
+PokedexRating_Text_LessThan60,"Ah, you've finally topped 50\nspecies!\pI've given one of my AIDES an EXP.\nSHARE. Be sure to go get it!$","¡Ah, por fin has superado las\n50 especies!\pLe he dado a uno de mis AYUDANTES\nun REPARTIR EXP. ¡Ve a por él!$",,SE
+PokedexRating_Text_LessThan70,Hoho! This is turning into quite the\nrespectable Pokédex!$,"¡Jo, jo! ¡Esto se está convirtiendo\nen una Pokédex respetable!$",,SE
+PokedexRating_Text_LessThan80,Very good!\pI think you'll collect even more\nPokémon by going fishing!$,¡Muy bien!\p¡Creo que capturarás aún más\nPokémon si vas a pescar!$,,SE
+PokedexRating_Text_LessThan90,"Wonderful! Let me guess… You\nlike to collect things, don't you?$","¡Maravilloso! Deja que adivine…\nTe gusta coleccionar cosas, ¿eh?$",,SE
+PokedexRating_Text_LessThan100,I'm impressed!\nIt must have been difficult to do!$,¡Me has impresionado!\n¡Debe de haber sido difícil!$,,SE
+PokedexRating_Text_LessThan110,You've finally hit 100 species!\nI can't believe how good you are!$,¡Por fin has llegado a 100 especies!\n¡No puedo creer lo bien que lo haces!$,,SE
+PokedexRating_Text_LessThan120,You even have the evolved forms\nof Pokémon! Super!$,¡Si hasta tienes las formas\nevolucionadas! ¡Genial!$,,SE
+PokedexRating_Text_LessThan130,Excellent! Trade with friends to\nget some more!$,¡Excelente! ¡Intercambia con tus\namigos para conseguir más!$,,SE
+PokedexRating_Text_LessThan140,Outstanding!\nYou've become a real pro at this!$,¡Extraordinario!\n¡Ya eres todo un experto en esto!$,,SE
+PokedexRating_Text_LessThan150,I have nothing left to say!\nYou're the Pokémon professor now!$,¡No tengo nada más que decir!\n¡Ahora tú eres el profesor Pokémon!$,,SE
+PokedexRating_Text_Complete,Your Pokédex is entirely complete!\nCongratulations!!$,¡Tu Pokédex está completa!\n¡¡Enhorabuena!!$,,SE
+PokedexRating_Text_NationalDexSeenXOwnedY,And your NATIONAL Pokédex is:\p{STR_VAR_1} Pokémon seen and\n{STR_VAR_2} Pokémon owned.$,Y tu Pokédex NACIONAL tiene:\p{STR_VAR_1} Pokémon vistos y\n{STR_VAR_2} Pokémon capturados.$,,SE
+PokedexRating_Text_LookForwardToFilledNationalDex,I'll be looking forward to seeing\nyou fill the NATIONAL Pokédex!$,¡Estoy deseando ver cómo completas\nla Pokédex NACIONAL!$,,SE
+PokedexRating_Text_YouveCompletedDex,"Finally…\pYou've finally completed the\nPokédex!\pIt's magnificent!\nTruly, this is a fantastic feat!$",Por fin…\p¡Por fin has completado la Pokédex!\p¡Es magnífica! ¡Una hazaña\nverdaderamente fantástica!$,,SE
+PokedexRating_Text_Wroooaaarrr,Wroooooooaaaaaarrrr!$,¡Grooooooaaaaaarrrr!$,,SE
+PokedexRating_Text_ThankYouMadeDreamReality,"Thank you, {PLAYER}!\nSincerely, thank you!\lYou've made my dream a reality!$","¡Gracias, {PLAYER}!\n¡De verdad, muchas gracias!\l¡Has hecho realidad mi sueño!$",,SE
+PokedexRating_Text_LoveSeeingYourPokedex,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, welcome!\pTell me, how is your Pokédex\ncoming along?\pWahaha!\pActually, I know how it is, but I\nlove seeing it anyway!\pLet's see…$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, bienvenida la visita!\pDime, ¿qué tal va tu Pokédex?\p¡Ja, ja, ja!\pEn realidad ya lo sé, ¡pero me\nencanta verla de todos modos!\pA ver…$",,SE

@@ -1,7 +1,7 @@
 key,en,es,status,notes
-DebugBXPY_Text_0,yes$,,,
-BXPY_Script_CheckErrors_Text_0,You have too many Pokémon in your\nparty. You cannot have more than\l{STR_VAR_1}.$,,,
-BXPY_Script_CheckErrors_Text_1,You must have {STR_VAR_1} healthy\nPokémon in your party to battle!$,,,
-BXPY_Script_CheckErrors_Text_2,All of the Pokémon in your party must be\nof unique species.\l{STR_VAR_1}\lappear more than once.$,,,
-BXPY_Script_CheckErrors_Text_3,All of the held items in your party must\nbe unique.\l{STR_VAR_1}\lappear more than once.$,,,
-BXPY_Script_CheckErrors_Text_4,Some Pokémon are restricted from\nentering. You cannot bring\l{STR_VAR_1}.$,,,
+DebugBXPY_Text_0,yes$,sí$,,SE
+BXPY_Script_CheckErrors_Text_0,You have too many Pokémon in your\nparty. You cannot have more than\l{STR_VAR_1}.$,Tienes demasiados Pokémon en el\nequipo. No puedes llevar más de\l{STR_VAR_1}.$,,SE
+BXPY_Script_CheckErrors_Text_1,You must have {STR_VAR_1} healthy\nPokémon in your party to battle!$,¡Necesitas {STR_VAR_1} Pokémon sanos\nen el equipo para combatir!$,,SE
+BXPY_Script_CheckErrors_Text_2,All of the Pokémon in your party must be\nof unique species.\l{STR_VAR_1}\lappear more than once.$,Todos los Pokémon del equipo deben\nser de especies distintas.\l{STR_VAR_1}\laparecen más de una vez.$,,SE
+BXPY_Script_CheckErrors_Text_3,All of the held items in your party must\nbe unique.\l{STR_VAR_1}\lappear more than once.$,Todos los objetos equipados deben\nser distintos.\l{STR_VAR_1}\laparecen más de una vez.$,,SE
+BXPY_Script_CheckErrors_Text_4,Some Pokémon are restricted from\nentering. You cannot bring\l{STR_VAR_1}.$,Algunos Pokémon no pueden\nparticipar. No puedes llevar\l{STR_VAR_1}.$,,SE

@@ -1,6 +1,6 @@
 key,en,es,status,notes
-Text_OnlySkilledTrainersAllowedThrough,Only truly skilled trainers are\nallowed through.\pYou don't have the {STR_VAR_1}\nyet!$,,,
-Text_CantLetYouPass,Rules are rules.\nI can't let you pass.$,,,
-Text_OhThatsBadgeGoRightAhead,Oh! That is the {STR_VAR_1}!\nGo right ahead.$,,,
-Text_OnlyPassWithBadgeDontHaveYet,You can pass here only if you have\nthe {STR_VAR_1}.\pYou don't have the {STR_VAR_1}\nyet.\pYou have to have it to get to\nthe Pokémon League.$,,,
-Text_OnlyPassWithBadgeOhGoAhead,"You can pass here only if you have\nthe {STR_VAR_1}.\pOh! That is the {STR_VAR_1}!{PAUSE_MUSIC}{PLAY_BGM}{MUS_LEVEL_UP}{PAUSE 0x60}{RESUME_MUSIC}\pOkay, then.\nPlease, go right ahead.$",,,
+Text_OnlySkilledTrainersAllowedThrough,Only truly skilled trainers are\nallowed through.\pYou don't have the {STR_VAR_1}\nyet!$,Solo pueden pasar los Entrenadores\nrealmente hábiles.\p¡Todavía no tienes\n{STR_VAR_1}!$,,SE
+Text_CantLetYouPass,Rules are rules.\nI can't let you pass.$,Las normas son las normas.\nNo puedo dejarte pasar.$,,SE
+Text_OhThatsBadgeGoRightAhead,Oh! That is the {STR_VAR_1}!\nGo right ahead.$,¡Oh! ¡Es {STR_VAR_1}!\nAdelante.$,,SE
+Text_OnlyPassWithBadgeDontHaveYet,You can pass here only if you have\nthe {STR_VAR_1}.\pYou don't have the {STR_VAR_1}\nyet.\pYou have to have it to get to\nthe Pokémon League.$,Solo puedes pasar si tienes\n{STR_VAR_1}.\pTodavía no tienes\n{STR_VAR_1}.\pLa necesitas para llegar a la\nLiga Pokémon.$,,SE
+Text_OnlyPassWithBadgeOhGoAhead,"You can pass here only if you have\nthe {STR_VAR_1}.\pOh! That is the {STR_VAR_1}!{PAUSE_MUSIC}{PLAY_BGM}{MUS_LEVEL_UP}{PAUSE 0x60}{RESUME_MUSIC}\pOkay, then.\nPlease, go right ahead.$","Solo puedes pasar si tienes\n{STR_VAR_1}.\p¡Oh! ¡Es {STR_VAR_1}!{PAUSE_MUSIC}{PLAY_BGM}{MUS_LEVEL_UP}{PAUSE 0x60}{RESUME_MUSIC}\pMuy bien.\nAdelante, por favor.$",,SE
