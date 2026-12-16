@@ -1,8 +1,8 @@
 key,en,es,status,notes
-SN_HoneyTree_Text_Wait,The bark is slathered with HONEY…$,,,
-SN_HoneyTree_Text_Mon,A wild {STR_VAR_1} appeared from the\ntree you slathered with HONEY!$,,,
-SN_HoneyTree_Text_Done,The bark was slathered with HONEY.$,,,
-SN_HoneyTree_Text_Ask,Slather the bark with HONEY?$,,,
-SN_HoneyTree_Text_Scent,There is a sweet scent in the air…$,,,
-FloaromaMeadow_Text_HoneySell,Want some of my HONEY?$,,,
-FloaromaMeadow_Text_HoneyInfo,Slather that HONEY on a sweet-smelling\ntree. It might attract Pokémon.$,,,
+SN_HoneyTree_Text_Wait,The bark is slathered with HONEY…$,La corteza está untada de MIEL…$,,SE
+SN_HoneyTree_Text_Mon,A wild {STR_VAR_1} appeared from the\ntree you slathered with HONEY!$,¡Un {STR_VAR_1} salvaje salió del árbol\nque untaste con MIEL!$,,SE
+SN_HoneyTree_Text_Done,The bark was slathered with HONEY.$,La corteza estaba untada de MIEL.$,,SE
+SN_HoneyTree_Text_Ask,Slather the bark with HONEY?$,¿Untar la corteza con MIEL?$,,SE
+SN_HoneyTree_Text_Scent,There is a sweet scent in the air…$,Hay un aroma dulce en el aire…$,,SE
+FloaromaMeadow_Text_HoneySell,Want some of my HONEY?$,¿Quieres un poco de mi MIEL?$,,SE
+FloaromaMeadow_Text_HoneyInfo,Slather that HONEY on a sweet-smelling\ntree. It might attract Pokémon.$,Unta esa MIEL en un árbol de aroma\ndulce. Puede que atraiga Pokémon.$,,SE

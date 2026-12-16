@@ -1,19 +1,19 @@
 key,en,es,status,notes
-FuegoIronworks_Inside_Text_DillanPost,I toughened up my muscles from honest\nwork.\pPokémon have nothing on me!$,,,
-FuegoIronworks_Inside_Text_DillanDefeat,I burned out…$,,,
-FuegoIronworks_Inside_Text_DillanIntro,I work in the fiery foundry. You bet I'm\nhot and sweaty!$,,,
-FuegoIronworks_Inside_Text_HoldenPost,The floor panels move automatically.\nWe're pretty proud of them here!$,,,
-FuegoIronworks_Inside_Text_HoldenDefeat,"Fire! And once more, only because I\nfeel like it, fiyaaaah!$",,,
-FuegoIronworks_Inside_Text_HoldenIntro,Well! It's not often we get a visitor\nlike you to the ironworks!\pLet's mark the occasion with a battle!$,,,
-FuegoIronworks_Inside_Text_ConradPost,The sweat of a working man is beautiful\nto behold…\pThere is also beauty in the tears wept\nfrom defeat…$,,,
-FuegoIronworks_Inside_Text_ConradDefeat,I'm going down in flames!$,,,
-FuegoIronworks_Inside_Text_ConradIntro,Are you maybe getting annoyed by\nwhere the floor panels take you?$,,,
-FuegoIronworks_Inside_EventScript_SNFuego_FullT,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag is full!$,,,
-FuegoIronworks_Inside_EventScript_SNFuego_Cancel,CANCEL$,,,
-FuegoIronworks_Inside_EventScript_SNFuego_Green,GREEN SHARD$,,,
-FuegoIronworks_Inside_EventScript_SNFuego_Yellow,YELLOW SHARD$,,,
-FuegoIronworks_Inside_EventScript_SNFuego_Blue,BLUE SHARD$,,,
-FuegoIronworks_Inside_EventScript_SNFuego_Red,RED SHARD$,,,
-FuegoIronworks_Inside_EventScript_SNFuego_Which,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Which Shard would you like for your\nStar Piece?$,,,
-FuegoIronworks_Inside_EventScript_SNFuego_NoneT,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come back when you find a STAR PIECE.\nThey're buried on Iron Island, you\lknow.$",,,
-FuegoIronworks_Inside_EventScript_SNFuego_Hello,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you have any Star Pieces?\nYou can trade them for various Shards.$,,,
+FuegoIronworks_Inside_Text_DillanPost,I toughened up my muscles from honest\nwork.\pPokémon have nothing on me!$,He fortalecido mis músculos con trabajo\nhonrado.\p¡Los Pokémon no pueden conmigo!$,,SE
+FuegoIronworks_Inside_Text_DillanDefeat,I burned out…$,Me he quemado…$,,SE
+FuegoIronworks_Inside_Text_DillanIntro,I work in the fiery foundry. You bet I'm\nhot and sweaty!$,Trabajo en la fundición ardiente. ¡Ya\nte digo que estoy sudando!$,,SE
+FuegoIronworks_Inside_Text_HoldenPost,The floor panels move automatically.\nWe're pretty proud of them here!$,Los paneles del suelo se mueven solos.\n¡Estamos muy orgullosos de ellos!$,,SE
+FuegoIronworks_Inside_Text_HoldenDefeat,"Fire! And once more, only because I\nfeel like it, fiyaaaah!$","¡Fuego! Y otra vez, solo porque me\napetece, ¡fuegooooo!$",,SE
+FuegoIronworks_Inside_Text_HoldenIntro,Well! It's not often we get a visitor\nlike you to the ironworks!\pLet's mark the occasion with a battle!$,¡Vaya! ¡No es habitual que venga a la\nherrería alguien como tú!\p¡Celebrémoslo con un combate!$,,SE
+FuegoIronworks_Inside_Text_ConradPost,The sweat of a working man is beautiful\nto behold…\pThere is also beauty in the tears wept\nfrom defeat…$,El sudor de un trabajador es hermoso\nde contemplar…\pTambién hay belleza en las lágrimas\nde la derrota…$,,SE
+FuegoIronworks_Inside_Text_ConradDefeat,I'm going down in flames!$,¡Me hundo entre llamas!$,,SE
+FuegoIronworks_Inside_Text_ConradIntro,Are you maybe getting annoyed by\nwhere the floor panels take you?$,¿Te molesta adónde te llevan los\npaneles del suelo?$,,SE
+FuegoIronworks_Inside_EventScript_SNFuego_FullT,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag is full!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tu Mochila está llena!$,,SE
+FuegoIronworks_Inside_EventScript_SNFuego_Cancel,CANCEL$,CANCELAR$,,SE
+FuegoIronworks_Inside_EventScript_SNFuego_Green,GREEN SHARD$,PARTE VERDE$,,SE
+FuegoIronworks_Inside_EventScript_SNFuego_Yellow,YELLOW SHARD$,PARTE AMARILLA$,,SE
+FuegoIronworks_Inside_EventScript_SNFuego_Blue,BLUE SHARD$,PARTE AZUL$,,SE
+FuegoIronworks_Inside_EventScript_SNFuego_Red,RED SHARD$,PARTE ROJA$,,SE
+FuegoIronworks_Inside_EventScript_SNFuego_Which,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Which Shard would you like for your\nStar Piece?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué parte quieres a\ncambio de tu Trozo Estrella?$,,SE
+FuegoIronworks_Inside_EventScript_SNFuego_NoneT,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come back when you find a STAR PIECE.\nThey're buried on Iron Island, you\lknow.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vuelve cuando encuentres\nun TROZO ESTRELLA. Están enterrados en\lIsla Hierro, ¿sabes?$",,SE
+FuegoIronworks_Inside_EventScript_SNFuego_Hello,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you have any Star Pieces?\nYou can trade them for various Shards.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Tienes Trozos Estrella?\nPuedes cambiarlos por distintas partes.$,,SE

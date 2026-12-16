@@ -1,9 +1,9 @@
 key,en,es,status,notes
-HearthomeCity_Flat1_F1_Text_PtNpc1_0,"Well, now, you're a trainer?\pThat makes you both papa and mama to\nyour Pokémon.\pYou know how having Pokémon around\nleads to new discoveries?\pIt's the same for parents and kids. I'm\nalways learning from my kids.$",,,
-HearthomeCity_Flat1_F1_Text_PtNpc2_0,Kuufu fuu!$,,,
-HearthomeCity_Flat1_F1_Text_PtNpc3_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikapii?$,,,
-HearthomeCity_Flat1_F1_Text_PtNpc4_0,"Babies and Pokémon get along\nperfectly together.\pWhen babies take naps, Pokémon go to\nsleep right next to them.$",,,
-HearthomeCity_Flat1_F1_Text_PtNpc5_0,"When I get bigger, I'm going to be a\ntrainer, too!$",,,
-HearthomeCity_Flat1_F1_Text_PtNpc6_0,"When I grow up, I want to become a\nPokémon coordinator.$",,,
-HearthomeCity_Flat1_F1_Text_PtNpc7_0,"Oh, wow, you're a Pokémon trainer.\pHaving lots of Pokémon around is a lot\nof responsibility.\pBut that also comes with a lot of fun!$",,,
-HearthomeCity_Flat1_F1_Text_PtNpc8_0,"…My sisters make so much noise, no one\neven notices me.$",,,
+HearthomeCity_Flat1_F1_Text_PtNpc1_0,"Well, now, you're a trainer?\pThat makes you both papa and mama to\nyour Pokémon.\pYou know how having Pokémon around\nleads to new discoveries?\pIt's the same for parents and kids. I'm\nalways learning from my kids.$","Vaya, ¿entrenas Pokémon?\pEso te convierte en padre y madre de\ntus Pokémon.\p¿Sabes que tener Pokémon cerca lleva a\nnuevos descubrimientos?\pPasa lo mismo con padres e hijos.\nSiempre aprendo de mis hijos.$",,SE
+HearthomeCity_Flat1_F1_Text_PtNpc2_0,Kuufu fuu!$,¡Kuufu fuu!$,,SE
+HearthomeCity_Flat1_F1_Text_PtNpc3_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikapii?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Pikapii?$,,SE
+HearthomeCity_Flat1_F1_Text_PtNpc4_0,"Babies and Pokémon get along\nperfectly together.\pWhen babies take naps, Pokémon go to\nsleep right next to them.$","Los bebés y los Pokémon se llevan de\nmaravilla.\pCuando los bebés duermen la siesta, los\nPokémon se duermen a su lado.$",,SE
+HearthomeCity_Flat1_F1_Text_PtNpc5_0,"When I get bigger, I'm going to be a\ntrainer, too!$",¡De mayor yo también entrenaré\nPokémon!$,,SE
+HearthomeCity_Flat1_F1_Text_PtNpc6_0,"When I grow up, I want to become a\nPokémon coordinator.$",De mayor quiero ser Coordinador\nPokémon.$,,SE
+HearthomeCity_Flat1_F1_Text_PtNpc7_0,"Oh, wow, you're a Pokémon trainer.\pHaving lots of Pokémon around is a lot\nof responsibility.\pBut that also comes with a lot of fun!$","Oh, hala, entrenas Pokémon.\pTener muchos Pokémon cerca es una gran\nresponsabilidad.\p¡Pero también es muy divertido!$",,SE
+HearthomeCity_Flat1_F1_Text_PtNpc8_0,"…My sisters make so much noise, no one\neven notices me.$",…Mis hermanas hacen tanto ruido que\nnadie se fija en mí.$,,SE

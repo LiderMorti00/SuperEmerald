@@ -1,31 +1,31 @@
 key,en,es,status,notes
-EternaForest_Text_CherylHeal,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll keep your Pokémon in\nperfect health.$,,,
-EternaForest_Text_CherylAsk,"Hello, my name's Cheryl. And you are…?\pOK, so your name is {PLAYER}. I'm\nsincerely glad to meet you.\p{PLAYER}, may I ask a big favor of you?\pI want to get through this forest, but\nI'm afraid of doing it alone.\pI've heard that there is a sinister\ngroup of people called Team Galactic\pabout.\pI think there'd be safety in numbers.\nPlease, may I go through with you?\p{PLAYER} decided to go with Cheryl!$",,,
-EternaForest_Text_SNCherylAgain,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hi, {PLAYER}! I've been\nwaiting like I said.\pLet's get through this forest\ntogether.$",,,
-EternaForest_Text_JackPost,It would seem that coolness alone\ndoesn't add up to any wins…$,,,
-EternaForest_Text_JackDefeat,Don't ignore bug Pokémon! That really\nbugs me!$,,,
-EternaForest_Text_JackIntro,"What's cool, you might ask? No? I'll\ntell you anyway: Bug Pokémon!$",,,
-EternaForest_Text_BrianaPost,"You can't avoid bug Pokémon ever in\nthe forest.\pI didn't have any Antidotes with me,\neither. It was the worst!$",,,
-EternaForest_Text_BrianaDefeat,"Oh, you!$",,,
-EternaForest_Text_BrianaIntro,We're just out on a power walk!$,,,
-EternaForest_Text_LindseyPost,The Old Chateau… There should be\nnone alive in it…\pAnd yet there is a pervasive sense of\na presence…$,,,
-EternaForest_Text_LindseyDefeat,It is I that has gone down in defeat.$,,,
-EternaForest_Text_LindseyIntro,I see it… I see it…\pI see you going down in defeat…$,,,
-EternaForest_Text_ElijahPost,There still remain many mysteries yet\nto be solved in this strange world…$,,,
-EternaForest_Text_ElijahDefeat,Urmmm… Urrrrmmmmm…$,,,
-EternaForest_Text_ElijahIntro,"When a trainer and a Pokémon bond as\none, a wondrous power is born…$",,,
-EternaForest_Text_PhillipPost,There's a Pokémon ability named Swarm.$,,,
-EternaForest_Text_PhillipDefeat,Whoooh…$,,,
-EternaForest_Text_PhillipIntro,Here comes the swarm!$,,,
-EternaForest_Text_DonaldPost,"I thought it was a rare Pokémon, but\nit turned out to be just a trainer!$",,,
-EternaForest_Text_DonaldDefeat,Awawawawah…$,,,
-EternaForest_Text_DonaldIntro,My senses tingle… I've spotted a rare\nPokémon!$,,,
-EternaForest_Text_KodyPost,The Old Chateau… I sense… a\nparticularly strong presence there.$,,,
-EternaForest_Text_KodyDefeat,"Oh, no! My Meditite!$",,,
-EternaForest_Text_KodyIntro,A strange presence has been felt… It\nis emanating from…you!$,,,
-EternaForest_Text_RachaelPost,Forests are mystifying… They seem to\ngather such unexplainable energy.$,,,
-EternaForest_Text_RachaelDefeat,Your victory… There is nothing\nstrange about it.$,,,
-EternaForest_Text_RachaelIntro,"This forest is strange, you know… It\nseems to fill me with energy…$",,,
-EternaForest_Text_PtNpc1,"I'm searching for bug Pokémon so I can\nwin at the Eterna Gym.\pBug Pokémon are great, you know? They\ngrow really fast!$",,,
-EternaForest_EventScript_SNMossRock_Text,The rock is covered in moss. It feels\npleasantly cool.$,,,
-EternaForest_Text_Sign2,Eterna Forest$,,,
+EternaForest_Text_CherylHeal,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll keep your Pokémon in\nperfect health.$,{TEXT_COLORS RED LIGHT_RED WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mantendré a tus Pokémon en\nperfecto estado.$,,SE
+EternaForest_Text_CherylAsk,"Hello, my name's Cheryl. And you are…?\pOK, so your name is {PLAYER}. I'm\nsincerely glad to meet you.\p{PLAYER}, may I ask a big favor of you?\pI want to get through this forest, but\nI'm afraid of doing it alone.\pI've heard that there is a sinister\ngroup of people called Team Galactic\pabout.\pI think there'd be safety in numbers.\nPlease, may I go through with you?\p{PLAYER} decided to go with Cheryl!$","Hola, me llamo Cheryl. ¿Y tú eres…?\pVale, así que te llamas {PLAYER}. Me\nalegra mucho conocerte.\p{PLAYER}, ¿puedo pedirte un gran favor?\pQuiero atravesar este bosque, pero me\nda miedo ir sola.\pHe oído que hay un grupo siniestro\nllamado Equipo Galaxia\ppor aquí.\pCreo que en grupo estaremos más\nseguros. ¿Puedo ir contigo, por favor?\p¡{PLAYER} decidió acompañar a Cheryl!$",,SE
+EternaForest_Text_SNCherylAgain,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hi, {PLAYER}! I've been\nwaiting like I said.\pLet's get through this forest\ntogether.$","{TEXT_COLORS RED LIGHT_RED WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, hola, {PLAYER}! Te he\nestado esperando, como te dije.\pAtravesemos juntos este bosque.$",,SE
+EternaForest_Text_JackPost,It would seem that coolness alone\ndoesn't add up to any wins…$,Parece que con ser guay no basta para\nganar…$,,SE
+EternaForest_Text_JackDefeat,Don't ignore bug Pokémon! That really\nbugs me!$,¡No ignores a los Pokémon bicho! ¡Eso\nme saca de quicio!$,,SE
+EternaForest_Text_JackIntro,"What's cool, you might ask? No? I'll\ntell you anyway: Bug Pokémon!$","¿Qué es lo más guay, preguntas? ¿No?\nTe lo diré igualmente: ¡los Pokémon\lbicho!$",,SE
+EternaForest_Text_BrianaPost,"You can't avoid bug Pokémon ever in\nthe forest.\pI didn't have any Antidotes with me,\neither. It was the worst!$",En el bosque no hay forma de evitar a\nlos Pokémon bicho.\pY encima no llevaba Antídotos. ¡Fue lo\npeor!$,,SE
+EternaForest_Text_BrianaDefeat,"Oh, you!$","¡Oh, tú!$",,SE
+EternaForest_Text_BrianaIntro,We're just out on a power walk!$,¡Solo estamos dando un paseo a buen\nritmo!$,,SE
+EternaForest_Text_LindseyPost,The Old Chateau… There should be\nnone alive in it…\pAnd yet there is a pervasive sense of\na presence…$,La Vieja Mansión… No debería haber\nnadie vivo en ella…\pY aun así hay una presencia que lo\ninunda todo…$,,SE
+EternaForest_Text_LindseyDefeat,It is I that has gone down in defeat.$,Soy yo quien ha caído derrotado.$,,SE
+EternaForest_Text_LindseyIntro,I see it… I see it…\pI see you going down in defeat…$,Lo veo… Lo veo…\pTe veo caer derrotad{OA}…$,,SE
+EternaForest_Text_ElijahPost,There still remain many mysteries yet\nto be solved in this strange world…$,Aún quedan muchos misterios por\nresolver en este extraño mundo…$,,SE
+EternaForest_Text_ElijahDefeat,Urmmm… Urrrrmmmmm…$,Urmmm… Urrrrmmmmm…$,,SE
+EternaForest_Text_ElijahIntro,"When a trainer and a Pokémon bond as\none, a wondrous power is born…$","Cuando un Entrenador y un Pokémon se\nunen como uno, nace un poder\lprodigioso…$",,SE
+EternaForest_Text_PhillipPost,There's a Pokémon ability named Swarm.$,Hay una habilidad Pokémon llamada\nEnjambre.$,,SE
+EternaForest_Text_PhillipDefeat,Whoooh…$,Uuuuh…$,,SE
+EternaForest_Text_PhillipIntro,Here comes the swarm!$,¡Aquí llega el enjambre!$,,SE
+EternaForest_Text_DonaldPost,"I thought it was a rare Pokémon, but\nit turned out to be just a trainer!$","¡Creía que era un Pokémon raro, pero\nresultó ser alguien que entrena!$",,SE
+EternaForest_Text_DonaldDefeat,Awawawawah…$,Awawawawah…$,,SE
+EternaForest_Text_DonaldIntro,My senses tingle… I've spotted a rare\nPokémon!$,Mis sentidos se agudizan… ¡He visto un\nPokémon raro!$,,SE
+EternaForest_Text_KodyPost,The Old Chateau… I sense… a\nparticularly strong presence there.$,La Vieja Mansión… Siento… una\npresencia especialmente fuerte allí.$,,SE
+EternaForest_Text_KodyDefeat,"Oh, no! My Meditite!$","¡Oh, no! ¡Mi Meditite!$",,SE
+EternaForest_Text_KodyIntro,A strange presence has been felt… It\nis emanating from…you!$,Se ha notado una extraña presencia…\n¡Emana de… ti!$,,SE
+EternaForest_Text_RachaelPost,Forests are mystifying… They seem to\ngather such unexplainable energy.$,Los bosques son desconcertantes…\nParecen reunir una energía\linexplicable.$,,SE
+EternaForest_Text_RachaelDefeat,Your victory… There is nothing\nstrange about it.$,Tu victoria… No tiene nada de extraño.$,,SE
+EternaForest_Text_RachaelIntro,"This forest is strange, you know… It\nseems to fill me with energy…$","Este bosque es extraño, ¿sabes?…\nParece llenarme de energía…$",,SE
+EternaForest_Text_PtNpc1,"I'm searching for bug Pokémon so I can\nwin at the Eterna Gym.\pBug Pokémon are great, you know? They\ngrow really fast!$","Busco Pokémon bicho para ganar en el\nGimnasio de Vetusta.\pLos Pokémon bicho son geniales,\n¿sabes? ¡Crecen rapidísimo!$",,SE
+EternaForest_EventScript_SNMossRock_Text,The rock is covered in moss. It feels\npleasantly cool.$,La roca está cubierta de musgo. Está\nagradablemente fresca.$,,SE
+EternaForest_Text_Sign2,Eterna Forest$,Bosque Vetusto$,,SE

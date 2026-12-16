@@ -1,13 +1,13 @@
 key,en,es,status,notes
-EternaCity_Text_PtNpc1,"If you're visiting Eterna, you need to\nget yourself a Bicycle and take a ride\ldown the Cycling Road.$",,,
-EternaCity_Text_PtNpc2,"Eterna City's not anything like it was\nbefore, way back in the day.$",,,
-EternaCity_Text_PtNpc3,They say this is an awesome Pokémon\nthat people saw long ago.$,,,
-EternaCity_Text_PtNpc4,That Team Galactic building still\ngives me the creeps.\pI hope there's nobody left inside…$,,,
-EternaCity_Text_PtNpc5,"They say this is an old city.\pIt doesn't look it, though. Not with all\nthese tall buildings.$",,,
-EternaCity_Text_PtNpc6,"My friend said Team Galactic took\nhis favorite Pokémon away.\pI didn't believe him, but he got it\nback after they broke up!$",,,
-EternaCity_Text_PtNpc7,"The bike shop owner is back!\nHe's been gone for days, you know.$",,,
-EternaCity_Text_PtNpc8,"Oh, wow! You got a Bicycle!\pYou can ride down Cycling Road and end\nup in Hearthome City.\pIt's a fast and fun ride. You should\ncheck it out!$",,,
-EternaCity_Text_PtNpc9,"Oh, don't tell me you don't have an\nExplorer Kit?\pYou should have a word with the man\nnext door to the Pokémon CENTER.$",,,
-EternaCity_Text_Sign1,Eterna City\pA city that remembers the past.$,,,
-EternaCity_Text_Sign3,POKéMON CENTER\pHeal your POKéMON!$,,,
-EternaCity_Text_Sign4,UNDERGROUND MAN'S HOUSE$,,,
+EternaCity_Text_PtNpc1,"If you're visiting Eterna, you need to\nget yourself a Bicycle and take a ride\ldown the Cycling Road.$","Si visitas Vetusta, tienes que hacerte\ncon una bici y bajar por la Ruta de\lBicis.$",,SE
+EternaCity_Text_PtNpc2,"Eterna City's not anything like it was\nbefore, way back in the day.$",Ciudad Vetusta no se parece en nada a\nlo que era antiguamente.$,,SE
+EternaCity_Text_PtNpc3,They say this is an awesome Pokémon\nthat people saw long ago.$,Dicen que este es un Pokémon\nimpresionante que la gente vio hace\lmucho.$,,SE
+EternaCity_Text_PtNpc4,That Team Galactic building still\ngives me the creeps.\pI hope there's nobody left inside…$,Ese edificio del Equipo Galaxia aún me\nda escalofríos.\pEspero que no quede nadie dentro…$,,SE
+EternaCity_Text_PtNpc5,"They say this is an old city.\pIt doesn't look it, though. Not with all\nthese tall buildings.$",Dicen que esta es una ciudad antigua.\pAunque no lo parece. No con tantos\nedificios altos.$,,SE
+EternaCity_Text_PtNpc6,"My friend said Team Galactic took\nhis favorite Pokémon away.\pI didn't believe him, but he got it\nback after they broke up!$","Mi amigo decía que el Equipo Galaxia se\nllevó a su Pokémon favorito.\p¡No le creí, pero lo recuperó cuando\nse disolvieron!$",,SE
+EternaCity_Text_PtNpc7,"The bike shop owner is back!\nHe's been gone for days, you know.$",¡El dueño de la tienda de bicis ha\nvuelto! Ha estado fuera días.$,,SE
+EternaCity_Text_PtNpc8,"Oh, wow! You got a Bicycle!\pYou can ride down Cycling Road and end\nup in Hearthome City.\pIt's a fast and fun ride. You should\ncheck it out!$","¡Oh, hala! ¡Tienes una bici!\pPuedes bajar por la Ruta de Bicis y\nllegar a Ciudad Corazón.\pEs un paseo rápido y divertido.\n¡Pruébalo!$",,SE
+EternaCity_Text_PtNpc9,"Oh, don't tell me you don't have an\nExplorer Kit?\pYou should have a word with the man\nnext door to the Pokémon CENTER.$","Oh, ¿no me digas que no tienes un\nKit de Exploración?\pDeberías hablar con el hombre de al\nlado del CENTRO Pokémon.$",,SE
+EternaCity_Text_Sign1,Eterna City\pA city that remembers the past.$,Ciudad Vetusta\pUna ciudad que recuerda el pasado.$,,SE
+EternaCity_Text_Sign3,POKéMON CENTER\pHeal your POKéMON!$,CENTRO POKéMON\p¡Cura a tus POKéMON!$,,SE
+EternaCity_Text_Sign4,UNDERGROUND MAN'S HOUSE$,CASA DEL HOMBRE TOPO$,,SE
