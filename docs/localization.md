@@ -38,7 +38,7 @@ PetalburgCity_Text_CitySign,Petalburg City\n“Where people mingle with nature.�
 | `en` | The English text as written in the code. Don't edit it here: edit the code and run `make loc-extract`. |
 | `es` | The translation, in the same syntax as the code. Empty means the English text is used. |
 | `status` | `stale:es`: the English changed after translating; review the translation and clear the flag. `obsolete`: the key is gone from the code (the row is kept with its translation until `make loc-extract PRUNE=1`). |
-| `notes` | Free text. `PBH` / `PBH adapted` marks text taken from Pokeemerald Base Hispana. |
+| `notes` | Free text. `PBH` / `PBH adapted` marks text taken from Pokeemerald Base Hispana; `HnS` / `HnS adapted`, text taken from Heart & Soul en castellano. |
 
 Syntax rules, checked by the build:
 
@@ -83,3 +83,9 @@ follow WikiDex; Super Emerald's own terms are recorded there too.
 Part of the Spanish text comes from
 [Pokeemerald Base Hispana](https://github.com/ivaantxo/Pokeemerald-Base-Hispana)
 (rows marked `PBH` in `notes`), adapted to current capitalisation.
+
+Another part comes from
+[Heart & Soul en castellano](https://github.com/SergioBonet/hns_es) by SergioBonet
+(rows marked `HnS` in `notes`), matched against its English base,
+[Pokémon Heart & Soul](https://github.com/PokemonHnS-Development/pokehns-expansion) 2.0.6.
+Credit chain: Pokémon Heart & Soul → pokeemerald-expansion (RHH) → pokeemerald (pret).
