@@ -1,11 +1,11 @@
 key,en,es,status,notes
-CanalaveCity_Gym_Text_Lift1A,LIFT 1: To the WEST CATWALK.\nRide it?$,,,
-CanalaveCity_Gym_Text_Lift1B,LIFT 1: To the WORKSHOP FLOOR.\nRide it?$,,,
-CanalaveCity_Gym_Text_Lift2A,LIFT 2: To the EAST CATWALK.\nRide it?$,,,
-CanalaveCity_Gym_Text_Lift2B,LIFT 2: To the WORKSHOP FLOOR.\nRide it?$,,,
-CanalaveCity_Gym_Text_Lift3A,LIFT 3: To the BALCONY.\nRide it?$,,,
-CanalaveCity_Gym_Text_Lift3B,LIFT 3: To the WEST CATWALK.\nRide it?$,,,
-CanalaveCity_Gym_Text_Lift4A,LIFT 4: To the Byron's FLOOR.\nRide it?$,,,
-CanalaveCity_Gym_Text_Lift4B,LIFT 4: To the EAST CATWALK.\nRide it?$,,,
-CanalaveCity_Gym_Text_Lift5A,LIFT 5: To the EAST CATWALK.\nRide it?$,,,
-CanalaveCity_Gym_Text_Lift5B,LIFT 5: To the WEST CATWALK.\nRide it?$,,,
+CanalaveCity_Gym_Text_Lift1A,LIFT 1: To the WEST CATWALK.\nRide it?$,ASCENSOR 1: a la PASARELA OESTE.\n¿Subir?$,,SE
+CanalaveCity_Gym_Text_Lift1B,LIFT 1: To the WORKSHOP FLOOR.\nRide it?$,ASCENSOR 1: al TALLER.\n¿Subir?$,,SE
+CanalaveCity_Gym_Text_Lift2A,LIFT 2: To the EAST CATWALK.\nRide it?$,ASCENSOR 2: a la PASARELA ESTE.\n¿Subir?$,,SE
+CanalaveCity_Gym_Text_Lift2B,LIFT 2: To the WORKSHOP FLOOR.\nRide it?$,ASCENSOR 2: al TALLER.\n¿Subir?$,,SE
+CanalaveCity_Gym_Text_Lift3A,LIFT 3: To the BALCONY.\nRide it?$,ASCENSOR 3: al BALCÓN.\n¿Subir?$,,SE
+CanalaveCity_Gym_Text_Lift3B,LIFT 3: To the WEST CATWALK.\nRide it?$,ASCENSOR 3: a la PASARELA OESTE.\n¿Subir?$,,SE
+CanalaveCity_Gym_Text_Lift4A,LIFT 4: To the Byron's FLOOR.\nRide it?$,ASCENSOR 4: a la PLANTA de Acerón.\n¿Subir?$,,SE
+CanalaveCity_Gym_Text_Lift4B,LIFT 4: To the EAST CATWALK.\nRide it?$,ASCENSOR 4: a la PASARELA ESTE.\n¿Subir?$,,SE
+CanalaveCity_Gym_Text_Lift5A,LIFT 5: To the EAST CATWALK.\nRide it?$,ASCENSOR 5: a la PASARELA ESTE.\n¿Subir?$,,SE
+CanalaveCity_Gym_Text_Lift5B,LIFT 5: To the WEST CATWALK.\nRide it?$,ASCENSOR 5: a la PASARELA OESTE.\n¿Subir?$,,SE

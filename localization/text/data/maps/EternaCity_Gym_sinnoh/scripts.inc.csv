@@ -1,18 +1,18 @@
 key,en,es,status,notes
-EternaCity_Gym_Text_GateOpened,Creak…\pThe garden gate north of the\nclearing swung open!$,,,
-EternaCity_Gym_Text_GardenNotice,"GARDEN NOTICE\pDefeat all three gardeners to open\nthe gate to Gardenia's garden.\pFrom the main junction, take the\nwest and east paths to find two.\pFor the third, look west of the\npath near the entrance.$",,,
-EternaCity_Gym_Text_CarolinePost,Gardenia loves GRASS-type Pokémon\nmore than anything.$,,,
-EternaCity_Gym_Text_CarolineDefeat,My petals fell…$,,,
-EternaCity_Gym_Text_CarolineIntro,"Welcome! Without further ado, let's go!$",,,
-EternaCity_Gym_Text_JennaPost,FIRE and FLYING moves are strong\nagainst GRASS Pokémon.$,,,
-EternaCity_Gym_Text_JennaDefeat,Wilted…$,,,
-EternaCity_Gym_Text_JennaIntro,My Grass-type Pokémon can dole out\nsome serious special attacks…\pI won't let you win…easily!$,,,
-EternaCity_Gym_Text_AngelaPost,Gardenia's Roserade is her\nstrongest Pokémon.$,,,
-EternaCity_Gym_Text_AngelaDefeat,You're really strong!$,,,
-EternaCity_Gym_Text_AngelaIntro,You can't win when you're distracted by\nthe lovely aromas of Pokémon!$,,,
-EternaCity_Gym_Text_GardeniaPost,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yup! If there's one thing I can tell\nabout you, it's this!\pYou and your Pokémon are gonna get\neven tougher, and I mean seriously!$",,,
-EternaCity_Gym_Text_TMInfo,"That TM86 contains the move GRASS\nKNOT.\pIt's one of my favorite moves.\pThe heavier the foe, the more damage\nthis move will cause.$",,,
-EternaCity_Gym_Text_GiveTM,"With the Forest badge, your Pokémon\ncan use the hidden move CUT outside\pof battle.\pI've also got something else. It's a\ngift from me!$",,,
+EternaCity_Gym_Text_GateOpened,Creak…\pThe garden gate north of the\nclearing swung open!$,"Crac…\p¡La verja del jardín, al norte del\nclaro, se abrió!$",,SE
+EternaCity_Gym_Text_GardenNotice,"GARDEN NOTICE\pDefeat all three gardeners to open\nthe gate to Gardenia's garden.\pFrom the main junction, take the\nwest and east paths to find two.\pFor the third, look west of the\npath near the entrance.$","AVISO DEL JARDÍN\pVence a los tres jardineros para abrir\nla verja del jardín de Gardenia.\pDesde el cruce principal, toma los\ncaminos oeste y este para encontrar\ldos.\pPara el tercero, busca al oeste del\ncamino cerca de la entrada.$",,SE
+EternaCity_Gym_Text_CarolinePost,Gardenia loves GRASS-type Pokémon\nmore than anything.$,A Gardenia le encantan los Pokémon de\ntipo PLANTA más que nada.$,,SE
+EternaCity_Gym_Text_CarolineDefeat,My petals fell…$,Se me cayeron los pétalos…$,,SE
+EternaCity_Gym_Text_CarolineIntro,"Welcome! Without further ado, let's go!$","¡Hola! Sin más preámbulos, ¡vamos!$",,SE
+EternaCity_Gym_Text_JennaPost,FIRE and FLYING moves are strong\nagainst GRASS Pokémon.$,Los movimientos de FUEGO y VOLADOR son\nfuertes contra los Pokémon PLANTA.$,,SE
+EternaCity_Gym_Text_JennaDefeat,Wilted…$,Me he marchitado…$,,SE
+EternaCity_Gym_Text_JennaIntro,My Grass-type Pokémon can dole out\nsome serious special attacks…\pI won't let you win…easily!$,Mis Pokémon de tipo Planta pueden\nsoltar ataques especiales muy serios…\p¡No te dejaré ganar… fácilmente!$,,SE
+EternaCity_Gym_Text_AngelaPost,Gardenia's Roserade is her\nstrongest Pokémon.$,El Roserade de Gardenia es su Pokémon\nmás fuerte.$,,SE
+EternaCity_Gym_Text_AngelaDefeat,You're really strong!$,¡Eres muy fuerte!$,,SE
+EternaCity_Gym_Text_AngelaIntro,You can't win when you're distracted by\nthe lovely aromas of Pokémon!$,¡No puedes ganar si te distraen los\nencantadores aromas de los Pokémon!$,,SE
+EternaCity_Gym_Text_GardeniaPost,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yup! If there's one thing I can tell\nabout you, it's this!\pYou and your Pokémon are gonna get\neven tougher, and I mean seriously!$","{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sí! ¡Si hay algo que puedo\ndecir de ti, es esto!\p¡Tus Pokémon y tú os vais a hacer aún\nmás fuertes, y lo digo en serio!$",,SE
+EternaCity_Gym_Text_TMInfo,"That TM86 contains the move GRASS\nKNOT.\pIt's one of my favorite moves.\pThe heavier the foe, the more damage\nthis move will cause.$","La MT86 contiene el movimiento HIERBA\nLAZO.\pEs uno de mis movimientos favoritos.\pCuanto más pese el rival, más daño\nhará este movimiento.$",,SE
+EternaCity_Gym_Text_GiveTM,"With the Forest badge, your Pokémon\ncan use the hidden move CUT outside\pof battle.\pI've also got something else. It's a\ngift from me!$","Con la Medalla Bosque, tus Pokémon\npueden usar el movimiento oculto CORTE\pfuera de los combates.\pTambién tengo otra cosa. ¡Es un regalo\nde mi parte!$",,SE
 EternaCity_Gym_Text_ReceivedBadge,{PLAYER} received the Forest badge\nfrom Gardenia!$,,,
 EternaCity_Gym_Text_GardeniaDefeat,"I might've said it before, but you're\nreally tough!\pWasn't it hard for you to raise your\nPokémon to be so good?\pI guess that's a measure of how much\nyou love your Pokémon.\pIn recognition of that, I proudly grant\nyou this!$",,,
 EternaCity_Gym_Text_GardeniaIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You kept me waiting!\pI'm Eterna's gym leader, Gardenia, the\nGrass-type master!\pWhen I first saw you, I was convinced\nyou'd find your way to me.\pMy hunch was right on the money. You\nhave a winning aura about you.\pSo, anyway, this will be fun. Let's have\nour battle!$",,,

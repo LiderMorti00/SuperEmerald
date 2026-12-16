@@ -1,11 +1,11 @@
 key,en,es,status,notes
-CelesticTown_Text_PtNpc1,Howdy! Studying up on local history?$,,,
-CelesticTown_Text_PtNpc2,"Hey, do you know what they say?\pThey say a Pokémon created the\nSinnoh region.$",,,
-CelesticTown_Text_PtNpc3,"There's no Pokémon Mart in this town…\pInstead, you can buy and sell items in\nthis house here.$",,,
-CelesticTown_EventScript_SNCEL_GRUNT_Post,Too much to handle… I can't do\nanything here…\pThis place is nothing! I'll be happily\nrid of this place!$,,,
-CelesticTown_EventScript_SNCEL_GRUNT_Defeat,Too much to handle…$,,,
-CelesticTown_EventScript_SNCEL_GRUNT_Intro,"You dare to oppose Team Galactic?\pThat means you're taking on the world…\nNo, the universe, even!$",,,
-CelesticTown_Text_SNVerySmart,"That's right! Very smart! You know\nwhat's good for you!\pTeam Galactic has come out to the\nboonies like this for everyone's sake.\pYour cooperation is appreciated. Now,\nwhere is my partner…?$",,,
-CelesticTown_Text_SNWillYouMess,"This town is insignificant! There's\nnothing of value here.\pIt doesn't need to exist, so I'll blow it\nup with a Galactic Bomb!\pIf you try to mess with me, I'll shut\nyou down with a Pokémon battle.\pSo, what's it going to be? Are you going\nto mess with me?$",,,
-CelesticTown_Text_SNOddSpaceman,"There's an odd spaceman in front of\nthe ruins.\pThere isn't anything there, but that\nonly seemed to make him get angry.\pHe's saying he will blow the town up\nwith a bomb…\pThe nerve of it all…\pIf only I were younger, I'd punish that\nspaceman with my Pokémon…$",,,
-CelesticTown_Text_PtSign1,Celestic Town The Past Lives$,,,
+CelesticTown_Text_PtNpc1,Howdy! Studying up on local history?$,¡Hola! ¿Estudiando la historia local?$,,SE
+CelesticTown_Text_PtNpc2,"Hey, do you know what they say?\pThey say a Pokémon created the\nSinnoh region.$","Eh, ¿sabes lo que dicen?\pDicen que un Pokémon creó la región de\nSinnoh.$",,SE
+CelesticTown_Text_PtNpc3,"There's no Pokémon Mart in this town…\pInstead, you can buy and sell items in\nthis house here.$","En este pueblo no hay Tienda Pokémon…\pEn su lugar, puedes comprar y vender\nobjetos en esta casa.$",,SE
+CelesticTown_EventScript_SNCEL_GRUNT_Post,Too much to handle… I can't do\nanything here…\pThis place is nothing! I'll be happily\nrid of this place!$,Demasiado para mí… No puedo hacer\nnada aquí…\p¡Este sitio no vale nada! ¡Me alegraré\nde perderlo de vista!$,,SE
+CelesticTown_EventScript_SNCEL_GRUNT_Defeat,Too much to handle…$,Demasiado para mí…$,,SE
+CelesticTown_EventScript_SNCEL_GRUNT_Intro,"You dare to oppose Team Galactic?\pThat means you're taking on the world…\nNo, the universe, even!$","¿Te atreves a oponerte al Equipo\nGalaxia?\p¡Eso es enfrentarse al mundo…\nNo, al universo entero!$",,SE
+CelesticTown_Text_SNVerySmart,"That's right! Very smart! You know\nwhat's good for you!\pTeam Galactic has come out to the\nboonies like this for everyone's sake.\pYour cooperation is appreciated. Now,\nwhere is my partner…?$","¡Así es! ¡Muy bien pensado! ¡Sabes lo\nque te conviene!\pEl Equipo Galaxia ha venido a este\nrincón perdido por el bien de todos.\pAgradecemos tu cooperación. Ahora,\n¿dónde está mi compañero…?$",,SE
+CelesticTown_Text_SNWillYouMess,"This town is insignificant! There's\nnothing of value here.\pIt doesn't need to exist, so I'll blow it\nup with a Galactic Bomb!\pIf you try to mess with me, I'll shut\nyou down with a Pokémon battle.\pSo, what's it going to be? Are you going\nto mess with me?$","¡Este pueblo es insignificante! Aquí no\nhay nada de valor.\pNo tiene por qué existir, ¡así que lo\nvolaré con una Bomba Galaxia!\pSi intentas meterte conmigo, te pararé\nlos pies con un combate Pokémon.\pAsí que, ¿qué va a ser? ¿Vas a meterte\nconmigo?$",,SE
+CelesticTown_Text_SNOddSpaceman,"There's an odd spaceman in front of\nthe ruins.\pThere isn't anything there, but that\nonly seemed to make him get angry.\pHe's saying he will blow the town up\nwith a bomb…\pThe nerve of it all…\pIf only I were younger, I'd punish that\nspaceman with my Pokémon…$","Hay un astronauta raro delante de las\nruinas.\pAllí no hay nada, pero eso parece que\nsolo lo enfurece más.\pDice que va a volar el pueblo con una\nbomba…\p¡Qué descaro…!\pSi fuera más joven, castigaría a ese\nastronauta con mis Pokémon…$",,SE
+CelesticTown_Text_PtSign1,Celestic Town The Past Lives$,Pueblo Caelestis: Aquí vive el pasado$,,SE

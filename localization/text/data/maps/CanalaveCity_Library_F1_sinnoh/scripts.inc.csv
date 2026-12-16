@@ -1,6 +1,6 @@
 key,en,es,status,notes
-CanalaveCity_Library_F1_Text_PtNpc1_0,Hello. This is the Canalave Library.\pPlease keep quiet while you're on the\npremises.$,,,
-CanalaveCity_Library_F1_Text_PtNpc1_1,"H-hello! This is the Canalave Library.\pPlease keep quiet while you're on the\npremises.\pIt certainly wasn't me who screamed,\p“Gyaaah!!”\por shouted,\p“Help meee!!”\pNo, really, that wasn't me screaming!$",,,
-CanalaveCity_Library_F1_Text_PtNpc2,I've been asking people not to disturb\nme while I'm reading…\pI shouldn't even have bothered… I'm\nall agitated now!$,,,
-CanalaveCity_Library_F1_Text_PtSign1,The ceiling-high bookshelves are\ncrammed with books.$,,,
-CanalaveCity_Library_F1_Text_PtSign2,The shelves are lined with books worn\nfrom being read by many people.$,,,
+CanalaveCity_Library_F1_Text_PtNpc1_0,Hello. This is the Canalave Library.\pPlease keep quiet while you're on the\npremises.$,"Hola. Esta es la Biblioteca de Canal.\pPor favor, guarda silencio mientras\nestés aquí.$",,SE
+CanalaveCity_Library_F1_Text_PtNpc1_1,"H-hello! This is the Canalave Library.\pPlease keep quiet while you're on the\npremises.\pIt certainly wasn't me who screamed,\p“Gyaaah!!”\por shouted,\p“Help meee!!”\pNo, really, that wasn't me screaming!$","¡H-hola! Esta es la Biblioteca de Canal.\pPor favor, guarda silencio mientras\nestés aquí.\pDesde luego, no fui yo quien gritó\p“¡¡Aaaaah!!”\pni quien chilló\p“¡¡Socorrooo!!”.\p¡De verdad, no fui yo quien gritaba!$",,SE
+CanalaveCity_Library_F1_Text_PtNpc2,I've been asking people not to disturb\nme while I'm reading…\pI shouldn't even have bothered… I'm\nall agitated now!$,He pedido a la gente que no me moleste\nmientras leo…\pNo debería haberme molestado…\n¡Ahora estoy de los nervios!$,,SE
+CanalaveCity_Library_F1_Text_PtSign1,The ceiling-high bookshelves are\ncrammed with books.$,Las estanterías llegan al techo y\nestán repletas de libros.$,,SE
+CanalaveCity_Library_F1_Text_PtSign2,The shelves are lined with books worn\nfrom being read by many people.$,Las estanterías están llenas de libros\ngastados de tanto leerlos.$,,SE

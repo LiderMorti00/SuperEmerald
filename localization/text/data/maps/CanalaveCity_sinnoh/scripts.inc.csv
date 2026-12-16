@@ -1,31 +1,31 @@
 key,en,es,status,notes
-CanalaveCity_Text_PtNpc1,"What's up? Your clothes look damp.\pMaybe you took the boat to Iron\nISLAND to get a Hidden Machine, right?$",,,
-CanalaveCity_EventScript_PtNpc1_Text_SNVar0,The tremor earlier was no quake. It\nseems it was a mysterious explosion!$,,,
-CanalaveCity_Text_PtNpc2,My Psyduck is very close to me. That\nmakes its RETURN move powerful!$,,,
-CanalaveCity_EventScript_PtNpc2_Text_SNVar0,E-even PS-PSYDUCK's FUTURE SIGHT\ncouldn't foretell that tremor!$,,,
-CanalaveCity_EventScript_PtNpc3_Text_SNVar1,"There's a really impatient-looking boy\nhanging out in front of the library.\pHe's so jittery, just seeing him makes\nme feel twitchy.$",,,
-CanalaveCity_Text_PtNpc3,"Welcome to Canalave City, the Canal\nCity!\pIn the old days, this port used to be a\nhub of cargo transportation.$",,,
-CanalaveCity_EventScript_PtNpc3_Text_SNVar0,What was that tremor? I thought Mt.\nCORONET erupted!$,,,
-CanalaveCity_Text_PtNpc4,I'm going to study at the library.\pI've taken an interest in the subject\nof time and space.$,,,
-CanalaveCity_EventScript_PtNpc4_Text_SNVar0,"Hey, hey! Old dude and kids! Did you\nhear?!\pThey're saying there was a huge\nexplosion at Lake Valor!\pBut, I hear everything's fine now. I\nguess it was just a lot of noise.$",,,
-CanalaveCity_Text_PtNpc5,"The gym leader and trainers of this\ngym often go out to Iron Island.\pThey not only train their Pokémon, but\nthey work out as well.$",,,
-CanalaveCity_EventScript_PtNpc5_Text_SNVar0,I'm flabbergasted! What could explode\nat Lake Valor?$,,,
-CanalaveCity_Text_DestNewmoon,Newmoon Island$,,,
-CanalaveCity_Text_DestFullmoon,Fullmoon Island$,,,
-CanalaveCity_Text_TellWheneverSetSail,You just tell me whenever you need to\nset sail!$,,,
-CanalaveCity_Text_SailorAllAboard,All right! All aboard!$,,,
-CanalaveCity_Text_DestCancel,CANCEL$,,,
-CanalaveCity_Text_DestIronIsland,Iron Island$,,,
-CanalaveCity_Text_DoYouWannaSetSail,"Ahoy! I'm Eldritch, a sailor. Do you\nwanna set sail?$",,,
-CanalaveCity_Text_SNCountingOnYou,"We're both counting on you!\pOnly you can awaken my son from his\nawful nightmare…\pPlease, I need the Lunar Wing from\nFullmoon Island to awaken him!\pI went, but I failed to find it…$",,,
-CanalaveCity_Text_SNGoingToFullmoon,You… You're going to Fullmoon Island\nfor us?$,,,
-CanalaveCity_Text_SNTakeLunarWing,That Lunar Wing… Please! Take it to my\nson…$,,,
-CanalaveCity_Text_SNComeSailWithMe,Seeing my boy back to normal makes me\nfeel great!\pI've regained my spirit as a sailor!\nCome sail with me later!$,,,
-CanalaveCity_Text_PtNpc6_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua?$,,,
-CanalaveCity_Text_PtNpc6_1,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua! Gua! Gwa? Guaa!\nGuuagwa?!$,,,
-CanalaveCity_Text_PtSign1,Canalave Library$,,,
-CanalaveCity_Text_PtSign2,Canalave City POKéMON GYM LEADER:\nByron The Man with the Steel Body!$,,,
-CanalaveCity_Text_PtSign3,Canalave Dock$,,,
-CanalaveCity_Text_PtSign4,Canalave City Cargo Port$,,,
-CanalaveCity_Text_PtSign5,Sailor ELDRITCH's House$,,,
-CanalaveCity_Text_PtSign6,Harbor Inn A ROOST for Restless\nSailors “Enjoy sweet dreams in our\lsumptuous beds!”$,,,
+CanalaveCity_Text_PtNpc1,"What's up? Your clothes look damp.\pMaybe you took the boat to Iron\nISLAND to get a Hidden Machine, right?$",¿Qué tal? Tienes la ropa húmeda.\p¿Has cogido el barco a Isla Hierro para\nconseguir una Máquina Oculta?$,,SE
+CanalaveCity_EventScript_PtNpc1_Text_SNVar0,The tremor earlier was no quake. It\nseems it was a mysterious explosion!$,El temblor de antes no fue un\nterremoto. ¡Parece que fue una\lexplosión misteriosa!$,,SE
+CanalaveCity_Text_PtNpc2,My Psyduck is very close to me. That\nmakes its RETURN move powerful!$,Mi Psyduck me tiene mucho cariño. ¡Eso\nhace que su RETRIBUCIÓN sea potente!$,,SE
+CanalaveCity_EventScript_PtNpc2_Text_SNVar0,E-even PS-PSYDUCK's FUTURE SIGHT\ncouldn't foretell that tremor!$,¡N-ni siquiera la PREMONICIÓN de\nP-PSYDUCK pudo predecir ese temblor!$,,SE
+CanalaveCity_EventScript_PtNpc3_Text_SNVar1,"There's a really impatient-looking boy\nhanging out in front of the library.\pHe's so jittery, just seeing him makes\nme feel twitchy.$",Hay un chico con cara de impaciente\ndelante de la biblioteca.\pEstá tan nervioso que solo de verlo\nme pongo de los nervios.$,,SE
+CanalaveCity_Text_PtNpc3,"Welcome to Canalave City, the Canal\nCity!\pIn the old days, this port used to be a\nhub of cargo transportation.$","¡Te damos la bienvenida a Ciudad Canal,\nla ciudad de los canales!\pAntiguamente, este puerto era un\ncentro de transporte de mercancías.$",,SE
+CanalaveCity_EventScript_PtNpc3_Text_SNVar0,What was that tremor? I thought Mt.\nCORONET erupted!$,¿Qué ha sido ese temblor? ¡Creía que\nel Monte CORONA había entrado en\lerupción!$,,SE
+CanalaveCity_Text_PtNpc4,I'm going to study at the library.\pI've taken an interest in the subject\nof time and space.$,Voy a estudiar a la biblioteca.\pMe interesa el tema del tiempo y el\nespacio.$,,SE
+CanalaveCity_EventScript_PtNpc4_Text_SNVar0,"Hey, hey! Old dude and kids! Did you\nhear?!\pThey're saying there was a huge\nexplosion at Lake Valor!\pBut, I hear everything's fine now. I\nguess it was just a lot of noise.$","¡Eh, eh! ¡Abuelo, chavales! ¿Os habéis\nenterado?\p¡Dicen que hubo una gran explosión en\nel Lago Valor!\pPero dicen que ya está todo bien.\nSupongo que solo fue mucho ruido.$",,SE
+CanalaveCity_Text_PtNpc5,"The gym leader and trainers of this\ngym often go out to Iron Island.\pThey not only train their Pokémon, but\nthey work out as well.$","El Líder y los Entrenadores de este\nGimnasio van a menudo a Isla Hierro.\pNo solo entrenan a sus Pokémon,\ntambién hacen ejercicio.$",,SE
+CanalaveCity_EventScript_PtNpc5_Text_SNVar0,I'm flabbergasted! What could explode\nat Lake Valor?$,¡Me he quedado de piedra! ¿Qué podría\nexplotar en el Lago Valor?$,,SE
+CanalaveCity_Text_DestNewmoon,Newmoon Island$,Isla Lunanueva$,,SE
+CanalaveCity_Text_DestFullmoon,Fullmoon Island$,Isla Plenilunio$,,SE
+CanalaveCity_Text_TellWheneverSetSail,You just tell me whenever you need to\nset sail!$,¡Avísame cuando quieras zarpar!$,,SE
+CanalaveCity_Text_SailorAllAboard,All right! All aboard!$,¡Muy bien! ¡Todos a bordo!$,,SE
+CanalaveCity_Text_DestCancel,CANCEL$,CANCELAR$,,SE
+CanalaveCity_Text_DestIronIsland,Iron Island$,Isla Hierro$,,SE
+CanalaveCity_Text_DoYouWannaSetSail,"Ahoy! I'm Eldritch, a sailor. Do you\nwanna set sail?$","¡Ah del barco! Soy Eldritch, marinero.\n¿Quieres zarpar?$",,SE
+CanalaveCity_Text_SNCountingOnYou,"We're both counting on you!\pOnly you can awaken my son from his\nawful nightmare…\pPlease, I need the Lunar Wing from\nFullmoon Island to awaken him!\pI went, but I failed to find it…$","¡Contamos contigo!\pSolo tú puedes despertar a mi hijo de\nesa horrible pesadilla…\p¡Por favor, necesito la Pluma Lunar de\nIsla Plenilunio para despertarlo!\pYo fui, pero no la encontré…$",,SE
+CanalaveCity_Text_SNGoingToFullmoon,You… You're going to Fullmoon Island\nfor us?$,¿Tú… vas a ir a Isla Plenilunio por\nnosotros?$,,SE
+CanalaveCity_Text_SNTakeLunarWing,That Lunar Wing… Please! Take it to my\nson…$,Esa Pluma Lunar… ¡Por favor!\n¡Llévasela a mi hijo…!$,,SE
+CanalaveCity_Text_SNComeSailWithMe,Seeing my boy back to normal makes me\nfeel great!\pI've regained my spirit as a sailor!\nCome sail with me later!$,¡Ver a mi hijo como siempre me hace\nsentir genial!\p¡He recuperado mi espíritu de marinero!\n¡Ven a navegar conmigo luego!$,,SE
+CanalaveCity_Text_PtNpc6_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Gua?$,,SE
+CanalaveCity_Text_PtNpc6_1,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua! Gua! Gwa? Guaa!\nGuuagwa?!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gua! ¡Gua! ¿Gwa? ¡Guaa!\n¿¡Guuagwa!?$,,SE
+CanalaveCity_Text_PtSign1,Canalave Library$,Biblioteca de Canal$,,SE
+CanalaveCity_Text_PtSign2,Canalave City POKéMON GYM LEADER:\nByron The Man with the Steel Body!$,LÍDER DEL GIMNASIO POKéMON DE CIUDAD\nCANAL: Acerón ¡El hombre de acero!$,,SE
+CanalaveCity_Text_PtSign3,Canalave Dock$,Muelle de Canal$,,SE
+CanalaveCity_Text_PtSign4,Canalave City Cargo Port$,Puerto de mercancías de Ciudad Canal$,,SE
+CanalaveCity_Text_PtSign5,Sailor ELDRITCH's House$,Casa del marinero ELDRITCH$,,SE
+CanalaveCity_Text_PtSign6,Harbor Inn A ROOST for Restless\nSailors “Enjoy sweet dreams in our\lsumptuous beds!”$,Posada del Puerto: REFUGIO para\nmarineros inquietos. “¡Dulces sueños\len nuestras suntuosas camas!”$,,SE
