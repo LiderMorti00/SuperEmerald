@@ -1,20 +1,20 @@
 key,en,es,status,notes
-Route30_Text_Poliwag,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwag:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wag waag!$,,,
-Route30_Text_YoungsterDirectionsToMrPokemon,Mr. Pokémon's house?\nIt's a bit farther ahead.$,,,
-Route30_Text_YoungsterEveryoneIsBattling,Everyone's having fun\nbattling!\pYou should too!$,,,
-Route30_Text_YoungsterJoey1After,Do I have to have more Pokémon\nin order to battle better?\pNo! I'm sticking with this one\nno matter what!$,,,
-Route30_Text_JoeyPostRematch,"I'm checking out my\nRattata's moves and devising\lsome strategies.\pWhen I come up with a good\none, let's battle!$",,,
-Route30_Text_JoeyRematchDefeat,Ack! I lost again!\nDoggone it!$,,,
-Route30_Text_JoeyRematchIntro,I promised things would be\ndifferent! Let's battle!$,,,
-Route30_Text_JoeyRegister,"You're pretty good!\pMy Rattata's raring to go,\njust like always.\pIt's the only one I have.\nI'm going to become a great\ltrainer with it!\pLet's battle again sometime!$",,,
-Route30_Text_YoungsterJoey1Seen,"I just lost, so I'm trying to\nfind more Pokémon.\pWait! You look weak! Come on,\nlet's battle!$",,,
-Route30_Text_CooltrainerF,"I'm not a trainer.\pBut if you look one in the\neyes, prepare to battle.$",,,
-Route30_Text_BugCatcherDonAfter,I ran out of Poké Balls while\nI was catching Pokémon.\pI should've bought some more…$,,,
-Route30_Text_BugCatcherDonBeaten,Argh! You're too strong!$,,,
-Route30_Text_BugCatcherDonSeen,"Instead of a bug Pokémon,\nI found a trainer!$",,,
-Route30_Text_YoungsterMikeyAfter,Becoming a good trainer is\nreally tough.\pI'm going to battle other\npeople to get better.$,,,
-Route30_Text_YoungsterMikeyBeaten,That's strange.\nI won before.$,,,
-Route30_Text_YoungsterMikeySeen,"You're a Pokémon trainer,\nright?\pThen you have to battle!$",,,
-Route30_Text_Sign,Route 30\pViolet City - Cherrygrove City$,,,
-Route30_Text_TrainerTips,TRAINER TIPS\pNo stealing other people's\nPOKéMON!\pPOKé BALLS are to be thrown\nonly at wild POKéMON!$,,,
-Route30_Text_Mailbox,Mr. Pokémon's House$,,,
+Route30_Text_Poliwag,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwag:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wag waag!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwag:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Wag waag!$,,SE
+Route30_Text_YoungsterDirectionsToMrPokemon,Mr. Pokémon's house?\nIt's a bit farther ahead.$,¿La casa del Sr. Pokémon?\nEstá un poco más adelante.$,,SE
+Route30_Text_YoungsterEveryoneIsBattling,Everyone's having fun\nbattling!\pYou should too!$,¡Todo el mundo se divierte\nluchando!\p¡Deberías hacerlo tú también!$,,SE
+Route30_Text_YoungsterJoey1After,Do I have to have more Pokémon\nin order to battle better?\pNo! I'm sticking with this one\nno matter what!$,¿Necesito más Pokémon para luchar\nmejor?\p¡No! ¡Me quedo con este pase\nlo que pase!$,,SE
+Route30_Text_JoeyPostRematch,"I'm checking out my\nRattata's moves and devising\lsome strategies.\pWhen I come up with a good\none, let's battle!$","Estoy estudiando los movimientos de\nmi Rattata para idear estrategias.\pCuando se me ocurra una buena,\n¡luchamos!$",,SE
+Route30_Text_JoeyRematchDefeat,Ack! I lost again!\nDoggone it!$,¡Ay! ¡He vuelto a perder!\n¡Maldita sea!$,,SE
+Route30_Text_JoeyRematchIntro,I promised things would be\ndifferent! Let's battle!$,¡Prometí que esta vez sería distinto!\n¡Luchemos!$,,SE
+Route30_Text_JoeyRegister,"You're pretty good!\pMy Rattata's raring to go,\njust like always.\pIt's the only one I have.\nI'm going to become a great\ltrainer with it!\pLet's battle again sometime!$","¡Se te da bastante bien!\pMi Rattata está deseando luchar,\ncomo siempre.\pEs el único que tengo. ¡Con él seré\nun gran Entrenador!\p¡Volvamos a luchar algún día!$",,SE
+Route30_Text_YoungsterJoey1Seen,"I just lost, so I'm trying to\nfind more Pokémon.\pWait! You look weak! Come on,\nlet's battle!$","Acabo de perder, así que busco más\nPokémon.\p¡Espera! ¡Pareces débil! ¡Venga,\nluchemos!$",,SE
+Route30_Text_CooltrainerF,"I'm not a trainer.\pBut if you look one in the\neyes, prepare to battle.$","Yo no entreno Pokémon.\pPero si miras a alguien que entrena\na los ojos, prepárate para luchar.$",,SE
+Route30_Text_BugCatcherDonAfter,I ran out of Poké Balls while\nI was catching Pokémon.\pI should've bought some more…$,Me quedé sin Poké Balls mientras\ncapturaba Pokémon.\pDebería haber comprado más…$,,SE
+Route30_Text_BugCatcherDonBeaten,Argh! You're too strong!$,¡Argh! ¡Eres demasiado fuerte!$,,SE
+Route30_Text_BugCatcherDonSeen,"Instead of a bug Pokémon,\nI found a trainer!$","¡En vez de un Pokémon bicho, he\nencontrado a alguien con quien luchar!$",,SE
+Route30_Text_YoungsterMikeyAfter,Becoming a good trainer is\nreally tough.\pI'm going to battle other\npeople to get better.$,Ser buen Entrenador es muy difícil.\pVoy a luchar contra otra gente para\nmejorar.$,,SE
+Route30_Text_YoungsterMikeyBeaten,That's strange.\nI won before.$,Qué raro. Antes gané.$,,SE
+Route30_Text_YoungsterMikeySeen,"You're a Pokémon trainer,\nright?\pThen you have to battle!$","Entrenas Pokémon, ¿verdad?\p¡Entonces tienes que luchar!$",,SE
+Route30_Text_Sign,Route 30\pViolet City - Cherrygrove City$,Ruta 30\pCiudad Malva - Ciudad Cerezo$,,SE
+Route30_Text_TrainerTips,TRAINER TIPS\pNo stealing other people's\nPOKéMON!\pPOKé BALLS are to be thrown\nonly at wild POKéMON!$,CONSEJOS PARA ENTRENADORES\p¡No robes los POKéMON de los demás!\p¡Las POKé BALLS solo se lanzan a los\nPOKéMON salvajes!$,,SE
+Route30_Text_Mailbox,Mr. Pokémon's House$,Casa del Sr. Pokémon$,,SE

@@ -1,4 +1,4 @@
 key,en,es,status,notes
-MtMortar_2F_Text_SupernerdHughAfter,"I'm investigating Mt. Mortar,\nbut my pal's gone AWOL.\pHave you seen a trainer who\nhas a Slowpoke that can use\lSTRENGTH?$",,,
-MtMortar_2F_Text_SupernerdHughBeaten,"Sorry, my mistake.\nI misjudged you.$",,,
-MtMortar_2F_Text_SupernerdHughSeen,Yo! Markus!$,,,
+MtMortar_2F_Text_SupernerdHughAfter,"I'm investigating Mt. Mortar,\nbut my pal's gone AWOL.\pHave you seen a trainer who\nhas a Slowpoke that can use\lSTRENGTH?$","Estoy investigando el Monte Mortero,\npero mi colega ha desaparecido.\p¿Has visto a alguien con un Slowpoke\nque sepa usar FUERZA?$",,SE
+MtMortar_2F_Text_SupernerdHughBeaten,"Sorry, my mistake.\nI misjudged you.$","Perdona, me he equivocado.\nTe he confundido.$",,SE
+MtMortar_2F_Text_SupernerdHughSeen,Yo! Markus!$,¡Eh! ¡Marcos!$,,SE

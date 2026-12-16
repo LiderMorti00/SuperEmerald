@@ -1,9 +1,9 @@
 key,en,es,status,notes
-Route31_Text_BugCatcherWade1_Seen,I caught a bunch of Pokémon.\nLet me battle with you!$,,,
-Route31_Text_BugCatcherWade1_Beaten,Awwwww…$,,,
-Route31_Text_BugCatcherWade1_After,"You can catch Pokémon even if\nyou have six with you.\pIf you catch one, it'll go to\nyour BOX automatically.$",,,
-Route31_Text_CooltrainerM,"Dark Cave…\pIf Pokémon could light it up,\nI'd explore it.$",,,
-Route31_Text_SleepyMan,"… Hnuurg… Huh?\pI walked too far today looking\nfor Pokémon.\pMy feet hurt and I'm sleepy…\pIf I were a wild Pokémon, I'd\nbe easy to catch…\p…Zzzz…$",,,
-Route31_Text_Youngster,I found a good Pokémon in DARK\nCAVE.\pI'm going to raise it to take\non Falkner.\pHe's the leader of Violet\nCITY's gym.$,,,
-Route31_Text_Sign,Route 31\pViolet City - Cherrygrove City$,,,
-Route31_Text_DarkCaveSign,Dark Cave$,,,
+Route31_Text_BugCatcherWade1_Seen,I caught a bunch of Pokémon.\nLet me battle with you!$,He capturado un montón de Pokémon.\n¡Déjame luchar contigo!$,,SE
+Route31_Text_BugCatcherWade1_Beaten,Awwwww…$,Jooo…$,,SE
+Route31_Text_BugCatcherWade1_After,"You can catch Pokémon even if\nyou have six with you.\pIf you catch one, it'll go to\nyour BOX automatically.$","Puedes capturar Pokémon aunque\nlleves seis contigo.\pSi capturas uno, irá a tu CAJA\nautomáticamente.$",,SE
+Route31_Text_CooltrainerM,"Dark Cave…\pIf Pokémon could light it up,\nI'd explore it.$","La Cueva Oscura…\pSi un Pokémon pudiera iluminarla,\nla exploraría.$",,SE
+Route31_Text_SleepyMan,"… Hnuurg… Huh?\pI walked too far today looking\nfor Pokémon.\pMy feet hurt and I'm sleepy…\pIf I were a wild Pokémon, I'd\nbe easy to catch…\p…Zzzz…$","… Mmmf… ¿Eh?\pHoy he andado demasiado buscando\nPokémon.\pMe duelen los pies y tengo sueño…\pSi fuera un Pokémon salvaje, sería\nfácil de capturar…\p…Zzzz…$",,SE
+Route31_Text_Youngster,I found a good Pokémon in DARK\nCAVE.\pI'm going to raise it to take\non Falkner.\pHe's the leader of Violet\nCITY's gym.$,Encontré un buen Pokémon en la CUEVA\nOSCURA.\pVoy a criarlo para enfrentarme a\nPegaso.\pEs el Líder del Gimnasio de Ciudad\nMalva.$,,SE
+Route31_Text_Sign,Route 31\pViolet City - Cherrygrove City$,Ruta 31\pCiudad Malva - Ciudad Cerezo$,,SE
+Route31_Text_DarkCaveSign,Dark Cave$,Cueva Oscura$,,SE

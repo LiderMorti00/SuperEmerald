@@ -1,7 +1,7 @@
 key,en,es,status,notes
-MountMortar2_Text_SupernerdMarkusAfter,"I came to explore Mt. Mortar,\nbut I got separated from my\lpartner…\pDid you run into a trainer\nwho uses a Seadra that knows\lWATERFALL?$",,,
-MountMortar2_Text_SupernerdMarkusBeaten,I mistook you for someone\nelse…$,,,
-MountMortar2_Text_SupernerdMarkusSeen,Hey! Hugh!$,,,
-MountMortar2_Text_PokemaniacMillerAfter,"A while back, this karate dude\nwanted to battle.\pHe was ridiculously good.\nHe just thrashed us silly.\pHe went in deeper saying it\nwas for his training.\pI wonder how he is?$",,,
-MountMortar2_Text_PokemaniacMillerBeaten,I lost to some kid…?$,,,
-MountMortar2_Text_PokemaniacMillerSeen,I'm not losing this time!$,,,
+MountMortar2_Text_SupernerdMarkusAfter,"I came to explore Mt. Mortar,\nbut I got separated from my\lpartner…\pDid you run into a trainer\nwho uses a Seadra that knows\lWATERFALL?$","Vine a explorar el Monte Mortero,\npero me separé de mi compañero…\p¿Te has cruzado con alguien que use\nun Seadra que sepa CASCADA?$",,SE
+MountMortar2_Text_SupernerdMarkusBeaten,I mistook you for someone\nelse…$,Te he confundido con otra\npersona…$,,SE
+MountMortar2_Text_SupernerdMarkusSeen,Hey! Hugh!$,¡Eh! ¡Hugo!$,,SE
+MountMortar2_Text_PokemaniacMillerAfter,"A while back, this karate dude\nwanted to battle.\pHe was ridiculously good.\nHe just thrashed us silly.\pHe went in deeper saying it\nwas for his training.\pI wonder how he is?$","Hace un tiempo, un karateka quiso\nluchar con nosotros.\pEra ridículamente bueno.\nNos dio una paliza tremenda.\pSe metió más adentro diciendo que\nera para entrenar.\p¿Qué tal estará?$",,SE
+MountMortar2_Text_PokemaniacMillerBeaten,I lost to some kid…?$,¿He perdido contra un crío…?$,,SE
+MountMortar2_Text_PokemaniacMillerSeen,I'm not losing this time!$,¡Esta vez no pienso perder!$,,SE

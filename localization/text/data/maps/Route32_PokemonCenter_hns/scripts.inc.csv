@@ -1,7 +1,7 @@
 key,en,es,status,notes
-Route32_Pokecenter_Text_FishingGuruNo,Oh. That's rather disappointing…$,,,
-Route32_Pokecenter_Text_FishingGuruGiveRod,"Fishing is great!\pIf there's water, be it the sea or\na stream, try out your Rod.$",,,
-Route32_Pokecenter_Text_FishingGuruYes,"Heh, that's good to hear.\pNow you're an angler too!$",,,
-Route32_Pokecenter_Text_FishingGuruQuestion,This is a great fishing spot.\pYou saw people fishing?\nHow about you?\pWould you like one of my RODS?$,,,
-Route32_Pokecenter_Text_FishingGuruAfter,"Yo, kid. How are they biting?$",,,
-Route32_Pokecenter_Text_CooltrainerF,What should I make my Pokémon hold?\pMaybe an item that increases\nATTACK power…$,,,
+Route32_Pokecenter_Text_FishingGuruNo,Oh. That's rather disappointing…$,Oh. Qué decepción…$,,SE
+Route32_Pokecenter_Text_FishingGuruGiveRod,"Fishing is great!\pIf there's water, be it the sea or\na stream, try out your Rod.$","¡Pescar es genial!\pSi hay agua, sea el mar o un arroyo,\nprueba tu Caña.$",,SE
+Route32_Pokecenter_Text_FishingGuruYes,"Heh, that's good to hear.\pNow you're an angler too!$","Je, me alegra oírlo.\p¡Ahora tú también pescas!$",,SE
+Route32_Pokecenter_Text_FishingGuruQuestion,This is a great fishing spot.\pYou saw people fishing?\nHow about you?\pWould you like one of my RODS?$,Este es un gran sitio para pescar.\p¿Has visto a gente pescando?\n¿Y tú?\p¿Quieres una de mis CAÑAS?$,,SE
+Route32_Pokecenter_Text_FishingGuruAfter,"Yo, kid. How are they biting?$",Eh. ¿Qué tal pican?$,,SE
+Route32_Pokecenter_Text_CooltrainerF,What should I make my Pokémon hold?\pMaybe an item that increases\nATTACK power…$,¿Qué debería llevar mi Pokémon?\pQuizá un objeto que aumente el\nATAQUE…$,,SE

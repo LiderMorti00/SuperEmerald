@@ -1,35 +1,35 @@
 key,en,es,status,notes
-Route32_Text_CooltrainerM_Experiences,Your experiences in Violet City\nshould be useful for your journey.$,,,
-Route32_Text_RoarIntro,WROOOOAR! PEOPLE RUN WHEN I\nROAR! BUT YOU CAME LOOKING!\pTHAT PLEASES ME! NOW TAKE THIS!$,,,
-Route32_Text_RoarAfter,WROOOAR! IT'S ROAR!\pEVEN A Pokémon HAS TO ROAR TO\nSCARE OFF ITS FOES!$,,,
-Route32_Text_YoungsterAlbert_After,I'm going to try to be the\nbest with my favorites.\pI'm not using the same tough\nPokémon as everyone else.$,,,
-Route32_Text_YoungsterAlbert_Beaten,You're strong!$,,,
-Route32_Text_YoungsterAlbert_Seen,I haven't seen you around before.\nSo you think you are pretty tough?$,,,
-Route32_Text_PicnickerLiz1_After,I was having a nice chat too.$,,,
-Route32_Text_LizRematchDefeat,Oh! I've got to relieve\nmy anger!$,,,
-Route32_Text_LizRematchIntro,"Uh-huh. Yeah, and you know…\pPardon? Battle? I'm on the phone.\nOh, all right. But make it fast.$",,,
-Route32_Text_CamperRoland_After,"If you don't want to battle,\njust avoid eye contact.$",,,
-Route32_Text_CamperRoland_Beaten,Hmmm. This is disappointing.$,,,
-Route32_Text_CamperRoland_Seen,That glance… It's intriguing.$,,,
-Route32_Text_FisherRalph1_After,Fishing is a lifelong\npassion.\pPokémon are lifelong friends!$,,,
-Route32_Text_RalphRematchDefeat,Tch! I tried to rush\nthings…$,,,
-Route32_Text_RalphRematchIntro,I'm really good at both\nfishing and Pokémon.\pI'm not about to lose to any kid!$,,,
-Route32_Text_FisherHenry_After,Freshly caught Pokémon are\nno match for properly raised ones.$,,,
-Route32_Text_FisherHenry_Beaten,SPLASH?$,,,
-Route32_Text_FisherHenry_Seen,My Pokémon? Freshly caught!$,,,
-Route32_Text_FisherJustin_After,"Calm, collected… The essence of\nfishing and Pokémon is the same.$",,,
-Route32_Text_FisherJustin_Beaten,Sploosh!$,,,
-Route32_Text_FisherJustin_Seen,Whoa!\pYou made me lose that fish!$,,,
-Route32_Text_YoungsterGordon_After,The grass is full of\nclingy things.$,,,
-Route32_Text_YoungsterGordon_Beaten,Darn. I thought I could win.$,,,
-Route32_Text_YoungsterGordon_Seen,I found some good Pokémon\nin the grass!\pI think they'll do it for me!$,,,
-Route32_Text_RefusedSlowpokeTail,You don't want it?\nThen scram. Shoo!$,,,
-Route32_Text_ThoughtKidsLoaded,Tch! I thought kids\nthese days were loaded…$,,,
-Route32_Text_SlowpokeTailOffer,"How would you like to have this\ntasty, nutritious SLOWPOKETAIL?\pFor you right now, just\n¥1,000,000!\pYou'll want this!$",,,
-Route32_Text_BirdKeeperPeter_After,I should train again at the\ngym in Violet City.$,,,
-Route32_Text_BirdKeeperPeter_Beaten,I know what my weaknesses are.$,,,
-Route32_Text_BirdKeeperPeter_Seen,Look at all those badges!\nLet's see how you handle my\lbird Pokémon!$,,,
-Route32_Text_MeetFrieda,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Frieda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yahoo! Friday at last!\pAfter a long week, I like to come\ndown here and watch the anglers.$",,,
-Route32_Text_Sign1,Route 32\pViolet City - Azalea Town$,,,
-Route32_Text_Sign2,Ruins of Alph\nEAST ENTRANCE$,,,
-Route32_Text_Sign3,Union Cave\nAHEAD$,,,
+Route32_Text_CooltrainerM_Experiences,Your experiences in Violet City\nshould be useful for your journey.$,Lo que viviste en Ciudad Malva te\nservirá en tu viaje.$,,SE
+Route32_Text_RoarIntro,WROOOOAR! PEOPLE RUN WHEN I\nROAR! BUT YOU CAME LOOKING!\pTHAT PLEASES ME! NOW TAKE THIS!$,¡GRUOOOOAR! ¡LA GENTE HUYE CUANDO\nRUJO! ¡PERO TÚ HAS VENIDO A BUSCARME!\p¡ESO ME GUSTA! ¡TOMA ESTO!$,,SE
+Route32_Text_RoarAfter,WROOOAR! IT'S ROAR!\pEVEN A Pokémon HAS TO ROAR TO\nSCARE OFF ITS FOES!$,¡GRUOOOAR! ¡ES RUGIDO!\p¡HASTA UN POKéMON TIENE QUE RUGIR PARA\nASUSTAR A SUS ENEMIGOS!$,,SE
+Route32_Text_YoungsterAlbert_After,I'm going to try to be the\nbest with my favorites.\pI'm not using the same tough\nPokémon as everyone else.$,Intentaré ser el mejor con mis\nPokémon favoritos.\pNo uso los mismos Pokémon fuertes\nque todo el mundo.$,,SE
+Route32_Text_YoungsterAlbert_Beaten,You're strong!$,¡Eres fuerte!$,,SE
+Route32_Text_YoungsterAlbert_Seen,I haven't seen you around before.\nSo you think you are pretty tough?$,No te había visto por aquí.\n¿Así que te crees muy fuerte?$,,SE
+Route32_Text_PicnickerLiz1_After,I was having a nice chat too.$,Y yo que estaba charlando tan a gusto.$,,SE
+Route32_Text_LizRematchDefeat,Oh! I've got to relieve\nmy anger!$,¡Oh! ¡Tengo que desahogarme!$,,SE
+Route32_Text_LizRematchIntro,"Uh-huh. Yeah, and you know…\pPardon? Battle? I'm on the phone.\nOh, all right. But make it fast.$","Ajá. Sí, y ¿sabes qué?…\p¿Perdona? ¿Un combate? Estoy al\nteléfono. Bueno, vale. Pero rápido.$",,SE
+Route32_Text_CamperRoland_After,"If you don't want to battle,\njust avoid eye contact.$","Si no quieres luchar, evita el\ncontacto visual.$",,SE
+Route32_Text_CamperRoland_Beaten,Hmmm. This is disappointing.$,Mmm. Qué decepción.$,,SE
+Route32_Text_CamperRoland_Seen,That glance… It's intriguing.$,Esa mirada… Es intrigante.$,,SE
+Route32_Text_FisherRalph1_After,Fishing is a lifelong\npassion.\pPokémon are lifelong friends!$,La pesca es una pasión para toda\nla vida.\p¡Los Pokémon son amigos para toda\nla vida!$,,SE
+Route32_Text_RalphRematchDefeat,Tch! I tried to rush\nthings…$,¡Tch! Quise ir demasiado rápido…$,,SE
+Route32_Text_RalphRematchIntro,I'm really good at both\nfishing and Pokémon.\pI'm not about to lose to any kid!$,Se me dan muy bien la pesca y los\nPokémon.\p¡No pienso perder contra un crío!$,,SE
+Route32_Text_FisherHenry_After,Freshly caught Pokémon are\nno match for properly raised ones.$,Los Pokémon recién pescados no pueden\ncon los que se han criado bien.$,,SE
+Route32_Text_FisherHenry_Beaten,SPLASH?$,¿SALPICADURA?$,,SE
+Route32_Text_FisherHenry_Seen,My Pokémon? Freshly caught!$,¿Mis Pokémon? ¡Recién pescados!$,,SE
+Route32_Text_FisherJustin_After,"Calm, collected… The essence of\nfishing and Pokémon is the same.$","Calma, serenidad… La esencia de la\npesca y de los Pokémon es la misma.$",,SE
+Route32_Text_FisherJustin_Beaten,Sploosh!$,¡Chof!$,,SE
+Route32_Text_FisherJustin_Seen,Whoa!\pYou made me lose that fish!$,¡Hala!\p¡Me has hecho perder ese pez!$,,SE
+Route32_Text_YoungsterGordon_After,The grass is full of\nclingy things.$,La hierba está llena de cosas que\nse pegan.$,,SE
+Route32_Text_YoungsterGordon_Beaten,Darn. I thought I could win.$,Vaya. Creía que podía ganar.$,,SE
+Route32_Text_YoungsterGordon_Seen,I found some good Pokémon\nin the grass!\pI think they'll do it for me!$,¡He encontrado buenos Pokémon\nen la hierba!\p¡Creo que me servirán!$,,SE
+Route32_Text_RefusedSlowpokeTail,You don't want it?\nThen scram. Shoo!$,¿No la quieres?\nEntonces largo. ¡Fuera!$,,SE
+Route32_Text_ThoughtKidsLoaded,Tch! I thought kids\nthese days were loaded…$,¡Tch! Creía que los jóvenes de hoy\niban forrados…$,,SE
+Route32_Text_SlowpokeTailOffer,"How would you like to have this\ntasty, nutritious SLOWPOKETAIL?\pFor you right now, just\n¥1,000,000!\pYou'll want this!$","¿Te gustaría esta COLA SLOWPOKE,\nsabrosa y nutritiva?\p¡Para ti, ahora mismo, solo\n¥1.000.000!\p¡La vas a querer!$",,SE
+Route32_Text_BirdKeeperPeter_After,I should train again at the\ngym in Violet City.$,Debería volver a entrenar en el\nGimnasio de Ciudad Malva.$,,SE
+Route32_Text_BirdKeeperPeter_Beaten,I know what my weaknesses are.$,Sé cuáles son mis debilidades.$,,SE
+Route32_Text_BirdKeeperPeter_Seen,Look at all those badges!\nLet's see how you handle my\lbird Pokémon!$,¡Cuántas medallas!\n¡Veamos cómo te las apañas con mis\lPokémon pájaro!$,,SE
+Route32_Text_MeetFrieda,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Frieda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yahoo! Friday at last!\pAfter a long week, I like to come\ndown here and watch the anglers.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vicki:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Yuju! ¡Por fin es viernes!\pDespués de una semana larga, me gusta\nvenir a ver a los pescadores.$",,SE
+Route32_Text_Sign1,Route 32\pViolet City - Azalea Town$,Ruta 32\pCiudad Malva - Pueblo Azalea$,,SE
+Route32_Text_Sign2,Ruins of Alph\nEAST ENTRANCE$,Ruinas Alfa\nENTRADA ESTE$,,SE
+Route32_Text_Sign3,Union Cave\nAHEAD$,Cueva Unión\nADELANTE$,,SE

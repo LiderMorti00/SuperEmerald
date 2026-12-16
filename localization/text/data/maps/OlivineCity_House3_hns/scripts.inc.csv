@@ -1,6 +1,6 @@
 key,en,es,status,notes
-OlivineCity_Text_GaveGoodRod,Try fishing off the docks first.\pThen try a pond or a river. You\nmight reel in something different!$,,,
-OlivineCity_Text_GiveGoodRod,"Ah, hahah! We have ourselves\na new angler in the making!$",,,
-OlivineCity_Text_DontWantGoodRod,Whaaat? You don't like to fish!?\nThat's incomprehensible!$,,,
-OlivineCity_Text_OfferGoodRod,"Olivine is on the sea!\pAnd if it's on the sea, there\nare bound to be fish!\pI've fished here for 30 years.\pWould you like to face the sea\nand try your hand at fishing?$",,,
-OlivineCity_Text_HaveGoodRod,How are things?\nDid you land the big one?$,,,
+OlivineCity_Text_GaveGoodRod,Try fishing off the docks first.\pThen try a pond or a river. You\nmight reel in something different!$,Prueba primero a pescar desde los\nmuelles.\pLuego prueba en un estanque o un río.\n¡Puede que pesques algo distinto!$,,SE
+OlivineCity_Text_GiveGoodRod,"Ah, hahah! We have ourselves\na new angler in the making!$","¡Ah, jajá! ¡Tenemos a alguien que\nva para gran pescador!$",,SE
+OlivineCity_Text_DontWantGoodRod,Whaaat? You don't like to fish!?\nThat's incomprehensible!$,¿¡Quééé!? ¿¡No te gusta pescar!?\n¡Es incomprensible!$,,SE
+OlivineCity_Text_OfferGoodRod,"Olivine is on the sea!\pAnd if it's on the sea, there\nare bound to be fish!\pI've fished here for 30 years.\pWould you like to face the sea\nand try your hand at fishing?$","¡Olivo está junto al mar!\p¡Y si está junto al mar, seguro que\nhay peces!\pLlevo 30 años pescando aquí.\p¿Quieres mirar al mar y probar\nsuerte con la pesca?$",,SE
+OlivineCity_Text_HaveGoodRod,How are things?\nDid you land the big one?$,¿Qué tal va todo?\n¿Has pescado el gordo?$,,SE

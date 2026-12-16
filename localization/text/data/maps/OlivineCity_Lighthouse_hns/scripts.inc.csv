@@ -1,31 +1,31 @@
 key,en,es,status,notes
-OlivineLighthouse_Text_1FPokefanF,"In the past, Pokémon used to light\nthe sea around Olivine at night.\pThe LIGHTHOUSE was built in honor\nof those noble Pokémon.$",,,
-OlivineLighthouse_Text_1FSailor,People train at this LIGHTHOUSE.\pIt's not easy to climb with all\nthe trainers waiting inside.$,,,
-OlivineLighthouse_Text_SailorHueyAfter,What power! How would you like\nto sail the seas with me?$,,,
-OlivineLighthouse_Text_HueyRematchDefeat,Urf!\nI lose!$,,,
-OlivineLighthouse_Text_HueyRematchIntro,Men of the sea are always\nspoiling for a good fight!$,,,
-OlivineLighthouse_Text_GentlemanAlfredAfter,Amphy is back on duty upstairs.\pThe ships can see the light again.$,,,
-OlivineLighthouse_Text_GentlemanAlfredBeaten,Ah! I can see that you're\nserious.$,,,
-OlivineLighthouse_Text_GentlemanAlfredSeen,Hm? This is no place\nfor playing.$,,,
-OlivineLighthouse_Text_SailorTerrellAfter,"Every time I return to Olivine,\nI visit the gym.\pThe gym LEADER's Pokémon type\nchanged without me noticing.$",,,
-OlivineLighthouse_Text_SailorTerrellBeaten,You are both kind and strong…$,,,
-OlivineLighthouse_Text_SailorTerrellSeen,Sailors are both kind and strong.\nHow about you?$,,,
-OlivineLighthouse_Text_BirdKeeperTheoAfter,I came to see Amphy's light.\pNow I'm trying to find my way\nup to the lantern room.$,,,
-OlivineLighthouse_Text_BirdKeeperTheoBeaten,I'll let you get back to the climb…$,,,
-OlivineLighthouse_Text_BirdKeeperTheoSeen,Why are you here? Are you just\ngoing to gawk? I suggest you leave!$,,,
-OlivineLighthouse_Text_GentlemanPrestonAfter,Jasmine used to use ROCK-type\nPokémon like Onix.$,,,
-OlivineLighthouse_Text_GentlemanPrestonBeaten,…sigh… I must train some more…$,,,
-OlivineLighthouse_Text_GentlemanPrestonSeen,I travel the world to train my\nPokémon. I wish to battle you.$,,,
-OlivineLighthouse_Text_SailorKentAfter,The pharmacy in Cianwood helped\nAmphy get back on its feet.$,,,
-OlivineLighthouse_Text_SailorKentBeaten,I can't manage a smile either…$,,,
-OlivineLighthouse_Text_SailorKentSeen,Jasmine used to spend whole nights\nhere looking after Amphy.\pI'd do the same for my Pokémon!$,,,
-OlivineLighthouse_Text_LassConnieAfter,I'm glad Amphy is well enough to\nlight the sea again.\pJasmine can get back to her gym.$,,,
-OlivineLighthouse_Text_LassConnieBeaten,Aaack! My Pokémon!$,,,
-OlivineLighthouse_Text_LassConnieSeen,I'm heading upstairs to see Amphy.\pHow about a battle on the way?$,,,
-OlivineLighthouse_Text_BirdKeeperDenisAfter,"My Pokémon learned how to use FLY in\nCianwood.\pWell, since I'm a loser, I'll FLY\nacross the sea…$",,,
-OlivineLighthouse_Text_BirdKeeperDenisBeaten,Oops… They crashed…$,,,
-OlivineLighthouse_Text_BirdKeeperDenisSeen,We're pretty high up here. My bird\nPokémon are in prime form.$,,,
-OlivineLighthouse_Text_SailorErnestAfter,A gym leader isn't just about being\nstrong.\pA leader also needs to be\ncompassionate.$,,,
-OlivineLighthouse_Text_SailorErnestBeaten,"Whoa, whoa. You're overwhelming!$",,,
-OlivineLighthouse_Text_SailorErnestSeen,I was going to challenge Jasmine\nat the gym after my shift.\pCare to help me warm up?$,,,
-OlivineLighthouse_Text_AmphyPaluPalulu,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Palu! Palulu!$,,,
+OlivineLighthouse_Text_1FPokefanF,"In the past, Pokémon used to light\nthe sea around Olivine at night.\pThe LIGHTHOUSE was built in honor\nof those noble Pokémon.$","Antiguamente, los Pokémon iluminaban\nde noche el mar alrededor de Olivo.\pEl FARO se construyó en honor de\nesos nobles Pokémon.$",,SE
+OlivineLighthouse_Text_1FSailor,People train at this LIGHTHOUSE.\pIt's not easy to climb with all\nthe trainers waiting inside.$,En este FARO se entrena la gente.\pNo es fácil subir con tantos\nEntrenadores esperando dentro.$,,SE
+OlivineLighthouse_Text_SailorHueyAfter,What power! How would you like\nto sail the seas with me?$,¡Qué poder! ¿Te gustaría surcar los\nmares conmigo?$,,SE
+OlivineLighthouse_Text_HueyRematchDefeat,Urf!\nI lose!$,¡Uf!\n¡He perdido!$,,SE
+OlivineLighthouse_Text_HueyRematchIntro,Men of the sea are always\nspoiling for a good fight!$,¡Los hombres de mar siempre buscan\nuna buena pelea!$,,SE
+OlivineLighthouse_Text_GentlemanAlfredAfter,Amphy is back on duty upstairs.\pThe ships can see the light again.$,Amphy ha vuelto a su puesto arriba.\pLos barcos vuelven a ver la luz.$,,SE
+OlivineLighthouse_Text_GentlemanAlfredBeaten,Ah! I can see that you're\nserious.$,¡Ah! Veo que vas en serio.$,,SE
+OlivineLighthouse_Text_GentlemanAlfredSeen,Hm? This is no place\nfor playing.$,¿Mm? Este no es lugar para jugar.$,,SE
+OlivineLighthouse_Text_SailorTerrellAfter,"Every time I return to Olivine,\nI visit the gym.\pThe gym LEADER's Pokémon type\nchanged without me noticing.$","Cada vez que vuelvo a Olivo, visito\nel Gimnasio.\pEl tipo de Pokémon de la LÍDER cambió\nsin que me diera cuenta.$",,SE
+OlivineLighthouse_Text_SailorTerrellBeaten,You are both kind and strong…$,Tienes bondad y fuerza…$,,SE
+OlivineLighthouse_Text_SailorTerrellSeen,Sailors are both kind and strong.\nHow about you?$,Los marineros tienen bondad y fuerza.\n¿Y tú?$,,SE
+OlivineLighthouse_Text_BirdKeeperTheoAfter,I came to see Amphy's light.\pNow I'm trying to find my way\nup to the lantern room.$,Vine a ver la luz de Amphy.\pAhora intento encontrar el camino\nhasta la sala de la linterna.$,,SE
+OlivineLighthouse_Text_BirdKeeperTheoBeaten,I'll let you get back to the climb…$,Te dejo seguir subiendo…$,,SE
+OlivineLighthouse_Text_BirdKeeperTheoSeen,Why are you here? Are you just\ngoing to gawk? I suggest you leave!$,¿Qué haces aquí? ¿Solo vienes a mirar?\n¡Te sugiero que te vayas!$,,SE
+OlivineLighthouse_Text_GentlemanPrestonAfter,Jasmine used to use ROCK-type\nPokémon like Onix.$,Antes Yasmina usaba Pokémon de tipo\nROCA como Onix.$,,SE
+OlivineLighthouse_Text_GentlemanPrestonBeaten,…sigh… I must train some more…$,…Ay… Tengo que entrenar más…$,,SE
+OlivineLighthouse_Text_GentlemanPrestonSeen,I travel the world to train my\nPokémon. I wish to battle you.$,Viajo por el mundo entrenando a mis\nPokémon. Deseo luchar contigo.$,,SE
+OlivineLighthouse_Text_SailorKentAfter,The pharmacy in Cianwood helped\nAmphy get back on its feet.$,La farmacia de Orquídea ayudó a que\nAmphy se recuperara.$,,SE
+OlivineLighthouse_Text_SailorKentBeaten,I can't manage a smile either…$,Yo tampoco consigo sonreír…$,,SE
+OlivineLighthouse_Text_SailorKentSeen,Jasmine used to spend whole nights\nhere looking after Amphy.\pI'd do the same for my Pokémon!$,Yasmina pasaba noches enteras aquí\ncuidando de Amphy.\p¡Yo haría lo mismo por mis Pokémon!$,,SE
+OlivineLighthouse_Text_LassConnieAfter,I'm glad Amphy is well enough to\nlight the sea again.\pJasmine can get back to her gym.$,Me alegra que Amphy esté lo bastante\nbien para volver a iluminar el mar.\pYasmina ya puede volver a su Gimnasio.$,,SE
+OlivineLighthouse_Text_LassConnieBeaten,Aaack! My Pokémon!$,¡Aaah! ¡Mis Pokémon!$,,SE
+OlivineLighthouse_Text_LassConnieSeen,I'm heading upstairs to see Amphy.\pHow about a battle on the way?$,Voy arriba a ver a Amphy.\p¿Qué tal un combate por el camino?$,,SE
+OlivineLighthouse_Text_BirdKeeperDenisAfter,"My Pokémon learned how to use FLY in\nCianwood.\pWell, since I'm a loser, I'll FLY\nacross the sea…$","Mis Pokémon aprendieron a usar VUELO\nen Orquídea.\pBueno, como he perdido, cruzaré el\nmar VOLANDO…$",,SE
+OlivineLighthouse_Text_BirdKeeperDenisBeaten,Oops… They crashed…$,Uy… Se han estrellado…$,,SE
+OlivineLighthouse_Text_BirdKeeperDenisSeen,We're pretty high up here. My bird\nPokémon are in prime form.$,Aquí arriba estamos muy alto. Mis\nPokémon pájaro están en plena forma.$,,SE
+OlivineLighthouse_Text_SailorErnestAfter,A gym leader isn't just about being\nstrong.\pA leader also needs to be\ncompassionate.$,Un Líder de Gimnasio no solo tiene\nque ser fuerte.\pTambién necesita ser compasivo.$,,SE
+OlivineLighthouse_Text_SailorErnestBeaten,"Whoa, whoa. You're overwhelming!$","¡Hala, hala! ¡Qué abrumador!$",,SE
+OlivineLighthouse_Text_SailorErnestSeen,I was going to challenge Jasmine\nat the gym after my shift.\pCare to help me warm up?$,Iba a desafiar a Yasmina en el\nGimnasio después de mi turno.\p¿Me ayudas a calentar?$,,SE
+OlivineLighthouse_Text_AmphyPaluPalulu,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Palu! Palulu!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Palu! ¡Palulu!$,,SE

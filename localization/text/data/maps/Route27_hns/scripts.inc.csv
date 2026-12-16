@@ -1,24 +1,24 @@
 key,en,es,status,notes
-Route27_Text_FisherMessage,The falls mark the border. Cross them\nfrom Johto and you're in Kanto!$,,,
-Route27_Text_CooltrainerfMeganAfter,I'm checking out pre- and post-\nevolution Pokémon.\pEvolution really does make\nPokémon stronger.\pBut evolved forms also learn\nmoves later on.$,,,
-Route27_Text_CooltrainerfMeganBeaten,Oh! You're really strong!$,,,
-Route27_Text_CooltrainerfMeganSeen,It's rare to see anyone come here.\pAre you training on your own?$,,,
-Route27_Text_CooltrainermBrianAfter,A good trainer can recognize other\ngood trainers.$,,,
-Route27_Text_CooltrainermBrianBeaten,Just as I thought!$,,,
-Route27_Text_CooltrainermBrianSeen,"Hm? You're good, aren't you?$",,,
-Route27_Text_BirdKeeperJoseSeen,Tweet! Tweet! Tetweet!$,,,
-Route27_Text_BirdKeeperJoseBeaten,Tweet!$,,,
-Route27_Text_BirdKeeperJoseAfter,BIRD KEEPERS like me mimic bird\nwhistles to command Pokémon.$,,,
-Route27_Text_CooltrainermBlakeAfter,"If you prevail on this harsh trek,\nthe truth will be revealed!\pHeh, sorry, I just wanted to say\nsomething cool.$",,,
-Route27_Text_CooltrainermBlakeBeaten,Yow!$,,,
-Route27_Text_CooltrainermBlakeSeen,You look pretty strong.\nLet me battle you!$,,,
-Route27_Text_PsychicGilbertAfter,"With your skills, you'll do well at\nthe LEAGUE.\pThat's what my premonition says.$",,,
-Route27_Text_PsychicGilbertBeaten,You're too much!$,,,no-PBH
-Route27_Text_PsychicGilbertSeen,Don't say a thing!\pLet me guess what you're thinking.\pMmmmmmm…\pI got it! You're on the Pokémon\nLEAGUE challenge!$,,,
-Route27_Text_CooltrainerfReenaAfter,"You're just a kid, but you're not\nto be underestimated either.$",,,
-Route27_Text_ReenaRematchDefeat,Oh! You're much too strong!$,,,
-Route27_Text_ReenaRematchIntro,You shouldn't underestimate the\nwild Pokémon in these parts.$,,,
-Route27_Text_FisherScottAfter,"Just like in fishing, it's all over\nin Pokémon if you give up.$",,,
-Route27_Text_FisherScottBeaten,No! Not in this battle!$,,,
-Route27_Text_FisherScottSeen,I'm feeling great today!\pI feel like I could boot even the\nLEAGUE CHAMP!$,,,
-TohjoFalls_Text_Sign,Tohjo Falls\pTHE LINK BETWEEN Kanto AND Johto$,,,
+Route27_Text_FisherMessage,The falls mark the border. Cross them\nfrom Johto and you're in Kanto!$,Las cataratas marcan la frontera.\n¡Crúzalas desde Johto y estarás en\lKanto!$,,SE
+Route27_Text_CooltrainerfMeganAfter,I'm checking out pre- and post-\nevolution Pokémon.\pEvolution really does make\nPokémon stronger.\pBut evolved forms also learn\nmoves later on.$,Estoy estudiando a los Pokémon antes\ny después de evolucionar.\pLa evolución sí los hace más fuertes.\pPero las formas evolucionadas también\naprenden movimientos más tarde.$,,SE
+Route27_Text_CooltrainerfMeganBeaten,Oh! You're really strong!$,¡Oh! ¡Eres muy fuerte!$,,SE
+Route27_Text_CooltrainerfMeganSeen,It's rare to see anyone come here.\pAre you training on your own?$,Es raro ver a alguien por aquí.\p¿Entrenas por tu cuenta?$,,SE
+Route27_Text_CooltrainermBrianAfter,A good trainer can recognize other\ngood trainers.$,Quien entrena bien sabe reconocer\na quien también lo hace.$,,SE
+Route27_Text_CooltrainermBrianBeaten,Just as I thought!$,¡Lo que pensaba!$,,SE
+Route27_Text_CooltrainermBrianSeen,"Hm? You're good, aren't you?$","¿Mm? Se te da bien, ¿verdad?$",,SE
+Route27_Text_BirdKeeperJoseSeen,Tweet! Tweet! Tetweet!$,¡Pío! ¡Pío! ¡Piopío!$,,SE
+Route27_Text_BirdKeeperJoseBeaten,Tweet!$,¡Pío!$,,SE
+Route27_Text_BirdKeeperJoseAfter,BIRD KEEPERS like me mimic bird\nwhistles to command Pokémon.$,Los ORNITÓLOGOS como yo imitamos los\nsilbidos de los pájaros para dar\lórdenes a los Pokémon.$,,SE
+Route27_Text_CooltrainermBlakeAfter,"If you prevail on this harsh trek,\nthe truth will be revealed!\pHeh, sorry, I just wanted to say\nsomething cool.$","¡Si superas esta dura travesía, se te\nrevelará la verdad!\pJe, perdona, solo quería decir algo\nque sonara guay.$",,SE
+Route27_Text_CooltrainermBlakeBeaten,Yow!$,¡Ay!$,,SE
+Route27_Text_CooltrainermBlakeSeen,You look pretty strong.\nLet me battle you!$,Pareces muy fuerte.\n¡Déjame luchar contigo!$,,SE
+Route27_Text_PsychicGilbertAfter,"With your skills, you'll do well at\nthe LEAGUE.\pThat's what my premonition says.$","Con tu destreza, te irá bien en la\nLIGA.\pEso dice mi premonición.$",,SE
+Route27_Text_PsychicGilbertBeaten,You're too much!$,¡Eres demasiado!$,,SE
+Route27_Text_PsychicGilbertSeen,Don't say a thing!\pLet me guess what you're thinking.\pMmmmmmm…\pI got it! You're on the Pokémon\nLEAGUE challenge!$,¡No digas nada!\pDéjame adivinar lo que piensas.\pMmmmmmm…\p¡Ya lo tengo! ¡Estás con el desafío\nde la LIGA Pokémon!$,,SE
+Route27_Text_CooltrainerfReenaAfter,"You're just a kid, but you're not\nto be underestimated either.$","Aún eres joven, pero no hay que\nsubestimarte.$",,SE
+Route27_Text_ReenaRematchDefeat,Oh! You're much too strong!$,¡Oh! ¡Eres muchísimo más fuerte!$,,SE
+Route27_Text_ReenaRematchIntro,You shouldn't underestimate the\nwild Pokémon in these parts.$,No deberías subestimar a los Pokémon\nsalvajes de esta zona.$,,SE
+Route27_Text_FisherScottAfter,"Just like in fishing, it's all over\nin Pokémon if you give up.$","Como en la pesca, en los Pokémon todo\nse acaba si te rindes.$",,SE
+Route27_Text_FisherScottBeaten,No! Not in this battle!$,¡No! ¡En este combate no!$,,SE
+Route27_Text_FisherScottSeen,I'm feeling great today!\pI feel like I could boot even the\nLEAGUE CHAMP!$,¡Hoy me siento genial!\p¡Siento que podría derrotar incluso\nal CAMPEÓN de la LIGA!$,,SE
+TohjoFalls_Text_Sign,Tohjo Falls\pTHE LINK BETWEEN Kanto AND Johto$,Cataratas Tohjo\pEL NEXO ENTRE Kanto Y Johto$,,SE

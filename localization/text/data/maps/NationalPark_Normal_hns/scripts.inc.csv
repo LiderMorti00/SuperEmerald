@@ -1,21 +1,21 @@
 key,en,es,status,notes
-NationalPark_Normal_Text_Lass,Look! Check out my bag!\pI printed out my favorites from my\nPokédex and stuck them on my bag.$,,,
-NationalPark_Normal_Text_Youngster2,I get the other guy's Pokédex sticker\nif I win.$,,,
-NationalPark_Normal_Text_Youngster1,I'm playing with stickers I printed\nfrom my Pokédex.$,,,
-NationalPark_Normal_Text_Teacher1,"Pay attention, please!\p…Oops, I have to quit thinking like\na teacher all the time.\pYou must be a Pokémon trainer.\pSince you're working so hard, I\nwant you to have this.$",,,
-NationalPark_Normal_Text_Teacher1_QuickClaw,Let a Pokémon hold that QUICK CLAW.\pSometimes it will strike first\nduring battle.$,,,
-NationalPark_Normal_Text_Persian,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Persian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufushaa!$,,,
-NationalPark_Normal_Text_PokefanFBeverly1_Seen,My Pokémon are simply darling.\pLet me tell you how proud my\ndarlings make me.$,,,
-NationalPark_Normal_Text_PokefanFBeverly1_Beaten,"I can beat you in pride, but…$",,,
-NationalPark_Normal_Text_PokefanFBeverly_After,"I must say, your Pokémon are quite\ncute, too.$",,,
-NationalPark_Normal_Text_SchoolboyJack_After,There is a lot to learn.\pFor example…\pThere are 50 kinds of TMs.\pTraded Pokémon level up faster.$,,,
-NationalPark_Normal_Text_JackRematchDefeat,Wha-wha-what?$,,,
-NationalPark_Normal_Text_JackRematchIntro,I've learned a lot since we\nlast battled! Let's go!$,,,
-NationalPark_Normal_Text_SchoolboyJack1_Seen,The world of Pokémon is deep.\pThere are still lots of things we\ndon't know.\pBut I know more than you do!$,,,
-NationalPark_Normal_Text_LassKrise_After,I thought you were staring at me\nbecause I'm cute!$,,,
-NationalPark_Normal_Text_LassKrise_Beaten,…Hmmm…$,,,
-NationalPark_Normal_Text_LassKrise_Seen,"Hello? Why are you staring at me?\pOh, a battle?$",,,
-NationalPark_Normal_Text_PokefanmWilliam_After,"I lost the battle, but my Pokémon win\nthe prize for being most lovely.$",,,
-NationalPark_Normal_Text_PokefanmWilliam_Beaten,M-my Pokémon!$,,,
-NationalPark_Normal_Text_PokefanmWilliam_Seen,"We adore our Pokémon, even if they\ndislike us.\pThat's what being a FAN is about.$",,,
-NationalPark_Normal_Text_Teacher2,"I take walks in the PARK, but I\nnever go into the grass.\pTrainers always want to battle…\pYou must have been in many battles.\nLet me heal your Pokémon for you.$",,,
+NationalPark_Normal_Text_Lass,Look! Check out my bag!\pI printed out my favorites from my\nPokédex and stuck them on my bag.$,¡Mira! ¡Mira mi bolso!\pImprimí mis favoritos de la Pokédex\ny los pegué en el bolso.$,,SE
+NationalPark_Normal_Text_Youngster2,I get the other guy's Pokédex sticker\nif I win.$,"Si gano, me quedo con la pegatina\nde la Pokédex del otro.$",,SE
+NationalPark_Normal_Text_Youngster1,I'm playing with stickers I printed\nfrom my Pokédex.$,Estoy jugando con pegatinas que\nimprimí de mi Pokédex.$,,SE
+NationalPark_Normal_Text_Teacher1,"Pay attention, please!\p…Oops, I have to quit thinking like\na teacher all the time.\pYou must be a Pokémon trainer.\pSince you're working so hard, I\nwant you to have this.$","¡Atención, por favor!\p…Uy, tengo que dejar de pensar como\nuna profesora todo el rato.\pDebes de entrenar Pokémon.\pComo te esfuerzas tanto, quiero que\nte quedes con esto.$",,SE
+NationalPark_Normal_Text_Teacher1_QuickClaw,Let a Pokémon hold that QUICK CLAW.\pSometimes it will strike first\nduring battle.$,Haz que un Pokémon lleve esa GARRA\nRÁPIDA.\pA veces atacará primero en combate.$,,SE
+NationalPark_Normal_Text_Persian,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Persian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufushaa!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Persian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Fufushaa!$,,SE
+NationalPark_Normal_Text_PokefanFBeverly1_Seen,My Pokémon are simply darling.\pLet me tell you how proud my\ndarlings make me.$,Mis Pokémon son un encanto.\pDeja que te cuente lo orgulloso\nque me hacen sentir mis tesoros.$,,SE
+NationalPark_Normal_Text_PokefanFBeverly1_Beaten,"I can beat you in pride, but…$","En orgullo te gano, pero…$",,SE
+NationalPark_Normal_Text_PokefanFBeverly_After,"I must say, your Pokémon are quite\ncute, too.$",Debo decir que tus Pokémon también\nson muy monos.$,,SE
+NationalPark_Normal_Text_SchoolboyJack_After,There is a lot to learn.\pFor example…\pThere are 50 kinds of TMs.\pTraded Pokémon level up faster.$,Hay mucho que aprender.\pPor ejemplo…\pHay 50 clases de MT.\pLos Pokémon intercambiados suben de\nnivel más rápido.$,,SE
+NationalPark_Normal_Text_JackRematchDefeat,Wha-wha-what?$,¿Q-q-qué?$,,SE
+NationalPark_Normal_Text_JackRematchIntro,I've learned a lot since we\nlast battled! Let's go!$,¡He aprendido mucho desde nuestro\núltimo combate! ¡Vamos!$,,SE
+NationalPark_Normal_Text_SchoolboyJack1_Seen,The world of Pokémon is deep.\pThere are still lots of things we\ndon't know.\pBut I know more than you do!$,El mundo de los Pokémon es profundo.\pAún hay muchas cosas que no sabemos.\p¡Pero yo sé más que tú!$,,SE
+NationalPark_Normal_Text_LassKrise_After,I thought you were staring at me\nbecause I'm cute!$,¡Pensaba que me mirabas porque\nsoy mona!$,,SE
+NationalPark_Normal_Text_LassKrise_Beaten,…Hmmm…$,…Mmm…$,,SE
+NationalPark_Normal_Text_LassKrise_Seen,"Hello? Why are you staring at me?\pOh, a battle?$","¿Hola? ¿Por qué me miras?\p¿Oh, un combate?$",,SE
+NationalPark_Normal_Text_PokefanmWilliam_After,"I lost the battle, but my Pokémon win\nthe prize for being most lovely.$","He perdido el combate, pero mis Pokémon\nganan el premio a los más adorables.$",,SE
+NationalPark_Normal_Text_PokefanmWilliam_Beaten,M-my Pokémon!$,¡M-mis Pokémon!$,,SE
+NationalPark_Normal_Text_PokefanmWilliam_Seen,"We adore our Pokémon, even if they\ndislike us.\pThat's what being a FAN is about.$","Adoramos a nuestros Pokémon, aunque\nno nos aprecien.\pEso es lo que significa ser FAN.$",,SE
+NationalPark_Normal_Text_Teacher2,"I take walks in the PARK, but I\nnever go into the grass.\pTrainers always want to battle…\pYou must have been in many battles.\nLet me heal your Pokémon for you.$","Paseo por el PARQUE, pero nunca entro\nen la hierba.\pLa gente que entrena siempre quiere\nluchar…\pHabrás tenido muchos combates.\nDeja que cure a tus Pokémon.$",,SE
