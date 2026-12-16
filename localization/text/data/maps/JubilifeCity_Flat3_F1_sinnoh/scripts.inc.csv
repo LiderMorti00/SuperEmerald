@@ -1,5 +1,5 @@
 key,en,es,status,notes
-JubilifeCity_Flat3_F1_Text_PtNpc1,"Oh, hello, darlings. Isn't my PokéNav\nquite fetching?\pIt's the latest design that just came\nout. I obtained it instantly, of\lcourse.\pA trainer would be simply lost without\na PokéNav, after all.$",,,
-JubilifeCity_Flat3_F1_Text_PtNpc2,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pachipachii?$,,,
-JubilifeCity_Flat3_F1_Text_PtNpc3,{TEXT_COLORS RED LIGHT_RED WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Piika pi!$,,,
-JubilifeCity_Flat3_F1_Text_PtNpc4,I moved here for the view of the\ncity lights at night.$,,,
+JubilifeCity_Flat3_F1_Text_PtNpc1,"Oh, hello, darlings. Isn't my PokéNav\nquite fetching?\pIt's the latest design that just came\nout. I obtained it instantly, of\lcourse.\pA trainer would be simply lost without\na PokéNav, after all.$","Oh, hola, cielo. ¿A que mi PokéNav es\nmonísimo?\pEs el último diseño, acaba de salir.\nMe lo compré al instante, por supuesto.\pAl fin y al cabo, sin PokéNav alguien que\nentrena estaría perdido.$",,SE
+JubilifeCity_Flat3_F1_Text_PtNpc2,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pachipachii?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Pachipachii?$,,SE
+JubilifeCity_Flat3_F1_Text_PtNpc3,{TEXT_COLORS RED LIGHT_RED WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Piika pi!$,{TEXT_COLORS RED LIGHT_RED WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Piika pi!$,,SE
+JubilifeCity_Flat3_F1_Text_PtNpc4,I moved here for the view of the\ncity lights at night.$,Me mudé aquí por las vistas de las\nluces de la ciudad de noche.$,,SE

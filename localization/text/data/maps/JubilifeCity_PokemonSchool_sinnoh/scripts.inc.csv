@@ -1,17 +1,17 @@
 key,en,es,status,notes
-JubilifeCity_PokemonSchool_Text_PtNpc1,"It's perfectly fine for trainers and\nPokémon to develop at their own pace.\pIf there is anything you're not\nfamiliar with, you can look it up here.$",,,
-JubilifeCity_PokemonSchool_Text_PtNpc2,"We learned about Pokémon types\ntoday. Umm…\pGrass is weak to Fire, Fire is weak to\nWater, and Water is weak to Grass!$",,,
-JubilifeCity_PokemonSchool_Text_PtNpc3,Pokémon are smart enough to use items\nthey're holding.\pBut they won't know what to do with\nman-made items like Potions and\lAntidotes.$,,,
-JubilifeCity_PokemonSchool_Text_PtNpc4,I wrote an essay in my notebook on\nwhat makes a true Pokémon trainer.$,,,
-JubilifeCity_PokemonSchool_Text_PtNpc5_Yes,"Go! My Pokémon, go!\p…Huh? The teacher says no battling\nat our desks.\pBattle the students over there\ninstead!$",,,
-JubilifeCity_PokemonSchool_Text_PtNpc5_No,Aww! But battling is the best way to\nlearn about Pokémon!$,,,
-JubilifeCity_PokemonSchool_Text_PtNpc5,Doing it is the best way to learn! Can\nwe get a battle with you?$,,,
-JubilifeCity_PokemonSchool_Text_PtNpc6_Yes,"I need to try the things I learned\nbefore I forget them!\p…Oh, but the teacher is watching.\nMaybe after class!$",,,
-JubilifeCity_PokemonSchool_Text_PtNpc6_No,Boo! Where's your sense of adventure?\pDon't be shy about talking to people\nand getting into battles!$,,,
-JubilifeCity_PokemonSchool_Text_PtNpc6,"I just became friends with my\nPokémon.\pI'm not sure if we can do this\nproperly, but may we battle?$",,,
-JubilifeCity_PokemonSchool_Text_HarrisonPost,Type matchups are harder than they\nlook!$,,,
-JubilifeCity_PokemonSchool_Text_HarrisonDefeat,I need to study more…$,,,
-JubilifeCity_PokemonSchool_Text_HarrisonIntro,Let's test what we learned in\nclass!$,,,
-JubilifeCity_PokemonSchool_Text_ChristinePost,I'll review my notes and try\nagain!$,,,
-JubilifeCity_PokemonSchool_Text_ChristineDefeat,Maybe not the top student after\nall…$,,,
-JubilifeCity_PokemonSchool_Text_ChristineIntro,I'm the top student here! Battle\nme!$,,,
+JubilifeCity_PokemonSchool_Text_PtNpc1,"It's perfectly fine for trainers and\nPokémon to develop at their own pace.\pIf there is anything you're not\nfamiliar with, you can look it up here.$","Está perfectamente bien que\nEntrenadores y Pokémon avancen a su\lritmo.\pSi hay algo que no conoces, puedes\nconsultarlo aquí.$",,SE
+JubilifeCity_PokemonSchool_Text_PtNpc2,"We learned about Pokémon types\ntoday. Umm…\pGrass is weak to Fire, Fire is weak to\nWater, and Water is weak to Grass!$","Hoy hemos estudiado los tipos de los\nPokémon. Eh…\p¡La Planta es débil contra el Fuego, el\nFuego contra el Agua y el Agua contra\lla Planta!$",,SE
+JubilifeCity_PokemonSchool_Text_PtNpc3,Pokémon are smart enough to use items\nthey're holding.\pBut they won't know what to do with\nman-made items like Potions and\lAntidotes.$,Los Pokémon son lo bastante listos\npara usar los objetos que llevan.\pPero no sabrán qué hacer con objetos\nfabricados como Pociones y Antídotos.$,,SE
+JubilifeCity_PokemonSchool_Text_PtNpc4,I wrote an essay in my notebook on\nwhat makes a true Pokémon trainer.$,He escrito una redacción en mi cuaderno\nsobre lo que hace a un verdadero\lEntrenador Pokémon.$,,SE
+JubilifeCity_PokemonSchool_Text_PtNpc5_Yes,"Go! My Pokémon, go!\p…Huh? The teacher says no battling\nat our desks.\pBattle the students over there\ninstead!$","¡Adelante! ¡Adelante, Pokémon!\p…¿Eh? La profe dice que nada de luchar\nen los pupitres.\p¡Lucha con los alumnos de allí!$",,SE
+JubilifeCity_PokemonSchool_Text_PtNpc5_No,Aww! But battling is the best way to\nlearn about Pokémon!$,¡Jo! ¡Pero luchar es la mejor forma de\naprender sobre los Pokémon!$,,SE
+JubilifeCity_PokemonSchool_Text_PtNpc5,Doing it is the best way to learn! Can\nwe get a battle with you?$,¡Haciéndolo se aprende mejor! ¿Podemos\nluchar contigo?$,,SE
+JubilifeCity_PokemonSchool_Text_PtNpc6_Yes,"I need to try the things I learned\nbefore I forget them!\p…Oh, but the teacher is watching.\nMaybe after class!$","¡Tengo que probar lo que he aprendido\nantes de que se me olvide!\p…Oh, pero la profe está mirando.\n¡Quizá después de clase!$",,SE
+JubilifeCity_PokemonSchool_Text_PtNpc6_No,Boo! Where's your sense of adventure?\pDon't be shy about talking to people\nand getting into battles!$,¡Buu! ¿Dónde está tu espíritu\naventurero?\p¡No te cortes al hablar con la gente y\nmeterte en combates!$,,SE
+JubilifeCity_PokemonSchool_Text_PtNpc6,"I just became friends with my\nPokémon.\pI'm not sure if we can do this\nproperly, but may we battle?$","Acabo de hacerme amigo de mi Pokémon.\pNo sé si lo haremos bien, pero\n¿podemos luchar?$",,SE
+JubilifeCity_PokemonSchool_Text_HarrisonPost,Type matchups are harder than they\nlook!$,¡Los tipos son más difíciles de lo que\nparecen!$,,SE
+JubilifeCity_PokemonSchool_Text_HarrisonDefeat,I need to study more…$,Tengo que estudiar más…$,,SE
+JubilifeCity_PokemonSchool_Text_HarrisonIntro,Let's test what we learned in\nclass!$,¡Pongamos a prueba lo que hemos\naprendido en clase!$,,SE
+JubilifeCity_PokemonSchool_Text_ChristinePost,I'll review my notes and try\nagain!$,¡Repasaré mis apuntes y volveré a\nintentarlo!$,,SE
+JubilifeCity_PokemonSchool_Text_ChristineDefeat,Maybe not the top student after\nall…$,Al final no soy el mejor de la clase…$,,SE
+JubilifeCity_PokemonSchool_Text_ChristineIntro,I'm the top student here! Battle\nme!$,¡Soy el mejor alumno de aquí!\n¡Lucha conmigo!$,,SE

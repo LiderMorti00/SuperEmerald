@@ -1,6 +1,6 @@
 key,en,es,status,notes
-HearthomeCity_PokemonFanClub_Text_PtNpc1,"Nationwide, there are other fan clubs,\nbut we are number one!\pAnd why are we number one? Because I\nbrag more than anyone!\pBut now I can't brag as much…\pPeople started complaining, so I've had\nto curtail my bragging…$",,,
-HearthomeCity_PokemonFanClub_Text_PtNpc2,"Welcome to the Pokémon Fan Club! Oh,\nyour Pokémon…$",,,
-HearthomeCity_PokemonFanClub_Text_PtNpc3_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua gwah?!$,,,
-HearthomeCity_PokemonFanClub_Text_PtNpc4_0,{TEXT_COLORS RED LIGHT_RED WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kukuuh.$,,,
-HearthomeCity_PokemonFanClub_Text_PtNpc5_0,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pip piiih!$,,,
+HearthomeCity_PokemonFanClub_Text_PtNpc1,"Nationwide, there are other fan clubs,\nbut we are number one!\pAnd why are we number one? Because I\nbrag more than anyone!\pBut now I can't brag as much…\pPeople started complaining, so I've had\nto curtail my bragging…$","Hay otros clubes de fans por todo el\npaís, ¡pero el nuestro es el número uno!\p¿Y por qué somos el número uno? ¡Porque\nyo presumo más que nadie!\pPero ahora no puedo presumir tanto…\pLa gente empezó a quejarse, así que he\ntenido que moderarme…$",,SE
+HearthomeCity_PokemonFanClub_Text_PtNpc2,"Welcome to the Pokémon Fan Club! Oh,\nyour Pokémon…$","¡Te damos la bienvenida al Club de Fans\nde Pokémon! Oh, tus Pokémon…$",,SE
+HearthomeCity_PokemonFanClub_Text_PtNpc3_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua gwah?!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿¡Gua guah!?$,,SE
+HearthomeCity_PokemonFanClub_Text_PtNpc4_0,{TEXT_COLORS RED LIGHT_RED WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kukuuh.$,{TEXT_COLORS RED LIGHT_RED WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kukuuh.$,,SE
+HearthomeCity_PokemonFanClub_Text_PtNpc5_0,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pip piiih!$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pip piiih!$,,SE

@@ -1,4 +1,4 @@
 key,en,es,status,notes
-HearthomeCity_WestGate_Text_PtNpc1_0,"In Amity Square, you may go for a stroll\nwith a cute Pokémon.$",,,
-HearthomeCity_WestGate_Text_PtNpc2_0,My Pikachu seems delighted to be out\nof its Poké Ball for a walk outside.\pSee? You can tell because its cheeks\nare twitching away!$,,,
-HearthomeCity_WestGate_Text_PtNpc3_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikappi!$,,,
+HearthomeCity_WestGate_Text_PtNpc1_0,"In Amity Square, you may go for a stroll\nwith a cute Pokémon.$",En la Plaza Amistad puedes dar un paseo\ncon un Pokémon mono.$,,SE
+HearthomeCity_WestGate_Text_PtNpc2_0,My Pikachu seems delighted to be out\nof its Poké Ball for a walk outside.\pSee? You can tell because its cheeks\nare twitching away!$,Mi Pikachu parece encantado de salir de\nsu Poké Ball a dar un paseo.\p¿Lo ves? ¡Se nota porque no para de\nmover las mejillas!$,,SE
+HearthomeCity_WestGate_Text_PtNpc3_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikappi!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pikappi!$,,SE

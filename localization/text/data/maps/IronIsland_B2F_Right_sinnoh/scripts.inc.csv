@@ -1,7 +1,7 @@
 key,en,es,status,notes
-IronIsland_B2F_Right_Text_NoelPost,"I used to work here a long time ago,\nbefore it shut down.\pI worked at the ironworks near\nFloaroma Town, too.\pYou might say I'm drawn by iron as if by\nmagnet!$",,,
-IronIsland_B2F_Right_Text_NoelDefeat,The working-class hero waves bye…$,,,
-IronIsland_B2F_Right_Text_NoelIntro,The working-class hero says hi!$,,,
-IronIsland_B2F_Right_Text_BradenPost,I routinely check the lifts here. You\ncan be sure of their safety!$,,,
-IronIsland_B2F_Right_Text_BradenDefeat,A-OK! Looks safe to me! Not a problem\nin sight!$,,,
-IronIsland_B2F_Right_Text_BradenIntro,"While I'm making sure the lifts are\nsafe, I'll focus on a battle with you!$",,,
+IronIsland_B2F_Right_Text_NoelPost,"I used to work here a long time ago,\nbefore it shut down.\pI worked at the ironworks near\nFloaroma Town, too.\pYou might say I'm drawn by iron as if by\nmagnet!$","Trabajé aquí hace mucho, antes de que\ncerrara.\pTambién trabajé en la herrería cerca de\nPueblo Aromaflor.\p¡Podría decirse que el hierro me atrae\ncomo un imán!$",,SE
+IronIsland_B2F_Right_Text_NoelDefeat,The working-class hero waves bye…$,El héroe de la clase obrera se\ndespide…$,,SE
+IronIsland_B2F_Right_Text_NoelIntro,The working-class hero says hi!$,¡El héroe de la clase obrera saluda!$,,SE
+IronIsland_B2F_Right_Text_BradenPost,I routinely check the lifts here. You\ncan be sure of their safety!$,Reviso los ascensores de aquí a diario.\n¡Puedes confiar en que son\lseguros!$,,SE
+IronIsland_B2F_Right_Text_BradenDefeat,A-OK! Looks safe to me! Not a problem\nin sight!$,¡Todo en orden! ¡Me parece seguro! ¡Ni\nun problema a la vista!$,,SE
+IronIsland_B2F_Right_Text_BradenIntro,"While I'm making sure the lifts are\nsafe, I'll focus on a battle with you!$","¡Mientras compruebo que los ascensores\nson seguros, me centraré en un combate\lcontigo!$",,SE

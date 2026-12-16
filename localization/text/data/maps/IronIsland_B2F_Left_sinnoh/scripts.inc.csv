@@ -1,25 +1,25 @@
 key,en,es,status,notes
-IronIsland_B2F_Left_Text_DamonPost,"If it's called a mountain, you can be\nsure I'll be climbing it.\pEven if it's a mountain of food, I'll\nstill be stickin' my flag on top!$",,,
-IronIsland_B2F_Left_Text_DamonDefeat,"Whew… Crazy, delicious sugar! I think\nI've calmed down now…$",,,
-IronIsland_B2F_Left_Text_DamonIntro,Every good Hiker gets a boost of\nenergy when surrounded by boulders!\pWrooooar! Coming at you! Let me blow\noff some steam!$,,,
-IronIsland_B2F_Left_Text_MauricePost,"Actually, when you're up in the\nmountains, a simple hi'd do if\pyou walk past someone.\pOh, and this isn't the mountains.$",,,
-IronIsland_B2F_Left_Text_MauriceDefeat,Yahoo!$,,,
-IronIsland_B2F_Left_Text_MauriceIntro,"When you're up in the mountains, a\nbattle'd do for a proper greeting!$",,,
-IronIsland_B2F_Left_Text_KendalPost,"So, I'm gonna try and shatter steel!\pI wonder how many more years it would\ntake for me to do that?$",,,
-IronIsland_B2F_Left_Text_KendalDefeat,"I'm so sorry… I got a bit mouthy there,\ndidn't I?$",,,
-IronIsland_B2F_Left_Text_KendalIntro,"I'll pound the fear of my fists into you\nall karate style, punk!$",,,
-IronIsland_B2F_Left_Text_TylerPost,I wish I could beat Maylene in\nVeilstone City one day…$,,,
-IronIsland_B2F_Left_Text_TylerDefeat,How could I lose now?! This is beyond\naggravating!$,,,
-IronIsland_B2F_Left_Text_TylerIntro,Beating you would be my 100th straight\nwin! Here's to a fun battle!$,,,
-IronIsland_B2F_Left_Text_BrendonPost,"They were going to close this place up\nso no one could get in.\pBut, they left it open so people and\nPokémon can get together here.$",,,
-IronIsland_B2F_Left_Text_BrendonDefeat,You played me like an amateur!$,,,
-IronIsland_B2F_Left_Text_BrendonIntro,"Hey! This is no playground! If you're\ngonna play, battle me!$",,,
-IronIsland_B2F_Left_Text_QuentinPost,"Roark spent his childhood playing here,\nI think…$",,,
-IronIsland_B2F_Left_Text_QuentinDefeat,Maybe I should head to the gym and\nwork out there…$,,,
-IronIsland_B2F_Left_Text_QuentinIntro,The Canalave Gym folks use this place\nas their training grounds.$,,,
-IronIsland_B2F_Left_Text_JonahPost,"This mine's been abandoned, but now\nit's home to many Pokémon.\pI guess everything finds a place to\ncall home someday…$",,,
-IronIsland_B2F_Left_Text_JonahDefeat,"You know, I would have really enjoyed a\nwin there. Would've been real nice.$",,,
-IronIsland_B2F_Left_Text_JonahIntro,"If we were to battle, your Pokémon\nwould become tougher.\pLikewise, my Pokémon would also become\ntougher.\pIt's all good. This calls for a battle!$",,,
-IronIsland_B2F_Left_Text_BrendaPost,Tough Pokémon… Tough trainers…\pTheir strength comes from their bond.\nAnd that's something that can be\pmade stronger anywhere.$,,,
-IronIsland_B2F_Left_Text_BrendaDefeat,That was good. You've bonded well with\nyour Pokémon.$,,,
-IronIsland_B2F_Left_Text_BrendaIntro,"Tough Pokémon… Tough trainers…\pYou tell me, where else can I find a\nplace as good as this to train?$",,,
+IronIsland_B2F_Left_Text_DamonPost,"If it's called a mountain, you can be\nsure I'll be climbing it.\pEven if it's a mountain of food, I'll\nstill be stickin' my flag on top!$","Si se llama montaña, ten por seguro que\nla subiré.\p¡Aunque sea una montaña de comida,\nclavaré mi bandera en la cima!$",,SE
+IronIsland_B2F_Left_Text_DamonDefeat,"Whew… Crazy, delicious sugar! I think\nI've calmed down now…$",Uf… ¡Qué azúcar más loco y delicioso!\nCreo que ya me he calmado…$,,SE
+IronIsland_B2F_Left_Text_DamonIntro,Every good Hiker gets a boost of\nenergy when surrounded by boulders!\pWrooooar! Coming at you! Let me blow\noff some steam!$,¡Todo buen montañero recibe un chute\nde energía rodeado de rocas!\p¡Gruooooar! ¡Allá voy! ¡Déjame\ndesfogarme!$,,SE
+IronIsland_B2F_Left_Text_MauricePost,"Actually, when you're up in the\nmountains, a simple hi'd do if\pyou walk past someone.\pOh, and this isn't the mountains.$","La verdad es que en la montaña basta\ncon un hola si\pte cruzas con alguien.\pAh, y esto no es la montaña.$",,SE
+IronIsland_B2F_Left_Text_MauriceDefeat,Yahoo!$,¡Yuju!$,,SE
+IronIsland_B2F_Left_Text_MauriceIntro,"When you're up in the mountains, a\nbattle'd do for a proper greeting!$","¡En la montaña, un combate es un\nsaludo como es debido!$",,SE
+IronIsland_B2F_Left_Text_KendalPost,"So, I'm gonna try and shatter steel!\pI wonder how many more years it would\ntake for me to do that?$",¡Voy a intentar partir el acero!\p¿Cuántos años más me costará\nconseguirlo?$,,SE
+IronIsland_B2F_Left_Text_KendalDefeat,"I'm so sorry… I got a bit mouthy there,\ndidn't I?$","Lo siento mucho… Me he pasado de\nbocazas, ¿verdad?$",,SE
+IronIsland_B2F_Left_Text_KendalIntro,"I'll pound the fear of my fists into you\nall karate style, punk!$","¡Te voy a meter miedo con mis puños,\nal estilo kárate, mocoso!$",,SE
+IronIsland_B2F_Left_Text_TylerPost,I wish I could beat Maylene in\nVeilstone City one day…$,"Ojalá algún día pudiera vencer a Brega,\nen Ciudad Rocavelo…$",,SE
+IronIsland_B2F_Left_Text_TylerDefeat,How could I lose now?! This is beyond\naggravating!$,¿¡Cómo he podido perder ahora!? ¡Esto\nes de lo más irritante!$,,SE
+IronIsland_B2F_Left_Text_TylerIntro,Beating you would be my 100th straight\nwin! Here's to a fun battle!$,¡Vencerte sería mi victoria número 100\nseguida! ¡Por un combate divertido!$,,SE
+IronIsland_B2F_Left_Text_BrendonPost,"They were going to close this place up\nso no one could get in.\pBut, they left it open so people and\nPokémon can get together here.$",Iban a cerrar este sitio para que no\nentrara nadie.\pPero lo dejaron abierto para que\npersonas y Pokémon se reúnan aquí.$,,SE
+IronIsland_B2F_Left_Text_BrendonDefeat,You played me like an amateur!$,¡Me has toreado como a un aficionado!$,,SE
+IronIsland_B2F_Left_Text_BrendonIntro,"Hey! This is no playground! If you're\ngonna play, battle me!$","¡Eh! ¡Esto no es un parque! Si vas a\njugar, ¡lucha conmigo!$",,SE
+IronIsland_B2F_Left_Text_QuentinPost,"Roark spent his childhood playing here,\nI think…$",Creo que Roco pasó su infancia jugando\naquí…$,,SE
+IronIsland_B2F_Left_Text_QuentinDefeat,Maybe I should head to the gym and\nwork out there…$,Quizá debería ir al Gimnasio a\nentrenar allí…$,,SE
+IronIsland_B2F_Left_Text_QuentinIntro,The Canalave Gym folks use this place\nas their training grounds.$,Los del Gimnasio de Canal usan este\nsitio como campo de entrenamiento.$,,SE
+IronIsland_B2F_Left_Text_JonahPost,"This mine's been abandoned, but now\nit's home to many Pokémon.\pI guess everything finds a place to\ncall home someday…$","Esta mina está abandonada, pero ahora\nes el hogar de muchos Pokémon.\pSupongo que todo acaba encontrando un\nsitio al que llamar hogar…$",,SE
+IronIsland_B2F_Left_Text_JonahDefeat,"You know, I would have really enjoyed a\nwin there. Would've been real nice.$",¿Sabes? Me habría encantado ganar.\nHabría estado muy bien.$,,SE
+IronIsland_B2F_Left_Text_JonahIntro,"If we were to battle, your Pokémon\nwould become tougher.\pLikewise, my Pokémon would also become\ntougher.\pIt's all good. This calls for a battle!$","Si lucháramos, tus Pokémon se harían\nmás fuertes.\pY mis Pokémon también se harían más\nfuertes.\pTodo ventajas. ¡Esto pide un combate!$",,SE
+IronIsland_B2F_Left_Text_BrendaPost,Tough Pokémon… Tough trainers…\pTheir strength comes from their bond.\nAnd that's something that can be\pmade stronger anywhere.$,Pokémon fuertes… Entrenadores\nfuertes…\pSu fuerza viene de su vínculo. Y eso es\nalgo que se puede\pfortalecer en cualquier sitio.$,,SE
+IronIsland_B2F_Left_Text_BrendaDefeat,That was good. You've bonded well with\nyour Pokémon.$,Ha estado bien. Has creado un buen\nvínculo con tus Pokémon.$,,SE
+IronIsland_B2F_Left_Text_BrendaIntro,"Tough Pokémon… Tough trainers…\pYou tell me, where else can I find a\nplace as good as this to train?$","Pokémon fuertes… Entrenadores\nfuertes…\pDime, ¿dónde más puedo encontrar un\nsitio tan bueno para entrenar?$",,SE

@@ -1,22 +1,22 @@
 key,en,es,status,notes
-JubilifeCity_JubilifeTV_F1_Text_PtNpc1,"They keep track of official records\nhere.\pThings like winning streaks, or how\nmany Pokémon you've caught.\pYou can check everyone's records up\non the third floor.$",,,
-JubilifeCity_JubilifeTV_F1_Text_PtNpc2,I'm here to see how TV shows are\nmade!$,,,
-JubilifeCity_JubilifeTV_F1_Text_PtNpc3,"The TV station interviews all sorts of\ntrainers for its shows.\pAfter all, people want to know about\ngood trainers and what they say.\pPersonally, I'd like to learn more\nabout gym leaders.\pI'd also like to hear about the tough\nElite Four of the Pokémon League.$",,,
-JubilifeCity_JubilifeTV_F1_Text_PtNpc4,"It's cold outside, but the studios\nhere are nice and warm.$",,,
-JubilifeCity_JubilifeTV_F1_Text_PtNpc5,I heard a famous trainer is being\ninterviewed today!$,,,
-JubilifeCity_JubilifeTV_F1_Text_PtNpc6_0,"We have a Fitting Room on the second\nfloor for dressing up Pokémon.\pIt's being redecorated right now,\nthough. Sorry about that!$",,,
-JubilifeCity_JubilifeTV_F1_Text_SNLotBye,"Please do visit again! Good-bye from\nFELICITY, your attendant!$",,,
-JubilifeCity_JubilifeTV_F1_Text_SNLotNoRoomT,…Oh? You seem to have no room for\nthis.\pPlease make room in your Bag and then\nlet me know.$,,,
-JubilifeCity_JubilifeTV_F1_Text_SNLot5,"Oh, my goodness, all five digits\nmatched!\pYou've won the jackpot prize! This is\njust so incredible!\p…Oh, I'm sorry! Your prize! I got\ncarried away there.\pHere you go!$",,,
-JubilifeCity_JubilifeTV_F1_Text_SNLot4,"The last four digits matched, so you\nwin the first prize!$",,,
-JubilifeCity_JubilifeTV_F1_Text_SNLot3,"The last three digits matched, so you\nwin the second prize!$",,,
-JubilifeCity_JubilifeTV_F1_Text_SNLot2,"The last two digits matched, so you win\nthe third prize!$",,,
-JubilifeCity_JubilifeTV_F1_Text_SNLotBox,Congratulations!\pThe ID No. of your PC-boxed\n{STR_VAR_1} matches your Loto\lTicket number!$,,,
-JubilifeCity_JubilifeTV_F1_Text_SNLotParty,Congratulations!\pThe ID No. of your team's {STR_VAR_1}\nmatches your Loto Ticket number!$,,,
-JubilifeCity_JubilifeTV_F1_Text_SNLotMiss,I'm sorry. You didn't get a match…$,,,
-JubilifeCity_JubilifeTV_F1_Text_SNLotNumber,"Your Loto Ticket number is {STR_VAR_1}.\pNow, let's see if it matches the ID No.\nof any of your Pokémon.$",,,
-JubilifeCity_JubilifeTV_F1_Text_SNLotLookUp,"First, I'll look up today's Pokémon\nLottery Corner lucky number.\p…$",,,
-JubilifeCity_JubilifeTV_F1_Text_SNLotNoT,Oh. I see. Please do visit us again.$,,,
-JubilifeCity_JubilifeTV_F1_Text_SNLotIntro,"This is the Pokémon Lottery Corner. I'm\nFELICITY, your attendant today.\pIf your drawn number matches the ID\nNo. of any of your Pokémon,\pyou could win fabulous gifts.\pWould you like to check today's lucky\nnumber?$",,,
-JubilifeCity_JubilifeTV_F1_Text_SNLotDoneT,You've already drawn a Loto Ticket\ntoday. Please come back tomorrow.$,,,
-JubilifeCity_JubilifeTV_F1_Text_SNLotHeldT,"{PLAYER}? Yes, I've been expecting you.\pThis is the prize we've been holding for\nyou. Here you go!$",,,
+JubilifeCity_JubilifeTV_F1_Text_PtNpc1,"They keep track of official records\nhere.\pThings like winning streaks, or how\nmany Pokémon you've caught.\pYou can check everyone's records up\non the third floor.$",Aquí llevan los registros oficiales.\pCosas como rachas de victorias o\ncuántos Pokémon has capturado.\pPuedes ver los registros de todos en el\ntercer piso.$,,SE
+JubilifeCity_JubilifeTV_F1_Text_PtNpc2,I'm here to see how TV shows are\nmade!$,¡He venido a ver cómo se hacen los\nprogramas de tele!$,,SE
+JubilifeCity_JubilifeTV_F1_Text_PtNpc3,"The TV station interviews all sorts of\ntrainers for its shows.\pAfter all, people want to know about\ngood trainers and what they say.\pPersonally, I'd like to learn more\nabout gym leaders.\pI'd also like to hear about the tough\nElite Four of the Pokémon League.$","La cadena entrevista a todo tipo de\nEntrenadores para sus programas.\pAl fin y al cabo, la gente quiere saber\nde los buenos Entrenadores y lo que\ldicen.\pA mí me gustaría saber más de los\nLíderes de Gimnasio.\pY también oír hablar del duro Alto\nMando de la Liga Pokémon.$",,SE
+JubilifeCity_JubilifeTV_F1_Text_PtNpc4,"It's cold outside, but the studios\nhere are nice and warm.$","Fuera hace frío, pero los estudios de\naquí están calentitos.$",,SE
+JubilifeCity_JubilifeTV_F1_Text_PtNpc5,I heard a famous trainer is being\ninterviewed today!$,¡He oído que hoy entrevistan a alguien\nfamoso que entrena Pokémon!$,,SE
+JubilifeCity_JubilifeTV_F1_Text_PtNpc6_0,"We have a Fitting Room on the second\nfloor for dressing up Pokémon.\pIt's being redecorated right now,\nthough. Sorry about that!$",En el segundo piso tenemos un\nProbador para vestir Pokémon.\pAunque ahora mismo lo están\nredecorando. ¡Lo sentimos!$,,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLotBye,"Please do visit again! Good-bye from\nFELICITY, your attendant!$","¡Vuelve cuando quieras! ¡Se despide\nFELICITY, tu asistente!$",,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLotNoRoomT,…Oh? You seem to have no room for\nthis.\pPlease make room in your Bag and then\nlet me know.$,"…¿Oh? Parece que no tienes sitio para\nesto.\pHaz sitio en la Mochila y avísame, por\nfavor.$",,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLot5,"Oh, my goodness, all five digits\nmatched!\pYou've won the jackpot prize! This is\njust so incredible!\p…Oh, I'm sorry! Your prize! I got\ncarried away there.\pHere you go!$","¡Ay, madre mía, coinciden las cinco\ncifras!\p¡Has ganado el premio gordo! ¡Es\nincreíble!\p…¡Oh, perdona! ¡Tu premio! Me he\nemocionado.\p¡Aquí tienes!$",,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLot4,"The last four digits matched, so you\nwin the first prize!$","Coinciden las cuatro últimas cifras,\n¡así que ganas el primer premio!$",,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLot3,"The last three digits matched, so you\nwin the second prize!$","Coinciden las tres últimas cifras, ¡así\nque ganas el segundo premio!$",,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLot2,"The last two digits matched, so you win\nthe third prize!$","Coinciden las dos últimas cifras, ¡así\nque ganas el tercer premio!$",,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLotBox,Congratulations!\pThe ID No. of your PC-boxed\n{STR_VAR_1} matches your Loto\lTicket number!$,¡Enhorabuena!\p¡El N.º ID de tu {STR_VAR_1} guardado en\nel PC coincide con el número de tu\lBoleto!$,,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLotParty,Congratulations!\pThe ID No. of your team's {STR_VAR_1}\nmatches your Loto Ticket number!$,¡Enhorabuena!\p¡El N.º ID del {STR_VAR_1} de tu equipo\ncoincide con el número de tu Boleto!$,,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLotMiss,I'm sorry. You didn't get a match…$,Lo siento. No hay coincidencia…$,,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLotNumber,"Your Loto Ticket number is {STR_VAR_1}.\pNow, let's see if it matches the ID No.\nof any of your Pokémon.$",El número de tu Boleto es el\n{STR_VAR_1}.\pAhora veamos si coincide con el N.º ID\nde alguno de tus Pokémon.$,,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLotLookUp,"First, I'll look up today's Pokémon\nLottery Corner lucky number.\p…$",Primero miraré el número de la suerte\nde hoy del Rincón de la Lotería\lPokémon.\p…$,,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLotNoT,Oh. I see. Please do visit us again.$,Oh. Ya veo. Vuelve cuando quieras.$,,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLotIntro,"This is the Pokémon Lottery Corner. I'm\nFELICITY, your attendant today.\pIf your drawn number matches the ID\nNo. of any of your Pokémon,\pyou could win fabulous gifts.\pWould you like to check today's lucky\nnumber?$","Este es el Rincón de la Lotería\nPokémon. Soy FELICITY, tu asistente de\lhoy.\pSi el número que te toca coincide con el\nN.º ID de alguno de tus Pokémon,\ppodrías ganar regalos fabulosos.\p¿Quieres ver el número de la suerte de\nhoy?$",,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLotDoneT,You've already drawn a Loto Ticket\ntoday. Please come back tomorrow.$,"Ya has sacado un Boleto hoy. Vuelve\nmañana, por favor.$",,SE
+JubilifeCity_JubilifeTV_F1_Text_SNLotHeldT,"{PLAYER}? Yes, I've been expecting you.\pThis is the prize we've been holding for\nyou. Here you go!$","¿{PLAYER}? Sí, te estaba esperando.\pEste es el premio que te guardábamos.\n¡Aquí tienes!$",,SE

@@ -1,5 +1,5 @@
 key,en,es,status,notes
-JubilifeCity_PoketchCompany_F1_Text_PtNpc1,We build and test new PokéNav apps\nhere every day.$,,,
-JubilifeCity_PoketchCompany_F1_Text_PtNpc2,Welcome to the PokéNav COMPANY!\nOur president is upstairs.$,,,
-JubilifeCity_PoketchCompany_F1_Text_PtNpc3,"Hey, do you watch TV? “PokéNav\nDetective” is a great show.\pSeeing that program compels me to use\nmy PokéNav more!$",,,
-JubilifeCity_PoketchCompany_F1_EventScript_SNPtRECEPTIONIST_Text,"Welcome to the PokéNav Company.\pWe're actually a family-run business,\nso we're not very impressive.$",,,
+JubilifeCity_PoketchCompany_F1_Text_PtNpc1,We build and test new PokéNav apps\nhere every day.$,Aquí construimos y probamos nuevas\naplicaciones de PokéNav todos los días.$,,SE
+JubilifeCity_PoketchCompany_F1_Text_PtNpc2,Welcome to the PokéNav COMPANY!\nOur president is upstairs.$,¡Te damos la bienvenida a la COMPAÑÍA\nPokéNav! Nuestro presidente está\larriba.$,,SE
+JubilifeCity_PoketchCompany_F1_Text_PtNpc3,"Hey, do you watch TV? “PokéNav\nDetective” is a great show.\pSeeing that program compels me to use\nmy PokéNav more!$","Eh, ¿ves la tele? “Detective PokéNav”\nes un programa genial.\p¡Ver ese programa me da ganas de usar\nmás mi PokéNav!$",,SE
+JubilifeCity_PoketchCompany_F1_EventScript_SNPtRECEPTIONIST_Text,"Welcome to the PokéNav Company.\pWe're actually a family-run business,\nso we're not very impressive.$","Te damos la bienvenida a la Compañía\nPokéNav.\pEn realidad somos una empresa familiar,\nasí que no impresionamos mucho.$",,SE
