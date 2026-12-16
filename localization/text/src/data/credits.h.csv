@@ -2,7 +2,7 @@ key,en,es,status,notes
 sCreditsText_PkmnEmeraldVersion,POKéMON EMERALD VERSION,POKéMON EDICIÓN ESMERALDA,,HnS
 sCreditsText_Credits,Credits,Créditos,,HnS
 sCreditsText_ExecutiveDirector,Executive Director,Director ejecutivo,,HnS
-sCreditsText_Director,Director,,,
+sCreditsText_Director,Director,Dirección,,SE
 sCreditsText_ArtDirector,Art Director,Director artístico,,HnS
 sCreditsText_BattleDirector,Battle Director,Director de combate,,HnS
 sCreditsText_MainProgrammer,Main Programmer,Programador principal,,HnS
@@ -37,97 +37,97 @@ sCreditsText_SupportProgrammers,Support Programmers,Programación de apoyo,,HnS
 sCreditsText_Artwork,Artwork,Ilustraciones,,HnS
 sCreditsText_LeadProgrammer,Lead Programmer,Programador jefe,,HnS
 sCreditsText_LeadGraphicArtist,Lead Graphic Artist,Artista gráfico jefe,,HnS
-sCreditsText_SatoshiTajiri,Satoshi Tajiri,,,
-sCreditsText_JunichiMasuda,Junichi Masuda,,,
-sCreditsText_KenSugimori,Ken Sugimori,,,
-sCreditsText_ShigekiMorimoto,Shigeki Morimoto,,,
-sCreditsText_TetsuyaWatanabe,Tetsuya Watanabe,,,
-sCreditsText_HisashiSogabe,Hisashi Sogabe,,,
-sCreditsText_SosukeTamada,Sosuke Tamada,,,
-sCreditsText_AkitoMori,Akito Mori,,,
-sCreditsText_KeitaKagaya,Keita Kagaya,,,
-sCreditsText_YoshinoriMatsuda,Yoshinori Matsuda,,,
-sCreditsText_HiroyukiNakamura,Hiroyuki Nakamura,,,
-sCreditsText_MasaoTaya,Masao Taya,,,
-sCreditsText_SatoshiNohara,Satoshi Nohara,,,
-sCreditsText_TomomichiOhta,Tomomichi Ohta,,,
-sCreditsText_MiyukiIwasawa,Miyuki Iwasawa,,,
-sCreditsText_TakenoriOhta,Takenori Ohta,,,
-sCreditsText_HironobuYoshida,Hironobu Yoshida,,,
-sCreditsText_MotofumiFujiwara,Motofumi Fujiwara,,,
-sCreditsText_SatoshiOhta,Satoshi Ohta,,,
-sCreditsText_AsukaIwashita,Asuka Iwashita,,,
-sCreditsText_AimiTomita,Aimi Tomita,,,
-sCreditsText_TakaoUnno,Takao Unno,,,
-sCreditsText_KanakoEo,Kanako Eo,,,
-sCreditsText_JunOkutani,Jun Okutani,,,
-sCreditsText_AtsukoNishida,Atsuko Nishida,,,
-sCreditsText_MuneoSaito,Muneo Saito,,,
-sCreditsText_RenaYoshikawa,Rena Yoshikawa,,,
-sCreditsText_GoIchinose,Go Ichinose,,,
-sCreditsText_MorikazuAoki,Morikazu Aoki,,,
-sCreditsText_KojiNishino,Koji Nishino,,,
-sCreditsText_KenjiMatsushima,Kenji Matsushima,,,
-sCreditsText_TetsujiOhta,Tetsuji Ohta,,,
-sCreditsText_HitomiSato,Hitomi Sato,,,
-sCreditsText_TakeshiKawachimaru,Takeshi Kawachimaru,,,
-sCreditsText_TeruyukiShimoyamada,Teruyuki Shimoyamada,,,
-sCreditsText_ShigeruOhmori,Shigeru Ohmori,,,
-sCreditsText_TadashiTakahashi,Tadashi Takahashi,,,
-sCreditsText_ToshinobuMatsumiya,Toshinobu Matsumiya,,,
-sCreditsText_AkihitoTomisawa,Akihito Tomisawa,,,
-sCreditsText_HirokiEnomoto,Hiroki Enomoto,,,
-sCreditsText_KazuyukiTerada,Kazuyuki Terada,,,
-sCreditsText_YuriSakurai,Yuri Sakurai,,,
-sCreditsText_HiromiSagawa,Hiromi Sagawa,,,
-sCreditsText_KenjiTominaga,Kenji Tominaga,,,
-sCreditsText_YoshioTajiri,Yoshio Tajiri,,,
-sCreditsText_TeikoSasaki,Teiko Sasaki,,,
-sCreditsText_SachikoHamano,Sachiko Hamano,,,
-sCreditsText_ChieMatsumiya,Chie Matsumiya,,,
-sCreditsText_AkikoShinozaki,Akiko Shinozaki,,,
-sCreditsText_AstukoFujii,Astuko Fujii,,,
-sCreditsText_NozomuSaito,Nozomu Saito,,,
-sCreditsText_KenkichiToyama,Kenkichi Toyama,,,
-sCreditsText_SuguruNakatsui,Suguru Nakatsui,,,
-sCreditsText_YumiFunasaka,Yumi Funasaka,,,
-sCreditsText_NaokoYanase,Naoko Yanase,,,
-sCreditsText_NCLSuperMarioClub,NCL Super Mario Club,,,
-sCreditsText_AtsushiTada,Atsushi Tada,,,
-sCreditsText_TakahiroOhnishi,Takahiro Ohnishi,,,
-sCreditsText_NorihideOkamura,Norihide Okamura,,,
-sCreditsText_HiroNakamura,Hiro Nakamura,,,
-sCreditsText_HiroyukiUesugi,Hiroyuki Uesugi,,,
-sCreditsText_TerukiMurakawa,Teruki Murakawa,,,
-sCreditsText_AkiraKinashi,Akira Kinashi,,,
-sCreditsText_MichikoTakizawa,Michiko Takizawa,,,
-sCreditsText_MakikoTakada,Makiko Takada,,,
-sCreditsText_TakanaoKondo,Takanao Kondo,,,
-sCreditsText_AiMashima,Ai Mashima,,,
-sCreditsText_GakujiNomoto,Gakuji Nomoto,,,
-sCreditsText_TakehiroIzushi,Takehiro Izushi,,,
-sCreditsText_HitoshiYamagami,Hitoshi Yamagami,,,
-sCreditsText_KyokoWatanabe,Kyoko Watanabe,,,
-sCreditsText_TakaoNakano,Takao Nakano,,,
-sCreditsText_HiroyukiJinnai,Hiroyuki Jinnai,,,
-sCreditsText_HiroakiTsuru,Hiroaki Tsuru,,,
-sCreditsText_TsunekazIshihara,Tsunekaz Ishihara,,,
-sCreditsText_SatoruIwata,Satoru Iwata,,,
-sCreditsText_KazuyaSuyama,Kazuya Suyama,,,
-sCreditsText_SatoshiMitsuhara,Satoshi Mitsuhara,,,
+sCreditsText_SatoshiTajiri,Satoshi Tajiri,Satoshi Tajiri,,SE
+sCreditsText_JunichiMasuda,Junichi Masuda,Junichi Masuda,,SE
+sCreditsText_KenSugimori,Ken Sugimori,Ken Sugimori,,SE
+sCreditsText_ShigekiMorimoto,Shigeki Morimoto,Shigeki Morimoto,,SE
+sCreditsText_TetsuyaWatanabe,Tetsuya Watanabe,Tetsuya Watanabe,,SE
+sCreditsText_HisashiSogabe,Hisashi Sogabe,Hisashi Sogabe,,SE
+sCreditsText_SosukeTamada,Sosuke Tamada,Sosuke Tamada,,SE
+sCreditsText_AkitoMori,Akito Mori,Akito Mori,,SE
+sCreditsText_KeitaKagaya,Keita Kagaya,Keita Kagaya,,SE
+sCreditsText_YoshinoriMatsuda,Yoshinori Matsuda,Yoshinori Matsuda,,SE
+sCreditsText_HiroyukiNakamura,Hiroyuki Nakamura,Hiroyuki Nakamura,,SE
+sCreditsText_MasaoTaya,Masao Taya,Masao Taya,,SE
+sCreditsText_SatoshiNohara,Satoshi Nohara,Satoshi Nohara,,SE
+sCreditsText_TomomichiOhta,Tomomichi Ohta,Tomomichi Ohta,,SE
+sCreditsText_MiyukiIwasawa,Miyuki Iwasawa,Miyuki Iwasawa,,SE
+sCreditsText_TakenoriOhta,Takenori Ohta,Takenori Ohta,,SE
+sCreditsText_HironobuYoshida,Hironobu Yoshida,Hironobu Yoshida,,SE
+sCreditsText_MotofumiFujiwara,Motofumi Fujiwara,Motofumi Fujiwara,,SE
+sCreditsText_SatoshiOhta,Satoshi Ohta,Satoshi Ohta,,SE
+sCreditsText_AsukaIwashita,Asuka Iwashita,Asuka Iwashita,,SE
+sCreditsText_AimiTomita,Aimi Tomita,Aimi Tomita,,SE
+sCreditsText_TakaoUnno,Takao Unno,Takao Unno,,SE
+sCreditsText_KanakoEo,Kanako Eo,Kanako Eo,,SE
+sCreditsText_JunOkutani,Jun Okutani,Jun Okutani,,SE
+sCreditsText_AtsukoNishida,Atsuko Nishida,Atsuko Nishida,,SE
+sCreditsText_MuneoSaito,Muneo Saito,Muneo Saito,,SE
+sCreditsText_RenaYoshikawa,Rena Yoshikawa,Rena Yoshikawa,,SE
+sCreditsText_GoIchinose,Go Ichinose,Go Ichinose,,SE
+sCreditsText_MorikazuAoki,Morikazu Aoki,Morikazu Aoki,,SE
+sCreditsText_KojiNishino,Koji Nishino,Koji Nishino,,SE
+sCreditsText_KenjiMatsushima,Kenji Matsushima,Kenji Matsushima,,SE
+sCreditsText_TetsujiOhta,Tetsuji Ohta,Tetsuji Ohta,,SE
+sCreditsText_HitomiSato,Hitomi Sato,Hitomi Sato,,SE
+sCreditsText_TakeshiKawachimaru,Takeshi Kawachimaru,Takeshi Kawachimaru,,SE
+sCreditsText_TeruyukiShimoyamada,Teruyuki Shimoyamada,Teruyuki Shimoyamada,,SE
+sCreditsText_ShigeruOhmori,Shigeru Ohmori,Shigeru Ohmori,,SE
+sCreditsText_TadashiTakahashi,Tadashi Takahashi,Tadashi Takahashi,,SE
+sCreditsText_ToshinobuMatsumiya,Toshinobu Matsumiya,Toshinobu Matsumiya,,SE
+sCreditsText_AkihitoTomisawa,Akihito Tomisawa,Akihito Tomisawa,,SE
+sCreditsText_HirokiEnomoto,Hiroki Enomoto,Hiroki Enomoto,,SE
+sCreditsText_KazuyukiTerada,Kazuyuki Terada,Kazuyuki Terada,,SE
+sCreditsText_YuriSakurai,Yuri Sakurai,Yuri Sakurai,,SE
+sCreditsText_HiromiSagawa,Hiromi Sagawa,Hiromi Sagawa,,SE
+sCreditsText_KenjiTominaga,Kenji Tominaga,Kenji Tominaga,,SE
+sCreditsText_YoshioTajiri,Yoshio Tajiri,Yoshio Tajiri,,SE
+sCreditsText_TeikoSasaki,Teiko Sasaki,Teiko Sasaki,,SE
+sCreditsText_SachikoHamano,Sachiko Hamano,Sachiko Hamano,,SE
+sCreditsText_ChieMatsumiya,Chie Matsumiya,Chie Matsumiya,,SE
+sCreditsText_AkikoShinozaki,Akiko Shinozaki,Akiko Shinozaki,,SE
+sCreditsText_AstukoFujii,Astuko Fujii,Astuko Fujii,,SE
+sCreditsText_NozomuSaito,Nozomu Saito,Nozomu Saito,,SE
+sCreditsText_KenkichiToyama,Kenkichi Toyama,Kenkichi Toyama,,SE
+sCreditsText_SuguruNakatsui,Suguru Nakatsui,Suguru Nakatsui,,SE
+sCreditsText_YumiFunasaka,Yumi Funasaka,Yumi Funasaka,,SE
+sCreditsText_NaokoYanase,Naoko Yanase,Naoko Yanase,,SE
+sCreditsText_NCLSuperMarioClub,NCL Super Mario Club,NCL Super Mario Club,,SE
+sCreditsText_AtsushiTada,Atsushi Tada,Atsushi Tada,,SE
+sCreditsText_TakahiroOhnishi,Takahiro Ohnishi,Takahiro Ohnishi,,SE
+sCreditsText_NorihideOkamura,Norihide Okamura,Norihide Okamura,,SE
+sCreditsText_HiroNakamura,Hiro Nakamura,Hiro Nakamura,,SE
+sCreditsText_HiroyukiUesugi,Hiroyuki Uesugi,Hiroyuki Uesugi,,SE
+sCreditsText_TerukiMurakawa,Teruki Murakawa,Teruki Murakawa,,SE
+sCreditsText_AkiraKinashi,Akira Kinashi,Akira Kinashi,,SE
+sCreditsText_MichikoTakizawa,Michiko Takizawa,Michiko Takizawa,,SE
+sCreditsText_MakikoTakada,Makiko Takada,Makiko Takada,,SE
+sCreditsText_TakanaoKondo,Takanao Kondo,Takanao Kondo,,SE
+sCreditsText_AiMashima,Ai Mashima,Ai Mashima,,SE
+sCreditsText_GakujiNomoto,Gakuji Nomoto,Gakuji Nomoto,,SE
+sCreditsText_TakehiroIzushi,Takehiro Izushi,Takehiro Izushi,,SE
+sCreditsText_HitoshiYamagami,Hitoshi Yamagami,Hitoshi Yamagami,,SE
+sCreditsText_KyokoWatanabe,Kyoko Watanabe,Kyoko Watanabe,,SE
+sCreditsText_TakaoNakano,Takao Nakano,Takao Nakano,,SE
+sCreditsText_HiroyukiJinnai,Hiroyuki Jinnai,Hiroyuki Jinnai,,SE
+sCreditsText_HiroakiTsuru,Hiroaki Tsuru,Hiroaki Tsuru,,SE
+sCreditsText_TsunekazIshihara,Tsunekaz Ishihara,Tsunekaz Ishihara,,SE
+sCreditsText_SatoruIwata,Satoru Iwata,Satoru Iwata,,SE
+sCreditsText_KazuyaSuyama,Kazuya Suyama,Kazuya Suyama,,SE
+sCreditsText_SatoshiMitsuhara,Satoshi Mitsuhara,Satoshi Mitsuhara,,SE
 sCreditsText_JapanBrailleLibrary,Japan Braille Library,Biblioteca Braille Japón,,HnS
-sCreditsText_TomotakaKomura,Tomotaka Komura,,,
-sCreditsText_MikikoOhhashi,Mikiko Ohhashi,,,
-sCreditsText_DaisukeHoshino,Daisuke Hoshino,,,
-sCreditsText_KenjiroIto,Kenjiro Ito,,,
-sCreditsText_RuiKawaguchi,Rui Kawaguchi,,,
-sCreditsText_ShunsukeKohori,Shunsuke Kohori,,,
-sCreditsText_SachikoNakamichi,Sachiko Nakamichi,,,
-sCreditsText_FujikoNomura,Fujiko Nomura,,,
-sCreditsText_KazukiYoshihara,Kazuki Yoshihara,,,
-sCreditsText_RetsujiNomoto,Retsuji Nomoto,,,
-sCreditsText_AzusaTajima,Azusa Tajima,,,
-sCreditsText_ShusakuEgami,Shusaku Egami,,,
+sCreditsText_TomotakaKomura,Tomotaka Komura,Tomotaka Komura,,SE
+sCreditsText_MikikoOhhashi,Mikiko Ohhashi,Mikiko Ohhashi,,SE
+sCreditsText_DaisukeHoshino,Daisuke Hoshino,Daisuke Hoshino,,SE
+sCreditsText_KenjiroIto,Kenjiro Ito,Kenjiro Ito,,SE
+sCreditsText_RuiKawaguchi,Rui Kawaguchi,Rui Kawaguchi,,SE
+sCreditsText_ShunsukeKohori,Shunsuke Kohori,Shunsuke Kohori,,SE
+sCreditsText_SachikoNakamichi,Sachiko Nakamichi,Sachiko Nakamichi,,SE
+sCreditsText_FujikoNomura,Fujiko Nomura,Fujiko Nomura,,SE
+sCreditsText_KazukiYoshihara,Kazuki Yoshihara,Kazuki Yoshihara,,SE
+sCreditsText_RetsujiNomoto,Retsuji Nomoto,Retsuji Nomoto,,SE
+sCreditsText_AzusaTajima,Azusa Tajima,Azusa Tajima,,SE
+sCreditsText_ShusakuEgami,Shusaku Egami,Shusaku Egami,,SE
 sCreditsText_PackageAndManual,Package & Manual Illustration,Ilustración de caja y manual,,HnS
 sCreditsText_EnglishVersion,English Version Coordinators,Coordinación versión inglesa,,HnS
 sCreditsText_Translator,Translator,Traducción,,HnS
@@ -135,25 +135,25 @@ sCreditsText_TextEditor,Text Editor,Edición de texto,,HnS
 sCreditsText_NCLCoordinator,NCL Coordinator,Coordinación Ncl,,HnS adapted
 sCreditsText_GraphicDesigner,Graphic Designer,Diseño gráfico,,HnS
 sCreditsText_NOAProductTesting,NOA Product Testing,Pruebas de producto Noa,,HnS adapted
-sCreditsText_HideyukiNakajima,Hideyuki Nakajima,,,
-sCreditsText_HidenoriSaeki,Hidenori Saeki,,,
-sCreditsText_YokoWatanabe,Yoko Watanabe,,,
-sCreditsText_SakaeKimura,Sakae Kimura,,,
-sCreditsText_ChiakiShinkai,Chiaki Shinkai,,,
-sCreditsText_SethMcMahill,Seth McMahill,,,
-sCreditsText_NobOgasawara,Nob Ogasawara,,,
-sCreditsText_TeresaLillygren,Teresa Lillygren,,,
-sCreditsText_KimikoNakamichi,Kimiko Nakamichi,,,
-sCreditsText_SouichiYamamoto,Souichi Yamamoto,,,
-sCreditsText_YuichiroIto,Yuichiro Ito,,,
-sCreditsText_ThomasHertzog,Thomas Hertzog,,,
-sCreditsText_MikaKurosawa,Mika Kurosawa,,,
+sCreditsText_HideyukiNakajima,Hideyuki Nakajima,Hideyuki Nakajima,,SE
+sCreditsText_HidenoriSaeki,Hidenori Saeki,Hidenori Saeki,,SE
+sCreditsText_YokoWatanabe,Yoko Watanabe,Yoko Watanabe,,SE
+sCreditsText_SakaeKimura,Sakae Kimura,Sakae Kimura,,SE
+sCreditsText_ChiakiShinkai,Chiaki Shinkai,Chiaki Shinkai,,SE
+sCreditsText_SethMcMahill,Seth McMahill,Seth McMahill,,SE
+sCreditsText_NobOgasawara,Nob Ogasawara,Nob Ogasawara,,SE
+sCreditsText_TeresaLillygren,Teresa Lillygren,Teresa Lillygren,,SE
+sCreditsText_KimikoNakamichi,Kimiko Nakamichi,Kimiko Nakamichi,,SE
+sCreditsText_SouichiYamamoto,Souichi Yamamoto,Souichi Yamamoto,,SE
+sCreditsText_YuichiroIto,Yuichiro Ito,Yuichiro Ito,,SE
+sCreditsText_ThomasHertzog,Thomas Hertzog,Thomas Hertzog,,SE
+sCreditsText_MikaKurosawa,Mika Kurosawa,Mika Kurosawa,,SE
 sCreditsText_NationalFederationBlind,National Federation of the Blind,Federación Nac. de Ciegos,,HnS
-sCreditsText_PatriciaAMaurer,Patricia A. Maurer,,,
+sCreditsText_PatriciaAMaurer,Patricia A. Maurer,Patricia A. Maurer,,SE
 sCreditsText_EuropeanBlindUnion,European Blind Union,Unión Europea de Ciegos,,HnS
 sCreditsText_AustralianBrailleAuthority,Australian Braille Authority,Autoridad Braille Australia,,HnS
 sCreditsText_RoyalNewZealandFederationBlind,Royal New Zealand Federation for the Blind,Fed. Ciegos Nueva Zelanda,,HnS
-sCreditsText_MotoyasuTojima,Motoyasu Tojima,,,
-sCreditsText_NicolaPrattBarlow,Nicola Pratt-Barlow,,,
-sCreditsText_ShellieDow,Shellie Dow,,,
-sCreditsText_ErikJohnson,Erik Johnson,,,
+sCreditsText_MotoyasuTojima,Motoyasu Tojima,Motoyasu Tojima,,SE
+sCreditsText_NicolaPrattBarlow,Nicola Pratt-Barlow,Nicola Pratt-Barlow,,SE
+sCreditsText_ShellieDow,Shellie Dow,Shellie Dow,,SE
+sCreditsText_ErikJohnson,Erik Johnson,Erik Johnson,,SE
