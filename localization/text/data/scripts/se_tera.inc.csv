@@ -1,50 +1,50 @@
 key,en,es,status,notes
-SE_TERA_Text_GeetaIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, a Trainer exploring Johto.\nI'm Geeta, the Top Champion of\lthe Paldea region.\pOur Academy donated Pokémon from\nPaldea to this Safari Zone.\pI came to see how they're doing\nin their new home.\pIn Paldea, our Pokémon can\nTerastallize. They shine like gems,\land their type becomes their\lTera Type.\pA move of the Tera Type gets much\nstronger, and the change can turn\la battle around.\pYou seem promising. Take this.$",,,
-SE_TERA_Text_GeetaOrbExplain,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Tera Orb lets one Pokémon\nTerastallize once per battle.\pIt stays charged between battles.\pEach Pokémon has its own Tera Type.\nYou can see it in its summary.$,,,
-SE_TERA_Text_TeraBlastTM,"This TM teaches Tera Blast.\pWhen a Pokémon Terastallizes, the\nmove changes to its Tera Type.$",,,
-SE_TERA_Text_GeetaAskBattle,"{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Why not try it right away? A short\nbattle with me, as a test.$",,,
-SE_TERA_Text_GeetaGo,"{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Choose the right moment. When\nyou pick a move, press START to\lTerastallize!$",,,
-SE_TERA_Text_GeetaDefeat,Splendid. A clear use of\nTerastallization.$,,,
-SE_TERA_Text_GeetaWon,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You understood it at once.\nPaldea's Trainers would be pleased.\pI'll stay in Johto for a while.\nNo doubt we'll meet again.$,,,
-SE_TERA_Text_GeetaLost,"{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A test is for learning. Rest a\nlittle, and try again when you're\lready.$",,,
-SE_TERA_Text_GeetaAgain,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ready for another try?$,,,
-SE_TERA_Text_GeetaLater,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll be here. Take your time.$,,,
-SE_TERA_Text_GeetaNoRoom,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag is too full for the Tera\nOrb. Come back once you've made room.$,,,
-SE_TERA_Text_GeetaBlackthorn,"{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We meet again. I heard the dragon\nmasters of this city train in the\lden behind me.\pA Dragon Pokémon with another Tera\nType can surprise even them.\pOnce you have all eight badges of\nJohto, come and find me near the\lroad to the Pokémon League.\pI'd like to see how far you've come.$",,,
-SE_TERA_Text_GeetaRoute26,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There you are. The road to the\nLeague starts here.\pThis time I'll battle with my full\nteam. Are you ready?$,,,
-SE_TERA_Text_GeetaRoute26Go,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Show me everything you've learned.$,,,
-SE_TERA_Text_GeetaRoute26Defeat,Remarkable. Truly remarkable.$,,,
-SE_TERA_Text_GeetaRoute26Won,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You'd make a fine Champion in\nPaldea too.\pI'll be at the Pokémon World\nTournament. Let's battle there!$,,,
-SE_TERA_Text_GeetaRoute26Later,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prepare yourself. I'll wait here.$,,,
-SE_TERA_Text_ResearcherIntro,"I study Terastallization. That Tera\nOrb… Did Geeta give it to you?\pWith 10 Tera Shards of a type, I\ncan change a Pokémon's Tera Type\lto that type.\pThe Battle Point exchange at the\nPokémon World Tournament has them.$",,,
-SE_TERA_Text_ResearcherGift,"To start you off, I'll give you\n10 shards of one type.$",,,
-SE_TERA_Text_ResearcherGiftNoRoom,"Oh, your Bag is full. Come back\nfor your shards later.$",,,
-SE_TERA_Text_ResearcherAsk,Shall I change a Pokémon's Tera\nType? It costs 10 Tera Shards.$,,,
-SE_TERA_Text_ResearcherWhichMon,Which Pokémon?$,,,
-SE_TERA_Text_ResearcherCurrent,{STR_VAR_1}'s Tera Type is\n{STR_VAR_2}.$,,,
-SE_TERA_Text_WhichType,Which Tera Type?$,,,
-SE_TERA_Text_ResearcherSame,That's already its Tera Type.$,,,
-SE_TERA_Text_ResearcherCannot,I'm afraid I can't change the Tera\nType of that one.$,,,
-SE_TERA_Text_ResearcherNoShards,You need 10 {STR_VAR_2} Tera\nShards for that.$,,,
-SE_TERA_Text_ResearcherConfirm,Use 10 {STR_VAR_2} Tera Shards to\nchange its Tera Type?$,,,
-SE_TERA_Text_ResearcherDone,Done! {STR_VAR_1}'s Tera Type is\nnow {STR_VAR_2}.$,,,
-SE_TERA_Text_ResearcherBye,Come back anytime.$,,,
-SE_TERA_Text_BPShardsConfirm,5 {STR_VAR_2} Tera Shards for\n12 BP?$,,,
-SE_TERA_Text_TypeNormal,Normal$,,,
-SE_TERA_Text_TypeFire,Fire$,,,no-PBH
-SE_TERA_Text_TypeWater,Water$,,,no-PBH
-SE_TERA_Text_TypeGrass,Grass$,,,no-PBH
-SE_TERA_Text_TypeElectric,Electric$,,,
-SE_TERA_Text_TypeIce,Ice$,,,
-SE_TERA_Text_TypeFighting,Fighting$,,,no-PBH
-SE_TERA_Text_TypePoison,Poison$,,,
-SE_TERA_Text_TypeGround,Ground$,,,no-PBH
-SE_TERA_Text_TypeFlying,Flying$,,,no-PBH
-SE_TERA_Text_TypePsychic,Psychic$,,,
-SE_TERA_Text_TypeBug,Bug$,,,no-PBH
-SE_TERA_Text_TypeRock,Rock$,,,no-PBH
-SE_TERA_Text_TypeGhost,Ghost$,,,no-PBH
-SE_TERA_Text_TypeDragon,Dragon$,,,no-PBH
-SE_TERA_Text_TypeDark,Dark$,,,no-PBH
-SE_TERA_Text_TypeSteel,Steel$,,,no-PBH
-SE_TERA_Text_TypeFairy,Fairy$,,,no-PBH
+SE_TERA_Text_GeetaIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, a Trainer exploring Johto.\nI'm Geeta, the Top Champion of\lthe Paldea region.\pOur Academy donated Pokémon from\nPaldea to this Safari Zone.\pI came to see how they're doing\nin their new home.\pIn Paldea, our Pokémon can\nTerastallize. They shine like gems,\land their type becomes their\lTera Type.\pA move of the Tera Type gets much\nstronger, and the change can turn\la battle around.\pYou seem promising. Take this.$","{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, alguien que explora Johto.\nSoy Ságita, la Campeona Suprema de\lla región de Paldea.\pNuestra Academia donó Pokémon de\nPaldea a esta Zona Safari.\pHe venido a ver qué tal están en\nsu nuevo hogar.\pEn Paldea, nuestros Pokémon pueden\nteracristalizarse. Brillan como gemas\ly su tipo pasa a ser su teratipo.\pLos movimientos del teratipo se vuelven\nmucho más fuertes, y el cambio puede\ldarle la vuelta a un combate.\pPrometes mucho. Toma esto.$",,SE
+SE_TERA_Text_GeetaOrbExplain,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Tera Orb lets one Pokémon\nTerastallize once per battle.\pIt stays charged between battles.\pEach Pokémon has its own Tera Type.\nYou can see it in its summary.$,{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El Teraorbe permite que un\nPokémon se teracristalice una vez\lpor combate.\pSe mantiene cargado entre combates.\pCada Pokémon tiene su propio teratipo.\nPuedes verlo en su ficha de datos.$,,SE
+SE_TERA_Text_TeraBlastTM,"This TM teaches Tera Blast.\pWhen a Pokémon Terastallizes, the\nmove changes to its Tera Type.$","Esta MT enseña Teraexplosión.\pCuando un Pokémon se teracristaliza,\nel movimiento pasa a ser de su teratipo.$",,SE
+SE_TERA_Text_GeetaAskBattle,"{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Why not try it right away? A short\nbattle with me, as a test.$","{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Por qué no lo pruebas ahora\nmismo? Un combate corto conmigo,\lcomo prueba.$",,SE
+SE_TERA_Text_GeetaGo,"{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Choose the right moment. When\nyou pick a move, press START to\lTerastallize!$","{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Elige bien el momento. ¡Al elegir\nun movimiento, pulsa START para\lteracristalizarte!$",,SE
+SE_TERA_Text_GeetaDefeat,Splendid. A clear use of\nTerastallization.$,Espléndido. Un uso claro de la\nteracristalización.$,,SE
+SE_TERA_Text_GeetaWon,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You understood it at once.\nPaldea's Trainers would be pleased.\pI'll stay in Johto for a while.\nNo doubt we'll meet again.$,{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Lo has entendido a la primera.\nLos Entrenadores de Paldea estarían\lcontentos.\pMe quedaré un tiempo en Johto.\nSin duda volveremos a vernos.$,,SE
+SE_TERA_Text_GeetaLost,"{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A test is for learning. Rest a\nlittle, and try again when you're\lready.$",{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Una prueba sirve para aprender.\nDescansa un poco y vuelve a\lintentarlo cuando quieras.$,,SE
+SE_TERA_Text_GeetaAgain,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ready for another try?$,{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Otro intento?$,,SE
+SE_TERA_Text_GeetaLater,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll be here. Take your time.$,{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Estaré aquí. Tómate tu tiempo.$,,SE
+SE_TERA_Text_GeetaNoRoom,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag is too full for the Tera\nOrb. Come back once you've made room.$,{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Llevas la Mochila demasiado llena\npara el Teraorbe. Vuelve cuando hayas\lhecho sitio.$,,SE
+SE_TERA_Text_GeetaBlackthorn,"{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We meet again. I heard the dragon\nmasters of this city train in the\lden behind me.\pA Dragon Pokémon with another Tera\nType can surprise even them.\pOnce you have all eight badges of\nJohto, come and find me near the\lroad to the Pokémon League.\pI'd like to see how far you've come.$","{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Volvemos a vernos. He oído que los\nmaestros dragón de esta ciudad\lentrenan en la guarida que hay detrás\lde mí.\pUn Pokémon Dragón con otro teratipo\npuede sorprenderlos incluso a ellos.\pCuando tengas las ocho medallas de\nJohto, búscame cerca del camino a la\lLiga Pokémon.\pMe gustaría ver hasta dónde has\nllegado.$",,SE
+SE_TERA_Text_GeetaRoute26,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There you are. The road to the\nLeague starts here.\pThis time I'll battle with my full\nteam. Are you ready?$,{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahí estás. El camino a la Liga\nempieza aquí.\pEsta vez lucharé con mi equipo\ncompleto. ¿Todo listo?$,,SE
+SE_TERA_Text_GeetaRoute26Go,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Show me everything you've learned.$,{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Muéstrame todo lo que has\naprendido.$,,SE
+SE_TERA_Text_GeetaRoute26Defeat,Remarkable. Truly remarkable.$,Extraordinario. Verdaderamente\nextraordinario.$,,SE
+SE_TERA_Text_GeetaRoute26Won,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You'd make a fine Champion in\nPaldea too.\pI'll be at the Pokémon World\nTournament. Let's battle there!$,{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} También serías una gran figura\nen la Liga de Paldea.\pEstaré en el Torneo Pokémon Mundial.\n¡Luchemos allí!$,,SE
+SE_TERA_Text_GeetaRoute26Later,{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prepare yourself. I'll wait here.$,{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prepárate. Te esperaré aquí.$,,SE
+SE_TERA_Text_ResearcherIntro,"I study Terastallization. That Tera\nOrb… Did Geeta give it to you?\pWith 10 Tera Shards of a type, I\ncan change a Pokémon's Tera Type\lto that type.\pThe Battle Point exchange at the\nPokémon World Tournament has them.$","Estudio la teracristalización. Ese\nTeraorbe… ¿Te lo dio Ságita?\pCon 10 teralitos de un tipo, puedo\ncambiar el teratipo de un Pokémon\la ese tipo.\pLos tiene el canje de Puntos de Batalla\ndel Torneo Pokémon Mundial.$",,SE
+SE_TERA_Text_ResearcherGift,"To start you off, I'll give you\n10 shards of one type.$","Para empezar, te daré 10 teralitos\nde un tipo.$",,SE
+SE_TERA_Text_ResearcherGiftNoRoom,"Oh, your Bag is full. Come back\nfor your shards later.$","Vaya, tienes la Mochila llena. Vuelve\na por tus teralitos más tarde.$",,SE
+SE_TERA_Text_ResearcherAsk,Shall I change a Pokémon's Tera\nType? It costs 10 Tera Shards.$,¿Cambio el teratipo de un Pokémon?\nCuesta 10 teralitos.$,,SE
+SE_TERA_Text_ResearcherWhichMon,Which Pokémon?$,¿Qué Pokémon?$,,SE
+SE_TERA_Text_ResearcherCurrent,{STR_VAR_1}'s Tera Type is\n{STR_VAR_2}.$,El teratipo de {STR_VAR_1} es\n{STR_VAR_2}.$,,SE
+SE_TERA_Text_WhichType,Which Tera Type?$,¿Qué teratipo?$,,SE
+SE_TERA_Text_ResearcherSame,That's already its Tera Type.$,Ese ya es su teratipo.$,,SE
+SE_TERA_Text_ResearcherCannot,I'm afraid I can't change the Tera\nType of that one.$,Me temo que no puedo cambiar el\nteratipo de ese Pokémon.$,,SE
+SE_TERA_Text_ResearcherNoShards,You need 10 {STR_VAR_2} Tera\nShards for that.$,Para eso necesitas 10 teralitos\n{STR_VAR_2}.$,,SE
+SE_TERA_Text_ResearcherConfirm,Use 10 {STR_VAR_2} Tera Shards to\nchange its Tera Type?$,¿Usar 10 teralitos {STR_VAR_2}\npara cambiar su teratipo?$,,SE
+SE_TERA_Text_ResearcherDone,Done! {STR_VAR_1}'s Tera Type is\nnow {STR_VAR_2}.$,¡Hecho! El teratipo de {STR_VAR_1}\nahora es {STR_VAR_2}.$,,SE
+SE_TERA_Text_ResearcherBye,Come back anytime.$,Vuelve cuando quieras.$,,SE
+SE_TERA_Text_BPShardsConfirm,5 {STR_VAR_2} Tera Shards for\n12 BP?$,¿5 teralitos {STR_VAR_2} por\n12 PB?$,,SE
+SE_TERA_Text_TypeNormal,Normal$,Normal$,,SE
+SE_TERA_Text_TypeFire,Fire$,Fuego$,,SE
+SE_TERA_Text_TypeWater,Water$,Agua$,,SE
+SE_TERA_Text_TypeGrass,Grass$,Planta$,,SE
+SE_TERA_Text_TypeElectric,Electric$,Eléctrico$,,SE
+SE_TERA_Text_TypeIce,Ice$,Hielo$,,SE
+SE_TERA_Text_TypeFighting,Fighting$,Lucha$,,SE
+SE_TERA_Text_TypePoison,Poison$,Veneno$,,SE
+SE_TERA_Text_TypeGround,Ground$,Tierra$,,SE
+SE_TERA_Text_TypeFlying,Flying$,Volador$,,SE
+SE_TERA_Text_TypePsychic,Psychic$,Psíquico$,,SE
+SE_TERA_Text_TypeBug,Bug$,Bicho$,,SE
+SE_TERA_Text_TypeRock,Rock$,Roca$,,SE
+SE_TERA_Text_TypeGhost,Ghost$,Fantasma$,,SE
+SE_TERA_Text_TypeDragon,Dragon$,Dragón$,,SE
+SE_TERA_Text_TypeDark,Dark$,Siniestro$,,SE
+SE_TERA_Text_TypeSteel,Steel$,Acero$,,SE
+SE_TERA_Text_TypeFairy,Fairy$,Hada$,,SE

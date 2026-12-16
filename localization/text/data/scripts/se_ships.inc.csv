@@ -1,6 +1,6 @@
 key,en,es,status,notes
-SE_Text_ShipWhere,Where would you like to sail?$,,,
-SE_Text_ChoiceSevii,Sevii Islands$,,,
-SE_Text_ChoiceLilycove,Lilycove$,,,
-SE_Text_ChoiceFrontier,Battle Frontier$,,,no-PBH
-SE_Text_ChoiceExit,EXIT$,,,
+SE_Text_ShipWhere,Where would you like to sail?$,¿Adónde quieres navegar?$,,SE
+SE_Text_ChoiceSevii,Sevii Islands$,Islas Sete$,,SE
+SE_Text_ChoiceLilycove,Lilycove$,Calagua$,,SE
+SE_Text_ChoiceFrontier,Battle Frontier$,Frente Batalla$,,SE
+SE_Text_ChoiceExit,EXIT$,SALIR$,,SE

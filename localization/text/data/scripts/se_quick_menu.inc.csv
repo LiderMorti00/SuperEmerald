@@ -1,14 +1,14 @@
 key,en,es,status,notes
-SE_Text_QuickMenuPC,PC BOXES$,,,
-SE_Text_QuickMenuRunOff,AUTO RUN: OFF$,,,no-PBH
-SE_Text_QuickMenuRunOn,AUTO RUN: ON$,,,no-PBH
-SE_Text_QuickMenuRepelOff,INF. REPEL: OFF$,,,no-PBH
-SE_Text_QuickMenuRepelOn,INF. REPEL: ON$,,,no-PBH
-SE_Text_QuickMenuFly,FLY$,,,no-PBH
-SE_Text_QuickMenuExit,EXIT$,,,
-SE_Text_QuickMenuNoPC,The PC can't be reached from here.$,,,
-SE_Text_QuickMenuRunEnabled,Auto Run is on.\nHold B to walk.$,,,
-SE_Text_QuickMenuRunDisabled,Auto Run is off.\nHold B to run.$,,,
-SE_Text_QuickMenuRepelEnabled,Infinite Repel is on. Wild Pokémon\nweaker than your lead won't appear.$,,,
-SE_Text_QuickMenuNoShoes,You need Running Shoes to run.$,,,
-SE_Text_QuickMenuRepelDisabled,Infinite Repel is off.$,,,
+SE_Text_QuickMenuPC,PC BOXES$,CAJAS PC$,,SE
+SE_Text_QuickMenuRunOff,AUTO RUN: OFF$,AUTOCORRER: NO$,,SE
+SE_Text_QuickMenuRunOn,AUTO RUN: ON$,AUTOCORRER: SÍ$,,SE
+SE_Text_QuickMenuRepelOff,INF. REPEL: OFF$,REPEL. INF.: NO$,,SE
+SE_Text_QuickMenuRepelOn,INF. REPEL: ON$,REPEL. INF.: SÍ$,,SE
+SE_Text_QuickMenuFly,FLY$,VUELO$,,SE
+SE_Text_QuickMenuExit,EXIT$,SALIR$,,SE
+SE_Text_QuickMenuNoPC,The PC can't be reached from here.$,Desde aquí no se puede acceder al PC.$,,SE
+SE_Text_QuickMenuRunEnabled,Auto Run is on.\nHold B to walk.$,Autocorrer activado.\nMantén B para andar.$,,SE
+SE_Text_QuickMenuRunDisabled,Auto Run is off.\nHold B to run.$,Autocorrer desactivado.\nMantén B para correr.$,,SE
+SE_Text_QuickMenuRepelEnabled,Infinite Repel is on. Wild Pokémon\nweaker than your lead won't appear.$,Repelente infinito activado. No saldrán\nPokémon salvajes más débiles que el\lprimero de tu equipo.$,,SE
+SE_Text_QuickMenuNoShoes,You need Running Shoes to run.$,Necesitas las Deportivas para correr.$,,SE
+SE_Text_QuickMenuRepelDisabled,Infinite Repel is off.$,Repelente infinito desactivado.$,,SE

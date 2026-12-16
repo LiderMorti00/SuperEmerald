@@ -1,23 +1,23 @@
 key,en,es,status,notes
-SE_Text_WonderIntro,"I'm a WONDER POKéFAN! I do\nWONDER TRADES: You send a POKéMON\land get a surprise one back.\pI trade once a day, so choose well!$",,,
-SE_Text_WonderWantToTrade,Do you want to make a\nWONDER TRADE?$,,,
-SE_Text_WonderChooseMon,Which POKéMON will you send?$,,,
-SE_Text_WonderConfirm,You'll send {STR_VAR_1}.\nIt won't come back. Is that okay?$,,,
-SE_Text_WonderSending,Here goes!\nLet's see what you get…$,,,
-SE_Text_WonderAfterDay,You got {STR_VAR_2}! Take good\ncare of it.\pCome back tomorrow for another\nWONDER TRADE!$,,,
-SE_Text_WonderAfterBattles,"You got {STR_VAR_2}! Take good\ncare of it.\pWin or lose ten battles, then come\nback for another WONDER TRADE!$",,,
-SE_Text_WonderWaitDay,We already traded today.\nCome back tomorrow!\p…Is your clock stuck? I can count\nten battles instead. Shall I?$,,,
-SE_Text_WonderNowBattles,Okay! From now on I'll count\nbattles: Ten after each trade.$,,,
-SE_Text_WonderWaitBattles,We traded not long ago. Come\nback after {STR_VAR_1}!$,,,
-SE_Text_WonderClockBack,Does your clock work again?\nShall I go back to one a day?$,,,
-SE_Text_WonderNowClock,"Okay, one WONDER TRADE a day!\nOur last trade still counts.$",,,
-SE_Text_WonderClockBroken,"Hmm, your clock still isn't\nworking. I'll keep counting battles.$",,,
-SE_Text_WonderLocked,"I'm a WONDER POKéFAN, but I'm\nstill setting up my trades.\pCome back later!$",,,
-SE_Text_WonderNoEgg,"An EGG? No, no. I only trade\nPOKéMON that have hatched.$",,,
-SE_Text_WonderNoLast,"If you sent that one, you'd have\nno POKéMON left that can battle!$",,,
-SE_Text_WonderBye,Okay. Come back whenever you want\nto make a WONDER TRADE!$,,,
-SE_Text_WonderHint_Hoenn,"Around here, folks send POKéMON\nfrom HOENN's routes and seas.$",,,
-SE_Text_WonderHint_Johto,"In JOHTO, I mostly get POKéMON\nfrom its forests and caves.$",,,
-SE_Text_WonderHint_Kanto,KANTO trainers send classics:\nThe POKéMON of the old routes.$,,,
-SE_Text_WonderHint_Sevii,"Out here, people send POKéMON\nfrom far-off ALOLA. Exotic!$",,,
-SE_Text_WonderHint_Sinnoh,"In SINNOH, I get POKéMON from its\nlakes, snow and mountains.$",,,
+SE_Text_WonderIntro,"I'm a WONDER POKéFAN! I do\nWONDER TRADES: You send a POKéMON\land get a surprise one back.\pI trade once a day, so choose well!$","¡Soy un POKÉFAN PRODIGIOSO! Hago\nINTERCAMBIOS PRODIGIOSOS: tú mandas\lun Pokémon y te llega otro sorpresa.\pSolo intercambio una vez al día, ¡así\nque elige bien!$",,SE
+SE_Text_WonderWantToTrade,Do you want to make a\nWONDER TRADE?$,¿Quieres hacer un\nINTERCAMBIO PRODIGIOSO?$,,SE
+SE_Text_WonderChooseMon,Which POKéMON will you send?$,¿Qué Pokémon vas a enviar?$,,SE
+SE_Text_WonderConfirm,You'll send {STR_VAR_1}.\nIt won't come back. Is that okay?$,Vas a enviar a {STR_VAR_1}.\nNo volverá. ¿De acuerdo?$,,SE
+SE_Text_WonderSending,Here goes!\nLet's see what you get…$,¡Allá va!\nA ver qué te toca…$,,SE
+SE_Text_WonderAfterDay,You got {STR_VAR_2}! Take good\ncare of it.\pCome back tomorrow for another\nWONDER TRADE!$,¡Te ha tocado {STR_VAR_2}! Cuídalo\nbien.\p¡Vuelve mañana para otro\nINTERCAMBIO PRODIGIOSO!$,,SE
+SE_Text_WonderAfterBattles,"You got {STR_VAR_2}! Take good\ncare of it.\pWin or lose ten battles, then come\nback for another WONDER TRADE!$",¡Te ha tocado {STR_VAR_2}! Cuídalo\nbien.\pGana o pierde diez combates y vuelve\npara otro INTERCAMBIO PRODIGIOSO.$,,SE
+SE_Text_WonderWaitDay,We already traded today.\nCome back tomorrow!\p…Is your clock stuck? I can count\nten battles instead. Shall I?$,Ya hemos intercambiado hoy.\n¡Vuelve mañana!\p…¿Se te ha parado el reloj? Puedo\ncontar diez combates. ¿Lo hago?$,,SE
+SE_Text_WonderNowBattles,Okay! From now on I'll count\nbattles: Ten after each trade.$,¡Vale! A partir de ahora contaré\ncombates: diez después de cada\lintercambio.$,,SE
+SE_Text_WonderWaitBattles,We traded not long ago. Come\nback after {STR_VAR_1}!$,Hemos intercambiado hace poco. ¡Vuelve\ndespués de {STR_VAR_1}!$,,SE
+SE_Text_WonderClockBack,Does your clock work again?\nShall I go back to one a day?$,¿Ya te funciona el reloj?\n¿Vuelvo a uno al día?$,,SE
+SE_Text_WonderNowClock,"Okay, one WONDER TRADE a day!\nOur last trade still counts.$","¡Vale, un INTERCAMBIO PRODIGIOSO al\ndía! Nuestro último intercambio sigue\lcontando.$",,SE
+SE_Text_WonderClockBroken,"Hmm, your clock still isn't\nworking. I'll keep counting battles.$","Mmm, tu reloj sigue sin funcionar.\nSeguiré contando combates.$",,SE
+SE_Text_WonderLocked,"I'm a WONDER POKéFAN, but I'm\nstill setting up my trades.\pCome back later!$","Soy un POKÉFAN PRODIGIOSO, pero aún\nestoy preparando mis intercambios.\p¡Vuelve más tarde!$",,SE
+SE_Text_WonderNoEgg,"An EGG? No, no. I only trade\nPOKéMON that have hatched.$","¿Un HUEVO? No, no. Solo intercambio\nPokémon que ya han eclosionado.$",,SE
+SE_Text_WonderNoLast,"If you sent that one, you'd have\nno POKéMON left that can battle!$","Si enviaras ese, ¡no te quedaría\nningún Pokémon que pueda luchar!$",,SE
+SE_Text_WonderBye,Okay. Come back whenever you want\nto make a WONDER TRADE!$,Vale. ¡Vuelve cuando quieras hacer\nun INTERCAMBIO PRODIGIOSO!$,,SE
+SE_Text_WonderHint_Hoenn,"Around here, folks send POKéMON\nfrom HOENN's routes and seas.$","Por aquí, la gente envía Pokémon de las\nrutas y los mares de HOENN.$",,SE
+SE_Text_WonderHint_Johto,"In JOHTO, I mostly get POKéMON\nfrom its forests and caves.$",En JOHTO me llegan sobre todo Pokémon\nde sus bosques y cuevas.$,,SE
+SE_Text_WonderHint_Kanto,KANTO trainers send classics:\nThe POKéMON of the old routes.$,Los Entrenadores de KANTO envían\nclásicos: los Pokémon de las viejas\lrutas.$,,SE
+SE_Text_WonderHint_Sevii,"Out here, people send POKéMON\nfrom far-off ALOLA. Exotic!$",Aquí la gente envía Pokémon de la\nlejana ALOLA. ¡Exóticos!$,,SE
+SE_Text_WonderHint_Sinnoh,"In SINNOH, I get POKéMON from its\nlakes, snow and mountains.$","En SINNOH me llegan Pokémon de sus\nlagos, nieves y montañas.$",,SE
