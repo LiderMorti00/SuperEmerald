@@ -25,6 +25,8 @@
 #include "asm_file.h"
 #include "c_file.h"
 #include "charmap.h"
+#include "loc.h"
+#include "../../include/constants/characters.h"
 
 #ifdef _WIN32
 #include <io.h>
@@ -51,11 +53,43 @@ void PrintAsmBytes(unsigned char *s, int length)
     }
 }
 
+// A string made of consecutive .string directives, kept back until it ends
+// (with '$', or at the next other line) so it can be swapped for a translation.
+struct PendingString
+{
+    bool active = false;
+    std::string file;
+    long line = 0;
+    std::string raw;
+    std::vector<unsigned char> bytes;
+};
+
+static std::string sAsmLabel;
+static int sAsmLabelIndex;
+
+static void FlushPendingString(PendingString &p)
+{
+    if (!p.active)
+        return;
+    std::string context = sAsmLabel;
+    if (sAsmLabelIndex > 0)
+        context += "#" + std::to_string(sAsmLabelIndex);
+    sAsmLabelIndex++;
+    std::vector<unsigned char> translated;
+    if (LocTranslate("asm", p.file, p.line, context, p.raw, translated))
+        PrintAsmBytes(translated.data(), (int)translated.size());
+    else
+        PrintAsmBytes(p.bytes.data(), (int)p.bytes.size());
+    p = PendingString();
+}
+
 void PreprocAsmFile(std::string filename, bool isStdin, bool doEnum, bool doSize)
 {
     std::stack<AsmFile> stack;
     Label prevLabel;
     bool inScriptData = false;
+    PendingString pending;
+    bool loc = LocActive();
 
     stack.push(AsmFile(filename, isStdin, doEnum));
     std::printf("# 1 \"%s\"\n", filename.c_str());
@@ -64,6 +98,7 @@ void PreprocAsmFile(std::string filename, bool isStdin, bool doEnum, bool doSize
     {
         while (stack.top().IsAtEnd())
         {
+            FlushPendingString(pending);
             const char *ps = prevLabel.symbol.c_str();
             if (doSize && inScriptData && prevLabel)
                 std::printf(".ifdef %s ; .size %s, . - %s ; .endif\n", ps, ps, ps);
@@ -77,7 +112,11 @@ void PreprocAsmFile(std::string filename, bool isStdin, bool doEnum, bool doSize
                 stack.top().OutputLocation();
         }
 
+        long directiveLine = stack.top().GetLineNum();
         Directive directive = stack.top().GetDirective();
+
+        if (directive != Directive::String)
+            FlushPendingString(pending);
 
         switch (directive)
         {
@@ -88,8 +127,49 @@ void PreprocAsmFile(std::string filename, bool isStdin, bool doEnum, bool doSize
         case Directive::String:
         {
             unsigned char s[kMaxStringLength];
-            int length = stack.top().ReadString(s);
-            PrintAsmBytes(s, length);
+            if (!loc)
+            {
+                int length = stack.top().ReadString(s);
+                PrintAsmBytes(s, length);
+                break;
+            }
+            std::string raw;
+            int pad;
+            int length = stack.top().ReadString(s, &raw, &pad);
+            if (pad >= 0)
+            {
+                // A padded field is a string of its own.
+                FlushPendingString(pending);
+                std::string context = sAsmLabel;
+                if (sAsmLabelIndex > 0)
+                    context += "#" + std::to_string(sAsmLabelIndex);
+                sAsmLabelIndex++;
+                std::vector<unsigned char> translated;
+                if (LocTranslate("asm", stack.top().GetFilename(), directiveLine, context, raw, translated))
+                {
+                    if ((int)translated.size() > pad)
+                        FATAL_ERROR("%s:%ld: translation is %d bytes, the field holds %d\n",
+                                    stack.top().GetFilename().c_str(), directiveLine, (int)translated.size(), pad);
+                    while ((int)translated.size() < pad)
+                        translated.push_back(CHAR_SPACE);
+                    PrintAsmBytes(translated.data(), (int)translated.size());
+                }
+                else
+                {
+                    PrintAsmBytes(s, length);
+                }
+                break;
+            }
+            if (!pending.active)
+            {
+                pending.active = true;
+                pending.file = stack.top().GetFilename();
+                pending.line = directiveLine;
+            }
+            pending.raw += raw;
+            pending.bytes.insert(pending.bytes.end(), s, s + length);
+            if (!raw.empty() && raw.back() == '$' && (raw.size() < 2 || raw[raw.size() - 2] != '\\'))
+                FlushPendingString(pending);
             break;
         }
         case Directive::Braille:
@@ -125,6 +205,8 @@ void PreprocAsmFile(std::string filename, bool isStdin, bool doEnum, bool doSize
 
             if (label)
             {
+                sAsmLabel = label.symbol;
+                sAsmLabelIndex = 0;
                 const char *s = label.symbol.c_str();
                 const char *ps = prevLabel.symbol.c_str();
 
@@ -184,7 +266,7 @@ const char* GetFileExtension(const char* filename)
 
 static void UsageAndExit(const char *program)
 {
-    std::fprintf(stderr, "Usage: %s [-i] [-e] [-g PATH] [-s] SRC_FILE CHARMAP_FILE\nwhere -i denotes if input is from stdin\n      -e enables enum handling\n      -g specifies the root for INCGFX\n      -s enables '.size' handling\n", program);
+    std::fprintf(stderr, "Usage: %s [-i] [-e] [-g PATH] [-s] [-t DIR] [-x FILE] SRC_FILE CHARMAP_FILE\nwhere -i denotes if input is from stdin\n      -e enables enum handling\n      -g specifies the root for INCGFX\n      -s enables '.size' handling\n      -t reads translations from DIR/<file>.tbl\n      -x appends every translatable string to FILE\n", program);
     std::exit(EXIT_FAILURE);
 }
 
@@ -197,9 +279,11 @@ int main(int argc, char **argv)
     bool doEnum = false;
     const char *graphicsRoot = "";
     bool doSize = false;
+    const char *locTables = NULL;
+    const char *locDump = NULL;
 
     /* preproc [-i] [-e] [-s] SRC_FILE CHARMAP_FILE */
-    while ((opt = getopt(argc, argv, "ieg:s")) != -1)
+    while ((opt = getopt(argc, argv, "ieg:st:x:")) != -1)
     {
         switch (opt)
         {
@@ -215,6 +299,12 @@ int main(int argc, char **argv)
         case 'g':
             graphicsRoot = optarg;
             break;
+        case 't':
+            locTables = optarg;
+            break;
+        case 'x':
+            locDump = optarg;
+            break;
         default:
             UsageAndExit(argv[0]);
             break;
@@ -228,6 +318,9 @@ int main(int argc, char **argv)
     charmap = argv[optind + 1];
 
     g_charmap = new Charmap(charmap);
+
+    if (locTables || locDump)
+        LocInit(locTables, locDump, source);
 
 #ifdef _WIN32
 	// On Windows, piping from stdout can break newlines. Treat stdout as binary stream to avoid this.

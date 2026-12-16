@@ -286,16 +286,22 @@ std::string AsmFile::ReadPath()
 }
 
 // Reads a charmap string.
-int AsmFile::ReadString(unsigned char* s)
+int AsmFile::ReadString(unsigned char* s, std::string* raw, int* pad)
 {
     SkipWhitespace();
 
     int length;
     StringParser stringParser(m_buffer, m_size);
 
+    if (pad)
+        *pad = -1;
+
     try
     {
-        m_pos += stringParser.ParseString(m_pos, s, length);
+        int consumed = stringParser.ParseString(m_pos, s, length);
+        if (raw && consumed >= 2)
+            raw->assign(&m_buffer[m_pos + 1], consumed - 2);
+        m_pos += consumed;
     }
     catch (std::runtime_error& e)
     {
@@ -308,6 +314,8 @@ int AsmFile::ReadString(unsigned char* s)
     {
         SkipWhitespace();
         int padLength = ReadPadLength();
+        if (pad)
+            *pad = padLength;
 
         while (length < padLength)
         {
@@ -737,6 +745,16 @@ bool AsmFile::IsAtEnd()
 }
 
 // Output the current location to set gas's logical file and line numbers.
+const std::string& AsmFile::GetFilename()
+{
+    return m_filename;
+}
+
+long AsmFile::GetLineNum()
+{
+    return m_lineNum;
+}
+
 void AsmFile::OutputLocation()
 {
     std::printf("# %ld \"%s\"\n", m_lineNum, m_filename.c_str());

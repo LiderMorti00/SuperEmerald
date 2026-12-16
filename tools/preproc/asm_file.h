@@ -58,7 +58,9 @@ public:
     Label GetLabel();
     std::string PeekSection();
     std::string ReadPath();
-    int ReadString(unsigned char* s);
+    int ReadString(unsigned char* s, std::string* raw = nullptr, int* pad = nullptr);
+    const std::string& GetFilename();
+    long GetLineNum();
     int ReadBraille(unsigned char* s);
     bool IsAtEnd();
     void OutputLine();

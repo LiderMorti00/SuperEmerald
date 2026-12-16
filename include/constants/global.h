@@ -82,7 +82,9 @@ enum Language
 // Fire Red and Leaf Green (title screen, exclusives, prizes...) uses the Fire Red version.
 #define SUPER_FIRE_RED 1
 
+#ifndef GAME_LANGUAGE
 #define GAME_LANGUAGE (LANGUAGE_ENGLISH)
+#endif
 
 // party sizes
 #define PARTY_SIZE 6

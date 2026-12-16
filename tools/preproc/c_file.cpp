@@ -28,6 +28,7 @@
 #include <cerrno>
 #include "preproc.h"
 #include "c_file.h"
+#include "loc.h"
 #include "char_util.h"
 #include "utf8.h"
 #include "string_parser.h"
@@ -265,7 +266,7 @@ void CFile::SkipWhitespace()
         ;
 }
 
-std::vector<unsigned char> CFile::ConvertString()
+std::vector<unsigned char> CFile::ConvertString(std::string *raw)
 {
     std::vector<unsigned char> converted;
 
@@ -280,7 +281,10 @@ std::vector<unsigned char> CFile::ConvertString()
             StringParser stringParser(m_buffer, m_size);
             try
             {
-                m_pos += stringParser.ParseString(m_pos, s, length);
+                int consumed = stringParser.ParseString(m_pos, s, length);
+                if (raw && consumed >= 2)
+                    raw->append(&m_buffer[m_pos + 1], consumed - 2);
+                m_pos += consumed;
             }
             catch (std::runtime_error& e)
             {
@@ -304,6 +308,39 @@ std::vector<unsigned char> CFile::ConvertString()
         }
     }
 
+    return converted;
+}
+
+// Converts a string argument and swaps in its translation, if any.
+// 'start' is where the macro (_, __, COMPOUND_STRING) begins.
+std::vector<unsigned char> CFile::ConvertCString(long start)
+{
+    if (!LocActive())
+        return ConvertString();
+    long line = m_location.lineNum;
+    std::string file = m_location.filename;
+    std::string raw;
+    std::vector<unsigned char> converted = ConvertString(&raw);
+    // Context for translators and for matching: the code just before the string.
+    long from = start > 800 ? start - 800 : 0;
+    while (from < start && (m_buffer[from] & 0xC0) == 0x80)
+        from++;
+    std::string context;
+    for (long i = from; i < start; i++)
+    {
+        char c = m_buffer[i];
+        if (c == '\n' || c == '\r' || c == '\t')
+            c = ' ';
+        if (c == ' ' && !context.empty() && context.back() == ' ')
+            continue;
+        context.push_back(c);
+    }
+    std::size_t nl = context.rfind(';');
+    if (nl != std::string::npos)
+        context = context.substr(nl + 1);
+    std::vector<unsigned char> translated;
+    if (LocTranslate("c", file, line, context, raw, translated))
+        return translated;
     return converted;
 }
 
@@ -339,7 +376,7 @@ void CFile::TryConvertString()
 
     printf("{ ");
 
-    std::vector<unsigned char> converted = ConvertString();
+    std::vector<unsigned char> converted = ConvertCString(oldPos);
     for (std::size_t i = 0; i < converted.size(); i++)
         printf("0x%02X, ", converted[i]);
 
@@ -378,7 +415,7 @@ void CFile::TryConvertCompoundString()
     }
 
     m_pos++;
-    std::vector<unsigned char> converted = ConvertString();
+    std::vector<unsigned char> converted = ConvertCString(oldPos);
     converted.push_back(0xFF);
 
     std::uint64_t hash = fnv1a(converted);
