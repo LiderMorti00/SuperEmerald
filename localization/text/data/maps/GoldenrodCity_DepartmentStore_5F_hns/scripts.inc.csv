@@ -1,10 +1,10 @@
 key,en,es,status,notes
-GoldenrodDeptStore_Text_5FReceptionistOhYourMon,"Hello. Oh, your Pokémon…$",,,
-GoldenrodDeptStore_Text_5FReceptionistNotYet,It's still getting used to you.\pCome back when you two are closer.\nI may have something for you then.$,,,
-GoldenrodDeptStore_Text_5FReceptionistLovesYou,It loves you very much!\nThis TM is perfect for it.$,,,
-GoldenrodDeptStore_Text_5FReceptionistUnhappy,It looks rather unhappy…\nMaybe this TM suits it better.$,,,
-GoldenrodDeptStore_Text_5FReceptionistDone,I hope you and your Pokémon\ngrow even closer.$,,,
-GoldenrodDeptStore_Text_Girl,The lady gave me RETURN!\nMy Pokémon must really like me!$,,,
-GoldenrodDeptStore_Text_5FLass,"During the day, a lady comes to check\nout Pokémon.\pShe even gives away TMs!$",,,
-GoldenrodDeptStore_Text_5FPokefanM,You can't rename a Pokémon you get\nin a trade.\pThe name is a reflection of the\noriginal TRAINER's feelings for it.$,,,
-GoldenrodDeptStore_Text_5FDirectory,Customize Your POKéMON\p5F TM CORNER$,,,
+GoldenrodDeptStore_Text_5FReceptionistOhYourMon,"Hello. Oh, your Pokémon…$","Hola. Oh, tu Pokémon…$",,SE
+GoldenrodDeptStore_Text_5FReceptionistNotYet,It's still getting used to you.\pCome back when you two are closer.\nI may have something for you then.$,Aún se está acostumbrando a ti.\pVuelve cuando estéis más unidos.\nPuede que entonces tenga algo para ti.$,,SE
+GoldenrodDeptStore_Text_5FReceptionistLovesYou,It loves you very much!\nThis TM is perfect for it.$,¡Te quiere muchísimo!\nEsta MT es perfecta para él.$,,SE
+GoldenrodDeptStore_Text_5FReceptionistUnhappy,It looks rather unhappy…\nMaybe this TM suits it better.$,Parece bastante triste…\nQuizá esta MT le vaya mejor.$,,SE
+GoldenrodDeptStore_Text_5FReceptionistDone,I hope you and your Pokémon\ngrow even closer.$,Espero que tu Pokémon y tú os unáis\naún más.$,,SE
+GoldenrodDeptStore_Text_Girl,The lady gave me RETURN!\nMy Pokémon must really like me!$,¡La señora me ha dado RETRIBUCIÓN!\n¡Mi Pokémon debe de quererme mucho!$,,SE
+GoldenrodDeptStore_Text_5FLass,"During the day, a lady comes to check\nout Pokémon.\pShe even gives away TMs!$",De día viene una señora a ver\nPokémon.\p¡Incluso regala MT!$,,SE
+GoldenrodDeptStore_Text_5FPokefanM,You can't rename a Pokémon you get\nin a trade.\pThe name is a reflection of the\noriginal TRAINER's feelings for it.$,No puedes cambiar el mote a un Pokémon\nque consigues en un intercambio.\pEl nombre refleja lo que siente por él\nquien lo entrenó originalmente.$,,SE
+GoldenrodDeptStore_Text_5FDirectory,Customize Your POKéMON\p5F TM CORNER$,Personaliza tus POKéMON\p5.ª P. RINCÓN MT$,,SE

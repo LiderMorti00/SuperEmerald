@@ -1,5 +1,5 @@
 key,en,es,status,notes
-GoldenrodDeptStore_Text_6FSuperNerd,"If you're tired, try the vending\nmachine's drinks.\pYour Pokémon will love them too.$",,,
-GoldenrodDeptStore_Text_6FLass,"Do you listen to LUCKY CHANNEL?\pThey say if you want to win,\nyou should trade Pokémon with as\lmany people as possible to get\ldifferent ID numbers.\pHowever, trading isn't as widely\navailable as it once was.$",,,
-GoldenrodCity_DepartmentStore_6F_Text_ThisIsntAMon,I'm looking for someone to trade\nPokémon with…\pBut nobody's interested today.$,,,
-GoldenrodDeptStore_Text_6FDirectory,Take a Break from Shopping!\p6F TRANQUIL SQUARE$,,,
+GoldenrodDeptStore_Text_6FSuperNerd,"If you're tired, try the vending\nmachine's drinks.\pYour Pokémon will love them too.$","Si te sientes sin fuerzas, prueba las\nbebidas de la máquina expendedora.\pA tus Pokémon también les encantarán.$",,SE
+GoldenrodDeptStore_Text_6FLass,"Do you listen to LUCKY CHANNEL?\pThey say if you want to win,\nyou should trade Pokémon with as\lmany people as possible to get\ldifferent ID numbers.\pHowever, trading isn't as widely\navailable as it once was.$",¿Escuchas el CANAL DE LA SUERTE?\pDicen que para ganar hay que\nintercambiar Pokémon con mucha gente\ly así tener distintos números de ID.\pPero los intercambios ya no son tan\nhabituales como antes.$,,SE
+GoldenrodCity_DepartmentStore_6F_Text_ThisIsntAMon,I'm looking for someone to trade\nPokémon with…\pBut nobody's interested today.$,Busco a alguien con quien\nintercambiar Pokémon…\pPero hoy no le interesa a nadie.$,,SE
+GoldenrodDeptStore_Text_6FDirectory,Take a Break from Shopping!\p6F TRANQUIL SQUARE$,¡Tómate un descanso de las compras!\p6.ª P. PLAZA TRANQUILA$,,SE

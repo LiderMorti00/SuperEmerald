@@ -1,6 +1,6 @@
 key,en,es,status,notes
-RadioTower1F_Text_Youngster,"I love Mary, from Pokémon TALK.\pI only know what she sounds like,\nthough.$",,,
-RadioTower1F_Text_Lass,Ben is a fabulous DJ.\pHis sweet voice makes me melt!$,,,
-GoldenrodCity_RadioTower_1F_Text_LotteryCornerDrawTicket,"This is the Pokémon LOTTERY CORNER.\pIf the LOTO TICKET's number matches\nthe ID number of any of your Pokémon,\lyou will receive a fabulous gift.\pWould you like to draw a Pokémon\nLOTO TICKET?$",,,
-RadioTower1F_Text_ReceptionistWelcome,Welcome!$,,,
-RadioTower1F_Text_Directory,1F RECEPTION\n2F SALES\p3F PERSONNEL\n4F PRODUCTION\p5F DIRECTOR'S OFFICE$,,,
+RadioTower1F_Text_Youngster,"I love Mary, from Pokémon TALK.\pI only know what she sounds like,\nthough.$","Me encanta Rosa, de Pokémon CHARLA.\pAunque solo conozco su voz.$",,SE
+RadioTower1F_Text_Lass,Ben is a fabulous DJ.\pHis sweet voice makes me melt!$,Ben es un DJ fabuloso.\p¡Su voz dulce me derrite!$,,SE
+GoldenrodCity_RadioTower_1F_Text_LotteryCornerDrawTicket,"This is the Pokémon LOTTERY CORNER.\pIf the LOTO TICKET's number matches\nthe ID number of any of your Pokémon,\lyou will receive a fabulous gift.\pWould you like to draw a Pokémon\nLOTO TICKET?$","Este es el RINCÓN DE LA LOTERÍA\nPOKéMON.\pSi el número del BOLETO coincide con el\nnúmero de ID de alguno de tus Pokémon,\lrecibirás un regalo fabuloso.\p¿Quieres sacar un BOLETO de la lotería\nPokémon?$",,SE
+RadioTower1F_Text_ReceptionistWelcome,Welcome!$,¡Hola!$,,SE
+RadioTower1F_Text_Directory,1F RECEPTION\n2F SALES\p3F PERSONNEL\n4F PRODUCTION\p5F DIRECTOR'S OFFICE$,1.ª P. RECEPCIÓN\n2.ª P. VENTAS\p3.ª P. PERSONAL\n4.ª P. PRODUCCIÓN\p5.ª P. DIRECCIÓN$,,SE

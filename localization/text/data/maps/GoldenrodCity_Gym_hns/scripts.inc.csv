@@ -1,18 +1,18 @@
 key,en,es,status,notes
-GoldenrodCity_Gym_Text_GymGuide,"Whitney switched to FAIRY types.\pIf you came ready for NORMAL types,\nyou might want to rethink your team.\pTry POISON or STEEL moves against\nher Clefable!$",,,
-GoldenrodCity_Gym_Text_GymGuideWin,You won? Great! I was busy admiring\nthe ladies here.$,,,
-GoldenrodCity_Gym_Text_LassCarrieAfter,Do my Pokémon think I'm cute?$,,,
-GoldenrodCity_Gym_Text_LassCarrieBeaten,Darn… I thought you were weak…$,,,
-GoldenrodCity_Gym_Text_LassCarrieSeen,Don't let my Pokémon's cute looks\nfool you.\pThey can whip you!$,,,
-GoldenrodCity_Gym_Text_BeautyVictoriaAfter,"Wow, you must be good to beat me!\nKeep it up!$",,,
-GoldenrodCity_Gym_Text_BeautyVictoriaBeaten,"Let's see… Oops, it's over?$",,,
-GoldenrodCity_Gym_Text_BeautyVictoriaSeen,"Oh, you are a cute little trainer!\pI like you, but I won't hold back!$",,,
-GoldenrodCity_Gym_Text_WhitneyBefore,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Whitney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! I'm Whitney!\pEveryone was into Pokémon, so I got\ninto it too!\pPokémon are super-cute!\pYou want to battle? I'm warning\nyou- I'm good!$",,,
-GoldenrodCity_Gym_Text_BeautySamanthaAfter,I taught Meowth moves for taking on\nany type…$,,,
-GoldenrodCity_Gym_Text_BeautySamanthaBeaten,"No! Oh, Meowth, I'm so sorry!$",,,
-GoldenrodCity_Gym_Text_BeautySamanthaSeen,"Give it your best shot, or I'll take\nyou down!$",,,
-GoldenrodCity_Gym_Text_LassBridgetAfter,"I'm trying to beat Whitney, but…\nIt's depressing.\pI'm okay! If I lose, I'll just try\nharder next time!$",,,
-GoldenrodCity_Gym_Text_LassBridgetBeaten,"Oh, no, no, no!$",,,
-GoldenrodCity_Gym_Text_LassBridgetSeen,I like cute Pokémon better than\nstrong Pokémon.\pBut I have strong and cute Pokémon!$,,,
-GoldenrodCity_Gym_Text_GymStatue,Goldenrod POKéMON GYM\pWhitney's Certified Trainers:\nGold$,,,
-GoldenrodCity_Gym_Text_GymStatueCertified,"Goldenrod City POKéMON GYM\pWhitney's Certified Trainers:\nGold, {PLAYER}$",,,
+GoldenrodCity_Gym_Text_GymGuide,"Whitney switched to FAIRY types.\pIf you came ready for NORMAL types,\nyou might want to rethink your team.\pTry POISON or STEEL moves against\nher Clefable!$","Blanca se ha pasado al tipo HADA.\pSi venías preparado para el tipo\nNORMAL, quizá debas replantearte el\lequipo.\p¡Prueba movimientos VENENO o ACERO\ncontra su Clefable!$",,SE
+GoldenrodCity_Gym_Text_GymGuideWin,You won? Great! I was busy admiring\nthe ladies here.$,¿Has ganado? ¡Genial! Yo estaba\nocupado admirando a las chicas.$,,SE
+GoldenrodCity_Gym_Text_LassCarrieAfter,Do my Pokémon think I'm cute?$,¿Mis Pokémon pensarán que soy mona?$,,SE
+GoldenrodCity_Gym_Text_LassCarrieBeaten,Darn… I thought you were weak…$,Vaya… Pensaba que eras débil…$,,SE
+GoldenrodCity_Gym_Text_LassCarrieSeen,Don't let my Pokémon's cute looks\nfool you.\pThey can whip you!$,No dejes que el aspecto mono de mis\nPokémon te engañe.\p¡Pueden darte una paliza!$,,SE
+GoldenrodCity_Gym_Text_BeautyVictoriaAfter,"Wow, you must be good to beat me!\nKeep it up!$","¡Hala, debes de ser muy fuerte para\nvencerme! ¡Sigue así!$",,SE
+GoldenrodCity_Gym_Text_BeautyVictoriaBeaten,"Let's see… Oops, it's over?$","A ver… Uy, ¿ya se ha acabado?$",,SE
+GoldenrodCity_Gym_Text_BeautyVictoriaSeen,"Oh, you are a cute little trainer!\pI like you, but I won't hold back!$","¡Oh, qué monada de Entrenador!\p¡Me caes bien, pero no me contendré!$",,SE
+GoldenrodCity_Gym_Text_WhitneyBefore,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Whitney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! I'm Whitney!\pEveryone was into Pokémon, so I got\ninto it too!\pPokémon are super-cute!\pYou want to battle? I'm warning\nyou- I'm good!$","{TEXT_COLORS RED LIGHT_RED WHITE}Blanca:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! ¡Soy Blanca!\pTodo el mundo estaba con los Pokémon,\n¡así que me apunté yo también!\p¡Los Pokémon son supermonos!\p¿Quieres luchar? Te aviso:\n¡soy buena!$",,SE
+GoldenrodCity_Gym_Text_BeautySamanthaAfter,I taught Meowth moves for taking on\nany type…$,Le enseñé a Meowth movimientos para\nenfrentarse a cualquier tipo…$,,SE
+GoldenrodCity_Gym_Text_BeautySamanthaBeaten,"No! Oh, Meowth, I'm so sorry!$","¡No! ¡Oh, Meowth, lo siento mucho!$",,SE
+GoldenrodCity_Gym_Text_BeautySamanthaSeen,"Give it your best shot, or I'll take\nyou down!$",¡Da lo mejor de ti o te derrotaré!$,,SE
+GoldenrodCity_Gym_Text_LassBridgetAfter,"I'm trying to beat Whitney, but…\nIt's depressing.\pI'm okay! If I lose, I'll just try\nharder next time!$","Intento vencer a Blanca, pero…\nEs deprimente.\p¡Estoy bien! ¡Si pierdo, me esforzaré\nmás la próxima vez!$",,SE
+GoldenrodCity_Gym_Text_LassBridgetBeaten,"Oh, no, no, no!$","¡Oh, no, no, no!$",,SE
+GoldenrodCity_Gym_Text_LassBridgetSeen,I like cute Pokémon better than\nstrong Pokémon.\pBut I have strong and cute Pokémon!$,Me gustan más los Pokémon monos que\nlos fuertes.\p¡Pero yo tengo Pokémon fuertes y\nmonos!$,,SE
+GoldenrodCity_Gym_Text_GymStatue,Goldenrod POKéMON GYM\pWhitney's Certified Trainers:\nGold$,GIMNASIO POKéMON DE CIUDAD TRIGAL\pEntrenadores certificados por Blanca:\nGold$,,SE
+GoldenrodCity_Gym_Text_GymStatueCertified,"Goldenrod City POKéMON GYM\pWhitney's Certified Trainers:\nGold, {PLAYER}$","GIMNASIO POKéMON DE CIUDAD TRIGAL\pEntrenadores certificados por Blanca:\nGold, {PLAYER}$",,SE

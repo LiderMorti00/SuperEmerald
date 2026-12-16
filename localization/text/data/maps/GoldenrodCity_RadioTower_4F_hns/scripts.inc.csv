@@ -1,6 +1,6 @@
 key,en,es,status,notes
-GoldenrodCity_RadioTower_4F4_Text_Fisher,I listened to the radio while I was\nat the RUINS.\pI heard a strange broadcast there.$,,,
-GoldenrodCity_RadioTower_4F4_Text_DJMaryAfter,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Please tune into me on prof.\nOak's Pokémon TALK show!$,,,
-GoldenrodCity_RadioTower_4F4_Text_Meowth,{TEXT_COLORS RED LIGHT_RED WHITE}Meowth:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Meowth…$,,,
-GoldenrodCity_RadioTower_4F4_Text_ProductionSign,4F PRODUCTION$,,,
-GoldenrodCity_RadioTower_4F4_Text_Studio2Sign,4F STUDIO 2$,,,
+GoldenrodCity_RadioTower_4F4_Text_Fisher,I listened to the radio while I was\nat the RUINS.\pI heard a strange broadcast there.$,Escuché la radio cuando estaba en las\nRUINAS.\pAllí oí una emisión extraña.$,,SE
+GoldenrodCity_RadioTower_4F4_Text_DJMaryAfter,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Please tune into me on prof.\nOak's Pokémon TALK show!$,{TEXT_COLORS RED LIGHT_RED WHITE}Rosa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sintonízame en el programa\nPokémon CHARLA del Prof. Oak!$,,SE
+GoldenrodCity_RadioTower_4F4_Text_Meowth,{TEXT_COLORS RED LIGHT_RED WHITE}Meowth:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Meowth…$,{TEXT_COLORS RED LIGHT_RED WHITE}Meowth:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Meowth…$,,SE
+GoldenrodCity_RadioTower_4F4_Text_ProductionSign,4F PRODUCTION$,4.ª P. PRODUCCIÓN$,,SE
+GoldenrodCity_RadioTower_4F4_Text_Studio2Sign,4F STUDIO 2$,4.ª P. ESTUDIO 2$,,SE

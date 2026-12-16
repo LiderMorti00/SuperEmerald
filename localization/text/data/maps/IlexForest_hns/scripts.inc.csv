@@ -1,10 +1,10 @@
 key,en,es,status,notes
-IlexForest_Text_Lass,Did something happen to the\nforest's guardian?$,,,
-IlexForest_Text_BugCatcherWayneAfter,A Pokémon I've never seen before\nfell out of the tree when I used\lHEADBUTT.\pI ought to use HEADBUTT in other\nplaces too.$,,,
-IlexForest_Text_BugCatcherWayneBeaten,I hadn't seen that Pokémon before…$,,,
-IlexForest_Text_BugCatcherWayneSeen,Don't sneak up on me like that!\pYou frightened a Pokémon away!$,,,
-IlexForest_Text_Shrine,Ilex Forest SHRINE…\pIt's in honor of the forest's\nprotector…$,,,
-IlexForest_Text_ShrinePlaceGSBall,The GS BALL is trembling…\pPlace the GS BALL on the shrine?$,,,
-IlexForest_Text_ShrineGSBallPlaced,{PLAYER} placed the GS BALL on\nthe shrine…$,,,
-IlexForest_Text_ShrineCelebi,Something is coming out of the\nforest's shadows!$,,,
-IlexForest_Text_Signpost,Ilex Forest is so overgrown with\ntrees that you can't see the sky.\pPlease watch out for items that may\nhave been dropped.$,,,
+IlexForest_Text_Lass,Did something happen to the\nforest's guardian?$,¿Le habrá pasado algo al guardián\ndel bosque?$,,SE
+IlexForest_Text_BugCatcherWayneAfter,A Pokémon I've never seen before\nfell out of the tree when I used\lHEADBUTT.\pI ought to use HEADBUTT in other\nplaces too.$,Un Pokémon que no había visto nunca\ncayó del árbol cuando usé GOLPE\lCABEZA.\pDebería usar GOLPE CABEZA en otros\nsitios también.$,,SE
+IlexForest_Text_BugCatcherWayneBeaten,I hadn't seen that Pokémon before…$,No había visto nunca ese Pokémon…$,,SE
+IlexForest_Text_BugCatcherWayneSeen,Don't sneak up on me like that!\pYou frightened a Pokémon away!$,¡No te acerques así a escondidas!\p¡Has espantado a un Pokémon!$,,SE
+IlexForest_Text_Shrine,Ilex Forest SHRINE…\pIt's in honor of the forest's\nprotector…$,SANTUARIO del Encinar…\pEstá dedicado al protector del bosque…$,,SE
+IlexForest_Text_ShrinePlaceGSBall,The GS BALL is trembling…\pPlace the GS BALL on the shrine?$,La GS BALL tiembla…\p¿Colocar la GS BALL en el santuario?$,,SE
+IlexForest_Text_ShrineGSBallPlaced,{PLAYER} placed the GS BALL on\nthe shrine…$,{PLAYER} colocó la GS BALL en el\nsantuario…$,,SE
+IlexForest_Text_ShrineCelebi,Something is coming out of the\nforest's shadows!$,¡Algo sale de entre las sombras\ndel bosque!$,,SE
+IlexForest_Text_Signpost,Ilex Forest is so overgrown with\ntrees that you can't see the sky.\pPlease watch out for items that may\nhave been dropped.$,El Encinar está tan poblado de árboles\nque no se ve el cielo.\pTen cuidado con los objetos que alguien\npueda haber perdido.$,,SE

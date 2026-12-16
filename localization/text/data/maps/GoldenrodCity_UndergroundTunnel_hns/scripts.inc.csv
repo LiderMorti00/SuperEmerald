@@ -1,19 +1,19 @@
 key,en,es,status,notes
-GoldenrodUnderground_Text_PokemaniacIssacAfterBattle,Your Pokémon will like you more if\nyou give them haircuts.$,,,
-GoldenrodUnderground_Text_PokemaniacIssacBeaten,Aiyeeee!$,,,
-GoldenrodUnderground_Text_PokemaniacIssacSeen,My Pokémon just got a haircut!\pI'll show you how strong it is!$,,,
-GoldenrodUnderground_Text_OlderBrotherOffer,"Welcome!\pI run the Pokémon SALON! I'm the\nolder and better of the two\lHAIRCUT BROTHERS.\pSorry, but I'm fully booked today.\nMy little brother works nights!$",,,
-GoldenrodUnderground_Text_YoungerBrotherOffer,"Welcome to the Pokémon SALON!\pI'm the younger of the two\nHAIRCUT BROTHERS.\pSorry, I'm all booked up tonight.\nMy big brother works days!$",,,
-GoldenrodUnderground_Text_SupernerdTeruAfterBattle,I know my Pokémon type alignments.\pBut I only use one type of Pokémon.$,,,
-GoldenrodUnderground_Text_SupernerdTeruBeaten,"Ow, ow, ow!$",,,
-GoldenrodUnderground_Text_SupernerdTeruSeen,"Do you consider type alignments in\nbattle?\pIf you know your type advantages,\nyou'll do better in battle.$",,,
-GoldenrodUnderground_Text_SupernerdEricAfterBattle,I guess I have to do things fair and\nsquare…$,,,
-GoldenrodUnderground_Text_SupernerdEricBeaten,…Grumble…$,,,
-GoldenrodUnderground_Text_SupernerdEricSeen,I got booted out of the Game Corner.\pI was trying to cheat using my\nPokémon…$,,,
-GoldenrodUnderground_Text_PokemaniacDonaldAfterBattle,"When I was walking near the BIKE\nSHOP last night, I felt like I was\lbeing watched from the rooftops…$",,,
-GoldenrodUnderground_Text_PokemaniacDonaldBeaten,Gaah! I lost! That makes me mad!$,,,
-GoldenrodUnderground_Text_PokemaniacDonaldSeen,I think you have some rare Pokémon\nwith you.\pLet me see them!$,,,
-GoldenrodUnderground_Text_DoorsLocked,The door's locked…$,,,
-GoldenrodUnderground_Text_RocketsLeftItOpen,The lock is broken. Someone forced\nthis door open…$,,,
-GoldenrodUnderground_Text_KeyOpenedDoor,The BASEMENT KEY opened the door.$,,,
-GoldenrodUnderground_Text_DoorIsOpen,The door is open.$,,,no-PBH
+GoldenrodUnderground_Text_PokemaniacIssacAfterBattle,Your Pokémon will like you more if\nyou give them haircuts.$,Tus Pokémon te querrán más si les\ncortas el pelo.$,,SE
+GoldenrodUnderground_Text_PokemaniacIssacBeaten,Aiyeeee!$,¡Ayyyyy!$,,SE
+GoldenrodUnderground_Text_PokemaniacIssacSeen,My Pokémon just got a haircut!\pI'll show you how strong it is!$,¡Mi Pokémon acaba de cortarse el pelo!\p¡Te enseñaré lo fuerte que es!$,,SE
+GoldenrodUnderground_Text_OlderBrotherOffer,"Welcome!\pI run the Pokémon SALON! I'm the\nolder and better of the two\lHAIRCUT BROTHERS.\pSorry, but I'm fully booked today.\nMy little brother works nights!$","¡Hola!\p¡Llevo el SALÓN Pokémon! Soy el mayor\ny el mejor de los HERMANOS PELUQUEROS.\pLo siento, pero hoy no me queda hueco.\n¡Mi hermano pequeño trabaja de noche!$",,SE
+GoldenrodUnderground_Text_YoungerBrotherOffer,"Welcome to the Pokémon SALON!\pI'm the younger of the two\nHAIRCUT BROTHERS.\pSorry, I'm all booked up tonight.\nMy big brother works days!$","¡Te damos la bienvenida al SALÓN\nPokémon!\pSoy el menor de los HERMANOS\nPELUQUEROS.\pLo siento, esta noche no me queda\nhueco. ¡Mi hermano mayor trabaja de\ldía!$",,SE
+GoldenrodUnderground_Text_SupernerdTeruAfterBattle,I know my Pokémon type alignments.\pBut I only use one type of Pokémon.$,Conozco bien las ventajas de tipo.\pPero solo uso un tipo de Pokémon.$,,SE
+GoldenrodUnderground_Text_SupernerdTeruBeaten,"Ow, ow, ow!$","¡Ay, ay, ay!$",,SE
+GoldenrodUnderground_Text_SupernerdTeruSeen,"Do you consider type alignments in\nbattle?\pIf you know your type advantages,\nyou'll do better in battle.$","¿Tienes en cuenta los tipos en\ncombate?\pSi conoces tus ventajas de tipo, te irá\nmejor en los combates.$",,SE
+GoldenrodUnderground_Text_SupernerdEricAfterBattle,I guess I have to do things fair and\nsquare…$,Supongo que tendré que jugar\nlimpio…$,,SE
+GoldenrodUnderground_Text_SupernerdEricBeaten,…Grumble…$,…Grrr…$,,SE
+GoldenrodUnderground_Text_SupernerdEricSeen,I got booted out of the Game Corner.\pI was trying to cheat using my\nPokémon…$,Me echaron del Casino.\pIntentaba hacer trampas con mi\nPokémon…$,,SE
+GoldenrodUnderground_Text_PokemaniacDonaldAfterBattle,"When I was walking near the BIKE\nSHOP last night, I felt like I was\lbeing watched from the rooftops…$","Anoche, paseando cerca de la TIENDA DE\nBICIS, sentí que me observaban desde\llos tejados…$",,SE
+GoldenrodUnderground_Text_PokemaniacDonaldBeaten,Gaah! I lost! That makes me mad!$,¡Aaah! ¡He perdido! ¡Qué rabia!$,,SE
+GoldenrodUnderground_Text_PokemaniacDonaldSeen,I think you have some rare Pokémon\nwith you.\pLet me see them!$,Creo que llevas Pokémon raros.\p¡Déjame verlos!$,,SE
+GoldenrodUnderground_Text_DoorsLocked,The door's locked…$,La puerta está cerrada con llave…$,,SE
+GoldenrodUnderground_Text_RocketsLeftItOpen,The lock is broken. Someone forced\nthis door open…$,La cerradura está rota. Alguien ha\nforzado esta puerta…$,,SE
+GoldenrodUnderground_Text_KeyOpenedDoor,The BASEMENT KEY opened the door.$,La LLAVE DEL SÓTANO abrió la puerta.$,,SE
+GoldenrodUnderground_Text_DoorIsOpen,The door is open.$,La puerta está abierta.$,,SE

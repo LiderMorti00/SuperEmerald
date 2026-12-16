@@ -1,21 +1,21 @@
 key,en,es,status,notes
-MahoganyTown_Gym_Text_SkierClarissaAfter,I shouldn't have been bragging\nabout my skiing…$,,,
-MahoganyTown_Gym_Text_SkierClarissaBeaten,No! You made me wipe out!$,,,
-MahoganyTown_Gym_Text_SkierClarissaSeen,Check out my parallel turn!$,,,
-MahoganyTown_Gym_Text_BoarderBradAfter,This gym is great.\nI love boarding with my\lPokémon!$,,,
-MahoganyTown_Gym_Text_BoarderBradBeaten,Do you see how serious we are?$,,,
-MahoganyTown_Gym_Text_BoarderBradSeen,"This gym has a slippery floor.\pIt's fun, isn't it?\pBut hey--we're not playing\ngames here!$",,,
-MahoganyTown_Gym_Text_BoarderRonaldAfter,I think there's a move a\nPokémon can use while it's\lfrozen.$,,,
-MahoganyTown_Gym_Text_BoarderRonaldBeaten,Darn. I couldn't do a thing.$,,,
-MahoganyTown_Gym_Text_BoarderRonaldSeen,"I'll freeze your Pokémon,\nso you can't do a thing!$",,,
-MahoganyTown_Gym_Text_BoarderDouglasAfter,The secret behind Pryce's power…\pHe meditates under a waterfall\ndaily to strengthen his mind\land body.$,,,
-MahoganyTown_Gym_Text_BoarderDouglasBeaten,OK. I'll tell you Pryce's secret.$,,,
-MahoganyTown_Gym_Text_BoarderDouglasSeen,I know Pryce's secret.$,,,
-MahoganyTown_Gym_Text_SkierRoxanneAfter,"If you don't skate with precision,\nyou won't get far in this gym.$",,,
-MahoganyTown_Gym_Text_SkierRoxanneBeaten,I wouldn't lose to you in skiing!$,,,
-MahoganyTown_Gym_Text_SkierRoxanneSeen,"To get to Pryce, our gym leader,\nyou need to think before you skate.$",,,
-MahoganyTown_Gym_Text_PryceIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pryce:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon have many experiences\nin their lives, just like we do.\pI, too, have seen and suffered\nmuch in my life.\pSince I am your elder, let me\nshow you what I mean.\pI have been with Pokémon since\nbefore you were born.\pI do not lose easily.\pI, PRYCE--the winter trainer--\nshall demonstrate my power!$",,,
-MahoganyTown_Gym_Text_Guide,Pryce is a veteran who has\ntrained Pokémon for some 50 years.\pHe's got a solid lineup of\nPokémon to cover whatever\lyou bring his way.\pThinking of using FIRE? Watch out\nfor Dewgong and Walrein's SURF!$,,,
-MahoganyTown_Gym_Text_GuideWin,"Pryce is something, but you're\nsomething else!\pThat was a hot battle that\nbridged the generation gap!$",,,
-MahoganyTown_Gym_Text_GymStatue,Mahogany Town POKéMON GYM\pPryce's Certified Trainers:\nGold$,,,
-MahoganyTown_Gym_Text_GymStatueCertified,"Mahogany Town POKéMON GYM\pPryce's Certified Trainers:\nGold, {PLAYER}$",,,
+MahoganyTown_Gym_Text_SkierClarissaAfter,I shouldn't have been bragging\nabout my skiing…$,No debería haber presumido de mi\nhabilidad esquiando…$,,SE
+MahoganyTown_Gym_Text_SkierClarissaBeaten,No! You made me wipe out!$,¡No! ¡Me has hecho caer!$,,SE
+MahoganyTown_Gym_Text_SkierClarissaSeen,Check out my parallel turn!$,¡Mira mi giro en paralelo!$,,SE
+MahoganyTown_Gym_Text_BoarderBradAfter,This gym is great.\nI love boarding with my\lPokémon!$,Este Gimnasio es genial.\n¡Me encanta deslizarme con mis\lPokémon!$,,SE
+MahoganyTown_Gym_Text_BoarderBradBeaten,Do you see how serious we are?$,¿Ves lo en serio que vamos?$,,SE
+MahoganyTown_Gym_Text_BoarderBradSeen,"This gym has a slippery floor.\pIt's fun, isn't it?\pBut hey--we're not playing\ngames here!$","Este Gimnasio tiene el suelo\nresbaladizo.\p¿Es divertido, eh?\p¡Pero aquí no estamos jugando!$",,SE
+MahoganyTown_Gym_Text_BoarderRonaldAfter,I think there's a move a\nPokémon can use while it's\lfrozen.$,Creo que hay un movimiento que un\nPokémon puede usar estando\lcongelado.$,,SE
+MahoganyTown_Gym_Text_BoarderRonaldBeaten,Darn. I couldn't do a thing.$,Vaya. No he podido hacer nada.$,,SE
+MahoganyTown_Gym_Text_BoarderRonaldSeen,"I'll freeze your Pokémon,\nso you can't do a thing!$",¡Congelaré a tus Pokémon para que\nno puedan hacer nada!$,,SE
+MahoganyTown_Gym_Text_BoarderDouglasAfter,The secret behind Pryce's power…\pHe meditates under a waterfall\ndaily to strengthen his mind\land body.$,El secreto del poder de Fredo…\pMedita a diario bajo una cascada para\nfortalecer cuerpo y mente.$,,SE
+MahoganyTown_Gym_Text_BoarderDouglasBeaten,OK. I'll tell you Pryce's secret.$,Vale. Te contaré el secreto de Fredo.$,,SE
+MahoganyTown_Gym_Text_BoarderDouglasSeen,I know Pryce's secret.$,Conozco el secreto de Fredo.$,,SE
+MahoganyTown_Gym_Text_SkierRoxanneAfter,"If you don't skate with precision,\nyou won't get far in this gym.$","Si no patinas con precisión, no\nllegarás lejos en este Gimnasio.$",,SE
+MahoganyTown_Gym_Text_SkierRoxanneBeaten,I wouldn't lose to you in skiing!$,¡A esquiar no me ganarías!$,,SE
+MahoganyTown_Gym_Text_SkierRoxanneSeen,"To get to Pryce, our gym leader,\nyou need to think before you skate.$","Para llegar a Fredo, nuestro Líder,\nhay que pensar antes de patinar.$",,SE
+MahoganyTown_Gym_Text_PryceIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pryce:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon have many experiences\nin their lives, just like we do.\pI, too, have seen and suffered\nmuch in my life.\pSince I am your elder, let me\nshow you what I mean.\pI have been with Pokémon since\nbefore you were born.\pI do not lose easily.\pI, PRYCE--the winter trainer--\nshall demonstrate my power!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fredo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los Pokémon viven muchas\nexperiencias, igual que nosotros.\pYo también he visto y sufrido mucho\nen mi vida.\pComo soy mayor que tú, deja que te\nmuestre a qué me refiero.\pEstoy con Pokémon desde antes de que\ntú nacieras.\pNo pierdo con facilidad.\p¡Yo, FREDO, el Entrenador del invierno,\ndemostraré mi poder!$",,SE
+MahoganyTown_Gym_Text_Guide,Pryce is a veteran who has\ntrained Pokémon for some 50 years.\pHe's got a solid lineup of\nPokémon to cover whatever\lyou bring his way.\pThinking of using FIRE? Watch out\nfor Dewgong and Walrein's SURF!$,Fredo es un veterano que lleva unos 50\naños entrenando Pokémon.\pTiene un equipo sólido para cubrir\ntodo lo que le lleves.\p¿Piensas usar FUEGO? ¡Cuidado con el\nSURF de Dewgong y Walrein!$,,SE
+MahoganyTown_Gym_Text_GuideWin,"Pryce is something, but you're\nsomething else!\pThat was a hot battle that\nbridged the generation gap!$","¡Fredo es increíble, pero tú lo eres\naún más!\p¡Ha sido un combate ardiente que ha\nunido generaciones!$",,SE
+MahoganyTown_Gym_Text_GymStatue,Mahogany Town POKéMON GYM\pPryce's Certified Trainers:\nGold$,GIMNASIO POKéMON DE PUEBLO CAOBA\pEntrenadores certificados por Fredo:\nGold$,,SE
+MahoganyTown_Gym_Text_GymStatueCertified,"Mahogany Town POKéMON GYM\pPryce's Certified Trainers:\nGold, {PLAYER}$","GIMNASIO POKéMON DE PUEBLO CAOBA\pEntrenadores certificados por Fredo:\nGold, {PLAYER}$",,SE

@@ -1,14 +1,14 @@
 key,en,es,status,notes
-GoldenrodUnderground_Text_BurglarDuncanAfter,"Steal and sell! That's basic in\ncrime, kid!$",,,
-GoldenrodUnderground_Text_BurglarDuncanBeaten,Mercy!$,,,
-GoldenrodUnderground_Text_BurglarDuncanSeen,Fork over your goodies!$,,,
-GoldenrodUnderground_Text_BurglarEddieAfter,UNDERGROUND WAREHOUSE?\pWhat do you want to go there for?\pThere's nothing down there.$,,,
-GoldenrodUnderground_Text_BurglarEddieBeaten,Over the top!$,,,
-GoldenrodUnderground_Text_BurglarEddieSeen,They ditched this project before they\nfinished.\pI'm searching for leftover loot.$,,,
-GoldenrodUnderground_Text_Switch1Off,SWITCH 1 deactivated.$,,,
-GoldenrodUnderground_Text_Switch1,SWITCH 1 activated.$,,,
-GoldenrodUnderground_Text_Switch2Off,SWITCH 2 deactivated.$,,,
-GoldenrodUnderground_Text_Switch2,SWITCH 2 activated.$,,,
-GoldenrodUnderground_Text_Switch3Off,SWITCH 3 deactivated.$,,,
-GoldenrodUnderground_Text_Switch3,SWITCH 3 activated.$,,,
-GoldenrodCity_UndergroundSwitches_EventScript_AntiSoftLock_Text,You may be stuck.\pGo back to the entrance\nand reset switches?$,,,
+GoldenrodUnderground_Text_BurglarDuncanAfter,"Steal and sell! That's basic in\ncrime, kid!$",¡Robar y vender! ¡Eso es lo básico\ndel crimen!$,,SE
+GoldenrodUnderground_Text_BurglarDuncanBeaten,Mercy!$,¡Piedad!$,,SE
+GoldenrodUnderground_Text_BurglarDuncanSeen,Fork over your goodies!$,¡Suelta tus cosas!$,,SE
+GoldenrodUnderground_Text_BurglarEddieAfter,UNDERGROUND WAREHOUSE?\pWhat do you want to go there for?\pThere's nothing down there.$,¿El ALMACÉN SUBTERRÁNEO?\p¿Para qué quieres ir allí?\pAhí abajo no hay nada.$,,SE
+GoldenrodUnderground_Text_BurglarEddieBeaten,Over the top!$,¡Me he pasado!$,,SE
+GoldenrodUnderground_Text_BurglarEddieSeen,They ditched this project before they\nfinished.\pI'm searching for leftover loot.$,Abandonaron este proyecto antes de\nterminarlo.\pBusco botín olvidado.$,,SE
+GoldenrodUnderground_Text_Switch1Off,SWITCH 1 deactivated.$,INTERRUPTOR 1 desactivado.$,,SE
+GoldenrodUnderground_Text_Switch1,SWITCH 1 activated.$,INTERRUPTOR 1 activado.$,,SE
+GoldenrodUnderground_Text_Switch2Off,SWITCH 2 deactivated.$,INTERRUPTOR 2 desactivado.$,,SE
+GoldenrodUnderground_Text_Switch2,SWITCH 2 activated.$,INTERRUPTOR 2 activado.$,,SE
+GoldenrodUnderground_Text_Switch3Off,SWITCH 3 deactivated.$,INTERRUPTOR 3 desactivado.$,,SE
+GoldenrodUnderground_Text_Switch3,SWITCH 3 activated.$,INTERRUPTOR 3 activado.$,,SE
+GoldenrodCity_UndergroundSwitches_EventScript_AntiSoftLock_Text,You may be stuck.\pGo back to the entrance\nand reset switches?$,Puede que no puedas avanzar.\p¿Volver a la entrada y reiniciar\nlos interruptores?$,,SE

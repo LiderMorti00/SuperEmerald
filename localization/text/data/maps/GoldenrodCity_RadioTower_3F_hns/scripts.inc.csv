@@ -1,9 +1,9 @@
 key,en,es,status,notes
-GoldenrodCity_RadioTower_3F_Text_CooltrainerFPleaseSave,Archer of Team Rocket went up to\nthe fifth floor!\pHe's taken over the broadcast\nroom. Please hurry!$,,,
-GoldenrodCity_RadioTower_3F_Text_SuperNerd,We have recordings of the cries of\nall Pokémon that have been found.\pWe must have over a thousand kinds.$,,,
-GoldenrodCity_RadioTower_3F_Text_PokemonMusicSign,POKéMON MUSIC with Host DJ Ben$,,,
-GoldenrodCity_RadioTower_3F_Text_PersonnelSign,3F PERSONNEL$,,,
-GoldenrodCity_RadioTower_3F_Text_Open,The gate is open.$,,,
-GoldenrodCity_RadioTower_3F_Text_InsertedCardKey,{PLAYER} inserted the CARD KEY.$,,,
-GoldenrodCity_RadioTower_3F_Text_CardKeySlot,It's the CARD KEY slot.$,,,
-SE_RadioTower3F_Calm_Text,Team Rocket took over this tower\nonce. What a scare that was!\pNow it's back to business as usual.$,,,
+GoldenrodCity_RadioTower_3F_Text_CooltrainerFPleaseSave,Archer of Team Rocket went up to\nthe fifth floor!\pHe's taken over the broadcast\nroom. Please hurry!$,"¡Atlas, del Team Rocket, ha subido\na la quinta planta!\pSe ha hecho con la sala de emisión.\n¡Date prisa, por favor!$",,SE
+GoldenrodCity_RadioTower_3F_Text_SuperNerd,We have recordings of the cries of\nall Pokémon that have been found.\pWe must have over a thousand kinds.$,Tenemos grabados los gritos de todos\nlos Pokémon descubiertos.\pDebemos de tener más de mil especies.$,,SE
+GoldenrodCity_RadioTower_3F_Text_PokemonMusicSign,POKéMON MUSIC with Host DJ Ben$,MÚSICA POKéMON con el DJ Ben$,,SE
+GoldenrodCity_RadioTower_3F_Text_PersonnelSign,3F PERSONNEL$,3.ª P. PERSONAL$,,SE
+GoldenrodCity_RadioTower_3F_Text_Open,The gate is open.$,La puerta está abierta.$,,SE
+GoldenrodCity_RadioTower_3F_Text_InsertedCardKey,{PLAYER} inserted the CARD KEY.$,{PLAYER} introdujo la LLAVE MAGNÉTICA.$,,SE
+GoldenrodCity_RadioTower_3F_Text_CardKeySlot,It's the CARD KEY slot.$,Es la ranura para la LLAVE MAGNÉTICA.$,,SE
+SE_RadioTower3F_Calm_Text,Team Rocket took over this tower\nonce. What a scare that was!\pNow it's back to business as usual.$,El Team Rocket tomó esta torre una vez.\n¡Qué susto!\pAhora todo ha vuelto a la normalidad.$,,SE

@@ -6,15 +6,15 @@ Route35NationalParkGate_Text_OfficerExplainRules,"The person who gets the strong
 Route35NationalParkGate_Text_OfficerAskToUseFirstMon,"If you have more than one Pokémon,\nyou'll have to use the\lfirst Pokémon in your party.\pIs that OK with you?$","Si tienes más de un Pokémon, tendrás\nque usar el primero de tu equipo.\p¿Te parece bien?$",,SE
 Route35NationalParkGate_Text_OfficerHoldYourMon,"Fine, we'll hold your other Pokémon\nwhile you compete.$","Bien, te guardaremos el resto de\nPokémon mientras compites.$",,SE
 Route35NationalParkGate_Text_MonLeftWithHelper,{PLAYER}'s Pokémon were left with the\ncontest HELPER.$,Los Pokémon de {PLAYER} se quedaron\ncon el AYUDANTE del concurso.$,,SE
-Route35NationalParkGate_Text_ChooseMonAndComeBack,"Please choose the Pokémon to be used\nin the Contest, then come see me.$",,,
-Route35NationalParkGate_Text_TakePartInFuture,OK. We hope you'll take part in the\nfuture.$,,,
-Route35NationalParkGate_Text_FirstMonCantBattle,"Uh-oh… The first Pokémon in your\nparty can't battle.\pPlease switch it with the Pokémon\nyou want to use, then come see me.$",,,
-Route35NationalParkGate_Text_MakeRoom,"Uh-oh… Both your party and your\nPC BOX are full.\pYou have no room to put the bug\nPokémon you catch.\pPlease make room in your party or\nyour PC BOX, then come see me.$",,,
-Route35NationalParkGate_Text_EggAsFirstMon,"Uh-oh… You have an egg as the first\nPokémon in your party.\pPlease switch it with the Pokémon\nyou want to use, then come see me.$",,,
-Route35NationalParkGate_Text_ContestIsOver,Today's Contest is over. We hope you\nwill participate in the future.$,,,
-Route35NationalParkGate_Text_Rocker,I love bird Pokémon! I found a\nDARK-type bird in the park\llast night!$,,,
-Route35NationalParkGate_Text_BC2,I caught a whopping Scyther!$,,,
-Route35NationalParkGate_Text_Beauty,He always wins these contests!$,,,
-Route35NationalParkGate_Text_WeHoldContests,We hold Contests regularly in the\nPARK. You should give it a shot.$,,,
-Route35NationalParkGate_Text_YoungsterWonders,When is the next Bug-Catching Contest\ngoing to be?$,,,
-Route35NationalParkGate_Text_ContestExplanation,"The Bug-Catching Contest is held on\nTuesday, Thursday and Saturday.\pNot only do you earn a prize just\nfor participating,\pyou also get to keep the bug Pokémon\nyou may have at the end of the contest.$",,,
+Route35NationalParkGate_Text_ChooseMonAndComeBack,"Please choose the Pokémon to be used\nin the Contest, then come see me.$",Elige el Pokémon que usarás en el\nconcurso y luego ven a verme.$,,SE
+Route35NationalParkGate_Text_TakePartInFuture,OK. We hope you'll take part in the\nfuture.$,De acuerdo. Esperamos que participes\nen el futuro.$,,SE
+Route35NationalParkGate_Text_FirstMonCantBattle,"Uh-oh… The first Pokémon in your\nparty can't battle.\pPlease switch it with the Pokémon\nyou want to use, then come see me.$",Vaya… El primer Pokémon de tu equipo\nno puede luchar.\pCámbialo por el Pokémon que quieras\nusar y luego ven a verme.$,,SE
+Route35NationalParkGate_Text_MakeRoom,"Uh-oh… Both your party and your\nPC BOX are full.\pYou have no room to put the bug\nPokémon you catch.\pPlease make room in your party or\nyour PC BOX, then come see me.$",Vaya… Tu equipo y tu CAJA del PC\nestán llenos.\pNo tienes sitio para el Pokémon bicho\nque captures.\pHaz sitio en tu equipo o en la CAJA\ndel PC y luego ven a verme.$,,SE
+Route35NationalParkGate_Text_EggAsFirstMon,"Uh-oh… You have an egg as the first\nPokémon in your party.\pPlease switch it with the Pokémon\nyou want to use, then come see me.$",Vaya… El primer Pokémon de tu equipo\nes un Huevo.\pCámbialo por el Pokémon que quieras\nusar y luego ven a verme.$,,SE
+Route35NationalParkGate_Text_ContestIsOver,Today's Contest is over. We hope you\nwill participate in the future.$,El concurso de hoy ha terminado.\nEsperamos que participes en el futuro.$,,SE
+Route35NationalParkGate_Text_Rocker,I love bird Pokémon! I found a\nDARK-type bird in the park\llast night!$,¡Me encantan los Pokémon pájaro!\n¡Anoche encontré un pájaro de tipo\lSINIESTRO en el parque!$,,SE
+Route35NationalParkGate_Text_BC2,I caught a whopping Scyther!$,¡He capturado un Scyther enorme!$,,SE
+Route35NationalParkGate_Text_Beauty,He always wins these contests!$,¡Siempre gana estos concursos!$,,SE
+Route35NationalParkGate_Text_WeHoldContests,We hold Contests regularly in the\nPARK. You should give it a shot.$,En el PARQUE celebramos concursos a\nmenudo. Deberías probar.$,,SE
+Route35NationalParkGate_Text_YoungsterWonders,When is the next Bug-Catching Contest\ngoing to be?$,¿Cuándo será el próximo Concurso de\nCaptura de Bichos?$,,SE
+Route35NationalParkGate_Text_ContestExplanation,"The Bug-Catching Contest is held on\nTuesday, Thursday and Saturday.\pNot only do you earn a prize just\nfor participating,\pyou also get to keep the bug Pokémon\nyou may have at the end of the contest.$","El Concurso de Captura de Bichos se\ncelebra martes, jueves y sábados.\pNo solo ganas un premio por participar,\ptambién te quedas con el Pokémon bicho\nque tengas al terminar el concurso.$",,SE

@@ -1,5 +1,5 @@
 key,en,es,status,notes
-GoldenrodMagnetTrainStation_Text_OfficerTrainHasntComeIn,The train hasn't come in…\pI know! I'll carry the passengers\non my back!\pThat won't work.$,,,
-GoldenrodMagnetTrainStation_Text_GentlemanPresident,I'm the PRESIDENT.\pMy dream was to build a train that\nis faster than any Pokémon.\pIt really brings Johto much closer\nto Kanto.$,,,
-GoldenrodCity_TrainStation_Text_Boy,"You brought the Magnet Train PASS,\nright?$",,,
-GoldenrodCity_TrainStation_Text_Psychic,I thought you had it!$,,,
+GoldenrodMagnetTrainStation_Text_OfficerTrainHasntComeIn,The train hasn't come in…\pI know! I'll carry the passengers\non my back!\pThat won't work.$,El tren no ha llegado…\p¡Ya sé! ¡Llevaré a los pasajeros\na cuestas!\pEso no va a funcionar.$,,SE
+GoldenrodMagnetTrainStation_Text_GentlemanPresident,I'm the PRESIDENT.\pMy dream was to build a train that\nis faster than any Pokémon.\pIt really brings Johto much closer\nto Kanto.$,Soy el PRESIDENTE.\pMi sueño era construir un tren más\nrápido que cualquier Pokémon.\pDe verdad acerca mucho Johto a Kanto.$,,SE
+GoldenrodCity_TrainStation_Text_Boy,"You brought the Magnet Train PASS,\nright?$","¿Has traído el PASE del Magnetotrén,\nverdad?$",,SE
+GoldenrodCity_TrainStation_Text_Psychic,I thought you had it!$,¡Creía que lo tenías!$,,SE

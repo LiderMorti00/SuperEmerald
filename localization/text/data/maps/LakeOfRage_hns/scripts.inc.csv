@@ -1,20 +1,20 @@
 key,en,es,status,notes
-LakeOfRage_Text_CooltrainerF,Did my eyes deceive me? I saw a\nred Gyarados in the LAKE…\pBut I thought Gyarados were\nusually blue?$,,,
-LakeOfRage_Text_FisherAndreAfter,I won't lose as an angler! I catch\nPokémon all day.$,,,
-LakeOfRage_Text_FisherAndreBeaten,"I might be an expert angler, but\nI stink as a Pokémon trainer…$",,,
-LakeOfRage_Text_FisherAndreSeen,Let me battle with the Pokémon I\njust caught!$,,,
-LakeOfRage_Text_Gramps,"The Gyarados here went on a\nrampage once. A bad omen, it was!\pThankfully, the LAKE is calm again.$",,,
-LakeOfRage_Text_FisherRaymondAfter,Why can't I catch any good\nPokémon?$,,,
-LakeOfRage_Text_FisherRaymondBeaten,My line's all tangled up…$,,,
-LakeOfRage_Text_FisherRaymondSeen,"No matter what I do, all I catch\nare the same Pokémon…$",,,
-LakeOfRage_Text_MeetWesley,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wesley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, how do you do?\pI'm a member of the WEEKDAY family!\nCan you guess my favorite day?$",,,
-LakeOfRage_Text_CooltrainerfLoisAfter,"Come to think of it, I've seen a\npink Butterfree.$",,,
-LakeOfRage_Text_CooltrainerfLoisBeaten,Good going!$,,,
-LakeOfRage_Text_CooltrainerfLoisSeen,"What happened to the red\nGyarados?\pIt's gone?\pOh, darn. I came here for\nnothing?\pI know--let's battle!$",,,
-LakeOfRage_Text_GyaradosCry,{TEXT_COLORS RED LIGHT_RED WHITE}Gyarados:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gyashaa!$,,,
-LakeOfRage_Text_CooltrainermAaronAfter,Pokémon and their trainer become\npowerful through constant battling.$,,,
-LakeOfRage_Text_CooltrainermAaronBeaten,Whew… Good battle.$,,,
-LakeOfRage_Text_CooltrainermAaronSeen,"If a trainer spots another trainer,\nhe has to make a challenge.\pThat is our destiny.$",,,
-LakeOfRage_Text_SuperNerd,I heard this lake was made by\nrampaging Gyarados.\pI wonder if that's really true?$,,,
-LakeOfRage_Text_Sign,"Lake of Rage,\nalso known as Gyarados LAKE.$",,,
-LakeOfRage_Text_FishingGuruSign,FISHING GURU'S HOUSE$,,,
+LakeOfRage_Text_CooltrainerF,Did my eyes deceive me? I saw a\nred Gyarados in the LAKE…\pBut I thought Gyarados were\nusually blue?$,¿Me engañaron los ojos? Vi un Gyarados\nrojo en el LAGO…\p¿Pero los Gyarados no suelen ser\nazules?$,,SE
+LakeOfRage_Text_FisherAndreAfter,I won't lose as an angler! I catch\nPokémon all day.$,¡Como pescador no pierdo! Capturo\nPokémon todo el día.$,,SE
+LakeOfRage_Text_FisherAndreBeaten,"I might be an expert angler, but\nI stink as a Pokémon trainer…$","Puede que sea un gran pescador, pero\ncomo Entrenador Pokémon soy un\ldesastre…$",,SE
+LakeOfRage_Text_FisherAndreSeen,Let me battle with the Pokémon I\njust caught!$,¡Déjame luchar con el Pokémon que\nacabo de pescar!$,,SE
+LakeOfRage_Text_Gramps,"The Gyarados here went on a\nrampage once. A bad omen, it was!\pThankfully, the LAKE is calm again.$","Una vez, los Gyarados de aquí se\ndesbocaron. ¡Fue un mal presagio!\pPor suerte, el LAGO vuelve a estar\nen calma.$",,SE
+LakeOfRage_Text_FisherRaymondAfter,Why can't I catch any good\nPokémon?$,¿Por qué no pesco ningún Pokémon\nbueno?$,,SE
+LakeOfRage_Text_FisherRaymondBeaten,My line's all tangled up…$,Se me ha enredado el sedal…$,,SE
+LakeOfRage_Text_FisherRaymondSeen,"No matter what I do, all I catch\nare the same Pokémon…$","Haga lo que haga, ¡siempre pesco los\nmismos Pokémon!$",,SE
+LakeOfRage_Text_MeetWesley,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wesley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, how do you do?\pI'm a member of the WEEKDAY family!\nCan you guess my favorite day?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miguel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bueno, ¿qué tal?\p¡Soy de la familia de los DÍAS DE LA\nSEMANA! ¿Adivinas mi día favorito?$",,SE
+LakeOfRage_Text_CooltrainerfLoisAfter,"Come to think of it, I've seen a\npink Butterfree.$","Ahora que lo pienso, he visto un\nButterfree rosa.$",,SE
+LakeOfRage_Text_CooltrainerfLoisBeaten,Good going!$,¡Bien hecho!$,,SE
+LakeOfRage_Text_CooltrainerfLoisSeen,"What happened to the red\nGyarados?\pIt's gone?\pOh, darn. I came here for\nnothing?\pI know--let's battle!$","¿Qué ha pasado con el Gyarados rojo?\p¿Se ha ido?\pVaya. ¿He venido para nada?\p¡Ya sé, luchemos!$",,SE
+LakeOfRage_Text_GyaradosCry,{TEXT_COLORS RED LIGHT_RED WHITE}Gyarados:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gyashaa!$,{TEXT_COLORS RED LIGHT_RED WHITE}Gyarados:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gyashaa!$,,SE
+LakeOfRage_Text_CooltrainermAaronAfter,Pokémon and their trainer become\npowerful through constant battling.$,Los Pokémon y su Entrenador se hacen\nfuertes luchando sin parar.$,,SE
+LakeOfRage_Text_CooltrainermAaronBeaten,Whew… Good battle.$,Uf… Buen combate.$,,SE
+LakeOfRage_Text_CooltrainermAaronSeen,"If a trainer spots another trainer,\nhe has to make a challenge.\pThat is our destiny.$","Si alguien que entrena ve a otro\nEntrenador, tiene que retarlo.\pEs nuestro destino.$",,SE
+LakeOfRage_Text_SuperNerd,I heard this lake was made by\nrampaging Gyarados.\pI wonder if that's really true?$,Dicen que este lago lo crearon unos\nGyarados desbocados.\p¿Será verdad?$,,SE
+LakeOfRage_Text_Sign,"Lake of Rage,\nalso known as Gyarados LAKE.$","Lago de la Furia,\ntambién llamado LAGO Gyarados.$",,SE
+LakeOfRage_Text_FishingGuruSign,FISHING GURU'S HOUSE$,CASA DEL GURÚ DE LA PESCA$,,SE

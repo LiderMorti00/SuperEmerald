@@ -1,44 +1,44 @@
 key,en,es,status,notes
-GoldenrodCity_PokemonCenter_LassText,"A higher level Pokémon doesn't\nalways win.\pAfter all, it may have a type\ndisadvantage.\pI don't think there is a single\nPokémon that is the toughest.$",,,
-GoldenrodCity_PokemonCenter_GameboyKidText1,This is a special Pokémon CENTER.\nThe roof is made of gold!$,,,
-GoldenrodCity_PokemonCenter_GrannyText,"I just love living in the big city!\nI moved here when I was a young\ltrainer, like you!$",,,
-GoldenrodCity_PokemonCenter_GameboyKidText2,I told my brother that the roof is\nmade of real gold. He'll believe\lanything!$,,,
-GoldenrodCity_PokemonCenter_LinkNpc_Text_Intro,LINK CORNER\pSELECT LINK type.$,,,
-GoldenrodCity_PokemonCenter_Text_LinkExplainer,You can use this machine to trade\nor battle with other local players.\pIsn't technology wonderful?$,,,
-GoldenrodCity_PokemonCenter_Text_TraitIntro,"I can see into a Pokémon's heart…\nand gently reshape it.\pI can change its nature or its\ngender, free of charge.\pShall I try with one of yours?$",,,
-GoldenrodCity_PokemonCenter_Text_TraitWhichMon,Which Pokémon?$,,,
-GoldenrodCity_PokemonCenter_Text_TraitWhat,{STR_VAR_1} has a {STR_VAR_2} nature.\nWhat should I change?$,,,
-GoldenrodCity_PokemonCenter_Text_OptNature,Nature$,,,
-GoldenrodCity_PokemonCenter_Text_OptGender,Gender$,,,
-GoldenrodCity_PokemonCenter_Text_TraitWhichNature,Which nature should it have?$,,,
-GoldenrodCity_PokemonCenter_Text_TraitNatureDone,Hmmm… Haaa!\p{STR_VAR_1}'s nature is now\n{STR_VAR_2}!$,,,
-GoldenrodCity_PokemonCenter_Text_TraitGenderDone,Hmmm… Haaa!\p{STR_VAR_1} is now {STR_VAR_2}!$,,,
-GoldenrodCity_PokemonCenter_Text_TraitSameNature,{STR_VAR_1} already has a\n{STR_VAR_2} nature.$,,,
-GoldenrodCity_PokemonCenter_Text_TraitOneGender,"{STR_VAR_1}'s kind has only one\ngender, or none at all.\pThat's beyond my power.$",,,
-GoldenrodCity_PokemonCenter_Text_TraitEgg,An Egg? Its heart is still asleep.\nCome back once it hatches.$,,,
-GoldenrodCity_PokemonCenter_Text_TraitBye,Come back whenever you like.$,,,
-GoldenrodCity_PokemonCenter_Text_Nature0,Hardy$,,,no-PBH
-GoldenrodCity_PokemonCenter_Text_Nature1,Lonely +Atk -Def$,,,
-GoldenrodCity_PokemonCenter_Text_Nature2,Brave +Atk -Spe$,,,
-GoldenrodCity_PokemonCenter_Text_Nature3,Adamant +Atk -SpA$,,,
-GoldenrodCity_PokemonCenter_Text_Nature4,Naughty +Atk -SpD$,,,
-GoldenrodCity_PokemonCenter_Text_Nature5,Bold +Def -Atk$,,,
-GoldenrodCity_PokemonCenter_Text_Nature6,Docile$,,,no-PBH
-GoldenrodCity_PokemonCenter_Text_Nature7,Relaxed +Def -Spe$,,,
-GoldenrodCity_PokemonCenter_Text_Nature8,Impish +Def -SpA$,,,
-GoldenrodCity_PokemonCenter_Text_Nature9,Lax +Def -SpD$,,,
-GoldenrodCity_PokemonCenter_Text_Nature10,Timid +Spe -Atk$,,,
-GoldenrodCity_PokemonCenter_Text_Nature11,Hasty +Spe -Def$,,,
-GoldenrodCity_PokemonCenter_Text_Nature12,Serious$,,,no-PBH
-GoldenrodCity_PokemonCenter_Text_Nature13,Jolly +Spe -SpA$,,,
-GoldenrodCity_PokemonCenter_Text_Nature14,Naive +Spe -SpD$,,,
-GoldenrodCity_PokemonCenter_Text_Nature15,Modest +SpA -Atk$,,,
-GoldenrodCity_PokemonCenter_Text_Nature16,Mild +SpA -Def$,,,
-GoldenrodCity_PokemonCenter_Text_Nature17,Quiet +SpA -Spe$,,,
-GoldenrodCity_PokemonCenter_Text_Nature18,Bashful$,,,no-PBH
-GoldenrodCity_PokemonCenter_Text_Nature19,Rash +SpA -SpD$,,,
-GoldenrodCity_PokemonCenter_Text_Nature20,Calm +SpD -Atk$,,,
-GoldenrodCity_PokemonCenter_Text_Nature21,Gentle +SpD -Def$,,,
-GoldenrodCity_PokemonCenter_Text_Nature22,Sassy +SpD -Spe$,,,
-GoldenrodCity_PokemonCenter_Text_Nature23,Careful +SpD -SpA$,,,
-GoldenrodCity_PokemonCenter_Text_Nature24,Quirky$,,,no-PBH
+GoldenrodCity_PokemonCenter_LassText,"A higher level Pokémon doesn't\nalways win.\pAfter all, it may have a type\ndisadvantage.\pI don't think there is a single\nPokémon that is the toughest.$","Un Pokémon de más nivel no siempre\ngana.\pAl fin y al cabo, puede tener\ndesventaja de tipo.\pNo creo que haya un único Pokémon\nque sea el más fuerte.$",,SE
+GoldenrodCity_PokemonCenter_GameboyKidText1,This is a special Pokémon CENTER.\nThe roof is made of gold!$,Este es un CENTRO Pokémon especial.\n¡El tejado es de oro!$,,SE
+GoldenrodCity_PokemonCenter_GrannyText,"I just love living in the big city!\nI moved here when I was a young\ltrainer, like you!$","¡Me encanta vivir en la gran ciudad!\nMe mudé aquí cuando empezaba a\lentrenar, como tú.$",,SE
+GoldenrodCity_PokemonCenter_GameboyKidText2,I told my brother that the roof is\nmade of real gold. He'll believe\lanything!$,Le dije a mi hermano que el tejado es\nde oro de verdad. ¡Se lo cree todo!$,,SE
+GoldenrodCity_PokemonCenter_LinkNpc_Text_Intro,LINK CORNER\pSELECT LINK type.$,CENTRO DE CONEXIÓN\pELIGE el tipo de CONEXIÓN.$,,SE
+GoldenrodCity_PokemonCenter_Text_LinkExplainer,You can use this machine to trade\nor battle with other local players.\pIsn't technology wonderful?$,Con esta máquina puedes intercambiar\no luchar con otros jugadores cercanos.\p¿A que la tecnología es maravillosa?$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitIntro,"I can see into a Pokémon's heart…\nand gently reshape it.\pI can change its nature or its\ngender, free of charge.\pShall I try with one of yours?$","Puedo ver el corazón de un Pokémon…\ny moldearlo con suavidad.\pPuedo cambiar su naturaleza o su sexo,\ngratis.\p¿Pruebo con uno de los tuyos?$",,SE
+GoldenrodCity_PokemonCenter_Text_TraitWhichMon,Which Pokémon?$,¿Qué Pokémon?$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitWhat,{STR_VAR_1} has a {STR_VAR_2} nature.\nWhat should I change?$,{STR_VAR_1} tiene naturaleza\n{STR_VAR_2}. ¿Qué cambio?$,,SE
+GoldenrodCity_PokemonCenter_Text_OptNature,Nature$,Naturaleza$,,SE
+GoldenrodCity_PokemonCenter_Text_OptGender,Gender$,Sexo$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitWhichNature,Which nature should it have?$,¿Qué naturaleza debería tener?$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitNatureDone,Hmmm… Haaa!\p{STR_VAR_1}'s nature is now\n{STR_VAR_2}!$,Mmm… ¡Jaaa!\p¡La naturaleza de {STR_VAR_1}\nahora es {STR_VAR_2}!$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitGenderDone,Hmmm… Haaa!\p{STR_VAR_1} is now {STR_VAR_2}!$,Mmm… ¡Jaaa!\p¡{STR_VAR_1} ahora es {STR_VAR_2}!$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitSameNature,{STR_VAR_1} already has a\n{STR_VAR_2} nature.$,{STR_VAR_1} ya tiene naturaleza\n{STR_VAR_2}.$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitOneGender,"{STR_VAR_1}'s kind has only one\ngender, or none at all.\pThat's beyond my power.$","La especie de {STR_VAR_1} solo tiene\nun sexo, o ninguno.\pEso escapa a mi poder.$",,SE
+GoldenrodCity_PokemonCenter_Text_TraitEgg,An Egg? Its heart is still asleep.\nCome back once it hatches.$,¿Un Huevo? Su corazón aún duerme.\nVuelve cuando eclosione.$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitBye,Come back whenever you like.$,Vuelve cuando quieras.$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature0,Hardy$,Fuerte$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature1,Lonely +Atk -Def$,Huraña +Atq -Def$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature2,Brave +Atk -Spe$,Audaz +Atq -Vel$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature3,Adamant +Atk -SpA$,Firme +Atq -AtE$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature4,Naughty +Atk -SpD$,Pícara +Atq -DfE$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature5,Bold +Def -Atk$,Osada +Def -Atq$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature6,Docile$,Dócil$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature7,Relaxed +Def -Spe$,Plácida +Def -Vel$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature8,Impish +Def -SpA$,Agitada +Def -AtE$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature9,Lax +Def -SpD$,Floja +Def -DfE$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature10,Timid +Spe -Atk$,Miedosa +Vel -Atq$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature11,Hasty +Spe -Def$,Activa +Vel -Def$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature12,Serious$,Seria$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature13,Jolly +Spe -SpA$,Alegre +Vel -AtE$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature14,Naive +Spe -SpD$,Ingenua +Vel -DfE$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature15,Modest +SpA -Atk$,Modesta +AtE -Atq$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature16,Mild +SpA -Def$,Afable +AtE -Def$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature17,Quiet +SpA -Spe$,Mansa +AtE -Vel$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature18,Bashful$,Tímida$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature19,Rash +SpA -SpD$,Alocada +AtE -DfE$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature20,Calm +SpD -Atk$,Serena +DfE -Atq$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature21,Gentle +SpD -Def$,Amable +DfE -Def$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature22,Sassy +SpD -Spe$,Grosera +DfE -Vel$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature23,Careful +SpD -SpA$,Cauta +DfE -AtE$,,SE
+GoldenrodCity_PokemonCenter_Text_Nature24,Quirky$,Rara$,,SE

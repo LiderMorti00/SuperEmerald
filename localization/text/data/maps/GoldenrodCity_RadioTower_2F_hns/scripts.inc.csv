@@ -1,7 +1,7 @@
 key,en,es,status,notes
-GoldenrodCity_RadioTower_2F_Text_Jigglypuff,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jigglypuff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jiggly…$,,,
-GoldenrodCity_RadioTower_2F_Text_Teacher,Lullabies on the radio may make\nPokémon sleep.$,,,
-GoldenrodCity_RadioTower_2F_Text_SuperNerd,You can listen to the radio\nanywhere. Tune in!$,,,
-GoldenrodCity_RadioTower_2F_Text_BuenaAskPassword,"{TEXT_COLORS RED LIGHT_RED WHITE}Buena:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi there! I'm Buena, the host\nof Buena's PASSWORD!\pThe show is taking a little break\nright now. Tune in again soon!$",,,
-GoldenrodCity_RadioTower_2F_Text_SalesSign,2F SALES$,,,
-GoldenrodCity_RadioTower_2F_Text_OakTalkSign,Prof. Oak's POKéMON TALK\pThe Hottest Show on the Air!$,,,
+GoldenrodCity_RadioTower_2F_Text_Jigglypuff,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jigglypuff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jiggly…$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jigglypuff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jiggly…$,,SE
+GoldenrodCity_RadioTower_2F_Text_Teacher,Lullabies on the radio may make\nPokémon sleep.$,Las nanas de la radio pueden dormir\na los Pokémon.$,,SE
+GoldenrodCity_RadioTower_2F_Text_SuperNerd,You can listen to the radio\nanywhere. Tune in!$,Puedes escuchar la radio en cualquier\nsitio. ¡Sintonízala!$,,SE
+GoldenrodCity_RadioTower_2F_Text_BuenaAskPassword,"{TEXT_COLORS RED LIGHT_RED WHITE}Buena:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi there! I'm Buena, the host\nof Buena's PASSWORD!\pThe show is taking a little break\nright now. Tune in again soon!$","{TEXT_COLORS RED LIGHT_RED WHITE}Buena:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! Soy Buena, la presentadora de la\nCONTRASEÑA de Buena.\pEl programa está en una pequeña pausa.\n¡Sintonízanos pronto!$",,SE
+GoldenrodCity_RadioTower_2F_Text_SalesSign,2F SALES$,2.ª P. VENTAS$,,SE
+GoldenrodCity_RadioTower_2F_Text_OakTalkSign,Prof. Oak's POKéMON TALK\pThe Hottest Show on the Air!$,Pokémon CHARLA del Prof. Oak\p¡El programa más popular!$,,SE
