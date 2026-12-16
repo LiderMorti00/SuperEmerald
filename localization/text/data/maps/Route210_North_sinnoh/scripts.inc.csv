@@ -1,35 +1,35 @@
 key,en,es,status,notes
-Route210_North_Text_ErnestPost,You seem to have an abundance of\ntalent. It's pretty amazing.$,,,
-Route210_North_Text_ErnestDefeat,Haha! A total loss for me!$,,,
-Route210_North_Text_ErnestIntro,You seem to have a lot of confidence.\nLet's see if it's justified!$,,,
-Route210_North_Text_AlyssaPost,How dare you beat us! Go away! Go!$,,,
-Route210_North_Text_AlyssaDefeat,Aiyeeeeh! We lost!$,,,
-Route210_North_Text_AlyssaIntro,"As an Ace trainer, I have to take\nbattles in stride.\pI need to stay cool and calm whether I\nwin or lose.$",,,
-Route210_North_Text_JoelPost,I wanted a better reaction from you.\nNow I feel silly for hiding!$,,,
-Route210_North_Text_JoelDefeat,"Oh, what's that? You're supposed to be\nfumbling more.$",,,
-Route210_North_Text_JoelIntro,"I just startled you!\pWhile you're still struggling to\nrecover, I'll already be the winner!$",,,
-Route210_North_Text_NathanPost,"While hiding, I think about what\nPokémon must be thinking inside their\lPoké Balls.$",,,
-Route210_North_Text_NathanDefeat,I didn't expect to lose…$,,,
-Route210_North_Text_NathanIntro,We ninjas appear where you least\nexpect us!$,,,
-Route210_North_Text_DavidoPost,There's a ninja gym leader somewhere\nfar away.\pI should become a devotee of theirs.$,,,
-Route210_North_Text_DavidoDefeat,Hmm… My ninja techniques failed to\nwork…$,,,
-Route210_North_Text_DavidoIntro,A ninja can use all kinds of skills.\nLike this and like that!$,,,
-Route210_North_Text_PatrickPost,A dragon Pokémon's real power is\nnothing like mine!$,,,
-Route210_North_Text_PatrickDefeat,"Oh, my… Good golly 'n' gosh…$",,,
-Route210_North_Text_PatrickIntro,Try not to be shocked when you lay\nyour eyes on my Pokémon!$,,,
-Route210_North_Text_BriannaPost,The sight of you battling… It was\nsimply a wonder to watch!$,,,
-Route210_North_Text_BriannaDefeat,"Well, that was surprising!$",,,
-Route210_North_Text_BriannaIntro,I'll teach you about the charms of\nbird Pokémon!$,,,
-Route210_North_Text_ZacJenPost,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I don't care if I get to meet the\ngreatest trainer in the region…\pI'd still rather learn from Jen.$,,,
-Route210_North_Text_ZacJenNotEnough,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Would you be interested in\nbattling the two of us at the same\ltime?\pWhat I mean is, do you have two or more\nPokémon with you?$",,,
-Route210_North_Text_ZacJenDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wow. Someone that's even better\nthan Jen…$,,,
-Route210_North_Text_ZacJenIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jen, watch this! I'm going to use\neverything you've taught me!$",,,
-Route210_North_Text_BrianPost,"Yes! This is fun! Pokémon are fun!\pRetire? Perish that thought!\pI'll become a lot tougher. Next time,\nvictory is mine!$",,,
-Route210_North_Text_BrianDefeat,"I've lost, but… What is this rush I\nfeel?!$",,,
-Route210_North_Text_BrianIntro,"Very well. I've decided.\pI'll battle one last time, with you,\nthen I'm retiring as a trainer.$",,,
-Route210_North_Text_AdamPost,Why? Is it because my training isn't\nenough?!$,,,
-Route210_North_Text_AdamDefeat,B-but! My buff physique!$,,,
-Route210_North_Text_AdamIntro,This buff physique isn't just for\nshow!$,,,
-Route210_North_Text_PtNpc1,"If I could use the hidden move DEFOG,\nI'd clear up the fog so I can see.\pHow does DEFOG work?\pDon't bird and bug Pokémon flap their\nwings to blow the fog away?$",,,
-Route210_North_Text_PtSign1,Rt. 210 Celestic Town$,,,
-Route210_North_Text_PtSign2,Grandma Wilma's House$,,,
+Route210_North_Text_ErnestPost,You seem to have an abundance of\ntalent. It's pretty amazing.$,Parece que tienes talento de sobra. Es\nbastante increíble.$,,SE
+Route210_North_Text_ErnestDefeat,Haha! A total loss for me!$,¡Jaja! ¡Derrota total para mí!$,,SE
+Route210_North_Text_ErnestIntro,You seem to have a lot of confidence.\nLet's see if it's justified!$,Pareces tener mucha confianza.\n¡Veamos si está justificada!$,,SE
+Route210_North_Text_AlyssaPost,How dare you beat us! Go away! Go!$,¡Cómo te atreves a vencernos! ¡Vete!\n¡Fuera!$,,SE
+Route210_North_Text_AlyssaDefeat,Aiyeeeeh! We lost!$,¡Aaaaah! ¡Hemos perdido!$,,SE
+Route210_North_Text_AlyssaIntro,"As an Ace trainer, I have to take\nbattles in stride.\pI need to stay cool and calm whether I\nwin or lose.$","Como Entrenador Guay, tengo que\ntomarme los combates con calma.\pTengo que mantener la calma gane o\npierda.$",,SE
+Route210_North_Text_JoelPost,I wanted a better reaction from you.\nNow I feel silly for hiding!$,Quería que reaccionaras mejor. ¡Ahora\nme siento ridículo por esconderme!$,,SE
+Route210_North_Text_JoelDefeat,"Oh, what's that? You're supposed to be\nfumbling more.$","Oh, ¿qué es eso? Se supone que tenías\nque titubear más.$",,SE
+Route210_North_Text_JoelIntro,"I just startled you!\pWhile you're still struggling to\nrecover, I'll already be the winner!$","¡Te he asustado!\p¡Mientras aún intentas recuperarte, yo\nya habré ganado!$",,SE
+Route210_North_Text_NathanPost,"While hiding, I think about what\nPokémon must be thinking inside their\lPoké Balls.$","Mientras me escondo, pienso en lo que\ndeben de pensar los Pokémon dentro de\lsus Poké Balls.$",,SE
+Route210_North_Text_NathanDefeat,I didn't expect to lose…$,No esperaba perder…$,,SE
+Route210_North_Text_NathanIntro,We ninjas appear where you least\nexpect us!$,¡Los ninjas aparecemos donde menos te\nlo esperas!$,,SE
+Route210_North_Text_DavidoPost,There's a ninja gym leader somewhere\nfar away.\pI should become a devotee of theirs.$,En algún sitio lejano hay una Líder de\nGimnasio ninja.\pDebería hacerme seguidor suyo.$,,SE
+Route210_North_Text_DavidoDefeat,Hmm… My ninja techniques failed to\nwork…$,Mmm… Mis técnicas ninja no han\nfuncionado…$,,SE
+Route210_North_Text_DavidoIntro,A ninja can use all kinds of skills.\nLike this and like that!$,Un ninja puede usar toda clase de\nhabilidades. ¡Así y así!$,,SE
+Route210_North_Text_PatrickPost,A dragon Pokémon's real power is\nnothing like mine!$,¡El poder real de un Pokémon dragón no\nse parece en nada al mío!$,,SE
+Route210_North_Text_PatrickDefeat,"Oh, my… Good golly 'n' gosh…$","Ay, madre… Válgame…$",,SE
+Route210_North_Text_PatrickIntro,Try not to be shocked when you lay\nyour eyes on my Pokémon!$,¡Intenta no asustarte cuando veas a\nmis Pokémon!$,,SE
+Route210_North_Text_BriannaPost,The sight of you battling… It was\nsimply a wonder to watch!$,Verte luchar… ¡Ha sido una maravilla!$,,SE
+Route210_North_Text_BriannaDefeat,"Well, that was surprising!$","¡Vaya, qué sorpresa!$",,SE
+Route210_North_Text_BriannaIntro,I'll teach you about the charms of\nbird Pokémon!$,¡Te enseñaré el encanto de los Pokémon\npájaro!$,,SE
+Route210_North_Text_ZacJenPost,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I don't care if I get to meet the\ngreatest trainer in the region…\pI'd still rather learn from Jen.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me da igual conocer al mejor\nEntrenador de la región…\pPrefiero aprender de Jen.$,,SE
+Route210_North_Text_ZacJenNotEnough,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Would you be interested in\nbattling the two of us at the same\ltime?\pWhat I mean is, do you have two or more\nPokémon with you?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Te interesaría luchar contra\nlos dos a la vez?\pQuiero decir, ¿llevas dos o más\nPokémon?$",,SE
+Route210_North_Text_ZacJenDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wow. Someone that's even better\nthan Jen…$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hala. Alguien aún mejor que Jen…$,,SE
+Route210_North_Text_ZacJenIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jen, watch this! I'm going to use\neverything you've taught me!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Jen, mira esto! ¡Voy a usar todo\nlo que me has enseñado!$",,SE
+Route210_North_Text_BrianPost,"Yes! This is fun! Pokémon are fun!\pRetire? Perish that thought!\pI'll become a lot tougher. Next time,\nvictory is mine!$","¡Sí! ¡Esto es divertido! ¡Los Pokémon\nson divertidos!\p¿Retirarme? ¡Ni pensarlo!\pMe haré mucho más fuerte. ¡La próxima\nvez, la victoria será mía!$",,SE
+Route210_North_Text_BrianDefeat,"I've lost, but… What is this rush I\nfeel?!$","He perdido, pero… ¿¡Qué es esta\nemoción que siento!?$",,SE
+Route210_North_Text_BrianIntro,"Very well. I've decided.\pI'll battle one last time, with you,\nthen I'm retiring as a trainer.$","Muy bien. Lo he decidido.\pLucharé una última vez, contigo, y luego\nme retiraré como Entrenador.$",,SE
+Route210_North_Text_AdamPost,Why? Is it because my training isn't\nenough?!$,¿Por qué? ¿¡Es porque no entreno lo\nsuficiente!?$,,SE
+Route210_North_Text_AdamDefeat,B-but! My buff physique!$,¡P-pero! ¡Mi físico musculoso!$,,SE
+Route210_North_Text_AdamIntro,This buff physique isn't just for\nshow!$,¡Este físico musculoso no es solo de\nadorno!$,,SE
+Route210_North_Text_PtNpc1,"If I could use the hidden move DEFOG,\nI'd clear up the fog so I can see.\pHow does DEFOG work?\pDon't bird and bug Pokémon flap their\nwings to blow the fog away?$","Si pudiera usar el movimiento oculto\nDESPEJAR, disiparía la niebla para ver.\p¿Cómo funciona DESPEJAR?\p¿No baten las alas los Pokémon pájaro y\nbicho para soplar la niebla?$",,SE
+Route210_North_Text_PtSign1,Rt. 210 Celestic Town$,Ruta 210 Pueblo Caelestis$,,SE
+Route210_North_Text_PtSign2,Grandma Wilma's House$,Casa de la abuela Wilma$,,SE

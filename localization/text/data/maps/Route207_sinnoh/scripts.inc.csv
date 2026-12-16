@@ -1,22 +1,22 @@
 key,en,es,status,notes
-Route207_Text_AnthonyPost,Dig for Fossils in the UNDERGROUND.\pThe mining museum might be able to\nbring back the ancient Pokémon!$,,,
-Route207_Text_AnthonyDefeat,Oh… We lost…$,,,
-Route207_Text_AnthonyIntro,"Go for it, my Pokémon! I'll do my best,\ntoo!$",,,
-Route207_Text_LaurenPost,I think we'll visit the TV station in\nJubilife City next.\pOr maybe we should go to the Global\nTerminal?$,,,
-Route207_Text_LaurenIntro,"Go do it, my Pokémon! I'll work hard,\ntoo!$",,,
-Route207_Text_AustinPost,Pokémon don't wear clothes. I worry\nabout them getting cold.$,,,
-Route207_Text_AustinDefeat,I couldn't win with just energy…\nNothing's really that easy!$,,,
-Route207_Text_AustinIntro,I wear shorts the whole year! I've got\nenergy to burn!$,,,
-Route207_Text_JustinPost,We need to rest up in Oreburgh City\nbefore heading to Mt. Coronet again.$,,,
-Route207_Text_JustinDefeat,Whoops! Taken down easily!$,,,
-Route207_Text_JustinIntro,"I just got through Mt. Coronet, but\nI've still got energy to burn!$",,,
-Route207_Text_KevinPost,"Wahahahaha! …Go ahead, laugh at\nme--the loser!$",,,
-Route207_Text_KevinDefeat,Wahahaha! There's nothing that I can\ndo but laugh!$,,,
-Route207_Text_KevinIntro,Wahaha! Laughter brings good\nfortune!$,,,
-Route207_Text_HelenPost,Yup! Good going! I like the way you\nbattle!$,,,
-Route207_Text_HelenDefeat,"Oh, yeah? Let's do this again! …Oops.\nI'm out of Pokémon!$",,,
-Route207_Text_HelenIntro,"OK, OK! Let's be quick about this!$",,,
-Route207_Text_PtNpc1,That slope's too slippery. You'll need\na BIKE to get up.\pYou don't have a Bicycle? There's a\nCycle Shop in Eterna City.$,,,
-Route207_Text_PtSign1,Rt. 207 Oreburgh City$,,,
-Route207_Text_PtSign2,Rt. 207 Mt. Coronet$,,,
-Route207_Text_PtSign3,"TRAINER Tips POKéMON may become\nimmobilized if they are asleep or\lparalyzed.\pIf it happens to your POKéMON, it\ncould be disastrous.\pIf your opponent's POKéMON can't\nmove, it's a big opportunity!$",,,
+Route207_Text_AnthonyPost,Dig for Fossils in the UNDERGROUND.\pThe mining museum might be able to\nbring back the ancient Pokémon!$,Excava en busca de fósiles en el\nSUBSUELO.\p¡Puede que el museo de la minería\nrecupere a los Pokémon antiguos!$,,SE
+Route207_Text_AnthonyDefeat,Oh… We lost…$,Oh… Hemos perdido…$,,SE
+Route207_Text_AnthonyIntro,"Go for it, my Pokémon! I'll do my best,\ntoo!$","¡A por ello, Pokémon! ¡Yo también daré\nlo mejor de mí!$",,SE
+Route207_Text_LaurenPost,I think we'll visit the TV station in\nJubilife City next.\pOr maybe we should go to the Global\nTerminal?$,Creo que ahora visitaremos la cadena de\ntelevisión de Ciudad Jubileo.\p¿O quizá deberíamos ir a la Terminal\nGlobal?$,,SE
+Route207_Text_LaurenIntro,"Go do it, my Pokémon! I'll work hard,\ntoo!$","¡Adelante, Pokémon! ¡Yo también me\nesforzaré!$",,SE
+Route207_Text_AustinPost,Pokémon don't wear clothes. I worry\nabout them getting cold.$,Los Pokémon no llevan ropa. Me preocupa\nque pasen frío.$,,SE
+Route207_Text_AustinDefeat,I couldn't win with just energy…\nNothing's really that easy!$,Con energía sola no he podido ganar…\n¡Nada es tan fácil!$,,SE
+Route207_Text_AustinIntro,I wear shorts the whole year! I've got\nenergy to burn!$,¡Llevo pantalón corto todo el año!\n¡Tengo energía de sobra!$,,SE
+Route207_Text_JustinPost,We need to rest up in Oreburgh City\nbefore heading to Mt. Coronet again.$,Tenemos que descansar en Ciudad Pirita\nantes de volver al Monte Corona.$,,SE
+Route207_Text_JustinDefeat,Whoops! Taken down easily!$,¡Uy! ¡Me han tumbado fácilmente!$,,SE
+Route207_Text_JustinIntro,"I just got through Mt. Coronet, but\nI've still got energy to burn!$","Acabo de atravesar el Monte Corona,\n¡pero aún tengo energía de sobra!$",,SE
+Route207_Text_KevinPost,"Wahahahaha! …Go ahead, laugh at\nme--the loser!$","¡Juajajajaja! …¡Venga, ríete de mí, que\nhe perdido!$",,SE
+Route207_Text_KevinDefeat,Wahahaha! There's nothing that I can\ndo but laugh!$,¡Juajajaja! ¡No puedo hacer otra cosa\nque reírme!$,,SE
+Route207_Text_KevinIntro,Wahaha! Laughter brings good\nfortune!$,¡Juajaja! ¡La risa trae buena suerte!$,,SE
+Route207_Text_HelenPost,Yup! Good going! I like the way you\nbattle!$,¡Sí! ¡Bien hecho! ¡Me gusta cómo luchas!$,,SE
+Route207_Text_HelenDefeat,"Oh, yeah? Let's do this again! …Oops.\nI'm out of Pokémon!$","¿Ah, sí? ¡Repitámoslo! …Uy. Me he\nquedado sin Pokémon.$",,SE
+Route207_Text_HelenIntro,"OK, OK! Let's be quick about this!$","¡Vale, vale! ¡Hagámoslo rápido!$",,SE
+Route207_Text_PtNpc1,That slope's too slippery. You'll need\na BIKE to get up.\pYou don't have a Bicycle? There's a\nCycle Shop in Eterna City.$,Esa cuesta es demasiado resbaladiza.\nNecesitarás una BICI para subir.\p¿No tienes bici? Hay una tienda de bicis\nen Ciudad Vetusta.$,,SE
+Route207_Text_PtSign1,Rt. 207 Oreburgh City$,Ruta 207 Ciudad Pirita$,,SE
+Route207_Text_PtSign2,Rt. 207 Mt. Coronet$,Ruta 207 Monte Corona$,,SE
+Route207_Text_PtSign3,"TRAINER Tips POKéMON may become\nimmobilized if they are asleep or\lparalyzed.\pIf it happens to your POKéMON, it\ncould be disastrous.\pIf your opponent's POKéMON can't\nmove, it's a big opportunity!$","CONSEJOS PARA ENTRENADORES Los\nPOKéMON dormidos o paralizados pueden\lquedar inmovilizados.\pSi le pasa a tu POKéMON, podría ser un\ndesastre.\pSi el POKéMON rival no puede moverse,\n¡es una gran oportunidad!$",,SE

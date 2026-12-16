@@ -1,28 +1,28 @@
 key,en,es,status,notes
-Route208_Text_RobertPost,"Wow, you're sure impressive!\pI guess it makes no difference if\nyou're young or old in battles.$",,,
-Route208_Text_RobertDefeat,"Oh my, a big man like me got schooled\nby a little kid like you!$",,,
-Route208_Text_RobertIntro,Gahahaha! You're just a little kid!\pHow're you supposed to beat a big man\nlike me?$,,,
-Route208_Text_AlexanderPost,"Here's good advice from the Echo Man!\pIf you're at a loss as to where you\nshould be going, check the TOWN MAP!$",,,
-Route208_Text_AlexanderDefeat,Ohh… Yo… Yodelay…$,,,
-Route208_Text_AlexanderIntro,They call me the Echo Man! Battle with\nme! Yahoo!$,,,
-Route208_Text_JonathanPost,"Sigh… I feel even hungrier… Maybe\nI'll chow down some Berries…\pBut that's kind of gross. What am I, a\nPokémon?$",,,
-Route208_Text_JonathanDefeat,"We were starved for food, and now\nwe're starved for a win…$",,,
-Route208_Text_JonathanIntro,"If I beat you, will you share some food\nwith me?$",,,
-Route208_Text_KylePost,"It's obvious I need to train myself\nand my Pokémon harder.\pHey, if you've got a VS. SEEKER, you'd\nbetter put it to good use.\pNothing beats some repeated battling\nfor toughening up your Pokémon.$",,,
-Route208_Text_KyleDefeat,We got pulverized…$,,,
-Route208_Text_KyleIntro,This karate man's going to pulverize\nyou!$,,,
-Route208_Text_CodyPost,You need a GOOD ROD if you want to\ncatch good Pokémon.$,,,
-Route208_Text_CodyDefeat,Restraint is my favorite word.\nLike…from crushing my opponents.$,,,
-Route208_Text_CodyIntro,Muhihi… I'll haul you up and out!$,,,
-Route208_Text_HannahPost,"You and your Pokémon have so much\nenergy.\pI think you would do well in contests,\ntoo.$",,,
-Route208_Text_HannahDefeat,"Oh, you have us beaten.$",,,
-Route208_Text_HannahIntro,"Oh, you want to have a battle?\pI was meaning to enter a contest, but\nbeating you won't take long…$",,,
-Route208_Text_WilliamPost,That battle will surely become a\nstupendous masterpiece painting!\pI shall title it…\p“My Pokémon Is Fight”!$,,,
-Route208_Text_WilliamDefeat,Magnificent! I am aglow with\ninspiration!$,,,
-Route208_Text_WilliamIntro,You and I!\pLet us create a scene! A fantastic\ntableau of battle!$,,,
-Route208_Text_PtNpc1,…Don't say a word. Just take it.$,,,
-Route208_Text_PtNpc1_Received,Go to Route 209!\pPut that ODD KEYSTONE into the\nwrecked stone pillar there!$,,,
-Route208_Text_PtSign1,Rt. 208 Hearthome City$,,,
-Route208_Text_PtSign2,Berry Master's House Free Berries\nAvailable$,,,
-Route208_Text_PtSign3,Rt. 208 Mt. Coronet$,,,
-Route208_Text_PtSign4,"TRAINER Tips After a Berry is planted,\nwatch the color of the soil.\pIf the soil is dark, it means it has\nplenty of moisture.\pIf the soil is lighter in color, water it\nwith your Sprayduck.$",,,
+Route208_Text_RobertPost,"Wow, you're sure impressive!\pI guess it makes no difference if\nyou're young or old in battles.$","Hala, ¡qué impresionante!\pSupongo que en los combates da igual\nser joven o mayor.$",,SE
+Route208_Text_RobertDefeat,"Oh my, a big man like me got schooled\nby a little kid like you!$","¡Madre mía, un grandullón como yo\naleccionado por alguien tan joven!$",,SE
+Route208_Text_RobertIntro,Gahahaha! You're just a little kid!\pHow're you supposed to beat a big man\nlike me?$,¡Jajajaja! ¡Si eres un crío!\p¿Cómo vas a vencer a un grandullón como\nyo?$,,SE
+Route208_Text_AlexanderPost,"Here's good advice from the Echo Man!\pIf you're at a loss as to where you\nshould be going, check the TOWN MAP!$","¡Un buen consejo del Hombre Eco!\pSi no sabes adónde ir, ¡consulta el\nMAPA!$",,SE
+Route208_Text_AlexanderDefeat,Ohh… Yo… Yodelay…$,Ohh… Yo… Yodelei…$,,SE
+Route208_Text_AlexanderIntro,They call me the Echo Man! Battle with\nme! Yahoo!$,¡Me llaman el Hombre Eco! ¡Lucha\nconmigo! ¡Yuju!$,,SE
+Route208_Text_JonathanPost,"Sigh… I feel even hungrier… Maybe\nI'll chow down some Berries…\pBut that's kind of gross. What am I, a\nPokémon?$","Ay… Tengo aún más hambre… Quizá me\nzampe unas bayas…\pPero eso es un poco asqueroso. ¿Qué\nsoy, un Pokémon?$",,SE
+Route208_Text_JonathanDefeat,"We were starved for food, and now\nwe're starved for a win…$","Teníamos hambre de comida, y ahora\ntenemos hambre de victoria…$",,SE
+Route208_Text_JonathanIntro,"If I beat you, will you share some food\nwith me?$","Si te gano, ¿compartirás algo de comida\nconmigo?$",,SE
+Route208_Text_KylePost,"It's obvious I need to train myself\nand my Pokémon harder.\pHey, if you've got a VS. SEEKER, you'd\nbetter put it to good use.\pNothing beats some repeated battling\nfor toughening up your Pokémon.$","Está claro que tengo que entrenar más\na mis Pokémon y a mí mismo.\pEh, si tienes un BUSCAPELEA, más te vale\ndarle buen uso.\pNo hay nada como luchar una y otra vez\npara fortalecer a tus Pokémon.$",,SE
+Route208_Text_KyleDefeat,We got pulverized…$,Nos han hecho polvo…$,,SE
+Route208_Text_KyleIntro,This karate man's going to pulverize\nyou!$,¡Este karateka te va a hacer polvo!$,,SE
+Route208_Text_CodyPost,You need a GOOD ROD if you want to\ncatch good Pokémon.$,Necesitas una CAÑA BUENA si quieres\npescar Pokémon buenos.$,,SE
+Route208_Text_CodyDefeat,Restraint is my favorite word.\nLike…from crushing my opponents.$,Contención es mi palabra favorita.\nComo… al aplastar a mis rivales.$,,SE
+Route208_Text_CodyIntro,Muhihi… I'll haul you up and out!$,Mujiji… ¡Te sacaré del agua!$,,SE
+Route208_Text_HannahPost,"You and your Pokémon have so much\nenergy.\pI think you would do well in contests,\ntoo.$",Tus Pokémon y tú tenéis muchísima\nenergía.\pCreo que también os iría bien en los\nconcursos.$,,SE
+Route208_Text_HannahDefeat,"Oh, you have us beaten.$","Oh, nos has vencido.$",,SE
+Route208_Text_HannahIntro,"Oh, you want to have a battle?\pI was meaning to enter a contest, but\nbeating you won't take long…$","Oh, ¿quieres luchar?\pIba a participar en un concurso, pero\nvencerte no me llevará mucho…$",,SE
+Route208_Text_WilliamPost,That battle will surely become a\nstupendous masterpiece painting!\pI shall title it…\p“My Pokémon Is Fight”!$,¡Ese combate se convertirá sin duda en\nun cuadro maestro asombroso!\pLo titularé…\p“¡Mi Pokémon es lucha!”$,,SE
+Route208_Text_WilliamDefeat,Magnificent! I am aglow with\ninspiration!$,¡Magnífico! ¡Rebosa de inspiración!$,,SE
+Route208_Text_WilliamIntro,You and I!\pLet us create a scene! A fantastic\ntableau of battle!$,¡Tú y yo!\p¡Creemos una escena! ¡Un fantástico\ncuadro de combate!$,,SE
+Route208_Text_PtNpc1,…Don't say a word. Just take it.$,…No digas nada. Solo tómalo.$,,SE
+Route208_Text_PtNpc1_Received,Go to Route 209!\pPut that ODD KEYSTONE into the\nwrecked stone pillar there!$,¡Ve a la Ruta 209!\p¡Pon esa PIEDRA ESPÍRITU en el pilar de\npiedra destrozado de allí!$,,SE
+Route208_Text_PtSign1,Rt. 208 Hearthome City$,Ruta 208 Ciudad Corazón$,,SE
+Route208_Text_PtSign2,Berry Master's House Free Berries\nAvailable$,Casa del Maestro Bayas: Bayas gratis$,,SE
+Route208_Text_PtSign3,Rt. 208 Mt. Coronet$,Ruta 208 Monte Corona$,,SE
+Route208_Text_PtSign4,"TRAINER Tips After a Berry is planted,\nwatch the color of the soil.\pIf the soil is dark, it means it has\nplenty of moisture.\pIf the soil is lighter in color, water it\nwith your Sprayduck.$","CONSEJOS PARA ENTRENADORES Tras\nplantar una baya, fíjate en el color de\lla tierra.\pSi la tierra está oscura, tiene mucha\nhumedad.\pSi es de un color más claro, riégala con\ntu Wailmegadera.$",,SE

@@ -1,30 +1,30 @@
 key,en,es,status,notes
-Route210_South_Text_FabianPost,"My cover is blown, so what should I do?\pMaybe I'll go catch some contests in\nHearthome City. Maybe I'll do that.$",,,
-Route210_South_Text_FabianDefeat,I concede defeat…$,,,
-Route210_South_Text_FabianIntro,I am one of the Ninja Trio! Being\ndiscovered means I must battle!$,,,
-Route210_South_Text_BrennanPost,"While I hid in the tall grass, I sensed\nPokémon all around me!\pFurtive sounds of movement… Stifled\ncries… I heard them!$",,,
-Route210_South_Text_TeriTiaPost,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Our mommy is a twin, too.$",,,
-Route210_South_Text_TeriTiaNotEnough,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We want to battle with lots of\nPokémon.$,,,
-Route210_South_Text_TeriTiaDefeat,"Teri: We tried really hard together,\nbut we lost anyway.$",,,
-Route210_South_Text_TeriTiaIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yay! We're gonna battle with lots\nof Pokémon!$,,,
-Route210_South_Text_BrucePost,"A Pokémon TRAINER's good at finding\nstuff, I guess.$",,,
-Route210_South_Text_BruceIntro,"I am one of the Ninja Trio! Being\ndiscovered means I must battle!\pBut how did you discover me? Don't\ntell me you're a ninja, too!$",,,
-Route210_South_Text_WyattPost,I wish I could just run from all this…\nJust joking.$,,,
-Route210_South_Text_WyattDefeat,"…Oh, serious woe. I wasn't prepared\nemotionally for this.$",,,
-Route210_South_Text_WyattIntro,I'm warmed up and limber. I'm OK to\nbattle!$,,,
-Route210_South_Text_KahlilPost,The Veilstone Department Store is\npretty impressive!\pDid you know they even sell POKéBLOCKS?$,,,
-Route210_South_Text_KahlilDefeat,"Hey, hey, did you take a good look?$",,,
-Route210_South_Text_KahlilIntro,"Hey, check this out! Look at the\nluster of my Pokémon's fur!$",,,
-Route210_South_Text_AmberPost,"The best way to raise Pokémon?\p…Hmm, when it comes right down to it,\nisn't it all about love?$",,,
-Route210_South_Text_AmberDefeat,It's all right! I'm still a rookie!$,,,
-Route210_South_Text_AmberIntro,"I'm a rookie breeder, but I'll do my\nvery best!$",,,
-Route210_South_Text_AvaMattPost,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I reckon the bonds between you\nand your Pokémon are like the bonds\lparents share with their kids.$,,,
-Route210_South_Text_AvaMattNotEnough,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, there's no way you could\nbeat us both with one Pokémon.$",,,
-Route210_South_Text_AvaMattDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Parent-and-child power couldn't\nget the job done.$,,,
-Route210_South_Text_AvaMattIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uhohoho! I'll show y'all how\ntightly I've bonded with my daughter!$,,,
-Route210_South_Text_MarcoPost,"When I cuddle with my Pokémon, I can\nfeel not just their bodies' warmth,\lbut their compassion.$",,,
-Route210_South_Text_MarcoDefeat,Hahahah! Your Pokémon sure can be\ncounted on!$,,,
-Route210_South_Text_MarcoIntro,My Pokémon toughened up while working\non the ranch.\pI'm right proud of them!$,,,
-Route210_South_EventScript_SNPtACETRAINERF_Text,"If they had to keep flying forever,\nbird Pokémon would eventually crash.$",,,
-Route210_South_Text_PtSign1,Rt. 210 Solaceon Town$,,,
-Route210_South_Text_PtSign2,Café Cabin Freshly Squeezed Milk$,,,
+Route210_South_Text_FabianPost,"My cover is blown, so what should I do?\pMaybe I'll go catch some contests in\nHearthome City. Maybe I'll do that.$","Me han descubierto, ¿y ahora qué hago?\pQuizá vaya a ver concursos a Ciudad\nCorazón. Quizá haga eso.$",,SE
+Route210_South_Text_FabianDefeat,I concede defeat…$,Me rindo…$,,SE
+Route210_South_Text_FabianIntro,I am one of the Ninja Trio! Being\ndiscovered means I must battle!$,"¡Soy del Trío Ninja! ¡Si me descubren,\ndebo luchar!$",,SE
+Route210_South_Text_BrennanPost,"While I hid in the tall grass, I sensed\nPokémon all around me!\pFurtive sounds of movement… Stifled\ncries… I heard them!$","Mientras me escondía en la hierba alta,\n¡noté Pokémon a mi alrededor!\pRuidos furtivos… Gritos ahogados…\n¡Los oí!$",,SE
+Route210_South_Text_TeriTiaPost,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Our mommy is a twin, too.$",{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nuestra mamá también es gemela.$,,SE
+Route210_South_Text_TeriTiaNotEnough,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We want to battle with lots of\nPokémon.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Queremos luchar con muchos\nPokémon.$,,SE
+Route210_South_Text_TeriTiaDefeat,"Teri: We tried really hard together,\nbut we lost anyway.$","Teri: Nos esforzamos mucho juntas, pero\naun así perdimos.$",,SE
+Route210_South_Text_TeriTiaIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yay! We're gonna battle with lots\nof Pokémon!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Bien! ¡Vamos a luchar con\nmuchos Pokémon!$,,SE
+Route210_South_Text_BrucePost,"A Pokémon TRAINER's good at finding\nstuff, I guess.$",Supongo que quien entrena Pokémon\nencuentra bien las cosas.$,,SE
+Route210_South_Text_BruceIntro,"I am one of the Ninja Trio! Being\ndiscovered means I must battle!\pBut how did you discover me? Don't\ntell me you're a ninja, too!$","¡Soy del Trío Ninja! ¡Si me descubren,\ndebo luchar!\p¿Pero cómo me has descubierto? ¡No me\ndigas que también eres ninja!$",,SE
+Route210_South_Text_WyattPost,I wish I could just run from all this…\nJust joking.$,Ojalá pudiera huir de todo esto…\nEs broma.$,,SE
+Route210_South_Text_WyattDefeat,"…Oh, serious woe. I wasn't prepared\nemotionally for this.$","…Oh, qué penita. No estaba preparado\nemocionalmente para esto.$",,SE
+Route210_South_Text_WyattIntro,I'm warmed up and limber. I'm OK to\nbattle!$,He calentado y estoy suelto. ¡Puedo\nluchar!$,,SE
+Route210_South_Text_KahlilPost,The Veilstone Department Store is\npretty impressive!\pDid you know they even sell POKéBLOCKS?$,¡El Centro Comercial de Rocavelo es\nimpresionante!\p¿Sabías que incluso venden POKéCUBOS?$,,SE
+Route210_South_Text_KahlilDefeat,"Hey, hey, did you take a good look?$","Eh, eh, ¿lo has visto bien?$",,SE
+Route210_South_Text_KahlilIntro,"Hey, check this out! Look at the\nluster of my Pokémon's fur!$","¡Eh, mira esto! ¡Mira el brillo del pelaje\nde mi Pokémon!$",,SE
+Route210_South_Text_AmberPost,"The best way to raise Pokémon?\p…Hmm, when it comes right down to it,\nisn't it all about love?$","¿La mejor forma de criar Pokémon?\p…Mmm, en el fondo, ¿no se trata todo de\ncariño?$",,SE
+Route210_South_Text_AmberDefeat,It's all right! I'm still a rookie!$,¡No pasa nada! ¡Aún soy novato!$,,SE
+Route210_South_Text_AmberIntro,"I'm a rookie breeder, but I'll do my\nvery best!$","¡Soy criador novato, pero daré lo mejor\nde mí!$",,SE
+Route210_South_Text_AvaMattPost,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I reckon the bonds between you\nand your Pokémon are like the bonds\lparents share with their kids.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Diría que el vínculo entre tus\nPokémon y tú es como el que hay entre\lpadres e hijos.$,,SE
+Route210_South_Text_AvaMattNotEnough,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, there's no way you could\nbeat us both with one Pokémon.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, es imposible que nos ganes\na los dos con un solo Pokémon.$",,SE
+Route210_South_Text_AvaMattDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Parent-and-child power couldn't\nget the job done.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El poder de padre e hija no ha\nsido suficiente.$,,SE
+Route210_South_Text_AvaMattIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uhohoho! I'll show y'all how\ntightly I've bonded with my daughter!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ujojojo! ¡Os enseñaré lo unido\nque estoy a mi hija!$,,SE
+Route210_South_Text_MarcoPost,"When I cuddle with my Pokémon, I can\nfeel not just their bodies' warmth,\lbut their compassion.$","Cuando abrazo a mis Pokémon, no solo\nnoto el calor de su cuerpo, sino\ltambién su cariño.$",,SE
+Route210_South_Text_MarcoDefeat,Hahahah! Your Pokémon sure can be\ncounted on!$,¡Jajajaja! ¡Sí que se puede contar con\ntus Pokémon!$,,SE
+Route210_South_Text_MarcoIntro,My Pokémon toughened up while working\non the ranch.\pI'm right proud of them!$,Mis Pokémon se fortalecieron\ntrabajando en el rancho.\p¡Estoy muy orgulloso de ellos!$,,SE
+Route210_South_EventScript_SNPtACETRAINERF_Text,"If they had to keep flying forever,\nbird Pokémon would eventually crash.$","Si tuvieran que volar para siempre, los\nPokémon pájaro acabarían\lestrellándose.$",,SE
+Route210_South_Text_PtSign1,Rt. 210 Solaceon Town$,Ruta 210 Pueblo Sosiego$,,SE
+Route210_South_Text_PtSign2,Café Cabin Freshly Squeezed Milk$,Café Cabaña: Leche recién ordeñada$,,SE

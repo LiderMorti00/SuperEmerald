@@ -1,28 +1,28 @@
 key,en,es,status,notes
-Route205_South_Text_DanielPost,You can find the same kinds of\nPokémon in all sorts of places.\pThere's no law saying a Hiker can't go\nsearching off in the mountains!$,,,
-Route205_South_Text_DanielDefeat,"Oh, yeah! A refreshing battle that\nwas!$",,,
-Route205_South_Text_DanielIntro,"There's no mountain here, but I'm\ndressed to hike! Gahaha! Here goes!$",,,
-Route205_South_Text_ElizabethPost,"If you plant lots of Berries, you can\nbe surrounded by sweet scents.$",,,
-Route205_South_Text_ElizabethDefeat,Did you understand what I meant?\nDidn't my Pokémon smell nice?$,,,
-Route205_South_Text_ElizabethIntro,I love Pokémon that smell sweet. Like\nthis one--get a whiff of this!$,,,
-Route205_South_Text_JacobPost,I heard that really tough Pokémon\nappear in Eterna Forest.\pI need to be more prepared than this!$,,,
-Route205_South_Text_JacobDefeat,That really dampened my spirits.$,,,
-Route205_South_Text_JacobIntro,"Hey, how about you and me battle\nbefore I go into Eterna Forest?$",,,
-Route205_South_Text_SienaPost,"I know all sorts of things about\nPokémon!\pLet's see… There are males and\nfemales, and some aren't either!$",,,
-Route205_South_Text_SienaDefeat,I'm shocked! How did I lose?$,,,
-Route205_South_Text_SienaIntro,"What kinds of Pokémon live around\nhere, I wonder?$",,,
-Route205_South_Text_NicholasPost,"From being lost in the mountains so\nlong, I became a Hiker…$",,,
-Route205_South_Text_NicholasDefeat,"Having lost his way, the trainer lost\nthe battle too…$",,,
-Route205_South_Text_NicholasIntro,I've lost my way… Here of all places…$,,,
-Route205_South_Text_KelseyPost,Hiyah! You put me in my place! I\nappreciate it!$,,,
-Route205_South_Text_KelseyDefeat,I… I concede! I think you're on a\ndifferent level…$,,,
-Route205_South_Text_KelseyIntro,Hiyah! There's no holding anything\nback!$,,,
-Route205_South_Text_KarinaPost,Listen very closely… Can you hear the\ncries of Pokémon?$,,,
-Route205_South_Text_KarinaDefeat,"Oh, boo! How insulting!$",,,
-Route205_South_Text_KarinaIntro,"Oh, I don't know. Should I play a\nlittle?$",,,
-Route205_South_Text_ZackaryPost,Camping with Pokémon! Do you have any\nidea how fun that is?$,,,
-Route205_South_Text_ZackaryDefeat,Wawawaah! I'm out of Pokémon that can\ngo!$,,,
-Route205_South_Text_ZackaryIntro,"It's a long way between Floaroma and\nEterna City. So, let's battle!$",,,
-Route205_South_Text_PtNpc1,"Many Poison-type Pokémon make the\nEterna Forest their home.\pBut I didn't buy any Antidotes. What\nshould I do?\pDo I press on, or do I go back?$",,,
-Route205_South_Text_Sign1,Route 205\pFloaroma Town / Eterna Forest$,,,
-Route205_South_Text_Sign2,TRAINER TIPS\pSome trees can be cut down with\nthe HM move CUT.$,,,
+Route205_South_Text_DanielPost,You can find the same kinds of\nPokémon in all sorts of places.\pThere's no law saying a Hiker can't go\nsearching off in the mountains!$,Puedes encontrar las mismas clases de\nPokémon en todo tipo de sitios.\p¡No hay ley que diga que un montañero\nno puede buscar fuera de las montañas!$,,SE
+Route205_South_Text_DanielDefeat,"Oh, yeah! A refreshing battle that\nwas!$","¡Oh, sí! ¡Qué combate tan refrescante!$",,SE
+Route205_South_Text_DanielIntro,"There's no mountain here, but I'm\ndressed to hike! Gahaha! Here goes!$","Aquí no hay montaña, ¡pero voy vestido\npara la excursión! ¡Jajaja! ¡Allá voy!$",,SE
+Route205_South_Text_ElizabethPost,"If you plant lots of Berries, you can\nbe surrounded by sweet scents.$","Si plantas muchas bayas, puedes\nrodearte de aromas dulces.$",,SE
+Route205_South_Text_ElizabethDefeat,Did you understand what I meant?\nDidn't my Pokémon smell nice?$,¿Has entendido lo que quería decir?\n¿A que mis Pokémon olían bien?$,,SE
+Route205_South_Text_ElizabethIntro,I love Pokémon that smell sweet. Like\nthis one--get a whiff of this!$,Me encantan los Pokémon que huelen\ndulce. Como este… ¡Huélelo!$,,SE
+Route205_South_Text_JacobPost,I heard that really tough Pokémon\nappear in Eterna Forest.\pI need to be more prepared than this!$,He oído que en el Bosque Vetusto\naparecen Pokémon muy duros.\p¡Tengo que prepararme más!$,,SE
+Route205_South_Text_JacobDefeat,That really dampened my spirits.$,Eso me ha bajado mucho los ánimos.$,,SE
+Route205_South_Text_JacobIntro,"Hey, how about you and me battle\nbefore I go into Eterna Forest?$","Eh, ¿qué tal si luchamos antes de que\nentre en el Bosque Vetusto?$",,SE
+Route205_South_Text_SienaPost,"I know all sorts of things about\nPokémon!\pLet's see… There are males and\nfemales, and some aren't either!$","¡Sé todo tipo de cosas sobre los\nPokémon!\pA ver… ¡Hay machos y hembras, y algunos\nno son ninguna de las dos cosas!$",,SE
+Route205_South_Text_SienaDefeat,I'm shocked! How did I lose?$,¡Estoy en shock! ¿Cómo he perdido?$,,SE
+Route205_South_Text_SienaIntro,"What kinds of Pokémon live around\nhere, I wonder?$",¿Qué clases de Pokémon vivirán por\naquí?$,,SE
+Route205_South_Text_NicholasPost,"From being lost in the mountains so\nlong, I became a Hiker…$","De tanto perderme en las montañas, me\nhice montañero…$",,SE
+Route205_South_Text_NicholasDefeat,"Having lost his way, the trainer lost\nthe battle too…$","Tras perder el camino, también perdió\nel combate…$",,SE
+Route205_South_Text_NicholasIntro,I've lost my way… Here of all places…$,Me he perdido… ¡Justo aquí!$,,SE
+Route205_South_Text_KelseyPost,Hiyah! You put me in my place! I\nappreciate it!$,¡Jiaa! ¡Me has puesto en mi sitio! ¡Te lo\nagradezco!$,,SE
+Route205_South_Text_KelseyDefeat,I… I concede! I think you're on a\ndifferent level…$,Yo… ¡Me rindo! Creo que estás a otro\nnivel…$,,SE
+Route205_South_Text_KelseyIntro,Hiyah! There's no holding anything\nback!$,¡Jiaa! ¡Nada de contenerse!$,,SE
+Route205_South_Text_KarinaPost,Listen very closely… Can you hear the\ncries of Pokémon?$,Escucha con mucha atención… ¿Oyes los\ngritos de los Pokémon?$,,SE
+Route205_South_Text_KarinaDefeat,"Oh, boo! How insulting!$","¡Oh, jo! ¡Qué insulto!$",,SE
+Route205_South_Text_KarinaIntro,"Oh, I don't know. Should I play a\nlittle?$","Oh, no sé. ¿Juego un poco?$",,SE
+Route205_South_Text_ZackaryPost,Camping with Pokémon! Do you have any\nidea how fun that is?$,¡Acampar con Pokémon! ¿Tienes idea de\nlo divertido que es?$,,SE
+Route205_South_Text_ZackaryDefeat,Wawawaah! I'm out of Pokémon that can\ngo!$,¡Uaaah! ¡No me quedan Pokémon que\npuedan luchar!$,,SE
+Route205_South_Text_ZackaryIntro,"It's a long way between Floaroma and\nEterna City. So, let's battle!$","Entre Aromaflor y Ciudad Vetusta hay\nmucho camino. Así que, ¡luchemos!$",,SE
+Route205_South_Text_PtNpc1,"Many Poison-type Pokémon make the\nEterna Forest their home.\pBut I didn't buy any Antidotes. What\nshould I do?\pDo I press on, or do I go back?$",Muchos Pokémon de tipo Veneno viven en\nel Bosque Vetusto.\pPero no he comprado Antídotos. ¿Qué\nhago?\p¿Sigo adelante o me vuelvo?$,,SE
+Route205_South_Text_Sign1,Route 205\pFloaroma Town / Eterna Forest$,Ruta 205\pPueblo Aromaflor / Bosque Vetusto$,,SE
+Route205_South_Text_Sign2,TRAINER TIPS\pSome trees can be cut down with\nthe HM move CUT.$,CONSEJOS PARA ENTRENADORES\pAlgunos árboles se pueden talar con el\nmovimiento de MO CORTE.$,,SE

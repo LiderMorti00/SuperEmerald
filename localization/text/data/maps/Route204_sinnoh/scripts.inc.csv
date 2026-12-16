@@ -1,31 +1,31 @@
 key,en,es,status,notes
-Route204_Text_SarahPost,"Oh, you're so mean! I just started\ntraining Pokémon!$",,,
-Route204_Text_SarahDefeat,Aww… I should have said no.$,,,
-Route204_Text_SarahIntro,"Oh, a weak-looking trainer… Do you\nwant to have a go?$",,,
-Route204_Text_SamanthaPost,Maybe I could have won if my Pokémon\nwas holding a Berry…$,,,
-Route204_Text_SamanthaDefeat,Oh… You're so strong…$,,,
-Route204_Text_SamanthaIntro,May I please trouble you for a battle?$,,,
-Route204_Text_TylerPost,"Who gave you your first Pokémon?\pYour first Pokémon is the one with the\nmost fond memories, I think.$",,,
-Route204_Text_TylerDefeat,But they're Pokémon I got from my\ndad…$,,,
-Route204_Text_TylerIntro,I'll beat you with the Magikarp my dad\ngave me!$,,,
-Route204_Text_BrandonPost,"Bug Pokémon grow quickly, and they do\nstuff like poison and paralyze, and\lthey're cute and yet cool.\pYou gotta believe me. They're good!$",,,
-Route204_Text_BrandonDefeat,I'm not going to be able to explain the\ncharms of bug Pokémon this way!$,,,
-Route204_Text_BrandonIntro,"Hey, hey, let me show off my bug\nPokémon!$",,,
-Route204_Text_TaylorPost,Have you seen the clowns in Jubilife?\nThey quiz trainers for the PokéNav\lCompany.$,,,
-Route204_Text_TaylorDefeat,It was a strong trainer who was drawn\nhere by the scent of flowers!$,,,
-Route204_Text_TaylorIntro,"What kind of person are you, to be\ndrawn here by the scent of flowers?$",,,
-Route204_Text_TwinsPost,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This trainer…will brag about\nbeating us, Liz.$",,,
-Route204_Text_TwinsNotEnough,We battle as a team! Come back\nwith two Pokémon!$,,,
-Route204_Text_TwinsDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, oh, oh?$",,,
-Route204_Text_TwinsIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We can one-shot this trainer,\ncan't we, Liz?$",,,
-Route204_Text_PtNpc1,"There are boulders blocking the way\ninside the cavern…\pI think a Pokémon's hidden move will be\nable to smash those boulders, though.$",,,
-Route204_Text_PtNpc2,I love this route. The flowers\nsmell so nice as you head north!$,,,
-Route204_Text_PtNpcN1,"Are you raising different kinds of\nPokémon?\pIf you only have the same type of\nPokémon, you'll have a hard time\lagainst types it's weak to.$",,,
-Route204_Text_PtNpcN2,I climbed these stairs a hundred\ntimes today. My legs hurt!$,,,
-Route204_Text_PtNpcN3,Some trainers battle in pairs.\nMake sure you have two Pokémon\lready!$,,,
-Route204_Text_LivLizPost,That was a good battle.$,,,
-Route204_Text_LivLizNotEnough,You need two Pokémon to battle us!$,,,
-Route204_Text_LivLizDefeat,I lost!$,,,no-PBH
-Route204_Text_LivLizIntro,Let's battle!$,,,
-Route204_Text_Sign3,Route 204$,,,
-Route204_Text_Sign1,Route 204\pJubilife City / Floaroma Town$,,,
+Route204_Text_SarahPost,"Oh, you're so mean! I just started\ntraining Pokémon!$","¡Oh, qué malvado! ¡Acabo de empezar a\nentrenar Pokémon!$",,SE
+Route204_Text_SarahDefeat,Aww… I should have said no.$,Jo… Debería haber dicho que no.$,,SE
+Route204_Text_SarahIntro,"Oh, a weak-looking trainer… Do you\nwant to have a go?$","Oh, alguien con pinta de poca cosa…\n¿Quieres probar?$",,SE
+Route204_Text_SamanthaPost,Maybe I could have won if my Pokémon\nwas holding a Berry…$,Quizá habría ganado si mi Pokémon\nllevara una baya…$,,SE
+Route204_Text_SamanthaDefeat,Oh… You're so strong…$,Oh… Qué fuerte eres…$,,SE
+Route204_Text_SamanthaIntro,May I please trouble you for a battle?$,"¿Puedo molestarte para un combate,\npor favor?$",,SE
+Route204_Text_TylerPost,"Who gave you your first Pokémon?\pYour first Pokémon is the one with the\nmost fond memories, I think.$",¿Quién te dio tu primer Pokémon?\pCreo que tu primer Pokémon es el que\ndeja los recuerdos más bonitos.$,,SE
+Route204_Text_TylerDefeat,But they're Pokémon I got from my\ndad…$,Pero si son Pokémon que me dio mi\npadre…$,,SE
+Route204_Text_TylerIntro,I'll beat you with the Magikarp my dad\ngave me!$,¡Te venceré con el Magikarp que me dio\nmi padre!$,,SE
+Route204_Text_BrandonPost,"Bug Pokémon grow quickly, and they do\nstuff like poison and paralyze, and\lthey're cute and yet cool.\pYou gotta believe me. They're good!$","Los Pokémon bicho crecen rápido,\nenvenenan, paralizan y son monos y\lguays a la vez.\pTienes que creerme. ¡Son buenos!$",,SE
+Route204_Text_BrandonDefeat,I'm not going to be able to explain the\ncharms of bug Pokémon this way!$,¡Así no voy a poder explicar el encanto\nde los Pokémon bicho!$,,SE
+Route204_Text_BrandonIntro,"Hey, hey, let me show off my bug\nPokémon!$","¡Eh, eh, deja que presuma de mis\nPokémon bicho!$",,SE
+Route204_Text_TaylorPost,Have you seen the clowns in Jubilife?\nThey quiz trainers for the PokéNav\lCompany.$,¿Has visto a los payasos de Jubileo?\nHacen preguntas a los Entrenadores\lpara la Compañía PokéNav.$,,SE
+Route204_Text_TaylorDefeat,It was a strong trainer who was drawn\nhere by the scent of flowers!$,¡El aroma de las flores ha traído hasta\naquí a alguien muy fuerte!$,,SE
+Route204_Text_TaylorIntro,"What kind of person are you, to be\ndrawn here by the scent of flowers?$","¿Qué clase de persona eres, para que\nte atraiga el aroma de las flores?$",,SE
+Route204_Text_TwinsPost,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This trainer…will brag about\nbeating us, Liz.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Esta persona… presumirá de\nhabernos vencido, Liz.$",,SE
+Route204_Text_TwinsNotEnough,We battle as a team! Come back\nwith two Pokémon!$,¡Luchamos en equipo! ¡Vuelve con dos\nPokémon!$,,SE
+Route204_Text_TwinsDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, oh, oh?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Oh, oh, oh?$",,SE
+Route204_Text_TwinsIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We can one-shot this trainer,\ncan't we, Liz?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Podemos con esta persona de un\ngolpe, ¿verdad, Liz?$",,SE
+Route204_Text_PtNpc1,"There are boulders blocking the way\ninside the cavern…\pI think a Pokémon's hidden move will be\nable to smash those boulders, though.$",Dentro de la caverna hay rocas que\nbloquean el paso…\pAunque creo que el movimiento oculto\nde un Pokémon podrá romperlas.$,,SE
+Route204_Text_PtNpc2,I love this route. The flowers\nsmell so nice as you head north!$,Me encanta esta ruta. ¡Las flores\nhuelen tan bien según vas al norte!$,,SE
+Route204_Text_PtNpcN1,"Are you raising different kinds of\nPokémon?\pIf you only have the same type of\nPokémon, you'll have a hard time\lagainst types it's weak to.$","¿Crías Pokémon de distintas clases?\pSi solo tienes Pokémon del mismo tipo,\nlo pasarás mal contra los tipos a los\lque es débil.$",,SE
+Route204_Text_PtNpcN2,I climbed these stairs a hundred\ntimes today. My legs hurt!$,Hoy he subido estas escaleras cien\nveces. ¡Me duelen las piernas!$,,SE
+Route204_Text_PtNpcN3,Some trainers battle in pairs.\nMake sure you have two Pokémon\lready!$,Hay Entrenadores que luchan en pareja.\n¡Asegúrate de tener dos Pokémon\llistos!$,,SE
+Route204_Text_LivLizPost,That was a good battle.$,Ha sido un buen combate.$,,SE
+Route204_Text_LivLizNotEnough,You need two Pokémon to battle us!$,¡Necesitas dos Pokémon para luchar\ncontra nosotros!$,,SE
+Route204_Text_LivLizDefeat,I lost!$,¡He perdido!$,,SE
+Route204_Text_LivLizIntro,Let's battle!$,¡Luchemos!$,,SE
+Route204_Text_Sign3,Route 204$,Ruta 204$,,SE
+Route204_Text_Sign1,Route 204\pJubilife City / Floaroma Town$,Ruta 204\pCiudad Jubileo / Pueblo Aromaflor$,,SE

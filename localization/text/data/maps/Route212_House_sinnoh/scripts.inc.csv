@@ -1,15 +1,15 @@
 key,en,es,status,notes
-Route212_House_Text_PtNpc1_0,My daddy likes Blue Shards.\pThere are other people who like shards\nin Sinnoh.\pOne person likes Red Shards. Another\ncollects Yellow Shards.$,,,
-Route212_House_EventScript_SNShardTutor_ByeT,Come back whenever you have Shards to\nshare!$,,,
-Route212_House_EventScript_SNShardTutor_Hello,"If you'd share your colored Shards\nwith me, I can teach your Pokémon some\lmoves. Would you like me to teach a\lmove?$",,,
-Route212_House_EventScript_SNShardTutor_Done,There! Your Pokémon learned the move.\nThank you for the Shards!$,,,
+Route212_House_Text_PtNpc1_0,My daddy likes Blue Shards.\pThere are other people who like shards\nin Sinnoh.\pOne person likes Red Shards. Another\ncollects Yellow Shards.$,A mi papá le gustan las Partes Azules.\pEn Sinnoh hay más gente a la que le\ngustan las partes.\pA alguien le gustan las Partes Rojas.\nOtro colecciona Partes Amarillas.$,,SE
+Route212_House_EventScript_SNShardTutor_ByeT,Come back whenever you have Shards to\nshare!$,¡Vuelve cuando tengas partes para\ncompartir!$,,SE
+Route212_House_EventScript_SNShardTutor_Hello,"If you'd share your colored Shards\nwith me, I can teach your Pokémon some\lmoves. Would you like me to teach a\lmove?$","Si compartes conmigo tus partes de\ncolores, puedo enseñar movimientos a\ltus Pokémon. ¿Quieres que te enseñe\lun movimiento?$",,SE
+Route212_House_EventScript_SNShardTutor_Done,There! Your Pokémon learned the move.\nThank you for the Shards!$,¡Listo! Tu Pokémon ha aprendido el\nmovimiento. ¡Gracias por las partes!$,,SE
 Route212_House_EventScript_SNShardTutor_WhichMon,Which Pokémon should learn it?$,¿Qué Pokémon quieres que lo aprenda?\p$,,HnS adapted
-Route212_House_EventScript_SNShardTutor_PoorT,You don't have enough Shards for that\nmove.$,,,
-Route212_House_EventScript_SNShardTutor_C12,"SUCKER PUNCH costs 6 Blue, 2 Yellow\nShards. Is that all right?$",,,
-Route212_House_EventScript_SNShardTutor_C11,"KNOCK OFF costs 4 Red, 4 Blue Shards.\nIs that all right?$",,,
-Route212_House_EventScript_SNShardTutor_C10,"TRICK costs 4 Blue, 4 Yellow Shards. Is\nthat all right?$",,,
-Route212_House_EventScript_SNShardTutor_C9,"VACUUM WAVE costs 2 Red, 4 Blue, 2\nGreen Shards. Is that all right?$",,,
-Route212_House_EventScript_SNShardTutor_C8,"ZEN HEADBUTT costs 4 Blue, 4 Yellow\nShards. Is that all right?$",,,
+Route212_House_EventScript_SNShardTutor_PoorT,You don't have enough Shards for that\nmove.$,No tienes suficientes partes para ese\nmovimiento.$,,SE
+Route212_House_EventScript_SNShardTutor_C12,"SUCKER PUNCH costs 6 Blue, 2 Yellow\nShards. Is that all right?$",GOLPE BAJO cuesta 6 Partes Azules y 2\nAmarillas. ¿Te parece bien?$,,SE
+Route212_House_EventScript_SNShardTutor_C11,"KNOCK OFF costs 4 Red, 4 Blue Shards.\nIs that all right?$",DESARME cuesta 4 Partes Rojas y 4\nAzules. ¿Te parece bien?$,,SE
+Route212_House_EventScript_SNShardTutor_C10,"TRICK costs 4 Blue, 4 Yellow Shards. Is\nthat all right?$",TRUCO cuesta 4 Partes Azules y 4\nAmarillas. ¿Te parece bien?$,,SE
+Route212_House_EventScript_SNShardTutor_C9,"VACUUM WAVE costs 2 Red, 4 Blue, 2\nGreen Shards. Is that all right?$","ONDA VACÍO cuesta 2 Partes Rojas, 4\nAzules y 2 Verdes. ¿Te parece bien?$",,SE
+Route212_House_EventScript_SNShardTutor_C8,"ZEN HEADBUTT costs 4 Blue, 4 Yellow\nShards. Is that all right?$",CABEZAZO ZEN cuesta 4 Partes Azules y\n4 Amarillas. ¿Te parece bien?$,,SE
 Route212_House_EventScript_SNShardTutor_C7,"AIR CUTTER costs 2 Red, 4 Blue, 2 Green\nShards. Is that all right?$",,,
 Route212_House_EventScript_SNShardTutor_C6,"OMINOUS WIND costs 6 Blue, 2 Green\nShards. Is that all right?$",,,
 Route212_House_EventScript_SNShardTutor_C5,"ICE PUNCH costs 2 Red, 6 Blue Shards.\nIs that all right?$",,,

@@ -1,5 +1,5 @@
 key,en,es,status,notes
-Route208_House_Text_PtNpc2,Did you know? Soft soil turns dark\nwhen it has plenty of water.\pThat's how you know your Berries\nare growing happily!$,,,
-Route208_House_Text_SNMulchBye,Grow lots of Berries!$,,,
-Route208_House_Text_SNMulch,"Um… Would you like some Mulch? If\nyou're going to grow Berries, Mulch is a\lgood fertilizer.$",,,
-Route208_House_Text_VisitFloaromaFlowerShop,Be sure to visit the flower shop in\nFloaroma Town.\pLet flowers fill the world!$,,,
+Route208_House_Text_PtNpc2,Did you know? Soft soil turns dark\nwhen it has plenty of water.\pThat's how you know your Berries\nare growing happily!$,¿Lo sabías? La tierra blanda se\noscurece cuando tiene mucha agua.\p¡Así sabes que tus bayas crecen\nfelices!$,,SE
+Route208_House_Text_SNMulchBye,Grow lots of Berries!$,¡Cultiva muchas bayas!$,,SE
+Route208_House_Text_SNMulch,"Um… Would you like some Mulch? If\nyou're going to grow Berries, Mulch is a\lgood fertilizer.$","Eh… ¿Quieres un poco de abono? Si vas a\ncultivar bayas, el abono es un buen\lfertilizante.$",,SE
+Route208_House_Text_VisitFloaromaFlowerShop,Be sure to visit the flower shop in\nFloaroma Town.\pLet flowers fill the world!$,No dejes de visitar la floristería de\nPueblo Aromaflor.\p¡Que las flores llenen el mundo!$,,SE

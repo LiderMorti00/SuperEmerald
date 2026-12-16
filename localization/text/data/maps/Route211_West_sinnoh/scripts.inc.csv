@@ -1,12 +1,12 @@
 key,en,es,status,notes
-Route211_West_Text_AlexandraPost,There's a bird Pokémon that can learn\nhuman speech! Did you know that?$,,,
-Route211_West_Text_AlexandraDefeat,"Oh, you! I'm going to peck you for\nthat!$",,,
-Route211_West_Text_AlexandraIntro,Look at these beautiful wings!$,,,
-Route211_West_Text_LouisPost,Mt. Coronet has long been known as an\nancient and mysterious mountain.$,,,
-Route211_West_Text_LouisDefeat,You loom before me as a giant\npresence!$,,,
-Route211_West_Text_LouisIntro,See how Mt. Coronet towers above us. I\nwant to be big like that one day!$,,,
-Route211_West_Text_ZachPost,Sowing confusion among the foe is one\nway a ninja battles.\pA Pokémon can't overcome its\nconfusion unless it switches out.$,,,
-Route211_West_Text_ZachDefeat,Oh! My Zubat tristars…$,,,
-Route211_West_Text_ZachIntro,Zubat! Doesn't that sound like a ninja\nbursting from cover?$,,,
-Route211_West_Text_PtSign1,Rt. 211 Mt. Coronet$,,,
-Route211_West_Text_PtSign2,Rt. 211 Eterna City$,,,
+Route211_West_Text_AlexandraPost,There's a bird Pokémon that can learn\nhuman speech! Did you know that?$,¡Hay un Pokémon pájaro que puede\naprender a hablar como los humanos!\p¿Lo sabías?$,,SE
+Route211_West_Text_AlexandraDefeat,"Oh, you! I'm going to peck you for\nthat!$","¡Oh, tú! ¡Te voy a picotear por eso!$",,SE
+Route211_West_Text_AlexandraIntro,Look at these beautiful wings!$,¡Mira qué alas tan bonitas!$,,SE
+Route211_West_Text_LouisPost,Mt. Coronet has long been known as an\nancient and mysterious mountain.$,El Monte Corona es conocido desde hace\nmucho como un monte antiguo y\lmisterioso.$,,SE
+Route211_West_Text_LouisDefeat,You loom before me as a giant\npresence!$,¡Te alzas ante mí como una presencia\ngigante!$,,SE
+Route211_West_Text_LouisIntro,See how Mt. Coronet towers above us. I\nwant to be big like that one day!$,Mira cómo se alza el Monte Corona sobre\nnosotros. ¡Algún día quiero ser así de\lgrande!$,,SE
+Route211_West_Text_ZachPost,Sowing confusion among the foe is one\nway a ninja battles.\pA Pokémon can't overcome its\nconfusion unless it switches out.$,Sembrar la confusión entre los rivales\nes una forma de luchar de los ninjas.\pUn Pokémon no puede librarse de la\nconfusión a menos que lo cambies.$,,SE
+Route211_West_Text_ZachDefeat,Oh! My Zubat tristars…$,¡Oh! Mis estrellas ninja Zubat…$,,SE
+Route211_West_Text_ZachIntro,Zubat! Doesn't that sound like a ninja\nbursting from cover?$,¡Zubat! ¿No suena a ninja saliendo de\nsu escondite?$,,SE
+Route211_West_Text_PtSign1,Rt. 211 Mt. Coronet$,Ruta 211 Monte Corona$,,SE
+Route211_West_Text_PtSign2,Rt. 211 Eterna City$,Ruta 211 Ciudad Vetusta$,,SE

@@ -1,35 +1,35 @@
 key,en,es,status,notes
-Route209_Text_AlbertPost,It's obvious you raise your Pokémon\nwith a lot of love.$,,,
-Route209_Text_AlbertDefeat,Good stuff! Your Pokémon are in\nimpeccable condition.$,,,
-Route209_Text_AlbertIntro,Let me see how much you've raised your\nPokémon.$,,,
-Route209_Text_JenniferPost,"Raise your Pokémon with lots of love,\nand they'll bond closely with you.$",,,
-Route209_Text_JenniferDefeat,Giggle… They're raised with a lot of\ncare!$,,,
-Route209_Text_JenniferIntro,"Please, let me battle the Pokémon\nyou've raised!$",,,
-Route209_Text_ShelleyPost,"While working the ranch, I get to raise\nmy Pokémon, too.\pI'd say it's the best of both worlds!$",,,
-Route209_Text_ShelleyDefeat,"Fancy folks like you have fancy\nPokémon too, it looks like.$",,,
-Route209_Text_ShelleyIntro,"Say, honey, where'd you come from?\nWhat kinds of Pokémon are you with?$",,,
-Route209_Text_RichardPost,"Nothing beats being fit and healthy!\pCome on, won't you run with me? To a\nbetter tomorrow!$",,,
-Route209_Text_RichardDefeat,Oops! You threw off my running rhythm.$,,,
-Route209_Text_RichardIntro,I jog every morning to keep my\nPokémon fit.$,,,
-Route209_Text_RaulPost,"If I get out of rhythm, I can't get my\nact together.$",,,
-Route209_Text_RaulDefeat,"It's a goal of sorts, I'd say!$",,,
-Route209_Text_RaulIntro,"Jogging is about rhythm. Battling is\nabout rhythm, too!$",,,
-Route209_Text_DaniellePost,I don't want to be a trainer. I want to\nbe a Pokémon!$,,,
-Route209_Text_DanielleDefeat,So sad… So bitter…$,,,
-Route209_Text_DanielleIntro,"Hi, hi! I'm a Pokémon!$",,,
-Route209_Text_EmmaLilPost,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That was awesome! Are you maybe\na Pokémon genius?\pYou're well deserving of respect!$,,,
-Route209_Text_EmmaLilNotEnough,We won't talk to people who have only\none Pokémon!$,,,
-Route209_Text_EmmaLilDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Waaah!$,,,
-Route209_Text_EmmaLilIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're tough because we battle\ntogether!$,,,
-Route209_Text_TySuePost,"{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sue, even in defeat, you're so\nbeautiful…!$",,,
-Route209_Text_TySueNotEnough,"{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I don't want to do anything\nwithout Sue…\pBring two Pokémon at least, OK?$",,,
-Route209_Text_TySueDefeat,{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I only have eyes for Sue. Maybe\nthat's why we lost?$,,,
-Route209_Text_TySueIntro,{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're not supposed to intrude on\nmy time with Sue!$,,,
-Route209_Text_PtNpc1,Where departed Pokémon sleep… This\nis the Lost Tower.$,,,
-Route209_EventScript_SNFisher_Ask,Hmm! GOOD ROD is really good!\pWouldn't you agree?$,,,
-Route209_EventScript_SNFisher_After,"First, you face any body of water, then\nyou use your fishing rod.\pNext, you must focus! If a Pokémon\nbites, “!” appears.\pThat's your cue to reel it in!$",,,
-Route209_Text_PtSign1,Rt. 209 Hearthome City$,,,
-Route209_Text_PtSign2,Rt. 209 Solaceon Town$,,,
-Route209_Text_PtSign3,TRAINER Tips You may register one of\nthe Key Items in your Bag for instant\luse.\pSimply press the Y Button to use the\nregistered item instantly.$,,,
-Route209_Text_SNPutKeystone,It's the Hallowed Tower.\pThe ODD KEYSTONE seems to fit in the\ngap.\pWould you like to put it in?$,,,
-Route209_Text_SNTower,It's the Hallowed Tower.\p…Is that crying coming from inside the\ntower?$,,,
+Route209_Text_AlbertPost,It's obvious you raise your Pokémon\nwith a lot of love.$,Está claro que crías a tus Pokémon con\nmucho cariño.$,,SE
+Route209_Text_AlbertDefeat,Good stuff! Your Pokémon are in\nimpeccable condition.$,¡Genial! Tus Pokémon están en un estado\nimpecable.$,,SE
+Route209_Text_AlbertIntro,Let me see how much you've raised your\nPokémon.$,Déjame ver cuánto has criado a tus\nPokémon.$,,SE
+Route209_Text_JenniferPost,"Raise your Pokémon with lots of love,\nand they'll bond closely with you.$",Cría a tus Pokémon con mucho cariño y\nse unirán mucho a ti.$,,SE
+Route209_Text_JenniferDefeat,Giggle… They're raised with a lot of\ncare!$,"Ji, ji… ¡Los has criado con mucho\nmimo!$",,SE
+Route209_Text_JenniferIntro,"Please, let me battle the Pokémon\nyou've raised!$","¡Por favor, déjame luchar con los\nPokémon que has criado!$",,SE
+Route209_Text_ShelleyPost,"While working the ranch, I get to raise\nmy Pokémon, too.\pI'd say it's the best of both worlds!$",Trabajando en el rancho también puedo\ncriar a mis Pokémon.\p¡Lo mejor de los dos mundos!$,,SE
+Route209_Text_ShelleyDefeat,"Fancy folks like you have fancy\nPokémon too, it looks like.$",Parece que la gente elegante como tú\ntiene Pokémon elegantes.$,,SE
+Route209_Text_ShelleyIntro,"Say, honey, where'd you come from?\nWhat kinds of Pokémon are you with?$","Oye, cielo, ¿de dónde vienes?\n¿Qué Pokémon te acompañan?$",,SE
+Route209_Text_RichardPost,"Nothing beats being fit and healthy!\pCome on, won't you run with me? To a\nbetter tomorrow!$","¡No hay nada como estar en forma y\nsano!\p¡Venga, corre conmigo! ¡Hacia un mañana\nmejor!$",,SE
+Route209_Text_RichardDefeat,Oops! You threw off my running rhythm.$,¡Uy! Me has hecho perder el ritmo.$,,SE
+Route209_Text_RichardIntro,I jog every morning to keep my\nPokémon fit.$,Hago footing todas las mañanas para\nmantener en forma a mis Pokémon.$,,SE
+Route209_Text_RaulPost,"If I get out of rhythm, I can't get my\nact together.$","Si pierdo el ritmo, no doy pie con bola.$",,SE
+Route209_Text_RaulDefeat,"It's a goal of sorts, I'd say!$","¡Es una especie de meta, diría yo!$",,SE
+Route209_Text_RaulIntro,"Jogging is about rhythm. Battling is\nabout rhythm, too!$",El footing es cuestión de ritmo. ¡Los\ncombates también!$,,SE
+Route209_Text_DaniellePost,I don't want to be a trainer. I want to\nbe a Pokémon!$,No quiero entrenar Pokémon. ¡Quiero ser\nun Pokémon!$,,SE
+Route209_Text_DanielleDefeat,So sad… So bitter…$,Qué tristeza… Qué amargura…$,,SE
+Route209_Text_DanielleIntro,"Hi, hi! I'm a Pokémon!$","¡Hola, hola! ¡Soy un Pokémon!$",,SE
+Route209_Text_EmmaLilPost,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That was awesome! Are you maybe\na Pokémon genius?\pYou're well deserving of respect!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ha sido alucinante! ¿Serás un\ngenio de los Pokémon?\p¡Te mereces todo el respeto!$,,SE
+Route209_Text_EmmaLilNotEnough,We won't talk to people who have only\none Pokémon!$,¡No hablamos con quien solo tiene un\nPokémon!$,,SE
+Route209_Text_EmmaLilDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Waaah!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Buaaah!$,,SE
+Route209_Text_EmmaLilIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're tough because we battle\ntogether!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Somos fuertes porque luchamos\njuntas!$,,SE
+Route209_Text_TySuePost,"{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sue, even in defeat, you're so\nbeautiful…!$","{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sue, incluso derrotada eres tan\nguapa…!$",,SE
+Route209_Text_TySueNotEnough,"{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I don't want to do anything\nwithout Sue…\pBring two Pokémon at least, OK?$","{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No quiero hacer nada sin Sue…\pTrae al menos dos Pokémon, ¿vale?$",,SE
+Route209_Text_TySueDefeat,{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I only have eyes for Sue. Maybe\nthat's why we lost?$,{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Solo tengo ojos para Sue. ¿Será\npor eso que hemos perdido?$,,SE
+Route209_Text_TySueIntro,{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're not supposed to intrude on\nmy time with Sue!$,{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡No deberías entrometerte en mi\ntiempo con Sue!$,,SE
+Route209_Text_PtNpc1,Where departed Pokémon sleep… This\nis the Lost Tower.$,Donde duermen los Pokémon que nos\ndejaron… Esta es la Torre Perdida.$,,SE
+Route209_EventScript_SNFisher_Ask,Hmm! GOOD ROD is really good!\pWouldn't you agree?$,¡Mm! ¡La CAÑA BUENA es buenísima!\p¿No crees?$,,SE
+Route209_EventScript_SNFisher_After,"First, you face any body of water, then\nyou use your fishing rod.\pNext, you must focus! If a Pokémon\nbites, “!” appears.\pThat's your cue to reel it in!$","Primero, ponte frente al agua y luego\nusa la caña.\p¡Después, concéntrate! Si un Pokémon\npica, aparece “¡!”.\p¡Esa es tu señal para tirar!$",,SE
+Route209_Text_PtSign1,Rt. 209 Hearthome City$,Ruta 209 Ciudad Corazón$,,SE
+Route209_Text_PtSign2,Rt. 209 Solaceon Town$,Ruta 209 Pueblo Sosiego$,,SE
+Route209_Text_PtSign3,TRAINER Tips You may register one of\nthe Key Items in your Bag for instant\luse.\pSimply press the Y Button to use the\nregistered item instantly.$,CONSEJOS PARA ENTRENADORES Puedes\nregistrar uno de los objetos clave de\ltu Mochila para usarlo al instante.\pSolo tienes que pulsar el botón Y para\nusar el objeto registrado.$,,SE
+Route209_Text_SNPutKeystone,It's the Hallowed Tower.\pThe ODD KEYSTONE seems to fit in the\ngap.\pWould you like to put it in?$,Es la Torre Sagrada.\pParece que la PIEDRA ESPÍRITU encaja\nen el hueco.\p¿Quieres ponerla?$,,SE
+Route209_Text_SNTower,It's the Hallowed Tower.\p…Is that crying coming from inside the\ntower?$,Es la Torre Sagrada.\p…¿Ese llanto sale de dentro de la\ntorre?$,,SE

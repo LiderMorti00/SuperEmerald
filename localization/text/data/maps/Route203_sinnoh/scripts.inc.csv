@@ -15,7 +15,7 @@ Route203_Text_MadelinePost,I'm collecting lots of gym badges.\nThey're so sparkl
 Route203_Text_MadelineDefeat,"Oh, I lost! Lalala!$","¡Oh, he perdido! ¡Lalalá!$",,SE
 Route203_Text_MadelineIntro,I got a nifty-keen gym badge from the\ngym leader in Oreburgh City!$,¡Tengo una medalla chulísima del Líder\ndel Gimnasio de Ciudad Pirita!$,,SE
 Route203_Text_PtNpc1,"Your favorite Pokémon should be\nplaced at the top left of your party\llist.\pThat way, it will be the first to go out\nin a battle.$",Tu Pokémon favorito debería estar\narriba a la izquierda de la lista de\ltu equipo.\pAsí será el primero en salir al\ncombate.$,,SE
-Route203_Text_Sign1,Route 203\pWest: Jubilife City East: Oreburgh\nGATE$,,,
-Route203_Text_Sign2,TRAINER TIPS\pSome items can only be found by\nsearching carefully. Look closely\lat odd-looking spots!$,,,
-Route203_Text_Sign3,TRAINER TIPS\pZubat fly out in dark caves. REPEL\nkeeps weak wild POKéMON away.$,,,
-Route203_Text_Sign4,Oreburgh Gate\pThe tunnel ahead leads to Oreburgh\nCITY.$,,,
+Route203_Text_Sign1,Route 203\pWest: Jubilife City East: Oreburgh\nGATE$,Ruta 203\pOeste: Ciudad Jubileo Este: Puerta\nde Pirita$,,SE
+Route203_Text_Sign2,TRAINER TIPS\pSome items can only be found by\nsearching carefully. Look closely\lat odd-looking spots!$,CONSEJOS PARA ENTRENADORES\pAlgunos objetos solo se encuentran\nbuscando con atención. ¡Fíjate en los\lsitios raros!$,,SE
+Route203_Text_Sign3,TRAINER TIPS\pZubat fly out in dark caves. REPEL\nkeeps weak wild POKéMON away.$,CONSEJOS PARA ENTRENADORES\pEn las cuevas oscuras salen Zubat. El\nREPELENTE aleja a los POKéMON salvajes\ldébiles.$,,SE
+Route203_Text_Sign4,Oreburgh Gate\pThe tunnel ahead leads to Oreburgh\nCITY.$,Puerta de Pirita\pEl túnel de delante lleva a Ciudad\nPirita.$,,SE

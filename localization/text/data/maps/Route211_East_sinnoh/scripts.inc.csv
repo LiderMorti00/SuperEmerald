@@ -1,17 +1,17 @@
 key,en,es,status,notes
-Route211_East_Text_KatherinePost,"Even on cold days, just being with my\nNoctowl keeps me warm!$",,,
-Route211_East_Text_KatherineDefeat,We did our best. That's what matters.\nRight?$,,,
-Route211_East_Text_KatherineIntro,I go everywhere with my Noctowl. We're\ngonna show you owl best! Ha!$,,,
-Route211_East_Text_NickPost,I'll wait here for a weaker-looking\ntrainer and then ambush them!$,,,
-Route211_East_Text_NickDefeat,"I did a lot to conceal myself, too…$",,,
-Route211_East_Text_NickIntro,Speed is a ninja's best weapon! Can\nyou keep up?$,,,
-Route211_East_Text_SeanPost,I don't reminisce over yesterday. I\ndon't think about tomorrow.\pI only live today to the fullest.\pThat's my policy!$,,,
-Route211_East_Text_SeanDefeat,I don't get why we can't win.$,,,
-Route211_East_Text_SeanIntro,Hah! Hah! I'm psyched for this! Here\ngoes!$,,,
-Route211_East_Text_HarryPost,Celestic Town is an old town. I'm sure\nto find something cool.$,,,
-Route211_East_Text_HarryDefeat,My investigation has revealed the\ntrainer to be tough! Ouch…$,,,
-Route211_East_Text_HarryIntro,"Whilst exploring the ruins, I spotted\na trainer! I must investigate!$",,,
-Route211_East_EventScript_SNPtACETRAINERM_Text,"Let me explain how that move works\nwithout getting too technical.\pLet's say your opponent raises its\nDefense using HARDEN.\pYour Pokémon can use PSYCH UP to get\nthe same Defense boost as its foe.\pBasically, your Pokémon gets the same\nstatus boosts as its target.$",,,
-Route211_East_Text_PtSign1,TRAINER Tips Even Veterans can get\nlost inside of Mt. Coronet.\pTRAINERS should check their supply of\nmedicine and items before trying to\lventure through.$,,,
-Route211_East_Text_PtSign2,Rt. 211 Mt. Coronet$,,,
-Route211_East_Text_PtSign3,Rt. 211 Celestic Town$,,,
+Route211_East_Text_KatherinePost,"Even on cold days, just being with my\nNoctowl keeps me warm!$","Incluso en los días fríos, estar con mi\nNoctowl me da calor.$",,SE
+Route211_East_Text_KatherineDefeat,We did our best. That's what matters.\nRight?$,"Hicimos lo que pudimos. Eso es lo que\nimporta, ¿verdad?$",,SE
+Route211_East_Text_KatherineIntro,I go everywhere with my Noctowl. We're\ngonna show you owl best! Ha!$,Voy a todas partes con mi Noctowl. ¡Te\nvamos a enseñar lo mejor de lo mejor!$,,SE
+Route211_East_Text_NickPost,I'll wait here for a weaker-looking\ntrainer and then ambush them!$,¡Esperaré aquí a alguien con pinta más\ndébil y luego le tenderé una\lemboscada!$,,SE
+Route211_East_Text_NickDefeat,"I did a lot to conceal myself, too…$",Yo también me esforcé mucho en\nocultarme…$,,SE
+Route211_East_Text_NickIntro,Speed is a ninja's best weapon! Can\nyou keep up?$,¡La velocidad es la mejor arma de un\nninja! ¿Puedes seguirme?$,,SE
+Route211_East_Text_SeanPost,I don't reminisce over yesterday. I\ndon't think about tomorrow.\pI only live today to the fullest.\pThat's my policy!$,No añoro el ayer. No pienso en el\nmañana.\pSolo vivo el hoy al máximo.\p¡Esa es mi filosofía!$,,SE
+Route211_East_Text_SeanDefeat,I don't get why we can't win.$,No entiendo por qué no podemos ganar.$,,SE
+Route211_East_Text_SeanIntro,Hah! Hah! I'm psyched for this! Here\ngoes!$,¡Ja! ¡Ja! ¡Estoy a tope! ¡Allá voy!$,,SE
+Route211_East_Text_HarryPost,Celestic Town is an old town. I'm sure\nto find something cool.$,Pueblo Caelestis es un pueblo antiguo.\nSeguro que encuentro algo genial.$,,SE
+Route211_East_Text_HarryDefeat,My investigation has revealed the\ntrainer to be tough! Ouch…$,¡Mi investigación ha revelado que eres\nfuerte! Ay…$,,SE
+Route211_East_Text_HarryIntro,"Whilst exploring the ruins, I spotted\na trainer! I must investigate!$",¡Explorando las ruinas he visto a\nalguien que entrena! ¡Debo investigar!$,,SE
+Route211_East_EventScript_SNPtACETRAINERM_Text,"Let me explain how that move works\nwithout getting too technical.\pLet's say your opponent raises its\nDefense using HARDEN.\pYour Pokémon can use PSYCH UP to get\nthe same Defense boost as its foe.\pBasically, your Pokémon gets the same\nstatus boosts as its target.$","Deja que te explique cómo funciona ese\nmovimiento sin ponerme muy técnico.\pDigamos que tu rival sube su Defensa\ncon FORTALEZA.\pTu Pokémon puede usar MÁS PSIQUE para\nconseguir la misma subida de Defensa.\pBásicamente, tu Pokémon consigue las\nmismas mejoras que su objetivo.$",,SE
+Route211_East_Text_PtSign1,TRAINER Tips Even Veterans can get\nlost inside of Mt. Coronet.\pTRAINERS should check their supply of\nmedicine and items before trying to\lventure through.$,CONSEJOS PARA ENTRENADORES Hasta los\nveteranos se pierden dentro del Monte\lCorona.\pLos ENTRENADORES deberían revisar sus\nmedicinas y objetos antes de\laventurarse.$,,SE
+Route211_East_Text_PtSign2,Rt. 211 Mt. Coronet$,Ruta 211 Monte Corona$,,SE
+Route211_East_Text_PtSign3,Rt. 211 Celestic Town$,Ruta 211 Pueblo Caelestis$,,SE

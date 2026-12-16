@@ -1,4 +1,4 @@
 key,en,es,status,notes
-Route208_Access_Text_PtNpc1,"Hearthome City is a great place.\pEvery year, it gets voted the most\ndesirable place to live in Sinnoh.$",,,
-Route208_Access_Text_PtNpc2,"If you say Hearthome City, I only say\nthis: Pokémon contests!\pI'm going to enter my darling Pokémon\nin them!$",,,
-Route208_Access_Text_PtNpc3_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pippii?!$,,,
+Route208_Access_Text_PtNpc1,"Hearthome City is a great place.\pEvery year, it gets voted the most\ndesirable place to live in Sinnoh.$",Ciudad Corazón es un sitio genial.\pCada año la votan como el lugar más\ndeseado para vivir de Sinnoh.$,,SE
+Route208_Access_Text_PtNpc2,"If you say Hearthome City, I only say\nthis: Pokémon contests!\pI'm going to enter my darling Pokémon\nin them!$","Si me dices Ciudad Corazón, yo solo digo\nesto: ¡concursos Pokémon!\p¡Voy a inscribir en ellos a mi querido\nPokémon!$",,SE
+Route208_Access_Text_PtNpc3_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pippii?!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿¡Pippii!?$,,SE

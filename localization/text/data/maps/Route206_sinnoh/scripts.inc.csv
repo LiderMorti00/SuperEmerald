@@ -1,30 +1,30 @@
 key,en,es,status,notes
-Route206_Text_AxelPost,"This Cycling Road is one fine place--\ngreat bikes, superb Pokémon, and\lawesome trainers all around!$",,,
-Route206_Text_AxelDefeat,"Hey, not bad, you!$",,,
-Route206_Text_AxelIntro,Yo! Cycling and Pokémon! Which do you\nprefer?$,,,
-Route206_Text_MeganPost,I like spinning the pedals backward\nwhile sailing downhill.$,,,
-Route206_Text_MeganDefeat,Whew! You worked us over.$,,,
-Route206_Text_MeganIntro,Cycling feels great!\pIt will feel even better when I beat\nyou in a battle!$,,,
-Route206_Text_JamesPost,I might try racing through Cycling\nRoad in one long shot.$,,,
-Route206_Text_JamesDefeat,"Despite all the effort, I'm just\nspinning my wheels…\pIt's always that way with me!$",,,
-Route206_Text_JamesIntro,"Ding-ding! Watch out, you! Or, did you\nwant to battle?$",,,
-Route206_Text_NicolePost,"I should have challenged you to a\nrace, not a battle!$",,,
-Route206_Text_NicoleDefeat,"Oh, geez… I seem to have fallen off my\nBike.$",,,
-Route206_Text_NicoleIntro,"The both of us are on Bikes, and we\nboth have Pokémon!\pI can't let you get the better of me!$",,,
-Route206_Text_JohnPost,"The 3-speed makes for easy turning,\nand the 4-speed's for going fast.\pI love them both!$",,,
-Route206_Text_JohnDefeat,Crash! Tinkle…$,,,
-Route206_Text_JohnIntro,"That BIKE you've got there…it's the\ntype that can change gears!\pYou gotta love that! Sure, I'll give\nyou a battle!$",,,
-Route206_Text_KaylaPost,Aww! Why did you beat me?!\pI hope you get so lost in Wayward Cave\nyou cry! Boo-hoo-hoo!$,,,
-Route206_Text_KaylaDefeat,Kerrrash!$,,,
-Route206_Text_KaylaIntro,"If you beat me, you can count on\nsomething rotten coming your way!$",,,
-Route206_Text_RyanPost,My Pokémon and I are plumb worn out.\nWe should be getting home to rest…$,,,
-Route206_Text_RyanDefeat,Gasp… Gasp… Gasp…$,,,
-Route206_Text_RyanIntro,A bike will carry you a long way.\pThe only thing that limits you is your\nown endurance!$,,,
-Route206_Text_RachelPost,I enjoy the scenery.\pDon't you think the area below Cycling\nRoad looks nice?$,,,
-Route206_Text_RachelDefeat,You're a speedy technician!$,,,
-Route206_Text_RachelIntro,"Some people compete over speed, and\nsome compete over technique.\pWhich kind are you?$",,,
-Route206_Text_TheodorePost,We Hikers are bighearted guys! Losing\ndoesn't bother us!$,,,
-Route206_Text_TheodoreDefeat,Your power startles me!$,,,
-Route206_Text_TheodoreIntro,"Whoa! You startled me! Well, we may as\nwell battle!$",,,
-Route206_Text_PtNpc1,This is odd… I heard there were two\ncaves on Route 206.\pBut I can only find one entrance.$,,,
-Route206_Text_PtSign1,Rt. 206 Oreburgh City$,,,
+Route206_Text_AxelPost,"This Cycling Road is one fine place--\ngreat bikes, superb Pokémon, and\lawesome trainers all around!$","Esta Ruta de Bicis es un sitio genial:\n¡bicis estupendas, Pokémon soberbios y\lEntrenadores alucinantes por todas\lpartes!$",,SE
+Route206_Text_AxelDefeat,"Hey, not bad, you!$","¡Eh, nada mal!$",,SE
+Route206_Text_AxelIntro,Yo! Cycling and Pokémon! Which do you\nprefer?$,¡Eh! ¡Bicis y Pokémon! ¿Qué prefieres?$,,SE
+Route206_Text_MeganPost,I like spinning the pedals backward\nwhile sailing downhill.$,Me gusta pedalear hacia atrás mientras\nbajo la cuesta.$,,SE
+Route206_Text_MeganDefeat,Whew! You worked us over.$,¡Uf! Nos has dado una paliza.$,,SE
+Route206_Text_MeganIntro,Cycling feels great!\pIt will feel even better when I beat\nyou in a battle!$,¡Ir en bici es genial!\p¡Y será aún mejor cuando te gane en un\ncombate!$,,SE
+Route206_Text_JamesPost,I might try racing through Cycling\nRoad in one long shot.$,Quizá intente recorrer la Ruta de Bicis\nde un tirón.$,,SE
+Route206_Text_JamesDefeat,"Despite all the effort, I'm just\nspinning my wheels…\pIt's always that way with me!$","Por mucho que me esfuerce, no avanzo…\p¡Siempre me pasa lo mismo!$",,SE
+Route206_Text_JamesIntro,"Ding-ding! Watch out, you! Or, did you\nwant to battle?$","¡Rin, rin! ¡Cuidado! ¿O querías luchar?$",,SE
+Route206_Text_NicolePost,"I should have challenged you to a\nrace, not a battle!$","¡Debería haberte retado a una carrera,\nno a un combate!$",,SE
+Route206_Text_NicoleDefeat,"Oh, geez… I seem to have fallen off my\nBike.$","Oh, vaya… Parece que me he caído de\nla bici.$",,SE
+Route206_Text_NicoleIntro,"The both of us are on Bikes, and we\nboth have Pokémon!\pI can't let you get the better of me!$",¡Los dos vamos en bici y los dos\ntenemos Pokémon!\p¡No puedo dejar que me ganes!$,,SE
+Route206_Text_JohnPost,"The 3-speed makes for easy turning,\nand the 4-speed's for going fast.\pI love them both!$",Con la de 3 marchas giras fácil y con la\nde 4 vas rápido.\p¡Me encantan las dos!$,,SE
+Route206_Text_JohnDefeat,Crash! Tinkle…$,¡Crash! Clinc…$,,SE
+Route206_Text_JohnIntro,"That BIKE you've got there…it's the\ntype that can change gears!\pYou gotta love that! Sure, I'll give\nyou a battle!$",Esa BICI que llevas… ¡es de las que\ncambian de marcha!\p¡Me encanta! ¡Claro que lucharé\ncontigo!$,,SE
+Route206_Text_KaylaPost,Aww! Why did you beat me?!\pI hope you get so lost in Wayward Cave\nyou cry! Boo-hoo-hoo!$,¡Jo! ¿¡Por qué me has ganado!?\p¡Ojalá te pierdas tanto en la Cueva\nExtravío que llores! ¡Buaaa!$,,SE
+Route206_Text_KaylaDefeat,Kerrrash!$,¡Craaash!$,,SE
+Route206_Text_KaylaIntro,"If you beat me, you can count on\nsomething rotten coming your way!$","¡Si me vences, ya verás qué mala suerte\nte va a caer!$",,SE
+Route206_Text_RyanPost,My Pokémon and I are plumb worn out.\nWe should be getting home to rest…$,Mis Pokémon y yo estamos molidos.\nDeberíamos ir a casa a descansar…$,,SE
+Route206_Text_RyanDefeat,Gasp… Gasp… Gasp…$,Uf… Uf… Uf…$,,SE
+Route206_Text_RyanIntro,A bike will carry you a long way.\pThe only thing that limits you is your\nown endurance!$,Una bici te lleva muy lejos.\p¡Lo único que te limita es tu propia\nresistencia!$,,SE
+Route206_Text_RachelPost,I enjoy the scenery.\pDon't you think the area below Cycling\nRoad looks nice?$,Disfruto del paisaje.\p¿No crees que la zona bajo la Ruta de\nBicis es bonita?$,,SE
+Route206_Text_RachelDefeat,You're a speedy technician!$,¡Qué técnica tan rápida!$,,SE
+Route206_Text_RachelIntro,"Some people compete over speed, and\nsome compete over technique.\pWhich kind are you?$",Hay quien compite en velocidad y quien\ncompite en técnica.\p¿Tú de cuáles eres?$,,SE
+Route206_Text_TheodorePost,We Hikers are bighearted guys! Losing\ndoesn't bother us!$,¡Los montañeros somos generosos!\n¡Perder no nos molesta!$,,SE
+Route206_Text_TheodoreDefeat,Your power startles me!$,¡Tu poder me asombra!$,,SE
+Route206_Text_TheodoreIntro,"Whoa! You startled me! Well, we may as\nwell battle!$","¡Hala! ¡Qué susto! Bueno, ya puestos,\nluchemos.$",,SE
+Route206_Text_PtNpc1,This is odd… I heard there were two\ncaves on Route 206.\pBut I can only find one entrance.$,Qué raro… Dicen que en la Ruta 206 hay\ndos cuevas.\pPero solo encuentro una entrada.$,,SE
+Route206_Text_PtSign1,Rt. 206 Oreburgh City$,Ruta 206 Ciudad Pirita$,,SE
