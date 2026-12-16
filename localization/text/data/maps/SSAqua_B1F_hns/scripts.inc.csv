@@ -24,11 +24,11 @@ SSAqua_B1F_Text_FastShipOnDutySailorDirections,The dining room is up ahead.\pThe
 SSAqua_B1F_Text_FisherJonahAfter,I plan to fish off\nVermilion's pier.$,Pienso pescar en el muelle de Carmín.$,,SE
 SSAqua_B1F_Text_FisherJonahBeaten,I… I'm not bored anymore…$,Ya… Ya no me aburro…$,,SE
 SSAqua_B1F_Text_FisherJonahSeen,"Even though we're out on the\nsea, I can't fish!\pThis is boring! Let's battle!$",¡Estamos en alta mar y no puedo\npescar!\p¡Qué aburrimiento! ¡Luchemos!$,,SE
-SSAqua_B1F_Text_JugglerFritzAfter,"No more ships for me.\nNext time,\pI'm taking the Magnet Train.$",,,
-SSAqua_B1F_Text_JugglerFritzBeaten,I can't move anymore…$,,,
-SSAqua_B1F_Text_JugglerFritzSeen,Urrf… I'm seasick!$,,,
-SSAqua_B1F_Text_FastShipOnDutySailor,I'm on duty until we reach port.\pMy buddy takes the next watch. I hope\nhe remembered to set his alarm!$,,,
-SSAqua_B1F_Text_SailorGarrettAfter,We get different passengers\nfrom Vermilion City to\pOlivine City.$,,,
-SSAqua_B1F_Text_SailorGarrettBeaten,I lost on my home field…$,,,
-SSAqua_B1F_Text_SailorGarrettSeen,This is where we sailors work!$,,,
-SSAqua_B1F_Text_BarfCan,Yuck!\nShouldn't have looked!$,,,
+SSAqua_B1F_Text_JugglerFritzAfter,"No more ships for me.\nNext time,\pI'm taking the Magnet Train.$","Se acabaron los barcos para mí.\nLa próxima vez,\ppienso ir en Magnetotrén.$",,SE
+SSAqua_B1F_Text_JugglerFritzBeaten,I can't move anymore…$,Ya no puedo moverme…$,,SE
+SSAqua_B1F_Text_JugglerFritzSeen,Urrf… I'm seasick!$,Uff… ¡Estoy mareado!$,,SE
+SSAqua_B1F_Text_FastShipOnDutySailor,I'm on duty until we reach port.\pMy buddy takes the next watch. I hope\nhe remembered to set his alarm!$,Estoy de guardia hasta llegar a puerto.\pMi colega hace la siguiente. ¡Espero\nque se haya acordado del despertador!$,,SE
+SSAqua_B1F_Text_SailorGarrettAfter,We get different passengers\nfrom Vermilion City to\pOlivine City.$,Entre Ciudad Carmín y Ciudad Olivo\ntenemos todo tipo de\ppasajeros.$,,SE
+SSAqua_B1F_Text_SailorGarrettBeaten,I lost on my home field…$,He perdido en mi propio terreno…$,,SE
+SSAqua_B1F_Text_SailorGarrettSeen,This is where we sailors work!$,¡Aquí es donde trabajamos los\nmarineros!$,,SE
+SSAqua_B1F_Text_BarfCan,Yuck!\nShouldn't have looked!$,¡Puaj!\n¡No debería haber mirado!$,,SE

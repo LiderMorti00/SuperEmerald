@@ -1,10 +1,10 @@
 key,en,es,status,notes
-UnionCave_B2F_Text_CooltrainermNickAfter,"Your Pokémon style is stunning and\ncolorful, I admit.\pYou'll just keep getting better!$",,,
-UnionCave_B2F_Text_CooltrainermNickBeaten,You've got dazzling style!$,,,
-UnionCave_B2F_Text_CooltrainermNickSeen,"There are two kinds of people.\pThose who have style, and those\nwho don't.\pWhat kind of person are you?$",,,
-UnionCave_B2F_Text_CooltrainerfGwenAfter,I'm going to train by myself until I\nimprove.$,,,
-UnionCave_B2F_Text_CooltrainerfGwenBeaten,"Aww, no! You're too good for me.$",,,
-UnionCave_B2F_Text_CooltrainerfGwenSeen,I'm in training. Care for a round?$,,,
-UnionCave_B2F_Text_CooltrainerfEmmaAfter,"Just once a week, a Pokémon comes to\nthe water's edge.\pI wanted to see that Pokémon…$",,,
-UnionCave_B2F_Text_CooltrainerfEmmaBeaten,I'd rather pet my babies than this!$,,,
-UnionCave_B2F_Text_CooltrainerfEmmaSeen,"If the Pokémon I liked were there,\nI'd go anywhere.\pThat's what a real trainer does.$",,,
+UnionCave_B2F_Text_CooltrainermNickAfter,"Your Pokémon style is stunning and\ncolorful, I admit.\pYou'll just keep getting better!$","Tu estilo con los Pokémon es\ndeslumbrante y colorido, lo reconozco.\p¡Seguirás mejorando!$",,SE
+UnionCave_B2F_Text_CooltrainermNickBeaten,You've got dazzling style!$,¡Tienes un estilo deslumbrante!$,,SE
+UnionCave_B2F_Text_CooltrainermNickSeen,"There are two kinds of people.\pThose who have style, and those\nwho don't.\pWhat kind of person are you?$",Hay dos clases de personas.\pLas que tienen estilo y las que no.\p¿Tú de cuáles eres?$,,SE
+UnionCave_B2F_Text_CooltrainerfGwenAfter,I'm going to train by myself until I\nimprove.$,Voy a entrenar por mi cuenta hasta\nque mejore.$,,SE
+UnionCave_B2F_Text_CooltrainerfGwenBeaten,"Aww, no! You're too good for me.$","¡Oh, no! Eres demasiado para mí.$",,SE
+UnionCave_B2F_Text_CooltrainerfGwenSeen,I'm in training. Care for a round?$,Estoy entrenando. ¿Una ronda?$,,SE
+UnionCave_B2F_Text_CooltrainerfEmmaAfter,"Just once a week, a Pokémon comes to\nthe water's edge.\pI wanted to see that Pokémon…$",Solo una vez a la semana viene un\nPokémon a la orilla.\pQuería ver ese Pokémon…$,,SE
+UnionCave_B2F_Text_CooltrainerfEmmaBeaten,I'd rather pet my babies than this!$,¡Prefiero acariciar a mis pequeños\nque esto!$,,SE
+UnionCave_B2F_Text_CooltrainerfEmmaSeen,"If the Pokémon I liked were there,\nI'd go anywhere.\pThat's what a real trainer does.$","Si estuvieran allí los Pokémon que me\ngustan, iría adonde fuera.\pEso es lo que hace quien entrena\nde verdad.$",,SE

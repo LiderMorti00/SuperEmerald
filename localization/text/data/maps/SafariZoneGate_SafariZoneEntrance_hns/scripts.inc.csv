@@ -1,5 +1,5 @@
 key,en,es,status,notes
-SafariZoneGate_SafariZoneEntrance_Text_Baoba,Hi {PLAYER}!\pHow are you enjoying the SAFARI\nZONE?$,,,
-SafariZoneGate_SafariZoneEntrance_Text_Boy,"Do you know about POKéBLOCK\nfeeders?\pPutting a POKéBLOCK in the feeder\nbrings out Pokémon with HIDDEN\lABILITIES!\pThe type of POKéBLOCK also affects\nthe Pokémon's nature.\pAnd best of all, the type of POKéBLOCK\nyou use can attract Pokémon with\lperfect IVs!\pThose charts on the wall have all\nthe details.$",,,
-SafariZoneGate_SafariZoneEntrance_Text_BoyGiveCase,"Here, you seem like you need this.$",,,
-SafariZoneGate_SafariZoneEntrance_Text_Engineer,"Sorry trainer, this area is still\nunder construction. Check back\llater!$",,,
+SafariZoneGate_SafariZoneEntrance_Text_Baoba,Hi {PLAYER}!\pHow are you enjoying the SAFARI\nZONE?$,"¡Hola, {PLAYER}!\p¿Qué tal en la ZONA SAFARI?$",,SE
+SafariZoneGate_SafariZoneEntrance_Text_Boy,"Do you know about POKéBLOCK\nfeeders?\pPutting a POKéBLOCK in the feeder\nbrings out Pokémon with HIDDEN\lABILITIES!\pThe type of POKéBLOCK also affects\nthe Pokémon's nature.\pAnd best of all, the type of POKéBLOCK\nyou use can attract Pokémon with\lperfect IVs!\pThose charts on the wall have all\nthe details.$","¿Conoces los comederos de POKéCUBOS?\p¡Si pones un POKéCUBO en el comedero,\naparecen Pokémon con HABILIDADES\lOCULTAS!\pEl tipo de POKéCUBO también influye en\nla naturaleza del Pokémon.\pY lo mejor de todo: ¡el tipo de\nPOKéCUBO puede atraer Pokémon con\lIV perfectos!\pEn esas tablas de la pared tienes\ntodos los detalles.$",,SE
+SafariZoneGate_SafariZoneEntrance_Text_BoyGiveCase,"Here, you seem like you need this.$","Toma, parece que te hace falta.$",,SE
+SafariZoneGate_SafariZoneEntrance_Text_Engineer,"Sorry trainer, this area is still\nunder construction. Check back\llater!$","Lo siento, esta zona sigue en obras.\n¡Vuelve más tarde!$",,SE

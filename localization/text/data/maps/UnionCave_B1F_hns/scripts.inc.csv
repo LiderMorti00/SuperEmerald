@@ -1,13 +1,13 @@
 key,en,es,status,notes
-UnionCave_B1F_Text_HikerPhillipAfter,"I've been lost for a long time…\pI don't mind it here, but I am\nsoooo hungry!$",,,
-UnionCave_B1F_Text_HikerPhillipBeaten,Uurggh…$,,,
-UnionCave_B1F_Text_HikerPhillipSeen,It's been a while since I last saw\nanother person.\pDon't be shy. Let's battle!$,,,
-UnionCave_B1F_Text_HikerLeonardAfter,"I live down here.\pYou can, too, if you'd like.\pThere's plenty of room, you see.$",,,
-UnionCave_B1F_Text_HikerLeonardBeaten,Wahahah! You're a feisty one!$,,,
-UnionCave_B1F_Text_HikerLeonardSeen,What do you know! A visitor!$,,,
-UnionCave_B1F_Text_PokemaniacCalvinAfter,I should compile and announce my\nstudy findings.\pI might even become famous like\nProf. Elm.$,,,
-UnionCave_B1F_Text_PokemaniacCalvinBeaten,You demonstrated on me!$,,,
-UnionCave_B1F_Text_PokemaniacCalvinSeen,I came all the way here to conduct\nmy Pokémon research.\pLet me demonstrate my findings in a\nreal battle!$,,,
-UnionCave_B1F_Text_PokemaniacAndrewAfter,Just me and my Pokémon. I'm de-\nlirious with joy.$,,,
-UnionCave_B1F_Text_PokemaniacAndrewBeaten,Go… Go away!$,,,
-UnionCave_B1F_Text_PokemaniacAndrewSeen,Who's there?\pLeave me and my Pokémon alone!$,,,
+UnionCave_B1F_Text_HikerPhillipAfter,"I've been lost for a long time…\pI don't mind it here, but I am\nsoooo hungry!$","Llevo mucho tiempo sin encontrar la\nsalida…\pAquí no estoy mal, ¡pero tengo\nmuchísima hambre!$",,SE
+UnionCave_B1F_Text_HikerPhillipBeaten,Uurggh…$,Uuurgh…$,,SE
+UnionCave_B1F_Text_HikerPhillipSeen,It's been a while since I last saw\nanother person.\pDon't be shy. Let's battle!$,Hacía tiempo que no veía a nadie.\pNo te cortes. ¡Luchemos!$,,SE
+UnionCave_B1F_Text_HikerLeonardAfter,"I live down here.\pYou can, too, if you'd like.\pThere's plenty of room, you see.$","Vivo aquí abajo.\pTú también puedes, si quieres.\pHay sitio de sobra, ¿ves?$",,SE
+UnionCave_B1F_Text_HikerLeonardBeaten,Wahahah! You're a feisty one!$,¡Juajaja! ¡Qué carácter!$,,SE
+UnionCave_B1F_Text_HikerLeonardSeen,What do you know! A visitor!$,¡Mira por dónde! ¡Una visita!$,,SE
+UnionCave_B1F_Text_PokemaniacCalvinAfter,I should compile and announce my\nstudy findings.\pI might even become famous like\nProf. Elm.$,Debería recopilar y publicar los\nresultados de mi estudio.\pPuede que incluso me haga famoso como\nel Prof. Elm.$,,SE
+UnionCave_B1F_Text_PokemaniacCalvinBeaten,You demonstrated on me!$,¡Me lo has demostrado a mí!$,,SE
+UnionCave_B1F_Text_PokemaniacCalvinSeen,I came all the way here to conduct\nmy Pokémon research.\pLet me demonstrate my findings in a\nreal battle!$,He venido hasta aquí para investigar\nsobre los Pokémon.\p¡Déjame demostrarte mis hallazgos en\nun combate de verdad!$,,SE
+UnionCave_B1F_Text_PokemaniacAndrewAfter,Just me and my Pokémon. I'm de-\nlirious with joy.$,Solo mis Pokémon y yo. Estoy loco\nde alegría.$,,SE
+UnionCave_B1F_Text_PokemaniacAndrewBeaten,Go… Go away!$,¡Vete… Vete de aquí!$,,SE
+UnionCave_B1F_Text_PokemaniacAndrewSeen,Who's there?\pLeave me and my Pokémon alone!$,¿Quién anda ahí?\p¡Déjanos en paz a mis Pokémon y a mí!$,,SE

@@ -1,12 +1,12 @@
 key,en,es,status,notes
-SproutTower_Text_SageNeal_AfterBattle,Let there be light on your\njourney.$,,,
-SproutTower_Text_SageNeal_Beaten,It is my head that is bright!$,,,
-SproutTower_Text_SageNeal_Seen,The ELDER's wisdom lights even\npitch-black darkness.$,,,
-SproutTower_Text_SageJin_AfterBattle,"As Pokémon grow stronger,\nso does the trainer.\pNo, wait. As the trainer\ngrows stronger, so do the\lPokémon.$",,,
-SproutTower_Text_SageJin_Beaten,My training is incomplete…$,,,
-SproutTower_Text_SageJin_Seen,I train to find enlightenment\nin Pokémon!$,,,
-SproutTower_Text_SageTroy_AfterBattle,It is not far to the ELDER.$,,,
-SproutTower_Text_SageTroy_Beaten,"Yes, your trust is real!$",,,
-SproutTower_Text_SageTroy_Seen,Let me see how much you trust\nyour Pokémon.$,,,
-SproutTower_Text_SageLi_Seen,So good of you to come here!\pSprout Tower is a place of training.\pPeople and Pokémon test their bonds\nto build a bright future together.\pBut you are Hoenn's champion.\nThe ties between you and your\lPokémon are plain to see.\pThere is nothing left for me to test.\nMay your journey stay bright!$,,,
-SproutTower_Text_3F_Painting,It's a powerful painting of a\nBellsprout.$,,,
+SproutTower_Text_SageNeal_AfterBattle,Let there be light on your\njourney.$,Que la luz ilumine tu viaje.$,,SE
+SproutTower_Text_SageNeal_Beaten,It is my head that is bright!$,¡Lo que brilla es mi cabeza!$,,SE
+SproutTower_Text_SageNeal_Seen,The ELDER's wisdom lights even\npitch-black darkness.$,La sabiduría del ANCIANO ilumina\nhasta la oscuridad más negra.$,,SE
+SproutTower_Text_SageJin_AfterBattle,"As Pokémon grow stronger,\nso does the trainer.\pNo, wait. As the trainer\ngrows stronger, so do the\lPokémon.$","A medida que los Pokémon se fortalecen,\ntambién lo hace su Entrenador.\pNo, espera. A medida que el Entrenador\nse fortalece, también lo hacen sus\lPokémon.$",,SE
+SproutTower_Text_SageJin_Beaten,My training is incomplete…$,Mi entrenamiento está incompleto…$,,SE
+SproutTower_Text_SageJin_Seen,I train to find enlightenment\nin Pokémon!$,¡Entreno para alcanzar la iluminación\na través de los Pokémon!$,,SE
+SproutTower_Text_SageTroy_AfterBattle,It is not far to the ELDER.$,El ANCIANO no está lejos.$,,SE
+SproutTower_Text_SageTroy_Beaten,"Yes, your trust is real!$","¡Sí, tu confianza es real!$",,SE
+SproutTower_Text_SageTroy_Seen,Let me see how much you trust\nyour Pokémon.$,Déjame ver cuánto confías en tus\nPokémon.$,,SE
+SproutTower_Text_SageLi_Seen,So good of you to come here!\pSprout Tower is a place of training.\pPeople and Pokémon test their bonds\nto build a bright future together.\pBut you are Hoenn's champion.\nThe ties between you and your\lPokémon are plain to see.\pThere is nothing left for me to test.\nMay your journey stay bright!$,¡Qué amable por tu parte venir!\pLa Torre Bellsprout es un lugar de\nentrenamiento.\pPersonas y Pokémon ponen a prueba su\nvínculo para construir juntos un\lfuturo brillante.\pPero tú conquistaste Hoenn.\nEl vínculo entre tus Pokémon y tú\lsalta a la vista.\pNo me queda nada que poner a prueba.\n¡Que tu viaje siga siendo brillante!$,,SE
+SproutTower_Text_3F_Painting,It's a powerful painting of a\nBellsprout.$,Es un cuadro impresionante de un\nBellsprout.$,,SE

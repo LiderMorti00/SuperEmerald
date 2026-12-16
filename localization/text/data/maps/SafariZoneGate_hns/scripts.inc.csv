@@ -1,8 +1,8 @@
 key,en,es,status,notes
-SafariZone_Text_SilentNPC,………………\p(I am not a talker.)$,,,
+SafariZone_Text_SilentNPC,………………\p(I am not a talker.)$,………………\p(No soy de muchas palabras.)$,,SE
 SafariZoneGate_Text_VitaminGuruSellWhatYouNeed,I'm the ENERGY GURU! I'll go for it and\nsell you what you need!$,"¡Soy Curro!\n¡Se me va la olla y te vendo todo\llo que necesitas barato, barato!$",,PBH adapted
-SafariZone_Text_SlowpokeFan,"There are many Pokémon to choose from,\nbut nothing beats the cuteness of\lSlowpoke.\pPeople often say that I look like one!$",,,
-SafariZone_Text_ForeignFeeling,Safari Zone…\nIt makes me feel like I am in a\lforeign country.\pIt brings up a strange feeling.$,,,
-SafariZone_Text_FirstCatch,I have always wanted to catch my first\nPokémon at the Safari Zone.$,,,
-SafariZone_Text_Kangaskhan,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kangaskhan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ………………$,,,
-SafariZone_Text_JigglypuffTrainer,This Safari Zone is great!\nI just kept going after Pokémon!\pThat made my Jigglypuff upset though.$,,,
+SafariZone_Text_SlowpokeFan,"There are many Pokémon to choose from,\nbut nothing beats the cuteness of\lSlowpoke.\pPeople often say that I look like one!$","Hay muchos Pokémon entre los que\nelegir, pero nada supera lo mono que\les Slowpoke.\p¡La gente dice a menudo que me parezco\na uno!$",,SE
+SafariZone_Text_ForeignFeeling,Safari Zone…\nIt makes me feel like I am in a\lforeign country.\pIt brings up a strange feeling.$,La Zona Safari…\nMe hace sentir en un país extranjero.\pMe provoca una sensación extraña.$,,SE
+SafariZone_Text_FirstCatch,I have always wanted to catch my first\nPokémon at the Safari Zone.$,Siempre quise capturar mi primer\nPokémon en la Zona Safari.$,,SE
+SafariZone_Text_Kangaskhan,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kangaskhan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ………………$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kangaskhan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ………………$,,SE
+SafariZone_Text_JigglypuffTrainer,This Safari Zone is great!\nI just kept going after Pokémon!\pThat made my Jigglypuff upset though.$,¡Esta Zona Safari es genial!\n¡No paré de perseguir Pokémon!\pAunque eso enfadó a mi Jigglypuff.$,,SE

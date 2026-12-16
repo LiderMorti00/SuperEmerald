@@ -1,7 +1,7 @@
 key,en,es,status,notes
-SSAqua_RoomNW_Text_GentlemanEdwardAfterBattle,I give up. You don't have to\nlook.\pJust forget about it!$,,,
-SSAqua_RoomNW_Text_GentlemanEdwardBeaten,I… I can't find it…$,,,
-SSAqua_RoomNW_Text_GentlemanEdwardSeen,"Oh, no. I've lost something\nthat's very important.$",,,
-SSAqua_RoomNW_Text_BurglarCoreyAfterBattle,I found a pretty coin here.\pSomeone must have lost it…$,,,
-SSAqua_RoomNW_Text_BurglarCoreyBeaten,How unlucky! I lost!$,,,
-SSAqua_RoomNW_Text_BurglarCoreySeen,Yeehaw! Lucky!$,,,
+SSAqua_RoomNW_Text_GentlemanEdwardAfterBattle,I give up. You don't have to\nlook.\pJust forget about it!$,Me rindo. No hace falta que busques.\p¡Olvídalo!$,,SE
+SSAqua_RoomNW_Text_GentlemanEdwardBeaten,I… I can't find it…$,No… No lo encuentro…$,,SE
+SSAqua_RoomNW_Text_GentlemanEdwardSeen,"Oh, no. I've lost something\nthat's very important.$","Oh, no. He perdido algo muy\nimportante.$",,SE
+SSAqua_RoomNW_Text_BurglarCoreyAfterBattle,I found a pretty coin here.\pSomeone must have lost it…$,Aquí he encontrado una moneda bonita.\pAlguien la habrá perdido…$,,SE
+SSAqua_RoomNW_Text_BurglarCoreyBeaten,How unlucky! I lost!$,¡Qué mala suerte! ¡He perdido!$,,SE
+SSAqua_RoomNW_Text_BurglarCoreySeen,Yeehaw! Lucky!$,¡Yuju! ¡Qué suerte!$,,SE

@@ -1,7 +1,7 @@
 key,en,es,status,notes
-SSAqua_RoomNE_Text_HikerNolandAfterBattle,I wonder if there are any\nmountains worth climbing in Kanto?$,,,
-SSAqua_RoomNE_Text_HikerNolandBeaten,That's too much to handle!$,,,
-SSAqua_RoomNE_Text_HikerNolandSeen,Are you alone?\nThen let's battle!$,,,
-SSAqua_RoomNE_Text_PokemaniacEthanAfterBattle,"LILY's nice, but\nMary's the best!\nI want to check\nout Johto's radio\nprograms!$",,,
-SSAqua_RoomNE_Text_PokemaniacEthanBeaten,Gyaaaah!$,,,no-PBH
-SSAqua_RoomNE_Text_PokemaniacEthanSeen,Do you know LILY?\nShe's a hot DJ in Kanto.$,,,
+SSAqua_RoomNE_Text_HikerNolandAfterBattle,I wonder if there are any\nmountains worth climbing in Kanto?$,¿Habrá montañas que merezca la pena\nsubir en Kanto?$,,SE
+SSAqua_RoomNE_Text_HikerNolandBeaten,That's too much to handle!$,¡Eso es demasiado para mí!$,,SE
+SSAqua_RoomNE_Text_HikerNolandSeen,Are you alone?\nThen let's battle!$,¿Vas sin compañía?\n¡Entonces luchemos!$,,SE
+SSAqua_RoomNE_Text_PokemaniacEthanAfterBattle,"LILY's nice, but\nMary's the best!\nI want to check\nout Johto's radio\nprograms!$","LILY está bien,\n¡pero Rosa es la\nmejor! ¡Quiero oír\nlos programas de\nradio de Johto!$",,SE
+SSAqua_RoomNE_Text_PokemaniacEthanBeaten,Gyaaaah!$,¡Aaaaah!$,,SE
+SSAqua_RoomNE_Text_PokemaniacEthanSeen,Do you know LILY?\nShe's a hot DJ in Kanto.$,¿Conoces a LILY?\nEs una DJ famosa en Kanto.$,,SE

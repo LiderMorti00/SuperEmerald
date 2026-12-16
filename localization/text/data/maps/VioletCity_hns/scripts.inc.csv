@@ -1,11 +1,11 @@
 key,en,es,status,notes
-VioletCity_Text_Lass,Ghosts are rumored to appear\nin Sprout Tower.\pThey say that GHOST-type\nmoves can bypass the defenses\pof tough Pokémon like Onix\nand Geodude.$,,,
-VioletCity_Text_Boy,"Hey, you're a Pokémon trainer?\pIf you head to the ACADEMY,\nyou might learn something new!$",,,
-VioletCity_Text_Gramps,"Falkner, from the Violet\nPokémon gym, is a fine trainer!\pHe inherited his father's gym\nand has done a great job with\lit.$",,,
-VioletCity_Text_EarlAsksIfYouBeatFalkner,"Hello!\nYou are trainer?\pBattle gym leader,\nwin you did?$",,,
-VioletCity_Text_Youngster,"There used to be a wiggly tree on\nRoute 36.\pWhen someone watered it, it jumped\nup! It was a Pokémon all along!$",,,
-VioletCity_Text_Bellsprout,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bellsprout:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sprouuuut.$,,,
-VioletCity_Text_Pichu,{TEXT_COLORS RED LIGHT_RED WHITE}Pichu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chuuuu!$,,,
-VioletCity_Text_Rattata,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Rattata:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} RATTATARATTA!$,,,
-VioletCity_Text_GymSign,"Violet City POKéMON GYM\pLeader: Falkner, The Elegant\nMaster of Flying POKéMON$",,,
-VioletCity_Text_LiquidJustice,Look around!\pIt's easy to see what Pokémon\nyou can catch in an area without\lhaving to run around in tall\lgrass all day!$,,,
+VioletCity_Text_Lass,Ghosts are rumored to appear\nin Sprout Tower.\pThey say that GHOST-type\nmoves can bypass the defenses\pof tough Pokémon like Onix\nand Geodude.$,Dicen que en la Torre Bellsprout\naparecen fantasmas.\pDicen que los movimientos de tipo\nFANTASMA atraviesan las defensas\pde Pokémon duros como Onix y\nGeodude.$,,SE
+VioletCity_Text_Boy,"Hey, you're a Pokémon trainer?\pIf you head to the ACADEMY,\nyou might learn something new!$","Eh, ¿entrenas Pokémon?\pSi vas a la ESCUELA, ¡puede que\naprendas algo nuevo!$",,SE
+VioletCity_Text_Gramps,"Falkner, from the Violet\nPokémon gym, is a fine trainer!\pHe inherited his father's gym\nand has done a great job with\lit.$","¡Pegaso, del Gimnasio Pokémon de Malva,\nentrena de maravilla!\pHeredó el Gimnasio de su padre y lo\nha llevado muy bien.$",,SE
+VioletCity_Text_EarlAsksIfYouBeatFalkner,"Hello!\nYou are trainer?\pBattle gym leader,\nwin you did?$","¡Hola!\n¿Tú entrenar?\p¿Líder de Gimnasio luchar,\nganar tú?$",,SE
+VioletCity_Text_Youngster,"There used to be a wiggly tree on\nRoute 36.\pWhen someone watered it, it jumped\nup! It was a Pokémon all along!$","En la Ruta 36 había un árbol que se\nmovía.\p¡Cuando alguien lo regó, dio un salto!\n¡Siempre había sido un Pokémon!$",,SE
+VioletCity_Text_Bellsprout,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bellsprout:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sprouuuut.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bellsprout:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sprouuuut.$,,SE
+VioletCity_Text_Pichu,{TEXT_COLORS RED LIGHT_RED WHITE}Pichu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chuuuu!$,{TEXT_COLORS RED LIGHT_RED WHITE}Pichu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Chuuuu!$,,SE
+VioletCity_Text_Rattata,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Rattata:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} RATTATARATTA!$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Rattata:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡RATTATARATTA!$,,SE
+VioletCity_Text_GymSign,"Violet City POKéMON GYM\pLeader: Falkner, The Elegant\nMaster of Flying POKéMON$","GIMNASIO POKéMON DE CIUDAD MALVA\pLíder: Pegaso, el elegante maestro\nde los POKéMON VOLADORES$",,SE
+VioletCity_Text_LiquidJustice,Look around!\pIt's easy to see what Pokémon\nyou can catch in an area without\lhaving to run around in tall\lgrass all day!$,¡Mira a tu alrededor!\p¡Es fácil ver qué Pokémon puedes\ncapturar en una zona sin pasarte el\ldía corriendo por la hierba alta!$,,SE

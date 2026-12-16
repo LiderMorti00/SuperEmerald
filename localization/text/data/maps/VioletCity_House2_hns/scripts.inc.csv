@@ -1,4 +1,4 @@
 key,en,es,status,notes
-VioletCity_NicknameHouse_Text_Teacher,"She uses the names of her\nfavorite things to eat.\pFor the nicknames she gives to\nher Pokémon, I mean.$",,,
-VioletCity_NicknameHouse_Text_Lass,I call my Pidgey STRAWBERRY!$,,,
-VioletCity_NicknameHouse_Text_Bird,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Strawberry:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pijji!$,,,
+VioletCity_NicknameHouse_Text_Teacher,"She uses the names of her\nfavorite things to eat.\pFor the nicknames she gives to\nher Pokémon, I mean.$","Usa los nombres de sus comidas\nfavoritas.\pPara los motes de sus Pokémon,\nquiero decir.$",,SE
+VioletCity_NicknameHouse_Text_Lass,I call my Pidgey STRAWBERRY!$,¡Mi Pidgey se llama FRESA!$,,SE
+VioletCity_NicknameHouse_Text_Bird,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Strawberry:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pijji!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fresa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Piyi!$,,SE
