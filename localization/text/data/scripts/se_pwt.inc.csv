@@ -1,28 +1,28 @@
 key,en,es,status,notes
-SE_Text_CupKanto,KANTO LEADERS$,,,
-SE_Text_CupJohto,JOHTO LEADERS$,,,
-SE_Text_CupHoenn,HOENN LEADERS$,,,
-SE_Text_CupSinnoh,SINNOH LEADERS$,,,
-SE_Text_CupKalos,KALOS LEADERS$,,,
-SE_Text_CupGalar,GALAR LEADERS$,,,
-SE_Text_CupPaldea,PALDEA LEADERS$,,,
-SE_Text_CupAlola,ALOLA TRIALS$,,,
-SE_Text_CupChampions,CHAMPIONS CUP$,,,
-SE_Text_CupWorld,WORLD CUP$,,,
-SE_Text_FormatStandard,STANDARD$,,,
-SE_Text_FormatTactical,TACTICAL$,,,
-SE_Text_FormatFree,FREE$,,,
-SE_Text_FormatRules,RULES$,,,
-SE_Text_PwtWhichFormat,And which rules would you like\nto battle under?$,,,
-SE_Text_PwtExplainFormats,"STANDARD: The usual rules. Mega\nEvolution and Z-Moves, no Dynamax\lor Terastallization.\pTACTICAL: Mega Evolution, Z-Move,\nDynamax or Terastallization. Each\lTrainer may use only one of them\lper battle.\pIn Double Battles, both your\nPokémon share that one use.\pFREE: One Mega Evolution, one\nZ-Move, one Dynamax and one\lTerastallization per battle, each\lon a different Pokémon.\pYour opponents follow the same\nrules, and every match starts\lafresh.$",,,
-SE_Text_PwtSummaryStandard,"{STR_VAR_3}, {STR_VAR_1} rules.\pMega Evolution and Z-Moves are\nallowed. Dynamax and\lTerastallization are not.$",,,
-SE_Text_PwtSummaryTactical,"{STR_VAR_3}, {STR_VAR_1} rules.\pOne Mega Evolution, Z-Move,\nDynamax or Terastallization per\lTrainer and battle. Choose wisely!$",,,
-SE_Text_PwtSummaryFree,"{STR_VAR_3}, {STR_VAR_1} rules.\pOne Mega Evolution, one Z-Move,\none Dynamax and one Terastallization\lper Trainer and battle.$",,,
-SE_Text_PwtSummaryMissing,"To use them yourself, you'll\nneed these:\p{STR_VAR_2}.\pYour opponents can still use them.$",,,
-SE_Text_PwtConfirmFormat,Enter with these rules?$,,,
-SE_Text_PwtWhichCup,Which tournament would you like\nto enter?$,,,
-SE_Text_PwtCupChosen,"The {STR_VAR_3}!\pIn the Pokémon World Tournament,\nevery Pokémon battles at level 50.$",,,
-SE_Text_PwtExplainCups,"At the Pokémon World Tournament,\nyou face the gym leaders, Elite Four\land champions of every region!\pIn the LEADERS CUPS you battle seven\ngym leaders of Kanto, Johto, Hoenn,\lSinnoh, Kalos, Galar or Paldea.\pOnce Burnet files her Sevii report,\nthe ALOLA TRIALS CUP opens, with\lcaptains, a kahuna and Elite Four.\pThe CHAMPIONS CUP gathers seven\nchampions.\pWin three matches to take one\nof these cups.\pIn the WORLD CUP, sixteen trainers\ncompete: Gym leaders, Elite Four,\lchampions and famous trainers.\pIt takes four wins!\pEvery Pokémon is set to level 50\nwhile battling, whatever its level.\pWin the tournament to earn\nbattle POINTS!$",,,
-SE_Text_PwtCupNotEnoughTrainers,"I'm sorry, this tournament can't be\nheld: There aren't enough trainers.$",,,
-SE_Text_PwtFirstWinPrize,This is your first win in the\n{STR_VAR_3}!\pPlease accept this special prize!$,,,
-SE_Text_PwtPrizeBagFull,"Oh, your Bag is full…\nWin this cup again to get your prize!$",,,
+SE_Text_CupKanto,KANTO LEADERS$,LÍDERES KANTO$,,SE
+SE_Text_CupJohto,JOHTO LEADERS$,LÍDERES JOHTO$,,SE
+SE_Text_CupHoenn,HOENN LEADERS$,LÍDERES HOENN$,,SE
+SE_Text_CupSinnoh,SINNOH LEADERS$,LÍDERES SINNOH$,,SE
+SE_Text_CupKalos,KALOS LEADERS$,LÍDERES KALOS$,,SE
+SE_Text_CupGalar,GALAR LEADERS$,LÍDERES GALAR$,,SE
+SE_Text_CupPaldea,PALDEA LEADERS$,LÍDERES PALDEA$,,SE
+SE_Text_CupAlola,ALOLA TRIALS$,PRUEBAS ALOLA$,,SE
+SE_Text_CupChampions,CHAMPIONS CUP$,COPA CAMPEONES$,,SE
+SE_Text_CupWorld,WORLD CUP$,COPA MUNDIAL$,,SE
+SE_Text_FormatStandard,STANDARD$,ESTÁNDAR$,,SE
+SE_Text_FormatTactical,TACTICAL$,TÁCTICA$,,SE
+SE_Text_FormatFree,FREE$,LIBRE$,,SE
+SE_Text_FormatRules,RULES$,REGLAS$,,SE
+SE_Text_PwtWhichFormat,And which rules would you like\nto battle under?$,¿Y con qué reglas quieres\ncombatir?$,,SE
+SE_Text_PwtExplainFormats,"STANDARD: The usual rules. Mega\nEvolution and Z-Moves, no Dynamax\lor Terastallization.\pTACTICAL: Mega Evolution, Z-Move,\nDynamax or Terastallization. Each\lTrainer may use only one of them\lper battle.\pIn Double Battles, both your\nPokémon share that one use.\pFREE: One Mega Evolution, one\nZ-Move, one Dynamax and one\lTerastallization per battle, each\lon a different Pokémon.\pYour opponents follow the same\nrules, and every match starts\lafresh.$","ESTÁNDAR: Las reglas habituales.\nMegaevolución y movimientos Z, sin\lDinamax ni teracristalización.\pTÁCTICA: Megaevolución, movimiento Z,\nDinamax o teracristalización. Cada\lEntrenador solo puede usar uno\lpor combate.\pEn combates dobles, tus dos Pokémon\ncomparten ese único uso.\pLIBRE: Una Megaevolución, un movimiento\nZ, un Dinamax y una teracristalización\lpor combate, cada uno en un Pokémon\ldistinto.\pTus rivales siguen las mismas\nreglas, y cada combate empieza\lde cero.$",,SE
+SE_Text_PwtSummaryStandard,"{STR_VAR_3}, {STR_VAR_1} rules.\pMega Evolution and Z-Moves are\nallowed. Dynamax and\lTerastallization are not.$","{STR_VAR_3}, reglas {STR_VAR_1}.\pSe permiten la Megaevolución y los\nmovimientos Z. El Dinamax y la\lteracristalización, no.$",,SE
+SE_Text_PwtSummaryTactical,"{STR_VAR_3}, {STR_VAR_1} rules.\pOne Mega Evolution, Z-Move,\nDynamax or Terastallization per\lTrainer and battle. Choose wisely!$","{STR_VAR_3}, reglas {STR_VAR_1}.\pUna Megaevolución, movimiento Z,\nDinamax o teracristalización por\lEntrenador y combate. ¡Elige bien!$",,SE
+SE_Text_PwtSummaryFree,"{STR_VAR_3}, {STR_VAR_1} rules.\pOne Mega Evolution, one Z-Move,\none Dynamax and one Terastallization\lper Trainer and battle.$","{STR_VAR_3}, reglas {STR_VAR_1}.\pUna Megaevolución, un movimiento Z,\nun Dinamax y una teracristalización\lpor Entrenador y combate.$",,SE
+SE_Text_PwtSummaryMissing,"To use them yourself, you'll\nneed these:\p{STR_VAR_2}.\pYour opponents can still use them.$","Para usarlos tú, necesitarás\nesto:\p{STR_VAR_2}.\pTus rivales podrán usarlos igualmente.$",,SE
+SE_Text_PwtConfirmFormat,Enter with these rules?$,¿Participar con estas reglas?$,,SE
+SE_Text_PwtWhichCup,Which tournament would you like\nto enter?$,¿En qué torneo quieres participar?$,,SE
+SE_Text_PwtCupChosen,"The {STR_VAR_3}!\pIn the Pokémon World Tournament,\nevery Pokémon battles at level 50.$","¡La {STR_VAR_3}!\pEn el Torneo Pokémon Mundial, todos\nlos Pokémon luchan al nivel 50.$",,SE
+SE_Text_PwtExplainCups,"At the Pokémon World Tournament,\nyou face the gym leaders, Elite Four\land champions of every region!\pIn the LEADERS CUPS you battle seven\ngym leaders of Kanto, Johto, Hoenn,\lSinnoh, Kalos, Galar or Paldea.\pOnce Burnet files her Sevii report,\nthe ALOLA TRIALS CUP opens, with\lcaptains, a kahuna and Elite Four.\pThe CHAMPIONS CUP gathers seven\nchampions.\pWin three matches to take one\nof these cups.\pIn the WORLD CUP, sixteen trainers\ncompete: Gym leaders, Elite Four,\lchampions and famous trainers.\pIt takes four wins!\pEvery Pokémon is set to level 50\nwhile battling, whatever its level.\pWin the tournament to earn\nbattle POINTS!$","¡En el Torneo Pokémon Mundial te\nenfrentas a Líderes de Gimnasio, Alto\lMando y Campeones de cada región!\pEn las COPAS LÍDERES luchas contra\nsiete Líderes de Gimnasio de Kanto,\lJohto, Hoenn, Sinnoh, Kalos, Galar\lo Paldea.\pCuando Pimpinela entregue su informe\nde las Islas Sete, se abrirá la COPA\lPRUEBAS ALOLA, con capitanes, una\lkahuna y Alto Mando.\pLa COPA CAMPEONES reúne a siete\nCampeones.\pGana tres combates para llevarte\nuna de estas copas.\pEn la COPA MUNDIAL compiten dieciséis\nEntrenadores: Líderes de Gimnasio,\lAlto Mando, Campeones y Entrenadores\lfamosos.\p¡Hacen falta cuatro victorias!\pDurante el combate, todos los Pokémon\nquedan al nivel 50, sea cual sea su\lnivel.\p¡Gana el torneo para conseguir\nPUNTOS de Batalla!$",,SE
+SE_Text_PwtCupNotEnoughTrainers,"I'm sorry, this tournament can't be\nheld: There aren't enough trainers.$","Lo siento, no se puede celebrar este\ntorneo: no hay suficientes\lEntrenadores.$",,SE
+SE_Text_PwtFirstWinPrize,This is your first win in the\n{STR_VAR_3}!\pPlease accept this special prize!$,"¡Es tu primera victoria en la\n{STR_VAR_3}!\p¡Acepta este premio especial, por\nfavor!$",,SE
+SE_Text_PwtPrizeBagFull,"Oh, your Bag is full…\nWin this cup again to get your prize!$","Vaya, tienes la Mochila llena…\n¡Vuelve a ganar esta copa para\lconseguir tu premio!$",,SE

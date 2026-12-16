@@ -1,7 +1,7 @@
 key,en,es,status,notes
-Route7_Text_LockedDoor,It's locked…$,,,
-Text_CantWhirlpool,The water is swirling and spinning\naround with a mighty roar.$,,,
-MoveTutor_Text_HeadbuttTaught,"Rattle trees with HEADBUTT.\nSometimes, sleeping Pokémon fall out.$",,,
-MoveTutor_Text_HeadbuttDeclined,You don't need to be shy about it.\nLet's butt heads!$,,,
+Route7_Text_LockedDoor,It's locked…$,Está cerrado con llave…$,,SE
+Text_CantWhirlpool,The water is swirling and spinning\naround with a mighty roar.$,El agua gira y da vueltas con un\nrugido ensordecedor.$,,SE
+MoveTutor_Text_HeadbuttTaught,"Rattle trees with HEADBUTT.\nSometimes, sleeping Pokémon fall out.$",Sacude los árboles con GOLPE CABEZA.\nA veces caen Pokémon dormidos.$,,SE
+MoveTutor_Text_HeadbuttDeclined,You don't need to be shy about it.\nLet's butt heads!$,No hace falta que te cortes.\n¡Choquemos las cabezas!$,,SE
 MoveTutor_Text_HeadbuttWhichMon,"Ehehe, sure thing! It'd be great if\nthe Pokémon looked like me.$","¡Qué buen rollo! Sería genial si además\neligieras uno que se parezca a mí, ¿eh?$",,PBH adapted
-MoveTutor_Text_HeadbuttTeach,"What am I doing?\pI'm shaking trees using HEADBUTT.\pDo you think your Pokémon will\nwant to HEADBUTT, too?\pI can teach one the move HEADBUTT\nif you'd like. It's fun!$",,,
+MoveTutor_Text_HeadbuttTeach,"What am I doing?\pI'm shaking trees using HEADBUTT.\pDo you think your Pokémon will\nwant to HEADBUTT, too?\pI can teach one the move HEADBUTT\nif you'd like. It's fun!$",¿Que qué hago?\pSacudo árboles con GOLPE CABEZA.\p¿Crees que a tus Pokémon les\napetecería usar GOLPE CABEZA?\pPuedo enseñarle el movimiento\nGOLPE CABEZA si quieres. ¡Es divertido!$,,SE
