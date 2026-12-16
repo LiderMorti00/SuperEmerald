@@ -1,9 +1,9 @@
 key,en,es,status,notes
-SunyshoreCity_Text_PtNpc1,That giant rock… Isn't it really a\nPokémon?$,,,
-SunyshoreCity_Text_PtNpc2,"The city uses a lot of electricity,\nespecially the lighthouse and the gym.\pThey finally decided to turn all the\ncity's roads into giant solar panels.\pSunyshore is the Sunshine City, so\nthe system works perfectly.$",,,
-SunyshoreCity_Text_PtNpc3,This is a major port town. And…\pIt's the gateway to the Pokémon\nLEAGUE.$,,,
-SunyshoreCity_Text_PtNpc4,"The gym leader uses too much\nelectricity!\pHe needs to think about the city's\npower needs, too!$",,,
-SunyshoreCity_Text_PtNpc5,"Whatever the environment, people and\nPokémon adapt to live there.\pThat's what we all do to survive.$",,,
-SunyshoreCity_Text_PtSign1,Sunyshore Market\nSeals from around the world$,,,
-SunyshoreCity_Text_PtSign2,"Sunyshore City POKéMON GYM\nGym Leader Volkner\pThe Shining, Shocking Star$",,,
-SunyshoreCity_Text_PtSign3,It's a blank sign painted white.$,,,
+SunyshoreCity_Text_PtNpc1,That giant rock… Isn't it really a\nPokémon?$,Esa roca gigante… ¿No será en realidad\nun Pokémon?$,,SE
+SunyshoreCity_Text_PtNpc2,"The city uses a lot of electricity,\nespecially the lighthouse and the gym.\pThey finally decided to turn all the\ncity's roads into giant solar panels.\pSunyshore is the Sunshine City, so\nthe system works perfectly.$","La ciudad gasta mucha electricidad,\nsobre todo el faro y el Gimnasio.\pAl final decidieron convertir todas las\ncalles en paneles solares gigantes.\pMarina es la ciudad del sol, así que el\nsistema funciona de maravilla.$",,SE
+SunyshoreCity_Text_PtNpc3,This is a major port town. And…\pIt's the gateway to the Pokémon\nLEAGUE.$,Es una gran ciudad portuaria. Y…\pEs la puerta de entrada a la LIGA\nPokémon.$,,SE
+SunyshoreCity_Text_PtNpc4,"The gym leader uses too much\nelectricity!\pHe needs to think about the city's\npower needs, too!$",¡El Líder del Gimnasio gasta demasiada\nelectricidad!\p¡También tiene que pensar en lo que\nnecesita la ciudad!$,,SE
+SunyshoreCity_Text_PtNpc5,"Whatever the environment, people and\nPokémon adapt to live there.\pThat's what we all do to survive.$","Sea cual sea el entorno, personas y\nPokémon se adaptan para vivir en él.\pEs lo que hacemos todos para\nsobrevivir.$",,SE
+SunyshoreCity_Text_PtSign1,Sunyshore Market\nSeals from around the world$,Mercado de Marina\nSellos de todo el mundo$,,SE
+SunyshoreCity_Text_PtSign2,"Sunyshore City POKéMON GYM\nGym Leader Volkner\pThe Shining, Shocking Star$",GIMNASIO POKéMON DE CIUDAD MARINA\nLíder: Lectro\pLa estrella brillante y electrizante$,,SE
+SunyshoreCity_Text_PtSign3,It's a blank sign painted white.$,"Es un cartel en blanco, pintado de\nblanco.$",,SE

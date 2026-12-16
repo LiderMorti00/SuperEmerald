@@ -1,43 +1,43 @@
 key,en,es,status,notes
-SurvivalArea_House1_EventScript_SNShardTutor_ByeT,Come back whenever you have Shards to\nshare!$,,,
-SurvivalArea_House1_EventScript_SNShardTutor_Hello,"If you'd share your colored Shards\nwith me, I can teach your Pokémon some\lmoves. Would you like me to teach a\lmove?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_Done,There! Your Pokémon learned the move.\nThank you for the Shards!$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_ByeT,Come back whenever you have Shards to\nshare!$,¡Vuelve cuando tengas partes para\ncompartir!$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_Hello,"If you'd share your colored Shards\nwith me, I can teach your Pokémon some\lmoves. Would you like me to teach a\lmove?$","Si compartes conmigo tus partes de\ncolores, puedo enseñar movimientos a\ltus Pokémon. ¿Quieres que te enseñe\lun movimiento?$",,SE
+SurvivalArea_House1_EventScript_SNShardTutor_Done,There! Your Pokémon learned the move.\nThank you for the Shards!$,¡Listo! Tu Pokémon ha aprendido el\nmovimiento. ¡Gracias por las partes!$,,SE
 SurvivalArea_House1_EventScript_SNShardTutor_WhichMon,Which Pokémon should learn it?$,¿Qué Pokémon quieres que lo aprenda?\p$,,HnS adapted
-SurvivalArea_House1_EventScript_SNShardTutor_PoorT,You don't have enough Shards for that\nmove.$,,,
-SurvivalArea_House1_EventScript_SNShardTutor_C16,"HEAT WAVE costs 4 Red, 2 Blue, 2 Green\nShards. Is that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C15,"BOUNCE costs 4 Red, 2 Yellow, 2 Green\nShards. Is that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C14,"IRON DEFENSE costs 4 Red, 2 Blue, 2\nYellow Shards. Is that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C13,"SEED BOMB costs 4 Red, 4 Green Shards.\nIs that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C12,"TWISTER costs 6 Red, 2 Green Shards.\nIs that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C11,"GUNK SHOT costs 4 Red, 2 Blue, 2 Green\nShards. Is that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C10,"EARTH POWER costs 6 Red, 2 Green\nShards. Is that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C9,"SIGNAL BEAM costs 2 Red, 2 Blue, 2\nYellow, 2 Green Shards. Is that all\lright?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C8,"ANCIENT POWER costs 6 Red, 2 Green\nShards. Is that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C7,"OUTRAGE costs 6 Red, 2 Yellow Shards.\nIs that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C6,"ENDEAVOR costs 4 Red, 4 Yellow Shards.\nIs that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C5,"GASTRO ACID costs 4 Red, 2 Yellow, 2\nGreen Shards. Is that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C4,"AQUA TAIL costs 6 Red, 2 Green Shards.\nIs that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C3,"IRON HEAD costs 6 Red, 2 Yellow Shards.\nIs that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C2,SUPERPOWER costs 8 Red Shards. Is\nthat all right?$,,,
-SurvivalArea_House1_EventScript_SNShardTutor_C1,"ROLLOUT costs 4 Red, 2 Blue, 2 Green\nShards. Is that all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_C0,"MUD SLAP costs 4 Red, 4 Blue Shards. Is\nthat all right?$",,,
-SurvivalArea_House1_EventScript_SNShardTutor_Cancel,CANCEL$,,,
-SurvivalArea_House1_EventScript_SNShardTutor_N16,HEAT WAVE$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N15,BOUNCE$,,,
-SurvivalArea_House1_EventScript_SNShardTutor_N14,IRON DEFENSE$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N13,SEED BOMB$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N12,TWISTER$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N11,GUNK SHOT$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N10,EARTH POWER$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N9,SIGNAL BEAM$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N8,ANCIENT POWER$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N7,OUTRAGE$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N6,ENDEAVOR$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N5,GASTRO ACID$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N4,AQUA TAIL$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N3,IRON HEAD$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N2,SUPERPOWER$,,,
-SurvivalArea_House1_EventScript_SNShardTutor_N1,ROLLOUT$,,,no-PBH
-SurvivalArea_House1_EventScript_SNShardTutor_N0,MUD SLAP$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_PoorT,You don't have enough Shards for that\nmove.$,No tienes suficientes partes para ese\nmovimiento.$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C16,"HEAT WAVE costs 4 Red, 2 Blue, 2 Green\nShards. Is that all right?$","ONDA ÍGNEA cuesta 4 Partes Rojas, 2\nAzules y 2 Verdes. ¿Te parece bien?$",,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C15,"BOUNCE costs 4 Red, 2 Yellow, 2 Green\nShards. Is that all right?$","BOTE cuesta 4 Partes Rojas, 2 Amarillas\ny 2 Verdes. ¿Te parece bien?$",,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C14,"IRON DEFENSE costs 4 Red, 2 Blue, 2\nYellow Shards. Is that all right?$","DEFENSA FÉRREA cuesta 4 Partes Rojas,\n2 Azules y 2 Amarillas. ¿Te parece bien?$",,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C13,"SEED BOMB costs 4 Red, 4 Green Shards.\nIs that all right?$",BOMBA GERMEN cuesta 4 Partes Rojas y 4\nVerdes. ¿Te parece bien?$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C12,"TWISTER costs 6 Red, 2 Green Shards.\nIs that all right?$",CICLÓN cuesta 6 Partes Rojas y 2\nVerdes. ¿Te parece bien?$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C11,"GUNK SHOT costs 4 Red, 2 Blue, 2 Green\nShards. Is that all right?$","LANZA MUGRE cuesta 4 Partes Rojas, 2\nAzules y 2 Verdes. ¿Te parece bien?$",,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C10,"EARTH POWER costs 6 Red, 2 Green\nShards. Is that all right?$",TIERRA VIVA cuesta 6 Partes Rojas y 2\nVerdes. ¿Te parece bien?$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C9,"SIGNAL BEAM costs 2 Red, 2 Blue, 2\nYellow, 2 Green Shards. Is that all\lright?$","DOBLE RAYO cuesta 2 Partes Rojas, 2\nAzules, 2 Amarillas y 2 Verdes. ¿Te\lparece bien?$",,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C8,"ANCIENT POWER costs 6 Red, 2 Green\nShards. Is that all right?$",PODER PASADO cuesta 6 Partes Rojas y 2\nVerdes. ¿Te parece bien?$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C7,"OUTRAGE costs 6 Red, 2 Yellow Shards.\nIs that all right?$",ENFADO cuesta 6 Partes Rojas y 2\nAmarillas. ¿Te parece bien?$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C6,"ENDEAVOR costs 4 Red, 4 Yellow Shards.\nIs that all right?$",ESFUERZO cuesta 4 Partes Rojas y 4\nAmarillas. ¿Te parece bien?$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C5,"GASTRO ACID costs 4 Red, 2 Yellow, 2\nGreen Shards. Is that all right?$","BILIS cuesta 4 Partes Rojas, 2\nAmarillas y 2 Verdes. ¿Te parece bien?$",,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C4,"AQUA TAIL costs 6 Red, 2 Green Shards.\nIs that all right?$",ACUA COLA cuesta 6 Partes Rojas y 2\nVerdes. ¿Te parece bien?$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C3,"IRON HEAD costs 6 Red, 2 Yellow Shards.\nIs that all right?$",CABEZA DE HIERRO cuesta 6 Partes Rojas\ny 2 Amarillas. ¿Te parece bien?$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C2,SUPERPOWER costs 8 Red Shards. Is\nthat all right?$,FUERZA BRUTA cuesta 8 Partes Rojas.\n¿Te parece bien?$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C1,"ROLLOUT costs 4 Red, 2 Blue, 2 Green\nShards. Is that all right?$","RODAR cuesta 4 Partes Rojas, 2 Azules y\n2 Verdes. ¿Te parece bien?$",,SE
+SurvivalArea_House1_EventScript_SNShardTutor_C0,"MUD SLAP costs 4 Red, 4 Blue Shards. Is\nthat all right?$",BOFETÓN LODO cuesta 4 Partes Rojas y 4\nAzules. ¿Te parece bien?$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_Cancel,CANCEL$,CANCELAR$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N16,HEAT WAVE$,ONDA ÍGNEA$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N15,BOUNCE$,BOTE$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N14,IRON DEFENSE$,DEFENSA FÉRREA$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N13,SEED BOMB$,BOMBA GERMEN$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N12,TWISTER$,CICLÓN$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N11,GUNK SHOT$,LANZA MUGRE$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N10,EARTH POWER$,TIERRA VIVA$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N9,SIGNAL BEAM$,DOBLE RAYO$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N8,ANCIENT POWER$,PODER PASADO$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N7,OUTRAGE$,ENFADO$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N6,ENDEAVOR$,ESFUERZO$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N5,GASTRO ACID$,BILIS$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N4,AQUA TAIL$,ACUA COLA$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N3,IRON HEAD$,CABEZA DE HIERRO$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N2,SUPERPOWER$,FUERZA BRUTA$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N1,ROLLOUT$,RODAR$,,SE
+SurvivalArea_House1_EventScript_SNShardTutor_N0,MUD SLAP$,BOFETÓN LODO$,,SE
 SurvivalArea_House1_EventScript_SNShardTutor_Which,Which move should I teach?$,¿Qué movimiento quieres que aprenda?$,,PBH adapted
-SurvivalArea_House1_Text_PtNpc2_0,"I started living here where no one\ncould reach me without using Rock\lClimb.\pI came because I got sick and tired of\nseeing people.\pBut when I stopped seeing people, I\nbegan looking forward to visitors.\pWhere one lives can change people and\nPokémon, that's what I'm saying.$",,,
+SurvivalArea_House1_Text_PtNpc2_0,"I started living here where no one\ncould reach me without using Rock\lClimb.\pI came because I got sick and tired of\nseeing people.\pBut when I stopped seeing people, I\nbegan looking forward to visitors.\pWhere one lives can change people and\nPokémon, that's what I'm saying.$","Empecé a vivir aquí, donde nadie podía\nllegar sin usar Treparrocas.\pVine porque estaba harto de ver gente.\pPero cuando dejé de ver gente, empecé a\ndesear tener visitas.\pEl lugar donde se vive puede cambiar a\npersonas y Pokémon, es lo que digo.$",,SE
