@@ -17,7 +17,7 @@ SE_ZQ_Text_IntroNearestTrial,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COL
 SE_ZQ_Text_BagFullComeBack,"Oh, your Bag is full!\nCome back for it when there's room.$",,,
 SE_ZQ_Text_ChoiceZMoves,Z-Moves$,,,
 SE_ZQ_Text_ChoiceStarters,Alolan partners$,,,
-SE_ZQ_Text_ChoiceDouble,Double battle$,Combate Doble$,,PBH adapted
+SE_ZQ_Text_ChoiceDouble,Double battle$,,,
 SE_ZQ_Text_ChoiceBye,See you$,,,
 SE_ZQ_Text_KukuiHello,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola, cousin! What's up?$",,,
 SE_ZQ_Text_HereIsYourCrystal,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There's room in your Bag now?\nThen here's your {STR_VAR_1}!$,,,
@@ -68,9 +68,9 @@ SE_ZQ_Text_OliviaNotYet,"{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DA
 SE_ZQ_Text_MinaNotYet,"{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hey. I'm Mina. I paint,\nand sometimes I give trials.\pProfessor Kukui is holding a Sevii\nIslands challenge: Seven trials with\lZ-Crystals as prizes!\pIf you want to take part, talk to\nhim first. He's on One Island, in\lthe house west of the Pokémon Center.$",,,
 SE_ZQ_Text_MallowIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! I'm Mallow, a Trial\nCaptain. Grass types are my thing!\pThis forest is a chef's dream,\nBerries everywhere!\pReady to take my trial?$",,,
 SE_ZQ_Text_MallowQuestion,"{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} First, a cooking question!\nWhich Berry wakes up a sleepy\lPokémon?$",,,
-SE_ZQ_Text_BerryCheri,Cheri Berry$,Baya Ziuela$,,PBH adapted
-SE_ZQ_Text_BerryChesto,Chesto Berry$,Baya Atania$,,PBH adapted
-SE_ZQ_Text_BerryPecha,Pecha Berry$,Baya Meloc$,,PBH adapted
+SE_ZQ_Text_BerryCheri,Cheri Berry$,,,
+SE_ZQ_Text_BerryChesto,Chesto Berry$,,,
+SE_ZQ_Text_BerryPecha,Pecha Berry$,,,
 SE_ZQ_Text_MallowRight,"{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Right! Chesto Berries are hard,\nbut they work every time.\pNow for the main course!$",,,
 SE_ZQ_Text_MallowDefeat,Well done! A perfect dish!$,,,
 SE_ZQ_Text_MallowCleared,{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared my trial!\nHere's the Grassium Z!$,,,

@@ -1,2 +1,2 @@
 key,en,es,status,notes
-saveFailedMessage,"{COLOR RED}ERROR! {COLOR DARK_GRAY}Flash memory not detected!\n\nIf playing on an emulator, set your\nsave type setting to\nFlash 1Mb/128K and reload the ROM.\n\nIf playing on hardware, your cart\ndoes not have a working flash chip.",,,
+saveFailedMessage,"{COLOR RED}ERROR! {COLOR DARK_GRAY}Flash memory not detected!\n\nIf playing on an emulator, set your\nsave type setting to\nFlash 1Mb/128K and reload the ROM.\n\nIf playing on hardware, your cart\ndoes not have a working flash chip.","{COLOR RED}¡ERROR! {COLOR DARK_GRAY}¡No se detecta la memoria flash!\n\nSi juegas en un emulador, configura\nel tipo de guardado como\nFlash 1Mb/128K y recarga la ROM.\n\nSi juegas en consola, tu cartucho\nno tiene un chip flash que funcione.",,SE

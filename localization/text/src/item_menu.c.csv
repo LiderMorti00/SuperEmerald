@@ -1,23 +1,23 @@
 key,en,es,status,notes
-sText_Var1CantBeHeldHere,The {STR_VAR_1} can't be held\nhere.,,,
-sText_DepositHowManyVar1,Deposit how many\n{STR_VAR_1}?,,,
-sText_DepositedVar2Var1s,Deposited {STR_VAR_2}\n{STR_VAR_1}.,,,
-sText_NoRoomForItems,There's no room to\nstore items.,,,
-sText_CantStoreImportantItems,Important items\ncan't be stored in\nthe PC!,,,
-sText_NothingToSort,There's nothing to sort!,,,
+sText_Var1CantBeHeldHere,The {STR_VAR_1} can't be held\nhere.,{STR_VAR_1} no se puede\nllevar aquí.,,SE
+sText_DepositHowManyVar1,Deposit how many\n{STR_VAR_1}?,¿Cuántas unidades de\n{STR_VAR_1} guardas?,,SE
+sText_DepositedVar2Var1s,Deposited {STR_VAR_2}\n{STR_VAR_1}.,Guardaste {STR_VAR_2}\n{STR_VAR_1}.,,SE
+sText_NoRoomForItems,There's no room to\nstore items.,No queda espacio para\nguardar objetos.,,SE
+sText_CantStoreImportantItems,Important items\ncan't be stored in\nthe PC!,¡Los objetos clave\nno se pueden guardar\nen el PC!,,SE
+sText_NothingToSort,There's nothing to sort!,¡No hay nada que ordenar!,,SE
 [ACTION_CHECK],CHECK,Comprobar,,PBH
 [ACTION_WALK],WALK,Caminar,,PBH
 [ACTION_DESELECT],DESELECT,Anular,,PBH
 [ACTION_CHECK_TAG],CHECK TAG,Ver ficha,,PBH
 [ACTION_SHOW],SHOW,Mostrar,,PBH
-[ACTION_BY_NAME],Name,,,
+[ACTION_BY_NAME],Name,Nombre,,SE
 [ACTION_BY_TYPE],Type,{COLOR GREEN}{SHADOW LIGHT_GREEN}Tipo,,PBH adapted
-[ACTION_BY_AMOUNT],Amount,,,
-[ACTION_BY_INDEX],Index,,,
-BagMenu_Print,Register it to\nwhich SELECT slot?\n{UP_ARROW}{LEFT_ARROW}{RIGHT_ARROW}{DOWN_ARROW} Slot {B_BUTTON} Back,,,
-sText_SortItemsHow,Sort items how?,,,
-sText_ItemsSorted,Items sorted by {STR_VAR_1}!,,,
-[SORT_ALPHABETICALLY],name,,,
+[ACTION_BY_AMOUNT],Amount,Cantidad,,SE
+[ACTION_BY_INDEX],Index,Número,,SE
+BagMenu_Print,Register it to\nwhich SELECT slot?\n{UP_ARROW}{LEFT_ARROW}{RIGHT_ARROW}{DOWN_ARROW} Slot {B_BUTTON} Back,¿En qué hueco de SELECT\nlo registras?\n{UP_ARROW}{LEFT_ARROW}{RIGHT_ARROW}{DOWN_ARROW} Hueco {B_BUTTON} Atrás,,SE
+sText_SortItemsHow,Sort items how?,¿Cómo quieres ordenarlos?,,SE
+sText_ItemsSorted,Items sorted by {STR_VAR_1}!,¡Objetos ordenados por {STR_VAR_1}!,,SE
+[SORT_ALPHABETICALLY],name,nombre,,SE
 [SORT_BY_TYPE],type,{COLOR GREEN}{SHADOW LIGHT_GREEN}Tipo,,PBH adapted
-[SORT_BY_AMOUNT],amount,,,
-[SORT_BY_INDEX],index,,,
+[SORT_BY_AMOUNT],amount,cantidad,,SE
+[SORT_BY_INDEX],index,número,,SE

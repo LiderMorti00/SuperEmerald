@@ -25,7 +25,7 @@ Route204_Text_PtNpcN2,I climbed these stairs a hundred\ntimes today. My legs hur
 Route204_Text_PtNpcN3,Some trainers battle in pairs.\nMake sure you have two Pokémon\lready!$,,,
 Route204_Text_LivLizPost,That was a good battle.$,,,
 Route204_Text_LivLizNotEnough,You need two Pokémon to battle us!$,,,
-Route204_Text_LivLizDefeat,I lost!$,¡Yo pierdo!$,,PBH adapted
+Route204_Text_LivLizDefeat,I lost!$,,,
 Route204_Text_LivLizIntro,Let's battle!$,,,
 Route204_Text_Sign3,Route 204$,,,
 Route204_Text_Sign1,Route 204\pJubilife City / Floaroma Town$,,,

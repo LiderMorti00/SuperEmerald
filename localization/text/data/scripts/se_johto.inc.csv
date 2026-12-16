@@ -6,7 +6,7 @@ SE_Text_NormanJohtoTicketExplain,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Norman:{TEX
 SE_Text_HarborJohtoTicket,"Oh, that's a JOHTO TICKET!\pWould you like to sail to\nOlivine City in Johto?$",,,
 SE_Text_OlivineSailorSlateport,The S.S. Tidal is bound for\nSlateport City in Hoenn.\pWould you like to board?$,,,
 SE_Text_OlivineSailorWhere,Where would you like to sail?$,,,
-SE_Text_ChoiceSlateport,Slateport$,Portual$,,PBH adapted
+SE_Text_ChoiceSlateport,Slateport$,,,
 SE_Text_ChoiceOlivine,Olivine$,,,
 SE_Text_ChoiceVermilion,Vermilion$,,,
 SE_Text_OlivineSailorAllAboard,All aboard!$,,,
@@ -79,25 +79,25 @@ SE_Text_KurtNoBerries,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kurt:{TEXT_COLORS DAR
 SE_Text_KurtCancel,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kurt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come back if you find\nsome good berries.$,,,
 SE_Text_KurtMadeBalls,Kurt made {STR_VAR_3} {STR_VAR_2}(S)\nfrom your {STR_VAR_1}!$,,,
 SE_Text_KurtTurnedOutGreat,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kurt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} They turned out great!\nTry catching Pokémon with them.$,,,
-SE_Text_KurtLove,LOVE BALL$,Amor Ball$,,PBH adapted
-SE_Text_KurtLure,LURE BALL$,Cebo Ball$,,PBH adapted
-SE_Text_KurtFriend,FRIEND BALL$,Amigo Ball$,,PBH adapted
-SE_Text_KurtHeavy,HEAVY BALL$,Peso Ball$,,PBH adapted
-SE_Text_KurtMoon,MOON BALL$,Luna Ball$,,PBH adapted
-SE_Text_KurtFast,FAST BALL$,Rapid Ball$,,PBH adapted
-SE_Text_KurtLevel,LEVEL BALL$,Nivel Ball$,,PBH adapted
+SE_Text_KurtLove,LOVE BALL$,,,
+SE_Text_KurtLure,LURE BALL$,,,
+SE_Text_KurtFriend,FRIEND BALL$,,,
+SE_Text_KurtHeavy,HEAVY BALL$,,,
+SE_Text_KurtMoon,MOON BALL$,,,
+SE_Text_KurtFast,FAST BALL$,,,
+SE_Text_KurtLevel,LEVEL BALL$,,,
 SE_Text_HeadbuttAsk,A Pokémon could be in this tree.\nWant {STR_VAR_1} to use HEADBUTT?$,,,
 SE_Text_HeadbuttUsed,{STR_VAR_1} used HEADBUTT!$,,,
 SE_Text_HeadbuttNothing,Nope. Nothing…$,,,
 SE_Text_HeadbuttNoMon,A Pokémon could be in this tree.\nA Pokémon that knows HEADBUTT\lcould shake it.$,,,
 SE_GoldenrodElevator_Text_WhichFloor,Which floor?$,,,
-SE_GoldenrodElevator_Text_6F,6F$,P5$,,PBH adapted
-SE_GoldenrodElevator_Text_5F,5F$,P4$,,PBH adapted
-SE_GoldenrodElevator_Text_4F,4F$,P3$,,PBH adapted
-SE_GoldenrodElevator_Text_3F,3F$,P2$,,PBH adapted
-SE_GoldenrodElevator_Text_2F,2F$,P1$,,PBH adapted
-SE_GoldenrodElevator_Text_1F,1F$,PB$,,PBH adapted
-SE_GoldenrodElevator_Text_B1F,B1F$,S1$,,PBH adapted
+SE_GoldenrodElevator_Text_6F,6F$,,,
+SE_GoldenrodElevator_Text_5F,5F$,,,
+SE_GoldenrodElevator_Text_4F,4F$,,,
+SE_GoldenrodElevator_Text_3F,3F$,,,
+SE_GoldenrodElevator_Text_2F,2F$,,,
+SE_GoldenrodElevator_Text_1F,1F$,,,
+SE_GoldenrodElevator_Text_B1F,B1F$,,,
 SE_Text_RadioTowerDirector,"I'm the DIRECTOR of the Radio Tower.\pOur programs reach every corner of\nJohto and Kanto.\pBusy days, but I wouldn't have it\nany other way!$",,,
 SE_EventScript_StationEngineer_Text,I keep the Magnet Train running.\nIt links Goldenrod and Saffron!$,,,
 SE_EventScript_StationBlackBelt_Text,I train in Saffron every weekend.\pThe Magnet Train gets me there\nin no time.$,,,

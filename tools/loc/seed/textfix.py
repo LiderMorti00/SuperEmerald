@@ -20,8 +20,12 @@ def glossary():
 GLOSS = glossary()
 
 
+SPEAKER = re.compile(r"(^|\\p)[A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑé.' ]*[A-ZÁÉÍÓÚÑé.]: ")
+
+
 def norm(t):
     t = NAMEBAR.sub(' ', t)
+    t = SPEAKER.sub(lambda m: m.group(1) + ' ', t)
     t = CODES.sub('', t)
     t = t.replace('$', '')
     t = re.sub(r'\\[nlp]', ' ', t)
@@ -169,19 +173,30 @@ def adapt(es, en, file):
     if bars:
         pages_en = en.split('\\p')
         pages_es = es.split('\\p')
-        if len(bars) == 1 and bars[0].start() == 0:
-            name = bars[0].group(4)
-            es_name = GLOSS.get(name)
-            if not es_name:
-                problems.append('speaker name not in glossary: ' + name)
-            else:
-                # PBH sometimes starts the line with "NAME: ".
-                es = re.sub(r'^' + re.escape(es_name) + r': ?', '', es)
-                b = bars[0]
-                es = '{TEXT_COLORS %s %s %s}%s:{TEXT_COLORS %s %s %s} ' % (
-                    b.group(1), b.group(2), b.group(3), es_name, b.group(5), b.group(6), b.group(7)) + es
+        starts = [i for i, pg in enumerate(pages_en) if NAMEBAR.match(pg)]
+        if len(starts) != len(bars):
+            problems.append('speaker name inside a page')
+        elif len(starts) > 1 and len(pages_en) != len(pages_es):
+            problems.append('several speakers, different pages')
         else:
-            problems.append('several speakers')
+            if len(starts) == 1 and len(pages_en) != len(pages_es):
+                if starts[0] != 0:
+                    problems.append('speaker not on the first page')
+                pages_es = [es]  # one speaker for the whole text: put the bar first
+                starts_es = {0: starts[0]}
+            else:
+                starts_es = {i: i for i in starts}
+            for i_es, i_en in starts_es.items():
+                b = NAMEBAR.match(pages_en[i_en])
+                es_name = GLOSS.get(b.group(4))
+                if not es_name:
+                    problems.append('speaker name not in glossary: ' + b.group(4))
+                    continue
+                pg = pages_es[i_es]
+                pg = re.sub(r'^(' + re.escape(es_name) + r'|[A-ZÁÉÍÓÚÑ][\\wáéíóúñ.]*(?: [A-ZÁÉÍÓÚÑ][\\wáéíóúñ.]*)?): ', '', pg)
+                pages_es[i_es] = '{TEXT_COLORS %s %s %s}%s:{TEXT_COLORS %s %s %s} ' % (
+                    b.group(1), b.group(2), b.group(3), es_name, b.group(5), b.group(6), b.group(7)) + pg
+            es = '\\p'.join(pages_es)
     if en.endswith('$') and not es.endswith('$'):
         es += '$'
     elif es.endswith('$') and not en.endswith('$'):

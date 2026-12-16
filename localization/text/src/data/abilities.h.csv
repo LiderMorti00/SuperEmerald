@@ -6,7 +6,7 @@ key,en,es,status,notes
 [ABILITY_DRIZZLE].description,Summons rain in battle.,Hace que llueva en combate.,,PBH
 [ABILITY_SPEED_BOOST].name,Speed Boost,Impulso,,PBH
 [ABILITY_SPEED_BOOST].description,Speed raises every turn.,,,
-[ABILITY_BATTLE_ARMOR].name,Battle Armor,Armadura batalla,,PBH
+[ABILITY_BATTLE_ARMOR].name,Battle Armor,Armadura Batalla,,PBH
 [ABILITY_BATTLE_ARMOR].description,Blocks critical hits.,Bloquea golpes críticos.,,PBH
 [ABILITY_STURDY].name,Sturdy,Robustez,,PBH
 [ABILITY_STURDY].description,Negates 1-hit KO attacks.,Anula golpes fulminantes.,,PBH
@@ -14,57 +14,57 @@ key,en,es,status,notes
 [ABILITY_DAMP].description,Prevents self-destruction.,Evita la autodestrucción.,,PBH
 [ABILITY_LIMBER].name,Limber,Flexibilidad,,PBH
 [ABILITY_LIMBER].description,Prevents paralysis.,Evita la parálisis.,,PBH
-[ABILITY_SAND_VEIL].name,Sand Veil,Velo arena,,PBH
+[ABILITY_SAND_VEIL].name,Sand Veil,Velo Arena,,PBH
 [ABILITY_SAND_VEIL].description,Ups evasion in a sandstorm.,Más evasión en Arena.,,PBH
-[ABILITY_STATIC].name,Static,Electr. estática,,PBH
+[ABILITY_STATIC].name,Static,Electr. Estática,,PBH
 [ABILITY_STATIC].description,May paralyze on contact.,,,
-[ABILITY_VOLT_ABSORB].name,Volt Absorb,Absorbe electr.,,PBH
+[ABILITY_VOLT_ABSORB].name,Volt Absorb,Absorbe Electr.,,PBH
 [ABILITY_VOLT_ABSORB].description,Restores if hit by Electric.,,,
-[ABILITY_WATER_ABSORB].name,Water Absorb,Absorbe agua,,PBH
+[ABILITY_WATER_ABSORB].name,Water Absorb,Absorbe Agua,,PBH
 [ABILITY_WATER_ABSORB].description,Restores HP if hit by Water.,,,
 [ABILITY_OBLIVIOUS].name,Oblivious,Despiste,,PBH
 [ABILITY_OBLIVIOUS].description,Blocks Attract and Taunt.,,,
 [ABILITY_CLOUD_NINE].name,Cloud Nine,Aclimatación,,PBH
 [ABILITY_CLOUD_NINE].description,Negates weather effects.,Anula los efectos del clima.,,PBH
-[ABILITY_COMPOUND_EYES].name,Compound Eyes,Ojo compuesto,,PBH
+[ABILITY_COMPOUND_EYES].name,Compound Eyes,Ojo Compuesto,,PBH
 [ABILITY_COMPOUND_EYES].description,Boosts accuracy.,,,
 [ABILITY_INSOMNIA].name,Insomnia,Insomnio,,PBH
 [ABILITY_INSOMNIA].description,Prevents sleep.,Evita el quedarse dormido.,,PBH
-[ABILITY_COLOR_CHANGE].name,Color Change,Cambio color,,PBH
+[ABILITY_COLOR_CHANGE].name,Color Change,Cambio Color,,PBH
 [ABILITY_COLOR_CHANGE].description,Changes type to foe's move.,Cambia tipo al ataque rival.,,PBH
 [ABILITY_IMMUNITY].name,Immunity,Inmunidad,,PBH
 [ABILITY_IMMUNITY].description,Prevents poisoning.,Evita el envenenamiento.,,PBH
-[ABILITY_FLASH_FIRE].name,Flash Fire,Absorbe fuego,,PBH
+[ABILITY_FLASH_FIRE].name,Flash Fire,Absorbe Fuego,,PBH
 [ABILITY_FLASH_FIRE].description,Powers up Fire if hit by it.,,,
-[ABILITY_SHIELD_DUST].name,Shield Dust,Polvo escudo,,PBH
+[ABILITY_SHIELD_DUST].name,Shield Dust,Polvo Escudo,,PBH
 [ABILITY_SHIELD_DUST].description,Blocks foes' added effects.,,,
-[ABILITY_OWN_TEMPO].name,Own Tempo,Ritmo propio,,PBH
+[ABILITY_OWN_TEMPO].name,Own Tempo,Ritmo Propio,,PBH
 [ABILITY_OWN_TEMPO].description,Prevents confusion.,Evita la confusión.,,PBH
 [ABILITY_SUCTION_CUPS].name,Suction Cups,Ventosas,,PBH
 [ABILITY_SUCTION_CUPS].description,Can't be forced to switch.,,,
 [ABILITY_INTIMIDATE].name,Intimidate,Intimidación,,PBH
 [ABILITY_INTIMIDATE].description,Lowers foes' Atk on entry.,,,
-[ABILITY_SHADOW_TAG].name,Shadow Tag,Sombra trampa,,PBH
+[ABILITY_SHADOW_TAG].name,Shadow Tag,Sombra Trampa,,PBH
 [ABILITY_SHADOW_TAG].description,Prevents the foes' escape.,,,
-[ABILITY_ROUGH_SKIN].name,Rough Skin,Piel tosca,,PBH
+[ABILITY_ROUGH_SKIN].name,Rough Skin,Piel Tosca,,PBH
 [ABILITY_ROUGH_SKIN].description,Damages foe on contact.,,,
 [ABILITY_WONDER_GUARD].name,Wonder Guard,Superguarda,,PBH
 [ABILITY_WONDER_GUARD].description,Only “supereffective” hits.,Solo “super efectivo” le daña.,,PBH adapted
 [ABILITY_LEVITATE].name,Levitate,Levitación,,PBH
 [ABILITY_LEVITATE].description,Not hit by Ground attacks.,Inmune a Tierra.,,PBH
-[ABILITY_EFFECT_SPORE].name,Effect Spore,Efecto espora,,PBH
+[ABILITY_EFFECT_SPORE].name,Effect Spore,Efecto Espora,,PBH
 [ABILITY_EFFECT_SPORE].description,Contact may psn/slp/par.,,,
 [ABILITY_SYNCHRONIZE].name,Synchronize,Sincronía,,PBH
 [ABILITY_SYNCHRONIZE].description,Passes on brn/par/psn.,,,
-[ABILITY_CLEAR_BODY].name,Clear Body,Cuerpo puro,,PBH
+[ABILITY_CLEAR_BODY].name,Clear Body,Cuerpo Puro,,PBH
 [ABILITY_CLEAR_BODY].description,Stats can't be lowered.,,,
-[ABILITY_NATURAL_CURE].name,Natural Cure,Cura natural,,PBH
+[ABILITY_NATURAL_CURE].name,Natural Cure,Cura Natural,,PBH
 [ABILITY_NATURAL_CURE].description,Heals status upon switch.,,,
 [ABILITY_LIGHTNING_ROD].name,Lightning Rod,Pararrayos,,PBH
 [ABILITY_LIGHTNING_ROD].description,Draws Electr. to up Sp. Atk.,,,
 [ABILITY_SERENE_GRACE].name,Serene Grace,Dicha,,PBH
 [ABILITY_SERENE_GRACE].description,Promotes added effects.,Añade efectos secundarios.,,PBH
-[ABILITY_SWIFT_SWIM].name,Swift Swim,Nado rápido,,PBH
+[ABILITY_SWIFT_SWIM].name,Swift Swim,Nado Rápido,,PBH
 [ABILITY_SWIFT_SWIM].description,Boosts Speed in rain.,,,
 [ABILITY_CHLOROPHYLL].name,Chlorophyll,Clorofila,,PBH
 [ABILITY_CHLOROPHYLL].description,Boosts Speed in sunlight.,,,
@@ -74,21 +74,21 @@ key,en,es,status,notes
 [ABILITY_TRACE].description,Copies a foe's Ability.,,,
 [ABILITY_HUGE_POWER].name,Huge Power,Potencia,,PBH
 [ABILITY_HUGE_POWER].description,Doubles Attack.,,,
-[ABILITY_POISON_POINT].name,Poison Point,Punto tóxico,,PBH
+[ABILITY_POISON_POINT].name,Poison Point,Punto Tóxico,,PBH
 [ABILITY_POISON_POINT].description,May poison foe on contact.,,,
-[ABILITY_INNER_FOCUS].name,Inner Focus,Foco interno,,PBH
+[ABILITY_INNER_FOCUS].name,Inner Focus,Foco Interno,,PBH
 [ABILITY_INNER_FOCUS].description,Prevents flinching.,Evita el retroceso.,,PBH
-[ABILITY_MAGMA_ARMOR].name,Magma Armor,Escudo magma,,PBH
+[ABILITY_MAGMA_ARMOR].name,Magma Armor,Escudo Magma,,PBH
 [ABILITY_MAGMA_ARMOR].description,Prevents freezing.,Evita el congelamiento.,,PBH
-[ABILITY_WATER_VEIL].name,Water Veil,Velo agua,,PBH
+[ABILITY_WATER_VEIL].name,Water Veil,Velo Agua,,PBH
 [ABILITY_WATER_VEIL].description,Prevents burns.,Evita las quemaduras.,,PBH
 [ABILITY_MAGNET_PULL].name,Magnet Pull,Imán,,PBH
 [ABILITY_MAGNET_PULL].description,Traps Steel-type foes.,,,
 [ABILITY_SOUNDPROOF].name,Soundproof,Insonorizar,,PBH
 [ABILITY_SOUNDPROOF].description,Avoids sound-based moves.,Evita ataques de sonido.,,PBH
-[ABILITY_RAIN_DISH].name,Rain Dish,Cura lluvia,,PBH
+[ABILITY_RAIN_DISH].name,Rain Dish,Cura Lluvia,,PBH
 [ABILITY_RAIN_DISH].description,Slight HP recovery in rain.,Sube PS cuando llueve.,,PBH
-[ABILITY_SAND_STREAM].name,Sand Stream,Chorro arena,,PBH
+[ABILITY_SAND_STREAM].name,Sand Stream,Chorro Arena,,PBH
 [ABILITY_SAND_STREAM].description,Summons a sandstorm.,Crea Tormenta de Arena.,,PBH
 [ABILITY_PRESSURE].name,Pressure,Presión,,PBH
 [ABILITY_PRESSURE].description,Raises foe's PP usage.,Baja los PP del enemigo.,,PBH
@@ -96,12 +96,12 @@ key,en,es,status,notes
 [ABILITY_THICK_FAT].description,Halves Fire and Ice damage.,,,
 [ABILITY_EARLY_BIRD].name,Early Bird,Madrugar,,PBH
 [ABILITY_EARLY_BIRD].description,Awakens twice as fast.,,,
-[ABILITY_FLAME_BODY].name,Flame Body,Cuerpo llama,,PBH
+[ABILITY_FLAME_BODY].name,Flame Body,Cuerpo Llama,,PBH
 [ABILITY_FLAME_BODY].description,May burn foe on contact.,,,
 [ABILITY_RUN_AWAY].name,Run Away,Fuga,,PBH
 [ABILITY_RUN_AWAY].description,Enables a sure getaway.,,,
-[ABILITY_KEEN_EYE].name,Keen Eye,Vista lince,,PBH
-[ABILITY_HYPER_CUTTER].name,Hyper Cutter,Corte fuerte,,PBH
+[ABILITY_KEEN_EYE].name,Keen Eye,Vista Lince,,PBH
+[ABILITY_HYPER_CUTTER].name,Hyper Cutter,Corte Fuerte,,PBH
 [ABILITY_HYPER_CUTTER].description,Attack can't be lowered.,,,
 [ABILITY_PICKUP].name,Pickup,Recogida,,PBH
 [ABILITY_PICKUP].description,May pick up items.,Puede tomar objetos.,,PBH
@@ -109,7 +109,7 @@ key,en,es,status,notes
 [ABILITY_TRUANT].description,Moves only every two turns.,Interviene cada 2 turnos.,,PBH
 [ABILITY_HUSTLE].name,Hustle,Entusiasmo,,PBH
 [ABILITY_HUSTLE].description,Trades accuracy for power.,Cambia precisión por ataque.,,PBH
-[ABILITY_CUTE_CHARM].name,Cute Charm,Gran encanto,,PBH
+[ABILITY_CUTE_CHARM].name,Cute Charm,Gran Encanto,,PBH
 [ABILITY_CUTE_CHARM].description,May infatuate on contact.,,,
 [ABILITY_PLUS].name,Plus,Más,,PBH
 [ABILITY_PLUS].description,Ups Sp. Atk with Minus.,,,
@@ -123,29 +123,29 @@ key,en,es,status,notes
 [ABILITY_SHED_SKIN].description,May heal status problems.,,,
 [ABILITY_GUTS].name,Guts,Agallas,,PBH
 [ABILITY_GUTS].description,Boosts Attack if statused.,,,
-[ABILITY_MARVEL_SCALE].name,Marvel Scale,Escama especial,,PBH
+[ABILITY_MARVEL_SCALE].name,Marvel Scale,Escama Especial,,PBH
 [ABILITY_MARVEL_SCALE].description,Ups Defense if statused.,,,
-[ABILITY_LIQUID_OOZE].name,Liquid Ooze,Lodo líquido,,PBH
+[ABILITY_LIQUID_OOZE].name,Liquid Ooze,Lodo Líquido,,PBH
 [ABILITY_LIQUID_OOZE].description,Damages HP-draining foes.,,,
 [ABILITY_OVERGROW].name,Overgrow,Espesura,,PBH
 [ABILITY_OVERGROW].description,Ups Grass moves at low HP.,,,
-[ABILITY_BLAZE].name,Blaze,Mar llamas,,PBH
+[ABILITY_BLAZE].name,Blaze,Mar Llamas,,PBH
 [ABILITY_BLAZE].description,Ups Fire moves at low HP.,,,
 [ABILITY_TORRENT].name,Torrent,Torrente,,PBH
 [ABILITY_TORRENT].description,Ups Water moves at low HP.,,,
 [ABILITY_SWARM].name,Swarm,Enjambre,,PBH
 [ABILITY_SWARM].description,Ups Bug moves at low HP.,,,
-[ABILITY_ROCK_HEAD].name,Rock Head,Cabeza roca,,PBH
+[ABILITY_ROCK_HEAD].name,Rock Head,Cabeza Roca,,PBH
 [ABILITY_ROCK_HEAD].description,Prevents recoil damage.,Evita volver a ser golpeado.,,PBH
 [ABILITY_DROUGHT].name,Drought,Sequía,,PBH
 [ABILITY_DROUGHT].description,Summons sunlight in battle.,Toma luz solar en batalla.,,PBH
-[ABILITY_ARENA_TRAP].name,Arena Trap,Trampa arena,,PBH
+[ABILITY_ARENA_TRAP].name,Arena Trap,Trampa Arena,,PBH
 [ABILITY_ARENA_TRAP].description,Prevents foes from fleeing.,,,
-[ABILITY_VITAL_SPIRIT].name,Vital Spirit,Espíritu vital,,PBH
-[ABILITY_WHITE_SMOKE].name,White Smoke,Humo blanco,,PBH
-[ABILITY_PURE_POWER].name,Pure Power,Energía pura,,PBH
+[ABILITY_VITAL_SPIRIT].name,Vital Spirit,Espíritu Vital,,PBH
+[ABILITY_WHITE_SMOKE].name,White Smoke,Humo Blanco,,PBH
+[ABILITY_PURE_POWER].name,Pure Power,Energía Pura,,PBH
 [ABILITY_SHELL_ARMOR].name,Shell Armor,Caparazón,,PBH
-[ABILITY_AIR_LOCK].name,Air Lock,Bucle aire,,PBH
+[ABILITY_AIR_LOCK].name,Air Lock,Bucle Aire,,PBH
 [ABILITY_TANGLED_FEET].name,Tangled Feet,Tumbos,,PBH
 [ABILITY_TANGLED_FEET].description,Boosts evasion if confused.,,,
 [ABILITY_MOTOR_DRIVE].name,Motor Drive,Electromotor,,PBH
@@ -154,7 +154,7 @@ key,en,es,status,notes
 [ABILITY_RIVALRY].description,Strong vs. opposite gender.,,,
 [ABILITY_STEADFAST].name,Steadfast,Impasible,,PBH
 [ABILITY_STEADFAST].description,Flinching raises Speed.,Retroceder sube velocidad.,,PBH
-[ABILITY_SNOW_CLOAK].name,Snow Cloak,Manto níveo,,PBH
+[ABILITY_SNOW_CLOAK].name,Snow Cloak,Manto Níveo,,PBH
 [ABILITY_SNOW_CLOAK].description,Ups evasion in hail or snow.,Sube evasión en Granizo.,,PBH adapted
 [ABILITY_GLUTTONY].name,Gluttony,Gula,,PBH
 [ABILITY_GLUTTONY].description,Eats Berries at half HP.,,,
@@ -166,11 +166,11 @@ key,en,es,status,notes
 [ABILITY_HEATPROOF].description,Halves Fire-type damage.,,,
 [ABILITY_SIMPLE].name,Simple,Sencillo,,PBH adapted
 [ABILITY_SIMPLE].description,Doubles stat changes.,,,
-[ABILITY_DRY_SKIN].name,Dry Skin,Piel seca,,PBH
+[ABILITY_DRY_SKIN].name,Dry Skin,Piel Seca,,PBH
 [ABILITY_DRY_SKIN].description,"Heat hurts, Water restores.",,,
 [ABILITY_DOWNLOAD].name,Download,Descarga,,PBH
 [ABILITY_DOWNLOAD].description,Ups offense based on foe.,,,
-[ABILITY_IRON_FIST].name,Iron Fist,Puño férreo,,PBH
+[ABILITY_IRON_FIST].name,Iron Fist,Puño Férreo,,PBH
 [ABILITY_IRON_FIST].description,Powers up punching moves.,,,
 [ABILITY_POISON_HEAL].name,Poison Heal,Antídoto,,PBH
 [ABILITY_POISON_HEAL].description,Restores HP if poisoned.,Recupera PS con veneno.,,PBH
@@ -180,15 +180,15 @@ key,en,es,status,notes
 [ABILITY_SKILL_LINK].description,Maxes multistrike hits.,,,
 [ABILITY_HYDRATION].name,Hydration,Hidratación,,PBH
 [ABILITY_HYDRATION].description,Cures status in rain.,Cura estado si llueve.,,PBH
-[ABILITY_SOLAR_POWER].name,Solar Power,Poder solar,,PBH
+[ABILITY_SOLAR_POWER].name,Solar Power,Poder Solar,,PBH
 [ABILITY_SOLAR_POWER].description,"Sunlight boosts, but hurts.",,,
-[ABILITY_QUICK_FEET].name,Quick Feet,Pies rápidos,,PBH
+[ABILITY_QUICK_FEET].name,Quick Feet,Pies Rápidos,,PBH
 [ABILITY_QUICK_FEET].description,Boosts Speed if statused.,,,
 [ABILITY_NORMALIZE].name,Normalize,Normalidad,,PBH
 [ABILITY_NORMALIZE].description,Moves become Normal-type.,Ataques son tipo Normal.,,PBH
 [ABILITY_SNIPER].name,Sniper,Francotirador,,PBH
 [ABILITY_SNIPER].description,Powers up critical hits.,,,
-[ABILITY_MAGIC_GUARD].name,Magic Guard,Muro mágico,,PBH
+[ABILITY_MAGIC_GUARD].name,Magic Guard,Muro Mágico,,PBH
 [ABILITY_MAGIC_GUARD].description,Only damaged by attacks.,Solo se daña por ataques.,,PBH
 [ABILITY_NO_GUARD].name,No Guard,Indefenso,,PBH
 [ABILITY_NO_GUARD].description,Ensures all attacks land.,,,
@@ -196,7 +196,7 @@ key,en,es,status,notes
 [ABILITY_STALL].description,Always last to use moves.,,,
 [ABILITY_TECHNICIAN].name,Technician,Experto,,PBH
 [ABILITY_TECHNICIAN].description,Powers up weak moves.,,,
-[ABILITY_LEAF_GUARD].name,Leaf Guard,Defensa hoja,,PBH
+[ABILITY_LEAF_GUARD].name,Leaf Guard,Defensa Hoja,,PBH
 [ABILITY_LEAF_GUARD].description,Blocks status in sunlight.,,,
 [ABILITY_KLUTZ].name,Klutz,Zoquete,,PBH
 [ABILITY_KLUTZ].description,Can't use held items.,,,
@@ -216,7 +216,7 @@ key,en,es,status,notes
 [ABILITY_TINTED_LENS].description,Ups “not very effective”.,Potencia ataques no eficaces.,,PBH
 [ABILITY_FILTER].name,Filter,Filtro,,PBH
 [ABILITY_FILTER].description,Weakens “supereffective”.,Reduce supereficaces.,,PBH
-[ABILITY_SLOW_START].name,Slow Start,Inicio lento,,PBH
+[ABILITY_SLOW_START].name,Slow Start,Inicio Lento,,PBH
 [ABILITY_SLOW_START].description,Takes 5 turns to get going.,,,
 [ABILITY_SCRAPPY].name,Scrappy,Intrépido,,PBH
 [ABILITY_SCRAPPY].description,Normal & Fight. hit Ghosts.,,,
@@ -224,7 +224,7 @@ key,en,es,status,notes
 [ABILITY_STORM_DRAIN].description,Draws Water to up Sp. Atk.,,,
 [ABILITY_ICE_BODY].name,Ice Body,Gélido,,PBH
 [ABILITY_ICE_BODY].description,HP recovery in hail or snow.,Recupera PS con Granizo.,,PBH adapted
-[ABILITY_SOLID_ROCK].name,Solid Rock,Roca sólida,,PBH
+[ABILITY_SOLID_ROCK].name,Solid Rock,Roca Sólida,,PBH
 [ABILITY_SNOW_WARNING].name,Snow Warning,Nevada,,PBH
 [ABILITY_SNOW_WARNING].description,Summons snow in battle.,Trae Nieve al combate,,PBH
 [ABILITY_HONEY_GATHER].name,Honey Gather,Recogemiel,,PBH
@@ -235,13 +235,13 @@ key,en,es,status,notes
 [ABILITY_RECKLESS].description,Powers up recoil moves.,,,
 [ABILITY_MULTITYPE].name,Multitype,Multitipo,,PBH
 [ABILITY_MULTITYPE].description,Matches Plate or Z-Crystal.,,,
-[ABILITY_FLOWER_GIFT].name,Flower Gift,Don floral,,PBH
+[ABILITY_FLOWER_GIFT].name,Flower Gift,Don Floral,,PBH
 [ABILITY_FLOWER_GIFT].description,Sun ups allies' Atk & Sp.Def.,,,
-[ABILITY_BAD_DREAMS].name,Bad Dreams,Mal sueño,,PBH
+[ABILITY_BAD_DREAMS].name,Bad Dreams,Mal Sueño,,PBH
 [ABILITY_BAD_DREAMS].description,Damages sleeping foes.,,,
 [ABILITY_PICKPOCKET].name,Pickpocket,Hurto,,PBH
 [ABILITY_PICKPOCKET].description,Steals foe's item if hit.,,,
-[ABILITY_SHEER_FORCE].name,Sheer Force,Potencia bruta,,PBH
+[ABILITY_SHEER_FORCE].name,Sheer Force,Potencia Bruta,,PBH
 [ABILITY_SHEER_FORCE].description,Trades effects for power.,Cambia efecto por potencia.,,PBH
 [ABILITY_CONTRARY].name,Contrary,Respondón,,PBH
 [ABILITY_CONTRARY].description,Reverses stat changes.,,,
@@ -251,23 +251,23 @@ key,en,es,status,notes
 [ABILITY_DEFIANT].description,Stat-lowering ups Attack.,,,
 [ABILITY_DEFEATIST].name,Defeatist,Flaqueza,,PBH
 [ABILITY_DEFEATIST].description,Halves offenses at half HP.,,,
-[ABILITY_CURSED_BODY].name,Cursed Body,Cuerpo maldito,,PBH
+[ABILITY_CURSED_BODY].name,Cursed Body,Cuerpo Maldito,,PBH
 [ABILITY_CURSED_BODY].description,Contact may disable move.,,,
-[ABILITY_HEALER].name,Healer,Alma cura,,PBH
+[ABILITY_HEALER].name,Healer,Alma Cura,,PBH
 [ABILITY_HEALER].description,May cure ally's status.,,,
 [ABILITY_FRIEND_GUARD].name,Friend Guard,Compiescolta,,PBH
 [ABILITY_FRIEND_GUARD].description,Reduces damage to allies.,,,
-[ABILITY_WEAK_ARMOR].name,Weak Armor,Armadura frágil,,PBH
+[ABILITY_WEAK_ARMOR].name,Weak Armor,Armadura Frágil,,PBH
 [ABILITY_WEAK_ARMOR].description,Hits change Def and Speed.,,,
-[ABILITY_HEAVY_METAL].name,Heavy Metal,Metal pesado,,PBH
+[ABILITY_HEAVY_METAL].name,Heavy Metal,Metal Pesado,,PBH
 [ABILITY_HEAVY_METAL].description,Doubles weight.,Duplica su peso.,,PBH
-[ABILITY_LIGHT_METAL].name,Light Metal,Metal liviano,,PBH
+[ABILITY_LIGHT_METAL].name,Light Metal,Metal Liviano,,PBH
 [ABILITY_LIGHT_METAL].description,Halves weight.,Reduce a la mitad su peso.,,PBH
 [ABILITY_MULTISCALE].name,Multiscale,Multiescamas,,PBH
 [ABILITY_MULTISCALE].description,Reduces damage at full HP.,,,
-[ABILITY_TOXIC_BOOST].name,Toxic Boost,Ímpetu tóxico,,PBH
+[ABILITY_TOXIC_BOOST].name,Toxic Boost,Ímpetu Tóxico,,PBH
 [ABILITY_TOXIC_BOOST].description,Boosts Attack if poisoned.,,,
-[ABILITY_FLARE_BOOST].name,Flare Boost,Ímpetu ardiente,,PBH
+[ABILITY_FLARE_BOOST].name,Flare Boost,Ímpetu Ardiente,,PBH
 [ABILITY_FLARE_BOOST].description,Boosts Sp. Atk if burned.,,,
 [ABILITY_HARVEST].name,Harvest,Cosecha,,PBH
 [ABILITY_HARVEST].description,May create another Berry.,,,
@@ -277,17 +277,17 @@ key,en,es,status,notes
 [ABILITY_MOODY].description,Stats change every turn.,,,
 [ABILITY_OVERCOAT].name,Overcoat,Funda,,PBH
 [ABILITY_OVERCOAT].description,Blocks weather and powder.,Bloquea clima y polvo.,,PBH
-[ABILITY_POISON_TOUCH].name,Poison Touch,Toque tóxico,,PBH
+[ABILITY_POISON_TOUCH].name,Poison Touch,Toque Tóxico,,PBH
 [ABILITY_POISON_TOUCH].description,Contact moves may poison.,,,
 [ABILITY_REGENERATOR].name,Regenerator,Regeneración,,PBH
 [ABILITY_REGENERATOR].description,Restores HP upon switch.,,,
 [ABILITY_BIG_PECKS].name,Big Pecks,Sacapecho,,PBH
 [ABILITY_BIG_PECKS].description,Defense can't be lowered.,,,
-[ABILITY_SAND_RUSH].name,Sand Rush,Ímpetu arena,,PBH
+[ABILITY_SAND_RUSH].name,Sand Rush,Ímpetu Arena,,PBH
 [ABILITY_SAND_RUSH].description,Ups Speed in a sandstorm.,Sube velocidad con Arena.,,PBH
-[ABILITY_WONDER_SKIN].name,Wonder Skin,Piel milagro,,PBH
+[ABILITY_WONDER_SKIN].name,Wonder Skin,Piel Milagro,,PBH
 [ABILITY_WONDER_SKIN].description,May avoid status moves.,,,
-[ABILITY_ANALYTIC].name,Analytic,Cálculo final,,PBH
+[ABILITY_ANALYTIC].name,Analytic,Cálculo Final,,PBH
 [ABILITY_ANALYTIC].description,Boosts power if last to act.,,,
 [ABILITY_ILLUSION].name,Illusion,Ilusión,,PBH
 [ABILITY_ILLUSION].description,Disguises as a partner.,,,
@@ -303,30 +303,30 @@ key,en,es,status,notes
 [ABILITY_JUSTIFIED].description,Ups Attack if hit by Dark.,,,
 [ABILITY_RATTLED].name,Rattled,Cobardía,,PBH
 [ABILITY_RATTLED].description,Raises Speed when scared.,Sube velocidad con susto.,,PBH
-[ABILITY_MAGIC_BOUNCE].name,Magic Bounce,Espejo mágico,,PBH
+[ABILITY_MAGIC_BOUNCE].name,Magic Bounce,Espejo Mágico,,PBH
 [ABILITY_MAGIC_BOUNCE].description,Reflects status moves.,Refleja movientos de estado.,,PBH
 [ABILITY_SAP_SIPPER].name,Sap Sipper,Herbívoro,,PBH
 [ABILITY_SAP_SIPPER].description,Ups Attack if hit by Grass.,,,
 [ABILITY_PRANKSTER].name,Prankster,Bromista,,PBH
 [ABILITY_PRANKSTER].description,Status moves have priority.,,,
-[ABILITY_SAND_FORCE].name,Sand Force,Poder arena,,PBH
+[ABILITY_SAND_FORCE].name,Sand Force,Poder Arena,,PBH
 [ABILITY_SAND_FORCE].description,Powers up in a sandstorm.,Sube ataque en Arena.,,PBH
-[ABILITY_IRON_BARBS].name,Iron Barbs,Punta acero,,PBH
+[ABILITY_IRON_BARBS].name,Iron Barbs,Punta Acero,,PBH
 [ABILITY_ZEN_MODE].name,Zen Mode,Modo Daruma,,PBH
 [ABILITY_ZEN_MODE].description,Changes shape at half HP.,,,
 [ABILITY_VICTORY_STAR].name,Victory Star,Tinovictoria,,PBH
 [ABILITY_VICTORY_STAR].description,Boosts allies' accuracy.,,,
 [ABILITY_TURBOBLAZE].name,Turboblaze,Turbollama,,PBH
 [ABILITY_TERAVOLT].name,Teravolt,Terravoltaje,,PBH
-[ABILITY_AROMA_VEIL].name,Aroma Veil,Velo aroma,,PBH
+[ABILITY_AROMA_VEIL].name,Aroma Veil,Velo Aroma,,PBH
 [ABILITY_AROMA_VEIL].description,Allies can't be move-bound.,,,
-[ABILITY_FLOWER_VEIL].name,Flower Veil,Velo flor,,PBH
+[ABILITY_FLOWER_VEIL].name,Flower Veil,Velo Flor,,PBH
 [ABILITY_FLOWER_VEIL].description,Mist for Grass-type allies.,,,
 [ABILITY_CHEEK_POUCH].name,Cheek Pouch,Carrillo,,PBH
 [ABILITY_CHEEK_POUCH].description,Eating a Berry restores HP.,,,
 [ABILITY_PROTEAN].name,Protean,Mutatipo,,PBH
 [ABILITY_PROTEAN].description,Changes type to used move.,Cambia tipo al ataque usado.,,PBH
-[ABILITY_FUR_COAT].name,Fur Coat,Pelaje recio,,PBH
+[ABILITY_FUR_COAT].name,Fur Coat,Pelaje Recio,,PBH
 [ABILITY_FUR_COAT].description,Halves physical damage.,,,
 [ABILITY_MAGICIAN].name,Magician,Mago,,PBH
 [ABILITY_MAGICIAN].description,Steals the foe's held item.,Roba objeto rival.,,PBH
@@ -334,35 +334,35 @@ key,en,es,status,notes
 [ABILITY_BULLETPROOF].description,Blocks ball and bomb moves.,,,
 [ABILITY_COMPETITIVE].name,Competitive,Tenacidad,,PBH
 [ABILITY_COMPETITIVE].description,Stat-lowering ups Sp. Atk.,,,
-[ABILITY_STRONG_JAW].name,Strong Jaw,Mandíbula fuerte,,PBH
+[ABILITY_STRONG_JAW].name,Strong Jaw,Mandíbula Fuerte,,PBH
 [ABILITY_STRONG_JAW].description,Boosts biting moves.,Potencia mordiscos.,,PBH
-[ABILITY_REFRIGERATE].name,Refrigerate,Piel helada,,PBH
+[ABILITY_REFRIGERATE].name,Refrigerate,Piel Helada,,PBH
 [ABILITY_REFRIGERATE].description,Normal moves become Ice.,Ataques Normales pasan a Hielo.,,PBH
-[ABILITY_SWEET_VEIL].name,Sweet Veil,Velo dulce,,PBH
+[ABILITY_SWEET_VEIL].name,Sweet Veil,Velo Dulce,,PBH
 [ABILITY_SWEET_VEIL].description,Protects allies from sleep.,,,
-[ABILITY_STANCE_CHANGE].name,Stance Change,Cambio táctico,,PBH
+[ABILITY_STANCE_CHANGE].name,Stance Change,Cambio Táctico,,PBH
 [ABILITY_STANCE_CHANGE].description,Swaps Forme as it battles.,,,
-[ABILITY_GALE_WINGS].name,Gale Wings,Alas vendaval,,PBH
+[ABILITY_GALE_WINGS].name,Gale Wings,Alas Vendaval,,PBH
 [ABILITY_GALE_WINGS].description,Flying moves have priority.,,,
 [ABILITY_MEGA_LAUNCHER].name,Mega Launcher,Megadisparador,,PBH
 [ABILITY_MEGA_LAUNCHER].description,Powers up pulse moves.,,,
-[ABILITY_GRASS_PELT].name,Grass Pelt,Manto frondoso,,PBH
+[ABILITY_GRASS_PELT].name,Grass Pelt,Manto Frondoso,,PBH
 [ABILITY_GRASS_PELT].description,Grassy Terrain ups Defense.,,,
 [ABILITY_SYMBIOSIS].name,Symbiosis,Simbiosis,,PBH
 [ABILITY_SYMBIOSIS].description,Passes held item to ally.,,,
-[ABILITY_TOUGH_CLAWS].name,Tough Claws,Garra dura,,PBH
+[ABILITY_TOUGH_CLAWS].name,Tough Claws,Garra Dura,,PBH
 [ABILITY_TOUGH_CLAWS].description,Powers up contact moves.,,,
-[ABILITY_PIXILATE].name,Pixilate,Piel feérica,,PBH
+[ABILITY_PIXILATE].name,Pixilate,Piel Feérica,,PBH
 [ABILITY_PIXILATE].description,Normal moves become Fairy.,Ataques Normales pasan a Hada.,,PBH
 [ABILITY_GOOEY].name,Gooey,Baba,,PBH
 [ABILITY_GOOEY].description,Contact lowers foe's Speed.,,,
-[ABILITY_AERILATE].name,Aerilate,Piel celeste,,PBH
+[ABILITY_AERILATE].name,Aerilate,Piel Celeste,,PBH
 [ABILITY_AERILATE].description,Normal moves become Flying.,Ataques Normales pasan a Volador.,,PBH
-[ABILITY_PARENTAL_BOND].name,Parental Bond,Amor filial,,PBH
+[ABILITY_PARENTAL_BOND].name,Parental Bond,Amor Filial,,PBH
 [ABILITY_PARENTAL_BOND].description,Parent & child each attack.,,,
-[ABILITY_DARK_AURA].name,Dark Aura,Aura oscura,,PBH
+[ABILITY_DARK_AURA].name,Dark Aura,Aura Oscura,,PBH
 [ABILITY_DARK_AURA].description,Ups all Dark-type moves.,,,
-[ABILITY_FAIRY_AURA].name,Fairy Aura,Aura feérica,,PBH
+[ABILITY_FAIRY_AURA].name,Fairy Aura,Aura Feérica,,PBH
 [ABILITY_FAIRY_AURA].description,Ups all Fairy-type moves.,,,
 [ABILITY_AURA_BREAK].name,Aura Break,Rompeaura,,PBH
 [ABILITY_AURA_BREAK].description,Reverses Aura Abilities.,,,
@@ -381,13 +381,13 @@ key,en,es,status,notes
 [ABILITY_WATER_COMPACTION].description,Ups Defense if hit by Water.,,,
 [ABILITY_MERCILESS].name,Merciless,Ensañamiento,,PBH
 [ABILITY_MERCILESS].description,Critical hits poisoned foes.,,,
-[ABILITY_SHIELDS_DOWN].name,Shields Down,Escudo limitado,,PBH
+[ABILITY_SHIELDS_DOWN].name,Shields Down,Escudo Limitado,,PBH
 [ABILITY_SHIELDS_DOWN].description,Shell breaks at half HP.,Se rompe con mitad de PS.,,PBH
 [ABILITY_STAKEOUT].name,Stakeout,Vigilante,,PBH
 [ABILITY_STAKEOUT].description,Stronger on foe's switch in.,,,
 [ABILITY_WATER_BUBBLE].name,Water Bubble,Pompa,,PBH
 [ABILITY_WATER_BUBBLE].description,Guards from Fire and burns.,Protege de Fuego y quemaduras.,,PBH adapted
-[ABILITY_STEELWORKER].name,Steelworker,Acero templado,,PBH
+[ABILITY_STEELWORKER].name,Steelworker,Acero Templado,,PBH
 [ABILITY_STEELWORKER].description,Ups Steel-type moves.,,,
 [ABILITY_BERSERK].name,Berserk,Cólera,,PBH
 [ABILITY_BERSERK].description,Boosts Sp. Atk at half HP.,,,
@@ -395,43 +395,43 @@ key,en,es,status,notes
 [ABILITY_SLUSH_RUSH].description,Ups Speed in hail or snow.,,,
 [ABILITY_LONG_REACH].name,Long Reach,Remoto,,PBH
 [ABILITY_LONG_REACH].description,Moves don't make contact.,,,
-[ABILITY_LIQUID_VOICE].name,Liquid Voice,Voz fluida,,PBH
+[ABILITY_LIQUID_VOICE].name,Liquid Voice,Voz Fluida,,PBH
 [ABILITY_LIQUID_VOICE].description,Sound moves become Water.,,,
-[ABILITY_TRIAGE].name,Triage,Primer auxilio,,PBH
+[ABILITY_TRIAGE].name,Triage,Primer Auxilio,,PBH
 [ABILITY_TRIAGE].description,Healing moves have priority.,,,
-[ABILITY_GALVANIZE].name,Galvanize,Piel eléctrica,,PBH
+[ABILITY_GALVANIZE].name,Galvanize,Piel Eléctrica,,PBH
 [ABILITY_GALVANIZE].description,Normal moves turn Electric.,Normal pasa a Eléctrico.,,PBH
-[ABILITY_SURGE_SURFER].name,Surge Surfer,Cola surf,,PBH
+[ABILITY_SURGE_SURFER].name,Surge Surfer,Cola Surf,,PBH
 [ABILITY_SURGE_SURFER].description,Electric Terrain ups Speed.,,,
 [ABILITY_SCHOOLING].name,Schooling,Banco,,PBH
 [ABILITY_SCHOOLING].description,Forms a school at high HP.,,,
 [ABILITY_DISGUISE].name,Disguise,Disfraz,,PBH
 [ABILITY_DISGUISE].description,Shroud protects once.,,,
-[ABILITY_BATTLE_BOND].name,Battle Bond,Fuerte afecto,,PBH
+[ABILITY_BATTLE_BOND].name,Battle Bond,Fuerte Afecto,,PBH
 [ABILITY_BATTLE_BOND].description,Changes form after a KO.,Cambia forma después de KO.,,PBH
 [ABILITY_POWER_CONSTRUCT].name,Power Construct,Agrupamiento,,PBH
 [ABILITY_POWER_CONSTRUCT].description,Changes Forme at half HP.,,,
 [ABILITY_CORROSION].name,Corrosion,Corrosión,,PBH
 [ABILITY_CORROSION].description,Can poison Steel & Poison.,,,
-[ABILITY_COMATOSE].name,Comatose,Letargo perenne,,PBH
+[ABILITY_COMATOSE].name,Comatose,Letargo Perenne,,PBH
 [ABILITY_COMATOSE].description,Always drowsing.,Actúa como dormido.,,PBH
-[ABILITY_QUEENLY_MAJESTY].name,Queenly Majesty,Regia presencia,,PBH
+[ABILITY_QUEENLY_MAJESTY].name,Queenly Majesty,Regia Presencia,,PBH
 [ABILITY_QUEENLY_MAJESTY].description,Allies block priority moves.,,,
 [ABILITY_INNARDS_OUT].name,Innards Out,Revés,,PBH
 [ABILITY_INNARDS_OUT].description,Damages the foe if KO'd.,,,
-[ABILITY_DANCER].name,Dancer,Pareja de baile,,PBH
+[ABILITY_DANCER].name,Dancer,Pareja de Baile,,PBH
 [ABILITY_DANCER].description,Dances along with others.,Copia bailes.,,PBH
 [ABILITY_BATTERY].name,Battery,Batería,,PBH
 [ABILITY_BATTERY].description,Boosts ally's Sp. Atk.,Sube ataque especial aliado.,,PBH
 [ABILITY_FLUFFY].name,Fluffy,Peluche,,PBH
 [ABILITY_FLUFFY].description,"Halves contact, heat hurts.",,,
-[ABILITY_DAZZLING].name,Dazzling,Cuerpo vívido,,PBH
+[ABILITY_DAZZLING].name,Dazzling,Cuerpo Vívido,,PBH
 [ABILITY_SOUL_HEART].name,Soul-Heart,Coránima,,PBH
 [ABILITY_SOUL_HEART].description,Others fainting ups Sp. Atk.,,,
-[ABILITY_TANGLING_HAIR].name,Tangling Hair,Rizos rebeldes,,PBH
+[ABILITY_TANGLING_HAIR].name,Tangling Hair,Rizos Rebeldes,,PBH
 [ABILITY_RECEIVER].name,Receiver,Receptor,,PBH
 [ABILITY_RECEIVER].description,Copies fainted ally Ability.,,,
-[ABILITY_POWER_OF_ALCHEMY].name,Power Of Alchemy,Reacción química,,PBH
+[ABILITY_POWER_OF_ALCHEMY].name,Power Of Alchemy,Reacción Química,,PBH
 [ABILITY_BEAST_BOOST].name,Beast Boost,Ultraimpulso,,PBH
 [ABILITY_BEAST_BOOST].description,Raises best stat after KOs.,,,
 [ABILITY_RKS_SYSTEM].name,RKS System,Sistema Alfa,,PBH
@@ -444,12 +444,12 @@ key,en,es,status,notes
 [ABILITY_MISTY_SURGE].description,Makes the field misty.,,,
 [ABILITY_GRASSY_SURGE].name,Grassy Surge,Herbogénesis,,PBH
 [ABILITY_GRASSY_SURGE].description,Makes the field grassy.,,,
-[ABILITY_FULL_METAL_BODY].name,Full Metal Body,Guardia metálica,,PBH
-[ABILITY_SHADOW_SHIELD].name,Shadow Shield,Guardia espectro,,PBH
-[ABILITY_PRISM_ARMOR].name,Prism Armor,Armadura prisma,,PBH
-[ABILITY_NEUROFORCE].name,Neuroforce,Fuerza cerebral,,PBH
+[ABILITY_FULL_METAL_BODY].name,Full Metal Body,Guardia Metálica,,PBH
+[ABILITY_SHADOW_SHIELD].name,Shadow Shield,Guardia Espectro,,PBH
+[ABILITY_PRISM_ARMOR].name,Prism Armor,Armadura Prisma,,PBH
+[ABILITY_NEUROFORCE].name,Neuroforce,Fuerza Cerebral,,PBH
 [ABILITY_NEUROFORCE].description,Ups “supereffective” hits.,,,
-[ABILITY_INTREPID_SWORD].name,Intrepid Sword,Espada indómita,,PBH
+[ABILITY_INTREPID_SWORD].name,Intrepid Sword,Espada Indómita,,PBH
 [ABILITY_INTREPID_SWORD].description,Ups Attack on entry once.,,,
 [ABILITY_DAUNTLESS_SHIELD].name,Dauntless Shield,Escudo Recio,,PBH
 [ABILITY_DAUNTLESS_SHIELD].description,Ups Defense on entry once.,,,
@@ -458,81 +458,81 @@ key,en,es,status,notes
 [ABILITY_BALL_FETCH].description,Fetches first failed Ball.,,,
 [ABILITY_COTTON_DOWN].name,Cotton Down,Pelusa,,PBH
 [ABILITY_COTTON_DOWN].description,Lowers others' Speed if hit.,,,
-[ABILITY_PROPELLER_TAIL].name,Propeller Tail,Hélice caudal,,PBH
+[ABILITY_PROPELLER_TAIL].name,Propeller Tail,Hélice Caudal,,PBH
 [ABILITY_PROPELLER_TAIL].description,Ignores foes' move-drawing.,,,
-[ABILITY_MIRROR_ARMOR].name,Mirror Armor,Coraza reflejo,,PBH
+[ABILITY_MIRROR_ARMOR].name,Mirror Armor,Coraza Reflejo,,PBH
 [ABILITY_MIRROR_ARMOR].description,Bounces stat-lowering.,,,
 [ABILITY_GULP_MISSILE].name,Gulp Missile,Tragamisil,,PBH
 [ABILITY_GULP_MISSILE].description,Spits when hit after Dive.,,,
 [ABILITY_STALWART].name,Stalwart,Acérrimo,,PBH
 [ABILITY_STEAM_ENGINE].name,Steam Engine,Combustible,,PBH
 [ABILITY_STEAM_ENGINE].description,Fire & Water hits up Speed.,,,
-[ABILITY_PUNK_ROCK].name,Punk Rock,Punk rock,,PBH
+[ABILITY_PUNK_ROCK].name,Punk Rock,Punk Rock,,PBH
 [ABILITY_PUNK_ROCK].description,Boosts and resists sound.,,,
 [ABILITY_SAND_SPIT].name,Sand Spit,Expulsarena,,PBH
 [ABILITY_SAND_SPIT].description,Summons a sandstorm if hit.,,,
-[ABILITY_ICE_SCALES].name,Ice Scales,Escama de hielo,,PBH
+[ABILITY_ICE_SCALES].name,Ice Scales,Escama de Hielo,,PBH
 [ABILITY_ICE_SCALES].description,Halves special damage.,Reduce daño especial.,,PBH
 [ABILITY_RIPEN].name,Ripen,Maduración,,PBH
 [ABILITY_RIPEN].description,Doubles Berry effects.,,,
-[ABILITY_ICE_FACE].name,Ice Face,Cara de hielo,,PBH
+[ABILITY_ICE_FACE].name,Ice Face,Cara de Hielo,,PBH
 [ABILITY_ICE_FACE].description,Hail & snow renew free hit.,,,
-[ABILITY_POWER_SPOT].name,Power Spot,Fuente energía,,PBH
+[ABILITY_POWER_SPOT].name,Power Spot,Fuente Energía,,PBH
 [ABILITY_POWER_SPOT].description,Powers up ally's moves.,,,
 [ABILITY_MIMICRY].name,Mimicry,Mimetismo,,PBH
 [ABILITY_MIMICRY].description,Changes type on terrain.,Cambia tipo al campo.,,PBH
 [ABILITY_SCREEN_CLEANER].name,Screen Cleaner,Antibarrera,,PBH
 [ABILITY_SCREEN_CLEANER].description,Nullifies barriers on entry.,,,
-[ABILITY_STEELY_SPIRIT].name,Steely Spirit,Alma acerada,,PBH
+[ABILITY_STEELY_SPIRIT].name,Steely Spirit,Alma Acerada,,PBH
 [ABILITY_STEELY_SPIRIT].description,Ups allies' Steel moves.,,,
-[ABILITY_PERISH_BODY].name,Perish Body,Cuerpo mortal,,PBH
+[ABILITY_PERISH_BODY].name,Perish Body,Cuerpo Mortal,,PBH
 [ABILITY_PERISH_BODY].description,Foe faints in 3 turns if hit.,Debilita al rival en 3 turnos.,,PBH
-[ABILITY_WANDERING_SPIRIT].name,Wandering Spirit,Alma errante,,PBH
+[ABILITY_WANDERING_SPIRIT].name,Wandering Spirit,Alma Errante,,PBH
 [ABILITY_WANDERING_SPIRIT].description,Swaps Abilities on contact.,,,
 [ABILITY_GORILLA_TACTICS].name,Gorilla Tactics,Monotema,,PBH
 [ABILITY_GORILLA_TACTICS].description,Ups Attack and locks move.,Sube ataque pero solo 1 movimiento.,,PBH
-[ABILITY_NEUTRALIZING_GAS].name,Neutralizing Gas,Gas reactivo,,PBH
+[ABILITY_NEUTRALIZING_GAS].name,Neutralizing Gas,Gas Reactivo,,PBH
 [ABILITY_NEUTRALIZING_GAS].description,Nullifies others' Abilities.,,,
 [ABILITY_PASTEL_VEIL].name,Pastel Veil,Velo Pastel,,PBH
 [ABILITY_PASTEL_VEIL].description,Allies can't be poisoned.,,,
 [ABILITY_HUNGER_SWITCH].name,Hunger Switch,Mutapetito,,PBH
 [ABILITY_HUNGER_SWITCH].description,Changes form every turn.,,,
-[ABILITY_QUICK_DRAW].name,Quick Draw,Mano rápida,,PBH
+[ABILITY_QUICK_DRAW].name,Quick Draw,Mano Rápida,,PBH
 [ABILITY_QUICK_DRAW].description,Occasionally moves first.,,,
-[ABILITY_UNSEEN_FIST].name,Unseen Fist,Puño invisible,,PBH
+[ABILITY_UNSEEN_FIST].name,Unseen Fist,Puño Invisible,,PBH
 [ABILITY_UNSEEN_FIST].description,Contact evades protection.,Evade protección física.,,PBH
-[ABILITY_CURIOUS_MEDICINE].name,Curious Medicine,Medicina extraña,,PBH
+[ABILITY_CURIOUS_MEDICINE].name,Curious Medicine,Medicina Extraña,,PBH
 [ABILITY_CURIOUS_MEDICINE].description,Removes ally stat changes.,,,
 [ABILITY_TRANSISTOR].name,Transistor,,,
 [ABILITY_TRANSISTOR].description,Ups Electric-type moves.,Potencia Eléctricidad.,,PBH
-[ABILITY_DRAGONS_MAW].name,Dragon's Maw,Mandíbula dragón,,PBH
+[ABILITY_DRAGONS_MAW].name,Dragon's Maw,Mandíbula Dragón,,PBH
 [ABILITY_DRAGONS_MAW].description,Ups Dragon-type moves.,Sube ataques Dragón.,,PBH
-[ABILITY_CHILLING_NEIGH].name,Chilling Neigh,Relincho blanco,,PBH
-[ABILITY_GRIM_NEIGH].name,Grim Neigh,Relincho negro,,PBH
+[ABILITY_CHILLING_NEIGH].name,Chilling Neigh,Relincho Blanco,,PBH
+[ABILITY_GRIM_NEIGH].name,Grim Neigh,Relincho Negro,,PBH
 [ABILITY_GRIM_NEIGH].description,Raises Sp. Atk after KOs.,,,
-[ABILITY_AS_ONE_ICE_RIDER].name,As One,Unidad ecuestre,,PBH
+[ABILITY_AS_ONE_ICE_RIDER].name,As One,Unidad Ecuestre,,PBH
 [ABILITY_AS_ONE_ICE_RIDER].description,Unnerve and Chilling Neigh.,Nerviosismo + Relincho negro.,,PBH
 [ABILITY_AS_ONE_SHADOW_RIDER].description,Unnerve and Grim Neigh.,Nerviosismo + Relincho blanco.,,PBH
-[ABILITY_LINGERING_AROMA].name,Lingering Aroma,Olor persistente,,PBH
+[ABILITY_LINGERING_AROMA].name,Lingering Aroma,Olor Persistente,,PBH
 [ABILITY_SEED_SOWER].name,Seed Sower,Disemillar,,PBH
 [ABILITY_SEED_SOWER].description,Makes field grassy if hit.,,,
 [ABILITY_THERMAL_EXCHANGE].name,Thermal Exchange,Termoconversión,,PBH
 [ABILITY_THERMAL_EXCHANGE].description,Ups Attack if hit by Fire.,,,
-[ABILITY_ANGER_SHELL].name,Anger Shell,Coraza ira,,PBH
+[ABILITY_ANGER_SHELL].name,Anger Shell,Coraza Ira,,PBH
 [ABILITY_ANGER_SHELL].description,Changes stats at half HP.,,,
-[ABILITY_PURIFYING_SALT].name,Purifying Salt,Sal purificadora,,PBH
+[ABILITY_PURIFYING_SALT].name,Purifying Salt,Sal Purificadora,,PBH
 [ABILITY_PURIFYING_SALT].description,Guards from status & Ghost.,,,
-[ABILITY_WELL_BAKED_BODY].name,Well-Baked Body,Cuerpo horneado,,PBH
+[ABILITY_WELL_BAKED_BODY].name,Well-Baked Body,Cuerpo Horneado,,PBH
 [ABILITY_WELL_BAKED_BODY].description,Ups Defense if hit by Fire.,,,
 [ABILITY_WIND_RIDER].name,Wind Rider,Surcavientos,,PBH
 [ABILITY_WIND_RIDER].description,Wind moves raise Attack.,,,
-[ABILITY_GUARD_DOG].name,Guard Dog,Perro guardián,,PBH
+[ABILITY_GUARD_DOG].name,Guard Dog,Perro Guardián,,PBH
 [ABILITY_GUARD_DOG].description,Raises Atk if intimidated.,,,
 [ABILITY_ROCKY_PAYLOAD].name,Rocky Payload,Transportarrocas,,PBH
 [ABILITY_ROCKY_PAYLOAD].description,Powers up Rock-type moves.,,,
-[ABILITY_WIND_POWER].name,Wind Power,Energía eólica,,PBH
+[ABILITY_WIND_POWER].name,Wind Power,Energía Eólica,,PBH
 [ABILITY_WIND_POWER].description,Gets charged if hit by wind.,,,
-[ABILITY_ZERO_TO_HERO].name,Zero to Hero,Cambio heroico,,PBH
+[ABILITY_ZERO_TO_HERO].name,Zero to Hero,Cambio Heroico,,PBH
 [ABILITY_ZERO_TO_HERO].description,Changes form upon switch.,,,
 [ABILITY_COMMANDER].name,Commander,Comandar,,PBH
 [ABILITY_COMMANDER].description,Commands from ally Dondozo.,,,
@@ -540,21 +540,21 @@ key,en,es,status,notes
 [ABILITY_ELECTROMORPHOSIS].description,Becomes charged when hit.,,,
 [ABILITY_PROTOSYNTHESIS].name,Protosynthesis,Paleosíntesis,,PBH
 [ABILITY_PROTOSYNTHESIS].description,Sunlight boosts best stat.,,,
-[ABILITY_QUARK_DRIVE].name,Quark Drive,Carga cuark,,PBH
+[ABILITY_QUARK_DRIVE].name,Quark Drive,Carga Cuark,,PBH
 [ABILITY_QUARK_DRIVE].description,Electr. field ups best stat.,,,
-[ABILITY_GOOD_AS_GOLD].name,Good as Gold,Cuerpo áureo,,PBH
+[ABILITY_GOOD_AS_GOLD].name,Good as Gold,Cuerpo Áureo,,PBH
 [ABILITY_GOOD_AS_GOLD].description,Immunity to status moves.,,,
-[ABILITY_VESSEL_OF_RUIN].name,Vessel of Ruin,Caldero debacle,,PBH
+[ABILITY_VESSEL_OF_RUIN].name,Vessel of Ruin,Caldero Debacle,,PBH
 [ABILITY_VESSEL_OF_RUIN].description,Reduces others' Sp. Atk.,,,
-[ABILITY_SWORD_OF_RUIN].name,Sword of Ruin,Espada debacle,,PBH
+[ABILITY_SWORD_OF_RUIN].name,Sword of Ruin,Espada Debacle,,PBH
 [ABILITY_SWORD_OF_RUIN].description,Reduces others' Defense.,,,
-[ABILITY_TABLETS_OF_RUIN].name,Tablets of Ruin,Tablilla debacle,,PBH
+[ABILITY_TABLETS_OF_RUIN].name,Tablets of Ruin,Tablilla Debacle,,PBH
 [ABILITY_TABLETS_OF_RUIN].description,Reduces others' Attack.,,,
-[ABILITY_BEADS_OF_RUIN].name,Beads of Ruin,Abalorio debacle,,PBH
+[ABILITY_BEADS_OF_RUIN].name,Beads of Ruin,Abalorio Debacle,,PBH
 [ABILITY_BEADS_OF_RUIN].description,Reduces others' Sp. Def.,,,
-[ABILITY_ORICHALCUM_PULSE].name,Orichalcum Pulse,Latido oricalco,,PBH
+[ABILITY_ORICHALCUM_PULSE].name,Orichalcum Pulse,Latido Oricalco,,PBH
 [ABILITY_ORICHALCUM_PULSE].description,Summons sun and ups Atk.,,,
-[ABILITY_HADRON_ENGINE].name,Hadron Engine,Motor hadrónico,,PBH
+[ABILITY_HADRON_ENGINE].name,Hadron Engine,Motor Hadrónico,,PBH
 [ABILITY_HADRON_ENGINE].description,Electr. Surge & ups Sp. Atk.,,,
 [ABILITY_OPPORTUNIST].name,Opportunist,Oportunista,,PBH
 [ABILITY_OPPORTUNIST].description,Copies a foe's stat boost.,,,
@@ -562,29 +562,29 @@ key,en,es,status,notes
 [ABILITY_CUD_CHEW].description,Eats Berry again next turn.,,,
 [ABILITY_SHARPNESS].name,Sharpness,Cortante,,PBH
 [ABILITY_SHARPNESS].description,Powers up slicing moves.,,,
-[ABILITY_SUPREME_OVERLORD].name,Supreme Overlord,General supremo,,PBH
+[ABILITY_SUPREME_OVERLORD].name,Supreme Overlord,General Supremo,,PBH
 [ABILITY_SUPREME_OVERLORD].description,Fainted partners up power.,,,
 [ABILITY_COSTAR].name,Costar,Unísono,,PBH
 [ABILITY_COSTAR].description,Copies ally's stat changes.,Copia cambios aliados de estadísticas.,,PBH
-[ABILITY_TOXIC_DEBRIS].name,Toxic Debris,Capa tóxica,,PBH
+[ABILITY_TOXIC_DEBRIS].name,Toxic Debris,Capa Tóxica,,PBH
 [ABILITY_TOXIC_DEBRIS].description,Lays poison spikes if hit.,,,
-[ABILITY_ARMOR_TAIL].name,Armor Tail,Cola armadura,,PBH
+[ABILITY_ARMOR_TAIL].name,Armor Tail,Cola Armadura,,PBH
 [ABILITY_EARTH_EATER].name,Earth Eater,Geofagia,,PBH
 [ABILITY_EARTH_EATER].description,Restores if hit by Ground.,,,
-[ABILITY_MYCELIUM_MIGHT].name,Mycelium Might,Poder fúngico,,PBH
+[ABILITY_MYCELIUM_MIGHT].name,Mycelium Might,Poder Fúngico,,PBH
 [ABILITY_MYCELIUM_MIGHT].description,Status moves can't fail.,,,
 [ABILITY_HOSPITALITY].name,Hospitality,Hospitalidad,,PBH
 [ABILITY_HOSPITALITY].description,Restores ally's HP on entry.,,,
-[ABILITY_MINDS_EYE].name,Mind's Eye,Ojo mental,,PBH
+[ABILITY_MINDS_EYE].name,Mind's Eye,Ojo Mental,,PBH
 [ABILITY_MINDS_EYE].description,Grants Foresight.,,,
 [ABILITY_EMBODY_ASPECT_TEAL_MASK].name,Embody Aspect,Evocarrecuerdos,,PBH
 [ABILITY_EMBODY_ASPECT_TEAL_MASK].description,Terastal raises Speed.,,,
 [ABILITY_EMBODY_ASPECT_HEARTHFLAME_MASK].description,Terastal raises Attack.,,,
 [ABILITY_EMBODY_ASPECT_WELLSPRING_MASK].description,Terastal raises Sp. Def.,,,
 [ABILITY_EMBODY_ASPECT_CORNERSTONE_MASK].description,Terastal raises Defense.,,,
-[ABILITY_TOXIC_CHAIN].name,Toxic Chain,Cadena tóxica,,PBH
+[ABILITY_TOXIC_CHAIN].name,Toxic Chain,Cadena Tóxica,,PBH
 [ABILITY_TOXIC_CHAIN].description,Attacks may badly poison.,,,
-[ABILITY_SUPERSWEET_SYRUP].name,Supersweet Syrup,Néctar dulce,,PBH
+[ABILITY_SUPERSWEET_SYRUP].name,Supersweet Syrup,Néctar Dulce,,PBH
 [ABILITY_SUPERSWEET_SYRUP].description,Lowers foes' evasion once.,,,
 [ABILITY_TERA_SHIFT].name,Tera Shift,Teracambio,,PBH
 [ABILITY_TERA_SHIFT].description,Changes form on entry.,,,
@@ -592,7 +592,7 @@ key,en,es,status,notes
 [ABILITY_TERA_SHELL].description,Resists all types at full HP.,,,
 [ABILITY_TERAFORM_ZERO].name,Teraform Zero,Teraformación 0,,PBH
 [ABILITY_TERAFORM_ZERO].description,Zeroes weather and terrain.,Elimina clima y terreno.,,PBH
-[ABILITY_POISON_PUPPETEER].name,Poison Puppeteer,Títere tóxico,,PBH
+[ABILITY_POISON_PUPPETEER].name,Poison Puppeteer,Títere Tóxico,,PBH
 [ABILITY_POISON_PUPPETEER].description,Poisoning also confuses.,,,
 [ABILITY_PIERCING_DRILL].name,Piercing Drill,,,
 [ABILITY_DRAGONIZE].name,Dragonize,,,

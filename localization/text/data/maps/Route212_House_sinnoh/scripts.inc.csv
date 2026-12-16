@@ -19,18 +19,18 @@ Route212_House_EventScript_SNShardTutor_C2,"ICY WIND costs 6 Blue, 2 Green Shard
 Route212_House_EventScript_SNShardTutor_C1,FURY CUTTER costs 8 Blue Shards. Is\nthat all right?$,,,
 Route212_House_EventScript_SNShardTutor_C0,"DIVE costs 2 Red, 4 Blue, 2 Yellow\nShards. Is that all right?$",,,
 Route212_House_EventScript_SNShardTutor_Cancel,CANCEL$,,,
-Route212_House_EventScript_SNShardTutor_N12,SUCKER PUNCH$,Golpe bajo$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N11,KNOCK OFF$,Desarme$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N10,TRICK$,Truco$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N9,VACUUM WAVE$,Onda vacío$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N8,ZEN HEADBUTT$,Cabezazo zen$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N7,AIR CUTTER$,Aire afilado$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N6,OMINOUS WIND$,Viento aciago$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N5,ICE PUNCH$,Puño hielo$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N4,FIRE PUNCH$,Puño fuego$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N3,THUNDER PUNCH$,Puño trueno$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N2,ICY WIND$,Viento hielo$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N1,FURY CUTTER$,Corte furia$,,PBH adapted
-Route212_House_EventScript_SNShardTutor_N0,DIVE$,Buceo$,,PBH adapted
+Route212_House_EventScript_SNShardTutor_N12,SUCKER PUNCH$,,,
+Route212_House_EventScript_SNShardTutor_N11,KNOCK OFF$,,,
+Route212_House_EventScript_SNShardTutor_N10,TRICK$,,,
+Route212_House_EventScript_SNShardTutor_N9,VACUUM WAVE$,,,
+Route212_House_EventScript_SNShardTutor_N8,ZEN HEADBUTT$,,,
+Route212_House_EventScript_SNShardTutor_N7,AIR CUTTER$,,,
+Route212_House_EventScript_SNShardTutor_N6,OMINOUS WIND$,,,
+Route212_House_EventScript_SNShardTutor_N5,ICE PUNCH$,,,
+Route212_House_EventScript_SNShardTutor_N4,FIRE PUNCH$,,,
+Route212_House_EventScript_SNShardTutor_N3,THUNDER PUNCH$,,,
+Route212_House_EventScript_SNShardTutor_N2,ICY WIND$,,,
+Route212_House_EventScript_SNShardTutor_N1,FURY CUTTER$,,,
+Route212_House_EventScript_SNShardTutor_N0,DIVE$,,,
 Route212_House_EventScript_SNShardTutor_Which,Which move should I teach?$,¿Qué movimiento quieres que aprenda?$,,PBH adapted
 Route212_House_Text_PtNpc3_0,"My daddy collects shards.\pIf you find any, please bring them\nto us!$",,,

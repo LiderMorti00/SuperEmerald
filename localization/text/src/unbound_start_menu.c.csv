@@ -3,28 +3,28 @@ key,en,es,status,notes
 [MENU_ACTION_POKEMON],Pokémon,Pokémon,,PBH adapted
 [MENU_ACTION_BAG],Bag,Mochila,,
 [MENU_ACTION_POKENAV],PokéNav,Pokénav,,PBH adapted
-[MENU_ACTION_PLAYER],Trainer,,,
+[MENU_ACTION_PLAYER],Trainer,Ficha,,SE
 [MENU_ACTION_SAVE],Save,Guardar,,PBH adapted
-[MENU_ACTION_OPTION],Options,,,
+[MENU_ACTION_OPTION],Options,Opciones,,SE
 [MENU_ACTION_RETIRE_SAFARI],Retire,Retirada,,PBH adapted
 [MENU_ACTION_REST_FRONTIER],Rest,Descanso,,PBH adapted
-[MENU_ACTION_DEBUG],Debug,,,
+[MENU_ACTION_DEBUG],Debug,Debug,,SE
 [MENU_ACTION_DEXNAV],DexNav,Dexnav,,PBH adapted
-COMPOUND_STRING@b3d51460,PC Boxes,,,
-COMPOUND_STRING@efd5381a,Run: Off,,,
-COMPOUND_STRING@5cd81283,Repel: Off,,,
-COMPOUND_STRING@122c4e6c,Exit,,,
+COMPOUND_STRING@b3d51460,PC Boxes,Cajas PC,,SE
+COMPOUND_STRING@efd5381a,Run: Off,Correr: No,,SE
+COMPOUND_STRING@5cd81283,Repel: Off,Repel.: No,,SE
+COMPOUND_STRING@122c4e6c,Exit,Salir,,SE
 COMPOUND_STRING@f2b7ab19,Fly,Vuelo,,PBH adapted
 PrintWindow@0a937119,Peak,Cima,,PBH adapted
-StringCopy,Floor ,,,
-[WEEKDAY_SUN],Sun,Sol,,PBH adapted
-[WEEKDAY_MON],Mon,,,
-[WEEKDAY_TUE],Tue,,,
-[WEEKDAY_WED],Wed,,,
-[WEEKDAY_THU],Thu,,,
-[WEEKDAY_FRI],Fri,,,
-[WEEKDAY_SAT],Sat,,,
-label@ee8878bc,Run: On,,,
-label@958ec0f6,Repel: On,,,
-PrintWindow@25212a92,{SELECT_BUTTON} Move,,,
-PrintWindow@ade5d231,{A_BUTTON} Done,,,
+StringCopy,Floor ,Planta ,,SE
+[WEEKDAY_SUN],Sun,Dom,,PBH adapted
+[WEEKDAY_MON],Mon,Lun,,SE
+[WEEKDAY_TUE],Tue,Mar,,SE
+[WEEKDAY_WED],Wed,Mié,,SE
+[WEEKDAY_THU],Thu,Jue,,SE
+[WEEKDAY_FRI],Fri,Vie,,SE
+[WEEKDAY_SAT],Sat,Sáb,,SE
+label@ee8878bc,Run: On,Correr: Sí,,SE
+label@958ec0f6,Repel: On,Repel.: Sí,,SE
+PrintWindow@25212a92,{SELECT_BUTTON} Move,{SELECT_BUTTON} Mover,,SE
+PrintWindow@ade5d231,{A_BUTTON} Done,{A_BUTTON} Hecho,,SE

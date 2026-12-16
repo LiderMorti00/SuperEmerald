@@ -4,7 +4,7 @@ SE_Text_QuickMenuRunOff,AUTO RUN: OFF$,,,
 SE_Text_QuickMenuRunOn,AUTO RUN: ON$,,,
 SE_Text_QuickMenuRepelOff,INF. REPEL: OFF$,,,
 SE_Text_QuickMenuRepelOn,INF. REPEL: ON$,,,
-SE_Text_QuickMenuFly,FLY$,Vuelo$,,PBH adapted
+SE_Text_QuickMenuFly,FLY$,,,
 SE_Text_QuickMenuExit,EXIT$,,,
 SE_Text_QuickMenuNoPC,The PC can't be reached from here.$,,,
 SE_Text_QuickMenuRunEnabled,Auto Run is on.\nHold B to walk.$,,,

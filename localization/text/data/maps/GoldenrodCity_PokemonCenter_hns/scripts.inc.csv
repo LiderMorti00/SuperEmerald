@@ -17,28 +17,28 @@ GoldenrodCity_PokemonCenter_Text_TraitSameNature,{STR_VAR_1} already has a\n{STR
 GoldenrodCity_PokemonCenter_Text_TraitOneGender,"{STR_VAR_1}'s kind has only one\ngender, or none at all.\pThat's beyond my power.$",,,
 GoldenrodCity_PokemonCenter_Text_TraitEgg,An Egg? Its heart is still asleep.\nCome back once it hatches.$,,,
 GoldenrodCity_PokemonCenter_Text_TraitBye,Come back whenever you like.$,,,
-GoldenrodCity_PokemonCenter_Text_Nature0,Hardy$,Fuerte$,,PBH adapted
+GoldenrodCity_PokemonCenter_Text_Nature0,Hardy$,,,
 GoldenrodCity_PokemonCenter_Text_Nature1,Lonely +Atk -Def$,,,
 GoldenrodCity_PokemonCenter_Text_Nature2,Brave +Atk -Spe$,,,
 GoldenrodCity_PokemonCenter_Text_Nature3,Adamant +Atk -SpA$,,,
 GoldenrodCity_PokemonCenter_Text_Nature4,Naughty +Atk -SpD$,,,
 GoldenrodCity_PokemonCenter_Text_Nature5,Bold +Def -Atk$,,,
-GoldenrodCity_PokemonCenter_Text_Nature6,Docile$,Dócil$,,PBH adapted
+GoldenrodCity_PokemonCenter_Text_Nature6,Docile$,,,
 GoldenrodCity_PokemonCenter_Text_Nature7,Relaxed +Def -Spe$,,,
 GoldenrodCity_PokemonCenter_Text_Nature8,Impish +Def -SpA$,,,
 GoldenrodCity_PokemonCenter_Text_Nature9,Lax +Def -SpD$,,,
 GoldenrodCity_PokemonCenter_Text_Nature10,Timid +Spe -Atk$,,,
 GoldenrodCity_PokemonCenter_Text_Nature11,Hasty +Spe -Def$,,,
-GoldenrodCity_PokemonCenter_Text_Nature12,Serious$,Seria$,,PBH adapted
+GoldenrodCity_PokemonCenter_Text_Nature12,Serious$,,,
 GoldenrodCity_PokemonCenter_Text_Nature13,Jolly +Spe -SpA$,,,
 GoldenrodCity_PokemonCenter_Text_Nature14,Naive +Spe -SpD$,,,
 GoldenrodCity_PokemonCenter_Text_Nature15,Modest +SpA -Atk$,,,
 GoldenrodCity_PokemonCenter_Text_Nature16,Mild +SpA -Def$,,,
 GoldenrodCity_PokemonCenter_Text_Nature17,Quiet +SpA -Spe$,,,
-GoldenrodCity_PokemonCenter_Text_Nature18,Bashful$,Tímida$,,PBH adapted
+GoldenrodCity_PokemonCenter_Text_Nature18,Bashful$,,,
 GoldenrodCity_PokemonCenter_Text_Nature19,Rash +SpA -SpD$,,,
 GoldenrodCity_PokemonCenter_Text_Nature20,Calm +SpD -Atk$,,,
 GoldenrodCity_PokemonCenter_Text_Nature21,Gentle +SpD -Def$,,,
 GoldenrodCity_PokemonCenter_Text_Nature22,Sassy +SpD -Spe$,,,
 GoldenrodCity_PokemonCenter_Text_Nature23,Careful +SpD -SpA$,,,
-GoldenrodCity_PokemonCenter_Text_Nature24,Quirky$,Rara$,,PBH adapted
+GoldenrodCity_PokemonCenter_Text_Nature24,Quirky$,,,

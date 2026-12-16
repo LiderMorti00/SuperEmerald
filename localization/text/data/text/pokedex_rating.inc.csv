@@ -1,5 +1,5 @@
 key,en,es,status,notes
-gBirchDexRatingText_AreYouCurious,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Birch:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, {PLAYER}{KUN}!\pAre you curious about how your\nPokédex is coming along?$",,,
+gBirchDexRatingText_AreYouCurious,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Birch:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, {PLAYER}{KUN}!\pAre you curious about how your\nPokédex is coming along?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Abedul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, {PLAYER}{KUN}!\p¿Quieres saber cómo llevas\nla Pokédex?$",,PBH adapted
 gBirchDexRatingText_Cancel,"Hm? Oh, you haven't caught enough\nPokémon to make it worthwhile.$","¿Eh? Ah, ya, no has cogido\nbastantes Pokémon para\lque valga la pena…$",,PBH adapted
 gBirchDexRatingText_SoYouveSeenAndCaught,"Hmhm…\pSo, you've seen {STR_VAR_1} Pokémon,\nand you've caught {STR_VAR_2} Pokémon…$",Mmmm…\pAsí que has visto {STR_VAR_1} Pokémon\ny has atrapado {STR_VAR_2} Pokémon.$,,PBH adapted
 gBirchDexRatingText_LessThan10,Go into grassy areas more and look\nfor Pokémon more carefully.$,Deberías ir más a las zonas de\nhierba alta para buscar Pokémon.$,,PBH adapted

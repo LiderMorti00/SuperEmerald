@@ -31,20 +31,20 @@ SE_TERA_Text_ResearcherDone,Done! {STR_VAR_1}'s Tera Type is\nnow {STR_VAR_2}.$,
 SE_TERA_Text_ResearcherBye,Come back anytime.$,,,
 SE_TERA_Text_BPShardsConfirm,5 {STR_VAR_2} Tera Shards for\n12 BP?$,,,
 SE_TERA_Text_TypeNormal,Normal$,,,
-SE_TERA_Text_TypeFire,Fire$,Fuego$,,PBH adapted
-SE_TERA_Text_TypeWater,Water$,Agua$,,PBH adapted
-SE_TERA_Text_TypeGrass,Grass$,Planta$,,PBH adapted
+SE_TERA_Text_TypeFire,Fire$,,,
+SE_TERA_Text_TypeWater,Water$,,,
+SE_TERA_Text_TypeGrass,Grass$,,,
 SE_TERA_Text_TypeElectric,Electric$,,,
 SE_TERA_Text_TypeIce,Ice$,,,
-SE_TERA_Text_TypeFighting,Fighting$,Lucha$,,PBH adapted
+SE_TERA_Text_TypeFighting,Fighting$,,,
 SE_TERA_Text_TypePoison,Poison$,,,
-SE_TERA_Text_TypeGround,Ground$,Tierra$,,PBH adapted
-SE_TERA_Text_TypeFlying,Flying$,Volador$,,PBH adapted
+SE_TERA_Text_TypeGround,Ground$,,,
+SE_TERA_Text_TypeFlying,Flying$,,,
 SE_TERA_Text_TypePsychic,Psychic$,,,
-SE_TERA_Text_TypeBug,Bug$,Bicho$,,PBH adapted
-SE_TERA_Text_TypeRock,Rock$,Roca$,,PBH adapted
-SE_TERA_Text_TypeGhost,Ghost$,Fantasma$,,PBH adapted
-SE_TERA_Text_TypeDragon,Dragon$,Dragón$,,PBH adapted
-SE_TERA_Text_TypeDark,Dark$,Siniestro$,,PBH adapted
-SE_TERA_Text_TypeSteel,Steel$,Acero$,,PBH adapted
-SE_TERA_Text_TypeFairy,Fairy$,Hada$,,PBH adapted
+SE_TERA_Text_TypeBug,Bug$,,,
+SE_TERA_Text_TypeRock,Rock$,,,
+SE_TERA_Text_TypeGhost,Ghost$,,,
+SE_TERA_Text_TypeDragon,Dragon$,,,
+SE_TERA_Text_TypeDark,Dark$,,,
+SE_TERA_Text_TypeSteel,Steel$,,,
+SE_TERA_Text_TypeFairy,Fairy$,,,

@@ -1,13 +1,13 @@
 key,en,es,status,notes
-sText_Relearn,{START_BUTTON} RELEARN,,,
-StringCopy,NONE,,,
-gText_GradeF,F,,,
-gText_GradeD,D,,,
-gText_GradeC,C,,,
-gText_GradeB,B,,,
-gText_GradeA,A,,,
-gText_GradeS,S,,,
-gText_SkillPageIvs,IVs,,,
-gText_SkillPageEvs,EVs,,,
-gText_SkillPageStats,STATS,,,
-gText_Rename,RENAME,,,
+sText_Relearn,{START_BUTTON} RELEARN,{START_BUTTON} RECORDAR,,SE
+StringCopy,NONE,NINGUNO,,SE
+gText_GradeF,F,F,,SE
+gText_GradeD,D,D,,SE
+gText_GradeC,C,C,,SE
+gText_GradeB,B,B,,SE
+gText_GradeA,A,A,,SE
+gText_GradeS,S,S,,SE
+gText_SkillPageIvs,IVs,IV,,SE
+gText_SkillPageEvs,EVs,EV,,SE
+gText_SkillPageStats,STATS,CARACT.,,SE
+gText_Rename,RENAME,MOTE,,SE

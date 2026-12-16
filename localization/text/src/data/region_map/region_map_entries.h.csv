@@ -1,70 +1,70 @@
 key,en,es,status,notes
-[MAPSEC_LITTLEROOT_TOWN].name,Littleroot Town,,,
-[MAPSEC_OLDALE_TOWN].name,Oldale Town,,,
-[MAPSEC_DEWFORD_TOWN].name,Dewford Town,,,
-[MAPSEC_LAVARIDGE_TOWN].name,Lavaridge Town,,,
-[MAPSEC_FALLARBOR_TOWN].name,Fallarbor Town,,,
-[MAPSEC_VERDANTURF_TOWN].name,Verdanturf Town,,,
-[MAPSEC_PACIFIDLOG_TOWN].name,Pacifidlog Town,,,
-[MAPSEC_PETALBURG_CITY].name,Petalburg City,,,
+[MAPSEC_LITTLEROOT_TOWN].name,Littleroot Town,Villa Raíz,,PBH adapted
+[MAPSEC_OLDALE_TOWN].name,Oldale Town,Pueblo Escaso,,PBH adapted
+[MAPSEC_DEWFORD_TOWN].name,Dewford Town,Pueblo Azuliza,,PBH adapted
+[MAPSEC_LAVARIDGE_TOWN].name,Lavaridge Town,Pueblo Lavacalda,,PBH adapted
+[MAPSEC_FALLARBOR_TOWN].name,Fallarbor Town,Pueblo Pardal,,PBH adapted
+[MAPSEC_VERDANTURF_TOWN].name,Verdanturf Town,Pueblo Verdegal,,PBH adapted
+[MAPSEC_PACIFIDLOG_TOWN].name,Pacifidlog Town,Pueblo Oromar,,PBH adapted
+[MAPSEC_PETALBURG_CITY].name,Petalburg City,Ciudad Petalia,,PBH adapted
 [MAPSEC_SLATEPORT_CITY].name,Slateport City,Ciudad Portual,,PBH adapted
-[MAPSEC_MAUVILLE_CITY].name,Mauville City,,,
-[MAPSEC_RUSTBORO_CITY].name,Rustboro City,,,
-[MAPSEC_FORTREE_CITY].name,Fortree City,,,
+[MAPSEC_MAUVILLE_CITY].name,Mauville City,Ciudad Malvalona,,PBH adapted
+[MAPSEC_RUSTBORO_CITY].name,Rustboro City,Ciudad Férrica,,PBH adapted
+[MAPSEC_FORTREE_CITY].name,Fortree City,Ciudad Arborada,,PBH adapted
 [MAPSEC_LILYCOVE_CITY].name,Lilycove City,Ciudad Calagua,,PBH adapted
-[MAPSEC_MOSSDEEP_CITY].name,Mossdeep City,,,
-[MAPSEC_SOOTOPOLIS_CITY].name,Sootopolis City,,,
-[MAPSEC_EVER_GRANDE_CITY].name,Ever Grande City,,,
-[MAPSEC_ROUTE_101].name,Route 101,,,
-[MAPSEC_ROUTE_102].name,Route 102,,,
-[MAPSEC_ROUTE_103].name,Route 103,,,
-[MAPSEC_ROUTE_104].name,Route 104,,,
-[MAPSEC_ROUTE_105].name,Route 105,,,
-[MAPSEC_ROUTE_106].name,Route 106,,,
-[MAPSEC_ROUTE_107].name,Route 107,,,
-[MAPSEC_ROUTE_108].name,Route 108,,,
-[MAPSEC_ROUTE_109].name,Route 109,,,
-[MAPSEC_ROUTE_110].name,Route 110,,,
-[MAPSEC_ROUTE_111].name,Route 111,,,
-[MAPSEC_ROUTE_112].name,Route 112,,,
-[MAPSEC_ROUTE_113].name,Route 113,,,
-[MAPSEC_ROUTE_114].name,Route 114,,,
-[MAPSEC_ROUTE_115].name,Route 115,,,
-[MAPSEC_ROUTE_116].name,Route 116,,,
-[MAPSEC_ROUTE_117].name,Route 117,,,
-[MAPSEC_ROUTE_118].name,Route 118,,,
-[MAPSEC_ROUTE_119].name,Route 119,,,
-[MAPSEC_ROUTE_120].name,Route 120,,,
-[MAPSEC_ROUTE_121].name,Route 121,,,
-[MAPSEC_ROUTE_122].name,Route 122,,,
-[MAPSEC_ROUTE_123].name,Route 123,,,
-[MAPSEC_ROUTE_124].name,Route 124,,,
-[MAPSEC_ROUTE_125].name,Route 125,,,
-[MAPSEC_ROUTE_126].name,Route 126,,,
-[MAPSEC_ROUTE_127].name,Route 127,,,
-[MAPSEC_ROUTE_128].name,Route 128,,,
-[MAPSEC_ROUTE_129].name,Route 129,,,
-[MAPSEC_ROUTE_130].name,Route 130,,,
-[MAPSEC_ROUTE_131].name,Route 131,,,
-[MAPSEC_ROUTE_132].name,Route 132,,,
-[MAPSEC_ROUTE_133].name,Route 133,,,
-[MAPSEC_ROUTE_134].name,Route 134,,,
-[MAPSEC_UNDERWATER_124].name,Underwater,,,
+[MAPSEC_MOSSDEEP_CITY].name,Mossdeep City,Ciudad Algaria,,PBH adapted
+[MAPSEC_SOOTOPOLIS_CITY].name,Sootopolis City,Arrecípolis,,PBH adapted
+[MAPSEC_EVER_GRANDE_CITY].name,Ever Grande City,Ciudad Colosalia,,PBH adapted
+[MAPSEC_ROUTE_101].name,Route 101,Ruta 101,,PBH adapted
+[MAPSEC_ROUTE_102].name,Route 102,Ruta 102,,PBH adapted
+[MAPSEC_ROUTE_103].name,Route 103,Ruta 103,,PBH adapted
+[MAPSEC_ROUTE_104].name,Route 104,Ruta 104,,PBH adapted
+[MAPSEC_ROUTE_105].name,Route 105,Ruta 105,,PBH adapted
+[MAPSEC_ROUTE_106].name,Route 106,Ruta 106,,PBH adapted
+[MAPSEC_ROUTE_107].name,Route 107,Ruta 107,,PBH adapted
+[MAPSEC_ROUTE_108].name,Route 108,Ruta 108,,PBH adapted
+[MAPSEC_ROUTE_109].name,Route 109,Ruta 109,,PBH adapted
+[MAPSEC_ROUTE_110].name,Route 110,Ruta 110,,PBH adapted
+[MAPSEC_ROUTE_111].name,Route 111,Ruta 111,,PBH adapted
+[MAPSEC_ROUTE_112].name,Route 112,Ruta 112,,PBH adapted
+[MAPSEC_ROUTE_113].name,Route 113,Ruta 113,,PBH adapted
+[MAPSEC_ROUTE_114].name,Route 114,Ruta 114,,PBH adapted
+[MAPSEC_ROUTE_115].name,Route 115,Ruta 115,,PBH adapted
+[MAPSEC_ROUTE_116].name,Route 116,Ruta 116,,PBH adapted
+[MAPSEC_ROUTE_117].name,Route 117,Ruta 117,,PBH adapted
+[MAPSEC_ROUTE_118].name,Route 118,Ruta 118,,PBH adapted
+[MAPSEC_ROUTE_119].name,Route 119,Ruta 119,,PBH adapted
+[MAPSEC_ROUTE_120].name,Route 120,Ruta 120,,PBH adapted
+[MAPSEC_ROUTE_121].name,Route 121,Ruta 121,,PBH adapted
+[MAPSEC_ROUTE_122].name,Route 122,Ruta 122,,PBH adapted
+[MAPSEC_ROUTE_123].name,Route 123,Ruta 123,,PBH adapted
+[MAPSEC_ROUTE_124].name,Route 124,Ruta 124,,PBH adapted
+[MAPSEC_ROUTE_125].name,Route 125,Ruta 125,,PBH adapted
+[MAPSEC_ROUTE_126].name,Route 126,Ruta 126,,PBH adapted
+[MAPSEC_ROUTE_127].name,Route 127,Ruta 127,,PBH adapted
+[MAPSEC_ROUTE_128].name,Route 128,Ruta 128,,PBH adapted
+[MAPSEC_ROUTE_129].name,Route 129,Ruta 129,,PBH adapted
+[MAPSEC_ROUTE_130].name,Route 130,Ruta 130,,PBH adapted
+[MAPSEC_ROUTE_131].name,Route 131,Ruta 131,,PBH adapted
+[MAPSEC_ROUTE_132].name,Route 132,Ruta 132,,PBH adapted
+[MAPSEC_ROUTE_133].name,Route 133,Ruta 133,,PBH adapted
+[MAPSEC_ROUTE_134].name,Route 134,Ruta 134,,PBH adapted
+[MAPSEC_UNDERWATER_124].name,Underwater,Bajo el agua,,PBH adapted
 [MAPSEC_GRANITE_CAVE].name,Granite Cave,Cueva Granito,,PBH adapted
-[MAPSEC_MT_CHIMNEY].name,Mt. Chimney,,,
-[MAPSEC_SAFARI_ZONE].name,Safari Zone,,,
+[MAPSEC_MT_CHIMNEY].name,Mt. Chimney,Monte Cenizo,,PBH adapted
+[MAPSEC_SAFARI_ZONE].name,Safari Zone,Zona Safari,,PBH adapted
 [MAPSEC_BATTLE_FRONTIER].name,Battle Frontier,Frente Batalla,,PBH adapted
 [MAPSEC_PETALBURG_WOODS].name,Petalburg Woods,Bosque Petalia,,PBH adapted
 [MAPSEC_RUSTURF_TUNNEL].name,Rusturf Tunnel,Túnel Fervergal,,PBH adapted
 [MAPSEC_ABANDONED_SHIP].name,Abandoned Ship,Nao Abandonada,,PBH adapted
 [MAPSEC_NEW_MAUVILLE].name,New Mauville,Malvalanova,,PBH adapted
 [MAPSEC_METEOR_FALLS].name,Meteor Falls,Cascada Meteoro,,PBH adapted
-[MAPSEC_MT_PYRE].name,Mt. Pyre,,,
-[MAPSEC_AQUA_HIDEOUT_OLD].name,{AQUA} Hideout,,,
+[MAPSEC_MT_PYRE].name,Mt. Pyre,Monte Pírico,,PBH adapted
+[MAPSEC_AQUA_HIDEOUT_OLD].name,{AQUA} Hideout,Guarida {aqua},,PBH adapted
 [MAPSEC_SHOAL_CAVE].name,Shoal Cave,Cueva Cardumen,,PBH adapted
 [MAPSEC_SEAFLOOR_CAVERN].name,Seafloor Cavern,Caverna Abisal,,PBH adapted
-[MAPSEC_VICTORY_ROAD].name,Victory Road,,,
-[MAPSEC_MIRAGE_ISLAND].name,Mirage Island,,,
+[MAPSEC_VICTORY_ROAD].name,Victory Road,Calle Victoria,,PBH adapted
+[MAPSEC_MIRAGE_ISLAND].name,Mirage Island,Isla Espejismo,,PBH adapted
 [MAPSEC_CAVE_OF_ORIGIN].name,Cave of Origin,Cueva Origen,,PBH adapted
 [MAPSEC_SOUTHERN_ISLAND].name,Southern Island,Isla del sur,,PBH adapted
 [MAPSEC_FIERY_PATH].name,Fiery Path,Senda Ígnea,,PBH adapted
@@ -74,255 +74,255 @@ key,en,es,status,notes
 [MAPSEC_ISLAND_CAVE].name,Island Cave,Cueva Insular,,PBH adapted
 [MAPSEC_DESERT_RUINS].name,Desert Ruins,Ruinas Desierto,,PBH adapted
 [MAPSEC_ANCIENT_TOMB].name,Ancient Tomb,Tumba Antigua,,PBH adapted
-[MAPSEC_INSIDE_OF_TRUCK].name,Inside of Truck,,,
-[MAPSEC_SKY_PILLAR].name,Sky Pillar,,,
-[MAPSEC_SECRET_BASE].name,Secret Base,,,
-[MAPSEC_PALLET_TOWN].name,Pallet Town,,,
-[MAPSEC_VIRIDIAN_CITY].name,Viridian City,,,
-[MAPSEC_PEWTER_CITY].name,Pewter City,,,
-[MAPSEC_CERULEAN_CITY].name,Cerulean City,,,
-[MAPSEC_LAVENDER_TOWN].name,Lavender Town,,,
-[MAPSEC_VERMILION_CITY].name,Vermilion City,,,
-[MAPSEC_CELADON_CITY].name,Celadon City,,,
-[MAPSEC_FUCHSIA_CITY].name,Fuchsia City,,,
-[MAPSEC_CINNABAR_ISLAND].name,Cinnabar Island,,,
-[MAPSEC_INDIGO_PLATEAU].name,Indigo Plateau,,,
-[MAPSEC_SAFFRON_CITY].name,Saffron City,,,
-[MAPSEC_ROUTE_4_POKECENTER].name,Route 4,,,
-[MAPSEC_ROUTE_10_POKECENTER].name,Route 10,,,
-[MAPSEC_ROUTE_1].name,Route 1,,,
-[MAPSEC_ROUTE_2].name,Route 2,,,
-[MAPSEC_ROUTE_3].name,Route 3,,,
-[MAPSEC_ROUTE_5].name,Route 5,,,
-[MAPSEC_ROUTE_6].name,Route 6,,,
-[MAPSEC_ROUTE_7].name,Route 7,,,
-[MAPSEC_ROUTE_8].name,Route 8,,,
-[MAPSEC_ROUTE_9].name,Route 9,,,
-[MAPSEC_ROUTE_11].name,Route 11,,,
-[MAPSEC_ROUTE_12].name,Route 12,,,
-[MAPSEC_ROUTE_13].name,Route 13,,,
-[MAPSEC_ROUTE_14].name,Route 14,,,
-[MAPSEC_ROUTE_15].name,Route 15,,,
-[MAPSEC_ROUTE_16].name,Route 16,,,
-[MAPSEC_ROUTE_17].name,Route 17,,,
-[MAPSEC_ROUTE_18].name,Route 18,,,
-[MAPSEC_ROUTE_19].name,Route 19,,,
-[MAPSEC_ROUTE_20].name,Route 20,,,
-[MAPSEC_ROUTE_21].name,Route 21,,,
-[MAPSEC_ROUTE_22].name,Route 22,,,
-[MAPSEC_ROUTE_23].name,Route 23,,,
-[MAPSEC_ROUTE_24].name,Route 24,,,
-[MAPSEC_ROUTE_25].name,Route 25,,,
-[MAPSEC_VIRIDIAN_FOREST].name,Viridian Forest,,,
-[MAPSEC_MT_MOON].name,Mt. Moon,,,
-[MAPSEC_S_S_ANNE].name,S.S. Anne,,,
-[MAPSEC_UNDERGROUND_PATH].name,Underground Path,,,
-[MAPSEC_DIGLETTS_CAVE].name,Diglett's Cave,,,
-[MAPSEC_ROCKET_HIDEOUT].name,Rocket Hideout,,,
-[MAPSEC_SILPH_CO].name,Silph Co.,,,
-[MAPSEC_POKEMON_MANSION].name,Mansion Hotel,,,
-[MAPSEC_POKEMON_LEAGUE].name,Pokémon League,,,
-[MAPSEC_ROCK_TUNNEL].name,Rock Tunnel,,,
-[MAPSEC_SEAFOAM_ISLANDS].name,Seafoam Islands,,,
-[MAPSEC_POKEMON_TOWER].name,Pokémon Tower,,,
-[MAPSEC_CERULEAN_CAVE].name,Cerulean Cave,,,
-[MAPSEC_POWER_PLANT].name,Power Plant,,,
-[MAPSEC_ONE_ISLAND].name,One Island,,,
-[MAPSEC_TWO_ISLAND].name,Two Island,,,
-[MAPSEC_THREE_ISLAND].name,Three Island,,,
-[MAPSEC_FOUR_ISLAND].name,Four Island,,,
-[MAPSEC_FIVE_ISLAND].name,Five Island,,,
-[MAPSEC_SEVEN_ISLAND].name,Seven Island,,,
-[MAPSEC_SIX_ISLAND].name,Six Island,,,
-[MAPSEC_KINDLE_ROAD].name,Kindle Road,,,
-[MAPSEC_TREASURE_BEACH].name,Treasure Beach,,,
-[MAPSEC_CAPE_BRINK].name,Cape Brink,,,
-[MAPSEC_BOND_BRIDGE].name,Bond Bridge,,,
-[MAPSEC_THREE_ISLE_PORT].name,Three Isle Port,,,
-[MAPSEC_RESORT_GORGEOUS].name,Resort Gorgeous,,,
-[MAPSEC_WATER_LABYRINTH].name,Water Labyrinth,,,
-[MAPSEC_FIVE_ISLE_MEADOW].name,Five Isle Meadow,,,
-[MAPSEC_MEMORIAL_PILLAR].name,Memorial Pillar,,,
-[MAPSEC_OUTCAST_ISLAND].name,Outcast Island,,,
-[MAPSEC_GREEN_PATH].name,Green Path,,,
-[MAPSEC_WATER_PATH].name,Water Path,,,
-[MAPSEC_RUIN_VALLEY].name,Ruin Valley,,,
-[MAPSEC_TRAINER_TOWER].name,Trainer Tower,,,
-[MAPSEC_CANYON_ENTRANCE].name,Canyon Entrance,,,
-[MAPSEC_SEVAULT_CANYON].name,Sevault Canyon,,,
-[MAPSEC_TANOBY_RUINS].name,Tanoby Ruins,,,
-[MAPSEC_SEVII_ISLE_22].name,Sevii Isle 22,,,
-[MAPSEC_SEVII_ISLE_23].name,Sevii Isle 23,,,
-[MAPSEC_SEVII_ISLE_24].name,Sevii Isle 24,,,
+[MAPSEC_INSIDE_OF_TRUCK].name,Inside of Truck,Dentro del camión,,PBH adapted
+[MAPSEC_SKY_PILLAR].name,Sky Pillar,Pilar Celeste,,PBH adapted
+[MAPSEC_SECRET_BASE].name,Secret Base,Base secreta,,PBH adapted
+[MAPSEC_PALLET_TOWN].name,Pallet Town,Pueblo Paleta,,PBH adapted
+[MAPSEC_VIRIDIAN_CITY].name,Viridian City,Ciudad Verde,,PBH adapted
+[MAPSEC_PEWTER_CITY].name,Pewter City,Ciudad Plateada,,PBH adapted
+[MAPSEC_CERULEAN_CITY].name,Cerulean City,Ciudad Celeste,,PBH adapted
+[MAPSEC_LAVENDER_TOWN].name,Lavender Town,Pueblo Lavanda,,PBH adapted
+[MAPSEC_VERMILION_CITY].name,Vermilion City,Ciudad Carmín,,PBH adapted
+[MAPSEC_CELADON_CITY].name,Celadon City,Ciudad Azulona,,PBH adapted
+[MAPSEC_FUCHSIA_CITY].name,Fuchsia City,Ciudad Fucsia,,PBH adapted
+[MAPSEC_CINNABAR_ISLAND].name,Cinnabar Island,Isla Canela,,PBH adapted
+[MAPSEC_INDIGO_PLATEAU].name,Indigo Plateau,Meseta Añil,,PBH adapted
+[MAPSEC_SAFFRON_CITY].name,Saffron City,Ciudad Azafrán,,PBH adapted
+[MAPSEC_ROUTE_4_POKECENTER].name,Route 4,Ruta 4,,PBH adapted
+[MAPSEC_ROUTE_10_POKECENTER].name,Route 10,Ruta 10,,PBH adapted
+[MAPSEC_ROUTE_1].name,Route 1,Ruta 1,,PBH adapted
+[MAPSEC_ROUTE_2].name,Route 2,Ruta 2,,PBH adapted
+[MAPSEC_ROUTE_3].name,Route 3,Ruta 3,,PBH adapted
+[MAPSEC_ROUTE_5].name,Route 5,Ruta 5,,PBH adapted
+[MAPSEC_ROUTE_6].name,Route 6,Ruta 6,,PBH adapted
+[MAPSEC_ROUTE_7].name,Route 7,Ruta 7,,PBH adapted
+[MAPSEC_ROUTE_8].name,Route 8,Ruta 8,,PBH adapted
+[MAPSEC_ROUTE_9].name,Route 9,Ruta 9,,PBH adapted
+[MAPSEC_ROUTE_11].name,Route 11,Ruta 11,,PBH adapted
+[MAPSEC_ROUTE_12].name,Route 12,Ruta 12,,PBH adapted
+[MAPSEC_ROUTE_13].name,Route 13,Ruta 13,,PBH adapted
+[MAPSEC_ROUTE_14].name,Route 14,Ruta 14,,PBH adapted
+[MAPSEC_ROUTE_15].name,Route 15,Ruta 15,,PBH adapted
+[MAPSEC_ROUTE_16].name,Route 16,Ruta 16,,PBH adapted
+[MAPSEC_ROUTE_17].name,Route 17,Ruta 17,,PBH adapted
+[MAPSEC_ROUTE_18].name,Route 18,Ruta 18,,PBH adapted
+[MAPSEC_ROUTE_19].name,Route 19,Ruta 19,,PBH adapted
+[MAPSEC_ROUTE_20].name,Route 20,Ruta 20,,PBH adapted
+[MAPSEC_ROUTE_21].name,Route 21,Ruta 21,,PBH adapted
+[MAPSEC_ROUTE_22].name,Route 22,Ruta 22,,PBH adapted
+[MAPSEC_ROUTE_23].name,Route 23,Ruta 23,,PBH adapted
+[MAPSEC_ROUTE_24].name,Route 24,Ruta 24,,PBH adapted
+[MAPSEC_ROUTE_25].name,Route 25,Ruta 25,,PBH adapted
+[MAPSEC_VIRIDIAN_FOREST].name,Viridian Forest,Bosque Verde,,PBH adapted
+[MAPSEC_MT_MOON].name,Mt. Moon,Monte Moon,,PBH adapted
+[MAPSEC_S_S_ANNE].name,S.S. Anne,S.s. Anne,,PBH adapted
+[MAPSEC_UNDERGROUND_PATH].name,Underground Path,Vía subterránea,,PBH adapted
+[MAPSEC_DIGLETTS_CAVE].name,Diglett's Cave,Cueva Diglett,,PBH adapted
+[MAPSEC_ROCKET_HIDEOUT].name,Rocket Hideout,Guarida Rocket,,PBH adapted
+[MAPSEC_SILPH_CO].name,Silph Co.,Silph S.a.,,PBH adapted
+[MAPSEC_POKEMON_MANSION].name,Mansion Hotel,Hotel Mansión,,WikiDex
+[MAPSEC_POKEMON_LEAGUE].name,Pokémon League,Liga Pokémon,,PBH adapted
+[MAPSEC_ROCK_TUNNEL].name,Rock Tunnel,Túnel Roca,,PBH adapted
+[MAPSEC_SEAFOAM_ISLANDS].name,Seafoam Islands,Islas Espuma,,PBH adapted
+[MAPSEC_POKEMON_TOWER].name,Pokémon Tower,Torre Pokémon,,PBH adapted
+[MAPSEC_CERULEAN_CAVE].name,Cerulean Cave,Cueva Celeste,,PBH adapted
+[MAPSEC_POWER_PLANT].name,Power Plant,Central de energía,,PBH adapted
+[MAPSEC_ONE_ISLAND].name,One Island,Isla Prima,,PBH adapted
+[MAPSEC_TWO_ISLAND].name,Two Island,Isla Secunda,,PBH adapted
+[MAPSEC_THREE_ISLAND].name,Three Island,Isla Tera,,PBH adapted
+[MAPSEC_FOUR_ISLAND].name,Four Island,Isla Quarta,,PBH adapted
+[MAPSEC_FIVE_ISLAND].name,Five Island,Isla Inta,,PBH adapted
+[MAPSEC_SEVEN_ISLAND].name,Seven Island,Isla Sétima,,PBH adapted
+[MAPSEC_SIX_ISLAND].name,Six Island,Isla Exta,,PBH adapted
+[MAPSEC_KINDLE_ROAD].name,Kindle Road,Camino Candente,,PBH adapted
+[MAPSEC_TREASURE_BEACH].name,Treasure Beach,Playa Tesoro,,PBH adapted
+[MAPSEC_CAPE_BRINK].name,Cape Brink,Cabo Extremo,,PBH adapted
+[MAPSEC_BOND_BRIDGE].name,Bond Bridge,Puente Unión,,PBH adapted
+[MAPSEC_THREE_ISLE_PORT].name,Three Isle Port,Puerto de Isla Tera,,PBH adapted
+[MAPSEC_RESORT_GORGEOUS].name,Resort Gorgeous,Lugar de recreo,,PBH adapted
+[MAPSEC_WATER_LABYRINTH].name,Water Labyrinth,Aquarinto,,PBH adapted
+[MAPSEC_FIVE_ISLE_MEADOW].name,Five Isle Meadow,Prado Isla Cinco,,WikiDex
+[MAPSEC_MEMORIAL_PILLAR].name,Memorial Pillar,Pilar Recuerdo,,PBH adapted
+[MAPSEC_OUTCAST_ISLAND].name,Outcast Island,Isla Aislada,,PBH adapted
+[MAPSEC_GREEN_PATH].name,Green Path,Vía Verde,,PBH adapted
+[MAPSEC_WATER_PATH].name,Water Path,Vía Acuática,,PBH adapted
+[MAPSEC_RUIN_VALLEY].name,Ruin Valley,Valle Ruinas,,PBH adapted
+[MAPSEC_TRAINER_TOWER].name,Trainer Tower,Torre Desafío,,PBH adapted
+[MAPSEC_CANYON_ENTRANCE].name,Canyon Entrance,Entrada al Cañón,,PBH adapted
+[MAPSEC_SEVAULT_CANYON].name,Sevault Canyon,Cañón Sétano,,PBH adapted
+[MAPSEC_TANOBY_RUINS].name,Tanoby Ruins,Ruinas Sete,,PBH adapted
+[MAPSEC_SEVII_ISLE_22].name,Sevii Isle 22,Isla Sete 22,,PBH adapted
+[MAPSEC_SEVII_ISLE_23].name,Sevii Isle 23,Isla Sete 23,,PBH adapted
+[MAPSEC_SEVII_ISLE_24].name,Sevii Isle 24,Isla Sete 24,,PBH adapted
 [MAPSEC_NAVEL_ROCK_FRLG].name,Navel Rock,Roca Ombligo,,PBH adapted
-[MAPSEC_MT_EMBER].name,Mt. Ember,,,
-[MAPSEC_BERRY_FOREST].name,Berry Forest,,,
-[MAPSEC_ICEFALL_CAVE].name,Icefall Cave,,,
-[MAPSEC_ROCKET_WAREHOUSE].name,Rocket Warehouse,,,
-[MAPSEC_DOTTED_HOLE].name,Dotted Hole,,,
-[MAPSEC_LOST_CAVE].name,Lost Cave,,,
-[MAPSEC_PATTERN_BUSH].name,Pattern Bush,,,
+[MAPSEC_MT_EMBER].name,Mt. Ember,Monte Ascuas,,PBH adapted
+[MAPSEC_BERRY_FOREST].name,Berry Forest,Bosque Baya,,PBH adapted
+[MAPSEC_ICEFALL_CAVE].name,Icefall Cave,Cueva Glaciada,,PBH adapted
+[MAPSEC_ROCKET_WAREHOUSE].name,Rocket Warehouse,Almacén Rocket,,PBH adapted
+[MAPSEC_DOTTED_HOLE].name,Dotted Hole,Cueva Punteada,,PBH adapted
+[MAPSEC_LOST_CAVE].name,Lost Cave,Cueva Perdida,,PBH adapted
+[MAPSEC_PATTERN_BUSH].name,Pattern Bush,Bosquejo,,PBH adapted
 [MAPSEC_ALTERING_CAVE_FRLG].name,Altering Cave,Cueva Cambiante,,PBH adapted
-[MAPSEC_TANOBY_CHAMBERS].name,Tanoby Chambers,,,
-[MAPSEC_THREE_ISLE_PATH].name,Three Isle Path,,,
-[MAPSEC_TANOBY_KEY].name,Tanoby Key,,,
+[MAPSEC_TANOBY_CHAMBERS].name,Tanoby Chambers,Cámaras Sete,,PBH adapted
+[MAPSEC_THREE_ISLE_PATH].name,Three Isle Path,Camino de Isla Tera,,PBH adapted
+[MAPSEC_TANOBY_KEY].name,Tanoby Key,Llave Sete,,PBH adapted
 [MAPSEC_BIRTH_ISLAND_FRLG].name,Birth Island,Isla Origen,,PBH adapted
-[MAPSEC_MONEAN_CHAMBER].name,Monean Chamber,,,
-[MAPSEC_LIPTOO_CHAMBER].name,Liptoo Chamber,,,
-[MAPSEC_WEEPTH_CHAMBER].name,Weepth Chamber,,,
-[MAPSEC_DILFORD_CHAMBER].name,Dilford Chamber,,,
-[MAPSEC_SCUFIB_CHAMBER].name,Scufib Chamber,,,
-[MAPSEC_RIXY_CHAMBER].name,Rixy Chamber,,,
-[MAPSEC_VIAPOIS_CHAMBER].name,Viapois Chamber,,,
-[MAPSEC_EMBER_SPA].name,Ember Spa,,,
-[MAPSEC_SPECIAL_AREA].name,Special Area,,,
-[MAPSEC_AQUA_HIDEOUT].name,Aqua Hideout,,,
-[MAPSEC_MAGMA_HIDEOUT].name,Magma Hideout,,,
+[MAPSEC_MONEAN_CHAMBER].name,Monean Chamber,Cámara Anémuna,,PBH adapted
+[MAPSEC_LIPTOO_CHAMBER].name,Liptoo Chamber,Cámara Tulipdos,,PBH adapted
+[MAPSEC_WEEPTH_CHAMBER].name,Weepth Chamber,Cámara Tristante,,PBH adapted
+[MAPSEC_DILFORD_CHAMBER].name,Dilford Chamber,Cámara Quarciso,,PBH adapted
+[MAPSEC_SCUFIB_CHAMBER].name,Scufib Chamber,Cámara Hibinca,,PBH adapted
+[MAPSEC_RIXY_CHAMBER].name,Rixy Chamber,Cámara Seiris,,PBH adapted
+[MAPSEC_VIAPOIS_CHAMBER].name,Viapois Chamber,Cámara Pasiete,,PBH adapted
+[MAPSEC_EMBER_SPA].name,Ember Spa,Balneario Ascuas,,PBH adapted
+[MAPSEC_SPECIAL_AREA].name,Special Area,Área especial,,PBH adapted
+[MAPSEC_AQUA_HIDEOUT].name,Aqua Hideout,Guarida Agua,,PBH adapted
+[MAPSEC_MAGMA_HIDEOUT].name,Magma Hideout,Guarida Magma,,PBH adapted
 [MAPSEC_MIRAGE_TOWER].name,Mirage Tower,Torre Espejismo,,PBH adapted
 [MAPSEC_FARAWAY_ISLAND].name,Faraway Island,Isla Suprema,,PBH adapted
-[MAPSEC_ARTISAN_CAVE].name,Artisan Cave,,,
-[MAPSEC_MARINE_CAVE].name,Marine Cave,,,
-[MAPSEC_TERRA_CAVE].name,Terra Cave,,,
+[MAPSEC_ARTISAN_CAVE].name,Artisan Cave,Cueva Taller,,PBH adapted
+[MAPSEC_MARINE_CAVE].name,Marine Cave,Cueva Marina,,PBH adapted
+[MAPSEC_TERRA_CAVE].name,Terra Cave,Cueva Terrena,,PBH adapted
 [MAPSEC_DESERT_UNDERPASS].name,Desert Underpass,Gruta Desértica,,PBH adapted
 [MAPSEC_TRAINER_HILL].name,Trainer Hill,Colina Desafío,,PBH adapted
-[MAPSEC_NEW_BARK_TOWN].name,New Bark Town,,,
-[MAPSEC_CHERRYGROVE_CITY].name,Cherrygrove City,,,
-[MAPSEC_VIOLET_CITY].name,Violet City,,,
-[MAPSEC_AZALEA_TOWN].name,Azalea Town,,,
-[MAPSEC_GOLDENROD_CITY].name,Goldenrod City,,,
-[MAPSEC_ECRUTEAK_CITY].name,Ecruteak City,,,
-[MAPSEC_OLIVINE_CITY].name,Olivine City,,,
-[MAPSEC_CIANWOOD_CITY].name,Cianwood City,,,
-[MAPSEC_MAHOGANY_TOWN].name,Mahogany Town,,,
-[MAPSEC_BLACKTHORN_CITY].name,Blackthorn City,,,
-[MAPSEC_ROUTE_26].name,Route 26,,,
-[MAPSEC_ROUTE_27].name,Route 27,,,
-[MAPSEC_ROUTE_28].name,Route 28,,,
-[MAPSEC_ROUTE_29].name,Route 29,,,
-[MAPSEC_ROUTE_30].name,Route 30,,,
-[MAPSEC_ROUTE_31].name,Route 31,,,
-[MAPSEC_ROUTE_32].name,Route 32,,,
-[MAPSEC_ROUTE_33].name,Route 33,,,
-[MAPSEC_ROUTE_34].name,Route 34,,,
-[MAPSEC_ROUTE_35].name,Route 35,,,
-[MAPSEC_ROUTE_36].name,Route 36,,,
-[MAPSEC_ROUTE_37].name,Route 37,,,
-[MAPSEC_ROUTE_38].name,Route 38,,,
-[MAPSEC_ROUTE_39].name,Route 39,,,
-[MAPSEC_ROUTE_40].name,Route 40,,,
-[MAPSEC_ROUTE_41].name,Route 41,,,
-[MAPSEC_ROUTE_42].name,Route 42,,,
-[MAPSEC_ROUTE_43].name,Route 43,,,
-[MAPSEC_ROUTE_44].name,Route 44,,,
-[MAPSEC_ROUTE_45].name,Route 45,,,
-[MAPSEC_ROUTE_46].name,Route 46,,,
-[MAPSEC_ROUTE_47].name,Route 47,,,
-[MAPSEC_ROUTE_48].name,Route 48,,,
-[MAPSEC_BURNED_TOWER].name,Burned Tower,,,
-[MAPSEC_CLIFF_CAVE].name,Cliff Cave,,,
-[MAPSEC_DARK_CAVE].name,Dark Cave,,,
-[MAPSEC_DRAGONS_DEN].name,Dragon's Den,,,
-[MAPSEC_EMBEDDED_TOWER].name,Embedded Tower,,,
-[MAPSEC_ICE_PATH].name,Ice Path,,,
-[MAPSEC_ILEX_FOREST].name,Ilex Forest,,,
-[MAPSEC_LAKE_OF_RAGE].name,Lake of Rage,,,
-[MAPSEC_MT_MORTAR].name,Mt. Mortar,,,
-[MAPSEC_MT_SILVER].name,Mt. Silver,,,
-[MAPSEC_NATIONAL_PARK].name,National Park,,,
-[MAPSEC_OLIVINE_LIGHTHOUSE].name,Lighthouse,,,
-[MAPSEC_RUINS_OF_ALPH].name,Ruins of Alph,,,
-[MAPSEC_SAFARI_ZONE_GATE].name,Safari Zone Gate,,,
-[MAPSEC_SLOWPOKE_WELL].name,Slowpoke Well,,,
-[MAPSEC_SPROUT_TOWER].name,Sprout Tower,,,
-[MAPSEC_SS_AQUA].name,S.S. Aqua,,,
-[MAPSEC_TIN_TOWER].name,Tin Tower,,,
-[MAPSEC_TOHJO_FALLS].name,Tohjo Falls,,,
-[MAPSEC_UNION_CAVE].name,Union Cave,,,
-[MAPSEC_WHIRL_ISLANDS].name,Whirl Islands,,,
-[MAPSEC_TWINLEAF_TOWN].name,Twinleaf Town,,,
-[MAPSEC_SANDGEM_TOWN].name,Sandgem Town,,,
-[MAPSEC_JUBILIFE_CITY].name,Jubilife City,,,
-[MAPSEC_OREBURGH_CITY].name,Oreburgh City,,,
-[MAPSEC_FLOAROMA_TOWN].name,Floaroma Town,,,
-[MAPSEC_ETERNA_CITY].name,Eterna City,,,
-[MAPSEC_HEARTHOME_CITY].name,Hearthome City,,,
-[MAPSEC_SOLACEON_TOWN].name,Solaceon Town,,,
-[MAPSEC_CELESTIC_TOWN].name,Celestic Town,,,
-[MAPSEC_VEILSTONE_CITY].name,Veilstone City,,,
-[MAPSEC_PASTORIA_CITY].name,Pastoria City,,,
-[MAPSEC_CANALAVE_CITY].name,Canalave City,,,
-[MAPSEC_SNOWPOINT_CITY].name,Snowpoint City,,,
-[MAPSEC_SUNYSHORE_CITY].name,Sunyshore City,,,
-[MAPSEC_ROUTE_201].name,Route 201,,,
-[MAPSEC_ROUTE_202].name,Route 202,,,
-[MAPSEC_ROUTE_203].name,Route 203,,,
-[MAPSEC_ROUTE_204].name,Route 204,,,
-[MAPSEC_ROUTE_205].name,Route 205,,,
-[MAPSEC_ROUTE_206].name,Route 206,,,
-[MAPSEC_ROUTE_207].name,Route 207,,,
-[MAPSEC_ROUTE_208].name,Route 208,,,
-[MAPSEC_ROUTE_209].name,Route 209,,,
-[MAPSEC_ROUTE_210].name,Route 210,,,
-[MAPSEC_ROUTE_211].name,Route 211,,,
-[MAPSEC_ROUTE_212].name,Route 212,,,
-[MAPSEC_ROUTE_213].name,Route 213,,,
-[MAPSEC_ROUTE_214].name,Route 214,,,
-[MAPSEC_ROUTE_215].name,Route 215,,,
-[MAPSEC_ROUTE_216].name,Route 216,,,
-[MAPSEC_ROUTE_217].name,Route 217,,,
-[MAPSEC_ROUTE_218].name,Route 218,,,
-[MAPSEC_ROUTE_219].name,Route 219,,,
-[MAPSEC_ROUTE_220].name,Route 220,,,
-[MAPSEC_ROUTE_221].name,Route 221,,,
-[MAPSEC_ROUTE_222].name,Route 222,,,
-[MAPSEC_ROUTE_223].name,Route 223,,,
-[MAPSEC_ROUTE_224].name,Route 224,,,
-[MAPSEC_ROUTE_225].name,Route 225,,,
-[MAPSEC_ROUTE_226].name,Route 226,,,
-[MAPSEC_ROUTE_227].name,Route 227,,,
-[MAPSEC_ROUTE_228].name,Route 228,,,
-[MAPSEC_ROUTE_229].name,Route 229,,,
-[MAPSEC_ROUTE_230].name,Route 230,,,
-[MAPSEC_VERITY_LAKEFRONT].name,Verity Lakefront,,,
-[MAPSEC_VALOR_LAKEFRONT].name,Valor Lakefront,,,
-[MAPSEC_ACUITY_LAKEFRONT].name,Acuity Lakefront,,,
-[MAPSEC_FIGHT_AREA].name,Fight Area,,,
-[MAPSEC_SURVIVAL_AREA].name,Survival Area,,,
-[MAPSEC_RESORT_AREA].name,Resort Area,,,
-[MAPSEC_LAKE_VERITY].name,Lake Verity,,,
-[MAPSEC_LAKE_VALOR].name,Lake Valor,,,
-[MAPSEC_LAKE_ACUITY].name,Lake Acuity,,,
-[MAPSEC_VALLEY_WINDWORKS].name,Valley Windworks,,,
-[MAPSEC_ETERNA_FOREST].name,Eterna Forest,,,
-[MAPSEC_FLOAROMA_MEADOW].name,Floaroma Meadow,,,
-[MAPSEC_AMITY_SQUARE].name,Amity Square,,,
-[MAPSEC_TROPHY_GARDEN].name,Trophy Garden,,,
-[MAPSEC_GREAT_MARSH].name,Great Marsh,,,
-[MAPSEC_IRON_ISLAND].name,Iron Island,,,
-[MAPSEC_FUEGO_IRONWORKS].name,Fuego Ironworks,,,
-[MAPSEC_MT_CORONET].name,Mt. Coronet,,,
-[MAPSEC_SENDOFF_SPRING].name,Sendoff Spring,,,
-[MAPSEC_SPRING_PATH].name,Spring Path,,,
-[MAPSEC_FULLMOON_ISLAND].name,Fullmoon Island,,,
-[MAPSEC_NEWMOON_ISLAND].name,Newmoon Island,,,
-[MAPSEC_MT_STARK].name,Stark Mountain,,,
-[MAPSEC_FLOWER_PARADISE].name,Flower Paradise,,,
-[MAPSEC_SEABREAK_PATH].name,Seabreak Path,,,
-[MAPSEC_OREBURGH_GATE].name,Oreburgh Gate,,,
-[MAPSEC_OREBURGH_MINE].name,Oreburgh Mine,,,
-[MAPSEC_RAVAGED_PATH].name,Ravaged Path,,,
-[MAPSEC_OLD_CHATEAU].name,Old Chateau,,,
-[MAPSEC_SOLACEON_RUINS].name,Solaceon Ruins,,,
-[MAPSEC_SNOWPOINT_TEMPLE].name,Snowpoint Temple,,,
-[MAPSEC_WAYWARD_CAVE].name,Wayward Cave,,,
-[MAPSEC_SPEAR_PILLAR].name,Spear Pillar,,,
-[MAPSEC_HALL_OF_ORIGIN].name,Hall of Origin,,,
-[MAPSEC_IRON_RUINS].name,Iron Ruins,,,
-[MAPSEC_ICEBERG_RUINS].name,Iceberg Ruins,,,
-[MAPSEC_ROCK_PEAK_RUINS].name,Rock Peak Ruins,,,
-[MAPSEC_MANIAC_TUNNEL].name,Maniac Tunnel,,,
-[MAPSEC_TURNBACK_CAVE].name,Turnback Cave,,,
-[MAPSEC_LOST_TOWER].name,Lost Tower,,,
-[MAPSEC_POKEMON_MANSION_SINNOH].name,Pokémon Mansion,,,
-[MAPSEC_GALACTIC_HQ].name,Galactic HQ,,,
-[MAPSEC_PAL_PARK].name,Pal Park,,,
+[MAPSEC_NEW_BARK_TOWN].name,New Bark Town,Pueblo Primavera,,WikiDex
+[MAPSEC_CHERRYGROVE_CITY].name,Cherrygrove City,Ciudad Cerezo,,WikiDex
+[MAPSEC_VIOLET_CITY].name,Violet City,Ciudad Malva,,WikiDex
+[MAPSEC_AZALEA_TOWN].name,Azalea Town,Pueblo Azalea,,WikiDex
+[MAPSEC_GOLDENROD_CITY].name,Goldenrod City,Ciudad Trigal,,WikiDex
+[MAPSEC_ECRUTEAK_CITY].name,Ecruteak City,Ciudad Iris,,WikiDex
+[MAPSEC_OLIVINE_CITY].name,Olivine City,Ciudad Olivo,,WikiDex
+[MAPSEC_CIANWOOD_CITY].name,Cianwood City,Ciudad Orquídea,,WikiDex
+[MAPSEC_MAHOGANY_TOWN].name,Mahogany Town,Pueblo Caoba,,WikiDex
+[MAPSEC_BLACKTHORN_CITY].name,Blackthorn City,Ciudad Endrino,,WikiDex
+[MAPSEC_ROUTE_26].name,Route 26,Ruta 26,,SE
+[MAPSEC_ROUTE_27].name,Route 27,Ruta 27,,SE
+[MAPSEC_ROUTE_28].name,Route 28,Ruta 28,,SE
+[MAPSEC_ROUTE_29].name,Route 29,Ruta 29,,SE
+[MAPSEC_ROUTE_30].name,Route 30,Ruta 30,,SE
+[MAPSEC_ROUTE_31].name,Route 31,Ruta 31,,SE
+[MAPSEC_ROUTE_32].name,Route 32,Ruta 32,,SE
+[MAPSEC_ROUTE_33].name,Route 33,Ruta 33,,SE
+[MAPSEC_ROUTE_34].name,Route 34,Ruta 34,,SE
+[MAPSEC_ROUTE_35].name,Route 35,Ruta 35,,SE
+[MAPSEC_ROUTE_36].name,Route 36,Ruta 36,,SE
+[MAPSEC_ROUTE_37].name,Route 37,Ruta 37,,SE
+[MAPSEC_ROUTE_38].name,Route 38,Ruta 38,,SE
+[MAPSEC_ROUTE_39].name,Route 39,Ruta 39,,SE
+[MAPSEC_ROUTE_40].name,Route 40,Ruta 40,,SE
+[MAPSEC_ROUTE_41].name,Route 41,Ruta 41,,SE
+[MAPSEC_ROUTE_42].name,Route 42,Ruta 42,,SE
+[MAPSEC_ROUTE_43].name,Route 43,Ruta 43,,SE
+[MAPSEC_ROUTE_44].name,Route 44,Ruta 44,,SE
+[MAPSEC_ROUTE_45].name,Route 45,Ruta 45,,SE
+[MAPSEC_ROUTE_46].name,Route 46,Ruta 46,,SE
+[MAPSEC_ROUTE_47].name,Route 47,Ruta 47,,SE
+[MAPSEC_ROUTE_48].name,Route 48,Ruta 48,,SE
+[MAPSEC_BURNED_TOWER].name,Burned Tower,Torre Quemada,,WikiDex
+[MAPSEC_CLIFF_CAVE].name,Cliff Cave,Cueva Acantilado,,WikiDex
+[MAPSEC_DARK_CAVE].name,Dark Cave,Cueva Oscura,,WikiDex
+[MAPSEC_DRAGONS_DEN].name,Dragon's Den,Guarida Dragón,,WikiDex
+[MAPSEC_EMBEDDED_TOWER].name,Embedded Tower,Torre Oculta,,WikiDex
+[MAPSEC_ICE_PATH].name,Ice Path,Ruta Helada,,WikiDex
+[MAPSEC_ILEX_FOREST].name,Ilex Forest,Encinar,,WikiDex
+[MAPSEC_LAKE_OF_RAGE].name,Lake of Rage,Lago de la Furia,,WikiDex
+[MAPSEC_MT_MORTAR].name,Mt. Mortar,Monte Mortero,,WikiDex
+[MAPSEC_MT_SILVER].name,Mt. Silver,Monte Plateado,,WikiDex
+[MAPSEC_NATIONAL_PARK].name,National Park,Parque Nacional,,WikiDex
+[MAPSEC_OLIVINE_LIGHTHOUSE].name,Lighthouse,Faro,,WikiDex
+[MAPSEC_RUINS_OF_ALPH].name,Ruins of Alph,Ruinas Alfa,,WikiDex
+[MAPSEC_SAFARI_ZONE_GATE].name,Safari Zone Gate,Entrada Zona Safari,,WikiDex
+[MAPSEC_SLOWPOKE_WELL].name,Slowpoke Well,Pozo Slowpoke,,WikiDex
+[MAPSEC_SPROUT_TOWER].name,Sprout Tower,Torre Bellsprout,,WikiDex
+[MAPSEC_SS_AQUA].name,S.S. Aqua,M.S. Aqua,,WikiDex
+[MAPSEC_TIN_TOWER].name,Tin Tower,Torre Hojalata,,WikiDex
+[MAPSEC_TOHJO_FALLS].name,Tohjo Falls,Cataratas Tohjo,,WikiDex
+[MAPSEC_UNION_CAVE].name,Union Cave,Cueva Unión,,WikiDex
+[MAPSEC_WHIRL_ISLANDS].name,Whirl Islands,Islas Remolino,,WikiDex
+[MAPSEC_TWINLEAF_TOWN].name,Twinleaf Town,Pueblo Hojaverde,,WikiDex
+[MAPSEC_SANDGEM_TOWN].name,Sandgem Town,Pueblo Arena,,WikiDex
+[MAPSEC_JUBILIFE_CITY].name,Jubilife City,Ciudad Jubileo,,WikiDex
+[MAPSEC_OREBURGH_CITY].name,Oreburgh City,Ciudad Pirita,,WikiDex
+[MAPSEC_FLOAROMA_TOWN].name,Floaroma Town,Pueblo Aromaflor,,WikiDex
+[MAPSEC_ETERNA_CITY].name,Eterna City,Ciudad Vetusta,,WikiDex
+[MAPSEC_HEARTHOME_CITY].name,Hearthome City,Ciudad Corazón,,WikiDex
+[MAPSEC_SOLACEON_TOWN].name,Solaceon Town,Pueblo Sosiego,,WikiDex
+[MAPSEC_CELESTIC_TOWN].name,Celestic Town,Pueblo Caelestis,,WikiDex
+[MAPSEC_VEILSTONE_CITY].name,Veilstone City,Ciudad Rocavelo,,WikiDex
+[MAPSEC_PASTORIA_CITY].name,Pastoria City,Ciudad Pradera,,WikiDex
+[MAPSEC_CANALAVE_CITY].name,Canalave City,Ciudad Canal,,WikiDex
+[MAPSEC_SNOWPOINT_CITY].name,Snowpoint City,Ciudad Puntaneva,,WikiDex
+[MAPSEC_SUNYSHORE_CITY].name,Sunyshore City,Ciudad Marina,,WikiDex
+[MAPSEC_ROUTE_201].name,Route 201,Ruta 201,,SE
+[MAPSEC_ROUTE_202].name,Route 202,Ruta 202,,SE
+[MAPSEC_ROUTE_203].name,Route 203,Ruta 203,,SE
+[MAPSEC_ROUTE_204].name,Route 204,Ruta 204,,SE
+[MAPSEC_ROUTE_205].name,Route 205,Ruta 205,,SE
+[MAPSEC_ROUTE_206].name,Route 206,Ruta 206,,SE
+[MAPSEC_ROUTE_207].name,Route 207,Ruta 207,,SE
+[MAPSEC_ROUTE_208].name,Route 208,Ruta 208,,SE
+[MAPSEC_ROUTE_209].name,Route 209,Ruta 209,,SE
+[MAPSEC_ROUTE_210].name,Route 210,Ruta 210,,SE
+[MAPSEC_ROUTE_211].name,Route 211,Ruta 211,,SE
+[MAPSEC_ROUTE_212].name,Route 212,Ruta 212,,SE
+[MAPSEC_ROUTE_213].name,Route 213,Ruta 213,,SE
+[MAPSEC_ROUTE_214].name,Route 214,Ruta 214,,SE
+[MAPSEC_ROUTE_215].name,Route 215,Ruta 215,,SE
+[MAPSEC_ROUTE_216].name,Route 216,Ruta 216,,SE
+[MAPSEC_ROUTE_217].name,Route 217,Ruta 217,,SE
+[MAPSEC_ROUTE_218].name,Route 218,Ruta 218,,SE
+[MAPSEC_ROUTE_219].name,Route 219,Ruta 219,,SE
+[MAPSEC_ROUTE_220].name,Route 220,Ruta 220,,SE
+[MAPSEC_ROUTE_221].name,Route 221,Ruta 221,,SE
+[MAPSEC_ROUTE_222].name,Route 222,Ruta 222,,SE
+[MAPSEC_ROUTE_223].name,Route 223,Ruta 223,,SE
+[MAPSEC_ROUTE_224].name,Route 224,Ruta 224,,SE
+[MAPSEC_ROUTE_225].name,Route 225,Ruta 225,,SE
+[MAPSEC_ROUTE_226].name,Route 226,Ruta 226,,SE
+[MAPSEC_ROUTE_227].name,Route 227,Ruta 227,,SE
+[MAPSEC_ROUTE_228].name,Route 228,Ruta 228,,SE
+[MAPSEC_ROUTE_229].name,Route 229,Ruta 229,,SE
+[MAPSEC_ROUTE_230].name,Route 230,Ruta 230,,SE
+[MAPSEC_VERITY_LAKEFRONT].name,Verity Lakefront,Orilla Veraz,,WikiDex
+[MAPSEC_VALOR_LAKEFRONT].name,Valor Lakefront,Orilla Valor,,WikiDex
+[MAPSEC_ACUITY_LAKEFRONT].name,Acuity Lakefront,Orilla Agudeza,,WikiDex
+[MAPSEC_FIGHT_AREA].name,Fight Area,Zona Combate,,WikiDex
+[MAPSEC_SURVIVAL_AREA].name,Survival Area,Zona Sobrevivir,,WikiDex
+[MAPSEC_RESORT_AREA].name,Resort Area,Zona Descanso,,WikiDex
+[MAPSEC_LAKE_VERITY].name,Lake Verity,Lago Veraz,,WikiDex
+[MAPSEC_LAKE_VALOR].name,Lake Valor,Lago Valor,,WikiDex
+[MAPSEC_LAKE_ACUITY].name,Lake Acuity,Lago Agudeza,,WikiDex
+[MAPSEC_VALLEY_WINDWORKS].name,Valley Windworks,Valle Eólico,,WikiDex
+[MAPSEC_ETERNA_FOREST].name,Eterna Forest,Bosque Vetusto,,WikiDex
+[MAPSEC_FLOAROMA_MEADOW].name,Floaroma Meadow,Prado Aromaflor,,WikiDex
+[MAPSEC_AMITY_SQUARE].name,Amity Square,Plaza Amistad,,WikiDex
+[MAPSEC_TROPHY_GARDEN].name,Trophy Garden,Jardín Trofeo,,WikiDex
+[MAPSEC_GREAT_MARSH].name,Great Marsh,Gran Pantano,,WikiDex
+[MAPSEC_IRON_ISLAND].name,Iron Island,Isla Hierro,,WikiDex
+[MAPSEC_FUEGO_IRONWORKS].name,Fuego Ironworks,Forja Fuego,,WikiDex
+[MAPSEC_MT_CORONET].name,Mt. Coronet,Monte Corona,,WikiDex
+[MAPSEC_SENDOFF_SPRING].name,Sendoff Spring,Fuente Despedida,,WikiDex
+[MAPSEC_SPRING_PATH].name,Spring Path,Senda Fuente,,WikiDex
+[MAPSEC_FULLMOON_ISLAND].name,Fullmoon Island,Isla Plenilunio,,WikiDex
+[MAPSEC_NEWMOON_ISLAND].name,Newmoon Island,Isla Lunanueva,,WikiDex
+[MAPSEC_MT_STARK].name,Stark Mountain,Montaña Dura,,WikiDex
+[MAPSEC_FLOWER_PARADISE].name,Flower Paradise,Paraíso Floral,,WikiDex
+[MAPSEC_SEABREAK_PATH].name,Seabreak Path,Vía Costera,,WikiDex
+[MAPSEC_OREBURGH_GATE].name,Oreburgh Gate,Puerta Pirita,,WikiDex
+[MAPSEC_OREBURGH_MINE].name,Oreburgh Mine,Mina Pirita,,WikiDex
+[MAPSEC_RAVAGED_PATH].name,Ravaged Path,Senda Desolada,,WikiDex
+[MAPSEC_OLD_CHATEAU].name,Old Chateau,Vieja Mansión,,WikiDex
+[MAPSEC_SOLACEON_RUINS].name,Solaceon Ruins,Ruinas Sosiego,,WikiDex
+[MAPSEC_SNOWPOINT_TEMPLE].name,Snowpoint Temple,Templo Puntaneva,,WikiDex
+[MAPSEC_WAYWARD_CAVE].name,Wayward Cave,Cueva Extravío,,WikiDex
+[MAPSEC_SPEAR_PILLAR].name,Spear Pillar,Columnas Lanza,,WikiDex
+[MAPSEC_HALL_OF_ORIGIN].name,Hall of Origin,Sala del Origen,,WikiDex
+[MAPSEC_IRON_RUINS].name,Iron Ruins,Ruinas Hierro,,WikiDex
+[MAPSEC_ICEBERG_RUINS].name,Iceberg Ruins,Ruinas Iceberg,,WikiDex
+[MAPSEC_ROCK_PEAK_RUINS].name,Rock Peak Ruins,Ruinas Pico Roca,,WikiDex
+[MAPSEC_MANIAC_TUNNEL].name,Maniac Tunnel,Túnel del Ruinamaníaco,,WikiDex
+[MAPSEC_TURNBACK_CAVE].name,Turnback Cave,Cueva Retorno,,WikiDex
+[MAPSEC_LOST_TOWER].name,Lost Tower,Torre Perdida,,WikiDex
+[MAPSEC_POKEMON_MANSION_SINNOH].name,Pokémon Mansion,Mansión Pokémon,,WikiDex
+[MAPSEC_GALACTIC_HQ].name,Galactic HQ,Edificio Galaxia,,WikiDex
+[MAPSEC_PAL_PARK].name,Pal Park,Parque Compi,,WikiDex

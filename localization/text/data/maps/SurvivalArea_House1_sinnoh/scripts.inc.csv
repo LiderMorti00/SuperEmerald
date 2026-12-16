@@ -22,22 +22,22 @@ SurvivalArea_House1_EventScript_SNShardTutor_C2,SUPERPOWER costs 8 Red Shards. I
 SurvivalArea_House1_EventScript_SNShardTutor_C1,"ROLLOUT costs 4 Red, 2 Blue, 2 Green\nShards. Is that all right?$",,,
 SurvivalArea_House1_EventScript_SNShardTutor_C0,"MUD SLAP costs 4 Red, 4 Blue Shards. Is\nthat all right?$",,,
 SurvivalArea_House1_EventScript_SNShardTutor_Cancel,CANCEL$,,,
-SurvivalArea_House1_EventScript_SNShardTutor_N16,HEAT WAVE$,Onda ígnea$,,PBH adapted
+SurvivalArea_House1_EventScript_SNShardTutor_N16,HEAT WAVE$,,,
 SurvivalArea_House1_EventScript_SNShardTutor_N15,BOUNCE$,,,
-SurvivalArea_House1_EventScript_SNShardTutor_N14,IRON DEFENSE$,Defensa férrea$,,PBH adapted
-SurvivalArea_House1_EventScript_SNShardTutor_N13,SEED BOMB$,Bomba germen$,,PBH adapted
-SurvivalArea_House1_EventScript_SNShardTutor_N12,TWISTER$,Ciclón$,,PBH adapted
-SurvivalArea_House1_EventScript_SNShardTutor_N11,GUNK SHOT$,Lanzamugre$,,PBH adapted
-SurvivalArea_House1_EventScript_SNShardTutor_N10,EARTH POWER$,Tierra viva$,,PBH adapted
-SurvivalArea_House1_EventScript_SNShardTutor_N9,SIGNAL BEAM$,Doble rayo$,,PBH adapted
-SurvivalArea_House1_EventScript_SNShardTutor_N8,ANCIENT POWER$,Poder pasado$,,PBH adapted
-SurvivalArea_House1_EventScript_SNShardTutor_N7,OUTRAGE$,Enfado$,,PBH adapted
-SurvivalArea_House1_EventScript_SNShardTutor_N6,ENDEAVOR$,Esfuerzo$,,PBH adapted
-SurvivalArea_House1_EventScript_SNShardTutor_N5,GASTRO ACID$,Bilis$,,PBH adapted
-SurvivalArea_House1_EventScript_SNShardTutor_N4,AQUA TAIL$,Acua cola$,,PBH adapted
-SurvivalArea_House1_EventScript_SNShardTutor_N3,IRON HEAD$,Cabezahierro$,,PBH adapted
+SurvivalArea_House1_EventScript_SNShardTutor_N14,IRON DEFENSE$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_N13,SEED BOMB$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_N12,TWISTER$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_N11,GUNK SHOT$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_N10,EARTH POWER$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_N9,SIGNAL BEAM$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_N8,ANCIENT POWER$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_N7,OUTRAGE$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_N6,ENDEAVOR$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_N5,GASTRO ACID$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_N4,AQUA TAIL$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_N3,IRON HEAD$,,,
 SurvivalArea_House1_EventScript_SNShardTutor_N2,SUPERPOWER$,,,
-SurvivalArea_House1_EventScript_SNShardTutor_N1,ROLLOUT$,Rodar$,,PBH adapted
+SurvivalArea_House1_EventScript_SNShardTutor_N1,ROLLOUT$,,,
 SurvivalArea_House1_EventScript_SNShardTutor_N0,MUD SLAP$,,,
 SurvivalArea_House1_EventScript_SNShardTutor_Which,Which move should I teach?$,¿Qué movimiento quieres que aprenda?$,,PBH adapted
 SurvivalArea_House1_Text_PtNpc2_0,"I started living here where no one\ncould reach me without using Rock\lClimb.\pI came because I got sick and tired of\nseeing people.\pBut when I stopped seeing people, I\nbegan looking forward to visitors.\pWhere one lives can change people and\nPokémon, that's what I'm saying.$",,,

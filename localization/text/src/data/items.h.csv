@@ -61,15 +61,15 @@ key,en,es,status,notes
 [ITEM_SUPER_POTION].description,Restores the HP of\na Pokémon by\n60 points.,,,
 [ITEM_HYPER_POTION].name,Hyper Potion,Hiperpoción,,PBH
 [ITEM_HYPER_POTION].description,Restores the HP of\na Pokémon by\n120 points.,,,
-[ITEM_MAX_POTION].name,Max Potion,Poción máxima,,PBH
+[ITEM_MAX_POTION].name,Max Potion,Poción Máxima,,PBH
 [ITEM_MAX_POTION].description,Fully restores the\nHP of a Pokémon.,Restaura totalmente\nPS de un Pokémon.,,PBH
-[ITEM_FULL_RESTORE].name,Full Restore,Restaurar todo,,PBH
+[ITEM_FULL_RESTORE].name,Full Restore,Restaurar Todo,,PBH
 [ITEM_FULL_RESTORE].description,Fully restores the\nHP and status of a\nPokémon.,Restaura totalmente\nlos PS y el estado de\nun Pokémon.,,PBH
 [ITEM_REVIVE].name,Revive,Revivir,,PBH
 [ITEM_REVIVE].description,Revives a fainted\nPokémon with half\nits HP.,Revive a un Pokémon\nderrotado con 50% de\nsus PS.,,PBH
-[ITEM_MAX_REVIVE].name,Max Revive,Revivir máximo,,PBH
+[ITEM_MAX_REVIVE].name,Max Revive,Revivir Máximo,,PBH
 [ITEM_MAX_REVIVE].description,Revives a fainted\nPokémon with all\nits HP.,Revive a un Pokémon\ndebilitado con todos\nsus PS.,,PBH adapted
-[ITEM_FRESH_WATER].name,Fresh Water,Agua fresca,,PBH
+[ITEM_FRESH_WATER].name,Fresh Water,Agua Fresca,,PBH
 [ITEM_FRESH_WATER].description,A mineral water\nthat restores HP\nby 30 points.,,,
 [ITEM_SODA_POP].name,Soda Pop,Soda,,PBH
 [ITEM_SODA_POP].description,A fizzy soda drink\nthat restores HP\nby 50 points.,,,
@@ -77,13 +77,13 @@ key,en,es,status,notes
 [ITEM_LEMONADE].description,A very sweet drink\nthat restores HP\nby 70 points.,,,
 [ITEM_MOOMOO_MILK].name,Moomoo Milk,Leche Moomoo,,PBH
 [ITEM_MOOMOO_MILK].description,A nutritious milk\nthat restores HP\nby 100 points.,Una leche nutritiva\nque restaura PS en\n100 puntos.,,PBH
-[ITEM_ENERGY_POWDER].name,Energy Powder,Polvo energía,,PBH
+[ITEM_ENERGY_POWDER].name,Energy Powder,Polvo Energía,,PBH
 [ITEM_ENERGY_POWDER].description,A bitter powder\nthat restores HP\nby 60 points.,,,
-[ITEM_ENERGY_ROOT].name,Energy Root,Raíz energía,,PBH
+[ITEM_ENERGY_ROOT].name,Energy Root,Raíz Energía,,PBH
 [ITEM_ENERGY_ROOT].description,A bitter root\nthat restores HP\nby 120 points.,,,
-[ITEM_HEAL_POWDER].name,Heal Powder,Polvo curación,,PBH
+[ITEM_HEAL_POWDER].name,Heal Powder,Polvo Curación,,PBH
 [ITEM_HEAL_POWDER].description,A bitter powder\nthat heals all\nstatus problems.,Un polvo amargo que\ncura todos los\nproblemas de estado.,,PBH
-[ITEM_REVIVAL_HERB].name,Revival Herb,Hierba revivir,,PBH
+[ITEM_REVIVAL_HERB].name,Revival Herb,Hierba Revivir,,PBH
 [ITEM_REVIVAL_HERB].description,A very bitter herb\nthat revives a\nfainted Pokémon.,Hierba muy amarga\nque revive a un\nPokémon derrotado.,,PBH
 [ITEM_ANTIDOTE].name,Antidote,Antídoto,,PBH
 [ITEM_ANTIDOTE].description,Heals a poisoned\nPokémon.,Cura a un Pokémon\nenvenenado.,,PBH
@@ -95,34 +95,34 @@ key,en,es,status,notes
 [ITEM_ICE_HEAL].description,Defrosts a frozen\nPokémon.,Cura al Pokémon\nde una congelación.,,PBH
 [ITEM_AWAKENING].name,Awakening,Despertar,,PBH
 [ITEM_AWAKENING].description,Awakens a sleeping\nPokémon.,Despierta al Pokémon\ndormido.,,PBH
-[ITEM_FULL_HEAL].name,Full Heal,Cura total,,PBH
+[ITEM_FULL_HEAL].name,Full Heal,Cura Total,,PBH
 [ITEM_FULL_HEAL].description,Heals all the\nstatus problems of\none Pokémon.,Cura todos los\nproblemas de estado\nde un Pokémon.,,PBH adapted
 [ITEM_ETHER].name,Ether,Éter,,PBH
 [ITEM_ETHER].description,Restores the PP\nof a selected move\nby 10.,Restaura los PP de\nun movimiento en 10.,,PBH
-[ITEM_MAX_ETHER].name,Max Ether,Éter máximo,,PBH
+[ITEM_MAX_ETHER].name,Max Ether,Éter Máximo,,PBH
 [ITEM_MAX_ETHER].description,Fully restores the\nPP of a selected\nmove.,Restaura al 100% los\nPP de un ataque.,,PBH
 [ITEM_ELIXIR].name,Elixir,,,
 [ITEM_ELIXIR].description,Restores the PP\nof all moves by 10.,Restaura los PP de\ntodos los ataques\nen 10.,,PBH
-[ITEM_MAX_ELIXIR].name,Max Elixir,Elixir máximo,,PBH
+[ITEM_MAX_ELIXIR].name,Max Elixir,Elixir Máximo,,PBH
 [ITEM_MAX_ELIXIR].description,Fully restores the\nPP of a Pokémon's\nmoves.,Restaura al 100% los\nPP de ataques de\nun Pokémon.,,PBH
-[ITEM_BERRY_JUICE].name,Berry Juice,Zumo de baya,,PBH
+[ITEM_BERRY_JUICE].name,Berry Juice,Zumo de Baya,,PBH
 [ITEM_BERRY_JUICE].description,A 100% pure juice\nthat restores HP\nby 20 points.,Un jugo 100% puro\nque restaura PS en\n20 puntos.,,PBH
-[ITEM_SACRED_ASH].name,Sacred Ash,Ceniza sagrada,,PBH
+[ITEM_SACRED_ASH].name,Sacred Ash,Ceniza Sagrada,,PBH
 [ITEM_SACRED_ASH].pluralName,Sacred Ashes,,,
 [ITEM_SACRED_ASH].description,Fully revives and\nrestores all\nfainted Pokémon.,Revive y restaura\ncompletamente a\ntodos los Pokémon.,,PBH
-[ITEM_SWEET_HEART].name,Sweet Heart,Corazón dulce,,PBH
+[ITEM_SWEET_HEART].name,Sweet Heart,Corazón Dulce,,PBH
 [ITEM_SWEET_HEART].description,A sweet chocolate\nthat restores HP\nby 20 points.,Dulce de chocolate\nque restaura PS en\n20 puntos.,,PBH
 [ITEM_MAX_HONEY].name,Max Honey,Maxipanal,,PBH
 [ITEM_PEWTER_CRUNCHIES].name,Pewter Crunchies,Rokikos,,PBH
 [ITEM_PEWTER_CRUNCHIES].description,A local specialty\nthat heals all\nstatus problems.,Especialidad local\nque cura todos los\nproblemas de estado.,,PBH adapted
-[ITEM_RAGE_CANDY_BAR].name,Rage Candy Bar,Caramelo furia,,PBH
-[ITEM_LAVA_COOKIE].name,Lava Cookie,Galleta lava,,PBH
-[ITEM_OLD_GATEAU].name,Old Gateau,Barrita plus,,PBH
+[ITEM_RAGE_CANDY_BAR].name,Rage Candy Bar,Caramelo Furia,,PBH
+[ITEM_LAVA_COOKIE].name,Lava Cookie,Galleta Lava,,PBH
+[ITEM_OLD_GATEAU].name,Old Gateau,Barrita Plus,,PBH
 [ITEM_OLD_GATEAU].pluralName,Old Gateaux,,,
 [ITEM_CASTELIACONE].name,Casteliacone,Porcehelado,,PBH
 [ITEM_LUMIOSE_GALETTE].name,Lumiose Galette,Crepe Luminalia,,PBH
 [ITEM_SHALOUR_SABLE].name,Shalour Sable,Galleta Yantra,,PBH
-[ITEM_BIG_MALASADA].name,Big Malasada,Malasada maxi,,PBH
+[ITEM_BIG_MALASADA].name,Big Malasada,Malasada Maxi,,PBH
 [ITEM_HP_UP].name,HP Up,Más PS,,PBH
 [ITEM_HP_UP].description,Raises the base HP\nof one Pokémon.,Aumenta PS base de\nun Pokémon.,,PBH
 [ITEM_PROTEIN].name,Protein,Proteína,,PBH
@@ -137,106 +137,106 @@ key,en,es,status,notes
 [ITEM_CARBOS].description,Raises the base\nSpeed stat of one\nPokémon.,Sube Velocidad base\nde un Pokémon.,,PBH
 [ITEM_PP_UP].name,PP Up,Más PP,,PBH
 [ITEM_PP_UP].description,Raises the maximum\nPP of a selected\nmove.,Aumenta máximo de\nlos PP de un ataque.,,PBH
-[ITEM_PP_MAX].name,PP Max,PP máximos,,PBH
+[ITEM_PP_MAX].name,PP Max,PP Máximos,,PBH
 [ITEM_PP_MAX].pluralName,PP Maxes,,,
 [ITEM_PP_MAX].description,Raises the PP of a\nmove to its maximum\npoints.,Aumenta los PP de un\nmovimiento al máximo.,,PBH
-[ITEM_HEALTH_FEATHER].name,Health Feather,Pluma vigor,,PBH
-[ITEM_MUSCLE_FEATHER].name,Muscle Feather,Pluma músculo,,PBH
-[ITEM_RESIST_FEATHER].name,Resist Feather,Pluma aguante,,PBH
-[ITEM_GENIUS_FEATHER].name,Genius Feather,Pluma intelecto,,PBH
-[ITEM_CLEVER_FEATHER].name,Clever Feather,Pluma mente,,PBH
-[ITEM_SWIFT_FEATHER].name,Swift Feather,Pluma ímpetu,,PBH
-[ITEM_ABILITY_CAPSULE].name,Ability Capsule,Cápsula habilidad,,PBH
+[ITEM_HEALTH_FEATHER].name,Health Feather,Pluma Vigor,,PBH
+[ITEM_MUSCLE_FEATHER].name,Muscle Feather,Pluma Músculo,,PBH
+[ITEM_RESIST_FEATHER].name,Resist Feather,Pluma Aguante,,PBH
+[ITEM_GENIUS_FEATHER].name,Genius Feather,Pluma Intelecto,,PBH
+[ITEM_CLEVER_FEATHER].name,Clever Feather,Pluma Mente,,PBH
+[ITEM_SWIFT_FEATHER].name,Swift Feather,Pluma Ímpetu,,PBH
+[ITEM_ABILITY_CAPSULE].name,Ability Capsule,Cápsula Habilidad,,PBH
 [ITEM_ABILITY_CAPSULE].description,A capsule that\nallows a Pokémon to\nswitch Abilities.,,,
-[ITEM_ABILITY_PATCH].name,Ability Patch,Parche habilidad,,PBH
+[ITEM_ABILITY_PATCH].name,Ability Patch,Parche Habilidad,,PBH
 [ITEM_ABILITY_PATCH].pluralName,Ability Patches,,,
 [ITEM_ABILITY_PATCH].description,Changes a regular\nAbility to a\nrarer Ability.,,,
-[ITEM_LONELY_MINT].name,Lonely Mint,Menta huraña,,PBH
+[ITEM_LONELY_MINT].name,Lonely Mint,Menta Huraña,,PBH
 [ITEM_LONELY_MINT].description,"When smelled, it\nraises Attack and\nlowers Defense.",,,
-[ITEM_ADAMANT_MINT].name,Adamant Mint,Menta firme,,PBH
+[ITEM_ADAMANT_MINT].name,Adamant Mint,Menta Firme,,PBH
 [ITEM_ADAMANT_MINT].description,"When smelled, it\nraises Attack and\nlowers Sp. Atk.",,,
-[ITEM_NAUGHTY_MINT].name,Naughty Mint,Menta pícara,,PBH
+[ITEM_NAUGHTY_MINT].name,Naughty Mint,Menta Pícara,,PBH
 [ITEM_NAUGHTY_MINT].description,"When smelled, it\nraises Attack and\nlowers Sp. Def.",,,
-[ITEM_BRAVE_MINT].name,Brave Mint,Menta audaz,,PBH
+[ITEM_BRAVE_MINT].name,Brave Mint,Menta Audaz,,PBH
 [ITEM_BRAVE_MINT].description,"When smelled, it\nraises Attack and\nlowers Speed.",,,
-[ITEM_BOLD_MINT].name,Bold Mint,Menta osada,,PBH
+[ITEM_BOLD_MINT].name,Bold Mint,Menta Osada,,PBH
 [ITEM_BOLD_MINT].description,"When smelled, it\nraises Defense and\nlowers Attack.",,,
-[ITEM_IMPISH_MINT].name,Impish Mint,Menta agitada,,PBH
+[ITEM_IMPISH_MINT].name,Impish Mint,Menta Agitada,,PBH
 [ITEM_IMPISH_MINT].description,"When smelled, it\nraises Defense and\nlowers Sp. Atk.",,,
-[ITEM_LAX_MINT].name,Lax Mint,Menta floja,,PBH
+[ITEM_LAX_MINT].name,Lax Mint,Menta Floja,,PBH
 [ITEM_LAX_MINT].description,"When smelled, it\nraises Defense and\nlowers Sp. Def.",,,
-[ITEM_RELAXED_MINT].name,Relaxed Mint,Menta relajada,,PBH
+[ITEM_RELAXED_MINT].name,Relaxed Mint,Menta Relajada,,PBH
 [ITEM_RELAXED_MINT].description,"When smelled, it\nraises Defense and\nlowers Speed.",,,
-[ITEM_MODEST_MINT].name,Modest Mint,Menta modesta,,PBH
+[ITEM_MODEST_MINT].name,Modest Mint,Menta Modesta,,PBH
 [ITEM_MODEST_MINT].description,"When smelled, it\nraises Sp. Atk and\nlowers Attack.",,,
-[ITEM_MILD_MINT].name,Mild Mint,Menta afable,,PBH
+[ITEM_MILD_MINT].name,Mild Mint,Menta Afable,,PBH
 [ITEM_MILD_MINT].description,"When smelled, it\nraises Sp. Atk and\nlowers Defense.",,,
-[ITEM_RASH_MINT].name,Rash Mint,Menta alocada,,PBH
+[ITEM_RASH_MINT].name,Rash Mint,Menta Alocada,,PBH
 [ITEM_RASH_MINT].description,"When smelled, it\nraises Sp. Atk and\nlowers Sp. Def.",,,
-[ITEM_QUIET_MINT].name,Quiet Mint,Menta mansa,,PBH
+[ITEM_QUIET_MINT].name,Quiet Mint,Menta Mansa,,PBH
 [ITEM_QUIET_MINT].description,"When smelled, it\nraises Sp. Atk and\nlowers Speed.",,,
-[ITEM_CALM_MINT].name,Calm Mint,Menta serena,,PBH
+[ITEM_CALM_MINT].name,Calm Mint,Menta Serena,,PBH
 [ITEM_CALM_MINT].description,"When smelled, it\nraises Sp. Def and\nlowers Attack.",,,
-[ITEM_GENTLE_MINT].name,Gentle Mint,Menta amable,,PBH
+[ITEM_GENTLE_MINT].name,Gentle Mint,Menta Amable,,PBH
 [ITEM_GENTLE_MINT].description,"When smelled, it\nraises Sp. Def and\nlowers Defense.",,,
-[ITEM_CAREFUL_MINT].name,Careful Mint,Menta cauta,,PBH
+[ITEM_CAREFUL_MINT].name,Careful Mint,Menta Cauta,,PBH
 [ITEM_CAREFUL_MINT].description,"When smelled, it\nraises Sp. Def and\nlowers Sp. Atk.",,,
-[ITEM_SASSY_MINT].name,Sassy Mint,Menta grosera,,PBH
+[ITEM_SASSY_MINT].name,Sassy Mint,Menta Grosera,,PBH
 [ITEM_SASSY_MINT].description,"When smelled, it\nraises Sp. Def and\nlowers Speed.",,,
-[ITEM_TIMID_MINT].name,Timid Mint,Menta miedosa,,PBH
+[ITEM_TIMID_MINT].name,Timid Mint,Menta Miedosa,,PBH
 [ITEM_TIMID_MINT].description,"When smelled, it\nraises Speed and\nlowers Attack.",,,
-[ITEM_HASTY_MINT].name,Hasty Mint,Menta activa,,PBH
+[ITEM_HASTY_MINT].name,Hasty Mint,Menta Activa,,PBH
 [ITEM_HASTY_MINT].description,"When smelled, it\nraises Speed and\nlowers Defense.",,,
-[ITEM_JOLLY_MINT].name,Jolly Mint,Menta alegre,,PBH
+[ITEM_JOLLY_MINT].name,Jolly Mint,Menta Alegre,,PBH
 [ITEM_JOLLY_MINT].description,"When smelled, it\nraises Speed and\nlowers Sp. Atk.",,,
-[ITEM_NAIVE_MINT].name,Naive Mint,Menta ingenua,,PBH
+[ITEM_NAIVE_MINT].name,Naive Mint,Menta Ingenua,,PBH
 [ITEM_NAIVE_MINT].description,"When smelled, it\nraises Speed and\nlowers Sp. Def.",,,
-[ITEM_SERIOUS_MINT].name,Serious Mint,Menta seria,,PBH
+[ITEM_SERIOUS_MINT].name,Serious Mint,Menta Seria,,PBH
 [ITEM_SERIOUS_MINT].description,"When smelled, it\nmakes a Pokémon's\nstats grow equally.",,,
-[ITEM_RARE_CANDY].name,Rare Candy,Caramelo raro,,PBH
+[ITEM_RARE_CANDY].name,Rare Candy,Caramelo Raro,,PBH
 [ITEM_RARE_CANDY].pluralName,Rare Candies,,,
 [ITEM_RARE_CANDY].description,Raises the level\nof a Pokémon by\none.,Aumenta el nivel\nde un Pokémon.,,PBH
-[ITEM_EXP_CANDY_XS].name,Exp. Candy XS,Caramelo exp. Xs,,PBH adapted
+[ITEM_EXP_CANDY_XS].name,Exp. Candy XS,Caramelo Exp. Xs,,PBH adapted
 [ITEM_EXP_CANDY_XS].pluralName,Exp. Candies XS,,,
 [ITEM_EXP_CANDY_XS].description,Grants a very small\namount of Exp. to\na single Pokémon.,,,
-[ITEM_EXP_CANDY_S].name,Exp. Candy S,Caramelo exp. S,,PBH
+[ITEM_EXP_CANDY_S].name,Exp. Candy S,Caramelo Exp. S,,PBH
 [ITEM_EXP_CANDY_S].pluralName,Exp. Candies S,,,
 [ITEM_EXP_CANDY_S].description,Grants a small\namount of Exp. to\na single Pokémon.,,,
-[ITEM_EXP_CANDY_M].name,Exp. Candy M,Caramelo exp. M,,PBH
+[ITEM_EXP_CANDY_M].name,Exp. Candy M,Caramelo Exp. M,,PBH
 [ITEM_EXP_CANDY_M].pluralName,Exp. Candies M,,,
 [ITEM_EXP_CANDY_M].description,Grants a moderate\namount of Exp. to\na single Pokémon.,,,
-[ITEM_EXP_CANDY_L].name,Exp. Candy L,Caramelo exp. L,,PBH
+[ITEM_EXP_CANDY_L].name,Exp. Candy L,Caramelo Exp. L,,PBH
 [ITEM_EXP_CANDY_L].pluralName,Exp. Candies L,,,
 [ITEM_EXP_CANDY_L].description,Grants a large\namount of Exp. to\na single Pokémon.,,,
-[ITEM_EXP_CANDY_XL].name,Exp. Candy XL,Caramelo exp. Xl,,PBH adapted
+[ITEM_EXP_CANDY_XL].name,Exp. Candy XL,Caramelo Exp. Xl,,PBH adapted
 [ITEM_EXP_CANDY_XL].pluralName,Exp. Candies XL,,,
 [ITEM_EXP_CANDY_XL].description,Grants a very large\namount of Exp. to\na single Pokémon.,,,
 [ITEM_DYNAMAX_CANDY].name,Dynamax Candy,Caramelo Dynamax,,PBH
 [ITEM_DYNAMAX_CANDY].pluralName,Dynamax Candies,,,
 [ITEM_DYNAMAX_CANDY].description,Raises the Dynamax\nLevel of a single\nPokémon by one.,Sube el nivel\nDynamax de un\nPokémon.,,PBH
-[ITEM_BLUE_FLUTE].name,Blue Flute,Flauta azul,,PBH
+[ITEM_BLUE_FLUTE].name,Blue Flute,Flauta Azul,,PBH
 [ITEM_BLUE_FLUTE].description,A glass flute that\nawakens sleeping\nPokémon.,Una flauta de vidrio\nque despierta a los\nPokémon dormidos.,,PBH
-[ITEM_YELLOW_FLUTE].name,Yellow Flute,Flauta amarilla,,PBH
+[ITEM_YELLOW_FLUTE].name,Yellow Flute,Flauta Amarilla,,PBH
 [ITEM_YELLOW_FLUTE].description,A glass flute that\nsnaps Pokémon\nout of confusion.,Una flauta de vidrio\nque cura confusión\nde los Pokémon.,,PBH
-[ITEM_RED_FLUTE].name,Red Flute,Flauta roja,,PBH
+[ITEM_RED_FLUTE].name,Red Flute,Flauta Roja,,PBH
 [ITEM_RED_FLUTE].description,A glass flute that\nsnaps Pokémon\nout of attraction.,Una flauta de vidrio\nque cura atracción\nde los Pokémon.,,PBH
-[ITEM_BLACK_FLUTE].name,Black Flute,Flauta negra,,PBH
+[ITEM_BLACK_FLUTE].name,Black Flute,Flauta Negra,,PBH
 [ITEM_BLACK_FLUTE].description,A glass flute that\nkeeps away wild\nPokémon.,Una flauta de vidrio\nque ahuyenta a los\nPokémon salvajes.,,PBH
-[ITEM_WHITE_FLUTE].name,White Flute,Flauta blanca,,PBH
+[ITEM_WHITE_FLUTE].name,White Flute,Flauta Blanca,,PBH
 [ITEM_WHITE_FLUTE].description,A glass flute that\nlures wild Pokémon.,Una flauta de vidrio\nque atrae a los\nPokémon salvajes.,,PBH
 [ITEM_REPEL].name,Repel,Repelente,,PBH
 [ITEM_REPEL].description,Repels weak wild\nPokémon for 100\nsteps.,Repele Pokémon\nsalvajes débiles por\n100 pasos.,,PBH
 [ITEM_SUPER_REPEL].name,Super Repel,Superrepelente,,PBH
 [ITEM_SUPER_REPEL].description,Repels weak wild\nPokémon for 200\nsteps.,Repele Pokémon\nsalvajes débiles por\n200 pasos.,,PBH
-[ITEM_MAX_REPEL].name,Max Repel,Repelente máximo,,PBH
+[ITEM_MAX_REPEL].name,Max Repel,Repelente Máximo,,PBH
 [ITEM_MAX_REPEL].description,Repels weak wild\nPokémon for 250\nsteps.,Repele Pokémon\nsalvajes débiles por\n250 pasos.,,PBH
 [ITEM_LURE].name,Lure,Colonia,,PBH
 [ITEM_LURE].description,Makes Pokémon more\nlikely to appear\nfor 100 steps.,Hace a los Pokémon\nmás propensos durante\n100 pasos.,,PBH
 [ITEM_SUPER_LURE].name,Super Lure,Supercolonia,,PBH
 [ITEM_SUPER_LURE].description,Makes Pokémon more\nlikely to appear\nfor 200 steps.,Hace a los Pokémon\nmás propensos durante\n200 pasos.,,PBH
-[ITEM_MAX_LURE].name,Max Lure,Colonia máxima,,PBH
+[ITEM_MAX_LURE].name,Max Lure,Colonia Máxima,,PBH
 [ITEM_MAX_LURE].description,Makes Pokémon more\nlikely to appear\nfor 250 steps.,Hace a los Pokémon\nmás propensos durante\n250 pasos.,,PBH
-[ITEM_ESCAPE_ROPE].name,Escape Rope,Cuerda huida,,PBH
+[ITEM_ESCAPE_ROPE].name,Escape Rope,Cuerda Huida,,PBH
 [ITEM_ESCAPE_ROPE].description,Use to escape\ninstantly from a\ncave or a dungeon.,Úsala para escapar\ninstantáneamente de\ncuevas o calabozos.,,PBH
 [ITEM_X_ATTACK].name,X Attack,Ataque X,,PBH
 [ITEM_X_ATTACK].description,Sharply raises the\nAttack stat\nduring one battle.,,,
@@ -253,18 +253,18 @@ key,en,es,status,notes
 [ITEM_X_ACCURACY].description,Sharply raises\naccuracy during\none battle.,,,
 [ITEM_DIRE_HIT].name,Dire Hit,Directo,,PBH
 [ITEM_DIRE_HIT].description,Raises the\ncritical-hit ratio\nduring one battle.,Aumenta ratio de\ncríticos durante\nuna batalla.,,PBH
-[ITEM_GUARD_SPEC].name,Guard Spec.,Guardia especial,,PBH
+[ITEM_GUARD_SPEC].name,Guard Spec.,Guardia Especial,,PBH
 [ITEM_GUARD_SPEC].pluralName,Guard Specs.,,,
 [ITEM_GUARD_SPEC].description,Prevents stat\nlowering when\nused in battle.,,,
-[ITEM_POKE_DOLL].name,Poké Doll,Poké muñeco,,PBH
+[ITEM_POKE_DOLL].name,Poké Doll,Poké Muñeco,,PBH
 [ITEM_POKE_DOLL].description,Use to flee from\nany battle with\na wild Pokémon.,Usar para huir de\ncualquier batalla con\nun Pokémon salvaje.,,PBH adapted
 [ITEM_FLUFFY_TAIL].name,Fluffy Tail,Cola Skitty,,PBH
 [ITEM_POKE_TOY].name,Poké Toy,Pokéseñuelo,,PBH
 [ITEM_MAX_MUSHROOMS].name,Max Mushrooms,Maxiseta,,PBH
 [ITEM_MAX_MUSHROOMS].description,Mushrooms that\nraise all stats\nduring one battle.,,,
-[ITEM_BOTTLE_CAP].name,Bottle Cap,Chapa plateada,,PBH
+[ITEM_BOTTLE_CAP].name,Bottle Cap,Chapa Plateada,,PBH
 [ITEM_BOTTLE_CAP].description,A beautiful bottle\ncap that gives off\na silver gleam.,Aumenta una stat\nde Pokémon al 100\ncomo si tuviera 31 IVs.,,PBH
-[ITEM_GOLD_BOTTLE_CAP].name,Gold Bottle Cap,Chapa dorada,,PBH
+[ITEM_GOLD_BOTTLE_CAP].name,Gold Bottle Cap,Chapa Dorada,,PBH
 [ITEM_GOLD_BOTTLE_CAP].description,A beautiful bottle\ncap that gives off\na golden gleam.,Aumenta stats\nde Pokémon al 100\ncomo si tuviera 31 IVs.,,PBH
 [ITEM_NUGGET].name,Nugget,Pepita,,PBH
 [ITEM_NUGGET].description,A nugget of pure\ngold. Can be sold at\na high price.,Una pepita de oro\npuro. Se puede vender\na un alto precio.,,PBH
@@ -272,77 +272,77 @@ key,en,es,status,notes
 [ITEM_BIG_NUGGET].description,A big nugget of\ngold. Can be sold at\na high price.,,,
 [ITEM_TINY_MUSHROOM].name,Tiny Mushroom,Miniseta,,PBH
 [ITEM_TINY_MUSHROOM].description,A plain mushroom\nthat would sell\nat a cheap price.,Una seta común\nque se vendería\na un precio bajo.,,PBH
-[ITEM_BIG_MUSHROOM].name,Big Mushroom,Seta grande,,PBH
+[ITEM_BIG_MUSHROOM].name,Big Mushroom,Seta Grande,,PBH
 [ITEM_BIG_MUSHROOM].description,A rare mushroom\nthat would sell at a\nhigh price.,Un hongo raro que\nse vendería a un\nprecio alto.,,PBH adapted
-[ITEM_BALM_MUSHROOM].name,Balm Mushroom,Seta aroma,,PBH
+[ITEM_BALM_MUSHROOM].name,Balm Mushroom,Seta Aroma,,PBH
 [ITEM_BALM_MUSHROOM].description,Gives off a nice\nfragrance. It would\nsell at a high price.,,,
 [ITEM_PEARL].name,Pearl,Perla,,PBH
 [ITEM_PEARL].description,A pretty pearl\nthat would sell at a\ncheap price.,Una hermosa perla\nque se vendería\na un precio bajo.,,PBH
-[ITEM_BIG_PEARL].name,Big Pearl,Perla grande,,PBH
+[ITEM_BIG_PEARL].name,Big Pearl,Perla Grande,,PBH
 [ITEM_BIG_PEARL].description,A lovely large pearl\nthat would sell at a\nhigh price.,Hermosa perla grande\nque se vendería\na un precio alto.,,PBH
-[ITEM_PEARL_STRING].name,Pearl String,Sarta de perlas,,PBH
+[ITEM_PEARL_STRING].name,Pearl String,Sarta de Perlas,,PBH
 [ITEM_PEARL_STRING].description,Very large pearls\nthat would sell at a\nhigh price.,Cadenas de perlas\nque se vendería\na un precio alto.,,PBH
-[ITEM_STARDUST].name,Stardust,Polvo estelar,,PBH
+[ITEM_STARDUST].name,Stardust,Polvo Estelar,,PBH
 [ITEM_STARDUST].description,Beautiful red sand.\nCan be sold at a\nhigh price.,Hermosa arena roja.\nSe puede vender a un\nalto precio.,,PBH
-[ITEM_STAR_PIECE].name,Star Piece,Pieza estelar,,PBH
+[ITEM_STAR_PIECE].name,Star Piece,Pieza Estelar,,PBH
 [ITEM_STAR_PIECE].description,A red gem shard.\nIt would sell for a\nvery high price.,Un fragmento de gema\nroja. Se vendería a\nun precio muy alto.,,PBH
-[ITEM_COMET_SHARD].name,Comet Shard,Fragmento cometa,,PBH
+[ITEM_COMET_SHARD].name,Comet Shard,Fragmento Cometa,,PBH
 [ITEM_COMET_SHARD].description,A fallen shard of\na comet. It would\nsell at a high price.,,,
-[ITEM_SHOAL_SALT].name,Shoal Salt,Sal cardumen,,PBH
+[ITEM_SHOAL_SALT].name,Shoal Salt,Sal Cardumen,,PBH
 [ITEM_SHOAL_SALT].description,Salt obtained from\ndeep inside the\nShoal Cave.,Sal obtenida de\nlo profundo de la\nCueva Cardumen.,,PBH
-[ITEM_SHOAL_SHELL].name,Shoal Shell,Concha cardumen,,PBH
+[ITEM_SHOAL_SHELL].name,Shoal Shell,Concha Cardumen,,PBH
 [ITEM_SHOAL_SHELL].description,A seashell found\ndeep inside the\nShoal Cave.,Una concha obtenida\nde lo profundo de\nla Cueva Cardumen.,,PBH
-[ITEM_RED_SHARD].name,Red Shard,Parte roja,,PBH
+[ITEM_RED_SHARD].name,Red Shard,Parte Roja,,PBH
 [ITEM_RED_SHARD].description,A shard from an\nancient item. Can\nbe sold cheaply.,Un fragmento de un\nobjeto antiguo. Se\npuede vender a bajo precio.,,PBH adapted
-[ITEM_BLUE_SHARD].name,Blue Shard,Parte azul,,PBH
-[ITEM_YELLOW_SHARD].name,Yellow Shard,Parte amarilla,,PBH
-[ITEM_GREEN_SHARD].name,Green Shard,Parte verde,,PBH
-[ITEM_HEART_SCALE].name,Heart Scale,Escama corazón,,PBH
+[ITEM_BLUE_SHARD].name,Blue Shard,Parte Azul,,PBH
+[ITEM_YELLOW_SHARD].name,Yellow Shard,Parte Amarilla,,PBH
+[ITEM_GREEN_SHARD].name,Green Shard,Parte Verde,,PBH
+[ITEM_HEART_SCALE].name,Heart Scale,Escama Corazón,,PBH
 [ITEM_HEART_SCALE].description,A lovely scale.\nIt is coveted by\ncollectors.,Escama preciosa\nmuy codiciada entre\nlos coleccionistas.,,PBH
 [ITEM_HONEY].name,Honey,Miel,,PBH
 [ITEM_HONEY].description,A sweet honey that\nattracts wild\nPokémon when used.,,,
-[ITEM_RARE_BONE].name,Rare Bone,Hueso raro,,PBH
+[ITEM_RARE_BONE].name,Rare Bone,Hueso Raro,,PBH
 [ITEM_RARE_BONE].description,A bone for study\nthat would sell at a\nhigh price.,,,
-[ITEM_ODD_KEYSTONE].name,Odd Keystone,Piedra espíritu,,PBH
+[ITEM_ODD_KEYSTONE].name,Odd Keystone,Piedra Espíritu,,PBH
 [ITEM_ODD_KEYSTONE].description,A vital item. Voices\ncan be heard from\nit occasionally.,,,
-[ITEM_PRETTY_FEATHER].name,Pretty Feather,Pluma bella,,PBH
+[ITEM_PRETTY_FEATHER].name,Pretty Feather,Pluma Bella,,PBH
 [ITEM_PRETTY_FEATHER].description,A regular feather\nthat has no effect\non Pokémon.,,,
-[ITEM_RELIC_COPPER].name,Relic Copper,Real de cobre,,PBH
+[ITEM_RELIC_COPPER].name,Relic Copper,Real de Cobre,,PBH
 [ITEM_RELIC_COPPER].description,"A copper coin used\nby a civilization\n3,000 years ago.",,,
-[ITEM_RELIC_SILVER].name,Relic Silver,Real de plata,,PBH
+[ITEM_RELIC_SILVER].name,Relic Silver,Real de Plata,,PBH
 [ITEM_RELIC_SILVER].description,"A silver coin used\nby a civilization\n3,000 years ago.",,,
-[ITEM_RELIC_GOLD].name,Relic Gold,Real de oro,,PBH
+[ITEM_RELIC_GOLD].name,Relic Gold,Real de Oro,,PBH
 [ITEM_RELIC_GOLD].description,"A gold coin used\nby a civilization\n3,000 years ago.",,,
-[ITEM_RELIC_VASE].name,Relic Vase,Ánfora antigua,,PBH
+[ITEM_RELIC_VASE].name,Relic Vase,Ánfora Antigua,,PBH
 [ITEM_RELIC_VASE].description,"A fragile vase made\nby a civilization\n3,000 years ago.",,,
-[ITEM_RELIC_BAND].name,Relic Band,Brazal antiguo,,PBH
+[ITEM_RELIC_BAND].name,Relic Band,Brazal Antiguo,,PBH
 [ITEM_RELIC_BAND].description,"A bracelet made\nby a civilization\n3,000 years ago.",,,
-[ITEM_RELIC_STATUE].name,Relic Statue,Efigie antigua,,PBH
+[ITEM_RELIC_STATUE].name,Relic Statue,Efigie Antigua,,PBH
 [ITEM_RELIC_STATUE].description,"A stone figure made\nby a civilization\n3,000 years ago.",,,
-[ITEM_RELIC_CROWN].name,Relic Crown,Corona antigua,,PBH
+[ITEM_RELIC_CROWN].name,Relic Crown,Corona Antigua,,PBH
 [ITEM_RELIC_CROWN].description,"A heavy crown made\nby a civilization\n3,000 years ago.",,,
-[ITEM_STRANGE_SOUVENIR].name,Strange Souvenir,Estatuilla rara,,PBH
+[ITEM_STRANGE_SOUVENIR].name,Strange Souvenir,Estatuilla Rara,,PBH
 [ITEM_STRANGE_SOUVENIR].description,An ornament that\ndepicts a Pokémon\nfrom Alola.,Un adorno que\nrepresenta a un Pokémon\nde Alola.,,PBH
-[ITEM_HELIX_FOSSIL].name,Helix Fossil,Fósil hélix,,PBH
+[ITEM_HELIX_FOSSIL].name,Helix Fossil,Fósil Hélix,,PBH
 [ITEM_HELIX_FOSSIL].description,A piece of an\nancient marine\nPokémon's seashell.,Un fragmento de una\nconcha de un antiguo\nPokémon marino.,,PBH
-[ITEM_DOME_FOSSIL].name,Dome Fossil,Fósil domo,,PBH
+[ITEM_DOME_FOSSIL].name,Dome Fossil,Fósil Domo,,PBH
 [ITEM_DOME_FOSSIL].description,A piece of an\nancient marine\nPokémon's shell.,Un fragmento de una\nconcha de un antiguo\nPokémon marino.,,PBH
-[ITEM_OLD_AMBER].name,Old Amber,Ámbar viejo,,PBH
+[ITEM_OLD_AMBER].name,Old Amber,Ámbar Viejo,,PBH
 [ITEM_OLD_AMBER].description,A stone containing\nthe genes of an\nancient Pokémon.,Una piedra que contiene\nlos genes de un antiguo\nPokémon.,,PBH
-[ITEM_ROOT_FOSSIL].name,Root Fossil,Fósil raíz,,PBH
+[ITEM_ROOT_FOSSIL].name,Root Fossil,Fósil Raíz,,PBH
 [ITEM_ROOT_FOSSIL].description,"A fossil of an\nancient, seafloor-\ndwelling Pokémon.",Un fósil de un\nPokémon antiguo\nhabitante del fondo marino.,,PBH adapted
-[ITEM_CLAW_FOSSIL].name,Claw Fossil,Fósil garra,,PBH
-[ITEM_ARMOR_FOSSIL].name,Armor Fossil,Fósil coraza,,PBH
+[ITEM_CLAW_FOSSIL].name,Claw Fossil,Fósil Garra,,PBH
+[ITEM_ARMOR_FOSSIL].name,Armor Fossil,Fósil Coraza,,PBH
 [ITEM_ARMOR_FOSSIL].description,A part of an\nancient land\nPokémon's collar.,,,
-[ITEM_SKULL_FOSSIL].name,Skull Fossil,Fósil cráneo,,PBH
+[ITEM_SKULL_FOSSIL].name,Skull Fossil,Fósil Cráneo,,PBH
 [ITEM_SKULL_FOSSIL].description,A part of an\nancient land\nPokémon's head.,,,
-[ITEM_COVER_FOSSIL].name,Cover Fossil,Fósil tapa,,PBH
+[ITEM_COVER_FOSSIL].name,Cover Fossil,Fósil Tapa,,PBH
 [ITEM_COVER_FOSSIL].description,A part of an\nancient sea\nPokémon's back.,,,
-[ITEM_PLUME_FOSSIL].name,Plume Fossil,Fósil pluma,,PBH
+[ITEM_PLUME_FOSSIL].name,Plume Fossil,Fósil Pluma,,PBH
 [ITEM_PLUME_FOSSIL].description,A part of an\nancient sky\nPokémon's wing.,,,
-[ITEM_JAW_FOSSIL].name,Jaw Fossil,Fósil mandíbula,,PBH
+[ITEM_JAW_FOSSIL].name,Jaw Fossil,Fósil Mandíbula,,PBH
 [ITEM_JAW_FOSSIL].description,A piece of an\nancient land\nPokémon's jaw.,,,
-[ITEM_SAIL_FOSSIL].name,Sail Fossil,Fósil aleta,,PBH
+[ITEM_SAIL_FOSSIL].name,Sail Fossil,Fósil Aleta,,PBH
 [ITEM_SAIL_FOSSIL].description,An impression of an\nancient land\nPokémon's skin sail.,,,
 [ITEM_FOSSILIZED_BIRD].name,Fossilized Bird,Ornitofósil,,PBH
 [ITEM_FOSSILIZED_BIRD].description,"A fossil of an\nancient, sky-\nsoaring Pokémon.",Un fósil de un\nPokémon antiguo que\nvolaba por el cielo.,,PBH
@@ -351,82 +351,82 @@ key,en,es,status,notes
 [ITEM_FOSSILIZED_DRAKE].name,Fossilized Drake,Dracofósil,,PBH
 [ITEM_FOSSILIZED_DRAKE].description,"A fossil of an\nancient, land-\nroaming Pokémon.",Un fósil de un Pokémon\nantiguo que vagaba por\nla tierra.,,PBH
 [ITEM_FOSSILIZED_DINO].name,Fossilized Dino,Plesiofósil,,PBH
-[ITEM_GROWTH_MULCH].name,Growth Mulch,Abono rápido,,PBH
+[ITEM_GROWTH_MULCH].name,Growth Mulch,Abono Rápido,,PBH
 [ITEM_GROWTH_MULCH].description,It appears to be\nunsuitable for\nthe soil.,,,
-[ITEM_DAMP_MULCH].name,Damp Mulch,Abono lento,,PBH
-[ITEM_STABLE_MULCH].name,Stable Mulch,Abono fijador,,PBH
-[ITEM_GOOEY_MULCH].name,Gooey Mulch,Abono brote,,PBH
-[ITEM_RICH_MULCH].name,Rich Mulch,Abono fértil,,PBH
-[ITEM_SURPRISE_MULCH].name,Surprise Mulch,Abono sorpresa,,PBH
-[ITEM_BOOST_MULCH].name,Boost Mulch,Abono fructífero,,PBH
-[ITEM_AMAZE_MULCH].name,Amaze Mulch,Abono insólito,,PBH
-[ITEM_RED_APRICORN].name,Red Apricorn,Bonguri rojo,,PBH
+[ITEM_DAMP_MULCH].name,Damp Mulch,Abono Lento,,PBH
+[ITEM_STABLE_MULCH].name,Stable Mulch,Abono Fijador,,PBH
+[ITEM_GOOEY_MULCH].name,Gooey Mulch,Abono Brote,,PBH
+[ITEM_RICH_MULCH].name,Rich Mulch,Abono Fértil,,PBH
+[ITEM_SURPRISE_MULCH].name,Surprise Mulch,Abono Sorpresa,,PBH
+[ITEM_BOOST_MULCH].name,Boost Mulch,Abono Fructífero,,PBH
+[ITEM_AMAZE_MULCH].name,Amaze Mulch,Abono Insólito,,PBH
+[ITEM_RED_APRICORN].name,Red Apricorn,Bonguri Rojo,,PBH
 [ITEM_RED_APRICORN].description,A red Apricorn.\nIt assails your\nnostrils.,Un Bonguri rojo.\nTe asalta con su\nolor.,,PBH adapted
-[ITEM_BLUE_APRICORN].name,Blue Apricorn,Bonguri azul,,PBH
+[ITEM_BLUE_APRICORN].name,Blue Apricorn,Bonguri Azul,,PBH
 [ITEM_BLUE_APRICORN].description,A blue Apricorn.\nIt smells a bit\nlike grass.,Un Bonguri azul.\nHuele un poco\na hierba.,,PBH adapted
-[ITEM_YELLOW_APRICORN].name,Yellow Apricorn,Bonguri amarillo,,PBH
+[ITEM_YELLOW_APRICORN].name,Yellow Apricorn,Bonguri Amarillo,,PBH
 [ITEM_YELLOW_APRICORN].description,"A yellow Apricorn.\nIt has a light,\nrefreshing scent.",,,
-[ITEM_GREEN_APRICORN].name,Green Apricorn,Bonguri verde,,PBH
+[ITEM_GREEN_APRICORN].name,Green Apricorn,Bonguri Verde,,PBH
 [ITEM_GREEN_APRICORN].description,"A green Apricorn.\nIt has an aromatic,\nmysterious scent.",,,
-[ITEM_PINK_APRICORN].name,Pink Apricorn,Bonguri rosa,,PBH
+[ITEM_PINK_APRICORN].name,Pink Apricorn,Bonguri Rosa,,PBH
 [ITEM_PINK_APRICORN].description,"A pink Apricorn.\nIt has a nice,\nsweet scent.",Un Bonguri rosa.\nTiene un aroma\nagradable y dulce.,,PBH adapted
-[ITEM_WHITE_APRICORN].name,White Apricorn,Bonguri blanco,,PBH
+[ITEM_WHITE_APRICORN].name,White Apricorn,Bonguri Blanco,,PBH
 [ITEM_WHITE_APRICORN].description,A white Apricorn.\nIt doesn't smell\nlike anything.,Un Bonguri blanco.\nNo huele a nada.,,PBH adapted
-[ITEM_BLACK_APRICORN].name,Black Apricorn,Bonguri negro,,PBH
+[ITEM_BLACK_APRICORN].name,Black Apricorn,Bonguri Negro,,PBH
 [ITEM_BLACK_APRICORN].description,A black Apricorn.\nIts scent is\nindescribable.,,,
-[ITEM_WISHING_PIECE].name,Wishing Piece,Trozo deseo,,PBH
+[ITEM_WISHING_PIECE].name,Wishing Piece,Trozo Deseo,,PBH
 [ITEM_WISHING_PIECE].description,Throw one into a\nden to attract a\nDynamax Pokémon.,,,
-[ITEM_GALARICA_TWIG].name,Galarica Twig,Rama de galanuez,,PBH
+[ITEM_GALARICA_TWIG].name,Galarica Twig,Rama de Galanuez,,PBH
 [ITEM_GALARICA_TWIG].description,A twig from a tree\ncalled Galarica\nthat grows in Galar.,,,
 [ITEM_ARMORITE_ORE].name,Armorite Ore,Duralium,,PBH
 [ITEM_ARMORITE_ORE].description,Rare ore that\ncan be obtained on\nthe Isle of Armor.,,,
 [ITEM_DYNITE_ORE].name,Dynite Ore,Maxinium,,PBH
 [ITEM_DYNITE_ORE].description,Mysterious ore\nobtained in\nthe Max Lair.,,,
-[ITEM_ORANGE_MAIL].name,Orange Mail,Carta naranja,,PBH
+[ITEM_ORANGE_MAIL].name,Orange Mail,Carta Naranja,,PBH
 [ITEM_ORANGE_MAIL].description,A Zigzagoon-print\nMail to be held by\na Pokémon.,Tiene la imagen de\nZigzagoon.,,PBH
-[ITEM_HARBOR_MAIL].name,Harbor Mail,Carta puerto,,PBH
+[ITEM_HARBOR_MAIL].name,Harbor Mail,Carta Puerto,,PBH
 [ITEM_HARBOR_MAIL].description,A Wingull-print\nMail to be held by\na Pokémon.,Tiene la imagen de\nWingull.,,PBH
-[ITEM_GLITTER_MAIL].name,Glitter Mail,Carta brillante,,PBH
+[ITEM_GLITTER_MAIL].name,Glitter Mail,Carta Brillante,,PBH
 [ITEM_GLITTER_MAIL].description,A Pikachu-print\nMail to be held by\na Pokémon.,Tiene la imagen de\nPikachu.,,PBH
-[ITEM_MECH_MAIL].name,Mech Mail,Carta imán,,PBH
+[ITEM_MECH_MAIL].name,Mech Mail,Carta Imán,,PBH
 [ITEM_MECH_MAIL].description,A Magnemite-print\nMail to be held by\na Pokémon.,Tiene la imagen de\nMagnemite.,,PBH
-[ITEM_WOOD_MAIL].name,Wood Mail,Carta madera,,PBH
+[ITEM_WOOD_MAIL].name,Wood Mail,Carta Madera,,PBH
 [ITEM_WOOD_MAIL].description,A Slakoth-print\nMail to be held by\na Pokémon.,Tiene la imagen de\nSlakoth.,,PBH
-[ITEM_WAVE_MAIL].name,Wave Mail,Carta ola,,PBH
+[ITEM_WAVE_MAIL].name,Wave Mail,Carta Ola,,PBH
 [ITEM_WAVE_MAIL].description,A Wailmer-print\nMail to be held by\na Pokémon.,Tiene la imagen de\nWailmer.,,PBH
-[ITEM_BEAD_MAIL].name,Bead Mail,Carta imagen,,PBH
+[ITEM_BEAD_MAIL].name,Bead Mail,Carta Imagen,,PBH
 [ITEM_BEAD_MAIL].description,Mail featuring a\nsketch of the\nholding Pokémon.,Carta con un\ndibujo del Pokémon\nque lo sostiene.,,PBH adapted
-[ITEM_SHADOW_MAIL].name,Shadow Mail,Carta sombra,,PBH
+[ITEM_SHADOW_MAIL].name,Shadow Mail,Carta Sombra,,PBH
 [ITEM_SHADOW_MAIL].description,A Duskull-print\nMail to be held by\na Pokémon.,Tiene la imagen de\nDuskull.,,PBH
-[ITEM_TROPIC_MAIL].name,Tropic Mail,Carta tropical,,PBH
+[ITEM_TROPIC_MAIL].name,Tropic Mail,Carta Tropical,,PBH
 [ITEM_TROPIC_MAIL].description,A Bellossom-print\nMail to be held by\na Pokémon.,Tiene la imagen de\nBellossom.,,PBH
-[ITEM_DREAM_MAIL].name,Dream Mail,Carta sueño,,PBH
-[ITEM_FAB_MAIL].name,Fab Mail,Carta fabulosa,,PBH
+[ITEM_DREAM_MAIL].name,Dream Mail,Carta Sueño,,PBH
+[ITEM_FAB_MAIL].name,Fab Mail,Carta Fabulosa,,PBH
 [ITEM_FAB_MAIL].description,A gorgeous-print\nMail to be held\nby a Pokémon.,Tiene un dibujo\nfabuloso y muy\nextravagante.,,PBH
-[ITEM_RETRO_MAIL].name,Retro Mail,Carta retro,,PBH
+[ITEM_RETRO_MAIL].name,Retro Mail,Carta Retro,,PBH
 [ITEM_RETRO_MAIL].description,Mail featuring the\ndrawings of three\nPokémon.,Un Carta con dibujos\nde tres Pokémon.,,PBH
-[ITEM_FIRE_STONE].name,Fire Stone,Piedra fuego,,PBH
+[ITEM_FIRE_STONE].name,Fire Stone,Piedra Fuego,,PBH
 [ITEM_FIRE_STONE].description,Makes certain\nspecies of Pokémon\nevolve.,Hace evolucionar a\nciertas especies de Pokémon.,,PBH adapted
-[ITEM_WATER_STONE].name,Water Stone,Piedra agua,,PBH
-[ITEM_THUNDER_STONE].name,Thunder Stone,Piedra trueno,,PBH
-[ITEM_LEAF_STONE].name,Leaf Stone,Piedra hoja,,PBH
-[ITEM_ICE_STONE].name,Ice Stone,Piedra hielo,,PBH
-[ITEM_SUN_STONE].name,Sun Stone,Piedra solar,,PBH
-[ITEM_MOON_STONE].name,Moon Stone,Piedra lunar,,PBH
-[ITEM_SHINY_STONE].name,Shiny Stone,Piedra día,,PBH
-[ITEM_DUSK_STONE].name,Dusk Stone,Piedra noche,,PBH
-[ITEM_DAWN_STONE].name,Dawn Stone,Piedra alba,,PBH
-[ITEM_SWEET_APPLE].name,Sweet Apple,Manzana dulce,,PBH
+[ITEM_WATER_STONE].name,Water Stone,Piedra Agua,,PBH
+[ITEM_THUNDER_STONE].name,Thunder Stone,Piedra Trueno,,PBH
+[ITEM_LEAF_STONE].name,Leaf Stone,Piedra Hoja,,PBH
+[ITEM_ICE_STONE].name,Ice Stone,Piedra Hielo,,PBH
+[ITEM_SUN_STONE].name,Sun Stone,Piedra Solar,,PBH
+[ITEM_MOON_STONE].name,Moon Stone,Piedra Lunar,,PBH
+[ITEM_SHINY_STONE].name,Shiny Stone,Piedra Día,,PBH
+[ITEM_DUSK_STONE].name,Dusk Stone,Piedra Noche,,PBH
+[ITEM_DAWN_STONE].name,Dawn Stone,Piedra Alba,,PBH
+[ITEM_SWEET_APPLE].name,Sweet Apple,Manzana Dulce,,PBH
 [ITEM_SWEET_APPLE].description,A peculiar apple\nthat makes certain\nPokémon evolve.,,,
-[ITEM_TART_APPLE].name,Tart Apple,Manzana ácida,,PBH
-[ITEM_CRACKED_POT].name,Cracked Pot,Tetera agrietada,,PBH
+[ITEM_TART_APPLE].name,Tart Apple,Manzana Ácida,,PBH
+[ITEM_CRACKED_POT].name,Cracked Pot,Tetera Agrietada,,PBH
 [ITEM_CRACKED_POT].description,A peculiar teapot\nthat makes certain\nPokémon evolve.,,,
-[ITEM_CHIPPED_POT].name,Chipped Pot,Tetera rota,,PBH
-[ITEM_GALARICA_CUFF].name,Galarica Cuff,Brazal galanuez,,PBH
+[ITEM_CHIPPED_POT].name,Chipped Pot,Tetera Rota,,PBH
+[ITEM_GALARICA_CUFF].name,Galarica Cuff,Brazal Galanuez,,PBH
 [ITEM_GALARICA_CUFF].description,A cuff that\nmakes Galarian\nSlowpoke happy.,,,
-[ITEM_GALARICA_WREATH].name,Galarica Wreath,Corona galanuez,,PBH
+[ITEM_GALARICA_WREATH].name,Galarica Wreath,Corona Galanuez,,PBH
 [ITEM_GALARICA_WREATH].description,A wreath that\nmakes Galarian\nSlowpoke happy.,,,
-[ITEM_DRAGON_SCALE].name,Dragon Scale,Escama dragón,,PBH
+[ITEM_DRAGON_SCALE].name,Dragon Scale,Escama Dragón,,PBH
 [ITEM_DRAGON_SCALE].description,A strange scale\nheld by Dragon-\ntype Pokémon.,Una extraña escama\nsostenida por Pokémon\nde tipo Dragón.,,PBH
 [ITEM_UPGRADE].name,Upgrade,Mejora,,PBH
 [ITEM_UPGRADE].description,A peculiar box made\nby Silph Co.,Una caja peculiar hecha\npor Silph Co.,,PBH
@@ -436,71 +436,71 @@ key,en,es,status,notes
 [ITEM_ELECTIRIZER].description,A box of electric\nenergy loved by\na certain Pokémon.,,,
 [ITEM_MAGMARIZER].name,Magmarizer,Magmatizador,,PBH
 [ITEM_MAGMARIZER].description,A box of magma\nenergy loved by\na certain Pokémon.,,,
-[ITEM_DUBIOUS_DISC].name,Dubious Disc,Disco extraño,,PBH
+[ITEM_DUBIOUS_DISC].name,Dubious Disc,Disco Extraño,,PBH
 [ITEM_DUBIOUS_DISC].description,A transparent\ndevice overflowing\nwith dubious data.,,,
-[ITEM_REAPER_CLOTH].name,Reaper Cloth,Tela terrible,,PBH
+[ITEM_REAPER_CLOTH].name,Reaper Cloth,Tela Terrible,,PBH
 [ITEM_REAPER_CLOTH].description,A cloth imbued with\nenergy loved by\na certain Pokémon.,,,
-[ITEM_PRISM_SCALE].name,Prism Scale,Escama bella,,PBH
+[ITEM_PRISM_SCALE].name,Prism Scale,Escama Bella,,PBH
 [ITEM_PRISM_SCALE].description,A mysterious scale\nthat makes certain\nPokémon evolve.,,,
-[ITEM_WHIPPED_DREAM].name,Whipped Dream,Dulce de nata,,PBH
+[ITEM_WHIPPED_DREAM].name,Whipped Dream,Dulce de Nata,,PBH
 [ITEM_WHIPPED_DREAM].description,A soft and sweet\ntreat loved by\na certain Pokémon.,Un dulce suave y\ndulce amado por\ncierto Pokémon.,,PBH
-[ITEM_SACHET].name,Sachet,Saquito fragante,,PBH
+[ITEM_SACHET].name,Sachet,Saquito Fragante,,PBH
 [ITEM_SACHET].description,A sachet with\nperfumes loved by\na certain Pokémon.,,,
-[ITEM_OVAL_STONE].name,Oval Stone,Piedra oval,,PBH
-[ITEM_STRAWBERRY_SWEET].name,Strawberry Sweet,Confite fresa,,PBH
+[ITEM_OVAL_STONE].name,Oval Stone,Piedra Oval,,PBH
+[ITEM_STRAWBERRY_SWEET].name,Strawberry Sweet,Confite Fresa,,PBH
 [ITEM_STRAWBERRY_SWEET].description,"Strawberry-shaped\nsweet. When held by\nMilcery, it's happy.",,,
-[ITEM_LOVE_SWEET].name,Love Sweet,Confite corazón,,PBH
+[ITEM_LOVE_SWEET].name,Love Sweet,Confite Corazón,,PBH
 [ITEM_LOVE_SWEET].description,"A heart-shaped\nsweet. When held by\nMilcery, it's happy.",,,
-[ITEM_BERRY_SWEET].name,Berry Sweet,Confite fruto,,PBH
+[ITEM_BERRY_SWEET].name,Berry Sweet,Confite Fruto,,PBH
 [ITEM_BERRY_SWEET].description,"A berry-shaped\nsweet. When held by\nMilcery, it's happy.",,,
-[ITEM_CLOVER_SWEET].name,Clover Sweet,Confite trébol,,PBH
+[ITEM_CLOVER_SWEET].name,Clover Sweet,Confite Trébol,,PBH
 [ITEM_CLOVER_SWEET].description,"A clover-shaped\nsweet. When held by\nMilcery, it's happy.",,,
-[ITEM_FLOWER_SWEET].name,Flower Sweet,Confite flor,,PBH
+[ITEM_FLOWER_SWEET].name,Flower Sweet,Confite Flor,,PBH
 [ITEM_FLOWER_SWEET].description,"A flower-shaped\nsweet. When held by\nMilcery, it's happy.",,,
-[ITEM_STAR_SWEET].name,Star Sweet,Confite estrella,,PBH
+[ITEM_STAR_SWEET].name,Star Sweet,Confite Estrella,,PBH
 [ITEM_STAR_SWEET].description,"A star-shaped\nsweet. When held by\nMilcery, it's happy.",,,
-[ITEM_RIBBON_SWEET].name,Ribbon Sweet,Confite lazo,,PBH
+[ITEM_RIBBON_SWEET].name,Ribbon Sweet,Confite Lazo,,PBH
 [ITEM_RIBBON_SWEET].description,"A ribbon-shaped\nsweet. When held by\nMilcery, it's happy.",,,
-[ITEM_EVERSTONE].name,Everstone,Piedra eterna,,PBH
+[ITEM_EVERSTONE].name,Everstone,Piedra Eterna,,PBH
 [ITEM_EVERSTONE].description,A wondrous hold\nitem that prevents\nevolution.,Un objeto maravilloso\nque impide la evolución.,,PBH
-[ITEM_RED_NECTAR].name,Red Nectar,Néctar rojo,,PBH
+[ITEM_RED_NECTAR].name,Red Nectar,Néctar Rojo,,PBH
 [ITEM_RED_NECTAR].description,Flower nectar that\nchanges the form\nof certain Pokémon.,Néctar de flor que\ncambia la forma de\nciertos Pokémon.,,PBH adapted
-[ITEM_YELLOW_NECTAR].name,Yellow Nectar,Néctar amarillo,,PBH
-[ITEM_PINK_NECTAR].name,Pink Nectar,Néctar rosa,,PBH
-[ITEM_PURPLE_NECTAR].name,Purple Nectar,Néctar morado,,PBH
-[ITEM_FLAME_PLATE].name,Flame Plate,Tabla llama,,PBH
+[ITEM_YELLOW_NECTAR].name,Yellow Nectar,Néctar Amarillo,,PBH
+[ITEM_PINK_NECTAR].name,Pink Nectar,Néctar Rosa,,PBH
+[ITEM_PURPLE_NECTAR].name,Purple Nectar,Néctar Morado,,PBH
+[ITEM_FLAME_PLATE].name,Flame Plate,Tabla Llama,,PBH
 [ITEM_FLAME_PLATE].description,A held item that\nraises the power of\nFire-type moves.,,,
-[ITEM_SPLASH_PLATE].name,Splash Plate,Tabla linfa,,PBH
+[ITEM_SPLASH_PLATE].name,Splash Plate,Tabla Linfa,,PBH
 [ITEM_SPLASH_PLATE].description,A held item that\nraises the power of\nWater-type moves.,,,
-[ITEM_ZAP_PLATE].name,Zap Plate,Tabla trueno,,PBH
+[ITEM_ZAP_PLATE].name,Zap Plate,Tabla Trueno,,PBH
 [ITEM_ZAP_PLATE].description,A held item that\nboosts Electric-\ntype moves.,,,
-[ITEM_MEADOW_PLATE].name,Meadow Plate,Tabla pradal,,PBH
+[ITEM_MEADOW_PLATE].name,Meadow Plate,Tabla Pradal,,PBH
 [ITEM_MEADOW_PLATE].description,A held item that\nraises the power of\nGrass-type moves.,,,
-[ITEM_ICICLE_PLATE].name,Icicle Plate,Tabla helada,,PBH
+[ITEM_ICICLE_PLATE].name,Icicle Plate,Tabla Helada,,PBH
 [ITEM_ICICLE_PLATE].description,A held item that\nraises the power of\nIce-type moves.,,,
-[ITEM_FIST_PLATE].name,Fist Plate,Tabla fuerte,,PBH
+[ITEM_FIST_PLATE].name,Fist Plate,Tabla Fuerte,,PBH
 [ITEM_FIST_PLATE].description,A held item that\nboosts Fighting-\ntype moves.,,,
-[ITEM_TOXIC_PLATE].name,Toxic Plate,Tabla tóxica,,PBH
+[ITEM_TOXIC_PLATE].name,Toxic Plate,Tabla Tóxica,,PBH
 [ITEM_TOXIC_PLATE].description,A held item that\nraises the power of\nPoison-type moves.,,,
-[ITEM_EARTH_PLATE].name,Earth Plate,Tabla terrax,,PBH
+[ITEM_EARTH_PLATE].name,Earth Plate,Tabla Terrax,,PBH
 [ITEM_EARTH_PLATE].description,A held item that\nraises the power of\nGround-type moves.,,,
-[ITEM_SKY_PLATE].name,Sky Plate,Tabla cielo,,PBH
+[ITEM_SKY_PLATE].name,Sky Plate,Tabla Cielo,,PBH
 [ITEM_SKY_PLATE].description,A held item that\nraises the power of\nFlying-type moves.,,,
-[ITEM_MIND_PLATE].name,Mind Plate,Tabla mental,,PBH
+[ITEM_MIND_PLATE].name,Mind Plate,Tabla Mental,,PBH
 [ITEM_MIND_PLATE].description,A held item that\nboosts Psychic-\ntype moves.,,,
-[ITEM_INSECT_PLATE].name,Insect Plate,Tabla bicho,,PBH
+[ITEM_INSECT_PLATE].name,Insect Plate,Tabla Bicho,,PBH
 [ITEM_INSECT_PLATE].description,A held item that\nraises the power of\nBug-type moves.,,,
-[ITEM_STONE_PLATE].name,Stone Plate,Tabla pétrea,,PBH
+[ITEM_STONE_PLATE].name,Stone Plate,Tabla Pétrea,,PBH
 [ITEM_STONE_PLATE].description,A held item that\nraises the power of\nRock-type moves.,,,
-[ITEM_SPOOKY_PLATE].name,Spooky Plate,Tabla terror,,PBH
+[ITEM_SPOOKY_PLATE].name,Spooky Plate,Tabla Terror,,PBH
 [ITEM_SPOOKY_PLATE].description,A held item that\nraises the power of\nGhost-type moves.,,,
-[ITEM_DRACO_PLATE].name,Draco Plate,Tabla draco,,PBH
+[ITEM_DRACO_PLATE].name,Draco Plate,Tabla Draco,,PBH
 [ITEM_DRACO_PLATE].description,A held item that\nraises the power of\nDragon-type moves.,,,
-[ITEM_DREAD_PLATE].name,Dread Plate,Tabla oscura,,PBH
+[ITEM_DREAD_PLATE].name,Dread Plate,Tabla Oscura,,PBH
 [ITEM_DREAD_PLATE].description,A held item that\nraises the power of\nDark-type moves.,,,
-[ITEM_IRON_PLATE].name,Iron Plate,Tabla acero,,PBH
+[ITEM_IRON_PLATE].name,Iron Plate,Tabla Acero,,PBH
 [ITEM_IRON_PLATE].description,A held item that\nraises the power of\nSteel-type moves.,,,
-[ITEM_PIXIE_PLATE].name,Pixie Plate,Tabla duende,,PBH
+[ITEM_PIXIE_PLATE].name,Pixie Plate,Tabla Duende,,PBH
 [ITEM_PIXIE_PLATE].description,A held item that\nraises the power of\nFairy-type moves.,,,
 [ITEM_DOUSE_DRIVE].name,Douse Drive,HidroROM,,PBH
 [ITEM_DOUSE_DRIVE].description,Changes Techno\nBlast to a\nWater-type move.,,,
@@ -510,64 +510,64 @@ key,en,es,status,notes
 [ITEM_BURN_DRIVE].description,Changes Techno\nBlast to a\nFire-type move.,,,
 [ITEM_CHILL_DRIVE].name,Chill Drive,CrioROM,,PBH
 [ITEM_CHILL_DRIVE].description,Changes Techno\nBlast to an\nIce-type move.,,,
-[ITEM_FIRE_MEMORY].name,Fire Memory,Disco fuego,,PBH
+[ITEM_FIRE_MEMORY].name,Fire Memory,Disco Fuego,,PBH
 [ITEM_FIRE_MEMORY].pluralName,Fire Memories,,,
 [ITEM_FIRE_MEMORY].description,Contains Fire-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_WATER_MEMORY].name,Water Memory,Disco agua,,PBH
+[ITEM_WATER_MEMORY].name,Water Memory,Disco Agua,,PBH
 [ITEM_WATER_MEMORY].pluralName,Water Memories,,,
 [ITEM_WATER_MEMORY].description,Contains Water-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_ELECTRIC_MEMORY].name,Electric Memory,Disco eléctrico,,PBH
+[ITEM_ELECTRIC_MEMORY].name,Electric Memory,Disco Eléctrico,,PBH
 [ITEM_ELECTRIC_MEMORY].pluralName,Electric Memories,,,
 [ITEM_ELECTRIC_MEMORY].description,Contains Electric-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_GRASS_MEMORY].name,Grass Memory,Disco planta,,PBH
+[ITEM_GRASS_MEMORY].name,Grass Memory,Disco Planta,,PBH
 [ITEM_GRASS_MEMORY].pluralName,Grass Memories,,,
 [ITEM_GRASS_MEMORY].description,Contains Grass-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_ICE_MEMORY].name,Ice Memory,Disco hielo,,PBH
+[ITEM_ICE_MEMORY].name,Ice Memory,Disco Hielo,,PBH
 [ITEM_ICE_MEMORY].pluralName,Ice Memories,,,
 [ITEM_ICE_MEMORY].description,Contains Ice-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_FIGHTING_MEMORY].name,Fighting Memory,Disco lucha,,PBH
+[ITEM_FIGHTING_MEMORY].name,Fighting Memory,Disco Lucha,,PBH
 [ITEM_FIGHTING_MEMORY].pluralName,Fighting Memories,,,
 [ITEM_FIGHTING_MEMORY].description,Contains Fighting-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_POISON_MEMORY].name,Poison Memory,Disco veneno,,PBH
+[ITEM_POISON_MEMORY].name,Poison Memory,Disco Veneno,,PBH
 [ITEM_POISON_MEMORY].pluralName,Poison Memories,,,
 [ITEM_POISON_MEMORY].description,Contains Poison-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_GROUND_MEMORY].name,Ground Memory,Disco tierra,,PBH
+[ITEM_GROUND_MEMORY].name,Ground Memory,Disco Tierra,,PBH
 [ITEM_GROUND_MEMORY].pluralName,Ground Memories,,,
 [ITEM_GROUND_MEMORY].description,Contains Ground-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_FLYING_MEMORY].name,Flying Memory,Disco volador,,PBH
+[ITEM_FLYING_MEMORY].name,Flying Memory,Disco Volador,,PBH
 [ITEM_FLYING_MEMORY].pluralName,Flying Memories,,,
 [ITEM_FLYING_MEMORY].description,Contains Flying-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_PSYCHIC_MEMORY].name,Psychic Memory,Disco psíquico,,PBH
+[ITEM_PSYCHIC_MEMORY].name,Psychic Memory,Disco Psíquico,,PBH
 [ITEM_PSYCHIC_MEMORY].pluralName,Psychic Memories,,,
 [ITEM_PSYCHIC_MEMORY].description,Contains Psychic-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_BUG_MEMORY].name,Bug Memory,Disco bicho,,PBH
+[ITEM_BUG_MEMORY].name,Bug Memory,Disco Bicho,,PBH
 [ITEM_BUG_MEMORY].pluralName,Bug Memories,,,
 [ITEM_BUG_MEMORY].description,Contains Bug-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_ROCK_MEMORY].name,Rock Memory,Disco roca,,PBH
+[ITEM_ROCK_MEMORY].name,Rock Memory,Disco Roca,,PBH
 [ITEM_ROCK_MEMORY].pluralName,Rock Memories,,,
 [ITEM_ROCK_MEMORY].description,Contains Rock-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_GHOST_MEMORY].name,Ghost Memory,Disco fantasma,,PBH
+[ITEM_GHOST_MEMORY].name,Ghost Memory,Disco Fantasma,,PBH
 [ITEM_GHOST_MEMORY].pluralName,Ghost Memories,,,
 [ITEM_GHOST_MEMORY].description,Contains Ghost-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_DRAGON_MEMORY].name,Dragon Memory,Disco dragón,,PBH
+[ITEM_DRAGON_MEMORY].name,Dragon Memory,Disco Dragón,,PBH
 [ITEM_DRAGON_MEMORY].pluralName,Dragon Memories,,,
 [ITEM_DRAGON_MEMORY].description,Contains Dragon-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_DARK_MEMORY].name,Dark Memory,Disco siniestro,,PBH
+[ITEM_DARK_MEMORY].name,Dark Memory,Disco Siniestro,,PBH
 [ITEM_DARK_MEMORY].pluralName,Dark Memories,,,
 [ITEM_DARK_MEMORY].description,Contains Dark-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_STEEL_MEMORY].name,Steel Memory,Disco acero,,PBH
+[ITEM_STEEL_MEMORY].name,Steel Memory,Disco Acero,,PBH
 [ITEM_STEEL_MEMORY].pluralName,Steel Memories,,,
 [ITEM_STEEL_MEMORY].description,Contains Steel-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_FAIRY_MEMORY].name,Fairy Memory,Disco hada,,PBH
+[ITEM_FAIRY_MEMORY].name,Fairy Memory,Disco Hada,,PBH
 [ITEM_FAIRY_MEMORY].pluralName,Fairy Memories,,,
 [ITEM_FAIRY_MEMORY].description,Contains Fairy-\ntype data. Changes\nSilvally's type.,,,
-[ITEM_RUSTED_SWORD].name,Rusted Sword,Espada oxidada,,PBH
+[ITEM_RUSTED_SWORD].name,Rusted Sword,Espada Oxidada,,PBH
 [ITEM_RUSTED_SWORD].description,A hero used this\nsword to halt a\nterrible disaster.,,,
-[ITEM_RUSTED_SHIELD].name,Rusted Shield,Escudo oxidado,,PBH
+[ITEM_RUSTED_SHIELD].name,Rusted Shield,Escudo Oxidado,,PBH
 [ITEM_RUSTED_SHIELD].description,A hero used this\nshield to halt a\nterrible disaster.,,,
-[ITEM_RED_ORB].name,Red Orb,Orbe rojo,,PBH
+[ITEM_RED_ORB].name,Red Orb,Orbe Rojo,,PBH
 [ITEM_RED_ORB].description,"A red, glowing orb\nsaid to contain an\nancient power.",Un orbe rojo y brillante\nque se dice contiene un\npoder ancestral.,,PBH
-[ITEM_BLUE_ORB].name,Blue Orb,Orbe azul,,PBH
+[ITEM_BLUE_ORB].name,Blue Orb,Orbe Azul,,PBH
 [ITEM_BLUE_ORB].description,"A blue, glowing orb\nsaid to contain an\nancient power.",Un orbe azul y brillante\nque se dice contiene un\npoder ancestral.,,PBH
 [ITEM_VENUSAURITE].name,Venusaurite,Venusaurita,,PBH
 [ITEM_VENUSAURITE].description,This stone enables\nVenusaur to Mega\nEvolve in battle.,Esta piedra permite\nque Venusaur megaevolucione\nen batalla.,,PBH
@@ -747,41 +747,41 @@ key,en,es,status,notes
 [ITEM_TATSUGIRINITE].description,This stone enables\nTatsugiri to Mega\nEvolve in battle.,,,
 [ITEM_GLIMMORANITE].name,Glimmoranite,,,
 [ITEM_GLIMMORANITE].description,This stone enables\nGlimmora to Mega\nEvolve in battle.,,,
-[ITEM_NORMAL_GEM].name,Normal Gem,Gema normal,,PBH
+[ITEM_NORMAL_GEM].name,Normal Gem,Gema Normal,,PBH
 [ITEM_NORMAL_GEM].description,Boosts the power\nof a Normal-\ntype move once.,,,
-[ITEM_FIRE_GEM].name,Fire Gem,Gema fuego,,PBH
+[ITEM_FIRE_GEM].name,Fire Gem,Gema Fuego,,PBH
 [ITEM_FIRE_GEM].description,Boosts the power\nof a Fire-\ntype move once.,,,
-[ITEM_WATER_GEM].name,Water Gem,Gema agua,,PBH
+[ITEM_WATER_GEM].name,Water Gem,Gema Agua,,PBH
 [ITEM_WATER_GEM].description,Boosts the power\nof a Water-\ntype move once.,,,
-[ITEM_ELECTRIC_GEM].name,Electric Gem,Gema eléctrica,,PBH
+[ITEM_ELECTRIC_GEM].name,Electric Gem,Gema Eléctrica,,PBH
 [ITEM_ELECTRIC_GEM].description,Boosts the power\nof an Electric-\ntype move once.,,,
-[ITEM_GRASS_GEM].name,Grass Gem,Gema planta,,PBH
+[ITEM_GRASS_GEM].name,Grass Gem,Gema Planta,,PBH
 [ITEM_GRASS_GEM].description,Boosts the power\nof a Grass-\ntype move once.,,,
-[ITEM_ICE_GEM].name,Ice Gem,Gema hielo,,PBH
+[ITEM_ICE_GEM].name,Ice Gem,Gema Hielo,,PBH
 [ITEM_ICE_GEM].description,Boosts the power\nof an Ice-\ntype move once.,,,
-[ITEM_FIGHTING_GEM].name,Fighting Gem,Gema lucha,,PBH
+[ITEM_FIGHTING_GEM].name,Fighting Gem,Gema Lucha,,PBH
 [ITEM_FIGHTING_GEM].description,Boosts the power\nof a Fighting-\ntype move once.,,,
-[ITEM_POISON_GEM].name,Poison Gem,Gema veneno,,PBH
+[ITEM_POISON_GEM].name,Poison Gem,Gema Veneno,,PBH
 [ITEM_POISON_GEM].description,Boosts the power\nof a Poison-\ntype move once.,,,
-[ITEM_GROUND_GEM].name,Ground Gem,Gema tierra,,PBH
+[ITEM_GROUND_GEM].name,Ground Gem,Gema Tierra,,PBH
 [ITEM_GROUND_GEM].description,Boosts the power\nof a Ground-\ntype move once.,,,
-[ITEM_FLYING_GEM].name,Flying Gem,Gema volador,,PBH
+[ITEM_FLYING_GEM].name,Flying Gem,Gema Volador,,PBH
 [ITEM_FLYING_GEM].description,Boosts the power\nof a Flying-\ntype move once.,,,
-[ITEM_PSYCHIC_GEM].name,Psychic Gem,Gema psíquica,,PBH
+[ITEM_PSYCHIC_GEM].name,Psychic Gem,Gema Psíquica,,PBH
 [ITEM_PSYCHIC_GEM].description,Boosts the power\nof a Psychic-\ntype move once.,,,
-[ITEM_BUG_GEM].name,Bug Gem,Gema bicho,,PBH
+[ITEM_BUG_GEM].name,Bug Gem,Gema Bicho,,PBH
 [ITEM_BUG_GEM].description,Boosts the power\nof a Bug-\ntype move once.,,,
-[ITEM_ROCK_GEM].name,Rock Gem,Gema roca,,PBH
+[ITEM_ROCK_GEM].name,Rock Gem,Gema Roca,,PBH
 [ITEM_ROCK_GEM].description,Boosts the power\nof a Rock-\ntype move once.,,,
-[ITEM_GHOST_GEM].name,Ghost Gem,Gema fantasma,,PBH
+[ITEM_GHOST_GEM].name,Ghost Gem,Gema Fantasma,,PBH
 [ITEM_GHOST_GEM].description,Boosts the power\nof a Ghost-\ntype move once.,,,
-[ITEM_DRAGON_GEM].name,Dragon Gem,Gema dragón,,PBH
+[ITEM_DRAGON_GEM].name,Dragon Gem,Gema Dragón,,PBH
 [ITEM_DRAGON_GEM].description,Boosts the power\nof a Dragon-\ntype move once.,,,
-[ITEM_DARK_GEM].name,Dark Gem,Gema siniestro,,PBH
+[ITEM_DARK_GEM].name,Dark Gem,Gema Siniestro,,PBH
 [ITEM_DARK_GEM].description,Boosts the power\nof a Dark-\ntype move once.,,,
-[ITEM_STEEL_GEM].name,Steel Gem,Gema acero,,PBH
+[ITEM_STEEL_GEM].name,Steel Gem,Gema Acero,,PBH
 [ITEM_STEEL_GEM].description,Boosts the power\nof a Steel-\ntype move once.,,,
-[ITEM_FAIRY_GEM].name,Fairy Gem,Gema hada,,PBH
+[ITEM_FAIRY_GEM].name,Fairy Gem,Gema Hada,,PBH
 [ITEM_FAIRY_GEM].description,Boosts the power\nof a Fairy-\ntype move once.,,,
 [ITEM_NORMALIUM_Z].name,Normalium Z,Normastal Z,,PBH
 [ITEM_NORMALIUM_Z].description,Upgrades Normal-\ntype moves to\nZ-Moves.,,,
@@ -853,25 +853,25 @@ key,en,es,status,notes
 [ITEM_PIKASHUNIUM_Z].description,Upgrade Pikachu in\na cap's Thunderbolt\nto a Z-Move.,,,
 [ITEM_ULTRANECROZIUM_Z].name,Ultranecrozium Z,Ultranecrostal Z,,PBH
 [ITEM_ULTRANECROZIUM_Z].description,Upgrade Necrozma's\nPhoton Geyser\nto a Z-Move.,,,
-[ITEM_LIGHT_BALL].name,Light Ball,Bola luminosa,,PBH
+[ITEM_LIGHT_BALL].name,Light Ball,Bola Luminosa,,PBH
 [ITEM_LIGHT_BALL].description,A held item that\nboosts the Atk and\nSp. Atk of Pikachu.,,,
 [ITEM_LEEK].name,Leek,Puerro,,PBH
 [ITEM_LEEK].description,Raises Farfetch'd\nor Sirfetch'd's\ncritical-hit ratio.,,,
-[ITEM_THICK_CLUB].name,Thick Club,Hueso grueso,,PBH
+[ITEM_THICK_CLUB].name,Thick Club,Hueso Grueso,,PBH
 [ITEM_THICK_CLUB].description,A held item that \nboosts Cubone or\nMarowak's Attack.,,,
-[ITEM_LUCKY_PUNCH].name,Lucky Punch,Puño suerte,,PBH
+[ITEM_LUCKY_PUNCH].name,Lucky Punch,Puño Suerte,,PBH
 [ITEM_LUCKY_PUNCH].pluralName,Lucky Punches,,,
 [ITEM_LUCKY_PUNCH].description,A held item that\nraises Chansey's\ncritical-hit rate.,,,
-[ITEM_METAL_POWDER].name,Metal Powder,Polvo metálico,,PBH
+[ITEM_METAL_POWDER].name,Metal Powder,Polvo Metálico,,PBH
 [ITEM_METAL_POWDER].description,A held item that\nboosts Ditto's\nDefense.,,,
-[ITEM_QUICK_POWDER].name,Quick Powder,Polvo veloz,,PBH
+[ITEM_QUICK_POWDER].name,Quick Powder,Polvo Veloz,,PBH
 [ITEM_QUICK_POWDER].description,A held item that\nboosts Ditto's\nSpeed.,,,
-[ITEM_DEEP_SEA_SCALE].name,Deep Sea Scale,Escama marina,,PBH
+[ITEM_DEEP_SEA_SCALE].name,Deep Sea Scale,Escama Marina,,PBH
 [ITEM_DEEP_SEA_SCALE].description,A held item that\nboosts the Sp. Def\nof Clamperl.,,,
-[ITEM_DEEP_SEA_TOOTH].name,Deep Sea Tooth,Diente marino,,PBH
+[ITEM_DEEP_SEA_TOOTH].name,Deep Sea Tooth,Diente Marino,,PBH
 [ITEM_DEEP_SEA_TOOTH].pluralName,Deep Sea Teeth,,,
 [ITEM_DEEP_SEA_TOOTH].description,A held item that\nboosts the Sp. Atk\nof Clamperl.,,,
-[ITEM_SOUL_DEW].name,Soul Dew,Rocío bondad,,PBH
+[ITEM_SOUL_DEW].name,Soul Dew,Rocío Bondad,,PBH
 [ITEM_SOUL_DEW].description,Boosts Latios or\nLatias' Psychic- &\nDragon-type moves.,,,
 [ITEM_ADAMANT_ORB].name,Adamant Orb,Diamansfera,,PBH
 [ITEM_ADAMANT_ORB].description,Boosts Dialga's\nDragon- and Steel-\ntype moves.,,,
@@ -879,149 +879,149 @@ key,en,es,status,notes
 [ITEM_LUSTROUS_ORB].description,Boosts Palkia's\nDragon- and Water-\ntype moves.,,,
 [ITEM_GRISEOUS_ORB].name,Griseous Orb,Griseosfera,,PBH
 [ITEM_GRISEOUS_ORB].description,Boosts Giratina's\nDragon- and Ghost-\ntype moves.,,,
-[ITEM_SEA_INCENSE].name,Sea Incense,Incienso marino,,PBH
-[ITEM_LAX_INCENSE].name,Lax Incense,Incienso suave,,PBH
+[ITEM_SEA_INCENSE].name,Sea Incense,Incienso Marino,,PBH
+[ITEM_LAX_INCENSE].name,Lax Incense,Incienso Suave,,PBH
 [ITEM_LAX_INCENSE].description,A held item that\ncuts the\nfoe's accuracy.,,,
-[ITEM_ODD_INCENSE].name,Odd Incense,Incienso raro,,PBH
-[ITEM_ROCK_INCENSE].name,Rock Incense,Incienso roca,,PBH
-[ITEM_FULL_INCENSE].name,Full Incense,Incienso lento,,PBH
+[ITEM_ODD_INCENSE].name,Odd Incense,Incienso Raro,,PBH
+[ITEM_ROCK_INCENSE].name,Rock Incense,Incienso Roca,,PBH
+[ITEM_FULL_INCENSE].name,Full Incense,Incienso Lento,,PBH
 [ITEM_FULL_INCENSE].description,An item that makes\nthe holder move\nslower than usual.,,,
-[ITEM_WAVE_INCENSE].name,Wave Incense,Incienso acua,,PBH
-[ITEM_ROSE_INCENSE].name,Rose Incense,Incienso floral,,PBH
-[ITEM_LUCK_INCENSE].name,Luck Incense,Incienso duplo,,PBH
+[ITEM_WAVE_INCENSE].name,Wave Incense,Incienso Acua,,PBH
+[ITEM_ROSE_INCENSE].name,Rose Incense,Incienso Floral,,PBH
+[ITEM_LUCK_INCENSE].name,Luck Incense,Incienso Duplo,,PBH
 [ITEM_LUCK_INCENSE].description,Doubles money in\nbattle if the\nholder takes part.,Duplica el dinero en\nbatalla si el portador\nparticipa.,,PBH adapted
-[ITEM_PURE_INCENSE].name,Pure Incense,Incienso puro,,PBH
+[ITEM_PURE_INCENSE].name,Pure Incense,Incienso Puro,,PBH
 [ITEM_PURE_INCENSE].description,A held item that\nhelps repel wild\nPokémon.,,,
-[ITEM_RED_SCARF].name,Red Scarf,Pañuelo rojo,,PBH
+[ITEM_RED_SCARF].name,Red Scarf,Pañuelo Rojo,,PBH
 [ITEM_RED_SCARF].pluralName,Red Scarves,,,
 [ITEM_RED_SCARF].description,A held item that\nraises Cool in\nContests.,,,
-[ITEM_BLUE_SCARF].name,Blue Scarf,Pañuelo azul,,PBH
+[ITEM_BLUE_SCARF].name,Blue Scarf,Pañuelo Azul,,PBH
 [ITEM_BLUE_SCARF].pluralName,Blue Scarves,,,
 [ITEM_BLUE_SCARF].description,A held item that\nraises Beauty in\nContests.,,,
-[ITEM_PINK_SCARF].name,Pink Scarf,Pañuelo rosa,,PBH
+[ITEM_PINK_SCARF].name,Pink Scarf,Pañuelo Rosa,,PBH
 [ITEM_PINK_SCARF].pluralName,Pink Scarves,,,
 [ITEM_PINK_SCARF].description,A held item that\nraises Cute in\nContests.,,,
-[ITEM_GREEN_SCARF].name,Green Scarf,Pañuelo verde,,PBH
+[ITEM_GREEN_SCARF].name,Green Scarf,Pañuelo Verde,,PBH
 [ITEM_GREEN_SCARF].pluralName,Green Scarves,,,
 [ITEM_GREEN_SCARF].description,A held item that\nraises Smart in\nContests.,,,
-[ITEM_YELLOW_SCARF].name,Yellow Scarf,Pañuelo amarillo,,PBH
+[ITEM_YELLOW_SCARF].name,Yellow Scarf,Pañuelo Amarillo,,PBH
 [ITEM_YELLOW_SCARF].pluralName,Yellow Scarves,,,
 [ITEM_YELLOW_SCARF].description,A held item that\nraises Tough in\nContests.,,,
-[ITEM_MACHO_BRACE].name,Macho Brace,Brazal firme,,PBH
+[ITEM_MACHO_BRACE].name,Macho Brace,Brazal Firme,,PBH
 [ITEM_MACHO_BRACE].description,"Promotes growth,\nbut reduces\nSpeed in battle.",,,
-[ITEM_POWER_WEIGHT].name,Power Weight,Pesa recia,,PBH
+[ITEM_POWER_WEIGHT].name,Power Weight,Pesa Recia,,PBH
 [ITEM_POWER_WEIGHT].description,"Promotes HP\ngain, but cuts\nSpeed in battle.",,,
-[ITEM_POWER_BRACER].name,Power Bracer,Brazal recio,,PBH
+[ITEM_POWER_BRACER].name,Power Bracer,Brazal Recio,,PBH
 [ITEM_POWER_BRACER].description,"Promotes Attack\ngain, but cuts\nSpeed in battle.",,,
-[ITEM_POWER_BELT].name,Power Belt,Cinto recio,,PBH
+[ITEM_POWER_BELT].name,Power Belt,Cinto Recio,,PBH
 [ITEM_POWER_BELT].description,"Promotes Defense\ngain, but cuts\nSpeed in battle.",,,
-[ITEM_POWER_LENS].name,Power Lens,Lente recia,,PBH
+[ITEM_POWER_LENS].name,Power Lens,Lente Recia,,PBH
 [ITEM_POWER_LENS].pluralName,Power Lenses,,,
 [ITEM_POWER_LENS].description,"Promotes Sp. Atk\ngain, but cuts\nSpeed in battle.",,,
-[ITEM_POWER_BAND].name,Power Band,Banda recia,,PBH
+[ITEM_POWER_BAND].name,Power Band,Banda Recia,,PBH
 [ITEM_POWER_BAND].description,"Promotes Sp. Def\ngain, but cuts\nSpeed in battle.",,,
-[ITEM_POWER_ANKLET].name,Power Anklet,Franja recia,,PBH
+[ITEM_POWER_ANKLET].name,Power Anklet,Franja Recia,,PBH
 [ITEM_POWER_ANKLET].description,"Promotes Speed\ngain, but cuts\nSpeed in battle.",,,
-[ITEM_SILK_SCARF].name,Silk Scarf,Pañuelo de seda,,PBH
+[ITEM_SILK_SCARF].name,Silk Scarf,Pañuelo de Seda,,PBH
 [ITEM_SILK_SCARF].pluralName,Silk Scarves,,,
 [ITEM_SILK_SCARF].description,A held item that\nraises the power of\nNormal-type moves.,,,
 [ITEM_CHARCOAL].name,Charcoal,Carbón,,PBH
-[ITEM_MYSTIC_WATER].name,Mystic Water,Agua mística,,PBH
+[ITEM_MYSTIC_WATER].name,Mystic Water,Agua Mística,,PBH
 [ITEM_MAGNET].name,Magnet,Imán,,PBH
-[ITEM_MIRACLE_SEED].name,Miracle Seed,Semilla milagro,,PBH
+[ITEM_MIRACLE_SEED].name,Miracle Seed,Semilla Milagro,,PBH
 [ITEM_NEVER_MELT_ICE].name,Never-Melt Ice,Antiderretir,,PBH
-[ITEM_BLACK_BELT].name,Black Belt,Cinturón negro,,PBH
-[ITEM_POISON_BARB].name,Poison Barb,Flecha venenosa,,PBH
-[ITEM_SOFT_SAND].name,Soft Sand,Arena fina,,PBH
-[ITEM_SHARP_BEAK].name,Sharp Beak,Pico afilado,,PBH
-[ITEM_TWISTED_SPOON].name,Twisted Spoon,Cuchara torcida,,PBH
-[ITEM_SILVER_POWDER].name,Silver Powder,Polvo plata,,PBH
-[ITEM_HARD_STONE].name,Hard Stone,Piedra dura,,PBH
+[ITEM_BLACK_BELT].name,Black Belt,Cinturón Negro,,PBH
+[ITEM_POISON_BARB].name,Poison Barb,Flecha Venenosa,,PBH
+[ITEM_SOFT_SAND].name,Soft Sand,Arena Fina,,PBH
+[ITEM_SHARP_BEAK].name,Sharp Beak,Pico Afilado,,PBH
+[ITEM_TWISTED_SPOON].name,Twisted Spoon,Cuchara Torcida,,PBH
+[ITEM_SILVER_POWDER].name,Silver Powder,Polvo Plata,,PBH
+[ITEM_HARD_STONE].name,Hard Stone,Piedra Dura,,PBH
 [ITEM_SPELL_TAG].name,Spell Tag,Hechizo,,PBH
-[ITEM_DRAGON_FANG].name,Dragon Fang,Colmillo dragón,,PBH
-[ITEM_BLACK_GLASSES].name,Black Glasses,Gafa oscura,,PBH
-[ITEM_METAL_COAT].name,Metal Coat,Revestimiento met.,,PBH
-[ITEM_CHOICE_BAND].name,Choice Band,Cinta elección,,PBH
+[ITEM_DRAGON_FANG].name,Dragon Fang,Colmillo Dragón,,PBH
+[ITEM_BLACK_GLASSES].name,Black Glasses,Gafa Oscura,,PBH
+[ITEM_METAL_COAT].name,Metal Coat,Revestimiento Met.,,PBH
+[ITEM_CHOICE_BAND].name,Choice Band,Cinta Elección,,PBH
 [ITEM_CHOICE_BAND].description,"Boosts Attack,\nbut permits\nonly one move.",,,
-[ITEM_CHOICE_SPECS].name,Choice Specs,Gafas elección,,PBH
+[ITEM_CHOICE_SPECS].name,Choice Specs,Gafas Elección,,PBH
 [ITEM_CHOICE_SPECS].description,"Boosts Sp. Atk,\nbut permits\nonly one move.",,,
-[ITEM_CHOICE_SCARF].name,Choice Scarf,Bufanda elección,,PBH
+[ITEM_CHOICE_SCARF].name,Choice Scarf,Bufanda Elección,,PBH
 [ITEM_CHOICE_SCARF].pluralName,Choice Scarves,,,
 [ITEM_CHOICE_SCARF].description,"Boosts Speed,\nbut permits\nonly one move.",,,
 [ITEM_FLAME_ORB].name,Flame Orb,Llamasfera,,PBH
 [ITEM_FLAME_ORB].description,A bizarre orb that\nburns the\nholder in battle.,,,
 [ITEM_TOXIC_ORB].name,Toxic Orb,Toxisfera,,PBH
 [ITEM_TOXIC_ORB].description,A bizarre orb that\nbadly poisons the\nholder in battle.,Un orbe extraño que\nenvenena gravemente\nal portador en batalla.,,PBH
-[ITEM_DAMP_ROCK].name,Damp Rock,Roca lluvia,,PBH
+[ITEM_DAMP_ROCK].name,Damp Rock,Roca Lluvia,,PBH
 [ITEM_DAMP_ROCK].description,Extends rain\nwhen the\nholder summons it.,,,
-[ITEM_HEAT_ROCK].name,Heat Rock,Roca calor,,PBH
+[ITEM_HEAT_ROCK].name,Heat Rock,Roca Calor,,PBH
 [ITEM_HEAT_ROCK].description,Extends harsh\nsunlight when the\nholder summons it.,,,
-[ITEM_SMOOTH_ROCK].name,Smooth Rock,Roca suave,,PBH
+[ITEM_SMOOTH_ROCK].name,Smooth Rock,Roca Suave,,PBH
 [ITEM_SMOOTH_ROCK].description,Extends a\nsandstorm when the\nholder summons it.,,,
-[ITEM_ICY_ROCK].name,Icy Rock,Roca helada,,PBH
+[ITEM_ICY_ROCK].name,Icy Rock,Roca Helada,,PBH
 [ITEM_ICY_ROCK].description,Extends hail or\nsnow when the\nholder summons it.,,,
-[ITEM_ELECTRIC_SEED].name,Electric Seed,Semilla electro,,PBH
+[ITEM_ELECTRIC_SEED].name,Electric Seed,Semilla Electro,,PBH
 [ITEM_ELECTRIC_SEED].description,"Raises Defense on\nElectric Terrain,\nbut only once.",,,
-[ITEM_PSYCHIC_SEED].name,Psychic Seed,Semilla psique,,PBH
+[ITEM_PSYCHIC_SEED].name,Psychic Seed,Semilla Psique,,PBH
 [ITEM_PSYCHIC_SEED].description,"Raises Sp. Def on\nPsychic Terrain,\nbut only once.",,,
-[ITEM_MISTY_SEED].name,Misty Seed,Semilla bruma,,PBH
+[ITEM_MISTY_SEED].name,Misty Seed,Semilla Bruma,,PBH
 [ITEM_MISTY_SEED].description,"Raises Sp. Def on\nMisty Terrain,\nbut only once.",,,
-[ITEM_GRASSY_SEED].name,Grassy Seed,Semilla hierba,,PBH
+[ITEM_GRASSY_SEED].name,Grassy Seed,Semilla Hierba,,PBH
 [ITEM_GRASSY_SEED].description,"Raises Defense on\nGrassy Terrain,\nbut only once.",,,
 [ITEM_ABSORB_BULB].name,Absorb Bulb,Túberculo,,PBH
 [ITEM_ABSORB_BULB].description,Ups Sp. Atk if the\nholder is hurt by\na Water-type move.,,,
 [ITEM_CELL_BATTERY].name,Cell Battery,Pila,,PBH
 [ITEM_CELL_BATTERY].pluralName,Cell Batteries,,,
 [ITEM_CELL_BATTERY].description,Ups Attack if the\nholder is hurt by\nan Electric move.,,,
-[ITEM_LUMINOUS_MOSS].name,Luminous Moss,Musgo brillante,,PBH
+[ITEM_LUMINOUS_MOSS].name,Luminous Moss,Musgo Brillante,,PBH
 [ITEM_LUMINOUS_MOSS].description,Ups Sp. Def if the\nholder is hurt by\na Water-type move.,,,
-[ITEM_SNOWBALL].name,Snowball,Bola de nieve,,PBH
+[ITEM_SNOWBALL].name,Snowball,Bola de Nieve,,PBH
 [ITEM_SNOWBALL].description,Ups Attack if the\nholder is hurt by\nan Ice-type move.,,,
-[ITEM_BRIGHT_POWDER].name,Bright Powder,Polvo brillo,,PBH
+[ITEM_BRIGHT_POWDER].name,Bright Powder,Polvo Brillo,,PBH
 [ITEM_BRIGHT_POWDER].description,A held item that\ncasts a glare to\nreduce accuracy.,,,
-[ITEM_WHITE_HERB].name,White Herb,Hierba blanca,,PBH
+[ITEM_WHITE_HERB].name,White Herb,Hierba Blanca,,PBH
 [ITEM_WHITE_HERB].description,A held item that\nrestores any\nlowered stat once.,,,
-[ITEM_EXP_SHARE].name,Exp. Share,Repartir exp.,,PBH
+[ITEM_EXP_SHARE].name,Exp. Share,Repartir Exp.,,PBH
 [ITEM_EXP_SHARE].description,This device allows\nall party members\nto share in Exp.,,,
-[ITEM_QUICK_CLAW].name,Quick Claw,Garra rápida,,PBH
+[ITEM_QUICK_CLAW].name,Quick Claw,Garra Rápida,,PBH
 [ITEM_QUICK_CLAW].description,A held item that\noccasionally allows\nthe first strike.,,,
-[ITEM_SOOTHE_BELL].name,Soothe Bell,Cascabel alivio,,PBH
+[ITEM_SOOTHE_BELL].name,Soothe Bell,Cascabel Alivio,,PBH
 [ITEM_SOOTHE_BELL].description,A held item that\ncalms spirits and\nfosters friendship.,,,
-[ITEM_MENTAL_HERB].name,Mental Herb,Hierba mental,,PBH
+[ITEM_MENTAL_HERB].name,Mental Herb,Hierba Mental,,PBH
 [ITEM_MENTAL_HERB].description,Snaps Pokémon out\nof move-binding\neffects once.,,,
-[ITEM_KINGS_ROCK].name,King's Rock,Roca del rey,,PBH
+[ITEM_KINGS_ROCK].name,King's Rock,Roca del Rey,,PBH
 [ITEM_KINGS_ROCK].description,A held item that\nmay cause flinching\nwhen the foe is hit.,,,
-[ITEM_AMULET_COIN].name,Amulet Coin,Moneda amuleto,,PBH
+[ITEM_AMULET_COIN].name,Amulet Coin,Moneda Amuleto,,PBH
 [ITEM_CLEANSE_TAG].name,Cleanse Tag,Amuleto,,PBH
-[ITEM_SMOKE_BALL].name,Smoke Ball,Bola de humo,,PBH
+[ITEM_SMOKE_BALL].name,Smoke Ball,Bola de Humo,,PBH
 [ITEM_SMOKE_BALL].description,A held item that\nassures fleeing\nfrom wild Pokémon.,,,
-[ITEM_FOCUS_BAND].name,Focus Band,Cinta aguante,,PBH
+[ITEM_FOCUS_BAND].name,Focus Band,Cinta Aguante,,PBH
 [ITEM_FOCUS_BAND].description,A held item that\noccasionally\nprevents fainting.,,,
-[ITEM_LUCKY_EGG].name,Lucky Egg,Huevo suerte,,PBH
+[ITEM_LUCKY_EGG].name,Lucky Egg,Huevo Suerte,,PBH
 [ITEM_LUCKY_EGG].description,A held item that\nboosts Exp. Points\nearned in battle.,,,
 [ITEM_SCOPE_LENS].name,Scope Lens,Periscopio,,PBH
 [ITEM_SCOPE_LENS].pluralName,Scope Lenses,,,
 [ITEM_SCOPE_LENS].description,A held item that\nimproves the\ncritical-hit rate.,,,
 [ITEM_LEFTOVERS].name,Leftovers,Restos,,PBH
 [ITEM_LEFTOVERS].description,A held item that\ngradually restores\nHP in battle.,,,
-[ITEM_SHELL_BELL].name,Shell Bell,Cascabel concha,,PBH
+[ITEM_SHELL_BELL].name,Shell Bell,Cascabel Concha,,PBH
 [ITEM_SHELL_BELL].description,A held item that\nrestores HP upon\nstriking the foe.,,,
 [ITEM_WIDE_LENS].name,Wide Lens,Lupa,,PBH
 [ITEM_WIDE_LENS].pluralName,Wide Lenses,,,
 [ITEM_WIDE_LENS].description,A magnifying lens\nthat boosts the\naccuracy of moves.,Aumenta ligeramente\nprecisión de los\nmovimientos.,,PBH
-[ITEM_MUSCLE_BAND].name,Muscle Band,Cinta fuerte,,PBH
+[ITEM_MUSCLE_BAND].name,Muscle Band,Cinta Fuerte,,PBH
 [ITEM_MUSCLE_BAND].description,A headband that\nslightly boosts\nphysical moves.,,,
-[ITEM_WISE_GLASSES].name,Wise Glasses,Gafas especiales,,PBH
+[ITEM_WISE_GLASSES].name,Wise Glasses,Gafas Especiales,,PBH
 [ITEM_WISE_GLASSES].description,Thick glasses that\nslightly boost\nspecial moves.,,,
-[ITEM_EXPERT_BELT].name,Expert Belt,Cinta experto,,PBH
+[ITEM_EXPERT_BELT].name,Expert Belt,Cinta Experto,,PBH
 [ITEM_EXPERT_BELT].description,A well-worn belt\nthat boosts super\neffective moves.,,,
 [ITEM_LIGHT_CLAY].name,Light Clay,Refleluz,,PBH
 [ITEM_LIGHT_CLAY].description,Barrier moves\nlike Light Screen\nlast longer.,,,
 [ITEM_LIFE_ORB].name,Life Orb,Vidasfera,,PBH
 [ITEM_LIFE_ORB].description,"Boosts moves, but\ncuts HP when the\nholder lands hits.",,,
-[ITEM_POWER_HERB].name,Power Herb,Hierba única,,PBH
+[ITEM_POWER_HERB].name,Power Herb,Hierba Única,,PBH
 [ITEM_POWER_HERB].description,Allows immediate\nuse of a move that\nrequires charging.,,,
-[ITEM_FOCUS_SASH].name,Focus Sash,Banda aguante,,PBH
+[ITEM_FOCUS_SASH].name,Focus Sash,Banda Aguante,,PBH
 [ITEM_FOCUS_SASH].pluralName,Focus Sashes,,,
 [ITEM_FOCUS_SASH].description,"If the holder has\nfull HP, it endures\none KO with 1 HP.",,,
 [ITEM_ZOOM_LENS].name,Zoom Lens,Telescopio,,PBH
@@ -1029,45 +1029,45 @@ key,en,es,status,notes
 [ITEM_ZOOM_LENS].description,Boosts accuracy if\nthe holder moves\nafter the foe.,,,
 [ITEM_METRONOME].name,Metronome,Metrónomo,,PBH
 [ITEM_METRONOME].description,Boosts the power\nof a move that is\nused repeatedly.,,,
-[ITEM_IRON_BALL].name,Iron Ball,Bola férrea,,PBH
+[ITEM_IRON_BALL].name,Iron Ball,Bola Férrea,,PBH
 [ITEM_IRON_BALL].description,Cuts Speed and\nmakes Ground moves\nhit the holder.,,,
-[ITEM_LAGGING_TAIL].name,Lagging Tail,Cola plúmbea,,PBH
-[ITEM_DESTINY_KNOT].name,Destiny Knot,Lazo destino,,PBH
+[ITEM_LAGGING_TAIL].name,Lagging Tail,Cola Plúmbea,,PBH
+[ITEM_DESTINY_KNOT].name,Destiny Knot,Lazo Destino,,PBH
 [ITEM_DESTINY_KNOT].description,"If the holder falls\nin love, the foe\ndoes too.","Si el portador se enamora,\nel oponente también.",,PBH
-[ITEM_BLACK_SLUDGE].name,Black Sludge,Lodo negro,,PBH
+[ITEM_BLACK_SLUDGE].name,Black Sludge,Lodo Negro,,PBH
 [ITEM_BLACK_SLUDGE].description,Gradually restores\nPoison-types' HP.\nDamages all others.,,,
-[ITEM_GRIP_CLAW].name,Grip Claw,Garra garfio,,PBH
+[ITEM_GRIP_CLAW].name,Grip Claw,Garra Garfio,,PBH
 [ITEM_GRIP_CLAW].description,Multi-turn moves\nlike Bind and Wrap\nlast longer.,,,
 [ITEM_STICKY_BARB].name,Sticky Barb,Toxiestrella,,PBH
 [ITEM_STICKY_BARB].description,Damages the holder\neach turn. Latches\non from contact.,,,
-[ITEM_SHED_SHELL].name,Shed Shell,Muda concha,,PBH
+[ITEM_SHED_SHELL].name,Shed Shell,Muda Concha,,PBH
 [ITEM_SHED_SHELL].description,Enables the holder\nto switch out\nwithout fail.,,,
-[ITEM_BIG_ROOT].name,Big Root,Raíz grande,,PBH
+[ITEM_BIG_ROOT].name,Big Root,Raíz Grande,,PBH
 [ITEM_BIG_ROOT].description,Boosts the amount\nof HP restored from\nHP-stealing moves.,,,
-[ITEM_RAZOR_CLAW].name,Razor Claw,Garra afilada,,PBH
-[ITEM_RAZOR_FANG].name,Razor Fang,Colmillo agudo,,PBH
-[ITEM_EVIOLITE].name,Eviolite,Mineral evolutivo,,PBH
+[ITEM_RAZOR_CLAW].name,Razor Claw,Garra Afilada,,PBH
+[ITEM_RAZOR_FANG].name,Razor Fang,Colmillo Agudo,,PBH
+[ITEM_EVIOLITE].name,Eviolite,Mineral Evolutivo,,PBH
 [ITEM_EVIOLITE].description,Ups the defensive\nstats of Pokémon\nthat can evolve.,,,
-[ITEM_FLOAT_STONE].name,Float Stone,Piedra pómez,,PBH
+[ITEM_FLOAT_STONE].name,Float Stone,Piedra Pómez,,PBH
 [ITEM_FLOAT_STONE].description,A light stone that\nreduces the weight\nof the holder.,,,
-[ITEM_ROCKY_HELMET].name,Rocky Helmet,Casco dentado,,PBH
+[ITEM_ROCKY_HELMET].name,Rocky Helmet,Casco Dentado,,PBH
 [ITEM_ROCKY_HELMET].description,Damages foes that\nmake contact with\nthe holder.,,,
-[ITEM_AIR_BALLOON].name,Air Balloon,Globo helio,,PBH
+[ITEM_AIR_BALLOON].name,Air Balloon,Globo Helio,,PBH
 [ITEM_AIR_BALLOON].description,"Makes the holder\nfloat, but bursts\nif hit by an attack.",,,
-[ITEM_RED_CARD].name,Red Card,Tarjeta roja,,PBH
+[ITEM_RED_CARD].name,Red Card,Tarjeta Roja,,PBH
 [ITEM_RED_CARD].description,Foes that hit the\nholder are removed\nfrom the battle.,,,
 [ITEM_RING_TARGET].name,Ring Target,Blanco,,PBH
 [ITEM_RING_TARGET].description,Moves that have no\neffect due to type\nwill hit the holder.,,,
-[ITEM_BINDING_BAND].name,Binding Band,Banda atadura,,PBH
+[ITEM_BINDING_BAND].name,Binding Band,Banda Atadura,,PBH
 [ITEM_BINDING_BAND].description,Boosts the power\nof the holder's\nbinding moves.,,,
-[ITEM_EJECT_BUTTON].name,Eject Button,Botón escape,,PBH
+[ITEM_EJECT_BUTTON].name,Eject Button,Botón Escape,,PBH
 [ITEM_EJECT_BUTTON].description,"If the holder is\nhit, it will be\nswitched out.",,,
-[ITEM_WEAKNESS_POLICY].name,Weakness Policy,Seguro debilidad,,PBH
+[ITEM_WEAKNESS_POLICY].name,Weakness Policy,Seguro Debilidad,,PBH
 [ITEM_WEAKNESS_POLICY].pluralName,Weakness Policies,,,
 [ITEM_WEAKNESS_POLICY].description,"If hit super\neffectively, ups\noffenses sharply.",,,
-[ITEM_ASSAULT_VEST].name,Assault Vest,Chaleco asalto,,PBH
+[ITEM_ASSAULT_VEST].name,Assault Vest,Chaleco Asalto,,PBH
 [ITEM_ASSAULT_VEST].description,"Boosts Sp. Def, but\nprevents the use\nof status moves.",,,
-[ITEM_SAFETY_GOGGLES].name,Safety Goggles,Gafa protectora,,PBH
+[ITEM_SAFETY_GOGGLES].name,Safety Goggles,Gafa Protectora,,PBH
 [ITEM_SAFETY_GOGGLES].description,"Protects from\nweather damage,\npowder and spores.",,,
 [ITEM_ADRENALINE_ORB].name,Adrenaline Orb,Nerviosfera,,PBH
 [ITEM_ADRENALINE_ORB].description,This orb raises\nSpeed if the holder\nis intimidated.,,,
@@ -1075,18 +1075,18 @@ key,en,es,status,notes
 [ITEM_TERRAIN_EXTENDER].description,Extends terrain\nduration when the\nholder summons it.,,,
 [ITEM_PROTECTIVE_PADS].name,Protective Pads,Paracontacto,,PBH
 [ITEM_PROTECTIVE_PADS].description,Protects from\neffects triggered\nby making contact.,,,
-[ITEM_THROAT_SPRAY].name,Throat Spray,Espray bucal,,PBH
+[ITEM_THROAT_SPRAY].name,Throat Spray,Espray Bucal,,PBH
 [ITEM_THROAT_SPRAY].description,Raises Sp. Atk if\nthe holder uses a\nsound-based move.,,,
-[ITEM_EJECT_PACK].name,Eject Pack,Mochila escape,,PBH
+[ITEM_EJECT_PACK].name,Eject Pack,Mochila Escape,,PBH
 [ITEM_EJECT_PACK].description,"If the holder's\nstats are lowered,\nit'll be switched.",,,
-[ITEM_HEAVY_DUTY_BOOTS].name,Heavy-Duty Boots,Botas gruesas,,PBH
+[ITEM_HEAVY_DUTY_BOOTS].name,Heavy-Duty Boots,Botas Gruesas,,PBH
 [ITEM_HEAVY_DUTY_BOOTS].description,Protects from the\neffects of traps\nset on the field.,,,
-[ITEM_BLUNDER_POLICY].name,Blunder Policy,Seguro fallo,,PBH
+[ITEM_BLUNDER_POLICY].name,Blunder Policy,Seguro Fallo,,PBH
 [ITEM_BLUNDER_POLICY].pluralName,Blunder Policies,,,
 [ITEM_BLUNDER_POLICY].description,Sharply ups speed\nif a move misses\ndue to accuracy.,,,
-[ITEM_ROOM_SERVICE].name,Room Service,Servicio raro,,PBH
+[ITEM_ROOM_SERVICE].name,Room Service,Servicio Raro,,PBH
 [ITEM_ROOM_SERVICE].description,Lowers the holder's\nSpeed when Trick\nRoom takes effect.,,,
-[ITEM_UTILITY_UMBRELLA].name,Utility Umbrella,Parasol multiuso,,PBH
+[ITEM_UTILITY_UMBRELLA].name,Utility Umbrella,Parasol Multiuso,,PBH
 [ITEM_UTILITY_UMBRELLA].description,Protects from the\neffects of rain\nand harsh sunlight.,,,
 [ITEM_CHERI_BERRY].name,Cheri Berry,Baya Ziuela,,PBH
 [ITEM_CHERI_BERRY].pluralName,Cheri Berries,,,
@@ -1495,32 +1495,32 @@ key,en,es,status,notes
 [ITEM_HM_WATERFALL].description,Attacks with power\nto climb waterfalls.\nMay flinch.,,,
 [ITEM_HM_DIVE].name,HM08,MO08,,PBH
 [ITEM_HM_DIVE].description,"Dives underwater\nthe 1st turn, then\nattacks next turn.",Se sumerge bajo el\nagua en el 1{SUPER_ER} turno y\nataca en el siguiente.,,PBH
-[ITEM_OVAL_CHARM].name,Oval Charm,Amuleto oval,,PBH
+[ITEM_OVAL_CHARM].name,Oval Charm,Amuleto Oval,,PBH
 [ITEM_OVAL_CHARM].description,Increases the\nchance of finding\nPokémon Eggs.,,,
-[ITEM_SHINY_CHARM].name,Shiny Charm,Amuleto iris,,PBH
+[ITEM_SHINY_CHARM].name,Shiny Charm,Amuleto Iris,,PBH
 [ITEM_SHINY_CHARM].description,Increases the\nchance of finding\nShiny Pokémon.,,,
-[ITEM_CATCHING_CHARM].name,Catching Charm,Amuleto captura,,PBH
+[ITEM_CATCHING_CHARM].name,Catching Charm,Amuleto Captura,,PBH
 [ITEM_CATCHING_CHARM].description,Increases the\nchance of getting\na critical catch.,,,
-[ITEM_EXP_CHARM].name,Exp. Charm,Amuleto experiencia,,PBH
+[ITEM_EXP_CHARM].name,Exp. Charm,Amuleto Experiencia,,PBH
 [ITEM_EXP_CHARM].description,Increases the\nExp. Points that\nPokémon can get.,,,
 [ITEM_ROTOM_CATALOG].name,Rotom Catalog,Catálogo Rotom,,PBH
 [ITEM_ROTOM_CATALOG].description,Use to have Rotom\nhop in and out of\nthe devices listed.,,,
 [ITEM_GRACIDEA].name,Gracidea,Gracídea,,PBH
 [ITEM_GRACIDEA].description,A flower given as\nan expression of\ngratitude.,,,
-[ITEM_REVEAL_GLASS].name,Reveal Glass,Espejo veraz,,PBH
+[ITEM_REVEAL_GLASS].name,Reveal Glass,Espejo Veraz,,PBH
 [ITEM_REVEAL_GLASS].pluralName,Reveal Glasses,,,
 [ITEM_REVEAL_GLASS].description,Returns a\nPokémon back to\nits original shape.,,,
 [ITEM_DNA_SPLICERS].name,DNA Splicers,Punta Adn,,PBH adapted
 [ITEM_DNA_SPLICERS].description,A splicer that\nfuses Kyurem and\na certain Pokémon.,,,
 [ITEM_ZYGARDE_CUBE].name,Zygarde Cube,Arca de Zygarde,,PBH
 [ITEM_ZYGARDE_CUBE].description,An item to change\nZygarde's forms.,,,
-[ITEM_PRISON_BOTTLE].name,Prison Bottle,Vasija castigo,,PBH
+[ITEM_PRISON_BOTTLE].name,Prison Bottle,Vasija Castigo,,PBH
 [ITEM_PRISON_BOTTLE].description,A bottle used to\nseal a certain\nPokémon long ago.,Una botella usada para\nsellar a un cierto\nPokémon hace mucho tiempo.,,PBH
 [ITEM_N_SOLARIZER].name,N-Solarizer,Necrosol,,PBH
 [ITEM_N_SOLARIZER].description,Fuses or separates\nNecrozma and\nSolgaleo.,,,
 [ITEM_N_LUNARIZER].name,N-Lunarizer,Necroluna,,PBH
 [ITEM_N_LUNARIZER].description,Fuses or separates\nNecrozma and\nLunala.,,,
-[ITEM_REINS_OF_UNITY].name,Reins of Unity,Riendas unión,,PBH
+[ITEM_REINS_OF_UNITY].name,Reins of Unity,Riendas Unión,,PBH
 [ITEM_REINS_OF_UNITY].description,Unites or\nseparates Calyrex\nand its steed.,,,
 [ITEM_MEGA_RING].name,Mega Ring,Mega-aro,,PBH
 [ITEM_MEGA_RING].description,Enables Pokémon\nwith Mega Stones\nto Mega Evolve.,,,
@@ -1530,15 +1530,15 @@ key,en,es,status,notes
 [ITEM_DYNAMAX_BAND].description,Allows Pokémon to\nDynamax when at\na Power Spot.,,,
 [ITEM_BICYCLE].name,Bike,Bicicleta,,PBH
 [ITEM_BICYCLE].description,A folding bicycle\nthat is faster than\nthe Running Shoes.,Una bicicleta plegable\nque es más rápida que\nlas zapatillas.,,PBH
-[ITEM_MACH_BIKE].name,Mach Bike,Bici carrera,,PBH
+[ITEM_MACH_BIKE].name,Mach Bike,Bici Carrera,,PBH
 [ITEM_MACH_BIKE].description,A folding bicycle\nthat doubles your\nspeed or better.,Una bicicleta plegable\nque duplica tu\nvelocidad o más.,,PBH
 [ITEM_ACRO_BIKE].name,Acro Bike,Acro Bici,,PBH
 [ITEM_ACRO_BIKE].description,A folding bicycle\ncapable of jumps\nand wheelies.,Una bicicleta plegable\ncapaz de hacer saltos\ny caballitos.,,PBH
-[ITEM_OLD_ROD].name,Old Rod,Caña vieja,,PBH
+[ITEM_OLD_ROD].name,Old Rod,Caña Vieja,,PBH
 [ITEM_OLD_ROD].description,Use by any body of\nwater to fish for\nwild Pokémon.,Úsala en cualquier\ncuerpo de agua para\npescar Pokémon salvajes.,,PBH
-[ITEM_GOOD_ROD].name,Good Rod,Caña buena,,PBH
+[ITEM_GOOD_ROD].name,Good Rod,Caña Buena,,PBH
 [ITEM_GOOD_ROD].description,A decent fishing\nrod for catching\nwild Pokémon.,Una caña de pescar\ndecentemente buena\npara pescar Pokémon.,,PBH
-[ITEM_SUPER_ROD].name,Super Rod,Súper caña,,PBH
+[ITEM_SUPER_ROD].name,Super Rod,Súper Caña,,PBH
 [ITEM_SUPER_ROD].description,The best fishing\nrod for catching\nwild Pokémon.,La mejor caña de pescar\npara pescar Pokémon.,,PBH
 [ITEM_DOWSING_MACHINE].name,Dowsing Machine,Zahorí,,PBH
 [ITEM_DOWSING_MACHINE].description,A device that\nsignals an invisible\nitem by sound.,Un dispositivo que\nseñala un objeto invisible\ncon sonido.,,PBH
@@ -1548,14 +1548,14 @@ key,en,es,status,notes
 [ITEM_VS_SEEKER].description,A rechargeable unit\nthat flags battle-\nready Trainers.,Unidad recargable que\nmarca a Entrenadores\nlistos para batallar.,,PBH
 [ITEM_TM_CASE].name,TM Case,Tubo MT-MO,,PBH
 [ITEM_TM_CASE].description,A convenient case\nthat holds TMs and\nHMs.,Un estuche conveniente\nque guarda MTs y MOs.,,PBH
-[ITEM_BERRY_POUCH].name,Berry Pouch,Saco bayas,,PBH
+[ITEM_BERRY_POUCH].name,Berry Pouch,Saco Bayas,,PBH
 [ITEM_BERRY_POUCH].pluralName,Berry Pouches,,,
 [ITEM_BERRY_POUCH].description,A convenient\ncontainer that\nholds Berries.,Un contenedor conveniente\nque guarda bayas.,,PBH
 [ITEM_POKEMON_BOX_LINK].name,{PKMN} Box Link,Caja de Pokémon,,PBH
 [ITEM_POKEMON_BOX_LINK].description,Allows access to\nthe Pokémon\nStorage System.,,,
 [ITEM_COIN_CASE].name,Coin Case,Monedero,,PBH
 [ITEM_COIN_CASE].description,"A case that holds\nup to 9,999 Coins.",Una caja que guarda\nhasta 9999 Monedas.,,PBH
-[ITEM_POWDER_JAR].name,Powder Jar,Bote polvos,,PBH
+[ITEM_POWDER_JAR].name,Powder Jar,Bote Polvos,,PBH
 [ITEM_POWDER_JAR].description,Stores Berry\nPowder made using\na Berry Crusher.,Aquí puedes guardar\npolvo de bayas,,PBH
 [ITEM_WAILMER_PAIL].name,Wailmer Pail,Wailmegadera,,PBH
 [ITEM_WAILMER_PAIL].description,A tool used for\nwatering Berries\nand plants.,Una herramienta utilizada\npara regar bayas\ny plantas.,,PBH
@@ -1563,7 +1563,7 @@ key,en,es,status,notes
 [ITEM_POKE_RADAR].description,A tool that can\nsearch out Pokémon\nhiding in grass.,,,
 [ITEM_POKEBLOCK_CASE].name,{POKEBLOCK} Case,Tubo Pokécubos,,PBH
 [ITEM_POKEBLOCK_CASE].description,A case for holding\n{POKEBLOCK}s made with\na Berry Blender.,Una caja para guardar\nPokécubos hechos con\nuna Licuadora de bayas.,,PBH
-[ITEM_SOOT_SACK].name,Soot Sack,Saco hollín,,PBH
+[ITEM_SOOT_SACK].name,Soot Sack,Saco Hollín,,PBH
 [ITEM_SOOT_SACK].description,A sack used to\ngather and hold\nvolcanic ash.,Un saco usado para\nrecoger y guardar\ncenizas volcánicas.,,PBH
 [ITEM_POKE_FLUTE].name,Poké Flute,Pokéflauta,,PBH
 [ITEM_POKE_FLUTE].description,A sweet-sounding\nflute that awakens\nPokémon.,Una flauta melodiosa\nque despierta a los\nPokémon.,,PBH
@@ -1571,57 +1571,57 @@ key,en,es,status,notes
 [ITEM_FAME_CHECKER].description,Stores information\non famous people\nfor instant recall.,Almacena información\nsobre personas famosas\npara consulta instantánea.,,PBH
 [ITEM_TEACHY_TV].name,Teachy TV,Poké Tele,,PBH
 [ITEM_TEACHY_TV].description,A TV set tuned to\nan advice program\nfor Trainers.,Un televisor sintonizado\na un programa de consejos\npara Entrenadores.,,PBH
-[ITEM_SS_TICKET].name,S.S. Ticket,Ticket del barco,,PBH
+[ITEM_SS_TICKET].name,S.S. Ticket,Ticket del Barco,,PBH
 [ITEM_SS_TICKET].description,The ticket required\nfor sailing on a\nferry.,El ticket necesario\npara navegar en un\nferry.,,PBH
-[ITEM_EON_TICKET].name,Eon Ticket,Ticket eón,,PBH
+[ITEM_EON_TICKET].name,Eon Ticket,Ticket Eón,,PBH
 [ITEM_EON_TICKET].description,The ticket for a\nferry to a distant\nsouthern island.,El ticket para un\nferry a una Isla\ndel Sur.,,PBH
 [ITEM_MYSTIC_TICKET].name,Mystic Ticket,Misti-ticket,,PBH
 [ITEM_MYSTIC_TICKET].description,A ticket required\nto board the ship\nto Navel Rock.,Un ticket necesario\npara abordar el barco\na Roca Ombligo.,,PBH
 [ITEM_AURORA_TICKET].name,Aurora Ticket,Ori-ticket,,PBH
 [ITEM_AURORA_TICKET].description,A ticket required\nto board the ship\nto Birth Island.,Un ticket necesario\npara abordar el barco\na Isla Origen.,,PBH
-[ITEM_OLD_SEA_MAP].name,Old Sea Map,Mapa viejo,,PBH
+[ITEM_OLD_SEA_MAP].name,Old Sea Map,Mapa Viejo,,PBH
 [ITEM_OLD_SEA_MAP].description,A faded sea chart\nthat shows the way\nto a certain island.,Un mapa marino descolorido\nque muestra el camino\na una isla determinada.,,PBH
 [ITEM_LETTER].name,Letter,Carta a Máximo,,PBH
 [ITEM_LETTER].description,A letter to Steven\nfrom the President\nof the Devon Corp.,Una carta de Máximo\ndel Presidente de\nDevon S.a.,,PBH adapted
 [ITEM_DEVON_PARTS].name,Devon Parts,Piezas Devon,,PBH
 [ITEM_DEVON_PARTS].description,A package that\ncontains Devon's\nmachine parts.,Un paquete que contiene\nlas partes de la máquina de\nDevon.,,PBH
-[ITEM_GO_GOGGLES].name,Go-Goggles,Gafas aislantes,,PBH
+[ITEM_GO_GOGGLES].name,Go-Goggles,Gafas Aislantes,,PBH
 [ITEM_GO_GOGGLES].description,Nifty goggles that\nprotect eyes from\ndesert sandstorms.,Gafas prácticas que\nprotegen los ojos de\ntormentas del desierto.,,PBH
 [ITEM_DEVON_SCOPE].name,Devon Scope,Detector Devon,,PBH
 [ITEM_DEVON_SCOPE].description,A device by Devon\nthat signals any\nunseeable Pokémon.,Un dispositivo de Devon\nque señala cualquier\nPokémon invisible.,,PBH
-[ITEM_BASEMENT_KEY].name,Basement Key,Llave del sótano,,PBH
+[ITEM_BASEMENT_KEY].name,Basement Key,Llave del Sótano,,PBH
 [ITEM_BASEMENT_KEY].description,The key for New\nMauville beneath\nMauville City.,Una llave para acceder\nal sótano del edificio\nde Devon.,,PBH
 [ITEM_SCANNER].name,Scanner,Escáner,,PBH
 [ITEM_SCANNER].description,A device found\ninside the\nAbandoned Ship.,Un dispositivo encontrado\ndentro de la\nNao Abandonada.,,PBH
-[ITEM_STORAGE_KEY].name,Storage Key,Llave del almacén,,PBH
+[ITEM_STORAGE_KEY].name,Storage Key,Llave del Almacén,,PBH
 [ITEM_STORAGE_KEY].description,The key to the\nstorage inside the\nAbandoned Ship.,La llave del\nalmacén dentro de\nla Nao Abandonada.,,PBH
-[ITEM_KEY_TO_ROOM_1].name,Key to Room 1,Llave habitación 1,,PBH
+[ITEM_KEY_TO_ROOM_1].name,Key to Room 1,Llave Habitación 1,,PBH
 [ITEM_KEY_TO_ROOM_1].pluralName,Keys to Room 1,,,
 [ITEM_KEY_TO_ROOM_1].description,A key that opens a\ndoor inside the\nAbandoned Ship.,Una llave que abre una\npuerta dentro de\nla Nao Abandonada.,,PBH adapted
-[ITEM_KEY_TO_ROOM_2].name,Key to Room 2,Llave habitación 2,,PBH
+[ITEM_KEY_TO_ROOM_2].name,Key to Room 2,Llave Habitación 2,,PBH
 [ITEM_KEY_TO_ROOM_2].pluralName,Keys to Room 2,,,
-[ITEM_KEY_TO_ROOM_4].name,Key to Room 4,Llave habitación 4,,PBH
+[ITEM_KEY_TO_ROOM_4].name,Key to Room 4,Llave Habitación 4,,PBH
 [ITEM_KEY_TO_ROOM_4].pluralName,Keys to Room 4,,,
-[ITEM_KEY_TO_ROOM_6].name,Key to Room 6,Llave habitación 6,,PBH
+[ITEM_KEY_TO_ROOM_6].name,Key to Room 6,Llave Habitación 6,,PBH
 [ITEM_KEY_TO_ROOM_6].pluralName,Keys to Room 6,,,
 [ITEM_METEORITE].name,Meteorite,Meteorito,,PBH
 [ITEM_METEORITE].description,A rock that allows\na certain Pokémon\nto change Formes.,,,
 [ITEM_MAGMA_EMBLEM].name,Magma Emblem,Signo Magma,,PBH
 [ITEM_MAGMA_EMBLEM].description,A medal-like item in\nthe same shape as\nTeam Magma's mark.,Un objeto en forma de\nmedalla con el símbolo\ndel Equipo Magma.,,PBH
-[ITEM_CONTEST_PASS].name,Contest Pass,Pase de concurso,,PBH
+[ITEM_CONTEST_PASS].name,Contest Pass,Pase de Concurso,,PBH
 [ITEM_CONTEST_PASS].pluralName,Contest Passes,,,
 [ITEM_CONTEST_PASS].description,The pass required\nfor entering\nPokémon Contests.,El pase necesario\npara entrar en los\nConcursos Pokémon.,,PBH
 [ITEM_PARCEL].name,Parcel,Paquete,,PBH
 [ITEM_PARCEL].description,A parcel for Prof.\nOak from a Pokémon\nMart's clerk.,Paquete para el Prof.\nOak enviado por un\nempleado de la tienda.,,PBH
-[ITEM_SECRET_KEY].name,Secret Key,Llave secreta,,PBH
+[ITEM_SECRET_KEY].name,Secret Key,Llave Secreta,,PBH
 [ITEM_SECRET_KEY].description,The key to the\nCinnabar Island\nGym's entrance.,La llave de la\nentrada del Gimnasio\nde Isla Canela.,,PBH
-[ITEM_BIKE_VOUCHER].name,Bike Voucher,Bono bici,,PBH
+[ITEM_BIKE_VOUCHER].name,Bike Voucher,Bono Bici,,PBH
 [ITEM_BIKE_VOUCHER].description,A voucher for\nobtaining a bicycle\nfrom the Bike Shop.,Un cupón para\nobtener una bicicleta\nen la tienda de bicicletas.,,PBH
-[ITEM_GOLD_TEETH].name,Gold Teeth,Dentadura de oro,,PBH
+[ITEM_GOLD_TEETH].name,Gold Teeth,Dentadura de Oro,,PBH
 [ITEM_GOLD_TEETH].description,Gold dentures lost\nby the Safari\nZone's Warden.,Dentadura dorada perdida\npor Guardia de Zona Safari.,,PBH
-[ITEM_CARD_KEY].name,Card Key,Llave magnética,,PBH
+[ITEM_CARD_KEY].name,Card Key,Llave Magnética,,PBH
 [ITEM_CARD_KEY].description,A card-type door\nkey used in Silph\nCo's office.,Tarjeta que abre las\npuertas de la Torre\nRadio,,PBH
-[ITEM_LIFT_KEY].name,Lift Key,Llave del ascensor,,PBH
+[ITEM_LIFT_KEY].name,Lift Key,Llave del Ascensor,,PBH
 [ITEM_LIFT_KEY].description,An elevator key\nused in Team\nRocket's Hideout.,Una llave de ascensor\nusada en la Guarida\ndel Team Rocket.,,PBH
 [ITEM_SILPH_SCOPE].name,Silph Scope,Visor Silph,,PBH
 [ITEM_SILPH_SCOPE].description,Silph Co's scope\nmakes unseeable\nPokémon visible.,Hace que los Pokémon\ninvisibles sean visibles.,,PBH adapted
@@ -1638,96 +1638,96 @@ key,en,es,status,notes
 [ITEM_RUBY].description,"An exquisite, red-\nglowing gem that\nsymbolizes passion.",Una gema roja y\nbrillante que simboliza\nla pasión.,,PBH
 [ITEM_SAPPHIRE].name,Sapphire,Zafiro,,PBH
 [ITEM_SAPPHIRE].description,A brilliant blue gem\nthat symbolizes\nhonesty.,Una gema azul brillante\nque simboliza\nla honestidad.,,PBH
-[ITEM_ABILITY_SHIELD].name,Ability Shield,Cápsula habilidad,,PBH
+[ITEM_ABILITY_SHIELD].name,Ability Shield,Cápsula Habilidad,,PBH
 [ITEM_ABILITY_SHIELD].description,Guards the holder\nfrom having its\nAbility changed.,,,
-[ITEM_CLEAR_AMULET].name,Clear Amulet,Amuleto puro,,PBH
+[ITEM_CLEAR_AMULET].name,Clear Amulet,Amuleto Puro,,PBH
 [ITEM_CLEAR_AMULET].description,Protects the\nholder from\nstat-lowering.,,,
-[ITEM_PUNCHING_GLOVE].name,Punching Glove,Guante de boxeo,,PBH
+[ITEM_PUNCHING_GLOVE].name,Punching Glove,Guante de Boxeo,,PBH
 [ITEM_PUNCHING_GLOVE].description,Boosts punching\nmoves and prevents\ncontact with foes.,,,
-[ITEM_COVERT_CLOAK].name,Covert Cloak,Capa furtiva,,PBH
+[ITEM_COVERT_CLOAK].name,Covert Cloak,Capa Furtiva,,PBH
 [ITEM_COVERT_CLOAK].description,Conceals the\nholder from\nadditional effects.,,,
-[ITEM_LOADED_DICE].name,Loaded Dice,Dado trucado,,PBH
+[ITEM_LOADED_DICE].name,Loaded Dice,Dado Trucado,,PBH
 [ITEM_LOADED_DICE].description,The holder's\nmultistrike moves\nhit more times.,,,
-[ITEM_AUSPICIOUS_ARMOR].name,Auspicious Armor,Armadura auspiciosa,,PBH
+[ITEM_AUSPICIOUS_ARMOR].name,Auspicious Armor,Armadura Auspiciosa,,PBH
 [ITEM_AUSPICIOUS_ARMOR].description,A set of armor\nthat makes certain\nPokémon evolve.,,,
-[ITEM_BOOSTER_ENERGY].name,Booster Energy,Energía pot.,,PBH
+[ITEM_BOOSTER_ENERGY].name,Booster Energy,Energía Pot.,,PBH
 [ITEM_BOOSTER_ENERGY].pluralName,Booster Energies,,,
 [ITEM_BOOSTER_ENERGY].description,Ups the strength\nof Pokémon with\ncertain Abilities.,,,
-[ITEM_BIG_BAMBOO_SHOOT].name,Big Bamboo Shoot,Bambú grande,,PBH
+[ITEM_BIG_BAMBOO_SHOOT].name,Big Bamboo Shoot,Bambú Grande,,PBH
 [ITEM_BIG_BAMBOO_SHOOT].description,A large bamboo\nshoot. It's popular\nwith gourmands.,,,
 [ITEM_GIMMIGHOUL_COIN].name,Gimmighoul Coin,Moneda Gimmighoul,,PBH
 [ITEM_GIMMIGHOUL_COIN].description,A dropped material\nGimmighoul hoard\nand treasure.,,,
-[ITEM_LEADERS_CREST].name,Leader's Crest,Distintivo de líder,,PBH
+[ITEM_LEADERS_CREST].name,Leader's Crest,Distintivo de Líder,,PBH
 [ITEM_LEADERS_CREST].description,A shard of a blade.\nBisharp that head\na group hold it.,,,
-[ITEM_MALICIOUS_ARMOR].name,Malicious Armor,Armadura maldita,,PBH
-[ITEM_MIRROR_HERB].name,Mirror Herb,Hierba copia,,PBH
+[ITEM_MALICIOUS_ARMOR].name,Malicious Armor,Armadura Maldita,,PBH
+[ITEM_MIRROR_HERB].name,Mirror Herb,Hierba Copia,,PBH
 [ITEM_MIRROR_HERB].description,"Mirrors a foe's\nstat increases,\nbut only once.",,,
-[ITEM_SCROLL_OF_DARKNESS].name,Scroll of Darkness,Manuscrito sombras,,PBH
+[ITEM_SCROLL_OF_DARKNESS].name,Scroll of Darkness,Manuscrito Sombras,,PBH
 [ITEM_SCROLL_OF_DARKNESS].pluralName,Scrolls of Darkness,,,
 [ITEM_SCROLL_OF_DARKNESS].description,A peculiar scroll\nthat makes certain\nPokémon evolve.,,,
-[ITEM_SCROLL_OF_WATERS].name,Scroll of Waters,Manuscrito aguas,,PBH
+[ITEM_SCROLL_OF_WATERS].name,Scroll of Waters,Manuscrito Aguas,,PBH
 [ITEM_SCROLL_OF_WATERS].pluralName,Scrolls of Waters,,,
 [ITEM_TERA_ORB].name,Tera Orb,Orbe Teracristal,,PBH
 [ITEM_TERA_ORB].description,Lets one Pokémon\nTerastallize per\nbattle.,,,
-[ITEM_TINY_BAMBOO_SHOOT].name,Tiny Bamboo Shoot,Bambú pequeño,,PBH
+[ITEM_TINY_BAMBOO_SHOOT].name,Tiny Bamboo Shoot,Bambú Pequeño,,PBH
 [ITEM_TINY_BAMBOO_SHOOT].description,A small bamboo\nshoot. It's popular\nwith gourmands.,,,
-[ITEM_BUG_TERA_SHARD].name,Bug Tera Shard,Teralito bicho,,PBH
+[ITEM_BUG_TERA_SHARD].name,Bug Tera Shard,Teralito Bicho,,PBH
 [ITEM_BUG_TERA_SHARD].description,Shards that may\nform when a Tera\nPokémon falls.,,,
-[ITEM_DARK_TERA_SHARD].name,Dark Tera Shard,Teralito siniestro,,PBH
-[ITEM_DRAGON_TERA_SHARD].name,Dragon Tera Shard,Teralito dragón,,PBH
-[ITEM_ELECTRIC_TERA_SHARD].name,Electric Tera Shard,Teralito eléctrico,,PBH
-[ITEM_FAIRY_TERA_SHARD].name,Fairy Tera Shard,Teralito hada,,PBH
-[ITEM_FIGHTING_TERA_SHARD].name,Fighting Tera Shard,Teralito lucha,,PBH
-[ITEM_FIRE_TERA_SHARD].name,Fire Tera Shard,Teralito fuego,,PBH
-[ITEM_FLYING_TERA_SHARD].name,Flying Tera Shard,Teralito volador,,PBH
-[ITEM_GHOST_TERA_SHARD].name,Ghost Tera Shard,Teralito fantasma,,PBH
-[ITEM_GRASS_TERA_SHARD].name,Grass Tera Shard,Teralito planta,,PBH
-[ITEM_GROUND_TERA_SHARD].name,Ground Tera Shard,Teralito tierra,,PBH
-[ITEM_ICE_TERA_SHARD].name,Ice Tera Shard,Teralito hielo,,PBH
-[ITEM_NORMAL_TERA_SHARD].name,Normal Tera Shard,Teralito normal,,PBH
-[ITEM_POISON_TERA_SHARD].name,Poison Tera Shard,Teralito veneno,,PBH
-[ITEM_PSYCHIC_TERA_SHARD].name,Psychic Tera Shard,Teralito psíquico,,PBH
-[ITEM_ROCK_TERA_SHARD].name,Rock Tera Shard,Teralito roca,,PBH
-[ITEM_STEEL_TERA_SHARD].name,Steel Tera Shard,Teralito acero,,PBH
-[ITEM_WATER_TERA_SHARD].name,Water Tera Shard,Teralito agua,,PBH
-[ITEM_ADAMANT_CRYSTAL].name,Adamant Crystal,Gran diamansfera,,PBH
+[ITEM_DARK_TERA_SHARD].name,Dark Tera Shard,Teralito Siniestro,,PBH
+[ITEM_DRAGON_TERA_SHARD].name,Dragon Tera Shard,Teralito Dragón,,PBH
+[ITEM_ELECTRIC_TERA_SHARD].name,Electric Tera Shard,Teralito Eléctrico,,PBH
+[ITEM_FAIRY_TERA_SHARD].name,Fairy Tera Shard,Teralito Hada,,PBH
+[ITEM_FIGHTING_TERA_SHARD].name,Fighting Tera Shard,Teralito Lucha,,PBH
+[ITEM_FIRE_TERA_SHARD].name,Fire Tera Shard,Teralito Fuego,,PBH
+[ITEM_FLYING_TERA_SHARD].name,Flying Tera Shard,Teralito Volador,,PBH
+[ITEM_GHOST_TERA_SHARD].name,Ghost Tera Shard,Teralito Fantasma,,PBH
+[ITEM_GRASS_TERA_SHARD].name,Grass Tera Shard,Teralito Planta,,PBH
+[ITEM_GROUND_TERA_SHARD].name,Ground Tera Shard,Teralito Tierra,,PBH
+[ITEM_ICE_TERA_SHARD].name,Ice Tera Shard,Teralito Hielo,,PBH
+[ITEM_NORMAL_TERA_SHARD].name,Normal Tera Shard,Teralito Normal,,PBH
+[ITEM_POISON_TERA_SHARD].name,Poison Tera Shard,Teralito Veneno,,PBH
+[ITEM_PSYCHIC_TERA_SHARD].name,Psychic Tera Shard,Teralito Psíquico,,PBH
+[ITEM_ROCK_TERA_SHARD].name,Rock Tera Shard,Teralito Roca,,PBH
+[ITEM_STEEL_TERA_SHARD].name,Steel Tera Shard,Teralito Acero,,PBH
+[ITEM_WATER_TERA_SHARD].name,Water Tera Shard,Teralito Agua,,PBH
+[ITEM_ADAMANT_CRYSTAL].name,Adamant Crystal,Gran Diamansfera,,PBH
 [ITEM_ADAMANT_CRYSTAL].description,A glowing gem that\nallows Dialga\nto change form.,,,
-[ITEM_GRISEOUS_CORE].name,Griseous Core,Gran griseosfera,,PBH
+[ITEM_GRISEOUS_CORE].name,Griseous Core,Gran Griseosfera,,PBH
 [ITEM_GRISEOUS_CORE].description,A glowing gem that\nallows Giratina\nto change form.,,,
-[ITEM_LUSTROUS_GLOBE].name,Lustrous Globe,Gran lustresfera,,PBH
+[ITEM_LUSTROUS_GLOBE].name,Lustrous Globe,Gran Lustresfera,,PBH
 [ITEM_LUSTROUS_GLOBE].description,A glowing gem that\nallows Palkia\nto change form.,,,
-[ITEM_BLACK_AUGURITE].name,Black Augurite,Mineral negro,,PBH
+[ITEM_BLACK_AUGURITE].name,Black Augurite,Mineral Negro,,PBH
 [ITEM_BLACK_AUGURITE].description,A black stone.\nIt is loved by\na certain Pokémon.,,,
-[ITEM_LINKING_CORD].name,Linking Cord,Cordón unión,,PBH
+[ITEM_LINKING_CORD].name,Linking Cord,Cordón Unión,,PBH
 [ITEM_LINKING_CORD].description,A string exuding\nenergy loved by\ncertain Pokémon.,,,
-[ITEM_PEAT_BLOCK].name,Peat Block,Bloque de turba,,PBH
+[ITEM_PEAT_BLOCK].name,Peat Block,Bloque de Turba,,PBH
 [ITEM_PEAT_BLOCK].description,A block of material.\nIt is loved by\na certain Pokémon.,,,
-[ITEM_BERSERK_GENE].name,Berserk Gene,Gen loco,,PBH
+[ITEM_BERSERK_GENE].name,Berserk Gene,Gen Loco,,PBH
 [ITEM_BERSERK_GENE].description,"Sharply raises\nAttack, but causes\nlasting confusion.",,,
-[ITEM_FAIRY_FEATHER].name,Fairy Feather,Pluma feérica,,PBH
-[ITEM_SYRUPY_APPLE].name,Syrupy Apple,Manzana melosa,,PBH
-[ITEM_UNREMARKABLE_TEACUP].name,Unremarkable Teacup,Cuenco mediocre,,PBH
+[ITEM_FAIRY_FEATHER].name,Fairy Feather,Pluma Feérica,,PBH
+[ITEM_SYRUPY_APPLE].name,Syrupy Apple,Manzana Melosa,,PBH
+[ITEM_UNREMARKABLE_TEACUP].name,Unremarkable Teacup,Cuenco Mediocre,,PBH
 [ITEM_UNREMARKABLE_TEACUP].description,A peculiar teacup\nthat makes certain\nPokémon evolve.,,,
-[ITEM_MASTERPIECE_TEACUP].name,Masterpiece Teacup,Cuenco exquisito,,PBH
-[ITEM_CORNERSTONE_MASK].name,Cornerstone Mask,Máscara cimiento,,PBH
+[ITEM_MASTERPIECE_TEACUP].name,Masterpiece Teacup,Cuenco Exquisito,,PBH
+[ITEM_CORNERSTONE_MASK].name,Cornerstone Mask,Máscara Cimiento,,PBH
 [ITEM_CORNERSTONE_MASK].description,Allows Ogerpon to\nwield the Rock\ntype in battle.,,,
-[ITEM_WELLSPRING_MASK].name,Wellspring Mask,Máscara fuente,,PBH
+[ITEM_WELLSPRING_MASK].name,Wellspring Mask,Máscara Fuente,,PBH
 [ITEM_WELLSPRING_MASK].description,Allows Ogerpon to\nwield the Water\ntype in battle.,,,
-[ITEM_HEARTHFLAME_MASK].name,Hearthflame Mask,Máscara horno,,PBH
+[ITEM_HEARTHFLAME_MASK].name,Hearthflame Mask,Máscara Horno,,PBH
 [ITEM_HEARTHFLAME_MASK].description,Allows Ogerpon to\nwield the Fire\ntype in battle.,,,
-[ITEM_HEALTH_MOCHI].name,Health Mochi,Mochi vigor,,PBH
-[ITEM_MUSCLE_MOCHI].name,Muscle Mochi,Mochi músculo,,PBH
-[ITEM_RESIST_MOCHI].name,Resist Mochi,Mochi aguante,,PBH
-[ITEM_GENIUS_MOCHI].name,Genius Mochi,Mochi intelecto,,PBH
-[ITEM_CLEVER_MOCHI].name,Clever Mochi,Mochi mente,,PBH
-[ITEM_SWIFT_MOCHI].name,Swift Mochi,Mochi ímpetu,,PBH
-[ITEM_FRESH_START_MOCHI].name,Fresh-Start Mochi,Mochi reinicio,,PBH
+[ITEM_HEALTH_MOCHI].name,Health Mochi,Mochi Vigor,,PBH
+[ITEM_MUSCLE_MOCHI].name,Muscle Mochi,Mochi Músculo,,PBH
+[ITEM_RESIST_MOCHI].name,Resist Mochi,Mochi Aguante,,PBH
+[ITEM_GENIUS_MOCHI].name,Genius Mochi,Mochi Intelecto,,PBH
+[ITEM_CLEVER_MOCHI].name,Clever Mochi,Mochi Mente,,PBH
+[ITEM_SWIFT_MOCHI].name,Swift Mochi,Mochi Ímpetu,,PBH
+[ITEM_FRESH_START_MOCHI].name,Fresh-Start Mochi,Mochi Reinicio,,PBH
 [ITEM_FRESH_START_MOCHI].description,A cake that causes\na Pokémon to lose\nall its base stats.,,,
-[ITEM_GLIMMERING_CHARM].name,Glimmering Charm,Amuleto cristalino,,PBH
+[ITEM_GLIMMERING_CHARM].name,Glimmering Charm,Amuleto Cristalino,,PBH
 [ITEM_GLIMMERING_CHARM].description,Increases the\nnumber of Tera\nShards from raids.,,,
-[ITEM_METAL_ALLOY].name,Metal Alloy,Metal compuesto,,PBH
+[ITEM_METAL_ALLOY].name,Metal Alloy,Metal Compuesto,,PBH
 [ITEM_METAL_ALLOY].description,A peculiar metal\nthat makes certain\nPokémon evolve.,Un metal peculiar\nque hace que ciertos\nPokémon evolucionen.,,PBH
-[ITEM_STELLAR_TERA_SHARD].name,Stellar Tera Shard,Teralito astral,,PBH
+[ITEM_STELLAR_TERA_SHARD].name,Stellar Tera Shard,Teralito Astral,,PBH
 [ITEM_JUBILIFE_MUFFIN].name,Jubilife Muffin,Bizcocho Jubileo,,PBH
 [ITEM_REMEDY].name,Remedy,Remedio,,PBH
 [ITEM_REMEDY].pluralName,Remedies,,,
@@ -1737,16 +1737,16 @@ key,en,es,status,notes
 [ITEM_SUPERB_REMEDY].name,Superb Remedy,Hiperremedio,,PBH
 [ITEM_SUPERB_REMEDY].pluralName,Superb Remedies,,,
 [ITEM_SUPERB_REMEDY].description,A bitter powder\nthat restores HP\nby 120 points.,,,
-[ITEM_AUX_EVASION].name,Aux Evasion,Gragea evasiva,,PBH
+[ITEM_AUX_EVASION].name,Aux Evasion,Gragea Evasiva,,PBH
 [ITEM_AUX_EVASION].description,Sharply raises\nevasiveness\nduring one battle.,,,
-[ITEM_AUX_GUARD].name,Aux Guard,Gragea defensiva,,PBH
+[ITEM_AUX_GUARD].name,Aux Guard,Gragea Defensiva,,PBH
 [ITEM_AUX_GUARD].description,Sharply raises\ndefensive stats\nduring one battle.,,,
-[ITEM_AUX_POWER].name,Aux Power,Gragea ofensiva,,PBH
+[ITEM_AUX_POWER].name,Aux Power,Gragea Ofensiva,,PBH
 [ITEM_AUX_POWER].description,Sharply raises\noffensive stats\nduring one battle.,,,
-[ITEM_AUX_POWERGUARD].name,Aux Powerguard,Gragea multi,,PBH
+[ITEM_AUX_POWERGUARD].name,Aux Powerguard,Gragea Multi,,PBH
 [ITEM_AUX_POWERGUARD].description,Sharply raises\noffense & defense\nduring one battle.,,,
-[ITEM_CHOICE_DUMPLING].name,Choice Dumpling,Aperitivo elección,,PBH
-[ITEM_SWAP_SNACK].name,Swap Snack,Bocadito inversión,,PBH
+[ITEM_CHOICE_DUMPLING].name,Choice Dumpling,Aperitivo Elección,,PBH
+[ITEM_SWAP_SNACK].name,Swap Snack,Bocadito Inversión,,PBH
 [ITEM_TWICE_SPICED_RADISH].name,Twice-Spiced Radish,Encurtidoble,,PBH
 [ITEM_TWICE_SPICED_RADISH].pluralName,Twice-Spiced Radishes,,,
 [ITEM_POKESHI_DOLL].name,Pokéshi Doll,Pokémuñeca,,PBH

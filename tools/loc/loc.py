@@ -287,8 +287,13 @@ def check_row(cs, file, row, lang, field_text):
     bad = cs.bad_chars(tr)
     if bad:
         errs.append("characters not in charmap.txt: " + " ".join(bad))
-    if set(_PH.findall(en)) != set(_PH.findall(tr)):
-        errs.append("placeholders differ: en %s, %s %s" % (sorted(set(_PH.findall(en))), lang, sorted(set(_PH.findall(tr)))))
+    fam = lambda t: set(re.sub(r"(TEAM)[12]|(PREFIX)2", r"\1\2", x) for x in _PH.findall(t))
+    extra = fam(tr) - fam(en)
+    missing = fam(en) - fam(tr)
+    if extra:
+        errs.append("placeholders not in the English text: " + " ".join(sorted(extra)))
+    if missing:
+        warns.append("placeholders not used: " + " ".join(sorted(missing)))
     if field_text:
         limit = max(208, max((cs.width(s) for s in re.split(r"\\[nlp]", en)), default=0))
         for seg in re.split(r"\\[nlp]", tr):

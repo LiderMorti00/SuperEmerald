@@ -29,7 +29,7 @@ ContestHall_Text_VotingCompleteLetsAppeal,"Voting is now complete!\pWhile the vo
 ContestHall_Text_ThatsItForJudging,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That's it for judging!$,,,
 ContestHall_Text_ThankYouForAppeals,Thank you all for a most wonderful\ndisplay of quality appeals!\pThis concludes all judging!\nThank you for your fine efforts!$,¡Muchas gracias por ofrecernos\nesta magnífica exhibición!\p¡La votación ha finalizado!\n¡Os agradecemos el esfuerzo realizado!$,,PBH
 ContestHall_Text_JudgeLooksReady,"Now, all that remains is the pulse-\npounding proclamation of the winner.\pThe JUDGE looks ready to make\nthe announcement!$",Sólo queda proclamar al ganador\nde este emocionante evento.\pEl Juez está a punto de anunciar\nal vencedor…$,,PBH adapted
-ContestHall_Text_WeWillNowDeclareWinner,{TEXT_COLORS RED LIGHT_RED WHITE}Judge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We will now declare the winner!$,,,
+ContestHall_Text_WeWillNowDeclareWinner,{TEXT_COLORS RED LIGHT_RED WHITE}Judge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We will now declare the winner!$,{TEXT_COLORS RED LIGHT_RED WHITE}Juez:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El ganador es…$,,PBH adapted
 ContestHall_Text_CongratsTrainerXandMon,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Entry No. {STR_VAR_2}!\p{STR_VAR_3} and {STR_VAR_1},\ncongratulations!$",,,
 ContestHall_Text_CongratsPleaseCompeteAgain,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Congratulations!\nPlease do compete again!$,,,
 ContestHall_Text_AcceptYourPrize,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Here you are!\nPlease accept your prize!$,,,

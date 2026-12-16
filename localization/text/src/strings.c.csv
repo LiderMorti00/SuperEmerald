@@ -4,8 +4,8 @@ gText_ExpandedPlaceholder_Ruby,RUBY,Rubí,,PBH
 gText_ExpandedPlaceholder_Emerald,EMERALD,Esmeralda,,PBH
 gText_ExpandedPlaceholder_Aqua,Aqua,Aqua,,PBH adapted
 gText_ExpandedPlaceholder_Magma,Magma,Magma,,PBH adapted
-gText_ExpandedPlaceholder_Archie,Archie,,,
-gText_ExpandedPlaceholder_Maxie,Maxie,,,
+gText_ExpandedPlaceholder_Archie,Archie,Aquiles,,SE
+gText_ExpandedPlaceholder_Maxie,Maxie,Magno,,SE
 gText_ExpandedPlaceholder_Kyogre,Kyogre,Kyogre,,PBH adapted
 gText_ExpandedPlaceholder_Groudon,Groudon,Groudon,,PBH adapted
 gText_ExpandedPlaceholder_Brendan,Brendan,Bruno,,PBH adapted
@@ -18,18 +18,18 @@ gText_Player,PLAYER,Jugador,,PBH adapted
 gText_Pokedex,POKéDEX,Pokédex,,PBH adapted
 gText_Time,TIME,Tiempo de juego,,PBH
 gText_Badges,BADGES,Medallas,,PBH adapted
-gText_AButton,A Button,,,
-gText_BButton,B Button,,,
-gText_RButton,R Button,,,
-gText_LButton,L Button,,,
-gText_Start,START,,,
-gText_Select,SELECT,,,
-gText_ControlPad,+ Control Pad,,,
-gText_LButtonRButton,L Button  R Button,,,
-gText_Controls,CONTROLS,,,
-gText_PickOk,{DPAD_UPDOWN}PICK {A_BUTTON}OK,,,
-gText_Next,{A_BUTTON}NEXT,,,
-gText_NextBack,{A_BUTTON}NEXT {B_BUTTON}BACK,,,
+gText_AButton,A Button,Botón A,,SE
+gText_BButton,B Button,Botón B,,SE
+gText_RButton,R Button,Botón R,,SE
+gText_LButton,L Button,Botón L,,SE
+gText_Start,START,START,,SE
+gText_Select,SELECT,SELECT,,SE
+gText_ControlPad,+ Control Pad,Panel de Control,,SE
+gText_LButtonRButton,L Button  R Button,Botón L  Botón R,,SE
+gText_Controls,CONTROLS,CONTROLES,,SE
+gText_PickOk,{DPAD_UPDOWN}PICK {A_BUTTON}OK,{DPAD_UPDOWN}ELEGIR {A_BUTTON}OK,,SE
+gText_Next,{A_BUTTON}NEXT,{A_BUTTON}SIGUIENTE,,SE
+gText_NextBack,{A_BUTTON}NEXT {B_BUTTON}BACK,{A_BUTTON}SIG. {B_BUTTON}ATRÁS,,SE
 gText_PickNextCancel,{DPAD_UPDOWN}PICK {A_BUTTON}NEXT {B_BUTTON}CANCEL,{DPAD_UPDOWN}Sel. {A_BUTTON}Sig. {B_BUTTON}Atrás,,PBH
 gText_PickCancel,{DPAD_UPDOWN}PICK {A_BUTTON}{B_BUTTON}CANCEL,{DPAD_UPDOWN}Sel. {A_BUTTON}{B_BUTTON}Atrás,,PBH
 gText_AButtonExit,{A_BUTTON}EXIT,{A_BUTTON}Salir,,PBH
@@ -47,7 +47,7 @@ gText_HOFNumber,Hall of Fame No. {STR_VAR_1},Hall de la Fama N.º {STR_VAR_1},,P
 gText_LeagueChamp,LEAGUE CHAMPION!\nCONGRATULATIONS!,¡Has ganado el campeonato!\n¡Enhorabuena!,,PBH
 gText_Number,No. ,N.º,,PBH
 gText_Level,Lv. ,Nv. ,,PBH
-gText_IdNumberSlash,IDNo. /,,,
+gText_IdNumberSlash,IDNo. /,N.º ID /,,SE
 gText_Name,NAME,Nombre,,PBH
 gText_IDNumber,IDNo.,ID ,,PBH adapted
 gText_BirchInTrouble,Prof. Birch is in trouble!\nRelease a Pokémon and rescue him!,¡El Prof. Abedul tiene problemas!\n¡Elige un Pokémon y ayúdale!,,PBH adapted
@@ -62,17 +62,17 @@ gText_Cancel,CANCEL,Salir,,PBH
 gText_None,NONE,No tiene,,PBH
 gText_GoBackPrevMenu,Go back to the\nprevious menu.,Volver al menú\nanterior.,,PBH
 gText_WhatWouldYouLike,What would you like to do?,¿Qué te gustaría hacer?,,PBH
-gText_Berry2, BERRY,,,
+gText_Berry2, BERRY, BAYA,,SE
 gText_Coins,{STR_VAR_1} COINS,Fichas {STR_VAR_1},,PBH
 gText_CloseBag,CLOSE BAG,Cerrar la mochila,,PBH
-gText_Var1IsSelected,{STR_VAR_1}\nis selected.,,,
+gText_Var1IsSelected,{STR_VAR_1}\nis selected.,Has elegido\n{STR_VAR_1}.,,SE
 gText_CantWriteMail,You can't write\nMAIL here.,Aquí no puedes \nescribir cartas.,,PBH
 gText_NoPokemon,There is no\nPOKéMON.,No quedan\nPokémon.,,PBH
-gText_MoveVar1Where,Move the\n{STR_VAR_1}\nwhere?,,,
+gText_MoveVar1Where,Move the\n{STR_VAR_1}\nwhere?,¿Adónde mueves\n{STR_VAR_1}?,,SE
 gText_Var1CantBeHeld,The {STR_VAR_1} can't be held.,No se puede llevar: {STR_VAR_1},,PBH
-gText_TossHowManyVar1s,Toss out how many\n{STR_VAR_1}?,,,
-gText_ThrewAwayVar2Var1s,Threw away {STR_VAR_2}\n{STR_VAR_1}.,,,
-gText_ConfirmTossItems,Is it okay to\nthrow away {STR_VAR_2}\n{STR_VAR_1}?,,,
+gText_TossHowManyVar1s,Toss out how many\n{STR_VAR_1}?,¿Cuántas unidades de\n{STR_VAR_1} tiras?,,SE
+gText_ThrewAwayVar2Var1s,Threw away {STR_VAR_2}\n{STR_VAR_1}.,Tiraste {STR_VAR_2}\n{STR_VAR_1}.,,SE
+gText_ConfirmTossItems,Is it okay to\nthrow away {STR_VAR_2}\n{STR_VAR_1}?,¿Seguro que quieres\ntirar {STR_VAR_2}\n{STR_VAR_1}?,,SE
 gText_DadsAdvice,"Dad's advice…\n{PLAYER}, there's a time and place for\leverything!{PAUSE_UNTIL_PRESS}","Consejo de Papá:\n¡{PLAYER}, cada cosa en su\lmomento!{PAUSE_UNTIL_PRESS}",,PBH adapted
 gText_PlayerUsedVar2,{PLAYER} used the\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS},{PLAYER} usó\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS},,PBH
 gText_RepelEffectsLingered,But the effects of a REPEL\nlingered from earlier.{PAUSE_UNTIL_PRESS},Pero el Repelente que usaste \nantes sigue haciendo efecto.{PAUSE_UNTIL_PRESS},,PBH
@@ -113,7 +113,7 @@ gText_ThrowInPremierBalls,"I'll throw in {STR_VAR_1} PREMIER BALLS, too.{PAUSE_U
 gText_CantBuyKeyItem,"{STR_VAR_2}? Oh, no.\nI can't buy that.{PAUSE_UNTIL_PRESS}","¿{STR_VAR_2}? No, lo siento.\nNo puedo comprar eso.{PAUSE_UNTIL_PRESS}",,PBH
 gText_HowManyToSell,{STR_VAR_2}?\nHow many would you like to sell?,¿{STR_VAR_2}?\n¿Cuántas unidades quieres vender?,,PBH
 gText_ICanPayVar1,I can pay ¥{STR_VAR_1}.\nWould that be okay?,Puedo pagarte {STR_VAR_1}¥.\n¿Te parece bien?,,PBH
-gText_TurnedOverVar1ForVar2,Turned over the {STR_VAR_2}\nand received ¥{STR_VAR_1}.,,,
+gText_TurnedOverVar1ForVar2,Turned over the {STR_VAR_2}\nand received ¥{STR_VAR_1}.,Entregaste {STR_VAR_2}\ny recibiste {STR_VAR_1}¥.,,SE
 gText_HP3,HP,PS,,PBH
 gText_SpAtk3,SP. ATK,At. Esp.,,PBH
 gText_SpDef3,SP. DEF,Def. Esp.,,PBH
@@ -159,7 +159,7 @@ gText_PkmnBurnHealed,{STR_VAR_1}'s burn was healed.{PAUSE_UNTIL_PRESS},{STR_VAR_
 gText_PkmnFrostbiteHealed,{STR_VAR_1}'s frostbite was healed.{PAUSE_UNTIL_PRESS},{STR_VAR_1}Ya no está congelado.{PAUSE_UNTIL_PRESS},,PBH
 gText_PkmnThawedOut,{STR_VAR_1} was thawed out.{PAUSE_UNTIL_PRESS},{STR_VAR_1} ya no está\ncongelado.{PAUSE_UNTIL_PRESS},,PBH
 gText_PPWasRestored,PP was restored.{PAUSE_UNTIL_PRESS},PP restaurados.{PAUSE_UNTIL_PRESS},,PBH
-gText_PkmnRegainhedHealth,{STR_VAR_1} regained health.{PAUSE_UNTIL_PRESS},,,
+gText_PkmnRegainhedHealth,{STR_VAR_1} regained health.{PAUSE_UNTIL_PRESS},{STR_VAR_1} recuperó salud.{PAUSE_UNTIL_PRESS},,SE
 gText_PkmnBecameHealthy,{STR_VAR_1} became healthy.{PAUSE_UNTIL_PRESS},{STR_VAR_1} recuperó su estado.{PAUSE_UNTIL_PRESS},,PBH
 gText_MovesPPIncreased,{STR_VAR_1}'s PP increased.{PAUSE_UNTIL_PRESS},PP de {STR_VAR_1} subieron.{PAUSE_UNTIL_PRESS},,PBH
 gText_PkmnElevatedToLvVar2,{STR_VAR_1} was elevated to\nLv. {STR_VAR_2}.,{STR_VAR_1} subió al \nnivel {STR_VAR_2}.,,PBH
@@ -216,7 +216,7 @@ gText_Learned,LEARNED,Aprendido,,PBH
 gText_Have,HAVE,Tiene,,PBH
 gText_DontHave,DON'T HAVE,No Tiene,,PBH
 gText_Fourth,FOURTH,Cuarto,,PBH
-gText_Fifth,FIFTH,,,
+gText_Fifth,FIFTH,QUINTO,,SE
 gText_PkmnCantParticipate,That POKéMON can't participate.{PAUSE_UNTIL_PRESS},Este Pokémon no puede participar.{PAUSE_UNTIL_PRESS},,PBH
 gText_CancelParticipation,Cancel participation?,¿Cancelas la participación?,,PBH
 gText_CancelBattle,Cancel the battle?,¿Cancelas el combate?,,PBH
@@ -272,7 +272,7 @@ gText_PeculiarEggNicePlace,A peculiar POKéMON EGG\nobtained at the nice place.,
 gText_PeculiarEggTrade,A peculiar POKéMON EGG\nobtained in a trade.,Extraño huevo de Pokémon\nrecibido por intercambio.,,PBH
 gText_EggFromHotSprings,A POKéMON EGG obtained\nat the hot springs.,Huevo Pokémon\nque conseguiste\nen tu aventura.,,PBH
 gText_EggFromTraveler,An odd POKéMON EGG\nobtained from a traveler.,"Extraño huevo de Pokémon,\nregalo de un viajante.",,PBH
-gText_ApostropheSBase,'s BASE,,,
+gText_ApostropheSBase,'s BASE,Base de ,,SE
 gText_OkayToDeleteFromRegistry,Is it okay to delete {STR_VAR_1}\nfrom the REGISTRY?,¿Te parece bien borrar\n{STR_VAR_1} del registro?,,PBH
 gText_RegisteredDataDeleted,The registered data was deleted.{PAUSE_UNTIL_PRESS},Datos registrados eliminados.{PAUSE_UNTIL_PRESS},,PBH
 gText_NoRegistry,There is no REGISTRY.{PAUSE_UNTIL_PRESS},No hay ningún registro.{PAUSE_UNTIL_PRESS},,PBH
@@ -337,7 +337,7 @@ gText_Hyper,HYPER,Avanz.,,PBH
 gText_Master,MASTER,Exper.,,PBH
 gText_SomeonesPC,SOMEONE'S PC,PC de Alguien,,PBH
 gText_LanettesPC,Lanette's PC,PC de Aredia,,PBH adapted
-gText_BillsPc,Bill's PC,,,
+gText_BillsPc,Bill's PC,PC de Bill,,SE
 gText_PlayersPC,{PLAYER}'s PC,PC de {PLAYER},,PBH
 gText_HallOfFame,Hall of Fame,Hall fama,,PBH adapted
 gText_LogOff,LOG OFF,Desconexión,,PBH
@@ -394,7 +394,7 @@ gText_CombineSixWordsOrPhrases,Combine six words or phrases,Combina 6 elementos 
 gText_AndMakeAMessage,and make a message.,crea un mensaje.,,PBH
 gText_FindWordsThatDescribeYour,Find words that describe your,Busca palabras que describan tus,,PBH
 gText_FeelingsRightNow,feelings right now.,sentimientos en este momento.,,PBH
-gText_WithFourPhrases,"With four phrases,",,,
+gText_WithFourPhrases,"With four phrases,","Con cuatro frases,",,SE
 gText_CombineNineWordsOrPhrases,Combine nine words or phrases,Combina nueve palabras y,,PBH
 gText_ChangeJustOneWordOrPhrase,Change just one word or phrase,Cambia un único elemento y,,PBH
 gText_AndImproveTheBardsSong,and improve the BARD's song.,mejora la canción del Bardo.,,PBH
@@ -404,7 +404,7 @@ gText_WhatYouSayIfYouWin,What you say if you win a battle,Lo que dices al ganar 
 gText_WhatYouSayIfYouLose,What you say if you lose a battle,Lo que dices al perder un combate,,PBH
 gText_TheAnswer,The answer,La respuesta,,PBH
 gText_TheMailMessage,The MAIL message,El mensaje de la carta,,PBH
-gText_TheMailSalutation,The MAIL salutation,,,
+gText_TheMailSalutation,The MAIL salutation,El saludo de la carta,,SE
 gText_TheBardsSong2,The new song,La nueva canción,,PBH
 gText_CombineTwoWordsOrPhrases,Combine two words or phrases,Combina dos palabras y,,PBH
 gText_AndMakeATrendySaying,and make a trendy saying.,crea una expresión molona.,,PBH
@@ -420,7 +420,7 @@ gText_AndCreateAQuiz,and create a quiz!,haz una pregunta.,,PBH
 gText_PickAWordOrPhraseAnd,Pick a word or phrase and,Elige un elemento y,,PBH
 gText_SetTheQuizAnswer,set the quiz answer.,escribe la respuesta.,,PBH
 gText_TheAnswerColon,The answer:,La respuesta,,PBH
-gText_TheQuizColon,The quiz:,,,
+gText_TheQuizColon,The quiz:,El acertijo:,,SE
 gText_ApprenticePhrase,Apprentice's phrase:,Lo que dice tu aprendiz,,PBH
 gText_QuitEditing,Quit editing?,¿Dejas de escribir?,,PBH
 gText_StopGivingPkmnMail,Stop giving the POKéMON MAIL?,¿Dejas de dar la carta al Pkmn?,,PBH
@@ -428,18 +428,18 @@ gText_AndFillOutTheQuestionnaire,and fill out the questionnaire.,4 elementos par
 gText_LetsReplyToTheInterview,Let's reply to the interview!,4 elementos para la entrevista.,,PBH
 gText_AllTextBeingEditedWill,All the text being edited will,Se borrará todo el texto ya,,PBH
 gText_BeDeletedThatOkay,be deleted. Is that okay?,escrito. ¿Estás de acuerdo?,,PBH
-gText_EditedTextWillNotBeSaved,The edited text will not be saved.,,,
-gText_IsThatOkay,Is that okay?,,,
-gText_PleaseEnterPhraseOrWord,Please enter a phrase or word.,,,
-gText_EntireTextCantBeDeleted,The entire text can't be deleted.,,,
+gText_EditedTextWillNotBeSaved,The edited text will not be saved.,No se guardará el texto editado.,,SE
+gText_IsThatOkay,Is that okay?,¿De acuerdo?,,SE
+gText_PleaseEnterPhraseOrWord,Please enter a phrase or word.,Escribe una frase o palabra.,,SE
+gText_EntireTextCantBeDeleted,The entire text can't be deleted.,No puedes borrar todo el texto.,,SE
 gText_OnlyOnePhrase,Only one phrase may be changed.,Sólo puedes cambiar un elemento.,,PBH
 gText_OriginalSongWillBeUsed,The original song will be used.,Se recuperará la canción original.,,PBH
-gText_ThatsTrendyAlready,That's trendy already!,,,
+gText_ThatsTrendyAlready,That's trendy already!,¡Eso ya está de moda!,,SE
 gText_CombineTwoWordsOrPhrases3,Combine two words or phrases.,Elige dos palabras o locuciones.,,PBH
-gText_QuitGivingInfo,Quit giving information?,,,
+gText_QuitGivingInfo,Quit giving information?,¿Dejas de dar información?,,SE
 gText_CreateAQuiz2,Create a quiz!,¡Haz una pregunta!,,PBH adapted
-gText_SetTheAnswer,Set the answer!,,,
-gText_CancelSelection,Cancel the selection?,,,
+gText_SetTheAnswer,Set the answer!,¡Pon la respuesta!,,SE
+gText_CancelSelection,Cancel the selection?,¿Cancelas la selección?,,SE
 gText_Profile,PROFILE,Perfil,,PBH
 gText_AtTheBattlesStart,At the battle's start:,Al empezar a luchar,,PBH
 gText_UponWinningABattle,Upon winning a battle:,Al ganar un combate,,PBH
@@ -493,8 +493,8 @@ gText_Dry2,dry,seco,,PBH
 gText_Sweet2,sweet,dulce,,PBH
 gText_Bitter2,bitter,amargo,,PBH
 gText_Sour2,sour,ácido,,PBH
-gText_Knockout,KNOCKOUT,,,
-gText_Mixed,MIXED,,,
+gText_Knockout,KNOCKOUT,K.O.,,SE
+gText_Mixed,MIXED,MIXTO,,SE
 gText_First,first,premio gordo,,PBH
 gText_Second,second,segundo premio,,PBH
 gText_Third,third,tercer premio,,PBH
@@ -517,7 +517,7 @@ gText_WonContestsWFriends,WON CONTESTS W/FRIENDS,Concursos ganados con amigos,,P
 gText_BattlePtsWon,BATTLE POINTS WON,Puntos de batalla ganados,,PBH
 gText_NumBP,{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BP,{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}PB,,PBH
 gText_BattleTower,Battle Tower,Torre Batalla,,PBH adapted
-gText_WinsStraight,W/{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}  STRAIGHT/{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_2},,,
+gText_WinsStraight,W/{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}  STRAIGHT/{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_2},V/{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}  SEGUIDAS/{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_2},,SE
 gText_BattleDome,Battle Dome,Cúpula Batalla,,PBH adapted
 gText_BattlePalace,Battle Palace,Palacio Batalla,,PBH adapted
 gText_BattleFactory,Battle Factory,Fábrica Batalla,,PBH adapted
@@ -615,7 +615,7 @@ gText_BerriesPicked,BERRIES picked:,Bayas conseguidas:,,PBH
 gText_BestScore,Best score:,Puntuación máx.:,,PBH
 gText_BerriesInRowFivePlayers,BERRIES picked in a row with\nfive players:,Bayas conseguidas de una vez\npor 5 jugadores:,,PBH
 gText_BerryPickingResults,Announcing BERRY-PICKING results!,¡Resultados de a por bayas!,,PBH
-gText_10P30P50P50P,{CLEAR_TO 3}10P{CLEAR_TO 43}30P{CLEAR_TO 83}50P{CLEAR_TO 119}{EMOJI_MINUS}50P,,,
+gText_10P30P50P50P,{CLEAR_TO 3}10P{CLEAR_TO 43}30P{CLEAR_TO 83}50P{CLEAR_TO 119}{EMOJI_MINUS}50P,{CLEAR_TO 3}10P{CLEAR_TO 43}30P{CLEAR_TO 83}50P{CLEAR_TO 119}{EMOJI_MINUS}50P,,SE
 gText_AnnouncingRankings,Announcing rankings!,¡Esta es la clasificación!,,PBH
 gText_AnnouncingPrizes,Announcing prizes!,¡Estos son los premios!,,PBH
 gText_FirstPlacePrize,The first-place winner gets\nthis {DYNAMIC 0}!,El ganador se lleva ¡{DYNAMIC 0} !,,PBH
@@ -653,7 +653,7 @@ gText_Current,CURRENT,Actual,,PBH
 gText_Record,RECORD,Récord,,PBH
 gText_Prev,PREV.,Previo,,PBH
 gText_RentalSwap,Rental/Swap,Prést./trueq.,,PBH
-gText_Total,Total,,,
+gText_Total,Total,Total,,SE
 gText_ClearStreak,Clear streak: {STR_VAR_1},Triunfos seg.: {STR_VAR_1},,PBH
 gText_Championships,Championships: {STR_VAR_1},Victorias: {STR_VAR_1},,PBH
 gText_RoomsCleared,Rooms cleared: {STR_VAR_1},Salas: {STR_VAR_1},,PBH
@@ -666,9 +666,9 @@ gText_FrontierFacilityClearStreak,Clear streak: {STR_VAR_2},Triunfos seg.: {STR_
 gText_FrontierFacilityRoomsCleared,Rooms cleared: {STR_VAR_2},Salas: {STR_VAR_2},,PBH
 gText_FrontierFacilityKOsStreak,KOs in a row: {STR_VAR_2},K.o. seguidos: {STR_VAR_2},,PBH adapted
 gText_FrontierFacilityFloorsCleared,Floors cleared: {STR_VAR_2},Niveles: {STR_VAR_2},,PBH
-gText_FrontierFacilityTotalCaughtSpeciesBanned, and {STR_VAR_2} of the POKéMON species\nyou caught are inelegible,,,
-gText_FrontierFacilityIncluding,.\pThese include ,,,
-gText_FrontierFacilityAreInelegible, are inelegible,,,
+gText_FrontierFacilityTotalCaughtSpeciesBanned, and {STR_VAR_2} of the POKéMON species\nyou caught are inelegible, y {STR_VAR_2} de las especies de Pokémon\nque capturaste no son válidas,,SE
+gText_FrontierFacilityIncluding,.\pThese include ,.\pEntre ellas: ,,SE
+gText_FrontierFacilityAreInelegible, are inelegible, no son válidos,,SE
 gText_YesNo,YES\nNO,Sí\nNo,,PBH
 gText_Peekaboo,PEEKABOO!,Bebita linda,,PBH
 gText_CommErrorCheckConnections,"Communication error…\nPlease check all connections,\nthen turn the power OFF and ON.","Error de conexión…\nRevisa todas las conexiones, apaga\nla consola y vuelve a encenderla.",,PBH
@@ -688,7 +688,7 @@ gText_MenuRetire,RETIRE,Retirada,,PBH
 gText_MenuRest,REST,Descanso,,PBH
 gText_MenuDexNav,DEXNAV,Dexnav,,PBH
 gText_SafariBallStock,SAFARI BALLS\nStock: {STR_VAR_1},Safari Balls\nTienes {STR_VAR_1}.,,PBH
-gText_MenuSafariStats,{STR_VAR_1}/{STR_VAR_2}\nBALLS  {STR_VAR_3},,,
+gText_MenuSafariStats,{STR_VAR_1}/{STR_VAR_2}\nBALLS  {STR_VAR_3},{STR_VAR_1}/{STR_VAR_2}\nBALLS  {STR_VAR_3},,SE
 gText_BattlePyramidFloor,Battle Pyramid\n{STR_VAR_1},Pirámide\n{STR_VAR_1},,PBH
 gText_Floor1,Floor 1,Nivel 1,,PBH
 gText_Floor2,Floor 2,Nivel 2,,PBH
@@ -706,8 +706,8 @@ gText_EventSafelyLoaded,The event was safely loaded.,El evento se ha cargado.,,P
 gText_LoadErrorEndingSession,Loading error.\nEnding session.,Error al cargar.\nFinalizando la sesión…,,PBH
 gText_DexHoenn,Hoenn,Hoenn,,PBH adapted
 gText_DexNational,NATIONAL,Nacional,,PBH
-gText_PokedexDiploma,Player: {CLEAR 16}{COLOR RED}{SHADOW LIGHT_RED}{PLAYER}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}\n\nThis document certifies\nthat you have successfully\ncompleted your\n{STR_VAR_1} POKéDEX.\n\n{CLEAR_TO 66}{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK,,,
-gText_Kanto,Kanto,,,
+gText_PokedexDiploma,Player: {CLEAR 16}{COLOR RED}{SHADOW LIGHT_RED}{PLAYER}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}\n\nThis document certifies\nthat you have successfully\ncompleted your\n{STR_VAR_1} POKéDEX.\n\n{CLEAR_TO 66}{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK,Jugador: {CLEAR 16}{COLOR RED}{SHADOW LIGHT_RED}{PLAYER}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}\n\nEste documento certifica\nque has completado\ncon éxito tu\nPokédex {STR_VAR_1}.\n\n{CLEAR_TO 66}{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK,,SE
+gText_Kanto,Kanto,Kanto,,SE
 gText_XWillBeSentToY,{STR_VAR_2} will be\nsent to {STR_VAR_1}.,{STR_VAR_2} se enviará a {STR_VAR_1}.,,PBH
 gText_ByeByeVar1,"Bye-bye, {STR_VAR_2}!","¡Adiós, {STR_VAR_2}!",,PBH
 gText_XSentOverY,{STR_VAR_1} sent over {STR_VAR_3}.,{STR_VAR_1} envió a {STR_VAR_3}.,,PBH
@@ -756,7 +756,7 @@ gText_DontHaveCardNewOneInput,"You don't have a WONDER CARD,\nso a new CARD will
 gText_DontHaveNewsNewOneInput,"You don't have any WONDER NEWS,\nso new NEWS will be input.","Como no tienes noticias misteriosas,\nse usarán otras noticias.",,PBH
 gText_WhereShouldCardBeAccessed,Where should the WONDER CARD\nbe accessed?,¿De dónde quieres tomar la tarjeta\nmisteriosa?,,PBH
 gText_WhereShouldNewsBeAccessed,Where should the WONDER NEWS\nbe accessed?,¿De dónde quieres tomar las noticias\nmisteriosas?,,PBH
-gText_CommunicationStandbyBButtonCancel,Communication standby…\nB Button: Cancel,,,
+gText_CommunicationStandbyBButtonCancel,Communication standby…\nB Button: Cancel,Esperando comunicación…\nBotón B: Cancelar,,SE
 gText_Communicating,Communicating…,Transmitiendo…,,PBH
 gText_CommunicationCompleted,Communication completed.,La transmisión se ha establecido\ncon éxito.,,PBH
 gText_CommunicationError,Communication error.,Error de transmisión…,,PBH
@@ -810,17 +810,17 @@ gDaycareText_PlayOther,The two prefer to play with other\nPOKéMON than each oth
 gText_TimeBoard,TIME BOARD,Panel de tiempos,,PBH
 gText_TimeCleared,TIME CLEARED ,Tiempo,,PBH
 gText_XMinYDotZSec,{STR_VAR_1} min. {STR_VAR_2}.{STR_VAR_3} sec.,"{STR_VAR_1} min {STR_VAR_2},{STR_VAR_3} s",,PBH
-gText_TeachWhichMoveToPkmn,Teach which {STR_VAR_3} to\n{STR_VAR_1}?,,,
+gText_TeachWhichMoveToPkmn,Teach which {STR_VAR_3} to\n{STR_VAR_1}?,¿Qué {STR_VAR_3} enseñas\na {STR_VAR_1}?,,SE
 gText_MoveRelearnerTeachMoveConfirm,Teach {STR_VAR_2}?,¿Le enseñas {STR_VAR_2}?,,PBH
-gText_MoveRelearnerTeachMoveConfirmUseTm,Teach {STR_VAR_2}?\nThis will consume one {STR_VAR_3}.,,,
+gText_MoveRelearnerTeachMoveConfirmUseTm,Teach {STR_VAR_2}?\nThis will consume one {STR_VAR_3}.,¿Enseñar {STR_VAR_2}?\nSe gastará una {STR_VAR_3}.,,SE
 gText_MoveRelearnerPkmnTryingToLearnMove,{STR_VAR_1} is trying to learn\n{STR_VAR_2}.\pBut {STR_VAR_1} can't learn more\nthan four moves.\pDelete an older move to make\nroom for {STR_VAR_2}?,{STR_VAR_1} intenta\naprender {STR_VAR_2}.\pPero {STR_VAR_1} solo puede\naprender cuatro movimientos.\p¿Quieres borrar un movimiento\npara hacer sitio a {STR_VAR_2}?,,PBH
 gText_MoveRelearnerAndPoof,"{PAUSE 32}1, {PAUSE 15}2, and {PAUSE 15}… {PAUSE 15}… {PAUSE 15}… {PAUSE 15}{PLAY_SE SE_BALL_BOUNCE_1}Poof!\p","{PAUSE 32}1, {PAUSE 15}2, and {PAUSE 15}… {PAUSE 15}… {PAUSE 15}… {PAUSE 15}{PLAY_SE SE_BALL_BOUNCE_1}¡puf!\p",,PBH
 gText_MoveRelearnerPkmnForgotMoveAndLearnedNew,{STR_VAR_1} forgot {STR_VAR_3}.\pAnd…\p{STR_VAR_1} learned {STR_VAR_2}.,{STR_VAR_1} olvidó\n{STR_VAR_3}.\pY…\paprendió {STR_VAR_2}.,,PBH
 gText_MoveRelearnedPkmnDidNotLearnMove,{STR_VAR_1} did not learn the\nmove {STR_VAR_2}.,{STR_VAR_1} no aprendió \n{STR_VAR_2}.{PAUSE_UNTIL_PRESS},,PBH adapted
 gText_MoveRelearnerGiveUp,Give up trying to teach a new\nmove to {STR_VAR_1}?,¿Dejas de enseñar un\nmovimiento nuevo a {STR_VAR_1}?,,PBH
-gText_MoveRelearnerStop,Stop trying to learn new\nmoves for {STR_VAR_1}?,,,
+gText_MoveRelearnerStop,Stop trying to learn new\nmoves for {STR_VAR_1}?,¿Dejas de enseñarle movimientos\nnuevos a {STR_VAR_1}?,,SE
 gText_MoveRelearnerWhichMoveToForget,Which move should be\nforgotten?\p,¿Qué movimiento debería\nolvidar?\p,,PBH
-gText_MoveRelearnerPP,PP/,,,
+gText_MoveRelearnerPP,PP/,PP/,,SE
 gText_MoveRelearnerPower,POWER/,Potencia/,,PBH
 gText_MoveRelearnerAccuracy,ACCURACY/,Precisión/,,PBH
 gText_ClearAllSaveData,Clear all save data areas?,¿Borras los datos guardados?,,PBH
@@ -829,21 +829,21 @@ gText_IsThisTheCorrectTime,Is this the correct time?,¿Ésta es la hora correcta
 gText_CommStandbyAwaitingOtherPlayer,Communication standby…\nAwaiting another player to choose.,Comunicación en espera…\nFalta elegir a un jugador.,,PBH
 gText_BattleWasRefused,The battle was refused.{PAUSE 60},No se ha aceptado el combate.{PAUSE 60},,PBH
 gText_RefusedBattle,Refused the battle.{PAUSE 60},Rechazó el combate.{PAUSE 60},,PBH
-gText_NoWeather,NO WEATHER,,,
-gText_Sunny,SUNNY,,,
-gText_Sunny2,SUNNY2,,,
-gText_Rain,RAIN,,,
+gText_NoWeather,NO WEATHER,SIN TIEMPO,,SE
+gText_Sunny,SUNNY,SOLEADO,,SE
+gText_Sunny2,SUNNY2,SOLEADO2,,SE
+gText_Rain,RAIN,LLUVIA,,SE
 gText_Snow,SNOW,NIEVE,,PBH adapted
 gText_Lightning,LIGHTNING,Rayo,,PBH adapted
-gText_Fog,FOG,,,
-gText_VolcanoAsh,VOLCANO ASH,,,
+gText_Fog,FOG,NIEBLA,,SE
+gText_VolcanoAsh,VOLCANO ASH,CENIZA,,SE
 gText_Sandstorm,SANDSTORM,Tormenta arena,,PBH adapted
-gText_Fog2,FOG2,,,
+gText_Fog2,FOG2,NIEBLA2,,SE
 gText_Seafloor,SEAFLOOR,FONDO MARINO,,PBH adapted
-gText_Cloudy,CLOUDY,,,
-gText_Sunny3,SUNNY3,,,
-gText_HeavyRain,HEAVY RAIN,,,
-gText_Seafloor2,SEAFLOOR2,,,
+gText_Cloudy,CLOUDY,NUBLADO,,SE
+gText_Sunny3,SUNNY3,SOLEADO3,,SE
+gText_HeavyRain,HEAVY RAIN,DILUVIO,,SE
+gText_Seafloor2,SEAFLOOR2,FONDO MAR2,,SE
 gText_DelAll,DEL. ALL,Borrar,,PBH
 gText_Ok2,OK,Vale,,PBH
 gText_Quiz,QUIZ,Pregunta,,PBH
@@ -852,13 +852,13 @@ gText_Berry,BERRY,Baya,,PBH
 gText_ExpShareOn,The Exp. Share has been turned on.{PAUSE_UNTIL_PRESS},Se ha encendido el Repartir Exp.{PAUSE_UNTIL_PRESS},,PBH
 gText_ExpShareOff,The Exp. Share has been turned off.{PAUSE_UNTIL_PRESS},Se ha apagado el Repartir Exp..{PAUSE_UNTIL_PRESS},,PBH
 gText_Ghost,GHOST,Fantasma,,PBH adapted
-gText_Boulderbadge,BOULDERBADGE,,,
-gText_Cascadebadge,CASCADEBADGE,,,
-gText_Thunderbadge,THUNDERBADGE,,,
-gText_Rainbowbadge,RAINBOWBADGE,,,
-gText_Soulbadge,SOULBADGE,,,
-gText_Marshbadge,MARSHBADGE,,,
-gText_Volcanobadge,VOLCANOBADGE,,,
-gText_Earthbadge,EARTHBADGE,,,
-gText_OakImportantToGetToKnowPokemonThroughly,Oak: It's important to get to know\nyour POKéMON thoroughly.\p,,,
-gText_OakThisIsListOfPokemon,"This is a list of your POKéMON,\n{PLAYER}.\pOpen this to check the skills\nand moves of your POKéMON.\pYou also choose POKéMON here if\nyou want to use an item on one.{PAUSE_UNTIL_PRESS}",,,
+gText_Boulderbadge,BOULDERBADGE,MEDALLA ROCA,,SE
+gText_Cascadebadge,CASCADEBADGE,MEDALLA CASCADA,,SE
+gText_Thunderbadge,THUNDERBADGE,MEDALLA TRUENO,,SE
+gText_Rainbowbadge,RAINBOWBADGE,MEDALLA ARCOÍRIS,,SE
+gText_Soulbadge,SOULBADGE,MEDALLA ALMA,,SE
+gText_Marshbadge,MARSHBADGE,MEDALLA PANTANO,,SE
+gText_Volcanobadge,VOLCANOBADGE,MEDALLA VOLCÁN,,SE
+gText_Earthbadge,EARTHBADGE,MEDALLA TIERRA,,SE
+gText_OakImportantToGetToKnowPokemonThroughly,Oak: It's important to get to know\nyour POKéMON thoroughly.\p,Oak: Es importante que conozcas\na fondo a tus Pokémon.\p,,SE
+gText_OakThisIsListOfPokemon,"This is a list of your POKéMON,\n{PLAYER}.\pOpen this to check the skills\nand moves of your POKéMON.\pYou also choose POKéMON here if\nyou want to use an item on one.{PAUSE_UNTIL_PRESS}","Esta es la lista de tus Pokémon,\n{PLAYER}.\pÁbrela para ver las habilidades\ny movimientos de tus Pokémon.\pTambién eliges aquí el Pokémon\nsobre el que usar un objeto.{PAUSE_UNTIL_PRESS}",,SE

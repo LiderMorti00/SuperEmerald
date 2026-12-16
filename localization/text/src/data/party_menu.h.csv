@@ -1,6 +1,6 @@
 key,en,es,status,notes
-[29],You have no POKéMON.,,,
-sText_Trade4,TRADE,,,
+[29],You have no POKéMON.,No tienes ningún Pokémon.,,SE
+sText_Trade4,TRADE,CAMBIO,,SE
 [MENU_SUMMARY],SUMMARY,Sumario,,PBH
 [MENU_SWITCH],SWITCH,Cambiar,,PBH
 [MENU_ITEM],ITEM,Objeto,,PBH
@@ -21,4 +21,4 @@ sText_Trade4,TRADE,,,
 [MENU_CATALOG_MOWER],Lawn mower,Cortacésped,,PBH
 [MENU_CHANGE_FORM],Change form,Cambiar forma,,PBH
 [MENU_CHANGE_ABILITY],Change Ability,Cambiar habilidad,,PBH
-[MENU_HM_LIST],FIELD MOVES,,,
+[MENU_HM_LIST],FIELD MOVES,MOVS. CAMPO,,SE

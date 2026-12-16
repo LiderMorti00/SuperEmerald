@@ -14,12 +14,12 @@ SnowpointCity_House2_EventScript_SNShardTutor_C2,"HELPING HAND costs 2 Red, 4 Ye
 SnowpointCity_House2_EventScript_SNShardTutor_C1,SPITE costs 8 Yellow Shards. Is that\nall right?$,,,
 SnowpointCity_House2_EventScript_SNShardTutor_C0,"SNORE costs 2 Red, 4 Yellow, 2 Green\nShards. Is that all right?$",,,
 SnowpointCity_House2_EventScript_SNShardTutor_Cancel,CANCEL$,,,
-SnowpointCity_House2_EventScript_SNShardTutor_N7,UPROAR$,Alboroto$,,PBH adapted
-SnowpointCity_House2_EventScript_SNShardTutor_N6,SWIFT$,Rapidez$,,PBH adapted
-SnowpointCity_House2_EventScript_SNShardTutor_N5,LAST RESORT$,Última baza$,,PBH adapted
-SnowpointCity_House2_EventScript_SNShardTutor_N4,MAGNET RISE$,Levitón$,,PBH adapted
-SnowpointCity_House2_EventScript_SNShardTutor_N3,SYNTHESIS$,Síntesis$,,PBH adapted
-SnowpointCity_House2_EventScript_SNShardTutor_N2,HELPING HAND$,Refuerzo$,,PBH adapted
-SnowpointCity_House2_EventScript_SNShardTutor_N1,SPITE$,Rencor$,,PBH adapted
-SnowpointCity_House2_EventScript_SNShardTutor_N0,SNORE$,Ronquido$,,PBH adapted
+SnowpointCity_House2_EventScript_SNShardTutor_N7,UPROAR$,,,
+SnowpointCity_House2_EventScript_SNShardTutor_N6,SWIFT$,,,
+SnowpointCity_House2_EventScript_SNShardTutor_N5,LAST RESORT$,,,
+SnowpointCity_House2_EventScript_SNShardTutor_N4,MAGNET RISE$,,,
+SnowpointCity_House2_EventScript_SNShardTutor_N3,SYNTHESIS$,,,
+SnowpointCity_House2_EventScript_SNShardTutor_N2,HELPING HAND$,,,
+SnowpointCity_House2_EventScript_SNShardTutor_N1,SPITE$,,,
+SnowpointCity_House2_EventScript_SNShardTutor_N0,SNORE$,,,
 SnowpointCity_House2_EventScript_SNShardTutor_Which,Which move should I teach?$,¿Qué movimiento quieres que aprenda?$,,PBH adapted
