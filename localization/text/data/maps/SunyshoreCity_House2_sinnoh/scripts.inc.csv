@@ -1,2 +1,2 @@
 key,en,es,status,notes
-SunyshoreCity_House2_Text_PtNpc1,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Julia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Please tell me another story\ntomorrow.$,,,
+SunyshoreCity_House2_Text_PtNpc1,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Julia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Please tell me another story\ntomorrow.$,"{TEXT_COLORS RED LIGHT_RED WHITE}Julia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cuéntame otra historia mañana,\npor favor.$",,SE

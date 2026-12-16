@@ -1,6 +1,6 @@
 key,en,es,status,notes
-SolaceonTown_NewsPress_EventScript_SNEditor_Great,"Oh! That's a fine {STR_VAR_1}! This will\nmake a great front page! Here, a little\lreward!$",,,
-SolaceonTown_NewsPress_EventScript_SNEditor_WaitT,"Bring me a {STR_VAR_1} today, please!\nI'll make it worth your while!$",,,
-SolaceonTown_NewsPress_EventScript_SNEditor_Ask,"I'm the editor of the Sinnoh Now\nnewspaper! For today's edition, I need\la photo of a {STR_VAR_1}.\pIf you have one with you, show it to me!$",,,
-SolaceonTown_NewsPress_EventScript_SNEditor_DoneT,Today's edition is already printed!\nCome back tomorrow!$,,,
-SolaceonTown_NewsPress_Text_PtNpc2_0,"The Sinnoh region's newspaper is tiny,\nbut it has many fans.\pThat newspaper is printed right here!$",,,
+SolaceonTown_NewsPress_EventScript_SNEditor_Great,"Oh! That's a fine {STR_VAR_1}! This will\nmake a great front page! Here, a little\lreward!$","¡Oh! ¡Qué {STR_VAR_1} tan bueno! ¡Será\nuna gran portada! ¡Toma, una pequeña\lrecompensa!$",,SE
+SolaceonTown_NewsPress_EventScript_SNEditor_WaitT,"Bring me a {STR_VAR_1} today, please!\nI'll make it worth your while!$","¡Tráeme hoy un {STR_VAR_1}, por favor!\n¡Merecerá la pena!$",,SE
+SolaceonTown_NewsPress_EventScript_SNEditor_Ask,"I'm the editor of the Sinnoh Now\nnewspaper! For today's edition, I need\la photo of a {STR_VAR_1}.\pIf you have one with you, show it to me!$","¡Soy el director del periódico Sinnoh\nAhora! Para la edición de hoy necesito\luna foto de un {STR_VAR_1}.\pSi llevas uno, ¡enséñamelo!$",,SE
+SolaceonTown_NewsPress_EventScript_SNEditor_DoneT,Today's edition is already printed!\nCome back tomorrow!$,¡La edición de hoy ya está impresa!\n¡Vuelve mañana!$,,SE
+SolaceonTown_NewsPress_Text_PtNpc2_0,"The Sinnoh region's newspaper is tiny,\nbut it has many fans.\pThat newspaper is printed right here!$","El periódico de la región de Sinnoh es\npequeñito, pero tiene muchos fans.\p¡Se imprime justo aquí!$",,SE

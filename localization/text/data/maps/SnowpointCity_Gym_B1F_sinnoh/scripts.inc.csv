@@ -1,19 +1,19 @@
 key,en,es,status,notes
-SnowpointCity_Gym_B1F_Text_AntonPost,"You've battled all over, you say? That\nmakes you tough, perhaps.$",,,
-SnowpointCity_Gym_B1F_Text_AntonDefeat,What's with your toughness?!$,,,
-SnowpointCity_Gym_B1F_Text_AntonIntro,We spend all our time battling in the\nblizzards of Snowpoint City.\pWe'll show you how it's toughened us\nup!$,,,
-SnowpointCity_Gym_B1F_Text_SavannahPost,"Your Pokémon look so hot in battle. So\nhot, they're cool! Hahah!$",,,
-SnowpointCity_Gym_B1F_Text_SavannahDefeat,You were surprisingly cool… At least I\nhave my warm boots.$,,,
-SnowpointCity_Gym_B1F_Text_SavannahIntro,"Is the GYM's trick floor making you a\nlittle hot under the collar?\pIf you can't maintain your cool in\nbattle, you'll freeze up.$",,,
-SnowpointCity_Gym_B1F_Text_AliciaPost,"The TRAINER's feelings… The Pokémon's\nfeelings…\pIf they are one and the same, you will\nnever lose.$",,,
-SnowpointCity_Gym_B1F_Text_AliciaDefeat,"That's right. A good trainer will win, no\nmatter what the situation may be.$",,,
-SnowpointCity_Gym_B1F_Text_AliciaIntro,Are you feeling all run-down?\pBut a good trainer is one who wins no\nmatter the situation!$,,,
-SnowpointCity_Gym_B1F_Text_IsaiahPost,I've battled countless trainers and\nmany more Pokémon still.\pMy spirit has been hardened from all\nthe battles I have fought.$,,,
-SnowpointCity_Gym_B1F_Text_IsaiahDefeat,You weren't even fazed…$,,,
-SnowpointCity_Gym_B1F_Text_IsaiahIntro,My willpower was shaped and tempered\nby howling blizzards.\pI'll bring it to bear on you!$,,,
-SnowpointCity_Gym_B1F_Text_BrennaPost,"If you have wonderful friends, there is\nno limit to how far you can go.$",,,
-SnowpointCity_Gym_B1F_Text_BrennaDefeat,I can't believe how tough you are!$,,,
-SnowpointCity_Gym_B1F_Text_BrennaIntro,I've only been involved with Pokémon\nfor a short time.\pI managed to get this far because\nskilled friends toughened me up!$,,,
-SnowpointCity_Gym_B1F_Text_SergioPost,"Up there, the ice is so slick you can't\nstop until a snow mound gets in the way.\pPick where you want to stop before\nyou start sliding!$",,,
-SnowpointCity_Gym_B1F_Text_SergioDefeat,This result… …It's cold. Bitter cold.$,,,
-SnowpointCity_Gym_B1F_Text_SergioIntro,…It's t-too cold. I can't even feel my\nt-tongue.$,,,
+SnowpointCity_Gym_B1F_Text_AntonPost,"You've battled all over, you say? That\nmakes you tough, perhaps.$",¿Dices que has luchado por todas\npartes? Puede que eso te haga fuerte.$,,SE
+SnowpointCity_Gym_B1F_Text_AntonDefeat,What's with your toughness?!$,¿¡Qué es esa fuerza!?$,,SE
+SnowpointCity_Gym_B1F_Text_AntonIntro,We spend all our time battling in the\nblizzards of Snowpoint City.\pWe'll show you how it's toughened us\nup!$,Pasamos el tiempo luchando en las\nventiscas de Ciudad Puntaneva.\p¡Te enseñaremos cuánto nos ha\nendurecido!$,,SE
+SnowpointCity_Gym_B1F_Text_SavannahPost,"Your Pokémon look so hot in battle. So\nhot, they're cool! Hahah!$",Tus Pokémon están que arden en\ncombate. ¡Tanto que son guays! ¡Jaja!$,,SE
+SnowpointCity_Gym_B1F_Text_SavannahDefeat,You were surprisingly cool… At least I\nhave my warm boots.$,Has estado sorprendentemente frí{OA}…\nAl menos tengo mis botas calentitas.$,,SE
+SnowpointCity_Gym_B1F_Text_SavannahIntro,"Is the GYM's trick floor making you a\nlittle hot under the collar?\pIf you can't maintain your cool in\nbattle, you'll freeze up.$","¿El suelo trampa del GIMNASIO te está\nacalorando un poco?\pSi no mantienes la calma en combate, te\nquedarás helad{OA}.$",,SE
+SnowpointCity_Gym_B1F_Text_AliciaPost,"The TRAINER's feelings… The Pokémon's\nfeelings…\pIf they are one and the same, you will\nnever lose.$","Los sentimientos del ENTRENADOR… Los\nsentimientos del Pokémon…\pSi son uno y el mismo, nunca perderás.$",,SE
+SnowpointCity_Gym_B1F_Text_AliciaDefeat,"That's right. A good trainer will win, no\nmatter what the situation may be.$","Así es. Quien entrena bien gana, sea\ncual sea la situación.$",,SE
+SnowpointCity_Gym_B1F_Text_AliciaIntro,Are you feeling all run-down?\pBut a good trainer is one who wins no\nmatter the situation!$,¿Te sientes sin fuerzas?\p¡Pero quien entrena bien gana sea cual\nsea la situación!$,,SE
+SnowpointCity_Gym_B1F_Text_IsaiahPost,I've battled countless trainers and\nmany more Pokémon still.\pMy spirit has been hardened from all\nthe battles I have fought.$,He luchado contra incontables\nEntrenadores y aún más Pokémon.\pMi espíritu se ha endurecido con todos\nlos combates que he librado.$,,SE
+SnowpointCity_Gym_B1F_Text_IsaiahDefeat,You weren't even fazed…$,Ni siquiera te has inmutado…$,,SE
+SnowpointCity_Gym_B1F_Text_IsaiahIntro,My willpower was shaped and tempered\nby howling blizzards.\pI'll bring it to bear on you!$,Mi voluntad se forjó y templó en\nventiscas aullantes.\p¡La usaré contra ti!$,,SE
+SnowpointCity_Gym_B1F_Text_BrennaPost,"If you have wonderful friends, there is\nno limit to how far you can go.$","Si tienes amigos maravillosos, no hay\nlímite para lo lejos que puedes llegar.$",,SE
+SnowpointCity_Gym_B1F_Text_BrennaDefeat,I can't believe how tough you are!$,¡No me puedo creer lo fuerte que eres!$,,SE
+SnowpointCity_Gym_B1F_Text_BrennaIntro,I've only been involved with Pokémon\nfor a short time.\pI managed to get this far because\nskilled friends toughened me up!$,Hace poco que estoy con los Pokémon.\pHe llegado hasta aquí porque amigos\ncon destreza me fortalecieron.$,,SE
+SnowpointCity_Gym_B1F_Text_SergioPost,"Up there, the ice is so slick you can't\nstop until a snow mound gets in the way.\pPick where you want to stop before\nyou start sliding!$",Ahí arriba el hielo resbala tanto que no\nte paras hasta que un montículo de\lnieve se cruza.\p¡Elige dónde quieres parar antes de\nempezar a deslizarte!$,,SE
+SnowpointCity_Gym_B1F_Text_SergioDefeat,This result… …It's cold. Bitter cold.$,Este resultado… …Es frío. Un frío\namargo.$,,SE
+SnowpointCity_Gym_B1F_Text_SergioIntro,…It's t-too cold. I can't even feel my\nt-tongue.$,…Hace d-demasiado frío. Ni siquiera\nnoto la l-lengua.$,,SE

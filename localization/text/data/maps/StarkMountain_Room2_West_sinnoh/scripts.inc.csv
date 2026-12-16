@@ -1,49 +1,49 @@
 key,en,es,status,notes
-StarkMountain_Room2_Text_KeenanPost,"Perhaps there is no meaning to victory,\nbut still I will battle!\pThat is what makes me a trainer!$",,,
-StarkMountain_Room2_Text_KeenanDefeat,I grow less certain still…$,,,
-StarkMountain_Room2_Text_KeenanIntro,What it means to win battles… That is\nwhat I seek.\pTeach me if you will!$,,,
-StarkMountain_Room2_Text_KassandraPost,The Pokémon here must battle each\nother all the time.\pThat must be why they are so strong in\nthis area.$,,,
-StarkMountain_Room2_Text_KassandraDefeat,Your dedication won out.$,,,
-StarkMountain_Room2_Text_KassandraIntro,You've come all this way for Pokémon?\nYou must be dedicated.$,,,
-StarkMountain_Room2_Text_StefanPost,"For me, time is the fabric woven by\nmemories, one after another…$",,,
-StarkMountain_Room2_Text_StefanDefeat,Another memory… In a chain of\nmemories.$,,,
-StarkMountain_Room2_Text_StefanIntro,Let me ask to see if you know. What is\ntime?$,,,
-StarkMountain_Room2_Text_JasminPost,"For me, space is where memories are\nmade…$",,,
-StarkMountain_Room2_Text_JasminDefeat,And another… A new memory was born.$,,,
-StarkMountain_Room2_Text_JasminIntro,Can you answer this for me? What is\nspace?$,,,
-StarkMountain_Room2_Text_DrakePost,My Pokémon seem to like it here a lot.$,,,
-StarkMountain_Room2_Text_DrakeDefeat,Losing isn't a happy occasion…$,,,
-StarkMountain_Room2_Text_DrakeIntro,Dragons and a fiery mountain… It's a\ntotally classic setup!$,,,
-StarkMountain_Room2_Text_JarrettPost,I love seeing people who love Pokémon\nmore than anything!$,,,
-StarkMountain_Room2_Text_JarrettDefeat,Losing made it clear to me. You're crazy\nabout Pokémon!$,,,
-StarkMountain_Room2_Text_JarrettIntro,Hear the howl of my iron fists! Howdy!\nI'm crazy for karate!$,,,
-StarkMountain_Room2_Text_SkylarPost,"You can level all you want, but that\nwon't guarantee you any wins.\pBut we keep trying to get better.\nThat's what makes us trainers.$",,,
-StarkMountain_Room2_Text_SkylarDefeat,We went down… We couldn't stick it\nout…$,,,
-StarkMountain_Room2_Text_SkylarIntro,I was born in Floaroma Town. I'm sure\nthrilled to be here.\pIt took a long time to get here. We're\nnot going to lose again!$,,,
-StarkMountain_Room2_Text_NatashaPost,Train more at the Battle Tower… That's\nwhat I'll do.$,,,
-StarkMountain_Room2_Text_NatashaDefeat,But… I had a win streak going…$,,,
-StarkMountain_Room2_Text_NatashaIntro,I came here after winning my way\nthrough the Battle Tower!$,,,
-StarkMountain_Room2_Text_ChelseyPost,"Psychic power is a mystery that defies\nexplanation.\pBut if everything could be explained,\nit would be a boring world.$",,,
-StarkMountain_Room2_Text_ChelseyDefeat,That's what I get for making idle\nclaims…$,,,
-StarkMountain_Room2_Text_ChelseyIntro,I'll use my mystifying psychic power to\npulverize you!$,,,
-StarkMountain_Room2_Text_SterlingPost,Is my sense of premonition nothing to\nwrite home about?$,,,
-StarkMountain_Room2_Text_SterlingDefeat,There's nothing wonderful about this!$,,,
-StarkMountain_Room2_Text_SterlingIntro,I had a revelation this morning.\pI knew that I would have a wonderful\nencounter here today.$,,,
-StarkMountain_Room2_Text_KrystalPost,The HM FLY isn't useful inside caves.\nIt's such a shame.$,,,
-StarkMountain_Room2_Text_KrystalDefeat,We failed to get off the ground…$,,,
-StarkMountain_Room2_Text_KrystalIntro,"With one mighty flap, my birds blow\naway the embers of aggression!$",,,
-StarkMountain_Room2_Text_RayPost,"Even though my team could break bricks\nand shatter boulders, they\pfailed to dent your spirits!$",,,
-StarkMountain_Room2_Text_RayDefeat,We weren't up to the task!$,,,
-StarkMountain_Room2_Text_RayIntro,My Pokémon can destroy anything. And\nyou think you can win?!$,,,
-StarkMountain_Room2_Text_AbelPost,The Pokémon you'll meet here won't\nmake it easy for you to move onward.$,,,
-StarkMountain_Room2_Text_AbelDefeat,You're not a trainer that can be taken\nlightly!$,,,
-StarkMountain_Room2_Text_AbelIntro,The trainers and Pokémon that gather\nhere aren't pushovers.\pThey all have tricks up their sleeves!$,,,
-StarkMountain_Room2_Text_MoniquePost,We came completely unprepared for this\nlittle adventure…$,,,
-StarkMountain_Room2_Text_MoniqueDefeat,Aww… I'm out of useful items!$,,,
-StarkMountain_Room2_Text_MoniqueIntro,We're all good to go! We just have to\nbattle now!$,,,
-StarkMountain_Room2_Text_HarlanPost,"You may find it odd, but the stink of\nsulfur from the volcanic gas\pis what draws me here.$",,,
-StarkMountain_Room2_Text_HarlanDefeat,You've earned the right to be here.\nBoth you and your Pokémon.$,,,
-StarkMountain_Room2_Text_HarlanIntro,What do you expect to achieve here?\nI'll be the one to make that call!$,,,
-StarkMountain_Room2_Text_KennyPost,The mythical Pokémon that sleeps deep\nin a volcano…\pCould it be a dragon Pokémon?$,,,
-StarkMountain_Room2_Text_KennyDefeat,There's nothing left…$,,,
-StarkMountain_Room2_Text_KennyIntro,"Are you seeking the mythical Pokémon,\ntoo? Let's battle, then!$",,,
+StarkMountain_Room2_Text_KeenanPost,"Perhaps there is no meaning to victory,\nbut still I will battle!\pThat is what makes me a trainer!$","Quizá la victoria no tenga sentido,\n¡pero aun así lucharé!\p¡Eso es lo que me hace Entrenador!$",,SE
+StarkMountain_Room2_Text_KeenanDefeat,I grow less certain still…$,Cada vez estoy menos seguro…$,,SE
+StarkMountain_Room2_Text_KeenanIntro,What it means to win battles… That is\nwhat I seek.\pTeach me if you will!$,"Lo que significa ganar combates… Eso\nes lo que busco.\p¡Enséñamelo, si quieres!$",,SE
+StarkMountain_Room2_Text_KassandraPost,The Pokémon here must battle each\nother all the time.\pThat must be why they are so strong in\nthis area.$,Los Pokémon de aquí deben de luchar\nentre sí todo el tiempo.\pPor eso deben de ser tan fuertes en\nesta zona.$,,SE
+StarkMountain_Room2_Text_KassandraDefeat,Your dedication won out.$,Tu dedicación se ha impuesto.$,,SE
+StarkMountain_Room2_Text_KassandraIntro,You've come all this way for Pokémon?\nYou must be dedicated.$,¿Has venido hasta aquí por los\nPokémon? Debes de ser muy dedicad{OA}.$,,SE
+StarkMountain_Room2_Text_StefanPost,"For me, time is the fabric woven by\nmemories, one after another…$","Para mí, el tiempo es la tela que tejen\nlos recuerdos, uno tras otro…$",,SE
+StarkMountain_Room2_Text_StefanDefeat,Another memory… In a chain of\nmemories.$,Otro recuerdo… En una cadena de\nrecuerdos.$,,SE
+StarkMountain_Room2_Text_StefanIntro,Let me ask to see if you know. What is\ntime?$,Deja que te pregunte a ver si lo sabes.\n¿Qué es el tiempo?$,,SE
+StarkMountain_Room2_Text_JasminPost,"For me, space is where memories are\nmade…$","Para mí, el espacio es donde se crean\nlos recuerdos…$",,SE
+StarkMountain_Room2_Text_JasminDefeat,And another… A new memory was born.$,Y otro… Ha nacido un nuevo recuerdo.$,,SE
+StarkMountain_Room2_Text_JasminIntro,Can you answer this for me? What is\nspace?$,¿Puedes responderme a esto? ¿Qué es el\nespacio?$,,SE
+StarkMountain_Room2_Text_DrakePost,My Pokémon seem to like it here a lot.$,Parece que a mis Pokémon les gusta\nmucho este sitio.$,,SE
+StarkMountain_Room2_Text_DrakeDefeat,Losing isn't a happy occasion…$,Perder no es motivo de alegría…$,,SE
+StarkMountain_Room2_Text_DrakeIntro,Dragons and a fiery mountain… It's a\ntotally classic setup!$,Dragones y una montaña ardiente… ¡Es\nun escenario totalmente clásico!$,,SE
+StarkMountain_Room2_Text_JarrettPost,I love seeing people who love Pokémon\nmore than anything!$,¡Me encanta ver a gente que adora a los\nPokémon más que a nada!$,,SE
+StarkMountain_Room2_Text_JarrettDefeat,Losing made it clear to me. You're crazy\nabout Pokémon!$,Perder me lo ha dejado claro. ¡Estás\nloc{OA} por los Pokémon!$,,SE
+StarkMountain_Room2_Text_JarrettIntro,Hear the howl of my iron fists! Howdy!\nI'm crazy for karate!$,¡Oye el aullido de mis puños de hierro!\n¡Hola! ¡Estoy loco por el kárate!$,,SE
+StarkMountain_Room2_Text_SkylarPost,"You can level all you want, but that\nwon't guarantee you any wins.\pBut we keep trying to get better.\nThat's what makes us trainers.$","Puedes subir de nivel todo lo que\nquieras, pero eso no te garantiza\lninguna victoria.\pPero seguimos intentando mejorar. Eso\nes lo que nos hace Entrenadores.$",,SE
+StarkMountain_Room2_Text_SkylarDefeat,We went down… We couldn't stick it\nout…$,Hemos caído… No hemos podido\naguantar…$,,SE
+StarkMountain_Room2_Text_SkylarIntro,I was born in Floaroma Town. I'm sure\nthrilled to be here.\pIt took a long time to get here. We're\nnot going to lose again!$,Nací en Pueblo Aromaflor. Estoy\nencantado de estar aquí.\pHa costado mucho llegar. ¡No vamos a\nvolver a perder!$,,SE
+StarkMountain_Room2_Text_NatashaPost,Train more at the Battle Tower… That's\nwhat I'll do.$,Entrenar más en la Torre Batalla… Eso\nharé.$,,SE
+StarkMountain_Room2_Text_NatashaDefeat,But… I had a win streak going…$,Pero… ¡Llevaba una racha de victorias!$,,SE
+StarkMountain_Room2_Text_NatashaIntro,I came here after winning my way\nthrough the Battle Tower!$,¡He venido aquí tras abrirme paso en la\nTorre Batalla!$,,SE
+StarkMountain_Room2_Text_ChelseyPost,"Psychic power is a mystery that defies\nexplanation.\pBut if everything could be explained,\nit would be a boring world.$","El poder psíquico es un misterio que\ndesafía toda explicación.\pPero si todo pudiera explicarse, el\nmundo sería aburrido.$",,SE
+StarkMountain_Room2_Text_ChelseyDefeat,That's what I get for making idle\nclaims…$,Eso me pasa por fanfarronear…$,,SE
+StarkMountain_Room2_Text_ChelseyIntro,I'll use my mystifying psychic power to\npulverize you!$,¡Usaré mi desconcertante poder\npsíquico para hacerte polvo!$,,SE
+StarkMountain_Room2_Text_SterlingPost,Is my sense of premonition nothing to\nwrite home about?$,¿Mi sentido de la premonición no es\npara tanto?$,,SE
+StarkMountain_Room2_Text_SterlingDefeat,There's nothing wonderful about this!$,¡Esto no tiene nada de maravilloso!$,,SE
+StarkMountain_Room2_Text_SterlingIntro,I had a revelation this morning.\pI knew that I would have a wonderful\nencounter here today.$,Esta mañana tuve una revelación.\pSabía que hoy tendría un encuentro\nmaravilloso aquí.$,,SE
+StarkMountain_Room2_Text_KrystalPost,The HM FLY isn't useful inside caves.\nIt's such a shame.$,La MO VUELO no sirve dentro de las\ncuevas. Es una pena.$,,SE
+StarkMountain_Room2_Text_KrystalDefeat,We failed to get off the ground…$,No hemos conseguido despegar…$,,SE
+StarkMountain_Room2_Text_KrystalIntro,"With one mighty flap, my birds blow\naway the embers of aggression!$","¡Con un poderoso aleteo, mis pájaros\napagan las brasas de la agresividad!$",,SE
+StarkMountain_Room2_Text_RayPost,"Even though my team could break bricks\nand shatter boulders, they\pfailed to dent your spirits!$","Aunque mi equipo podía romper ladrillos\ny hacer añicos rocas,\pno ha conseguido mellar tu ánimo.$",,SE
+StarkMountain_Room2_Text_RayDefeat,We weren't up to the task!$,¡No hemos estado a la altura!$,,SE
+StarkMountain_Room2_Text_RayIntro,My Pokémon can destroy anything. And\nyou think you can win?!$,Mis Pokémon pueden destruir cualquier\ncosa. ¿Y crees que puedes ganar?$,,SE
+StarkMountain_Room2_Text_AbelPost,The Pokémon you'll meet here won't\nmake it easy for you to move onward.$,Los Pokémon que encuentres aquí no te\nlo pondrán fácil para avanzar.$,,SE
+StarkMountain_Room2_Text_AbelDefeat,You're not a trainer that can be taken\nlightly!$,¡Contigo no se puede bajar la guardia!$,,SE
+StarkMountain_Room2_Text_AbelIntro,The trainers and Pokémon that gather\nhere aren't pushovers.\pThey all have tricks up their sleeves!$,Los Entrenadores y Pokémon que se\nreúnen aquí no son unos cualquiera.\p¡Todos tienen ases en la manga!$,,SE
+StarkMountain_Room2_Text_MoniquePost,We came completely unprepared for this\nlittle adventure…$,Vinimos sin ninguna preparación a esta\npequeña aventura…$,,SE
+StarkMountain_Room2_Text_MoniqueDefeat,Aww… I'm out of useful items!$,Jo… ¡Me he quedado sin objetos útiles!$,,SE
+StarkMountain_Room2_Text_MoniqueIntro,We're all good to go! We just have to\nbattle now!$,¡Estamos listos! ¡Ahora solo queda\nluchar!$,,SE
+StarkMountain_Room2_Text_HarlanPost,"You may find it odd, but the stink of\nsulfur from the volcanic gas\pis what draws me here.$","Puede que te parezca raro, pero el\nolor a azufre del gas volcánico\pes lo que me atrae aquí.$",,SE
+StarkMountain_Room2_Text_HarlanDefeat,You've earned the right to be here.\nBoth you and your Pokémon.$,Te has ganado el derecho a estar aquí.\nTus Pokémon y tú.$,,SE
+StarkMountain_Room2_Text_HarlanIntro,What do you expect to achieve here?\nI'll be the one to make that call!$,¿Qué esperas conseguir aquí?\n¡Eso lo decidiré yo!$,,SE
+StarkMountain_Room2_Text_KennyPost,The mythical Pokémon that sleeps deep\nin a volcano…\pCould it be a dragon Pokémon?$,El Pokémon mítico que duerme en lo\nhondo de un volcán…\p¿Será un Pokémon dragón?$,,SE
+StarkMountain_Room2_Text_KennyDefeat,There's nothing left…$,No queda nada…$,,SE
+StarkMountain_Room2_Text_KennyIntro,"Are you seeking the mythical Pokémon,\ntoo? Let's battle, then!$",¿Tú también buscas al Pokémon mítico?\n¡Entonces luchemos!$,,SE

@@ -1,25 +1,25 @@
 key,en,es,status,notes
-SnowpointCity_House2_Text_PtNpc1,I hope you'll use trendy sayings in a\ntrendy way.$,,,
-SnowpointCity_House2_EventScript_SNShardTutor_ByeT,Come back whenever you have Shards to\nshare!$,,,
-SnowpointCity_House2_EventScript_SNShardTutor_Hello,"If you'd share your colored Shards\nwith me, I can teach your Pokémon some\lmoves. Would you like me to teach a\lmove?$",,,
-SnowpointCity_House2_EventScript_SNShardTutor_Done,There! Your Pokémon learned the move.\nThank you for the Shards!$,,,
+SnowpointCity_House2_Text_PtNpc1,I hope you'll use trendy sayings in a\ntrendy way.$,Espero que uses las frases de moda de\nforma moderna.$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_ByeT,Come back whenever you have Shards to\nshare!$,¡Vuelve cuando tengas partes para\ncompartir!$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_Hello,"If you'd share your colored Shards\nwith me, I can teach your Pokémon some\lmoves. Would you like me to teach a\lmove?$","Si compartes conmigo tus partes de\ncolores, puedo enseñar movimientos a\ltus Pokémon. ¿Quieres que te enseñe\lun movimiento?$",,SE
+SnowpointCity_House2_EventScript_SNShardTutor_Done,There! Your Pokémon learned the move.\nThank you for the Shards!$,¡Listo! Tu Pokémon ha aprendido el\nmovimiento. ¡Gracias por las partes!$,,SE
 SnowpointCity_House2_EventScript_SNShardTutor_WhichMon,Which Pokémon should learn it?$,¿Qué Pokémon quieres que lo aprenda?\p$,,HnS adapted
-SnowpointCity_House2_EventScript_SNShardTutor_PoorT,You don't have enough Shards for that\nmove.$,,,
-SnowpointCity_House2_EventScript_SNShardTutor_C7,"UPROAR costs 6 Yellow, 2 Green Shards.\nIs that all right?$",,,
-SnowpointCity_House2_EventScript_SNShardTutor_C6,"SWIFT costs 2 Blue, 2 Yellow, 4 Green\nShards. Is that all right?$",,,
-SnowpointCity_House2_EventScript_SNShardTutor_C5,LAST RESORT costs 8 Green Shards. Is\nthat all right?$,,,
-SnowpointCity_House2_EventScript_SNShardTutor_C4,"MAGNET RISE costs 2 Blue, 4 Yellow, 2\nGreen Shards. Is that all right?$",,,
-SnowpointCity_House2_EventScript_SNShardTutor_C3,"SYNTHESIS costs 2 Yellow, 6 Green\nShards. Is that all right?$",,,
-SnowpointCity_House2_EventScript_SNShardTutor_C2,"HELPING HAND costs 2 Red, 4 Yellow, 2\nGreen Shards. Is that all right?$",,,
-SnowpointCity_House2_EventScript_SNShardTutor_C1,SPITE costs 8 Yellow Shards. Is that\nall right?$,,,
-SnowpointCity_House2_EventScript_SNShardTutor_C0,"SNORE costs 2 Red, 4 Yellow, 2 Green\nShards. Is that all right?$",,,
-SnowpointCity_House2_EventScript_SNShardTutor_Cancel,CANCEL$,,,
-SnowpointCity_House2_EventScript_SNShardTutor_N7,UPROAR$,,,no-PBH
-SnowpointCity_House2_EventScript_SNShardTutor_N6,SWIFT$,,,no-PBH
-SnowpointCity_House2_EventScript_SNShardTutor_N5,LAST RESORT$,,,no-PBH
-SnowpointCity_House2_EventScript_SNShardTutor_N4,MAGNET RISE$,,,no-PBH
-SnowpointCity_House2_EventScript_SNShardTutor_N3,SYNTHESIS$,,,no-PBH
-SnowpointCity_House2_EventScript_SNShardTutor_N2,HELPING HAND$,,,no-PBH
-SnowpointCity_House2_EventScript_SNShardTutor_N1,SPITE$,,,no-PBH
-SnowpointCity_House2_EventScript_SNShardTutor_N0,SNORE$,,,no-PBH
+SnowpointCity_House2_EventScript_SNShardTutor_PoorT,You don't have enough Shards for that\nmove.$,No tienes suficientes partes para ese\nmovimiento.$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_C7,"UPROAR costs 6 Yellow, 2 Green Shards.\nIs that all right?$",ALBOROTO cuesta 6 Partes Amarillas y 2\nVerdes. ¿Te parece bien?$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_C6,"SWIFT costs 2 Blue, 2 Yellow, 4 Green\nShards. Is that all right?$","RAPIDEZ cuesta 2 Partes Azules, 2\nAmarillas y 4 Verdes. ¿Te parece bien?$",,SE
+SnowpointCity_House2_EventScript_SNShardTutor_C5,LAST RESORT costs 8 Green Shards. Is\nthat all right?$,ÚLTIMA BAZA cuesta 8 Partes Verdes.\n¿Te parece bien?$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_C4,"MAGNET RISE costs 2 Blue, 4 Yellow, 2\nGreen Shards. Is that all right?$","LEVITÓN cuesta 2 Partes Azules, 4\nAmarillas y 2 Verdes. ¿Te parece bien?$",,SE
+SnowpointCity_House2_EventScript_SNShardTutor_C3,"SYNTHESIS costs 2 Yellow, 6 Green\nShards. Is that all right?$",SÍNTESIS cuesta 2 Partes Amarillas y 6\nVerdes. ¿Te parece bien?$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_C2,"HELPING HAND costs 2 Red, 4 Yellow, 2\nGreen Shards. Is that all right?$","REFUERZO cuesta 2 Partes Rojas, 4\nAmarillas y 2 Verdes. ¿Te parece bien?$",,SE
+SnowpointCity_House2_EventScript_SNShardTutor_C1,SPITE costs 8 Yellow Shards. Is that\nall right?$,RENCOR cuesta 8 Partes Amarillas.\n¿Te parece bien?$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_C0,"SNORE costs 2 Red, 4 Yellow, 2 Green\nShards. Is that all right?$","RONQUIDO cuesta 2 Partes Rojas, 4\nAmarillas y 2 Verdes. ¿Te parece bien?$",,SE
+SnowpointCity_House2_EventScript_SNShardTutor_Cancel,CANCEL$,CANCELAR$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_N7,UPROAR$,ALBOROTO$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_N6,SWIFT$,RAPIDEZ$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_N5,LAST RESORT$,ÚLTIMA BAZA$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_N4,MAGNET RISE$,LEVITÓN$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_N3,SYNTHESIS$,SÍNTESIS$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_N2,HELPING HAND$,REFUERZO$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_N1,SPITE$,RENCOR$,,SE
+SnowpointCity_House2_EventScript_SNShardTutor_N0,SNORE$,RONQUIDO$,,SE
 SnowpointCity_House2_EventScript_SNShardTutor_Which,Which move should I teach?$,¿Qué movimiento quieres que aprenda?$,,PBH adapted
