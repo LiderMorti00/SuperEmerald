@@ -1,6 +1,6 @@
 key,en,es,status,notes
-ResortArea_RibbonSyndicate_F1_Text_PtNpc1_0,"Welcome! We've looked forward to\nseeing you, {PLAYER}.\pI do hope you will enjoy the luxurious\natmosphere and services that only\pwe can provide.$",,,
-ResortArea_RibbonSyndicate_F1_Text_PtNpc2_0,"Just being in here is a sign of status,\njust so you know.$",,,
-ResortArea_RibbonSyndicate_F1_Text_PtNpc3,I wish men would pay more attention to\nthe way they dress themselves…$,,,
-ResortArea_RibbonSyndicate_F1_Text_PtNpc4_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Skiii!$,,,
-ResortArea_RibbonSyndicate_F1_Text_PtNpc5_0,{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gyaugyau!$,,,
+ResortArea_RibbonSyndicate_F1_Text_PtNpc1_0,"Welcome! We've looked forward to\nseeing you, {PLAYER}.\pI do hope you will enjoy the luxurious\natmosphere and services that only\pwe can provide.$","¡Hola! Te esperábamos con ilusión,\n{PLAYER}.\pEspero que disfrutes del ambiente\nlujoso y los servicios que solo\ppodemos ofrecer nosotros.$",,SE
+ResortArea_RibbonSyndicate_F1_Text_PtNpc2_0,"Just being in here is a sign of status,\njust so you know.$","Solo con estar aquí ya demuestras\ncategoría, que lo sepas.$",,SE
+ResortArea_RibbonSyndicate_F1_Text_PtNpc3,I wish men would pay more attention to\nthe way they dress themselves…$,Ojalá los hombres prestaran más\natención a cómo visten…$,,SE
+ResortArea_RibbonSyndicate_F1_Text_PtNpc4_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Skiii!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Skiii!$,,SE
+ResortArea_RibbonSyndicate_F1_Text_PtNpc5_0,{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gyaugyau!$,{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gyaugyau!$,,SE

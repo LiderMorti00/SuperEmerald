@@ -1,14 +1,14 @@
 key,en,es,status,notes
-Route202_Text_TristanPost,Don't be shy about talking to trainers\nyou'd like to battle.\pPokémon grow stronger and stronger\nfrom battling.$,,,
-Route202_Text_TristanDefeat,Too strong! Too strong!$,,,
-Route202_Text_TristanIntro,"You're a Pokémon trainer, and so am I!\nOur eyes met, so battle we must!$",,,
-Route202_Text_NataliePost,My Pokémon are all tuckered out! I\nneed to go to a Pokémon CENTER!$,,,
-Route202_Text_NatalieDefeat,"Oh, boo! I can't win!$",,,
-Route202_Text_NatalieIntro,"I spy, with my little eye… A trainer!\pA battle, please!$",,,
-Route202_Text_LoganPost,It was fun battling! Yup! I'm going to\nbattle everyone!$,,,
-Route202_Text_LoganDefeat,You beat me?! You've got talent!$,,,
-Route202_Text_LoganIntro,Let's have a Pokémon battle! Humph!\nBut I'm gonna win!$,,,
-Route202_Text_PtNpc1,Some Pokémon only appear in the\nmorning.\pSome only come out at night.\pI'll keep looking till I've seen them\nall!$,,,
-Route202_Text_Sign1,Route 202\pNorth: Jubilife City South:\nSandgem Town$,,,
-Route202_Text_Sign2,TRAINER TIPS\pA POKéMON that is asleep or\nparalyzed is easier to catch!$,,,
-Route202_Text_Sign3,TRAINER TIPS\pTRAINERS will challenge you as\nsoon as your eyes meet. Be ready!$,,,
+Route202_Text_TristanPost,Don't be shy about talking to trainers\nyou'd like to battle.\pPokémon grow stronger and stronger\nfrom battling.$,No te cortes a la hora de hablar con los\nEntrenadores contra los que quieras\lluchar.\pLos Pokémon se hacen cada vez más\nfuertes luchando.$,,SE
+Route202_Text_TristanDefeat,Too strong! Too strong!$,¡Demasiado fuerte! ¡Demasiado fuerte!$,,SE
+Route202_Text_TristanIntro,"You're a Pokémon trainer, and so am I!\nOur eyes met, so battle we must!$","¡Tú entrenas Pokémon, y yo también!\n¡Nuestras miradas se cruzaron, así que\ltoca luchar!$",,SE
+Route202_Text_NataliePost,My Pokémon are all tuckered out! I\nneed to go to a Pokémon CENTER!$,¡Mis Pokémon están agotados!\n¡Tengo que ir a un CENTRO Pokémon!$,,SE
+Route202_Text_NatalieDefeat,"Oh, boo! I can't win!$","¡Oh, jo! ¡No puedo ganar!$",,SE
+Route202_Text_NatalieIntro,"I spy, with my little eye… A trainer!\pA battle, please!$","Veo, veo… ¡A alguien que entrena!\p¡Un combate, por favor!$",,SE
+Route202_Text_LoganPost,It was fun battling! Yup! I'm going to\nbattle everyone!$,¡Ha sido divertido luchar! ¡Sí! ¡Voy a\nluchar contra todo el mundo!$,,SE
+Route202_Text_LoganDefeat,You beat me?! You've got talent!$,¿¡Me has vencido!? ¡Tienes talento!$,,SE
+Route202_Text_LoganIntro,Let's have a Pokémon battle! Humph!\nBut I'm gonna win!$,¡Tengamos un combate Pokémon! ¡Hmpf!\n¡Pero voy a ganar yo!$,,SE
+Route202_Text_PtNpc1,Some Pokémon only appear in the\nmorning.\pSome only come out at night.\pI'll keep looking till I've seen them\nall!$,Algunos Pokémon solo aparecen por la\nmañana.\pOtros solo salen de noche.\p¡Seguiré buscando hasta verlos todos!$,,SE
+Route202_Text_Sign1,Route 202\pNorth: Jubilife City South:\nSandgem Town$,Ruta 202\pNorte: Ciudad Jubileo Sur:\nPueblo Arena$,,SE
+Route202_Text_Sign2,TRAINER TIPS\pA POKéMON that is asleep or\nparalyzed is easier to catch!$,CONSEJOS PARA ENTRENADORES\p¡Un POKéMON dormido o paralizado es\nmás fácil de capturar!$,,SE
+Route202_Text_Sign3,TRAINER TIPS\pTRAINERS will challenge you as\nsoon as your eyes meet. Be ready!$,CONSEJOS PARA ENTRENADORES\p¡Los ENTRENADORES te desafiarán en\ncuanto se crucen vuestras miradas!\l¡Prepárate!$,,SE

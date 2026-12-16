@@ -1,4 +1,4 @@
 key,en,es,status,notes
-PastoriaCity_House2_Text_SNScarf,"Howdy, there!\pLet me examine your Pokémon to see if\nit's worthy of a scarf!$",,,
-PastoriaCity_House2_Text_PtNpc2_0,My brother's girlfriend is the Massage\nGirl in Veilstone City.\pThey stay in touch by having Pokémon\nhold Mail for each other.$,,,
-PastoriaCity_House2_Text_PtNpc3_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Suuu pasuu!$,,,
+PastoriaCity_House2_Text_SNScarf,"Howdy, there!\pLet me examine your Pokémon to see if\nit's worthy of a scarf!$",¡Hola!\p¡Déjame examinar a tu Pokémon para\nver si merece un pañuelo!$,,SE
+PastoriaCity_House2_Text_PtNpc2_0,My brother's girlfriend is the Massage\nGirl in Veilstone City.\pThey stay in touch by having Pokémon\nhold Mail for each other.$,La novia de mi hermano es la masajista\nde Ciudad Rocavelo.\pSe mantienen en contacto haciendo que\nsus Pokémon lleven cartas.$,,SE
+PastoriaCity_House2_Text_PtNpc3_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Suuu pasuu!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Suuu pasuu!$,,SE

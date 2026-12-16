@@ -1,15 +1,15 @@
 key,en,es,status,notes
-PastoriaCity_Text_PtNpc1,Some trainers deliberately prevent\ntheir Pokémon from evolving.\pThey wait until the Pokémon levels up\nand learns certain moves.$,,,
-PastoriaCity_Text_PtNpc2,Pastoria's gym leader is awesome with\nhis water attacks.\pYou'll know what I mean when you\nchallenge him.$,,,
-PastoriaCity_Text_PtNpc2_SNVar0,Wasn't the Pastoria Gym leader kind of\nawesome in all sorts of ways?\pBut don't judge him by the way he looks\nand acts.\pI hear he enters professional\nwrestling matches for prize money.\pThat money goes to help people and\nPokémon in trouble.$,,,
-PastoriaCity_Text_PtNpc3,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fiiih?!$,,,
-PastoriaCity_Text_PtNpc4,"Here where I am standing, I'm\nsmack-dab in the middle of town.$",,,
-PastoriaCity_Text_PtNpc5,I'm visiting here to see the GREAT\nMARSH.\pI'm staying at the lakeside hotel.$,,,
-PastoriaCity_Text_PtNpc6,I can't use the hidden move SURF until\nI beat the local gym leader.$,,,
-PastoriaCity_Text_PtNpc7,"Have you been to the Pokémon\nMansion? It's on Route 212.\pThe owner, Mr. Backlot, likes to brag\nabout his herd of rare Pokémon.$",,,
-PastoriaCity_EventScript_SNPtSCIENTISTM_Text,I study rare Pokémon that appear only\nin the Great Marsh.$,,,
-PastoriaCity_EventScript_SNPtPARASOLLADY_Text,"Someone gave me a Berry, so I planted\nit and grew some more.\pThen, I took the Berries and cooked\nthem into Poffins.\pAll the work is worth it when I see how\nhappy they make my Pokémon!$",,,
-PastoriaCity_Text_PtSign1,Pastoria City The Marsh City$,,,
-PastoriaCity_Text_PtSign2,Pastoria City POKéMON GYM LEADER:\nCrasher Wake The Torrential Masked\lMaster!$,,,
-PastoriaCity_Text_PtSign3,Pastoria Great Marsh Observatory\nGate$,,,
-PastoriaCity_Text_PtSign4,Try the Safari Game in Pastoria's\nGreat Marsh!$,,,
+PastoriaCity_Text_PtNpc1,Some trainers deliberately prevent\ntheir Pokémon from evolving.\pThey wait until the Pokémon levels up\nand learns certain moves.$,Algunos Entrenadores impiden a\npropósito que sus Pokémon evolucionen.\pEsperan a que suban de nivel y\naprendan ciertos movimientos.$,,SE
+PastoriaCity_Text_PtNpc2,Pastoria's gym leader is awesome with\nhis water attacks.\pYou'll know what I mean when you\nchallenge him.$,El Líder de Pradera es impresionante\ncon sus ataques de agua.\pSabrás a qué me refiero cuando lo\ndesafíes.$,,SE
+PastoriaCity_Text_PtNpc2_SNVar0,Wasn't the Pastoria Gym leader kind of\nawesome in all sorts of ways?\pBut don't judge him by the way he looks\nand acts.\pI hear he enters professional\nwrestling matches for prize money.\pThat money goes to help people and\nPokémon in trouble.$,¿A que el Líder de Pradera es\nimpresionante en todos los sentidos?\pPero no lo juzgues por su aspecto y su\nforma de actuar.\pDicen que participa en combates de\nlucha libre profesional por dinero.\pEse dinero sirve para ayudar a personas\ny Pokémon en apuros.$,,SE
+PastoriaCity_Text_PtNpc3,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fiiih?!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿¡Fiiih!?$,,SE
+PastoriaCity_Text_PtNpc4,"Here where I am standing, I'm\nsmack-dab in the middle of town.$","Aquí, donde estoy, me encuentro justo\nen el centro de la ciudad.$",,SE
+PastoriaCity_Text_PtNpc5,I'm visiting here to see the GREAT\nMARSH.\pI'm staying at the lakeside hotel.$,He venido a ver el GRAN PANTANO.\pMe alojo en el hotel junto al lago.$,,SE
+PastoriaCity_Text_PtNpc6,I can't use the hidden move SURF until\nI beat the local gym leader.$,No puedo usar el movimiento oculto\nSURF hasta vencer al Líder de aquí.$,,SE
+PastoriaCity_Text_PtNpc7,"Have you been to the Pokémon\nMansion? It's on Route 212.\pThe owner, Mr. Backlot, likes to brag\nabout his herd of rare Pokémon.$","¿Has estado en la Mansión Pokémon?\nEstá en la Ruta 212.\pAl dueño, el Sr. Backlot, le gusta\npresumir de su colección de Pokémon\lraros.$",,SE
+PastoriaCity_EventScript_SNPtSCIENTISTM_Text,I study rare Pokémon that appear only\nin the Great Marsh.$,Estudio los Pokémon raros que solo\naparecen en el Gran Pantano.$,,SE
+PastoriaCity_EventScript_SNPtPARASOLLADY_Text,"Someone gave me a Berry, so I planted\nit and grew some more.\pThen, I took the Berries and cooked\nthem into Poffins.\pAll the work is worth it when I see how\nhappy they make my Pokémon!$","Alguien me dio una baya, así que la\nplanté y saqué más.\pLuego cogí las bayas e hice\nPokécubos con ellas.\p¡Todo el trabajo merece la pena al ver\nlo felices que hacen a mis Pokémon!$",,SE
+PastoriaCity_Text_PtSign1,Pastoria City The Marsh City$,Ciudad Pradera: La ciudad del pantano$,,SE
+PastoriaCity_Text_PtSign2,Pastoria City POKéMON GYM LEADER:\nCrasher Wake The Torrential Masked\lMaster!$,LÍDER DEL GIMNASIO POKéMON DE CIUDAD\nPRADERA: Mananti ¡El torrencial maestro\lenmascarado!$,,SE
+PastoriaCity_Text_PtSign3,Pastoria Great Marsh Observatory\nGate$,Puerta del Observatorio del Gran\nPantano de Pradera$,,SE
+PastoriaCity_Text_PtSign4,Try the Safari Game in Pastoria's\nGreat Marsh!$,¡Prueba el Juego Safari del Gran\nPantano de Pradera!$,,SE

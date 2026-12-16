@@ -1,4 +1,4 @@
 key,en,es,status,notes
-PastoriaCity_House1_Text_PtNpc1_0,"In the Great Marsh, Quick Trams on\nrails are used for transportation.\pThey prevent damage to the GREAT\nMARSH's ecosystem.$",,,
-PastoriaCity_House1_Text_PtNpc2_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwah?!$,,,
-PastoriaCity_House1_Text_PtNpc3_0,"Though the name says “Quick,” their\nmovements are anything but!\pThey're the Quick Trams that traverse\nthe Great Marsh.$",,,
+PastoriaCity_House1_Text_PtNpc1_0,"In the Great Marsh, Quick Trams on\nrails are used for transportation.\pThey prevent damage to the GREAT\nMARSH's ecosystem.$",En el Gran Pantano se usan trenes\nrápidos sobre raíles para moverse.\pAsí se evita dañar el ecosistema del\nGRAN PANTANO.$,,SE
+PastoriaCity_House1_Text_PtNpc2_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwah?!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿¡Guah!?$,,SE
+PastoriaCity_House1_Text_PtNpc3_0,"Though the name says “Quick,” their\nmovements are anything but!\pThey're the Quick Trams that traverse\nthe Great Marsh.$","Aunque se llamen “rápidos”, ¡sus\nmovimientos son de todo menos eso!\pSon los trenes rápidos que recorren\nel Gran Pantano.$",,SE

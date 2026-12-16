@@ -1,8 +1,8 @@
 key,en,es,status,notes
-ResortArea_RibbonSyndicate_F2_Text_SNSpa2,There. All done.\pOur treatment has made your pampered\nbaby much more friendly to you.$,,,
-ResortArea_RibbonSyndicate_F2_Text_SNSpa1,"Ah, yes. Right this way, please…\pWe're ready to begin. Please, relax all\nyour muscles.\pThis oil contains dissolved diamonds\nfor enhanced effectiveness.\pThis foam contains an extract taken\nfrom pearls.$",,,
+ResortArea_RibbonSyndicate_F2_Text_SNSpa2,There. All done.\pOur treatment has made your pampered\nbaby much more friendly to you.$,Listo. Ya está.\pNuestro tratamiento ha hecho que tu\nmimado tesoro te tenga mucho más\lcariño.$,,SE
+ResortArea_RibbonSyndicate_F2_Text_SNSpa1,"Ah, yes. Right this way, please…\pWe're ready to begin. Please, relax all\nyour muscles.\pThis oil contains dissolved diamonds\nfor enhanced effectiveness.\pThis foam contains an extract taken\nfrom pearls.$","Ah, sí. Por aquí, por favor…\pEstamos listos para empezar. Relaja\ntodos los músculos, por favor.\pEste aceite contiene diamantes\ndisueltos para mayor eficacia.\pEsta espuma contiene un extracto de\nperlas.$",,SE
 ResortArea_RibbonSyndicate_F2_Text_SNSpaNo,We hope to see you again.$,¡Vuelve siempre que quieras!$,,PBH adapted
-ResortArea_RibbonSyndicate_F2_Text_SNSpaAsk,"How may we serve you today? Perhaps a\nspa treatment?\pOur spa treatment will make your\n{STR_VAR_1} grow more friendly.\pWould you care to have a spa\ntreatment, {PLAYER}?$",,,
-ResortArea_RibbonSyndicate_F2_Text_SNSpaDone,"Oh, I do apologize.\pWe can only provide one spa session a\nday to our members.$",,,
-ResortArea_RibbonSyndicate_F2_Text_PtNpc2_0,Our service is very exclusive. We only\naccept five members a day.$,,,
-ResortArea_RibbonSyndicate_F2_Text_PtNpc4_0,We've developed a reputation for\nbringing our members closer to\ptheir Pokémon.$,,,
+ResortArea_RibbonSyndicate_F2_Text_SNSpaAsk,"How may we serve you today? Perhaps a\nspa treatment?\pOur spa treatment will make your\n{STR_VAR_1} grow more friendly.\pWould you care to have a spa\ntreatment, {PLAYER}?$","¿En qué podemos servirle hoy? ¿Quizá\nun tratamiento de spa?\pNuestro tratamiento de spa hará que tu\n{STR_VAR_1} te tenga más cariño.\p¿Te gustaría un tratamiento de spa,\n{PLAYER}?$",,SE
+ResortArea_RibbonSyndicate_F2_Text_SNSpaDone,"Oh, I do apologize.\pWe can only provide one spa session a\nday to our members.$","Oh, lo siento mucho.\pSolo podemos ofrecer una sesión de spa\nal día a nuestros miembros.$",,SE
+ResortArea_RibbonSyndicate_F2_Text_PtNpc2_0,Our service is very exclusive. We only\naccept five members a day.$,Nuestro servicio es muy exclusivo. Solo\naceptamos a cinco miembros al día.$,,SE
+ResortArea_RibbonSyndicate_F2_Text_PtNpc4_0,We've developed a reputation for\nbringing our members closer to\ptheir Pokémon.$,Tenemos fama de acercar a nuestros\nmiembros a sus\pPokémon.$,,SE

@@ -1,4 +1,4 @@
 key,en,es,status,notes
-PokemonLeague_FlintRoom_Text_Defeat,… …\p… …\p… …\p…Whew… …Burnt right down to\ncinders…$,,,
-PokemonLeague_FlintRoom_Text_PostBattleSpeech,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flint:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … …\p… …\p… …\p…Keep going…$,,,
-PokemonLeague_FlintRoom_Text_IntroSpeech,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flint:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …$,,,
+PokemonLeague_FlintRoom_Text_Defeat,… …\p… …\p… …\p…Whew… …Burnt right down to\ncinders…$,… …\p… …\p… …\p…Uf… …Me he quemado hasta las\ncenizas…$,,SE
+PokemonLeague_FlintRoom_Text_PostBattleSpeech,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flint:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … …\p… …\p… …\p…Keep going…$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fausto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … …\p… …\p… …\p…Sigue adelante…$,,SE
+PokemonLeague_FlintRoom_Text_IntroSpeech,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flint:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fausto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …$,,SE

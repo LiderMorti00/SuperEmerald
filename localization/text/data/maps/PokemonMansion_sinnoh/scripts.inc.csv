@@ -1,31 +1,31 @@
 key,en,es,status,notes
-PokemonMansion_Text_PtNpc1,Mr. Backlot is the master of this\nmansion. This is his office.$,,,
-PokemonMansion_Text_PtNpc2,"This is the way out to the trophy\ngarden.\pThe garden is open for all visitors to\nenjoy.\pHowever, please beware--wild Pokémon\nmay appear in the garden.$",,,
-PokemonMansion_Text_SNMExplain,"Welcome.\pHere, you may challenge the mansion's\npride--the five trainer maids.\pThe challenge is to beat all five of us\nin a row without a break.\pIn addition to beating us, if you can\nbeat us in a specific number of turns,\pthere will be a special gift.\pIncidentally, a turn refers to the time\nit takes for a trainer and the\lopponent\pto each make an action.\pIn this case, action refers to making a\nPokémon use a move, using an item, or\pswitching a Pokémon.\pAnd now…$",,,
-PokemonMansion_Text_SNMTomorrow,Please visit again tomorrow.$,,,
-PokemonMansion_Text_SNMLiamWon,"Your splendor is authentic!\pSweeping the floor with the five maids\nwasn't enough for you, oh no!\pWhy, to think you would triumph over\neven our Master Liam!$",,,
-PokemonMansion_Text_SNMCelesteWon,"Your splendor is authentic!\pSweeping the floor with the five maids\nwasn't enough for you, oh no!\pWhy, to think you would triumph over\neven our Lady Celeste!$",,,
-PokemonMansion_Text_SNMLiamDefeat,"Wonderful! You're a marvel of a trainer!\pOh, I'll ask you not to pry into what I'm\ndoing in the back of the mansion.\pThis knowing wink is all you'll get out\nof me.$",,,
-PokemonMansion_Text_SNMLiamIntro,"A trainer would come here and pull me\ninto a battle…?\pI never expected this, but I may as\nwell enjoy it, don't you think?$",,,
-PokemonMansion_Text_SNMCelesteDefeat,"Oh, my! My, my, my! Your technique was\nmost enchanting.\pI will take my leave now. Giggle…$",,,
-PokemonMansion_Text_SNMCelesteIntro,"Oh, my… You must show me how good you\nare for the ladies to call me out.$",,,
-PokemonMansion_Text_SNMLiamHit,"How splendid of you! You hit the\ntarget!\pFor making the sweep in the targeted\nnumber of turns, a special gift!\pThe chance to battle our very own\nprodigy, Master Liam!$",,,
-PokemonMansion_Text_SNMCelesteHit,"How splendid of you! You hit the\ntarget!\pFor making the sweep in the targeted\nnumber of turns, a special gift!\pThe chance to battle our very own\nprodigy, Lady Celeste!$",,,
-PokemonMansion_Text_SNMProud,"Ooh… How disappointing for you.\pThat said, you swept the five maids.\nThat's plenty to be proud of!$",,,
-PokemonMansion_Text_SNMResult,Congratulations for your sweep. The\ntargeted number of turns was\l{STR_VAR_1}.\pThe number of turns you needed to\ndefeat the maids was {STR_VAR_2}.$,,,
-PokemonMansion_Text_SNMM5Defeat,You knocked out the five of us! You\nhave to be splendid!$,,,
-PokemonMansion_Text_SNMM5Intro,My symbolic color is red! Prepare for\nno. 5!$,,,
-PokemonMansion_Text_SNMFour,Congratulations! You have defeated\nfour maids so far.\pYou have taken {STR_VAR_2} turns up to\nnow. The target is {STR_VAR_1} turns.$,,,
-PokemonMansion_Text_SNMM4Defeat,Th-the next maid up is really strong!$,,,
-PokemonMansion_Text_SNMM4Intro,Pink is the color I can't do without!\nI'm the fourth in line!$,,,
-PokemonMansion_Text_SNMM3Defeat,The next maid is a wee bit stronger\nthan I am.$,,,
-PokemonMansion_Text_SNMM3Intro,My lucky color is yellow! The sunshine\ngirl! That's me!$,,,
-PokemonMansion_Text_SNMM2Defeat,"I was no. 2, and a little bit tough! The\nnext maid is even tougher!$",,,
-PokemonMansion_Text_SNMM2Intro,I'm pleased to meet you in battle. My\nbest color is green!$,,,
-PokemonMansion_Text_SNMM1Defeat,"The next person up is quite strong,\nreally.$",,,
-PokemonMansion_Text_SNMM1Intro,First up! My favorite color is blue! I\nwill open the proceedings!$,,,
-PokemonMansion_Text_SNMFirst,"Very well! Our first maid, please!$",,,
-PokemonMansion_Text_SNMNo,"Oh, how disappointing… Please take\nthe challenge sometime.$",,,
-PokemonMansion_Text_SNMTarget,The 5-Maid Knockout Exact-Turn\nAttack Challenge!\pToday's targeted number of turns is\n{STR_VAR_1}! Would you like to try?$,,,
-PokemonMansion_Text_PtNpc4,"I'm so sorry. Everything beyond this\npoint is strictly off-limits.\pPlease, you really mustn't. Mr. Backlot\nwill be so cross with me!$",,,
-PokemonMansion_Text_PtNpc5_0,The expensive-looking book Mr. Backlot\nhas… It tugs at my attention.$,,,
+PokemonMansion_Text_PtNpc1,Mr. Backlot is the master of this\nmansion. This is his office.$,El Sr. Backlot es el dueño de esta\nmansión. Este es su despacho.$,,SE
+PokemonMansion_Text_PtNpc2,"This is the way out to the trophy\ngarden.\pThe garden is open for all visitors to\nenjoy.\pHowever, please beware--wild Pokémon\nmay appear in the garden.$",Por aquí se sale al jardín de trofeos.\pEl jardín está abierto para que lo\ndisfruten todas las visitas.\pPero cuidado: pueden aparecer Pokémon\nsalvajes en el jardín.$,,SE
+PokemonMansion_Text_SNMExplain,"Welcome.\pHere, you may challenge the mansion's\npride--the five trainer maids.\pThe challenge is to beat all five of us\nin a row without a break.\pIn addition to beating us, if you can\nbeat us in a specific number of turns,\pthere will be a special gift.\pIncidentally, a turn refers to the time\nit takes for a trainer and the\lopponent\pto each make an action.\pIn this case, action refers to making a\nPokémon use a move, using an item, or\pswitching a Pokémon.\pAnd now…$","Hola.\pAquí puedes desafiar al orgullo de la\nmansión: las cinco criadas\lEntrenadoras.\pEl desafío consiste en vencernos a las\ncinco seguidas sin descanso.\pAdemás, si nos vences en un número\nconcreto de turnos,\phabrá un regalo especial.\pPor cierto, un turno es el tiempo que\ntardan un Entrenador y su rival\pen hacer una acción cada uno.\pAquí, acción significa hacer que un\nPokémon use un movimiento, usar un\lobjeto o\pcambiar de Pokémon.\pY ahora…$",,SE
+PokemonMansion_Text_SNMTomorrow,Please visit again tomorrow.$,"Vuelve mañana, por favor.$",,SE
+PokemonMansion_Text_SNMLiamWon,"Your splendor is authentic!\pSweeping the floor with the five maids\nwasn't enough for you, oh no!\pWhy, to think you would triumph over\neven our Master Liam!$","¡Tu esplendor es auténtico!\p¡No te bastó con barrer a las cinco\ncriadas, oh, no!\p¡Pensar que vencerías incluso a\nnuestro señorito Liam!$",,SE
+PokemonMansion_Text_SNMCelesteWon,"Your splendor is authentic!\pSweeping the floor with the five maids\nwasn't enough for you, oh no!\pWhy, to think you would triumph over\neven our Lady Celeste!$","¡Tu esplendor es auténtico!\p¡No te bastó con barrer a las cinco\ncriadas, oh, no!\p¡Pensar que vencerías incluso a\nnuestra señorita Celeste!$",,SE
+PokemonMansion_Text_SNMLiamDefeat,"Wonderful! You're a marvel of a trainer!\pOh, I'll ask you not to pry into what I'm\ndoing in the back of the mansion.\pThis knowing wink is all you'll get out\nof me.$","¡Maravilloso! ¡Entrenas de maravilla!\pOh, te pediré que no curiosees lo que\nhago al fondo de la mansión.\pEste guiño cómplice es todo lo que\nvas a sacarme.$",,SE
+PokemonMansion_Text_SNMLiamIntro,"A trainer would come here and pull me\ninto a battle…?\pI never expected this, but I may as\nwell enjoy it, don't you think?$","¿Alguien vendría aquí a arrastrarme a\nun combate…?\pNo me lo esperaba, pero ya puestos lo\ndisfrutaré, ¿no crees?$",,SE
+PokemonMansion_Text_SNMCelesteDefeat,"Oh, my! My, my, my! Your technique was\nmost enchanting.\pI will take my leave now. Giggle…$","¡Oh, vaya! ¡Vaya, vaya, vaya! Tu técnica\nha sido de lo más encantadora.\pMe retiro ya. Ji, ji…$",,SE
+PokemonMansion_Text_SNMCelesteIntro,"Oh, my… You must show me how good you\nare for the ladies to call me out.$","Oh, vaya… Debes de tener un nivel\nenorme para que las criadas me llamen.$",,SE
+PokemonMansion_Text_SNMLiamHit,"How splendid of you! You hit the\ntarget!\pFor making the sweep in the targeted\nnumber of turns, a special gift!\pThe chance to battle our very own\nprodigy, Master Liam!$","¡Qué espléndido! ¡Has dado en el blanco!\p¡Por barrer en el número de turnos\nfijado, un regalo especial!\p¡La oportunidad de luchar contra\nnuestro prodigio, el señorito Liam!$",,SE
+PokemonMansion_Text_SNMCelesteHit,"How splendid of you! You hit the\ntarget!\pFor making the sweep in the targeted\nnumber of turns, a special gift!\pThe chance to battle our very own\nprodigy, Lady Celeste!$","¡Qué espléndido! ¡Has dado en el blanco!\p¡Por barrer en el número de turnos\nfijado, un regalo especial!\p¡La oportunidad de luchar contra\nnuestra prodigio, la señorita Celeste!$",,SE
+PokemonMansion_Text_SNMProud,"Ooh… How disappointing for you.\pThat said, you swept the five maids.\nThat's plenty to be proud of!$","Oh… Qué decepción para ti.\pAun así, has barrido a las cinco\ncriadas. ¡Ya es motivo de orgullo!$",,SE
+PokemonMansion_Text_SNMResult,Congratulations for your sweep. The\ntargeted number of turns was\l{STR_VAR_1}.\pThe number of turns you needed to\ndefeat the maids was {STR_VAR_2}.$,Enhorabuena por tu barrida. El número\nde turnos fijado era {STR_VAR_1}.\pHas necesitado {STR_VAR_2} turnos para\nvencer a las criadas.$,,SE
+PokemonMansion_Text_SNMM5Defeat,You knocked out the five of us! You\nhave to be splendid!$,¡Nos has derrotado a las cinco! ¡Tienes\nque ser espléndid{OA}!$,,SE
+PokemonMansion_Text_SNMM5Intro,My symbolic color is red! Prepare for\nno. 5!$,¡Mi color simbólico es el rojo!\n¡Prepárate para la n.º 5!$,,SE
+PokemonMansion_Text_SNMFour,Congratulations! You have defeated\nfour maids so far.\pYou have taken {STR_VAR_2} turns up to\nnow. The target is {STR_VAR_1} turns.$,¡Enhorabuena! Hasta ahora has vencido\na cuatro criadas.\pLlevas {STR_VAR_2} turnos. El objetivo\nes {STR_VAR_1} turnos.$,,SE
+PokemonMansion_Text_SNMM4Defeat,Th-the next maid up is really strong!$,¡L-la próxima criada es muy fuerte!$,,SE
+PokemonMansion_Text_SNMM4Intro,Pink is the color I can't do without!\nI'm the fourth in line!$,¡El rosa es el color sin el que no\npuedo vivir! ¡Soy la cuarta!$,,SE
+PokemonMansion_Text_SNMM3Defeat,The next maid is a wee bit stronger\nthan I am.$,La próxima criada es un poquito más\nfuerte que yo.$,,SE
+PokemonMansion_Text_SNMM3Intro,My lucky color is yellow! The sunshine\ngirl! That's me!$,¡Mi color de la suerte es el amarillo!\n¡La chica del sol! ¡Esa soy yo!$,,SE
+PokemonMansion_Text_SNMM2Defeat,"I was no. 2, and a little bit tough! The\nnext maid is even tougher!$","¡Era la n.º 2, y bastante dura! ¡La\npróxima criada es aún más dura!$",,SE
+PokemonMansion_Text_SNMM2Intro,I'm pleased to meet you in battle. My\nbest color is green!$,Encantada de luchar contigo. ¡Mi color\nfavorito es el verde!$,,SE
+PokemonMansion_Text_SNMM1Defeat,"The next person up is quite strong,\nreally.$","La próxima es bastante fuerte, la\nverdad.$",,SE
+PokemonMansion_Text_SNMM1Intro,First up! My favorite color is blue! I\nwill open the proceedings!$,¡La primera! ¡Mi color favorito es el\nazul! ¡Abriré la sesión!$,,SE
+PokemonMansion_Text_SNMFirst,"Very well! Our first maid, please!$",¡Muy bien! ¡Que pase la primera criada!$,,SE
+PokemonMansion_Text_SNMNo,"Oh, how disappointing… Please take\nthe challenge sometime.$","Oh, qué decepción… Acepta el desafío\nalgún día, por favor.$",,SE
+PokemonMansion_Text_SNMTarget,The 5-Maid Knockout Exact-Turn\nAttack Challenge!\pToday's targeted number of turns is\n{STR_VAR_1}! Would you like to try?$,¡El Desafío de las Cinco Criadas en\nTurnos Exactos!\p¡El número de turnos fijado hoy es\n{STR_VAR_1}! ¿Quieres intentarlo?$,,SE
+PokemonMansion_Text_PtNpc4,"I'm so sorry. Everything beyond this\npoint is strictly off-limits.\pPlease, you really mustn't. Mr. Backlot\nwill be so cross with me!$","Lo siento mucho. A partir de aquí todo\nestá estrictamente prohibido.\p¡Por favor, no puede pasar! ¡El Sr.\nBacklot se enfadará conmigo!$",,SE
+PokemonMansion_Text_PtNpc5_0,The expensive-looking book Mr. Backlot\nhas… It tugs at my attention.$,El libro de aspecto carísimo del Sr.\nBacklot… No puedo dejar de mirarlo.$,,SE
