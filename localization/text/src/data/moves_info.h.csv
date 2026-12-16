@@ -23,7 +23,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_VISE_GRIP].name,Vise Grip,Agarre,,PBH
 [MOVE_VISE_GRIP].description,Grips the foe with large and\npowerful pincers.,Atrapa con potentes\npinzas.,,PBH
 [MOVE_GUILLOTINE].name,Guillotine,Guillotina,,PBH
-[MOVE_GUILLOTINE].description,A powerful pincer attack\nthat causes fainting.,,,
+[MOVE_GUILLOTINE].description,A powerful pincer attack\nthat causes fainting.,Un pellizco brutal que\ndebilita al rival.,,SE
 [MOVE_RAZOR_WIND].name,Razor Wind,Viento Afilado,,PBH
 [MOVE_RAZOR_WIND].description,A 2-turn move with a\nhigh critical-hit ratio.,Ataque de 2 turnos con\nalto índice crítico.,,PBH adapted
 [MOVE_SWORDS_DANCE].name,Swords Dance,Danza Espada,,PBH
@@ -35,11 +35,11 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_WING_ATTACK].name,Wing Attack,Ataque Ala,,PBH
 [MOVE_WING_ATTACK].description,Strikes the foe with wings\nspread wide.,Golpea al objetivo\ncon las alas.,,PBH
 [MOVE_WHIRLWIND].name,Whirlwind,Remolino,,PBH
-[MOVE_WHIRLWIND].description,Blows away the foe to switch\nit out or end wild battles.,,,
+[MOVE_WHIRLWIND].description,Blows away the foe to switch\nit out or end wild battles.,Expulsa al rival o termina\nlos combates salvajes.,,SE
 [MOVE_FLY].name,Fly,Vuelo,,PBH
 [MOVE_FLY].description,"Flies up on the first turn,\nthen strikes the next turn.",1{SUPER_ER} turno: vuela.\n2º: ataca.,,PBH
 [MOVE_BIND].name,Bind,Atadura,,PBH
-[MOVE_BIND].description,Binds and squeezes the foe\nfor 4 or 5 turns.,,,
+[MOVE_BIND].description,Binds and squeezes the foe\nfor 4 or 5 turns.,Ata y oprime al rival\ndurante 4 o 5 turnos.,,SE
 [MOVE_SLAM].name,Slam,Atizar,,PBH
 [MOVE_SLAM].description,"Slams the foe with a long\ntail, vine, etc.",Golpea con las\nextremidades.,,PBH
 [MOVE_VINE_WHIP].name,Vine Whip,Látigo Cepa,,PBH
@@ -55,7 +55,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_ROLLING_KICK].name,Rolling Kick,Patada Giro,,PBH
 [MOVE_ROLLING_KICK].description,A fast kick delivered from\na rapid spin. May flinch.,Patada rápida y circular.\nPuede hacer retroceder.,,PBH
 [MOVE_SAND_ATTACK].name,Sand Attack,Ataque Arena,,PBH
-[MOVE_SAND_ATTACK].description,Lowers the foe's accuracy\nby hurling sand in its face.,,,
+[MOVE_SAND_ATTACK].description,Lowers the foe's accuracy\nby hurling sand in its face.,Lanza arena a la cara y\nbaja la precisión.,,SE
 [MOVE_HEADBUTT].name,Headbutt,Golpe Cabeza,,PBH
 [MOVE_HEADBUTT].description,A ramming attack that may\ncause flinching.,Cabezazo que puede\nhacer retroceder al rival.,,PBH
 [MOVE_HORN_ATTACK].name,Horn Attack,Cornada,,PBH
@@ -69,7 +69,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_BODY_SLAM].name,Body Slam,Golpe Cuerpo,,PBH
 [MOVE_BODY_SLAM].description,A full-body slam that may\ncause paralysis.,Ataque corporal\nque puede paralizar.,,PBH
 [MOVE_WRAP].name,Wrap,Constricción,,PBH
-[MOVE_WRAP].description,"Wraps and squeezes the foe\n4 or 5 times with vines, etc.",,,
+[MOVE_WRAP].description,"Wraps and squeezes the foe\n4 or 5 times with vines, etc.",Envuelve y oprime al rival\n4 o 5 veces con lianas.,,SE
 [MOVE_TAKE_DOWN].name,Take Down,Derribo,,PBH
 [MOVE_TAKE_DOWN].description,A reckless charge attack\nthat also hurts the user.,Carga desmedida que\ntambién hiere al agresor.,,PBH
 [MOVE_THRASH].name,Thrash,Golpe,,PBH
@@ -77,11 +77,11 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_DOUBLE_EDGE].name,Double-Edge,Doble Filo,,PBH
 [MOVE_DOUBLE_EDGE].description,A life-risking tackle that\nalso hurts the user.,Ataque arriesgado que\ntambién hiere al agresor.,,PBH
 [MOVE_TAIL_WHIP].name,Tail Whip,Látigo,,PBH
-[MOVE_TAIL_WHIP].description,Wags the tail to lower the\nfoes' Defense.,,,
+[MOVE_TAIL_WHIP].description,Wags the tail to lower the\nfoes' Defense.,Mueve la cola y baja la\nDefensa del rival.,,SE
 [MOVE_POISON_STING].name,Poison Sting,Picotazo Veneno,,PBH
 [MOVE_POISON_STING].description,"A toxic attack with barbs,\netc., that may poison.","Puede envenenar al\nenemigo con púas, etc.",,PBH
 [MOVE_TWINEEDLE].name,Twineedle,Doble Ataque,,PBH
-[MOVE_TWINEEDLE].description,Stingers on the forelegs jab\nthe foe twice. May poison.,,,
+[MOVE_TWINEEDLE].description,Stingers on the forelegs jab\nthe foe twice. May poison.,Pica dos veces con sus\naguijones. Puede envenenar.,,SE
 [MOVE_PIN_MISSILE].name,Pin Missile,Pin Misil,,PBH
 [MOVE_PIN_MISSILE].description,Sharp pins are fired to\nstrike 2 to 5 times.,Lanza finas púas que\nhieren de 2 a 5 veces.,,PBH
 [MOVE_LEER].name,Leer,Malicioso,,PBH
@@ -89,35 +89,35 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_BITE].name,Bite,Mordisco,,PBH
 [MOVE_BITE].description,Bites with vicious fangs.\nMay cause flinching.,Un voraz bocado\nque puede causar retroceso.,,PBH
 [MOVE_GROWL].name,Growl,Gruñido,,PBH
-[MOVE_GROWL].description,Growls cutely to lower the\nfoes' Attack.,,,
+[MOVE_GROWL].description,Growls cutely to lower the\nfoes' Attack.,Gruñe con dulzura y baja\nel Ataque del rival.,,SE
 [MOVE_ROAR].name,Roar,Rugido,,PBH
-[MOVE_ROAR].description,The foe is scared to switch\nit out or end wild battles.,,,
+[MOVE_ROAR].description,The foe is scared to switch\nit out or end wild battles.,Asusta al rival para que se\nretire o termina el combate.,,SE
 [MOVE_SING].name,Sing,Canto,,PBH
 [MOVE_SING].description,A soothing song lulls the\nfoe into a deep slumber.,Cancioncilla que puede\ndormir al enemigo.,,PBH
 [MOVE_SUPERSONIC].name,Supersonic,Supersónico,,PBH
-[MOVE_SUPERSONIC].description,Emits bizarre sound waves\nthat confuse the foe.,,,
+[MOVE_SUPERSONIC].description,Emits bizarre sound waves\nthat confuse the foe.,Emite ondas sonoras raras\nque confunden al rival.,,SE
 [MOVE_SONIC_BOOM].name,Sonic Boom,Bomba Sónica,,PBH
 [MOVE_SONIC_BOOM].description,Launches shock waves that\nalways inflict 20 HP damage.,Lanza ondas de choque\nque restan 20 PS.,,PBH
 [MOVE_DISABLE].name,Disable,Anulación,,PBH
-[MOVE_DISABLE].description,Prevents the foe from using\nits last move for 4 turns.,,,
+[MOVE_DISABLE].description,Prevents the foe from using\nits last move for 4 turns.,Impide al rival usar su\núltimo mov. 4 turnos.,,SE
 [MOVE_ACID].name,Acid,Ácido,,PBH
-[MOVE_ACID].description,Sprays a hide-melting acid.\nMay lower Sp. Def.,,,
+[MOVE_ACID].description,Sprays a hide-melting acid.\nMay lower Sp. Def.,Rocía un ácido corrosivo.\nPuede bajar la Def. Esp.,,SE
 [MOVE_EMBER].name,Ember,Ascuas,,PBH
 [MOVE_EMBER].description,A weak fire attack that may\ninflict a burn.,Débil ataque de fuego\nque puede quemar.,,PBH
 [MOVE_FLAMETHROWER].name,Flamethrower,Lanzallamas,,PBH
 [MOVE_FLAMETHROWER].description,A powerful fire attack that\nmay inflict a burn.,Ataque ígneo que puede\ncausar quemaduras.,,PBH
 [MOVE_MIST].name,Mist,Neblina,,PBH
-[MOVE_MIST].description,Creates a mist that stops\nlowering of allies' stats.,,,
+[MOVE_MIST].description,Creates a mist that stops\nlowering of allies' stats.,Crea una neblina que evita\nque bajen las caracts.,,SE
 [MOVE_WATER_GUN].name,Water Gun,Pistola Agua,,PBH
 [MOVE_WATER_GUN].description,Squirts water to attack\nthe foe.,Rocía agua para atacar.,,PBH
 [MOVE_HYDRO_PUMP].name,Hydro Pump,Hidrobomba,,PBH
 [MOVE_HYDRO_PUMP].description,Blasts water at high power\nto strike the foe.,Lanza agua a chorros\npara atacar.,,PBH
-[MOVE_SURF].name,Surf,,,
-[MOVE_SURF].description,"Creates a huge wave, then\ncrashes it on all others.",,,
+[MOVE_SURF].name,Surf,Surf,,SE
+[MOVE_SURF].description,"Creates a huge wave, then\ncrashes it on all others.",Crea una ola enorme que\ngolpea a todos los demás.,,SE
 [MOVE_ICE_BEAM].name,Ice Beam,Rayo Hielo,,PBH
-[MOVE_ICE_BEAM].description,Blasts the foe with an icy\nbeam that may freeze it.,,,
+[MOVE_ICE_BEAM].description,Blasts the foe with an icy\nbeam that may freeze it.,Lanza un rayo de hielo.\nPuede congelar.,,SE
 [MOVE_BLIZZARD].name,Blizzard,Ventisca,,PBH
-[MOVE_BLIZZARD].description,Hits the foes with an icy\nstorm that may freeze.,,,
+[MOVE_BLIZZARD].description,Hits the foes with an icy\nstorm that may freeze.,Tormenta helada que daña a\nlos rivales. Puede congelar.,,SE
 [MOVE_PSYBEAM].name,Psybeam,Psicorrayo,,PBH
 [MOVE_PSYBEAM].description,Fires a peculiar ray that\nmay confuse the foe.,Extraño rayo que puede\ncausar confusión.,,PBH
 [MOVE_BUBBLE_BEAM].name,Bubble Beam,Rayo Burbuja,,PBH
@@ -125,7 +125,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_AURORA_BEAM].name,Aurora Beam,Rayo Aurora,,PBH
 [MOVE_AURORA_BEAM].description,Fires a rainbow-colored\nbeam that may lower Attack.,Rayo multicolor que\npuede reducir ataque.,,PBH
 [MOVE_HYPER_BEAM].name,Hyper Beam,Hiperrayo,,PBH
-[MOVE_HYPER_BEAM].description,"Powerful, but leaves the\nuser immobile the next turn.",,,
+[MOVE_HYPER_BEAM].description,"Powerful, but leaves the\nuser immobile the next turn.","Muy potente, pero no puede\nmoverse el turno siguiente.",,SE
 [MOVE_PECK].name,Peck,Picotazo,,PBH
 [MOVE_PECK].description,"Attacks the foe with a\njabbing beak, etc.",Ataca con un punzante\npico.,,PBH
 [MOVE_DRILL_PECK].name,Drill Peck,Pico Taladro,,PBH
@@ -146,24 +146,24 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_LEECH_SEED].name,Leech Seed,Drenadoras,,PBH
 [MOVE_LEECH_SEED].description,Plants a seed on the foe to\nsteal HP on every turn.,Planta tres semillas que\nquitan PS en cada turno.,,PBH
 [MOVE_GROWTH].name,Growth,Desarrollo,,PBH
-[MOVE_GROWTH].description,Forces the body to grow and\nraises Attack and Sp. Atk.,,,
+[MOVE_GROWTH].description,Forces the body to grow and\nraises Attack and Sp. Atk.,Hace crecer el cuerpo y sube\nel Ataque y el At. Esp.,,SE
 [MOVE_RAZOR_LEAF].name,Razor Leaf,Hoja Afilada,,PBH
 [MOVE_RAZOR_LEAF].description,Cuts enemies with leaves.\nHigh critical-hit ratio.,Corta con hojas.\nSuele ser crítico.,,PBH
 [MOVE_SOLAR_BEAM].name,Solar Beam,Rayo Solar,,PBH
 [MOVE_SOLAR_BEAM].description,"Absorbs light in one turn,\nthen attacks next turn.",1{SUPER_ER} turno: absorbe luz.\n2º: ataca.,,PBH
 [MOVE_POISON_POWDER].name,Poison Powder,Polvo Veneno,,PBH
-[MOVE_POISON_POWDER].description,Scatters a toxic powder\nthat poisons the foe.,,,
+[MOVE_POISON_POWDER].description,Scatters a toxic powder\nthat poisons the foe.,Esparce un polvo tóxico\nque envenena al rival.,,SE
 [MOVE_STUN_SPORE].name,Stun Spore,Paralizador,,PBH
-[MOVE_STUN_SPORE].description,Scatters a powder that\nparalyzes the foe.,,,
+[MOVE_STUN_SPORE].description,Scatters a powder that\nparalyzes the foe.,Esparce un polvo que\nparaliza al rival.,,SE
 [MOVE_SLEEP_POWDER].name,Sleep Powder,Somnífero,,PBH
-[MOVE_SLEEP_POWDER].description,Scatters a powder that\ncauses the foe to sleep.,,,
+[MOVE_SLEEP_POWDER].description,Scatters a powder that\ncauses the foe to sleep.,Esparce un polvo que\nduerme al rival.,,SE
 [MOVE_PETAL_DANCE].name,Petal Dance,Danza Pétalo,,PBH
 [MOVE_STRING_SHOT].name,String Shot,Disparo Demora,,PBH
-[MOVE_STRING_SHOT].description,Binds the foe with string\nto harshly lower its Speed.,,,
+[MOVE_STRING_SHOT].description,Binds the foe with string\nto harshly lower its Speed.,Ata al rival con hilo y\nbaja mucho su Velocidad.,,SE
 [MOVE_DRAGON_RAGE].name,Dragon Rage,Furia Dragón,,PBH
 [MOVE_DRAGON_RAGE].description,Launches shock waves that\nalways inflict 40 HP damage.,Cadena de ondas de\nchoque que quitan 40 PS.,,PBH
 [MOVE_FIRE_SPIN].name,Fire Spin,Giro Fuego,,PBH
-[MOVE_FIRE_SPIN].description,Traps the foe in a ring of\nfire for 4 or 5 turns.,,,
+[MOVE_FIRE_SPIN].description,Traps the foe in a ring of\nfire for 4 or 5 turns.,Atrapa al rival en un aro\nde fuego 4 o 5 turnos.,,SE
 [MOVE_THUNDER_SHOCK].name,Thunder Shock,Impactrueno,,PBH
 [MOVE_THUNDER_SHOCK].description,An electrical attack that\nmay paralyze the foe.,Ataque eléctrico que\npuede paralizar al enemigo.,,PBH
 [MOVE_THUNDERBOLT].name,Thunderbolt,Rayo,,PBH
@@ -187,22 +187,22 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_PSYCHIC].name,Psychic,Psíquico,,PBH
 [MOVE_PSYCHIC].description,A powerful psychic attack\nthat may lower Sp. Def.,Fuerte ataque que puede\nbajar defensa especial.,,PBH
 [MOVE_HYPNOSIS].name,Hypnosis,Hipnosis,,PBH
-[MOVE_HYPNOSIS].description,A hypnotizing move that\ninduces sleep.,,,
+[MOVE_HYPNOSIS].description,A hypnotizing move that\ninduces sleep.,Hipnotiza al rival y\nlo duerme.,,SE
 [MOVE_MEDITATE].name,Meditate,Meditación,,PBH
 [MOVE_MEDITATE].description,Meditates in a peaceful\nfashion to raise Attack.,Reposa y medita para\naumentar el ataque.,,PBH
 [MOVE_AGILITY].name,Agility,Agilidad,,PBH
-[MOVE_AGILITY].description,Relaxes the body to sharply\nraise Speed.,,,
+[MOVE_AGILITY].description,Relaxes the body to sharply\nraise Speed.,Relaja el cuerpo y sube\nmucho la Velocidad.,,SE
 [MOVE_QUICK_ATTACK].name,Quick Attack,Ataque Rápido,,PBH
 [MOVE_QUICK_ATTACK].description,An extremely fast attack\nthat always strikes first.,Ataque rápido que permite\ngolpear en 1{SUPER_ER} lugar.,,PBH
 [MOVE_RAGE].name,Rage,Furia,,PBH
 [MOVE_RAGE].description,Raises the user's Attack\nevery time it is hit.,Mejora tu ataque cada\nvez que te golpean.,,PBH
 [MOVE_TELEPORT].name,Teleport,Teletransporte,,PBH
-[MOVE_TELEPORT].description,The user switches places\nwith another party Pokémon.,,,
+[MOVE_TELEPORT].description,The user switches places\nwith another party Pokémon.,Cambia su lugar por el de\notro Pokémon del equipo.,,SE
 [MOVE_NIGHT_SHADE].name,Night Shade,Tinieblas,,PBH
 [MOVE_MIMIC].name,Mimic,Mimético,,PBH
-[MOVE_MIMIC].description,Copies the last move used by\nthe foe during one battle.,,,
+[MOVE_MIMIC].description,Copies the last move used by\nthe foe during one battle.,Copia el último movimiento\ndel rival durante el combate.,,SE
 [MOVE_SCREECH].name,Screech,Chirrido,,PBH
-[MOVE_SCREECH].description,Emits a screech to harshly\nlower the foe's Defense.,,,
+[MOVE_SCREECH].description,Emits a screech to harshly\nlower the foe's Defense.,Emite un chirrido que baja\nmucho la Defensa del rival.,,SE
 [MOVE_DOUBLE_TEAM].name,Double Team,Doble Equipo,,PBH
 [MOVE_DOUBLE_TEAM].description,Creates illusory copies to\nraise evasiveness.,Crea espejismos para \nmejorar la evasión.,,PBH
 [MOVE_RECOVER].name,Recover,Recuperación,,PBH
@@ -210,7 +210,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_HARDEN].name,Harden,Fortaleza,,PBH
 [MOVE_HARDEN].description,Stiffens the body's \nmuscles to raise Defense.,Tensa la musculatura para\naumentar la defensa.,,PBH
 [MOVE_MINIMIZE].name,Minimize,Reducción,,PBH
-[MOVE_MINIMIZE].description,Minimizes the user's size\nto sharply raise evasion.,,,
+[MOVE_MINIMIZE].description,Minimizes the user's size\nto sharply raise evasion.,Reduce su tamaño y sube\nmucho la evasión.,,SE
 [MOVE_SMOKESCREEN].name,Smokescreen,Pantallahumo,,PBH
 [MOVE_SMOKESCREEN].description,"Lowers the foe's accuracy\nusing smoke, ink, etc.","Baja la precisión del\nenemigo con humo, etc.",,PBH
 [MOVE_CONFUSE_RAY].name,Confuse Ray,Rayo Confuso,,PBH
@@ -222,11 +222,11 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_BARRIER].name,Barrier,Barrera,,PBH
 [MOVE_BARRIER].description,Creates a barrier that\nsharply raises Defense.,Crea una barrera para subir\nmucho la defensa.,,PBH
 [MOVE_LIGHT_SCREEN].name,Light Screen,Pantalla Luz,,PBH
-[MOVE_LIGHT_SCREEN].description,"For 5 turns, a wall of light\nreduces special damage.",,,
+[MOVE_LIGHT_SCREEN].description,"For 5 turns, a wall of light\nreduces special damage.",Pared de luz que reduce\nel daño especial 5 turnos.,,SE
 [MOVE_HAZE].name,Haze,Niebla,,PBH
 [MOVE_HAZE].description,Creates a black haze that\neliminates all stat changes.,Nube negra que elimina\nlos cambios de caracterís.,,PBH
 [MOVE_REFLECT].name,Reflect,Reflejo,,PBH
-[MOVE_REFLECT].description,"For 5 turns, a wall of light\nweakens physical attacks.",,,
+[MOVE_REFLECT].description,"For 5 turns, a wall of light\nweakens physical attacks.",Pared de luz que reduce\nel daño físico 5 turnos.,,SE
 [MOVE_FOCUS_ENERGY].name,Focus Energy,Foco Energía,,PBH
 [MOVE_FOCUS_ENERGY].description,Focuses power to raise the\ncritical-hit ratio.,Concentra energía para\nasegurar un golpe crítico.,,PBH
 [MOVE_BIDE].name,Bide,Venganza,,PBH
@@ -252,28 +252,28 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_WATERFALL].name,Waterfall,Cascada,,PBH
 [MOVE_WATERFALL].description,Charges with speed to\nclimb waterfalls. May flinch.,Carga rápida para subir\ncascadas. Puede retroceder.,,PBH adapted
 [MOVE_CLAMP].name,Clamp,Tenaza,,PBH
-[MOVE_CLAMP].description,Traps and squeezes the\nfoe for 4 or 5 turns.,,,
+[MOVE_CLAMP].description,Traps and squeezes the\nfoe for 4 or 5 turns.,Atrapa y oprime al rival\ndurante 4 o 5 turnos.,,SE
 [MOVE_SWIFT].name,Swift,Rapidez,,PBH
 [MOVE_SWIFT].description,Sprays star-shaped rays\nthat never miss.,Lanza rayos en forma de\nestrella que no fallan.,,PBH
 [MOVE_SKULL_BASH].name,Skull Bash,Cabezazo,,PBH
-[MOVE_SKULL_BASH].description,"Tucks in to raise Defense,\nthen attacks the next turn.",,,
+[MOVE_SKULL_BASH].description,"Tucks in to raise Defense,\nthen attacks the next turn.","Se encoge, sube la Defensa\ny ataca el turno siguiente.",,SE
 [MOVE_SPIKE_CANNON].name,Spike Cannon,Clavo Cañón,,PBH
 [MOVE_SPIKE_CANNON].description,Launches sharp spikes that\nstrike 2 to 5 times.,Lanza finas púas que\nhieren de 2 a 5 veces.,,PBH
 [MOVE_CONSTRICT].name,Constrict,Restricción,,PBH
 [MOVE_CONSTRICT].description,Constricts to inflict pain.\nMay lower Speed.,Constriñe para herir y\npuede bajar la velocidad.,,PBH
-[MOVE_AMNESIA].name,Amnesia,,,
+[MOVE_AMNESIA].name,Amnesia,Amnesia,,SE
 [MOVE_AMNESIA].description,Forgets about something\nand sharply raises Sp. Def.,Olvida algo y aumenta mucho\nla defensa especial.,,PBH
 [MOVE_KINESIS].name,Kinesis,Kinético,,PBH
-[MOVE_KINESIS].description,Distracts the foe.\nLowers accuracy.,,,
+[MOVE_KINESIS].description,Distracts the foe.\nLowers accuracy.,Distrae al rival y\nbaja su precisión.,,SE
 [MOVE_SOFT_BOILED].name,Soft-Boiled,Amortiguador,,PBH
 [MOVE_HIGH_JUMP_KICK].name,High Jump Kick,Patada S. Alta,,PBH
 [MOVE_HIGH_JUMP_KICK].description,"A jumping knee kick. If it\nmisses, the user is hurt.","Si fallas esta patada,\npuedes autolesionarte.",,PBH
 [MOVE_GLARE].name,Glare,Deslumbrar,,PBH
 [MOVE_GLARE].description,Intimidates and frightens\nthe foe into paralysis.,Intimida y asusta al rival\nhasta dejarlo paralizado.,,PBH
 [MOVE_DREAM_EATER].name,Dream Eater,Comesueños,,PBH
-[MOVE_DREAM_EATER].description,Absorbs one half the damage\ninflicted on a sleeping foe.,,,
+[MOVE_DREAM_EATER].description,Absorbs one half the damage\ninflicted on a sleeping foe.,Absorbe la mitad del daño\ncausado a un rival dormido.,,SE
 [MOVE_POISON_GAS].name,Poison Gas,Gas Venenoso,,PBH
-[MOVE_POISON_GAS].description,Envelops the foes in a toxic\ngas that poisons.,,,
+[MOVE_POISON_GAS].description,Envelops the foes in a toxic\ngas that poisons.,Envuelve a los rivales en\nun gas que los envenena.,,SE
 [MOVE_BARRAGE].name,Barrage,Bombardeo,,PBH
 [MOVE_BARRAGE].description,Hurls round objects at the\nfoe 2 to 5 times.,Arroja esferas al rival\nde 2 a 5 veces.,,PBH
 [MOVE_LEECH_LIFE].name,Leech Life,Chupavidas,,PBH
@@ -281,17 +281,17 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_LOVELY_KISS].name,Lovely Kiss,Beso Amoroso,,PBH
 [MOVE_LOVELY_KISS].description,Demands a kiss with a scary\nface that induces sleep.,Pide un beso con una cara\nque asusta y adormece.,,PBH
 [MOVE_SKY_ATTACK].name,Sky Attack,Ataque Aéreo,,PBH
-[MOVE_SKY_ATTACK].description,2-turn move. May flinch and\nhas a high critical-hit rate.,,,
+[MOVE_SKY_ATTACK].description,2-turn move. May flinch and\nhas a high critical-hit rate.,Ataca en 2 turnos. Suele ser\ncrítico y puede amedrentar.,,SE
 [MOVE_TRANSFORM].name,Transform,Transformación,,PBH
 [MOVE_TRANSFORM].description,Alters the user's cells to\nbecome a copy of the foe.,Modifica las células\ndel rival y lo clona.,,PBH
 [MOVE_BUBBLE].name,Bubble,Burbuja,,PBH
-[MOVE_BUBBLE].description,An attack using bubbles.\nMay lower the foes' Speed.,,,
+[MOVE_BUBBLE].description,An attack using bubbles.\nMay lower the foes' Speed.,Ataca con burbujas. Puede\nbajar la Velocidad rival.,,SE
 [MOVE_DIZZY_PUNCH].name,Dizzy Punch,Puño Mareo,,PBH
-[MOVE_DIZZY_PUNCH].description,A rhythmic punch that may\nconfuse the foe.,,,
+[MOVE_DIZZY_PUNCH].description,A rhythmic punch that may\nconfuse the foe.,Puñetazo rítmico que\npuede confundir.,,SE
 [MOVE_SPORE].name,Spore,Espora,,PBH
 [MOVE_SPORE].description,Scatters a cloud of spores\nthat always induce sleep.,Esparce esporas\nque inducen al sueño.,,PBH
 [MOVE_FLASH].name,Flash,Destello,,PBH
-[MOVE_FLASH].description,Looses a powerful blast of\nlight that lowers accuracy.,,,
+[MOVE_FLASH].description,Looses a powerful blast of\nlight that lowers accuracy.,Destello de luz potente\nque baja la precisión.,,SE
 [MOVE_PSYWAVE].name,Psywave,Psicoonda,,PBH
 [MOVE_PSYWAVE].description,Attacks with a psychic\nwave of varying intensity.,Ataque con onda psíquica\nde intensidad variable.,,PBH
 [MOVE_SPLASH].name,Splash,Salpicadura,,PBH
@@ -314,9 +314,9 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SHARPEN].name,Sharpen,Afilar,,PBH
 [MOVE_SHARPEN].description,Reduces the polygon count\nand raises Attack.,Mejora el ataque\nde quien lo usa.,,PBH
 [MOVE_CONVERSION].name,Conversion,Conversión,,PBH
-[MOVE_CONVERSION].description,Changes the user's type into\nthe first known move's type.,,,
+[MOVE_CONVERSION].description,Changes the user's type into\nthe first known move's type.,Cambia su tipo al del\nprimer movimiento que sabe.,,SE
 [MOVE_TRI_ATTACK].name,Tri Attack,Triataque,,PBH
-[MOVE_TRI_ATTACK].description,Fires three types of beams.\nMay burn/paralyze/freeze.,,,
+[MOVE_TRI_ATTACK].description,Fires three types of beams.\nMay burn/paralyze/freeze.,"Lanza tres rayos. Puede\nquemar, paralizar o congelar.",,SE
 [MOVE_SUPER_FANG].name,Super Fang,Superdiente,,PBH
 [MOVE_SUPER_FANG].description,Attacks with sharp fangs\nand cuts half the foe's HP.,Finos colmillos que bajan\na la mitad los PS del rival.,,PBH
 [MOVE_SLASH].name,Slash,Cuchillada,,PBH
@@ -330,7 +330,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_TRIPLE_KICK].name,Triple Kick,Triple Patada,,PBH
 [MOVE_TRIPLE_KICK].description,Kicks the foe 3 times in a\nrow with rising intensity.,Patea 3 veces seguidas\ny cada vez más fuerte.,,PBH
 [MOVE_THIEF].name,Thief,Ladrón,,PBH
-[MOVE_THIEF].description,"While attacking, it\nsteals the foe's held item.",,,
+[MOVE_THIEF].description,"While attacking, it\nsteals the foe's held item.","Al atacar, roba el objeto\nque lleva el rival.",,SE
 [MOVE_SPIDER_WEB].name,Spider Web,Telaraña,,PBH
 [MOVE_SPIDER_WEB].description,Ensnares the foe to stop it\nfrom fleeing or switching.,Enreda al rival para evitar\nque huya o pida el relevo.,,PBH
 [MOVE_MIND_READER].name,Mind Reader,Telépata,,PBH
@@ -340,7 +340,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_FLAME_WHEEL].name,Flame Wheel,Rueda Fuego,,PBH
 [MOVE_FLAME_WHEEL].description,A fiery charge attack that\nmay inflict a burn.,Ataque de fuego que puede\ncausar quemaduras.,,PBH
 [MOVE_SNORE].name,Snore,Ronquido,,PBH
-[MOVE_SNORE].description,A loud move that can be used\nonly while asleep. May flinch.,,,
+[MOVE_SNORE].description,A loud move that can be used\nonly while asleep. May flinch.,Ruido fuerte que solo se usa\ndormido. Puede amedrentar.,,SE
 [MOVE_CURSE].name,Curse,Maldición,,PBH
 [MOVE_CURSE].description,A move that functions\ndifferently for Ghosts.,En el tipo Fantasma\ntiene un efecto distinto.,,PBH adapted
 [MOVE_FLAIL].name,Flail,Azote,,PBH
@@ -350,41 +350,41 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_AEROBLAST].name,Aeroblast,Aerochorro,,PBH
 [MOVE_AEROBLAST].description,Launches a vacuumed blast.\nHigh critical-hit ratio.,Lanza un chorro de aire que\nsuele dar un golpe crítico.,,PBH
 [MOVE_COTTON_SPORE].name,Cotton Spore,Esporagodón,,PBH
-[MOVE_COTTON_SPORE].description,"Spores cling to the foes,\nharshly lowering Speed.",,,
+[MOVE_COTTON_SPORE].description,"Spores cling to the foes,\nharshly lowering Speed.",Esporas que se pegan a los\nrivales y bajan su Velocidad.,,SE
 [MOVE_REVERSAL].name,Reversal,Inversión,,PBH
 [MOVE_SPITE].name,Spite,Rencor,,PBH
-[MOVE_SPITE].description,Spitefully cuts the PP of\nthe foe's last move by 4.,,,
+[MOVE_SPITE].description,Spitefully cuts the PP of\nthe foe's last move by 4.,Quita 4 PP al último\nmovimiento del rival.,,SE
 [MOVE_POWDER_SNOW].name,Powder Snow,Nieve Polvo,,PBH
-[MOVE_POWDER_SNOW].description,Blasts the foes with a snowy\ngust. May cause freezing.,,,
+[MOVE_POWDER_SNOW].description,Blasts the foes with a snowy\ngust. May cause freezing.,Ráfaga de nieve contra los\nrivales. Puede congelar.,,SE
 [MOVE_PROTECT].name,Protect,Protección,,PBH
 [MOVE_PROTECT].description,"Evades attack, but may fail\nif used in succession.","Frena ataques, pero puede\nfallar si se usa sin parar.",,PBH adapted
 [MOVE_MACH_PUNCH].name,Mach Punch,Ultrapuño,,PBH
 [MOVE_MACH_PUNCH].description,A punch is thrown at wicked\nspeed to strike first.,Puñetazo que se da rápido\npara golpear primero.,,PBH
 [MOVE_SCARY_FACE].name,Scary Face,Cara Susto,,PBH
-[MOVE_SCARY_FACE].description,Frightens with a scary face\nto harshly lower Speed.,,,
+[MOVE_SCARY_FACE].description,Frightens with a scary face\nto harshly lower Speed.,Asusta con una cara\naterradora y baja la Vel.,,SE
 [MOVE_FEINT_ATTACK].name,Feint Attack,Finta,,PBH
 [MOVE_FEINT_ATTACK].description,"Draws the foe close, then\nstrikes without fail.",Acerca al enemigo para que el\ngolpe no falle.,,HnS
 [MOVE_SWEET_KISS].name,Sweet Kiss,Beso Dulce,,PBH
-[MOVE_SWEET_KISS].description,Demands a kiss with a cute\nlook. Causes confusion.,,,
+[MOVE_SWEET_KISS].description,Demands a kiss with a cute\nlook. Causes confusion.,Pide un beso con mirada\ntierna. Causa confusión.,,SE
 [MOVE_BELLY_DRUM].name,Belly Drum,Tambor,,PBH
-[MOVE_BELLY_DRUM].description,Maximizes Attack while\nsacrificing half the max HP.,,,
+[MOVE_BELLY_DRUM].description,Maximizes Attack while\nsacrificing half the max HP.,Maximiza el Ataque a costa\nde la mitad de sus PS.,,SE
 [MOVE_SLUDGE_BOMB].name,Sludge Bomb,Bomba Lodo,,PBH
 [MOVE_MUD_SLAP].name,Mud-Slap,Bofetón Lodo,,PBH
-[MOVE_MUD_SLAP].description,Hurls mud in the foe's face\nto lower its accuracy.,,,
+[MOVE_MUD_SLAP].description,Hurls mud in the foe's face\nto lower its accuracy.,Lanza barro a la cara y\nbaja la precisión.,,SE
 [MOVE_OCTAZOOKA].name,Octazooka,Pulpocañón,,PBH
-[MOVE_OCTAZOOKA].description,Fires a lump of ink to\ndamage. May lower accuracy.,,,
+[MOVE_OCTAZOOKA].description,Fires a lump of ink to\ndamage. May lower accuracy.,Escupe tinta. Puede bajar\nla precisión del rival.,,SE
 [MOVE_SPIKES].name,Spikes,Púas,,PBH
 [MOVE_SPIKES].description,Sets spikes that hurt a \nfoe switching in.,Riega púas que hieren\nsi el rival pide el relevo.,,PBH
 [MOVE_ZAP_CANNON].name,Zap Cannon,Electrocañón,,PBH
 [MOVE_ZAP_CANNON].description,"Powerful and sure to cause\nparalysis, but inaccurate.","No es certero, pero causa\nparálisis si atina.",,PBH
 [MOVE_FORESIGHT].name,Foresight,Profecía,,PBH
-[MOVE_FORESIGHT].description,Negates evasion and the\nGhost type's immunities.,,,
+[MOVE_FORESIGHT].description,Negates evasion and the\nGhost type's immunities.,Anula la evasión y la\ninmunidad del tipo Fantasma.,,SE
 [MOVE_DESTINY_BOND].name,Destiny Bond,Mismodestino,,PBH
 [MOVE_DESTINY_BOND].description,"If the user faints, the foe\nis also made to faint.","Si te debilitas, el enemigo\nse debilita contigo.",,PBH
 [MOVE_PERISH_SONG].name,Perish Song,Canto Mortal,,PBH
 [MOVE_PERISH_SONG].description,Any Pokémon hearing this\nsong faints in 3 turns.,"A los 3 turnos del canto,\ncaen rival y atacante.",,PBH
 [MOVE_ICY_WIND].name,Icy Wind,Viento Hielo,,PBH
-[MOVE_ICY_WIND].description,A chilling attack that\nlowers the foes' Speed.,,,
+[MOVE_ICY_WIND].description,A chilling attack that\nlowers the foes' Speed.,Ataque gélido que baja la\nVelocidad de los rivales.,,SE
 [MOVE_DETECT].name,Detect,Detección,,PBH
 [MOVE_BONE_RUSH].name,Bone Rush,Ataque Óseo,,PBH
 [MOVE_BONE_RUSH].description,Strikes the foe with a bone\nin hand 2 to 5 times.,"Hueso en ristre, aporrea\nal enemigo de 2 a 5 veces.",,PBH
@@ -392,12 +392,12 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_LOCK_ON].description,Locks on to the foe to\nensure the next move hits.,Fija el blanco para que el\nsiguiente ataque no falle.,,PBH
 [MOVE_OUTRAGE].name,Outrage,Enfado,,PBH
 [MOVE_SANDSTORM].name,Sandstorm,Tormenta Arena,,PBH
-[MOVE_SANDSTORM].description,Causes a sandstorm that\nrages for 5 turns.,,,
+[MOVE_SANDSTORM].description,Causes a sandstorm that\nrages for 5 turns.,Crea una tormenta de\narena que dura 5 turnos.,,SE
 [MOVE_GIGA_DRAIN].name,Giga Drain,Gigadrenado,,PBH
 [MOVE_ENDURE].name,Endure,Aguante,,PBH
 [MOVE_ENDURE].description,"Endures any attack for\n1 turn, leaving at least 1 HP.",Aguanta cualquier ataque 1\nturno con al menos 1 PS.,,HnS adapted
 [MOVE_CHARM].name,Charm,Encanto,,PBH
-[MOVE_CHARM].description,Charms the foe and harshly\nlowers its Attack.,,,
+[MOVE_CHARM].description,Charms the foe and harshly\nlowers its Attack.,Encandila al rival y baja\nmucho su Ataque.,,SE
 [MOVE_ROLLOUT].name,Rollout,Rodar,,PBH
 [MOVE_ROLLOUT].description,An attack lasting 5 turns\nwith rising intensity.,"Ataque de 5 turnos,\ncon fuerza cada vez mayor.",,PBH
 [MOVE_FALSE_SWIPE].name,False Swipe,Falsotortazo,,PBH
@@ -410,7 +410,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_FURY_CUTTER].name,Fury Cutter,Corte Furia,,PBH
 [MOVE_FURY_CUTTER].description,An attack that intensifies\non each successive hit.,Crece en intensidad\nsi se usa repetidas veces.,,PBH
 [MOVE_STEEL_WING].name,Steel Wing,Ala de Acero,,PBH
-[MOVE_STEEL_WING].description,Strikes the foe with hard\nwings. May raise Defense.,,,
+[MOVE_STEEL_WING].description,Strikes the foe with hard\nwings. May raise Defense.,Golpea con alas de acero.\nPuede subir la Defensa.,,SE
 [MOVE_MEAN_LOOK].name,Mean Look,Mal de Ojo,,PBH
 [MOVE_MEAN_LOOK].description,Fixes the foe with a mean\nlook that prevents escape.,Mal de ojo que impide al\nrival huir o pedir el relevo.,,PBH
 [MOVE_ATTRACT].name,Attract,Atracción,,PBH
@@ -418,7 +418,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SLEEP_TALK].name,Sleep Talk,Sonámbulo,,PBH
 [MOVE_SLEEP_TALK].description,Uses an available move\nrandomly while asleep.,"Mientras duerme, usa\nun ataque elegido al azar.",,PBH
 [MOVE_HEAL_BELL].name,Heal Bell,Campana Cura,,PBH
-[MOVE_HEAL_BELL].description,Chimes soothingly to heal\nthe party's status problems.,,,
+[MOVE_HEAL_BELL].description,Chimes soothingly to heal\nthe party's status problems.,Un cascabeleo que cura\nel estado del equipo.,,SE
 [MOVE_RETURN].name,Return,Retribución,,PBH
 [MOVE_RETURN].description,An attack that increases\nin power with friendship.,Ataque que aumenta sus\nefectos con la amistad.,,PBH
 [MOVE_PRESENT].name,Present,Regalo,,PBH
@@ -444,11 +444,11 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_ENCORE].name,Encore,Otra Vez,,PBH
 [MOVE_ENCORE].description,Makes the foe repeat its\nlast move over 3 turns.,El rival repite el último\nataque por 3 veces.,,PBH
 [MOVE_PURSUIT].name,Pursuit,Persecución,,PBH
-[MOVE_PURSUIT].description,Inflicts double damage if\nused on a foe switching out.,,,
+[MOVE_PURSUIT].description,Inflicts double damage if\nused on a foe switching out.,Hace el doble de daño si\nel rival se está retirando.,,SE
 [MOVE_RAPID_SPIN].name,Rapid Spin,Giro Rápido,,PBH
-[MOVE_RAPID_SPIN].description,Spins to remove traps\nand raise Speed.,,,
+[MOVE_RAPID_SPIN].description,Spins to remove traps\nand raise Speed.,Gira para quitar trampas\ny subir la Velocidad.,,SE
 [MOVE_SWEET_SCENT].name,Sweet Scent,Dulce Aroma,,PBH
-[MOVE_SWEET_SCENT].description,Allures the foes to harshly\nlower evasiveness.,,,
+[MOVE_SWEET_SCENT].description,Allures the foes to harshly\nlower evasiveness.,Seduce a los rivales y\nbaja mucho su evasión.,,SE
 [MOVE_IRON_TAIL].name,Iron Tail,Cola Férrea,,PBH
 [MOVE_IRON_TAIL].description,Attacks with a rock-hard\ntail. May lower Defense.,Ataca con una cola férrea\ny puede bajar la defensa.,,PBH
 [MOVE_METAL_CLAW].name,Metal Claw,Garra Metal,,PBH
@@ -460,7 +460,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SYNTHESIS].name,Synthesis,Síntesis,,PBH
 [MOVE_MOONLIGHT].name,Moonlight,Luz Lunar,,PBH
 [MOVE_HIDDEN_POWER].name,Hidden Power,Poder Oculto,,PBH
-[MOVE_HIDDEN_POWER].description,The effectiveness varies\nwith the user.,,,
+[MOVE_HIDDEN_POWER].description,The effectiveness varies\nwith the user.,Su eficacia varía\nsegún el usuario.,,SE
 [MOVE_CROSS_CHOP].name,Cross Chop,Tajo Cruzado,,PBH
 [MOVE_CROSS_CHOP].description,A double-chopping attack.\nHigh critical-hit ratio.,Corte doble que suele\npropinar un golpe crítico.,,PBH
 [MOVE_TWISTER].name,Twister,Ciclón,,PBH
@@ -470,13 +470,13 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SUNNY_DAY].name,Sunny Day,Día Soleado,,PBH
 [MOVE_SUNNY_DAY].description,Boosts the power of Fire-\ntype moves for 5 turns.,Sube los ataques de tipo\nFuego durante 5 turnos.,,PBH
 [MOVE_CRUNCH].name,Crunch,Triturar,,PBH
-[MOVE_CRUNCH].description,Crunches with sharp fangs.\nMay lower Defense.,,,
+[MOVE_CRUNCH].description,Crunches with sharp fangs.\nMay lower Defense.,Muerde con colmillos\nafilados. Puede bajar Def.,,SE
 [MOVE_MIRROR_COAT].name,Mirror Coat,Manto Espejo,,PBH
 [MOVE_MIRROR_COAT].description,Counters the foe's special\nattack at double the power.,Responde a un ataque\nespecial con doble fuerza.,,PBH
 [MOVE_PSYCH_UP].name,Psych Up,Más Psique,,PBH
 [MOVE_PSYCH_UP].description,Copies foe's stat changes\nand gives to the user.,Copia cambios de\nestadísticas del rival.,,PBH
 [MOVE_EXTREME_SPEED].name,Extreme Speed,Velocidad Extrema,,PBH
-[MOVE_EXTREME_SPEED].description,An extremely powerful\nattack. Always goes first.,,,
+[MOVE_EXTREME_SPEED].description,An extremely powerful\nattack. Always goes first.,Ataque potentísimo que\nsiempre va primero.,,SE
 [MOVE_ANCIENT_POWER].name,Ancient Power,Poder Pasado,,PBH
 [MOVE_ANCIENT_POWER].description,An attack that may raise\nall stats.,Puede subir todas\nlas características.,,PBH
 [MOVE_SHADOW_BALL].name,Shadow Ball,Bola Sombra,,PBH
@@ -486,15 +486,15 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_ROCK_SMASH].name,Rock Smash,Golpe Roca,,PBH
 [MOVE_ROCK_SMASH].description,A rock-crushing attack\nthat may lower Defense.,Ataque de fuerza brutal\nque puede bajar defensa.,,PBH
 [MOVE_WHIRLPOOL].name,Whirlpool,Torbellino,,PBH
-[MOVE_WHIRLPOOL].description,Traps and hurts the foe in\na whirlpool for 4 or 5 turns.,,,
+[MOVE_WHIRLPOOL].description,Traps and hurts the foe in\na whirlpool for 4 or 5 turns.,Atrapa al rival en un\nremolino 4 o 5 turnos.,,SE
 [MOVE_BEAT_UP].name,Beat Up,Paliza,,PBH
 [MOVE_BEAT_UP].description,Summons party Pokémon to\njoin in the attack.,Ataque de todo el\nequipo Pokémon.,,PBH
 [MOVE_FAKE_OUT].name,Fake Out,Sorpresa,,PBH
-[MOVE_FAKE_OUT].description,"A 1st-turn only, 1st-strike\nmove that causes flinching.",,,
+[MOVE_FAKE_OUT].description,"A 1st-turn only, 1st-strike\nmove that causes flinching.",Solo funciona el primer\nturno. Hace retroceder.,,SE
 [MOVE_UPROAR].name,Uproar,Alboroto,,PBH
-[MOVE_UPROAR].description,Causes an uproar for 3\nturns and prevents sleep.,,,
+[MOVE_UPROAR].description,Causes an uproar for 3\nturns and prevents sleep.,Arma un alboroto 3 turnos\ne impide dormir.,,SE
 [MOVE_STOCKPILE].name,Stockpile,Reserva,,PBH
-[MOVE_STOCKPILE].description,Charges up power for up to\n3 turns. Raises defenses.,,,
+[MOVE_STOCKPILE].description,Charges up power for up to\n3 turns. Raises defenses.,Acumula energía hasta 3\nturnos. Sube las defensas.,,SE
 [MOVE_SPIT_UP].name,Spit Up,Escupir,,PBH
 [MOVE_SPIT_UP].description,Releases stockpiled power\n(the more the better).,"Libera energía acumulada.\nCuanta más, mejor.",,PBH
 [MOVE_SWALLOW].name,Swallow,Tragar,,PBH
@@ -506,57 +506,57 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_TORMENT].name,Torment,Tormento,,PBH
 [MOVE_TORMENT].description,Torments the foe and stops\nsuccessive use of a move.,Agobia e impide el uso\nreiterado de un ataque.,,PBH
 [MOVE_FLATTER].name,Flatter,Camelo,,PBH
-[MOVE_FLATTER].description,"Confuses the foe, but\nsharply raises its Sp. Atk.",,,
+[MOVE_FLATTER].description,"Confuses the foe, but\nsharply raises its Sp. Atk.","Confunde al rival, pero\nsube mucho su At. Esp.",,SE
 [MOVE_WILL_O_WISP].name,Will-O-Wisp,Fuego Fatuo,,PBH
 [MOVE_WILL_O_WISP].description,Inflicts a burn on the foe\nwith intense fire.,Fuego muy intenso que\nproduce quemaduras.,,PBH
 [MOVE_MEMENTO].name,Memento,Legado,,PBH
-[MOVE_MEMENTO].description,The user faints and harshly\nlowers the foe's offenses.,,,
+[MOVE_MEMENTO].description,The user faints and harshly\nlowers the foe's offenses.,Se debilita y baja mucho\nlos ataques del rival.,,SE
 [MOVE_FACADE].name,Facade,Imagen,,PBH
 [MOVE_FACADE].description,"Boosts power when burned,\nparalyzed, or poisoned.",Potencia el ataque al sufrir\nproblemas de estado.,,PBH
 [MOVE_FOCUS_PUNCH].name,Focus Punch,Puño Certero,,PBH
-[MOVE_FOCUS_PUNCH].description,Focuses before launching.\nFails if the user if hit.,,,
+[MOVE_FOCUS_PUNCH].description,Focuses before launching.\nFails if the user if hit.,Se concentra antes de\natacar. Falla si lo golpean.,,SE
 [MOVE_SMELLING_SALTS].name,Smelling Salts,Estímulo,,PBH
-[MOVE_SMELLING_SALTS].description,"Powerful against a paralyzed\nfoe, but also heals it.",,,
+[MOVE_SMELLING_SALTS].description,"Powerful against a paralyzed\nfoe, but also heals it.","Fuerte contra un rival\nparalizado, pero lo cura.",,SE
 [MOVE_FOLLOW_ME].name,Follow Me,Señuelo,,PBH
 [MOVE_FOLLOW_ME].description,Draws attention to make\nfoes attack only the user.,Llama la atención para\nconcentrar los ataques.,,PBH
 [MOVE_NATURE_POWER].name,Nature Power,Adaptación,,PBH
 [MOVE_NATURE_POWER].description,The type of attack varies\ndepending on the location.,El tipo de ataque\nvaría según el sitio.,,PBH
 [MOVE_CHARGE].name,Charge,Carga,,PBH
-[MOVE_CHARGE].description,Ups the user's next Electric\nmove. It also raises Sp. Def.,,,
+[MOVE_CHARGE].description,Ups the user's next Electric\nmove. It also raises Sp. Def.,Potencia su siguiente mov.\nEléctrico y sube la Def. Esp.,,SE
 [MOVE_TAUNT].name,Taunt,Mofa,,PBH
-[MOVE_TAUNT].description,The foe can use only attack\nmoves for 3 turns.,,,
+[MOVE_TAUNT].description,The foe can use only attack\nmoves for 3 turns.,El rival solo puede usar\nmovs. de ataque 3 turnos.,,SE
 [MOVE_HELPING_HAND].name,Helping Hand,Refuerzo,,PBH
-[MOVE_HELPING_HAND].description,Boosts the power of an\nally's move.,,,
+[MOVE_HELPING_HAND].description,Boosts the power of an\nally's move.,Potencia el movimiento\nde un aliado.,,SE
 [MOVE_TRICK].name,Trick,Truco,,PBH
 [MOVE_TRICK].description,Tricks the foe into trading\nheld items.,Engaña al rival y provoca\nun cambio de objeto.,,PBH
 [MOVE_ROLE_PLAY].name,Role Play,Imitación,,PBH
 [MOVE_ROLE_PLAY].description,Mimics the target and\ncopies its Ability.,Imita al rival y copia\nsu habilidad.,,PBH
 [MOVE_WISH].name,Wish,Deseo,,PBH
-[MOVE_WISH].description,A wish that restores HP.\nIt takes one turn to work.,,,
+[MOVE_WISH].description,A wish that restores HP.\nIt takes one turn to work.,Un deseo que restaura PS\nal cabo de un turno.,,SE
 [MOVE_ASSIST].name,Assist,Ayuda,,PBH
-[MOVE_ASSIST].description,Attacks randomly with one\nof the party's moves.,,,
+[MOVE_ASSIST].description,Attacks randomly with one\nof the party's moves.,Usa al azar un movimiento\nde otro del equipo.,,SE
 [MOVE_INGRAIN].name,Ingrain,Arraigo,,PBH
 [MOVE_INGRAIN].description,Lays roots that restore HP.\nThe user can't switch out.,"Echa raíces para recuperar\nPS, pero impide el relevo.",,PBH
 [MOVE_SUPERPOWER].name,Superpower,Fuerza Bruta,,PBH
-[MOVE_SUPERPOWER].description,"Powerful, but it lowers the\nuser's Attack and Defense.",,,
+[MOVE_SUPERPOWER].description,"Powerful, but it lowers the\nuser's Attack and Defense.","Muy potente, pero baja el\nAtaque y la Defensa propios.",,SE
 [MOVE_MAGIC_COAT].name,Magic Coat,Capa Mágica,,PBH
 [MOVE_MAGIC_COAT].description,Reflects special effects\nback to the attacker.,El agresor recibe el reflejo\nde los efectos especiales.,,PBH
 [MOVE_RECYCLE].name,Recycle,Reciclaje,,PBH
 [MOVE_RECYCLE].description,Recycles a used item for\none more use.,Recicla un objeto usado\npara utilizarlo de nuevo.,,PBH
 [MOVE_REVENGE].name,Revenge,Desquite,,PBH
-[MOVE_REVENGE].description,An attack that gains power\nif injured by the foe.,,,
+[MOVE_REVENGE].description,An attack that gains power\nif injured by the foe.,Ataque que gana potencia\nsi el rival lo hiere.,,SE
 [MOVE_BRICK_BREAK].name,Brick Break,Demolición,,PBH
 [MOVE_BRICK_BREAK].description,Destroys barriers such as\nReflect and causes damage.,Destruye barreras como\nReflejo y causa daño.,,PBH adapted
 [MOVE_YAWN].name,Yawn,Bostezo,,PBH
 [MOVE_YAWN].description,"Lulls the foe into yawning,\nthen sleeping next turn.",Provoca el bostezo\ny después el sueño.,,PBH
 [MOVE_KNOCK_OFF].name,Knock Off,Desarme,,PBH
-[MOVE_KNOCK_OFF].description,Deals more damage to a foe\nwith an item and removes it.,,,
+[MOVE_KNOCK_OFF].description,Deals more damage to a foe\nwith an item and removes it.,"Más daño si el rival lleva\nun objeto, y se lo quita.",,SE
 [MOVE_ENDEAVOR].name,Endeavor,Esfuerzo,,PBH
-[MOVE_ENDEAVOR].description,Cuts down the foe's HP\nto equal the user's HP.,,,
+[MOVE_ENDEAVOR].description,Cuts down the foe's HP\nto equal the user's HP.,Iguala los PS del rival\na los del usuario.,,SE
 [MOVE_ERUPTION].name,Eruption,Estallido,,PBH
 [MOVE_ERUPTION].description,"The higher the user's HP,\nthe more damage caused.","Cuanto mayor sea el número\nde tus PS, más daño harás.",,PBH
 [MOVE_SKILL_SWAP].name,Skill Swap,Intercambio,,PBH
-[MOVE_SKILL_SWAP].description,The user swaps\nAbilities with the target.,,,
+[MOVE_SKILL_SWAP].description,The user swaps\nAbilities with the target.,Intercambia su habilidad\ncon la del objetivo.,,SE
 [MOVE_IMPRISON].name,Imprison,Sellar,,PBH
 [MOVE_IMPRISON].description,Prevents foes from using\nmoves known by the user.,Impide al rival usar ataques\nque tú conoces.,,PBH
 [MOVE_REFRESH].name,Refresh,Alivio,,PBH
@@ -564,7 +564,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_GRUDGE].name,Grudge,Rabia,,PBH
 [MOVE_GRUDGE].description,"If the user faints, deletes\nall PP of foe's last move.","Si te debilitas, borra los PP\ndel último ataque del rival.",,PBH
 [MOVE_SNATCH].name,Snatch,Robo,,PBH
-[MOVE_SNATCH].description,Steals the next healing\nor stat-changing move.,,,
+[MOVE_SNATCH].description,Steals the next healing\nor stat-changing move.,Roba el siguiente mov. de\ncuración o de caracts.,,SE
 [MOVE_SECRET_POWER].name,Secret Power,Daño Secreto,,PBH
 [MOVE_SECRET_POWER].description,An attack with effects\nthat vary by location.,Los efectos de este ataque\nvarían según la zona.,,PBH
 [MOVE_DIVE].name,Dive,Buceo,,PBH
@@ -574,19 +574,19 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_CAMOUFLAGE].name,Camouflage,Camuflaje,,PBH
 [MOVE_CAMOUFLAGE].description,Alters the Pokémon's type\ndepending on the location.,Modifica el tipo del Pokémon\nsegún la zona donde esté.,,PBH
 [MOVE_TAIL_GLOW].name,Tail Glow,Ráfaga,,PBH
-[MOVE_TAIL_GLOW].description,Flashes a light that\ndrastically raises Sp. Atk.,,,
+[MOVE_TAIL_GLOW].description,Flashes a light that\ndrastically raises Sp. Atk.,Destello que sube\ndrásticamente el At. Esp.,,SE
 [MOVE_LUSTER_PURGE].name,Luster Purge,Resplandor,,PBH
 [MOVE_LUSTER_PURGE].description,Attacks with a burst of\nlight. May lower Sp. Def.,Fogonazo de luz que puede\nbajar defensa especial.,,PBH
 [MOVE_MIST_BALL].name,Mist Ball,Bola Neblina,,PBH
 [MOVE_MIST_BALL].description,Attacks with a flurry of\ndown. May lower Sp. Atk.,Banco de niebla que\npuede bajar ataque especial.,,PBH
 [MOVE_FEATHER_DANCE].name,Feather Dance,Danza Pluma,,PBH
-[MOVE_FEATHER_DANCE].description,Envelops the foe with down\nto harshly lower Attack.,,,
+[MOVE_FEATHER_DANCE].description,Envelops the foe with down\nto harshly lower Attack.,Cubre al rival de plumón\ny baja mucho su Ataque.,,SE
 [MOVE_TEETER_DANCE].name,Teeter Dance,Danza Caos,,PBH
-[MOVE_TEETER_DANCE].description,Confuses all others.,,,
+[MOVE_TEETER_DANCE].description,Confuses all others.,Confunde a todos\nlos demás.,,SE
 [MOVE_BLAZE_KICK].name,Blaze Kick,Patada Ígnea,,PBH
 [MOVE_BLAZE_KICK].description,A kick with a high critical-\nhit ratio. May cause a burn.,Suele ser un golpe crítico\ny causar quemaduras.,,PBH
 [MOVE_MUD_SPORT].name,Mud Sport,Chapoteolodo,,PBH
-[MOVE_MUD_SPORT].description,Mud weakens Electric-\ntype moves for 5 turns.,,,
+[MOVE_MUD_SPORT].description,Mud weakens Electric-\ntype moves for 5 turns.,El barro debilita los movs.\nEléctricos durante 5 turnos.,,SE
 [MOVE_ICE_BALL].name,Ice Ball,Bola Hielo,,PBH
 [MOVE_ICE_BALL].description,A 5-turn attack that gains\npower on successive hits.,Dura 5 turnos y gana fuerza\nen cada uno.,,PBH
 [MOVE_NEEDLE_ARM].name,Needle Arm,Brazo Pincho,,PBH
@@ -610,18 +610,18 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_AROMATHERAPY].name,Aromatherapy,Aromaterapia,,PBH
 [MOVE_AROMATHERAPY].description,Heals all status problems\nwith a soothing scent.,Cura todos los problemas de\nestado con un suave aroma.,,PBH
 [MOVE_FAKE_TEARS].name,Fake Tears,Llanto Falso,,PBH
-[MOVE_FAKE_TEARS].description,Feigns crying to harshly\nlower the foe's Sp. Def.,,,
+[MOVE_FAKE_TEARS].description,Feigns crying to harshly\nlower the foe's Sp. Def.,Finge llorar y baja\nmucho la Def. Esp. rival.,,SE
 [MOVE_AIR_CUTTER].name,Air Cutter,Aire Afilado,,PBH
 [MOVE_AIR_CUTTER].description,Hacks with razorlike wind.\nHigh critical-hit ratio.,Viento cortante que azota.\nSuele ser un golpe crítico.,,PBH
 [MOVE_OVERHEAT].name,Overheat,Sofoco,,PBH
-[MOVE_OVERHEAT].description,"Allows a full-power attack,\nbut harshly lowers Sp. Atk.",,,
+[MOVE_OVERHEAT].description,"Allows a full-power attack,\nbut harshly lowers Sp. Atk.","Ataque a plena potencia,\npero baja mucho el At. Esp.",,SE
 [MOVE_ODOR_SLEUTH].name,Odor Sleuth,Rastreo,,PBH
 [MOVE_ROCK_TOMB].name,Rock Tomb,Tumba Rocas,,PBH
-[MOVE_ROCK_TOMB].description,Stops the foe from moving\nwith rocks and lowers Speed.,,,
+[MOVE_ROCK_TOMB].description,Stops the foe from moving\nwith rocks and lowers Speed.,Frena al rival con rocas\ny baja su Velocidad.,,SE
 [MOVE_SILVER_WIND].name,Silver Wind,Viento Plata,,PBH
-[MOVE_SILVER_WIND].description,A powdery attack that may\nraise all stats.,,,
+[MOVE_SILVER_WIND].description,A powdery attack that may\nraise all stats.,Ataque de polvo que puede\nsubir todas las caracts.,,SE
 [MOVE_METAL_SOUND].name,Metal Sound,Eco Metálico,,PBH
-[MOVE_METAL_SOUND].description,Emits a horrible screech\nthat harshly lowers Sp. Def.,,,
+[MOVE_METAL_SOUND].description,Emits a horrible screech\nthat harshly lowers Sp. Def.,Emite un chirrido horrible\nque baja mucho la Def. Esp.,,SE
 [MOVE_GRASS_WHISTLE].name,Grass Whistle,Silbato,,PBH
 [MOVE_GRASS_WHISTLE].description,Lulls the foe into sleep\nwith a pleasant melody.,Agradable melodía que\nadormece al rival.,,PBH
 [MOVE_TICKLE].name,Tickle,Cosquillas,,PBH
@@ -639,9 +639,9 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SKY_UPPERCUT].name,Sky Uppercut,Gancho Alto,,PBH
 [MOVE_SKY_UPPERCUT].description,An uppercut thrown as if\nleaping into the sky.,Gancho ascendente\nde gran ímpetu.,,PBH
 [MOVE_SAND_TOMB].name,Sand Tomb,Bucle Arena,,PBH
-[MOVE_SAND_TOMB].description,Traps and hurts the foe in\nquicksand for 4 or 5 turns.,,,
+[MOVE_SAND_TOMB].description,Traps and hurts the foe in\nquicksand for 4 or 5 turns.,Atrapa al rival en arenas\nmovedizas 4 o 5 turnos.,,SE
 [MOVE_SHEER_COLD].name,Sheer Cold,Frío Polar,,PBH
-[MOVE_SHEER_COLD].description,Causes fainting. Unlikely to\nhit if user isn't Ice-type.,,,
+[MOVE_SHEER_COLD].description,Causes fainting. Unlikely to\nhit if user isn't Ice-type.,Fulminante. Falla más si el\nusuario no es de tipo Hielo.,,SE
 [MOVE_MUDDY_WATER].name,Muddy Water,Agua Lodosa,,PBH
 [MOVE_MUDDY_WATER].description,Attacks with muddy water.\nMay lower accuracy.,Ataque con agua lodosa que\npuede bajar la precisión.,,PBH
 [MOVE_BULLET_SEED].name,Bullet Seed,Semilladora,,PBH
@@ -653,18 +653,18 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_IRON_DEFENSE].name,Iron Defense,Defensa Férrea,,PBH
 [MOVE_IRON_DEFENSE].description,Hardens the body's surface\nto sharply raise Defense.,Te fortalece y sube\nmucho la defensa.,,PBH
 [MOVE_BLOCK].name,Block,Bloqueo,,PBH
-[MOVE_BLOCK].description,Blocks the foe's way to\nprevent escape.,,,
+[MOVE_BLOCK].description,Blocks the foe's way to\nprevent escape.,Corta el paso al rival\npara que no huya.,,SE
 [MOVE_HOWL].name,Howl,Aullido,,PBH
-[MOVE_HOWL].description,Howls to raise the spirit\nand raises allies' Attack.,,,
+[MOVE_HOWL].description,Howls to raise the spirit\nand raises allies' Attack.,Aúlla para animarse y\nsube el Ataque del equipo.,,SE
 [MOVE_DRAGON_CLAW].name,Dragon Claw,Garra Dragón,,PBH
 [MOVE_DRAGON_CLAW].description,Slashes the foe with sharp\nclaws.,Araña al rival con garras\nafiladas.,,PBH
 [MOVE_FRENZY_PLANT].name,Frenzy Plant,Planta Feroz,,PBH
 [MOVE_BULK_UP].name,Bulk Up,Corpulencia,,PBH
-[MOVE_BULK_UP].description,Bulks up the body to raise\nboth Attack and Defense.,,,
+[MOVE_BULK_UP].description,Bulks up the body to raise\nboth Attack and Defense.,Tensa el cuerpo y sube el\nAtaque y la Defensa.,,SE
 [MOVE_BOUNCE].name,Bounce,Bote,,PBH
 [MOVE_BOUNCE].description,"Bounces up, then down the\nnext turn. May paralyze.",1{SUPER_ER} turno: bota.\n2º: golpea. Puede paralizar.,,PBH
 [MOVE_MUD_SHOT].name,Mud Shot,Disparo Lodo,,PBH
-[MOVE_MUD_SHOT].description,Hurls mud at the foe and\nlowers Speed.,,,
+[MOVE_MUD_SHOT].description,Hurls mud at the foe and\nlowers Speed.,Lanza barro al rival y\nbaja su Velocidad.,,SE
 [MOVE_POISON_TAIL].name,Poison Tail,Cola Veneno,,PBH
 [MOVE_POISON_TAIL].description,Has a high critical-hit\nratio. May also poison.,Puede envenenar y dar un\ngolpe crítico.,,PBH
 [MOVE_COVET].name,Covet,Antojo,,PBH
@@ -674,13 +674,13 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_MAGICAL_LEAF].name,Magical Leaf,Hoja Mágica,,PBH
 [MOVE_MAGICAL_LEAF].description,Attacks with a strange leaf\nthat cannot be evaded.,Ataca con una extraña hoja\nque no se puede esquivar.,,PBH
 [MOVE_WATER_SPORT].name,Water Sport,Hidrochorro,,PBH
-[MOVE_WATER_SPORT].description,Water weakens Fire-\ntype moves for 5 turns.,,,
+[MOVE_WATER_SPORT].description,Water weakens Fire-\ntype moves for 5 turns.,El agua debilita los movs.\nde tipo Fuego 5 turnos.,,SE
 [MOVE_CALM_MIND].name,Calm Mind,Paz Mental,,PBH
 [MOVE_CALM_MIND].description,Raises Sp. Atk and Sp. Def\nby focusing the mind.,Se concentra para subir\nataque y defensa especial.,,PBH
 [MOVE_LEAF_BLADE].name,Leaf Blade,Hoja Aguda,,PBH
 [MOVE_LEAF_BLADE].description,Slashes with a sharp leaf.\nHigh critical-hit ratio.,Acuchilla con una hoja fina.\nSuele dar un golpe crítico.,,PBH
 [MOVE_DRAGON_DANCE].name,Dragon Dance,Danza Dragón,,PBH
-[MOVE_DRAGON_DANCE].description,A mystical dance that\nraises Attack and Speed.,,,
+[MOVE_DRAGON_DANCE].description,A mystical dance that\nraises Attack and Speed.,Danza mística que sube el\nAtaque y la Velocidad.,,SE
 [MOVE_ROCK_BLAST].name,Rock Blast,Pedrada,,PBH
 [MOVE_ROCK_BLAST].description,Hurls boulders at the foe\n2 to 5 times in a row.,Lanza pedruscos al rival de\n2 a 5 veces consecutivas.,,PBH
 [MOVE_SHOCK_WAVE].name,Shock Wave,Onda Voltio,,PBH
@@ -695,38 +695,38 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_GRAVITY].name,Gravity,Gravedad,,PBH
 [MOVE_GRAVITY].description,Gravity is intensified\nnegating levitation.,"Intensifica la gravedad,\nnegando vuelo y levitación.",,PBH
 [MOVE_MIRACLE_EYE].name,Miracle Eye,Gran Ojo,,PBH
-[MOVE_MIRACLE_EYE].description,Negates evasion and the\nDark type's immunities.,,,
+[MOVE_MIRACLE_EYE].description,Negates evasion and the\nDark type's immunities.,Anula la evasión y la\ninmunidad del tipo Siniestro.,,SE
 [MOVE_WAKE_UP_SLAP].name,Wake-Up Slap,Espabila,,PBH
-[MOVE_WAKE_UP_SLAP].description,"Powerful against a sleeping\nfoe, but also wakes it.",,,
+[MOVE_WAKE_UP_SLAP].description,"Powerful against a sleeping\nfoe, but also wakes it.","Fuerte contra un rival\ndormido, pero lo despierta.",,SE
 [MOVE_HAMMER_ARM].name,Hammer Arm,Machada,,PBH
-[MOVE_HAMMER_ARM].description,Swings with a heavy fist.\nLowers the user's Speed.,,,
+[MOVE_HAMMER_ARM].description,Swings with a heavy fist.\nLowers the user's Speed.,Golpea con un puño pesado.\nBaja la Velocidad propia.,,SE
 [MOVE_GYRO_BALL].name,Gyro Ball,Giro Bola,,PBH
-[MOVE_GYRO_BALL].description,A high-speed spin that does\nmore damage to faster a foe.,,,
+[MOVE_GYRO_BALL].description,A high-speed spin that does\nmore damage to faster a foe.,Giro rapidísimo que daña\nmás si el rival es veloz.,,SE
 [MOVE_HEALING_WISH].name,Healing Wish,Deseo Cura,,PBH
-[MOVE_HEALING_WISH].description,Faints to restore the HP and\nstatus of the next Pokémon.,,,
+[MOVE_HEALING_WISH].description,Faints to restore the HP and\nstatus of the next Pokémon.,Se debilita para curar PS\ny estado del siguiente.,,SE
 [MOVE_BRINE].name,Brine,Salmuera,,PBH
-[MOVE_BRINE].description,Does double damage to a foe\nwith half HP or less.,,,
+[MOVE_BRINE].description,Does double damage to a foe\nwith half HP or less.,Doble de daño si al rival\nle queda la mitad de PS.,,SE
 [MOVE_NATURAL_GIFT].name,Natural Gift,Don Natural,,PBH
 [MOVE_NATURAL_GIFT].description,The effectiveness varies\nwith the held Berry.,Su poder varía en función\nde la baya equipada.,,PBH
 [MOVE_FEINT].name,Feint,Amago,,PBH
-[MOVE_FEINT].description,Hits a protecting foe\nand lifts those effects.,,,
+[MOVE_FEINT].description,Hits a protecting foe\nand lifts those effects.,Golpea al rival aunque se\nproteja y anula la barrera.,,SE
 [MOVE_PLUCK].name,Pluck,Picoteo,,PBH
-[MOVE_PLUCK].description,Eats the foe's held Berry\nand gains its effect.,,,
+[MOVE_PLUCK].description,Eats the foe's held Berry\nand gains its effect.,Se come la baya del rival\ny obtiene su efecto.,,SE
 [MOVE_TAILWIND].name,Tailwind,Viento Afín,,PBH
-[MOVE_TAILWIND].description,Whips up a wind that boosts\nallies' Speed for 4 turns.,,,
+[MOVE_TAILWIND].description,Whips up a wind that boosts\nallies' Speed for 4 turns.,Viento que sube la Velocidad\ndel equipo durante 4 turnos.,,SE
 [MOVE_ACUPRESSURE].name,Acupressure,Acupresión,,PBH
 [MOVE_ACUPRESSURE].description,The user sharply raises\none of its stats.,Sube mucho una de las\nestadísticas al azar.,,PBH
 [MOVE_METAL_BURST].name,Metal Burst,Represión Metal,,PBH
-[MOVE_METAL_BURST].description,Retaliates against the foe\nthat last damaged the user.,,,
+[MOVE_METAL_BURST].description,Retaliates against the foe\nthat last damaged the user.,Contraataca al último rival\nque le hizo daño.,,SE
 [MOVE_U_TURN].name,U-turn,Ida y Vuelta,,PBH
 [MOVE_U_TURN].description,Attacks and rushes back to\nswitch with a party Pokémon.,Ataca y corre para cambiarse\ncon otro Pokémon del equipo.,,PBH adapted
 [MOVE_CLOSE_COMBAT].name,Close Combat,A Bocajarro,,PBH
-[MOVE_CLOSE_COMBAT].description,Fights up close. This lowers\nthe user's defensive stats.,,,
+[MOVE_CLOSE_COMBAT].description,Fights up close. This lowers\nthe user's defensive stats.,Lucha cuerpo a cuerpo. Baja\nla Defensa y la Def. Esp.,,SE
 [MOVE_PAYBACK].name,Payback,Vendetta,,PBH
 [MOVE_PAYBACK].description,An attack that gains power\nif the user moves last.,Gana potencia si el usuario\nataca el último este turno.,,PBH
 [MOVE_ASSURANCE].name,Assurance,Buena Baza,,PBH
 [MOVE_ASSURANCE].description,An attack that gains power\nif the foe has been hurt.,Gana potencia si el enemigo\nha sido herido este turno.,,PBH
-[MOVE_EMBARGO].name,Embargo,,,
+[MOVE_EMBARGO].name,Embargo,Embargo,,SE
 [MOVE_EMBARGO].description,Prevents the foe from\nusing any items.,Impide que el enemigo use\nobjetos.,,PBH
 [MOVE_FLING].name,Fling,Lanzamiento,,PBH
 [MOVE_FLING].description,The effectiveness varies\nwith the held item.,Su poder varía en función\ndel objeto equipado.,,PBH
@@ -737,7 +737,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_HEAL_BLOCK].name,Heal Block,Anticura,,PBH
 [MOVE_HEAL_BLOCK].description,Prevents the foes from\nrecovering HP for 5 turns.,Impide que el enemigo\nrecupere PS por 5 turnos.,,PBH
 [MOVE_WRING_OUT].name,Wring Out,Estrujón,,PBH
-[MOVE_WRING_OUT].description,"The more HP the foe has,\nthe greater the power.",,,
+[MOVE_WRING_OUT].description,"The more HP the foe has,\nthe greater the power.","Cuantos más PS tenga el\nrival, más potencia.",,SE
 [MOVE_POWER_TRICK].name,Power Trick,Truco Fuerza,,PBH
 [MOVE_POWER_TRICK].description,The user swaps its Attack\nand Defense stats.,Intercambia el ataque y la\ndefensa del usuario.,,PBH
 [MOVE_GASTRO_ACID].name,Gastro Acid,Bilis,,PBH
@@ -759,7 +759,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_WORRY_SEED].name,Worry Seed,Abatidoras,,PBH
 [MOVE_WORRY_SEED].description,Plants a seed on the foe\ngiving it Insomnia.,Cambia la habilidad del\nobjetivo a Insomnio.,,PBH
 [MOVE_SUCKER_PUNCH].name,Sucker Punch,Golpe Bajo,,PBH
-[MOVE_SUCKER_PUNCH].description,Attacks first if the foe\nis readying an attack.,,,
+[MOVE_SUCKER_PUNCH].description,Attacks first if the foe\nis readying an attack.,Ataca primero si el rival\nse dispone a atacar.,,SE
 [MOVE_TOXIC_SPIKES].name,Toxic Spikes,Púas Tóxicas,,PBH
 [MOVE_TOXIC_SPIKES].description,Sets spikes that poison a\nfoe switching in.,Esparce púas que envenenan\na los Pokémon que entran.,,PBH
 [MOVE_HEART_SWAP].name,Heart Swap,Cambia Almas,,PBH
@@ -799,7 +799,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_POWER_GEM].name,Power Gem,Joya de Luz,,PBH
 [MOVE_POWER_GEM].description,Attacks with rays of light\nthat sparkle like diamonds.,Ataca con rayos de luz que\nbrillan como diamantes.,,PBH
 [MOVE_DRAIN_PUNCH].name,Drain Punch,Puño Drenaje,,PBH
-[MOVE_DRAIN_PUNCH].description,A punch that drains\nhalf the damage inflicted.,,,
+[MOVE_DRAIN_PUNCH].description,A punch that drains\nhalf the damage inflicted.,Puñetazo que absorbe la\nmitad del daño causado.,,SE
 [MOVE_VACUUM_WAVE].name,Vacuum Wave,Onda Vacío,,PBH
 [MOVE_VACUUM_WAVE].description,Whirls its fists to send\na wave that strikes first.,Gira sus puños para lanzar\nondas que golpean primero.,,PBH
 [MOVE_FOCUS_BLAST].name,Focus Blast,Onda Certera,,PBH
@@ -814,7 +814,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SWITCHEROO].description,Swaps items with the foe\nfaster than the eye can see.,Intercambia objetos con\nel enemigo rápidamente.,,PBH
 [MOVE_GIGA_IMPACT].name,Giga Impact,Gigaimpacto,,PBH
 [MOVE_NASTY_PLOT].name,Nasty Plot,Maquinación,,PBH
-[MOVE_NASTY_PLOT].description,Thinks bad thoughts to\nsharply raise Sp. Atk.,,,
+[MOVE_NASTY_PLOT].description,Thinks bad thoughts to\nsharply raise Sp. Atk.,Maquina malas ideas y sube\nmucho el At. Esp.,,SE
 [MOVE_BULLET_PUNCH].name,Bullet Punch,Puño Bala,,PBH
 [MOVE_BULLET_PUNCH].description,Punches as fast as a bul-\nlet. It always hits first.,Golpea con un puño muy\nveloz. Siempre va primero.,,PBH
 [MOVE_AVALANCHE].name,Avalanche,Alud,,PBH
@@ -825,7 +825,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_THUNDER_FANG].name,Thunder Fang,Colmillo Rayo,,PBH
 [MOVE_THUNDER_FANG].description,May cause flinching or\nleave the foe paralyzed.,Puede hacer retroceder o\nparalizar al enemigo.,,PBH
 [MOVE_ICE_FANG].name,Ice Fang,Colmillo Hielo,,PBH
-[MOVE_ICE_FANG].description,May cause flinching or\nleave the foe frozen.,,,
+[MOVE_ICE_FANG].description,May cause flinching or\nleave the foe frozen.,Puede hacer retroceder o\ncongelar al rival.,,SE
 [MOVE_FIRE_FANG].name,Fire Fang,Colmillo Ígneo,,PBH
 [MOVE_FIRE_FANG].description,May cause flinching or\nleave the foe with a burn.,Puede hacer retroceder o\nquemar al enemigo.,,PBH
 [MOVE_SHADOW_SNEAK].name,Shadow Sneak,Sombra Vil,,PBH
@@ -847,13 +847,13 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_TRICK_ROOM].name,Trick Room,Espacio Raro,,PBH
 [MOVE_TRICK_ROOM].description,Slower Pokémon get to move\nfirst for 5 turns.,Los Pokémon lentos se\nmueven primero 5 turnos.,,PBH
 [MOVE_DRACO_METEOR].name,Draco Meteor,Cometa Draco,,PBH
-[MOVE_DRACO_METEOR].description,"Summons comets from the sky,\nbut harshly lowers Sp. Atk.",,,
+[MOVE_DRACO_METEOR].description,"Summons comets from the sky,\nbut harshly lowers Sp. Atk.","Atrae cometas del cielo,\npero baja mucho el At. Esp.",,SE
 [MOVE_DISCHARGE].name,Discharge,Chispazo,,PBH
-[MOVE_DISCHARGE].description,Zaps all others with\nelectricity. May paralyze.,,,
+[MOVE_DISCHARGE].description,Zaps all others with\nelectricity. May paralyze.,Electrocuta a todos los\ndemás. Puede paralizar.,,SE
 [MOVE_LAVA_PLUME].name,Lava Plume,Humareda,,PBH
-[MOVE_LAVA_PLUME].description,Torches all others with\nscarlet flames. May burn.,,,
+[MOVE_LAVA_PLUME].description,Torches all others with\nscarlet flames. May burn.,Quema a todos los demás con\nllamas. Puede quemar.,,SE
 [MOVE_LEAF_STORM].name,Leaf Storm,Lluevehojas,,PBH
-[MOVE_LEAF_STORM].description,"Whips up a storm of leaves,\nbut harshly lowers Sp. Atk.",,,
+[MOVE_LEAF_STORM].description,"Whips up a storm of leaves,\nbut harshly lowers Sp. Atk.",Tormenta de hojas que baja\nmucho el At. Esp. propio.,,SE
 [MOVE_POWER_WHIP].name,Power Whip,Latigazo,,PBH
 [MOVE_POWER_WHIP].description,Violently lashes the foe\nwith vines or tentacles.,Azota al enemigo con\nlianas o tentáculos.,,PBH
 [MOVE_ROCK_WRECKER].name,Rock Wrecker,Romperrocas,,PBH
@@ -868,11 +868,11 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_STONE_EDGE].name,Stone Edge,Roca Afilada,,PBH
 [MOVE_STONE_EDGE].description,Stabs the foe with stones.\nHigh critical-hit ratio.,Apuñala con muchas piedras.\nProbabilidad de crítico.,,PBH
 [MOVE_CAPTIVATE].name,Captivate,Seducción,,PBH
-[MOVE_CAPTIVATE].description,Makes the opposite gender\nharshly lower its Sp. Atk.,,,
+[MOVE_CAPTIVATE].description,Makes the opposite gender\nharshly lower its Sp. Atk.,Hace que el sexo opuesto\nbaje mucho su At. Esp.,,SE
 [MOVE_STEALTH_ROCK].name,Stealth Rock,Trampa Rocas,,PBH
 [MOVE_STEALTH_ROCK].description,Sets floating stones that\nhurt a foe switching in.,Esparce rocas que hieren\ncuando el enemigo cambia.,,PBH
 [MOVE_GRASS_KNOT].name,Grass Knot,Hierba Lazo,,PBH
-[MOVE_GRASS_KNOT].description,A snare attack that does\nmore damage to a heavier foe.,,,
+[MOVE_GRASS_KNOT].description,A snare attack that does\nmore damage to a heavier foe.,Lazo que hace más daño\ncuanto más pese el rival.,,SE
 [MOVE_CHATTER].name,Chatter,Cháchara,,PBH
 [MOVE_CHATTER].description,Attacks with a sound wave\nthat causes confusion.,Ataca con una onda sonora\nque puede causar confusión.,,PBH
 [MOVE_JUDGMENT].name,Judgment,Sentencia,,PBH
@@ -889,7 +889,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_DEFEND_ORDER].name,Defend Order,A Defender,,PBH
 [MOVE_DEFEND_ORDER].description,Raises Defense and Sp. Def\nwith a living shield.,Sube la Defensa y la Def.\nEsp. con un escudo vivo.,,PBH
 [MOVE_HEAL_ORDER].name,Heal Order,Auxilio,,PBH
-[MOVE_HEAL_ORDER].description,The user's underlings heal\nup to half of its max HP.,,,
+[MOVE_HEAL_ORDER].description,The user's underlings heal\nup to half of its max HP.,Sus súbditos le curan hasta\nla mitad de sus PS máx.,,SE
 [MOVE_HEAD_SMASH].name,Head Smash,Testarazo,,PBH
 [MOVE_HEAD_SMASH].description,A life-risking headbutt that\nseriously hurts the user.,Cabezazo arriesgado que\nhiere seriamente al usuario.,,PBH
 [MOVE_DOUBLE_HIT].name,Double Hit,Doble Golpe,,PBH
@@ -898,18 +898,18 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SPACIAL_REND].name,Spacial Rend,Corte Vacío,,PBH
 [MOVE_SPACIAL_REND].description,"Tears the foe, and space.\nHigh critical-hit ratio.",Distorsiona el espacio.\nProbabilidad de crítico.,,PBH
 [MOVE_LUNAR_DANCE].name,Lunar Dance,Danza Lunar,,PBH
-[MOVE_LUNAR_DANCE].description,"Faints to heal the HP, PP, and\nstatus of the next Pokémon.",,,
+[MOVE_LUNAR_DANCE].description,"Faints to heal the HP, PP, and\nstatus of the next Pokémon.","Se debilita para curar PS,\nPP y estado del siguiente.",,SE
 [MOVE_CRUSH_GRIP].name,Crush Grip,Agarrón,,PBH
 [MOVE_MAGMA_STORM].name,Magma Storm,Lluvia Ígnea,,PBH
-[MOVE_MAGMA_STORM].description,Traps the foe in a vortex\nof fire for 4 or 5 turns.,,,
+[MOVE_MAGMA_STORM].description,Traps the foe in a vortex\nof fire for 4 or 5 turns.,Atrapa al rival en un vórtice\nde fuego 4 o 5 turnos.,,SE
 [MOVE_DARK_VOID].name,Dark Void,Brecha Negra,,PBH
 [MOVE_DARK_VOID].description,"Drags the foes into total\ndarkness, inducing Sleep.",Sume al enemigo en un sueño\ntotalmente oscuro.,,PBH
 [MOVE_SEED_FLARE].name,Seed Flare,Fogonazo,,PBH
-[MOVE_SEED_FLARE].description,Generates a shock wave that\nharshly lowers Sp. Def.,,,
+[MOVE_SEED_FLARE].description,Generates a shock wave that\nharshly lowers Sp. Def.,Onda expansiva que baja\nmucho la Def. Esp.,,SE
 [MOVE_OMINOUS_WIND].name,Ominous Wind,Viento Aciago,,PBH
 [MOVE_OMINOUS_WIND].description,A repulsive attack that may\nraise all stats.,Ataque repulsivo que puede\nsubir las estadísticas.,,PBH
 [MOVE_SHADOW_FORCE].name,Shadow Force,Golpe Umbrío,,PBH
-[MOVE_SHADOW_FORCE].description,"Vanishes, then strikes next\nturn. Ignores protection.",,,
+[MOVE_SHADOW_FORCE].description,"Vanishes, then strikes next\nturn. Ignores protection.",Desaparece y ataca el turno\nsiguiente. Ignora barreras.,,SE
 [MOVE_HONE_CLAWS].name,Hone Claws,Afilagarras,,PBH
 [MOVE_HONE_CLAWS].description,Sharpens its claws to raise\nAttack and Accuracy.,Afila las garras para subir\nataque y precisión.,,PBH
 [MOVE_WIDE_GUARD].name,Wide Guard,Vastaguardia,,PBH
@@ -921,21 +921,21 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_WONDER_ROOM].name,Wonder Room,Zona Extraña,,PBH
 [MOVE_WONDER_ROOM].description,Defense and Sp. Def stats\nare swapped for 5 turns.,Intercambia Defensa y Def.\nEsp. durante 5 turnos.,,PBH
 [MOVE_PSYSHOCK].name,Psyshock,Psicocarga,,PBH
-[MOVE_PSYSHOCK].description,An odd psychic wave that\ndeals physical damage.,,,
+[MOVE_PSYSHOCK].description,An odd psychic wave that\ndeals physical damage.,Onda psíquica extraña\nque causa daño físico.,,SE
 [MOVE_VENOSHOCK].name,Venoshock,Carga Tóxica,,PBH
 [MOVE_VENOSHOCK].description,Does double damage if the\nfoe is poisoned.,Hace el doble de daño si\nel enemigo está envenenado.,,PBH
 [MOVE_AUTOTOMIZE].name,Autotomize,Aligerar,,PBH
-[MOVE_AUTOTOMIZE].description,Sheds additional weight to\nsharply raise Speed.,,,
+[MOVE_AUTOTOMIZE].description,Sheds additional weight to\nsharply raise Speed.,Se aligera de peso y sube\nmucho la Velocidad.,,SE
 [MOVE_RAGE_POWDER].name,Rage Powder,Polvo Ira,,PBH
 [MOVE_RAGE_POWDER].description,Scatters powder to make\nfoes attack only the user.,Esparce polvo para que\nataquen solo al usuario.,,PBH
 [MOVE_TELEKINESIS].name,Telekinesis,Telequinesis,,PBH
 [MOVE_TELEKINESIS].description,Makes the foe float. It is\neasier to hit for 3 turns.,El enemigo flota 3 turnos\ny es más fácil de golpear.,,PBH
 [MOVE_MAGIC_ROOM].name,Magic Room,Zona Mágica,,PBH
-[MOVE_MAGIC_ROOM].description,Held items lose their\neffects for 5 turns.,,,
+[MOVE_MAGIC_ROOM].description,Held items lose their\neffects for 5 turns.,Los objetos pierden su\nefecto durante 5 turnos.,,SE
 [MOVE_SMACK_DOWN].name,Smack Down,Antiaéreo,,PBH
 [MOVE_SMACK_DOWN].description,Throws a rock to knock the\nfoe down to the ground.,Lanza una roca y tumba al\nenemigo en el suelo.,,PBH
 [MOVE_STORM_THROW].name,Storm Throw,Llave Corsé,,PBH
-[MOVE_STORM_THROW].description,This fierce blow always\nlands a critical hit.,,,
+[MOVE_STORM_THROW].description,This fierce blow always\nlands a critical hit.,Golpe feroz que siempre\nes crítico.,,SE
 [MOVE_FLAME_BURST].name,Flame Burst,Pirotecnia,,PBH
 [MOVE_FLAME_BURST].description,A bursting flame that does\ndamage to all foes.,Llama abrasadora que golpea\na todos los enemigos.,,PBH
 [MOVE_SLUDGE_WAVE].name,Sludge Wave,Onda Tóxica,,PBH
@@ -943,13 +943,13 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_QUIVER_DANCE].name,Quiver Dance,Danza Aleteo,,PBH
 [MOVE_QUIVER_DANCE].description,Dances to raise Sp. Atk\nSp. Def and Speed.,"Danza que sube el At. Esp.,\nla Def. Esp. y la Velocidad.",,PBH
 [MOVE_HEAVY_SLAM].name,Heavy Slam,Cuerpo Pesado,,PBH
-[MOVE_HEAVY_SLAM].description,Greater power the more the\nuser outweighs the foe.,,,
+[MOVE_HEAVY_SLAM].description,Greater power the more the\nuser outweighs the foe.,Más potente cuanto más\npese el usuario que el rival.,,SE
 [MOVE_SYNCHRONOISE].name,Synchronoise,Sincrorruido,,PBH
-[MOVE_SYNCHRONOISE].description,A shock wave that hurts all\nPokémon of the user's type.,,,
+[MOVE_SYNCHRONOISE].description,A shock wave that hurts all\nPokémon of the user's type.,Onda que daña a todos los\nPokémon de su mismo tipo.,,SE
 [MOVE_ELECTRO_BALL].name,Electro Ball,Bola Voltio,,PBH
-[MOVE_ELECTRO_BALL].description,Hurls an orb that does more\ndamage to a slower foe.,,,
+[MOVE_ELECTRO_BALL].description,Hurls an orb that does more\ndamage to a slower foe.,Lanza una esfera que daña\nmás a los rivales lentos.,,SE
 [MOVE_SOAK].name,Soak,Anegar,,PBH
-[MOVE_SOAK].description,"Sprays water at the foe,\nchanging it to a Water-type.",,,
+[MOVE_SOAK].description,"Sprays water at the foe,\nchanging it to a Water-type.",Rocía agua al rival y lo\nvuelve de tipo Agua.,,SE
 [MOVE_FLAME_CHARGE].name,Flame Charge,Nitrocarga,,PBH
 [MOVE_FLAME_CHARGE].description,Attacks in a cloak of\nflames. Raises Speed.,Ataca envuelto en llamas.\nSube la velocidad.,,PBH
 [MOVE_COIL].name,Coil,Enrosque,,PBH
@@ -957,7 +957,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_LOW_SWEEP].name,Low Sweep,Puntapié,,PBH
 [MOVE_LOW_SWEEP].description,Attacks the foe's legs\nlowering its Speed.,Golpea las piernas para\nbajar la velocidad.,,PBH
 [MOVE_ACID_SPRAY].name,Acid Spray,Bomba Ácida,,PBH
-[MOVE_ACID_SPRAY].description,Sprays a hide-melting acid.\nHarshly lowers Sp. Def.,,,
+[MOVE_ACID_SPRAY].description,Sprays a hide-melting acid.\nHarshly lowers Sp. Def.,Rocía un ácido corrosivo.\nBaja mucho la Def. Esp.,,SE
 [MOVE_FOUL_PLAY].name,Foul Play,Juego Sucio,,PBH
 [MOVE_FOUL_PLAY].description,The higher the foe's Attack\nthe more damage caused.,Causa más daño cuanto más\nataque tenga el enemigo.,,PBH
 [MOVE_SIMPLE_BEAM].name,Simple Beam,Onda Simple,,PBH
@@ -971,11 +971,11 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_ECHOED_VOICE].name,Echoed Voice,Eco Voz,,PBH
 [MOVE_ECHOED_VOICE].description,Does more damage every turn\nit is used.,"A cada turno que se use,\nhará más daño.",,PBH
 [MOVE_CHIP_AWAY].name,Chip Away,Guardia Baja,,PBH
-[MOVE_CHIP_AWAY].description,The foe's stat changes don't\naffect this attack's damage.,,,
+[MOVE_CHIP_AWAY].description,The foe's stat changes don't\naffect this attack's damage.,Ignora los cambios de\ncaracts. del rival al dañar.,,SE
 [MOVE_CLEAR_SMOG].name,Clear Smog,Niebla Clara,,PBH
 [MOVE_CLEAR_SMOG].description,Attacks with white haze that\neliminates all stat changes.,Haz de luz que elimina los\ncambios de estadísticas.,,PBH
 [MOVE_STORED_POWER].name,Stored Power,Poder Reserva,,PBH
-[MOVE_STORED_POWER].description,Greater power the more the\nuser's stats are raised.,,,
+[MOVE_STORED_POWER].description,Greater power the more the\nuser's stats are raised.,Más potente cuantas más\ncaracts. haya subido.,,SE
 [MOVE_QUICK_GUARD].name,Quick Guard,Anticipo,,PBH
 [MOVE_QUICK_GUARD].description,Evades priority attacks\nfor one turn.,Evita ataques de prioridad\ndurante 1 turno.,,PBH
 [MOVE_ALLY_SWITCH].name,Ally Switch,Cambio Banda,,PBH
@@ -983,9 +983,9 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SCALD].name,Scald,Escaldar,,PBH
 [MOVE_SCALD].description,Shoots boiling water at the\nfoe. May inflict a burn.,Lanza agua hirviendo al\nenemigo. Puede quemar.,,PBH
 [MOVE_SHELL_SMASH].name,Shell Smash,Rompecoraza,,PBH
-[MOVE_SHELL_SMASH].description,"Sharply raises offenses and\nSpeed, but lowers defenses.",,,
+[MOVE_SHELL_SMASH].description,"Sharply raises offenses and\nSpeed, but lowers defenses.","Sube mucho ataques y Vel.,\npero baja las defensas.",,SE
 [MOVE_HEAL_PULSE].name,Heal Pulse,Pulso Cura,,PBH
-[MOVE_HEAL_PULSE].description,Restores the target by up\nto half their max HP.,,,
+[MOVE_HEAL_PULSE].description,Restores the target by up\nto half their max HP.,Restaura hasta la mitad\nde los PS del objetivo.,,SE
 [MOVE_HEX].name,Hex,Infortunio,,PBH
 [MOVE_HEX].description,Does double damage if the\nfoe has a status problem.,Doble de daño si el enemigo\ntiene un problema de estado.,,PBH
 [MOVE_SKY_DROP].name,Sky Drop,Caída Libre,,PBH
@@ -993,9 +993,9 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SHIFT_GEAR].name,Shift Gear,Cambiomarcha,,PBH
 [MOVE_SHIFT_GEAR].description,Rotates its gears to raise\nAttack and Speed.,Gira sus mecanismos para\nsubir ataque y velocidad.,,PBH
 [MOVE_CIRCLE_THROW].name,Circle Throw,Llave Giro,,PBH
-[MOVE_CIRCLE_THROW].description,The foe is thrown to switch\nit out or end wild battles.,,,
+[MOVE_CIRCLE_THROW].description,The foe is thrown to switch\nit out or end wild battles.,Lanza al rival para que se\nretire o termina el combate.,,SE
 [MOVE_INCINERATE].name,Incinerate,Calcinación,,PBH
-[MOVE_INCINERATE].description,"Burns up certain items,\nmaking them unusable.",,,
+[MOVE_INCINERATE].description,"Burns up certain items,\nmaking them unusable.",Quema ciertos objetos y\nlos deja inservibles.,,SE
 [MOVE_QUASH].name,Quash,Último Lugar,,PBH
 [MOVE_QUASH].description,"Suppresses the foe, making\nit move last.",Presiona al enemigo y hace\nque se mueva el último.,,PBH
 [MOVE_ACROBATICS].name,Acrobatics,Acróbata,,PBH
@@ -1022,9 +1022,9 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_BULLDOZE].name,Bulldoze,Terratemblor,,PBH
 [MOVE_BULLDOZE].description,Stomps down on the ground.\nHits all and lowers Speed.,Pisotea con fuerza y golpea\na todos. Baja la velocidad.,,PBH
 [MOVE_FROST_BREATH].name,Frost Breath,Vaho Gélido,,PBH
-[MOVE_FROST_BREATH].description,This cold breath always\nlands a critical hit.,,,
+[MOVE_FROST_BREATH].description,This cold breath always\nlands a critical hit.,Aliento gélido que\nsiempre es crítico.,,SE
 [MOVE_DRAGON_TAIL].name,Dragon Tail,Cola Dragón,,PBH
-[MOVE_DRAGON_TAIL].description,Knocks away foe to switch\nit out or end wild battles.,,,
+[MOVE_DRAGON_TAIL].description,Knocks away foe to switch\nit out or end wild battles.,Aparta al rival para que se\nretire o termina el combate.,,SE
 [MOVE_WORK_UP].name,Work Up,Avivar,,PBH
 [MOVE_WORK_UP].description,The user is roused.\nUps Attack and Sp. Atk.,Se espabila para subir\nataque y ataque especial.,,PBH
 [MOVE_ELECTROWEB].name,Electroweb,Electrotela,,PBH
@@ -1038,7 +1038,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_HEART_STAMP].name,Heart Stamp,Arrumaco,,PBH
 [MOVE_HEART_STAMP].description,A sudden blow after a cute\nact. May cause flinching.,Golpe por sorpresa que\npuede hacer retroceder.,,PBH
 [MOVE_HORN_LEECH].name,Horn Leech,Asta Drenaje,,PBH
-[MOVE_HORN_LEECH].description,Uses horns to drain\nhalf the damage inflicted.,,,
+[MOVE_HORN_LEECH].description,Uses horns to drain\nhalf the damage inflicted.,Absorbe con los cuernos la\nmitad del daño causado.,,SE
 [MOVE_SACRED_SWORD].name,Sacred Sword,Espada Santa,,PBH
 [MOVE_RAZOR_SHELL].name,Razor Shell,Concha Filo,,PBH
 [MOVE_RAZOR_SHELL].description,Tears at the foe with sharp\nshells. May lower Defense.,Lanza conchas afiladas\ny puede bajar defensa.,,PBH
@@ -1090,7 +1090,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_FUSION_BOLT].name,Fusion Bolt,Rayo Fusión,,PBH
 [MOVE_FUSION_BOLT].description,Summons a thunderbolt.\nWorks well with a fireball.,Invoca un rayo. Combina\nbien con una bola de fuego.,,PBH
 [MOVE_FLYING_PRESS].name,Flying Press,Plancha Voladora,,PBH
-[MOVE_FLYING_PRESS].description,This attack does Fighting-\nand Flying-type damage.,,,
+[MOVE_FLYING_PRESS].description,This attack does Fighting-\nand Flying-type damage.,Ataque que causa daño de\ntipo Lucha y Volador.,,SE
 [MOVE_MAT_BLOCK].name,Mat Block,Escudo Tatami,,PBH
 [MOVE_MAT_BLOCK].description,Evades damaging moves.\nOnly works on 1st turn.,Evita movimientos ofensivos\ndurante 1 turno.,,PBH
 [MOVE_BELCH].name,Belch,Eructo,,PBH
@@ -1100,7 +1100,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_STICKY_WEB].name,Sticky Web,Red Viscosa,,PBH
 [MOVE_STICKY_WEB].description,Weaves a sticky net that\nslows foes switching in.,Ondea una red que ralentiza\na los enemigos que entran.,,PBH
 [MOVE_FELL_STINGER].name,Fell Stinger,Aguijón Letal,,PBH
-[MOVE_FELL_STINGER].description,"If the foe is KO'd, Attack\nis drastically raised.",,,
+[MOVE_FELL_STINGER].description,"If the foe is KO'd, Attack\nis drastically raised.","Si debilita al rival, sube\ndrásticamente el Ataque.",,SE
 [MOVE_PHANTOM_FORCE].name,Phantom Force,Golpe Fantasma,,PBH
 [MOVE_TRICK_OR_TREAT].name,Trick-or-Treat,Halloween,,PBH
 [MOVE_TRICK_OR_TREAT].description,"Goes trick-or-treating,\nadding Ghost type to foe.",Chantajea al Pokémon y lo\nconvierte en tipo Fantasma.,,PBH
@@ -1109,13 +1109,13 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_ION_DELUGE].name,Ion Deluge,Cortina Plasma,,PBH
 [MOVE_ION_DELUGE].description,Electrifies Normal-type\nmoves with charged atoms.,Electrifica los movimientos\nde tipo Normal con iones.,,PBH
 [MOVE_PARABOLIC_CHARGE].name,Parabolic Charge,Carga Parábola,,PBH
-[MOVE_PARABOLIC_CHARGE].description,Damages all others and\nrestores by half of it.,,,
+[MOVE_PARABOLIC_CHARGE].description,Damages all others and\nrestores by half of it.,Daña a los demás y recupera\nla mitad del daño.,,SE
 [MOVE_FORESTS_CURSE].name,Forest's Curse,Condena Silvana,,PBH
 [MOVE_FORESTS_CURSE].description,"Puts a curse on the foe,\nadding the Grass type.",Maldice al enemigo y lo\nconvierte en tipo Planta.,,PBH
 [MOVE_PETAL_BLIZZARD].name,Petal Blizzard,Tormenta Floral,,PBH
 [MOVE_PETAL_BLIZZARD].description,Stirs up a violent storm\nof petals to attack all.,Tormenta violenta de pétalos\nque ataca a todos.,,PBH
 [MOVE_FREEZE_DRY].name,Freeze-Dry,Liofilización,,PBH
-[MOVE_FREEZE_DRY].description,Super effective on Water-\ntypes. May cause freezing.,,,
+[MOVE_FREEZE_DRY].description,Super effective on Water-\ntypes. May cause freezing.,Supereficaz contra el tipo\nAgua. Puede congelar.,,SE
 [MOVE_DISARMING_VOICE].name,Disarming Voice,Voz Cautiva,,PBH
 [MOVE_DISARMING_VOICE].description,Lets out a charming cry\nthat cannot be evaded.,Llanto encantador que no\npuede ser evitado.,,PBH
 [MOVE_PARTING_SHOT].name,Parting Shot,Última Palabra,,PBH
@@ -1123,7 +1123,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_TOPSY_TURVY].name,Topsy-Turvy,Reversión,,PBH
 [MOVE_TOPSY_TURVY].description,Swaps all stat changes that\naffect the target.,Intercambia los cambios de\nestadísticas del objetivo.,,PBH
 [MOVE_DRAINING_KISS].name,Draining Kiss,Beso Drenaje,,PBH
-[MOVE_DRAINING_KISS].description,A kiss that steals over\nhalf the damage inflicted.,,,
+[MOVE_DRAINING_KISS].description,A kiss that steals over\nhalf the damage inflicted.,Un beso que absorbe más de\nla mitad del daño causado.,,SE
 [MOVE_CRAFTY_SHIELD].name,Crafty Shield,Truco Defensa,,PBH
 [MOVE_CRAFTY_SHIELD].description,Evades status moves for\none turn.,Evita movimientos de estado\ndurante 1 turno.,,PBH
 [MOVE_FLOWER_SHIELD].name,Flower Shield,Defensa Floral,,PBH
@@ -1145,7 +1145,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_FAIRY_LOCK].name,Fairy Lock,Cerrojo Feérico,,PBH
 [MOVE_FAIRY_LOCK].description,Locks down the battlefield\npreventing escape next turn.,Encierra a todos en el campo\nhasta el próximo turno.,,PBH
 [MOVE_KINGS_SHIELD].name,King's Shield,Escudo Real,,PBH
-[MOVE_KINGS_SHIELD].description,Evades damage and\nlowers Attack on contact.,,,
+[MOVE_KINGS_SHIELD].description,Evades damage and\nlowers Attack on contact.,Evita el daño y baja el\nAtaque de quien lo toque.,,SE
 [MOVE_PLAY_NICE].name,Play Nice,Camaradería,,PBH
 [MOVE_PLAY_NICE].description,"Befriend the foe, lowering\nits Attack without fail.","Engaña al enemigo, bajando\nsu ataque sin fallar.",,PBH
 [MOVE_CONFIDE].name,Confide,Confidencia,,PBH
@@ -1155,9 +1155,9 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_STEAM_ERUPTION].name,Steam Eruption,Chorro Vapor,,PBH
 [MOVE_STEAM_ERUPTION].description,Immerses the foe in heated\nsteam. May inflict a burn.,Cubre al enemigo con vapor\nardiente que puede quemar.,,PBH
 [MOVE_HYPERSPACE_HOLE].name,Hyperspace Hole,Paso Dimensional,,PBH
-[MOVE_HYPERSPACE_HOLE].description,Uses a hyperspace hole to\nattack. Ignores protection.,,,
+[MOVE_HYPERSPACE_HOLE].description,Uses a hyperspace hole to\nattack. Ignores protection.,Ataca desde un agujero en\nel hiperespacio. Sin barreras.,,SE
 [MOVE_WATER_SHURIKEN].name,Water Shuriken,Shuriken de Agua,,PBH
-[MOVE_WATER_SHURIKEN].description,Hits 2-5 times with throwing\nstars. Always goes first.,,,
+[MOVE_WATER_SHURIKEN].description,Hits 2-5 times with throwing\nstars. Always goes first.,Golpea de 2 a 5 veces.\nSiempre va primero.,,SE
 [MOVE_MYSTICAL_FIRE].name,Mystical Fire,Llama Embrujada,,PBH
 [MOVE_MYSTICAL_FIRE].description,"Breathes a special, hot\nfire. Lowers Sp. Atk.",Aliento de fuego que puede\nbajar ataque especial.,,PBH
 [MOVE_SPIKY_SHIELD].name,Spiky Shield,Barrera Espinosa,,PBH
@@ -1165,7 +1165,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_AROMATIC_MIST].name,Aromatic Mist,Niebla Aroma,,PBH
 [MOVE_AROMATIC_MIST].description,Raises the Sp. Def of a\npartner Pokémon.,Sube defensa especial del\nPokémon aliado.,,PBH
 [MOVE_EERIE_IMPULSE].name,Eerie Impulse,Onda Anómala,,PBH
-[MOVE_EERIE_IMPULSE].description,Exposes the foe to a pulse\nthat harshly cuts Sp. Atk.,,,
+[MOVE_EERIE_IMPULSE].description,Exposes the foe to a pulse\nthat harshly cuts Sp. Atk.,Pulso que baja mucho\nel At. Esp. del rival.,,SE
 [MOVE_VENOM_DRENCH].name,Venom Drench,Trampa Venenosa,,PBH
 [MOVE_VENOM_DRENCH].description,"Lowers the Attack, Sp. Atk\nand Speed of poisoned foes.","Baja ataque, ataque especial\ny velocidad de envenenados.",,PBH
 [MOVE_POWDER].name,Powder,Polvo Explosivo,,PBH
@@ -1173,7 +1173,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_GEOMANCY].name,Geomancy,Geocontrol,,PBH
 [MOVE_GEOMANCY].description,"Raises Sp. Atk, Sp. Def and\nSpeed on the 2nd turn.","Carga un turno y sube At.\nEsp., Def. Esp. y Velocidad.",,PBH
 [MOVE_MAGNETIC_FLUX].name,Magnetic Flux,Aura Magnética,,PBH
-[MOVE_MAGNETIC_FLUX].description,Raises the defenses of\nthose with Plus or Minus.,,,
+[MOVE_MAGNETIC_FLUX].description,Raises the defenses of\nthose with Plus or Minus.,Sube las defensas de quien\ntenga Más o Menos.,,SE
 [MOVE_HAPPY_HOUR].name,Happy Hour,Paga Extra,,PBH
 [MOVE_HAPPY_HOUR].description,Doubles the amount of\nPrize Money received.,Dobla la cantidad de\ndinero recibido.,,PBH
 [MOVE_ELECTRIC_TERRAIN].name,Electric Terrain,Campo Eléctrico,,PBH
@@ -1190,13 +1190,13 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_NUZZLE].description,"Rubs its cheeks against\nthe foe, paralyzing it.","Frota las mejillas contra\nenemigo, paralizándolo.",,PBH
 [MOVE_HOLD_BACK].name,Hold Back,Clemencia,,PBH
 [MOVE_INFESTATION].name,Infestation,Acoso,,PBH
-[MOVE_INFESTATION].description,The foe is infested and\nattacked for 4 or 5 turns.,,,
+[MOVE_INFESTATION].description,The foe is infested and\nattacked for 4 or 5 turns.,Infesta al rival y lo ataca\ndurante 4 o 5 turnos.,,SE
 [MOVE_POWER_UP_PUNCH].name,Power-Up Punch,Puño Incremento,,PBH
 [MOVE_POWER_UP_PUNCH].description,A hard punch that raises\nthe user's Attack.,Fuerte puñetazo que sube\nel ataque del usuario.,,PBH
 [MOVE_OBLIVION_WING].name,Oblivion Wing,Ala Mortífera,,PBH
-[MOVE_OBLIVION_WING].description,A wave that absorbs over\nhalf the damage inflicted.,,,
+[MOVE_OBLIVION_WING].description,A wave that absorbs over\nhalf the damage inflicted.,Onda que absorbe más de la\nmitad del daño causado.,,SE
 [MOVE_THOUSAND_ARROWS].name,Thousand Arrows,Mil Flechas,,PBH
-[MOVE_THOUSAND_ARROWS].description,"Can hit a Flying foe, then\nknocks it to the ground.",,,
+[MOVE_THOUSAND_ARROWS].description,"Can hit a Flying foe, then\nknocks it to the ground.",Alcanza a los voladores y\nlos derriba al suelo.,,SE
 [MOVE_THOUSAND_WAVES].name,Thousand Waves,Mil Temblores,,PBH
 [MOVE_THOUSAND_WAVES].description,Those hit by the wave can\nno longer escape.,No deja escapar a los que\nhan sido heridos.,,PBH
 [MOVE_LANDS_WRATH].name,Land's Wrath,Fuerza Telúrica,,PBH
@@ -1208,9 +1208,9 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_PRECIPICE_BLADES].name,Precipice Blades,Filo del Abismo,,PBH
 [MOVE_PRECIPICE_BLADES].description,Fearsome blades of stone\nattack both foes.,Hojas de piedra que golpean\na ambos enemigos.,,PBH
 [MOVE_DRAGON_ASCENT].name,Dragon Ascent,Ascenso Draco,,PBH
-[MOVE_DRAGON_ASCENT].description,Drops out of the sky. This\nlowers the user's defenses.,,,
+[MOVE_DRAGON_ASCENT].description,Drops out of the sky. This\nlowers the user's defenses.,Cae en picado. Baja las\ndefensas propias.,,SE
 [MOVE_HYPERSPACE_FURY].name,Hyperspace Fury,Cerco Dimensión,,PBH
-[MOVE_HYPERSPACE_FURY].description,"Ignores protection, but\nlowers the user's Defense.",,,
+[MOVE_HYPERSPACE_FURY].description,"Ignores protection, but\nlowers the user's Defense.","Ignora protecciones, pero\nbaja la Defensa propia.",,SE
 [MOVE_SHORE_UP].name,Shore Up,Recogearena,,PBH
 [MOVE_SHORE_UP].description,Restores the user's HP.\nMore HP in a sandstorm.,"Restaura PS, más si\nhay tormenta de arena.",,PBH
 [MOVE_FIRST_IMPRESSION].name,First Impression,Escaramuza,,PBH
@@ -1218,18 +1218,18 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_BANEFUL_BUNKER].name,Baneful Bunker,Búnker,,PBH
 [MOVE_BANEFUL_BUNKER].description,Protects user and poisons\nfoes on contact.,Protege al usuario y\nenvenena al contacto.,,PBH
 [MOVE_SPIRIT_SHACKLE].name,Spirit Shackle,Puntada Sombría,,PBH
-[MOVE_SPIRIT_SHACKLE].description,"After being hit, a foe can\nno longer escape.",,,
+[MOVE_SPIRIT_SHACKLE].description,"After being hit, a foe can\nno longer escape.","Tras el golpe, el rival\nya no puede huir.",,SE
 [MOVE_DARKEST_LARIAT].name,Darkest Lariat,Lariat Oscuro,,PBH
 [MOVE_DARKEST_LARIAT].description,Swings the arms to strike\nIt ignores stat changes.,Golpea e ignora cambios\nde estadísticas.,,PBH
 [MOVE_SPARKLING_ARIA].name,Sparkling Aria,Aria Burbuja,,PBH
 [MOVE_SPARKLING_ARIA].description,Sings with bubbles. Cures\nburns on contact.,Canta con burbujas. Cura\nquemaduras al contacto.,,PBH
 [MOVE_ICE_HAMMER].name,Ice Hammer,Martillo Hielo,,PBH
 [MOVE_FLORAL_HEALING].name,Floral Healing,Cura Floral,,PBH
-[MOVE_FLORAL_HEALING].description,Restores the target's HP.\nMore HP on Grassy Terrain.,,,
+[MOVE_FLORAL_HEALING].description,Restores the target's HP.\nMore HP on Grassy Terrain.,Restaura PS al objetivo.\nMás en Campo de Hierba.,,SE
 [MOVE_HIGH_HORSEPOWER].name,High Horsepower,Fuerza Equina,,PBH
 [MOVE_HIGH_HORSEPOWER].description,Slams hard into the foe with\nits entire body.,Embiste al enemigo con\ntodo el cuerpo.,,PBH
 [MOVE_STRENGTH_SAP].name,Strength Sap,Absorbefuerza,,PBH
-[MOVE_STRENGTH_SAP].description,Restores HP equal to the\nfoe's Attack and lowers it.,,,
+[MOVE_STRENGTH_SAP].description,Restores HP equal to the\nfoe's Attack and lowers it.,Recupera PS según el Ataque\ndel rival y se lo baja.,,SE
 [MOVE_SOLAR_BLADE].name,Solar Blade,Cuchilla Solar,,PBH
 [MOVE_SOLAR_BLADE].description,"Charges first turn, then\nchops with a blade of light.",Carga 1{SUPER_ER} turno y\ncorta en el 2º con una hoja.,,PBH
 [MOVE_LEAFAGE].name,Leafage,Follaje,,PBH
@@ -1237,15 +1237,15 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SPOTLIGHT].name,Spotlight,Foco,,PBH
 [MOVE_SPOTLIGHT].description,Makes the foe attack the\nspotlighted Pokémon.,Hace atacar al enemigo\nel Pokémon bajo el foco.,,PBH
 [MOVE_TOXIC_THREAD].name,Toxic Thread,Hilo Venenoso,,PBH
-[MOVE_TOXIC_THREAD].description,Attacks with a thread that\npoisons and lowers Speed.,,,
+[MOVE_TOXIC_THREAD].description,Attacks with a thread that\npoisons and lowers Speed.,Ataca con un hilo que\nenvenena y baja la Vel.,,SE
 [MOVE_LASER_FOCUS].name,Laser Focus,Aguzar,,PBH
 [MOVE_LASER_FOCUS].description,Guarantees the next move\nwill be a critical hit.,Garantiza que el próximo\ngolpe sea crítico.,,PBH
 [MOVE_GEAR_UP].name,Gear Up,Piñón Auxiliar,,PBH
-[MOVE_GEAR_UP].description,Raises the offenses of\nthose with Plus or Minus.,,,
+[MOVE_GEAR_UP].description,Raises the offenses of\nthose with Plus or Minus.,Sube los ataques de quien\ntenga Más o Menos.,,SE
 [MOVE_THROAT_CHOP].name,Throat Chop,Golpe Mordaza,,PBH
 [MOVE_THROAT_CHOP].description,Chops the throat to disable\nsound moves for 2 turns.,Golpea y anula ataques de\nsonido por 2 turnos.,,PBH
 [MOVE_POLLEN_PUFF].name,Pollen Puff,Bola de Polen,,PBH
-[MOVE_POLLEN_PUFF].description,"Explodes on a foe, but\nrestores ally's HP.",,,
+[MOVE_POLLEN_PUFF].description,"Explodes on a foe, but\nrestores ally's HP.","Explota contra el rival,\npero cura a un aliado.",,SE
 [MOVE_ANCHOR_SHOT].name,Anchor Shot,Anclaje,,PBH
 [MOVE_ANCHOR_SHOT].description,Strangles the foe with a\nchain. The foe can't escape.,Estrangula al enemigo con\ncadenas. No deja retroceder.,,PBH
 [MOVE_PSYCHIC_TERRAIN].name,Psychic Terrain,Campo Psíquico,,PBH
@@ -1274,7 +1274,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_BEAK_BLAST].name,Beak Blast,Pico Cañón,,PBH
 [MOVE_BEAK_BLAST].description,Heats beak to attack last.\nBurns foe on contact.,Pico ardiente que ataca\núltimo. Quema si contacta.,,PBH
 [MOVE_CLANGING_SCALES].name,Clanging Scales,Fragor Escamas,,PBH
-[MOVE_CLANGING_SCALES].description,"Makes a huge noise to\nattack, but lowers Defense.",,,
+[MOVE_CLANGING_SCALES].description,"Makes a huge noise to\nattack, but lowers Defense.","Ataca con un ruido enorme,\npero baja la Defensa.",,SE
 [MOVE_DRAGON_HAMMER].name,Dragon Hammer,Martillo Dragón,,PBH
 [MOVE_DRAGON_HAMMER].description,Swings its whole body\nlike a hammer to damage.,Mueve todo el cuerpo para\ngolpear como un martillo.,,PBH
 [MOVE_BRUTAL_SWING].name,Brutal Swing,Giro Vil,,PBH
@@ -1284,13 +1284,13 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SHELL_TRAP].name,Shell Trap,Coraza Trampa,,PBH
 [MOVE_SHELL_TRAP].description,Sets a shell trap that\ndamages on contact.,Pone una trampa de conchas\nque daña al contacto.,,PBH
 [MOVE_FLEUR_CANNON].name,Fleur Cannon,Cañón Floral,,PBH
-[MOVE_FLEUR_CANNON].description,"Unleashes a strong beam,\nbut harshly lowers Sp. Atk.",,,
+[MOVE_FLEUR_CANNON].description,"Unleashes a strong beam,\nbut harshly lowers Sp. Atk.","Lanza un rayo potente,\npero baja mucho el At. Esp.",,SE
 [MOVE_PSYCHIC_FANGS].name,Psychic Fangs,Psicocolmillo,,PBH
 [MOVE_PSYCHIC_FANGS].description,Chomps with psychic fangs.\nDestroys any barriers.,Muerde con colmillos\npsíquicos. Destruye barreas.,,PBH
 [MOVE_STOMPING_TANTRUM].name,Stomping Tantrum,Pataleta,,PBH
-[MOVE_STOMPING_TANTRUM].description,Power is doubled if the\nuser's previous move failed.,,,
+[MOVE_STOMPING_TANTRUM].description,Power is doubled if the\nuser's previous move failed.,Doble de potencia si su\nmovimiento anterior falló.,,SE
 [MOVE_SHADOW_BONE].name,Shadow Bone,Hueso Sombrío,,PBH
-[MOVE_SHADOW_BONE].description,Strikes with a haunted\nbone. May lower Defense.,,,
+[MOVE_SHADOW_BONE].description,Strikes with a haunted\nbone. May lower Defense.,Golpea con un hueso maldito.\nPuede bajar la Defensa.,,SE
 [MOVE_ACCELEROCK].name,Accelerock,Roca Veloz,,PBH
 [MOVE_ACCELEROCK].description,Hits with a high-speed\nrock that always goes first.,Golpea con una roca veloz\nque siempre da primero.,,PBH
 [MOVE_LIQUIDATION].name,Liquidation,Hidroariete,,PBH
@@ -1304,7 +1304,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_MOONGEIST_BEAM].name,Moongeist Beam,Rayo Umbrío,,PBH
 [MOVE_MOONGEIST_BEAM].description,A moon-powered beam that\nignores Abilities.,Golpe lunar que ignora\nlas habilidades.,,PBH adapted
 [MOVE_TEARFUL_LOOK].name,Tearful Look,Ojos Llorosos,,PBH
-[MOVE_TEARFUL_LOOK].description,"The user tears up, lowering\nAttack and Sp. Atk.",,,
+[MOVE_TEARFUL_LOOK].description,"The user tears up, lowering\nAttack and Sp. Atk.",Llora y baja el Ataque y\nel At. Esp. del rival.,,SE
 [MOVE_ZING_ZAP].name,Zing Zap,Electropunzada,,PBH
 [MOVE_ZING_ZAP].description,An electrified impact that\ncan cause flinching.,Impacto eléctrico que puede\nhacer retroceder.,,PBH
 [MOVE_NATURES_MADNESS].name,Nature's Madness,Furia Natural,,PBH
@@ -1318,7 +1318,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_PHOTON_GEYSER].name,Photon Geyser,Géiser Fotónico,,PBH
 [MOVE_PHOTON_GEYSER].description,User's highest attack stat\ndetermines its category.,Físico o especial según qué\nAtaque del usuario es mayor.,,PBH
 [MOVE_ZIPPY_ZAP].name,Zippy Zap,Pikaturbo,,PBH
-[MOVE_ZIPPY_ZAP].description,Electric bursts always go\nfirst and raise evasion.,,,
+[MOVE_ZIPPY_ZAP].description,Electric bursts always go\nfirst and raise evasion.,Descargas que van primero\ny suben la evasión.,,SE
 [MOVE_SPLISHY_SPLASH].name,Splishy Splash,Salpikasurf,,PBH
 [MOVE_SPLISHY_SPLASH].description,A huge electrified wave that\nmay paralyze the foes.,Gran onda eléctrica que\npuede paralizar al enemigo.,,PBH
 [MOVE_FLOATY_FALL].name,Floaty Fall,Pikapicado,,PBH
@@ -1326,56 +1326,56 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_PIKA_PAPOW].name,Pika Papow,Pikatormenta,,PBH
 [MOVE_PIKA_PAPOW].description,Pikachu's love increases its\npower. It never misses.,El amor de Pikachu sube su\npoder. Nunca falla.,,PBH
 [MOVE_BOUNCY_BUBBLE].name,Bouncy Bubble,Vapodrenaje,,PBH
-[MOVE_BOUNCY_BUBBLE].description,Shoots bubbles that absorb\nall the damage inflicted.,,,
+[MOVE_BOUNCY_BUBBLE].description,Shoots bubbles that absorb\nall the damage inflicted.,Lanza burbujas que absorben\ntodo el daño causado.,,SE
 [MOVE_BUZZY_BUZZ].name,Buzzy Buzz,Joltioparálisis,,PBH
-[MOVE_BUZZY_BUZZ].description,Shoots a jolt of electricity.\nThis always paralyzes.,,,
+[MOVE_BUZZY_BUZZ].description,Shoots a jolt of electricity.\nThis always paralyzes.,Lanza una descarga.\nSiempre paraliza.,,SE
 [MOVE_SIZZLY_SLIDE].name,Sizzly Slide,Flarembestida,,PBH
-[MOVE_SIZZLY_SLIDE].description,Cloaks in fire and charges.\nThis always inflicts a burn.,,,
+[MOVE_SIZZLY_SLIDE].description,Cloaks in fire and charges.\nThis always inflicts a burn.,Se envuelve en fuego y\nembiste. Siempre quema.,,SE
 [MOVE_GLITZY_GLOW].name,Glitzy Glow,Espeaura,,PBH
-[MOVE_GLITZY_GLOW].description,Force puts up a wall of light\nto weaken special moves.,,,
+[MOVE_GLITZY_GLOW].description,Force puts up a wall of light\nto weaken special moves.,Su fuerza crea una pared que\ndebilita los movs. especiales.,,SE
 [MOVE_BADDY_BAD].name,Baddy Bad,Umbreozona,,PBH
-[MOVE_BADDY_BAD].description,Acts bad and puts up a wall\nto weaken physical moves.,,,
+[MOVE_BADDY_BAD].description,Acts bad and puts up a wall\nto weaken physical moves.,Hace una trastada y crea una\npared contra lo físico.,,SE
 [MOVE_SAPPY_SEED].name,Sappy Seed,Leafitobomba,,PBH
-[MOVE_SAPPY_SEED].description,A stalk scatters seeds\nthat drain HP every turn.,,,
+[MOVE_SAPPY_SEED].description,A stalk scatters seeds\nthat drain HP every turn.,Un tallo esparce semillas\nque roban PS cada turno.,,SE
 [MOVE_FREEZY_FROST].name,Freezy Frost,Glaceoprisma,,PBH
-[MOVE_FREEZY_FROST].description,Attacks with a crystal.\nEliminates all stat changes.,,,
+[MOVE_FREEZY_FROST].description,Attacks with a crystal.\nEliminates all stat changes.,Ataca con un cristal.\nAnula los cambios de caracts.,,SE
 [MOVE_SPARKLY_SWIRL].name,Sparkly Swirl,Sylveotornado,,PBH
-[MOVE_SPARKLY_SWIRL].description,Wraps foe with a whirlwind of\nscent. Heals party's status.,,,
+[MOVE_SPARKLY_SWIRL].description,Wraps foe with a whirlwind of\nscent. Heals party's status.,Envuelve al rival en aroma.\nCura el estado del equipo.,,SE
 [MOVE_VEEVEE_VOLLEY].name,Veevee Volley,Eevimpacto,,PBH
 [MOVE_VEEVEE_VOLLEY].description,Eevee's love increases its\npower. It never misses.,El amor de Eevee sube su\npoder. Nunca falla.,,PBH
 [MOVE_DOUBLE_IRON_BASH].name,Double Iron Bash,Ferropuño Doble,,PBH
 [MOVE_DOUBLE_IRON_BASH].description,The user spins and hits with\nits arms. May cause flinch.,Gira y golpea con brazos.\nPuede hacer retroceder.,,PBH
 [MOVE_DYNAMAX_CANNON].name,Dynamax Cannon,Cañón Dinamax,,PBH
-[MOVE_DYNAMAX_CANNON].description,Unleashes core energy.\n2x against a Dynamaxed foe.,,,
+[MOVE_DYNAMAX_CANNON].description,Unleashes core energy.\n2x against a Dynamaxed foe.,Desata la energía del núcleo.\nDoble contra un Dinamax.,,SE
 [MOVE_SNIPE_SHOT].name,Snipe Shot,Disparo Certero,,PBH
 [MOVE_SNIPE_SHOT].description,The user ignores effects\nthat draw in moves.,Ignora los efectos que\natraen movimientos.,,PBH
 [MOVE_JAW_LOCK].name,Jaw Lock,Presa Maxilar,,PBH
 [MOVE_JAW_LOCK].description,Prevents the user and\nthe target from escaping.,Evita escapar al enemigo\ny al usuario.,,PBH
 [MOVE_STUFF_CHEEKS].name,Stuff Cheeks,Atiborrar,,PBH
-[MOVE_STUFF_CHEEKS].description,"Consumes the user's Berry,\nthen sharply raises Defense.",,,
+[MOVE_STUFF_CHEEKS].description,"Consumes the user's Berry,\nthen sharply raises Defense.",Se come su baya y sube\nmucho la Defensa.,,SE
 [MOVE_NO_RETREAT].name,No Retreat,Bastión Final,,PBH
 [MOVE_NO_RETREAT].description,Raises all of the user's\nstats but prevents escape.,Sube todas las estadísticas\npero no deja escapar.,,PBH
 [MOVE_TAR_SHOT].name,Tar Shot,Alquitranazo,,PBH
 [MOVE_TAR_SHOT].description,Lowers the foe's Speed and\nmakes it weak to Fire.,Baja velocidad del enemigo\ny lo hace débil al Fuego.,,PBH
 [MOVE_MAGIC_POWDER].name,Magic Powder,Polvo Mágico,,PBH
-[MOVE_MAGIC_POWDER].description,Magic powder changes the\ntarget into a Psychic-type.,,,
+[MOVE_MAGIC_POWDER].description,Magic powder changes the\ntarget into a Psychic-type.,Polvo mágico que vuelve al\nobjetivo de tipo Psíquico.,,SE
 [MOVE_DRAGON_DARTS].name,Dragon Darts,Dracoflechas,,PBH
 [MOVE_DRAGON_DARTS].description,The user attacks twice. Two\ntargets are hit once each.,Ataca dos veces. 2 enemigos\nson golpeados por separado.,,PBH
 [MOVE_TEATIME].name,Teatime,Hora del Té,,PBH
 [MOVE_TEATIME].description,All Pokémon have teatime\nand eat their Berries.,Todos los Pokémon se comen\nsus Bayas en la hora del té.,,PBH
 [MOVE_OCTOLOCK].name,Octolock,Octopresa,,PBH
-[MOVE_OCTOLOCK].description,Prevents the foe's escape.\nLowers defenses every turn.,,,
+[MOVE_OCTOLOCK].description,Prevents the foe's escape.\nLowers defenses every turn.,Impide huir al rival y le baja\nlas defensas cada turno.,,SE
 [MOVE_BOLT_BEAK].name,Bolt Beak,Electropico,,PBH
-[MOVE_BOLT_BEAK].description,Power is doubled if the\nuser moves before the foe.,,,
+[MOVE_BOLT_BEAK].description,Power is doubled if the\nuser moves before the foe.,Doble de potencia si ataca\nantes que el rival.,,SE
 [MOVE_FISHIOUS_REND].name,Fishious Rend,Branquibocado,,PBH
 [MOVE_COURT_CHANGE].name,Court Change,Cambio de Cancha,,PBH
 [MOVE_COURT_CHANGE].description,The user swaps effects on\neither side of the field.,Intercambia los efectos\nen cada lado del campo.,,PBH
 [MOVE_CLANGOROUS_SOUL].name,Clangorous Soul,Estruendo Escama,,PBH
 [MOVE_CLANGOROUS_SOUL].description,The user uses some of its\nHP to raise all its stats.,Usa algunos PS para subir\ntodas las estadísticas.,,PBH
 [MOVE_BODY_PRESS].name,Body Press,Plancha Corporal,,PBH
-[MOVE_BODY_PRESS].description,Does more damage the\nhigher the user's Defense.,,,
+[MOVE_BODY_PRESS].description,Does more damage the\nhigher the user's Defense.,Más daño cuanto mayor sea\nla Defensa del usuario.,,SE
 [MOVE_DECORATE].name,Decorate,Decoración,,PBH
-[MOVE_DECORATE].description,The user sharply raises the\ntarget's Attack and Sp. Atk.,,,
+[MOVE_DECORATE].description,The user sharply raises the\ntarget's Attack and Sp. Atk.,Sube mucho el Ataque y el\nAt. Esp. del objetivo.,,SE
 [MOVE_DRUM_BEATING].name,Drum Beating,Batería Asalto,,PBH
 [MOVE_DRUM_BEATING].description,Plays a drum to attack.\nThe foe's Speed is lowered.,Toca la batería y ataca.\nBaja velocidad del enemigo.,,PBH
 [MOVE_SNAP_TRAP].name,Snap Trap,Cepo,,PBH
@@ -1383,13 +1383,13 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_PYRO_BALL].name,Pyro Ball,Balón Ígneo,,PBH
 [MOVE_PYRO_BALL].description,Launches a fiery ball at the\ntarget. It may cause a burn.,Lanza un balón ardiente al\nobjetivo. Puede quemar.,,PBH
 [MOVE_BEHEMOTH_BLADE].name,Behemoth Blade,Tajo Supremo,,PBH
-[MOVE_BEHEMOTH_BLADE].description,Strikes as a sword. Deals 2x\ndamage to a Dynamaxed foe.,,,
+[MOVE_BEHEMOTH_BLADE].description,Strikes as a sword. Deals 2x\ndamage to a Dynamaxed foe.,Ataca como una espada.\nDoble contra un Dinamax.,,SE
 [MOVE_BEHEMOTH_BASH].name,Behemoth Bash,Embate Supremo,,PBH
-[MOVE_BEHEMOTH_BASH].description,Attacks as a shield. Deals 2x\ndamage to a Dynamaxed foe.,,,
+[MOVE_BEHEMOTH_BASH].description,Attacks as a shield. Deals 2x\ndamage to a Dynamaxed foe.,Ataca como un escudo.\nDoble contra un Dinamax.,,SE
 [MOVE_AURA_WHEEL].name,Aura Wheel,Rueda Aural,,PBH
 [MOVE_AURA_WHEEL].description,Raises Speed to attack. The\nType is based on its form.,Sube la velocidad si golpea.\nSu tipo varía según la forma.,,PBH
 [MOVE_BREAKING_SWIPE].name,Breaking Swipe,Vastoimpacto,,PBH
-[MOVE_BREAKING_SWIPE].description,Swings its tail and attacks.\nThis lowers Attack stats.,,,
+[MOVE_BREAKING_SWIPE].description,Swings its tail and attacks.\nThis lowers Attack stats.,Agita la cola y ataca.\nBaja el Ataque.,,SE
 [MOVE_BRANCH_POKE].name,Branch Poke,Punzada Rama,,PBH
 [MOVE_BRANCH_POKE].description,The user pokes the target\nwith a pointed branch.,Golpea con una rama\npuntiaguda.,,PBH
 [MOVE_OVERDRIVE].name,Overdrive,Amplificador,,PBH
@@ -1405,7 +1405,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_LIFE_DEW].name,Life Dew,Gota Vital,,PBH
 [MOVE_LIFE_DEW].description,Scatters water to restore\nthe HP of itself and allies.,Esparce agua para restaurar\nPS propios y de aliados.,,PBH
 [MOVE_OBSTRUCT].name,Obstruct,Obstrucción,,PBH
-[MOVE_OBSTRUCT].description,"Protects itself, harshly\nlowering Defense on contact.",,,
+[MOVE_OBSTRUCT].description,"Protects itself, harshly\nlowering Defense on contact.",Se protege y baja mucho la\nDefensa de quien lo toque.,,SE
 [MOVE_FALSE_SURRENDER].name,False Surrender,Irreverencia,,PBH
 [MOVE_FALSE_SURRENDER].description,Bows to stab the foe\nwith hair. It never misses.,Se inclina y apuñala al\nenemigo. Nunca falla.,,PBH
 [MOVE_METEOR_ASSAULT].name,Meteor Assault,Asalto Estelar,,PBH
@@ -1421,7 +1421,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SCALE_SHOT].name,Scale Shot,Ráfaga Escamas,,PBH
 [MOVE_SCALE_SHOT].description,"Shoots scales 2 to 5 times.\nUps Speed, lowers Defense.","Lanza escamas para subir\nvelocidad, pero baja defensa.",,PBH adapted
 [MOVE_METEOR_BEAM].name,Meteor Beam,Rayo Meteórico,,PBH
-[MOVE_METEOR_BEAM].description,A 2-turn move that raises\nSp. Atk before attacking.,,,
+[MOVE_METEOR_BEAM].description,A 2-turn move that raises\nSp. Atk before attacking.,Sube el At. Esp. en el primer\nturno y ataca en el segundo.,,SE
 [MOVE_SHELL_SIDE_ARM].name,Shell Side Arm,Moluscañón,,PBH
 [MOVE_SHELL_SIDE_ARM].description,Deals better of physical and\nspecial damage. May poison.,Usa el poder ofensivo más\ngrande. Puede envenenar.,,PBH
 [MOVE_MISTY_EXPLOSION].name,Misty Explosion,Bruma Explosiva,,PBH
@@ -1438,7 +1438,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_BURNING_JEALOUSY].description,Foes that have stats upped\nduring the turn get burned.,Quema a los enemigos con\nestadísticas potenciadas.,,PBH
 [MOVE_LASH_OUT].name,Lash Out,Desahogo,,PBH
 [MOVE_LASH_OUT].description,"If user's stats were lowered\nthis turn, power is doubled.",Su poder se duplica si bajan\nestadísticas ese turno.,,PBH
-[MOVE_POLTERGEIST].name,Poltergeist,,,
+[MOVE_POLTERGEIST].name,Poltergeist,Poltergeist,,SE
 [MOVE_POLTERGEIST].description,Control foe's item to attack.\nFails if foe has no item.,Controla el objeto del\nenemigo y lo ataca con él.,,PBH
 [MOVE_CORROSIVE_GAS].name,Corrosive Gas,Gas Corrosivo,,PBH
 [MOVE_CORROSIVE_GAS].description,Highly acidic gas melts items\nheld by surrounding Pokémon.,Gas corrosivo que derrite\ntodos los objetos equipados.,,PBH
@@ -1458,10 +1458,10 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SURGING_STRIKES].name,Surging Strikes,Azote Torrencial,,PBH
 [MOVE_SURGING_STRIKES].description,"Mastering the Water style,\nstrikes with 3 critical hits.",3 azotes torrenciales que\nsiempre son golpes críticos.,,PBH
 [MOVE_THUNDER_CAGE].name,Thunder Cage,Electrojaula,,PBH
-[MOVE_THUNDER_CAGE].description,Traps the foe in a cage of\nelectricity for 4 or 5 turns.,,,
+[MOVE_THUNDER_CAGE].description,Traps the foe in a cage of\nelectricity for 4 or 5 turns.,Atrapa al rival en una jaula\neléctrica 4 o 5 turnos.,,SE
 [MOVE_DRAGON_ENERGY].name,Dragon Energy,Dracoenergía,,PBH
 [MOVE_FREEZING_GLARE].name,Freezing Glare,Mirada Heladora,,PBH
-[MOVE_FREEZING_GLARE].description,Shoots psychic power from\nthe eyes. May freeze the foe.,,,
+[MOVE_FREEZING_GLARE].description,Shoots psychic power from\nthe eyes. May freeze the foe.,Dispara poder psíquico por\nlos ojos. Puede congelar.,,SE
 [MOVE_FIERY_WRATH].name,Fiery Wrath,Furia Candente,,PBH
 [MOVE_FIERY_WRATH].description,An attack fueled by your\nwrath. May cause flinching.,Ataque lleno de furia que\npuede hacer retroceder.,,PBH
 [MOVE_THUNDEROUS_KICK].name,Thunderous Kick,Patada Relámpago,,PBH
@@ -1473,12 +1473,12 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_EERIE_SPELL].name,Eerie Spell,Conjuro Funesto,,PBH
 [MOVE_EERIE_SPELL].description,Attacks with psychic power.\nFoe's last move has 3 PP cut.,Ataque psíquico que quita\n3 PP del último movimiento.,,PBH
 [MOVE_DIRE_CLAW].name,Dire Claw,Garra Nociva,,PBH
-[MOVE_DIRE_CLAW].description,"High critical-hit ratio. May\nparalyze, poison or sleep.",,,
+[MOVE_DIRE_CLAW].description,"High critical-hit ratio. May\nparalyze, poison or sleep.","Suele ser crítico. Puede\nparalizar, envenenar o dormir.",,SE
 [MOVE_PSYSHIELD_BASH].name,Psyshield Bash,Asalto Barrera,,PBH
 [MOVE_PSYSHIELD_BASH].description,Hits a foe with psychic\nenergy. May raise Defense.,Golpea con fuerza psíquica.\nPuede subir la defensa.,,PBH
 [MOVE_POWER_SHIFT].name,Power Shift,Cambiapoder,,PBH
 [MOVE_STONE_AXE].name,Stone Axe,Hachazo Pétreo,,PBH
-[MOVE_STONE_AXE].description,Leaves stones under the foe.,,,
+[MOVE_STONE_AXE].description,Leaves stones under the foe.,Deja piedras bajo el rival.,,SE
 [MOVE_SPRINGTIDE_STORM].name,Springtide Storm,Ciclón Primavera,,PBH
 [MOVE_SPRINGTIDE_STORM].description,Wraps a foe in fierce winds.\nVaries with the user's form.,Envuelve al rival en viento.\nVaría según la forma.,,PBH
 [MOVE_MYSTICAL_POWER].name,Mystical Power,Poder Místico,,PBH
@@ -1493,23 +1493,23 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_VICTORY_DANCE].name,Victory Dance,Danza Triunfal,,PBH
 [MOVE_VICTORY_DANCE].description,"Dances to raise Attack,\nDefense and Speed.","Baile para subir ataque,\ndefensa. y velocidad.",,PBH
 [MOVE_HEADLONG_RUSH].name,Headlong Rush,Arremetida,,PBH
-[MOVE_HEADLONG_RUSH].description,A full-body tackle. Lowers\nthe user's defensive stats.,,,
+[MOVE_HEADLONG_RUSH].description,A full-body tackle. Lowers\nthe user's defensive stats.,Placaje con todo el cuerpo.\nBaja las defensas propias.,,SE
 [MOVE_BARB_BARRAGE].name,Barb Barrage,Mil Púas Tóxicas,,PBH
-[MOVE_BARB_BARRAGE].description,Can poison on impact. Powers\nup against a poisoned foe.,,,
+[MOVE_BARB_BARRAGE].description,Can poison on impact. Powers\nup against a poisoned foe.,Puede envenenar. Más fuerte\ncontra un rival envenenado.,,SE
 [MOVE_ESPER_WING].name,Esper Wing,Ala Aural,,PBH
-[MOVE_ESPER_WING].description,High critical-hit ratio.\nRaises the user's Speed.,,,
+[MOVE_ESPER_WING].description,High critical-hit ratio.\nRaises the user's Speed.,Suele ser crítico. Sube\nla Velocidad del usuario.,,SE
 [MOVE_BITTER_MALICE].name,Bitter Malice,Rencor Reprimido,,PBH
 [MOVE_BITTER_MALICE].description,A spine-chilling resentment.\nLowers the foe's Attack.,Resentimiento horrible que\npuede reducir ataque rival.,,PBH
 [MOVE_SHELTER].name,Shelter,Retracción,,PBH
 [MOVE_SHELTER].description,"The user hardens their skin,\nsharply raising its Defense.",Endurece su piel y sube\nmucho la Defensa.,,PBH
 [MOVE_TRIPLE_ARROWS].name,Triple Arrows,Triple Flecha,,PBH
-[MOVE_TRIPLE_ARROWS].description,High critical-hit ratio.\nMay lower Defense or flinch.,,,
+[MOVE_TRIPLE_ARROWS].description,High critical-hit ratio.\nMay lower Defense or flinch.,Suele ser crítico. Puede\nbajar Def. o amedrentar.,,SE
 [MOVE_INFERNAL_PARADE].name,Infernal Parade,Marcha Espectral,,PBH
 [MOVE_INFERNAL_PARADE].description,Hurts a foe harder if it has\nan ailment. May leave a burn.,Daña más al enemigo si sufre.\nPuede quemar.,,PBH
 [MOVE_CEASELESS_EDGE].name,Ceaseless Edge,Tajo Metralla,,PBH
-[MOVE_CEASELESS_EDGE].description,Leaves spikes under the foe.,,,
+[MOVE_CEASELESS_EDGE].description,Leaves spikes under the foe.,Deja púas bajo el rival.,,SE
 [MOVE_BLEAKWIND_STORM].name,Bleakwind Storm,Vendaval Gélido,,PBH
-[MOVE_BLEAKWIND_STORM].description,"Hits with brutal, cold winds.\nMay lower foes' Speed.",,,
+[MOVE_BLEAKWIND_STORM].description,"Hits with brutal, cold winds.\nMay lower foes' Speed.",Vientos gélidos y brutales.\nPuede bajar la Velocidad.,,SE
 [MOVE_WILDBOLT_STORM].name,Wildbolt Storm,Electormenta,,PBH
 [MOVE_WILDBOLT_STORM].description,Hits with a brutal tempest.\nMay inflict paralysis.,Golpea con tempestad brutal.\nPuede causar parálisis.,,PBH
 [MOVE_SANDSEAR_STORM].name,Sandsear Storm,Simún de Arena,,PBH
@@ -1517,7 +1517,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_LUNAR_BLESSING].name,Lunar Blessing,Plegaria Lunar,,PBH
 [MOVE_LUNAR_BLESSING].description,The user heals and cures\nitself and its ally.,El usuario se cura a sí\nmismo y a su aliado.,,PBH
 [MOVE_TAKE_HEART].name,Take Heart,Bálsamo Osado,,PBH
-[MOVE_TAKE_HEART].description,Cures status problems and\nraises offensive stats.,,,
+[MOVE_TAKE_HEART].description,Cures status problems and\nraises offensive stats.,Cura el estado y sube\nlos ataques.,,SE
 [MOVE_TERA_BLAST].name,Tera Blast,Teraexplosión,,PBH
 [MOVE_TERA_BLAST].description,"If the user's Terastallized,\nit hits with its Tera type.","Si está teracristalizado,\nataca con su teratipo.",,PBH
 [MOVE_SILK_TRAP].name,Silk Trap,Telatrampa,,PBH
@@ -1529,7 +1529,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_LUMINA_CRASH].name,Lumina Crash,Fotocolisión,,PBH
 [MOVE_LUMINA_CRASH].description,A mind-affecting light\nharshly lowers Sp. Def.,Luz extraña que baja\nmucho la Def. Esp.,,PBH
 [MOVE_ORDER_UP].name,Order Up,Oído Cocina,,PBH
-[MOVE_ORDER_UP].description,Raises the user's stats\ndepending on Tatsugiri.,,,
+[MOVE_ORDER_UP].description,Raises the user's stats\ndepending on Tatsugiri.,Sube las caracts. según\nel Tatsugiri que tenga.,,SE
 [MOVE_JET_PUNCH].name,Jet Punch,Puño Jet,,PBH
 [MOVE_JET_PUNCH].description,A punch is thrown at blinding\nspeed to strike first.,Puño a la velocidad de la luz\nque tiene alta prioridad.,,PBH
 [MOVE_SPICY_EXTRACT].name,Spicy Extract,Extracto Picante,,PBH
@@ -1543,23 +1543,23 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_GLAIVE_RUSH].name,Glaive Rush,Asalto Espadón,,PBH
 [MOVE_GLAIVE_RUSH].description,Foe attacks next turn can't\nmiss and do double damage.,Luego recibe el doble de\ndaño y no lo esquiva.,,PBH
 [MOVE_REVIVAL_BLESSING].name,Revival Blessing,Plegaria Vital,,PBH
-[MOVE_REVIVAL_BLESSING].description,Revives a fainted party\nmember and heals half its HP.,,,
+[MOVE_REVIVAL_BLESSING].description,Revives a fainted party\nmember and heals half its HP.,Revive a un aliado debilitado\ncon la mitad de sus PS.,,SE
 [MOVE_SALT_CURE].name,Salt Cure,Salazón,,PBH
 [MOVE_SALT_CURE].description,Hurts foe every turn. Double\ndamage to Steel and Water.,Daña cada turno; el doble\nsi es tipo Acero o Agua.,,PBH
 [MOVE_TRIPLE_DIVE].name,Triple Dive,Triple Inmersión,,PBH
 [MOVE_TRIPLE_DIVE].description,Hits target with splashes\nof water 3 times in a row.,Golpea al rival salpicándole\n3 veces consecutivas.,,PBH
 [MOVE_MORTAL_SPIN].name,Mortal Spin,Giro Mortífero,,PBH
-[MOVE_MORTAL_SPIN].description,Erases trap moves and Leech\nSeed. Poisons all foes.,,,
+[MOVE_MORTAL_SPIN].description,Erases trap moves and Leech\nSeed. Poisons all foes.,Quita trampas y Drenadoras.\nEnvenena a los rivales.,,SE
 [MOVE_DOODLE].name,Doodle,Decalcomanía,,PBH
 [MOVE_DOODLE].description,Changes user's and ally's\nAbility into the target's.,Cambia habilidad de equipo\npor la del objetivo.,,PBH
 [MOVE_FILLET_AWAY].name,Fillet Away,Deslome,,PBH
-[MOVE_FILLET_AWAY].description,Sharply raises offenses and\nSpeed by using its own HP.,,,
+[MOVE_FILLET_AWAY].description,Sharply raises offenses and\nSpeed by using its own HP.,Usa sus PS para subir mucho\nlos ataques y la Velocidad.,,SE
 [MOVE_KOWTOW_CLEAVE].name,Kowtow Cleave,Genufendiente,,PBH
 [MOVE_KOWTOW_CLEAVE].description,User slashes the foe after\nkowtowing. It never misses.,Corta al enemigo tras una\nreverencia que nunca falla.,,PBH
 [MOVE_FLOWER_TRICK].name,Flower Trick,Truco Floral,,PBH
 [MOVE_FLOWER_TRICK].description,"Rigged bouquet. Always gets\na critical hit, never missing.","Siempre golpea con un ramo\namañado, y con crítico.",,PBH
 [MOVE_TORCH_SONG].name,Torch Song,Canto Ardiente,,PBH
-[MOVE_TORCH_SONG].description,Flames scorch the target.\nRaises the user's Sp. Atk.,,,
+[MOVE_TORCH_SONG].description,Flames scorch the target.\nRaises the user's Sp. Atk.,Abrasa al objetivo. Sube\nel At. Esp. del usuario.,,SE
 [MOVE_AQUA_STEP].name,Aqua Step,Danza Acuática,,PBH
 [MOVE_AQUA_STEP].description,"Hits with light, fluid dance\nsteps. Ups the user's Speed.",Golpea con pasos de baile\nque suben la velocidad.,,PBH
 [MOVE_RAGING_BULL].name,Raging Bull,Furia Taurina,,PBH
@@ -1579,7 +1579,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_TIDY_UP].name,Tidy Up,Limpieza General,,PBH
 [MOVE_TIDY_UP].description,User tidies up hazards and\nraises its Attack and Speed.,Usuario elimina peligros y\naumenta ataque y velocidad.,,PBH
 [MOVE_SNOWSCAPE].name,Snowscape,Paisaje Nevado,,PBH
-[MOVE_SNOWSCAPE].description,Boosts the Defense of Ice-\ntype Pokémon for 5 turns.,,,
+[MOVE_SNOWSCAPE].description,Boosts the Defense of Ice-\ntype Pokémon for 5 turns.,Sube la Defensa de los de\ntipo Hielo durante 5 turnos.,,SE
 [MOVE_POUNCE].name,Pounce,Brinco,,PBH
 [MOVE_POUNCE].description,"The user pounces on the foe,\nlowering its Speed.","Usuario se abalanza sobre\nrival, y le baja velocidad.",,PBH
 [MOVE_TRAILBLAZE].name,Trailblaze,Abrecaminos,,PBH
@@ -1593,9 +1593,9 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_RAGE_FIST].name,Rage Fist,Puño Furia,,PBH
 [MOVE_RAGE_FIST].description,"The more the user has been\nhit, the stronger the move.","Cuantos más golpes reciba,\nmás fuerte el ataque.",,PBH
 [MOVE_ARMOR_CANNON].name,Armor Cannon,Cañón Armadura,,PBH
-[MOVE_ARMOR_CANNON].description,Shoots armor. This lowers\nthe user's defensive stats.,,,
+[MOVE_ARMOR_CANNON].description,Shoots armor. This lowers\nthe user's defensive stats.,Dispara su coraza. Baja\nlas defensas propias.,,SE
 [MOVE_BITTER_BLADE].name,Bitter Blade,Espada Lamento,,PBH
-[MOVE_BITTER_BLADE].description,A slash that absorbs\nhalf the damage inflicted.,,,
+[MOVE_BITTER_BLADE].description,A slash that absorbs\nhalf the damage inflicted.,Tajo que absorbe la mitad\ndel daño causado.,,SE
 [MOVE_DOUBLE_SHOCK].name,Double Shock,Electropalmas,,PBH
 [MOVE_DOUBLE_SHOCK].description,"Discharges all electricity,\nlosing the Electric type.",Ataque brutal que hace\nperder tipo Eléctrico.,,PBH
 [MOVE_GIGATON_HAMMER].name,Gigaton Hammer,Martillo Colosal,,PBH
@@ -1630,14 +1630,14 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_BURNING_BULWARK].description,"Evades attack, and burns\nthe foe if struck.",Evade el ataque y quema\nsi recibe contacto.,,PBH
 [MOVE_THUNDERCLAP].name,Thunderclap,Relámpago Súbito,,PBH
 [MOVE_MIGHTY_CLEAVE].name,Mighty Cleave,Filo Potente,,PBH
-[MOVE_MIGHTY_CLEAVE].description,Wields light to cleave the\nfoe. Ignores protection.,,,
+[MOVE_MIGHTY_CLEAVE].description,Wields light to cleave the\nfoe. Ignores protection.,Corta con luz al rival.\nIgnora protecciones.,,SE
 [MOVE_TACHYON_CUTTER].name,Tachyon Cutter,Tajo Taquión,,PBH
 [MOVE_TACHYON_CUTTER].description,Launches particle blades at\nthe target. Strikes twice.,Lanza cuchillas al\nobjetivo. Golpea 2 veces.,,PBH
 [MOVE_HARD_PRESS].name,Hard Press,Prensa Metálica,,PBH
 [MOVE_DRAGON_CHEER].name,Dragon Cheer,Bramido Dragón,,PBH
-[MOVE_DRAGON_CHEER].description,"Raises allies' critical-hit\nratio, sharply if Dragons.",,,
+[MOVE_DRAGON_CHEER].description,"Raises allies' critical-hit\nratio, sharply if Dragons.",Sube los críticos del equipo;\nmucho si son Dragón.,,SE
 [MOVE_ALLURING_VOICE].name,Alluring Voice,Canto Encantador,,PBH
-[MOVE_ALLURING_VOICE].description,Confuses foe if its stats\nwere raised this turn.,,,
+[MOVE_ALLURING_VOICE].description,Confuses foe if its stats\nwere raised this turn.,Confunde al rival si subió\nsus caracts. este turno.,,SE
 [MOVE_TEMPER_FLARE].name,Temper Flare,Cólera Ardiente,,PBH
 [MOVE_SUPERCELL_SLAM].name,Supercell Slam,Plancha Voltaica,,PBH
 [MOVE_SUPERCELL_SLAM].description,"An electrified slam. If it\nmisses, the user is hurt.","Si falla, el usuario recibe\ndaño eléctrico.",,PBH
@@ -1676,7 +1676,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SHATTERED_PSYCHE].name,Shattered Psyche,Disruptor Psí,,PBH
 [MOVE_SHATTERED_PSYCHE].description,Controls the target to\nhurt it. Power varies.,Controla al objetivo para\ndañarlo. El poder varía.,,PBH
 [MOVE_SUBZERO_SLAMMER].name,Subzero Slammer,C. Despiadado,,PBH
-[MOVE_SUBZERO_SLAMMER].description,Drops the temperature with\nZ-Power. Power varies.,,,
+[MOVE_SUBZERO_SLAMMER].description,Drops the temperature with\nZ-Power. Power varies.,Baja la temperatura con\npoder Z. El poder varía.,,SE
 [MOVE_DEVASTATING_DRAKE].name,Devastating Drake,D. Devastador,,PBH
 [MOVE_DEVASTATING_DRAKE].description,Develops aura and attacks\nthe target. Power varies.,Genera un aura y ataca al\nobjetivo. El poder varía.,,PBH
 [MOVE_BLACK_HOLE_ECLIPSE].name,Black Hole Eclipse,AgujeroNegro A,,PBH
@@ -1686,11 +1686,11 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_CATASTROPIKA].name,Catastropika,PikavoltioLetal,,PBH
 [MOVE_CATASTROPIKA].description,Pikachu uses the max amount\nof electricity and pounces.,Pikachu usa toda su\nelectricidad y se lanza.,,PBH
 [MOVE_10000000_VOLT_THUNDERBOLT].name,"10,000,000 Volt Thunderbolt",Gigarrayo Fulminante,,PBH
-[MOVE_10000000_VOLT_THUNDERBOLT].description,Pikachu in a cap unleashes\njolt. High critical-hit rate.,,,
+[MOVE_10000000_VOLT_THUNDERBOLT].description,Pikachu in a cap unleashes\njolt. High critical-hit rate.,Descarga del Pikachu con\ngorra. Suele ser crítico.,,SE
 [MOVE_STOKED_SPARKSURFER].name,Stoked Sparksurfer,Surfeo Galvánico,,PBH
 [MOVE_STOKED_SPARKSURFER].description,Alolan Raichu attacks with\nfull force. Causes paralysis.,Raichu de Alola ataca con\ntodo. Provoca parálisis.,,PBH
 [MOVE_EXTREME_EVOBOOST].name,Extreme Evoboost,Novena Potencia,,PBH
-[MOVE_EXTREME_EVOBOOST].description,Eevee gets energy from its\nfriends. Raises all stats.,,,
+[MOVE_EXTREME_EVOBOOST].description,Eevee gets energy from its\nfriends. Raises all stats.,Eevee recibe energía de sus\namigos. Sube sus caracts.,,SE
 [MOVE_PULVERIZING_PANCAKE].name,Pulverizing Pancake,Arrojo Intempestivo,,PBH
 [MOVE_PULVERIZING_PANCAKE].description,Snorlax energetically moves\nand attacks with full force.,Snorlax se mueve con energía\ny ataca con toda su fuerza.,,PBH
 [MOVE_GENESIS_SUPERNOVA].name,Genesis Supernova,Supernova Original,,PBH
@@ -1706,7 +1706,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_LETS_SNUGGLE_FOREVER].name,Let's Snuggle Forever,Somanta Amistosa,,PBH
 [MOVE_LETS_SNUGGLE_FOREVER].description,Mimikyu punches the target\nwith full force.,Mimikyu golpea al enemigo\ncon todo su cariño brutal.,,PBH
 [MOVE_CLANGOROUS_SOULBLAZE].name,Clangorous Soulblaze,Estruendo Implacable,,PBH
-[MOVE_CLANGOROUS_SOULBLAZE].description,Kommo-o attacks with full\nforce. Raises all stats.,,,
+[MOVE_CLANGOROUS_SOULBLAZE].description,Kommo-o attacks with full\nforce. Raises all stats.,Kommo-o ataca con todas sus\nfuerzas. Sube las caracts.,,SE
 [MOVE_GUARDIAN_OF_ALOLA].name,Guardian of Alola,Cólera del Guardián,,PBH
 [MOVE_GUARDIAN_OF_ALOLA].description,The Land Spirit Pokémon\ngreatly reduces the foe's HP.,Los Guardianes reducen gran\nparte de los PS del enemigo.,,PBH
 [MOVE_SEARING_SUNRAZE_SMASH].name,Searing Sunraze Smash,Embestida Solar,,PBH
@@ -1714,108 +1714,108 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_MENACING_MOONRAZE_MAELSTROM].name,Menacing Moonraze Maelstrom,Deflagración Lunar,,PBH
 [MOVE_MENACING_MOONRAZE_MAELSTROM].description,Lunala attacks with full\nforce. Ignores Abilities.,Lunala lanza un ataque total\nque ignora habilidades.,,PBH adapted
 [MOVE_LIGHT_THAT_BURNS_THE_SKY].name,Light That Burns the Sky,Fotodestrucción Apocalíptica,,PBH
-[MOVE_LIGHT_THAT_BURNS_THE_SKY].description,"Uses Atk or Sp. Atk, whicher\nis higher. Ignores Abilities.",,,
+[MOVE_LIGHT_THAT_BURNS_THE_SKY].description,"Uses Atk or Sp. Atk, whicher\nis higher. Ignores Abilities.",Usa el Ataque o At. Esp. más\nalto. Ignora habilidades.,,SE
 [MOVE_SOUL_STEALING_7_STAR_STRIKE].name,Soul-Stealing 7-Star Strike,Constelación Robaalmas,,PBH
 [MOVE_SOUL_STEALING_7_STAR_STRIKE].description,Marshadow punches and\nkicks with full force.,Marshadow golpea con puños y\npatadas a máxima potencia.,,PBH
 [MOVE_MAX_GUARD].name,Max Guard,Maxibarrera,,PBH
 [MOVE_MAX_FLARE].name,Max Flare,Maxignición,,PBH
-[MOVE_MAX_FLARE].description,Fire Dynamax attack.\nSummons harsh sunlight.,,,
+[MOVE_MAX_FLARE].description,Fire Dynamax attack.\nSummons harsh sunlight.,Ataque Dinamax de Fuego.\nHace que brille el sol.,,SE
 [MOVE_MAX_FLUTTERBY].name,Max Flutterby,Maxinsecto,,PBH
-[MOVE_MAX_FLUTTERBY].description,Bug Dynamax attack.\nLowers foes' Sp. Atk.,,,
+[MOVE_MAX_FLUTTERBY].description,Bug Dynamax attack.\nLowers foes' Sp. Atk.,Ataque Dinamax de Bicho.\nBaja el At. Esp. rival.,,SE
 [MOVE_MAX_LIGHTNING].name,Max Lightning,Maxitormenta,,PBH
-[MOVE_MAX_LIGHTNING].description,Electric Dynamax attack.\nMakes terrain electrified.,,,
+[MOVE_MAX_LIGHTNING].description,Electric Dynamax attack.\nMakes terrain electrified.,Ataque Dinamax Eléctrico.\nCrea un Campo Eléctrico.,,SE
 [MOVE_MAX_STRIKE].name,Max Strike,Maxiataque,,PBH
-[MOVE_MAX_STRIKE].description,Normal Dynamax attack.\nLowers foes' Speed.,,,
+[MOVE_MAX_STRIKE].description,Normal Dynamax attack.\nLowers foes' Speed.,Ataque Dinamax Normal.\nBaja la Velocidad rival.,,SE
 [MOVE_MAX_KNUCKLE].name,Max Knuckle,Maxipuño,,PBH
-[MOVE_MAX_KNUCKLE].description,Fighting Dynamax attack.\nRaises allies' Attack.,,,
+[MOVE_MAX_KNUCKLE].description,Fighting Dynamax attack.\nRaises allies' Attack.,Ataque Dinamax de Lucha.\nSube el Ataque aliado.,,SE
 [MOVE_MAX_PHANTASM].name,Max Phantasm,Maxiespectro,,PBH
-[MOVE_MAX_PHANTASM].description,Ghost Dynamax attack.\nLowers foes' Defense.,,,
+[MOVE_MAX_PHANTASM].description,Ghost Dynamax attack.\nLowers foes' Defense.,Ataque Dinamax Fantasma.\nBaja la Defensa rival.,,SE
 [MOVE_MAX_HAILSTORM].name,Max Hailstorm,Maxihelada,,PBH
-[MOVE_MAX_HAILSTORM].description,Ice Dynamax attack.\nSummons a hailstorm.,,,
+[MOVE_MAX_HAILSTORM].description,Ice Dynamax attack.\nSummons a hailstorm.,Ataque Dinamax de Hielo.\nDesata granizo.,,SE
 [MOVE_MAX_OOZE].name,Max Ooze,Maxiácido,,PBH
-[MOVE_MAX_OOZE].description,Poison Dynamax attack.\nRaises allies' Sp. Atk.,,,
+[MOVE_MAX_OOZE].description,Poison Dynamax attack.\nRaises allies' Sp. Atk.,Ataque Dinamax de Veneno.\nSube el At. Esp. aliado.,,SE
 [MOVE_MAX_GEYSER].name,Max Geyser,Maxichorro,,PBH
-[MOVE_MAX_GEYSER].description,Water Dynamax attack.\nSummons rain.,,,
+[MOVE_MAX_GEYSER].description,Water Dynamax attack.\nSummons rain.,Ataque Dinamax de Agua.\nHace que llueva.,,SE
 [MOVE_MAX_AIRSTREAM].name,Max Airstream,Maxiciclón,,PBH
-[MOVE_MAX_AIRSTREAM].description,Flying Dynamax attack.\nRaises allies' Speed.,,,
+[MOVE_MAX_AIRSTREAM].description,Flying Dynamax attack.\nRaises allies' Speed.,Ataque Dinamax Volador.\nSube la Velocidad aliada.,,SE
 [MOVE_MAX_STARFALL].name,Max Starfall,Maxiestela,,PBH
 [MOVE_MAX_STARFALL].description,Fairy Dynamax attack.\nTurns the terrain misty.,Ataque Dinamax Hada.\nActiva el campo nebuloso.,,PBH
 [MOVE_MAX_WYRMWIND].name,Max Wyrmwind,Maxidraco,,PBH
-[MOVE_MAX_WYRMWIND].description,Dragon Dynamax attack.\nLowers foes' Attack.,,,
+[MOVE_MAX_WYRMWIND].description,Dragon Dynamax attack.\nLowers foes' Attack.,Ataque Dinamax de Dragón.\nBaja el Ataque rival.,,SE
 [MOVE_MAX_MINDSTORM].name,Max Mindstorm,Maxionda,,PBH
-[MOVE_MAX_MINDSTORM].description,Psychic Dynamax attack.\nTurns the terrain weird.,,,
+[MOVE_MAX_MINDSTORM].description,Psychic Dynamax attack.\nTurns the terrain weird.,Ataque Dinamax Psíquico.\nCrea un Campo Psíquico.,,SE
 [MOVE_MAX_ROCKFALL].name,Max Rockfall,Maxilito,,PBH
 [MOVE_MAX_ROCKFALL].description,Rock Dynamax attack.\nSummons a sandstorm.,Ataque Dinamax tipo Roca.\nDesata una tormenta arenosa.,,PBH
 [MOVE_MAX_QUAKE].name,Max Quake,Maxitemblor,,PBH
-[MOVE_MAX_QUAKE].description,Ground Dynamax attack.\nRaises allies' Sp. Def.,,,
+[MOVE_MAX_QUAKE].description,Ground Dynamax attack.\nRaises allies' Sp. Def.,Ataque Dinamax de Tierra.\nSube la Def. Esp. aliada.,,SE
 [MOVE_MAX_DARKNESS].name,Max Darkness,Maxisombra,,PBH
-[MOVE_MAX_DARKNESS].description,Dark Dynamax attack.\nLowers foes' Sp. Def.,,,
+[MOVE_MAX_DARKNESS].description,Dark Dynamax attack.\nLowers foes' Sp. Def.,Ataque Dinamax Siniestro.\nBaja la Def. Esp. rival.,,SE
 [MOVE_MAX_OVERGROWTH].name,Max Overgrowth,Maxiflora,,PBH
 [MOVE_MAX_OVERGROWTH].description,Grass Dynamax attack.\nTurns the terrain grassy.,Ataque Dinamax Planta.\nActiva el campo de hierba.,,PBH
 [MOVE_MAX_STEELSPIKE].name,Max Steelspike,Maximetal,,PBH
-[MOVE_MAX_STEELSPIKE].description,Steel Dynamax attack.\nRaises allies' Defense.,,,
+[MOVE_MAX_STEELSPIKE].description,Steel Dynamax attack.\nRaises allies' Defense.,Ataque Dinamax de Acero.\nSube la Defensa aliada.,,SE
 [MOVE_G_MAX_VINE_LASH].name,G-Max Vine Lash,Gigalianas,,PBH
-[MOVE_G_MAX_VINE_LASH].description,G-Max Venusaur attack.\nHurts non-Grass for 4 turns.,,,
+[MOVE_G_MAX_VINE_LASH].description,G-Max Venusaur attack.\nHurts non-Grass for 4 turns.,Gigamax de Venusaur. Daña a\nlos no Planta 4 turnos.,,SE
 [MOVE_G_MAX_WILDFIRE].name,G-Max Wildfire,Gigallamarada,,PBH
-[MOVE_G_MAX_WILDFIRE].description,G-Max Charizard attack.\nHurts non-Fire for 4 turns.,,,
+[MOVE_G_MAX_WILDFIRE].description,G-Max Charizard attack.\nHurts non-Fire for 4 turns.,Gigamax de Charizard. Daña a\nlos no Fuego 4 turnos.,,SE
 [MOVE_G_MAX_CANNONADE].name,G-Max Cannonade,Gigacañonazo,,PBH
-[MOVE_G_MAX_CANNONADE].description,G-Max Blastoise attack.\nHurts non-Water for 4 turns.,,,
+[MOVE_G_MAX_CANNONADE].description,G-Max Blastoise attack.\nHurts non-Water for 4 turns.,Gigamax de Blastoise. Daña a\nlos no Agua 4 turnos.,,SE
 [MOVE_G_MAX_BEFUDDLE].name,G-Max Befuddle,Gigaestupor,,PBH
-[MOVE_G_MAX_BEFUDDLE].description,G-Max Butterfree attack.\nPoison/paralyze/sleep foes.,,,
+[MOVE_G_MAX_BEFUDDLE].description,G-Max Butterfree attack.\nPoison/paralyze/sleep foes.,"Gigamax de Butterfree.\nEnvenena, paraliza o duerme.",,SE
 [MOVE_G_MAX_VOLT_CRASH].name,G-Max Volt Crash,Gigatronada,,PBH
 [MOVE_G_MAX_VOLT_CRASH].description,G-Max Pikachu attack.\nParalyzes opponents.,Ataque Gigamax de Pikachu.\nParaliza a los oponentes.,,PBH adapted
 [MOVE_G_MAX_GOLD_RUSH].name,G-Max Gold Rush,Gigamonedas,,PBH
-[MOVE_G_MAX_GOLD_RUSH].description,G-Max Meowth attack.\nConfuses opponents.,,,
+[MOVE_G_MAX_GOLD_RUSH].description,G-Max Meowth attack.\nConfuses opponents.,Gigamax de Meowth.\nConfunde a los rivales.,,SE
 [MOVE_G_MAX_CHI_STRIKE].name,G-Max Chi Strike,Gigapuñición,,PBH
-[MOVE_G_MAX_CHI_STRIKE].description,G-Max Machamp attack.\nUps allies' critical ratio.,,,
+[MOVE_G_MAX_CHI_STRIKE].description,G-Max Machamp attack.\nUps allies' critical ratio.,Gigamax de Machamp.\nSube los críticos aliados.,,SE
 [MOVE_G_MAX_TERROR].name,G-Max Terror,Gigaaparición,,PBH
-[MOVE_G_MAX_TERROR].description,G-Max Gengar attack.\nPrevents the foe's escape.,,,
+[MOVE_G_MAX_TERROR].description,G-Max Gengar attack.\nPrevents the foe's escape.,Gigamax de Gengar.\nImpide huir al rival.,,SE
 [MOVE_G_MAX_FOAM_BURST].name,G-Max Foam Burst,Gigaespuma,,PBH
-[MOVE_G_MAX_FOAM_BURST].description,G-Max Kingler attack.\nHarshly lowers foes' Speed.,,,
+[MOVE_G_MAX_FOAM_BURST].description,G-Max Kingler attack.\nHarshly lowers foes' Speed.,Gigamax de Kingler.\nBaja mucho la Vel. rival.,,SE
 [MOVE_G_MAX_RESONANCE].name,G-Max Resonance,Gigamelodía,,PBH
 [MOVE_G_MAX_RESONANCE].description,G-Max Lapras attack.\nReduces damage for 5 turns.,Ataque Gigamax de Lapras.\nReduce el daño 5 turnos.,,PBH adapted
 [MOVE_G_MAX_CUDDLE].name,G-Max Cuddle,Gigaternura,,PBH
 [MOVE_G_MAX_CUDDLE].description,G-Max Eevee attack.\nInfatuates opponents.,Ataque Gigamax de Eevee.\nEnamora a los oponentes.,,PBH adapted
 [MOVE_G_MAX_REPLENISH].name,G-Max Replenish,Gigarreciclaje,,PBH
-[MOVE_G_MAX_REPLENISH].description,G-Max Snorlax attack.\nMay restore eaten Berries.,,,
+[MOVE_G_MAX_REPLENISH].description,G-Max Snorlax attack.\nMay restore eaten Berries.,Gigamax de Snorlax.\nPuede recuperar bayas.,,SE
 [MOVE_G_MAX_MALODOR].name,G-Max Malodor,Gigapestilencia,,PBH
 [MOVE_G_MAX_MALODOR].description,G-Max Garbodor attack.\nPoisons opponents.,Ataque G-max de Garbodor.\nEnvenena a los oponentes.,,PBH adapted
 [MOVE_G_MAX_MELTDOWN].name,G-Max Meltdown,Gigafundido,,PBH
-[MOVE_G_MAX_MELTDOWN].description,G-Max Melmetal attack.\nTorments opponents.,,,
+[MOVE_G_MAX_MELTDOWN].description,G-Max Melmetal attack.\nTorments opponents.,Gigamax de Melmetal.\nAtormenta a los rivales.,,SE
 [MOVE_G_MAX_DRUM_SOLO].name,G-Max Drum Solo,Gigarredoble,,PBH
-[MOVE_G_MAX_DRUM_SOLO].description,G-Max Rillaboom attack.\nIgnores target's Ability.,,,
+[MOVE_G_MAX_DRUM_SOLO].description,G-Max Rillaboom attack.\nIgnores target's Ability.,Gigamax de Rillaboom.\nIgnora la habilidad rival.,,SE
 [MOVE_G_MAX_FIREBALL].name,G-Max Fireball,Gigaesfera Ígnea,,PBH
-[MOVE_G_MAX_FIREBALL].description,G-Max Cinderace attack.\nIgnores target's Ability.,,,
+[MOVE_G_MAX_FIREBALL].description,G-Max Cinderace attack.\nIgnores target's Ability.,Gigamax de Cinderace.\nIgnora la habilidad rival.,,SE
 [MOVE_G_MAX_HYDROSNIPE].name,G-Max Hydrosnipe,Gigadisparo,,PBH
-[MOVE_G_MAX_HYDROSNIPE].description,G-Max Inteleon attack.\nIgnores target's Ability.,,,
+[MOVE_G_MAX_HYDROSNIPE].description,G-Max Inteleon attack.\nIgnores target's Ability.,Gigamax de Inteleon.\nIgnora la habilidad rival.,,SE
 [MOVE_G_MAX_WIND_RAGE].name,G-Max Wind Rage,Gigahuracán,,PBH
-[MOVE_G_MAX_WIND_RAGE].description,G-Max Corviknight attack.\nRemoves foe's walls of light.,,,
+[MOVE_G_MAX_WIND_RAGE].description,G-Max Corviknight attack.\nRemoves foe's walls of light.,Gigamax de Corviknight.\nQuita las barreras rivales.,,SE
 [MOVE_G_MAX_GRAVITAS].name,G-Max Gravitas,Gigabóveda,,PBH
 [MOVE_G_MAX_GRAVITAS].description,G-Max Orbeetle attack.\nChanges gravity for 5 turns.,Ataque Gigamax de Orbeetle.\nActiva gravedad 5 turnos.,,PBH adapted
 [MOVE_G_MAX_STONESURGE].name,G-Max Stonesurge,Gigatrampa Rocas,,PBH
 [MOVE_G_MAX_STONESURGE].description,G-Max Drednaw attack.\nScatters sharp rocks.,Ataque Gigamax de Drednaw.\nColoca rocas afiladas.,,PBH adapted
 [MOVE_G_MAX_VOLCALITH].name,G-Max Volcalith,Gigarroca Ígnea,,PBH
-[MOVE_G_MAX_VOLCALITH].description,G-Max Coalossal attack.\nHurts non-Rock for 4 turns.,,,
+[MOVE_G_MAX_VOLCALITH].description,G-Max Coalossal attack.\nHurts non-Rock for 4 turns.,Gigamax de Coalossal. Daña\na los no Roca 4 turnos.,,SE
 [MOVE_G_MAX_TARTNESS].name,G-Max Tartness,Gigacorrosión,,PBH
-[MOVE_G_MAX_TARTNESS].description,G-Max Flapple attack.\nLowers foes' evasiveness.,,,
+[MOVE_G_MAX_TARTNESS].description,G-Max Flapple attack.\nLowers foes' evasiveness.,Gigamax de Flapple.\nBaja la evasión rival.,,SE
 [MOVE_G_MAX_SWEETNESS].name,G-Max Sweetness,Giganéctar,,PBH
-[MOVE_G_MAX_SWEETNESS].description,G-Max Appletun attack.\nHeals suffering allies.,,,
+[MOVE_G_MAX_SWEETNESS].description,G-Max Appletun attack.\nHeals suffering allies.,Gigamax de Appletun.\nCura el estado aliado.,,SE
 [MOVE_G_MAX_SANDBLAST].name,G-Max Sandblast,Gigapolvareda,,PBH
-[MOVE_G_MAX_SANDBLAST].description,G-Max Sandaconda attack.\nTraps the foe in a sandstorm.,,,
+[MOVE_G_MAX_SANDBLAST].description,G-Max Sandaconda attack.\nTraps the foe in a sandstorm.,Gigamax de Sandaconda.\nAtrapa en arena al rival.,,SE
 [MOVE_G_MAX_STUN_SHOCK].name,G-Max Stun Shock,Gigadescarga,,PBH
 [MOVE_G_MAX_STUN_SHOCK].description,G-Max Toxtricity attack.\nPoisons or paralyzes foes.,Gigamax de Toxtricity.\nEnvenena o paraliza.,,PBH adapted
 [MOVE_G_MAX_CENTIFERNO].name,G-Max Centiferno,Gigacienfuegos,,PBH
-[MOVE_G_MAX_CENTIFERNO].description,G-Max Centiskorch attack.\nTraps the foe in flames.,,,
+[MOVE_G_MAX_CENTIFERNO].description,G-Max Centiskorch attack.\nTraps the foe in flames.,Gigamax de Centiskorch.\nAtrapa en llamas al rival.,,SE
 [MOVE_G_MAX_SMITE].name,G-Max Smite,Gigacastigo,,PBH
 [MOVE_G_MAX_SMITE].description,G-Max Hatterene attack.\nConfuses opponents.,Ataque Gigamax de Hatterene.\nConfunde al oponente.,,PBH adapted
 [MOVE_G_MAX_SNOOZE].name,G-Max Snooze,Gigasopor,,PBH
-[MOVE_G_MAX_SNOOZE].description,G-Max Grimmsnarl attack.\nLulls the foe to sleep.,,,
+[MOVE_G_MAX_SNOOZE].description,G-Max Grimmsnarl attack.\nLulls the foe to sleep.,Gigamax de Grimmsnarl.\nAdormece al rival.,,SE
 [MOVE_G_MAX_FINALE].name,G-Max Finale,Gigacolofón,,PBH
-[MOVE_G_MAX_FINALE].description,G-Max Alcremie attack.\nHeals allies' HP.,,,
+[MOVE_G_MAX_FINALE].description,G-Max Alcremie attack.\nHeals allies' HP.,Gigamax de Alcremie.\nRestaura PS aliados.,,SE
 [MOVE_G_MAX_STEELSURGE].name,G-Max Steelsurge,Gigatrampa Acero,,PBH
 [MOVE_G_MAX_STEELSURGE].description,G-Max Copperajah attack.\nScatters sharp spikes.,Ataque Gigamax Copperajah.\nColoca púas de acero.,,PBH adapted
 [MOVE_G_MAX_DEPLETION].name,G-Max Depletion,Gigadesgaste,,PBH
 [MOVE_G_MAX_DEPLETION].description,G-Max Duraludon attack.\nReduces target's PP.,Ataque Gigamax Duraludon.\nReduce los PP del objetivo.,,PBH adapted
 [MOVE_G_MAX_ONE_BLOW].name,G-Max One Blow,Gigagolpe Brusco,,PBH
-[MOVE_G_MAX_ONE_BLOW].description,G-Max Urshifu attack.\nCan ignore Max Guard.,,,
+[MOVE_G_MAX_ONE_BLOW].description,G-Max Urshifu attack.\nCan ignore Max Guard.,Gigamax de Urshifu. Puede\nignorar Maxibarrera.,,SE
 [MOVE_G_MAX_RAPID_FLOW].name,G-Max Rapid Flow,Gigagolpe Fluido,,PBH

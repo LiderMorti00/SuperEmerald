@@ -327,11 +327,11 @@ def check_row(cs, file, row, lang, field_text):
 
 # Fixed-size boxes: (pixel width, lines). Bag description window is 14 tiles
 # printed at x=3; move descriptions are shown in the summary/battle info boxes;
-# ability descriptions are one line on the summary screen.
+# ability descriptions are one line in the 160 px summary window.
 BOXES = {
     "src/data/items.h": (109, 3),
     "src/data/moves_info.h": (154, 2),
-    "src/data/abilities.h": (147, 1),
+    "src/data/abilities.h": (158, 1),
 }
 
 
