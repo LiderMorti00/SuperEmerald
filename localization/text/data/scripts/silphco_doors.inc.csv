@@ -1,4 +1,4 @@
 key,en,es,status,notes
-Text_CardKeyOpenedDoor,Bingo!\nThe CARD KEY opened the door!$,,,
-Text_ItNeedsCardKey,No!\nIt needs a CARD KEY!$,,,
-Text_TheDoorIsOpen,The door is open…$,,,
+Text_CardKeyOpenedDoor,Bingo!\nThe CARD KEY opened the door!$,¡Bingo!\n¡La LLAVE MAGNÉTICA abrió la puerta!$,,SE
+Text_ItNeedsCardKey,No!\nIt needs a CARD KEY!$,¡No!\n¡Hace falta una LLAVE MAGNÉTICA!$,,SE
+Text_TheDoorIsOpen,The door is open…$,La puerta está abierta…$,,SE
