@@ -1,0 +1,17 @@
+key,en,es,status,notes
+[CONTEST_CATEGORY_COOL].monName,HANDSOME,,,
+[CONTEST_CATEGORY_COOL].categoryName,coolness,carisma,,PBH
+[CONTEST_CATEGORY_BEAUTY].monName,VINNY,,,
+[CONTEST_CATEGORY_BEAUTY].categoryName,beauty,belleza,,PBH
+[CONTEST_CATEGORY_CUTE].monName,MOREME,,,
+[CONTEST_CATEGORY_CUTE].categoryName,cuteness,dulzura,,PBH
+[CONTEST_CATEGORY_SMART].monName,IRONHARD,,,
+[CONTEST_CATEGORY_SMART].categoryName,smartness,ingenio,,PBH
+[CONTEST_CATEGORY_TOUGH].monName,MUSCLE,,,
+[CONTEST_CATEGORY_TOUGH].categoryName,toughness,dureza,,PBH
+request@52589eb7,slippery,,,
+request@b51fc851,roundish,,,
+request@6b36d75c,wham-ish,,,
+request@29954a49,shiny,,,
+request@0dd2f8af,sticky,,,
+request@dd02b383,pointy,,,

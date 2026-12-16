@@ -1,0 +1,22 @@
+key,en,es,status,notes
+AbandonedShip_Rooms2_1F_Text_DanIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} While searching for treasures,\nwe discovered a trainer!$",,,
+AbandonedShip_Rooms2_1F_Text_DanDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We couldn't win even though\nwe worked together…$,,,
+AbandonedShip_Rooms2_1F_Text_DanPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We can't find any treasures…\nI wonder if someone got them already?$,,,
+AbandonedShip_Rooms2_1F_Text_DanNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You don't even have two Pokémon.\nYou can't expect to beat us like that.$,,,
+AbandonedShip_Rooms2_1F_Text_KiraIntro,{TEXT_COLORS RED LIGHT_RED WHITE}Kira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh?\nWe were searching for treasures.\lBut we discovered a trainer instead!$,,,
+AbandonedShip_Rooms2_1F_Text_KiraDefeat,"{TEXT_COLORS RED LIGHT_RED WHITE}Kira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ooh, so strong!$",,,
+AbandonedShip_Rooms2_1F_Text_KiraPostBattle,{TEXT_COLORS RED LIGHT_RED WHITE}Kira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Where could the treasures be?\pI've already decided what I'm buying\nwhen we find the treasures!$,,,
+AbandonedShip_Rooms2_1F_Text_KiraNotEnoughMons,"{TEXT_COLORS RED LIGHT_RED WHITE}Kira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, you don't have two Pokémon?\nWe'll have to battle some other time!$",,,
+AbandonedShip_Rooms2_1F_Text_KiraRegister,"{TEXT_COLORS RED LIGHT_RED WHITE}Kira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, you make me so angry!\nI'm going to register you for that!$",,,
+AbandonedShip_Rooms2_1F_Text_DanRematchIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've been searching for\ntreasures all this time.\pOur Pokémon have grown stronger, too.\nLet us show you, okay?$",,,
+AbandonedShip_Rooms2_1F_Text_DanRematchDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're strong, as usual!$",,,
+AbandonedShip_Rooms2_1F_Text_DanPostRematch,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We can't find any treasures,\nwe lose at Pokémon…\pI want to go home… But if I say that,\nshe gets all angry with me…$",,,
+AbandonedShip_Rooms2_1F_Text_KiraRematchIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Kira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? We meet again!\pJust like us, you still haven't given up\nsearching for treasures, have you?\pWant to make it so the loser has\nto give up searching?$",,,
+AbandonedShip_Rooms2_1F_Text_KiraRematchDefeat,"{TEXT_COLORS RED LIGHT_RED WHITE}Kira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, we lost again…$",,,
+AbandonedShip_Rooms2_1F_Text_KiraPostRematch,{TEXT_COLORS RED LIGHT_RED WHITE}Kira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're not leaving until we raise\nour Pokémon some more and we find\lthe treasures here!$,,,
+AbandonedShip_Rooms2_1F_Text_JaniIntro,"I'm not good at swimming,\nbut I am good at battles!$","No se me da bien nadar,\n¡pero luchar es otra cosa!$",,PBH
+AbandonedShip_Rooms2_1F_Text_JaniDefeat,Oops.\nThat didn't go very well.$,"Ay, ay, ay…\nEsto no ha salido bien…$",,PBH
+AbandonedShip_Rooms2_1F_Text_JaniPostBattle,Walking around barefoot in this ship\nis kind of gross.$,Andar descalza por este barco\nno es muy higiénico.$,,PBH
+AbandonedShip_Rooms2_1F_Text_GarrisonIntro,Strength and compassion…\nThose are a TRAINER's treasures!$,Fuerza y compasión…\n¡Todo Entrenador debe poseer ambas!$,,PBH adapted
+AbandonedShip_Rooms2_1F_Text_GarrisonDefeat,"Ah, there is something about you\nthat sparkles.$",Hay algo en ti que deslumbra.$,,PBH
+AbandonedShip_Rooms2_1F_Text_GarrisonPostBattle,"In a cabin somewhere on board,\nI saw something sparkle.$","Por cierto, he visto algo que\nbrillaba en uno de los camarotes.$",,PBH

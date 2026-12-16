@@ -1,0 +1,11 @@
+key,en,es,status,notes
+sText_askText@2f576b81,Would you like to change {STR_VAR_1}'s\nability to {STR_VAR_2}?,,,
+sText_doneText@b02f5447,{STR_VAR_1}'s ability became\n{STR_VAR_2}!{PAUSE_UNTIL_PRESS},,,
+sText_BasePointsResetToZero,{STR_VAR_1}'s base points\nwere all reset to zero!{PAUSE_UNTIL_PRESS},,,
+sText_CannotSendMonToBoxHM,"Cannot send that mon to the box,\nbecause it knows a HM move.{PAUSE_UNTIL_PRESS}",,,
+sText_CannotSendMonToBoxPartner,Cannot send a mon that doesn't\nbelong to you to the box.{PAUSE_UNTIL_PRESS},,,
+DisplayPartyMenuMessage,There's no Pokémon Center to\nreturn to in this region yet.{PAUSE_UNTIL_PRESS},,,
+sText_askText@b07a4275,It might affect {STR_VAR_1}'s stats.\nAre you sure you want to use it?,,,
+sText_doneText@a571fa88,{STR_VAR_1}'s stats may have changed due\nto the effects of the {STR_VAR_2}!{PAUSE_UNTIL_PRESS},,,
+sText_doneText@b7b7e4cb,{STR_VAR_1}'s Dynamax Level\nincreased by 1!{PAUSE_UNTIL_PRESS},,,
+StringAppend,{STR_VAR_1}'s {STR_VAR_2}\lwere swapped!{PAUSE_UNTIL_PRESS},¡{STR_VAR_1} {STR_VAR_2} fueron cambiados!{PAUSE_UNTIL_PRESS},,PBH adapted

@@ -1,0 +1,82 @@
+key,en,es,status,notes
+gText_JustOnePkmn,There is just one POKéMON with you.,,,
+gText_PartyFull,Your party is full!,,,
+gText_Box,BOX,,,
+[OPTION_WITHDRAW]@7ed6456c,WITHDRAW POKéMON,RETIRAR POKéMON,,PBH
+[OPTION_WITHDRAW]@a021c58c,Move POKéMON stored in BOXES to\nyour party.,Mueve el Pokémon almacenado en las Cajas\na tu equipo.,,PBH adapted
+[OPTION_DEPOSIT]@7d135b06,DEPOSIT POKéMON,DEPOSITAR POKéMON,,PBH
+[OPTION_DEPOSIT]@d7def5cd,Store POKéMON in your party in BOXES.,Guarda un Pokémon de tu equipo en las Cajas.,,PBH adapted
+[OPTION_MOVE_MONS]@1dfd9033,MOVE POKéMON,MOVER POKéMON,,PBH
+[OPTION_MOVE_MONS]@6a27fcf1,Organize the POKéMON in BOXES and\nin your party.,Organiza los Pokémon en las Cajas\ny en tu equipo.,,PBH adapted
+[OPTION_MOVE_ITEMS]@0455cde6,MOVE ITEMS,MOVER OBJETOS,,PBH
+[OPTION_MOVE_ITEMS]@9bb01d05,Move items held by any POKéMON\nin a BOX or your party.,Mueve los objetos que tenga algún Pokémon\nen una Caja o en tu equipo.,,PBH adapted
+[OPTION_EXIT]@4be80a54,SEE YA!,¡HASTA LUEGO!,,PBH
+[OPTION_EXIT]@e7694afe,Return to the previous menu.,Vuelve al menú anterior.,,PBH
+gText_PkmnIsSelected,{DYNAMIC 0} is selected.,Has elegido a {DYNAMIC 0}.,,PBH
+[MSG_EXIT_BOX],Exit from the BOX?,¿Salir de la caja?,,PBH
+[MSG_WHAT_YOU_DO],What do you want to do?,¿Qué quieres hacer?,,PBH
+[MSG_PICK_A_THEME],Please pick a theme.,Elige un tema.,,PBH
+[MSG_PICK_A_WALLPAPER],Pick the wallpaper.,Elige un fondo.,,PBH
+[MSG_JUMP_TO_WHICH_BOX],Jump to which BOX?,¿A qué caja quieres ir?,,PBH
+[MSG_DEPOSIT_IN_WHICH_BOX],Deposit in which BOX?,¿Depositar en qué caja?,,PBH
+[MSG_WAS_DEPOSITED],{DYNAMIC 0} was deposited.,{DYNAMIC 0} fue guardado.,,PBH
+[MSG_BOX_IS_FULL],The BOX is full.,La caja está llena.,,PBH
+[MSG_RELEASE_POKE],Release this POKéMON?,¿Quieres soltar este Pokémon?,,PBH
+[MSG_WAS_RELEASED],{DYNAMIC 0} was released.,{DYNAMIC 0} fue liberado.,,PBH
+[MSG_BYE_BYE],"Bye-bye, {DYNAMIC 0}!","Adiós, {DYNAMIC 0}!",,PBH
+[MSG_MARK_POKE],Mark your POKéMON.,Marca tu Pokémon.,,PBH
+[MSG_LAST_POKE],That's your last POKéMON!,¡Ese es tu último Pokémon!,,PBH
+[MSG_HOLDING_POKE],You're holding a POKéMON!,¡Ya llevas un Pokémon!,,PBH
+[MSG_WHICH_ONE_WILL_TAKE],Which one will you take?,¿Cuál quieres llevar?,,PBH
+[MSG_CANT_RELEASE_EGG],You can't release an EGG.,No puedes soltar un huevo.,,PBH
+[MSG_CANT_RELEASE_FUSED_MON],Can't release a fused POKéMON.,,,
+[MSG_CONTINUE_BOX],Continue BOX operations?,¿Hacer más cambios?,,PBH
+[MSG_CAME_BACK],{DYNAMIC 0} came back!,¡{DYNAMIC 0} volvió!,,PBH
+[MSG_WORRIED],Was it worried about you?,¿Estaba preocupado por ti?,,PBH
+[MSG_PLEASE_REMOVE_MAIL],Please remove the MAIL.,"Por favor, borra el correo.",,PBH
+[MSG_GIVE_TO_MON],GIVE to a POKéMON?,¿Dar a un Pokémon?,,PBH
+[MSG_PLACED_IN_BAG],Placed item in the BAG.,Pone objeto en la mochila.,,PBH
+[MSG_BAG_FULL],The BAG is full.,La mochila está llena.,,PBH
+[MSG_PUT_IN_BAG],Put this item in the BAG?,¿Pones objeto en la mochila?,,PBH
+[MSG_ITEM_IS_HELD],{DYNAMIC 0} is now held.,{DYNAMIC 0} está equipado.,,PBH
+[MSG_CHANGED_TO_ITEM],Changed to {DYNAMIC 0}.,Lo cambiaste a {DYNAMIC 0}.,,PBH
+[MSG_CANT_STORE_MAIL],MAIL can't be stored!,¡No puedes guardar correo!,,PBH
+gPCText_Give,GIVE,Dar,,PBH adapted
+[MENU_CANCEL],CANCEL,CANCELAR,,PBH
+[MENU_STORE],STORE,DEPOSITAR,,PBH
+[MENU_WITHDRAW],WITHDRAW,RETIRAR,,PBH
+[MENU_MOVE],MOVE,MOVER,,PBH
+[MENU_SHIFT],SHIFT,CAMBIAR,,PBH
+[MENU_PLACE],PLACE,COLOCAR,,PBH
+[MENU_SUMMARY],SUMMARY,RESUMEN,,PBH
+[MENU_RELEASE],RELEASE,LIBERAR,,PBH
+[MENU_MARK],MARK,SEÑALAR,,PBH
+[MENU_JUMP],JUMP,SALTAR,,PBH
+[MENU_WALLPAPER],WALLPAPER,FONDO DE PANTALLA,,PBH
+[MENU_NAME],NAME,NOMBRE,,PBH
+[MENU_TAKE],TAKE,TOMAR,,PBH
+[MENU_SWITCH],SWITCH,CAMBIAR,,PBH
+[MENU_BAG],BAG,MOCHILA,,PBH
+[MENU_INFO],INFO,INFORMACIÓN,,PBH
+[MENU_SCENERY_1],SCENERY 1,ESCENARIO 1,,PBH
+[MENU_SCENERY_2],SCENERY 2,ESCENARIO 2,,PBH
+[MENU_SCENERY_3],SCENERY 3,ESCENARIO 3,,PBH
+[MENU_ETCETERA],ETCETERA,Etc.,,PBH
+[MENU_FRIENDS],FRIENDS,AMIGOS,,PBH
+[MENU_FOREST],FOREST,BOSQUE,,PBH
+[MENU_CITY],CITY,CIUDAD,,PBH
+[MENU_DESERT],DESERT,DESIERTO,,PBH
+[MENU_SAVANNA],SAVANNA,SABANA,,PBH
+[MENU_CRAG],CRAG,ROCA,,PBH
+[MENU_VOLCANO],VOLCANO,VOLCÁN,,PBH
+[MENU_SNOW],SNOW,NIEVE,,PBH
+[MENU_CAVE],CAVE,CUEVA,,PBH
+[MENU_BEACH],BEACH,PLAYA,,PBH
+[MENU_SEAFLOOR],SEAFLOOR,FONDO MARINO,,PBH
+[MENU_RIVER],RIVER,RÍO,,PBH
+[MENU_SKY],SKY,CIELO,,PBH
+[MENU_POLKADOT],POLKA-DOT,POLO-PUNTOS,,PBH
+[MENU_POKECENTER],POKéCENTER,POKéCENTRO,,PBH
+[MENU_MACHINE],MACHINE,MAQUINA,,PBH
+[MENU_SIMPLE],SIMPLE,SENCILLO,,PBH
+[MENU_SELECT],SELECT,,,

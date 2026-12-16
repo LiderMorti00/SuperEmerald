@@ -1,0 +1,8 @@
+key,en,es,status,notes
+gText_NumberRegistered,No. registered,Nº registradas,,PBH
+gText_NumberOfBattles,No. of battles,Nº de batallas,,PBH
+gText_TrainerCloseBy,That TRAINER is close by.\nTalk to the TRAINER in person!,Este entrenador está cerca.\n¡Puedes hablar en persona!,,PBH
+gText_Unknown,UNKNOWN,Desconocido,,PBH
+[MATCH_CALL_OPTION_CALL],CALL,Llamar,,PBH
+[MATCH_CALL_OPTION_CHECK],CHECK,Comprobar,,PBH
+[MATCH_CALL_OPTION_CANCEL],CANCEL,Salir,,PBH

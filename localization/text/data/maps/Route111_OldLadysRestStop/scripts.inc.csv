@@ -1,0 +1,5 @@
+key,en,es,status,notes
+Route111_OldLadysRestStop_Text_RestUpHere,"Oh, dear, dear.\nAren't your Pokémon exhausted?\pIf you'd like, rest up here.\nThat's a fine idea! You should do that.$","Ay, ay, ay…\nTus Pokémon parecen agotados…\p¿Por qué no descansas aquí?\nEs lo mejor que puedes hacer, en serio.$",,PBH adapted
+Route111_OldLadysRestStop_Text_TakeYourTimeRestUp,That's right.\nTake your time and rest up!$,Exacto.\nTómate tu tiempo y descansa.$,,PBH
+Route111_OldLadysRestStop_Text_StillTiredTakeAnotherRest,"Oh, dear, dear.\nAre your Pokémon still tired?\pYou should take another rest here.\nThat's a fine idea. You should do that.$","Ay, ay, ay…\nTus Pokémon siguen hechos polvo…\p¿Por qué no vuelves a descansar aquí?\nEs lo mejor que puedes hacer, en serio.$",,PBH adapted
+Route111_OldLadysRestStop_Text_DontNeedToBeShy,Is that so?\nYou don't need to be shy about it.$,¿Seguro?\nYo que tú me lo pensaría dos veces…$,,PBH

@@ -1,0 +1,11 @@
+key,en,es,status,notes
+SE_Text_PlatesCynthiaIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There's one more thing the\npainting tells us.\pThe Original One shaped the world\nwith seventeen Plates.\pSixteen of them are scattered\nacross Sinnoh.\pThe seventeenth was found here, in\nthese ruins. Please, take it.$",,,
+SE_Text_PlatesCynthiaGoal,"{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you gather all seventeen,\ntake them to the Hall of Origin.\pThey say the Plates answer each\nother there. I'd love to know if\lit's true.$",,,
+SE_Text_PlatesCynthiaBagFull,{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag is full. Make some\nroom and come back.$,,,
+SE_Text_PlatesCynthiaProgress,"{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You have {STR_VAR_1} of the\nseventeen Plates.\pThey can be anywhere in Sinnoh,\neven in places you've already been.$",,,
+SE_Text_PlatesCynthiaAll,"{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} All seventeen Plates!\pTake them to the Hall of Origin,\nbeyond the altar of Spear Pillar.$",,,
+SE_Text_PlatesCynthiaDone,{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Plates answered in the Hall\nof Origin? Then the legend is true…\pThank you. I'll write this one\ndown too.$,,,
+SE_Text_HallOfOriginSilent,A faint light lingers here.\nNothing happens.$,,,
+SE_Text_PlatesResonate,"The seventeen Plates began to glow…\pThey rose and circled the hall,\nshining brighter and brighter…\p…A voice echoed in your mind.\p“The three who keep time, space\nand the other side…\pShow them the forms they had\nat the beginning.”$",,,
+SE_Text_PlatesReturned,"The light faded, and the Plates\ncame back to you.$",,,
+SE_Text_PlatesNoRoom,The Plates glowed faintly…\nMake room in your Bag.$,,,

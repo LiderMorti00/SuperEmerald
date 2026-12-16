@@ -1,0 +1,21 @@
+key,en,es,status,notes
+VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! {PLAYER}!\pI bet you're surprised to see me here!\pI made it all the way here, and it's\nall thanks to you!\p{PLAYER}, losing to you that time\nmade me stronger!\pBut I'm not going to lose anymore!\pI'm going to win! For the Pokémon who\ngave me courage and strength!\pOkay… Here I come!$",,,
+VictoryRoad_1F_Text_WallyEntranceDefeat,"Wow!\n{PLAYER}, you are strong, after all!$","¡Guau!\n{PLAYER}, sí que eres fuerte…$",,PBH
+VictoryRoad_1F_Text_WallyPostEntranceBattle,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I couldn't beat you today,\n{PLAYER}, but one of these days, I'll\lcatch up to you!$",,,
+VictoryRoad_1F_Text_WallyIntro,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! {PLAYER}!\pI've gotten stronger since that last\ntime! I wanted to show you, {PLAYER}!\pOkay… Here I come!$",,,
+VictoryRoad_1F_Text_WallyPostBattle,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I couldn't beat you this time,\ntoo… But one of these days, {PLAYER},\lI'm going to catch up to you…\pI think I need to train somewhere\nnew, where nobody knows my team.\pIf you ever leave Hoenn, keep an eye\nout for me. I'll be getting stronger!$",,,
+VictoryRoad_1F_Text_EdgarIntro,"I've made it this far a couple times,\nbut the last stretch is so long…$","He llegado hasta aquí un par de veces,\npero el último tramo es tan difícil…$",,PBH
+VictoryRoad_1F_Text_EdgarDefeat,My dream ends here again…$,"Hala, otra vez he perdido…$",,PBH
+VictoryRoad_1F_Text_EdgarPostBattle,"You've made it this far. Keep the\nmomentum going and become the\lchampion! If anyone can, it's you!$","Has llegado muy lejos. Sigue así\ny llegarás a la cima del Campeonato.\l¡Si alguien puede, eres tú!$",,PBH adapted
+VictoryRoad_1F_Text_AlbertIntro,I didn't come all this way to lose now.\nThat possibility doesn't exist!$,¡No he llegado hasta aquí para perder\nahora! ¡Eso no es una opción!$,,PBH
+VictoryRoad_1F_Text_AlbertDefeat,Impossible…\nI lost?$,No puede ser…\nHe perdido…$,,PBH
+VictoryRoad_1F_Text_AlbertPostBattle,I lost here…\pThat means I lack the qualifications\nto become the champion…$,He perdido este combate…\pEso quiere decir que no estoy\ncualificado para ser Campeón…$,,PBH adapted
+VictoryRoad_1F_Text_HopeIntro,This seemingly infinite and harsh road\nlives up to its name of VICTORY.$,"El camino hasta la Victoria\nes largo y tortuoso, como esta calle…$",,PBH adapted
+VictoryRoad_1F_Text_HopeDefeat,Your battle style is fantastic…$,¡Tú sí que sabes combatir!$,,PBH
+VictoryRoad_1F_Text_HopePostBattle,You seem to have the potential for\nbecoming the champion.$,Parece que tienes madera. Creo que\npuedes hacerte con el Campeonato.$,,PBH adapted
+VictoryRoad_1F_Text_QuincyIntro,What is the Victory Road?\nI'll tell you if you win!$,¿Que qué es la Calle Victoria?\n¡Te lo diré si me ganas!$,,PBH adapted
+VictoryRoad_1F_Text_QuincyDefeat,Okay!\nWell done!$,¡Perfecto!\n¡Bien hecho!$,,PBH
+VictoryRoad_1F_Text_QuincyPostBattle,Getting through here safely--that's\nthe final test for any trainer aiming\lto become the Pokémon champion.\pThat's why it's called the VICTORY\nROAD.$,Llegar hasta aquí de una pieza es la\nprueba final para cualquier Entrenador\lque quiera hacerse con el Campeonato.\pPor eso se llama Calle Victoria.$,,PBH adapted
+VictoryRoad_1F_Text_KatelynnIntro,I have nothing to say to anyone\nthat's come this far. Come on!$,No tengo nada que decir a quien\nya ha llegado tan lejos. ¡Adelante!$,,PBH
+VictoryRoad_1F_Text_KatelynnDefeat,This is a disgrace…$,Qué vergüenza más grande…$,,PBH
+VictoryRoad_1F_Text_KatelynnPostBattle,"Humph, go right on ahead.\nSee if I care.$","En fin, sigue avanzando.\nLo que hagas me importa un comino.$",,PBH

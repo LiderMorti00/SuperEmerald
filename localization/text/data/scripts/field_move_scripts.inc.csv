@@ -1,0 +1,22 @@
+key,en,es,status,notes
+Text_WantToCut,This tree looks like it can be\nCUT down!\pWould you like to CUT it?$,Parece que puedes Cortar este árbol.\p¿Usas Corte?$,,PBH adapted
+Text_MonUsedFieldMove,{STR_VAR_1} used {STR_VAR_2}!$,{STR_VAR_1} usó {STR_VAR_2}.$,,PBH
+Text_CantCut,This tree looks like it can be\nCUT down!$,Parece que puedes Cortar este árbol.$,,PBH adapted
+Text_WantToSmash,This rock appears to be breakable.\nWould you like to use ROCK SMASH?$,Parece que se puede romper esta roca.\n¿Usas Golpe Roca?$,,PBH adapted
+Text_CantSmash,"It's a rugged rock, but a Pokémon\nmay be able to smash it.$","Es una roca muy dura, pero un\nPokémon podría hacerla añicos.$",,PBH adapted
+Text_WantToStrength,"It's a big boulder, but a Pokémon\nmay be able to push it aside.\pWould you like to use STRENGTH?$","Es una roca enorme, pero un\nPokémon podría moverla.\p¿Usas Fuerza?$",,PBH adapted
+Text_MonUsedStrength,{STR_VAR_1} used STRENGTH!\p{STR_VAR_1}'s STRENGTH made it\npossible to move boulders around!$,{STR_VAR_1} usó Fuerza.\pLa Fuerza de {STR_VAR_1} logró\ndesplazar la roca a un lado.$,,PBH adapted
+Text_CantStrength,"It's a big boulder, but a Pokémon\nmay be able to push it aside.$","Es una roca enorme, pero un\nPokémon podría apartarla.$",,PBH adapted
+Text_StrengthActivated,STRENGTH made it possible to move\nboulders around.$,Usar Fuerza ha permitido desplazar\nla roca a un lado.$,,PBH adapted
+Text_CantWaterfall,A wall of water is crashing down with\na mighty roar.$,Un muro de agua cae\ncon un estruendo estremecedor…$,,PBH
+Text_WantToWaterfall,It's a large waterfall.\nWould you like to use WATERFALL?$,Es una gran catarata.\n¿Usas Cascada?$,,PBH adapted
+Text_MonUsedWaterfall,{STR_VAR_1} used WATERFALL.$,{STR_VAR_1} usó Cascada.$,,PBH adapted
+Text_CantDive,The sea is deep here. A Pokémon\nmay be able to go underwater.$,El mar es muy profundo en esta zona.\nUn Pokémon podría bucear aquí.$,,PBH adapted
+Text_WantToDive,The sea is deep here.\nWould you like to use DIVE?$,El mar es muy profundo en esta zona.\n¿Usas Buceo?$,,PBH adapted
+Text_MonUsedDive,{STR_VAR_1} used DIVE.$,{STR_VAR_1} usó Buceo.$,,PBH adapted
+Text_CantSurface,Light is filtering down from above.\nA Pokémon may be able to surface.$,La luz se filtra desde la superficie.\nUn Pokémon puede emerger aquí.$,,PBH adapted
+Text_WantToSurface,Light is filtering down from above.\nWould you like to use DIVE?$,La luz se filtra desde la superficie.\n¿Usas Buceo?$,,PBH adapted
+Text_FailSweetScent,Looks like there's nothing here…$,Parece que aquí no hay nada…$,,PBH
+Text_WantToRockClimb,The cliff is steep.\nWould you like to use Rock Climb?$,,,
+Text_MonUsedRockClimb,{STR_VAR_1} used Rock Climb!$,,,
+Text_CantRockClimb,The cliff is steep.\nA Pokémon may be able to climb it.$,,,

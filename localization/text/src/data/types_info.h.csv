@@ -1,0 +1,42 @@
+key,en,es,status,notes
+[TYPE_NONE].name,None,No,,PBH
+[TYPE_NONE].generic,a move,,,
+[TYPE_NORMAL].name,Normal,,,
+[TYPE_NORMAL].generic,a NORMAL move,,,
+[TYPE_FIGHTING].name,Fighting,Lucha,,PBH
+[TYPE_FIGHTING].generic,a FIGHTING move,,,
+[TYPE_FLYING].name,Flying,Volador,,PBH
+[TYPE_FLYING].generic,a FLYING move,,,
+[TYPE_POISON].name,Poison,Veneno,,PBH
+[TYPE_POISON].generic,a POISON move,,,
+[TYPE_GROUND].name,Ground,Tierra,,PBH
+[TYPE_GROUND].generic,a GROUND move,,,
+[TYPE_ROCK].name,Rock,Roca,,PBH
+[TYPE_ROCK].generic,a ROCK move,,,
+[TYPE_BUG].name,Bug,Bicho,,PBH
+[TYPE_BUG].generic,a BUG move,,,
+[TYPE_GHOST].name,Ghost,Fantasma,,PBH
+[TYPE_GHOST].generic,a GHOST move,,,
+[TYPE_STEEL].name,Steel,Acero,,PBH
+[TYPE_STEEL].generic,a STEEL move,,,
+[TYPE_MYSTERY].generic,a ??? move,,,
+[TYPE_FIRE].name,Fire,Fuego,,PBH
+[TYPE_FIRE].generic,a FIRE move,,,
+[TYPE_WATER].name,Water,Agua,,PBH
+[TYPE_WATER].generic,a WATER move,,,
+[TYPE_GRASS].name,Grass,Planta,,PBH
+[TYPE_GRASS].generic,a GRASS move,,,
+[TYPE_ELECTRIC].name,Electric,Eléctrico,,PBH
+[TYPE_ELECTRIC].generic,an ELECTRIC move,,,
+[TYPE_PSYCHIC].name,Psychic,Psíquico,,PBH
+[TYPE_PSYCHIC].generic,a PSYCHIC move,,,
+[TYPE_ICE].name,Ice,Hielo,,PBH
+[TYPE_ICE].generic,an ICE move,,,
+[TYPE_DRAGON].name,Dragon,Dragón,,PBH
+[TYPE_DRAGON].generic,a DRAGON move,,,
+[TYPE_DARK].name,Dark,Siniestro,,PBH
+[TYPE_DARK].generic,a DARK move,,,
+[TYPE_FAIRY].name,Fairy,Hada,,PBH
+[TYPE_FAIRY].generic,a FAIRY move,,,
+[TYPE_STELLAR].name,Stellar,Estelar,,PBH
+[TYPE_STELLAR].generic,a STELLAR move,,,

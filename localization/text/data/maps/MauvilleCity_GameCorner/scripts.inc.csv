@@ -1,0 +1,33 @@
+key,en,es,status,notes
+MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner,This is Mauville Game Corner.$,Éste es el Casino de Malvalona.$,,PBH adapted
+MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins,"Okay, you wanted some COINS for\nthe games?\pBut you don't have a COIN CASE for\nstowing the COINS.$","¿Querías algunas Fichas para\njugar?\pLástima, no tienes un Monedero\npara guardarlas…$",,PBH adapted
+MauvilleCity_GameCorner_Text_WereYouLookingForCoins,Were you looking for COINS?\pIt's ¥1000 for 50 COINS.\nWould you like some?$,¿Quieres Fichas?\p50 Fichas cuestan 1.000¥.\n¿Te interesa?$,,PBH adapted
+MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins,Thank you very much!\nHere are your COINS!$,Muchas gracias.\nAquí tienes tus Fichas.$,,PBH adapted
+MauvilleCity_GameCorner_Text_DontHaveEnoughMoney,Um… You don't appear to have\nenough money…$,Ejem… Parece que no tienes\nbastante dinero encima…$,,PBH
+MauvilleCity_GameCorner_Text_CoinCaseIsFull,Oh?\nYour COIN CASE is full.$,Oh… Tienes el Monedero lleno.$,,PBH adapted
+MauvilleCity_GameCorner_Text_DontNeedCoinsThen,"Oh… You don't need COINS, then?\nGood luck on your adventure!$","¿Entonces no necesitas Fichas?\nBueno, pues que te vaya bien.$",,PBH adapted
+MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes,Welcome.\pYou can exchange your COINS for\nprizes here.$,Hola. Aquí puedes canjear\ntus Fichas por premios.$,,PBH adapted
+MauvilleCity_GameCorner_Text_WhichPrize,Which prize would you like?$,¿Qué premio te gustaría?$,,PBH
+MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX,So your choice is\nthe {STR_VAR_1} {STR_VAR_2}?$,¿Así que quieres\n{STR_VAR_1} {STR_VAR_2}?$,,PBH
+MauvilleCity_GameCorner_Text_SendToYourHomePC,Thank you!\nWe'll send it to your PC at home.$,Estupendo. El envío llegará\ndirectamente a tu PC.$,,PBH
+MauvilleCity_GameCorner_Text_NotEnoughCoins,You don't have enough COINS.$,"Lo siento, pero no tienes\nbastantes Fichas.$",,PBH adapted
+MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor,There isn't any room available for\nplacing {STR_VAR_1}.$,There isn’t any room available for\nplacing {STR_VAR_1}.$,,PBH
+MauvilleCity_GameCorner_Text_OhIsThatSo,"Oh, is that so? \nYou need to save some COINS before\lcoming back here.$","Como quieras… En cualquier caso, si\ncambias de opinión y vuelves, asegúrate\lde tener ahorradas suficientes Fichas.$",,PBH adapted
+MauvilleCity_GameCorner_Text_SoYourChoiceIsX,So your choice is {STR_VAR_1}?$,¿Así que quieres {STR_VAR_1}?$,,PBH
+MauvilleCity_GameCorner_Text_HereYouGo,Here you go!$,¡Aquí tienes!$,,PBH
+MauvilleCity_GameCorner_Text_CantCarryAnyMore,"Oh, you can't carry any more than that.$","Oh, you can’t carry any more than that.$",,PBH
+MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne,I made a mistake and got two of\nthe same DOLLS.\pWould you like one of them?$,Me he equivocado y ahora tengo\ndos Muñecos iguales.\p¿Quieres uno?$,,PBH adapted
+MauvilleCity_GameCorner_Text_YouWantItButNotNow,"Huh?\nYou want it, but not right now?$","¿Qué? ¿Que sí lo quieres,\npero no ahora mismo?$",,PBH
+MauvilleCity_GameCorner_Text_DontBeNegative,"Oh, don't be so negative!\nYou can have this!$","Venga, no seas aguafiestas.\n¡Si te lo estoy regalando!$",,PBH
+MauvilleCity_GameCorner_Text_CantWinJackpot,"There's a prize I want, but I can't win\nthe jackpot.$","Hay un premio que me gusta mucho,\npero no gano ni a la de tres.$",,PBH
+MauvilleCity_GameCorner_Text_NeedCoinCaseGoNextDoor,"Hey, kid, if you want to play here,\nyou need a COIN CASE.\pI think the young lady next door\nhad one. Go see her!$","A ver, si quieres jugar aquí,\nnecesitas un Monedero.\pCreo que aquí al lado vive una chica\nque tiene uno. Ve a verla.$",,PBH adapted
+MauvilleCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins,"My luck can only last so long.\nThis is too much for me.\lHere, take some COINS!$",Creo que ya he jugado de sobra.\nMejor no abusar de la suerte.\l¡Toma algunas Fichas!$,,PBH adapted
+MauvilleCity_GameCorner_Text_MauvilleSomethingForEveryone,"Mauville has something for\neveryone.\pFor me, it's the Game Corner.$","Cuando vengo a Malvalona,\nsiempre voy un rato al Casino.\pYo diría que esta ciudad me da suerte.$",,PBH adapted
+MauvilleCity_GameCorner_Text_RouletteTablesDifferentRates,The ROULETTE tables have different\nrates.\pCheck your COINS if you're going to\npick a table.$,"No todas las mesas de la Ruleta\ncuestan lo mismo.\pAntes de elegir una mesa, comprueba\ncuántas Fichas tienes.$",,PBH adapted
+MauvilleCity_GameCorner_Text_EasyToLoseTrackOfTime,It's easy to lose track of time in here. \nI should get back to work.$,Es fácil entretenerse en este lugar.\nDebería irme a trabajar…$,,PBH
+MauvilleCity_GameCorner_Text_CoinsAreNeededToPlay,COINS are needed to play here\nin the Game Corner.$,Para jugar en el Casino\nse necesitan Fichas.$,,PBH adapted
+MauvilleCity_GameCorner_Text_RouletteOnlyLuck,"This ROULETTE thing…\nIt's rather demanding.\pWin or lose, it's only by luck.$",La Ruleta tiene peligro…\pGanar o perder es cuestión de suerte\ny puede engancharte…$,,PBH adapted
+MauvilleCity_GameCorner_Text_UpTo3CoinsCanBeUsed,Up to three COINS can be used to play\nthe SLOTS.$,"Se pueden usar hasta tres Fichas\nen las Tragaperras.\pCuantas más uses, más posibilidades\ntendrás de ganar el premio gordo.$",,PBH adapted
+MauvilleCity_GameCorner_Text_DifficultToStopOn7,"It's very difficult to make it stop\nright on “7.”\pIf it stops on “7” during the REEL TIME\nbonus game, you'll receive extra COINS.$","Es difícil hacer que se pare justo\nen el “7”.\pSi se para en el “7” durante\nuna partida de bonificación Reel Time,\lganas muchas más Fichas.$",,PBH adapted
+MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo,"Here's some information for you\nabout the SLOTS.\pThe more lightning bolts you stock,\nthe more REEL TIME chances you get.\pIn a game with the maximum five\nREEL TIME chances…\pIt is possible to receive four regular\nbonuses, then a big bonus.\pThat would total 660 COINS, but it's\nvery difficult to get.$","Te voy a dar algo de información\nsobre las Tragaperras.\pCuantos más rayos consigas, más\noportunidades tendrás en el Reel Time.\pEn el mejor de los casos, si logras cinco\noportunidades en el Reel Time…,\ppodrás ganar cuatro Bonus normales\ny un Big Bonus al final.\pEsto haría un total de 660 Fichas,\npero no es nada fácil hacerse con ellas.$",,PBH adapted
+MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase,You can't play if you don't have\na COIN CASE.$,No puedes jugar si no tienes\nun Monedero.$,,PBH adapted

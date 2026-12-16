@@ -1,0 +1,4 @@
+key,en,es,status,notes
+Route112_CableCarStation_Text_CableCarReadyGetOn,The CABLE CAR is ready to go up.\nWould you like to be on it?$,El Teleférico está listo para subir.\n¿Quieres montarte?$,,PBH adapted
+Route112_CableCarStation_Text_StepThisWay,Please step this way.$,Pasa por aquí.$,,PBH
+Route112_CableCarStation_Text_RideAnotherTime,Please ride with us another time.$,Esperamos que vuelvas a utilizar\nnuestros servicios.$,,PBH

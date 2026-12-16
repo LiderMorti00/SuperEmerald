@@ -1,0 +1,56 @@
+key,en,es,status,notes
+sText_UnkHeightMetric,???.? m,,,
+sText_UnkWeight,????.? lbs.,"???,? kg",,PBH adapted
+sText_UnkWeightMetric,???.? kg.,,,
+sText_PokedexRegistration,POKéDEX registration completed.,Registro de Pokédex completo.,,PBH adapted
+sText_HTHeight,HT,Altura,,PBH adapted
+sText_WTWeight,WT,Peso,,PBH adapted
+sText_SearchingPleaseWait,Searching…\nPlease wait.,Buscando…\nEspera un instante.,,PBH adapted
+sText_SearchCompleted,Search completed.,Búsqueda realizada.,,PBH adapted
+sText_NoMatchingPkmnWereFound,No matching POKéMON were found.,No se encontraron Pokémon coincidentes.,,PBH adapted
+sText_SearchForPkmnBasedOnParameters,Search for POKéMON based on\nselected parameters.,Buscar Pokémon según los\nparámetros seleccionados.,,PBH adapted
+sText_SwitchPokedexListings,Switch POKéDEX listings.,Cambiar el orden de la Pokédex.,,PBH adapted
+sText_ReturnToPokedex,Return to the POKéDEX.,Volver a la Pokédex.,,PBH adapted
+sText_SelectPokedexMode,Select the POKéDEX mode.,Elegir el modo de la Pokédex.,,PBH adapted
+sText_SelectPokedexListingMode,Select the POKéDEX listing mode.,Elegir el modo de ordenar la Pokédex.,,PBH adapted
+sText_ListByFirstLetter,List by the first letter in the name.\nSpotted POKéMON only.,Ordenar por la inicial del nombre.\nPokémon capturados y avistados.,,PBH adapted
+sText_ListByBodyColor,List by body color.\nSpotted POKéMON only.,Ordenar por colores.\nPokémon capturados y avistados.,,PBH adapted
+sText_ListByType,List by type.\nOwned POKéMON only.,Ordenar por tipo.\nSólo Pokémon capturados.,,PBH adapted
+sText_ExecuteSearchSwitch,Execute search/switch.,Realizar la búsqueda.,,PBH adapted
+sText_DexSearchDontSpecify,DON'T SPECIFY.,Cualquiera,,PBH adapted
+sText_DexSearchTypeNone,NONE,,,
+[DEX_MODE_HOENN]@60c18b30,HOENN region's POKéDEX,Pokédex de la región de Hoenn,,PBH adapted
+[DEX_MODE_HOENN]@8e2e5ff6,HOENN DEX,Dex Hoenn,,PBH adapted
+[DEX_MODE_NATIONAL]@6d6b06d2,National edition POKéDEX,Edición nacional de Pokédex,,PBH adapted
+[DEX_MODE_NATIONAL]@83f8ad51,NATIONAL DEX,Dex Nacional,,PBH adapted
+[ORDER_NUMERICAL]@8272c442,POKéMON are listed according to their\nnumber.,Pokémon ordenados según \nsu numeración.,,PBH adapted
+[ORDER_NUMERICAL]@af0de939,NUMERICAL MODE,Numérico,,PBH adapted
+[ORDER_ALPHABETICAL]@28e884f1,Spotted and owned POKéMON are listed\nalphabetically.,Pokémon capturados y avistados \nordenados alfabéticamente.,,PBH adapted
+[ORDER_ALPHABETICAL]@a5041479,A TO Z MODE,Alfabético,,PBH adapted
+[ORDER_HEAVIEST]@bf91f884,Owned POKéMON are listed from the\nheaviest to the lightest.,Pokémon capturados ordenados\nde mayor a menor peso.,,PBH adapted
+[ORDER_HEAVIEST]@7d81712d,HEAVIEST MODE,Más pesados,,PBH adapted
+[ORDER_LIGHTEST]@3dc49476,Owned POKéMON are listed from the\nlightest to the heaviest.,Pokémon capturados ordenados\nde menor a mayor peso.,,PBH adapted
+[ORDER_LIGHTEST]@140cb6fc,LIGHTEST MODE,Más ligeros,,PBH adapted
+[ORDER_TALLEST]@750c8390,Owned POKéMON are listed from the\ntallest to the smallest.,Pokémon capturados ordenados\nde mayor a menor altura.,,PBH adapted
+[ORDER_TALLEST]@7db220f2,TALLEST MODE,Más altos,,PBH adapted
+[ORDER_SMALLEST]@c3b9e7d8,Owned POKéMON are listed from the\nsmallest to the tallest.,Pokémon capturados ordenados\nde menor a mayor altura.,,PBH adapted
+[ORDER_SMALLEST]@508da93d,SMALLEST MODE,Más bajos,,PBH adapted
+[NAME_ABC],ABC,,,
+[NAME_DEF],DEF,,,
+[NAME_GHI],GHI,,,
+[NAME_JKL],JKL,,,
+[NAME_MNO],MNO,,,
+[NAME_PQR],PQR,,,
+[NAME_STU],STU,,,
+[NAME_VWX],VWX,,,
+[NAME_YZ],YZ,,,
+text,RED,Rojo,,PBH adapted
+COMPOUND_STRING@d9e4d3a7,BLUE,Azul,,PBH adapted
+COMPOUND_STRING@167d9ee3,YELLOW,Amarillo,,PBH adapted
+COMPOUND_STRING@ba0f1684,GREEN,,,
+COMPOUND_STRING@caf3b705,BLACK,Negro,,PBH adapted
+COMPOUND_STRING@6a0dbe77,BROWN,Marrón,,PBH adapted
+COMPOUND_STRING@83d43ca3,PURPLE,Morado,,PBH adapted
+COMPOUND_STRING@1060ab7d,GRAY,Gris,,PBH adapted
+COMPOUND_STRING@a2b11bfa,WHITE,Blanco,,PBH adapted
+COMPOUND_STRING@d422ed19,PINK,Rosa,,PBH adapted

@@ -1,0 +1,27 @@
+key,en,es,status,notes
+SSTidalRooms_Text_TakeRestOnBed,There's a bed…\nLet's take a rest.$,Es una cama.\nVoy a descansar un poco.$,,PBH
+SSTidalRooms_Text_ColtonIntro,"I often sail to Lilycove City.\pI enjoy attending contests,\nyou see.$",A veces suelo ir a Ciudad Calagua.\pMe lo paso genial participando\nen Concursos Pokémon.$,,PBH adapted
+SSTidalRooms_Text_ColtonDefeat,That was an enjoyable match!$,¡Qué combate tan bueno!$,,PBH
+SSTidalRooms_Text_ColtonPostBattle,I get so excited imagining what kinds\nof Pokémon I'll get to see in the next\lcontest. The anticipation of it thrills!$,Yo es que me emociono sólo imaginando\nlos tipos de Pokémon a los que me\lenfrentaré en el siguiente Concurso…$,,PBH adapted
+SSTidalRooms_Text_MicahIntro,Are your friends strong?$,¿Tus amigos son fuertes?$,,PBH
+SSTidalRooms_Text_MicahDefeat,"Your friends are, indeed, strong.$","Sí, de hecho son muy fuertes…$",,PBH
+SSTidalRooms_Text_MicahPostBattle,"Friends need not be human.\nFor me, Pokémon are treasured friends!$","Los amigos suelen ser personas,\npero los Pokémon también pueden\lser muy buenos amigos…$",,PBH adapted
+SSTidalRooms_Text_ThomasIntro,Child…\nDid you knock on the door?$,Joven…\n¿Has llamado a la puerta?$,,PBH
+SSTidalRooms_Text_ThomasDefeat,A loss is to be accepted without haste\nor panic.$,Se ha de aceptar la derrota\ncon deportividad y caballerosidad.$,,PBH
+SSTidalRooms_Text_ThomasPostBattle,To be never ruffled in any situation is\nthe GENTLEMAN's code of conduct.$,El lema de cualquier Caballero que se\nprecie es: “Nunca perder la calma”.$,,PBH adapted
+SSTidalRooms_Text_JedIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I feel a little shy about this, but…\nWe'll show you our lovey-dovey power!$",,,
+SSTidalRooms_Text_JedDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sigh…$,,,
+SSTidalRooms_Text_JedPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's the first time that our lovey-\ndovey power couldn't prevail!\lYou must be an awesome trainer!$,,,
+SSTidalRooms_Text_JedNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You only have one Pokémon?\nIsn't that just too lonesome?$,,,
+SSTidalRooms_Text_LeaIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I feel a little silly, but…\nWe'll show you our lovey-dovey power!$",,,
+SSTidalRooms_Text_LeaDefeat,"{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, boo!$",,,
+SSTidalRooms_Text_LeaPostBattle,{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can't believe it!\nOur lovey-dovey power failed…\lYou must be an awesome trainer!$,,,
+SSTidalRooms_Text_LeaNotEnoughMons,{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I wanted to battle…\nBut you don't even have two Pokémon…$,,,
+SSTidalRooms_Text_GarretIntro,"Ah, you've come just in time.\pI'm bored, you see.\nYou may entertain me.$","Llegas justo a tiempo, o sea.\pMe estaba aburriendo como una ostra,\nde verdad. ¡Haz algo para entretenerme!$",,PBH
+SSTidalRooms_Text_GarretDefeat,…That will do.$,"Esto no mola para nada, o sea…$",,PBH
+SSTidalRooms_Text_GarretPostBattle,Perhaps I shall get Father to acquire\na yacht for me.\lA yacht for me and Pokémon!$,"Le voy a decir a papi que me compre\nun yate que he visto, que es ideal.\l¡Sólo para mí y mis Pokémon!$",,PBH adapted
+SSTidalRooms_Text_NaomiIntro,"Oh, you're such an adorable trainer.\nWould you like to have tea?\lOr would you rather battle?$","Oh, qué cosita tan mona que eres…\n¿Quieres tomar leche con galletas?\l¿O prefieres luchar un ratito?$",,PBH adapted
+SSTidalRooms_Text_NaomiDefeat,I see.\nYou're the active sort.$,Ya sabía yo que a ti te va la marcha…$,,PBH
+SSTidalRooms_Text_NaomiPostBattle,"A world cruise on a luxury liner has its\ncharms, I must say…\pBut, I will admit there is an appealing\nside to touring Hoenn by ferry.$",Relajarse en un crucero de lujo\nno está nada mal…\pAunque dar vueltas a Hoenn\nen un ferry también tiene su encanto.$,,PBH adapted
+SSTidalRooms_Text_NotSuspiciousTakeThis,"Uh… Hi! I… I'm not acting suspicious!\nUh… You can have this! For free!\pIt… Honestly, I didn't SNATCH it from\nsomeone! I'd never do such a thing!\lIt's clean! You can use it!$",Oh… Hola… ¡Yo no estoy haciendo nada\nraro! Esto… ¡Toma esto! ¡Gratis!\pEh… En serio… ¡Yo no se lo he birlado\na nadie! ¡Nunca jamás haría algo así!\l¡Puedes usarlo sin problemas!$,,PBH
+SSTidalRooms_Text_ExplainSnatch,SNATCH steals the beneficial effects\nof certain moves before they can be\lused by a foe or ally.$,Robo se apodera del movimiento\ndel rival para poder usarlo en su lugar.$,,PBH adapted

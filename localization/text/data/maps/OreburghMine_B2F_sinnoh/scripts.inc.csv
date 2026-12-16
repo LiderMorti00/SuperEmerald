@@ -1,0 +1,12 @@
+key,en,es,status,notes
+OreburghMine_B2F_Text_MasonPost,"OK, OK, time for work! I'll work up a\nthirst with my Pokémon!$",,,
+OreburghMine_B2F_Text_MasonDefeat,"Well, now aren't you something!$",,,
+OreburghMine_B2F_Text_MasonIntro,I'm gonna let you in on a secret… I\nsnuck my Pokémon to work!$,,,
+OreburghMine_B2F_Text_ColinPost,"I'd better get on back to work…\pYou know, I'd rather be traveling\naround with Pokémon the way you do.$",,,
+OreburghMine_B2F_Text_ColinDefeat,"Wahaha! Mercy, I cry mercy!$",,,
+OreburghMine_B2F_Text_ColinIntro,"Fine, all righty then. Just a quick\nbattle on my break!$",,,
+OreburghMine_B2F_Text_Worker,Roark is always the first to start\ndigging and the last to leave.\lHe's a great boss!$,,,
+OreburghMine_B2F_Text_Machop1,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Machop! Machoo!$,,,
+OreburghMine_B2F_Text_Machop2,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Maaachop!$,,,
+OreburghMine_B2F_Text_Machop3,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mach! Machop!$,,,
+OreburghMine_B2F_Text_PtNpc1,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Maaacho!$,,,

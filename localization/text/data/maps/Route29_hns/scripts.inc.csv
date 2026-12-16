@@ -1,0 +1,12 @@
+key,en,es,status,notes
+Route29_Text_OldMan1,Pokémon hide in the grass.\nWho knows when they'll pop out…$,,,
+Route29_Text_OldManDeclined,"Oh. Fine, then.\pCheck every route to find\ndifferent types of Pokémon.\pYour Pokédex shows where you can\nfind them too!\pIf you want to learn more,\ngo to the ACADEMY in Violet City!\pThe students know a lot about\nPokémon.$",,,
+Route29_Text_OldManExplanation,"If you weaken them first,\nPokémon are easier to catch.\pThen, throw a ball at them from\nyour bag! Any ball will do.\pIf you want to learn more,\ngo to the ACADEMY in Violet City!\pThe students there know a lot\nabout Pokémon.$",,,
+Route29_Text_OldMan2,I've seen you a couple times.\nHow many Pokémon have you caught?\pWould you like me to tell you\nhow to catch Pokémon?$,,,
+Route29_Text_Youngster,"Yo. How are your Pokémon?\pIf they're weak and not ready\nfor battle, keep out of the grass.$",,,
+Route29_Text_Boy_WaitingForDay,I'm waiting for Pokémon that\nappear only later in the day.$,,,
+Route29_Text_Boy_WaitingForNight,I'm waiting for Pokémon that\nappear only at night.$,,,
+Route29_Text_MeetTuscany,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tuscany:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tuesday is my day!\pOn this route, I get to meet trainers\njust setting out from New Bark Town.$",,,
+Route29_Text_Girl,"I wanted to take a break,\nso I saved to record my progress.$",,,
+Route29_Text_Lass,See those ledges?\nIt's scary to jump off them.\pBut you can go to New Bark\nwithout walking through the grass.$,,,
+Route29_Text_Sign1,Route 29\pCherrygrove City - New Bark Town$,,,

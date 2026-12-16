@@ -1,0 +1,12 @@
+key,en,es,status,notes
+gText_MysteryEventBerry,Obtained a {STR_VAR_2} BERRY!\nDad has it at PETALBURG GYM.,¡Obtuvo una Baya {STR_VAR_2}!\nPapá la tiene en el Gimnasio\lde Petalia.,,PBH adapted
+gText_MysteryEventBerryTransform,The {STR_VAR_1} BERRY transformed into\none {STR_VAR_2} BERRY.,La Baya {STR_VAR_1} se ha transformado\nen una Baya {STR_VAR_2}.,,PBH adapted
+gText_MysteryEventBerryObtained,The {STR_VAR_1} BERRY has already been\nobtained.,Ya tienes la Baya {STR_VAR_1}.,,PBH adapted
+gText_MysteryEventSpecialRibbon,A special RIBBON was awarded to\nyour party POKéMON.,Tus Pokémon han conseguido\nuna Cinta especial.,,PBH adapted
+gText_MysteryEventNationalDex,The POKéDEX has been upgraded\nwith the NATIONAL MODE.,La Pokédex contiene ahora datos\nsobre el Modo Nacional.,,PBH adapted
+gText_MysteryEventRareWord,A rare word has been added.,Se ha añadido una palabra extraña.,,PBH
+gText_MysteryEventSentOver,{STR_VAR_1} was sent over!,¡Se ha enviado {STR_VAR_1}!,,PBH
+gText_MysteryEventFullParty,Your party is full.\n{STR_VAR_1} could not be sent over.,Tu equipo está completo.\nNo se puede enviar {STR_VAR_1}.,,PBH
+gText_MysteryEventNewTrainer,A new TRAINER has arrived in\nHOENN.,Ha llegado un nuevo Entrenador\na Hoenn.,,PBH adapted
+gText_MysteryEventNewAdversaryInBattleTower,A new adversary has arrived in the\nBATTLE TOWER.,,,
+gText_MysteryEventCantBeUsed,This data can't be used in\nthis version.,No se pueden usar estos datos\nen esta versión.,,PBH

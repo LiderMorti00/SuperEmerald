@@ -1,0 +1,12 @@
+key,en,es,status,notes
+sText_DexNav_CaptureToSee,Capture first!,1º Capturalo!,,PBH
+sText_DexNav_PressRToRegister,{R_BUTTON}REG. {SELECT_BUTTON}ITEMS,,,
+sText_DexNav_SearchForRegisteredSpecies,Search {STR_VAR_1},Buscar {STR_VAR_1},,PBH
+sText_DexNav_NotFoundHere,This Pokémon cannot be found here!,No se pudo encontrar al Pokémon aquí!,,PBH
+sText_SearchLevel,SEARCH {LV}. {STR_VAR_1},BUSCAR {LV}. {STR_VAR_1},,PBH
+sText_EggMove,MOVE: {STR_VAR_1},MOV.: {STR_VAR_1},,PBH
+sText_StartExit,{START_BUTTON} EXIT,{START_BUTTON} SALIR,,PBH
+PrintItemLabel@bedbdc9e,ALWAYS HOLDS,,,
+PrintItemLabel@09536097,ITEMS ON SPECIES,,,
+PrintItemLabel@03b8c119,MAY HOLD (50%),,,
+PrintItemLabel@93cf7acb,RARELY (5%),,,

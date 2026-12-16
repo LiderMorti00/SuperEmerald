@@ -1,0 +1,38 @@
+key,en,es,status,notes
+desc@76dbd161,DEVON PRES,Presidente Devon,,PBH
+name@9b28853f,Mr. Stone,Señor Peñas,,PBH adapted
+desc@cd7404e3,RELIABLE ONE,De confianza,,PBH
+name@e0955c19,Dad,Papá,,PBH adapted
+desc@7b85c447,{PKMN} PROF.,Profesor {PKMN},,PBH
+name@141a9fad,Prof. Birch,Birch,,PBH adapted
+desc@6ac64beb,CALM & KIND,Calma y cariño,,PBH
+name@1e118019,Mom,Mamá,,PBH adapted
+desc@caa61505,HARD AS ROCK,Duro como acero,,PBH
+name@3835f1a4,Steven,Máximo,,PBH adapted
+gText_MayBrendanMatchCallDesc,RAD NEIGHBOR,,,
+desc@e10e8c4d,{PKMN} LOVER,Amante {PKMN},,PBH
+desc@50842fcd,ELUSIVE EYES,Ojos huidizos,,PBH
+name@7d543662,Scott,Treto,,PBH adapted
+desc@e1e07270,ROCKIN' WHIZ,Rocosa,,PBH
+desc@369c49c7,THE BIG HIT,Luchador,,PBH
+desc@bf009be8,SWELL SHOCK,Electrizante,,PBH
+desc@56e22e85,PASSION BURN,Ardiente,,PBH
+desc@36ca8f22,SKY TAMER,Celestial,,PBH
+desc@ffefe657,MYSTIC DUO,Dúo místico,,PBH
+desc@a2371457,DANDY CHARM,Don Juan,,PBH
+gText_EliteFourMatchCallDesc,ELITE FOUR,Alto Mando,,PBH
+desc@0b726a05,CHAMPION,Campeón,,PBH
+gText_MatchCallSteven_Strategy,Attack the weak points!,¡Ataca los puntos débiles!,,PBH
+gText_MatchCallSteven_Pokemon,Ultimate STEEL POKéMON.,Pokémon Acero definitivos.,,PBH
+gText_MatchCallBrendan_Strategy,Battle with knowledge!,¡Lucha con inteligencia!,,PBH
+gText_MatchCallBrendan_Pokemon,I will use various POKéMON.,Yo usaré varios Pokémon.,,PBH
+gText_MatchCallBrendan_Intro1,I'll be a better POKéMON,¡Seré un profesor mejor,,PBH
+gText_MatchCallBrendan_Intro2,prof than my father is!,de lo que es mi padre!,,PBH
+gText_MatchCallMay_Strategy,I'm not so good at battles.,No soy bueno luchando.,,PBH
+gText_MatchCallMay_Pokemon,I'll use any POKéMON!,¡Uso cualquier Pokémon!,,PBH
+gText_MatchCallMay_Intro1,My POKéMON and I help,Mis Pokémon y yo ayudamos,,PBH
+gText_MatchCallMay_Intro2,my father's research.,en la investigación de papá.,,PBH
+[CHECK_PAGE_INTRO_1]@0f1d866d,I'd climb even waterfalls,¡He escalado cataratas,,PBH
+[CHECK_PAGE_INTRO_2]@350b1799,to find a rare stone!,para encontrar tesoros!,,PBH
+[CHECK_PAGE_INTRO_1]@1c8432e6,I'm the strongest and most,¡Soy el más fuerte y,,PBH
+[CHECK_PAGE_INTRO_2]@226c8528,energetic after all!,duro de todos!,,PBH

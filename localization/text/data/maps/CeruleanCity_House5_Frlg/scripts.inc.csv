@@ -1,0 +1,13 @@
+key,en,es,status,notes
+CeruleanCity_House1_Text_AnyInterestInBerries,"I concoct a variety of medicine\nfrom berry POWDER.\pUsing good berry POWDER, I can\nmake any kind of medicine.\pNow tell me, have you any interest\nin berries?$",,,
+CeruleanCity_House1_Text_HaveJustTheThing,"Ah, good! For you, then, I have\njust the thing.$",,,
+CeruleanCity_House1_Text_GoCrushBerriesAtDirectCorner,"There's something new on the second\nfloor of Pokémon CENTERS, at the\lDIRECT CORNER.\pThey installed a Wireless Adapter\nmachine for crushing berries.\pThis is where you come in.\pI have a favor to ask, one that\nI can entrust only to you.\pCould you make berry POWDER for\nme using that machine?\pDon't forget, the machine is at the\nDIRECT CORNER of Pokémon CENTERS.\pI'll concoct medicine for you if\nyou bring me some berry POWDER.\pDon't forget, crush berries into\nberry POWDER and bring it to me.$",,,
+CeruleanCity_House1_Text_WhyMustYouLieNoBerries,Why must you lie to me?\pHow many berries do you have?\nNot a one!$,,,
+CeruleanCity_House1_Text_TakeInterestInAllSortsOfThings,"You have no interest in berries?\pYoung one, it's important to take an\ninterest in all sorts of things.$",,,
+CeruleanCity_House1_Text_HaveYouBroughtBerryPowder,Er-hem! Have you brought me some\nberry POWDER?$,,,
+CeruleanCity_House5_Text_ExchangeWithWhat,With what would you like to \nexchange it?$,,,
+CeruleanCity_House1_Text_YoullExchangeBerryPowderForItem,"Fine, you'll exchange your berry\nPOWDER for one {STR_VAR_1}?$",,,
+CeruleanCity_House1_Text_DontHaveEnoughBerryPowder,Hm? You don't have enough\nberry POWDER.$,,,
+CeruleanCity_House1_Text_TradeMoreBerryPowder,This is fine berry POWDER indeed.\nIt will make excellent medicine.\pWould you like to trade more berry\nPOWDER for something else?$,,,
+CeruleanCity_House1_Text_HopeToSeeYouAgain,"That's fine, then.\nI'll hope to see you back again.$",,,
+CeruleanCity_House1_Text_SeeMeIfYoudLikeToTradePowder,Come see me if you'd like to trade\nyour berry POWDER.$,,,

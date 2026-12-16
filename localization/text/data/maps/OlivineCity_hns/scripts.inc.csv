@@ -1,0 +1,12 @@
+key,en,es,status,notes
+OlivineCity_Text_YoungsterPokegear,"That thing you have--\nit's a PokéNav, right?\lWow, that's cool.$",,,
+OlivineCity_Text_Sailor2,"The league has Jasmine\npegged as the sixth\lstrongest gym leader!\pHah! That's a load of crud.\pThere's no way Pryce could\nhurt Jasmine's STEEL-type\lPokémon!\pBureaucracy if you ask me.\pShe's something to be feared,\nthat's for sure!$",,,
+OlivineCity_Text_Sailor1,"Dark roads are dangerous\nat night.\pBut in the pitch-black of\nnight, the sea is even more\ltreacherous!\pWithout the beacon of the\nLIGHTHOUSE to guide it,\lno ship can sail.$",,,
+OlivineCity_Text_Machoke,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machoke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} CHO!$,,,
+OlivineCity_Text_EonTicketWoman1,"My name is Mary!\pJust kidding, but I love Mary's\nradio show!$",,,
+OlivineCity_Text_EonTicketWoman2,You must be {PLAYER}!!!\pOh my goodness! The champion!\pI heard about your win in Kanto\non Mary's radio show!$,,,
+OlivineCity_Text_GymSign,Olivine City POKéMON GYM\nLeader: Jasmine\pThe Steel-Clad Defense Girl$,,,
+OlivineCity_Text_LighthouseSign,Olivine Lighthouse\nAlso known as the GLITTER\lLIGHTHOUSE$,,,
+OlivineCity_Text_PortSign,Olivine PORT\nFAST SHIP PIER$,,,
+OlivineCity_Text_Sign,Olivine City\pThe Port Closest to Foreign Lands$,,,
+OlivineCity_Text_CafeSign,Olivine Cafe\nWHERE STRONG SAILORS ENJOY\lHEARTY MEALS OF STRENGTH$,,,

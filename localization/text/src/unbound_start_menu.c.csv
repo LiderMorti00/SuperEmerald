@@ -1,0 +1,30 @@
+key,en,es,status,notes
+[MENU_ACTION_POKEDEX],Pokédex,Pokédex,,PBH adapted
+[MENU_ACTION_POKEMON],Pokémon,Pokémon,,PBH adapted
+[MENU_ACTION_BAG],Bag,Mochila,,
+[MENU_ACTION_POKENAV],PokéNav,Pokénav,,PBH adapted
+[MENU_ACTION_PLAYER],Trainer,,,
+[MENU_ACTION_SAVE],Save,Guardar,,PBH adapted
+[MENU_ACTION_OPTION],Options,,,
+[MENU_ACTION_RETIRE_SAFARI],Retire,Retirada,,PBH adapted
+[MENU_ACTION_REST_FRONTIER],Rest,Descanso,,PBH adapted
+[MENU_ACTION_DEBUG],Debug,,,
+[MENU_ACTION_DEXNAV],DexNav,Dexnav,,PBH adapted
+COMPOUND_STRING@b3d51460,PC Boxes,,,
+COMPOUND_STRING@efd5381a,Run: Off,,,
+COMPOUND_STRING@5cd81283,Repel: Off,,,
+COMPOUND_STRING@122c4e6c,Exit,,,
+COMPOUND_STRING@f2b7ab19,Fly,Vuelo,,PBH adapted
+PrintWindow@0a937119,Peak,Cima,,PBH adapted
+StringCopy,Floor ,,,
+[WEEKDAY_SUN],Sun,Sol,,PBH adapted
+[WEEKDAY_MON],Mon,,,
+[WEEKDAY_TUE],Tue,,,
+[WEEKDAY_WED],Wed,,,
+[WEEKDAY_THU],Thu,,,
+[WEEKDAY_FRI],Fri,,,
+[WEEKDAY_SAT],Sat,,,
+label@ee8878bc,Run: On,,,
+label@958ec0f6,Repel: On,,,
+PrintWindow@25212a92,{SELECT_BUTTON} Move,,,
+PrintWindow@ade5d231,{A_BUTTON} Done,,,

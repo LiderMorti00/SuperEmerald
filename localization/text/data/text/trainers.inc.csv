@@ -1,0 +1,1124 @@
+key,en,es,status,notes
+Route102_Text_CalvinIntro,"If you have Pokémon with you, then\nyou're an official Pokémon trainer!\lYou can't say no to my challenge!$","Si llevas algún Pokémon contigo,\noficialmente entrenas Pokémon.\l¡No puedes negarte a luchar conmigo!$",,PBH adapted
+Route102_Text_CalvinDefeated,"Arrgh, I lost…\nI should have trained mine more…$","Aaaargh, he perdido…\nDebería haber entrenado más…$",,PBH
+Route102_Text_CalvinPostBattle,"Listen, you. If you're strong,\nyou should have told me before!$","Vamos a ver, si eras tan fuerte,\n¡deberías habérmelo dicho antes!$",,PBH
+Route102_Text_CalvinRegister,"I've been working hard at this since\nI saw you before.\pI'd like to battle you again, so can\nyou register me in your PokéNav?$","He estado entrenándome a fondo\ndesde la última vez que nos vimos.\pQuisiera luchar contigo de nuevo, así\nque, ¿me registras en tu PokéNav?$",,PBH adapted
+Route102_Text_CalvinRegisterShort,"I'd like to battle you again, so can\nyou register me in your PokéNav?$","Quisiera luchar contigo de nuevo, así\nque, ¿me registras en tu PokéNav?$",,PBH adapted
+Route102_Text_CalvinRematchIntro,"Ever since I lost to you, I desperately\ntrained my Pokémon.\lYou can't say no to my challenge!$","Desde que me derrotaste, he estado\nentrenando sin parar.\l¡No puedes negarte a luchar conmigo!$",,PBH adapted
+Route102_Text_CalvinRematchDefeated,"Arrgh, I lost…\nIs my training method not right?$","Aaaargh, he perdido…\n¿Hay algún problema con mi método\lde entrenamiento o qué?$",,PBH
+Route102_Text_CalvinRematchPostBattle,"If you're going to get stronger,\nI'll get stronger, too.$","Pues si tú vas a hacerte cada vez\nmás fuerte, yo también.$",,PBH
+Route102_Text_AllenIntro,Did you just become a trainer?\nWe're both beginners!$,¿Acabas de empezar a entrenar\nPokémon? ¡Yo también!$,,PBH adapted
+Route102_Text_AllenDefeated,I called you because I thought\nI could beat you…$,Te he desafiado porque pensé que\npodría vencerte fácilmente…$,,PBH
+Route102_Text_AllenPostBattle,I haven't won once yet…\nI wish I would win soon…$,Todavía no he ganado ni una vez…\nOjalá gane algún combate pronto…$,,PBH
+Route102_Text_RickIntro,Hahah! Our eyes met!\nI'll take you on with my BUG Pokémon!$,¡Ajajá! ¡Me estabas mirando!\n¡Te desafío con mis Pokémon Bicho!$,,PBH adapted
+Route102_Text_RickDefeated,Ow! Down and out!$,¡Ooooh! ¡Me has noqueado!$,,PBH
+Route102_Text_RickPostBattle,"If you lock eyes with a trainer,\nyou have to challenge! It's a rule!$","Si miras a los ojos a un Entrenador,\n¡le estás desafiando! ¡Son las reglas!$",,PBH adapted
+Route102_Text_TianaIntro,I'm going to keep winning and aim\nto be the best trainer.\pHelp me further my career!$,Voy a seguir con mi racha de victorias\nhasta ser la mejor Entrenadora.\p¡Y tú vas a ayudarme!$,,PBH adapted
+Route102_Text_TianaDefeated,I ended up furthering your career…$,Mi carrera está estancada…$,,PBH
+Route102_Text_TianaPostBattle,"To keep winning my way up, I see that\nI have to catch more Pokémon.$","Para seguir avanzando, tengo que\natrapar más Pokémon.$",,PBH adapted
+Route103_Text_DaisyIntro,Did you feel the tug of our\nsoul-soothing fragrance?$,¿Te ha atraído el dulce y relajante\naroma que emanamos?$,,PBH
+Route103_Text_DaisyDefeated,You weren't led astray by our aroma…$,Pues no ha debido de ser el aroma…$,,PBH
+Route103_Text_DaisyPostBattle,Aromatherapy is a form of mental\nhealing that works with fragrances.$,La aromaterapia es una técnica de\ncuración mediante el uso de fragancias.$,,PBH
+Route103_Text_AmyIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Amy.\nAnd this is my little sister Liv.\lWe battle together!$,,,
+Route103_Text_AmyDefeated,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uh-oh, we lost.$",,,
+Route103_Text_AmyPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You have to think about all\nkinds of things when you're battling\lagainst two trainers.$,,,
+Route103_Text_AmyNotEnoughPokemon,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uh-oh, you have only one\nPokémon with you.\lYou can't battle us like that.$",,,
+Route103_Text_LivIntro,{TEXT_COLORS RED LIGHT_RED WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We battle together as one\nteam.$,,,
+Route103_Text_LivDefeated,"{TEXT_COLORS RED LIGHT_RED WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, we lost, big sister…$",,,
+Route103_Text_LivPostBattle,"{TEXT_COLORS RED LIGHT_RED WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We work perfectly together,\nme and my big sister…\pBut we still lost…$",,,
+Route103_Text_AmyLivRegister,"{TEXT_COLORS RED LIGHT_RED WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Really, we're a lot better…\nIt's true! We'll show you next time!$",,,
+Route103_Text_LivNotEnoughPokemon,"{TEXT_COLORS RED LIGHT_RED WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to battle us,\nyou have to have two Pokémon!\lIt's not fair if you don't!$",,,
+Route103_Text_AmyRematchDefeated,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Aww, boo!\nWe couldn't win again…$",,,
+Route103_Text_LivRematchDefeated,"{TEXT_COLORS RED LIGHT_RED WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Awww, we lost again…\nBig sister…$",,,
+Route103_Text_LivRematchPostBattle,"{TEXT_COLORS RED LIGHT_RED WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We work perfectly together,\nme and my big sister…\pBut why did we lose again?$",,,
+Route103_Text_LivRematchNotEnoughPokemon,"{TEXT_COLORS RED LIGHT_RED WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to battle us, you\nhave to have two Pokémon!\lIt's not fair if you don't!$",,,
+Route103_Text_AndrewIntro,Gah! My fishing line's all snarled up!\nI'm getting frustrated and mean!\lThat's it! Battle me!$,¡Brrrr! ¡Mi hilo de pescar está todo\nenredado! ¡Qué fastidio tan gordo!\l¡La voy a pagar contigo!$,,PBH
+Route103_Text_AndrewDefeated,Gah! Lost it!\nI'm even more annoyed now!$,¡Brrrr! ¡He perdido!\n¡Ahora estoy aún más mosqueado!$,,PBH
+Route103_Text_AndrewPostBattle,"Gah, I'm still boiling mad…\nGrrrrr…$",¡Brrrr! ¡Qué mosqueo más\ntonto tengo! ¡Brrrrrrrrrr!$,,PBH
+Route103_Text_MiguelIntro,My Pokémon is delightfully adorable!\nDon't be shy--I'll show you!$,"Mi Pokémon es una monada.\n¡Mira, te lo voy a enseñar!$",,PBH adapted
+Route103_Text_MiguelDefeated,"Oh, my gosh!\nMy darling Pokémon!$","¡Ay, ay, ay, ay!\n¡Mi Pokémon bonito!$",,PBH adapted
+Route103_Text_MiguelPostBattle,My delightful Pokémon looks darling\neven when it's fainted!$,Mi querido Pokémon es una monada\nhasta cuando está debilitado.$,,PBH adapted
+Route103_Text_MiguelRegister,I'll get you to come out and look in\non my delightful Pokémon again!$,¡Voy a obligarte a que admires\nde nuevo a mi encantador Pokémon!$,,PBH adapted
+Route103_Text_MiguelRematchIntro,"Hi, you! My delightfully adorable\nPokémon has become more darling!$","¡Eh, mira! Mi preciosísimo Pokémon\nes aún más encantador que antes.$",,PBH adapted
+Route103_Text_MiguelRematchDefeated,Oh!\nMy darling Pokémon!$,"¡Ay, ay, ay, ay!\n¡Mi Pokémon bonito!$",,PBH adapted
+Route103_Text_MiguelRematchPostBattle,"The more I spend time with it,\nthe more adorable my Pokémon becomes.$","Cuanto más tiempo paso con él,\nmás mono se vuelve.$",,PBH adapted
+Route103_Text_PeteIntro,This sort of distance…\nYou should just swim it!$,Aquí no hay distancia…\n¡Deberías echarte a nadar!$,,PBH
+Route103_Text_PeteDefeated,"Oh, that's good going!$",¡Tocado y hundido!$,,PBH
+Route103_Text_PetePostBattle,"Oh, I understand where you're coming\nfrom now.\pIf I had a Pokémon that trusty,\nI'd want to SURF on it, too!$","Ah, claro, ya entiendo.\pSi tuviera un Pokémon como\nel tuyo, ¡yo también haría Surf!$",,PBH adapted
+Route103_Text_IsabelleIntro,Watch where you're going!\nWe're going to crash!$,¡Mira por dónde vas!\n¡Colisión!$,,PBH
+Route103_Text_IsabelleDefeated,Groan…$,"Glu, glu, glu…$",,PBH
+Route103_Text_IsabellePostBattle,I'm a poor swimmer so I was practicing…\nSorry for almost crashing into you.$,Yo sólo estaba haciendo unos largos…\nSiento haber provocado la colisión.$,,PBH
+Route103_Text_RhettIntro,Whoa!\nHow'd you get into a space this small?$,¡Guau!\n¿Cómo te has metido aquí?$,,PBH
+Route103_Text_RhettDefeated,Whoa!\nThe kid can rock!$,¡Guau!\n¡Qué potencia!$,,PBH
+Route103_Text_RhettPostBattle,Do you like cramped quarters\nlike this?$,¿A ti te gustan los espacios pequeños?$,,PBH
+Route103_Text_MarcosIntro,Did my guitar's wailing draw you in?$,Las notas de mi guitarra atraen\na la gente. ¡La prueba eres tú!$,,PBH
+Route103_Text_MarcosDefeated,My one-man show is ruined…$,Has arruinado mi espectáculo…$,,PBH
+Route103_Text_MarcosPostBattle,"I was playing my guitar where few\npeople were around, but a lot of fans\lhave gathered.\pHeh, maybe I should turn pro.$","Siempre busco lugares solitarios\npara tocar, pero al final acabo rodeado\lde gente.\pVoy a tener que hacerme profesional…$",,PBH
+Route104_Text_GinaIntro,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Gina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, let's battle with our\nPokémon!$",,,
+Route104_Text_GinaDefeat,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Gina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Losing upsets me!$,,,
+Route104_Text_GinaPostBattle,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Gina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You are strong!\nWe have to train lots more!$,,,
+SE_Text_NeedsTwoMons_Pia,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Pia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+SE_Text_NeedsTwoMons_Lea,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+SE_Text_NeedsTwoMons_Kae,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kae:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+SE_Text_NeedsTwoMons_Thom,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Thom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+SE_Text_NeedsTwoMons_Duff,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Duff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+SE_Text_NeedsTwoMons_Eda,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Eda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+SE_Text_NeedsTwoMons_Amy,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Amy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+SE_Text_NeedsTwoMons_May,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+SE_Text_NeedsTwoMons_Ann,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ann:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+SE_Text_NeedsTwoMons_Anne,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+SE_Text_NeedsTwoMons_Peg,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Peg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+SE_Text_NeedsTwoMons_Meg,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+Route104_Text_GinaNotEnoughMons,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Gina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Only one Pokémon?\nThen, we don't battle with you.\pIf there's only one Pokémon, it will\nbe lonesome. That's not nice.$",,,
+Route104_Text_MiaIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We are twins, so we battle\nPokémon together.$",,,
+Route104_Text_MiaDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We battled together, but we\nboth lost…$",,,
+Route104_Text_MiaPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We will train our Pokémon more\nand be strong like you.$,,,
+Route104_Text_MiaNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You want to battle with us?\pIt's a big no-no if you don't have two\nPokémon with you.\lWe're too strong for you!$,,,
+Route104_Text_IvanIntro,Why keep it a secret?\nI'm the WATER Pokémon expert!\pHuh?\nYou don't know me?$,¿Por qué negarlo?\n¡Soy un experto en Pokémon\lde tipo Agua!\p¿Eh?\n¿Que no sabes quién soy?$,,PBH adapted
+Route104_Text_IvanDefeat,"I thought I wasn't too bad, if I may\nsay so, but I guess not… Bleah…$","Pensaba que no era muy malo, pero\nme temo que debo mejorar…$",,PBH
+Route104_Text_IvanPostBattle,I got too into fishing.\nI forgot I had to raise my Pokémon…$,He estado pescando demasiado.\nDebería haber entrenado a mis Pokémon.$,,PBH adapted
+Route104_Text_BillyIntro,Leaving footprints in the sand is\nso fun!$,¡Dejar huellas en la arena\nes tan divertido!$,,PBH
+Route104_Text_BillyDefeat,Waah! I got sand in my runners!\nThey're all gritty!$,¡Aaaaah! ¡Tengo arena en los zapatos!\n¡Es la mar de desagradable!$,,PBH
+Route104_Text_BillyPostBattle,"I want to leave my footprints in\nthe sand everywhere, but they\ldisappear quickly…$","Estoy dejando muchas huellas en la\narena, pero enseguida desaparecen…$",,PBH
+Route104_Text_HaleyIntro,"Should I…\nOr shouldn't I?\pOkay, sure, I will battle!$","¿Debería…?\n¿O no debería…?\p¡Venga, sí, vamos a luchar!$",,PBH
+Route104_Text_HaleyDefeat,I shouldn't have battled…$,No hubiera debido…$,,PBH
+Route104_Text_HaleyPostBattle,"If you're faced with a decision and\nyou let someone else choose for you,\lyou will regret it, however things\lturn out.$","Si te enfrentas a una decisión y dejas\nque alguien la tome por ti, siempre te\larrepentirás del resultado…$",,PBH
+Route104_Text_HaleyRegister1,"You're strong, but should I register\nyou in my PokéNav?\lMaybe I shouldn't…\pOkay, sure, I will register you!$","Eres fuerte, pero ¿mereces que\nte registre en mi PokéNav?\lIgual no…\pVenga, va, ¡te voy a registrar!$",,PBH adapted
+Route104_Text_HaleyRematchIntro,"Come on, battle with me!$","Vamos, ¡enfréntate a mí!$",,PBH
+Route104_Text_HaleyRematchDefeat,Ohh…\nI thought I could win…$,Ooooh…\nPensé que podía ganar…$,,PBH
+Route104_Text_HaleyPostRematch,"I made the decision to battle, so\nI can accept this loss with grace.\pI am still upset about losing!$","Decidí luchar, así que debo aceptar\nla derrota con espíritu deportivo.\pAun así hubiera preferido ganar…$",,PBH
+Route104_Text_WinstonIntro,"Oh, sure, I'll accept your challenge.\nI have a lot of money.$",Por supuesto que acepto tu reto.\n¡Me sobra el dinero!$,,PBH
+Route104_Text_WinstonDefeat,Why couldn't I win?$,¿Por qué no he ganado?$,,PBH
+Route104_Text_WinstonPostBattle,There are some things money can't buy.\nThat's Pokémon…$,"Hay cosas que el dinero no puede\ncomprar. Por ejemplo, los Pokémon.$",,PBH adapted
+Route104_Text_WinstonRegister1,"Hm?\nAh, you've obtained a PokéNav.\pI will gladly register you.\nAfter all, I have plenty of money.$","¿Eh?\nAnda, si tienes un Pokénav.\pSerá un placer registrarte.\nDespués de todo, estoy forrado.$",,PBH adapted
+Route104_Text_WinstonRematchIntro,"After I lost to you, I learned a bunch\nof things about Pokémon.$","Tras perder contigo, me puse a\nestudiar de todo sobre los Pokémon.$",,PBH adapted
+Route104_Text_WinstonRematchDefeat,I lost again?\nWhy couldn't I win?$,¡¿He perdido otra vez?!\n¿Por qué no he ganado?$,,PBH
+Route104_Text_WinstonPostRematch,"I'm fabulously wealthy, but I can't\nseem to win at Pokémon…\pIt's so deep, the world of Pokémon…$","Soy rico a rabiar, pero no se me\ndan bien los Pokémon…\pEs un mundo tan complejo…$",,PBH adapted
+Route104_Text_CindyIntro,We must have been fated to meet.\nMay I ask you for a battle?$,El destino ha hecho que nos cruzáramos.\n¿Quieres luchar contra mí?$,,PBH
+Route104_Text_CindyDefeat,"Oh, my!$",Ooooh…$,,PBH
+Route104_Text_CindyPostBattle,“Hello” is the beginning of “good-bye.”\nI hope we meet again.$,“Hola” siempre precede a “adiós”.\nEspero que volvamos a vernos.$,,PBH
+Route104_Text_CindyRegister1,"Hello, we meet again.\pWe seem to be drawn together. Let's\nregister each other in our PokéNavs.$","Hola, volvemos a encontrarnos.\pParece ser cosa del destino.\nRegistrémonos en nuestros Pokénav.$",,PBH adapted
+Route104_Text_CindyRegister2,We should commemorate how we seem\nto be drawn to each other.\pLet's register each other in our\nPokéNavs.$,Hay que celebrar que el destino\nno deja de reunirnos.\pRegistrémonos en nuestros Pokénav.$,,PBH adapted
+Route104_Text_CindyRematchIntro,"Hello, we meet again.\nMay I ask you for a battle?$","Hola, volvemos a encontrarnos.\n¿Quieres luchar contra mí?$",,PBH
+Route104_Text_CindyRematchDefeat,"Oh, my…\nI did the best that I could…$",Ooooh…\nLo hice lo mejor que pude…$,,PBH
+Route104_Text_DarianIntro,"I fished up a tough-looking Pokémon!\pIt has this magical quality to it!\nIt surely looks tough, yes it does!$",¡He pescado un Pokémon\ncon pinta de fiero!\p¡Se ve a leguas que es especial!\n¡Da miedo!$,,PBH adapted
+Route104_Text_DarianDefeat,What the…$,Pero…$,,PBH
+Route104_Text_DarianPostBattle,"Hey, Magikarp, you sure don't live up\nto your name, do you?$","Vaya, Magikarp, lo tuyo es mucho\nruido y pocas nueces, ¿eh?$",,PBH adapted
+Route105_Text_FosterIntro,There's supposed to be a mystical\nrock around here.\lDo you know anything about it?$,Dicen que hay una roca mística\npor aquí cerca.\l¿Tú sabes algo?$,,PBH
+Route105_Text_FosterDefeated,"I was thinking too much about that\nrock, while my Pokémon remained weak…$",Tenía la mente en esa roca y he dejado\nque mis Pokémon se debilitaran…$,,PBH adapted
+Route105_Text_FosterPostBattle,I can spend hours and hours staring\nat a nice rock without growing bored.$,Me puedo pasar las horas muertas\nmirando una roca bonita sin cansarme.$,,PBH
+Route105_Text_LuisIntro,"Whew! I was worried that a kid was\ndrowning when I saw you.\pYou seem to be okay, so what do you\nsay to a battle?$","¡Huy! Cuando te vi pensé que eras\nun crío que se estaba ahogando…\pParece que estás bien, así que\n¿qué piensas de echar un combate?$",,PBH
+Route105_Text_LuisDefeated,Glub… Glub…$,Glu… Glu… Glu…$,,PBH
+Route105_Text_LuisPostBattle,"If you are drowning, the signal is to\nwave one arm toward the beach.$","Si te estás ahogando, agita el brazo\nhacia la costa para pedir ayuda.$",,PBH
+Route105_Text_DominikIntro,Swimming the deep blue sea…\nIt feels the greatest!$,Nadar entre las olas del mar…\n¡Mejor que en una piscina!$,,PBH
+Route105_Text_DominikDefeated,I lost…\nNow I'm feeling blue…$,He perdido…\nQué depre…$,,PBH
+Route105_Text_DominikPostBattle,"Why is the sea blue?\pI learned about that at the MUSEUM in\nSlateport, but I forgot.$","¿Por qué el mar es azul?\pLeí la explicación en el Museo de\nCiudad Portual, pero no me acuerdo…$",,PBH adapted
+Route105_Text_BeverlyIntro,My body feels lighter in the water.\nIt's as if I've gotten slimmer!$,Mi cuerpo es más ligero en el agua.\n¡Es como si no pesara nada!$,,PBH
+Route105_Text_BeverlyDefeated,I'm floating…$,Me has dejado flotando…$,,PBH
+Route105_Text_PostBattle,Your body weight is reduced to just\none tenth in the water.\pThat would make me…\nWhoops! I'm not telling you my weight!$,El peso de tu cuerpo es nueve veces\nmás ligero en el agua…\p¡Es normal que puedas saltar y\nmoverte como si nada!$,,PBH
+Route105_Text_ImaniIntro,"The blue, blue sky…\nThe vast sea…\lIt's so peaceful…$",El cielo azul…\nEl ancho mar…\lQué tranquilidad…$,,PBH
+Route105_Text_ImaniDefeated,I lost while I was lounging!$,¡No estaba lista para el combate!$,,PBH
+Route105_Text_ImaniPostBattle,I want to be told I'm relaxing to be\nwith. Giggle.$,"Me gusta que me digan que soy\nbuena compañía, ji, ji, ji.$",,PBH
+Route105_Text_AndresIntro,I'm convinced that the sea keeps\nsecrets from us.$,Tengo la certeza de que el mar\nguarda incontables secretos.$,,PBH
+Route105_Text_AndresDefeated,Yes…\nI am no good at battling…$,Has descubierto mi secreto…\nNo sé luchar…$,,PBH
+Route105_Text_AndresPostBattle,I'm sure there are many secrets to be\ndiscovered in the world's seas.\pI mean to find them all!$,Tengo la certeza de que el mar\nguarda incontables secretos.\p¡Y pienso descubrirlos todos!$,,PBH
+Route105_Text_AndresRegister,"Huh? I'm so weak, but you're willing\nto register me in your PokéNav?$",¿Cómo? ¿No soy fuerte y sin embargo\nme quieres registrar en tu PokéNav?$,,PBH adapted
+Route105_Text_AndresRematchIntro,I've told you that I'm weak…\nAre you sure you want to do this?$,Ya te dije que no soy muy fuerte.\n¿Seguro que quieres luchar conmigo?$,,PBH
+Route105_Text_AndresRematchDefeated,Yes…\nI didn't think I could win.$,No es ninguna sorpresa…\nYa sabía que no podía ganar.$,,PBH
+Route105_Text_AndresRematchPostBattle,"I may be weak at battling, but my\ndrive to explore can't be bested.\pI will travel the seas all around\nthe world!$","Puede que no sepa luchar, pero\ncomo explorador no tengo igual.\p¡Voy a viajar por todos los mares\ndel mundo!$",,PBH
+Route105_Text_JosueIntro,I'm exhausted from swimming.\nI'm just not used to it.\pI need a battle for a change of pace!$,"Nadar me agota una barbaridad.\nHe perdido costumbre.\p¡Necesito un combate, para variar!$",,PBH
+Route105_Text_JosueDefeated,I lost because I battled at sea.$,"He perdido, pero sólo porque\nestamos luchando en el mar.$",,PBH
+Route105_Text_JosuePostBattle,"Yeah, for me, the sky is a much better\nmatch than the sea.$",La verdad es que prefiero luchar\nen el aire a luchar en el mar.$,,PBH
+Route106_Text_ElliotIntro,"Which do you prefer, fishing in the\nsea or a stream?$",¿Qué prefieres? ¿La pesca en agua\ndulce o en el mar?$,,PBH
+Route106_Text_ElliotDefeated,"Like in deep-sea fishing, I lost\nspectacularly!$",Los Pokémon se me dan tan mal como\nla pesca en alta mar…$,,PBH adapted
+Route106_Text_ElliotPostBattle,"Fishing is the greatest whether it's\nin the sea or a stream.\lYou agree with me, right?$","La pesca es un deporte genial,\nya sea en un río o en el mar…\l¿A que piensas igual?$",,PBH
+Route106_Text_ElliotRegister,"Fishing's great, but so is battling.\nIf you don't mind, can we meet again?$","Pescar es genial, pero luchar también.\nPodríamos volver a enfrentarnos, ¿no?$",,PBH
+Route106_Text_ElliotRematchIntro,I caught a bunch of Pokémon fishing.\nI'll show you an impressive battle!$,He atrapado un montón de Pokémon\npescando. Vas a ver un señor combate.$,,PBH adapted
+Route106_Text_ElliotRematchDefeated,I lost again spectacularly!$,He perdido con todas las de la ley…$,,PBH
+Route106_Text_ElliotRematchPostBattle,"Win or lose, Pokémon are the greatest!\nYou agree with me, right?$","Da igual que pierdas o ganes,\nlos Pokémon son lo mejor que hay.\l¿A que piensas igual?$",,PBH adapted
+Route106_Text_NedIntro,What do people do if they need to go\nto a washroom?\pWhat if my Rod hooks a big one while\nI'm in the washroom? I just can't go…$,¿Qué hace un pescador cuando tiene\nque ir al servicio?\p¿Qué pasa si un pez gordo pica en mi\nCaña justo cuando estoy en el servicio?\lTengo que aguantarme…$,,PBH adapted
+Route106_Text_NedDefeated,I lost because I'm trying to not go\nto the washroom…$,He perdido porque tengo ganas de ir\nal servicio y me estoy aguantando…$,,PBH
+Route106_Text_NedPostBattle,"Oh, no! I've got this feeling I'll hook\na big one!$",¡Yo no me muevo! ¡Tengo la corazonada\nde que va a picar uno gordo de verdad!$,,PBH
+Route106_Text_DouglasIntro,"Hahahah! I'm a lousy runner, but in\nthe water you can't catch me!$","¡Ja, ja, ja! Corriendo soy una tortuga,\n¡pero en el agua soy un pez!$",,PBH
+Route106_Text_DouglasDefeated,I give up!$,¡Me rindo!$,,PBH
+Route106_Text_DouglasPostBattle,I wouldn't lose in a swim race…$,Seguro que no pierdo en una carrera…$,,PBH
+Route106_Text_KylaIntro,The sea is my backyard. I'm not going\nto take it easy because you're a kid!$,En el mar soy un as. ¡No te lo voy a poner\nnada fácil sólo porque seas tan joven!$,,PBH
+Route106_Text_KylaDefeated,Did you take it easy on me by any\nchance?$,"Tú no me tomas en serio, ¿verdad?$",,PBH
+Route106_Text_KylaPostBattle,Drifting along with the waves…\nI love it! Why don't you give it a try?$,Deslizarse entre las olas…\nQué placer… ¿Por qué no lo pruebas?$,,PBH
+Route107_Text_DarrinIntro,Yawn…\pI must have drifted off to sleep while\nI was drifting in the waves.$,Auaaaa…\pDebo de haberme dormido mientras\nme hacía el muerto entre las olas…$,,PBH
+Route107_Text_DarrinDefeated,"Ahaha, I lost…\nI'll take a snooze, I think…$","Bueno, he perdido…\nPues nada, a dormir otra vez…$",,PBH
+Route107_Text_DarrinPostBattle,"Floating and being rocked by\nthe waves--it's like sleeping in\la plush, comfy bed.$",Flotar entre las olas arrullado por\nel mar es como dormir en una cama\lmuy cómoda y blandita…$,,PBH
+Route107_Text_TonyIntro,The sea is like my backyard.\nLet's battle!$,En el mar soy un as.\n¡Vamos a ver si me puedes!$,,PBH
+Route107_Text_TonyDefeated,I lost on my home field…\nI'm in shock!$,He perdido en casa…\n¡No me lo puedo creer!$,,PBH
+Route107_Text_TonyPostBattle,"I swim the seas with a heart full of\ndreams…\pIt's a song!\nAnyways, I'm swimming some more.$","Nado en el mar con muchas ganas.\p¡Nunca me canso!\nDe hecho, voy a nadar un poco más.$",,PBH
+Route107_Text_TonyRegister,"You've shocked me to the bone!\nWell, so you won't forget me…$",Tu estilo me ha dejado de una pieza.\nEspero que no te olvides de mí.$,,PBH
+Route107_Text_TonyRematchIntro,"Swimming in the big, wide sea,\nmy Pokémon has grown stronger!$","Gracias a haber nadado tanto en el mar,\nmi Pokémon ha mejorado un montón.$",,PBH adapted
+Route107_Text_TonyRematchDefeated,"What a shock!\pMy Pokémon has gotten stronger, but\nI stayed weak as a trainer!$","¡No me lo puedo creer!\pMi Pokémon es más fuerte, pero yo aún\ntengo que mejorar como Entrenador.$",,PBH adapted
+Route107_Text_TonyRematchPostBattle,What you learn in battle makes you\na stronger trainer.\lThe waves taught me that.$,Lo que aprendes en los combates\nte hace mejorar como Entrenador.\lEs una lección muy valiosa.$,,PBH adapted
+Route107_Text_DeniseIntro,Do you know a little town called\nDewford?$,¿Conoces un pueblecito llamado\nAzuliza?$,,PBH adapted
+Route107_Text_DeniseDefeated,I hate this!$,¡Esto no estaba previsto!$,,PBH
+Route107_Text_DenisePostBattle,A weird saying is getting really\ntrendy at Dewford HALL.$,Hay un dicho rarísimo que está\nhaciendo furor en el Club de Azuliza.$,,PBH adapted
+Route107_Text_BethIntro,"Did you want to battle me?\nSure, I'll go with you!$",¿Buscas pelea?\n¡Pues encantada!$,,PBH
+Route107_Text_BethDefeated,I wasn't good enough for you.$,No he estado a la altura…$,,PBH
+Route107_Text_BethPostBattle,"I think you're going to keep getting\nbetter. I'll go for it, too!$",Apuesto lo que sea a que vas a seguir\nmejorando… ¡Y yo también!$,,PBH
+Route107_Text_LisaIntro,{TEXT_COLORS RED LIGHT_RED WHITE}Lisa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We challenge you as a sister\nand brother!$,,,
+Route107_Text_LisaDefeated,{TEXT_COLORS RED LIGHT_RED WHITE}Lisa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Awesome.\nYou're in a different class of tough.$,,,
+Route107_Text_LisaPostBattle,{TEXT_COLORS RED LIGHT_RED WHITE}Lisa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you have any friends who\nwould go to the beach with you?$,,,
+Route107_Text_LisaNotEnoughPokemon,"{TEXT_COLORS RED LIGHT_RED WHITE}Lisa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to battle with us,\nbring more Pokémon.$",,,
+Route107_Text_RayIntro,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ray:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We always battle Pokémon,\nme and my sister.\pI always lose, but we can beat you\n2-on-2!$",,,
+Route107_Text_RayDefeated,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ray:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wowee, you're at a higher level\nthan us!$",,,
+Route107_Text_RayPostBattle,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ray:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My sister gave me my Pokémon.\nI raised it, and now it's my important\lpartner!$",,,
+Route107_Text_RayNotEnoughPokemon,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ray:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to battle us,\ngo bring some more Pokémon!$",,,
+Route107_Text_CamronIntro,"I'm in the middle of a triathlon,\nbut I'm nowhere near tired!$","¡Estoy en medio de un triatlón,\npero aún me quedan fuerzas!$",,PBH
+Route107_Text_CamronDefeated,That exhausted me…$,Me has dejado sin fuerzas…$,,PBH
+Route107_Text_CamronPostBattle,I still have swimming and running left\nto do after this.\pAm I going to be okay?$,Todavía tengo que completar\ndos pruebas.\p¿Seré capaz de acabar?$,,PBH
+Route108_Text_JeromeIntro,My dream is to swim the world's seven\nseas!$,Mi sueño es nadar en los siete mares.$,,PBH
+Route108_Text_JeromeDefeated,I won't be able to swim the seven seas\nlike this…$,Así no llego ni al río de la esquina…$,,PBH
+Route108_Text_JeromePostBattle,Playing with marine Pokémon is one of\nthe pleasures of swimming!$,Lo mejor de nadar es que puedes\njugar con los Pokémon marinos.$,,PBH adapted
+Route108_Text_MatthewIntro,"Ahoy, there! Are you going out to\nthe Abandoned Ship, too?$","¡Hola, hola! ¿Tú también vas\na la Nao Abandonada?$",,PBH adapted
+Route108_Text_MatthewDefeated,I'm sinking!\nGlub… Glub…$,Me hundo…\nGlu… Glu…$,,PBH
+Route108_Text_MatthewPostBattle,Some people even go inside that\nAbandoned Ship.$,Creo que hay gente que se atreve\na entrar en la Nao Abandonada…$,,PBH adapted
+Route108_Text_TaraIntro,My liar of a boyfriend told me that\nI look great in a bikini…$,No hay nada más cómodo que\nun bikini para ir a la playa.$,,PBH
+Route108_Text_TaraDefeated,"Oh, boo!$","¡Oh, no!$",,PBH
+Route108_Text_TaraPostBattle,"Even if it's a lie, I love being told\nI look great…\lWe girls are so complex…$","Bueno, quizás esté bien para tomar\nel sol, pero no para combatir…$",,PBH
+Route108_Text_MissyIntro,I love the sea!\nI forget all my worries when I swim!$,"¡Me encanta el mar!\n¡Cuando nado, se me olvidan todos\lmis problemas!$",,PBH
+Route108_Text_MissyDefeated,"When I lose a battle, I get all\nstressed out!$",Perder combates me estresa\nuna barbaridad… ¡Me voy a nadar!$,,PBH
+Route108_Text_MissyPostBattle,Work off your stress by swimming!\nIt's so healthy!$,Combate el estrés nadando.\n¡No hay remedio mejor!$,,PBH
+Route108_Text_CoryIntro,"I love WATER-type Pokémon.\nI love other Pokémon, too!$",Me gustan los Pokémon de tipo Agua.\n¡Pero no les hago ascos a los demás!$,,PBH adapted
+Route108_Text_CoryDefeated,Waaah! I lost!\nWaaah! Waaah!$,¡Aaaaaaah! ¡He perdido!\n¡Aaaaaaah! ¡Aaaaaaah!$,,PBH
+Route108_Text_CoryPostBattle,Shouting is good for me!\nIt uplifts me!$,Gritar de vez en cuando sienta de\nmiedo. ¡Liberas mucha adrenalina!$,,PBH
+Route108_Text_CoryRegister,"I love tough trainers, too!\nRegister me in your PokéNav!$",Me gustan los Entrenadores fuertes.\n¡Regístrame en tu PokéNav!$,,PBH adapted
+Route108_Text_CoryRematchIntro,"Win or lose, I love battling at sea!$","¡Gane o pierda, me gusta luchar\nen el mar!$",,PBH
+Route108_Text_CoryRematchDefeated,Waaah! I lost again!\nWaaah! Waaah!$,¡Aaaaaaah! ¡He perdido!\n¡Aaaaaaah! ¡Aaaaaaah!$,,PBH
+Route108_Text_CoryRematchPostBattle,"If you're faced with a challenge,\ntry shouting at the sea!$","Si algún desafío te estresa demasiado,\n¡prueba a pegar un buen berrido!$",,PBH
+Route108_Text_CarolinaIntro,I take huge pride in my Pokémon.\nWe'll show you one speedy battle!$,Estoy muy orgullosa de mis Pokémon.\n¡Vas a ver lo que es luchar con rapidez!$,,PBH adapted
+Route108_Text_CarolinaDefeated,That wasn't cute at all.$,Te has pasado cantidad.$,,PBH
+Route108_Text_CarolinaPostBattle,"Since I'm at sea like this, I wouldn't\nmind putting on a pink, frilly swimsuit…$","Si te gustan los bañadores, como a\nmí, lo mejor es estar cerca del mar.$",,PBH
+Route109_Text_DavidIntro,Hiyah! Look at my chiseled abs!\nThis is what you call “cut”!$,"¡Ja, ja, ja! ¡Mira mis abdominales!\n¡Y todo es gracias a la natación!$",,PBH
+Route109_Text_DavidDefeated,Aiyah!\nFlubbed out!$,"¡Jarl, jarl, jarl!\n¡La he pifiado!$",,PBH
+Route109_Text_DavidPostBattle,Hiyah!\pMy sculpted abs have nothing to do\nwith Pokémon battles!$,"¡Ja, ja, ja!\p¡Mis abdominales son de nadar, no\nde luchar en combates Pokémon!$",,PBH adapted
+Route109_Text_AliceIntro,Are you properly protected against\nthe sun?$,¿Te has puesto crema protectora\nantes de exponerte al sol?$,,PBH
+Route109_Text_AliceDefeated,"Ouch, ouch, ouch!$","¡Ay, ay, ay!$",,PBH
+Route109_Text_AlicePostBattle,Cheeks are the most prone to burning!$,¡La nariz es la zona que se pela primero!$,,PBH
+Route109_Text_HueyIntro,"I've laid anchor in ports around\nthe world, but Slateport's the best.$","He anclado en los puertos de todo el\nmundo, pero el mejor es Ciudad Portual.$",,PBH adapted
+Route109_Text_HueyDefeated,You're the best!$,¡Tú también eres lo más!$,,PBH
+Route109_Text_HueyPostBattle,In the best port was the best\ntrainer…$,Quien mejor sabe entrenar Pokémon\nestá en el mejor puerto…$,,PBH adapted
+Route109_Text_EdmondIntro,Urrrrppp…\nBattle? With me?$,Ayyyy…\n¿Combate? ¿Tú y yo?$,,PBH
+Route109_Text_EdmondDefeated,Urp… Ooooooohhhhhh…\nUrrrrpppp…$,Ay… Ooooooh…\nAyyyyyyyyy…$,,PBH
+Route109_Text_EdmondPostBattle,"I'm usually stronger than this!\nI'm just seasick as a dog!\pI'm a sailor, but…$","Normalmente soy más fuerte…\nPero tengo un mareo… Ayyyy…\pYa sé que soy Marinero, ya…$",,PBH adapted
+Route109_Text_RickyIntro,I'm thirsty… I could go for a SODA POP\nat the SEASHORE HOUSE…$,Qué sed tengo… Creo que iré a por\nun Refresco a la Casa de la Playa.$,,PBH adapted
+Route109_Text_RickyPostBattle,I'm getting famished… My inner tube\nlooks like a giant doughnut…$,Me muero de hambre… Hasta\nel flotador tiene buena pinta…$,,PBH
+Route109_Text_RickyRegister,Will you have another match with me\nwhen I'm not all thirsty?$,"Cuando ya no tenga tanta sed,\n¿vendrás a luchar contra mí?$",,PBH
+Route109_Text_RickyRematchIntro,"I'm hungry, but I've got enough pep in\nme for a battle!$",Qué hambre tengo… ¡Pero todavía\nme quedan energías para un combate!$,,PBH
+Route109_Text_RickyRematchDefeated,I lost…\nIt's because I'm hungry…$,He perdido…\nSeguro que es por el hambre que tengo…$,,PBH
+Route109_Text_RickyRematchPostBattle,"When you eat on a beach, everything\nseems to taste a little better.$","Cuando haces un picnic en la playa,\ntodo parece saber mejor…$",,PBH
+Route109_Text_LolaIntro,Doesn't a beach umbrella look like\na giant flower?$,¿A que las sombrillas de playa parecen\nflores gigantes?$,,PBH
+Route109_Text_LolaDefeated,Mommy!$,¡Aaaah!$,,PBH
+Route109_Text_LolaPostBattle,"If you look at the beach from the sky,\nit looks like a big flower garden!$","¡Si miras a la playa desde el cielo,\nparece un jardín de flores!$",,PBH
+Route109_Text_LolaRegister,Me?\nI'm here every day!$,¿Yo?\n¡Aquí estoy cada día!$,,PBH
+Route109_Text_LolaRematchIntro,I'm not losing to you again!\nThat's why I have my inner tube!$,¡No pienso volver a perder ante ti!\n¡Por eso tengo mi flotador!$,,PBH
+Route109_Text_LolaRematchPostBattle,"If I have an inner tube, me and my\nPokémon's cuteness goes way up!$","Gracias al flotador, tanto yo como\nmis Pokémon estamos mejorando\luna barbaridad.$",,PBH adapted
+Route109_Text_AustinaIntro,"I can't swim without my inner tube,\nbut I won't lose at Pokémon!$","No puedo nadar sin mi flotador,\n¡pero a los Pokémon no me ganan!$",,PBH adapted
+Route109_Text_AustinaDefeated,Did I lose because I have an inner\ntube?$,¿Habré perdido por culpa\ndel flotador?$,,PBH
+Route109_Text_AustinaPostBattle,My inner tube is a fashion item.\nI can't be seen without it.$,Mi flotador está súper de moda.\n¡Yo es que tengo mucho estilo!$,,PBH
+Route109_Text_GwenIntro,"Hi, big trainer.\nWill you battle with me?$",¡Hola!\n¿Te apetece luchar conmigo?$,,PBH adapted
+Route109_Text_GwenDefeated,"Oh, you're strong.$",¡Qué fuerte eres!$,,PBH
+Route109_Text_GwenPostBattle,How did you get to be so strong?$,¿Cómo has hecho para ser tan fuerte?$,,PBH
+Route109_Text_CarterIntro,Wahahah! This dude's going to catch\nhimself a big one!$,"¡Jua, jua, jua! ¡Mi menda lerenda\nte va a dar una buena lección!$",,PBH
+Route109_Text_CarterDefeated,This dude just lost one…$,Ejem… Mi menda se ha dado\nun buen batacazo…$,,PBH
+Route109_Text_CarterPostBattle,"This dude thinks you're a big one.\nNo, you're a big-one-to-be!$","Mi menda lerenda opina que llegarás\nlejos, muy lejos… ¡Algún día!$",,PBH
+Route109_Text_PaulIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, this is a mood-breaker.\pI wish you wouldn't disturb our\nprecious time together.$",,,
+Route109_Text_PaulDefeated,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, I give up.$",,,
+Route109_Text_PaulPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, don't tell anyone that\nwe're here.\lThis is just our private world of two!$",,,
+Route109_Text_PaulNotEnoughPokemon,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're totally, deeply in love.\nThat's why we make our Pokémon battle\ltogether.$",,,
+Route109_Text_MelIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're, like, totally in love.\nOur romance is heating up all of Hoenn!$",,,
+Route109_Text_MelDefeated,"Mel: We lost, and it's my fault!\nPaul will hate me!$",Meli: Hemos perdido a pesar de todo.\nQué mal…$,,PBH adapted
+Route109_Text_MelPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Um, Paul, are you angry with me?\nPlease don't be angry.$",,,
+Route109_Text_MelNotEnoughPokemon,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're, like, deeply and truly in love.\nThat's why we make our Pokémon\lbattle together.$",,,
+Route109_Text_ChandlerIntro,Tadaah! See?\nMy inner tube's round!$,¡Tachán! ¿Ves?\n¡Mi flotador es redondo!$,,PBH
+Route109_Text_ChandlerDefeated,"Oh, oh!\nToo bad!$","¡Ay, ay!\n¡Qué mala suerte!$",,PBH
+Route109_Text_ChandlerPostBattle,"After I showed you my round inner\ntube, too…$",Y eso que te había enseñado\nmi flotador y todo…$,,PBH
+Route109_Text_HaileyIntro,"I can't swim, so I'm pretending\nto swim.$","No sé nadar, sólo finjo que sé.$",,PBH
+Route109_Text_HaileyDefeated,I thought so!\nI didn't think we could win.$,¡Si ya lo sabía yo!\nComo no sé nadar…$,,PBH
+Route109_Text_HaileyPostBattle,"When I learn how to swim, I think\nmy Pokémon will become tougher.$","Cuando aprenda a nadar, no habrá\nrival digno de mis Pokémon.$",,PBH adapted
+Route109_Text_ElijahIntro,"For a guy as macho as me, this kind\nof Pokémon is the perfect match!$",Estos Pokémon están hechos a medida\nde los chicos molones como yo.$,,PBH adapted
+Route109_Text_ElijahDefeated,"I'm cool even in defeat, hey?$","Molo mazo hasta cuando pierdo, ¿eh?$",,PBH
+Route109_Text_ElijahPostBattle,"For a guy as macho as me, a port\nis the perfect setting!\pI guess I'll head for Slateport.$",¡Los chicos molones como yo\ntienen una novia en cada puerto!\pCreo que iré a Ciudad Portual.$,,PBH adapted
+Route110_Text_JacobIntro,Whoa! Watch it!\nI guess you're not used to BIKE racing.$,¡Eh! ¡Cuidado! ¡Se ve que no sueles\nhacer carreras de Bicis!$,,PBH adapted
+Route110_Text_JacobDefeated,Whoa!\nMy brakes failed!$,¡Aaaah!\n¡Me han fallado los frenos!$,,PBH
+Route110_Text_JacobPostBattle,Flat tires and brake problems can\ncause serious injury!\lInspect your BIKE for problems!$,"Cuando las ruedas están desinfladas o\nhay problemas de frenos, puedes tener\lun accidente. ¡Revisa tu Bici!$",,PBH adapted
+Route110_Text_AnthonyIntro,"Yo, you!\nCan you keep up with my speed?$","¡Eh, tú!\n¿Puedes alcanzarme?$",,PBH
+Route110_Text_AnthonyDefeated,Crash and burn!$,¡Me has dejado atrás del todo!$,,PBH
+Route110_Text_AnthonyPostBattle,Speed alone won't let me win at Pokémon.\nI need to reconsider this…$,"No basta sólo la velocidad para ganar\nen los combates Pokémon, está claro…$",,PBH adapted
+Route110_Text_BenjaminIntro,Don't panic if your BIKE's going fast!$,¡No tengas miedo si tu Bici\ncorre mucho!$,,PBH adapted
+Route110_Text_BenjaminDefeated,I shouldn't panic during Pokémon\nbattles…$,No sé por qué tengo miedo\nen los combates Pokémon…$,,PBH adapted
+Route110_Text_BenjaminPostBattle,There's no need to panic or stress.\nTake it easy. There's plenty of time.$,No hay por qué tener miedo de nada.\nTómate las cosas con calma…$,,PBH
+Route110_Text_BenjaminRegister,I'll keep chugging on without stressing.\nGive me a shout if you're up to it.$,"No hace falta alterarse. Si quieres\nechar un combate tranquilo, llámame.$",,PBH
+Route110_Text_BenjaminRematchIntro,Aren't you going a little too fast?\nTake it easy and let's battle.$,¿No vas muy rápido?\nPara un rato y lucha conmigo.$,,PBH
+Route110_Text_BenjaminRematchDefeated,"I didn't panic, but I still lost…$","Estaba tranquilo, pero aun así\nhe perdido.$",,PBH
+Route110_Text_AbigailIntro,"The triathlon is hard in the extreme.\pYou have to complete the three events\nof swimming, cycling, and running.$","El triatlón es una prueba muy dura.\pTienes que competir en natación,\nciclismo y carrera.$",,PBH
+Route110_Text_AbigailDefeated,"Pokémon battles are hard, too!$",¡Los combates Pokémon tampoco\nson precisamente fáciles!$,,PBH adapted
+Route110_Text_AbigailPostBattle,"I'm exhausted, so I need a break.\nIt's important to get proper rest.$","Estoy agotada, necesito descansar.\nEs importante no sobreentrenar.$",,PBH
+Route110_Text_AbigailRegister,"You know, I like you!\nLet's have a rematch on Cycling Road.$",¡Sabes cuánto te aprecio!\nTe espero en el Camino de Bicis.$,,PBH adapted
+Route110_Text_AbigailRematchIntro,Isn't it neat to hold a battle while\ncycling?$,¿A que mola luchar y montar\nen Bici a la vez?$,,PBH adapted
+Route110_Text_AbigailRematchDefeated,Wow…\nHow could you be so strong?$,Uf…\n¿Cómo puedes ser tan fuerte?$,,PBH
+Route110_Text_AbigailRematchPostBattle,Were you going after a record?\pI'm sorry if I held you up!$,¿Quieres lograr un nuevo récord?\pPues perdona por haberte entretenido.$,,PBH
+Route110_Text_JasmineIntro,I've been riding without stopping.\nMy thighs are like rocks!$,"¡He estado montando en Bici tanto,\ntanto, que tengo los gemelos duros\lcomo una piedra!$",,PBH adapted
+Route110_Text_JasmineDefeated,I'm worried about muscle cramps…$,Creo que me ha dado un calambre…$,,PBH
+Route110_Text_JasminePostBattle,"Oh, you have some gym badges?\nNo wonder you're so strong!$",Así que tienes Medallas de Gimnasio…\n¡Ahora lo entiendo todo!$,,PBH adapted
+Route110_Text_EdwardIntro,I have foreseen your intentions!\nI cannot possibly lose!$,Sé lo que piensas hacer…\n¡No puedo perder!$,,PBH
+Route110_Text_EdwardDefeated,I failed to prophesize my own demise!$,No he sabido predecir mi\npropia derrota…$,,PBH
+Route110_Text_EdwardPostBattle,I see your future…\pHmm…\nI see a shining light…$,"Puedo ver tu futuro…\pVeo, veo… Mmm…\nUna luz muy brillante…$",,PBH
+Route110_Text_JaclynIntro,Ahahahaha!\nI'll dazzle you with my wonders!$,"¡Ja, ja, ja, ja!\nTe voy a dejar de piedra…$",,PBH
+Route110_Text_JaclynDefeated,I wondrously lost!$,Ahora yo estoy patidifusa…$,,PBH
+Route110_Text_JaclynPostBattle,"You managed to win only because it was\na wonder! Yes, a wonder!\lDon't think you can win all the time!$","¡Esta vez has ganado de milagro!\n¡Ha sido pura chorra!\l¡No siempre será así, ya verás!$",,PBH
+Route110_Text_EdwinIntro,"Could I see your Pokémon?\nJust one look, please?$",¿Puedo ver tus Pokémon?\nSólo una miradita…$,,PBH adapted
+Route110_Text_EdwinDefeated,I wanted to complete\nmy collection…$,Yo sólo quería completar mi colección…$,,PBH
+Route110_Text_EdwinPostBattle,"When I see a Pokémon that I don't know,\nmy passion as a collector is ignited!$","Cuando veo un Pokémon que no conozco,\nmi pasión de coleccionista sale a flote.$",,PBH adapted
+Route110_Text_EdwinRegister,"I like collecting MATCH CALL\nregistrations, too…$",A mi también me gusta llenar\nla Agenda del Móvil.$,,PBH adapted
+Route110_Text_EdwinRematchIntro,"Hi, have you caught any new Pokémon?\pCould I see your Pokémon?\nJust one look, please?$","Hola, ¿has atrapado nuevos Pokémon?\p¿Puedo verlos?\nSólo una miradita…$",,PBH adapted
+Route110_Text_EdwinRematchDefeated,Your Pokémon…\nI envy you.$,Qué Pokémon tan molones tienes…\nQué envidia…$,,PBH adapted
+Route110_Text_EdwinRematchPostBattle,"Oh, I long to make all rare Pokémon\nmine!$","Oh, cómo quisiera que todos los Pokémon\nraros que existen fueran míos…$",,PBH adapted
+Route110_Text_DaleIntro,Hey!\nDon't sneak up behind me like that!$,"¡Pero bueno, tú!\n¡Vete a darle la lata a otro!$",,PBH
+Route110_Text_DaleDefeated,I lost!\nDrat!$,¡Aaaaaargh!\n¡He perdido!$,,PBH
+Route110_Text_DalePostBattle,Fishing is all about concentration.\nYou have to focus on the floater.$,La pesca requiere concentración.\nTienes que estar pendiente del corcho\lpara ver si ha picado algo.$,,PBH
+Route110_Text_IsabelIntro,Ahahaha! I would go anywhere to show\noff my delightful Pokémon.$,"¡Ja, ja, ja! ¡Iría al fin del mundo\nsólo para fardar de Pokémon!$",,PBH adapted
+Route110_Text_IsabelDefeated,"Oh, dear, this won't do.$",Ésta no era precisamente la idea\nque tenía yo…$,,PBH
+Route110_Text_IsabelPostBattle,"Rather than battling, perhaps I should\nshow off my Pokémon at the FAN CLUB.$","Más que luchar, debería presumir\nde Pokémon en el Club de Fans.$",,PBH adapted
+Route110_Text_IsabelRegister,That wasn't close to what I could\ndo to show off my Pokémon.\pI'll have you as my captive audience\nas often as possible!$,Puedo hacer mucho más para\npresumir de Pokémon.\p¡Quiero que seas mi público\nsiempre que puedas!$,,PBH adapted
+Route110_Text_IsabelRematchIntro,Ahahahaha! I would be happy to show\noff my Pokémon as often as you like!$,"¡Ja, ja, ja! ¡Yo es que no me canso de\nfardar de Pokémon lo que haga falta!$",,PBH adapted
+Route110_Text_IsabelRematchPostBattle,"I don't think that I could ever stop\nfrom showing off my Pokémon.\pBut I like to battle, too!$",No creo que fardar de Pokémon\nme canse jamás.\p¡Pero también me gusta luchar!$,,PBH adapted
+Route110_Text_TimmyIntro,I found some cool Pokémon in the grass\naround here!$,He encontrado algunos Pokémon\ncarismáticos entre la hierba.$,,PBH adapted
+Route110_Text_TimmyDefeated,Being cool isn't enough to win…$,Que tengan carisma no\nbasta para ganar…$,,PBH
+Route110_Text_TimmyPostBattle,It's hard to battle with Pokémon you\njust caught.$,Lo que pasa es que cuesta controlar a\nlos Pokémon que acabas de atrapar…$,,PBH adapted
+Route110_Text_AlyssaIntro,I fell off Cycling Road…\pI'll get over my embarrassment by\nbattling with you!$,"Me he caído del Camino de Bicis…\p¡Aunque no tengas la culpa,\nvas a pagar por ello!$",,PBH adapted
+Route110_Text_AlyssaDefeated,Oops!\nI ended up losing!$,¡Huy!\n¡He perdido!$,,PBH
+Route110_Text_AlyssaPostBattle,Falling… Losing…\nThis is so humiliating for me!$,Me he caído… He perdido…\n¡Qué humillación más grande!$,,PBH
+Route110_Text_JosephIntro,"Okay! Full-throttle time! If you can't\ngroove, you get left behind!$",¡Es hora de mover las caderas!\n¡Baila al ritmo de mis Pokémon!$,,PBH adapted
+Route110_Text_JosephDefeated,You got into the groove all right…$,Tu ritmo es imparable…$,,PBH
+Route110_Text_JosephPostBattle,This isn't going to bring me down!\nLosing has made me a better man!$,"¡No voy a venirme abajo por haber\nperdido, porque de todo se aprende!$",,PBH
+Route110_Text_KalebIntro,When cute Pokémon help each other…\nYou won't see a more adorable sight!$,No hay imagen más encantadora que ver\na unos Pokémon ayudándose entre sí…$,,PBH adapted
+Route110_Text_KalebDefeated,Have you no compassion or pity?$,¿Pero tú no tienes corazón o qué?$,,PBH
+Route110_Text_KalebPostBattle,"Okay, okay, you've done the best you\ncould, my pretties.$","Ea, ea, tranquilos, chiquitines.\nHabéis dado lo mejor de vosotros.$",,PBH
+Route111_Text_DrewIntro,"Oh, hey! Those GO-GOGGLES suit you.\nBut I think they look better on me.\pLet's decide who they look better on\nwith a battle!$","Las Gafas Aislantes te quedan bien,\npero creo que me van mejor a mí.\p¡Decidamos con un combate quién\nse las va a quedar!$",,PBH adapted
+Route111_Text_DrewDefeat,I couldn't see what was happening at\nmy sides because of the GO-GOGGLES.$,No he podido ver lo que me venía de\nlado por culpa de las Gafas Aislantes…$,,PBH adapted
+Route111_Text_DrewPostBattle,The GO-GOGGLES make it possible to\nget through sandstorms.\lThat makes me happy!$,Las Gafas Aislantes te permiten\natravesar las tormentas de arena.\l¡Son superprácticas!$,,PBH adapted
+Route111_Text_HeidiIntro,"I'm having a picnic in the desert.\pYou can always find a trainer,\nso I can enjoy a battle here, too!$","Voy a hacer un picnic en el desierto.\pEsto está lleno de Entrenadores, así\nque también puedo luchar si me apetece.$",,PBH adapted
+Route111_Text_HeidiDefeat,Ohhh! You're mean!$,¡Oooooh! ¿Por qué eres así…?$,,PBH
+Route111_Text_HeidiPostBattle,"When you're battling in a sandstorm,\nwatch out for your Pokémon's HP.\pIt can faint if you don't keep\nan eye on it!$","Cuando luches en medio de una tormenta\nde arena, vigila los PS de tu Pokémon.\p¡Si no, puede que hasta se debilite!$",,PBH adapted
+Route111_Text_BeauIntro,"Wearing these GO-GOGGLES makes me\nfeel like a superhero.\lRight now, nobody can beat me!$","Cuando llevo estas Gafas Aislantes,\nme siento como un superhéroe.\l¡Nadie puede conmigo!$",,PBH adapted
+Route111_Text_BeauDefeat,I can't win on spirit alone…$,Se me va toda la fuerza por la boca…$,,PBH
+Route111_Text_BeauPostBattle,I'm going to be a real hero one day.\nI'm going to work harder to make me\land my Pokémon stronger.$,Algún día seré un héroe de verdad.\nVoy a trabajar duro para que mis\lPokémon sean los más fuertes.$,,PBH adapted
+Route111_Text_BeckyIntro,I heard there are fossils to be found\nin the desert. Where could they be?$,"Me han dicho que se pueden encontrar\nfósiles en el desierto, pero ¿dónde?$",,PBH
+Route111_Text_BeckyDefeat,I came up short…$,Me has pillado desprevenida…$,,PBH
+Route111_Text_BeckyPostBattle,"If they can find fossils in the desert,\nit must have been a sea before.$","Si hay fósiles en el desierto, entonces\nantes debía de haber un mar aquí…$",,PBH
+Route111_Text_DustyIntro,For thirty years I have searched for\nancient ruins!\lI am to be challenged?$,He buscado restos arqueológicos\ndurante más de treinta años. Uf…\lUn combatito me va a despejar un poco…$,,PBH
+Route111_Text_DustyDefeat,"While I have searched for ruins,\nI've not searched for strong Pokémon.$",Tanto buscar restos arqueológicos…\nMás bien debería haber buscado\lPokémon fuertes…$,,PBH adapted
+Route111_Text_DustyPostBattle,"For thirty years I have searched for\nancient ruins!\pNo, wait, was that forty years?\nWhich was it now?$",He buscado restos arqueológicos\ndurante más de treinta años…\p¿O han sido cuarenta años?\nHe perdido la cuenta…$,,PBH
+Route111_Text_DustyRegister,"I haven't been searching for any\ntough Pokémon.\pBut, for some reason, I sure do like\nPokéNavs.$","No he estado buscando ningún\nPokémon de gran dureza.\pPero, por algún motivo,\nlos PokéNav me flipan.$",,PBH adapted
+Route111_Text_DustyRematchIntro,"For thirty years I have searched for\nancient ruins!\pNo, wait, was that forty years?\nAnyway, am I to be challenged?$","He buscado restos arqueológicos\ndurante más de treinta años…\p¿O han sido cuarenta años?\nDa igual, ¿buscas pelea?$",,PBH
+Route111_Text_DustyRematchDefeat,"I've found no ruins, nor have I found\nany strong Pokémon…$","Hasta ahora no he encontrado ni restos\narqueológicos, ni Pokémon fuertes,\lni nada de nada…$",,PBH adapted
+Route111_Text_DustyPostRematch,"For thirty years I have searched for\nancient ruins!\pNo, wait, was that forty years\nI've searched?\pHmm… It could even be fifty…\nHow long have I been at this?$","He buscado restos arqueológicos\ndurante más de treinta años…\p¿O han sido cuarenta años?\pPuede que hayan sido incluso cincuenta\naños… Ay, me estoy agobiando…$",,PBH
+Route111_Text_TravisIntro,"I'm full of pep!\nAnd my Pokémon is peppy, too!$",¡Estoy en racha!\n¡Y mi Pokémon también!$,,PBH adapted
+Route111_Text_TravisDefeat,My Pokémon lost its pep…$,Mi Pokémon ya no va a querer salir\nni a la vuelta de la esquina…$,,PBH adapted
+Route111_Text_TravisPostBattle,"When I see a trainer with a lot of pep,\nI can't help looking.$","Cuando veo a un Entrenador que está\nen racha, tengo que desafiarle…$",,PBH adapted
+Route111_Text_IreneIntro,"I don't know where you're going,\nbut would you like to battle?$","No sé quién eres ni adónde vas, pero\nsé que vamos a enfrentarnos…$",,PBH
+Route111_Text_IreneDefeat,"Oh, you're disgustingly good!$",Tu técnica es tan buena que\nestoy muerta de envidia…$,,PBH
+Route111_Text_IrenePostBattle,"I'm thinking that I should go to\nMt. Chimney, but the view around\lhere is very nice, too.$","Pensaba yo que debería ir al Monte\nCenizo a disfrutar de las vistas,\lpero aquí tampoco se está mal…$",,PBH adapted
+Route111_Text_DaisukeIntro,"To train myself, I challenge all\nwhom I meet!$","¡Hay que entrenar, así que desafío\na todo lo que se mueve!$",,PBH
+Route111_Text_DaisukeDefeat,Uncle! I give up!$,"¡Vale, vale, me rindo!$",,PBH
+Route111_Text_DaisukePostBattle,All I can do is keep training until\nI can defeat strong trainers such\las yourself.$,Lo único que puedo hacer es seguir\nentrenando hasta que sea capaz de\lderrotar a Entrenadores como tú.$,,PBH adapted
+Route111_Text_WiltonIntro,Show me how much you've toughened\nyour Pokémon.$,"Muéstrame cuánto han mejorado\ntus Pokémon, anda.$",,PBH adapted
+Route111_Text_WiltonDefeat,"I see, you've toughened them\nconsiderably.$","Pues sí, lo que es mejorar, han\nmejorado.$",,PBH
+Route111_Text_WiltonPostBattle,Pokémon and trainers learn much\nthrough battling.\pWhat's important is to never give up\neven if you lose.$,"Los Pokémon y los Entrenadores\naprenden mucho en cada combate.\pLo que importa no es ganar, sino\nintentarlo y seguir esforzándose.$",,PBH adapted
+Route111_Text_WiltonRegister,There is much to be learned from\nyour training style.\pI request a rematch if it\nbehooves you.$,"Se puede aprender mucho a partir\nde tu estilo de combate.\pQuisiera tomarme la revancha,\nsi te atrae la idea.$",,PBH
+Route111_Text_WiltonRematchIntro,We're training here to elevate our\ngame to the next level.\lStay and train with us!$,Estamos entrenándonos para pasar\nal siguiente nivel.\l¡Ven a entrenarte con nosotros!$,,PBH
+Route111_Text_WiltonRematchDefeat,"Ooh, you're decent!$",¡No se te da nada mal!$,,PBH
+Route111_Text_WiltonPostRematch,"Since you're that strong, you should\naim for the Pokémon League.$","Visto tu potencial, deberías ir\na la Liga Pokémon.$",,PBH adapted
+Route111_Text_BrookeIntro,"Oh, your Pokémon look like serious\nactors.\lI have to ask you for an engagement.$","Eh, tus Pokémon tienen pinta de\ntomarse esto muy en serio.\lEnfrentémonos a ver qué pasa…$",,PBH adapted
+Route111_Text_BrookeDefeat,"They didn't just look strong,\nthey are strong!$","No es que tengan pinta de tomárselo\nmuy en serio, ¡es que lo hacen!$",,PBH
+Route111_Text_BrookePostBattle,"I thought I was raising my Pokémon\ndiligently, but, oh no, there is still\lmuch to be done.$","Yo pensaba que me estaba tomando en\nserio entrenar mis Pokémon, pero está\lvisto que me queda mucho que aprender.$",,PBH adapted
+Route111_Text_BrookeRegister,I wish I could become friends with\nmore strong people like you!$,¡Me gustaría entablar amistad con más\nEntrenadores fuertes como tú!$,,PBH adapted
+Route111_Text_BrookeRematchIntro,You can make Pokémon stronger or\nweaker depending on the moves you\lteach them.\pWhat kinds of moves do your Pokémon\nknow?$,Puedes fortalecer o debilitar tus\nPokémon según los movimientos\lque les enseñes.\pVeamos qué movimientos han aprendido\ntus Pokémon…$,,PBH adapted
+Route111_Text_BrookeRematchDefeat,You've taught them good moves!$,¡Les has enseñado movimientos\nbuenos de verdad!$,,PBH
+Route111_Text_BrookePostRematch,Maybe I should have stopped my\nPokémon from evolving until they\llearned better moves…$,Quizás debería haber impedido que mis\nPokémon evolucionaran hasta que\lhubieran aprendido mejores ataques…$,,PBH adapted
+Route111_Text_CeliaIntro,I shouldn't have come to a place like\nthis for a picnic!$,¡No debería haber venido a un sitio\nasí para hacer un picnic!$,,PBH
+Route111_Text_CeliaDefeat,Aww!\nI really shouldn't have come!$,¡Aaaah!\n¿Por qué habré venido aquí?$,,PBH
+Route111_Text_CeliaPostBattle,"In a sandstorm like this, I can't set\nthe places for a picnic even with my\lGO-GOGGLES on…$","Con una tormenta de arena como\nésta, no se ve nada ni aunque\llleves Gafas Aislantes…$",,PBH adapted
+Route111_Text_BryanIntro,How tough are you?\nWe shall expose that secret!$,¿Eres o no eres fuerte?\n¡Ahora mismo lo vamos a ver!$,,PBH
+Route111_Text_BryanDefeat,Oh! Your strength!\nIt is shrouded in mystery!$,¡Eres una fuerza de la naturaleza!\n¡Me has dejado anonadado!$,,PBH
+Route111_Text_BryanPostBattle,This desert hoards mysteries in\nits shifting sands!$,Las ardientes arenas de este desierto\nencierran innumerables secretos.$,,PBH
+Route111_Text_BrandenIntro,I'll give you some of my sandwich\nif you'll lose.$,"Si pierdes, te doy mi bocadillo.$",,PBH
+Route111_Text_BrandenDefeat,Tch! I thought a sandwich would be\nenough of a bribe…$,¡Uf! Pensaba que un bocadillo como\nel mío sobornaría a cualquiera…$,,PBH
+Route111_Text_BrandenPostBattle,My Sandshrew loves eating\nmy sandwiches.$,A mi Sandshrew le encantan\nmis suculentos bocadillos.$,,PBH adapted
+Route111_Text_TyronIntro,This is my favorite kind of Pokémon!$,Éste es mi tipo preferido\nde Pokémon.$,,PBH adapted
+Route111_Text_TyronDefeat,Wait!\nDid you get a good look at my Pokémon?$,¡No te vayas todavía!\n¿Qué piensas de mi Pokémon?$,,PBH adapted
+Route111_Text_TyronPostBattle,"When having a battle, I get a kick out\nof showing off my Pokémon.\pI bet everyone feels that way when\nthey enter a battle!$",No pierdo ocasión de presumir de\nPokémon en todos mis combates.\p¡Pero estoy convencido de que\ntodo el mundo hace lo mismo!$,,PBH adapted
+Route111_Text_CelinaIntro,Show me how to put a little excitement\ninto my life.$,Qué hastío… Espero que des\nun poco de emoción a mi vida.$,,PBH
+Route111_Text_CelinaDefeat,Oh… My…\nThat was too much excitement.$,Pues vaya… Me parece que ha sido\ndemasiada emoción de una vez.$,,PBH
+Route111_Text_CelinaPostBattle,My pulse is still racing.\nYou're one fabulous trainer.$,Tengo el pulso a cien por hora.\nTienes un talento excepcional.$,,PBH adapted
+Route111_Text_HaydenIntro,"When you're as famished as I am,\nthere is no room for pity!$","¡Quien lucha con el estómago vacío,\ncomo yo, pelea de forma temible!$",,PBH
+Route111_Text_HaydenPostBattle,My stomach is grumbling!\nMaybe I can grill some berries…$,¡Me rugen las tripas!\nSerá mejor engullir unas Bayas…$,,PBH adapted
+Route111_Text_BiancaIntro,Did you come from Mauville?\nThen you should be full of energy!$,¿Vienes de Malvalona?\n¡Pues debes de rebosar energía!$,,PBH adapted
+Route111_Text_BiancaDefeat,Ooh lala!\nThat's a lot to take!$,"¡Ay, ay, ay!\n¡Esto es demasiado para mí!$",,PBH
+Route111_Text_BiancaPostBattle,This road here…\nYou have quite a ways to travel.$,"Ruta por aquí, ruta por allá…\nTe ha picado el gusanillo viajero, ¿eh?$",,PBH
+Route112_Text_BriceIntro,Hahahaha!\nHow about we have a battle?\lYou and me!\lHahahaha!$,"¡Ja, ja, ja, ja!\n¿Qué tal si luchamos un poco?\l¡Tú y yo!\l¡Ja, ja, ja, ja!$",,PBH
+Route112_Text_BriceDefeat,I lost!\nHahahaha!$,"¡He perdido!\n¡Ja, ja, ja, ja!$",,PBH
+Route112_Text_BricePostBattle,Hahahahaha! Something flew up my nose!\nHahahaha-hatchoo!$,"¡Ja, ja, ja, ja!\n¡Algo me está haciendo cosquillas en la\lnariz! Ji, ji, ji, ji… ¡A-a-achís!$",,PBH
+Route112_Text_TrentIntro,"My legs are solid from pounding up\nand down the mountains.\pThey're not going to buckle easily,\nfriend!$",Tengo las piernas fuertes como un roble\nde tanto subir y bajar montañas.\p¡No van a flaquear tan fácilmente!$,,PBH
+Route112_Text_TrentDefeat,Ouch! My legs cramped up!$,¡Ay! ¡Me ha dado un calambre!$,,PBH
+Route112_Text_TrentPostBattle,"Try hiking, and I mean really\npounding, on these mountain trails\lwith a heavy pack weighing dozens of\lpounds.\pThat, my friend, will get your body\ninto serious shape.$","Prueba a caminar, pero en serio,\npor estos senderos de montaña\lcon una mochila bien cargada.\p¡Por fuerza te pones en forma!$",,PBH
+Route112_Text_TrentRegister,"Ow, my legs have cramped up.\nCan you grab me some bandages from\lmy backpack?\pNo, that's my PokéNav!\nOh, fine, I'll register you.$","Ah, tengo calambres en las piernas.\n¿Me puedes pasar unas vendas\lque hay en mi mochila?\p¡No, eso es mi PokéNav!\nBueno, vale, te voy a registrar.$",,PBH adapted
+Route112_Text_TrentRematchIntro,"I've been keeping fit by hiking.\nPower, I have in spades!$",Me mantengo en forma gracias al\nsenderismo. ¡Estoy hecho un toro!$,,PBH
+Route112_Text_TrentRematchDefeat,I got trumped in power?$,¿Estaré hecho un ternero?$,,PBH
+Route112_Text_TrentRematchPostBattle,I hear there are some seriously tough\ntrainers on top of Mt. Chimney.\pI intend to get up there and give them\na challenge!$,Me han dicho que hay Entrenadores muy\nfuertes en la cima del Monte Cenizo.\p¡Voy a ir allí a desafiarlos a todos!$,,PBH adapted
+Route112_Text_LarryIntro,I'm strong.\nI won't cry if I lose.$,Soy fuerte psicológicamente.\nPerder no me supone ningún trauma.$,,PBH
+Route112_Text_LarryDefeat,Waaaah!$,¡Buaaaaaaaaaaaaa!$,,PBH
+Route112_Text_LarryPostBattle,I'm not crying because I miss my mommy!\nSnivel…$,¡No estoy llorando! ¡Es que me ha\nentrado algo en el ojo!$,,PBH
+Route112_Text_CarolIntro,"When you're out on a picnic, why,\nyou simply have to sing!\lCome on, sing with me!$","Cuando sales de picnic, tienes que\ncantar a pleno pulmón.\l¡Venga, canta conmigo!$",,PBH
+Route112_Text_CarolDefeat,"Oh, you're so strong!$","¡Guau, qué fuerte eres!$",,PBH
+Route112_Text_CarolPostBattle,"It doesn't matter if you're good or bad\nat singing or Pokémon.\pIf you have the most fun, you win!$",No importa lo bueno que seas cantando\no entrenando Pokémon.\p¡La cosa está en divertirse!$,,PBH adapted
+Route112_Text_BryantIntro,I caught hot Pokémon in Fiery Path!\nTake a look!$,"¡He atrapado unos Pokémon alucinantes\nen la Senda Ígnea! ¡Mira, mira!$",,PBH adapted
+Route112_Text_BryantDefeat,What a bumpy ride that was!$,¡Menudo palizón me has dado!$,,PBH
+Route112_Text_BryantPostBattle,I like the way you battle.\nIt has a certain flair to it.$,Me gusta tu forma de pelear.\nTienes un estilo propio.$,,PBH
+Route112_Text_ShaylaIntro,"Oh, aren't you an adorable trainer!\nPlease, I need a romantic battle!\lI'm somewhat decent!$","¡Oh, qué placer cruzarme contigo!\n¡Estoy deseando luchar con una\lpersona tan especial como tú!$",,PBH adapted
+Route112_Text_ShaylaDefeat,"Oh, how strong you are!\nYou've given me quite a shock!$","¡Oh, qué fuerte eres!\n¡No quepo en mí de asombro!$",,PBH
+Route112_Text_ShaylaPostBattle,Are you busy right now?\nI was thinking that maybe we can have\la rematch right now…\lBut it's all right if you're busy.$,¿Tienes un momento?\nEstaba pensando que quizás podríamos\lvolver a luchar ya mismo…\lPero si tienes cosas que hacer…$,,PBH
+Route113_Text_JaylenIntro,Can you guess why it's so cool\naround here?$,¿Sabes por qué es tan chachi\nestar por aquí?$,,PBH
+Route113_Text_JaylenDefeat,Peeuuw!\nThat stinks!$,¡Aaaaah!\n¡Esto no es nada chachi!$,,PBH
+Route113_Text_JaylenPostBattle,"The volcanic ash blocks the sun,\nso it doesn't get very warm.\pThat's good for me--I can't stand heat!$","La ceniza volcánica no absorbe los\nrayos del sol, así que no se calienta.\pPor mí, chachi piruli…\n¡No soporto el calor!$",,PBH
+Route113_Text_DillonIntro,The volcano's eruption is proof that\nthe earth is alive.$,"Cuando un volcán entra en erupción, te\ndas cuenta de que la tierra está viva.$",,PBH
+Route113_Text_DillonDefeat,You're some kind of strong!$,¡Tienes la potencia de un volcán!$,,PBH
+Route113_Text_DillonPostBattle,"Ouch! Owww! I can't see!\nI got ashes in my eyelashes!\pGet it? Ashes and eyelashes?\pOkay, that was bad, sorry…$","Me has extinguido…\p¿Lo pillas? Tú eres un volcán activo\ny yo uno extinguido, je, je, je.\pVale, sí, no tiene gracia…$",,PBH
+Route113_Text_MadelineIntro,"I use this parasol to ward off this\nfilthy, yucky volcanic ash from\lmy dear Numel.$",Uso este parasol para proteger a\nmi querido Numel de esta horrible y\lpegajosa ceniza volcánica.$,,PBH adapted
+Route113_Text_MadelineDefeat,"Huff, huff…\nI am exhausted…$","Uf, uf…\nLuchar con parasol es agotador.$",,PBH
+Route113_Text_MadelinePostBattle,You're very good at this.\nI must say I'm impressed!$,"Oye, se te da muy bien esto.\nEstoy impresionada.$",,PBH
+Route113_Text_MadelineRegister,"Here, slide under my parasol.\nLet me register you in my PokéNav.$",Mi parasol y yo te esperamos.\nDéjame registrarte en mi Pokénav.$,,PBH adapted
+Route113_Text_MadelineRematchIntro,"Oh, hello, hasn't it been a while?\nMay I invite you to battle?$","Hola, hace tiempo que no te veía.\n¿Te apetece que luchemos?$",,PBH
+Route113_Text_MadelineRematchDefeat,"Oh, how super!$",¡Qué bien lo has hecho!$,,PBH
+Route113_Text_MadelinePostRematch,You've remained very good at this.\nI must say I'm impressed!$,¡Se te sigue dando estupendamente!\nEstoy impresionada.$,,PBH
+Route113_Text_LaoIntro,From out of the ashes I leap! Hiyah!\nI challenge thee!$,¡Surjo de entre las cenizas como una\nsombra! ¡Kiaaaaaaaaa!\l¿Aceptas mi desafío?$,,PBH
+Route113_Text_LaoDefeat,With honor I admit defeat!$,Acepto mi derrota…$,,PBH
+Route113_Text_LaoPostBattle,I must refine the art of concealment.\nI bid thee farewell.$,"Tengo que perfeccionar mi técnica\nde camuflaje.\p¡Me piro, vampiro!$",,PBH
+Route113_Text_LaoRegister,Yiiyaah! Witness the ancient ninja\ntechnique of PokéNav registration!$,¡Yijaaaa! ¡Maravíllate con la antigua\ntécnica ninja de registro en PokéNav!$,,PBH adapted
+Route113_Text_LaoPostRematch,My flawless concealment was let down\nby my immature battle skills…\pI bid thee farewell.$,"Mi técnica de camuflaje es impecable,\npero mis técnicas de combate son un\ldesastre…\p¡Me piro, vampiro!$",,PBH
+Route113_Text_LungIntro,Thanks for finding me!\nBut we still have to battle!$,¡Has sabido encontrarme!\n¡Pero ahora debes derrotarme!$,,PBH
+Route113_Text_LungDefeat,I'll use my ninjutsu on you…\n“VOLCANIC ASH SWIRL CLOAK”!\p…What?\nIt's already over?$,Voy a usar el poder del ninjutsu…\n¡“Remolino de Sombras Volcánico”!\p¿Que “yatá”?\n¿Cómo que “yatá”?$,,PBH adapted
+Route113_Text_LungPostBattle,You know what's crummy about hiding?\nIt's lonely if no one comes along.$,"¿Sabes lo más chungo de camuflarse?\nQue, si nadie te encuentra, te aburres.$",,PBH
+Route113_Text_ToriIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Tori:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Both of us, we collect ashes.\nWe battle Pokémon, too.$",,,
+Route113_Text_ToriDefeat,"{TEXT_COLORS RED LIGHT_RED WHITE}Tori:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We lost… It's boring, so I'm going\nto get some more ashes.$",,,
+Route113_Text_ToriPostBattle,"{TEXT_COLORS RED LIGHT_RED WHITE}Tori:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How much ash do we have?\nEnough for a WHITE FLUTE, I hope.$",,,
+Route113_Text_ToriNotEnoughMons,"{TEXT_COLORS RED LIGHT_RED WHITE}Tori:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We want to battle 2-on-2.\nIf we didn't, we would lose!$",,,
+Route113_Text_TiaIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Both of us, we collect ashes.\nWe battle Pokémon, too.$",,,
+Route113_Text_TiaDefeat,"Tia: We couldn't win… It's boring,\nso I'm getting some more ashes.$",Bea: Hemos perdido… Qué rollo…\nMe voy a buscar más ceniza…$,,PBH adapted
+Route113_Text_TiaPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We have a lot of ashes!\nI think enough for a WHITE FLUTE!$,,,
+Route113_Text_TiaNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We want to battle 2-on-2.\nIf we don't, we won't win!$",,,
+Route113_Text_CobyIntro,"Pfft, with these wings I can\nflick you away!$","¡Je, con estas alas te voy a\nenviar volando por los aires!$",,PBH
+Route113_Text_CobyDefeat,A… What?$,¿Qué? ¿Cómo? ¿Cuándo? ¿Por qué?$,,PBH
+Route113_Text_CobyPostBattle,I don't know what to say when I get\nbeaten so easily…$,Que me derroten con tanta facilidad\nme deja sin palabras…$,,PBH
+Route113_Text_SophieIntro,The warmth here is making me drowsy.\nBattle with me so I can stay awake.$,"Este calor me da sueño. Lucha\nconmigo, a ver si me despierto.$",,PBH
+Route113_Text_SophieDefeat,This is a dream.\nI'm sure of it…$,Seguro que estoy soñando.\n¡No puedo haber perdido!$,,PBH
+Route113_Text_SophiePostBattle,Losing burns me up…\nI'm just going to sleep right here!\lZzz!$,"Perder me quema mucho…\nY lo único que me relaja es echar\luna siestecita, así que zzzzz…$",,PBH
+Route113_Text_LawrenceIntro,Were you maybe in the middle\nof gathering volcanic ashes?$,¿Es posible que estés recogiendo\ncenizas volcánicas?$,,PBH
+Route113_Text_LawrenceDefeat,Ehehe.\nWe got beaten cleanly.$,"Je, je, je, qué cenizo soy…\nHas ganado con todas las de la ley.$",,PBH
+Route113_Text_LawrencePostBattle,"I ought to hide under the ashes, too.$","Me voy a esconder entre las cenizas\ny, si te he visto, no me acuerdo.$",,PBH
+Route113_Text_WyattIntro,Y-you want to battle with me?\nEven though I just caught my Pokémon?$,¿Qui-quieres luchar conmigo? ¿Aunque\nacabe de capturar mis Pokémon?$,,PBH adapted
+Route113_Text_WyattDefeat,Y-you're all happy to win?\nEven though it's only me?$,¿Te alegra ha-haber ganado?\n¿Aunque no sea más que un novato?$,,PBH
+Route113_Text_WyattPostBattle,"Oh, so now you want to say a word to\nthe loser?\pAren't you just the coolest?\nHumph!$","Oh, ¿te dignas dirigir la palabra\nal perdedor?\p¿Tú siempre vas de guay?\n¡Bah!$",,PBH
+Route114_Text_LennyIntro,Yodelayhihoo!\p… …\pYou're supposed to shout\n“yodelayhihoo” since it doesn't\lecho here!$,"¡Ue-i-a-oooo!\pComo aquí no hay eco, me pongo a cantar\nal estilo tirolés para divertirme.$",,PBH
+Route114_Text_LennyDefeat,Yodelayhihoo!$,¡Ue-ia-ooo!$,,PBH
+Route114_Text_LennyPostBattle,"When I was a wee tyke, I believed there\nwas someone copying me and shouting\lback, “Yodelayhihoo.”$","¡Cuando era un pitufín, creía que el\neco era alguien escondido que repetía\ltodo lo que yo decía!$",,PBH
+Route114_Text_LucasIntro,"If you're not prepared, you shouldn't\nbe up in the mountains!$","Si no te preparas bien antes, ni se\nte ocurra hacer montañismo.$",,PBH
+Route114_Text_LucasDefeat,The mountains are unforgiving…$,Las montañas son traicioneras…$,,PBH
+Route114_Text_LucasPostBattle,"In the winter, mountains turn deadly\nwith blizzards and avalanches.$","En invierno las montañas encierran\ntrampas mortales: tormentas de\lnieve, avalanchas…$",,PBH
+Route114_Text_ShaneIntro,"Camping's fun! You can fish, roast\nmarshmallows, and tell spooky stories!\pBut the best of all are the Pokémon\nbattles!$","¡Acampar es la caña!\n¡Puedes pescar, asar patatas y\lcontar historias de terror!\p¡Pero lo mejor son los combates\nPokémon!$",,PBH adapted
+Route114_Text_ShaneDefeat,Way too strong!$,¡Eres mucho más fuerte que yo!$,,PBH
+Route114_Text_ShanePostBattle,I think it's great that I can go\ncamping with my Pokémon.$,Me encanta ir de acampada con\nmis Pokémon.$,,PBH adapted
+Route114_Text_NancyIntro,I need to exercise after a meal.\nLet's have a match!$,Me apetece un combate para bajar\nla comida. ¿Qué me dices?$,,PBH
+Route114_Text_NancyDefeat,"Oh, no!$","¡Oh, no!$",,PBH
+Route114_Text_NancyPostBattle,I just had a tasty meal.\nI'm getting drowsy…$,Creo que he comido demasiado…\nMe está entrando sueño…$,,PBH
+Route114_Text_SteveIntro,Ufufufufufu…\nWant to battle against my Pokémon?$,"¡Jua, jua, jua, jua!\n¿Quieres luchar contra mi Pokémon?$",,PBH adapted
+Route114_Text_SteveDefeat,M-My Pokémon…$,Mi pobre Pokémon…$,,PBH adapted
+Route114_Text_StevePostBattle,"A big body that's all lumpy and hard,\nenormous horns, and vicious fangs…\pUfufufufu…\nI wish I had a Pokémon like that…$","Yo sé muy bien qué Pokémon quiero…\p¡Uno con la piel dura y llena de bultos,\ncuernos enormes y colmillos afilados!$",,PBH adapted
+Route114_Text_SteveRegister,Don't forget what you've done to me!\nI'll make it so you can't forget!$,¡Acuérdate de mí! ¡Nuestro próximo\nencuentro será inolvidable!$,,PBH
+Route114_Text_SteveRematchIntro,"Ufufufufufu…\nCome on, battle my Pokémon…$","¡Jua, jua, jua, jua!\n¡Vamos, lucha contra mi Pokémon!$",,PBH adapted
+Route114_Text_SteveRematchDefeat,I feel so lucky getting to see your\nPokémon…$,Qué afortunado soy de poder ver\ntus magníficos Pokémon…$,,PBH adapted
+Route114_Text_StevePostRematch,"Ufufufufufu…\pWhen I see Pokémon battling, I get all\nshivery and shaky…$","¡Jua, jua, jua, jua!\p¡Cuando veo un combate Pokémon, me\nemociono tanto que me pongo a temblar!$",,PBH adapted
+Route114_Text_BernieIntro,"If you're lighting a campfire,\nmake sure you have water handy.$","Si vas a encender una fogata, ten\nagua cerca por si acaso…$",,PBH
+Route114_Text_BernieDefeat,Thanks for dousing my fire!$,¿Ves? ¡Casi me quemo la mano!$,,PBH
+Route114_Text_BerniePostBattle,You really do have to be careful with\nany sort of fire in a forest.\pDon't ever underestimate the power\nof fire.$,Tienes que tener muchísimo cuidado\ncuando haces fogatas en el bosque…\p¡El fuego es peligroso!$,,PBH
+Route114_Text_BernieRegister,You set my spirit on fire.\nLet's register each other!$,¡Ardo de ganas de enfrentarme a ti!\n¡Vamos a registrarnos!$,,PBH
+Route114_Text_BernieRematchIntro,Have you learned to keep water handy\nfor campfires?$,¿Te aseguras siempre de tener agua\na mano para apagar las fogatas?$,,PBH
+Route114_Text_BernieRematchDefeat,"I got hosed down before I could\nflare up, I guess.$",Me siento como si me hubieran echado\nun cubo de agua fría encima…$,,PBH
+Route114_Text_ClaudeIntro,"If we were fishing, you wouldn't stand\na chance against me.\lSo, bring on your Pokémon!$","En una competición de pesca, no\ntendrías ni una oportunidad…\lA ver, ¡enséñame tus Pokémon!$",,PBH adapted
+Route114_Text_ClaudeDefeat,"If we were fishing, I would've won…$","En una competición de pesca, te\nhubiera dado mil vueltas…$",,PBH
+Route114_Text_ClaudePostBattle,I think I'll try my luck at landing\na big one at Meteor Falls.\pThere has to be something in there.\nI just know it.$,"Creo que voy a probar suerte en la\nCascada Meteoro, a ver si pican.\pEstoy convencido de que hay peces\nmuy gordos por allí…$",,PBH adapted
+Route114_Text_NolanIntro,"I like to fish. But I also like to\nbattle!\pIf anyone challenges me, I'm there,\neven if I'm fishing.$","Me gusta pescar, ¡pero también me\ngusta luchar!\pSi alguien me reta, no puedo decir\nque no, aunque esté pescando.$",,PBH
+Route114_Text_NolanDefeat,"I like to battle, but that doesn't\nmean I'm good at it…$","Me gusta luchar, pero eso no quiere\ndecir que se me dé bien en absoluto…$",,PBH
+Route114_Text_NolanPostBattle,"This time I'll do it!\pI always think that, so I can't walk\naway from fishing or Pokémon.$","¡La próxima vez verás!\pEs lo que siempre digo, para animarme\na seguir con los combates Pokémon.$",,PBH adapted
+Route114_Text_TyraIntro,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Tyra:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, sure.\nI'm in the mood for it.\lI'll teach you a little about Pokémon.$",,,
+Route114_Text_TyraDefeat,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Tyra:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What an amazing battle style!$,,,
+Route114_Text_TyraPostBattle,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Tyra:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I was teaching my junior Ivy\nabout Pokémon.$,,,
+Route114_Text_TyraNotEnoughMons,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Tyra:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Giggle…\nIf you want to battle with us, just one\lPokémon isn't enough!$",,,
+Route114_Text_IvyIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ivy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Who taught you about Pokémon?$,,,
+Route114_Text_IvyDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ivy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What an amazing battle style!$,,,
+Route114_Text_IvyPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ivy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I started training Pokémon\nbecause Tyra, my student mentor,\ltaught me!$",,,
+Route114_Text_IvyNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ivy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you only have one Pokémon?\nI think it must feel lonesome.$,,,
+Route114_Text_KaiIntro,"I landed a big one!\nA huge one, I tell you!$","¡He pescado uno enooorme!\n¡Grande como él solo, ya verás!$",,PBH
+Route114_Text_KaiDefeat,What was that about?\nDid mine lose in size?$,¿Qué ha pasado aquí?\n¿Se habrá encogido mi Pokémon?$,,PBH adapted
+Route114_Text_KaiPostBattle,Okay!\nI'll just fish me a bigger one!$,¡Me importa un comino!\n¡Voy a pescar uno aún mayor!$,,PBH
+Route114_Text_CharlotteIntro,Me!\nI'm not just a pretty face!$,¡Quiero que sepas una cosa!\n¡No soy sólo una cara bonita!$,,PBH
+Route114_Text_CharlotteDefeat,That wasn't cute in the least!$,¡Esta pelea ha sido de todo\nmenos bonita!$,,PBH
+Route114_Text_CharlottePostBattle,I don't want a Pokémon that's\njust cute.\pI adore cute ones that have a quirk\nor two!$,"Yo no quiero un Pokémon que\nsea únicamente una monada.\pMe gustan los Pokémon bonitos que,\nademás, tienen alguna peculiaridad.$",,PBH adapted
+Route114_Text_AngelinaIntro,Have you made your Pokémon evolve\nvery much?$,¿Has conseguido que tus Pokémon\nevolucionen mucho?$,,PBH adapted
+Route114_Text_AngelinaDefeat,"Oh, I see.\nThat's good to know.$",Ya veo que sí.\nPues mira qué bien.$,,PBH
+Route114_Text_AngelinaPostBattle,"Some Pokémon change so much when\nthey evolve, it's startling!$",¡Algunos Pokémon cambian tanto al\nevolucionar que ni los reconoces!$,,PBH adapted
+Route115_Text_TimothyIntro,Hm…\nYou seem rather capable…\lLet me keep you company!$,Mmmm…\nPareces capaz…\l¡Comprobemos si además lo eres!$,,PBH
+Route115_Text_TimothyDefeat,You're much stronger than\nI'd imagined!$,¡Pues lo eres mucho más de lo\nque lo pareces!$,,PBH
+Route115_Text_TimothyPostBattle,There is no such thing as a born genius.\nIt all depends on effort!\lThat is what I believe…$,Nadie nace sabiendo.\n¡Hay que esforzarse!\lÉsa es una gran verdad.$,,PBH
+Route115_Text_TimothyRegister,"Hmm… A loss this thorough has been\na distant memory.\pIf you would allow it, I wish for\nanother opportunity to do battle.$","Mmm… La derrota que sufrí es\nahora apenas un recuerdo lejano.\pSi te parece bien, quisiera tener otra\noportunidad de vencerte en combate.$",,PBH
+Route115_Text_TimothyRematchIntro,"Hm… As always, your agility speaks\nfor itself.\lCome, keep me company!$","Mmmm… Una vez más, pareces\nde lo más capaz.\l¡Comprobemos si lo sigues siendo!$",,PBH
+Route115_Text_TimothyRematchDefeat,As strong as ever!$,¡Tan capaz como siempre!$,,PBH
+Route115_Text_TimothyPostRematch,All it takes is effort!\pI lost because I haven't put in enough\neffort!$,¡Hay que esforzarse y sudar!\pYo he perdido porque no le he\nechado bastantes ganas.$,,PBH
+Route115_Text_KoichiIntro,You!\pMy Machop!\pDemand a battle!$,¡Tú!\p¡Mis Machop!\p¡Pelead! ¡Ahora!$,,PBH adapted
+Route115_Text_KoichiPostBattle,"My Machop crew!\pSo long as they seek power, I will\ngrow strong with them!$","¡Mis Machop!\p¡Mientras sigan motivados, yo seguiré\nmejorando con ellos!$",,PBH adapted
+Route115_Text_NobIntro,My strongest skill is busting bricks\nwith my forehead!$,¡Mi mayor habilidad es romper\nladrillos con la frente!$,,PBH
+Route115_Text_NobDefeat,Ugwaaaah!\nMy head is busted!$,¡Ayyyyy! ¡Qué dolor de cabeza\nmás maloooo!$,,PBH
+Route115_Text_NobPostBattle,I've been teaching my Pokémon karate.\pIt looks like they'll get a lot better\nthan me. I'm excited about that.$,Estoy enseñando karate a mi Pokémon.\pCreo que acabará siendo mucho\nmejor que yo. Qué emoción.$,,PBH adapted
+Route115_Text_NobRegister,You impress me! Give me a rematch\nafter I redo my training!$,¡Me has impresionado hasta la médula!\n¡Volvamos a luchar cuando haya\lterminado mi entrenamiento!$,,PBH
+Route115_Text_NobRematchIntro,"After you beat me, we trained hard to\nimprove our skills.\lCome on, give us a rematch!$","Desde que me derrotaste, hemos estado\nentrenando duro para mejorar.\l¡Venga! ¡Es la hora de la revancha!$",,PBH
+Route115_Text_NobRematchDefeat,Ugwaaah!\nWe lost again!$,¡Ayyyyy!\n¡Hemos vuelto a perder!$,,PBH
+Route115_Text_NobPostRematch,My Pokémon will grow stronger!\nI'll redouble my training!$,¡Mi Pokémon va a ser el mejor!\n¡Voy a entrenarlo como un loco!$,,PBH adapted
+Route115_Text_CyndyIntro,This beach is my secret training spot!\nDon't come butting in!$,Esta playa es mi campo de\nentrenamiento secreto.\l¡Ya te puedes ir a otra parte!$,,PBH
+Route115_Text_CyndyDefeat,I haven't trained enough!$,¡No he entrenado bastante!$,,PBH
+Route115_Text_CyndyPostBattle,The sand acts as a cushion to reduce\nimpact and prevent injury.\lThis is the perfect place to train.$,Me gusta entrenarme aquí porque la\narena amortigua las caídas y así\lno te haces tanto daño.$,,PBH
+Route115_Text_CyndyRegister,"Okay, fine, you're free to come here.\nIn return, I'd like to battle you again.$","Venga, va, puedes venir aquí cuando\nte apetezca, pero a cambio quiero\lvolver a luchar contigo.$",,PBH
+Route115_Text_CyndyRematchIntro,"Okay, let's get this battle on!$","Muy bien, vamos a entrar en faena.$",,PBH
+Route115_Text_CyndyRematchDefeat,I can battle but my Pokémon…$,"Yo soy buenísima, pero mis Pokémon…$",,PBH adapted
+Route115_Text_CyndyPostRematch,"Even when I lose, I still get some\nenjoyment out of it.\lIt must be that I love Pokémon.$","No me importa perder. Me gustan tanto\nlos combates Pokémon que me divierto\ligual, sea cual sea el resultado.$",,PBH adapted
+Route115_Text_HectorIntro,I have a rare Pokémon!\nWould you like me to show you?$,Tengo un Pokémon rarísimo.\n¿A que quieres verlo?$,,PBH adapted
+Route115_Text_HectorDefeat,"You…\nYou want my Pokémon, don't you?$",Tú… ¡Tú quieres quedarte con\nmi Pokémon! ¿A que sí?$,,PBH adapted
+Route115_Text_HectorPostBattle,I have this rare Pokémon.\nIt's enough to keep me satisfied.$,Tengo un Pokémon raro y eso es lo\núnico que me importa para ser feliz.$,,PBH adapted
+Route115_Text_KyraIntro,I'll battle while I'm running!\nTry to keep up with me!$,¡Lucharé mientras corro!\n¡A ver si aguantas el ritmo!$,,PBH
+Route115_Text_KyraDefeat,"Gasp, gasp…$","Ah, que me ahogo…$",,PBH
+Route115_Text_KyraPostBattle,I made the mistake of trying to battle\nwhile running!\pI should take a run to calm down…$,¡Intentar luchar y correr al mismo\ntiempo ha sido un error!\pSerá mejor que haga unos\nestiramientos para relajarme…$,,PBH
+Route115_Text_JaidenIntro,Take that!\nUltra Pokémon ninja attack!$,¡Toma ya!\n¡Ataque ninja Pokémon en acción!$,,PBH adapted
+Route115_Text_JaidenDefeat,Waaah!\nOur strategy failed!$,¡Buaaaaa!\n¡Nuestra estrategia ha fallado!$,,PBH
+Route115_Text_JaidenPostBattle,"But my Pokémon were ultra,\nweren't they?$","Pero mis Pokémon eran geniales,\n¡no te atrevas a negarlo!$",,PBH adapted
+Route115_Text_HeleneIntro,My Pokémon have black belt-level\nstrength!$,¡Mis Pokémon son cinturón\nnegro en fortaleza!$,,PBH adapted
+Route115_Text_HeleneDefeat,This is too humiliating!$,¡Qué humillación!$,,PBH
+Route115_Text_HelenePostBattle,"I rarely meet anyone who's better\nthan me…\pI get it now!\nYou're a gym leader, aren't you?$","No suelo encontrar a nadie\nque me aventaje…\p¡Ya sé!\nEres Líder de Gimnasio, ¿verdad?$",,PBH adapted
+Route115_Text_AlixIntro,Our eyes met!\nThere's no getting away now!$,¡No te escondas que te he visto!\n¡Ahora no puedes escapar!$,,PBH
+Route115_Text_AlixDefeat,Gah!\nNot bad!$,¡Bah!\n¡Te defiendes bien!$,,PBH
+Route115_Text_AlixPostBattle,"Oh, well.\nI think I will TELEPORT home.$","En fin, visto lo visto, creo que me\nvoy a Teletransportar a casa.$",,PBH adapted
+Route115_Text_MarleneIntro,You've disturbed my meditation…\nYou'll be punished for it.$,Has interrumpido mi meditación…\nY vas a pagar por esa afrenta…$,,PBH
+Route115_Text_MarleneDefeat,You've broken my concentration!$,¡Me has roto la concentración!$,,PBH
+Route115_Text_MarlenePostBattle,I was meditating with my Pokémon.\nBut this place isn't very peaceful…$,"Quisiera meditar junto a mis Pokémon,\npero este lugar no se presta a ello…$",,PBH adapted
+Route116_Text_ClarkIntro,"If the tunnel doesn't go through, then\nI'll just go over the top.$","Si no acaban el túnel, no importa: en vez\nde atravesar la montaña, la escalaré.$",,PBH
+Route116_Text_ClarkDefeat,Gasp… Gasp…\nLosing made me tired…$,Uf… Uf…\nMe he quedado sin aliento…$,,PBH
+Route116_Text_ClarkPostBattle,"It's no big deal if there's no tunnel.\nTo a HIKER, mountains are roads!$",¡Qué más da que haya túnel o no!\nLos Montañeros lo tenemos chupado.$,,PBH adapted
+Route116_Text_JoeyIntro,My Pokémon rule!\nCheck them out!$,¡Mis Pokémon son lo más!\n¡Ahora vas a ver!$,,PBH adapted
+Route116_Text_JoeyDefeat,Ouch! A scrape!\nI have to put on a bandage!$,¡Ay! ¡Me he hecho un arañazo!\n¿Dónde hay tiritas por aquí?$,,PBH
+Route116_Text_JoeyPostBattle,Bandages are signs of toughness!\nI've got another one!$,Las tiritas son una señal de todo lo\nque se ha luchado. ¡Mira mi colección!$,,PBH
+Route116_Text_JoseIntro,My BUG Pokémon are tough!\nLet's battle!$,Mis Pokémon de tipo Bicho son\nduros como ellos solos… ¡Ahora verás!$,,PBH adapted
+Route116_Text_JoseDefeat,I lost!\nI thought I had you!$,¡He perdido! ¡Y eso que pensaba\nque esto era pan comido!$,,PBH
+Route116_Text_JosePostBattle,"BUG Pokémon evolve quickly.\nSo they get strong quickly, too.$","Los Pokémon de tipo Bicho evolucionan\nmuy rápido. Es decir, mejoran rápido.$",,PBH adapted
+Route116_Text_JaniceIntro,Let me teach you how strong my\nadorable Pokémon is!$,¡Déjame mostrarte lo fuerte que\nes mi Pokémon del alma!$,,PBH adapted
+Route116_Text_JaniceDefeat,You're a notch above me…$,Eres un pelín mejor que yo…$,,PBH
+Route116_Text_JanicePostBattle,"Pokémon that possess cuteness and\npower, that's ideal, I think.$","Los Pokémon que son dulces y fuertes\nson los mejores, en mi opinión.$",,PBH adapted
+Route116_Text_JerryIntro,We learn all sorts of things at the\ntrainer's SCHOOL.\pI want to test things out for real!$,Aprendemos un montón de teoría en\nla Escuela de Entrenadores.\p¡Ha llegado la hora de practicar!$,,PBH adapted
+Route116_Text_JerryDefeat,I slacked off in school…\nThat's why I lost.$,"He estado ganduleando en clase,\npor eso he perdido…$",,PBH
+Route116_Text_JerryPostBattle,"I'll have to redo some courses at\nthe trainer's SCHOOL.\lIf I don't, Roxanne will be steamed.$","Voy a tener que repetir el curso en\nla Escuela de Entrenadores.\lSi no, Petra va a echar humo…$",,PBH adapted
+Route116_Text_JerryRegister1,"I learned at the trainer's SCHOOL\nthat a PokéNav can register trainers.\pI don't really get what that means,\nso can I just try it?$","En la Escuela de Entrenadores dicen\nque un PokéNav registra Entrenadores.\pNo acabo de entender cómo funciona,\n¿me lo podrías enseñar?$",,PBH adapted
+Route116_Text_JerryRematchIntro,I've been studying seriously at the\ntrainer's SCHOOL.\lI won't lose like I did last time.$,He estado empollando un montón en\nla Escuela de Entrenadores.\lEsta vez no voy a perder…$,,PBH adapted
+Route116_Text_JerryRematchDefeat,Hunh?\nI studied diligently.$,Pero… Pero…\n¡Pero si he estudiado mogollón!$,,PBH
+Route116_Text_KarenIntro,"I study at school, and I study on\nthe way home, too!$","Yo estudio en la escuela, en casa, en\nel camino de la escuela a casa…$",,PBH
+Route116_Text_KarenDefeat,I'm in shock--I lost?$,No me lo puedo creer… ¿He perdido?$,,PBH
+Route116_Text_KarenPostBattle,"Awww, I'll never become an elegant\ntrainer like Roxanne this way!$","Aaaaah… ¡Así nunca llegaré a ser una\ngran Entrenadora, como Petra!$",,PBH adapted
+Route116_Text_KarenRegister1,"Oh, wow! Isn't that a PokéNav?\nI have one, too! Please register me!$",¡Ahí va! ¿Eso es un PokéNav?\n¡Yo también tengo uno! ¡Regístrame!$,,PBH adapted
+Route116_Text_KarenRematchIntro,I studied a whole lot since I saw you.\nYou must see my achievements!$,¡He hincado los codos a fondo desde\nla última vez! ¡Ahora vas a ver!$,,PBH
+Route116_Text_KarenRematchDefeat,I'm in shock.\nI lost again?$,No me lo puedo creer… ¿He perdido?\n¿Otra vez?$,,PBH
+Route116_Text_KarenPostRematch,"You've beaten Roxanne?\nI can't beat you, then. Not yet.$",¿Has vencido a Petra?\nPues entonces es normal que no te\lgane… Al menos por ahora.$,,PBH adapted
+Route116_Text_SarahIntro,"Just so you know, I've never once been\nbested by anyone at anything.$","Para tu información, nunca nadie\nha logrado superarme en nada.$",,PBH
+Route116_Text_SarahDefeat,"Oh, my goodness.\nThis is a new experience for me.$","Ay, qué fatalidad.\nEs una nueva experiencia para mí.$",,PBH
+Route116_Text_SarahPostBattle,"My life of luxury affords me all that\nI could possibly desire.\pHowever, when it comes to Pokémon,\nmy wealth has no meaning.$",Llevo un tren de vida muy lujoso.\nPuedo tener todo lo que deseo.\pPero mi riqueza de poco sirve en\nlo que respecta a los Pokémon.$,,PBH adapted
+Route116_Text_DawsonIntro,"When you lay your eyes on my Pokémon's\ngorgeous fur, their beauty will render\lyou helpless!$","¡Cuando veas la maravillosa piel de mis\nPokémon, caerás ante su belleza\ly la victoria será mía!$",,PBH adapted
+Route116_Text_DawsonDefeat,"Oh, baby, say it isn't so!$",¡No puede ser y además es imposible!$,,PBH
+Route116_Text_DawsonPostBattle,"Oh, no, no, no!\nYou've mussed up my Pokémon's fur!\lYou've ruined my hairdo, too!\lI'll have to call my stylist now!$","¡No, no, no y no!\n¡Has destrozado la piel de mis Pokémon!\l¡Y además me has despeinado!\l¡Te pienso enviar la factura!$",,PBH adapted
+Route116_Text_DevanIntro,We'll rock you hard!$,¡Prepárate para una buena sacudida!$,,PBH
+Route116_Text_DevanDefeat,Aiyiyi!\nNo contest at all!$,¡Aaaah!\n¡Ha sido visto y no visto!$,,PBH
+Route116_Text_DevanPostBattle,"I should try different Pokémon\ntypes, that's what I ought to do.$",Debería probar con diferentes tipos\nde Pokémon. Creo que me iría mejor.$,,PBH adapted
+Route116_Text_JohnsonIntro,"It's a dead end up here.\nI'm bored, so can we battle?$","Por aquí no se llega a ningún sitio.\nMe aburro, así que, ¿luchamos?$",,PBH
+Route116_Text_JohnsonDefeat,That was fun even though I lost.$,"Qué divertido, y eso que he perdido.$",,PBH
+Route116_Text_JohnsonPostBattle,Want to stay here and keep\nme company?$,¿Te quieres quedar aquí\na hacerme compañía?$,,PBH
+Route117_Text_IsaacIntro,"Listen, could I get you to battle\nthe Pokémon I'm raising?$","Dime, ¿quieres luchar contra los\nPokémon que estoy entrenando?$",,PBH adapted
+Route117_Text_IsaacDefeat,You've raised yours superbly…$,Los tuyos sí que han recibido\nun buen entrenamiento…$,,PBH
+Route117_Text_IsaacPostBattle,Pokémon isn't all about power.\pPolishing a unique aspect of one's\ncharacter is another way of enjoying\lPokémon.$,No todo es cuestión de fuerza\nen lo que respecta a los Pokémon.\pTambién hay que preocuparse de\npotenciar algún aspecto concreto\lde su personalidad.$,,PBH adapted
+Route117_Text_IsaacRegister,I'm going to redouble my training.\nWould you come look in on us?$,Voy a endurecer el entrenamiento.\n¿Querrás ver los resultados?$,,PBH
+Route117_Text_IsaacRematchIntro,"The Pokémon I've been raising are\nlooking good, just like before.$","Los Pokémon que estoy entrenando\ntienen buen aspecto, como la otra vez.$",,PBH adapted
+Route117_Text_IsaacRematchDefeat,You know how to raise them properly.\nYou might have Day Care skills…$,Sabes cómo cuidar de tus Pokémon.\nPodrías trabajar en la Guardería…$,,PBH adapted
+Route117_Text_IsaacPostRematch,Your Pokémon are growing good!\nYou should enter them in contests.$,Tus Pokémon están muy en forma.\nDeberías participar en algún\lConcurso de Ciudad Calagua.$,,PBH adapted
+Route117_Text_LydiaIntro,"Please, allow me to evaluate if you\nhave raised your Pokémon properly.$","Perdona, pero quisiera ver si sabes\nentrenar a tus Pokémon como se debe.$",,PBH adapted
+Route117_Text_LydiaDefeat,"Yes, they are growing properly.$","Pues sí, los entrenas muy bien.$",,PBH
+Route117_Text_LydiaPostBattle,Try raising Pokémon with more\nattention to their character traits.$,Hay que criar a los Pokémon teniendo\nen cuenta su personalidad.$,,PBH adapted
+Route117_Text_LydiaRegister,I'm glad I met a superb trainer in you.\nI hope to see you again.$,Me alegra haber conocido a alguien\nde tu talla. Espero volver a verte.$,,PBH adapted
+Route117_Text_LydiaRematchIntro,Allow me to reevaluate if you have\nraised your Pokémon properly.$,Déjame comprobar que sigues\nentrenando Pokémon como se debe.$,,PBH adapted
+Route117_Text_LydiaRematchDefeat,They are growing admirably.$,¡Están creciendo que da gusto!$,,PBH
+Route117_Text_LydiaPostRematch,"Pokémon seem to like different kinds\nof {POKEBLOCK}S, depending on their nature.$","Al parecer, según su naturaleza, los\nPokémon prefieren un {POKEBLOCK} u otro.$",,PBH adapted
+Route117_Text_DylanIntro,"I'm in the middle of a triathlon, but,\nwhatever, let's have a battle!$","Estoy en medio de una competición de\ntriatlón, pero puedo luchar contigo.$",,PBH
+Route117_Text_DylanDefeat,I ran out of energy!$,¡No me quedan fuerzas!$,,PBH
+Route117_Text_DylanPostBattle,I may have blown it…\pI might have dropped to last during\nthat battle…$,Esta vez la he pifiado…\pCreo que voy a quedar el último en la\ncarrera por culpa de este combate…$,,PBH
+Route117_Text_DylanRegister,"Pokémon have to be strong, too?\nI'd like you to train me!$",¿Los Pokémon tienen que ser fuertes?\n¿Por qué no vienes a entrenarnos?$,,PBH adapted
+Route117_Text_DylanRematchIntro,"I'm smack in the middle of a triathlon,\nbut I'm comfortably ahead.\lLet's make this a quick battle!$","Estoy en medio de una competición de\ntriatlón, pero llevo ventaja, así que\lvamos a echarnos un combate.$",,PBH
+Route117_Text_DylanRematchDefeat,I ran out of energy again!$,¡Vuelvo a estar sin fuerzas!$,,PBH
+Route117_Text_DylanPostRematch,"I was tops in swimming and cycling,\nbut I'm not quite that confident with\lPokémon yet.$","He conseguido ganar en natación y en\nciclismo, pero no en Pokémon…$",,PBH adapted
+Route117_Text_MariaIntro,"I do my triathlon training with Pokémon,\nso I'm pretty confident about my speed.$",Hago mi entrenamiento en triatlón con\nlos Pokémon. ¡Verás qué velocidad!$,,PBH adapted
+Route117_Text_MariaDefeat,"I need to get more practices in,\nI guess.$",Creo que tengo que practicar un\npoco más…$,,PBH
+Route117_Text_MariaPostBattle,Training is meaningful only if you\nkeep it up regularly.\pOkay! I'll resume my training!\nTomorrow!$,Un entrenamiento sólo sirve si lo\nhaces de forma constante.\pMuy bien. Voy a entrenarme mucho\nmás en serio desde mañana.$,,PBH
+Route117_Text_MariaRegister,"You appear to be training properly…\nIf you'd like, I'll battle you later!$",Tu entrenamiento parece ser perfecto.\n¡Lucha conmigo cuando quieras!$,,PBH
+Route117_Text_MariaRematchIntro,Are you keeping up with your training?\nI sure am!\lLet me show you the evidence!$,"¿Sigues entrenándote duro?\n¡Yo sí, desde luego!\l¡A ver quién se entrena mejor!$",,PBH
+Route117_Text_MariaPostRematch,I'll resume training tomorrow.\nLet's battle again sometime!$,Voy a ponerme a entrenar más en serio\ndesde mañana. ¡Y volveremos a luchar!$,,PBH
+Route117_Text_DerekIntro,Once a BUG CATCHER!\nAnd now a BUG MANIAC!\pBut my love for Pokémon remains\nunchanged!$,Yo solía ser un Cazabichos.\nAhora soy un Bichomaníaco.\p¡Pero los Pokémon me siguen\ngustando tanto como siempre!$,,PBH adapted
+Route117_Text_DerekDefeat,My ineptitude also remains\nunchanged…$,"Y sigo siendo un inepto total,\ncomo siempre…$",,PBH
+Route117_Text_DerekPostBattle,"All I did was follow my heart, and now\nthey call me a BUG MANIAC…\pStill, I am an expert on BUG Pokémon,\nso it's only natural that they call me\la BUG MANIAC.$","Algunos piensan que un Bichomaníaco\nes un chalado de la vida…\pPero yo soy un experto en Pokémon\nde tipo Bicho, así que es lógico que\lme llamen Bichomaníaco ¿o no?$",,PBH adapted
+Route117_Text_AnnaIntro,{TEXT_COLORS RED LIGHT_RED WHITE}Anna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm with my pretty junior student\npartner. I have to do good!$,,,
+Route117_Text_AnnaDefeat,{TEXT_COLORS RED LIGHT_RED WHITE}Anna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm with my pretty junior student\npartner! Let me win!$,,,
+Route117_Text_AnnaPostBattle,{TEXT_COLORS RED LIGHT_RED WHITE}Anna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Pokémon have some good\ncombinations.\pI'd say you're second only to us!$,,,
+Route117_Text_AnnaAndMegRegister,"{TEXT_COLORS RED LIGHT_RED WHITE}Anna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We can't take this lying down!\nYou will come back, won't you?$",,,
+Route117_Text_AnnaNotEnoughMons,"{TEXT_COLORS RED LIGHT_RED WHITE}Anna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to battle us,\nbring two Pokémon with you.$",,,
+Route117_Text_MegIntro,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going to tag up with my super\nsenior student partner and beat you!$,,,
+Route117_Text_MegDefeat,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, no!\nI'm sorry, Anna! I let you down…$",,,
+Route117_Text_MegPostBattle,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I dragged Anna down…\nIf I didn't, she would have won!$",,,
+Route117_Text_MegNotEnoughMons,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you only have one Pokémon?\nWe can't battle with you, then.\pWe want to have a 2-on-2 battle.$",,,
+Route117_Text_AnnaRematchIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Anna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can't keep losing in front of\nmy junior partner, right?$",,,
+Route117_Text_AnnaRematchDefeat,{TEXT_COLORS RED LIGHT_RED WHITE}Anna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I couldn't get into the groove.$,,,
+Route117_Text_MegRematchIntro,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going to tag up with my\nsenior partner and win this time!$,,,
+Route117_Text_MegRematchDefeat,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Too strong!$,,,
+Route117_Text_MegPostRematch,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Meg:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I battled together with my\nsenior partner, but we lost…\pThat's so discouraging…$",,,
+Route117_Text_MelinaIntro,Isn't it nice? To battle while looking\nat pretty flowers?$,¿No es una maravilla poder luchar\nen un paisaje como éste?$,,PBH
+Route117_Text_MelinaDefeat,"Oh, that's quite impressive!$","¡Guau, ha sido impresionante!$",,PBH
+Route117_Text_MelinaPostBattle,It feels wonderful to go for a jog\nwhile looking at flowers.$,Me encanta salir a correr\nen medio de la naturaleza.$,,PBH
+Route117_Text_BrandiIntro,Let me demonstrate the power\nhidden within a PSYCHIC Pokémon!$,Quisiera mostrarte el poder oculto\nen un Pokémon Psíquico.$,,PBH adapted
+Route117_Text_BrandiDefeat,Astonishing!$,¡Eres sorprendente!$,,PBH
+Route117_Text_BrandiPostBattle,PSYCHIC Pokémon are complex.\nYou should try catching some.$,Los Pokémon Psíquicos son complejos.\nAtrapa uno y lo comprobarás.$,,PBH adapted
+Route117_Text_AishaIntro,Concentrate on getting the win.\nThat's how I battle!$,Hay que concentrarse para ganar.\n¡Eso es lo que hago yo!$,,PBH
+Route117_Text_AishaDefeat,I don't waste any time being angry\nover a loss--I would rather train.$,No pienso perder el tiempo sintiéndome\nmal por haber perdido. Me entrenaré más.$,,PBH
+Route117_Text_AishaPostBattle,"I think that if you worry about losing,\nyou're more likely to lose.$","Creo que, si te obsesionas con la\nderrota, nunca lograrás vencer.$",,PBH
+Route118_Text_RoseIntro,The aroma of flowers has a magical\npower. It cleanses us body and soul.$,El aroma de las flores es casi mágico.\nTe purifica el cuerpo y el espíritu.$,,PBH
+Route118_Text_RoseDefeat,"Oh, dear me.\nI seem to have lost.$","Huy, mira tú por dónde…\nParece que he perdido…$",,PBH
+Route118_Text_RosePostBattle,"Flowers, Pokémon…\nI love whatever smells nice.\pStinky things…\nI'll pass.$","Las flores, los Pokémon…\nMe gusta todo lo que huele bien.\pPaso de cosas apestosas…$",,PBH adapted
+Route118_Text_RoseRegister,Sniff… That odor--it's a PokéNav!\nWe must register each other!$,Snif… Ese olor… ¡Es un PokéNav!\n¡Tenemos que registrarnos!$,,PBH adapted
+Route118_Text_RoseRematchIntro,Were you drawn here by the sweet\naroma?$,¿Te ha atraído mi dulce aroma?$,,PBH
+Route118_Text_RoseRematchDefeat,The power of aroma…\nIt didn't seem to do much.$,El poder de la aromaterapia no ha\nfuncionado esta vez…$,,PBH
+Route118_Text_RosePostRematch,"If you use a sweet aroma properly,\nPokémon will be attracted by it.$","Si sabes usar la fragancia adecuada,\natraerás a los Pokémon.$",,PBH adapted
+Route118_Text_PerryIntro,BIRD Pokémon that FLY elegantly in\nthe sky… They're the best!$,Los Pokémon Pájaro vuelan con\nelegancia en el cielo. ¡Qué bonito…!$,,PBH adapted
+Route118_Text_PerryDefeat,Urgh…\nI crashed…$,Argh… He caído en picado…$,,PBH
+Route118_Text_PerryPostBattle,You've got great Pokémon.\nI'll have to train mine better.$,Tus Pokémon son muy buenos.\nYo tengo que entrenar más a los míos.$,,PBH adapted
+Route118_Text_ChesterIntro,Take flight!\nMy BIRD Pokémon!$,¡Pokémon Pájaro!\n¡Alzad el vuelo!$,,PBH adapted
+Route118_Text_ChesterDefeat,They did take flight…$,Se han largado volando…$,,PBH
+Route118_Text_ChesterPostBattle,"If they'd get stronger, they'd be able\nto fly more freely…$","Si mis Pokémon fueran más fuertes,\npodrían volar con más libertad…$",,PBH adapted
+Route118_Text_BarnyIntro,"I'm a FISHERMAN, but also a trainer.\nI'm raising the Pokémon I caught.$","Soy Pescador, además de Entrenador.\nAtrapo Pokémon y los entreno yo mismo.$",,PBH adapted
+Route118_Text_BarnyDefeat,I thought I was doing okay in my\ntraining…$,Creía que mi método de entrenamiento\nera infalible…$,,PBH
+Route118_Text_BarnyPostBattle,I couldn't win by training Pokémon\nwhile I fished…\pWas I doing things in half measures?$,Entrenar Pokémon no es fácil cuando\nestás ocupado pescándolos…\p¿Habré pecado de hacer las cosas\na medias?$,,PBH adapted
+Route118_Text_WadeIntro,"For FISHERMEN, equipment is the key.\pBut for trainers, the key ingredients\nare Pokémon and heart, of course!$","Cuando eres Pescador, tienes que\nestar bien equipado.\pPero cuando eres Entrenador, tienes\nque tener buen corazón y amor por\llos Pokémon, por supuesto.$",,PBH adapted
+Route118_Text_WadeDefeat,I was beaten in heart?$,¿Mi corazón no es bastante noble?$,,PBH
+Route118_Text_WadePostBattle,"Come to think of it, fishing is a battle\nbetween a FISHERMAN and a Pokémon.$","Ahora que lo pienso, la pesca es un\ncombate entre Pescadores y Pokémon.$",,PBH adapted
+Route118_Text_DaltonIntro,Let my melody rock your soul!$,¡Te voy a hacer mover los pies a mi\nritmo!$,,PBH
+Route118_Text_DaltonDefeat,La-lalala…$,"Ejem… La, la, la…$",,PBH
+Route118_Text_DaltonPostBattle,An electric guitar doesn't always\nhave to be noisy…\pIt can be strummed to squeeze out\nthis heart-stirring melody…$,"Una guitarra eléctrica no tiene por\nqué hacer siempre ruido.\pSi la tocas con delicadeza, puedes\narrancarle melodías conmovedoras.$",,PBH
+Route118_Text_DaltonRegister,"When I compose better melodies,\nyou have to come listen, okay?$","Tienes que venir a verme cuando haya\nmejorado mis composiciones, ¿vale?$",,PBH
+Route118_Text_DaltonRematchIntro,A melody from my Pokémon and me…\nLet us deliver it to your soul.$,Mis Pokémon y yo queremos regalarte\nuna canción… ¡guerrera!$,,PBH adapted
+Route118_Text_DaltonPostRematch,"When I play, my emotions should reach\nyou through my electric guitar…$","Cuando toco mi guitarra, pongo\nel alma en cada nota.$",,PBH
+Route118_Text_DeandreIntro,"Go, go, go!\nPokémon 1, 2, and 3!$","¡Adelante, Pokémon!\n¡A la de 1, a la de 2 y a la de 3!$",,PBH adapted
+Route118_Text_DeandreDefeat,"Come in, Pokémon! Are you okay?\nPokémon 1, 2, and 3?!$","Venid, Pokémon… ¿Estáis bien?\nA la de 1, a la de 2 y a la de 3…$",,PBH adapted
+Route118_Text_DeandrePostBattle,Isn't it cool that I have a Pokémon\nbattle team?\pYou can copy me--I don't mind!$,¿No es maravilloso tener un equipo\nde combate Pokémon?\pCópiame si quieres. ¡No me importa!$,,PBH adapted
+Route119_Text_BrentIntro,We're the MIMIC CIRCLE!\nWe MIMIC what you do!$,¡Somos el Círculo de Imitadores!\n¡Imitamos todo lo que haces!$,,PBH adapted
+Route119_Text_BrentDefeat,Whoopsie!\nI lost!$,¡Mira tú por dónde…!\n¡He perdido!$,,PBH
+Route119_Text_BrentPostBattle,What's so good about mimicry?\pFufufu…\nYou'll never understand…$,"¿Que por qué mola imitar a la gente?\pJe, je, je…\nNunca lo entenderías, mequetrefe…$",,PBH
+Route119_Text_DonaldIntro,"So, we finally meet!\nMy BUG Pokémon will keep you company!$",¡Por fin nos conocemos!\n¡Mis Pokémon de tipo Bicho\lestán encantados!$,,PBH adapted
+Route119_Text_DonaldDefeat,I wish we'd never met…$,Ojalá no te hubiera conocido nunca…$,,PBH
+Route119_Text_DonaldPostBattle,I want to MIMIC you some more.\nCan you hurry up and move?$,Quiero seguir imitando a gente…\p¿Te quieres pirar ya de una vez?$,,PBH
+Route119_Text_TaylorIntro,"If you step forward, we step forward.\pIf you turn right, we turn, too…$","Si tú avanzas, nosotros avanzamos.\pSi retrocedes, nosotros también.$",,PBH
+Route119_Text_TaylorDefeat,"But if you win, I lose…$","Pero, si tú ganas, nosotros perdemos…$",,PBH
+Route119_Text_TaylorPostBattle,I can't MIMIC you winning the match.\nThat's just impossible…\lIt's burning me up…$,"No puedo imitarte ganando un\ncombate, es imposible.\lQué frustrante es esto…$",,PBH
+Route119_Text_DougIntro,"Yep, you've finally caught me!\nOr were you trying to avoid me?$","¡Sí, por fin me has encontrado!\n¿O más bien querías evitarme?$",,PBH
+Route119_Text_DougDefeat,"Whoop, that was a great match!$","¡Guau, qué buen combate!$",,PBH
+Route119_Text_DougPostBattle,We're the MIMIC CIRCLE!\nI hope you enjoyed our performance.$,¡Somos el Círculo de Imitadores!\nEspero que hayas disfrutado de\lnuestra actuación.$,,PBH adapted
+Route119_Text_GregIntro,"You don't know who I am, do you?\pBut, I also don't know you.\nSo, we'll battle!$","No sabes quién soy, ¿verdad?\pPero yo tampoco sé quién eres tú\ny no me importa. ¡Te desafío!$",,PBH
+Route119_Text_GregDefeat,You're pretty strong!$,¡Eres bastante fuerte!$,,PBH
+Route119_Text_GregPostBattle,"Until you go away somewhere, we'll\nkeep on mimicking your every move.$","Mientras estés aquí, seguiremos\nimitando cada uno de tus movimientos.$",,PBH
+Route119_Text_KentIntro,The MIMIC CIRCLE was formed by people\nwho like to MIMIC.\pA battle starts the instant we meet!$,El Círculo de Imitadores lo fundó\ngente a la que le gusta imitar\la los demás.\pBasta de charlas. ¡A luchar!$,,PBH adapted
+Route119_Text_KentPostBattle,Won't you join our MIMIC CIRCLE?$,¿No quieres formar parte del\nCírculo de Imitadores?$,,PBH adapted
+Route119_Text_JacksonIntro,"Who has the knowledge and\nthe technique for survival?\pPokémon RANGERS, that's who!$","¿Quién sabe todo lo que hay que\nsaber para sobrevivir?\p¡Pues los Pokéguardas,\npor supuestísimo!$",,PBH adapted
+Route119_Text_JacksonDefeat,I didn't have enough Pokémon\nknow-how…$,"Todavía tengo mucho que aprender\nsobre los Pokémon, por lo que se ve.$",,PBH adapted
+Route119_Text_JacksonPostBattle,To break away from civilization and\nawaken the wild spirit within!\pThat's our vision.$,Tenemos un sueño: alejarnos\nde la civilización y despertar el\lespíritu salvaje que llevamos dentro.$,,PBH
+Route119_Text_JacksonRegister,I hope you'll give me a rematch without\nmocking my lack of knowledge.$,Espero que me des la revancha y que\nno te burles de mi inexperiencia.$,,PBH
+Route119_Text_JacksonRematchIntro,I'm going to regain my wild spirit by\nbeing together with Pokémon.$,Voy a despertar mi espíritu salvaje\ngracias a los Pokémon.$,,PBH adapted
+Route119_Text_JacksonRematchDefeat,You've remained strong!$,¡Sigues fuerte como un toro!$,,PBH
+Route119_Text_JacksonPostRematch,Believe in your Pokémon.\nBelieve in yourself.\pThe road will reveal itself to you.$,Ten confianza en tus Pokémon.\nTen confianza en ti.\pAsí conseguirás todo lo que\nte propongas.$,,PBH adapted
+Route119_Text_CatherineIntro,"Oh? Look at you.\pFor someone on an adventure,\nyou're traveling awfully light.$","Huy, qué curioso…\pPara ser alguien que se va de aventura,\nllevas poco equipaje contigo.$",,PBH
+Route119_Text_CatherineDefeat,Accidents happen when you're not\nprepared!$,Las cosas malas pasan cuando no vas\npreparado para cualquier eventualidad.$,,PBH
+Route119_Text_CatherinePostBattle,"You're traveling light but you have\neverything you need.\pYou're on top of things mentally and\nphysically, too.$","Tú no llevas mucho equipaje, pero te\nhas preparado bien.\pY también tienes una buena preparación\nfísica y psicológica. Te felicito.$",,PBH
+Route119_Text_CatherineRegister,"Do you have a PokéNav?\nIt's a must-have tool for any trainer.\pOh, you do have one!\nLet's register each other, then!$","¿Tienes un PokéNav? Todo Entrenador\nque se precie ha de poseer uno.\p¡Ah, pues sí que lo tienes!\n¡Entonces vamos a registrarnos!$",,PBH adapted
+Route119_Text_CatherineRematchIntro,How's your journey with Pokémon\ngoing?$,¿Qué tal te va en tu viaje con\nlos Pokémon?$,,PBH adapted
+Route119_Text_CatherineRematchDefeat,I'm still missing something…$,Sigo sin estar preparada…\n¿Pero qué me falta? ¿Qué?$,,PBH
+Route119_Text_CatherinePostRematch,"In the same way that you, as a trainer,\nrely on your Pokémon, your Pokémon\lrely on you.$","Del mismo modo que un Entrenador\nconfía en sus Pokémon, los Pokémon\lconfían en su Entrenador.$",,PBH adapted
+Route119_Text_HughIntro,The vast sky holds untold promise!\pNothing can compare to the sheer\nexhilaration of flight!$,¡El cielo infinito encierra todo tipo de\npromesas y sueños!\p¡No hay nada más hermoso que volar!$,,PBH
+Route119_Text_HughDefeat,Down and out!$,He caído en picado…$,,PBH
+Route119_Text_HughPostBattle,My BIRD Pokémon made my dreams of\nflying come true!$,"¡Gracias a mis Pokémon Pájaro, mi\nsueño de surcar los aires es realidad!$",,PBH adapted
+Route119_Text_PhilIntro,I'll show you the true potential of me\nand my BIRD Pokémon!$,¡Te voy a enseñar la fuerza del\nataque de mi Pokémon Pájaro!$,,PBH adapted
+Route119_Text_PhilDefeat,We lacked potential…$,Todavía nos falta un hervor…$,,PBH
+Route119_Text_PhilPostBattle,"Ever since I was a little kid, I always\nadmired BIRD Pokémon…$","Desde que era pequeñito, siempre he\nquerido tener Pokémon Pájaro…$",,PBH adapted
+Route119_Text_YasuIntro,"To lurk in shadows, and live in\ndarkness… That is my destiny.\pI emerge to challenge you!$","Acechar entre las sombras, vivir en\nla oscuridad… Ése es mi destino…\p¡Y ahora salgo a la luz para retarte!$",,PBH
+Route119_Text_YasuDefeat,I admit defeat!$,¡Acepto mi derrota!$,,PBH
+Route119_Text_YasuPostBattle,"Those defeated in battle withdraw\nquietly back into the shadows.\lThat, too, is destiny…$",Aquellos que pierden un combate han\nde volver silenciosos a las sombras…\lEl destino lo quiere así…$,,PBH
+Route119_Text_TakashiIntro,"If you're not on your guard,\nyou're in for some pain!$","¡Si no estás en guardia, te espera\nuna buena tunda!$",,PBH
+Route119_Text_TakashiDefeat,You're surprisingly good!$,¡Me has dejado patidifuso!$,,PBH
+Route119_Text_TakashiPostBattle,My surprise attack ended in\nfailure…$,Mi ataque sorpresa ha sido un fiasco…$,,PBH
+Route119_Text_HideoIntro,"To hide a tree, use a forest!$",El mejor lugar para esconder un\nárbol es… ¡un bosque!$,,PBH
+Route119_Text_HideoDefeat,I bow to your superiority.$,Me inclino ante tu superioridad\nen combate…$,,PBH
+Route119_Text_HideoPostBattle,"To hide a tree, use a forest!\nTo hide a Pokémon, use a Pokémon!\pThere is no deep, hidden meaning\nto that.$","El mejor lugar para esconder un\nárbol es… ¡un bosque!\lY el mejor para esconder un\lPokémon es… ¡otro Pokémon!\p¿Tú entiendes lo que acabo de decir?\n¡Yo tampoco, ja, ja, ja!$",,PBH adapted
+Route119_Text_ChrisIntro,You spoke to me…\nSo you want to challenge me!\pSure! I'll try out the Pokémon I caught\nwhile SURFING!$,"Me has dirigido la palabra…,\n¡así que buscas pelea!\p¡Perfecto! ¡Te voy a atacar con los\nPokémon que atrapé haciendo Surf!$",,PBH adapted
+Route119_Text_ChrisDefeat,I don't have a clue about what it\ntakes to win.$,No tengo ni idea de qué hay\nque hacer para ganar.$,,PBH
+Route119_Text_ChrisPostBattle,Go for a SURF on my Pokémon…\pThen fish off its back…\pIt's an indescribably luxuriant moment!$,Haz Surf sobre un Pokémon…\py pesca desde su lomo…\p¡Es bestial! ¡Te lo recomiendo!$,,PBH adapted
+Route119_Text_FabianIntro,"Hit me with a power chord!\nVictory is mine!\lIt's our time to shine, whoa, yeah!$",¡Que suene una música triunfal!\n¡La victoria es mía!\l¡Éste es mi momento de gloria!$,,PBH
+Route119_Text_FabianDefeat,"You showed me who's the boss!\nWe'll have to take the loss, oh, no!$","Oh, no, ¡ahora ya sé quién manda!\nNo soy yo, ¡pondré una demanda!$",,PBH
+Route119_Text_FabianPostBattle,Hit me with another power chord!\nLeave me alone!\lYour win you have to atone!$,Que suene una música triste…\nY piérdete de mi vista…\l¡Te haré pagar por mi derrota!$,,PBH
+Route119_Text_DaytonIntro,Hohoho!\nI like kid trainers!\lLet's have a good one!$,"¡Jo, jo, jo!\n¡Me gusta luchar con las nuevas\lgeneraciones! ¡Vamos allá!$",,PBH adapted
+Route119_Text_DaytonDefeat,You're pretty amazing!\nHohoho!$,"¡Menudos bríos!\n¡Jo, jo, jo!$",,PBH
+Route119_Text_DaytonPostBattle,Hohoho!\nI'll try emulating the pep of kid\ltrainers like you!$,"¡Jo, jo, jo!\n¡Intentaré poner en práctica\llas nuevas técnicas de lucha!$",,PBH adapted
+Route119_Text_RachelIntro,"Wherever and whenever I may be,\nI always have my parasol in hand.$",Mi parasol me acompaña\nallá donde voy.$,,PBH
+Route119_Text_RachelDefeat,"Oh, but…\nThat's not fair.$","Oh, no…\nNo es justo.$",,PBH
+Route119_Text_RachelPostBattle,You're asking if my parasol is heavy?\nYour Bag is filled with more junk than\lI ever carry around.$,"¿Dices que mi parasol pesa demasiado?\nJa, tú sí que tienes la Mochila llena\lde tonterías que seguro que no usas.$",,PBH adapted
+Route120_Text_ColinIntro,Do you have any moves that can strike\na flying Pokémon?$,¿Tienes algún movimiento que puedas\nusar contra Pokémon que usen Vuelo?$,,PBH adapted
+Route120_Text_ColinDefeat,You soared above me!$,¡Vuelas más alto que yo!$,,PBH
+Route120_Text_ColinPostBattle,"The move FLY is convenient,\ndon't you think?\pWhile the Pokémon is flying,\nalmost no moves can strike it.$","El movimiento Vuelo es muy práctico,\n¿a que sí?\pCuando un Pokémon vuela, puede\nescapar de casi cualquier ataque.$",,PBH adapted
+Route120_Text_RobertIntro,My Pokémon is strong!\nHow about yours?$,Mi Pokémon es fuerte.\n¿Y los tuyos?$,,PBH adapted
+Route120_Text_RobertDefeat,Your Pokémon were stronger…$,Tus Pokémon son más fuertes…$,,PBH adapted
+Route120_Text_RobertPostBattle,A Pokémon that grows steadily is one\nyou can count on.$,Se puede confiar en los Pokémon\nque crecen de forma continua.$,,PBH adapted
+Route120_Text_RobertRegister,You can be counted on to get better.\nI'd like to register you in my PokéNav!$,¡Está cantado que vas a mejorar!\n¡Déjame registrarte en mi PokéNav!$,,PBH adapted
+Route120_Text_RobertRematchDefeat,Your Pokémon are seriously strong.$,Tus Pokémon son más que fuertes.$,,PBH adapted
+Route120_Text_RobertPostRematch,"My Pokémon are growing stronger.\nI have to grow stronger, too.$",Mis Pokémon se están fortaleciendo\nmucho. Yo también debería hacerlo…$,,PBH adapted
+Route120_Text_LorenzoIntro,I'll check your Pokémon and see if\nthey're fit for the outdoors.$,Voy a ver si tus Pokémon están\npreparados para vivir al aire libre…$,,PBH adapted
+Route120_Text_LorenzoDefeat,"With Pokémon that strong, you're in\nno danger of needing rescue!$","¡Con unos Pokémon tan fuertes,\nno necesitas que nadie te rescate!$",,PBH adapted
+Route120_Text_LorenzoPostBattle,To travel wherever your heart desires\nwith Pokémon…\lThat's the joy of being a trainer.$,Viajar a donde tu corazón te lleve en\ncompañía de tus Pokémon…\l¡Es lo mejor de ser Entrenador!$,,PBH adapted
+Route120_Text_JennaIntro,"How's your physical fitness?\nIf you're not fit, you could have a\lrough time in critical situations.$","¿Estás en forma?\nSi no es así, podrías pasarlo mal\lcuando un combate se complique.$",,PBH
+Route120_Text_JennaDefeat,"I'm totally fit, but…$","Yo estaba en forma, pero…$",,PBH
+Route120_Text_JennaPostBattle,Fitness training is in my routine.\nI always run with my Pokémon.$,"Salgo a correr cada día para estar\nen forma, ¡siempre con mis Pokémon!$",,PBH adapted
+Route120_Text_JeffreyIntro,… … … … … …\n… … … … … …\lWant to battle?$,Ejem…\nEjem…\l¿Quieres luchar?$,,PBH
+Route120_Text_JeffreyDefeat,Lost it…$,"Ejem…\nEjem…\lHe perdido, creo…$",,PBH
+Route120_Text_JeffreyPostBattle,… … … … … …\n… … … … … …\lI'll try harder…$,Ejem…\nEjem…\lEntrenaré más…$,,PBH
+Route120_Text_JeffreyRegister,… … … … … …\n… … … … … …\lDo you have a PokéNav…?$,Ejem…\nEjem…\l¿Tienes un PokéNav…?$,,PBH adapted
+Route120_Text_JeffreyRematchIntro,… … … … … …\n… … … … … …\lWant to battle again?$,Ejem…\nEjem…\l¿Quieres volver a luchar?$,,PBH
+Route120_Text_JeffreyRematchDefeat,… … … … … …\nI lost again…$,"Ejem…\nEjem…\lHe vuelto a perder, creo…$",,PBH
+Route120_Text_JeffreyPostRematch,… … … … … …\n… … … … … …\lI'll try harder…\lFor my precious BUG Pokémon…$,Ejem…\nEjem…\lEntrenaré más…\lPor mis queridos Pokémon de tipo Bicho.$,,PBH adapted
+Route120_Text_JenniferIntro,"Pokémon have many special abilities.\nIf you want to become a first-class\ltrainer, learn about them.$","Los Pokémon tienen muchas habilidades\nespeciales. Si quieres estar entre los\lgrandes Entrenadores, estúdialas bien.$",,PBH adapted
+Route120_Text_JenniferDefeat,You're obviously thinking.$,Se ve que has estado hincando\nlos codos…$,,PBH
+Route120_Text_JenniferPostBattle,The special abilities of Pokémon\nwill make battle styles change.$,Las habilidades especiales de los\nPokémon pueden cambiar el\lresultado de un combate.$,,PBH adapted
+Route120_Text_ChipIntro,Who might you be?\pAre you perhaps searching for ancient\nruins that are rumored to possibly\lexist according to legend?$,¿Con quién tengo el placer de hablar?\p¿Estás buscando antiguas ruinas cuya\nexistencia se menciona sólo en las\lleyendas?$,,PBH
+Route120_Text_ChipDefeat,What a disgraceful setback…$,Qué revés tan desafortunado…$,,PBH
+Route120_Text_ChipPostBattle,That giant rock… I would like to\nbelieve it may indeed contain ancient\lruins. But I see no entrance.$,Esa roca gigantesca… quizás contenga\nesas ruinas legendarias en su interior.\lPero… ¿dónde está la entrada?$,,PBH
+Route120_Text_ClarissaIntro,Why am I carrying this parasol?\pI'll tell you if you can win against me.$,¿Por qué llevo este parasol?\pTe lo diré si me vences.$,,PBH
+Route120_Text_ClarissaDefeat,A parasol can't ward off Pokémon\nattacks…$,Un parasol no puede parar\nlos ataques Pokémon…$,,PBH adapted
+Route120_Text_ClarissaPostBattle,I don't think strong sunlight is good\nfor my Pokémon.\lSo I shield them with my parasol.$,No creo que este sol tan fuerte sea\nbueno para mis Pokémon…\lPor eso los cubro con este parasol.$,,PBH adapted
+Route120_Text_AngelicaIntro,"Me, Pokémon, and my parasol…\pIf any one of them is missing,\nthe picture of beauty will be ruined.$","Mi Pokémon, mi parasol y yo…\pJuntos formamos el cuadro perfecto.$",,PBH adapted
+Route120_Text_AngelicaDefeat,You've completely ruined my beauty…$,¡Has arruinado esta preciosa escena!$,,PBH
+Route120_Text_AngelicaPostBattle,"A parasol wouldn't suit you at all.\pWhy, something like this would only\nget in your way.$",A ti no te sientan bien los parasoles.\pY además seguro que te entorpecerían\nen el combate más que otra cosa.$,,PBH
+Route120_Text_KeigoIntro,I will adopt the movements of Pokémon\nand create new ninja techniques.$,Crearé nuevas técnicas ninja a partir\nde los movimientos de los Pokémon.$,,PBH adapted
+Route120_Text_KeigoDefeat,The creation of new ninja techniques\nis but a distant dream…$,Me temo que he estado soñando\ndespierto…$,,PBH
+Route120_Text_KeigoPostBattle,Perhaps I ought to apprentice under\na ninja sensei.$,Quizás debería ir a estudiar bajo las\nórdenes de un maestro ninja…$,,PBH
+Route120_Text_RileyIntro,We ninja conceal ourselves under our\ncamouflage cloaks.\lI bet you didn't know where I was!$,Los ninjas nos ocultamos usando\nuna capa de camuflaje.\l¿A que no sabías dónde estaba?$,,PBH
+Route120_Text_RileyDefeat,I lost!\nI should camouflage my shame!$,¡He perdido!\n¿Cómo puedo camuflar esta vergüenza?$,,PBH
+Route120_Text_RileyPostBattle,Our camouflage cloaks are all\nhandmade.$,"Mi capa de camuflaje está\nhecha a mano. Bonita, ¿eh?$",,PBH
+Route120_Text_CallieIntro,"If you don't pay attention,\nyou could get hurt!$","¡Si no tienes cuidado, te harás daño!$",,PBH
+Route120_Text_CallieDefeat,Ouch!\nI was the one to get hurt.$,¡Auuu!\n¡Yo soy quien se ha hecho daño!$,,PBH
+Route120_Text_CalliePostBattle,"I wonder… Should I evolve my Pokémon?\nThey're cute the way they are, though.$",Me pregunto si debería hacer que\nmis Pokémon evolucionen.\lSon tan monos así…$,,PBH adapted
+Route120_Text_LeonelIntro,Your party Pokémon…\nDo you have different types?$,"Dime, ¿tienes diferentes tipos\nde Pokémon en tu equipo?$",,PBH adapted
+Route120_Text_LeonelDefeat,I've seen your policy in action!$,¡Acabo de ver cómo llevas\nla teoría a la práctica!$,,PBH
+Route120_Text_LeonelPostBattle,I think it's awesome you're so strong\nbattling with your favorite Pokémon.$,Creo que es genial que luches tan\nbien con tus Pokémon favoritos.$,,PBH adapted
+Route121_Text_VanessaIntro,Will you play with my delightfully\npretty Pokémon?$,"¿Quieres jugar con mi Pokémon,\nque es más bonito que un sol?$",,PBH adapted
+Route121_Text_VanessaDefeat,This isn't what I meant!$,¡Yo no me refería a esto!$,,PBH
+Route121_Text_VanessaPostBattle,I'm going to a contest in Lilycove.\pMy Pokémon should have no problem\nsweeping the MASTER CLASS.$,Voy a un Concurso en Calagua.\pMi Pokémon debería poder superar\nel nivel Experto sin problemas.$,,PBH adapted
+Route121_Text_WalterIntro,"With my Pokémon, I have traveled\nto the world's four corners.\pYou might say I have some confidence\nin my abilities.$",Me he recorrido el mundo de cabo a\nrabo en compañía de mi Pokémon.\pTe imaginarás que confío bastante\nen mis posibilidades.$,,PBH adapted
+Route121_Text_WalterDefeat,"Ah, well played.$",Has luchado muy bien…$,,PBH
+Route121_Text_WalterPostBattle,I would like to circle the globe once\nagain with my Pokémon.$,Creo que voy a volver a dar la vuelta\nal mundo con mi Pokémon.$,,PBH adapted
+Route121_Text_WalterRegister,Your Pokémon prowess is remarkable.\nAllow me to register you as a memento.$,Tus Pokémon realizan proezas\nmemorables. ¡Permíteme registrarte!$,,PBH adapted
+Route121_Text_WalterPostRematch,"Your Pokémon and you…\pYour prowess together will be\nconsidered strong, even overseas.$",Tus Pokémon y tú sois tremendos.\pCreo que hablarán de vuestras proezas\nincluso en los pueblos más allá del mar.$,,PBH adapted
+Route121_Text_TammyIntro,There are powers beyond our\nunderstanding in the world…$,En este mundo hay poderes que\nsobrepasan nuestro entendimiento…$,,PBH
+Route121_Text_TammyDefeat,I have lost…$,Me han derrotado…$,,PBH
+Route121_Text_TammyPostBattle,Mt. Pyre…\nThere is a mysterious power\lat work there…$,El Monte Pírico…\nAllí se siente la presencia de un\lpoder de lo más misterioso.$,,PBH adapted
+Route121_Text_KateIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Together, we're fearless!\nWe'll demonstrate how tough we are!$",,,
+Route121_Text_KateDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I blew it in front of my junior\nstudent partner…$,,,
+Route121_Text_KatePostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When someone's relying on me,\nI get this urge to look cool in front\lof them…$",,,
+Route121_Text_KateNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you've only got one Pokémon,\nwe can't battle with you.\pThat would be bullying.$",,,
+Route121_Text_JoyIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Together, we're fearless!\nWe'll demonstrate how tough we are!$",,,
+Route121_Text_JoyDefeat,"Joy: Please forgive me, Kate!$","Feli: ¡Siento no haberte ayudado\nmás, Cati!$",,PBH adapted
+Route121_Text_JoyPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ehehe, I'll have to train with Kate,\nmy senior student partner, again.$",,,
+Route121_Text_JoyNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Joy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You need at least two Pokémon\nif you're going to challenge us!$,,,
+Route121_Text_JessicaIntro,Stop! Have a good look at my precious\nPokémon!$,¡Alto ahí! ¡Echa una miradita\na mis preciosísimos Pokémon!$,,PBH adapted
+Route121_Text_JessicaDefeat,"Oh, how dare you!\nDon't take it so seriously!$",¡Oh! ¿Cómo osas?\n¡No se puede ir arrollando al personal!$,,PBH
+Route121_Text_JessicaPostBattle,Maybe I'll go catch more Pokémon at\nthe SAFARI.$,Creo que voy a ir a atrapar\nmás Pokémon al Safari.$,,PBH adapted
+Route121_Text_JessicaRegister,I took it easy on you this time!\nIt won't be that way the next time!$,"Esta vez me lo he tomado bien,\n¡pero la próxima vez ya verás!$",,PBH
+Route121_Text_JessicaRematchIntro,My precious Pokémon grew!\nHave a good look!$,Mis preciosísimos Pokémon han crecido.\n¡Míralos bien ahora!$,,PBH adapted
+Route121_Text_JessicaRematchDefeat,"Oh, how dare you!\nYou still won't take it easy!$",¡Oh! ¿Cómo osas?\n¡Sigues abusando de la peña!$,,PBH
+Route121_Text_CristinIntro,I have this routine.\nDefeat five trainers a day.\lGuess what? You're number five!$,Tengo la costumbre de derrotar\na cinco Entrenadores cada día.\l¡Ven para que complete la cuota!$,,PBH adapted
+Route121_Text_CristinDefeat,No!\nYou're horrid!$,¡No puede ser!\n¡Eres lo peor!$,,PBH
+Route121_Text_CristinPostBattle,I didn't expect to lose this easily…\nI'll win next time!$,No esperaba perder tan fácilmente…\n¡La próxima vez ganaré!$,,PBH
+Route121_Text_CristinRegister,That was total humiliation!\nI won't forget you…\lHand over your PokéNav!$,¡Qué horrible humillación!\nNo te olvidaré…\l¡Dame tu PokéNav!$,,PBH adapted
+Route121_Text_CristinRematchIntro,I have this new routine.\nDefeat ten trainers a day.\lGuess what? You're number ten!$,Tengo la nueva costumbre de derrotar\na diez Entrenadores cada día.\l¡Ven para que complete la cuota!$,,PBH adapted
+Route121_Text_CristinRematchDefeat,Wait! That's nasty!\nI demand a rematch!$,¡No tan rápido!\n¡Exijo la revancha!$,,PBH
+Route121_Text_CristinPostRematch,An opponent I just can't beat…\nSnivel…\lI can't believe this is happening…$,Alguien a quien no puedo vencer…\nSnif…\lEsto no puede estar pasando…$,,PBH
+Route121_Text_CaleIntro,"Can't you see that I have all this\nstuff with me?\pDespite that, you still insist that\nwe battle?$",¿No ves que voy cargado como una mula?\n¿Y aun así quieres luchar conmigo?$,,PBH
+Route121_Text_CaleDefeat,Of course I lost!\nI'm holding stuff in both hands!$,¡Es normal que haya perdido!\n¡No tengo ni una mano libre!$,,PBH
+Route121_Text_CalePostBattle,I bought too much stuff at\nthe Lilycove Dept. Store.\pIt's up the road from here.\nI wish I had a Bag like yours.$,He comprado demasiadas cosas en\nel Centro Comercial de Calagua.\pEstá camino arriba. Ojalá tuviera\nuna Mochila como la tuya.$,,PBH adapted
+Route121_Text_MylesIntro,There's nothing I love more than\nchecking out other people's Pokémon!$,¡No hay nada que me guste más que\nver los Pokémon de los demás!$,,PBH adapted
+Route121_Text_MylesDefeat,Super awesome!$,¡Flipo en colores!$,,PBH
+Route121_Text_MylesPostBattle,"They're great, your Pokémon!\nHow do you raise them?$",¡Tus Pokémon son tremendos!\n¿Cómo los has criado?$,,PBH adapted
+Route121_Text_PatIntro,I want everybody to see the Pokémon\nI've raised!$,¡Quiero que todo el mundo vea\nlos Pokémon que he criado!$,,PBH adapted
+Route121_Text_PatDefeat,Wow!\nSpectacular!$,¡Guau!\n¡Espectacular!$,,PBH
+Route121_Text_PatPostBattle,I raise every Pokémon with the same\nlove and care--I don't pick favorites.$,Crío a todos mis Pokémon por igual.\nNo tengo ningún favorito.$,,PBH adapted
+Route121_Text_MarcelIntro,"My Pokémon have never tasted defeat!\nOn their next win, I'm entering them\lin contests.$","¡Mis Pokémon desconocen la derrota!\nLa próxima vez que ganen,\llos llevaré a un Concurso.$",,PBH adapted
+Route121_Text_MarcelDefeat,"Oh, now what happened here?$","Oh, no, ¿qué ha pasado aquí?$",,PBH
+Route121_Text_MarcelPostBattle,I may have to train my gang some more\nbefore entering any contest.$,Se ve que habrá que entrenarse más\nantes de ir a un Concurso.$,,PBH adapted
+Route123_Text_WendyIntro,Want to determine how strong you are?\nI'll be the test!$,¿Quieres averiguar lo fuerte que eres?\n¡Yo te lo digo ahora mismo!$,,PBH
+Route123_Text_WendyDefeat,You passed with flying colors!$,¡Fuerte como un roble!$,,PBH
+Route123_Text_WendyPostBattle,To best even me…\nYour strength is marvelous!$,Tu fuerza es impresionante…\nMe has vencido nada menos que a mí…$,,PBH
+Route123_Text_BraxtonIntro,You seem to have a big collection\nof gym badges.\pLet me see if you're actually worthy of\nthose badges!$,Parece que tienes una gran colección\nde Medallas de Gimnasio.\p¡Veamos si realmente las mereces!$,,PBH adapted
+Route123_Text_BraxtonDefeat,"Oh, you're worthy, all right!$","¡Sí, te las has ganado con creces!$",,PBH
+Route123_Text_BraxtonPostBattle,You did your badges proud in that\nmatch!$,¡Has hecho honor a tus Medallas\nen este combate!$,,PBH adapted
+Route123_Text_VioletIntro,They say that good times are filled\nwith good aromas.$,Dicen que muchos buenos recuerdos\nestán asociados a aromas.$,,PBH
+Route123_Text_VioletDefeat,Oh…\nI smell the bitter scent of misery…$,Puaj… Huelo el amargo aroma\nde la derrota…$,,PBH
+Route123_Text_VioletPostBattle,The berry MASTER's garden is filled\nwith uplifting fragrances.$,El jardín del Bayólogo está\nrepleto de aromas vigorizantes.$,,PBH adapted
+Route123_Text_CameronIntro,Being a psychic is about willpower.\pI've willed myself not to lose to\nanyone. That makes me strong!$,"Los poderes psíquicos dependen\nmucho de la fuerza de voluntad.\pYo no tengo ninguna voluntad\nde perder, ¡por eso soy fuerte!$",,PBH
+Route123_Text_CameronDefeat,I feel sad…$,Qué tristeza más grande…$,,PBH
+Route123_Text_CameronPostBattle,Being a psychic is about willpower.\nI thought I wouldn't lose to you…$,Los poderes psíquicos dependen\nmucho de la fuerza de voluntad.\lNunca creí que perdería…$,,PBH
+Route123_Text_CameronRegister,"I sense it!\nYou and I shall battle again!\lI can't tell if I'll win, though…\pLet's see your PokéNav.$",¡Lo presiento!\n¡Volveremos a enfrentarnos!\lPero no sé si ganaré…\pDéjame ver tu Pokénav.$,,PBH adapted
+Route123_Text_CameronRematchIntro,I've convinced myself that I won't\nlose anymore. That makes me strong!$,"Me he autoconvencido de que no puedo\nvolver a perder, ¡por eso soy fuerte!$",,PBH
+Route123_Text_CameronPostRematch,I should train at Mt. Pyre…\nI'll never beat you this way…$,"Debería entrenarme en el Monte Pírico.\nSi sigo así, no gano en la vida…$",,PBH adapted
+Route123_Text_JackiIntro,Don't be too happy if your Pokémon\ndevelop psychic powers.\pYou need to refine those powers to\nmake them really useful.$,No te pongas a dar botes si tus\nPokémon desarrollan poderes psíquicos.\pTienes que perfeccionarlos mucho\nsi quieres hacer buen uso de ellos.$,,PBH adapted
+Route123_Text_JackiDefeat,Overwhelmed!$,¡Prodigioso!$,,PBH
+Route123_Text_JackiPostBattle,We all have psychic powers.\nWe've just forgotten how to use them.$,Todos tenemos poderes psíquicos…\nSimplemente no sabemos cómo usarlos.$,,PBH
+Route123_Text_JackiRegister,I would like to face you again.\nIs that okay with you?$,Me gustaría volver a luchar\ncontigo. ¿Te apetece?$,,PBH
+Route123_Text_JackiRematchIntro,Have you awoken the psychic powers\nwithin you?$,¿Has despertado los poderes\npsíquicos que hay en ti?$,,PBH
+Route123_Text_JackiRematchDefeat,Astounding!$,¡Prodigioso!$,,PBH
+Route123_Text_JackiPostRematch,"Your power with Pokémon…\nThat could be a psychic power, too.$",Esa habilidad tuya con los Pokémon…\nPuede que hasta sea un poder psíquico.$,,PBH adapted
+Route123_Text_MiuIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, trainer. I hope your\nPokémon won't cry when they lose.$",,,
+Route123_Text_MiuDefeat,"Miu: Uh-oh, we lost.$","Maru: O-oh, hemos perdido…$",,PBH adapted
+Route123_Text_MiuPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Trainer, your Pokémon are\nstrong because you are friends.$",,,
+Route123_Text_MiuNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's no fun to battle if you\ndon't have two Pokémon.$,,,
+Route123_Text_YukiIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Yuki:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay!\nWe're beating the TRAINER's Pokémon!$,,,
+Route123_Text_YukiDefeat,"Yuki: Uh-oh, we lost.$","Yola: O-oh, hemos perdido…$",,PBH adapted
+Route123_Text_YukiPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Yuki:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Why are you so strong?\nWe've never lost before.$,,,
+Route123_Text_YukiNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Yuki:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's no fun to battle if you\ndon't have two Pokémon.$,,,
+Route123_Text_KindraIntro,Mt. Pyre…\nWhere the spirits of Pokémon sleep…\lWill your Pokémon sleep?$,El Monte Pírico… Donde duermen los\nespíritus de los Pokémon que han\lpartido… ¿Los tuyos también duermen?$,,PBH adapted
+Route123_Text_KindraDefeat,Overflowing with vitality…$,Pues no: están la mar de despiertos…$,,PBH
+Route123_Text_KindraPostBattle,Mt. Pyre…\nWhere the spirits of Pokémon sleep…\pIt must overflow with a power that\nsoothes spirits…$,El Monte Pírico… Donde duermen los\nespíritus de los Pokémon que han\lpartido…\pDebe de contener un poder que sosiega\nel alma…$,,PBH adapted
+Route123_Text_FernandoIntro,I'll turn your lights out while\nI rip through this tune!$,¡Mi canto de guerra te\nva a electrificar!$,,PBH
+Route123_Text_FernandoDefeat,"Hey, hold it!\nI was still playing the intro!$","¡Un momento, que todavía\nno había empezado!$",,PBH
+Route123_Text_FernandoPostBattle,You're rock steady.\nI'd like to write a tune about you.$,Me gustaría escribir una canción\nsobre tu asombrosa energía.$,,PBH
+Route123_Text_FernandoRegister,"The next time, lend your ears to\nthe full tune, will you?$","La próxima vez déjame tocar mi\ncanto de guerra entero, ¿vale?$",,PBH
+Route123_Text_FernandoRematchIntro,Today's the day I'm going to do it!\nI'll turn out your lights before\lI finish singing my song!$,¡Hoy es mi día!\n¡No hará falta ni acabar mi\lcanción para desenchufarte!$,,PBH
+Route123_Text_FernandoRematchDefeat,"Hey, hold it!\nI haven't even hit the chorus!$","¡Un momento, que todavía no\nhabía llegado al estribillo!$",,PBH
+Route123_Text_FernandoPostRematch,"I thought you'd be so enthralled\nby my tune, you'd lose.$",Creía que mi canción te cautivaría\ntanto que no serías capaz de luchar.$,,PBH
+Route123_Text_DavisIntro,This is my awesome BUG Pokémon!\nMy big brother got it for me.$,Éste es mi imponente Pokémon\nBicho. Me lo ha dado mi hermano.$,,PBH adapted
+Route123_Text_DavisDefeat,Waaaah!\nYou meanie!$,¡Buaaaaa!\n¡Eso no se hace!$,,PBH
+Route123_Text_DavisPostBattle,Don't tell my brother I lost.\nYou have to keep it a secret!$,No le digas a mi hermano que he\nperdido. ¡Que quede entre tú y yo!$,,PBH
+Route123_Text_JazmynIntro,My confidence will get a boost by\nbeating someone obviously strong!$,"Si venzo a alguien tan fuerte como tú,\nganaré en confianza.$",,PBH
+Route123_Text_JazmynDefeat,There goes my confidence…$,Adiós a la confianza en mí misma…$,,PBH
+Route123_Text_JazmynPostBattle,"They say that you can't judge a person\nby their appearance.\pBut often, their looks don't lie…$",Todos dicen que no se puede juzgar\na nadie por su aspecto.\pPero a veces el aspecto lo dice todo…$,,PBH
+Route123_Text_FrederickIntro,"Hello, child!\nCan you spare some time?$","¡Hola, joven!\n¿Tienes un ratillo?$",,PBH
+Route123_Text_FrederickDefeat,"Ah, a mighty capable child!\nLet me contribute to your allowance.$","¡Ah! ¡Juventud, divino tesoro!\n¡Te mereces una recompensa!$",,PBH
+Route123_Text_FrederickPostBattle,Contribute to your allowance?\nWasn't the prize money enough?$,¿Que te dé otra recompensa?\n¿La de antes no te ha bastado?$,,PBH
+Route123_Text_AlbertoIntro,"I have to tell you, BIRD Pokémon\nare my obsession!\pBirds are cool!\nThey're the best!$",Debo reconocerlo: ¡los Pokémon\nPájaro son mi obsesión!\p¡Los pájaros molan!\n¡Son lo mejor que hay!$,,PBH adapted
+Route123_Text_AlbertoDefeat,"Even in defeat, BIRD Pokémon are cool!$",¡Los Pokémon Pájaro molan\nincluso en la derrota!$,,PBH adapted
+Route123_Text_AlbertoPostBattle,I gather BIRD Pokémon feathers that\nscatter during battles.\pI'm going to make a hat with\nBIRD Pokémon feathers.$,Recojo las plumas que los Pokémon\nPájaro sueltan durante los combates.\pMe voy a hacer un sombrero con ellas.$,,PBH adapted
+Route123_Text_EdIntro,"When there are no trainers around,\nI let my Pokémon battle each other.\lI watch them.$","Cuando no me encuentro con ningún\nEntrenador, dejo a mis Pokémon\lluchar entre sí. Yo los observo.$",,PBH adapted
+Route123_Text_EdDefeat,I kind of like your Pokémon.$,Me gustan tus Pokémon.$,,PBH adapted
+Route123_Text_EdPostBattle,"Hehe, I'm swiping your battling ideas!\nI think they'll make me better.$","¡Je, je, pienso usar tus tácticas!\nCreo que me ayudarán a mejorar.$",,PBH
+Route123_Text_JonasIntro,"I lay in ambush, and a trainer has\nlanded in my trap!$",¡Te he tendido una emboscada\ny has caído en mis redes!$,,PBH adapted
+Route123_Text_JonasDefeat,"If you don't lose, how am I supposed\nto have fun playing ninja?$","¡Si no te dejas ganar, jugar a\nser ninja deja de ser divertido!$",,PBH
+Route123_Text_JonasPostBattle,I'm going to ambush a weaker-looking\ntrainer next time.$,Voy a tender una emboscada a un\nEntrenador debilucho la próxima vez.$,,PBH adapted
+Route123_Text_KayleyIntro,I just bought this parasol.\nMy cuteness should be up by a third!$,Me acabo de comprar este parasol.\n¡Es lo mejor para proteger la piel!$,,PBH
+Route123_Text_KayleyDefeat,You're better than me by about\nfive times!$,¡Eres infinitamente mejor que yo!$,,PBH
+Route123_Text_KayleyPostBattle,Using accessories effectively is\nthe secret behind fashion appeal.$,Saber usar los accesorios con\nsabiduría es la clave de la victoria.$,,PBH
+Route124_Text_SpencerIntro,"Hey, are you lost at sea?\pIf you can beat my Pokémon,\nI can serve as your pilot.$","Oye, ¿te has perdido?\pSi logras vencer a mis Pokémon, te\nayudaré a encontrar el norte.$",,PBH adapted
+Route124_Text_SpencerDefeat,I lost my bearings in battle!$,¡Yo sí que he perdido el norte!$,,PBH
+Route124_Text_SpencerPostBattle,"Many people lose their bearings at sea.\pIf you're that sort, you should refer\nto the PokéNav's MAP.$","Mucha gente se pierde en el mar.\pSi es tu caso, deberías consultar\nel Mapa del Pokénav.$",,PBH adapted
+Route124_Text_RolandIntro,Hm! You're riding a Pokémon instead\nof swimming yourself…\pI am envious!$,"¡Anda! ¡Montas un Pokémon,\nasí no tienes que nadar!\p¡Qué envidia!$",,PBH adapted
+Route124_Text_RolandDefeat,Oh!\nI can't…$,Oh… Así no vale…\nLuchar nadando es más difícil…$,,PBH
+Route124_Text_RolandPostBattle,I'm getting chilled…\nI've been in the water too long…\pI wish I could ride a Pokémon like you…$,Me estoy quedando arrugado…\nLlevo demasiado tiempo en el agua…\pSi pudiera montar un Pokémon como tú…$,,PBH adapted
+Route124_Text_JennyIntro,"If you just float in the sea like\nthis, Pokémon come around to play.$","Si te quedas flotando en el mar así,\nlos Pokémon vienen a jugar contigo.$",,PBH adapted
+Route124_Text_JennyDefeat,"Oh, darn.\nI've gone and lost.$",Oh…\nPerdida en el mar…$,,PBH
+Route124_Text_JennyPostBattle,"While swimming, I noticed that some\nPokémon attack, and some just watch.\pI guess Pokémon have personalities\nof their own.$","Nadando, nadando, me he dado cuenta\nde que hay Pokémon que atacan,\lmientras que otros sólo miran…\pSe ve que cada Pokémon tiene una\npersonalidad diferente.$",,PBH adapted
+Route124_Text_JennyRegister,"It's only on a whim, but maybe I'll get\nyou to register me in your PokéNav.$",Tengo un capricho: quiero que\nme registres en tu Pokénav.$,,PBH adapted
+Route124_Text_JennyRematchIntro,"If you just float in the sea like this,\ntrainers challenge you!$","Si te quedas flotando en el mar así,\n¡los Entrenadores te desafían!$",,PBH adapted
+Route124_Text_JennyRematchDefeat,That's strange…\nI lost again…$,Esto es rarísimo…\nHe vuelto a perder…$,,PBH
+Route124_Text_JennyPostRematch,"This has nothing to do with anything,\nbut maybe I'll visit the Trick House.$","No es que tenga nada que ver, pero\ncreo que voy a ir a la Casa Treta.$",,PBH adapted
+Route124_Text_GraceIntro,I'm growing bored of swimming…\nHow about a battle?$,Estoy harta de nadar.\n¿Y si luchamos un rato?$,,PBH
+Route124_Text_GraceDefeat,I had no idea that you were\nthis strong!$,"¡Si hubiera sabido que eras tan\nfuerte, no habría dicho nada!$",,PBH
+Route124_Text_GracePostBattle,All the effort you put in must have\nmade you this strong.$,Te esfuerzas tanto que ésa debe de\nser la razón de que seas tan fuerte.$,,PBH
+Route124_Text_ChadIntro,Fufufufu… I dive deep underwater\nto go deep under cover.\lPlumbing the depths is where I excel!$,"Ja, ja, ja… Buceo hasta el fondo\npara que nadie me vea.\l¡Soy un as del buceo!$",,PBH
+Route124_Text_ChadDefeat,"Glub, glub, glub…\nI'm sinking…$","Glu, glu, glu…\nMe hundo…$",,PBH
+Route124_Text_ChadPostBattle,I have it on good authority that\nthere's a DIVE spot around here.\pIt gives me the urge to go deep\nagain…$,Sé de buena tinta que hay un lugar\ndonde hacer Buceo por aquí.\pMe están entrando ganas de ir allí…$,,PBH adapted
+Route124_Text_LilaIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lila:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sigh…\pHere I am in the sea, but who's with me?\nMy little brother!\pLet's battle so I won't have to dwell\non that!$",,,
+Route124_Text_LilaDefeat,Lila: Roy! It's your fault we lost!\nYou're in for it later!$,Rita: ¡Saro! ¡Que hayamos perdido\nes culpa tuya! ¡Ya verás luego!$,,PBH adapted
+Route124_Text_LilaPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lila:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sigh…\pIf only it wasn't my little brother\nnext to me, but a nice boyfriend…$",,,
+Route124_Text_LilaNotEnoughMons,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lila:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're planning to battle us?\nNot unless you have two Pokémon.$,,,
+Route124_Text_RoyIntro,{TEXT_COLORS RED LIGHT_RED WHITE}Roy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My big sister is tough at Pokémon!\pDon't cry when you lose!$,,,
+Route124_Text_RoyDefeat,{TEXT_COLORS RED LIGHT_RED WHITE}Roy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uh-oh…\nMy big sister will chew me out…$,,,
+Route124_Text_RoyPostBattle,{TEXT_COLORS RED LIGHT_RED WHITE}Roy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My big sister is really scary\nwhen she gets angry.\pThat's why she doesn't have a\nboyfriend.$,,,
+Route124_Text_LilaRoyRegister,"{TEXT_COLORS RED LIGHT_RED WHITE}Roy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Will you battle with us again?\nBut take it easy next time, okay?$",,,
+Route124_Text_RoyNotEnoughMons,"{TEXT_COLORS RED LIGHT_RED WHITE}Roy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Did you want to battle us?\nBring two Pokémon, then.$",,,
+Route124_Text_LilaRematchIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lila:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sigh…\pHere I am in the sea, but who's with me?\nMy little brother!\pOh, hi, it's been a while. Let's battle\nso I won't have to dwell on things!$",,,
+Route124_Text_LilaRematchDefeat,Lila: Roy!\nIt's your fault we lost again!\pWe're having a training session later!$,"Rita: ¡Saro!\n¡Hemos vuelto a perder por tu culpa!\p¡Luego vas a tener una buena sesión\nde entrenamiento, a ver si aprendes!$",,PBH adapted
+Route124_Text_LilaPostRematch,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lila:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sigh…\pIf I had a nice boyfriend, we'd beat\nanyone with lovely combinations…$",,,
+Route124_Text_RoyRematchIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Roy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If we lose, I'll catch heck.\nI'm going to go totally all out!$",,,
+Route124_Text_RoyRematchDefeat,{TEXT_COLORS RED LIGHT_RED WHITE}Roy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uh-oh…\nMy big sister will chew me out again.$,,,
+Route124_Text_RoyPostRematch,{TEXT_COLORS RED LIGHT_RED WHITE}Roy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My big sister is really scary\nwhen she gets angry.\pShe's going to make me train really\nhard with Pokémon later…$,,,
+Route124_Text_DeclanIntro,"Here I am swimming by my lonesome\non this wide, beautiful sea.\pThere's no other word for it.\nThis is pathetic!$","Aquí estoy, nadando más solo que la\nuna en este vasto y hermoso mar.\pNo hay otro modo de describirlo…\n¡Es para echarse a llorar!$",,PBH
+Route124_Text_DeclanDefeat,I'm feeling blue.\nBlue as the sky…$,Qué depre tengo…\nMás vasta que el vasto mar…$,,PBH
+Route124_Text_DeclanPostBattle,I should chat up lady SWIMMERS\nand invite them on a long swim.$,Voy a buscar a alguna Nadadora\nque quiera flotar un rato conmigo.$,,PBH adapted
+Route124_Text_IsabellaIntro,I'm not going to lose to some\nsurfer trainer.$,Los surfistas me rebotan.\n¡No pienso dejarte ganar!$,,PBH adapted
+Route124_Text_IsabellaDefeat,I've only got sweat in my eyes!\nI am not crying!$,¡Que no! ¡Que no estoy llorando!\n¡Es que me has salpicado!$,,PBH
+Route124_Text_IsabellaPostBattle,You can find pretty colored shards\nof things around here.$,Por aquí se encuentran trozos\nde cosas de todos los colores.$,,PBH
+Route125_Text_NolenIntro,"I heard you approaching, so I hung\naround for you!$",Te estaba esperando…\n¡Voy a por ti!$,,PBH
+Route125_Text_NolenDefeat,I surrender!$,¡Esto no estaba previsto!$,,PBH
+Route125_Text_NolenPostBattle,Sound travels faster in water than\nit does through air.$,"El sonido viaja más rápido en el agua\nque en el aire. Interesante, ¿eh?$",,PBH
+Route125_Text_StanIntro,"Hey, there!\nCheck out my sweet Pokémon!$","¡Hola, hola!\n¡Mira qué Pokémon tan chulo tengo!$",,PBH adapted
+Route125_Text_StanDefeat,I floundered…$,No he luchado con ganas…$,,PBH
+Route125_Text_StanPostBattle,"I was blown away by Horsea's charm,\nso I started swimming, too.$","Me he dejado engatusar por el encanto\nde Horsea, por eso empecé a nadar.$",,PBH adapted
+Route125_Text_TanyaIntro,I'm tired of swimming.\nAre you up for a battle with me?$,Estoy hasta las narices de nadar.\n¿Te apetece luchar contra mí?$,,PBH
+Route125_Text_TanyaDefeat,You're too much!$,¡Eres impresionante!$,,PBH
+Route125_Text_TanyaPostBattle,Whew…\nWhich way is it to Mossdeep City?$,Da igual…\n¿Cómo se llega hasta Ciudad Algaria?$,,PBH adapted
+Route125_Text_SharonIntro,How would you like to take on the\nWATER-type Pokémon I raised?$,¿Estás de humor para enfrentarte\na mi Pokémon de tipo Agua?$,,PBH adapted
+Route125_Text_SharonPostBattle,Your power… You're the real deal.\nI'm amazed!$,Qué fuerza… No he visto nada igual…\n¡Estoy impresionada!$,,PBH
+Route125_Text_ErnestIntro,"Ahoy! I'm a buff, tough sailor!\nI've braved the world's seas!$","¡Eh, grumete! Soy un Marinero\nmuy curtido. ¡Un lobo de mar!$",,PBH adapted
+Route125_Text_ErnestDefeat,Gwrroooar!\nI couldn't win!$,¡Grrrrrrrrrr!\n¡No he logrado derrotarte!$,,PBH
+Route125_Text_ErnestPostBattle,"The tide ebbs and flows inside the\nShoal Cave.\pBy the way, it's about six hours from\nhigh tide to low tide. Did you know?$",La marea sube y baja en el interior\nde la Cueva Cardumen.\p¿Sabías que entre la marea alta\ny la baja hay seis horas de diferencia?$,,PBH adapted
+Route125_Text_ErnestRegister,"Register me in your PokéNav,\nand I'll tell you something good.$",Regístrame en tu PokéNav\ny no te arrepentirás.$,,PBH adapted
+Route125_Text_ErnestRematchIntro,"It's high time I get my payback\nfrom you! Come on, we're battling!$",Ya va siendo hora de que me tome\nmi revancha. ¡Ven aquí!$,,PBH
+Route125_Text_ErnestRematchDefeat,I couldn't win!\nI flat out couldn't win!$,"He perdido estrepitosamente…\nEso es, lisa y llanamente…$",,PBH
+Route125_Text_ErnestRematchPostBattle,"The Shoal Cave…\pThere are places you can and can't\nget to depending on the rise and fall\lof the tide.\pBy the way, it's about six hours from\nhigh tide to low tide. Don't forget!$","La Cueva Cardumen…\pHay lugares a los que puedes acceder\no no según el estado de la marea.\pAh, recuerda que hay seis horas de\ndiferencia entre la marea alta y la baja.$",,PBH adapted
+Route125_Text_KimIntro,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kim:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A funny old man lives in the\nShoal Cave. Someone told me.\lAre you going to see him, too?$",,,
+Route125_Text_KimDefeat,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kim:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I thought we would win.$,,,
+Route125_Text_KimPostBattle,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kim:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A funny old man lives in the\nShoal Cave, doesn't he?\pLet's go see him, Iris!$",,,
+Route125_Text_KimNotEnoughMons,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kim:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No, no, no! You need two Pokémon,\nor it's just no good!$",,,
+Route125_Text_IrisIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Iris:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kim, can you tell me what we're\nlooking for out here?$",,,
+Route125_Text_IrisDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Iris:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, we came sort of close.$",,,
+Route125_Text_IrisPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Iris:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kim, are we really going into\nthe Shoal Cave?\lWe'll get all wet.$",,,
+Route125_Text_IrisNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Iris:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, we could never, ever do\nanything like a 2-on-1 battle.$",,,
+Route125_Text_PresleyIntro,Why would a BIRDKEEPER like me\ncome out to the sea?$,¿Qué hace un Ornitólogo como\nyo con el agua hasta el cuello?$,,PBH adapted
+Route125_Text_PresleyDefeat,Okay.\nI'll tell you why I'm here.$,"Vale, te voy a decir qué hago aquí.$",,PBH
+Route125_Text_PresleyPostBattle,I put a message in a bottle and put\nit out to sea.\pI'm sure that a girl SWIMMER will\nfind it!$,Voy a meter un mensaje en una\nbotella para que se la lleve el mar.\p¡Seguro que la encuentra\nuna Nadadora!$,,PBH adapted
+Route125_Text_AuronIntro,Hey! Was it you throwing garbage\ninto the sea?$,¡Oye!\n¿Estabas tirando basura al mar?$,,PBH
+Route125_Text_AuronDefeat,"Oh, you weren't throwing trash into\nthe sea.$","Ah, no, tú eres una persona\nla mar de limpia.$",,PBH
+Route125_Text_AuronPostBattle,I found an unsightly bottle bobbing\nin the waves earlier.\pIt angers me that someone would\npollute the sea!$,Antes he visto una botella\nasquerosa entre las olas.\p¡Me pone de malas pulgas\nla gente que contamina el mar!$,,PBH
+Route126_Text_BarryIntro,Swimming is a full-body workout!\nYou will get fit!$,La natación es el deporte más completo.\n¡Te pones súper en forma!$,,PBH
+Route126_Text_BarryDefeat,I admit it!\nYou win!$,"¡Vale, vale, sí! ¡Has ganado!$",,PBH
+Route126_Text_BarryPostBattle,Thanks to my daily swimming routine…\nLook! Feast your eyes on this physique!$,"Como me hago largos cada día…,\n¡mírame! ¡Estoy hecho un figurín!$",,PBH
+Route126_Text_DeanIntro,This towering white mountain of rock\nis Sootopolis City.$,Esa alta montaña de roca blanca\nes Arrecípolis.$,,PBH adapted
+Route126_Text_DeanDefeat,I was done in?$,¡Me dejas hecho polvo!$,,PBH
+Route126_Text_DeanPostBattle,I can't find the entrance to\nSootopolis. Where could it be?$,No encuentro la entrada a\nArrecípolis. ¿Dónde estará?$,,PBH adapted
+Route126_Text_NikkiIntro,Ufufufufu!\nI'm a mermaid!$,"¡Ji, ji, ji, ji!\n¡Nado como una sirena!$",,PBH
+Route126_Text_NikkiDefeat,"My fantasy burst as if it were a bubble!\nBlub, blub, blub…$","Me has dejado más chafada que un\nlenguado… Glu, glu, glu…$",,PBH
+Route126_Text_NikkiPostBattle,You thrashed me… I want to\ndisappear in a wave of despair…$,Vaya paliza me has dado… Quisiera\nque me tragara el mar…$,,PBH
+Route126_Text_BrendaIntro,"Hello, kiddo!\nWant a battle with me?$","¡Hola, mequetrefe!\n¿Luchas contra mí?$",,PBH
+Route126_Text_BrendaDefeat,"Oh, noooooh!$","¡Oh, nooooo!$",,PBH
+Route126_Text_BrendaPostBattle,I love frolicking with Pokémon in\nthe sea like this!$,Me encanta jugar con los Pokémon\nsaltando entre las olas…$,,PBH adapted
+Route126_Text_PabloIntro,Check out this sculpted body!\nI'm more cut than a BLACK BELT!$,¡Admira mi escultural cuerpo!\n¡Tengo más músculos que un Karateka!$,,PBH adapted
+Route126_Text_PabloDefeat,Whoops! Too strong!\nNot bad! Not bad at all!$,"¡Guau, menudo derroche de fuerza!\n¡No está mal! ¡Pero que nada mal!$",,PBH
+Route126_Text_PabloPostBattle,Losing to you stimulated my senses!\nI'll train myself and Pokémon harder!$,La derrota no me amilana. ¡Pienso\nentrenarme muchísimo más!$,,PBH adapted
+Route126_Text_PabloRegister,"Yep, you're not bad at all!\nI'd like to get to know you more!$","¡Oye, no ha estado nada mal!\n¡Me gustaría conocerte mejor!$",,PBH
+Route126_Text_PabloRematchIntro,Check out this beautiful body!\nI'm more shapely than a SWIMMER!$,¡Admira mi escultural cuerpo!\n¡Tengo más músculos que un Nadador!$,,PBH adapted
+Route126_Text_PabloRematchDefeat,Whoops! Really too strong!\nNot bad! Not bad at all!$,"¡Guau, menudo derroche de fuerza!\n¡No está mal! ¡Pero que nada mal!$",,PBH
+Route126_Text_PabloPostRematch,I'm going to train even harder!\nYou're a great motivator!\lYou have to come back again!$,¡Voy a entrenarme aún más!\n¡Me motivas como nadie!\l¡Tienes que volver por aquí!$,,PBH
+Route126_Text_LeonardoIntro,"I couldn't even swim last year,\nbut now I'm a decent SWIMMER.\pI think I'm capable of anything now.$","No hace mucho que aprendí a nadar,\npero ya soy todo un Nadador.\pNo hay nada que se me resista.$",,PBH adapted
+Route126_Text_LeonardoDefeat,"Sheesh, getting greedy didn't do\na thing for me.$","Uf, debería haber sido más humilde.$",,PBH
+Route126_Text_LeonardoPostBattle,"If you practice at something,\nyou will get better at it.\pYou're young--don't be afraid to\ntry all sorts of things!$","La práctica te ayuda a mejorar.\pEres joven, así que no dudes\nen probar y experimentar.$",,PBH
+Route126_Text_IsobelIntro,"If seawater gets up your nose,\ndoesn't it feel terrible?$","No hay nada peor que te entre agua\npor la nariz, ¿no estás de acuerdo?$",,PBH
+Route126_Text_IsobelDefeat,"Ack! Why, you…\nGlub!$","¡Aj! ¿Por qué…?\n¡Glu, glu, glu!$",,PBH
+Route126_Text_IsobelPostBattle,"Ooh, I choked on some water!\nIt's bitter! It's salty!!$","¡Ah, he tragado agua!\n¡Qué salada está!$",,PBH
+Route126_Text_SiennaIntro,I'm throwing my whole heart\ninto this!$,¡Pienso luchar con todas mis ganas!$,,PBH
+Route126_Text_SiennaDefeat,You had more heart!$,¡Tú sí que tenías ganas de ganar!$,,PBH
+Route126_Text_SiennaPostBattle,I need to cool down now…\nI think I'll go for a dive.$,Es hora de relajarse…\nVoy a bucear un poco.$,,PBH
+Route127_Text_CamdenIntro,I can see it in your face.\nYou want to challenge me.$,Se te ve en la cara. Tú quieres\ndesafiarme…$,,PBH
+Route127_Text_CamdenDefeat,Awawawawawa…$,"Huy, ay, huy, ay, huy…$",,PBH
+Route127_Text_CamdenPostBattle,A well-played match leaves me feeling\nrefreshed and serene.$,"Cuando un combate ha sido bueno,\nme quedo la mar de a gusto…$",,PBH
+Route127_Text_DonnyIntro,Do you have a rival whom you just\nhate to lose against?$,¿No te pasa a ti que te da mogollón\nde rabia perder?$,,PBH
+Route127_Text_DonnyDefeat,Arrrgh!\nI hate losing!$,¡Aaargh! ¡Qué rabia me da!$,,PBH
+Route127_Text_DonnyPostBattle,"If you have a rival, don't you get the\nfeeling that you have to keep getting\lbetter?$",¿Esa rabia no te motiva para seguir\nmejorando cada vez más?$,,PBH
+Route127_Text_JonahIntro,"Through fishing, I have attained a\nstate of becalmed serenity…\pPlease, allow me to demonstrate…$","Pescar me da una paz y una serenidad\nincreíbles… Mira, vas a ver…$",,PBH
+Route127_Text_JonahDefeat,"Though I have lost, my heart remains\ncalm…$","Vale, he perdido, pero sigo tan\n“zen” como siempre…$",,PBH
+Route127_Text_JonahPostBattle,It matters not that I catch nothing.\nThe line remains in the water…$,"Me importa un pepino si pesco algo\no no, yo sigo intentándolo…$",,PBH
+Route127_Text_HenryIntro,Whoops! Don't tell me I snagged\na SURFING Pokémon?$,¡Hala! ¡No me digas que ha picado nada\nmenos que un Pokémon que hace Surf!$,,PBH adapted
+Route127_Text_HenryDefeat,I can't keep up!$,¡No puedo con estos Pokémon!$,,PBH adapted
+Route127_Text_HenryPostBattle,It'd be a handful if I hooked\nyour tough Pokémon!$,Tus Pokémon parecen bastante fuertes.\nMe vendría de vicio pescar unos así…$,,PBH adapted
+Route127_Text_RogerIntro,"Well, hey! This is a match between\na Pokémon fan and a fishing buff!$","¡Eh, tú! ¡Éste es un reto entre un fan de\nlos Pokémon y un pescador aficionado!$",,PBH adapted
+Route127_Text_RogerDefeat,No! My line's all tangled!\nThe party's over!$,"¡Oh, no! ¡Se me ha enredado el sedal!\n¡Se acabó la diversión!$",,PBH
+Route127_Text_RogerPostBattle,"My fishing line's doing a dance!\nThe tangle tango! Hahaha, snarl!$","¡El sedal se ha puesto a bailar!\n¡El baile del enredo! ¡Ja, ja, ja!$",,PBH
+Route127_Text_AidanIntro,BIRD Pokémon have excellent vision.\nThey spot prey from great heights.$,Los Pokémon Pájaro son capaces de\nver a sus presas desde gran altura.$,,PBH adapted
+Route127_Text_AidanDefeat,Whew… I give up.$,Uf… Me rindo…$,,PBH
+Route127_Text_AidanPostBattle,There're lots of diving spots in\nthe sea around here.\pYou can spot them easily from the sky\nbecause of their darker color.$,"Hay un montón de sitios donde bucear\npor aquí cerca.\pSe reconocen rápido por el color del\nagua, que es más oscura que el resto.$",,PBH
+Route127_Text_KojiIntro,Run in your bare feet.\nThat will toughen up your soles!$,Corre sin zapatillas de deporte.\n¡Las plantas de los pies se te\lpondrán más duras que el granito!$,,PBH
+Route127_Text_KojiDefeat,Yowch!\nI got a pebble under a toenail!$,"¡Au, au, au! ¡Se me ha metido una\npiedrecita en la uña del dedo gordo!$",,PBH
+Route127_Text_KojiPostBattle,"Going barefoot feels great.\nBut your RUNNING SHOES are cool, too.$","Me encanta andar descalzo, pero\ntus Deportivas son muy chulas.$",,PBH adapted
+Route127_Text_KojiRegister,This is what I do to people who beat me!\nI hope we can do this again.$,¡Esto es lo que hago con los que me\nderrotan! Espero volver a verte.$,,PBH
+Route127_Text_KojiRematchIntro,I still run in my bare feet daily.\nMy soles are tough!$,Sigo corriendo descalzo cada día.\n¡Tengo curtidísimas las plantas\lde los pies!$,,PBH
+Route127_Text_KojiRematchDefeat,Yowch!\nPebbles dug into my arches!$,"¡Au, au, au! ¡Se me han clavado\npiedrecitas en las plantas de los pies!$",,PBH
+Route127_Text_KojiPostRematch,Want to go barefoot for a while?\nSo I can try your RUNNING SHOES?$,¿Quieres descalzarte un rato?\nAsí podré probarme tus Deportivas.$,,PBH adapted
+Route127_Text_AthenaIntro,We should have a slow and methodical\nmatch.$,Deberíamos enfrentarnos en un\ncombate lento y metódico.$,,PBH
+Route127_Text_AthenaDefeat,You didn't give me the chance to\ndo any strategizing.$,No me has dado la oportunidad\nde usar ninguna estrategia.$,,PBH
+Route127_Text_AthenaPostBattle,"When I'm surrounded by the blue sea\nand sky, it feels as if time slows down.$","Cuando sólo estoy rodeada de mar y\ncielo, siento que el tiempo se detiene.$",,PBH
+Route128_Text_IsaiahIntro,Ever Grande City is still a long ways\naway…$,Ciudad Colosalia todavía\nestá muy lejos…$,,PBH adapted
+Route128_Text_IsaiahDefeat,"My first victory seems to be far\naway, too…$",Mi primera victoria también parece\nestar muy lejos…$,,PBH
+Route128_Text_IsaiahPostBattle,"My whole life has been about losing,\nbut I will never give up!$","Creo que no he ganado nunca ni de\ncasualidad, pero yo sigo dando el callo.$",,PBH
+Route128_Text_IsaiahRegister,"I know I'm not good now, but I think\nI can win eventually.\pPlease register me in your PokéNav.$","Ahora soy un desastre, pero sé\nque algún día lograré ganar.\pAnda, regístrame en tu Pokénav.$",,PBH adapted
+Route128_Text_IsaiahRematchIntro,I'm still feeling good. I'll keep on\nswimming to Ever Grande City.$,Me siento estupendamente. Voy a seguir\nnadando hasta Ciudad Colosalia.$,,PBH adapted
+Route128_Text_IsaiahRematchDefeat,I've yet to taste my first victory…$,Sigo sin haber saboreado la victoria…$,,PBH
+Route128_Text_IsaiahPostRematch,I'll eventually reach Ever Grande City\nwhere I can eventually win…$,Algún día llegaré a Ciudad Colosalia\ny entonces seguro que gano…$,,PBH adapted
+Route128_Text_KatelynIntro,"You have to swim, cycle, and then run\na marathon in a triathlon.\pIt's a grueling race that consists\nof three events.$","En un triatlón tienes que nadar,\nmontar en bici y encima correr…\pSe trata de una feroz carrera que\ncombina tres modalidades.$",,PBH
+Route128_Text_KatelynDefeat,"A Pokémon battle is grueling, too…$",Un combate Pokémon también\nes feroz…$,,PBH adapted
+Route128_Text_KatelynPostBattle,"I have to ride a BIKE next, but…\nI'm about to throw in the towel…$","Ahora me toca montar en Bici, pero…\nestoy por tirar la toalla…$",,PBH adapted
+Route128_Text_KatelynRegister,"Well, I may as well make the best\nof this. I'd like a rematch sometime.$",Será mejor ver el lado positivo de todo\nesto. Volvamos a luchar algún día.$,,PBH
+Route128_Text_KatelynRematchIntro,A triathlon is long. But I guess the\nroad to become the Pokémon champion\lis also a long and grueling one.$,"Un triatlón es largo, pero creo que el\ncamino para convertirse en Campeón\lPokémon también es larguísimo…$",,PBH adapted
+Route128_Text_KatelynRematchDefeat,A Pokémon battle really is harsh\nand unforgiving…$,Los combates Pokémon son duros\ny no perdonan…$,,PBH adapted
+Route128_Text_KatelynPostRematch,You should give serious thought to\nchallenges on Victory Road.$,Deberías plantearte en serio aceptar\nlos retos de la Calle Victoria.$,,PBH adapted
+Route128_Text_AlexaIntro,We've been working so hard to mount\na Pokémon League challenge…\pWe can't afford to lose now!$,Hemos estado trabajando duro para\norganizar una Liga Pokémon…\p¡No podemos perder ahora!$,,PBH adapted
+Route128_Text_AlexaDefeat,Oh!\nHow could this happen?!$,¡Pero…!\n¡¿Cómo ha podido pasar?!$,,PBH
+Route128_Text_AlexaPostBattle,"After all I've done to get here,\nI won't give up after one setback.$","Después de todo lo que he hecho para\nllegar hasta aquí, no pienso rendirme.$",,PBH
+Route128_Text_RubenIntro,There is no stronger trainer than I!$,¡No hay Entrenador mejor que\nmi menda lerenda!$,,PBH adapted
+Route128_Text_RubenDefeat,This can't be!$,¡Esto no ha pasado de verdad!$,,PBH
+Route128_Text_RubenPostBattle,There probably is no stronger trainer\nthan you!$,Probablemente no hay Entrenador\nque pueda compararse contigo…$,,PBH adapted
+Route128_Text_WayneIntro,"I want to visit Ever Grande, so I\ncaught myself a Pokémon that knows\lthe move WATERFALL to crest the falls.$","Quiero visitar Colosalia, así que\nhe atrapado un Pokémon que conoce\lel movimiento Cascada…$",,PBH adapted
+Route128_Text_WayneDefeat,I'm crestfallen!$,¡Me la he pegado buena!$,,PBH
+Route128_Text_WaynePostBattle,"Awww, phooey!\pMy Pokémon knows WATERFALL, but\nI don't have the Sootopolis Gym badge!$","¡Aaaaay! ¿Por qué yoooo?\p¡Mi Pokémon conoce Cascada, pero no\ntengo la Medalla del Gimnasio de\lArrecípolis!$",,PBH adapted
+Route128_Text_HarrisonIntro,You're looking awfully tough.\nI wonder if I can win?$,Pareces asombrosamente fuerte.\n¿Podré hacerme con la victoria?$,,PBH
+Route128_Text_HarrisonDefeat,Ouch!\nI guess it was impossible to win.$,¡Au!\nSupongo que ganar era imposible.$,,PBH
+Route128_Text_HarrisonPostBattle,There are tough trainers galore\naround Ever Grande.\pDo you think I may be out\nof my league?$,Hay un montón de Entrenadores fuertes\nalrededor de Ciudad Colosalia.\p¿Crees que no merezco estar aquí?$,,PBH adapted
+Route128_Text_CarleeIntro,The sunlight seems to be more harsh\nin this area.$,El sol brilla con mucha fuerza\npor esta zona.$,,PBH
+Route128_Text_CarleeDefeat,I couldn't see very well because of\nthe sun's glare.$,No podía ver bien porque el sol\nme había deslumbrado.$,,PBH
+Route128_Text_CarleePostBattle,I should go back soon.\nI need to reapply my sunscreen.$,Me parece que me voy a casa\na echarme crema protectora.$,,PBH
+Route129_Text_ChaseIntro,This is my first triathlon.\nI'm all tense and nervous!$,"Éste es mi primer triatlón.\nHuy, qué nervioso estoy…$",,PBH
+Route129_Text_ChaseDefeat,Wroooaaar!\nI failed to win!$,¡Buaaaaaa!\n¡He perdido!$,,PBH
+Route129_Text_ChasePostBattle,"If I'm all tensed up, I won't be able to\ngive it my all.$","Estoy tan, tan nervioso que no voy\na poder dar lo mejor de mí…$",,PBH
+Route129_Text_AllisonIntro,"I'm in the middle of a triathlon,\nbut, sure, why don't we battle?$","Estoy en medio de un triatlón, pero\nme puedo parar a luchar un rato…$",,PBH
+Route129_Text_AllisonDefeat,I was sure I'd win!$,¡Pensé que sería coser y cantar!$,,PBH
+Route129_Text_AllisonPostBattle,Do you know what's the greatest thing\nabout triathlons?\pTesting the limits of your own\nstrength and endurance against\lMother Nature!$,¿Sabes qué mola más de los triatlones?\p¡Que debes llevar hasta el límite tu\nfuerza y tu resistencia contra\lviento y marea!$,,PBH
+Route129_Text_ReedIntro,"Say hey, hey!\nLet's get on with it!$","¡Hola, caracola!\n¡Vamos derechos al asunto!$",,PBH
+Route129_Text_ReedDefeat,"Beat, I'm beaten.\nThat's it, done!$",Vencido. Me han vencido.\n¡Estoy acabado!$,,PBH
+Route129_Text_ReedPostBattle,There's nothing for a loser.\nTime for me to beat it home.$,Paso de perder más tiempo.\n¡Me voy a casa a olvidarme de todo!$,,PBH
+Route129_Text_TishaIntro,What's the hurry?\nLet's take it slow and easy.$,¿A qué viene tanta prisa?\nLas cosas se hacen despacito y\lcon calma…$,,PBH
+Route129_Text_TishaDefeat,"Oh, my.\nI wanted to relax a little more…$",Vaya…\nYo que estaba aquí tan a gustito…$,,PBH
+Route129_Text_TishaPostBattle,Don't you hate making mistakes when\nyou're in a rush?\pThat's why I try to take things\nslowly.$,¿No te fastidia hacer las cosas\ndeprisa y mal?\pPor eso me tomo mi tiempo…$,,PBH
+Route129_Text_ClarenceIntro,"Surfing isn't as easy as it seems,\nisn't that right?$","Hacer Surf no es tan fácil\ncomo parece, ¿verdad?$",,PBH adapted
+Route129_Text_ClarenceDefeat,Winning sure isn't easy.$,Ganar tampoco es fácil.$,,PBH
+Route129_Text_ClarencePostBattle,You have your sights on the Pokémon\nLEAGUE? Keep at it!$,¿Que planeas llegar a la Liga Pokémon?\n¡Pues entonces mucha suerte!$,,PBH adapted
+Route130_Text_RodneyIntro,What a surprise! I didn't expect to\nsee a trainer out in the sea.\pI think we should battle!$,¡Qué sorpresa! ¡No sabía que los\nEntrenadores salían al mar!\p¡Luchemos para celebrarlo!$,,PBH adapted
+Route130_Text_RodneyDefeat,This kid's awfully tough…$,"Uf… Eres fuerte, ya lo creo…$",,PBH
+Route130_Text_RodneyPostBattle,Your eyes have that look of someone\nwho's experienced harsh challenges\land won. It suits you well!$,Tus ojos tienen ese brillo propio de los\nque están acostumbrados a aceptar\lretos y salir airosos. ¡Te va muy bien!$,,PBH
+Route130_Text_KatieIntro,"In the deep blue sea,\nmy shattered blue heart finds\lcomfort among waves.$",Mi corazón se regocija cuando\nfloto entre las suaves olas\ldel ancho y profundo mar…$,,PBH
+Route130_Text_KatieDefeat,"Like the vast blue sea,\nthe world of Pokémon spans\ldepths beyond belief.$",La amplitud de mi derrota se\npierde en el horizonte…$,,PBH adapted
+Route130_Text_KatiePostBattle,The world's children dream\nof one day becoming\lthe Pokémon champion.$,Todos los niños del mundo sueñan\ncon convertirse en Campeones\lPokémon algún día. ¡Lógico!$,,PBH adapted
+Route130_Text_SantiagoIntro,Floating on the open sea like this…\nIt's peaceful.$,Qué bien se está flotando en el mar…\nSe te olvidan todos los problemas.$,,PBH
+Route130_Text_SantiagoDefeat,I needed to be a little less peaceful!$,¿Por qué has venido a darme problemas?$,,PBH
+Route130_Text_SantiagoPostBattle,Swimming and battling like this…\nI'm one happy guy…$,"Nadar, luchar; luchar, nadar…\nNo sé qué me gusta más…$",,PBH
+Route131_Text_RichardIntro,"The sea is teeming with Pokémon.\nIt's not easy swimming, I tell you.$","El mar está plagado de Pokémon.\nAsí no hay quien nade, uf…$",,PBH adapted
+Route131_Text_RichardDefeat,Pokémon raised by trainers are\nseriously tough…$,Los Pokémon que entrenas tú mismo\nsiempre son los más fuertes…$,,PBH adapted
+Route131_Text_RichardPostBattle,Gasp… Gasp…\nI'm wiped out…\pThe going's easy. It's the leaving\nthat's the hard part.\pWill I have any energy left to make\nthe return trip?$,"Uf… Uf… No puedo ni con mi alma…\pLa ida fue fácil, pero la vuelta…\n¡se me va a salir el higadillo!\p¿Tendré fuerzas para llegar\nhasta la costa?$",,PBH
+Route131_Text_HermanIntro,The sea… The sea… The sea…\nThe sea as far as these eyes can see!\lI'm sick and tired of the sea!$,El mar… La mar… El mar…\nEl mar es grande hasta aburrir…\l¡Y yo estoy hasta las narices!$,,PBH
+Route131_Text_HermanDefeat,Bleah!$,¡Noooo!$,,PBH
+Route131_Text_HermanPostBattle,"Bored I am by the sea, but swim I must.\pI'm a born swimmer!\nThat's what I am.$","Estoy aburridísimo, pero debo seguir…\p¡Soy un nadador nato!\n¡No sé hacer otra cosa!$",,PBH
+Route131_Text_SusieIntro,"Hi, sweetie, wait!\nWe should battle, you and I!$","¡Hola, hola, hola…!\n¿Te hace un combatito?$",,PBH
+Route131_Text_SusieDefeat,You're tough in spite of the way\nyou look!$,"¡No pareces gran cosa, pero\ndas mucha guerra!$",,PBH
+Route131_Text_SusiePostBattle,Did you see a guy over there who whines\nthat he's bored of the sea?\pThat's all talk.\nHe's hopelessly in love with the sea!$,¿Has hablado con este chico que no\npara de quejarse todo el rato?\pEs todo de boquilla.\n¡En realidad le gusta el mar más\lque a un niño una piruleta!$,,PBH
+Route131_Text_KaraIntro,Why do men love bathing suits so much?\pThey all ogle me!$,¿Por qué me mirará tanto todo\nel mundo?\p¿Será por mi gran estilo nadando?$,,PBH
+Route131_Text_KaraDefeat,I'm out of my depth!$,¡Me he quedado sin aliento!$,,PBH
+Route131_Text_KaraPostBattle,Maybe it's not my bathing suit that\nmakes men look. It must be my beauty!$,"Pues, si no es por mi fabuloso estilo…,\n¡será por mi brillante personalidad!$",,PBH
+Route131_Text_ReliIntro,{TEXT_COLORS RED LIGHT_RED WHITE}Reli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We'll work together as siblings\nto take you on!$,,,
+Route131_Text_ReliDefeat,{TEXT_COLORS RED LIGHT_RED WHITE}Reli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We couldn't win even though we\nworked together…$,,,
+Route131_Text_ReliPostBattle,{TEXT_COLORS RED LIGHT_RED WHITE}Reli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The people of Pacifidlog are\ntogether with the sea and Pokémon from\lthe time they are born.$,,,
+Route131_Text_ReliNotEnoughMons,"{TEXT_COLORS RED LIGHT_RED WHITE}Reli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You don't have two Pokémon?\nWe can't enjoy a battle, then.$",,,
+Route131_Text_IanIntro,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm doing my best together with\nmy sis!$,,,
+Route131_Text_IanDefeat,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I did my best with my sis,\nbut we still couldn't win…$",,,
+Route131_Text_IanPostBattle,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You know how Pacifidlog is\na floating town?\pSo, wherever there is the sea,\nthat's a part of Pacifidlog!$",,,
+Route131_Text_IanNotEnoughMons,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you have two Pokémon,\nwe'll take you on!$",,,
+Route131_Text_TaliaIntro,"If you can beat me, I'll give you some\ngreat information!$","¡Si ganas, te daré una información\nque vale su peso en oro!$",,PBH
+Route131_Text_TaliaDefeat,Oh?\nDid I lose?$,¿Eh?\n¿He perdido?$,,PBH
+Route131_Text_TaliaPostBattle,There is an odd place nearby.\nThere's a huge tower there.\lWhy don't you go take a look?$,Cerca de aquí hay un lugar muy extraño.\nAllí se alza una torre gigantesca.\l¿Por qué no vas a echar un vistazo?$,,PBH
+Route131_Text_KevinIntro,"The people of Pacifidlog are\na peaceful bunch.\pThey never get angry.\nThat goes for me, too.$","Los habitantes de Oromar son\nde lo más pacífico que hay.\pNo se enfadan ni a la de tres.\nDe hecho, yo también soy así.$",,PBH adapted
+Route131_Text_KevinDefeat,Oops!$,Me has dejado “plisplado”.$,,PBH
+Route131_Text_KevinPostBattle,"Tch! …Oh, wait.\nI'm not angry. Honestly!\pBut, boy, you're strong!\nHahaha!$","¡Bah! Eh, un momento…\nNo estoy enfadado, ¡en serio!\p¡Pero lo tuyo es fuerza y lo demás\nson tonterías! ¡Ja, ja, ja!$",,PBH
+Route132_Text_GilbertIntro,"I used to catch colds all the time as\na kid, but I became totally fit after\lI started swimming.$","Cuando era pequeñito, me resfriaba\ncada dos por tres, pero desde que\lnado, no pillo ni uno.$",,PBH
+Route132_Text_GilbertDefeat,I crave more power…$,Ojalá fuera más fuerte que esto…$,,PBH
+Route132_Text_GilbertPostBattle,"Trainers travel the fields and\nmountains, so they must be fit, too.$",Los Entrenadores viajan por valles\ny montañas. ¡Deben estar en forma!$,,PBH adapted
+Route132_Text_DanaIntro,I try not to swim where the currents\nare too strong.$,Nunca nado en los sitios donde\nhay demasiada corriente.$,,PBH
+Route132_Text_DanaDefeat,"Oh, please, no!$",¡Qué requetemal…!$,,PBH
+Route132_Text_DanaPostBattle,"If I get swept away, I'll lose all my\nsense of place…$","Si se me llevara la corriente, creo\nque pasaría un mal rato…$",,PBH
+Route132_Text_RonaldIntro,"Win or lose, you'll never know until\nyou try!$","Victoria o derrota… ¡Si no lo intentas,\nno sabrás el resultado!$",,PBH
+Route132_Text_RonaldDefeat,Waah!\nI sank in defeat!$,¡Aaaaaah!\n¡Me hundo en la derrota!$,,PBH
+Route132_Text_RonaldPostBattle,I never battle when I know I'll win.\nI like to battle at the razor's edge of\lvictory and defeat!$,Nunca lucho si tengo claro que voy a\nganar. Lo que me gusta es la emoción\lde la incertidumbre…$,,PBH
+Route132_Text_KiyoIntro,I contemplate Pokémon 24 hours a day.\nHow could you possibly beat me?$,Estoy con mi Pokémon las 24 horas\ndel día. ¿Cómo pretendes que pierda?$,,PBH adapted
+Route132_Text_KiyoDefeat,I lose.\nI will concede defeat.$,¿He perdido…?\nVaya ridículo que he hecho…$,,PBH
+Route132_Text_KiyoPostBattle,"Urggh…\nYou're a Pokémon fanatic, aren't you?\pYou must contemplate Pokémon 24 hours\na day, don't you?$","Brrr…\nTú eres un fan de los Pokémon, ¿eh?\pTú sí que pasas cada segundo del día\ncon tus Pokémon, ¿eh?$",,PBH adapted
+Route132_Text_MakaylaIntro,"I'm always with my husband,\nbut I can win even without him.$","Siempre lucho junto a mi marido,\npero podría ganar sin su ayuda.$",,PBH
+Route132_Text_MakaylaDefeat,"Oh, I guess I wasn't good enough.$","Oh, parece que la unión hace la fuerza.$",,PBH
+Route132_Text_MakaylaPostBattle,That young man over there looks just\nlike my husband when he was young.\pHe's making me blush!$,"Allí hay un muchacho que es idéntico\na mi marido de joven.\p¡Ah, cómo pasa el tiempo!$",,PBH
+Route132_Text_JonathanIntro,Someone's been watching me intently.\nWas it you?$,Hay alguien que no me quita\nojo de encima. ¿Eres tú?$,,PBH
+Route132_Text_JonathanDefeat,"Wow!\nThat's pretty strong, all right!$",¡Guau!\n¡Menuda exhibición de fuerza!$,,PBH
+Route132_Text_JonathanPostBattle,I can't shake this feeling that\nsomeone's watching me.\pI can't concentrate!$,Esta sensación de que hay alguien\nobservándote es agobiante.\p¡Así no hay quien se concentre!$,,PBH
+Route132_Text_PaxtonIntro,Now where could my wife have gone?\nI'm always with her.\lI wonder if I can win on my own.$,¿Adónde se habrá ido mi mujercita?\nSiempre luchamos juntos.\lMe pregunto si podré ganar yo solo…$,,PBH
+Route132_Text_PaxtonDefeat,"Ah, I see that I couldn't manage\nto win on my own after all.$",Ya veo que yo solo no\nllego a ninguna parte.$,,PBH
+Route132_Text_PaxtonPostBattle,My wife must be looking for me.\nI'd best go find her right away.$,Seguro que mi mujer me está\nbuscando. Me voy con ella.$,,PBH
+Route132_Text_DarcyIntro,I liked training here by myself.\nIt's awful that all these people came!$,Con lo que me gusta entrenar a solas…\n¿Por qué habrá venido tanta gente?$,,PBH
+Route132_Text_DarcyDefeat,Okay! I won't complain about other\npeople being here.$,"Vale, no volveré a quejarme.\nSe acabó ser tan asocial.$",,PBH
+Route132_Text_DarcyPostBattle,I suppose I can partner up with that\nold man and challenge that other team.$,Me voy a asociar a ese señor\npara desafiar al otro equipo.$,,PBH
+Route133_Text_FranklinIntro,"Did the currents carry you here, too?\nThis must have been fated.\lLet's battle!$",¿Te ha arrastrado la corriente hasta\naquí? Es el destino… ¡A luchar!$,,PBH
+Route133_Text_FranklinDefeat,Strong!\nToo much so!$,¡Eres fuerte!\n¡Incluso demasiado!$,,PBH
+Route133_Text_FranklinPostBattle,It's just my luck that a tough trainer\nlike you would drift here…\lI must be cursed…$,Sólo a mí me tenía que tocar alguien\ntan fuerte como tú en un combate…\lEstoy gafado…$,,PBH adapted
+Route133_Text_DebraIntro,"I've led a life of woe and misery…\nI've been cast away, and this is where\lI've drifted…$",Llevo una vida de trotamundos…\nAl final he acabado en este lugar…$,,PBH
+Route133_Text_DebraDefeat,Another loss…$,"Vaya, me has derrotado…$",,PBH
+Route133_Text_DebraPostBattle,A life adrift…\nI don't want it anymore!$,"Vagando, siempre vagando…\n¡Creo que voy a asentarme de una vez!$",,PBH
+Route133_Text_LindaIntro,Welcome!\nI've been expecting you!$,¡Hola!\n¡Te estaba esperando!$,,PBH
+Route133_Text_LindaDefeat,No! Please!$,¡Ya vale!\n¡Déjame en paz!$,,PBH
+Route133_Text_LindaPostBattle,A strong child trainer…\nThat's so annoying!$,Alguien tan joven y tan fuerte…\nMe entra la depre…$,,PBH adapted
+Route133_Text_WarrenIntro,"I want to win like everyone else, but I\nwon't raise Pokémon like everyone else.$","Yo nado como todo quisqui, pero soy\nel más original entrenando Pokémon.$",,PBH adapted
+Route133_Text_WarrenDefeat,Darn it!\nMy way is still too slack!$,¡Jarl!\n¡Estoy en la cuerda floja!$,,PBH
+Route133_Text_WarrenPostBattle,"It's way more fun to do things the way\nI want than to be like everybody else.\lI mean, that's obvious!$",Es mucho más original hacer las cosas\na tu modo en vez de como todo el mundo.\l¡Qué perogrullada acabo de soltar!$,,PBH
+Route133_Text_BeckIntro,I came all the way out here with my\nBIRD Pokémon.$,He llegado hasta aquí a lomos de mi\nPokémon Pájaro.$,,PBH adapted
+Route133_Text_BeckDefeat,You…\nYou're stunningly cool!$,Tu estilo…\n¡es asombrosamente guay!$,,PBH
+Route133_Text_BeckPostBattle,"I'd like to go back to Fortree,\nbut I've grown to like this place, too.$","Quisiera volver a Arborada, pero\nle he cogido cariño a este lugar.$",,PBH adapted
+Route133_Text_MollieIntro,I must have battled thousands\nof times. I've lost count.$,He combatido tantísimas veces\nque he perdido la cuenta.$,,PBH
+Route133_Text_MollieDefeat,"I may have lost thousands of times,\nbut a loss still stings.$","Habré combatido miles y miles de veces,\npero perder me sigue fastidiando igual.$",,PBH
+Route133_Text_MolliePostBattle,"Keep at this, youngster. So you can\nbecome like my husband and me.$","Sigue así, joven. Algún día serás tan\nnotable como mi marido y yo.$",,PBH
+Route133_Text_ConorIntro,Young people are too happy to go with\nthe flow. They're without direction.$,Los jóvenes siempre se dejan llevar. Ni\nplanifican ni siguen un rumbo preciso.$,,PBH
+Route133_Text_ConorDefeat,You have a firm sense of purpose.$,Tú pareces tener las cosas claras.$,,PBH
+Route133_Text_ConorPostBattle,Don't let others lead you astray.\nDon't lose direction as you grow older.$,No te dejes influir por los demás.\nSé coherente con tus convicciones.$,,PBH
+Route134_Text_JackIntro,Even those Pokémon that can swim are\ncarried along by the rapid currents.$,Incluso los Pokémon que saben nadar\nson arrastrados por las corrientes.$,,PBH adapted
+Route134_Text_JackDefeat,Aiyeeeeh!$,¡La marea me arrastra!$,,PBH
+Route134_Text_JackPostBattle,I think Pokémon enjoy the fast-running\ncurrents around these parts.$,"Los Pokémon disfrutan en los rápidos,\npero las corrientes son peligrosas…$",,PBH adapted
+Route134_Text_LaurelIntro,My Luvdisc are looking for a fun\nmatch. Will you join us?$,Mis Luvdisc buscan un rival divertido.\n¿Serás tú?…$,,PBH adapted
+Route134_Text_LaurelDefeat,Oopsie!$,"¡Oy, oy, oy!$",,PBH
+Route134_Text_LaurelPostBattle,There's a collector who's after\nthe SCALES of Luvdisc.$,"Hay un coleccionista que busca\nEscamas de Luvdisc, ¿sabías?$",,PBH adapted
+Route134_Text_AlexIntro,"Okeydokey! That's enough rest, gang!\nIt's time for a match!$","¡Okey, makey! ¡Ya vale de gandulear!\n¡Hay que ponerse a luchar!$",,PBH
+Route134_Text_AlexDefeat,Tuckered out again…$,Me han dejado para el arrastre…$,,PBH
+Route134_Text_AlexPostBattle,My BIRD Pokémon get tired quickly after\na long flight…$,Mi Pokémon Pájaro se cansa mucho\ncada vez que vuela una gran distancia…$,,PBH adapted
+Route134_Text_HitoshiIntro,You're a Pokémon trainer.\nNo need for words. We battle now.$,Tú entrenas Pokémon.\nNo digas nada. Sólo pelea.$,,PBH adapted
+Route134_Text_HitoshiPostBattle,"It was I who challenged you, and yet\nI lost. I am deeply shamed…$",Te he desafiado yo y sin embargo\nhe perdido. Una vergüenza…$,,PBH
+Route134_Text_AaronIntro,The savage tide in this area serves to\nmake us stronger than ever.$,La fuerte marea de esta zona te\nayuda a ser cada vez más fuerte.$,,PBH
+Route134_Text_AaronDefeat,I willingly concede defeat.$,"Sí, ya sé, he perdido.$",,PBH
+Route134_Text_AaronPostBattle,"We will return for more training at\nMeteor Falls.\pIf you'd like, you should go, too.\nIt will definitely toughen you up!$",Iremos a entrenarnos en serio\na la Cascada Meteoro.\pQuizás incluso a ti te vendría bien.\n¡Seguro que te haces más fuerte!$,,PBH adapted
+Route134_Text_KelvinIntro,O-our boat!\nThe tide carried it away!$,¡Nu-nuestro barco!\n¡Se lo ha llevado la marea!$,,PBH
+Route134_Text_KelvinDefeat,"Awawawawah!\nPlease, stop! Please!$","¡Auaaaaaaa!\n¡Para, para, por favor!$",,PBH
+Route134_Text_KelvinPostBattle,"If we can't SURF, how are we supposed\nto get home?\pActually, I know a fainted Pokémon\ncan still SURF, but it feels wrong.$","Si no podemos hacer Surf,\n¿cómo vamos a volver a casa?\pCreo que un Pokémon debilitado aún\npuede surfear, pero me parece un abuso.$",,PBH adapted
+Route134_Text_MarleyIntro,Can your Pokémon dodge our\nlightning-quick attacks?$,¿Crees que tus Pokémon podrán evitar\nnuestros velocísimos ataques?$,,PBH adapted
+Route134_Text_MarleyDefeat,I never knew such a technique existed!\nYou've defeated us thoroughly.$,¡Has usado una técnica desconocida\npara mí! ¡La derrota ha sido total!$,,PBH
+Route134_Text_MarleyPostBattle,I haven't lost my passion for speed.\nI will try harder.$,Me sigue apasionando la velocidad.\nMe entrenaré con más ardor.$,,PBH
+Route134_Text_ReynaIntro,My Pokémon can't be taken down\neasily!$,¡No se puede derrotar a mis\nPokémon fácilmente!$,,PBH adapted
+Route134_Text_ReynaDefeat,You're kidding!\nExplain how I lost!$,Esto tiene que ser una broma.\n¡Dime cómo puedo haber perdido!$,,PBH
+Route134_Text_ReynaPostBattle,"Haha!\nYou won, all right!\pI'll work my way back up by taking on\ntrainers I happen to meet!$","¡Ja, ja, ja!\n¡Has ganado, ya lo creo!\p¡Pero volveré a la cima! ¡Lucharé con\ntodos los Entrenadores que vea!$",,PBH adapted
+Route134_Text_HudsonIntro,"Listen, have you seen another sailor\naround here?$","Dime, ¿has visto a algún otro\nMarinero por aquí?$",,PBH adapted
+Route134_Text_HudsonDefeat,"Now, that's something!$","¡Vaya, tú no te andas por las ramas!$",,PBH
+Route134_Text_HudsonPostBattle,"Our boat drifted out to sea.\pMy buddy's a timid fellow, so I'm\nworried about him.$","La marea se ha llevado nuestro barco.\pMi compañero es un pelín apocado,\nasí que me tiene preocupado.$",,PBH
+VSSeeker_Text_BatteryNotChargedNeedXSteps,The battery isn't charged enough.\pNo. of steps required to fully\ncharge the battery: {STR_VAR_1}{PAUSE_UNTIL_PRESS}$,,,
+VSSeeker_Text_NoTrainersWithinRange,There are no Trainers within range\nwho can battle…\pThe VS Seeker was turned off.{PAUSE_UNTIL_PRESS}$,,,
+VSSeeker_Text_TrainersNotReady,The other Trainers don't appear\nto be ready for battle.\pLet's wait till later.{PAUSE_UNTIL_PRESS}$,,,

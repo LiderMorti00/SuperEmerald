@@ -1,0 +1,4 @@
+key,en,es,status,notes
+NewMauville_Entrance_Text_DoorIsLocked,The door is locked.$,La puerta está cerrada.$,,PBH
+NewMauville_Entrance_Text_UseBasementKey,Use the BASEMENT KEY?$,¿Usas la Llave Sótano?$,,PBH adapted
+NewMauville_Entrance_Text_UsedBasementKey,{PLAYER} used the BASEMENT KEY.\pThe door opened!$,{PLAYER} usó la Llave Sótano.\p¡La puerta se ha abierto!$,,PBH adapted

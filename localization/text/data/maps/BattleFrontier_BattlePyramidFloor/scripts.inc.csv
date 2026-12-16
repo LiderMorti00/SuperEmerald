@@ -1,0 +1,130 @@
+key,en,es,status,notes
+BattleFacility_TrainerBattle_PlaceholderText,This is a sample message.$,Mensaje de prueba.$,,PBH
+gText_BattlePyramidConfirmRest,Your Battle Pyramid quest will be\nsaved so that you may quit for now.\lIs that okay?$,Tu expedición de la Pirámide Batalla\nse guardará para que puedas tomarte\lun descanso. ¿Estás de acuerdo?$,,PBH adapted
+gText_BattlePyramidConfirmRetire,Are you sure you want to quit your\nPYRAMID quest?$,¿De verdad deseas abortar\ntu Expedición de Combates?$,,PBH adapted
+BattlePyramid_Text_ExitHintUp1,This floor's exit is in\nthat direction: {UP_ARROW}$,La salida de este nivel está\nen esa dirección: {UP_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintLeft1,This floor's exit is in\nthat direction: {LEFT_ARROW}$,La salida de este nivel está\nen esa dirección: {LEFT_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintRight1,This floor's exit is in\nthat direction: {RIGHT_ARROW}$,La salida de este nivel está\nen esa dirección: {RIGHT_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintDown1,This floor's exit is in\nthat direction: {DOWN_ARROW}$,La salida de este nivel está\nen esa dirección: {DOWN_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintUp2,The exit on this floor is in\nthe {UP_ARROW} direction.$,Creo que la salida de este nivel\nestá por ahí: {UP_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintLeft2,The exit on this floor is in\nthe {LEFT_ARROW} direction.$,Creo que la salida de este nivel\nestá por ahí: {LEFT_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintRight2,The exit on this floor is in\nthe {RIGHT_ARROW} direction.$,Creo que la salida de este nivel\nestá por ahí: {RIGHT_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintDown2,The exit on this floor is in\nthe {DOWN_ARROW} direction.$,Creo que la salida de este nivel\nestá por ahí: {DOWN_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintUp3,The exit is over\nthat {UP_ARROW} way.$,La salida está en esa dirección: {UP_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintLeft3,The exit is over\nthat {LEFT_ARROW} way.$,La salida está en esa dirección: {LEFT_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintRight3,The exit is over\nthat {RIGHT_ARROW} way.$,La salida está en esa dirección: {RIGHT_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintDown3,The exit is over\nthat {DOWN_ARROW} way.$,La salida está en esa dirección: {DOWN_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintUp4,"On this floor, the exit is somewhere\nin the {UP_ARROW} direction.$","En este nivel, la salida está\nen esa dirección: {UP_ARROW}.$",,PBH
+BattlePyramid_Text_ExitHintLeft4,"On this floor, the exit is somewhere\nin the {LEFT_ARROW} direction.$","En este nivel, la salida está\nen esa dirección: {LEFT_ARROW}.$",,PBH
+BattlePyramid_Text_ExitHintRight4,"On this floor, the exit is somewhere\nin the {RIGHT_ARROW} direction.$","En este nivel, la salida está\nen esa dirección: {RIGHT_ARROW}.$",,PBH
+BattlePyramid_Text_ExitHintDown4,"On this floor, the exit is somewhere\nin the {DOWN_ARROW} direction.$","En este nivel, la salida está\nen esa dirección: {DOWN_ARROW}.$",,PBH
+BattlePyramid_Text_ExitHintUp5,The exit?\nIt's that {UP_ARROW} way.$,"¿La salida, dices?\nPor ahí: {UP_ARROW}.$",,PBH
+BattlePyramid_Text_ExitHintLeft5,The exit?\nIt's that {LEFT_ARROW} way.$,"¿La salida, dices?\nPor ahí: {LEFT_ARROW}.$",,PBH
+BattlePyramid_Text_ExitHintRight5,The exit?\nIt's that {RIGHT_ARROW} way.$,"¿La salida, dices?\nPor ahí: {RIGHT_ARROW}.$",,PBH
+BattlePyramid_Text_ExitHintDown5,The exit?\nIt's that {DOWN_ARROW} way.$,"¿La salida, dices?\nPor ahí: {DOWN_ARROW}.$",,PBH
+BattlePyramid_Text_ExitHintUp6,The exit happens to be in\nthe {UP_ARROW} direction.$,La salida resulta que está \nen la dirección: {UP_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintLeft6,The exit happens to be in\nthe {LEFT_ARROW} direction.$,La salida resulta que está \nen la dirección: {LEFT_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintRight6,The exit happens to be in\nthe {RIGHT_ARROW} direction.$,La salida resulta que está \nen la dirección: {RIGHT_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintDown6,The exit happens to be in\nthe {DOWN_ARROW} direction.$,La salida resulta que está \nen la dirección: {DOWN_ARROW}.$,,PBH
+BattlePyramid_Text_EightItemsRemaining1,Are you looking for items?\pThere are eight items left to\nbe found.$,¿Buscas objetos?\pPues todavía te quedan 8 por aquí.$,,PBH
+BattlePyramid_Text_SevenItemsRemaining1,Are you looking for items?\pThere are seven items left to\nbe found.$,¿Buscas objetos?\pPues todavía te quedan 7 por aquí.$,,PBH
+BattlePyramid_Text_SixItemsRemaining1,Are you looking for items?\pThere are six items left to\nbe found.$,¿Buscas objetos?\pPues todavía te quedan 6 por aquí.$,,PBH
+BattlePyramid_Text_FiveItemsRemaining1,Are you looking for items?\pThere are five items left to\nbe found.$,¿Buscas objetos?\pPues todavía te quedan 5 por aquí.$,,PBH
+BattlePyramid_Text_FourItemsRemaining1,Are you looking for items?\pThere are four items left to\nbe found.$,¿Buscas objetos?\pPues todavía te quedan 4 por aquí.$,,PBH
+BattlePyramid_Text_ThreeItemsRemaining1,Are you looking for items?\pThere are three items left to\nbe found.$,¿Buscas objetos?\pPues todavía te quedan 3 por aquí.$,,PBH
+BattlePyramid_Text_TwoItemsRemaining1,Are you looking for items?\pThere are two items left to\nbe found.$,¿Buscas objetos?\pPues todavía te quedan 2 por aquí.$,,PBH
+BattlePyramid_Text_OneItemRemaining1,Are you looking for items?\pThere is one item left to\nbe found.$,¿Buscas objetos?\pPues todavía te queda 1 por aquí.$,,PBH
+BattlePyramid_Text_ZeroItemsRemaining1,Are you looking for items?\pThere isn't anything left to\nbe found!$,¿Buscas objetos?\p¡Pero si ya los has encontrado todos!$,,PBH
+BattlePyramid_Text_EightItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere are eight items\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pHay 8 objetos desperdigados por aquí.$",,PBH
+BattlePyramid_Text_SevenItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere are seven items left\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pHay 7 objetos más desperdigados\npor aquí.$",,PBH
+BattlePyramid_Text_SixItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere are six items left\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pHay 6 objetos más desperdigados\npor aquí.$",,PBH
+BattlePyramid_Text_FiveItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere are five items left\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pHay 5 objetos más desperdigados\npor aquí.$",,PBH
+BattlePyramid_Text_FourItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere are four items left\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pHay 4 objetos más desperdigados\npor aquí.$",,PBH
+BattlePyramid_Text_ThreeItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere are three items left\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pHay 3 objetos más desperdigados\npor aquí.$",,PBH
+BattlePyramid_Text_TwoItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere are two items left\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pHay 2 objetos más desperdigados\npor aquí.$",,PBH
+BattlePyramid_Text_OneItemRemaining2,"Because you won, I'll tell you\na little secret!\pThere is just one item\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pSólo queda 1 objeto más por aquí.$",,PBH
+BattlePyramid_Text_ZeroItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere isn't anything left\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pYa no queda ningún objeto más por aquí.$",,PBH
+BattlePyramid_Text_EightItemsRemaining3,How's your stock of items holding up?\pI reckon there are eight items left\nwaiting to be found on this floor.$,¿Cómo vas de objetos?\pPues todavía quedan 8 en este nivel.$,,PBH
+BattlePyramid_Text_SevenItemsRemaining3,How's your stock of items holding up?\pI reckon there are seven items left\nwaiting to be found on this floor.$,¿Cómo vas de objetos?\pPues todavía quedan 7 en este nivel.$,,PBH
+BattlePyramid_Text_SixItemsRemaining3,How's your stock of items holding up?\pI reckon there are six items left\nwaiting to be found on this floor.$,¿Cómo vas de objetos?\pPues todavía quedan 6 en este nivel.$,,PBH
+BattlePyramid_Text_FiveItemsRemaining3,How's your stock of items holding up?\pI reckon there are five items left\nwaiting to be found on this floor.$,¿Cómo vas de objetos?\pPues todavía quedan 5 en este nivel.$,,PBH
+BattlePyramid_Text_FourItemsRemaining3,How's your stock of items holding up?\pI reckon there are four items left\nwaiting to be found on this floor.$,¿Cómo vas de objetos?\pPues todavía quedan 4 en este nivel.$,,PBH
+BattlePyramid_Text_ThreeItemsRemaining3,How's your stock of items holding up?\pI reckon there are three items left\nwaiting to be found on this floor.$,¿Cómo vas de objetos?\pPues todavía quedan 3 en este nivel.$,,PBH
+BattlePyramid_Text_TwoItemsRemaining3,How's your stock of items holding up?\pI reckon there are two items left\nwaiting to be found on this floor.$,¿Cómo vas de objetos?\pPues todavía quedan 2 en este nivel.$,,PBH
+BattlePyramid_Text_OneItemRemaining3,How's your stock of items holding up?\pI reckon there's but one item left\nwaiting to be found on this floor.$,¿Cómo vas de objetos?\pPues todavía queda 1 en este nivel.$,,PBH
+BattlePyramid_Text_ZeroItemsRemaining3,How's your stock of items holding up?\pI reckon there are no more items\nwaiting to be found on this floor.\lYou take care now!$,¿Cómo vas de objetos?\pPues ya no queda ninguno en este nivel.\n¡Cuídate!$,,PBH
+BattlePyramid_Text_EightItemsRemaining4,"You're strong, so you've earned\na hint!\pThere appear to be eight more\nitems on the ground.$",¡Te mereces una pequeña ayudita\npor haberme ganado!\pAhí va: hay 8 objetos en este nivel.$,,PBH
+BattlePyramid_Text_SevenItemsRemaining4,"You're strong, so you've earned\na hint!\pThere appear to be seven more\nitems on the ground.$",¡Te mereces una pequeña ayudita\npor haberme ganado!\pAhí va: hay 7 objetos en este nivel.$,,PBH
+BattlePyramid_Text_SixItemsRemaining4,"You're strong, so you've earned\na hint!\pThere appear to be six more\nitems on the ground.$",¡Te mereces una pequeña ayudita\npor haberme ganado!\pAhí va: hay 6 objetos en este nivel.$,,PBH
+BattlePyramid_Text_FiveItemsRemaining4,"You're strong, so you've earned\na hint!\pThere appear to be five more\nitems on the ground.$",¡Te mereces una pequeña ayudita\npor haberme ganado!\pAhí va: hay 5 objetos en este nivel.$,,PBH
+BattlePyramid_Text_FourItemsRemaining4,"You're strong, so you've earned\na hint!\pThere appear to be four more\nitems on the ground.$",¡Te mereces una pequeña ayudita\npor haberme ganado!\pAhí va: hay 4 objetos en este nivel.$,,PBH
+BattlePyramid_Text_ThreeItemsRemaining4,"You're strong, so you've earned\na hint!\pThere appear to be three more\nitems on the ground.$",¡Te mereces una pequeña ayudita\npor haberme ganado!\pAhí va: hay 3 objetos en este nivel.$,,PBH
+BattlePyramid_Text_TwoItemsRemaining4,"You're strong, so you've earned\na hint!\pThere appear to be two more\nitems on the ground.$",¡Te mereces una pequeña ayudita\npor haberme ganado!\pAhí va: hay 2 objetos en este nivel.$,,PBH
+BattlePyramid_Text_OneItemRemaining4,"You're strong, so you've earned\na hint!\pThere appears to be only one more\nitem on the ground.$",¡Te mereces una pequeña ayudita\npor haberme ganado!\pAhí va: hay 1 objeto en este nivel.$,,PBH
+BattlePyramid_Text_ZeroItemsRemaining4,"You're strong, so you've earned\na hint!\pThere appear to be no more\nitems on the ground.$",¡Te mereces una pequeña ayudita\npor haberme ganado!\pAhí va: ¡ya no quedan más objetos\nen este nivel!$,,PBH
+BattlePyramid_Text_EightItemsRemaining5,"On this floor of the PYRAMID,\nI hear there are eight items…$","Dicen que en este nivel de la Pirámide,\nhay 8 objetos…$",,PBH adapted
+BattlePyramid_Text_SevenItemsRemaining5,"On this floor of the PYRAMID,\nI hear there are seven items…$","Dicen que en este nivel de la Pirámide,\nhay 7 objetos…$",,PBH adapted
+BattlePyramid_Text_SixItemsRemaining5,"On this floor of the PYRAMID,\nI hear there are six items…$","Dicen que en este nivel de la Pirámide,\nhay 6 objetos…$",,PBH adapted
+BattlePyramid_Text_FiveItemsRemaining5,"On this floor of the PYRAMID,\nI hear there are five items…$","Dicen que en este nivel de la Pirámide,\nhay 5 objetos…$",,PBH adapted
+BattlePyramid_Text_FourItemsRemaining5,"On this floor of the PYRAMID,\nI hear there are four items…$","Dicen que en este nivel de la Pirámide,\nhay 4 objetos…$",,PBH adapted
+BattlePyramid_Text_ThreeItemsRemaining5,"On this floor of the PYRAMID,\nI hear there are three items…$","Dicen que en este nivel de la Pirámide,\nhay 3 objetos…$",,PBH adapted
+BattlePyramid_Text_TwoItemsRemaining5,"On this floor of the PYRAMID,\nI hear there are two items…$","Dicen que en este nivel de la Pirámide,\nhay 2 objetos…$",,PBH adapted
+BattlePyramid_Text_OneItemRemaining5,"On this floor of the PYRAMID,\nI hear there is one item…$","Dicen que en este nivel de la Pirámide,\nhay 1 objeto…$",,PBH adapted
+BattlePyramid_Text_ZeroItemsRemaining5,"On this floor of the PYRAMID,\nI hear there are no items…$","Dicen que en este nivel de la Pirámide,\nno quedan objetos…$",,PBH adapted
+BattlePyramid_Text_EightItemsRemaining6,Have you collected any items?\pI believe there are eight more\nitems on this floor.$,¿Llevas algún objeto?\pCreo que hay 8 en este nivel.$,,PBH
+BattlePyramid_Text_SevenItemsRemaining6,Have you collected any items?\pI believe there are seven more\nitems on this floor.$,¿Llevas algún objeto?\pCreo que hay 7 en este nivel.$,,PBH
+BattlePyramid_Text_SixItemsRemaining6,Have you collected any items?\pI believe there are six more\nitems on this floor.$,¿Llevas algún objeto?\pCreo que hay 6 en este nivel.$,,PBH
+BattlePyramid_Text_FiveItemsRemaining6,Have you collected any items?\pI believe there are five more\nitems on this floor.$,¿Llevas algún objeto?\pCreo que hay 5 en este nivel.$,,PBH
+BattlePyramid_Text_FourItemsRemaining6,Have you collected any items?\pI believe there are four more\nitems on this floor.$,¿Llevas algún objeto?\pCreo que hay 4 en este nivel.$,,PBH
+BattlePyramid_Text_ThreeItemsRemaining6,Have you collected any items?\pI believe there are three more\nitems on this floor.$,¿Llevas algún objeto?\pCreo que hay 3 en este nivel.$,,PBH
+BattlePyramid_Text_TwoItemsRemaining6,Have you collected any items?\pI believe there are two more\nitems on this floor.$,¿Llevas algún objeto?\pCreo que hay 2 en este nivel.$,,PBH
+BattlePyramid_Text_OneItemRemaining6,Have you collected any items?\pI believe there is one more\nitem on this floor.$,¿Llevas algún objeto?\pCreo que hay 1 en este nivel.$,,PBH
+BattlePyramid_Text_ZeroItemsRemaining6,Have you collected any items?\pI believe there are no more\nitems on this floor.$,¿Llevas algún objeto?\pCreo que ya no quedan en este nivel.$,,PBH
+BattlePyramid_Text_SevenTrainersRemaining1,You were really awesome!\pBut there are still seven tough\ntrainers other than me!$,"¡Sabes combatir, de eso no hay duda!\p¡Pero aún te quedan otros 7\nEntrenadores aparte de mí!$",,PBH adapted
+BattlePyramid_Text_SixTrainersRemaining1,You were really awesome!\pBut there are still six tough\ntrainers other than me!$,"¡Sabes combatir, de eso no hay duda!\p¡Pero aún te quedan otros 6\nEntrenadores aparte de mí!$",,PBH adapted
+BattlePyramid_Text_FiveTrainersRemaining1,You were really awesome!\pBut there are still five tough\ntrainers other than me!$,"¡Sabes combatir, de eso no hay duda!\p¡Pero aún te quedan otros 5\nEntrenadores aparte de mí!$",,PBH adapted
+BattlePyramid_Text_FourTrainersRemaining1,You were really awesome!\pBut there are still four tough\ntrainers other than me!$,"¡Sabes combatir, de eso no hay duda!\p¡Pero aún te quedan otros 4\nEntrenadores aparte de mí!$",,PBH adapted
+BattlePyramid_Text_ThreeTrainersRemaining1,You were really awesome!\pBut there are still three tough\ntrainers other than me!$,"¡Sabes combatir, de eso no hay duda!\p¡Pero aún te quedan otros 3\nEntrenadores aparte de mí!$",,PBH adapted
+BattlePyramid_Text_TwoTrainersRemaining1,You were really awesome!\pBut there are still two tough\ntrainers other than me!$,"¡Sabes combatir, de eso no hay duda!\p¡Pero aún te quedan otros 2\nEntrenadores aparte de mí!$",,PBH adapted
+BattlePyramid_Text_OneTrainersRemaining1,You were really awesome!\pBut there's still one tough\ntrainer other than me!$,"¡Sabes combatir, de eso no hay duda!\p¡Pero aún te queda otro\nEntrenador aparte de mí!$",,PBH adapted
+BattlePyramid_Text_ZeroTrainersRemaining1,You were really awesome!\pThere's no one left that\ncan beat you!$,"¡Sabes combatir, de eso no hay duda!\p¡Ya no te queda ningún\nEntrenador por batir!$",,PBH adapted
+BattlePyramid_Text_SevenTrainersRemaining2,This is so upsetting!\pBut there are seven trainers left!\nSomeone will humble you!$,¡Qué fastidio!\p¡Pues que sepas que aún te quedan 7\nEntrenadores más! ¡Prepárate!$,,PBH adapted
+BattlePyramid_Text_SixTrainersRemaining2,This is so upsetting!\pBut there are six trainers left!\nSomeone will humble you!$,¡Qué fastidio!\p¡Pues que sepas que aún te quedan 6\nEntrenadores más! ¡Prepárate!$,,PBH adapted
+BattlePyramid_Text_FiveTrainersRemaining2,This is so upsetting!\pBut there are five trainers left!\nSomeone will humble you!$,¡Qué fastidio!\p¡Pues que sepas que aún te quedan 5\nEntrenadores más! ¡Prepárate!$,,PBH adapted
+BattlePyramid_Text_FourTrainersRemaining2,This is so upsetting!\pBut there are four trainers left!\nSomeone will humble you!$,¡Qué fastidio!\p¡Pues que sepas que aún te quedan 4\nEntrenadores más! ¡Prepárate!$,,PBH adapted
+BattlePyramid_Text_ThreeTrainersRemaining2,This is so upsetting!\pBut there are three trainers left!\nSomeone will humble you!$,¡Qué fastidio!\p¡Pues que sepas que aún te quedan 3\nEntrenadores más! ¡Prepárate!$,,PBH adapted
+BattlePyramid_Text_TwoTrainersRemaining2,This is so upsetting!\pBut there are two trainers left!\nSomeone will humble you!$,¡Qué fastidio!\p¡Pues que sepas que aún te quedan 2\nEntrenadores más! ¡Prepárate!$,,PBH adapted
+BattlePyramid_Text_OneTrainersRemaining2,This is so upsetting!\pBut there's one trainer left!\nI'm sure you will be humbled!$,¡Qué fastidio!\p¡Pues que sepas que aún te queda 1\nEntrenador más! ¡Prepárate!$,,PBH adapted
+BattlePyramid_Text_ZeroTrainersRemaining2,This is so upsetting!\pBut there are no more trainers\nwho can engage you!$,¡Qué fastidio!\p¡Ya no te queda ningún Entrenador\nque pueda hacerte frente!$,,PBH adapted
+BattlePyramid_Text_SevenTrainersRemaining3,That's pretty impressive!\pBut there are seven more trainers\non this floor. Can you beat them all?$,¡Me has dejado con la boca abierta!\pTodavía te quedan 7 Entrenadores\nmás en este nivel. ¿Podrás con todos?$,,PBH adapted
+BattlePyramid_Text_SixTrainersRemaining3,That's pretty impressive!\pBut there are six more trainers\non this floor. Can you beat them all?$,¡Me has dejado con la boca abierta!\pTodavía te quedan 6 Entrenadores\nmás en este nivel. ¿Podrás con todos?$,,PBH adapted
+BattlePyramid_Text_FiveTrainersRemaining3,That's pretty impressive!\pBut there are five more trainers\non this floor. Can you beat them all?$,¡Me has dejado con la boca abierta!\pTodavía te quedan 5 Entrenadores\nmás en este nivel. ¿Podrás con todos?$,,PBH adapted
+BattlePyramid_Text_FourTrainersRemaining3,That's pretty impressive!\pBut there are four more trainers\non this floor. Can you beat them all?$,¡Me has dejado con la boca abierta!\pTodavía te quedan 4 Entrenadores\nmás en este nivel. ¿Podrás con todos?$,,PBH adapted
+BattlePyramid_Text_ThreeTrainersRemaining3,That's pretty impressive!\pBut there are three more trainers\non this floor. Can you beat them all?$,¡Me has dejado con la boca abierta!\pTodavía te quedan 3 Entrenadores\nmás en este nivel. ¿Podrás con todos?$,,PBH adapted
+BattlePyramid_Text_TwoTrainersRemaining3,That's pretty impressive!\pBut there are two more trainers\non this floor. Can you beat them both?$,¡Me has dejado con la boca abierta!\pTodavía te quedan 2 Entrenadores\nmás en este nivel. ¿Podrás con todos?$,,PBH adapted
+BattlePyramid_Text_OneTrainersRemaining3,That's pretty impressive!\pBut there's still one more trainer\non this floor. Can you prevail?$,¡Me has dejado con la boca abierta!\pTodavía te queda 1 Entrenador\nmás en este nivel. ¿Cómo lo ves?$,,PBH adapted
+BattlePyramid_Text_ZeroTrainersRemaining3,That's pretty impressive!\pYou've gone through all the trainers\non this floor.$,¡Me has dejado con la boca abierta!\p¡Has acabado uno a uno con todos\nlos Entrenadores de este nivel!$,,PBH adapted
+BattlePyramid_Text_SevenTrainersRemaining4,Maybe you could sweep through\nthe seven trainers left on this floor.$,Dudo que puedas derrotar a los 7\nEntrenadores que quedan en este nivel.$,,PBH adapted
+BattlePyramid_Text_SixTrainersRemaining4,Maybe you could sweep through\nthe six trainers left on this floor.$,Dudo que puedas derrotar a los 6\nEntrenadores que quedan en este nivel.$,,PBH adapted
+BattlePyramid_Text_FiveTrainersRemaining4,Maybe you could sweep through\nthe five trainers left on this floor.$,Dudo que puedas derrotar a los 5\nEntrenadores que quedan en este nivel.$,,PBH adapted
+BattlePyramid_Text_FourTrainersRemaining4,Maybe you could sweep through\nthe four trainers left on this floor.$,Dudo que puedas derrotar a los 4\nEntrenadores que quedan en este nivel.$,,PBH adapted
+BattlePyramid_Text_ThreeTrainersRemaining4,Maybe you could sweep through\nthe three trainers left on this floor.$,Dudo que puedas derrotar a los 3\nEntrenadores que quedan en este nivel.$,,PBH adapted
+BattlePyramid_Text_TwoTrainersRemaining4,Maybe you could sweep through\nthe two trainers left on this floor.$,Dudo que puedas derrotar a los 2\nEntrenadores que quedan en este nivel.$,,PBH adapted
+BattlePyramid_Text_OneTrainersRemaining4,Maybe you could complete your sweep\nwith the one trainer left on this floor.$,Dudo que puedas derrotar al\nEntrenador que queda en este nivel.$,,PBH adapted
+BattlePyramid_Text_ZeroTrainersRemaining4,There isn't a single person left who\ncan defeat you now…$,"Bueno, ya no te queda nadie\npor vencer en este nivel…$",,PBH
+BattlePyramid_Text_SevenTrainersRemaining5,You may have what it takes to beat\nthe seven expert trainers who remain.$,Puede que hasta consigas derrotar\na los 7 Entrenadores que quedan.$,,PBH adapted
+BattlePyramid_Text_SixTrainersRemaining5,You may have what it takes to beat\nthe six expert trainers who remain.$,Puede que hasta consigas derrotar\na los 6 Entrenadores que quedan.$,,PBH adapted
+BattlePyramid_Text_FiveTrainersRemaining5,You may have what it takes to beat\nthe five expert trainers who remain.$,Puede que hasta consigas derrotar\na los 5 Entrenadores que quedan.$,,PBH adapted
+BattlePyramid_Text_FourTrainersRemaining5,You may have what it takes to beat\nthe four expert trainers who remain.$,Puede que hasta consigas derrotar\na los 4 Entrenadores que quedan.$,,PBH adapted
+BattlePyramid_Text_ThreeTrainersRemaining5,You may have what it takes to beat\nthe three expert trainers who remain.$,Puede que hasta consigas derrotar\na los 3 Entrenadores que quedan.$,,PBH adapted
+BattlePyramid_Text_TwoTrainersRemaining5,You may have what it takes to beat\nthe two expert trainers who remain.$,Puede que hasta consigas derrotar\na los 2 Entrenadores que quedan.$,,PBH adapted
+BattlePyramid_Text_OneTrainersRemaining5,You may have what it takes to beat\nthe one expert trainer who remains.$,Puede que hasta consigas derrotar\nal Entrenador que queda.$,,PBH adapted
+BattlePyramid_Text_ZeroTrainersRemaining5,Your skills are beyond reproach.\pThere are no more trainers here\nwho have any chance of beating you.$,Eres mucho para nosotros.\pEn este nivel ya no queda ningún\nEntrenador para enfrentarse a ti.$,,PBH adapted
+BattlePyramid_Text_SevenTrainersRemaining6,Can you keep winning against\nthe seven remaining trainers?$,¿Serás capaz de vencer a los 7\nEntrenadores que quedan?$,,PBH adapted
+BattlePyramid_Text_SixTrainersRemaining6,Can you keep winning against\nthe six remaining trainers?$,¿Serás capaz de vencer a los 6\nEntrenadores que quedan?$,,PBH adapted
+BattlePyramid_Text_FiveTrainersRemaining6,Can you keep winning against\nthe five remaining trainers?$,¿Serás capaz de vencer a los 5\nEntrenadores que quedan?$,,PBH adapted
+BattlePyramid_Text_FourTrainersRemaining6,Can you keep winning against\nthe four remaining trainers?$,¿Serás capaz de vencer a los 4\nEntrenadores que quedan?$,,PBH adapted
+BattlePyramid_Text_ThreeTrainersRemaining6,Can you keep winning against\nthe three remaining trainers?$,¿Serás capaz de vencer a los 3\nEntrenadores que quedan?$,,PBH adapted
+BattlePyramid_Text_TwoTrainersRemaining6,Can you keep winning against\nthe two remaining trainers?$,¿Serás capaz de vencer a los 2\nEntrenadores que quedan?$,,PBH adapted
+BattlePyramid_Text_OneTrainersRemaining6,Can you keep winning against\nthe last remaining trainer?$,¿Serás capaz de vencer al último\nEntrenador que queda?$,,PBH adapted
+BattlePyramid_Text_ZeroTrainersRemaining6,There aren't any trainers left that\ncan take you on now…$,Ya no queda ni un solo Entrenador\nque pueda retarte…$,,PBH adapted

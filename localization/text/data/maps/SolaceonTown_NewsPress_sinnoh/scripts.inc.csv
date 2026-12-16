@@ -1,0 +1,6 @@
+key,en,es,status,notes
+SolaceonTown_NewsPress_EventScript_SNEditor_Great,"Oh! That's a fine {STR_VAR_1}! This will\nmake a great front page! Here, a little\lreward!$",,,
+SolaceonTown_NewsPress_EventScript_SNEditor_WaitT,"Bring me a {STR_VAR_1} today, please!\nI'll make it worth your while!$",,,
+SolaceonTown_NewsPress_EventScript_SNEditor_Ask,"I'm the editor of the Sinnoh Now\nnewspaper! For today's edition, I need\la photo of a {STR_VAR_1}.\pIf you have one with you, show it to me!$",,,
+SolaceonTown_NewsPress_EventScript_SNEditor_DoneT,Today's edition is already printed!\nCome back tomorrow!$,,,
+SolaceonTown_NewsPress_Text_PtNpc2_0,"The Sinnoh region's newspaper is tiny,\nbut it has many fans.\pThat newspaper is printed right here!$",,,

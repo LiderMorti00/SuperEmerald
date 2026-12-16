@@ -1,0 +1,13 @@
+key,en,es,status,notes
+OreburghCity_Gym_Text_RoarkPost,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} In this region of Sinnoh, there are\nseven other gym leaders.\pI should warn you--they're a lot\ntougher than I am!$",,,
+OreburghCity_Gym_Text_JonathonPost,"The path behind the rocks would have\nkept you out of my sight, you know!$",,,
+OreburghCity_Gym_Text_JonathonDefeat,Now I understand why you decided to\nbattle with me.$,,,
+OreburghCity_Gym_Text_JonathonIntro,You came straight down the dig?\nThen you're ready to battle!$,,,
+OreburghCity_Gym_Text_DariusPost,"One day, I'm going to become a tough\ntrainer like you.$",,,
+OreburghCity_Gym_Text_DariusDefeat,Gggh… This is humiliating!$,,,
+OreburghCity_Gym_Text_DariusIntro,Only those who want to win can\nchallenge a Pokémon gym!$,,,
+OreburghCity_Gym_Text_SNGuideInfo,"Let me tell you about this gym!\pThe gym leader is Roark, the\nRock-Loving Honor Student. He is also\lthe young boss of the Oreburgh Mine.\pHe uses Rock-type Pokémon like\nGeodude, Onix and his partner\lCranidos.\pRock types are weak to Water, Grass,\nFighting, Ground and Steel moves!\pThis gym is a mine dig. Twice, the\nrocks squeeze the tunnel into a gap,\land a trainer keeps watch over it.\pWalk through the gap and you'll have\nto battle.\pBut every rock pile hides a short way\naround. Take it and you can reach\lRoark without a fight. Your call!$",,,
+OreburghCity_Gym_Text_Guide,"Howdy! How's it going, champion?\pThe gym leader is a user of Rock-type\nPokémon.\pWell, listen. Rock-type Pokémon really\nhate water, all right?\pThey're also weak to Grass-type moves.\pGee, they sure have weaknesses!\pBut don't think it will be easy.\pYou don't get to be a gym leader\nwithout covering for weaknesses.\pGoing after a Rock-type Pokémon with\na Fire-type Pokémon won't be\peasy, either.\pThat's all the advice I can give.\nThanks for listening!$",,,
+OreburghCity_Gym_Text_GuideWon,"Oh! {PLAYER}! You've taken care of the\ngym leader!\pSo, did my advice come in handy or\nwhat?\pIf my advice was useful, it'd be great\nif you'd become my fan!$",,,
+OreburghCity_Gym_Text_GymStatue,"Oreburgh City POKéMON GYM\nLeader: Roark\pCertified TRAINERS:\nBarry, Lucas$",,,
+OreburghCity_Gym_Text_GymStatuePlayerWon,"Oreburgh City POKéMON GYM\nLeader: Roark\pCertified TRAINERS:\nBarry, Lucas, {PLAYER}$",,,

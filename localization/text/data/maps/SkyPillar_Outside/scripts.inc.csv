@@ -1,0 +1,6 @@
+key,en,es,status,notes
+SkyPillar_Outside_Text_DoorIsClosed,The door is closed.$,La puerta está cerrada.$,,PBH
+SkyPillar_Outside_Text_OpenedDoorToSkyPillar,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, my, I'm terribly sorry!\pIn my haste, I didn't notice that\nI'd left you behind!\pI've opened the locked door of\nthe Sky Pillar.\p{PLAYER}{KUN}, let's be on our way!$",,,
+SkyPillar_Outside_Text_EarthquakeNotMomentToWaste,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's an earthquake!\pThere's not a moment to waste!\nWe've got to hurry!$,,,
+SkyPillar_Outside_Text_SituationGettingWorse,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hmm…\nThe situation is getting worse…$,,,
+SkyPillar_Outside_Text_GotToGoBackForSootopolis,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This isn't good…\pThe weather distortion is spreading\neven here…\p{PLAYER}{KUN}.\pRayquaza should be farther up\nfrom here.\pI'm worried about Sootopolis.\nI've got to go back.\pEverything is in your hands now.\nDon't fail us!$,,,

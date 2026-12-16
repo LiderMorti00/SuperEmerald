@@ -1,0 +1,7 @@
+key,en,es,status,notes
+EternaCity_Flat1_F1_EventScript_SNTradeCharap_Thanks,Thank you! Please take good care of my\nPOKéMON!$,,,
+EternaCity_Flat1_F1_EventScript_SNTradeCharap_WrongT,That's not a {STR_VAR_1}…$,,,
+EternaCity_Flat1_F1_EventScript_SNTradeCharap_NoT,Oh… That's too bad.$,,,
+EternaCity_Flat1_F1_EventScript_SNTradeCharap_Ask,Do you have a {STR_VAR_1}? Would you\ntrade it for my {STR_VAR_2}?$,,,
+EternaCity_Flat1_F1_EventScript_SNTradeCharap_DoneT,"Our Pokémon are getting along great\nwith their new trainers, don't you\lthink?$",,,
+EternaCity_Flat1_F1_Text_PtNpc2,Hi! I'm the building superintendent. I\nmaintain a vigilant 24-hour watch!$,,,

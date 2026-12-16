@@ -1,0 +1,10 @@
+key,en,es,status,notes
+VerdanturfTown_FriendshipRatersHouse_Text_SeeHowMuchPokemonLikesYou,Let me see your Pokémon.\nI'll check to see how much it likes you.\pOh.\nYour Pokémon…$,Déjame que vea a tu Pokémon.\nQuiero saber cuánto te quiere…\pAjá…\nTu Pokémon…$,,PBH adapted
+VerdanturfTown_FriendshipRatersHouse_Text_AdoresYou,It adores you.\nIt can't possibly love you any more.\lI even feel happy seeing it.$,te adora.\nEs que no te puede querer más.\lTanto amor me conmueve hasta a mí.$,,PBH
+VerdanturfTown_FriendshipRatersHouse_Text_VeryHappy,It seems to be very happy.\nIt obviously likes you a whole lot.$,parece muy feliz.\nEs obvio que te quiere un montón.$,,PBH
+VerdanturfTown_FriendshipRatersHouse_Text_LikesYouQuiteALot,It likes you quite a lot.\nIt seems to want to be babied a little.$,te quiere mucho.\nParece que necesita algo más de cariño.$,,PBH
+VerdanturfTown_FriendshipRatersHouse_Text_GettingUsedToYou,It's getting used to you.\nIt seems to believe in you.$,se está acostumbrando a ti.\nParece que tiene confianza en ti.$,,PBH
+VerdanturfTown_FriendshipRatersHouse_Text_NotUsedToYou,It's not very used to you yet.\nIt neither loves nor hates you.$,todavía debe acostumbrarse a ti.\nLe traes un poco al fresco.$,,PBH
+VerdanturfTown_FriendshipRatersHouse_Text_VeryWary,It's very wary.\nIt has scary viciousness in its eyes.\lIt doesn't like you much at all.$,desconfía mucho de ti.\nLos ojos le brillan de forma extraña…\lParece que no le gustas ni un pelo.$,,PBH
+VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou,This is a little hard for me to say…\pYour Pokémon simply detests you.\nDoesn't that make you uncomfortable?$,"Ejem, no resulta nada fácil decir esto…\pLo siento, pero tu Pokémon no\nte traga. ¿No te hace sentirte fatal?$",,PBH adapted
+VerdanturfTown_FriendshipRatersHouse_Text_Pikachu,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pika pika!$,,,

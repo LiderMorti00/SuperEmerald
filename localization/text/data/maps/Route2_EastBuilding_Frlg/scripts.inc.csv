@@ -1,0 +1,5 @@
+key,en,es,status,notes
+Route2_EastBuilding_Text_GiveHM05IfSeen10Mons,"Hello! I help Prof. Oak survey\nthe Pokémon of Kanto.\pIf your Kanto Pokédex has data\non ten species, I'm supposed to\lgive you a reward.\pProf. Oak entrusted me with\nan Everstone for you.\pSo, {PLAYER}, let me ask you.\pHave you gathered data on at least\nten kinds of Pokémon?$",,,
+Route2_EastBuilding_Text_GreatHereYouGo,Great! You have caught or owned\n{STR_VAR_3} kinds of Pokémon!\pCongratulations!\nHere you go!$,,,
+Route2_EastBuilding_Text_ExplainHM05,A Pokémon holding an Everstone\nwon't evolve.$,,,
+Route2_EastBuilding_Text_CanGetThroughRockTunnel,"Once a Pokémon learns FLASH, you\ncan get through Rock Tunnel.$",,,

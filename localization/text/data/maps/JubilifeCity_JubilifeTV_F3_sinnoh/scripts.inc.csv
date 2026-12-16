@@ -1,0 +1,11 @@
+key,en,es,status,notes
+JubilifeCity_JubilifeTV_F3_Text_PtNpc1,The room closest to the stairs is the\nGroup Ranking Room.\pThe room on the opposite side is the\nGlobal Ranking Room.$,,,
+JubilifeCity_JubilifeTV_F3_Text_PtNpc2,"I just realized something awesome! I\nshould be trading Pokémon more!\pThe more trades I make, the better my\nodds of winning the Pokémon Lottery!\pWhy? Because the ID No. of a Pokémon\nis different from trainer to trainer!$",,,
+JubilifeCity_JubilifeTV_F3_Text_PtNpc3,"Quiet on the set, please! We're\nabout to start recording.$",,,
+JubilifeCity_JubilifeTV_F3_Text_PtNpc4,I edit the footage. It takes hours\nto make a short program!$,,,
+JubilifeCity_JubilifeTV_F3_Text_PtNpc5_0,Records are fine things. They tell you\nthe history of stuff.\pYou can really sense the dramatic\nstories behind all those numbers!$,,,
+JubilifeCity_JubilifeTV_F3_Text_PtNpc6_0,You can see the rankings of people in\nyour group here.\pIt makes me try even harder 'cause I\ncan't stand losing to my friends!$,,,
+JubilifeCity_JubilifeTV_F3_Text_PtNpc7_0,These rankings are nifty!\pI'm going to make a group and compete\nwith all my best friends!$,,,
+JubilifeCity_JubilifeTV_F3_Text_PtNpc8_0,I really don't win many battles… But it\ndoesn't get me down.\pI'm trying for the world record at\nPokémon fishing!$,,,
+JubilifeCity_JubilifeTV_F3_Text_PtNpc9_0,Someone broke my Pokémon-catching\nrecord!\pI'll reclaim my record and regain my\nplace in the standings!$,,,
+JubilifeCity_JubilifeTV_F3_EventScript_SNPtCOLLECTOR_Text,I bet it'd feel great if I could be\nnumber one here!\pMaybe I'll enter some contests with my\npartner.$,,,

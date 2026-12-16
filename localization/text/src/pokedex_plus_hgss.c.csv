@@ -1,0 +1,140 @@
+key,en,es,status,notes
+sText_Stats_Buttons,{A_BUTTON}TOGGLE   {DPAD_UPDOWN}MOVES,{A_BUTTON}ALTERNAR   {DPAD_UPDOWN}MOVS,,PBH
+sText_Stats_Buttons_Decapped,{A_BUTTON}Toggle   {DPAD_UPDOWN}Moves,{A_BUTTON}Alternar   {DPAD_UPDOWN}Movs,,PBH
+sText_Stats_HP,HP,PS,,PBH
+sText_Stats_Attack,ATK,ATA,,PBH
+sText_Stats_Defense,DEF,,,
+sText_Stats_Speed,SPE,VEL,,PBH
+sText_Stats_SpAttack,SP.A,A ESP,,PBH
+sText_Stats_SpDefense,SP.D,D ESP,,PBH
+sText_Stats_MoveLevel,LVL,Nivel,,PBH
+sText_Stats_CatchRate,CATCH{0x5B}: ,%CAPT.,,PBH
+sText_Stats_CatchRate_Legend,LEGENDARY,Legendario,,PBH
+sText_Stats_CatchRate_VeryHard,VERY HARD, {UP_ARROW} Difícil,,PBH
+sText_Stats_CatchRate_Difficult,DIFFICULT,   Difícil,,PBH
+sText_Stats_CatchRate_Medium,MEDIUM,       Medio,,PBH
+sText_Stats_CatchRate_Relaxed,RELAXED,  Relajado,,PBH
+sText_Stats_CatchRate_Easy,EASY,       Fácil,,PBH
+sText_Stats_ExpYield,EXP YIELD: ,EXP. BASE,,PBH
+sText_Stats_EggCycles,HATCH STEPS:,PASOS HUEVO,,PBH
+sText_Stats_Growthrate,GROW: ,CREC.,,PBH
+sText_Stats_Friendship,FRIENDSHIP:,AMISTAD,,PBH
+sText_Stats_MEDIUM_FAST,MED. FAST,Med. rápido,,PBH
+sText_Stats_ERRATIC,ERRATIC,Errático,,PBH
+sText_Stats_FLUCTUATING,FLUCTUATING,Fluctuante,,PBH
+sText_Stats_MEDIUM_SLOW,MED. SLOW,Med. lento,,PBH
+sText_Stats_FAST,FAST,Rápido,,PBH
+sText_Stats_SLOW,SLOW,Lento,,PBH
+sText_Stats_ContestHeart,H,,,
+sText_Stats_eggGroup,EGG G1:,Huevo G1:,,PBH
+sText_Stats_eggGroup_MONSTER,MONSTER,Monstruo,,PBH
+sText_Stats_eggGroup_WATER_1,WATER {CIRCLE_1},Agua {CIRCLE_1},,PBH
+sText_Stats_eggGroup_BUG,BUG,Bicho,,PBH
+sText_Stats_eggGroup_FLYING,FLYING,Volador,,PBH
+sText_Stats_eggGroup_FIELD,FIELD,Campo,,PBH
+sText_Stats_eggGroup_FAIRY,FAIRY,Hada,,PBH
+sText_Stats_eggGroup_GRASS,GRASS,Planta,,PBH
+sText_Stats_eggGroup_HUMAN_LIKE,HUMANE,Humano,,PBH
+sText_Stats_eggGroup_WATER_3,WATER {CIRCLE_3},Agua {CIRCLE_3},,PBH
+sText_Stats_eggGroup_MINERAL,MINERAL,Mineral,,PBH
+sText_Stats_eggGroup_AMORPHOUS,AMORPHOUS,Amorfo,,PBH
+sText_Stats_eggGroup_WATER_2,WATER {CIRCLE_2},Agua {CIRCLE_2},,PBH
+sText_Stats_eggGroup_DITTO,DITTO,Ditto,,PBH
+sText_Stats_eggGroup_DRAGON,DRAGON,Dragón,,PBH
+sText_Dex_SEEN,SEEN,Vistos,,PBH
+sText_Dex_OWN,OWN,Capturados,,PBH
+sText_EVO_Buttons,{DPAD_UPDOWN}EVOs  {A_BUTTON}CHECK,{DPAD_UPDOWN}EVOs  {A_BUTTON}Mirar,,PBH adapted
+sText_EVO_Buttons_Decapped,{DPAD_UPDOWN}Evos  {A_BUTTON}Check,{DPAD_UPDOWN}Evos  {A_BUTTON}Mirar,,PBH adapted
+sText_EVO_Buttons_PE,{DPAD_UPDOWN}EVOs  {A_BUTTON}CHECK  {START_BUTTON}FORMs,{DPAD_UPDOWN}EVOs  {A_BUTTON}Mirar  {START_BUTTON}Formas,,PBH adapted
+sText_EVO_Buttons_Decapped_PE,{DPAD_UPDOWN}Evos  {A_BUTTON}Check  {START_BUTTON}Forms,{DPAD_UPDOWN}Evos  {A_BUTTON}Mirar  {START_BUTTON}Formas,,PBH
+sText_EVO_PreEvo,{STR_VAR_1} evolves from {STR_VAR_2},{STR_VAR_1} evoluciona de {STR_VAR_2}.,,PBH
+sText_EVO_PreEvo_PE_Mega,{STR_VAR_1} Mega Evolves with {STR_VAR_2},{STR_VAR_1} megaevoluciona con {STR_VAR_2}.,,PBH
+sText_EVO_LEVEL_SILCOON,"{LV}{UP_ARROW} to {STR_VAR_2}, Silcoon persona","{UP_ARROW}{LV} a {STR_VAR_2}, {0x5B}Silcoon.",,PBH
+sText_EVO_LEVEL_CASCOON,"{LV}{UP_ARROW} to {STR_VAR_2}, Cascoon persona","{UP_ARROW}{LV} a {STR_VAR_2}, {0x5B}Cascoon.",,PBH
+sText_EVO_MOVE,"{LV}{UP_ARROW}, knows {STR_VAR_2}","{UP_ARROW}{LV}, si sabe {STR_VAR_2}.",,PBH
+sText_EVO_LEVEL_RAIN,{LV}{UP_ARROW} to {STR_VAR_2} while raining,{UP_ARROW}{LV} a {STR_VAR_2} en lluvia.,,PBH
+sText_EVO_TRADE_SPECIFIC_MON,Traded for {STR_VAR_2},Cambiado por {STR_VAR_2}.,,PBH
+sText_EVO_CRITICAL_HITS,Land {STR_VAR_2} critical hits in\nsingle battle,Hace {STR_VAR_2} golpes críticos\nen una batalla.,,PBH
+sText_EVO_SCRIPT_TRIGGER_DMG,Takes at least {STR_VAR_2} HP in damage,Recibiendo {STR_VAR_2} PS de daño.,,PBH
+sText_EVO_DARK_SCROLL,ScrllOfDrknss is used,Usando p. oscuro.,,PBH
+sText_EVO_WATER_SCROLL,ScrollOfWatrs is used,Usando p. aguas.,,PBH
+sText_EVO_USE_MOVE_TWENTY_TIMES,{LV}{UP_ARROW} after 20x {STR_VAR_2},{UP_ARROW}{LV} después de 20x {STR_VAR_2}.,,PBH
+sText_EVO_RECOIL_DAMAGE_MALE,"{LV}{UP_ARROW} with {STR_VAR_2} recoil, male","{UP_ARROW}{LV} con {STR_VAR_2} de daño de retroceso, ♂.",,PBH
+sText_EVO_RECOIL_DAMAGE_FEMALE,"{LV}{UP_ARROW} with {STR_VAR_2} recoil, female","{UP_ARROW}{LV} con {STR_VAR_2} de daño de retroceso, ♀.",,PBH
+sText_EVO_DEFEAT_THREE_WITH_ITEM,{LV}{UP_ARROW} defeating 3 {STR_VAR_3} holding {STR_VAR_2},{UP_ARROW}{LV} derrotando 3 {STR_VAR_3} llevando {STR_VAR_2}.,,PBH
+sText_EVO_NONE,{STR_VAR_1} has no evolution.,{STR_VAR_1} no tiene evolución.,,PBH
+sText_FORMS_Buttons_PE,{A_BUTTON}FORM MODE  {START_BUTTON}EVOs,{A_BUTTON}Modo FORMAs  {START_BUTTON}EVOs,,PBH adapted
+sText_FORMS_Buttons_Decapped_PE,{A_BUTTON}Form Mode  {START_BUTTON}Evos,{A_BUTTON}Modo FORMAs  {START_BUTTON}EVOs,,PBH adapted
+sText_FORMS_Buttons_Submenu_PE,{DPAD_NONE}FORMs {A_BUTTON}CHECK {START_BUTTON}EVOs,{DPAD_NONE}Formas {A_BUTTON}Mirar {START_BUTTON}EVOs,,PBH adapted
+sText_FORMS_Buttons_Submenu_Decapped_PE,{DPAD_NONE}Forms {A_BUTTON}Check {START_BUTTON}Evos,{DPAD_NONE}Formas {A_BUTTON}Mirar {START_BUTTON}EVOs,,PBH adapted
+sText_FORMS_NONE,{STR_VAR_1} has no alternate forms.,{STR_VAR_1} no tiene formas alternativas.,,PBH
+StringCopy@5083b71e, (Alola),,,
+StringCopy@92233665, (Galar),,,
+StringCopy@7b59b2b1, (Hisui),,,
+StringCopy@30705500, (Paldea),,,
+StringExpandPlaceholders@c592307e,Unknown,Desconocido,,PBH adapted
+StringAppend@b016b952,", in battle",,,
+StringExpandPlaceholders@964a50cc,Trading,,,
+StringAppend@840661ec, or Linking Cord,,,
+StringExpandPlaceholders@a934d739,{STR_VAR_2} is used,,,
+StringCopy@941d049b,Splits from ,,,
+StringExpandPlaceholders@bf0bef03,End battle,,,
+StringCopy@477a0af1,Spin ,,,
+StringAppend@176ea615,CW <5s,,,
+StringAppend@299b0015,CW >5s,,,
+StringAppend@bdac9a82,CCW <5s,,,
+StringAppend@ce0ae482,CCW >5s,,,
+StringAppend@4aa78e6e,CW/CCW >10s,,,
+StringAppend@49f85aae,Male,Chico,,PBH adapted
+StringAppend@040f253d,Female,Chica,,PBH adapted
+StringAppend@6329a2ca,friendship ,,,
+StringAppend@f2670fec,Atk > Def,,,
+StringAppend@52e55318,Atk = Def,,,
+StringAppend@615b1243,Atk < Def,,,
+StringAppend@c658daf9,Morning,Mañana,,PBH adapted
+StringAppend@e0955919,Day,Día,,PBH adapted
+StringAppend@0a642812,Evening,Tarde,,PBH adapted
+StringAppend@0f3699a7,Night,Noche,,PBH adapted
+StringAppend@5a29c8fe,NOT Morning,,,
+StringAppend@6b273b18,NOT Day,,,
+StringAppend@e4c8a8a4,NOT Evening,,,
+StringAppend@62ca99b5,holds ,,,
+StringAppend@84b7b308,Sweet,,,
+StringAppend@13bfdb68,random %,,,
+StringAppend@c981ca60,beauty ,,,
+StringAppend@bfb2a812,coolness ,,,
+StringAppend@f459e6fd,smartness ,,,
+StringAppend@97f76981,toughness ,,,
+StringAppend@a426f373,cuteness ,,,
+StringAppend@4ca285a5, in party,En Equipo,,PBH adapted
+StringAppend@2b9fd319,in ,,,
+StringAppend@e2d8c7a8,knows ,,,
+StringAppend@86dfffd4,traded with ,,,
+StringAppend@3d7cee81,-type in party,,,
+StringAppend@7b1a69f4,weather ,Clima,,PBH adapted
+StringAppend@8bc602fe, move,,,
+StringAppend@6ce3b057,not possible in this game,,,
+StringAppend@23b04020,outside ,,,
+StringAppend@b1eb7adf,Kanto,,,
+StringAppend@0844a3e6,Johto,,,
+StringAppend@808d8de1,Hoenn,Hoenn,,PBH adapted
+StringAppend@80e7ccf0,Sinnoh,,,
+StringAppend@1d4298b5,Unova,,,
+StringAppend@a3001cdf,Kalos,,,
+StringAppend@8eb41005,the Sevii Islands,,,
+StringAppend@e94d9423,Galar,,,
+StringAppend@85a5fe52,Paldea,,,
+StringAppend@534ee313, nature,,,
+StringAppend@2f5ff73b,amped natures,,,
+StringAppend@e8adad83,low-Key natures,,,
+StringAppend@b1519c51,takes >= ,,,
+StringAppend@c95c4bea, recoil dmg,,,
+StringAppend@f951b211, current dmg,,,
+StringAppend@3d70d3e0, critical hits,,,
+StringAppend@c3dc789f,use move ,,,
+StringAppend@0bd09ca2, times,,,
+StringAppend@6f1fd4f8,defeat ,,,
+StringAppend@d5d479a2, that hold ,,,
+StringAppend@dbd2963a,after ,,,
+StringAppend@53b70fca, steps,,,
+StringAppend@61151f97, in bag,,,

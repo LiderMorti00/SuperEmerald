@@ -1,0 +1,18 @@
+key,en,es,status,notes
+sText_WithdrawItem,WITHDRAW ITEM,Recoger objeto,,PBH
+sText_DepositItem,DEPOSIT ITEM,Guardar objeto,,PBH
+sText_TossItem,TOSS ITEM,Tirar objeto,,PBH
+sText_Mailbox,MAILBOX,,,
+sText_WithdrawHowManyItems,Withdraw how many\n{STR_VAR_1}?,¿Cuántos {STR_VAR_1}\nquieres guardar?,,PBH
+sText_WithdrawXItems,Withdrew {STR_VAR_2}\n{STR_VAR_1}.,Recogiste {STR_VAR_2}\n{STR_VAR_1}.,,PBH
+sText_NoRoomInBag,There is no more\nroom in the BAG.,No hay espacio en\nla mochila.,,PBH
+sText_TooImportantToToss,That's much too\nimportant to toss\nout!,¡Eso es demasiado\nimportante para tirarlo!,,PBH
+[MENU_WITHDRAW],Take out items from the PC.,Recoge objetos del PC.,,PBH
+[MENU_DEPOSIT],Store items in the PC.,Deposita objetos en el PC.,,PBH
+[MENU_TOSS],Throw away items stored in the PC.,Tira objetos del PC.,,PBH
+[MENU_ITEMSTORAGE],ITEM STORAGE,Almacenamiento,,PBH
+[MENU_DECORATION],DECORATION,Decoración,,PBH
+[MENU_TURNOFF],TURN OFF,Apagar,,PBH
+gMailboxMailOptions@89a9942c,READ,Leer,,PBH
+gMailboxMailOptions@b276a502,MOVE TO BAG,Recoger,,PBH
+gMailboxMailOptions@e4d09e7d,GIVE,Dar,,PBH

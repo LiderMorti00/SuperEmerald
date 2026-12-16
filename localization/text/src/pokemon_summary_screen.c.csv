@@ -1,0 +1,13 @@
+key,en,es,status,notes
+sText_Relearn,{START_BUTTON} RELEARN,,,
+StringCopy,NONE,,,
+gText_GradeF,F,,,
+gText_GradeD,D,,,
+gText_GradeC,C,,,
+gText_GradeB,B,,,
+gText_GradeA,A,,,
+gText_GradeS,S,,,
+gText_SkillPageIvs,IVs,,,
+gText_SkillPageEvs,EVs,,,
+gText_SkillPageStats,STATS,,,
+gText_Rename,RENAME,,,

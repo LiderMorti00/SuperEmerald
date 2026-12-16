@@ -1,0 +1,8 @@
+key,en,es,status,notes
+Route11_EastEntrance_2F_Text_GiveItemfinderIfCaught30,"Hello! I help Prof. Oak survey\nthe Pokémon of Kanto.\pIf your Kanto Pokédex has data\non {STR_VAR_1} species, I'm supposed to\lgive you a reward.\pProf. Oak entrusted me with the\n{STR_VAR_2} for you.\pSo, {PLAYER}, let me ask you.\pHave you gathered data on at least\n{STR_VAR_1} kinds of Pokémon?$",,,
+Route11_EastEntrance_2F_Text_GreatHereYouGo,Great! You have caught or owned\n{STR_VAR_3} kinds of Pokémon!\pCongratulations!\nHere you go!$,,,
+Route11_EastEntrance_2F_Text_ReceivedItemfinderFromAide,{PLAYER} received the {STR_VAR_2}\nfrom the AIDE.$,,,
+Route11_EastEntrance_2F_Text_ExplainItemfinder,"There are items on the ground that\nmay be hidden from view.\pUse the ITEMFINDER to detect any\nhidden items close to you.\pThe machine is a bit limited.\nIt can't pinpoint item locations.\pWhat it does is show the direction\nwhere the item is.\pUse it to get your bearings, then\nsearch the suspect area by hand.$",,,
+Route11_EastEntrance_2F_Text_BigMonAsleepOnRoad,Let's see what the binoculars have\nto show…\pA big Pokémon is asleep on a road!$,,,
+Route11_EastEntrance_2F_Text_WhatABreathtakingView,Let's see what the binoculars have\nto show…\pWhat a breathtaking view!$,,,
+Route11_EastEntrance_2F_Text_RockTunnelGoodRouteToLavender,Let's see what the binoculars have\nto show…\pTo get to Lavender Town from\nCerulean City…\pRock Tunnel appears to be a good\nroute to take.$,,,

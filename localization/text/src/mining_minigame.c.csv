@@ -1,0 +1,6 @@
+key,en,es,status,notes
+StringExpandPlaceholders@9a8164af,Something pinged in the wall!\n{STR_VAR_1} confirmed!,,,
+PrintMessage@3c11d3de,Too bad!\nYour Bag is full!,,,
+PrintMessage@bdaf90e5,The wall collapsed!,,,
+PrintMessage@c6ce443b,Everything was dug up!,,,
+StringExpandPlaceholders@08e9c927,{STR_VAR_1}\nwas obtained!,,,

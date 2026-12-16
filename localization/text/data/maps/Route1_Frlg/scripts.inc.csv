@@ -1,0 +1,6 @@
+key,en,es,status,notes
+Route1_Text_WorkAtPokeMartTakeSample,"Hi!\nI work at a Pokémon MART.\pIt's part of a convenient chain\nselling all sorts of items.\pPlease, visit us in Viridian City.\pI know, I'll give you a sample.\nHere you go!$",,,
+Route1_Text_ComeSeeUsIfYouNeedPokeBalls,Please come see us if you need\nPoké Balls for catching Pokémon.$,,,
+Route1_Text_PutPotionAway,{PLAYER} put the POTION away in\nthe Bag's items POCKET.$,,,
+Route1_Text_CanJumpFromLedges,"See those ledges along the road?\pIt's a bit scary, but you can jump\nfrom them.\pYou can get back to Pallet Town\nquicker that way.$",,,
+Route1_Text_RouteSign,Route 1\nPallet Town - Viridian City$,,,

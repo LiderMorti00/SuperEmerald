@@ -1,0 +1,11 @@
+key,en,es,status,notes
+Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened,{PLAYER} wrote down the secret code\non the door.\p“Trick Master I love.”\n… … … … … … … …\pThe lock clicked open!$,{PLAYER} escribió el código secreto\nen la puerta.\p“El Maestro Treta\nes amable.”\lY…\p¡la puerta se ha abierto!$,,PBH adapted
+Route110_TrickHousePuzzle8_Text_VincentIntro,Not many trainers have made it\nthis far.$,No hay muchos Entrenadores\nque hayan llegado hasta aquí…$,,PBH adapted
+Route110_TrickHousePuzzle8_Text_VincentDefeat,"That must mean you're tough, too…$",Así que debes de ser muy fuerte…$,,PBH
+Route110_TrickHousePuzzle8_Text_VincentPostBattle,You've beaten the Pokémon League\nchampion? That's too much!$,¿Has vencido al Campeón de la Liga\nPokémon? ¡Menos lobos!$,,PBH adapted
+Route110_TrickHousePuzzle8_Text_KeiraIntro,Consider yourself lucky to be\nbattling me!$,¡Puedes darte con un canto en los\ndientes por luchar contra mí!$,,PBH
+Route110_TrickHousePuzzle8_Text_KeiraDefeat,This isn't right!\nI can't lose!$,¡Esto no puede ser!\n¡Yo nunca había perdido antes!$,,PBH
+Route110_TrickHousePuzzle8_Text_KeiraPostBattle,It's a miracle that you beat me.\nYou can brag about it.$,Me has vencido de pura chorra.\nPuede darte para fardar un rato…$,,PBH
+Route110_TrickHousePuzzle8_Text_LeroyIntro,"You've been slugging through the TRICK\nHOUSE challenge, too.$",Te las has apañado bien en el desafío\nde la Casa Treta…$,,PBH adapted
+Route110_TrickHousePuzzle8_Text_LeroyDefeat,I see…\nYou possess an extraordinary style.$,Ya entiendo…\nPosees un estilo único e inimitable…$,,PBH
+Route110_TrickHousePuzzle8_Text_LeroyPostBattle,Seeing someone like you should please\nthe Trick Master.$,Alguien como tú le tiene que gustar\npor fuerza al Maestro Treta.$,,PBH adapted

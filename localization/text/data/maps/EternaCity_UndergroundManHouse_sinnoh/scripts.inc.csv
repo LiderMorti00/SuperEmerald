@@ -1,0 +1,11 @@
+key,en,es,status,notes
+EternaCity_UndergroundManHouse_Text_PtNpc1,The underground tunnels go\neverywhere!\pGrab your friends and let's play\ntogether someday!$,,,
+EternaCity_UndergroundManHouse_Text_PtNpc2,We study the fossils found\nunderground.$,,,
+EternaCity_UndergroundManHouse_Text_PtNpc3,"The UNDERGROUND is full of\ntreasure, if you know where to\ldig.$",,,
+EternaCity_UndergroundManHouse_Text_PtNpc4,All I ever unearth are Armor Fossils.\nMy buddy only digs up Skull Fossils.\pI wonder why that happens?\pIt doesn't matter though. I can just\nswap them with my buddy.\pI simply let a Pokémon hold an Armor\nFossil and trade it to him.$,,,
+EternaCity_UndergroundManHouse_Text_Man,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Underground Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hohoh! I've dug\ntunnels under all of Sinnoh!\pThe UNDERGROUND is closed to\nvisitors for now, but come back\lsomeday. There are treasures down\nthere!$",,,
+EternaCity_UndergroundManHouse_Text_SNSecretPower2,"The tunnels are too dangerous for\nvisitors right now, though.\pBut come and see me every day.\nI find FOSSILS while digging!$",,,
+EternaCity_UndergroundManHouse_Text_SNSecretPower1,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Underground Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh! A new face!\nI'm the UNDERGROUND MAN!\pI've dug tunnels under all of Sinnoh!\pSECRET BASES, you say? Ah, those are\na Hoenn thing. Here in Sinnoh, we\ldig for treasure instead!$",,,
+EternaCity_UndergroundManHouse_EventScript_SNFossilGift_T2,The scientist at the Oreburgh Mining\nMuseum can bring Fossils back to life!$,,,
+EternaCity_UndergroundManHouse_EventScript_SNFossilGift_T1,"Hey there! I dig underground every\nday. Look what I found today! Here, you\lcan have it!$",,,
+EternaCity_UndergroundManHouse_EventScript_SNFossilGift_T3,I already gave you today's find. Come\nback tomorrow!$,,,

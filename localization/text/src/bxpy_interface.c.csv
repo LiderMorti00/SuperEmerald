@@ -1,0 +1,10 @@
+key,en,es,status,notes
+StringAppend@c59ff531,{START_BUTTON} Start Battle,,,
+StringAppend@3253a518,Select {STR_VAR_1} Pokemon.,,,
+StringAppend@92f5ad0a, {A_BUTTON} Select,,,
+StringAppend@598fe70d, {A_BUTTON} Summary,,,
+StringAppend@52f7b575, {SELECT_BUTTON} See Partners,,,
+StringAppend@6f01a004, {SELECT_BUTTON} See {PLAYER},,,
+sText_RemoveMenu,Remove\nSummary\nCancel,,,
+sText_AddMenu,Add\nSummary\nCancel,,,
+sText_FullMenu,Summary\nCancel,,,

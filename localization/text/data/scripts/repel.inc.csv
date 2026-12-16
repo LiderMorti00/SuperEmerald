@@ -1,0 +1,5 @@
+key,en,es,status,notes
+Text_SprayWoreOff,{STR_VAR_1}'s effect wore off…$,El efecto de {STR_VAR_1} ha\ndesaparecido…$,,PBH adapted
+Text_SprayWoreOffAskUseAnother,{STR_VAR_1}'s effect wore off!\nUse another?$,¡El efecto de {STR_VAR_1} ha\ndesaparecido! ¿Usar otro?$,,PBH adapted
+Text_SprayWoreOffAskUseX,{STR_VAR_1}'s effect wore off…\nUse a {STR_VAR_2}?$,El efecto de {STR_VAR_1} ha\ndesaparecido... ¿Usar un {STR_VAR_2}?$,,PBH adapted
+Text_SprayWoreOffUseX,{PLAYER} used the\n{STR_VAR_2}.$,{PLAYER} usó el\n{STR_VAR_2}.$,,PBH

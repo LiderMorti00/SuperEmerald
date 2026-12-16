@@ -1,0 +1,12 @@
+key,en,es,status,notes
+AmitySquare_Text_PtNpc1,Your Pokémon looks quite pleased\nfollowing you around.\pIt really is adorable!$,,,
+AmitySquare_Text_PtNpc3_0,"These ruins are from a long, long time\nago.$",,,
+AmitySquare_Text_PtNpc4_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Drifloon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Foon!$,,,
+AmitySquare_Text_PtNpc5_0,Happiny appears to be drowsy.$,,,
+AmitySquare_Text_PtNpc6_0,I come here with my Happiny every\nsingle day!\pI can let it run free without any\nworries at all.$,,,
+AmitySquare_Text_PtNpc7_0,"Ooh, I just can't believe it! I'm so\noverjoyed with my Pikachu!\pWherever I go, my Pikachu follows me\nwithout hesitation!\pAhaha! It's just the two of us! Woohoo!$",,,
+AmitySquare_Text_PtNpc8_0,{TEXT_COLORS RED LIGHT_RED WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikka pika!$,,,
+AmitySquare_Text_PtNpc9_0,You should talk to your Pokémon. It\ncan occasionally find things.$,,,
+AmitySquare_Text_PtNpc10_0,There is something shiny in Clefairy's\nhands…$,,,
+AmitySquare_EventScript_SNDailyGift_Hello,"My Pokémon keeps finding things on our\nwalks! Here, you can have today's find!$",,,
+AmitySquare_EventScript_SNDailyGift_DoneT,Come back tomorrow! My Pokémon might\nfind something else!$,,,

@@ -1,0 +1,199 @@
+key,en,es,status,notes
+[BERRY_ID_CHERI].name,Cheri,Zreza,,PBH adapted
+[BERRY_ID_CHERI].description1,Blooms with delicate pretty flowers.,Florece con delicadas flores bonitas.,,PBH adapted
+[BERRY_ID_CHERI].description2,The bright red Berry is very spicy.,La baya roja brillante es muy picante.,,PBH adapted
+[BERRY_ID_CHESTO].name,Chesto,Atania,,PBH adapted
+[BERRY_ID_CHESTO].description1,The Berry's thick skin and fruit are,La piel gruesa y la fruta de la baya son,,PBH adapted
+[BERRY_ID_CHESTO].description2,very tough. It is dry-tasting all over.,muy duras. Tiene un sabor seco por todo.,,PBH adapted
+[BERRY_ID_PECHA].name,Pecha,Meloc,,PBH adapted
+[BERRY_ID_PECHA].description1,Very sweet and delicious.,Muy dulce y deliciosa.,,PBH adapted
+[BERRY_ID_PECHA].description2,Also very tender - handle with care.,También muy tierna - manejar con cuidado.,,PBH adapted
+[BERRY_ID_RAWST].name,Rawst,Safre,,PBH adapted
+[BERRY_ID_RAWST].description1,"If the leaves grow long and curly,","Si las hojas crecen largas y rizadas,",,PBH adapted
+[BERRY_ID_RAWST].description2,the Berry seems to grow very bitter.,la Baya parece volverse muy amarga.,,PBH adapted
+[BERRY_ID_ASPEAR].name,Aspear,Perasi,,PBH adapted
+[BERRY_ID_ASPEAR].description1,The hard Berry is dense with a rich,La dura Baya está llena de un rico,,PBH adapted
+[BERRY_ID_ASPEAR].description2,juice. It is quite sour.,jugo. Es bastante agria.,,PBH adapted
+[BERRY_ID_LEPPA].name,Leppa,Zanama,,PBH adapted
+[BERRY_ID_LEPPA].description1,Grows slower than Cheri and others.,Crece más lento que la Baya Cheri y otras.,,PBH adapted
+[BERRY_ID_LEPPA].description2,"The smaller the Berry, the tastier.","Cuanto más pequeña es la Baya, más sabrosa.",,PBH adapted
+[BERRY_ID_ORAN].name,Oran,Aranja,,PBH adapted
+[BERRY_ID_ORAN].description1,A peculiar Berry with a mix of flavors.,Una Baya peculiar con una mezcla de sabores.,,PBH adapted
+[BERRY_ID_ORAN].description2,Berries grow in half a day.,Las Bayas crecen en medio día.,,PBH adapted
+[BERRY_ID_PERSIM].name,Persim,Caquic,,PBH adapted
+[BERRY_ID_PERSIM].description1,Loves sunlight. The Berry's color,Le encanta la luz del sol. El color de la Baya,,PBH adapted
+[BERRY_ID_PERSIM].description2,grows vivid when exposed to the sun.,se vuelve vivo cuando se expone al sol.,,PBH adapted
+[BERRY_ID_LUM].name,Lum,Ziuela,,PBH adapted
+[BERRY_ID_LUM].description1,Slow to grow. If raised with loving,Crece lentamente. Si se cultiva con cariño,,PBH adapted
+[BERRY_ID_LUM].description2,"care, it may grow two Berries.",puede crecer dos Bayas.,,PBH adapted
+[BERRY_ID_SITRUS].name,Sitrus,Zidra,,PBH adapted
+[BERRY_ID_SITRUS].description1,Closely related to Oran. The large,Estrechamente relacionada con Oran. La gran,,PBH adapted
+[BERRY_ID_SITRUS].description2,Berry has a well-rounded flavor.,Baya tiene un sabor bien equilibrado.,,PBH adapted
+[BERRY_ID_FIGY].name,Figy,Higog,,PBH adapted
+[BERRY_ID_FIGY].description1,"The Berry, which looks chewed up,","La Baya, que parece masticada,",,PBH adapted
+[BERRY_ID_FIGY].description2,brims with spicy substances.,rebosa de sustancias picantes.,,PBH adapted
+[BERRY_ID_WIKI].name,Wiki,,,
+[BERRY_ID_WIKI].description1,The Berry is said to have grown lumpy,Se dice que la Baya se ha vuelto grumosa,,PBH adapted
+[BERRY_ID_WIKI].description2,to help Pokémon grip it.,para ayudar a los Pokémon a agarrarla.,,PBH adapted
+[BERRY_ID_MAGO].name,Mago,Ango,,PBH adapted
+[BERRY_ID_MAGO].description1,The Berry turns curvy as it grows.,La Baya se vuelve curva a medida que crece.,,PBH adapted
+[BERRY_ID_MAGO].description2,"The curvier, the sweeter and tastier.","Cuanto más curva, más dulce y sabrosa.",,PBH adapted
+[BERRY_ID_AGUAV].name,Aguav,Guaya,,PBH adapted
+[BERRY_ID_AGUAV].description1,The flower is dainty. It is rare in its,La flor es delicada. Es rara en su,,PBH adapted
+[BERRY_ID_AGUAV].description2,ability to grow without light.,capacidad de crecer sin luz.,,PBH adapted
+[BERRY_ID_IAPAPA].name,Iapapa,Pabaya,,PBH adapted
+[BERRY_ID_IAPAPA].description1,The Berry is very big and sour.,La Baya es muy grande y ácida.,,PBH adapted
+[BERRY_ID_IAPAPA].description2,It takes at least a day to grow.,Tarda al menos un día en crecer.,,PBH adapted
+[BERRY_ID_RAZZ].name,Razz,Frambu,,PBH adapted
+[BERRY_ID_RAZZ].description1,The red Berry tastes slightly spicy.,La Baya roja tiene un sabor ligeramente picante.,,PBH adapted
+[BERRY_ID_RAZZ].description2,It grows quickly in just four hours.,Crece rápidamente en solo cuatro horas.,,PBH adapted
+[BERRY_ID_BLUK].name,Bluk,Oram,,PBH adapted
+[BERRY_ID_BLUK].description1,"The Berry is blue on the outside, but","La Baya es azul por fuera, pero",,PBH adapted
+[BERRY_ID_BLUK].description2,it blackens the mouth when eaten.,negrea la boca al comerla.,,PBH adapted
+[BERRY_ID_NANAB].name,Nanab,Latano,,PBH adapted
+[BERRY_ID_NANAB].description1,This Berry was the seventh,Esta Baya fue la séptima,,PBH adapted
+[BERRY_ID_NANAB].description2,discovered in the world. It is sweet.,descubierta en el mundo. Es dulce.,,PBH adapted
+[BERRY_ID_WEPEAR].name,Wepear,Peragu,,PBH adapted
+[BERRY_ID_WEPEAR].description1,The flower is small and white. It has a,La flor es pequeña y blanca. Tiene un,,PBH adapted
+[BERRY_ID_WEPEAR].description2,delicate balance of bitter and sour.,delicado equilibrio de amargo y ácido.,,PBH adapted
+[BERRY_ID_PINAP].name,Pinap,Pinia,,PBH adapted
+[BERRY_ID_PINAP].description1,Weak against wind and cold.,Débil contra el viento y el frío.,,PBH adapted
+[BERRY_ID_PINAP].description2,"The fruit is spicy and the skin, sour.","El fruto es picante y la piel, ácida.",,PBH adapted
+[BERRY_ID_POMEG].name,Pomeg,Grana,,PBH adapted
+[BERRY_ID_POMEG].description1,"However much it is watered,","Por más que se riegue,",,PBH adapted
+[BERRY_ID_POMEG].description2,it only grows up to six Berries.,solo crece hasta seis Bayas.,,PBH adapted
+[BERRY_ID_KELPSY].name,Kelpsy,Algama,,PBH adapted
+[BERRY_ID_KELPSY].description1,A rare variety shaped like a root.,Una variedad rara en forma de raíz.,,PBH adapted
+[BERRY_ID_KELPSY].description2,Grows a very large flower.,Produce una flor muy grande.,,PBH adapted
+[BERRY_ID_QUALOT].name,Qualot,Ispero,,PBH adapted
+[BERRY_ID_QUALOT].description1,Loves water. Grows strong even in,Adora el agua. Crece fuerte incluso en,,PBH adapted
+[BERRY_ID_QUALOT].description2,locations with constant rainfall.,lugares con lluvias constantes.,,PBH adapted
+[BERRY_ID_HONDEW].name,Hondew,Meluce,,PBH adapted
+[BERRY_ID_HONDEW].description1,A Berry that is very valuable and,Una Baya muy valiosa y,,PBH adapted
+[BERRY_ID_HONDEW].description2,rarely seen. It is very delicious.,rara vez vista. Es muy deliciosa.,,PBH adapted
+[BERRY_ID_GREPA].name,Grepa,Uvav,,PBH adapted
+[BERRY_ID_GREPA].description1,Despite its tenderness and round,"A pesar de su suavidad y forma redonda,",,PBH adapted
+[BERRY_ID_GREPA].description2,"shape, the Berry is unimaginably sour.",la Baya es increíblemente ácida.,,PBH adapted
+[BERRY_ID_TAMATO].name,Tamato,Tamate,,PBH adapted
+[BERRY_ID_TAMATO].description1,The Berry is lip-bendingly spicy.,La Baya es increíblemente picante.,,PBH adapted
+[BERRY_ID_TAMATO].description2,It takes time to grow.,Toma tiempo en crecer.,,PBH adapted
+[BERRY_ID_CORNN].name,Cornn,Mais,,PBH adapted
+[BERRY_ID_CORNN].description1,A Berry from an ancient era. May not,Una Baya de una era antigua. Puede no,,PBH adapted
+[BERRY_ID_CORNN].description2,grow unless planted in quantity.,crecer a menos que se plante en cantidad.,,PBH adapted
+[BERRY_ID_MAGOST].name,Magost,Aostan,,PBH adapted
+[BERRY_ID_MAGOST].description1,A Berry that is widely said to have,Una Baya que se dice tener un sabor,,PBH adapted
+[BERRY_ID_MAGOST].description2,a finely balanced flavor.,finamente equilibrado.,,PBH adapted
+[BERRY_ID_RABUTA].name,Rabuta,Rautan,,PBH adapted
+[BERRY_ID_RABUTA].description1,A rare variety that is overgrown with,Una variedad rara que está cubierta de,,PBH adapted
+[BERRY_ID_RABUTA].description2,hair. It is quite bitter.,pelos. Es bastante amarga.,,PBH adapted
+[BERRY_ID_NOMEL].name,Nomel,Monli,,PBH adapted
+[BERRY_ID_NOMEL].description1,Quite sour. Just one bite makes it,Muy ácida. Solo una mordida hace que,,PBH adapted
+[BERRY_ID_NOMEL].description2,impossible to taste for three days.,sea imposible saborear por tres días.,,PBH adapted
+[BERRY_ID_SPELON].name,Spelon,Wikano,,PBH adapted
+[BERRY_ID_SPELON].description1,The vividly red Berry is very spicy.,La Baya de color rojo vivo es muy picante.,,PBH adapted
+[BERRY_ID_SPELON].description2,Its warts secrete a spicy substance.,Sus verrugas secretan una sustancia picante.,,PBH adapted
+[BERRY_ID_PAMTRE].name,Pamtre,Plama,,PBH adapted
+[BERRY_ID_PAMTRE].description1,Drifts on the sea from somewhere.,Deriva en el mar desde algún lugar.,,PBH adapted
+[BERRY_ID_PAMTRE].description2,It is thought to grow elsewhere.,Se cree que crece en otro lugar.,,PBH adapted
+[BERRY_ID_WATMEL].name,Watmel,Sambia,,PBH adapted
+[BERRY_ID_WATMEL].description1,"A huge Berry, with some over 20","Una baya enorme, con algunas de más de 20",,PBH adapted
+[BERRY_ID_WATMEL].description2,inches discovered. Exceedingly sweet.,pulgadas descubiertas. Extremadamente dulce.,,PBH adapted
+[BERRY_ID_DURIN].name,Durin,Rudion,,PBH adapted
+[BERRY_ID_DURIN].description1,Bitter to even look at. It is so,Amargo hasta al mirarlo. Es tan,,PBH adapted
+[BERRY_ID_DURIN].description2,"bitter, no one has ever eaten it as is.",amargo que nadie lo ha comido tal cual.,,PBH adapted
+[BERRY_ID_BELUE].name,Belue,Andano,,PBH adapted
+[BERRY_ID_BELUE].description1,"It is glossy and looks delicious, but","Es brillante y parece deliciosa, pero",,PBH adapted
+[BERRY_ID_BELUE].description2,it is awfully sour. Takes time to grow.,es terriblemente ácida. Toma tiempo en crecer.,,PBH adapted
+[BERRY_ID_OCCA].name,Occa,Caoca,,PBH adapted
+[BERRY_ID_OCCA].description1,"Said to grow in the tropics once,","Se dice que crece en los trópicos una vez,",,PBH adapted
+[BERRY_ID_OCCA].description2,it boasts an intensely hot spiciness.,presume de una picanteza intensamente caliente.,,PBH adapted
+[BERRY_ID_PASSHO].name,Passho,Pasio,,PBH adapted
+[BERRY_ID_PASSHO].description1,Its flesh is dotted with many tiny,Su pulpa está salpicada de muchas pequeñas,,PBH adapted
+[BERRY_ID_PASSHO].description2,bubbles that keep it afloat in water.,burbujas que la mantienen a flote en el agua.,,PBH adapted
+[BERRY_ID_WACAN].name,Wacan,Gualot,,PBH adapted
+[BERRY_ID_WACAN].description1,Energy drawn from lightning strikes,La energía proveniente de los rayos,,PBH adapted
+[BERRY_ID_WACAN].description2,makes this Berry grow big and rich.,hace que esta baya crezca grande y rica.,,PBH adapted
+[BERRY_ID_RINDO].name,Rindo,Tamar,,PBH adapted
+[BERRY_ID_RINDO].description1,"This berry has a vegetable-like flavor,",Una baya exótica de un verde raro que,,PBH adapted
+[BERRY_ID_RINDO].description2,but is rich in health-promoting fiber.,crece en los trópicos. Su sabor es ligeramente ácido.,,PBH adapted
+[BERRY_ID_YACHE].name,Yache,Rimoya,,PBH adapted
+[BERRY_ID_YACHE].description1,This Berry has a refreshing dry and,Esta baya tiene un sabor seco y,,PBH adapted
+[BERRY_ID_YACHE].description2,sour flavor. Tastes better chilled.,ácido refrescante. Sabe mejor fría.,,PBH adapted
+[BERRY_ID_CHOPLE].name,Chople,Pomaro,,PBH adapted
+[BERRY_ID_CHOPLE].description1,Contains a substance that generates,Contiene una sustancia que genera,,PBH adapted
+[BERRY_ID_CHOPLE].description2,heat. Can even fire up a chilly heart.,calor. Puede incluso encender un corazón frío.,,PBH adapted
+[BERRY_ID_KEBIA].name,Kebia,,,
+[BERRY_ID_KEBIA].description1,"Brilliant green on the outside, inside","De color verde brillante por fuera, en",,PBH adapted
+[BERRY_ID_KEBIA].description2,it is packed with black-colored flesh.,su interior está llena de pulpa negra.,,PBH adapted
+[BERRY_ID_SHUCA].name,Shuca,Acardo,,PBH adapted
+[BERRY_ID_SHUCA].description1,The sweet pulp has just the hint of a,La pulpa dulce tiene solo un toque de,,PBH adapted
+[BERRY_ID_SHUCA].description2,a hard-edged and fragrant bite to it.,un mordisco afilado y fragante.,,PBH adapted
+[BERRY_ID_COBA].name,Coba,Kouba,,PBH adapted
+[BERRY_ID_COBA].description1,This Berry is said to be a cross of,Se dice que esta baya es un cruce de,,PBH adapted
+[BERRY_ID_COBA].description2,two Berries blown in from far away.,dos bayas sopladas desde lejos.,,PBH adapted
+[BERRY_ID_PAYAPA].name,Payapa,,,
+[BERRY_ID_PAYAPA].description1,"Said to sense human emotions, it swells","Se dice que percibe las emociones humanas,",,PBH adapted
+[BERRY_ID_PAYAPA].description2,roundly when a person approaches.,se hincha redondeadamente cuando alguien se acerca.,,PBH adapted
+[BERRY_ID_TANGA].name,Tanga,Yecana,,PBH adapted
+[BERRY_ID_TANGA].description1,It grows a flower at the tip that lures,Crece una flor en la punta que atrae,,PBH adapted
+[BERRY_ID_TANGA].description2,Bug Pokémon with its stringy petals.,a Pokémon Insecto con sus pétalos sedosos.,,PBH adapted
+[BERRY_ID_CHARTI].name,Charti,Alcho,,PBH adapted
+[BERRY_ID_CHARTI].description1,Often used for pickles because of its,A menudo se usa para encurtidos debido a su,,PBH adapted
+[BERRY_ID_CHARTI].description2,dry flavor. Sometimes eaten raw.,sabor seco. A veces se come crudo.,,PBH adapted
+[BERRY_ID_KASIB].name,Kasib,Drasi,,PBH adapted
+[BERRY_ID_KASIB].description1,Old superstitions say it has an odd,Antiguas supersticiones dicen que tiene un,,PBH adapted
+[BERRY_ID_KASIB].description2,power. A popular good-luck charm.,poder extraño. Un popular amuleto de buena suerte.,,PBH adapted
+[BERRY_ID_HABAN].name,Haban,Anjiro,,PBH adapted
+[BERRY_ID_HABAN].description1,Less bitter if enough of this Berry,"Menos amargo si se hierve lo suficiente,",,PBH adapted
+[BERRY_ID_HABAN].description2,is boiled down. Makes a good jam.,hace una buena mermelada.,,PBH adapted
+[BERRY_ID_COLBUR].name,Colbur,Dillo,,PBH adapted
+[BERRY_ID_COLBUR].description1,Tiny hooks on the surface latch onto,Pequeños ganchos en la superficie se adhieren a,,PBH adapted
+[BERRY_ID_COLBUR].description2,Pokémon to reach far-off places.,Pokémon para llegar a lugares lejanos.,,PBH adapted
+[BERRY_ID_BABIRI].name,Babiri,Baribá,,PBH adapted
+[BERRY_ID_BABIRI].description1,Very tough with a strong flavor. It,Muy dura con un sabor fuerte. Se,,PBH adapted
+[BERRY_ID_BABIRI].description2,was used to make medicine in the past.,usaba para hacer medicina en el pasado.,,PBH adapted
+[BERRY_ID_CHILAN].name,Chilan,,,
+[BERRY_ID_CHILAN].description1,It can be made into a whistle that,Puede convertirse en una flauta que,,PBH adapted
+[BERRY_ID_CHILAN].description2,produces an indescribable sound.,produce un sonido indescriptible.,,PBH adapted
+[BERRY_ID_LIECHI].name,Liechi,,,
+[BERRY_ID_LIECHI].description1,A mysterious Berry. It is rumored to,Una baya misteriosa. Se rumorea que,,PBH adapted
+[BERRY_ID_LIECHI].description2,contain the power of the sea.,contiene el poder del mar.,,PBH adapted
+[BERRY_ID_GANLON].name,Ganlon,Gonlan,,PBH adapted
+[BERRY_ID_GANLON].description2,contain the power of the land.,contiene el poder de la tierra.,,PBH adapted
+[BERRY_ID_SALAC].name,Salac,Aslac,,PBH adapted
+[BERRY_ID_SALAC].description2,contain the power of the sky.,contiene el poder del cielo.,,PBH adapted
+[BERRY_ID_PETAYA].name,Petaya,Yapati,,PBH adapted
+[BERRY_ID_PETAYA].description2,contain the power of all living things.,contiene el poder de todos los seres vivos.,,PBH adapted
+[BERRY_ID_APICOT].name,Apicot,Aricot,,PBH adapted
+[BERRY_ID_APICOT].description1,A very mystifying Berry. No telling,Una baya muy misteriosa. No hay forma de,,PBH adapted
+[BERRY_ID_APICOT].description2,what may happen or how it can be used.,saber lo que puede suceder o cómo puede ser utilizada.,,PBH adapted
+[BERRY_ID_LANSAT].name,Lansat,Zonlan,,PBH adapted
+[BERRY_ID_LANSAT].description1,Said to be a legendary Berry.,Se dice que es una baya legendaria.,,PBH adapted
+[BERRY_ID_LANSAT].description2,Holding it supposedly brings joy.,Sostenerla supuestamente trae alegría.,,PBH adapted
+[BERRY_ID_STARF].name,Starf,Arabol,,PBH adapted
+[BERRY_ID_STARF].description1,"So strong, it was abandoned at the","Tan fuerte, que fue abandonado en el",,PBH adapted
+[BERRY_ID_STARF].description2,world's edge. Considered a mirage.,borde del mundo. Considerado un espejismo.,,PBH adapted
+[BERRY_ID_ENIGMA].name,Enigma,,,
+[BERRY_ID_ENIGMA].description1,A completely enigmatic Berry.,Una baya completamente enigmática.,,PBH adapted
+[BERRY_ID_ENIGMA].description2,Appears to have the power of stars.,Parece tener el poder de las estrellas.,,PBH adapted
+[BERRY_ID_MICLE].name,Micle,Lagro,,PBH adapted
+[BERRY_ID_MICLE].description1,It makes other food eaten at the,Hace que otros alimentos consumidos al mismo,,PBH adapted
+[BERRY_ID_MICLE].description2,same time taste sweet.,tiempo sepan dulces.,,PBH adapted
+[BERRY_ID_CUSTAP].name,Custap,Chiri,,PBH adapted
+[BERRY_ID_CUSTAP].description1,The flesh underneath the Custap,La pulpa debajo de la piel de la Baya Custap,,PBH adapted
+[BERRY_ID_CUSTAP].description2,Berry's skin is sweet and creamy soft.,es dulce y cremosa.,,PBH adapted
+[BERRY_ID_JABOCA].name,Jaboca,,,
+[BERRY_ID_JABOCA].description1,The drupelets that make up this berry,Los drupas que componen esta baya,,PBH adapted
+[BERRY_ID_JABOCA].description2,pop rythmically if handled roughly.,rebotan rítmicamente si se manejan bruscamente.,,PBH adapted
+[BERRY_ID_ROWAP].name,Rowap,Magua,,PBH adapted
+[BERRY_ID_ROWAP].description1,People once worked top-shaped pieces,La gente solía hacer piezas en forma de,,PBH adapted
+[BERRY_ID_ROWAP].description2,of this berry free to use as toys.,top de esta baya para usarlas como juguetes.,,PBH adapted
+[BERRY_ID_ROSELI].name,Roseli,Hibis,,PBH adapted
+[BERRY_ID_ROSELI].description1,"In nature, they grow in wide rings","En la naturaleza, crecen en anillos amplios",,PBH adapted
+[BERRY_ID_ROSELI].description2,for reasons that are still unknown.,por razones aún desconocidas.,,PBH adapted
+[BERRY_ID_KEE].name,Kee,Biglia,,PBH adapted
+[BERRY_ID_KEE].description1,A berry that is incredibly spicy at,Una baya que es increíblemente picante al,,PBH adapted
+[BERRY_ID_KEE].description2,"first, then extremely bitter.","principio, y luego extremadamente amarga.",,PBH adapted
+[BERRY_ID_MARANGA].name,Marnga,,,
+[BERRY_ID_MARANGA].description1,"Its outside is very bitter, but its","Su exterior es muy amargo, pero su",,PBH adapted
+[BERRY_ID_MARANGA].description2,inside tastes like a sweet drink.,interior sabe como una bebida dulce.,,PBH adapted

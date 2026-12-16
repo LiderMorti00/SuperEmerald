@@ -1,0 +1,11 @@
+key,en,es,status,notes
+Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened,{PLAYER} wrote down the secret code\non the door.\p“Trick Master is smart.”\n… … … … … … … …\pThe lock clicked open!$,{PLAYER} escribió el código secreto\nen la puerta.\p“El Maestro Treta\nes listo.”\lY…\p¡la puerta se ha abierto!$,,PBH adapted
+Route110_TrickHousePuzzle2_Text_TedIntro,Which switch closes which hole?$,¿Qué interruptor cierra qué agujero?$,,PBH
+Route110_TrickHousePuzzle2_Text_TedDefeat,"After that battle, I'm even more\nconfused!$","Tras este combate, estoy\ntodavía más liado…$",,PBH
+Route110_TrickHousePuzzle2_Text_TedPostBattle,Can I get you to push all the buttons\nfor me?$,¿Por qué no te pones a pulsar\ninterruptores y vemos qué pasa?$,,PBH
+Route110_TrickHousePuzzle2_Text_PaulIntro,Oh! You're on your second Trick House\nchallenge!$,"Anda, así que has aceptado tu segundo\ndesafío de la Casa Treta…$",,PBH adapted
+Route110_TrickHousePuzzle2_Text_PaulDefeat,You're good at battling too?$,¿Así que también se te dan\nbien los combates?$,,PBH
+Route110_TrickHousePuzzle2_Text_PaulPostBattle,The Trick Master rigged all the tricks\nin this house all by himself.$,¡El Maestro Treta preparó todos\nlos trucos de esta casa él solito!$,,PBH adapted
+Route110_TrickHousePuzzle2_Text_GeorgiaIntro,"I want to make my own gym one day.\nSo, I'm studying how to set traps.$","Quiero tener mi propio Gimnasio algún\ndía, por eso aprendo a poner trampas.$",,PBH adapted
+Route110_TrickHousePuzzle2_Text_GeorgiaDefeat,I didn't study battling enough!$,¡Debería haber aprendido tácticas\nde combate en vez de chorradas!$,,PBH
+Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle,"You're strong, aren't you?\nMaybe even enough to be a gym leader!$","Eres fuerte, sí… ¡Quizás tú también\nllegues a ser Líder algún día!$",,PBH adapted

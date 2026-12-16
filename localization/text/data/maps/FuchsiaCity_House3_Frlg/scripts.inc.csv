@@ -1,0 +1,9 @@
+key,en,es,status,notes
+FuchsiaCity_House3_Text_WouldYouLikeToForgetMove,"Uh…\nOh, yes, I'm the move DELETER.\pI can make Pokémon forget their\nmoves.\pWould you like me to do that?$","Eh… Ah, hola.\nSoy el Quita-Movimientos.\pPuedo hacer que los Pokémon\nolviden sus movimientos.\p¿Quieres que me ocupe de los tuyos?$",,PBH adapted
+FuchsiaCity_House3_Text_WhichMonShouldForgetMove,Which Pokémon should forget a\nmove?$,¿Qué Pokémon debería olvidar\nalgún movimiento?$,,PBH adapted
+FuchsiaCity_House3_Text_WhichMoveShouldBeForgotten,Which move should be forgotten?$,,,
+FuchsiaCity_House3_Text_MonOnlyKnowsOneMove,{STR_VAR_1} seems to know only one\nmove…$,,,
+FuchsiaCity_House3_Text_MonsMoveShouldBeForgotten,Hm! {STR_VAR_1}'s {STR_VAR_2}?\nThat move should be forgotten?$,Ajá. ¿{STR_VAR_2} de {STR_VAR_1}?\n¿Ése quieres? ¿De verdad?$,,PBH adapted
+FuchsiaCity_House3_Text_MonHasForgottenMoveCompletely,It worked to perfection!\p{STR_VAR_1} has forgotten\n{STR_VAR_2} completely.$,¡Ha salido de perlas!\p{STR_VAR_1} ha olvidado\ncompletamente {STR_VAR_2}.$,,PBH adapted
+FuchsiaCity_House3_Text_ComeAgainToForgetOtherMoves,Come again if there are other\nmoves to be forgotten.$,,,
+FuchsiaCity_House3_Text_NoEggShouldKnowMoves,What?\nNo egg should know any moves.$,¿Cómo?\nUn Huevo no puede saber\lningún movimiento.$,,PBH adapted

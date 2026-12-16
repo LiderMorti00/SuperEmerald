@@ -1,0 +1,33 @@
+key,en,es,status,notes
+[0].lostTexts@853340e1,"Okay, I understand…","Oh, entiendo…",,PBH adapted
+[0].lostTexts@e3d5d52f,Thank you…,Gracias…,,PBH adapted
+[0].wonTexts@b96501d2,It's very disappointing…,Es tan decepcionante…,,PBH adapted
+[0].wonTexts@00941ca6,I'm terribly sorry…,Lo siento tanto…,,PBH adapted
+[1].lostTexts@95478892,Grr…\nWhat the…,Grr…\nPero qué…,,PBH adapted
+[1].lostTexts@93f0063a,Ahahaha!\nYou're inspiring!,Jajaja!\n¡Qué inspirador!,,PBH adapted
+[1].wonTexts@8112b0f0,Ahahaha! Aren't you embarrassed?\nEveryone's watching!,¡Jajaja! ¿No te da vergüenza?\n¡Con todo el mundo mirando!,,PBH adapted
+[1].wonTexts@7dd009b4,My DOME ACE title isn't just for show!,¡Mi título no es solo para presumir!,,PBH adapted
+[2].lostTexts@c769bc1b,Ah…\nNow this is something else…,Ah…\nEsto es algo más…,,PBH adapted
+[2].lostTexts@ed7b3522,Gwah!\nHahahaha!,¡Ah!\n¡Jajajaja!,,PBH adapted
+[2].wonTexts@32b9f6de,Your POKéMON are wimpy because\nyou're wimpy as a TRAINER!,¡Tus Pokémon son débiles\nporque tú eres débil!,,PBH adapted
+[2].wonTexts@e8d15672,"Gwahahaha!\nMy brethren, we have nothing to fear!","¡Jajajaja!\n¡Mis compañeros, no hay nada que temer!",,PBH adapted
+[3].lostTexts@6884093c,No way!\nGood job!,¿Qué?\n¡Bien hecho!,,PBH adapted
+[3].lostTexts@643a4e8c,Huh?\nAre you serious?!,Demonios…\n¿Esto es de broma?,,PBH adapted
+[3].wonTexts@6012b459,"Oh, come on!\nYou have to try harder than that!","¡Venga, vamos!\n¡Tienes que hacerlo mejor!",,PBH adapted
+[3].wonTexts@3a0d84ec,Heheh!\nWhat did you expect?,¡Jejeje!\n¿Qué esperabas?,,PBH adapted
+[4].lostTexts@18062dcc,Good job!\nYou know what you're doing!,¡Bien hecho!\n¡Sabes lo que haces!,,PBH adapted
+[4].lostTexts@e8bc943e,What happened here?,¿Qué diablos ha pasado?,,PBH adapted
+[4].wonTexts@168fad0c,"Way to work!\nThat was a good lesson, eh?",¡Te queda trabajo por hacer!\nEso fue una buena lección.,,PBH adapted
+[4].wonTexts@d4e57bce,"Hey, hey, hey!\nYou're finished already?",¡Eh!\n¿Con eso has tenido bastante?,,PBH adapted
+[5].lostTexts@e9bac16e,Urk…,¿Pero qué narices?,,PBH adapted
+[5].lostTexts@6261ffb9,Darn!,¡Cáspita!,,PBH adapted
+[5].wonTexts@ab3173c4,Humph…,Um…,,PBH adapted
+[5].wonTexts@58b38ed8,Hah!,!Ah!,,PBH adapted
+[6].lostTexts@d2356526,That's it! You've done great!\nYou've worked hard for this!,"¡Eso es todo, lo has hecho genial!\n¡Has trabajado duro para esto!",,PBH adapted
+[6].lostTexts@fbcbc864,That's it! You've done it!\nYou kept working for this!,¡Eso es todo! ¡Lo has logrado!\n¡Seguiste trabajando para esto!,,PBH adapted
+[6].wonTexts@ff27a05d,Hey! What's wrong with you!\nLet's see some effort! Get up!,"¿Qué te pasa!\n¡Vamos, muestra algo de esfuerzo!",,PBH adapted
+[6].wonTexts@e6028448,Hey! Don't you give up now!\nGet up! Don't lose faith in yourself!,"¡No te rindas ahora!\n¡Continúa, no pierdas la fe!",,PBH adapted
+lostTexts@bf390e77,Ha! What a fantastic battle!,,,
+lostTexts@86de5004,Bravo! You're the real deal!,,,
+wonTexts@953a6c7d,A good fight! Come back again!,,,
+wonTexts@73be908d,That was a real thrill!,,,

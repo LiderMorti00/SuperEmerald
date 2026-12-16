@@ -1,0 +1,41 @@
+key,en,es,status,notes
+BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize,"Hello, this is the EXCHANGE SERVICE\nCORNER.\pWe exchange the Battle Points you\nhave collected for lovely prizes.\pPlease choose a prize from this list.$","Hola, éste es el Centro del Servicio\nde Canje.\pAquí podemos cambiar tus Puntos\nde Batalla por fabulosos premios.\pElige el premio que desees de la lista.$",,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize,Please choose a prize from this list.$,,,
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmPurchase,You've chosen the {STR_VAR_1}.\nIs that correct?$,Has elegido {STR_VAR_1}.\n¿Es esto correcto?$,,PBH
+BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC,Thank you!\nWe'll send it to your PC at home.$,Estupendo. El envío llegará\ndirectamente a tu PC.$,,PBH
+BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize,Here is your prize!$,¡Aquí tienes tu premio!$,,PBH
+BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints,I'm so sorry…\nYou don't have enough Battle Points…$,Cuánto lo siento… No tienes\nsuficientes Puntos de Batalla…$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_PCIsFull,I'm so sorry…\nYour PC appears to be full…$,Vaya…\nParece que tu PC está lleno…$,,PBH
+BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt,I'm so sorry…\nYou don't have space to hold it…$,Lo siento…\nNo te queda más sitio…$,,PBH
+BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints,Thank you very much.\pPlease visit us when you have\nsaved up Battle Points.$,Muchas gracias.\pVuelve a visitarnos cuando hayas\nganado más Puntos de Batalla.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls,"Oh, they're so nice!\nI wish I had them!\lCute cushions!\lBig plush DOLLS!\lLittle plush DOLLS!\lI wish I had them all!$","¡Ay, qué bonitos!\n¡Me gustaría tenerlos todos!\l¡Me gustaría apachurrarlos todos!\l¡Muñecos grandes!\l¡Muñecos pequeñitos!\l¡Los quiero todos para mí!$",,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant,"Leave it to your mommy!\pIf it's anything you want, I'll go\nthrough anything to get it, honey!$","¡No te preocupes, ya se encarga mamá!\p¡Si es eso lo que quieres, haré lo que\nsea para conseguirlo, cariño!$",,PBH
+BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher,"If I can get hold of the items here,\nmy Pokémon will get tougher.\pYou bet they will!\nNo question about it!$","Si consigo esos objetos que hay ahí,\nmis Pokémon se harán más fuertes.\p¡Apostaría lo que fuera!\n¡No me cabe duda!$",,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll,"Hah?\nWhat are you gawking at?\pI don't like you staring at my plush\ndoll like that.\pIf you want it, go get one yourself!\nIsn't that right, Smoochum?$","¡Eh, tú!\n¿A qué viene esa cara?\pAl peluche que llevo encima\nno le gusta nada que lo miren así.\p¡Si quieres uno, cómpratelo!\nA que sí, ¿Smoochum?$",,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord,"Did you know?\pIf you stretch your record at any of\nthe battle facilities, they start\lgiving you more and more Battle Points.$","¿Sabes una cosa?\pSi superas tu récord en cualquiera de\nlos escenarios del Frente de Batalla,\lte darán más y más Puntos de Batalla.$",,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc,A large poster with a Smoochum print.$,Póster grande\nde Smoochum.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc,A Smoochum cushion.\nPlace it on a mat or a desk.$,Cojín de Smoochum.\nPonlo en una mesa o tapete.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc,A Smoochum DOLL.\nPlace it on a mat or a desk.$,Muñeco de Smoochum.\nPonlo en una mesa o tapete.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc,A Togepi DOLL.\nPlace it on a mat or a desk.$,Muñeco de Togepi.\nPonlo en una mesa o tapete.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc,A Meowth DOLL.\nPlace it on a mat or a desk.$,Muñeco de Meowth.\nPonlo en una mesa o tapete.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc,A Clefairy DOLL.\nPlace it on a mat or a desk.$,Muñeco de Clefairy.\nPonlo en una mesa o tapete.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc,A Ditto DOLL.\nPlace it on a mat or a desk.$,Muñeco de Ditto.\nPonlo en una mesa o tapete.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc,A Cyndaquil DOLL.\nPlace it on a mat or a desk.$,Muñeco de Cyndaquil.\nPonlo en una mesa o tapete.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc,A Chikorita DOLL.\nPlace it on a mat or a desk.$,Muñeco de Chikorita.\nPonlo en una mesa o tapete.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc,A Totodile DOLL.\nPlace it on a mat or a desk.$,Muñeco de Totodile.\nPonlo en una mesa o tapete.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc,A large DOLL.\nPlace it on a mat or a desk.$,Muñeco grande.\nPonlo en una mesa o tapete.$,,PBH
+BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc,Raises the stat ATTACK of one\nPokémon.$,Aumenta el Ataque de un Pokémon.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc,Raises the stat SP. ATK of one\nPokémon.$,Sube el Ataque Especial\nde un Pokémon.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_IronDesc,Raises the stat DEFENSE of one\nPokémon.$,Aumenta la Defensa de un Pokémon.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_ZincDesc,Raises the stat SP. DEF of one\nPokémon.$,Aumenta la Defensa Especial\nde un Pokémon.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc,Raises the stat SPEED of one\nPokémon.$,Sube la Velocidad de un Pokémon.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc,Raises the HP of one Pokémon.$,Aumenta los PS de un Pokémon.$,,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc,A hold item that gradually restores\nHP in battle.$,"Al llevarlos, van restaurando los PS\ndurante el combate.$",,PBH
+BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc,A hold item that restores any\nlowered stat.$,"Al llevarla, restaura cualquier\ncaracterística debilitada.$",,PBH
+BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc,A hold item that occasionally allows\nthe first strike.$,"Al llevarla, se puede golpear\nen primer lugar.$",,PBH
+BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc,A hold item that snaps Pokémon out\nof infatuation.$,"Al llevarla, los Pokémon se liberan\ndel enamoramiento.$",,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc,A hold item that casts a glare to\nreduce accuracy.$,"Al llevarlo, lanza un destello\nque baja la Precisión.$",,PBH adapted
+BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc,"Raises a move's power, but permits\nonly that move.$","Aumenta la fuerza de un ataque,\npero sólo deja usar ése.$",,PBH
+BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc,A hold item that may cause flinching\nwhen the foe is hit.$,"Al llevarla, puede hacer\nretroceder al rival si lo hieres.$",,PBH
+BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc,A hold item that occasionally\nprevents fainting.$,"Al llevarla, quizá evites debilitarte.$",,PBH
+BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc,A hold item that raises the\ncritical-hit rate.$,"Al llevarlo, aumenta la posibilidad\nde golpe crítico.$",,PBH

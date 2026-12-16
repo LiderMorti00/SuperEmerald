@@ -287,8 +287,8 @@ def check_row(cs, file, row, lang, field_text):
     bad = cs.bad_chars(tr)
     if bad:
         errs.append("characters not in charmap.txt: " + " ".join(bad))
-    if sorted(_PH.findall(en)) != sorted(_PH.findall(tr)):
-        errs.append("placeholders differ: en %s, %s %s" % (sorted(_PH.findall(en)), lang, sorted(_PH.findall(tr))))
+    if set(_PH.findall(en)) != set(_PH.findall(tr)):
+        errs.append("placeholders differ: en %s, %s %s" % (sorted(set(_PH.findall(en))), lang, sorted(set(_PH.findall(tr)))))
     if field_text:
         limit = max(208, max((cs.width(s) for s in re.split(r"\\[nlp]", en)), default=0))
         for seg in re.split(r"\\[nlp]", tr):

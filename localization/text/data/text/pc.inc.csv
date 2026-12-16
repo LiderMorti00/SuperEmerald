@@ -1,0 +1,8 @@
+key,en,es,status,notes
+Text_BootUpPC,{PLAYER} booted up the PC.$,{PLAYER} encendió el PC.$,,PBH
+gText_WhichPCShouldBeAccessed,Which PC should be accessed?$,¿A qué PC quieres acceder?$,,PBH
+gText_AccessedSomeonesPC,Accessed SOMEONE'S PC.$,Accedió al PC de alguien.$,,PBH
+gText_StorageSystemOpened,Pokémon Storage System opened.$,Acceso al Sistema de Almacenamiento\nde Pokémon concedido.$,,PBH adapted
+gText_AccessedPlayersPC,Accessed {PLAYER}'s PC.$,Accedió al PC de {PLAYER}.$,,PBH
+gText_AccessedLanettesPC,Accessed Lanette's PC.$,Accedió al PC de Aredia.$,,PBH adapted
+gText_AccessedBillsPC,Accessed Bill's PC.$,,,

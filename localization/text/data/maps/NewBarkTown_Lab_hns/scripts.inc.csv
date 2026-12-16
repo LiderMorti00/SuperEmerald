@@ -1,0 +1,9 @@
+key,en,es,status,notes
+NewBarkTown_Lab_Text_AideAlwaysBusy,"There are only three of us, so\nwe're always busy.$",,,
+NewBarkTown_Lab_Text_ShowTogepi1,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, you look great!$",,,
+NewBarkTown_Lab_Text_ElmRocket,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} An officer in Goldenrod\nis looking into trouble near Azalea.\pIf you want to help, ask him what\nhe knows about Slowpoke Well.$",,,
+NewBarkTown_Lab_Text_ElmBirch,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prof. Birch called from Hoenn.\nHe has something for you, champion.\pDrop by his lab in Littleroot Town\nwhen you're back in Hoenn!$",,,
+NewBarkTown_Lab_Text_ElmPass,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You beat the Johto\nLEAGUE? Congratulations!\pHere, this is a little present.\nIt's a PASS for the Magnet Train.$",,,
+NewBarkTown_Lab_Text_ElmPassAfter,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Magnet Train leaves from\nGoldenrod City and goes all the way\lto Saffron City in Kanto.\pGo and see what Pokémon live there!\pOh, and Prof. Birch called from\nHoenn. He has something for you.\pDrop by his lab in Littleroot Town\nwhen you're back in Hoenn!$",,,
+NewBarkTown_Lab_Text_AideSave,"Don't forget to save your game\nregularly!\pPress the START button, then\nSAVE the game!$",,,
+NewBarkTown_Lab_Text_ShouldntTouch,Probably shouldn't touch!$,,,

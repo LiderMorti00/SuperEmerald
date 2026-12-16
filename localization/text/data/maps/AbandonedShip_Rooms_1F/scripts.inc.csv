@@ -1,0 +1,12 @@
+key,en,es,status,notes
+AbandonedShip_Rooms_1F_Text_TakingALookAround,"Ships of this sort are rare, so I'm\ntaking a look around.\pHmhm…\nThere appear to be other cabins…$","Los barcos de este tipo son poco\ncomunes, así que estoy de inspección.\pMmmm…\nParece que hay muchos camarotes…$",,PBH
+AbandonedShip_Rooms_1F_Text_ThaliaIntro,What on earth would compel you to\ncome here? You must be curious!$,¿Qué ha podido impulsarte a venir\nhasta aquí? ¡Será la curiosidad!$,,PBH
+AbandonedShip_Rooms_1F_Text_ThaliaDefeat,"Not just curious, but also strong…$",La fuerza es otra de tus cualidades…$,,PBH
+AbandonedShip_Rooms_1F_Text_ThaliaPostBattle,"The man next door…\pHe says he's just sightseeing,\nbut I don't know about that.$","¿Ves al hombre de ahí al lado?\pDice que está de turismo,\npero yo no me lo creo.$",,PBH
+AbandonedShip_Rooms_1F_Text_ThaliaRegister,You're such a tough trainer!\nLet me register you as a memento!$,¡Tú sí que sabes entrenar Pokémon!\n¡Será un honor registrarte!$,,PBH adapted
+AbandonedShip_Rooms_1F_Text_ThaliaRematchIntro,What on earth would compel you to\ncome back? You must really be curious!$,¿Qué ha podido impulsarte a venir\nhasta aquí? ¡Será la curiosidad!$,,PBH
+AbandonedShip_Rooms_1F_Text_ThaliaRematchDefeat,Aren't you too strong?$,No es normal ser tan fuerte.$,,PBH
+AbandonedShip_Rooms_1F_Text_ThaliaPostRematch,I'm sure that man's up to something!\nHe just acts so suspiciously!$,¡Ese picaruelo no es trigo limpio!\n¡Actúa de forma muy sospechosa!$,,PBH
+AbandonedShip_Rooms_1F_Text_DemetriusIntro,Waaah!\nI've been found! …Huh?$,¡Aaaah!\n¡Me han encontrado! Pero ¿eh?$,,PBH
+AbandonedShip_Rooms_1F_Text_DemetriusDefeat,"Oh, you're not my mom.$",¡Tú no eres mi madre!$,,PBH
+AbandonedShip_Rooms_1F_Text_DemetriusPostBattle,"I'm in trouble with my mom, so I ran.\nKeep it a secret where I am!$","Mi madre se ha enfadado, así que me\nhe escondido. No digas que estoy aquí.$",,PBH

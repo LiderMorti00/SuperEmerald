@@ -1,0 +1,16 @@
+key,en,es,status,notes
+gText_ObtainedTheItem,Obtained the {STR_VAR_2}!$,¡Obtuvo {STR_VAR_2}!$,,PBH
+gText_TheBagIsFull,The Bag is full…$,La Mochila está llena…$,,PBH adapted
+gText_PutItemInPocket,{PLAYER} put away the {STR_VAR_2}\nin the {STR_VAR_3} POCKET.$,{PLAYER} puso {STR_VAR_2}\nen el Bolsillo de {STR_VAR_3}.$,,PBH adapted
+gText_PlayerFoundOneItem,{PLAYER} found one {STR_VAR_2}!$,¡{PLAYER} encontró {STR_VAR_2}!$,,PBH
+gText_TooBadBagIsFull,Too bad!\nThe Bag is full…$,¡Mala suerte!\nLa Mochila está llena…$,,PBH adapted
+gText_PlayerPutItemInBag,{PLAYER} put away the {STR_VAR_2}\nin the Bag.$,{PLAYER} puso {STR_VAR_2}\nen la Mochila.$,,PBH adapted
+gText_NoRoomLeftForAnother,Too bad! There's no room left for\nanother {STR_VAR_2}…$,¡Mala suerte! No queda sitio\npara {STR_VAR_2}…$,,PBH
+gText_TheDecorWasTransferredToThePC,The {STR_VAR_2} was transferred\nto the PC.$,Se envió {STR_VAR_2} al PC.$,,PBH
+gText_ObtainedTheItems,Obtained {STR_VAR_1} {STR_VAR_2}!$,Obtuvo {STR_VAR_1} {STR_VAR_2}!$,,PBH
+gText_PlayerFoundItems,{PLAYER} found {STR_VAR_1} {STR_VAR_2}!$,{PLAYER} encontró {STR_VAR_1}\n{STR_VAR_2}!$,,PBH adapted
+gText_PutCoinsAwayInCoinCase,{PLAYER} put the COINS away in\nthe COIN CASE.$,,,
+gText_FoundXCoins,{PLAYER} found\n{STR_VAR_1} {STR_VAR_2}!$,{PLAYER} encontró {STR_VAR_1}\n{STR_VAR_2}!$,,PBH adapted
+gText_FoundXItems,{PLAYER} found\n{STR_VAR_1} {STR_VAR_2}(s)!$,,,
+gText_CoinCaseIsFull,Too bad!\nThe COIN CASE is full…$,,,
+gText_NothingToPutThemIn,Too bad!\nThere's nothing to put them in…$,,,

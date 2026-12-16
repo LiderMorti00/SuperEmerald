@@ -1,0 +1,6 @@
+key,en,es,status,notes
+Text_ThunderWaveTeach,Welcome to Silph!\pWe work with all sorts of Pokémon\nhere. I teach moves in my spare time.\pWould you like me to teach one of\nyours THUNDER WAVE?$,,,
+Text_ThunderWaveDeclined,Oh…\nBut THUNDER WAVE is convenient…$,,,
+Text_ThunderWaveWhichMon,Which Pokémon should I teach\nTHUNDER WAVE?$,,,
+Text_ThunderWaveTaught,"THUNDER WAVE causes paralysis in\nthe target Pokémon.\pA paralyzed Pokémon may be unable\nto move in battle.\pIt's an ELECTRIC-type move, so it\nwon't work on some Pokémon.$",,,
+SilphCo_2F_Text_FloorSign,Silph Co. Head Office\n2F$,,,

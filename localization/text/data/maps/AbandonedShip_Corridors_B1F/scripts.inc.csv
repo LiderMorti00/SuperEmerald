@@ -1,0 +1,8 @@
+key,en,es,status,notes
+AbandonedShip_Corridors_B1F_Text_DuncanIntro,"When we go out to sea, we sailors\nalways bring our Pokémon.\lHow about a quick battle?$","Cuando salimos al mar, los Marineros\nsiempre llevamos nuestros Pokémon.\l¿Te hace un combatito?$",,PBH adapted
+AbandonedShip_Corridors_B1F_Text_DuncanDefeat,"Whoops, I'm sunk!$","Huy, ¡tocado y hundido!$",,PBH
+AbandonedShip_Corridors_B1F_Text_DuncanPostBattle,"The ship's bottom has sunk into the\ndepths.\pIf a Pokémon knew how to go underwater,\nwe might make some progress…$","El barco está casi tocando fondo.\pSi un Pokémon supiera bucear,\nquizás podríamos avanzar…$",,PBH adapted
+AbandonedShip_Corridors_B1F_Text_YayItsAShip,Yay!\nIt's a ship!$,¡Barco a la vista!$,,PBH
+AbandonedShip_Corridors_B1F_Text_DoorIsLocked,The door is locked.\p“STORAGE” is painted on the door.$,La puerta está cerrada.\pEn la puerta pone “Almacén”.$,,PBH adapted
+AbandonedShip_Corridors_B1F_Text_InsertedStorageKey,"{PLAYER} inserted and turned the\nSTORAGE KEY.\pThe inserted KEY stuck fast,\nbut the door opened.$","{PLAYER} ha metido la Llave Almacén\ny la ha hecho girar.\pLa Llave se ha quedado atascada,\npero la puerta se ha abierto.$",,PBH adapted
+AbandonedShip_Text_TheDoorIsOpen,The door is open.$,La puerta está abierta.$,,PBH

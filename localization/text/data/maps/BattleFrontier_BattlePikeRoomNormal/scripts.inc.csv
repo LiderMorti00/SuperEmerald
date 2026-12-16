@@ -1,0 +1,41 @@
+key,en,es,status,notes
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreToFullHealth,Welcome…\nYou must be commended for your luck…\pYour Pokémon shall be restored\nto full health…$,Te doy la bienvenida…\nTu fortuna es encomiable…\pSerá un placer restaurar la forma\nde tus Pokémon…$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge,I urge you to enjoy the rest of your\nBattle Choice challenge…$,Disfruta cuanto puedas del resto de tu\nElección de Combates…$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreOneMon,"Ah, you're a lucky one.\nI'm in somewhat-good spirits now.\pI will restore one of your Pokémon\nto full health.$",Pocos tienen tanta fortuna como tú.\nPero hoy me siento generoso.\pVoy a devolver la forma a tus Pokémon.$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell,The best of luck to you.\nFarewell.$,Que la fortuna te acompañe.\nAdiós.$,,PBH
+BattleFrontier_BattlePikeRoomNormal_Text_CareForBattleWillRestoreMons,Excuse me…\pWould you care for a battle?\nI'll restore your Pokémon if you win.$,Excuse me…\pWould you care for a battle?\nI’ll restore your Pokémon if you win.$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_NowShallWe,"Very well…\nNow, shall we?$",,,
+BattleFrontier_BattlePikeRoomNormal_Text_HowUnsportingOfYou,I see…\nHow unsporting of you…$,,,
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised,"Magnificent…\pAs promised, I shall restore your\nPokémon to full health.$",,,
+BattleFrontier_BattlePikeRoomNormal_Text_WatchOut,"Oh, my!\pWatch out!$","¡Eh, tú!\p¡Ten cuidado!$",,PBH
+BattleFrontier_BattlePikeRoomNormal_Text_KirliaStop,"Now, now!\nKirlia, stop that!$","¡Eh, eh!\n¡Kirlia, ya está bien!$",,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_DusclopsStop,"Now, now!\nDusclops, stop that!$","¡Eh, eh!\n¡Dusclops, ya vale!$",,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedToxic,Kirlia used TOXIC!$,¡Kirlia usó Tóxico!$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedHypnosis,Kirlia used HYPNOSIS!$,¡Kirlia usó Hipnosis!$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedThunderWave,Kirlia used THUNDER WAVE!$,¡Kirlia usó Onda Trueno!$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedWillOWisp,Kirlia used WILL-O-WISP!$,¡Kirlia usó Fuego Fatuo!$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedWillOWisp,Dusclops used WILL-O-WISP!$,¡Dusclops usó Fuego Fatuo!$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedIceBeam,Dusclops used ICE BEAM!$,¡Dusclops usó Rayo Hielo!$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_ThatsEnough,Look here!\nThat's quite enough!$,"¡Eh, oye!\n¡Ya es suficiente!$",,PBH
+BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForKirlia,I must apologize to you…\pMy Kirlia has a TIMID nature…$,Debo disculparme…\pMi Kirlia es de naturaleza Miedosa…$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForDusclops,I must apologize to you…\pMy Dusclops has a TIMID nature…$,Debo disculparme…\pMi Dusclops es de naturaleza Miedosa…$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_AttacksWhenStartled,It attacks without warning if it is\nstartled by another person…\pAre you and your Pokémon all right?$,Ataca sin avisar en cuanto siente\nla más mínima amenaza…\p¿Estáis bien tus Pokémon y tú?$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_ApologizeHopeMonsAreFine,I do apologize for what happened…\nI do hope your Pokémon are fine.$,Siento mucho lo que ha pasado…\nEspero que tus Pokémon estén bien.$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_BattleSomewhatToughTrainer,"Welcome…\pHere, we will have you battle\na somewhat-tough trainer…$",Buenas…\pAquí y ahora deberás enfrentarte\na un rival nada fácil…$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_RestoreToFullHealth,"How wonderful…\pTo honor your victory, your Pokémon\nshall be restored to full health…$",Impresionante…\pCelebremos tu victoria devolviéndole\nla forma a tus Pokémon…$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen,"I am Lucy…\nI am the law here…\lFor I am the PIKE QUEEN…\pYou already know it, but to advance,\nyou must defeat me…\p…I'm not one for idle chatter.\nHurry. Come on…$","Soy Fortunia…\nY aquí mando yo.\lNo en vano soy la Reina de la Sierpe…\pYa sé que lo sabes, pero para poder\ncontinuar, antes deberás derrotarme…\pBueno, basta de cháchara.\nVenga, adelante…$",,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck,Your luck…\nI hope you didn't use it all up here…$,Creo que has tenido fortuna…\pY espero que aún te quede…$,,PBH
+BattleFrontier_BattlePikeRoomNormal_Text_LucyShowMeFrontierPass,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … … … … … …\nShow me your FRONTIER PASS…$,,,
+BattleFrontier_BattlePikeRoomNormal_Text_ReceivedLuckSymbol,The Luck Symbol was embossed on\nthe FRONTIER PASS!$,¡El Símbolo de la Fortuna ha sido\ngrabado en tu Pase del Frente!$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_AllThereIsDisappear,…That's all there is…\nDisappear already…$,Eso era todo…\n¡Desaparece de mi vista!$,,PBH
+BattleFrontier_BattlePikeRoomNormal_Text_LucyYouAgain,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …You again…\p… … … … … …\p…I've trampled flowers and braved\nstorms to get to where I am…\pI don't feel any compulsion to keep\nlosing to the same opponent…\p… … … … … …\nFine… I'll do it…$,,,
+BattleFrontier_BattlePikeRoomNormal_Text_NowComeOn,Now!\nCome on!$,¡Bueno!\n¡Vamos allá!$,,PBH
+BattleFrontier_BattlePikeRoomNormal_Text_LucyFrontierPass,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … … … … … …\p…FRONTIER PASS…$,,,
+BattleFrontier_BattlePikeRoomNormal_Text_LuckSymbolTookGoldenShine,The Luck Symbol took on\na golden shine!$,¡El Símbolo de la Fortuna\nha adquirido un brillo dorado!$,,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_IWontForget,"…You, I won't forget…\n…Ever…$",Tú… No te olvidaré…\nNunca…$,,PBH
+BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomNoHeal,"I welcome you…\pGiggle…\nYou seem to be bereft of luck…\pIf only you hadn't chosen this room,\nyour Pokémon could have been healed…$","Es un placer…\p¡Ji, ji!…\nParece que la fortuna te es esquiva…\pSi hubieses elegido otra sala, habrías\npodido curar a alguno de tus Pokémon…$",,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealOne,"I welcome you…\pSince you have chosen this room, I will\nrestore one Pokémon to full health…$","Enhorabuena…\pPor haber elegido esta sala, devolveré\nla forma a uno de tus Pokémon…$",,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo,"I welcome you…\pSince you have chosen this room, I will\nrestore two Pokémon to full health…$","Enhorabuena…\pPor haber elegido esta sala, devolveré\nla forma a dos de tus Pokémon…$",,PBH adapted
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons,"I welcome you…\pGiggle…\nYou should thank your lucky stars…\pSince you have chosen this room,\nall your Pokémon will be restored…$",,,
+BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster,I shall go fetch our master…$,Voy corriendo a buscar a nuestra jefa…$,,PBH
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreTwoMons,"Ah, you're a lucky one!\nI'm in good spirits now.\pI will restore two of your Pokémon\nto full health!$","¡Vaya, la fortuna te acompaña!\nHoy estoy de muy buen humor.\p¡Devolveré la forma a dos de tus\nPokémon!$",,PBH adapted

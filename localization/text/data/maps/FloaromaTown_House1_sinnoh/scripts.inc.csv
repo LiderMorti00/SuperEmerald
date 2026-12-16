@@ -1,0 +1,10 @@
+key,en,es,status,notes
+FloaromaTown_House1_Text_PtNpc1,"Floaroma Town was a barren, desolate\nhill long ago, avoided even by Pokémon.\pPeople started planting flowers on it\nbecause it was such a sad place.\pBut nothing would grow… People didn't\nknow what to do…\pAnd then one day, someone expressed\nthanks for the blessings of nature.\pThen, the whole hill burst into bloom.$",,,
+FloaromaTown_House1_Text_PtNpc2_Yes,Yes! You agreed!\pPokémon look so happy when they\npluck Berries off the trees!$,,,
+FloaromaTown_House1_Text_PtNpc2_No,Oh… I guess I just like weird things…$,,,
+FloaromaTown_House1_Text_PtNpc2,Do you think it's cute how Pokémon\npluck Berries?$,,,
+FloaromaTown_House1_Text_PtNpc3,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Rii?$,,,
+FloaromaTown_House1_Text_TMGirlYes,Yay! Then you should have this!\nFlying Pokémon love pecking at\lberries!$,,,
+FloaromaTown_House1_Text_TMGirlNo,"Aww… Berries are the best,\nthough!$",,,
+FloaromaTown_House1_Text_TMGirl,Do you like berries? I love them!\nThey're so sweet!$,,,
+FloaromaTown_House1_Text_TMGirlAfter,Plant berries and they'll grow\ninto big berry trees!$,,,

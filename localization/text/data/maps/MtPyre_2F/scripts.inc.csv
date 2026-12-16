@@ -1,0 +1,20 @@
+key,en,es,status,notes
+MtPyre_2F_Text_MemoriesOfSkitty,Memories of my darling Skitty…\nMy eyes overflow thinking about it.$,Cómo recuerdo a mi querido Skitty…\nEs que se me saltan las lágrimas…$,,PBH adapted
+MtPyre_2F_Text_TumbledFromFloorAbove,"Ooch, ouch… There are holes in the\nground here and there.\pI didn't notice and took a tumble from\nthe floor above.$","Huy, huy… Este sitio está más\nagujereado que un queso gruyer.\pNo me di cuenta antes y me caí desde\nel piso de arriba.$",,PBH
+MtPyre_2F_Text_MarkIntro,Hey! Are you searching for Pokémon?\nYou came along after me! You're rude!$,¡Eh! ¿Buscas Pokémon?\n¡Me has estado siguiendo!\l¡Eso no se hace!$,,PBH adapted
+MtPyre_2F_Text_MarkDefeat,"Ayieeeeh!\nI'm sorry, forgive me, please!$","¡Vale, vale, lo he entendido!\n¡No me estabas siguiendo, perdón!$",,PBH
+MtPyre_2F_Text_MarkPostBattle,"People don't come here often, so\nI thought there'd be rare Pokémon.$","Aquí no hay ni un alma, así que pensé\nque encontraría Pokémon raros…$",,PBH adapted
+MtPyre_2F_Text_LukeIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're here on a dare.\pHeheh, if I show her how cool I am,\nshe'll fall for me. I know it!\pI know! I'll cream you and show her\nhow cool I am!$",,,
+MtPyre_2F_Text_LukeDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Whoopsie!$,,,
+MtPyre_2F_Text_LukePostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, we lost but that's okay!\nI'm right here by your side.\lWe'll make it through this dare!$",,,
+MtPyre_2F_Text_LukeNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to take me on,\nbring some more Pokémon.\pIf you don't, I won't be able to show\noff to my girl how cool I am!$",,,
+MtPyre_2F_Text_DezIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dez:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I came here on a dare with my\nboyfriend.\pIt's really scary, but I'm with my\nboyfriend. It's okay.\pI know! I'll get my boyfriend to look\ncool by beating you!$",,,
+MtPyre_2F_Text_DezDefeat,Dez: Waaaah! I'm scared!$,Dulce: Pues qué decepción…$,,PBH adapted
+MtPyre_2F_Text_DezPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dez:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're lovey-dovey, so we don't\ncare if we lose!$",,,
+MtPyre_2F_Text_DezNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dez:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to challenge us, you\nshould bring at least two Pokémon.\pMy boyfriend's strong.\nJust one Pokémon won't do at all.$",,,
+MtPyre_2F_Text_LeahIntro,You are an unfamiliar sight…\nDepart before anything befalls you!$,Es la primera vez que te veo…\n¡Vete antes de que lo lamentes!$,,PBH
+MtPyre_2F_Text_LeahDefeat,Hmm…\nYou're durable.$,Mmmm…\nResistes lo que te echen.$,,PBH
+MtPyre_2F_Text_LeahPostBattle,Our family has been trainers here\nsince my great-grandmother's time…\pIt is my duty to protect this\nmountain…$,En mi familia abundan los Entrenadores\ndesde tiempos ancestrales…\pProteger esta montaña es mi deber…$,,PBH adapted
+MtPyre_2F_Text_ZanderIntro,Kiyaaaaah!\nI'm terrified!$,¡Kiaaaaa!\n¡Menudo susto me has dado!$,,PBH
+MtPyre_2F_Text_ZanderDefeat,Nooooooo!\nI lost my wits!$,¡Nooooo!\n¡Los nervios han podido conmigo!$,,PBH
+MtPyre_2F_Text_ZanderPostBattle,I get freaked out every time I see\nanything move…\pI shouldn't have come here to train…$,Me echo a temblar cada vez que\nveo algo moviéndose…\pNo debería entrenarme en este lugar…$,,PBH

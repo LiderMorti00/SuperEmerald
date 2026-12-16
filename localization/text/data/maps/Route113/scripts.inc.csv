@@ -1,0 +1,7 @@
+key,en,es,status,notes
+Route113_Text_AshCanBeFashionedIntoGlass,Wahahaha! Today's technology is a\nwondrous thing!\pTake this volcanic ash here.\nIt can be fashioned into glass.$,"¡Hoy en día, la ciencia avanza\nque es una barbaridad!\pPor ejemplo, mira esta ceniza volcánica.\nSe puede hacer cristal con ella.$",,PBH
+Route113_Text_FunWalkingThroughAsh,It's fun walking through the volcano's\nashes on the ground and grass.\pYou can see where you walked--it's\nreally neat!$,Caminar entre las cenizas del\nvolcán mola mogollón.\p¡Vas dejando huellas por todas partes!$,,PBH
+Route113_Text_RouteSign111,Route 113\n{RIGHT_ARROW} Route 111$,Ruta 113\n{RIGHT_ARROW} Ruta 111$,,PBH adapted
+Route113_Text_RouteSignFallarbor,Route 113\n{LEFT_ARROW} Fallarbor Town$,Ruta 113\n{LEFT_ARROW} Pueblo Pardal$,,PBH adapted
+Route113_Text_TrainerTipsRegisterKeyItems,TRAINER TIPS\pYou may register one of the KEY ITEMS\nin your BAG as SELECT.\pSimply press SELECT to use\nthe registered item conveniently.$,"Pistas para Entrenadores\pPuedes asignar uno de los Objetos\nClave de la Mochila al Botón Select.\pPara usar ese objeto después, sólo\ntendrás que pulsar Select.$",,PBH adapted
+Route113_Text_GlassWorkshopSign,GLASS WORKSHOP\n“Turning Volcanic Ash into Glass Items”$,Taller de Vidrio\n“Creamos objetos de cristal con\lceniza volcánica.”$,,PBH adapted

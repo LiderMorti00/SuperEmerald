@@ -1,0 +1,3 @@
+key,en,es,status,notes
+IronIsland_Text_SailorBack,Shall we head back to\nCanalave City?$,,,
+IronIsland_EventScript_SNRiley_T1,"…You are?\pOK, you're {PLAYER}. I'm Riley.\pI'm a trainer, and yes, it is a bit odd\nthat I would be training here.\pAnyway, it's always nice to meet\nanother trainer.\pI'll be training inside. You can join me\nif you'd like.$",,,

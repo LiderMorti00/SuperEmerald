@@ -1,0 +1,5 @@
+key,en,es,status,notes
+PokemonLeague_BrunosRoom_Text_Intro,"Fwahahahaha!\pI am Koga of the Elite Four.\pI live in the shadows, a ninja!\pMy intricate style will confound\nand destroy you!\pConfusion, sleep, poison…\nPrepare to be the victim of my\lsinister technique!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
+PokemonLeague_BrunosRoom_Text_RematchIntro,"Fwahahahaha!\pSo, you have returned to face\nKoga of the Elite Four!\pMy daughter Janine told me of\nyour battle in Fuchsia.\pNow it is my turn.\nPrepare yourself!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
+PokemonLeague_BrunosRoom_Text_Defeat,Ah!\nYou have proven your worth!$,,,
+PokemonLeague_BrunosRoom_Text_PostBattle,"I subjected you to everything I\ncould muster.\pBut my efforts failed.\nI must hone my skills.\pGo on to the next room, and put\nyour abilities to the test!$",,,

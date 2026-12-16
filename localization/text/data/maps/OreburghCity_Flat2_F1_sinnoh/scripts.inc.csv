@@ -1,0 +1,10 @@
+key,en,es,status,notes
+OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Thanks,Thank you! Please take good care of my\nPOKéMON!$,,,
+OreburghCity_Flat2_F1_EventScript_SNTradeKazza_WrongT,That's not a {STR_VAR_1}…$,,,
+OreburghCity_Flat2_F1_EventScript_SNTradeKazza_NoT,Oh… That's too bad.$,,,
+OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Ask,Do you have a {STR_VAR_1}? Would you\ntrade it for my {STR_VAR_2}?$,,,
+OreburghCity_Flat2_F1_EventScript_SNTradeKazza_DoneT,"Our Pokémon are getting along great\nwith their new trainers, don't you\lthink?$",,,
+OreburghCity_Flat2_F1_Text_PtNpc2_Yes,"Really?! …Wait.\pMy Abra just teleported behind me.\nI don't think it wants to go…\pSorry, never mind! Forget I asked!$",,,
+OreburghCity_Flat2_F1_Text_PtNpc2_No,"Oh, OK… Well, I can't make you trade\nme.\pBut if you change your mind, I'll be\nright here waiting!$",,,
+OreburghCity_Flat2_F1_Text_PtNpc2,"Listen, listen. Do you have a Pokémon\ncalled Machop?\pWould you be willing to trade your\nMachop for my Abra?$",,,
+OreburghCity_Flat2_F1_Text_PtNpc3,"When you trade a Pokémon, the item\nit's holding is traded as well.\pThat's pretty cool, huh?\pIt means you can send an item as a\ngift along with your Pokémon in a\ltrade!$",,,

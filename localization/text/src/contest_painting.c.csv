@@ -1,0 +1,22 @@
+key,en,es,status,notes
+gContestHallPaintingCaption,{STR_VAR_1}\n{STR_VAR_2}'s {STR_VAR_3},,,
+[0],NORMAL RANK,Rango Normal,,PBH adapted
+[1],SUPER RANK,Rango Super,,PBH adapted
+[2],HYPER RANK,Rango Hyper,,PBH adapted
+[3],MASTER RANK,Rango Master,,PBH adapted
+[4],LINK,,,
+text,Nonstop supercool--\nthe inestimable {STR_VAR_1},,,
+COMPOUND_STRING@f6e17e52,"Hey, there!\nThe good-looking POKéMON {STR_VAR_1}",,,
+COMPOUND_STRING@babc9523,"The marvelous, wonderful, and\nvery great {STR_VAR_1}",,,
+COMPOUND_STRING@7f888e4a,This century's last Venus--\nthe beautiful {STR_VAR_1},,,
+COMPOUND_STRING@37a47115,"{STR_VAR_1}'s dazzling,\nglittering smile",,,
+COMPOUND_STRING@9cb3f131,POKéMON CENTER's super idol--\nthe incomparable {STR_VAR_1},,,
+COMPOUND_STRING@a9e51ea8,The lovely and sweet {STR_VAR_1},,,
+COMPOUND_STRING@fd3da9d2,The pretty {STR_VAR_1}'s\nwinning portrait,,,
+COMPOUND_STRING@a3fe117b,Give us a wink!\nThe cutie POKéMON {STR_VAR_1},,,
+COMPOUND_STRING@3f8948cb,The smartness maestro--\nthe wise POKéMON {STR_VAR_1},,,
+COMPOUND_STRING@a2a4b8a8,{STR_VAR_1}--the one chosen\nabove all POKéMON,,,
+COMPOUND_STRING@c17f184e,The excellent {STR_VAR_1}'s\nmoment of elegance,,,
+COMPOUND_STRING@1484f53c,The powerfully muscular\nspeedster {STR_VAR_1},,,
+COMPOUND_STRING@5954abd1,"The strong, stronger, and\nstrongest {STR_VAR_1}",,,
+COMPOUND_STRING@415b044d,The mighty tough\nhyper POKéMON {STR_VAR_1},,,

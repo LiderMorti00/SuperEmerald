@@ -1,0 +1,7 @@
+key,en,es,status,notes
+Route123_Text_LoveGrassMonsHaveAny,I love GRASS-type Pokémon!\pDo you have any GRASS-type Pokémon?$,"Me encantan los Pokémon de\ntipo Planta.\p¿Tú tienes alguno? ¿Eh, eh?$",,PBH adapted
+Route123_Text_YouLikeGrassMonsTooHaveThis,"Oh?\pYou like GRASS-type Pokémon, too,\ndon't you?\pI'm so happy, you can have this!\nIt's a token of our friendship.$","¡Sí tienes!\pEntonces también te gustan los\nPokémon de tipo Planta,\l¿verdad, verdad?\p¡Qué contenta estoy! ¡Toma esto!\nComo muestra de amistad.$",,PBH adapted
+Route123_Text_CheckTreesWithMyGrassMon,I check trees with my GRASS-type\nPokémon. I'm like a tree doctor.$,Siempre cuido de los árboles junto\ncon mis Pokémon de tipo Planta.\lSoy como un médico de árboles.$,,PBH adapted
+Route123_Text_RouteSign,{RIGHT_ARROW} Route 123\n{LEFT_ARROW} Route 118$,{RIGHT_ARROW} Ruta 123\n{LEFT_ARROW} Ruta 118$,,PBH adapted
+Route123_Text_RouteSignMtPyre,{UP_ARROW} Mt. Pyre\n“Forbidden to the faint of heart.”$,{UP_ARROW} Monte Pírico\n“Prohibido el paso a los cobardicas.”$,,PBH adapted
+Route123_Text_BerryMastersHouse,BERRY MASTER'S HOUSE$,CASA del BAYÓLOGO$,,PBH

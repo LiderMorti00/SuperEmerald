@@ -1,0 +1,11 @@
+key,en,es,status,notes
+Route110_TrickHousePuzzle1_Text_WroteSecretCodeLockOpened,{PLAYER} wrote down the secret code\non the door.\p“Trick Master is fabulous.”\n… … … … … … … …\pThe lock clicked open!$,{PLAYER} escribió el código secreto\nen la puerta.\p“El Maestro Treta\nes fabuloso.”\lY…\p¡la puerta se ha abierto!$,,PBH adapted
+Route110_TrickHousePuzzle1_Text_SallyIntro,I'll hack and slash my way to victory\nwith the CUT we just learned!$,Me voy a hacer con la victoria gracias\nal movimiento que acabo de aprender.$,,PBH
+Route110_TrickHousePuzzle1_Text_SallyDefeat,Why are you so serious?$,"Vaya, contigo no funciona…$",,PBH
+Route110_TrickHousePuzzle1_Text_SallyPostBattle,I never get tired of hacking\nand slashing!$,Este nuevo movimiento es estupendo.\n¡No me canso de usarlo!$,,PBH
+Route110_TrickHousePuzzle1_Text_EddieIntro,I wandered into this weird house\nby accident…$,He llegado hasta esta casa tan\nrara sin querer…$,,PBH
+Route110_TrickHousePuzzle1_Text_EddieDefeat,And now I've lost…$,Y encima voy y pierdo…$,,PBH
+Route110_TrickHousePuzzle1_Text_EddiePostBattle,"I lost my way, I lost a battle, and I'm\nnow even more lost… I can't get out…$","Me he perdido, he perdido luchando\ny ahora… ¡no sé ni cómo volver a casa!$",,PBH
+Route110_TrickHousePuzzle1_Text_RobinIntro,Just who is the Trick Master?$,¿Pero quién es ese Maestro Treta?$,,PBH adapted
+Route110_TrickHousePuzzle1_Text_RobinDefeat,I lost while I was lost in thought!$,"¡Has vencido porque estaba sumida\nen mis pensamientos, que conste!$",,PBH
+Route110_TrickHousePuzzle1_Text_RobinPostBattle,You're strong!\nJust who are you?$,¡Qué fuerte eres!\n¿De dónde sales?$,,PBH

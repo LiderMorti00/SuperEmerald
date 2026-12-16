@@ -1,0 +1,6 @@
+key,en,es,status,notes
+BattleFrontier_Lounge6_Text_WouldYouLikeToTrade,"My Pokémon is a {STR_VAR_2}.\nDo you know it?\lIt's quite cute and rather nice.\pThis little one, I could trade with\npride!\pWould you like to trade me a {STR_VAR_1}\nfor my {STR_VAR_2}?$","Mi Pokémon es un {STR_VAR_2}.\n¿Lo conoces?\l¿A que es una monada?\pSi quieres, te lo cambio por uno tuyo.\p¿Qué tal cambiar tu {STR_VAR_1}\npor mi {STR_VAR_2}?$",,PBH adapted
+BattleFrontier_Lounge6_Text_PromiseIllBeGoodToIt,"Oh, it's adorable!\nThank you!\lI promise I'll be good to it!\pOh! I hope you'll be good to\nmy {STR_VAR_2}, too!$","¡Oh, es adorable!\n¡Gracias!\l¡Te prometo que me portaré bien con él!\p¡Y espero que tú también\nte portes bien con mi {STR_VAR_2}!$",,PBH
+BattleFrontier_Lounge6_Text_DontTradeForAnythingButMon,"Oh, I'm sorry!\nI don't intend to trade for anything\lbut a {STR_VAR_1}.$","¡Oh, lo siento!\nSólo lo cambio por un {STR_VAR_1}.$",,PBH
+BattleFrontier_Lounge6_Text_WellThatsFineToo,"Oh, you won't?\nWell, that's fine, too.\lPlease come visit us again.$","Ah, ¿que no?\nBueno, a mí, plin.\lEn fin, ya sabes dónde me tienes.$",,PBH
+BattleFrontier_Lounge6_Text_SkittySoMuchCuterThanImagined,Giggle!\nA Skitty is so much cuter than I had\limagined. I'm delighted!$,"¡Ji, ji, ji!\nSkitty es mucho más mono de lo\lque pensaba. ¡Estoy encantadísima!$",,PBH adapted

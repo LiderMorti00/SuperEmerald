@@ -1,0 +1,5 @@
+key,en,es,status,notes
+MirageTower_4F_Text_TakeRootFossil,"You found the ROOT FOSSIL.\pIf this FOSSIL is taken, the ground\naround it will likely crumble away…\pTake the ROOT FOSSIL anyway?$","Has encontrado el Fósil Raíz.\pSi recoges este Fósil, es probable\nque el terreno se hunda…\p¿Lo recoges de todas formas?$",,PBH adapted
+MirageTower_4F_Text_LeftRootFossilAlone,{PLAYER} left the ROOT FOSSIL alone.$,{PLAYER} dejó el Fósil Raíz en su sitio.$,,PBH adapted
+MirageTower_4F_Text_TakeClawFossil,"You found the CLAW FOSSIL.\pIf this FOSSIL is taken, the ground\naround it will likely crumble away…\pTake the CLAW FOSSIL anyway?$","Has encontrado el Fósil Garra.\pSi recoges este Fósil, es probable\nque el terreno se hunda…\p¿Lo recoges de todas formas?$",,PBH adapted
+MirageTower_4F_Text_LeaveClawFossilAlone,{PLAYER} left the CLAW FOSSIL alone.$,{PLAYER} dejó el Fósil Garra\nen su sitio.$,,PBH adapted

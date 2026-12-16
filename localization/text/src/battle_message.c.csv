@@ -1,0 +1,856 @@
+key,en,es,status,notes
+gText_PkmnsXPreventsSwitching,{B_BUFF1} is preventing switching out with its {B_LAST_ABILITY} Ability!\p,¡{B_LAST_ABILITY} de {B_BUFF1} impide el cambio!\p,,PBH
+gText_StatSharply, sharply,mucho,,PBH adapted
+gText_StatRose,rose!,subió,,PBH
+gText_StatFell,fell!,bajó,,PBH
+gText_DefendersStatRose,{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1} rose{B_BUFF2}!,,,
+sText_GotAwaySafely,{PLAY_SE SE_FLEE}You got away safely!\p,{PLAY_SE SE_FLEE}¡Escapaste sin problemas!\p,,PBH
+sText_PlayerDefeatedLinkTrainer,You defeated {B_LINK_OPPONENT1_NAME}!,¡Derrotaste a {B_LINK_OPPONENT1_NAME}!,,PBH
+sText_TwoLinkTrainersDefeated,You defeated {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!,¡Derrotaste a {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!,,PBH
+sText_PlayerLostAgainstLinkTrainer,You lost against {B_LINK_OPPONENT1_NAME}!,¡Has perdido contra {B_LINK_OPPONENT1_NAME}!,,PBH
+sText_PlayerLostToTwo,You lost to {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!,¡Has perdido contra {B_LINK_OPPONENT1_NAME} y {B_LINK_OPPONENT2_NAME}!,,PBH
+sText_PlayerBattledToDrawLinkTrainer,You battled to a draw against {B_LINK_OPPONENT1_NAME}!,¡{B_LINK_OPPONENT1_NAME} ha empatado contigo!,,PBH
+sText_PlayerBattledToDrawVsTwo,You battled to a draw against {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!,¡{B_LINK_OPPONENT1_NAME} y {B_LINK_OPPONENT2_NAME} han empatado contigo!,,PBH
+sText_WildFled,{PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} fled!,{PLAY_SE SE_FLEE}¡{B_LINK_OPPONENT1_NAME} ha huido!,,PBH
+sText_TwoWildFled,{PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME} fled!,{PLAY_SE SE_FLEE}¡{B_LINK_OPPONENT1_NAME} y {B_LINK_OPPONENT2_NAME} han huido!,,PBH
+sText_PlayerDefeatedLinkTrainerTrainer1,You defeated {B_TRAINER1_NAME_WITH_CLASS}!\p,,,
+sText_OpponentMon1Appeared,{B_OPPONENT_MON1_NAME} appeared!\p,¡{B_OPPONENT_MON1_NAME} apareció!\p,,PBH
+sText_WildPkmnAppeared,You encountered a wild {B_OPPONENT_MON1_NAME}!\p,¡Un {B_OPPONENT_MON1_NAME} salvaje!\p,,PBH
+sText_WildPkmnAppearedPause,You encountered a wild {B_OPPONENT_MON1_NAME}!{PAUSE 127},¡Un {B_OPPONENT_MON1_NAME} salvaje!{PAUSE 127},,PBH
+sText_TwoWildPkmnAppeared,Oh! A wild {B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME} appeared!\p,¡Un {B_OPPONENT_MON1_NAME} y un {B_OPPONENT_MON2_NAME} salvajes!\p,,PBH
+sText_GhostAppearedCantId,The GHOST appeared!\pDarn!\nThe GHOST can't be ID'd!\p,,,
+sText_TheGhostAppeared,The GHOST appeared!\p,,,
+sText_Trainer1WantsToBattle,You are challenged by {B_TRAINER1_NAME_WITH_CLASS}!\p,,,
+sText_LinkTrainerWantsToBattle,You are challenged by {B_LINK_OPPONENT1_NAME}!,¡{B_LINK_OPPONENT1_NAME} quiere luchar!,,PBH
+sText_TwoLinkTrainersWantToBattle,You are challenged by {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!,¡{B_LINK_OPPONENT1_NAME} y {B_LINK_OPPONENT2_NAME} quieren luchar!,,PBH
+sText_Trainer1SentOutPkmn,{B_TRAINER1_NAME_WITH_CLASS} sent out {B_OPPONENT_MON1_NAME}!,,,
+sText_Trainer1SentOutTwoPkmn,{B_TRAINER1_NAME_WITH_CLASS} sent out {B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME}!,,,
+sText_Trainer1SentOutPkmn2,{B_TRAINER1_NAME_WITH_CLASS} sent out {B_BUFF1}!,,,
+sText_LinkTrainerIntroSendOutPkmn,{B_LINK_OPPONENT1_NAME} sent out {B_LINK_OPPONENT_MON1_NAME}!,,,
+sText_LinkTrainerSentOutPkmn,{B_LINK_OPPONENT1_NAME} sent out {B_BUFF1}!,¡{B_LINK_OPPONENT1_NAME} envió a {B_BUFF1}!,,PBH adapted
+sText_LinkTrainer2SentOutPkmn2,{B_LINK_OPPONENT2_NAME} sent out {B_BUFF1}!,,,
+sText_LinkTrainerSentOutTwoPkmn,{B_LINK_OPPONENT1_NAME} sent out {B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME}!,¡{B_LINK_OPPONENT1_NAME} envió a {B_OPPONENT_MON1_NAME} y {B_OPPONENT_MON2_NAME}!,,PBH
+sText_TwoLinkTrainersIntroSendOutPkmn,{B_LINK_OPPONENT1_NAME} sent out {B_LINK_OPPONENT_MON1_NAME}! {B_LINK_OPPONENT2_NAME} sent out {B_LINK_OPPONENT_MON2_NAME}!,¡{B_LINK_OPPONENT1_NAME} envió a {B_LINK_OPPONENT_MON1_NAME}!\p{B_LINK_OPPONENT2_NAME} envió a {B_LINK_OPPONENT_MON2_NAME}!,,PBH adapted
+sText_LinkTrainerSentOutPkmn2,{B_LINK_OPPONENT1_NAME} sent out {B_LINK_OPPONENT_MON2_NAME}!,,,
+sText_LinkTrainerMultiSentOutPkmn,{B_LINK_SCR_TRAINER_NAME} sent out {B_BUFF1}!,¡{B_LINK_SCR_TRAINER_NAME} envió a {B_BUFF1}!,,PBH
+sText_GoPkmn,Go! {B_PLAYER_MON1_NAME}!,"¡Adelante, {B_PLAYER_MON1_NAME}!",,PBH
+sText_GoTwoPkmn,Go! {B_PLAYER_MON1_NAME} and {B_PLAYER_MON2_NAME}!,"¡Adelante, {B_PLAYER_MON1_NAME} y {B_PLAYER_MON2_NAME}!",,PBH
+sText_GoPkmn2,Go! {B_BUFF1}!,"¡Adelante, {B_BUFF1}!",,PBH
+sText_DoItPkmn,"You're in charge, {B_BUFF1}!","¡Vamos, {B_BUFF1}!",,PBH
+sText_GoForItPkmn,"Go for it, {B_BUFF1}!","¡Tu puedes, {B_BUFF1}!",,PBH
+sText_BeCarefulPkmn,"Be careful, {B_PLAYER_MON1_NAME}!",,,
+sText_JustALittleMorePkmn,"Just a little more! Hang in there, {B_BUFF1}!",,,
+sText_YourFoesWeakGetEmPkmn,"Your opponent's weak! Get 'em, {B_BUFF1}!","¡Tu rival está débil! ¡A por él, {B_BUFF1}!",,PBH
+sText_LinkPartnerSentOutPkmn1GoPkmn,"{B_LINK_PARTNER_NAME} sent out {B_LINK_PLAYER_MON1_NAME}! Go, {B_LINK_PLAYER_MON2_NAME}!",,,
+sText_LinkPartnerSentOutPkmn2GoPkmn,"{B_LINK_PARTNER_NAME} sent out {B_LINK_PLAYER_MON2_NAME}! Go, {B_LINK_PLAYER_MON1_NAME}!",,,
+sText_LinkPartnerSentOutPkmn1,{B_LINK_PARTNER_NAME} sent out {B_BUFF1}!,,,
+sText_LinkPartnerWithdrewPkmn1,{B_LINK_PARTNER_NAME} withdrew {B_LINK_PLAYER_MON1_NAME}!,,,
+sText_LinkPartnerWithdrewPkmn2,{B_LINK_PARTNER_NAME} withdrew {B_LINK_PLAYER_MON2_NAME}!,,,
+sText_PkmnSwitchOut,"{B_BUFF1}, switch out! Come back!",,,
+sText_PkmnThatsEnough,"{B_BUFF1}, that's enough! Come back!","¡Ya vale, {B_BUFF1} ¡Ven aquí!",,PBH
+sText_PkmnComeBack,"{B_BUFF1}, come back!","¡{B_BUFF1}, ven aquí!",,PBH
+sText_PkmnOkComeBack,"OK, {B_BUFF1}! Come back!","¡Bien hecho, {B_BUFF1}! ¡Ven aquí!",,PBH
+sText_PkmnGoodComeBack,"Good job, {B_BUFF1}! Come back!","¡Muy bien, {B_BUFF1}! ¡Ven aquí!",,PBH
+sText_Trainer1WithdrewPkmn,{B_TRAINER1_NAME_WITH_CLASS} withdrew {B_BUFF1}!,,,
+sText_Trainer2WithdrewPkmn,{B_TRAINER2_NAME_WITH_CLASS} withdrew {B_BUFF1}!,,,
+sText_LinkTrainer1WithdrewPkmn,{B_LINK_OPPONENT1_NAME} withdrew {B_BUFF1}!,¡{B_LINK_OPPONENT1_NAME} retiró a {B_BUFF1}!,,PBH
+sText_LinkTrainer2WithdrewPkmn,{B_LINK_OPPONENT2_NAME} withdrew {B_BUFF1}!,,,
+sText_WildPkmnPrefix,The wild ,salvaje,,PBH
+sText_FoePkmnPrefix,The opposing ,enemigo,,PBH
+sText_WildPkmnPrefixLower,the wild ,salvaje,,PBH adapted
+sText_FoePkmnPrefixLower,the opposing ,enemigo,,PBH adapted
+sText_FoePkmnPrefix2,Opposing,enemigo,,PBH
+sText_AllyPkmnPrefix,Ally,amigo,,PBH
+sText_AttackerUsedX,{B_ATK_NAME_WITH_PREFIX} used {B_BUFF3}!,¡{B_ATK_NAME_WITH_PREFIX} usó {B_BUFF3}!,,PBH
+sText_HP,HP,PS,,PBH
+sText_Attack,Attack,Ataque,,PBH
+sText_Defense,Defense,Defensa,,PBH
+sText_Speed,Speed,Velocidad,,PBH
+sText_SpAttack,Sp. Atk,At. Esp.,,PBH
+sText_SpDefense,Sp. Def,Def. Esp.,,PBH
+sText_Accuracy,accuracy,Precisión,,PBH
+sText_Evasiveness,evasiveness,Evasión,,PBH
+[FLAVOR_SPICY],was too spicy!,demasiado picante!,,PBH
+[FLAVOR_DRY],was too dry!,demasiado seca!,,PBH
+[FLAVOR_SWEET],was too sweet!,demasiado dulce!,,PBH
+[FLAVOR_BITTER],was too bitter!,demasiado amarga!,,PBH
+[FLAVOR_SOUR],was too sour!,demasiado ácida!,,PBH
+sText_Someones,someone's,alguien,,PBH
+sText_Lanettes,Lanette's,Aredia,,PBH adapted
+sText_Bills,Bill's,,,
+sText_EnigmaBerry,ENIGMA BERRY,Baya Enigma,,PBH
+sText_BerrySuffix, BERRY,Baya,,PBH
+sText_TwoInGameTrainersDefeated,You defeated {B_TRAINER1_NAME_WITH_CLASS} and {B_TRAINER2_NAME_WITH_CLASS}!\p,Has vencido a {B_TRAINER1_NAME_WITH_CLASS} y {B_TRAINER2_NAME_WITH_CLASS}!\p,,PBH
+gText_drastically, drastically, muchísimo,,PBH adapted
+gText_severely,severely , muchísimo,,PBH
+sText_TerrainReturnedToNormal,The terrain returned to normal!,,,
+[STRINGID_PKMNGAINEDEXP],{B_BUFF1} gained{B_BUFF2} {B_BUFF3} Exp. Points!\p,{B_BUFF1} ha ganado {B_BUFF3} puntos de experiencia{B_BUFF2}.,,PBH
+[STRINGID_PKMNGREWTOLV],{B_BUFF1} grew to Lv. {B_BUFF2}!{WAIT_SE}\p,¡{B_BUFF1} subió al nivel {B_BUFF2}!{WAIT_SE},,PBH
+[STRINGID_PKMNLEARNEDMOVE],{B_BUFF1} learned {B_BUFF2}!{WAIT_SE}\p,¡{B_BUFF1} aprendió {B_BUFF2}!{WAIT_SE}\p,,PBH
+[STRINGID_TRYTOLEARNMOVE1],{B_BUFF1} wants to learn the move {B_BUFF2}.\p,{B_BUFF1} intenta aprender {B_BUFF2}.\p,,PBH
+[STRINGID_TRYTOLEARNMOVE2],"However, {B_BUFF1} already knows four moves.\p",Pero {B_BUFF1} no puede aprender más de cuatro movimientos.\p,,PBH
+[STRINGID_TRYTOLEARNMOVE3],Should another move be forgotten and replaced with {B_BUFF2}?,¿Quieres sustituir uno de esos movimientos por {B_BUFF2}?,,PBH
+[STRINGID_PKMNFORGOTMOVE],{B_BUFF1} forgot {B_BUFF2}…\p,{B_BUFF1} olvidó {B_BUFF2}.\p,,PBH
+[STRINGID_STOPLEARNINGMOVE],{PAUSE 32}Do you want to give up on having {B_BUFF1} learn {B_BUFF2}?,,,
+[STRINGID_DIDNOTLEARNMOVE],{B_BUFF1} did not learn {B_BUFF2}.\p,{B_BUFF1} no aprendió {B_BUFF2}.\p,,PBH
+[STRINGID_PKMNLEARNEDMOVE2],{B_ATK_NAME_WITH_PREFIX} learned {B_BUFF1}!,¡{B_ATK_NAME_WITH_PREFIX} aprendió {B_BUFF1}!,,PBH
+[STRINGID_PKMNPROTECTEDITSELF],{B_SCR_NAME_WITH_PREFIX} protected itself!,,,
+[STRINGID_ITDOESNTAFFECT],It doesn't affect {B_DEF_NAME_WITH_PREFIX2}…,,,
+[STRINGID_ITDOESNTAFFECTSCR],It doesn't affect {B_SCR_NAME_WITH_PREFIX2}…,,,
+[STRINGID_ITDOESNTAFFECTEFF],It doesn't affect {B_EFF_NAME_WITH_PREFIX2}…,,,
+[STRINGID_BATTLERFAINTED],{B_SCR_NAME_WITH_PREFIX} fainted!\p,¡{B_SCR_NAME_WITH_PREFIX} se debilitó!\p,,PBH
+[STRINGID_PLAYERGOTMONEY],You got ¥{B_BUFF1} for winning!\p,,,
+[STRINGID_PLAYERWHITEOUT],You have no more Pokémon that can fight!\p,,,
+[STRINGID_PLAYERWHITEOUT2_WILD],You panicked and dropped ¥{B_BUFF1}…,Saliste corriendo y perdiste ¥{B_BUFF1}…,,PBH
+[STRINGID_PLAYERWHITEOUT2_TRAINER],You gave ¥{B_BUFF1} to the winner…,Le diste ¥{B_BUFF1} al ganador…,,PBH
+[STRINGID_PLAYERWHITEOUT3],You were overwhelmed by your defeat!,¡Quedaste abrumado por la derrota!,,PBH
+[STRINGID_PREVENTSESCAPE],{B_SCR_NAME_WITH_PREFIX} prevents escape with {B_SCR_ABILITY}!\p,{B_SCR_NAME_WITH_PREFIX} impide escapar con {B_SCR_ABILITY}!\p,,PBH
+[STRINGID_HITXTIMES],The Pokémon was hit {B_BUFF1} time{B_BUFF2}!,,,
+[STRINGID_PKMNFELLASLEEP],{B_EFF_NAME_WITH_PREFIX} fell asleep!,¡{B_EFF_NAME_WITH_PREFIX} se durmió!,,PBH
+[STRINGID_PKMNMADESLEEP],{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} made {B_EFF_NAME_WITH_PREFIX2} sleep!,¡{B_BUFF1} de {B_SCR_NAME_WITH_PREFIX} durmió a {B_EFF_NAME_WITH_PREFIX2}!,,PBH
+[STRINGID_PKMNALREADYASLEEP],{B_SCR_NAME_WITH_PREFIX} is already asleep!,,,
+[STRINGID_PKMNALREADYASLEEP2],{B_ATK_NAME_WITH_PREFIX} is already asleep!,¡{B_ATK_NAME_WITH_PREFIX} está dormido!,,PBH
+[STRINGID_PKMNWASPOISONED],{B_EFF_NAME_WITH_PREFIX} was poisoned!,¡{B_EFF_NAME_WITH_PREFIX} fue envenenado!,,PBH
+[STRINGID_PKMNPOISONEDBY],{B_EFF_NAME_WITH_PREFIX} was poisoned by {B_SCR_NAME_WITH_PREFIX2}'s {B_BUFF1}!,,,
+[STRINGID_PKMNHURTBYPOISON],{B_ATK_NAME_WITH_PREFIX} was hurt by its poisoning!,¡El veneno resta salud a {B_ATK_NAME_WITH_PREFIX}!,,PBH
+[STRINGID_PKMNALREADYPOISONED],{B_SCR_NAME_WITH_PREFIX} is already poisoned!,,,
+[STRINGID_PKMNBADLYPOISONED],{B_EFF_NAME_WITH_PREFIX} was badly poisoned!,¡{B_EFF_NAME_WITH_PREFIX} fue gravemente envenenado!,,PBH
+[STRINGID_PKMNENERGYDRAINED],{B_SCR_NAME_WITH_PREFIX} had its energy drained!,,,
+[STRINGID_PKMNWASBURNED],{B_EFF_NAME_WITH_PREFIX} was burned!,¡{B_EFF_NAME_WITH_PREFIX} se ha quemado!,,PBH
+[STRINGID_PKMNBURNEDBY],{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} burned {B_EFF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_PKMNHURTBYBURN],{B_ATK_NAME_WITH_PREFIX} was hurt by its burn!,¡{B_ATK_NAME_WITH_PREFIX} se resiente de la quemadura!,,PBH
+[STRINGID_PKMNWASFROZEN],{B_EFF_NAME_WITH_PREFIX} was frozen solid!,¡{B_EFF_NAME_WITH_PREFIX} fue congelado!,,PBH
+[STRINGID_PKMNFROZENBY],{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} froze {B_EFF_NAME_WITH_PREFIX2} solid!,,,
+[STRINGID_PKMNISFROZEN],{B_ATK_NAME_WITH_PREFIX} is frozen solid!,¡{B_ATK_NAME_WITH_PREFIX} está congelado!,,PBH
+[STRINGID_PKMNWASDEFROSTED],{B_SCR_NAME_WITH_PREFIX} thawed out!,,,
+[STRINGID_PKMNWASDEFROSTEDBY],{B_SCR_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} melted the ice!,,,
+[STRINGID_PKMNWASPARALYZED],"{B_EFF_NAME_WITH_PREFIX} is paralyzed, so it may be unable to move!",¡{B_EFF_NAME_WITH_PREFIX} está paralizado! ¡Quizás no se mueva!,,PBH
+[STRINGID_PKMNWASPARALYZEDBY],"{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} paralyzed {B_EFF_NAME_WITH_PREFIX2}, so it may be unable to move!",,,
+[STRINGID_PKMNISPARALYZED],{B_ATK_NAME_WITH_PREFIX} couldn't move because it's paralyzed!,¡{B_ATK_NAME_WITH_PREFIX} está paralizado! ¡No se puede mover!,,PBH
+[STRINGID_PKMNISALREADYPARALYZED],{B_SCR_NAME_WITH_PREFIX} is already paralyzed!,,,
+[STRINGID_PKMNHEALEDPARALYSIS],{B_EFF_NAME_WITH_PREFIX} was cured of paralysis!,,,
+[STRINGID_STATSWONTINCREASE],{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} won't go any higher!,,,
+[STRINGID_STATSWONTDECREASE],{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} won't go any lower!,,,
+[STRINGID_PKMNISCONFUSED],{B_ATK_NAME_WITH_PREFIX} is confused!,¡{B_ATK_NAME_WITH_PREFIX} está confuso!,,PBH
+[STRINGID_PKMNHEALEDCONFUSION],{B_ATK_NAME_WITH_PREFIX} snapped out of its confusion!,¡{B_ATK_NAME_WITH_PREFIX} ya no está confuso!,,PBH
+[STRINGID_PKMNWASCONFUSED],{B_EFF_NAME_WITH_PREFIX} became confused!,¡{B_EFF_NAME_WITH_PREFIX} se encuentra confuso!,,PBH
+[STRINGID_PKMNALREADYCONFUSED],{B_DEF_NAME_WITH_PREFIX} is already confused!,¡{B_DEF_NAME_WITH_PREFIX} ya está confuso!,,PBH
+[STRINGID_PKMNFELLINLOVE],{B_EFF_NAME_WITH_PREFIX} fell in love!,,,
+[STRINGID_PKMNINLOVE],{B_ATK_NAME_WITH_PREFIX} is in love with {B_SCR_NAME_WITH_PREFIX2}!,,,
+[STRINGID_PKMNIMMOBILIZEDBYLOVE],{B_ATK_NAME_WITH_PREFIX} is immobilized by love!,¡El amor impide que {B_ATK_NAME_WITH_PREFIX} ataque!,,PBH
+[STRINGID_PKMNCHANGEDTYPE],{B_ATK_NAME_WITH_PREFIX} transformed into the {B_BUFF1} type!,¡{B_ATK_NAME_WITH_PREFIX} ha cambiado al tipo {B_BUFF1}!,,PBH
+[STRINGID_PKMNFLINCHED],{B_ATK_NAME_WITH_PREFIX} flinched and couldn't move!,¡{B_ATK_NAME_WITH_PREFIX} retrocedió!,,PBH
+[STRINGID_PKMNREGAINEDHEALTH],{B_ATK_NAME_WITH_PREFIX}'s HP was restored.,,,
+[STRINGID_PKMNHPFULL],{B_DEF_NAME_WITH_PREFIX}'s HP is full!,¡Los PS de {B_DEF_NAME_WITH_PREFIX} están al máximo!,,PBH
+[STRINGID_EFFBATTLERHPFULL],{B_EFF_NAME_WITH_PREFIX}'s HP is full!,,,
+[STRINGID_PKMNRAISEDSPDEF],Light Screen made {B_ATK_TEAM2} side stronger against special moves!,,,
+[STRINGID_PKMNRAISEDDEF],Reflect made {B_ATK_TEAM2} side stronger against physical moves!,,,
+[STRINGID_PKMNAURORAVEIL],Aurora Veil made {B_ATK_TEAM2} side stronger against physical and special moves!,,,
+[STRINGID_PKMNCOVEREDBYVEIL],{B_ATK_TEAM1} side became cloaked in a mystical veil!,,,
+[STRINGID_PKMNUSEDSAFEGUARD],{B_EFF_NAME_WITH_PREFIX} is protected by Safeguard!,,,
+[STRINGID_PKMNSAFEGUARDEXPIRED],{B_ATK_TEAM1} side is no longer protected by the mystical veil!,,,
+[STRINGID_PKMNWENTTOSLEEP],{B_ATK_NAME_WITH_PREFIX} went to sleep!,¡{B_ATK_NAME_WITH_PREFIX} se fue a dormir!,,PBH
+[STRINGID_PKMNSLEPTHEALTHY],{B_ATK_NAME_WITH_PREFIX} slept and restored its HP!,¡{B_ATK_NAME_WITH_PREFIX} recuperó salud durmiendo!,,PBH
+[STRINGID_PKMNWHIPPEDWHIRLWIND],{B_ATK_NAME_WITH_PREFIX} whipped up a whirlwind!,¡{B_ATK_NAME_WITH_PREFIX} provocó un remolino!,,PBH
+[STRINGID_PKMNTOOKSUNLIGHT],{B_ATK_NAME_WITH_PREFIX} absorbed light!,¡{B_ATK_NAME_WITH_PREFIX} absorbió luz solar!,,PBH
+[STRINGID_PKMNLOWEREDHEAD],{B_ATK_NAME_WITH_PREFIX} tucked in its head!,¡{B_ATK_NAME_WITH_PREFIX} bajó la cabeza!,,PBH
+[STRINGID_PKMNFLEWHIGH],{B_ATK_NAME_WITH_PREFIX} flew up high!,¡{B_ATK_NAME_WITH_PREFIX} voló muy alto!,,PBH
+[STRINGID_PKMNDUGHOLE],{B_ATK_NAME_WITH_PREFIX} burrowed its way under the ground!,¡{B_ATK_NAME_WITH_PREFIX} se ocultó en un agujero!,,PBH
+[STRINGID_PKMNSQUEEZEDBYBIND],{B_EFF_NAME_WITH_PREFIX} was squeezed by {B_SCR_NAME_WITH_PREFIX2}!,,,
+[STRINGID_PKMNTRAPPEDINVORTEX],{B_EFF_NAME_WITH_PREFIX} became trapped in the vortex!,,,
+[STRINGID_PKMNWRAPPEDBY],{B_EFF_NAME_WITH_PREFIX} was wrapped by {B_SCR_NAME_WITH_PREFIX2}!,,,
+[STRINGID_PKMNCLAMPED],{B_SCR_NAME_WITH_PREFIX} clamped down on {B_EFF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_PKMNHURTBY],{B_ATK_NAME_WITH_PREFIX} is hurt by {B_BUFF1}!,¡{B_BUFF1} ha herido a {B_ATK_NAME_WITH_PREFIX}!,,PBH
+[STRINGID_PKMNFREEDFROM],{B_ATK_NAME_WITH_PREFIX} was freed from {B_BUFF1}!,¡{B_ATK_NAME_WITH_PREFIX} se liberó de {B_BUFF1}!,,PBH
+[STRINGID_PKMNCRASHED],{B_ATK_NAME_WITH_PREFIX} kept going and crashed!,¡{B_ATK_NAME_WITH_PREFIX} falló y se cayó!,,PBH
+[STRINGID_PKMNSHROUDEDINMIST],{B_EFF_NAME_WITH_PREFIX} surrounds itself with a protective mist!,,,
+[STRINGID_PKMNPROTECTEDBYMIST],{B_SCR_NAME_WITH_PREFIX} is protected by the mist!,¡{B_SCR_NAME_WITH_PREFIX} se ha protegido con Neblina!,,PBH
+[STRINGID_PKMNGETTINGPUMPED],{B_EFF_NAME_WITH_PREFIX} is getting pumped!,,,
+[STRINGID_PKMNHITWITHRECOIL],{B_ATK_NAME_WITH_PREFIX} was damaged by the recoil!,¡{B_ATK_NAME_WITH_PREFIX} también se ha hecho daño!,,PBH
+[STRINGID_PKMNPROTECTEDITSELF2],{B_ATK_NAME_WITH_PREFIX} protected itself!,¡{B_ATK_NAME_WITH_PREFIX} se está protegiendo!,,PBH
+[STRINGID_PKMNBUFFETEDBYSANDSTORM],{B_ATK_NAME_WITH_PREFIX} is buffeted by the sandstorm!,¡Tormenta Arena zarandea a {B_ATK_NAME_WITH_PREFIX}!,,PBH
+[STRINGID_PKMNPELTEDBYHAIL],{B_ATK_NAME_WITH_PREFIX} is buffeted by the hail!,¡Granizo golpea a {B_ATK_NAME_WITH_PREFIX}!,,PBH
+[STRINGID_PKMNSEEDED],{B_EFF_NAME_WITH_PREFIX} was seeded!,,,
+[STRINGID_PKMNAVOIDEDATTACK],{B_DEF_NAME_WITH_PREFIX} avoided the attack!,¡{B_DEF_NAME_WITH_PREFIX} esquivó el ataque!,,PBH adapted
+[STRINGID_BATTLERAVOIDEDATTACK],{B_SCR_NAME_WITH_PREFIX} avoided the attack!,,,
+[STRINGID_EFFBATTLERAVOIDEDATTACK],{B_EFF_NAME_WITH_PREFIX} avoided the attack!,,,
+[STRINGID_PKMNSAPPEDBYLEECHSEED],{B_SCR_NAME_WITH_PREFIX}'s health is sapped by Leech Seed!,,,
+[STRINGID_PKMNFASTASLEEP],{B_ATK_NAME_WITH_PREFIX} is fast asleep.,{B_ATK_NAME_WITH_PREFIX} está dormido como un tronco.,,PBH
+[STRINGID_PKMNWOKEUP],{B_ATK_NAME_WITH_PREFIX} woke up!,¡{B_ATK_NAME_WITH_PREFIX} se despertó!,,PBH
+[STRINGID_PKMNWOKEUPINUPROAR],The uproar woke {B_EFF_NAME_WITH_PREFIX2}!,¡Alboroto despertó a {B_EFF_NAME_WITH_PREFIX2}!,,PBH
+[STRINGID_PKMNCAUSEDUPROAR],{B_EFF_NAME_WITH_PREFIX} caused an uproar!,,,
+[STRINGID_PKMNMAKINGUPROAR],{B_ATK_NAME_WITH_PREFIX} is making an uproar!,¡{B_ATK_NAME_WITH_PREFIX} está montando un Alboroto!,,PBH
+[STRINGID_PKMNCALMEDDOWN],{B_ATK_NAME_WITH_PREFIX} calmed down.,{B_ATK_NAME_WITH_PREFIX} se tranquilizó.,,PBH
+[STRINGID_PKMNSTOCKPILED],{B_ATK_NAME_WITH_PREFIX} stockpiled {B_BUFF1}!,¡{B_ATK_NAME_WITH_PREFIX} reservó {B_BUFF1}!,,PBH
+[STRINGID_PKMNCANTSLEEPINUPROAR2],But {B_DEF_NAME_WITH_PREFIX2} can't sleep in an uproar!,,,
+[STRINGID_UPROARKEPTPKMNAWAKE],But the uproar kept {B_DEF_NAME_WITH_PREFIX2} awake!,,,
+[STRINGID_PKMNSTAYEDAWAKEUSING],{B_DEF_NAME_WITH_PREFIX} stayed awake!,,,
+[STRINGID_PKMNSTORINGENERGY],{B_ATK_NAME_WITH_PREFIX} is storing energy!,¡{B_ATK_NAME_WITH_PREFIX} está acumulando energía!,,PBH
+[STRINGID_PKMNUNLEASHEDENERGY],{B_ATK_NAME_WITH_PREFIX} unleashed its energy!,¡{B_ATK_NAME_WITH_PREFIX} liberó energía!,,PBH
+[STRINGID_PKMNFATIGUECONFUSION],{B_SCR_NAME_WITH_PREFIX} became confused due to fatigue!,,,
+[STRINGID_PLAYERPICKEDUPMONEY],You picked up ¥{B_BUFF1}!\p,,,
+[STRINGID_PKMNUNAFFECTED],{B_DEF_NAME_WITH_PREFIX} is unaffected!,¡No afectó a {B_DEF_NAME_WITH_PREFIX}!,,PBH
+[STRINGID_PKMNTRANSFORMEDINTO],{B_ATK_NAME_WITH_PREFIX} transformed into {B_BUFF1}!,¡{B_ATK_NAME_WITH_PREFIX} se transformó en {B_BUFF1}!,,PBH
+[STRINGID_PKMNMADESUBSTITUTE],{B_EFF_NAME_WITH_PREFIX} put in a substitute!,,,
+[STRINGID_PKMNHASSUBSTITUTE],{B_ATK_NAME_WITH_PREFIX} already has a substitute!,¡{B_ATK_NAME_WITH_PREFIX} ya tiene un Sustituto!,,PBH
+[STRINGID_SUBSTITUTEDAMAGED],The substitute took damage for {B_SCR_NAME_WITH_PREFIX2}!\p,,,
+[STRINGID_PKMNSUBSTITUTEFADED],{B_SCR_NAME_WITH_PREFIX}'s substitute faded!\p,,,
+[STRINGID_PKMNMUSTRECHARGE],{B_ATK_NAME_WITH_PREFIX} must recharge!,¡{B_ATK_NAME_WITH_PREFIX} necesita recuperarse de su ataque!,,PBH
+[STRINGID_PKMNRAGEBUILDING],{B_SCR_NAME_WITH_PREFIX}'s rage is building!,,,
+[STRINGID_PKMNMOVEWASDISABLED],{B_EFF_NAME_WITH_PREFIX}'s {B_BUFF1} was disabled!,,,
+[STRINGID_PKMNMOVEISDISABLED],{B_ATK_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} is disabled!\p,¡{B_ATK_NAME_WITH_PREFIX} no puede usar {B_CURRENT_MOVE} por culpa de Anulación!\p,,PBH
+[STRINGID_PKMNMOVEDISABLEDNOMORE],{B_SCR_NAME_WITH_PREFIX}'s move is no longer disabled!,,,
+[STRINGID_PKMNGOTENCORE],{B_EFF_NAME_WITH_PREFIX} must do an encore!,,,
+[STRINGID_PKMNGOTENCOREDMOVE],{B_SCR_NAME_WITH_PREFIX} can only use {B_CURRENT_MOVE}!\p,,,
+[STRINGID_PKMNENCOREENDED],{B_SCR_NAME_WITH_PREFIX} ended its encore!,,,
+[STRINGID_PKMNTOOKAIM],{B_ATK_NAME_WITH_PREFIX} took aim at {B_EFF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_PKMNSKETCHEDMOVE],{B_ATK_NAME_WITH_PREFIX} sketched {B_BUFF1}!,¡{B_ATK_NAME_WITH_PREFIX} usó Esquema en {B_BUFF1}!,,PBH
+[STRINGID_PKMNTRYINGTOTAKEFOE],{B_EFF_NAME_WITH_PREFIX} is hoping to take its attacker down with it!,,,
+[STRINGID_PKMNTOOKFOE],{B_DEF_NAME_WITH_PREFIX} took its attacker down with it!,,,
+[STRINGID_PKMNREDUCEDPP],{B_EFF_NAME_WITH_PREFIX} lost {B_BUFF2} PP from {B_BUFF1}!,,,
+[STRINGID_PKMNSTOLEITEM],{B_ATK_NAME_WITH_PREFIX} stole {B_BUFF2}'s {B_LAST_ITEM}!,,,
+[STRINGID_TARGETCANTESCAPENOW],{B_EFF_NAME_WITH_PREFIX} can no longer escape!,,,
+[STRINGID_PKMNFELLINTONIGHTMARE],{B_EFF_NAME_WITH_PREFIX} began having a nightmare!,,,
+[STRINGID_PKMNLOCKEDINNIGHTMARE],{B_ATK_NAME_WITH_PREFIX} is locked in a nightmare!,¡{B_ATK_NAME_WITH_PREFIX} está inmerso en una Pesadilla!,,PBH
+[STRINGID_PKMNLAIDCURSE],{B_ATK_NAME_WITH_PREFIX} cut its own HP and put a curse on {B_EFF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_PKMNAFFLICTEDBYCURSE],{B_ATK_NAME_WITH_PREFIX} is afflicted by the curse!,¡{B_ATK_NAME_WITH_PREFIX} es víctima de una Maldición!,,PBH
+[STRINGID_SPIKESSCATTERED],Spikes were scattered on the ground all around {B_DEF_TEAM2} side!,,,
+[STRINGID_PKMNHURTBYSPIKES],{B_SCR_NAME_WITH_PREFIX} was hurt by the spikes!,¡{B_SCR_NAME_WITH_PREFIX} ha sido herido por Púas!,,PBH
+[STRINGID_PKMNIDENTIFIED],{B_EFF_NAME_WITH_PREFIX} was identified!,,,
+[STRINGID_PKMNPERISHCOUNTFELL],{B_ATK_NAME_WITH_PREFIX}'s perish count fell to {B_BUFF1}!,¡Contador de salud de {B_ATK_NAME_WITH_PREFIX} bajó a {B_BUFF1}!,,PBH
+[STRINGID_PKMNBRACEDITSELF],{B_ATK_NAME_WITH_PREFIX} braced itself!,¡{B_ATK_NAME_WITH_PREFIX} se ha fortalecido!,,PBH
+[STRINGID_PKMNENDUREDHIT],{B_SCR_NAME_WITH_PREFIX} endured the hit!,,,
+[STRINGID_MAGNITUDESTRENGTH],Magnitude {B_BUFF1}!,¡Magnitud {B_BUFF1}!,,PBH
+[STRINGID_PKMNCUTHPMAXEDATTACK],{B_ATK_NAME_WITH_PREFIX} cut its own HP and maximized its Attack!,¡{B_ATK_NAME_WITH_PREFIX} redujo sus PS y mejoró su Ataque!,,PBH
+[STRINGID_PKMNCOPIEDSTATCHANGES],{B_SCR_NAME_WITH_PREFIX} copied {B_EFF_NAME_WITH_PREFIX2}'s stat changes!,,,
+[STRINGID_PKMNSHEDLEECHSEED],{B_ATK_NAME_WITH_PREFIX} was freed from Leech Seed!,,,
+[STRINGID_PKMNBLEWAWAYSPIKES],{B_ATK_NAME_WITH_PREFIX} blew away Spikes!,¡{B_ATK_NAME_WITH_PREFIX} se liberó de Púas!,,PBH
+[STRINGID_PKMNFLEDFROMBATTLE],{B_ATK_NAME_WITH_PREFIX} fled from battle!,¡{B_ATK_NAME_WITH_PREFIX} huyó del combate!,,PBH
+[STRINGID_PKMNFORESAWATTACK],{B_ATK_NAME_WITH_PREFIX} foresaw an attack!,¡{B_ATK_NAME_WITH_PREFIX} previó un ataque!,,PBH
+[STRINGID_PKMNTOOKATTACK],{B_DEF_NAME_WITH_PREFIX} took the {B_BUFF1} attack!,¡{B_DEF_NAME_WITH_PREFIX} tomó el ataque de {B_BUFF1}!,,PBH
+[STRINGID_PKMNATTACK],{B_BUFF1}'s attack!,¡Ataque de {B_BUFF1}!,,PBH
+[STRINGID_PKMNCENTERATTENTION],{B_EFF_NAME_WITH_PREFIX} became the center of attention!,,,
+[STRINGID_PKMNCHARGINGPOWER],{B_ATK_NAME_WITH_PREFIX} began charging power!,¡{B_ATK_NAME_WITH_PREFIX} comenzó a cargar energía!,,PBH
+[STRINGID_NATUREPOWERTURNEDINTO],{B_ATK_NAME_WITH_PREFIX}'s Nature Power turned into {B_CURRENT_MOVE}!,,,
+[STRINGID_PKMNSTATUSNORMAL],{B_ATK_NAME_WITH_PREFIX}'s status returned to normal!,¡El estado de {B_ATK_NAME_WITH_PREFIX} regresó a la normalidad!,,PBH
+[STRINGID_PKMNHASNOMOVESLEFT],{B_ATK_NAME_WITH_PREFIX} has no moves left that it can use!\p,¡A {B_ATK_NAME_WITH_PREFIX} no le quedan movimientos para usar!\p,,PBH
+[STRINGID_PKMNSUBJECTEDTOTORMENT],{B_EFF_NAME_WITH_PREFIX} was subjected to torment!,,,
+[STRINGID_PKMNCANTUSEMOVETORMENT],{B_ATK_NAME_WITH_PREFIX} can't use the same move twice in a row due to the torment!\p,¡{B_ATK_NAME_WITH_PREFIX} no puede usar dos veces seguidas el movimiento por Tormento!\p,,PBH
+[STRINGID_PKMNTIGHTENINGFOCUS],{B_SCR_NAME_WITH_PREFIX} is tightening its focus!,,,
+[STRINGID_PKMNFELLFORTAUNT],{B_EFF_NAME_WITH_PREFIX} fell for the taunt!,,,
+[STRINGID_PKMNCANTUSEMOVETAUNT],{B_ATK_NAME_WITH_PREFIX} can't use {B_CURRENT_MOVE} after the taunt!\p,¡{B_ATK_NAME_WITH_PREFIX} no puede usar {B_CURRENT_MOVE} después de Mofa!\p,,PBH
+[STRINGID_PKMNREADYTOHELP],{B_ATK_NAME_WITH_PREFIX} is ready to help {B_DEF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_PKMNSWITCHEDITEMS],{B_ATK_NAME_WITH_PREFIX} switched items with its target!,¡{B_ATK_NAME_WITH_PREFIX} provocó un cambio de objeto!,,PBH
+[STRINGID_PKMNCOPIEDFOE],{B_EFF_NAME_WITH_PREFIX} copied {B_DEF_NAME_WITH_PREFIX2}'s Ability!,,,
+[STRINGID_PKMNWISHCAMETRUE],{B_BUFF1}'s wish came true!,¡El Deseo de {B_BUFF1} se hizo realidad!,,PBH
+[STRINGID_PKMNPLANTEDROOTS],{B_EFF_NAME_WITH_PREFIX} planted its roots!,,,
+[STRINGID_PKMNABSORBEDNUTRIENTS],{B_ATK_NAME_WITH_PREFIX} absorbed nutrients with its roots!,¡{B_ATK_NAME_WITH_PREFIX} absorbió nutrientes con las raíces!,,PBH
+[STRINGID_PKMNANCHOREDITSELF],{B_EFF_NAME_WITH_PREFIX} is anchored in place with its roots!,,,
+[STRINGID_PKMNWASMADEDROWSY],{B_EFF_NAME_WITH_PREFIX} grew drowsy!,,,
+[STRINGID_PKMNKNOCKEDOFF],{B_ATK_NAME_WITH_PREFIX} knocked off {B_EFF_NAME_WITH_PREFIX2}'s {B_LAST_ITEM}!,,,
+[STRINGID_PKMNSWAPPEDABILITIES],{B_ATK_NAME_WITH_PREFIX} swapped Abilities with its target!,¡{B_ATK_NAME_WITH_PREFIX} intercambió habilidades con su objetivo!,,PBH
+[STRINGID_PKMNSEALEDOPPONENTMOVE],{B_ATK_NAME_WITH_PREFIX} sealed any moves its target shares with it!,¡{B_ATK_NAME_WITH_PREFIX} selló cualquier movimiento que comparte con su objetivo!,,PBH
+[STRINGID_PKMNCANTUSEMOVESEALED],{B_ATK_NAME_WITH_PREFIX} can't use its sealed {B_CURRENT_MOVE}!\p,¡{B_ATK_NAME_WITH_PREFIX} no puede usar su movimiento sellado {B_CURRENT_MOVE}!\p,,PBH
+[STRINGID_PKMNWANTSGRUDGE],{B_EFF_NAME_WITH_PREFIX} wants its target to bear a grudge!,,,
+[STRINGID_PKMNLOSTPPGRUDGE],{B_ATK_NAME_WITH_PREFIX} lost all of {B_BUFF1}'s PP due to the grudge!,,,
+[STRINGID_PKMNSHROUDEDITSELF],{B_ATK_NAME_WITH_PREFIX} shrouded itself with Magic Coat!,¡{B_ATK_NAME_WITH_PREFIX} se envolvió con un Manto Espejo!,,PBH
+[STRINGID_PKMNMOVEBOUNCED],{B_ATK_NAME_WITH_PREFIX} bounced the {B_CURRENT_MOVE} back!,,,
+[STRINGID_PKMNWAITSFORTARGET],{B_ATK_NAME_WITH_PREFIX} is waiting for a target to make a move!,,,
+[STRINGID_PKMNSNATCHEDMOVE],{B_ATK_NAME_WITH_PREFIX} snatched {B_SCR_NAME_WITH_PREFIX2}'s move!,,,
+[STRINGID_PKMNMADEITRAIN],{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} made it rain!,¡{B_SCR_ABILITY} de {B_SCR_NAME_WITH_PREFIX} provocó la lluvia!,,PBH
+[STRINGID_PKMNPROTECTEDBY],{B_DEF_NAME_WITH_PREFIX} was protected by {B_DEF_ABILITY}!,¡{B_DEF_NAME_WITH_PREFIX} fue protegido por {B_DEF_ABILITY}!,,PBH
+[STRINGID_PKMNPREVENTSUSAGE],{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} prevents {B_ATK_NAME_WITH_PREFIX2} from using {B_CURRENT_MOVE}!,,,
+[STRINGID_PKMNRESTOREDHPUSING],{B_SCR_NAME_WITH_PREFIX} had its HP restored.,,,
+[STRINGID_PKMNCHANGEDTYPEWITH],{B_EFF_NAME_WITH_PREFIX}'s type changed to {B_BUFF1}!,,,
+[STRINGID_PKMNPREVENTSROMANCEWITH],{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} prevents romance!,¡{B_DEF_ABILITY} de {B_DEF_NAME_WITH_PREFIX} impide que se enamore!,,PBH
+[STRINGID_PKMNPREVENTSCONFUSIONWITH],{B_SCR_NAME_WITH_PREFIX} cannot be confused!,,,
+[STRINGID_PKMNRAISEDFIREPOWERWITH],The power of {B_SCR_NAME_WITH_PREFIX}'s Fire-type moves rose!,,,
+[STRINGID_PKMNANCHORSITSELFWITH],{B_EFF_NAME_WITH_PREFIX} is anchored in place with its suction cups!,,,
+[STRINGID_PKMNPREVENTSSTATLOSSWITH],{B_SCR_NAME_WITH_PREFIX}'s stats were not lowered!,,,
+[STRINGID_PKMNHURTSWITH],{B_ATK_NAME_WITH_PREFIX} was hurt by {B_DEF_NAME_WITH_PREFIX2}'s {B_BUFF1}!,,,
+[STRINGID_PKMNTRACED],It traced {B_BUFF1}'s {B_BUFF2}!,,,
+[STRINGID_STATHARSHLY],harshly , mucho,,PBH
+[STRINGID_STATROSE],{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} rose{B_BUFF2}!,,,
+[STRINGID_STATFELL],{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} {B_BUFF2}fell!,,,
+[STRINGID_CRITICALHIT],A critical hit!,¡Un golpe crítico!,,PBH
+[STRINGID_ONEHITKO],It's a one-hit KO!,¡K.o. en 1 golpe!,,PBH adapted
+[STRINGID_123POOF],One…{PAUSE 10}two…{PAUSE 10}and…{PAUSE 10}{PAUSE 20}{PLAY_SE SE_BALL_BOUNCE_1}ta-da!\p,1…{PAUSE 10}2…{PAUSE 10}and…{PAUSE 10}{PAUSE 20}{PLAY_SE SE_BALL_BOUNCE_1}¡puf!\p,,PBH
+[STRINGID_ANDELLIPSIS],And…\p,Y…\p,,PBH
+[STRINGID_NOTVERYEFFECTIVE],It's not very effective…,No es muy eficaz…,,PBH
+[STRINGID_SUPEREFFECTIVE],It's super effective!,¡Es muy eficaz!,,PBH
+[STRINGID_WILDPKMNFLED],{PLAY_SE SE_FLEE}The wild {B_BUFF1} fled!,{PLAY_SE SE_FLEE}¡{B_BUFF1} salvaje ha huido!,,PBH
+[STRINGID_NORUNNINGFROMTRAINERS],No! There's no running from a Trainer battle!\p,¡No puedes huir de un combate contra un Entrenador!\p,,PBH
+[STRINGID_CANTESCAPE],You can't escape!\p,¡No puedes huir!\p,,PBH
+[STRINGID_DONTLEAVEBIRCH],Prof. Birch: Don't leave me like this!\p,Prof. Abedul: ¡¡¡No me dejes así!!!\p,,PBH adapted
+[STRINGID_BUTNOTHINGHAPPENED],But nothing happened!,¡Pero no tuvo ningún efecto!,,PBH
+[STRINGID_BUTITFAILED],But it failed!,¡Pero falló!,,PBH
+[STRINGID_ITHURTCONFUSION],It hurt itself in its confusion!,¡Está tan confuso que se hirió a sí mismo!,,PBH
+[STRINGID_STARTEDTORAIN],It started to rain!,¡Ha empezado a llover!,,PBH
+[STRINGID_DOWNPOURSTARTED],A downpour started!,¡Comenzó a caer un chaparrón!,,PBH
+[STRINGID_RAINCONTINUES],Rain continues to fall.,Sigue lloviendo…,,PBH
+[STRINGID_DOWNPOURCONTINUES],The downpour continues.,El chaparrón continúa…,,PBH
+[STRINGID_RAINSTOPPED],The rain stopped.,Ha dejado de llover.,,PBH
+[STRINGID_SANDSTORMBREWED],A sandstorm kicked up!,¡Se acerca una tormenta de arena!,,PBH
+[STRINGID_SANDSTORMRAGES],The sandstorm is raging.,La tormenta de arena arrecia…,,PBH
+[STRINGID_SANDSTORMSUBSIDED],The sandstorm subsided.,La tormenta de arena amainó.,,PBH
+[STRINGID_SUNLIGHTGOTBRIGHT],The sunlight turned harsh!,¡El sol está brillando!,,PBH
+[STRINGID_SUNLIGHTSTRONG],The sunlight is strong.,Hace mucho sol…,,PBH
+[STRINGID_SUNLIGHTFADED],The sunlight faded.,Se ha ido el sol.,,PBH
+[STRINGID_STARTEDHAIL],It started to hail!,¡Ha empezado a granizar!,,PBH
+[STRINGID_HAILCONTINUES],The hail is crashing down.,Sigue granizando…,,PBH
+[STRINGID_HAILSTOPPED],The hail stopped.,Ha dejado de granizar.,,PBH
+[STRINGID_STATCHANGESGONE],All stat changes were eliminated!,¡Se han eliminado todos los cambios en las características!,,PBH
+[STRINGID_COINSSCATTERED],Coins were scattered everywhere!,¡Hay monedas por todas partes!,,PBH
+[STRINGID_TOOWEAKFORSUBSTITUTE],But it does not have enough HP left to make a substitute!,¡Estaba demasiado débil para crear un Sustituto!,,PBH
+[STRINGID_SHAREDPAIN],The battlers shared their pain!,¡Los combatientes comparten el daño sufrido!,,PBH
+[STRINGID_BELLCHIMED],A bell chimed!,¡Ha repicado una campana!,,PBH
+[STRINGID_FAINTINTHREE],All Pokémon that heard the song will faint in three turns!,¡Los Pokémon de ambas partes se debilitarán dentro de 3 turnos!,,PBH
+[STRINGID_NOPPLEFT],There's no PP left for this move!\p,¡No quedan PP para este movimiento!\p,,PBH
+[STRINGID_BUTNOPPLEFT],But there was no PP left for the move!,¡Pero no quedan PP para este movimiento!,,PBH
+[STRINGID_PLAYERUSEDITEM],You used {B_LAST_ITEM}!,,,
+[STRINGID_TRAINERBLOCKEDBALL],The Trainer blocked your Poké Ball!,El entrenador bloqueó tú Poké Ball!,,PBH
+[STRINGID_DONTBEATHIEF],Don't be a thief!,¡Robar está mal!,,PBH
+[STRINGID_ITDODGEDBALL],It dodged your thrown Poké Ball! This Pokémon can't be caught!,¡Esquivó la Ball! ¡No has podido atrapar a este Pokémon!,,PBH
+[STRINGID_PKMNBROKEFREE],Oh no! The Pokémon broke free!,"¡Oh, no! ¡El Pokémon se ha escapado!",,PBH
+[STRINGID_ITAPPEAREDCAUGHT],Aww! It appeared to be caught!,¡Vaya! ¡Parecía que lo habías atrapado!,,PBH
+[STRINGID_AARGHALMOSTHADIT],Aargh! Almost had it!,¡Qué pena! ¡Te faltó poco!,,PBH
+[STRINGID_SHOOTSOCLOSE],"Gah! It was so close, too!",¡Uy! ¡Casi lo consigues!,,PBH
+[STRINGID_GOTCHAPKMNCAUGHTPLAYER],Gotcha! {B_DEF_NAME} was caught!{WAIT_SE}{PLAY_BGM MUS_CAUGHT}\p,¡Ya está! ¡{B_DEF_NAME} atrapado!{WAIT_SE}{PLAY_BGM MUS_CAUGHT}\p,,PBH
+[STRINGID_GOTCHAPKMNCAUGHTWALLY],Gotcha! {B_DEF_NAME} was caught!{WAIT_SE}{PLAY_BGM MUS_CAUGHT}{PAUSE 127},¡Ya está! ¡{B_DEF_NAME} atrapado!{WAIT_SE}{PLAY_BGM MUS_CAUGHT}{PAUSE 127},,PBH
+[STRINGID_GIVENICKNAMECAPTURED],Would you like to give {B_DEF_NAME} a nickname?,¿Quieres ponerle un mote a {B_DEF_NAME}?,,PBH
+[STRINGID_PKMNDATAADDEDTODEX],{B_DEF_NAME}'s data has been added to the Pokédex!\p,Registrados en la Pokédex los datos de {B_DEF_NAME}.\p,,PBH
+[STRINGID_ITISRAINING],It's raining!,Está lloviendo…,,PBH
+[STRINGID_SANDSTORMISRAGING],The sandstorm is raging!,La tormenta de arena cobra fuerza…,,PBH
+[STRINGID_CANTESCAPE2],You couldn't get away!\p,¡No puedes huir!\p,,PBH
+[STRINGID_PKMNIGNORESASLEEP],{B_ATK_NAME_WITH_PREFIX} ignored orders and kept sleeping!,¡{B_ATK_NAME_WITH_PREFIX} ignoró las órdenes porque está dormido!,,PBH
+[STRINGID_PKMNIGNOREDORDERS],{B_ATK_NAME_WITH_PREFIX} ignored orders!,¡{B_ATK_NAME_WITH_PREFIX} ignoró las órdenes!,,PBH
+[STRINGID_PKMNBEGANTONAP],{B_ATK_NAME_WITH_PREFIX} began to nap!,¡{B_ATK_NAME_WITH_PREFIX} se fue a dormir!,,PBH
+[STRINGID_PKMNLOAFING],{B_ATK_NAME_WITH_PREFIX} is loafing around!,¡{B_ATK_NAME_WITH_PREFIX} está holgazaneando!,,PBH
+[STRINGID_PKMNWONTOBEY],{B_ATK_NAME_WITH_PREFIX} won't obey!,¡{B_ATK_NAME_WITH_PREFIX} no quiere obedecer!,,PBH
+[STRINGID_PKMNTURNEDAWAY],{B_ATK_NAME_WITH_PREFIX} turned away!,¡{B_ATK_NAME_WITH_PREFIX} se alejó!,,PBH
+[STRINGID_PKMNPRETENDNOTNOTICE],{B_ATK_NAME_WITH_PREFIX} pretended not to notice!,¡{B_ATK_NAME_WITH_PREFIX} fingió no darse cuenta!,,PBH
+[STRINGID_ENEMYABOUTTOSWITCHPKMN],{B_TRAINER1_NAME_WITH_CLASS} is about to send out {B_BUFF2}. Will you switch your Pokémon?,,,
+[STRINGID_CREPTCLOSER],{B_PLAYER_NAME} crept closer to {B_OPPONENT_MON1_NAME}!,¡{B_PLAYER_NAME} se acercó sigilosamente a {B_OPPONENT_MON1_NAME}!,,PBH
+[STRINGID_CANTGETCLOSER],{B_PLAYER_NAME} can't get any closer!,¡{B_PLAYER_NAME} no se puede acercar más!,,PBH
+[STRINGID_PKMNWATCHINGCAREFULLY],{B_OPPONENT_MON1_NAME} is watching carefully!,¡{B_OPPONENT_MON1_NAME} te observa atentamente!,,PBH
+[STRINGID_PKMNCURIOUSABOUTX],{B_OPPONENT_MON1_NAME} is curious about the {B_BUFF1}!,¡{B_OPPONENT_MON1_NAME} siente curiosidad por el {B_BUFF1}!,,PBH
+[STRINGID_PKMNENTHRALLEDBYX],{B_OPPONENT_MON1_NAME} is enthralled by the {B_BUFF1}!,¡{B_OPPONENT_MON1_NAME} está embelesado con el {B_BUFF1}!,,PBH
+[STRINGID_PKMNIGNOREDX],{B_OPPONENT_MON1_NAME} completely ignored the {B_BUFF1}!,¡{B_OPPONENT_MON1_NAME} ignoró completamente el {B_BUFF1}!,,PBH
+[STRINGID_THREWPOKEBLOCKATPKMN],{B_PLAYER_NAME} threw a {POKEBLOCK} at the {B_OPPONENT_MON1_NAME}!,¡{B_PLAYER_NAME} lanzó un {POKEBLOCK} a {B_OPPONENT_MON1_NAME}!,,PBH
+[STRINGID_OUTOFSAFARIBALLS],{PLAY_SE SE_DING_DONG}Announcer: You're out of Safari Balls! Game over!\p,{PLAY_SE SE_DING_DONG}Encargado: ¡No te quedan más Safari Balls! ¡Se acabó el tiempo!\p,,PBH adapted
+[STRINGID_PKMNSITEMCUREDPARALYSIS],{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its paralysis!,¡{B_SCR_NAME_WITH_PREFIX} se curó de la parálisis con {B_LAST_ITEM}!,,PBH
+[STRINGID_PKMNSITEMCUREDPOISON],{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its poison!,¡{B_SCR_NAME_WITH_PREFIX} se curó del envenenamiento con {B_LAST_ITEM}!,,PBH
+[STRINGID_PKMNSITEMHEALEDBURN],{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its burn!,¡{B_SCR_NAME_WITH_PREFIX} se curó las quemaduras con {B_LAST_ITEM}!,,PBH
+[STRINGID_PKMNSITEMDEFROSTEDIT],{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} defrosted it!,¡{B_SCR_NAME_WITH_PREFIX} se descongeló con {B_LAST_ITEM}!,,PBH
+[STRINGID_PKMNSITEMWOKEIT],{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} woke it up!,¡{B_SCR_NAME_WITH_PREFIX} se despertó con {B_LAST_ITEM}!,,PBH
+[STRINGID_PKMNSITEMSNAPPEDOUT],{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} snapped it out of its confusion!,¡{B_SCR_NAME_WITH_PREFIX} se libró de la confusión con {B_LAST_ITEM}!,,PBH
+[STRINGID_PKMNSITEMCUREDPROBLEM],{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its {B_BUFF1} problem!,¡{B_LAST_ITEM} de {B_SCR_NAME_WITH_PREFIX} curó su problema de {B_BUFF1}!,,PBH
+[STRINGID_PKMNSITEMRESTOREDHEALTH],{B_SCR_NAME_WITH_PREFIX} restored its health using its {B_LAST_ITEM}!,¡{B_SCR_NAME_WITH_PREFIX} restauró  salud con {B_LAST_ITEM}!,,PBH
+[STRINGID_PKMNSITEMRESTOREDPP],{B_SCR_NAME_WITH_PREFIX} restored PP to its move {B_BUFF1} using its {B_LAST_ITEM}!,¡{B_LAST_ITEM} de {B_SCR_NAME_WITH_PREFIX} restauró los PP de {B_BUFF1}!,,PBH
+[STRINGID_PKMNSITEMRESTOREDSTATUS],{B_SCR_NAME_WITH_PREFIX} returned its stats to normal using its {B_LAST_ITEM}!,¡{B_LAST_ITEM} de {B_SCR_NAME_WITH_PREFIX} restauró sus características!,,PBH
+[STRINGID_PKMNSITEMRESTOREDHPALITTLE],{B_SCR_NAME_WITH_PREFIX} restored a little HP using its {B_LAST_ITEM}!,¡{B_SCR_NAME_WITH_PREFIX} restauró algo sus PS con {B_LAST_ITEM}!,,PBH
+[STRINGID_ITEMALLOWSONLYYMOVE],{B_LAST_ITEM} only allows the use of {B_CURRENT_MOVE}!\p,¡{B_LAST_ITEM} solo permite el uso de {B_CURRENT_MOVE}!\p,,PBH
+[STRINGID_PKMNHUNGONWITHX],{B_SCR_NAME_WITH_PREFIX} hung on using its {B_LAST_ITEM}!,,,
+[STRINGID_PKMNSXRESTOREDHPALITTLE2],{B_ATK_NAME_WITH_PREFIX} had its HP restored.,,,
+[STRINGID_PKMNSXWHIPPEDUPSANDSTORM],{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} whipped up a sandstorm!,¡{B_SCR_ABILITY} de {B_SCR_NAME_WITH_PREFIX} levantó la tormenta de arena!,,PBH
+[STRINGID_PKMNSXPREVENTSYLOSS],{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} was not lowered!,,,
+[STRINGID_PKMNSXINFATUATEDY],{B_ATK_NAME_WITH_PREFIX} fell in love!,,,
+[STRINGID_PKMNSXMADEYINEFFECTIVE],{B_SCR_NAME_WITH_PREFIX}'s item cannot be removed!,,,
+[STRINGID_ITSUCKEDLIQUIDOOZE],{B_EFF_NAME_WITH_PREFIX} sucked up the liquid ooze!,,,
+[STRINGID_PKMNTRANSFORMED],{B_SCR_NAME_WITH_PREFIX} transformed!,¡{B_SCR_NAME_WITH_PREFIX} se transformó!,,PBH
+[STRINGID_ELECTRICITYWEAKENED],Electricity's power was weakened!,¡Se han debilitado los ataques Eléctricos!,,PBH
+[STRINGID_FIREWEAKENED],Fire's power was weakened!,¡Se han debilitado los ataques de Fuego!,,PBH
+[STRINGID_PKMNHIDUNDERWATER],{B_ATK_NAME_WITH_PREFIX} hid underwater!,¡{B_ATK_NAME_WITH_PREFIX} se ocultó bajo el agua!,,PBH
+[STRINGID_PKMNSPRANGUP],{B_ATK_NAME_WITH_PREFIX} sprang up!,¡{B_ATK_NAME_WITH_PREFIX} dió salto tremendo!,,PBH
+[STRINGID_HMMOVESCANTBEFORGOTTEN],HM moves can't be forgotten now.\p,Los movimientos MO no se pueden olvidar así.\p,,PBH
+[STRINGID_XFOUNDONEY],{B_EFF_NAME_WITH_PREFIX} found one {B_LAST_ITEM}!,,,
+[STRINGID_SOOTHINGAROMA],A soothing aroma wafted through the area!,¡Un balsámico aroma impregnó la zona!,,PBH
+[STRINGID_ITEMSCANTBEUSEDNOW],Items can't be used now.{PAUSE 64},Aquí no se pueden usar objetos.{PAUSE 64},,PBH
+[STRINGID_USINGITEMSTATOFPKMNROSE],The {B_LAST_ITEM}{B_BUFF2} boosted {B_SCR_NAME_WITH_PREFIX2}'s {B_BUFF1}!,,,
+[STRINGID_USINGITEMSTATOFPKMNFELL],The {B_LAST_ITEM} {B_BUFF2}lowered {B_SCR_NAME_WITH_PREFIX2}'s {B_BUFF1}!,,,
+[STRINGID_PKMNUSEDXTOGETPUMPED],{B_SCR_NAME_WITH_PREFIX} used the {B_LAST_ITEM} to get pumped!,¡{B_SCR_NAME_WITH_PREFIX} usa {B_LAST_ITEM} para potenciar los golpes críticos!,,PBH
+[STRINGID_PKMNSXMADEYUSELESS],{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} made {B_CURRENT_MOVE} useless!,,,
+[STRINGID_PKMNTRAPPEDBYSANDTOMB],{B_EFF_NAME_WITH_PREFIX} became trapped by the quicksand!,,,
+[STRINGID_ABOOSTED], a boosted, adicionales,,PBH
+[STRINGID_PKMNSXINTENSIFIEDSUN],{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} intensified the sun's rays!,¡{B_SCR_ABILITY} de {B_SCR_NAME_WITH_PREFIX} intensificó los rayos solares!,,PBH
+[STRINGID_YOUTHROWABALLNOWRIGHT],"You throw a Ball now, right? I… I'll do my best!","Ahora debo lanzar una Ball, ¿no? ¡Intentaré hacerlo lo mejor posible!",,PBH
+[STRINGID_PKMNSXTOOKATTACK],{B_DEF_NAME_WITH_PREFIX} took the attack!,,,
+[STRINGID_PKMNCHOSEXASDESTINY],{B_ATK_NAME_WITH_PREFIX} chose Doom Desire as its destiny!,,,
+[STRINGID_PKMNLOSTFOCUS],{B_ATK_NAME_WITH_PREFIX} lost its focus and couldn't move!,¡{B_ATK_NAME_WITH_PREFIX} se desconcentró y quedó inmovilizado!,,PBH
+[STRINGID_USENEXTPKMN],Use next Pokémon?,¿Usas el siguiente Pokémon?,,PBH
+[STRINGID_PKMNFLEDUSINGITS],{PLAY_SE SE_FLEE}{B_ATK_NAME_WITH_PREFIX} fled using its {B_LAST_ITEM}!\p,{PLAY_SE SE_FLEE}¡{B_ATK_NAME_WITH_PREFIX} escapó usando su {B_LAST_ITEM}!\p,,PBH
+[STRINGID_PKMNFLEDUSING],{PLAY_SE SE_FLEE}{B_ATK_NAME_WITH_PREFIX} fled using {B_ATK_ABILITY}!\p,{PLAY_SE SE_FLEE}¡{B_ATK_NAME_WITH_PREFIX} escapó usando su {B_ATK_ABILITY}!\p,,PBH
+[STRINGID_PKMNWASDRAGGEDOUT],{B_DEF_NAME_WITH_PREFIX} was dragged out!\p,¡{B_DEF_NAME_WITH_PREFIX} fue arrastrado al combate!\p\p,,PBH
+[STRINGID_PKMNSITEMNORMALIZEDSTATUS],{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} normalized its status!,¡{B_SCR_NAME_WITH_PREFIX} normalizó su estado con {B_LAST_ITEM}!,,PBH
+[STRINGID_TRAINER1USEDITEM],{B_ATK_TRAINER_NAME_WITH_CLASS} used {B_LAST_ITEM}!,,,
+[STRINGID_BOXISFULL],The Box is full! You can't catch any more!\p,¡Las Cajas están llenas! ¡No puedes atrapar ninguno más!\p,,PBH adapted
+[STRINGID_PKMNSXMADEITINEFFECTIVE],{B_SCR_NAME_WITH_PREFIX} made it ineffective!,,,
+[STRINGID_PKMNSXPREVENTSFLINCHING],{B_EFF_NAME_WITH_PREFIX}'s {B_EFF_ABILITY} prevents flinching!,¡{B_EFF_ABILITY} de {B_EFF_NAME_WITH_PREFIX} impide el retroceso!,,PBH
+[STRINGID_PKMNALREADYHASBURN],{B_DEF_NAME_WITH_PREFIX} is already burned!,{B_DEF_NAME_WITH_PREFIX} ya está quemado.,,PBH
+[STRINGID_PKMNSXBLOCKSY],{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} blocks {B_CURRENT_MOVE}!,,,
+[STRINGID_PKMNSXWOREOFF],{B_ATK_TEAM1} side's {B_BUFF1} wore off!,,,
+[STRINGID_THEWALLSHATTERED],The wall shattered!,¡Destruyó la protección!,,PBH
+[STRINGID_PKMNSXCUREDITSYPROBLEM],{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} cured its {B_BUFF1} problem!,¡{B_SCR_ABILITY} de {B_SCR_NAME_WITH_PREFIX} curó su problema de {B_BUFF1}!,,PBH
+[STRINGID_ATTACKERCANTESCAPE],{B_ATK_NAME_WITH_PREFIX} can't escape!,¡{B_ATK_NAME_WITH_PREFIX} no puede escapar!\p,,PBH
+[STRINGID_PKMNOBTAINEDX],{B_ATK_NAME_WITH_PREFIX} obtained {B_BUFF1}.,¡{B_ATK_NAME_WITH_PREFIX} obtuvo {B_BUFF1}.,,PBH
+[STRINGID_PKMNOBTAINEDX2],{B_DEF_NAME_WITH_PREFIX} obtained {B_BUFF2}.,{B_DEF_NAME_WITH_PREFIX} obtuvo {B_BUFF2}.,,PBH
+[STRINGID_PKMNOBTAINEDXYOBTAINEDZ],{B_ATK_NAME_WITH_PREFIX} obtained {B_BUFF1}.\p{B_DEF_NAME_WITH_PREFIX} obtained {B_BUFF2}.,{B_ATK_NAME_WITH_PREFIX} obtuvo {B_BUFF1}.\p{B_DEF_NAME_WITH_PREFIX} obtuvo {B_BUFF2}.,,PBH
+[STRINGID_BUTNOEFFECT],But it had no effect!,¡Pero no surtió efecto!,,PBH
+[STRINGID_PKMNINCAPABLEOFPOWER],{B_ATK_NAME_WITH_PREFIX} appears incapable of using its power!,¡Parece que {B_ATK_NAME_WITH_PREFIX} no es capaz de usar su poder!,,PBH
+[STRINGID_GLINTAPPEARSINEYE],A glint appears in {B_SCR_NAME_WITH_PREFIX2}'s eyes!,,,
+[STRINGID_PKMNGETTINGINTOPOSITION],{B_SCR_NAME_WITH_PREFIX} is getting into position!,¡{B_SCR_NAME_WITH_PREFIX} está preparándose!,,PBH
+[STRINGID_PKMNBEGANGROWLINGDEEPLY],{B_SCR_NAME_WITH_PREFIX} began growling deeply!,¡{B_SCR_NAME_WITH_PREFIX} ha empezado a gruñir con fuerza!,,PBH
+[STRINGID_PKMNEAGERFORMORE],{B_SCR_NAME_WITH_PREFIX} is eager for more!,¡{B_SCR_NAME_WITH_PREFIX} no se da por satisfecho!,,PBH
+[STRINGID_DEFEATEDOPPONENTBYREFEREE],{B_PLAYER_MON1_NAME} defeated the opponent {B_OPPONENT_MON1_NAME} in a REFEREE's decision!,"Por decisión del Juez, ¡{B_PLAYER_MON1_NAME} ha ganado a su rival {B_OPPONENT_MON1_NAME}!",,PBH
+[STRINGID_LOSTTOOPPONENTBYREFEREE],{B_PLAYER_MON1_NAME} lost to the opponent {B_OPPONENT_MON1_NAME} in a REFEREE's decision!,"Por decisión del Juez, ¡{B_PLAYER_MON1_NAME} ha perdido ante su rival {B_OPPONENT_MON1_NAME}!",,PBH
+[STRINGID_TIEDOPPONENTBYREFEREE],{B_PLAYER_MON1_NAME} tied the opponent {B_OPPONENT_MON1_NAME} in a REFEREE's decision!,"Por decisión del Juez, ¡{B_PLAYER_MON1_NAME} y {B_OPPONENT_MON1_NAME} han empatado!",,PBH
+[STRINGID_QUESTIONFORFEITMATCH],Would you like to forfeit the match and quit now?,¿Quieres abandonar el encuentro y salir?,,PBH
+[STRINGID_FORFEITEDMATCH],The match was forfeited.,,,
+[STRINGID_ENDUREDSTURDY],{B_DEF_NAME_WITH_PREFIX} endured the hit using {B_DEF_ABILITY}!,¡{B_DEF_NAME_WITH_PREFIX} aguantó el golpe con {B_DEF_ABILITY}!,,PBH
+[STRINGID_POWERHERB],{B_ATK_NAME_WITH_PREFIX} became fully charged due to its {B_LAST_ITEM}!,¡{B_ATK_NAME_WITH_PREFIX} fue cargado gracias a {B_LAST_ITEM}!,,PBH
+[STRINGID_HURTBYITEM],{B_ATK_NAME_WITH_PREFIX} was hurt by the {B_LAST_ITEM}!,¡{B_ATK_NAME_WITH_PREFIX} ha resultado herido por {B_LAST_ITEM}!,,PBH
+[STRINGID_GRAVITYINTENSIFIED],Gravity intensified!,¡La gravedad se ha incrementado!,,PBH
+[STRINGID_BATTLERWOKEUP],{B_EFF_NAME_WITH_PREFIX} woke up!,,,
+[STRINGID_TAILWINDBLEW],A tailwind started blowing on {B_ATK_TEAM2} side!,,,
+[STRINGID_PKMNWENTBACK],{B_ATK_NAME_WITH_PREFIX} went back to {B_ATK_TRAINER_NAME}!,,,
+[STRINGID_PKMNCANTUSEITEMSANYMORE],{B_EFF_NAME_WITH_PREFIX} can't use items anymore!,,,
+[STRINGID_PKMNFLUNG],{B_EFF_NAME_WITH_PREFIX} flung its {B_LAST_ITEM}!,,,
+[STRINGID_PKMNPREVENTEDFROMHEALING],{B_EFF_NAME_WITH_PREFIX} was prevented from healing!,,,
+[STRINGID_PKMNSWITCHEDATKANDDEF],{B_EFF_NAME_WITH_PREFIX} switched its Attack and Defense!,,,
+[STRINGID_PKMNSABILITYSUPPRESSED],{B_EFF_NAME_WITH_PREFIX}'s Ability was suppressed!,,,
+[STRINGID_SHIELDEDFROMCRITICALHITS],Lucky Chant shielded {B_ATK_TEAM2} side from critical hits!,,,
+[STRINGID_PKMNACQUIREDABILITY],{B_EFF_NAME_WITH_PREFIX} acquired {B_DEF_ABILITY}!,,,
+[STRINGID_POISONSPIKESSCATTERED],Toxic spikes were scattered on the ground all around {B_DEF_TEAM2} side!,,,
+[STRINGID_PKMNSWITCHEDSTATCHANGES],{B_ATK_NAME_WITH_PREFIX} switched stat changes with its target!,¡{B_ATK_NAME_WITH_PREFIX} ha intercambiado los cambios de características con el\pobjetivo!,,PBH
+[STRINGID_PKMNSURROUNDEDWITHVEILOFWATER],{B_EFF_NAME_WITH_PREFIX} surrounded itself with a veil of water!,,,
+[STRINGID_PKMNLEVITATEDONELECTROMAGNETISM],{B_EFF_NAME_WITH_PREFIX} levitated with electromagnetism!,,,
+[STRINGID_PKMNTWISTEDDIMENSIONS],{B_ATK_NAME_WITH_PREFIX} twisted the dimensions!,¡{B_ATK_NAME_WITH_PREFIX} ha alterado las dimensiones!,,PBH
+[STRINGID_POINTEDSTONESFLOAT],Pointed stones float in the air on {B_DEF_TEAM2} side!,,,
+[STRINGID_TRAPPEDBYSWIRLINGMAGMA],{B_EFF_NAME_WITH_PREFIX} became trapped by swirling magma!,,,
+[STRINGID_VANISHEDINSTANTLY],{B_ATK_NAME_WITH_PREFIX} vanished instantly!,¡{B_ATK_NAME_WITH_PREFIX} desaparece en un abrir y cerrar de ojos!,,PBH
+[STRINGID_PROTECTEDTEAM],{B_CURRENT_MOVE} now protects {B_ATK_TEAM2} side!,,,
+[STRINGID_SHAREDITSGUARD],{B_EFF_NAME_WITH_PREFIX} shared its guard with the target!,,,
+[STRINGID_SHAREDITSPOWER],{B_EFF_NAME_WITH_PREFIX} shared its power with the target!,,,
+[STRINGID_SWAPSDEFANDSPDEFOFALLPOKEMON],It created a bizarre area in which Defense and Sp. Def stats are swapped!,¡Se ha creado un espacio en que defensa y defensa especial se invierten!,,PBH
+[STRINGID_BECAMENIMBLE],{B_EFF_NAME_WITH_PREFIX} became nimble!,,,
+[STRINGID_HURLEDINTOTHEAIR],{B_EFF_NAME_WITH_PREFIX} was hurled into the air!,,,
+[STRINGID_HELDITEMSLOSEEFFECTS],It created a bizarre area in which Pokémon's held items lose their effects!,¡Se ha creado un espacio en el que el efecto de los objetos desaparece!,,PBH
+[STRINGID_FELLSTRAIGHTDOWN],{B_EFF_NAME_WITH_PREFIX} fell straight down!,,,
+[STRINGID_TARGETCHANGEDTYPE],{B_EFF_NAME_WITH_PREFIX} transformed into the {B_BUFF1} type!,,,
+[STRINGID_KINDOFFER],{B_EFF_NAME_WITH_PREFIX} took the kind offer!,,,
+[STRINGID_RESETSTARGETSSTATLEVELS],{B_EFF_NAME_WITH_PREFIX}'s stat changes were removed!,¡Los cambios de estadísticas de {B_EFF_NAME_WITH_PREFIX} se han restablecido!,,PBH adapted
+[STRINGID_ALLYSWITCHPOSITION],{B_ATK_NAME_WITH_PREFIX} and {B_SCR_NAME_WITH_PREFIX2} switched places!,,,
+[STRINGID_REFLECTTARGETSTYPE],{B_ATK_NAME_WITH_PREFIX} became the same type as {B_DEF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_EMBARGOENDS],{B_ATK_NAME_WITH_PREFIX} can use items again!,¡{B_ATK_NAME_WITH_PREFIX} ya puede usar objetos de nuevo!,,PBH
+[STRINGID_ELECTROMAGNETISM],electromagnetism,electromagnetismo,,PBH
+[STRINGID_BUFFERENDS],{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} wore off!,,,
+[STRINGID_TELEKINESISENDS],{B_ATK_NAME_WITH_PREFIX} was freed from the telekinesis!,¡{B_ATK_NAME_WITH_PREFIX} se liberó de la telequinesis!,,PBH
+[STRINGID_TAILWINDENDS],{B_ATK_TEAM1} side's tailwind petered out!,,,
+[STRINGID_LUCKYCHANTENDS],{B_ATK_TEAM1} side's Lucky Chant wore off!,,,
+[STRINGID_TRICKROOMENDS],The twisted dimensions returned to normal!,¡Se han restaurado las dimensiones alteradas!,,PBH
+[STRINGID_WONDERROOMENDS],"Wonder Room wore off, and Defense and Sp. Def stats returned to normal!",¡Los efectos de Zona extraña sobre la Defensa y la Defensa Especial han\pdesaparecido!,,PBH
+[STRINGID_MAGICROOMENDS],"Magic Room wore off, and held items' effects returned to normal!",¡Los efectos de Zona mágica sobre los objetos han desaparecido!,,PBH
+[STRINGID_MUDSPORTENDS],The effects of Mud Sport have faded.,Chapoteolodo ha dejado de surtir efecto.,,PBH
+[STRINGID_WATERSPORTENDS],The effects of Water Sport have faded.,Hidrochorro ha dejado de surtir efecto.,,PBH
+[STRINGID_GRAVITYENDS],Gravity returned to normal!,¡La gravedad ha vuelto a su estado normal!,,PBH
+[STRINGID_AQUARINGHEAL],A veil of water restored {B_ATK_NAME_WITH_PREFIX2}'s HP!,,,
+[STRINGID_ELECTRICTERRAINENDS],The electricity disappeared from the battlefield.,El campo de corriente eléctrica ha desaparecido.,,PBH
+[STRINGID_MISTYTERRAINENDS],The mist disappeared from the battlefield.,La niebla se ha disipado.,,PBH
+[STRINGID_PSYCHICTERRAINENDS],The weirdness disappeared from the battlefield!,Ha desaparecido la extraña sensación que se percibía en el terreno\pde combate.,,PBH
+[STRINGID_GRASSYTERRAINENDS],The grass disappeared from the battlefield.,La hierba ha desaparecido.,,PBH
+[STRINGID_TARGETABILITYSTATRAISE],{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} {B_BUFF2}raised its {B_BUFF1}!,,,
+[STRINGID_STATWASMAXEDOUT],{B_SCR_NAME_WITH_PREFIX} maxed its {B_BUFF1}!,,,
+[STRINGID_ATTACKERABILITYSTATRAISE],{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} {B_BUFF2}raised its {B_BUFF1}!,,,
+[STRINGID_POISONHEALHPUP],The poisoning healed {B_ATK_NAME_WITH_PREFIX2} a little bit!,,,
+[STRINGID_BADDREAMSDMG],{B_DEF_NAME_WITH_PREFIX} is tormented!,,,
+[STRINGID_MOLDBREAKERENTERS],{B_SCR_NAME_WITH_PREFIX} breaks the mold!,¡{B_SCR_NAME_WITH_PREFIX} ha usado Rompemoldes!,,PBH
+[STRINGID_TERAVOLTENTERS],{B_SCR_NAME_WITH_PREFIX} is radiating a bursting aura!,¡{B_SCR_NAME_WITH_PREFIX} desprende un aura chisporroteante!,,PBH
+[STRINGID_TURBOBLAZEENTERS],{B_SCR_NAME_WITH_PREFIX} is radiating a blazing aura!,¡{B_SCR_NAME_WITH_PREFIX} desprende un aura llameante!,,PBH
+[STRINGID_SLOWSTARTENTERS],{B_SCR_NAME_WITH_PREFIX} is slow to get going!,¡{B_SCR_NAME_WITH_PREFIX} no rinde todo lo que podría!,,PBH
+[STRINGID_SLOWSTARTEND],{B_ATK_NAME_WITH_PREFIX} finally got its act together!,¡{B_ATK_NAME_WITH_PREFIX} vuelve a ir a por todas!,,PBH
+[STRINGID_SOLARPOWERHPDROP],{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} takes its toll!,¡{B_ATK_ABILITY} de {B_ATK_NAME_WITH_PREFIX} hace que pierda unos pocos PS!,,PBH
+[STRINGID_PKMNWASHURT],{B_ATK_NAME_WITH_PREFIX} was hurt!,¡{B_ATK_NAME_WITH_PREFIX} ha resultado herido!,,PBH adapted
+[STRINGID_ANTICIPATIONACTIVATES],{B_SCR_NAME_WITH_PREFIX} shuddered!,¡{B_SCR_NAME_WITH_PREFIX} se ha estremecido!,,PBH
+[STRINGID_FOREWARNACTIVATES],{B_SCR_ABILITY} alerted {B_SCR_NAME_WITH_PREFIX2} to {B_EFF_NAME_WITH_PREFIX2}'s {B_BUFF1}!,,,
+[STRINGID_ICEBODYHPGAIN],{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} healed it a little bit!,¡{B_ATK_ABILITY} de {B_ATK_NAME_WITH_PREFIX} hizo que recuperara unos pocos PS,,PBH
+[STRINGID_FRISKACTIVATES],"{B_SCR_NAME_WITH_PREFIX} was frisked, revealing its {B_LAST_ITEM}!",,,
+[STRINGID_UNNERVEENTERS],{B_EFF_TEAM1} side is too nervous to eat Berries!,,,
+[STRINGID_HARVESTBERRY],{B_ATK_NAME_WITH_PREFIX} harvested its {B_LAST_ITEM}!,¡{B_ATK_NAME_WITH_PREFIX} ha reciclado {B_LAST_ITEM}!,,PBH
+[STRINGID_PROTEANTYPECHANGE],{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} transformed it into the {B_BUFF1} type!,¡{B_ATK_ABILITY} de {B_ATK_NAME_WITH_PREFIX} lo ha cambiado a tipo {B_BUFF1}!,,PBH
+[STRINGID_SYMBIOSISITEMPASS],{B_SCR_NAME_WITH_PREFIX} shared its {B_LAST_ITEM} with {B_EFF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_STEALTHROCKDMG],Pointed stones dug into {B_SCR_NAME_WITH_PREFIX2}!,,,
+[STRINGID_TOXICSPIKESABSORBED],The toxic spikes disappeared from the ground around {B_EFF_TEAM2} side!,,,
+[STRINGID_TOXICSPIKESPOISONED],{B_SCR_NAME_WITH_PREFIX} was poisoned!,¡{B_SCR_NAME_WITH_PREFIX} ha sido envenenado!,,PBH
+[STRINGID_TOXICSPIKESBADLYPOISONED],{B_SCR_NAME_WITH_PREFIX} was badly poisoned!,¡{B_SCR_NAME_WITH_PREFIX} fue gravemente envenenado!,,PBH
+[STRINGID_STICKYWEBSWITCHIN],{B_EFF_NAME_WITH_PREFIX} was caught in a sticky web!,,,
+[STRINGID_HEALINGWISHCAMETRUE],The healing wish came true for {B_SCR_NAME_WITH_PREFIX2}!,,,
+[STRINGID_HEALINGWISHHEALED],{B_SCR_NAME_WITH_PREFIX} regained health!,,,
+[STRINGID_LUNARDANCECAMETRUE],{B_SCR_NAME_WITH_PREFIX} became cloaked in mystical moonlight!,,,
+[STRINGID_CURSEDBODYDISABLED],{B_ATK_NAME_WITH_PREFIX}'s {B_BUFF1} was disabled!,,,
+[STRINGID_ATTACKERACQUIREDABILITY],{B_ATK_NAME_WITH_PREFIX} acquired {B_ATK_ABILITY}!,,,
+[STRINGID_TARGETABILITYSTATLOWER],{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} {B_BUFF2}lowered its {B_BUFF1}!,,,
+[STRINGID_TARGETSTATWONTGOHIGHER],{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1} won't go any higher!,¡{B_BUFF1} de {B_DEF_NAME_WITH_PREFIX} no puede aumentar más!,,PBH
+[STRINGID_PKMNMOVEBOUNCEDABILITY],{B_DEF_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} was bounced back!,,,
+[STRINGID_IMPOSTERTRANSFORM],{B_EFF_NAME_WITH_PREFIX} transformed into {B_SCR_NAME_WITH_PREFIX2}!,,,
+[STRINGID_ASSAULTVESTDOESNTALLOW],The effects of the {B_LAST_ITEM} prevent status moves from being used!\p,¡El efecto de {B_LAST_ITEM} impide la ejecución de movimientos de estado.\p,,PBH
+[STRINGID_GRAVITYPREVENTSUSAGE],{B_ATK_NAME_WITH_PREFIX} can't use {B_CURRENT_MOVE} because of gravity!\p,¡{B_ATK_NAME_WITH_PREFIX} no puede usar {B_CURRENT_MOVE} debido a la fuerza de la gravedad!\p,,PBH
+[STRINGID_HEALBLOCKPREVENTSUSAGE],{B_ATK_NAME_WITH_PREFIX} was prevented from healing!\p,¡{B_ATK_NAME_WITH_PREFIX} no puede curarse debido a Anticura!\p,,PBH
+[STRINGID_NOTDONEYET],This move effect is not done yet!\p,¡El efecto de este movimiento no está programado aún!,,PBH
+[STRINGID_STICKYWEBUSED],A sticky web has been laid out on the ground on {B_DEF_TEAM2} side!,,,
+[STRINGID_QUASHSUCCESS],{B_EFF_NAME_WITH_PREFIX}'s move was postponed!,,,
+[STRINGID_PKMNBLEWAWAYTOXICSPIKES],{B_ATK_NAME_WITH_PREFIX} blew away Toxic Spikes!,¡{B_ATK_NAME_WITH_PREFIX} ha retirado las púas tóxicas!,,PBH
+[STRINGID_PKMNBLEWAWAYSTICKYWEB],{B_ATK_NAME_WITH_PREFIX} blew away Sticky Web!,¡{B_ATK_NAME_WITH_PREFIX} ha retirado la red viscosa!,,PBH
+[STRINGID_PKMNBLEWAWAYSTEALTHROCK],{B_ATK_NAME_WITH_PREFIX} blew away Stealth Rock!,¡{B_ATK_NAME_WITH_PREFIX} ha retirado las piedras puntiagudas!,,PBH
+[STRINGID_IONDELUGEON],A deluge of ions showers the battlefield!,¡Una lluvia de electrones cae sobre el terreno de combate!,,PBH
+[STRINGID_TOPSYTURVYSWITCHEDSTATS],All stat changes on {B_EFF_NAME_WITH_PREFIX2} were inverted!,,,
+[STRINGID_TERRAINBECOMESMISTY],Mist swirled around the battlefield!,¡La niebla ha envuelto el terreno de combate!,,PBH
+[STRINGID_TERRAINBECOMESGRASSY],Grass grew to cover the battlefield!,¡El terreno de combate se ha cubierto de hierba!,,PBH
+[STRINGID_TERRAINBECOMESELECTRIC],An electric current ran across the battlefield!,¡Se ha formado un campo de corriente eléctrica en el terreno de combate!,,PBH
+[STRINGID_TERRAINBECOMESPSYCHIC],The battlefield got weird!,¡El terreno de combate se ha vuelto muy extraño!,,PBH
+[STRINGID_TARGETELECTRIFIED],{B_EFF_NAME_WITH_PREFIX}'s moves have been electrified!,,,
+[STRINGID_MEGAEVOREACTING],{B_ATK_NAME_WITH_PREFIX}'s {B_LAST_ITEM} is reacting to {B_ATK_TRAINER_NAME}'s Mega Ring!,¡{B_LAST_ITEM} de {B_ATK_NAME_WITH_PREFIX} reacciona ante el Mega Aro de {B_ATK_TRAINER_NAME}!,,PBH
+[STRINGID_MEGAEVOEVOLVED],{B_ATK_NAME_WITH_PREFIX} has Mega Evolved into Mega {B_BUFF1}!,¡{B_ATK_NAME_WITH_PREFIX} ha evolucionado a Mega-{B_BUFF1}!,,PBH
+[STRINGID_INFESTATION],{B_EFF_NAME_WITH_PREFIX} has been afflicted with an infestation by {B_SCR_NAME_WITH_PREFIX2}!,,,
+[STRINGID_NOEFFECTONTARGET],It won't have any effect on {B_EFF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_BURSTINGFLAMESHIT],The bursting flames hit {B_EFF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_BESTOWITEMGIVING],{B_EFF_NAME_WITH_PREFIX} received {B_LAST_ITEM} from {B_ATK_NAME_WITH_PREFIX2}!,,,
+[STRINGID_THIRDTYPEADDED],{B_BUFF1} type was added to {B_EFF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_FELLFORFEINT],{B_EFF_NAME_WITH_PREFIX} fell for the feint!,,,
+[STRINGID_POKEMONCANNOTUSEMOVE],{B_ATK_NAME_WITH_PREFIX} cannot use {B_CURRENT_MOVE}!,¡{B_ATK_NAME_WITH_PREFIX} no puede usar {B_CURRENT_MOVE}!,,PBH
+[STRINGID_COVEREDINPOWDER],{B_EFF_NAME_WITH_PREFIX} is covered in powder!,,,
+[STRINGID_POWDEREXPLODES],"When the flame touched the powder on the Pokémon, it exploded!",¡El polvo ha reaccionado con las llamas y ha explotado!,,PBH
+[STRINGID_BELCHCANTSELECT],"{B_ATK_NAME_WITH_PREFIX} hasn't eaten any held Berries, so it can't possibly belch!\p",,,
+[STRINGID_SPECTRALTHIEFSTEAL],{B_ATK_NAME_WITH_PREFIX} stole the target's boosted stats!,¡{B_ATK_NAME_WITH_PREFIX} se ha apropiado de las mejoras en las características del rival!,,PBH
+[STRINGID_GRAVITYGROUNDING],{B_EFF_NAME_WITH_PREFIX} fell from the sky due to the gravity!,,,
+[STRINGID_MISTYTERRAINPREVENTS],{B_DEF_NAME_WITH_PREFIX} surrounds itself with a protective mist!,¡El campo de niebla ha protegido a {B_DEF_NAME_WITH_PREFIX}!,,PBH
+[STRINGID_GRASSYTERRAINHEALS],{B_ATK_NAME_WITH_PREFIX} is healed by the grassy terrain!,¡El campo de hierba ha curado a {B_ATK_NAME_WITH_PREFIX},,PBH
+[STRINGID_ELECTRICTERRAINPREVENTS],{B_DEF_NAME_WITH_PREFIX} surrounds itself with electrified terrain!,¡El campo eléctrico ha protegido a {B_DEF_NAME_WITH_PREFIX}!,,PBH
+[STRINGID_PSYCHICTERRAINPREVENTS],{B_SCR_NAME_WITH_PREFIX} is protected by the Psychic Terrain!,,,
+[STRINGID_SAFETYGOGGLESPROTECTED],{B_SCR_NAME_WITH_PREFIX} is not affected thanks to its {B_LAST_ITEM}!,,,
+[STRINGID_FLOWERVEILPROTECTED],{B_SCR_NAME_WITH_PREFIX} surrounded itself with a veil of petals!,,,
+[STRINGID_AROMAVEILPROTECTED],{B_DEF_NAME_WITH_PREFIX} is protected by an aromatic veil!,¡Velo Aroma ha protegido a {B_DEF_NAME_WITH_PREFIX}!,,PBH
+[STRINGID_CELEBRATEMESSAGE],"Congratulations, {B_PLAYER_NAME}!","¡Felicidades, {B_PLAYER_NAME}!",,PBH
+[STRINGID_USEDINSTRUCTEDMOVE],{B_DEF_NAME_WITH_PREFIX} followed {B_ATK_NAME_WITH_PREFIX2}'s instructions!,¡{B_DEF_NAME_WITH_PREFIX} siguió las instrucciones de {B_ATK_NAME_WITH_PREFIX2}!,,PBH
+[STRINGID_THROATCHOPENDS],{B_ATK_NAME_WITH_PREFIX} can use sound-based moves again!,¡{B_ATK_NAME_WITH_PREFIX} ya puede volver a usar movimientos sonoros!,,PBH
+[STRINGID_PKMNCANTUSEMOVETHROATCHOP],The effects of Throat Chop prevent {B_ATK_NAME_WITH_PREFIX2} from using certain moves!\p,,,
+[STRINGID_LASERFOCUS],{B_EFF_NAME_WITH_PREFIX} concentrated intensely!,,,
+[STRINGID_GEMACTIVATES],The {B_LAST_ITEM} strengthened {B_ATK_NAME_WITH_PREFIX2}'s power!,,,
+[STRINGID_BERRYDMGREDUCES],{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} lessened the damage it took!,,,
+[STRINGID_AIRBALLOONFLOAT],{B_SCR_NAME_WITH_PREFIX} floats in the air with its Air Balloon!,¡{B_SCR_NAME_WITH_PREFIX} está flotando con un globo!,,PBH
+[STRINGID_AIRBALLOONPOP],{B_SCR_NAME_WITH_PREFIX}'s Air Balloon popped!,,,
+[STRINGID_INCINERATEBURN],{B_EFF_NAME_WITH_PREFIX}'s {B_LAST_ITEM} was burnt up!,¡{B_LAST_ITEM} de {B_EFF_NAME_WITH_PREFIX} se ha quemado!,,PBH
+[STRINGID_BUGBITE],{B_ATK_NAME_WITH_PREFIX} stole and ate its target's {B_LAST_ITEM}!,,,
+[STRINGID_ILLUSIONWOREOFF],{B_SCR_NAME_WITH_PREFIX}'s illusion wore off!,,,
+[STRINGID_ATTACKERCUREDTARGETSTATUS],{B_ATK_NAME_WITH_PREFIX} cured {B_DEF_NAME_WITH_PREFIX2}'s problem!,,,
+[STRINGID_ATTACKERLOSTFIRETYPE],{B_EFF_NAME_WITH_PREFIX} burned itself out!,,,
+[STRINGID_HEALERCURE],{B_ATK_NAME_WITH_PREFIX} was cured of {B_SCR_NAME_WITH_PREFIX2}!,,,
+[STRINGID_SCRIPTINGABILITYSTATRAISE],{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} {B_BUFF2}raised its {B_BUFF1}!,,,
+[STRINGID_RECEIVERABILITYTAKEOVER],{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} was taken over!,¡La {B_SCR_ABILITY} de {B_SCR_NAME_WITH_PREFIX} fue tomada!,,PBH
+[STRINGID_PKNMABSORBINGPOWER],{B_ATK_NAME_WITH_PREFIX} is absorbing power!,¡{B_ATK_NAME_WITH_PREFIX} está absorbiendo energía!,,PBH
+[STRINGID_NOONEWILLBEABLETORUNAWAY],No one will be able to leave the battlefield during the next turn!,,,
+[STRINGID_DESTINYKNOTACTIVATES],{B_DEF_NAME_WITH_PREFIX} fell in love because of the {B_LAST_ITEM}!,,,
+[STRINGID_CLOAKEDINAFREEZINGLIGHT],{B_ATK_NAME_WITH_PREFIX} became cloaked in a freezing light!,¡Una luz fría envuelve a {B_ATK_NAME_WITH_PREFIX}!,,PBH
+[STRINGID_CLEARAMULETWONTLOWERSTATS],The effects of the {B_LAST_ITEM} held by {B_SCR_NAME_WITH_PREFIX2} prevents its stats from being lowered!,,,
+[STRINGID_FERVENTWISHREACHED],{B_ATK_TRAINER_NAME}'s fervent wish has reached {B_ATK_NAME_WITH_PREFIX2}!,,,
+[STRINGID_AIRLOCKACTIVATES],The effects of the weather disappeared.,¡Las misteriosas turbulencias protegen a los Pokémon de tipo Volador!,,PBH
+[STRINGID_PRESSUREENTERS],{B_SCR_NAME_WITH_PREFIX} is exerting its pressure!,¡{B_SCR_NAME_WITH_PREFIX} ejerce presión!,,PBH
+[STRINGID_DARKAURAENTERS],{B_SCR_NAME_WITH_PREFIX} is radiating a dark aura!,¡{B_SCR_NAME_WITH_PREFIX} irradia un aura oscura!,,PBH
+[STRINGID_FAIRYAURAENTERS],{B_SCR_NAME_WITH_PREFIX} is radiating a fairy aura!,¡{B_SCR_NAME_WITH_PREFIX} irradia un aura feérica!,,PBH
+[STRINGID_AURABREAKENTERS],{B_SCR_NAME_WITH_PREFIX} reversed all other Pokémon's auras!,¡{B_SCR_NAME_WITH_PREFIX} ha invertido todas las auras!,,PBH
+[STRINGID_COMATOSEENTERS],{B_SCR_NAME_WITH_PREFIX} is drowsing!,¡{B_SCR_NAME_WITH_PREFIX} está sumido en un profundo letargo!,,PBH
+[STRINGID_SCREENCLEANERENTERS],All screens on the field were cleansed!,¡Todas las pantallas se han disipado!,,PBH
+[STRINGID_FETCHEDPOKEBALL],{B_SCR_NAME_WITH_PREFIX} found a {B_LAST_ITEM}!,¡{B_SCR_NAME_WITH_PREFIX} ha encontrado {B_LAST_ITEM}!,,PBH
+[STRINGID_PKMNSWILLPERISHIN3TURNS],Both Pokémon will faint in three turns!,,,
+[STRINGID_AURAFLAREDTOLIFE],{B_ATK_NAME_WITH_PREFIX}'s aura flared to life!,,,
+[STRINGID_ASONEENTERS],{B_SCR_NAME_WITH_PREFIX} has two Abilities!,¡{B_SCR_NAME_WITH_PREFIX} tiene dos habilidades!,,PBH
+[STRINGID_CANACTFASTERTHANKSTO],"{B_ATK_NAME_WITH_PREFIX} can act faster than normal, thanks to its {B_BUFF1}!",¡{B_ATK_NAME_WITH_PREFIX} puede actuar más rápido gracias a {B_BUFF1}!,,PBH
+[STRINGID_MICLEBERRYACTIVATES],{B_SCR_NAME_WITH_PREFIX} boosted the accuracy of its next move using {B_LAST_ITEM}!,¡{B_SCR_NAME_WITH_PREFIX} mejoró la precisión de su próximo movimiento usando {B_LAST_ITEM}!,,PBH
+[STRINGID_PKMNSHOOKOFFTHETAUNT],{B_SCR_NAME_WITH_PREFIX} shook off the taunt!,¡{B_SCR_NAME_WITH_PREFIX} se olvidó de la provocación!,,PBH
+[STRINGID_PKMNGOTOVERITSINFATUATION],{B_SCR_NAME_WITH_PREFIX} got over its infatuation!,¡{B_SCR_NAME_WITH_PREFIX} superó su enamoramiento!,,PBH
+[STRINGID_ITEMCANNOTBEREMOVED],{B_ATK_NAME_WITH_PREFIX}'s item cannot be removed!,¡No se puede quitar el objeto de {B_ATK_NAME_WITH_PREFIX}!,,PBH
+[STRINGID_STICKYBARBTRANSFER],The {B_LAST_ITEM} attached itself to {B_ATK_NAME_WITH_PREFIX2}!,,,
+[STRINGID_PKMNBURNHEALED],{B_EFF_NAME_WITH_PREFIX}'s burn was cured!,,,
+[STRINGID_REDCARDACTIVATE],{B_SCR_NAME_WITH_PREFIX} held up its Red Card against {B_ATK_NAME_WITH_PREFIX2}!,,,
+[STRINGID_EJECTBUTTONACTIVATE],{B_SCR_NAME_WITH_PREFIX} is switched out with the {B_LAST_ITEM}!,{B_SCR_NAME_WITH_PREFIX} es cambiado con el {B_LAST_ITEM}.,,PBH
+[STRINGID_ATKGOTOVERINFATUATION],{B_SCR_NAME_WITH_PREFIX} cured its infatuation status using its {B_LAST_ITEM}!,,,
+[STRINGID_TORMENTEDNOMORE],{B_SCR_NAME_WITH_PREFIX} is no longer tormented!,,,
+[STRINGID_HEALBLOCKEDNOMORE],{B_SCR_NAME_WITH_PREFIX} is no longer prevented from healing!,,,
+[STRINGID_ATTACKERBECAMEFULLYCHARGED],{B_ATK_NAME_WITH_PREFIX} became fully charged due to its bond with its trainer!\p,{B_ATK_NAME_WITH_PREFIX} se cargó completamente gracias a su vínculo con su entrenador.\p,,PBH
+[STRINGID_ATTACKERBECAMEASHSPECIES],{B_ATK_NAME_WITH_PREFIX} became Ash-Greninja!\p,{B_ATK_NAME_WITH_PREFIX} se convirtió en Ash-Greninja.\p,,PBH
+[STRINGID_EXTREMELYHARSHSUNLIGHT],The sunlight turned extremely harsh!,¡La luz del sol se volvió extremadamente intensa!,,PBH
+[STRINGID_EXTREMESUNLIGHTFADED],The extremely harsh sunlight faded!,La luz solar extrema se desvaneció.,,PBH
+[STRINGID_MOVEEVAPORATEDINTHEHARSHSUNLIGHT],The Water-type attack evaporated in the extremely harsh sunlight!,El ataque de tipo Agua se evaporó bajo la luz solar intensa.,,PBH
+[STRINGID_EXTREMELYHARSHSUNLIGHTWASNOTLESSENED],The extremely harsh sunlight was not lessened at all!,La luz solar extremadamente intensa no se debilitó en absoluto.,,PBH
+[STRINGID_HEAVYRAIN],A heavy rain began to fall!,¡Comenzó a caer una intensa lluvia!,,PBH
+[STRINGID_HEAVYRAINLIFTED],The heavy rain has lifted!,¡La intensa lluvia ha cesado!,,PBH
+[STRINGID_MOVEFIZZLEDOUTINTHEHEAVYRAIN],The Fire-type attack fizzled out in the heavy rain!,¡El ataque de tipo Fuego se disipó en la fuerte lluvia!,,PBH
+[STRINGID_NORELIEFROMHEAVYRAIN],There is no relief from this heavy rain!,¡No hay alivio de esta intensa lluvia!,,PBH
+[STRINGID_MYSTERIOUSAIRCURRENT],Mysterious strong winds are protecting Flying-type Pokémon!,¡Una corriente de aire misteriosa protege a los Pokémon de tipo Volador!,,PBH
+[STRINGID_STRONGWINDSDISSIPATED],The mysterious strong winds have dissipated!,¡Los fuertes vientos misteriosos se han disipado!,,PBH
+[STRINGID_MYSTERIOUSAIRCURRENTBLOWSON],The mysterious strong winds blow on regardless!,¡La corriente de aire misteriosa sopla sin importar qué!,,PBH
+[STRINGID_ATTACKWEAKENEDBSTRONGWINDS],The mysterious strong winds weakened the attack!,¡Los fuertes vientos misteriosos han debilitado el ataque!,,PBH
+[STRINGID_STUFFCHEEKSCANTSELECT],It can't use the move because it doesn't have a Berry!\p,¡Mejillas llenas no se pueden seleccionar sin una Baya!\p,,PBH
+[STRINGID_PKMNREVERTEDTOPRIMAL],{B_SCR_NAME_WITH_PREFIX}'s Primal Reversion! It reverted to its primal state!,,,
+[STRINGID_BUTPOKEMONCANTUSETHEMOVE],But {B_ATK_NAME_WITH_PREFIX2} can't use the move!,,,
+[STRINGID_BUTHOOPACANTUSEIT],But {B_ATK_NAME_WITH_PREFIX2} can't use it the way it is now!,,,
+[STRINGID_BROKETHROUGHPROTECTION],It broke through {B_EFF_NAME_WITH_PREFIX2}'s protection!,,,
+[STRINGID_ABILITYALLOWSONLYMOVE],{B_ATK_ABILITY} only allows the use of {B_CURRENT_MOVE}!\p,{B_ATK_ABILITY} permite el uso solo de {B_CURRENT_MOVE}!\p,,PBH
+[STRINGID_SWAPPEDABILITIES],{B_SCR_NAME_WITH_PREFIX} swapped Abilities with its target!,,,
+[STRINGID_PKMNHEALEDPOISON],{B_EFF_NAME_WITH_PREFIX} was cured of its poisoning!,,,
+[STRINGID_BATTLERTYPECHANGEDTO],{B_SCR_NAME_WITH_PREFIX}'s type changed to {B_BUFF1}!,¡El tipo de {B_SCR_NAME_WITH_PREFIX} ha cambiado a {B_BUFF1}!,,PBH
+[STRINGID_BOTHCANNOLONGERESCAPE],Neither Pokémon can run away!,¡Ningún Pokémon puede huir!,,PBH
+[STRINGID_CANTESCAPEDUETOUSEDMOVE],{B_ATK_NAME_WITH_PREFIX} can no longer escape because it used No Retreat!,,,
+[STRINGID_PKMNBECAMEWEAKERTOFIRE],{B_DEF_NAME_WITH_PREFIX} became weaker to fire!,{B_DEF_NAME_WITH_PREFIX} se volvió más débil contra el fuego.,,PBH
+[STRINGID_ABOUTTOUSEPOLTERGEIST],{B_EFF_NAME_WITH_PREFIX} is about to be attacked by its {B_LAST_ITEM}!,,,
+[STRINGID_CANTESCAPEBECAUSEOFCURRENTMOVE],{B_EFF_NAME_WITH_PREFIX} can no longer escape because of Octolock!,,,
+[STRINGID_NEUTRALIZINGGASENTERS],Neutralizing gas filled the area!,Un Gas Neutralizante llenó la zona.,,PBH
+[STRINGID_NEUTRALIZINGGASOVER],The effects of the neutralizing gas wore off!,Los efectos del Gas Neutralizante se disiparon.,,PBH
+[STRINGID_TARGETTOOHEAVY],{B_DEF_NAME_WITH_PREFIX} is too heavy to be lifted!,,,
+[STRINGID_PKMNTOOKTARGETHIGH],{B_ATK_NAME_WITH_PREFIX} took {B_DEF_NAME_WITH_PREFIX2} into the sky!,,,
+[STRINGID_PKMNINSNAPTRAP],{B_EFF_NAME_WITH_PREFIX} got trapped by a snap trap!,,,
+[STRINGID_METEORBEAMCHARGING],{B_ATK_NAME_WITH_PREFIX} is overflowing with space power!,{B_ATK_NAME_WITH_PREFIX} está rebosante de energía espacial.,,PBH
+[STRINGID_HEATUPBEAK],{B_SCR_NAME_WITH_PREFIX} started heating up its beak!,,,
+[STRINGID_COURTCHANGE],{B_ATK_NAME_WITH_PREFIX} swapped the battle effects affecting each side of the field!,¡{B_ATK_NAME_WITH_PREFIX} ha intercambiado los efectos del campo!,,PBH
+[STRINGID_ZPOWERSURROUNDS],{B_ATK_NAME_WITH_PREFIX} surrounded itself with its Z-Power!,{B_ATK_NAME_WITH_PREFIX} se rodea de su Poder Z.,,PBH
+[STRINGID_ZMOVEUNLEASHED],{B_ATK_NAME_WITH_PREFIX} unleashes its full-force Z-Move!,{B_ATK_NAME_WITH_PREFIX} desata su movimiento Z a toda potencia.,,PBH
+[STRINGID_ZMOVERESETSSTATS],{B_SCR_NAME_WITH_PREFIX} returned its decreased stats to normal using its Z-Power!,{B_SCR_NAME_WITH_PREFIX} devuelve sus estadísticas a la normalidad con su Poder Z.,,PBH
+[STRINGID_ZMOVEALLSTATSUP],{B_SCR_NAME_WITH_PREFIX} boosted its stats using its Z-Power!,{B_SCR_NAME_WITH_PREFIX} aumentó todas sus estadísticas usando su Poder Z.,,PBH
+[STRINGID_ZMOVEZBOOSTCRIT],{B_SCR_NAME_WITH_PREFIX} boosted its critical-hit ratio using its Z-Power!,{B_SCR_NAME_WITH_PREFIX} aumentó su relación de golpes críticos usando su Poder Z.,,PBH
+[STRINGID_ZMOVERESTOREHP],{B_SCR_NAME_WITH_PREFIX} restored its HP using its Z-Power!,{B_SCR_NAME_WITH_PREFIX} restauró sus PS usando su Poder Z.,,PBH
+[STRINGID_ZMOVEHPTRAP],{B_SCR_NAME_WITH_PREFIX}'s HP was restored by the Z-Power!,¡La salud de {B_SCR_NAME_WITH_PREFIX} fue restaurada por el Poder Z!,,PBH
+[STRINGID_ATTACKEREXPELLEDTHEPOISON],{B_ATK_NAME_WITH_PREFIX} managed to expel the poison so you wouldn't worry!,{B_ATK_NAME_WITH_PREFIX} logró desprenderse del veneno.,,PBH
+[STRINGID_ATTACKERSHOOKITSELFAWAKE],{B_ATK_NAME_WITH_PREFIX} shook itself awake so you wouldn't worry!,{B_ATK_NAME_WITH_PREFIX} se sacudió para despertarse.,,PBH
+[STRINGID_ATTACKERBROKETHROUGHPARALYSIS],{B_ATK_NAME_WITH_PREFIX} gathered all its energy to break through its paralysis so you wouldn't worry!,{B_ATK_NAME_WITH_PREFIX} reunió toda su energía para superar su parálisis.,,PBH
+[STRINGID_ATTACKERHEALEDITSBURN],{B_ATK_NAME_WITH_PREFIX} cured its burn through sheer determination so you wouldn't worry!,{B_ATK_NAME_WITH_PREFIX} curó su quemadura con pura determinación.,,PBH
+[STRINGID_ATTACKERMELTEDTHEICE],{B_ATK_NAME_WITH_PREFIX} melted the ice with its fiery determination so you wouldn't worry!,{B_ATK_NAME_WITH_PREFIX} derritió el hielo con su ardiente determinación.,,PBH
+[STRINGID_BATTLERTOUGHEDITOUT],{B_SCR_NAME_WITH_PREFIX} toughed it out so you wouldn't feel sad!,,,
+[STRINGID_ATTACKERLOSTELECTRICTYPE],{B_EFF_NAME_WITH_PREFIX} used up all its electricity!,,,
+[STRINGID_ATTACKERSWITCHEDSTATWITHTARGET],{B_EFF_NAME_WITH_PREFIX} switched {B_BUFF1} with its target!,,,
+[STRINGID_BEINGHITCHARGEDPKMNWITHPOWER],Being hit by {B_CURRENT_MOVE} charged {B_EFF_NAME_WITH_PREFIX2} with power!,,,
+[STRINGID_SUNLIGHTACTIVATEDABILITY],The harsh sunlight activated {B_SCR_NAME_WITH_PREFIX2}'s Protosynthesis!,,,
+[STRINGID_ORICHALCUMPULSEACTIVATES],"{B_SCR_NAME_WITH_PREFIX} turned the sunlight harsh, sending its ancient pulse into a frenzy!",,,
+[STRINGID_ORICHALCUMPULSEACTIVATESINSUN],"{B_SCR_NAME_WITH_PREFIX} basked in the sunlight, sending its ancient pulse into a frenzy!",,,
+[STRINGID_STATWASHEIGHTENED],{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} was heightened!,¡{B_BUFF1} de {B_SCR_NAME_WITH_PREFIX} aumentó!,,PBH
+[STRINGID_ELECTRICTERRAINACTIVATEDABILITY],The Electric Terrain activated {B_SCR_NAME_WITH_PREFIX2}'s Quark Drive!,,,
+[STRINGID_HADRONENGINEACTIVATES],"{B_SCR_NAME_WITH_PREFIX} turned the ground into Electric Terrain, energizing its futuristic engine!",,,
+[STRINGID_HADRONENGINEACTIVATESINTERRAIN],{B_SCR_NAME_WITH_PREFIX} used the Electric Terrain to energize its futuristic engine!,,,
+[STRINGID_ABILITYWEAKENEDSURROUNDINGMONSSTAT],{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} weakened the {B_BUFF1} of all surrounding Pokémon!\p,,,
+[STRINGID_ATTACKERGAINEDSTRENGTHFROMTHEFALLEN],{B_SCR_NAME_WITH_PREFIX} gained strength from the fallen!,,,
+[STRINGID_PKMNSABILITYPREVENTSABILITY],{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} prevents {B_DEF_NAME_WITH_PREFIX2}'s {B_DEF_ABILITY} from working!,¡La {B_SCR_ABILITY} de {B_SCR_NAME_WITH_PREFIX} impide que la {B_DEF_ABILITY} de {B_DEF_NAME_WITH_PREFIX2} funcione!,,PBH
+[STRINGID_PREPARESHELLTRAP],{B_SCR_NAME_WITH_PREFIX} set a shell trap!,,,
+[STRINGID_SHELLTRAPDIDNTWORK],{B_ATK_NAME_WITH_PREFIX}'s shell trap didn't work!,Trampa de concha de {B_ATK_NAME_WITH_PREFIX} no funcionó.,,PBH
+[STRINGID_SPIKESDISAPPEAREDFROMTEAM],The spikes disappeared from the ground around {B_ATK_TEAM2} side!,,,
+[STRINGID_TOXICSPIKESDISAPPEAREDFROMTEAM],The toxic spikes disappeared from the ground around {B_ATK_TEAM2} side!,,,
+[STRINGID_STICKYWEBDISAPPEAREDFROMTEAM],The sticky web has disappeared from the ground on {B_ATK_TEAM2} side!,,,
+[STRINGID_STEALTHROCKDISAPPEAREDFROMTEAM],The pointed stones disappeared from {B_ATK_TEAM2} side!,,,
+[STRINGID_COULDNTFULLYPROTECT],{B_SCR_NAME_WITH_PREFIX} couldn't fully protect itself and got hurt!,,,
+[STRINGID_STOCKPILEDEFFECTWOREOFF],{B_ATK_NAME_WITH_PREFIX}'s stockpiled effect wore off!,¡El efecto acumulado de {B_ATK_NAME_WITH_PREFIX} caducó!,,PBH
+[STRINGID_PKMNREVIVEDREADYTOFIGHT],{B_BUFF1} was revived and is ready to fight again!,{B_BUFF1} fue revivido y está listo para luchar de nuevo.,,PBH
+[STRINGID_ITEMRESTOREDSPECIESHEALTH],{B_BUFF1} had its HP restored.,{B_BUFF1} recuperó sus puntos de salud.,,PBH
+[STRINGID_ITEMCUREDSPECIESSTATUS],{B_BUFF1} had its status healed!,{B_BUFF1} sanó de su estado alterado.,,PBH
+[STRINGID_ITEMRESTOREDSPECIESPP],The PP of {B_BUFF1}'s {B_BUFF2} was restored!,,,
+[STRINGID_THUNDERCAGETRAPPED],{B_SCR_NAME_WITH_PREFIX} trapped {B_EFF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_PKMNHURTBYFROSTBITE],{B_ATK_NAME_WITH_PREFIX} was hurt by its frostbite!,¡{B_ATK_NAME_WITH_PREFIX} se hirió por la congelación!,,PBH
+[STRINGID_PKMNGOTFROSTBITE],{B_EFF_NAME_WITH_PREFIX} got frostbite!,¡{B_EFF_NAME_WITH_PREFIX} se congeló!,,PBH
+[STRINGID_PKMNSITEMHEALEDFROSTBITE],{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its frostbite!,{B_SCR_NAME_WITH_PREFIX} se descongeló con {B_LAST_ITEM}!,,PBH
+[STRINGID_ATTACKERHEALEDITSFROSTBITE],{B_ATK_NAME_WITH_PREFIX} cured its frostbite through sheer determination so you wouldn't worry!,{B_ATK_NAME_WITH_PREFIX} curó su congelación con pura determinación.,,PBH
+[STRINGID_PKMNFROSTBITEHEALED],{B_SCR_NAME_WITH_PREFIX}'s frostbite was cured!,,,
+[STRINGID_PKMNFROSTBITEHEALEDBY],{B_SCR_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} cured its frostbite!,,,
+[STRINGID_MIRRORHERBCOPIED],{B_SCR_NAME_WITH_PREFIX} used its Mirror Herb to mirror its opponent's stat changes!,,,
+[STRINGID_STARTEDSNOW],It started to snow!,¡Ha empezado a nevar!,,PBH
+[STRINGID_SNOWCONTINUES],Snow continues to fall.,Sigue nevando…,,PBH
+[STRINGID_SNOWSTOPPED],The snow stopped.,Ha dejado de nevar.,,PBH
+[STRINGID_PKMNITEMMELTED],{B_ATK_NAME_WITH_PREFIX} corroded {B_EFF_NAME_WITH_PREFIX2}'s {B_LAST_ITEM}!,,,
+[STRINGID_ULTRABURSTREACTING],Bright light is about to burst out of {B_ATK_NAME_WITH_PREFIX2}!,,,
+[STRINGID_ULTRABURSTCOMPLETED],{B_ATK_NAME_WITH_PREFIX} regained its true power through Ultra Burst!,{B_ATK_NAME_WITH_PREFIX} recuperó su verdadero poder a través de Ultraexplosión.,,PBH
+[STRINGID_TEAMGAINEDEXP],The rest of your team gained Exp. Points thanks to the Exp. Share!\p,¡El resto de tu equipo ganó Exp. ¡Puntos gracias a Repartir Exp.!\p,,PBH adapted
+[STRINGID_CURRENTMOVECANTSELECT],{B_BUFF1} cannot be used!\p,{B_BUFF1} no puede ser usado.\p,,PBH
+[STRINGID_TARGETISBEINGSALTCURED],{B_EFF_NAME_WITH_PREFIX} is being salt cured!,,,
+[STRINGID_TARGETCOVEREDINSTICKYCANDYSYRUP],{B_EFF_NAME_WITH_PREFIX} got covered in sticky candy syrup!,,,
+[STRINGID_SHARPSTEELFLOATS],Sharp-pointed pieces of steel started floating around {B_DEF_TEAM2} Pokémon!,¡Afilado acero flota alrededor del equipo {B_DEF_TEAM2}!,,PBH
+[STRINGID_SHARPSTEELDMG],The sharp steel bit into {B_DEF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_PKMNBLEWAWAYSHARPSTEEL],{B_ATK_NAME_WITH_PREFIX} blew away sharp steel!,{B_ATK_NAME_WITH_PREFIX} disipó el acero afilado.,,PBH
+[STRINGID_SHARPSTEELDISAPPEAREDFROMTEAM],The pieces of steel surrounding {B_ATK_TEAM2} Pokémon disappeared!,¡El acero afilado desapareció del suelo alrededor del equipo {B_ATK_TEAM2}!,,PBH
+[STRINGID_TEAMTRAPPEDWITHVINES],{B_EFF_TEAM1} Pokémon got trapped with vines!,,,
+[STRINGID_PKMNHURTBYVINES],{B_ATK_NAME_WITH_PREFIX} is hurt by G-Max Vine Lash's ferocious beating!,{B_ATK_NAME_WITH_PREFIX} resulta herido por el latigazo enredador de G-Max.,,PBH
+[STRINGID_TEAMCAUGHTINVORTEX],{B_EFF_TEAM1} Pokémon got caught in a vortex of water!,,,
+[STRINGID_PKMNHURTBYVORTEX],{B_ATK_NAME_WITH_PREFIX} is hurt by G-Max Cannonade's vortex!,{B_ATK_NAME_WITH_PREFIX} resulta herido por el cañonazo de G-Max.,,PBH
+[STRINGID_TEAMSURROUNDEDBYFIRE],{B_EFF_TEAM1} Pokémon were surrounded by fire!,,,
+[STRINGID_PKMNBURNINGUP],{B_ATK_NAME_WITH_PREFIX} is burning up within G-Max Wildfire's flames!,{B_ATK_NAME_WITH_PREFIX} arde en las llamas de G-Max.,,PBH
+[STRINGID_TEAMSURROUNDEDBYROCKS],{B_EFF_TEAM1} Pokémon became surrounded by rocks!,,,
+[STRINGID_PKMNHURTBYROCKSTHROWN],{B_ATK_NAME_WITH_PREFIX} is hurt by rocks thrown out by G-Max Volcalith!,{B_ATK_NAME_WITH_PREFIX} resulta herido por las rocas lanzadas por G-Max.,,PBH
+[STRINGID_MOVEBLOCKEDBYDYNAMAX],The move was blocked by the power of Dynamax!,El movimiento fue bloqueado por el poder de Dynamax.,,PBH
+[STRINGID_ZEROTOHEROTRANSFORMATION],{B_SCR_NAME_WITH_PREFIX} underwent a heroic transformation!,,,
+[STRINGID_THETWOMOVESBECOMEONE],The two moves have become one! It's a combined move!{PAUSE 16},¡Los dos movimientos se fusionan! ¡Es un movimiento combinado!{PAUSE 16},,PBH
+[STRINGID_ARAINBOWAPPEAREDONSIDE],A rainbow appeared in the sky on {B_EFF_TEAM2} side!,,,
+[STRINGID_THERAINBOWDISAPPEARED],The rainbow on {B_ATK_TEAM2} side disappeared!,,,
+[STRINGID_WAITINGFORPARTNERSMOVE],{B_ATK_NAME_WITH_PREFIX} is waiting for {B_ATK_PARTNER_NAME}'s move…{PAUSE 16},{B_ATK_NAME_WITH_PREFIX} está esperando el movimiento de {B_ATK_PARTNER_NAME}...{PAUSE 16},,PBH
+[STRINGID_SEAOFFIREENVELOPEDSIDE],A sea of fire enveloped {B_EFF_TEAM2} side!,,,
+[STRINGID_HURTBYTHESEAOFFIRE],{B_ATK_NAME_WITH_PREFIX} was hurt by the sea of fire!,,,
+[STRINGID_THESEAOFFIREDISAPPEARED],The sea of fire around {B_ATK_TEAM2} side disappeared!,,,
+[STRINGID_SWAMPENVELOPEDSIDE],A swamp enveloped {B_EFF_TEAM2} side!,,,
+[STRINGID_THESWAMPDISAPPEARED],The swamp around {B_ATK_TEAM2} side disappeared!,,,
+[STRINGID_PKMNTELLCHILLINGRECEPTIONJOKE],{B_ATK_NAME_WITH_PREFIX} is preparing to tell a chillingly bad joke!,{B_ATK_NAME_WITH_PREFIX} se prepara para contar un chiste escalofriantemente malo.,,PBH
+[STRINGID_HOSPITALITYRESTORATION],{B_EFF_NAME_WITH_PREFIX} drank down all the matcha that {B_SCR_NAME_WITH_PREFIX2} made!,,,
+[STRINGID_ELECTROSHOTCHARGING],{B_ATK_NAME_WITH_PREFIX} absorbed electricity!,¡{B_ATK_NAME_WITH_PREFIX} absorbió la electricidad!,,PBH
+[STRINGID_ITEMWASUSEDUP],The {B_LAST_ITEM} was used up…,{B_LAST_ITEM} ya no quedan...,,PBH
+[STRINGID_ATTACKERLOSTITSTYPE],{B_EFF_NAME_WITH_PREFIX} lost its {B_BUFF1} type!,,,
+[STRINGID_SHEDITSTAIL],{B_EFF_NAME_WITH_PREFIX} shed its tail to create a decoy!,,,
+[STRINGID_CLOAKEDINAHARSHLIGHT],{B_ATK_NAME_WITH_PREFIX} became cloaked in a harsh light!,¡{B_ATK_NAME_WITH_PREFIX} se envolvió en una luz cegadora!,,PBH
+[STRINGID_SUPERSWEETAROMAWAFTS],A supersweet aroma is wafting from the syrup covering {B_EFF_NAME_WITH_PREFIX2}!,,,
+[STRINGID_DIMENSIONSWERETWISTED],The dimensions were twisted!,Se han alterado las dimensiones!,,PBH
+[STRINGID_BIZARREARENACREATED],A bizarre area was created in which Pokémon's held items lose their effects!,¡Se ha creado una zona extraña! ¡Los objetos equipados perdieron sus efectos!,,PBH
+[STRINGID_BIZARREAREACREATED],A bizarre area was created in which Defense and Sp. Def stats are swapped!,¡Se ha creado una zona extraña en la que la defensa y defensa especial se intercambian!,,PBH
+[STRINGID_TIDYINGUPCOMPLETE],Tidying up complete!,¡Limpieza completada!,,PBH
+[STRINGID_PKMNTERASTALLIZEDINTO],{B_ATK_NAME_WITH_PREFIX} terastallized into the {B_BUFF1} type!,¡{B_ATK_NAME_WITH_PREFIX} se teracristalizó  en el tipo {B_BUFF1}!,,PBH
+[STRINGID_BOOSTERENERGYACTIVATES],{B_SCR_NAME_WITH_PREFIX} used its {B_LAST_ITEM} to activate {B_SCR_ABILITY}!,¡{B_SCR_NAME_WITH_PREFIX} usó su {B_LAST_ITEM} para activar {B_SCR_ABILITY}!,,PBH
+[STRINGID_FOGCREPTUP],Fog crept up as thick as soup!,¡Una niebla tan espesa como la sopa apareció!,,PBH
+[STRINGID_FOGISDEEP],The fog is deep…,La niebla es densa…,,PBH
+[STRINGID_FOGLIFTED],The fog lifted.,La niebla se disipó.,,PBH
+[STRINGID_PKMNMADESHELLGLEAM],{B_DEF_NAME_WITH_PREFIX} made its shell gleam! It's distorting type matchups!,{B_DEF_NAME_WITH_PREFIX} hizo brillar su caparazón! ¡Está distorsionando las compatibilidades de tipos!,,PBH
+[STRINGID_FICKLEBEAMDOUBLED],{B_ATK_NAME_WITH_PREFIX} is going all out for this attack!,¡{B_ATK_NAME_WITH_PREFIX} va con todo con este ataque!,,PBH
+[STRINGID_COMMANDERACTIVATES],{B_SCR_NAME_WITH_PREFIX} was swallowed by {B_BUFF1} and became {B_BUFF1}'s commander!,,,
+[STRINGID_POKEFLUTECATCHY],"{B_PLAYER_NAME} played the {B_LAST_ITEM}.\pNow, that's a catchy tune!",¡{B_PLAYER_NAME} tocó la {B_LAST_ITEM}.\p¡Esa es una melodía pegadiza!,,PBH
+[STRINGID_POKEFLUTE],{B_PLAYER_NAME} played the {B_LAST_ITEM}.,¡{B_PLAYER_NAME} tocó la {B_LAST_ITEM}.,,PBH
+[STRINGID_MONHEARINGFLUTEAWOKE],The Pokémon hearing the flute awoke!,¡El Pokémon que escuchó la flauta despertó!,,PBH
+[STRINGID_SUNLIGHTISHARSH],The sunlight is harsh!,¡La luz del sol es intensa!,,PBH
+[STRINGID_ITISHAILING],It's hailing!,¡Está granizando!,,PBH
+[STRINGID_ITISSNOWING],It's snowing!,¡Está nevando!,,PBH
+[STRINGID_ISCOVEREDWITHGRASS],The battlefield is covered with grass!,¡El campo de batalla está cubierto de hierba!,,PBH
+[STRINGID_MISTSWIRLSAROUND],Mist swirls around the battlefield!,¡Una niebla gira alrededor del campo de batalla!,,PBH
+[STRINGID_ELECTRICCURRENTISRUNNING],An electric current is running across the battlefield!,¡Una corriente eléctrica recorre el campo de batalla!,,PBH
+[STRINGID_SEEMSWEIRD],The battlefield seems weird!,¡El campo de batalla parece extraño!,,PBH
+[STRINGID_WAGGLINGAFINGER],Waggling a finger let it use {B_CURRENT_MOVE}!,¡Moviendo un dedo usó {B_CURRENT_MOVE}!,,PBH
+[STRINGID_BLOCKEDBYSLEEPCLAUSE],Sleep Clause kept {B_DEF_NAME_WITH_PREFIX2} awake!,,,
+[STRINGID_SUPEREFFECTIVETWOFOES],It's super effective on {B_SCR_NAME_WITH_PREFIX2} and {B_SCR_PARTNER_NAME}!,,,
+[STRINGID_NOTVERYEFFECTIVETWOFOES],It's not very effective on {B_SCR_NAME_WITH_PREFIX2} and {B_SCR_PARTNER_NAME}.,,,
+[STRINGID_ITDOESNTAFFECTTWOFOES],It doesn't affect {B_SCR_NAME_WITH_PREFIX2} and {B_SCR_PARTNER_NAME}…,,,
+[STRINGID_SENDCAUGHTMONPARTYORBOX],Add {B_DEF_NAME} to your party?,¿Quieres añadir a {B_DEF_NAME} al equipo?,,PBH
+[STRINGID_PKMNDYNAMAXED],{B_ATK_NAME_WITH_PREFIX} grew huge into its Dynamax form!,¡{B_ATK_NAME_WITH_PREFIX} creció enormemente adoptando su forma Dinamax!,,PBH
+[STRINGID_PKMNGIGANTAMAXED],{B_ATK_NAME_WITH_PREFIX} grew huge into its Gigantamax form!,¡{B_ATK_NAME_WITH_PREFIX} creció enormemente adoptando su forma Gigamax!,,PBH
+[STRINGID_TIMETODYNAMAX],Time to Dynamax!,¡Es hora de Dinamaxizar!,,PBH
+[STRINGID_TIMETOGIGANTAMAX],Time to Gigantamax!,¡Es hora de Gigamaxizar!,,PBH
+[STRINGID_QUESTIONFORFEITBATTLE],Would you like to give up on this battle and quit now? Quitting the battle is the same as losing the battle.,¿Quieres rendirte y abandonar el combate ahora? Abandonar el combate cuenta como una derrota.,,PBH
+[STRINGID_POWERCONSTRUCTPRESENCEOFMANY],You sense the presence of many!,¡Sientes la presencia de muchos!,,PBH
+[STRINGID_POWERCONSTRUCTTRANSFORM],{B_ATK_NAME_WITH_PREFIX} transformed into its Complete Forme!,¡{B_ATK_NAME_WITH_PREFIX} se transformó en su Forma Completa!,,PBH
+[STRINGID_ABILITYSHIELDPROTECTS],{B_ATK_NAME_WITH_PREFIX}'s Ability is protected by the effects of its {B_LAST_ITEM}!,¡La habilidad de {B_ATK_NAME_WITH_PREFIX} está protegida por los efectos de su {B_LAST_ITEM}!,,PBH
+[STRINGID_MONTOOSCAREDTOMOVE],{B_ATK_NAME_WITH_PREFIX} is too scared to move!,,,
+[STRINGID_GHOSTGETOUTGETOUT],Ghost: Get out…… Get out……,,,
+[STRINGID_SILPHSCOPEUNVEILED],SILPH SCOPE unveiled the GHOST's\nidentity!,,,
+[STRINGID_GHOSTWASMAROWAK],The GHOST was Marowak!\p,,,
+[STRINGID_TRAINER1MON1COMEBACK],"{B_TRAINER1_NAME}: {B_OPPONENT_MON1_NAME}, come back!",,,
+[STRINGID_THREWROCK],{B_PLAYER_NAME} threw a ROCK\nat the {B_OPPONENT_MON1_NAME}!,,,
+[STRINGID_THREWBAIT],{B_PLAYER_NAME} threw some BAIT\nat the {B_OPPONENT_MON1_NAME}!,,,
+[STRINGID_PKMNANGRY],{B_OPPONENT_MON1_NAME} is angry!,,,
+[STRINGID_PKMNEATING],{B_OPPONENT_MON1_NAME} is eating!,,,
+[STRINGID_PKMNDISGUISEWASBUSTED],{B_SCR_NAME_WITH_PREFIX}'s disguise was busted!,,,
+[STRINGID_ZENMODETRIGGERED],{B_SCR_ABILITY} triggered!,,,
+[STRINGID_ZENMODEENDED],{B_SCR_ABILITY} ended!,,,
+[STRINGID_SCRCUREDPARALYSIS],{B_SCR_NAME_WITH_PREFIX} was cured of paralysis!,,,
+[STRINGID_SCRCUREDPOISON],{B_SCR_NAME_WITH_PREFIX} was cured of its poisoning!,,,
+[STRINGID_SCRCUREDBURN],{B_SCR_NAME_WITH_PREFIX}'s burn was cured!,,,
+[STRINGID_SCRCUREDSLEEP],{B_SCR_NAME_WITH_PREFIX} woke up!,,,
+[STRINGID_SCRCUREDCONFUSION],{B_SCR_NAME_WITH_PREFIX} snapped out of its confusion!,,,
+[STRINGID_PARTYCUREDPARALYSIS],{B_BUFF1} was cured of paralysis!,,,
+[STRINGID_PARTYCUREDPOISON],{B_BUFF1} was cured of its poisoning!,,,
+[STRINGID_PARTYCUREDBURN],{B_BUFF1}'s burn was cured!,,,
+[STRINGID_PARTYCUREDSLEEP],{B_BUFF1} woke up!,,,
+[STRINGID_PARTYCUREDFREEZE],{B_BUFF1} thawed out!,,,
+[STRINGID_PARTYCUREDFROSTBITE],{B_BUFF1}'s frostbite was cured!,,,
+[STRINGID_PKMNATKNOTLOWERED],{B_SCR_NAME_WITH_PREFIX}'s Attack was not lowered!,,,
+[STRINGID_VICTORYCATCH],{B_DEF_NAME} is weak!\nThrow a Poké Ball now!,,,
+[STRINGID_CANTUSEMOVE],This move can't be used!\p,,,
+[STRINGID_REFLECTWOREOFF],{B_DEF_TEAM1} side's Reflect wore off!,,,
+[STRINGID_LIGHTSCREENWOREOFF],{B_DEF_TEAM1} side's Light Screen wore off!,,,
+[STRINGID_AURORAVEILWOREOFF],{B_DEF_TEAM1} side's Aurora Veil wore off!,,,
+[STRINGID_MOSTLYINEFFECTIVE],It's mostly ineffective…,,,
+[STRINGID_EXTREMELYEFFECTIVE],It's extremely effective!,,,
+[STRINGID_NOTVERYEFFECTIVEONDEF],It's not very effective on {B_SCR_NAME_WITH_PREFIX2}.,,,
+[STRINGID_SUPEREFFECTIVEONDEF],It's super effective on {B_SCR_NAME_WITH_PREFIX2}!,,,
+[STRINGID_MOSTLYINEFFECTIVEONDEF],It's mostly ineffective on {B_SCR_NAME_WITH_PREFIX2}.,,,
+[STRINGID_EXTREMELYEFFECTIVEONDEF],It's extremely effective on {B_SCR_NAME_WITH_PREFIX2}!,,,
+[STRINGID_EXTREMELYEFFECTIVETWOFOES],It's extremely effective on {B_SCR_NAME_WITH_PREFIX2} and {B_SCR_PARTNER_NAME}!,,,
+[STRINGID_MOSTLYINEFFECTIVETWOFOES],It's mostly ineffective on {B_SCR_NAME_WITH_PREFIX2} and {B_SCR_PARTNER_NAME}.,,,
+[STRINGID_CRITICALHITONDEF],A critical hit on {B_SCR_NAME_WITH_PREFIX2}!,,,
+[STRINGID_S],s,,,
+[STRINGID_LOSTSOMEOFITSHP],{B_ATK_NAME_WITH_PREFIX} lost some of its HP!,,,
+gText_PkmnIsEvolving,What?\n{STR_VAR_1} is evolving!,¡Anda!\n¡{STR_VAR_1} está evolucionando!,,PBH
+gText_CongratsPkmnEvolved,Congratulations! Your {STR_VAR_1}\nevolved into {STR_VAR_2}!{WAIT_SE}\p,¡Enhorabuena! ¡Tu {STR_VAR_1}\nse ha convertido en {STR_VAR_2}!{WAIT_SE}\p,,PBH
+gText_PkmnStoppedEvolving,Huh? {STR_VAR_1}\nstopped evolving!\p,¿Eh? ¡La evolución de\n{STR_VAR_1} se ha detenido!\p,,PBH
+gText_WhatWillPkmnDo,What will\n{B_BUFF1} do?,¿Qué debería hacer\n{B_BUFF1}?,,PBH
+gText_WhatWillPkmnDo2,What will\n{B_PLAYER_NAME} do?,,,
+gText_WhatWillWallyDo,What will\nWALLY do?,¿¿Qué debería hacer\nBlasco?,,PBH
+gText_LinkStandby,{PAUSE 16}Link standby…,{PAUSE 16}Esperando conexión…,,PBH
+gText_BattleMenu,Battle{CLEAR_TO 56}Bag\nPokémon{CLEAR_TO 56}Run,Lucha{CLEAR_TO 56}Mochila\nPokémon{CLEAR_TO 56}Huida,,PBH
+gText_SafariZoneMenu,Ball{CLEAR_TO 56}{POKEBLOCK}\nGo Near{CLEAR_TO 56}Run,Ball{CLEAR_TO 56}Pokécubo\n+ Cerca{CLEAR_TO 56}Huida,,PBH
+gText_SafariZoneMenuFrlg,{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}BALL{CLEAR_TO 56}BAIT\nROCK{CLEAR_TO 56}RUN,,,
+gText_MoveInterfacePP,PP ,,,
+gText_MoveInterfaceType,TYPE/,Tipo/,,PBH
+gText_MoveInterfacePPType,{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}PP\nTYPE/,{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}PP\nTipo/,,PBH adapted
+gText_WhichMoveToForget4,{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Which move should\nbe forgotten?,{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}¿Qué movimiento debería\nolvidar?,,PBH
+gText_BattleCatchOrNot,{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Catch\nDon't catch,,,
+gText_BattleYesNoChoice,{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Yes\nNo,{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}Sí\nNo,,PBH
+gText_BattleSwitchWhich,{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Switch\nwhich?,{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}¿Cuál\ncambias?,,PBH
+gText_SafariBalls,Safari Balls,{HIGHLIGHT DARK_GRAY}Safari Balls,,PBH
+gText_SafariBallLeft,Left: $,{HIGHLIGHT DARK_GRAY}Tienes: ${HIGHLIGHT DARK_GRAY}$,,PBH adapted
+gText_Sleep,sleep,sueño,,PBH
+gText_Poison,poison,envenenamiento,,PBH
+gText_Burn,burn,quemaduras,,PBH
+gText_Paralysis,paralysis,parálisis,,PBH
+gText_Ice,ice,congelación,,PBH
+gText_Confusion,confusion,confusión,,PBH
+gText_Love,love,enamoramiento,,PBH
+gText_SpaceAndSpace, and , y ,,PBH
+gText_Are,are,no pueden,,PBH
+gText_BadEgg,Bad Egg,Huevo malo,,PBH
+gText_BattleWallyName,Wally,Blasco,,PBH adapted
+gText_Win,{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Win,{HIGHLIGHT TRANSPARENT}Victoria,,PBH
+gText_Loss,{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Loss,{HIGHLIGHT TRANSPARENT}Derrota,,PBH
+gText_Draw,{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Draw,{HIGHLIGHT TRANSPARENT}Empate,,PBH
+sText_SpaceIs, is, es,,PBH
+sText_ApostropheS,'s,de,,PBH
+gText_BattleTourney,BATTLE TOURNEY,Torneo de Combates,,PBH
+[0],Round 1,Ronda 1,,PBH adapted
+[1],Round 2,Ronda 2,,PBH adapted
+[2],Semifinal,,,
+[3],Final,,,
+gText_TheGreatNewHope,The great new hope!\p,¡La nueva esperanza!\p,,PBH
+gText_WillChampionshipDreamComeTrue,Will the championship dream come true?!\p,¡¿El sueño de campeón se hará realidad?!\p,,PBH
+gText_AFormerChampion,A former champion!\p,¡Un antiguo Campeón!\p,,PBH
+gText_ThePreviousChampion,The previous champion!\p,¡El Campeón anterior!\p,,PBH
+gText_TheUnbeatenChampion,The unbeaten champion!\p,¡El Campeón imbatido!\p,,PBH
+gText_Vs,VS,,,
+gText_Mind,Mind,Mente,,PBH
+gText_Skill,Skill,Habilidad,,PBH
+gText_Body,Body,Cuerpo,,PBH
+gText_Judgment,{B_BUFF1}{CLEAR 13}Judgment{CLEAR 13}{B_BUFF2},{B_BUFF1}{CLEAR 13}Juicio{CLEAR 13}{B_BUFF2},,PBH
+sText_TwoTrainersSentPkmn,{B_TRAINER1_NAME_WITH_CLASS} sent out {B_OPPONENT_MON1_NAME}!\p{B_TRAINER2_NAME_WITH_CLASS} sent out {B_OPPONENT_MON2_NAME}!,,,
+sText_Trainer2SentOutPkmn,{B_TRAINER2_NAME_WITH_CLASS} sent out {B_BUFF1}!,,,
+sText_TwoTrainersWantToBattle,You are challenged by {B_TRAINER1_NAME_WITH_CLASS} and {B_TRAINER2_NAME_WITH_CLASS}!\p,,,
+sText_InGamePartnerSentOutZGoN,"{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON2_NAME}! Go, {B_PLAYER_MON1_NAME}!",,,
+sText_InGamePartnerSentOutNGoZ,"{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON1_NAME}! Go, {B_PLAYER_MON2_NAME}!",,,
+sText_InGamePartnerSentOutPkmn1,{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON1_NAME}!,,,
+sText_InGamePartnerSentOutPkmn2,{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON2_NAME}!,,,
+sText_InGamePartnerWithdrewPkmn1,{B_PARTNER_NAME_WITH_CLASS} withdrew {B_PLAYER_MON1_NAME}!,,,
+sText_InGamePartnerWithdrewPkmn2,{B_PARTNER_NAME_WITH_CLASS} withdrew {B_PLAYER_MON2_NAME}!,,,
+[B_MSG_REF_NOTHING_IS_DECIDED],"Referee: If nothing is decided in 3 turns, we will go to judging!","Juez: Si la cosa no se decide en las 3 próximas rondas, emitiremos un juicio!",,PBH adapted
+[B_MSG_REF_THATS_IT],Referee: That's it! We will now go to judging to determine the winner!,Juez: ¡Se acabó! Vamos a determinar quién consideramos que ha ganado,,PBH adapted
+[B_MSG_REF_JUDGE_MIND],"Referee: Judging category 1, Mind! The POKéMON showing the most guts!\p",Juez: Lo 1.º en valorar es la mente: qué Pokémon ha tenido más coraje.\p,,PBH adapted
+[B_MSG_REF_JUDGE_SKILL],"Referee: Judging category 2, Skill! The POKéMON using moves the best!\p","Juez: Lo 2.º, la habilidad: qué Pokémon ha usado mejor sus ataques.\p",,PBH adapted
+[B_MSG_REF_JUDGE_BODY],"Referee: Judging category 3, Body! The POKéMON with the most vitality!\p","Juez: Lo 3.º, el cuerpo: qué Pokémon está más entero.\p",,PBH adapted
+[B_MSG_REF_PLAYER_WON],Referee: Judgment: {B_BUFF1} to {B_BUFF2}! The winner is {B_PLAYER_NAME}'s {B_PLAYER_MON1_NAME}!\p,"Juez: El resultado es {B_BUFF1} a {B_BUFF2}! ¡Ha ganado {B_PLAYER_MON1_NAME}, de {B_PLAYER_NAME}!\p",,PBH adapted
+[B_MSG_REF_OPPONENT_WON],Referee: Judgment: {B_BUFF1} to {B_BUFF2}! The winner is {B_TRAINER1_NAME}'s {B_OPPONENT_MON1_NAME}!\p,"Juez: El resultado es ¡{B_BUFF1} a {B_BUFF2}! ¡Ha ganado {B_OPPONENT_MON1_NAME}, de {B_TRAINER1_NAME}!\p",,PBH adapted
+[B_MSG_REF_DRAW],Referee: Judgment: 3 to 3! We have a draw!\p,Juez: El resultado es 3 a 3… ¡Eso es empate!\p,,PBH adapted
+[B_MSG_REF_COMMENCE_BATTLE],Referee: {B_PLAYER_MON1_NAME} VS {B_OPPONENT_MON1_NAME}! Commence battling!,Juez: ¡Comienza el encuentro {B_PLAYER_MON1_NAME} contra {B_OPPONENT_MON1_NAME}!,,PBH adapted
+sText_Trainer1Fled,{PLAY_SE SE_FLEE}{B_TRAINER1_NAME_WITH_CLASS} fled!,,,
+sText_PlayerLostAgainstTrainer1,You lost to {B_TRAINER1_NAME_WITH_CLASS}!,,,
+sText_PlayerBattledToDrawTrainer1,You battled to a draw against {B_TRAINER1_NAME_WITH_CLASS}!,,,
+gText_RecordBattleToPass,Would you like to record your battle\non your Frontier Pass?,¿Quieres grabar el combate\nen el Pase del Frente?,,PBH
+gText_BattleRecordedOnPass,{B_PLAYER_NAME}'s battle result was recorded\non the Frontier Pass.,El combate de {B_PLAYER_NAME} se ha\ngrabado en el Pase del Frente.,,PBH
+sText_LinkTrainerWantsToBattlePause,You are challenged by {B_LINK_OPPONENT1_NAME}!\p,Has sido retado por {B_LINK_OPPONENT1_NAME}!\p,,PBH
+sText_TwoLinkTrainersWantToBattlePause,You are challenged by {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!\p,Has sido retado por {B_LINK_OPPONENT1_NAME} y {B_LINK_OPPONENT2_NAME}!\p,,PBH
+sText_Your1,Your,aliado,,PBH
+sText_Opposing1,The opposing,enemigo,,PBH
+sText_Your2,your,aliado,,PBH
+sText_Opposing2,the opposing,enemigo,,PBH
+StringCopy,The old man,,,

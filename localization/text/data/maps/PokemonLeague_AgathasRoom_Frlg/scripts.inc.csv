@@ -1,0 +1,5 @@
+key,en,es,status,notes
+PokemonLeague_AgathasRoom_Text_Intro,"I am Bruno of the Elite Four!\pThrough rigorous training, people\nand Pokémon can become stronger.\pI've weight trained with my\nPokémon for years.\pOur power will crush you!\pHoo hah!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
+PokemonLeague_AgathasRoom_Text_RematchIntro,"So you're back, {PLAYER}!\pMy Pokémon and I never stopped\ntraining after our last battle.\pShow me your power once more!\pHoo hah!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
+PokemonLeague_AgathasRoom_Text_Defeat,Why? How could we lose?$,,,
+PokemonLeague_AgathasRoom_Text_PostBattle,"Having lost, I have no right to\nsay anything…\pGo face your next challenge!$",,,

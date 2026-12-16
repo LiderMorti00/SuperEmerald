@@ -1,0 +1,13 @@
+key,en,es,status,notes
+FightArea_Text_PtNpc1,"Whenever I go to a new place, I get\nexcited over what I might discover.\pBut places I've visited before…\pEven those places thrill me with new\ndiscoveries!$",,,
+FightArea_Text_PtNpc2,"Because of the volcano, the land\naround here is craggy.\pThe rough terrain and all the ups and\ndowns make it hard to hike.$",,,
+FightArea_Text_PtNpc3,The way the Battle Tower looms…\pIt really is a wall that stands before\nevery trainer.$,,,
+FightArea_Text_PtNpc4,"I've battled many trainers over the\nyears.\pI've gained some confidence in my\nskill levels, too.\pBut the world is still a huge place.\nIt's not easy to win in life!$",,,
+FightArea_Text_PtNpc5,The Pokémon League's Elite Four come\nhere sometimes!$,,,
+FightArea_Text_PtNpc6,I like watching trainers step off\nthe ferry with their Pokémon.\pYesterday I saw a species I'd only\never seen in a book!$,,,
+FightArea_Text_PtNpc7_Yes,"Aye, right! It's anchors aweigh, then!$",,,
+FightArea_Text_PtNpc7_No,"Oh, right. You'd rather just fly\neverywhere in some big hurry.$",,,
+FightArea_Text_PtNpc7,What's up? Do you want to sail to\nSnowpoint City?$,,,
+FightArea_Text_PtNpc8,"There's no end to becoming tough!\pI just made that up, but it sounds\nkind of cool, huh?$",,,
+FightArea_EventScript_SNFisher_Ask,Hmm! A SUPER ROD is really good!\pWouldn't you agree?$,,,
+FightArea_EventScript_SNFisher_After,"What's that? Any advice for fishing?\pWell, I'll tell you. It's all about the\nrod and technique!$",,,

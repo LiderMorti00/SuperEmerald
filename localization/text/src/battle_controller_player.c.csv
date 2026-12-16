@@ -1,0 +1,7 @@
+key,en,es,status,notes
+[7]@4209e794,CAT: ,Cat: ,,PBH
+[7]@edbbc154,PWR: ,Pot: ,,PBH
+[7]@c290f850,ACC: ,Pre: ,,PBH
+sFramesText, frames thinking\n,,,
+sCyclesText, cycles,,,
+StringCopy,Partner will use:\n,El compañero usará:\n,,PBH

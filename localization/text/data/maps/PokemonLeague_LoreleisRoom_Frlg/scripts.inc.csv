@@ -1,0 +1,5 @@
+key,en,es,status,notes
+PokemonLeague_LoreleisRoom_Text_Intro,"Welcome to the Pokémon League,\n{PLAYER}.\pAllow me to introduce myself.\nI am Will of the Elite Four.\pI trained my psychic powers all\nover the world.\pI can sense it… You've come a long\nway from Hoenn, haven't you?\pLosing is not an option for me.\nLet's begin!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
+PokemonLeague_LoreleisRoom_Text_RematchIntro,"So you've returned, {PLAYER}.\pSince our last battle, I have\nsharpened my mind even further.\pMy Pokémon foresaw this moment.\nThis time, I will not lose!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
+PokemonLeague_LoreleisRoom_Text_Defeat,I… I can't…\nbelieve it…$,,,
+PokemonLeague_LoreleisRoom_Text_PostBattle,I can't accept defeat so easily…\pBut you are strong. Go on.\pThree more of the Elite Four are\nwaiting for you ahead.$,,,

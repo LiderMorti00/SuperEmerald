@@ -1,0 +1,7 @@
+key,en,es,status,notes
+HearthomeCity_House1_EventScript_SNBebe_T2,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eevee can evolve in many\ndifferent ways. Which one will it\lbecome, I wonder?$",,,
+HearthomeCity_House1_EventScript_SNBebe_Got,{PLAYER} received an Eevee!$,,,
+HearthomeCity_House1_EventScript_SNBebe_FullT,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your party is full! You can use my\nPokémon Storage System at any\lPokémon Center.$,,,
+HearthomeCity_House1_EventScript_SNBebe_NoT,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… If you change your mind,\ncome back anytime.$",,,
+HearthomeCity_House1_EventScript_SNBebe_T1,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! I'm Bebe. I'm the one who made\nthe Pokémon Storage System!\pThere's a Pokémon here I'd like you to\nraise. It's an Eevee. Would you like it?$,,,
+HearthomeCity_House1_EventScript_SNBebe_AfterT,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How is that Eevee doing? I hope\nit's happy with you!$,,,

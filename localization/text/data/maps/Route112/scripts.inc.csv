@@ -1,0 +1,9 @@
+key,en,es,status,notes
+Route112_Text_LeaderGoingToAwakenThing,"Hey, man, is our leader really going\nto awaken that thing?$","Eh, ¿tú crees que nuestro líder\nva a despertar de verdad a esa cosa?$",,PBH
+Route112_Text_YeahWeNeedMeteorite,"Sounds like it, yeah. But I heard\nwe need a METEORITE to do it.$","Eso parece, colega, pero se ve que\nnecesita un Meteorito para hacerlo.$",,PBH adapted
+Route112_Text_OhThatsWhyCrewWentToFallarbor,"Oh, I get it now. That's why the rest\nof the crew went out to Fallarbor.$","Ah, ya lo pillo. Por eso los demás\nhan tirado para Pueblo Pardal.$",,PBH adapted
+Route112_Text_CantLetAnyonePassUntilTheyreBack,"You got it. And until they come back,\nwe're not to let anyone pass, right.$","Afirmativo. Y, hasta que vuelvan,\npor aquí no pasa nadie.$",,PBH
+Route112_Text_NotEasyToGetBackToLavaridge,"Eh, I'd like to get to Mauville, but if\nI went down these ledges, it'd be no\leasy matter to get back to Lavaridge.$","Me gustaría ir a Malvalona, pero si\nsalto por aquí luego no podré volver\la Lavacalda tan fácilmente…$",,PBH adapted
+Route112_Text_MtChimneyCableCarSign,Mt. Chimney CABLE CAR\n“A short walk {UP_ARROW} way!”$,Teleférico del Monte Cenizo\n“¡Un paseíto hacia {UP_ARROW}!”$,,PBH adapted
+Route112_Text_MtChimneySign,"Mt. Chimney\p“For Lavaridge Town or the summit,\nplease take the CABLE CAR.”$","Monte Cenizo\p“Para ir a Pueblo Lavacalda o a\nla cima, coge el Teleférico.”$",,PBH adapted
+Route112_Text_RouteSignLavaridge,Route 112\n{LEFT_ARROW} Lavaridge Town$,Ruta 112\n{LEFT_ARROW} Pueblo Lavacalda$,,PBH adapted

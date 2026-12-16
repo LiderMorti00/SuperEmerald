@@ -1,0 +1,49 @@
+key,en,es,status,notes
+sCondMsg00,{STR_VAR_1} danced happily.,{STR_VAR_1} bailó felizmente.,,PBH
+sCondMsg01,{STR_VAR_1} danced beautifully.,{STR_VAR_1} bailó hermosamente.,,PBH
+sCondMsg02,{STR_VAR_1} emitted fire and shouted.,{STR_VAR_1} emitió fuego y rugió.,,PBH
+sCondMsg03,{STR_VAR_1} is vigorously producing\nfire!,{STR_VAR_1} está produciendo fuego\ncon gran energía!,,PBH
+sCondMsg04,{STR_VAR_1} spat fire!,{STR_VAR_1} escupió fuego!,,PBH
+sCondMsg05,{STR_VAR_1} is vigorously breathing\nfire!,{STR_VAR_1} está respirando llamas\ncon gran energía!,,PBH
+sCondMsg06,{STR_VAR_1} is staring straight at\nthe POKéMON LEAGUE.,{STR_VAR_1} está mirando fijamente\nla Liga Pokémon.,,PBH adapted
+sCondMsg07,Your POKéMON is staring intently at\nthe mountain peak.,Tu Pokémon está mirando fijamente\nla cima de la montaña.,,PBH adapted
+sCondMsg08,"Sniff sniff, something smells good!","Snif snif, ¡huele algo delicioso!",,PBH
+sCondMsg09,Your POKéMON is surveying the\nshelves restlessly.,Tu Pokémon está observando las\nestanterías inquieto.,,PBH adapted
+sCondMsg10,{STR_VAR_1} is staring intently at\nthe shelves.,{STR_VAR_1} está mirando fijamente\nlas estanterías.,,PBH
+sCondMsg11,{STR_VAR_1} focused with a sharp\ngaze!,{STR_VAR_1} fijó su mirada intensamente!,,PBH
+sCondMsg12,{STR_VAR_1} seems very interested in\nthe bicycles.,{STR_VAR_1} parece muy interesado en\nlas bicicletas.,,PBH
+sCondMsg13,{STR_VAR_1} seems to want to touch\nthe machines!,{STR_VAR_1} parece querer tocar\nlas máquinas!,,PBH
+sCondMsg14,{STR_VAR_1} is swaying with the\nboat!,{STR_VAR_1} se balancea con\nel barco!,,PBH
+sCondMsg15,{STR_VAR_1} is dancing along with\nthe rolling of the ship.,{STR_VAR_1} baila junto con\nel vaivén del barco.,,PBH
+sCondMsg16,{STR_VAR_1} doesn't want to get off\nthe boat yet!,{STR_VAR_1} no quiere bajarse\naún del barco!,,PBH
+sCondMsg17,{STR_VAR_1} is listening to the\nsound of the machines.,{STR_VAR_1} está escuchando el\nsonido de las máquinas.,,PBH
+sCondMsg18,Waah! Your POKéMON suddenly splashed\nwater!,¡Wow! ¡Tu Pokémon te salpicó con\nagua!,,PBH adapted
+sCondMsg19,Your POKéMON is blowing sand in the\nair!,¡Tu Pokémon está soplando arena\nal aire!,,PBH adapted
+sCondMsg20,"{STR_VAR_1} is playing around,\nplucking bits of grass.","{STR_VAR_1} está jugando,\narrancando trozos de hierba.",,PBH
+sCondMsg21,Your POKéMON is happily looking at\nyour footprints!,¡Tu Pokémon mira felizmente\ntus huellas!,,PBH adapted
+sCondMsg22,{STR_VAR_1} is feeling nervous and a\ntouch claustrophobic.,{STR_VAR_1} se siente nervioso y un\npoco encerrado.,,PBH
+sCondMsg23,{STR_VAR_1} is cautious about the\nconfined area!,¡{STR_VAR_1} actúa con cuidado\nen el lugar reducido!,,PBH
+sCondMsg24,A cold wind suddenly blew by!,¡De repente sopló un viento frío!,,PBH
+sCondMsg25,Your POKéMON almost slipped and fell\nover!,¡Tu Pokémon casi resbala y se cae!,,PBH adapted
+sCondMsg26,Your POKéMON seems surprised to\ntouch ice.,Tu Pokémon parece sorprendido al tocar el hielo.,,PBH adapted
+sCondMsg27,Your POKéMON has a flower petal on\nits face!,¡Tu Pokémon tiene un pétalo de\nflor en la cara!,,PBH adapted
+sCondMsg28,{STR_VAR_1} is growling softly.,{STR_VAR_1} está gruñendo suavemente.,,PBH
+sCondMsg29,{STR_VAR_1} is trembling with fear.,{STR_VAR_1} está temblando de miedo.,,PBH
+sCondMsg30,{STR_VAR_1} seems somehow sad…,{STR_VAR_1} parece estar algo triste…,,PBH
+sCondMsg31,{STR_VAR_1} is taking shelter in the\ngrass from the rain.,{STR_VAR_1} se está refugiando en la\nhierba de la lluvia.,,PBH
+sCondMsg32,{STR_VAR_1} seems very cold.,{STR_VAR_1} parece tener mucho frío.,,PBH
+sCondMsg33,{STR_VAR_1} is staring at the sea.,{STR_VAR_1} está mirando el mar.,,PBH
+sCondMsg34,Your POKéMON is staring intently at\nthe sea!,¡Tu Pokémon está mirando fijamente el mar!,,PBH adapted
+sCondMsg35,{STR_VAR_1} is looking at the\nsurging sea.,{STR_VAR_1} está contemplando el\nmar agitado.,,PBH
+sCondMsg36,{STR_VAR_1} is listening to the\nsound of the waterfall.,{STR_VAR_1} está escuchando el\nsonido de la cascada.,,PBH
+sCondMsg37,{STR_VAR_1} seems to be happy about\nthe rain!,{STR_VAR_1} parece estar feliz con\nla lluvia.,,PBH
+sCondMsg38,{STR_VAR_1} is staring at its\nreflection in the water.,{STR_VAR_1} está mirando su\nreflejo en el agua.,,PBH
+sCondMsg39,{STR_VAR_1} seems to relax as it\nhears the sound of rustling leaves…,{STR_VAR_1} parece relajarse al\nescuchar el susurro de las hojas…,,PBH
+sCondMsg40,{STR_VAR_1} is gnawing at the ice.,{STR_VAR_1} está mordiendo el hielo.,,PBH
+sCondMsg41,{STR_VAR_1} is touching the ice.,{STR_VAR_1} está tocando el hielo.,,PBH
+sCondMsg42,{STR_VAR_1}'s burn looks painful!,¡La quemadura de {STR_VAR_1} parece dolorosa!,,PBH
+sCondMsg43,{STR_VAR_1} is happy to see what's\noutdoors!,{STR_VAR_1} está feliz de ver lo que\nhay afuera.,,PBH
+sCondMsg44,{STR_VAR_1} is looking up at the\nsky.,{STR_VAR_1} está mirando al\ncielo.,,PBH
+sCondMsg45,Your POKéMON is staring spellbound\nat the night sky!,¡Tu Pokémon está mirando fascinado\nel cielo nocturno!,,PBH adapted
+sCondMsg46,"Your POKéMON is happily gazing at\nthe beautiful, starry sky!",¡Tu Pokémon está mirando feliz\nel hermoso cielo estrellado!,,PBH adapted
+sCondMsg50,{STR_VAR_1} is disturbed by the\nabnormal weather!,{STR_VAR_1} está perturbado por el\nclima anormal!,,PBH

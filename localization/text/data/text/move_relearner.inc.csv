@@ -1,0 +1,19 @@
+key,en,es,status,notes
+MoveRelearner_Text_WouldLearnNewMoves,"Hi, I'm the Move Relearner.\nWould you like to learn new moves?$",,,
+MoveRelearner_Text_LevelUpMoves,Level Up Moves$,Mov. por nivel$,,PBH
+MoveRelearner_Text_EggMoves,Egg Moves$,Mov. Huevo$,,PBH
+MoveRelearner_Text_TMMoves,TM Moves$,Mov. MT$,,PBH
+MoveRelearner_Text_TutormoveMoves,Tutor Moves$,Tutor Mov.$,,PBH
+MoveRelearner_Text_SeeYa,See ya!$,Nos vemos!$,,PBH
+MoveRelearner_Text_AnythingElse,Is there anything else I may do for you?$,¿Puedo hacer algo por ti?$,,PBH
+MoveRelearner_Text_ChoosePkmn,Please choose your Pokémon.$,Elige tu Pokémon.$,,PBH
+MoveRelearner_Text_HaveNoPkmn,You have no Pokémon.$,No tienes Pokémon.$,,PBH
+MoveRelearner_Text_CantTeachMoveToEgg,Sorry…\nBut an Egg can't learn moves.$,Lo siento…\nUn huevo no puede aprender nada.$,,PBH
+MoveRelearner_Text_CantTeachMoveToPkmn,Sorry…\pIt doesn't appear as if I have any move\nI can teach that Pokémon.$,Lo siento…\pParece que no hay ningún movimiento\nque pueda enseñarle.$,,PBH
+MoveRelearner_Text_LevelUpMoveLWR,level up move$,Mov. por nivel$,,PBH
+MoveRelearner_Text_EggMoveLWR,egg move$,Mov. Huevo$,,PBH
+MoveRelearner_Text_TMMoveLWR,TM move$,Mov. MT$,,PBH
+MoveRelearner_Text_TutorMoveLWR,tutor move$,Tutor Mov.$,,PBH
+MoveRelearner_Text_MoveLWR,move$,,,
+MoveRelearner_Text_WhichXmoveShouldTeach,Which {STR_VAR_3} should I teach?$,¿Qué {STR_VAR_3} debería enseñarle?$,,PBH
+MoveRelearner_Text_ThankYouComeAgain,Thank you for using our services.\nPlease come again!$,Gracias por usar nuestros servicios.\n¡Vuelve pronto!$,,PBH

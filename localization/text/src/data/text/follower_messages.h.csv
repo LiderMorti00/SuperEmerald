@@ -1,0 +1,137 @@
+key,en,es,status,notes
+sHappyMsg00,{STR_VAR_1} began poking you in the\nstomach.,¡{STR_VAR_1} te hace cosquillas\nen la tripa!,,PBH
+sHappyMsg01,{STR_VAR_1} is happy but shy.,"{STR_VAR_1} está feliz, pero se esconde.",,PBH
+sHappyMsg02,{STR_VAR_1} is coming along happily.,{STR_VAR_1} va genial.,,PBH
+sHappyMsg03,{STR_VAR_1} is composed.,{STR_VAR_1} va tan serenamente.,,PBH
+sHappyMsg04,{STR_VAR_1} seems to be feeling\ngreat about walking with you!,¡Se nota que a {STR_VAR_1} le\nencanta pasear contigo!,,PBH
+sHappyMsg05,{STR_VAR_1} is glowing with health.,{STR_VAR_1} está radiante.,,PBH
+sHappyMsg06,{STR_VAR_1} looks very happy.,{STR_VAR_1} parece muy feliz.,,PBH
+sHappyMsg07,{STR_VAR_1} put in extra effort.,{STR_VAR_1} se está esforzando.,,PBH
+sHappyMsg08,{STR_VAR_1} is smelling the scents\nof the surrounding air.,{STR_VAR_1} está olisqueando\nlos alrededores.,,PBH
+sHappyMsg09,{STR_VAR_1} is jumping for joy!,¡{STR_VAR_1} da saltos de alegría!,,PBH
+sHappyMsg10,{STR_VAR_1} is still feeling great!,¡{STR_VAR_1} sigue muy alegre!,,PBH
+sHappyMsg11,Your POKéMON has caught the scent of\nsmoke.,,,
+sHappyMsg12,{STR_VAR_1} is poking at your belly.,{STR_VAR_1} te hurga por \nla camiseta.,,PBH
+sHappyMsg13,Your POKéMON stretched out its body\nand is relaxing.,,,
+sHappyMsg14,{STR_VAR_1} looks like it wants to\nlead!,¡A {STR_VAR_1} le gusta liderar!,,PBH
+sHappyMsg15,{STR_VAR_1} is doing its best to\nkeep up with you.,{STR_VAR_1} lo está dando\ntodo para seguir contigo.,,PBH
+sHappyMsg16,{STR_VAR_1} is happily cuddling up\nto you!,¡{STR_VAR_1} está felizmente\nabrazándose contigo!,,PBH
+sHappyMsg17,{STR_VAR_1} is full of life!,¡{STR_VAR_1} es todo energía!,,PBH
+sHappyMsg18,{STR_VAR_1} seems to be very happy!,¡{STR_VAR_1} está muy feliz!,,PBH
+sHappyMsg19,{STR_VAR_1} is so happy that it\ncan't stand still!,¡{STR_VAR_1} está tan feliz\nque brincotea!,,PBH
+sHappyMsg20,{STR_VAR_1} nodded slowly.,{STR_VAR_1} asintió lentamente.,,PBH
+sHappyMsg21,{STR_VAR_1} is very eager!,{STR_VAR_1} está muy ansioso!,,PBH
+sHappyMsg22,{STR_VAR_1} is wandering around and\nlistening to the different sounds.,{STR_VAR_1} está deambulando y\nescuchando los sonidos.,,PBH
+sHappyMsg23,{STR_VAR_1} looks very interested.,{STR_VAR_1} parece con interés\npor algo.,,PBH
+sHappyMsg24,{STR_VAR_1} is somehow forcing\nitself to keep going.,{STR_VAR_1} se está esforzando\nen seguir adelante.,,PBH
+sHappyMsg25,{STR_VAR_1} gave you a sunny look!,¡{STR_VAR_1} te mira radiante!,,PBH
+sHappyMsg26,{STR_VAR_1} gives you a happy look\nand a smile.,{STR_VAR_1} te mira feliz\ny parece sonreír.,,PBH
+sHappyMsg27,Your POKéMON is smelling the scent\nof flowers.,,,
+sHappyMsg28,{STR_VAR_1} seems very happy to see\nyou!,¡A {STR_VAR_1} le encanta\nverte a su lado!,,PBH
+sHappyMsg29,{STR_VAR_1} faced this way and\ngrinned.,{STR_VAR_1} te miró y\nsonrió.,,PBH
+sHappyMsg30,{STR_VAR_1} happily cuddled up to\nyou!,{STR_VAR_1} se acurruca contigo…,,PBH
+sHappyMsg31,Your POKéMON seems happy about the\ngreat weather.,,,
+sHappyMsg32,{STR_VAR_1} is very composed and\nsure of itself!,¡{STR_VAR_1} confía en ti!,,PBH
+sNeutralMsg00,{STR_VAR_1} is steadily poking at\nthe ground.,{STR_VAR_1} está picoteando el\nsuelo constantemente.,,PBH
+sNeutralMsg01,{STR_VAR_1} is standing guard.,{STR_VAR_1} está de guardia.,,PBH
+sNeutralMsg02,{STR_VAR_1} is staring patiently at\nnothing at all.,{STR_VAR_1} está mirando a la\nnada.,,PBH
+sNeutralMsg03,{STR_VAR_1} is wandering around.,{STR_VAR_1} está deambulando.,,PBH
+sNeutralMsg04,Your POKéMON yawned loudly!,,,
+sNeutralMsg05,Your POKéMON is looking around\nrestlessly.,,,
+sNeutralMsg06,{STR_VAR_1} is looking this way and\nsmiling.,{STR_VAR_1} te está mirando\nsonriente.,,PBH
+sNeutralMsg07,{STR_VAR_1} is gazing around\nrestlessly.,{STR_VAR_1} está mirando alrededor\ninquieto.,,PBH
+sNeutralMsg08,{STR_VAR_1} let out a battle cry.,{STR_VAR_1} soltó un grito de batalla.,,PBH
+sNeutralMsg09,{STR_VAR_1} danced a wonderful\ndance!,{STR_VAR_1} bailó una danza\nmaravillosa!,,PBH
+sNeutralMsg10,{STR_VAR_1} is very eager.,{STR_VAR_1} tiene mucha ansia.,,PBH
+sNeutralMsg11,{STR_VAR_1} is staring intently into\nthe distance.,{STR_VAR_1} está mirando fijamente\na la distancia.,,PBH
+sNeutralMsg12,{STR_VAR_1} is on the lookout!,{STR_VAR_1} está alerta!,,PBH
+sNeutralMsg13,{STR_VAR_1} looked off into the\ndistance and barked!,{STR_VAR_1} miró a lo lejos y ¡ladró!,,PBH
+sSadMsg00,{STR_VAR_1} is dizzy.,{STR_VAR_1} se ha mareado.,,PBH
+sSadMsg01,{STR_VAR_1} is stepping on your\nfeet!,{STR_VAR_1} te está pisando\nlos pies!,,PBH
+sSadMsg02,{STR_VAR_1} seems a little tired.,{STR_VAR_1} parece que se cansa.,,PBH
+sSadMsg03,{STR_VAR_1} is not happy.,{STR_VAR_1} no está feliz.,,PBH
+sSadMsg04,{STR_VAR_1} is going to fall down!\n,¡{STR_VAR_1} está dando tumbos!\n,,PBH
+sSadMsg05,{STR_VAR_1} seems to be about to\nfall over!,¡Parece que {STR_VAR_1}\nestá a punto de caerse!,,PBH
+sSadMsg06,{STR_VAR_1} is trying very hard to\nkeep up with you…,{STR_VAR_1} hace un gran esfuerzo\n para seguirte el ritmo…,,PBH
+sSadMsg07,{STR_VAR_1} is nervous.,{STR_VAR_1} parece un manojo\nde nervios.,,PBH
+sUpsetMsg00,{STR_VAR_1} seems unhappy somehow…,{STR_VAR_1} parece triste…,,PBH
+sUpsetMsg01,{STR_VAR_1} is making an unhappy\nface.,{STR_VAR_1} está haciendo pucheros…,,PBH
+sUpsetMsg02,…Your POKéMON seems a little\ncold.,,,
+sUpsetMsg03,{STR_VAR_1} is taking shelter in the\ngrass from the rain.,{STR_VAR_1} se está cubriendo de la lluvia\ncon la hierba.,,PBH
+sAngryMsg00,{STR_VAR_1} let out a roar!,¡{STR_VAR_1} está rugiendo!,,PBH
+sAngryMsg01,{STR_VAR_1} is making a face like\nit's angry!,¡{STR_VAR_1} está poniendo\ncara de enfado!,,PBH
+sAngryMsg02,{STR_VAR_1} seems to be angry for\nsome reason.,A {STR_VAR_1} parece que\nalgo le enfada.,,PBH
+sAngryMsg03,"Your POKéMON turned to face the\nother way, showing a defiant face.",,,
+sAngryMsg04,{STR_VAR_1} cried out.,{STR_VAR_1} está lloriqueando,,PBH
+sPensiveMsg00,{STR_VAR_1} is looking down\nsteadily.,{STR_VAR_1} está observando el suelo\ncon intensidad.,,PBH
+sPensiveMsg01,{STR_VAR_1} is surveying the area.,{STR_VAR_1} está observando el área.,,PBH
+sPensiveMsg02,{STR_VAR_1} is peering down.,{STR_VAR_1} está mirando hacia abajo.,,PBH
+sPensiveMsg03,{STR_VAR_1} is somehow fighting off\nsleep…,{STR_VAR_1} de alguna manera está\nluchando contra el sueño…,,PBH
+sPensiveMsg04,{STR_VAR_1} seems to be wandering\naround.,{STR_VAR_1} parece estar deambulando.,,PBH
+sPensiveMsg05,{STR_VAR_1} is looking around\nabsentmindedly.,{STR_VAR_1} está mirando alrededor\nsin hacer caso.,,PBH
+sPensiveMsg06,{STR_VAR_1} yawned very loudly!,¡{STR_VAR_1} bostezó muy fuerte!,,PBH
+sPensiveMsg07,{STR_VAR_1} is relaxing comfortably.,{STR_VAR_1} está relajado.,,PBH
+sPensiveMsg08,{STR_VAR_1} is staring steadfastly\nat your face.,{STR_VAR_1} te mira fijamente\na la cara.,,PBH
+sPensiveMsg09,{STR_VAR_1} is staring intently at\nyour face.,{STR_VAR_1} te mira intensamente\na la cara.,,PBH
+sPensiveMsg10,{STR_VAR_1} is focusing its\nattention on you.,{STR_VAR_1} está enfocando su\natención en ti.,,PBH
+sPensiveMsg11,{STR_VAR_1} is staring into the\ndepths.,{STR_VAR_1} está mirando al\nvacío.,,PBH
+sPensiveMsg12,{STR_VAR_1} is sniffing at the\nground.,{STR_VAR_1} está olfateando el\nsuelo.,,PBH
+sPensiveMsg13,Your POKéMON is staring intently at\nnothing.,Tu Pokémon está mirando con\nnla vista perdida.,,PBH adapted
+sPensiveMsg14,{STR_VAR_1} focused with a sharp\ngaze!,{STR_VAR_1} tiene una mirada\npenetrante!,,PBH
+sPensiveMsg15,{STR_VAR_1} is concentrating.,{STR_VAR_1} está concentrado.,,PBH
+sPensiveMsg16,{STR_VAR_1} faced this way and\nnodded.,{STR_VAR_1} miró hacia aquí y\nasintió.,,PBH
+sPensiveMsg17,{STR_VAR_1} seems a bit nervous…,{STR_VAR_1} parece nervioso…,,PBH
+sPensiveMsg18,{STR_VAR_1} is looking at your\nfootprints.,{STR_VAR_1} está mirando tus pisadas.,,PBH
+sPensiveMsg19,{STR_VAR_1} is staring straight into\nyour eyes.,{STR_VAR_1} te mira fijamente.,,PBH
+sLoveMsg00,{STR_VAR_1} suddenly started walking\ncloser!,¡{STR_VAR_1} comenzó a acercarse!,,PBH
+sLoveMsg01,{STR_VAR_1} cheeks are becoming\nrosy!,¡{STR_VAR_1} tiene las mejillas\nrosadas!,,PBH
+sLoveMsg02,Woah! {STR_VAR_1} suddenly hugged\nyou!,¡Guau! {STR_VAR_1} te abrazó!,,PBH
+sLoveMsg03,Woah! {STR_VAR_1} is suddenly\nplayful!,¡Guau! {STR_VAR_1} está juguetón!,,PBH
+sLoveMsg04,{STR_VAR_1} is rubbing against your\nlegs!,¡{STR_VAR_1} está frotándose contra\ntus piernas!,,PBH
+sLoveMsg05,{STR_VAR_1} blushes.,{STR_VAR_1} se sonroja.,,PBH
+sLoveMsg06,Ah! {STR_VAR_1} cuddles you!,¡Ah! {STR_VAR_1} te abraza!,,PBH
+sLoveMsg07,{STR_VAR_1} is regarding you with\nadoration!,{STR_VAR_1} te mira con\nadoración!,,PBH
+sLoveMsg08,{STR_VAR_1} got closer to you.,{STR_VAR_1} se acercó más a ti.,,PBH
+sLoveMsg09,{STR_VAR_1} is keeping close to your\nfeet.,{STR_VAR_1} está cerca de\ntus pies.,,PBH
+sSurpriseMsg00,{STR_VAR_1} is in danger of falling\nover!,{STR_VAR_1} está en peligro de\ncaerse!,,PBH
+sSurpriseMsg01,{STR_VAR_1} bumped into you!,{STR_VAR_1} chocó contigo!,,PBH
+sSurpriseMsg02,{STR_VAR_1} doesn't seem to be used\nto its own name yet.,{STR_VAR_1} no se acostumbra\na su nombre.,,PBH
+sSurpriseMsg04,Your POKéMON stumbled and nearly\nfell!,¡Tu Pokémon tropezó y casi\nse cae!,,PBH adapted
+sSurpriseMsg05,{STR_VAR_1} feels something and is\nhowling!,¡{STR_VAR_1} ha percibido algo\ny aúlla!,,PBH
+sSurpriseMsg06,{STR_VAR_1} seems refreshed!,¡{STR_VAR_1} parece revitalizado!,,PBH
+sSurpriseMsg07,{STR_VAR_1} suddenly turned around\nand started barking!,{STR_VAR_1} de repente se dio la vuelta\ny empezó a ladrar!,,PBH
+sSurpriseMsg08,{STR_VAR_1} suddenly turned around!,{STR_VAR_1} de repente se dio la vuelta!,,PBH
+sSurpriseMsg09,Your POKéMON was surprised that you\nsuddenly spoke to it!,¡Tu Pokémon se sorprendió de que le\nhablaras de repente!,,PBH adapted
+sSurpriseMsg10,"Sniff sniff, something smells really\ngood!","Sniff sniff, ¡algo huele\nrealmente bien!",,PBH
+sSurpriseMsg11,{STR_VAR_1} feels refreshed.,¡{STR_VAR_1} tiene energías\nrenovadas!,,PBH
+sSurpriseMsg12,{STR_VAR_1} is wobbling and seems\nabout to fall over.,{STR_VAR_1} está tambaleándose y\nparece a punto de caerse.,,PBH
+sSurpriseMsg13,{STR_VAR_1} is in danger of falling\nover.,{STR_VAR_1} está en peligro de\ncaerse.,,PBH
+sSurpriseMsg14,{STR_VAR_1} is walking along\ncautiously.,{STR_VAR_1} está caminando con\ncautela.,,PBH
+sSurpriseMsg15,{STR_VAR_1} is getting tense with\nnervous energy.,{STR_VAR_1} se está poniendo tenso\npor la energía nerviosa.,,PBH
+sSurpriseMsg16,{STR_VAR_1} sensed something strange\nand was surprised!,{STR_VAR_1} sintió algo extraño\ny se sorprendió!,,PBH
+sSurpriseMsg17,{STR_VAR_1} is scared and snuggled\nup to you!,{STR_VAR_1} está asustado y se\nacurrucó contigo!,,PBH
+sSurpriseMsg18,{STR_VAR_1} is feeling an unusual\npresence…,{STR_VAR_1} está sintiendo una\npresencia inusual…,,PBH
+sSurpriseMsg20,{STR_VAR_1} seems to be very\nsurprised that it is raining!,¡{STR_VAR_1} parece sorprenderse\npor la lluvia!,,PBH
+sCuriousMsg00,Your POKéMON is looking around\nrestlessly for something.,,,
+sCuriousMsg01,Your POKéMON wasn't watching where\nit was going and ran into you!,¡Tu Pokémon no miraba por\ndónde iba y chocó contigo!,,PBH adapted
+sCuriousMsg02,"Sniff, sniff! Is there something\nnearby?",,,
+sCuriousMsg03,{STR_VAR_1} is rolling a pebble\naround playfully.,{STR_VAR_1} está rodando una piedrita\nde manera juguetona.,,PBH
+sCuriousMsg04,{STR_VAR_1} is wandering around and\nsearching for something.,{STR_VAR_1} mira alrededor\nbuscando algo…,,PBH
+sCuriousMsg05,{STR_VAR_1} is sniffing at you.,{STR_VAR_1} te está olfateando.,,PBH
+sCuriousMsg06,{STR_VAR_1} seems to be a little\nhesitant…,{STR_VAR_1} parece estar un poco\nindeciso…,,PBH
+sMusicMsg00,{STR_VAR_1} is showing off its\nagility!,{STR_VAR_1} está mostrando su\nagilidad!,,PBH
+sMusicMsg01,{STR_VAR_1} is moving around\nhappily!,{STR_VAR_1} se está moviendo\nalegremente!,,PBH
+sMusicMsg02,Woah! {STR_VAR_1} suddenly started\ndancing in happiness!,¡Guau! {STR_VAR_1} de repente comenzó\na bailar de alegría!,,PBH
+sMusicMsg03,{STR_VAR_1} is steadily keeping up\nwith you!,{STR_VAR_1} está manteniendo el paso!,,PBH
+sMusicMsg04,{STR_VAR_1} seems to want to play\nwith you.,{STR_VAR_1} parece querer jugar\ncontigo.,,PBH
+sMusicMsg05,{STR_VAR_1} is happy skipping about.,{STR_VAR_1} está saltando de alegría.,,PBH
+sMusicMsg06,{STR_VAR_1} is singing and humming.,{STR_VAR_1} está cantando y tarareando.,,PBH
+sMusicMsg07,{STR_VAR_1} is nipping at your feet!,{STR_VAR_1} está mordisqueándote\nlos pies!,,PBH
+sMusicMsg08,{STR_VAR_1} turns around and looks\nat you.,{STR_VAR_1} se da la vuelta\ny te mira.,,PBH
+sMusicMsg09,{STR_VAR_1} is working hard to show\noff its mighty power!,{STR_VAR_1} está esforzándose por mostrar\nsu gran poder!,,PBH
+sMusicMsg10,Whoa! {STR_VAR_1} suddenly danced in\nhappiness!,¡Guau! {STR_VAR_1} de repente bailó de\nalegría!,,PBH
+sMusicMsg11,{STR_VAR_1} is cheerful!,{STR_VAR_1} está alegre!,,PBH
+sMusicMsg12,{STR_VAR_1} is jumping around in a\ncarefree way!,{STR_VAR_1} está saltando de una\nmanera despreocupada!,,PBH
+sMusicMsg13,Your POKéMON seems to be smelling a\nnostalgically familiar scent…,,,
+sMusicMsg14,{STR_VAR_1} is very happy about the\nrain.,{STR_VAR_1} ama la lluvia.,,PBH
+sPoisonedMsg00,{STR_VAR_1} is shivering with the\neffects of being poisoned.,{STR_VAR_1} está temblando por los\nefectos del veneno.,,PBH

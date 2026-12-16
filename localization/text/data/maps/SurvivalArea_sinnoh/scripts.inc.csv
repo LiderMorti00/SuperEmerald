@@ -1,0 +1,12 @@
+key,en,es,status,notes
+SurvivalArea_Text_PtNpc1,I'm taking the Frontier challenges to\nscore some commemorative prints.$,,,
+SurvivalArea_Text_PtNpc2,Trainers who lose at the battle\nFRONTIER come here to train.$,,,
+SurvivalArea_Text_PtNpc3,"Hey, traveling trainer. Is your big Bag\nfull of items?\pOr is it full of dreams?$",,,
+SurvivalArea_Text_PtNpc4,"I'm a Cameraman, obviously.\pHave you seen that TV program,\n“Search for the Red Gyarados!”?\pYeah, that outstanding documentary!\nI filmed that!$",,,
+SurvivalArea_EventScript_SNBarry_Post,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Barry:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …!\pIt's all right, though. Keep getting\ntougher, {PLAYER}.\pThe more you do, the tougher my\nPokémon and I get, too.\pThere's no end to Pokémon. That's what\nI'm saying, {PLAYER}!$",,,
+SurvivalArea_EventScript_SNBarry_Defeat,Barry: …!$,,,
+SurvivalArea_EventScript_SNBarry_Intro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Barry:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey! You're that champion from\nHoenn, right? I'm Barry!\pI'm gonna be the greatest trainer\never! Let's battle! Let's go!$",,,
+SurvivalArea_EventScript_SNBarry_DoneT,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Barry:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, {PLAYER}! How are you\ndoing?\pMe? You even need to ask? Piling up the\nwins at the Battle Tower!\pHuh? My longest winning streak? What,\nyou're going to grill me now?$",,,
+SurvivalArea_Text_SNBarryTalk2,"{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …! Oh, it's you, {PLAYER}.\pYou know, the best trainers must really\nlove Pokémon from their heart.\pI'm talking about people like the gym\nleaders, of course.\pPeople like the Tower Tycoon and the\nother Frontier Brains, too.\pYou can tell they love Pokémon when\nyou're battling them.\pBut I'm not conceding anything to\nthem, or to you!\pBecause I'm still going to be the\ngreatest trainer ever!$",,,
+SurvivalArea_Text_SNBarryTalk1,"{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, it's you, {PLAYER}.\pDid you battle with everyone?\pDon't you think it's kind of cool,\nthough?\pWhen people talk about Pokémon, they\nall start smiling!$",,,
+SurvivalArea_Text_PtSign1,Survival Area Staging Point$,,,

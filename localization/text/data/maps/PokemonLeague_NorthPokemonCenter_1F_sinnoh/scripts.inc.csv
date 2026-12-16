@@ -1,0 +1,7 @@
+key,en,es,status,notes
+PokemonLeague_NorthPokemonCenter_1F_Text_GoForth,"Trainer! Believe in yourself and your\nPokémon, and go forth!$","Muy bien. Demuestra tu confianza en ti\ny en tus Pokémon, y ve a por todas.$",,PBH adapted
+PokemonLeague_NorthPokemonCenter_1F_Text_HaventObtainedAllBadges,"You haven't obtained all the badges.\pIf you're bound for the Pokémon\nLEAGUE, you must return with them.$","No tienes todas las Medallas.\pSi quieres participar en la Liga\nPokémon, tienes que tenerlas todas.$",,PBH adapted
+PokemonLeague_NorthPokemonCenter_1F_Text_MustHaveAllGymBadges,"Beyond this point, only those trainers\nwho have collected all the gym badges\lare permitted to enter.\pTrainer, let us confirm that you have\nall the gym badges.$","A partir de aquí, sólo pueden pasar\nlos Entrenadores que han conseguido\ltodas las Medallas de Gimnasio.\pVeamos si tú las tienes todas…$",,PBH adapted
+PokemonLeague_NorthPokemonCenter_1F_Text_PtNpc1,"You will be facing the Elite Four of the\nPokémon League.\pIf you can't beat all four of them in a\nrow, you have to start from\pthe first one again.$",,,
+PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHACETRAINERF_Text,It doesn't matter if the going is slow.\pNor does it matter how many challenges\nit takes.\pI'm never giving up! Not until I beat\nthe Elite Four!$,,,
+PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHGUITARIST_Text,What is the Pokémon League? Don't\ntake my word for it.\pTake the challenge and experience it\nfor yourself!$,,,

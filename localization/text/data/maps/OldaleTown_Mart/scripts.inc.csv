@@ -1,0 +1,4 @@
+key,en,es,status,notes
+OldaleTown_Mart_Text_PokeBallsAreSoldOut,The clerk says they're all sold out.\nI can't buy any Poké Balls.$,No puedo comprar Poké Balls…\nEl encargado dice que están agotadas.$,,PBH adapted
+OldaleTown_Mart_Text_ImGoingToBuyPokeBalls,I'm going to buy a bunch of Poké Balls\nand catch a bunch of Pokémon!$,¡Voy a comprar un buen montón de Poké\nBalls para cazar cantidad de Pokémon!$,,PBH adapted
+OldaleTown_Mart_Text_RestoreHPWithPotion,"If a Pokémon gets hurt and loses its HP\nand faints, it won't be able to battle.\pTo prevent your Pokémon from fainting,\nrestore its HP with a POTION.$","Si dañan a un Pokémon, éste pierde PS,\nse debilita y no puede seguir luchando.\pPara evitar que se debilite, restaura\nsus PS con una Poción.$",,PBH adapted

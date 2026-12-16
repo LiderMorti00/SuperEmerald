@@ -1,0 +1,7 @@
+key,en,es,status,notes
+SevenIsland_SevaultCanyon_House_Text_ChanseyDanceJoinIn,"Dance, dance!\nChansey Dance!\pYou join in, too!\nDance, dance!$",,,
+SevenIsland_SevaultCanyon_House_Text_WouldYouLikeToDance,Would you like to dance?$,,,
+SevenIsland_SevaultCanyon_House_Text_ComeOnDance,"Come on, dance!$",,,
+SevenIsland_SevaultCanyon_House_Text_DancedChanseyDance,{PLAYER} danced the Chansey Dance!$,,,
+SevenIsland_SevaultCanyon_House_Text_YoureAllChipperNow,"Ahahahaha!\pThere, you're all chipper now!\nLucky!$",,,
+SevenIsland_SevaultCanyon_House_Text_Chansey,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chansey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chansi! Chansi!$,,,

@@ -1,0 +1,14 @@
+key,en,es,status,notes
+Route119_WeatherInstitute_1F_Text_KeptFly,Your rival wanted you to have Fly.\nI kept it here for you.$,,,
+Route119_WeatherInstitute_1F_Text_Grunt1Intro,"The BOSS got interested in\nthe research they have going here,\lso he sent us out.\pYou quit meddling!$","El Jefe está interesado en la\ninvestigación que están realizando\laquí, por eso nos ha enviado.\p¡Quítate de en medio!$",,PBH adapted
+Route119_WeatherInstitute_1F_Text_Grunt1Defeat,Blast it…\nBlasted by a kid…$,"No me lo creo…\nMe has vencido, mequetrefe…$",,PBH
+Route119_WeatherInstitute_1F_Text_Grunt1PostBattle,Our BOSS knows everything.\pBut I'm just a GRUNT. What would I know\nabout what he's thinking?$,No hay nada que nuestro\nJefe no sepa…\pPero yo sólo soy un Soldado. ¿Cómo\nvoy a saber lo que tiene en mente?$,,PBH adapted
+Route119_WeatherInstitute_1F_Text_Grunt4Intro,Huh?\nWhat's a kid doing here?$,¿Eh?\n¿Qué haces tú aquí?$,,PBH
+Route119_WeatherInstitute_1F_Text_Grunt4Defeat,Huh?\nI lost?!$,¿Yo?\n¿He perdido? ¡¿Yo?!$,,PBH
+Route119_WeatherInstitute_1F_Text_Grunt4PostBattle,"Oh, no…\nI'll catch an earful for losing to a kid…\pI should just take a nap in the bed…$","Oh, no…\nQué bronca me va a caer…\pCreo que voy a echarme una siesta\npara olvidar todo esto…$",,PBH
+Route119_WeatherInstitute_1F_Text_EveryoneWentUpstairs,"While I was sleeping, everyone went\nupstairs!$","¡Mientras dormía, alguien se coló\narriba!$",,PBH
+Route119_WeatherInstitute_1F_Text_WowYoureStrong,"Wow, you're really strong!\pI wish I could be a Pokémon trainer\nlike you!$","¡Guau, qué fuerte eres!\p¡Ojalá pudiera ser un Entrenador\nPokémon tan bueno como tú!$",,PBH adapted
+Route119_WeatherInstitute_1F_Text_ProfStudyingRain,"The professor loves rain.\nThat's a fact.\pBut if it keeps raining, people will be in\ntrouble. That's another fact.\pAnd thus, the professor is studying\nif the rain can be put to good use.$","Al Profesor le encanta la lluvia.\nEso es un hecho.\pPero si sigue lloviendo así, tendremos\nproblemas. Eso también es un hecho.\pPor eso el Profesor está estudiando\ncómo hacer buen uso de esta lluvia.$",,PBH adapted
+Route119_WeatherInstitute_1F_Text_NoticingAbnormalWeather,"On the 2nd floor of the INSTITUTE,\nwe study the weather patterns over\lthe Hoenn region.\pWe've been noticing temporary and\nisolated cases of droughts and\lheavy rain lately…$","En el primer piso del Instituto\nestudiamos los fenómenos atmosféricos\lde la región de Hoenn.\pÚltimamente, estamos detectando casos\naislados de sequía e inundaciones…$",,PBH adapted
+Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo,Hello!\nWe've been saved by your actions!\pWhat I don't understand is what on\nearth the AQUAS were up to.$,¡Hola!\n¡Nos has salvado!\pLo que no logro entender es lo que\npretenden los del Equipo Aqua…$,,PBH adapted
+Route119_WeatherInstitute_1F_Text_TakeRestInBed,There's a bed…\nLet's take a rest.$,"Mira, una cama…\n¡A descansar!$",,PBH

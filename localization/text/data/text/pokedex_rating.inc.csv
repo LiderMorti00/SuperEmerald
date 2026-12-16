@@ -1,0 +1,50 @@
+key,en,es,status,notes
+gBirchDexRatingText_AreYouCurious,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Birch:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, {PLAYER}{KUN}!\pAre you curious about how your\nPokédex is coming along?$",,,
+gBirchDexRatingText_Cancel,"Hm? Oh, you haven't caught enough\nPokémon to make it worthwhile.$","¿Eh? Ah, ya, no has cogido\nbastantes Pokémon para\lque valga la pena…$",,PBH adapted
+gBirchDexRatingText_SoYouveSeenAndCaught,"Hmhm…\pSo, you've seen {STR_VAR_1} Pokémon,\nand you've caught {STR_VAR_2} Pokémon…$",Mmmm…\pAsí que has visto {STR_VAR_1} Pokémon\ny has atrapado {STR_VAR_2} Pokémon.$,,PBH adapted
+gBirchDexRatingText_LessThan10,Go into grassy areas more and look\nfor Pokémon more carefully.$,Deberías ir más a las zonas de\nhierba alta para buscar Pokémon.$,,PBH adapted
+gBirchDexRatingText_LessThan20,"I guess you're getting the hang\nof it. But, it gets harder from here.$","Vas cogiéndole el tranquillo, pero a\npartir de ahora cuesta más…$",,PBH
+gBirchDexRatingText_LessThan30,Some Pokémon only appear in\ncertain areas.\lYou must be persistent.$,Algunos Pokémon sólo aparecen en\nciertas zonas. Tienes que insistir.$,,PBH adapted
+gBirchDexRatingText_LessThan40,"Well, it could use more quantity,\nbut this is looking more like\la Pokédex now.$","Bueno, podría estar más llena, pero\nya empieza a parecer una Pokédex.$",,PBH adapted
+gBirchDexRatingText_LessThan50,This is coming along pretty good.\nKeep up the effort.$,Esto va sobre ruedas.\nSigue así.$,,PBH
+gBirchDexRatingText_LessThan60,Are you using any RODS?\nThere are many Pokémon in the sea.$,¿Estás usando Cañas?\nHay muchos Pokémon en el mar…$,,PBH adapted
+gBirchDexRatingText_LessThan70,"Instead of just catching Pokémon,\nhow about making them evolve, too?$","En vez de limitarte a atrapar\nPokémon, ¿por qué no los haces\levolucionar?$",,PBH adapted
+gBirchDexRatingText_LessThan80,This is going to be a fantastic\nPokédex.\lThat's the feeling I'm getting.$,Esta Pokédex va a ser fantástica.\nLo presiento…$,,PBH adapted
+gBirchDexRatingText_LessThan90,You've collected this many…\nYour talent is remarkable!$,Has atrapado todos éstos…\n¡Tienes buena mano!$,,PBH
+gBirchDexRatingText_LessThan100,Have you visited the Safari Zone?\pI hear there are some Pokémon that\ncan only be caught there.$,¿Has visitado la Zona Safari?\pDicen que hay algunos Pokémon\nque sólo se pueden atrapar allí.$,,PBH adapted
+gBirchDexRatingText_LessThan110,You've finally reached\nthe 100-kind mark.\pThis is an impressive Pokédex!$,Por fin has llegado al número 100.\n¡Esta Pokédex es impresionante!$,,PBH adapted
+gBirchDexRatingText_LessThan120,There might be Pokémon that can be\nfound using ROCK SMASH.$,¿Sabes que se pueden encontrar\nciertos Pokémon usando\lGolpe Roca?$,,PBH adapted
+gBirchDexRatingText_LessThan130,You should get some more Pokémon\nby trading with others.$,Intercambiar Pokémon con tus\namigos es una manera fácil de\lconseguir más.$,,PBH adapted
+gBirchDexRatingText_LessThan140,I've heard of Pokémon that evolve\nwhen they come to fully love their\ltrainers.$,Me han dicho que algunos Pokémon\nevolucionan gracias al amor que\lsienten por sus Entrenadores.$,,PBH adapted
+gBirchDexRatingText_LessThan150,I had no idea that there were so\nmany Pokémon species in the Hoenn\lregion.$,No tenía ni idea de que había\ntantas especies de Pokémon en\lHoenn.$,,PBH adapted
+gBirchDexRatingText_LessThan160,"On occasion, some Pokémon appear\nin large numbers like outbreaks.\pDon't miss opportunities like\nthose.$","A veces, algunos Pokémon aparecen\nen gran número.\pEs casi como una plaga, pero no hay\nmejor momento para atraparlos.$",,PBH adapted
+gBirchDexRatingText_LessThan170,One can get a very good idea about\nthe Pokémon of the Hoenn region\lby looking through your Pokédex.$,Mirando tu Pokédex puedes hacerte\nuna buena idea de los Pokémon que\lviven en la región de Hoenn.$,,PBH adapted
+gBirchDexRatingText_LessThan180,"I would say you already qualify as\na Pokémon professor, and a good\lone, too!$",Yo diría que ya se te puede\nconsiderar un Profesor Pokémon…\l¡y bueno!$,,PBH adapted
+gBirchDexRatingText_LessThan190,"With a Pokédex this complete,\nyou're a real professional at this!$","¡Con una Pokédex tan completa, se\npuede decir que eres todo un\lprofesional en la materia!$",,PBH adapted
+gBirchDexRatingText_LessThan200,You're very close to completing\nthis Pokédex.\lI can feel it in my bones!$,Estás a punto de acabar la\nPokédex.\lLa cosa se pone emocionante.$,,PBH adapted
+gBirchDexRatingText_DexCompleted,Congratulations!\nYour Pokédex is complete!$,¡Felicidades!\n¡Tu Pokédex está completa!$,,PBH adapted
+gBirchDexRatingText_OnANationwideBasis,"Hmhm…\nOn a nationwide basis…\pYou've seen {STR_VAR_1} Pokémon,\nand you've caught {STR_VAR_2} Pokémon…$",Mmmm…\nA escala nacional…\phas visto {STR_VAR_1} Pokémon y\nhas atrapado {STR_VAR_2} Pokémon.$,,PBH adapted
+PokedexRating_Text_HowIsPokedexComingAlong,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good to see you!\nHow is your Pokédex coming along?\pHere, let me take a look.$",,,
+PokedexRating_Text_SeenXOwnedY,The amount of progress you've made\non your Pokédex is:\p{STR_VAR_1} Pokémon seen and\n{STR_VAR_2} Pokémon owned.\p{FONT_NORMAL}Prof. Oak's rating:$,,,
+PokedexRating_Text_LessThan10,You still have lots to do.\pGo into every patch of grass you\nsee and look for Pokémon!$,,,
+PokedexRating_Text_LessThan20,It looks as if you're getting on\nthe right track!\pI've given one of my AIDES a FLASH\nHM. Make sure you go get it!$,,,
+PokedexRating_Text_LessThan30,Your Pokédex could use a bit more\nvolume still!\pTry to catch other species of\nPokémon!$,,,
+PokedexRating_Text_LessThan40,"Good, it's apparent that you're\ntrying hard!\pI've given one of my AIDES an\nITEMFINDER. Be sure to collect it!$",,,
+PokedexRating_Text_LessThan50,Your Pokédex is coming along quite\nwell!\pI've given one of my AIDES an\nAMULET COIN. Be sure to get it!$,,,
+PokedexRating_Text_LessThan60,"Ah, you've finally topped 50\nspecies!\pI've given one of my AIDES an EXP.\nSHARE. Be sure to go get it!$",,,
+PokedexRating_Text_LessThan70,Hoho! This is turning into quite the\nrespectable Pokédex!$,,,
+PokedexRating_Text_LessThan80,Very good!\pI think you'll collect even more\nPokémon by going fishing!$,,,
+PokedexRating_Text_LessThan90,"Wonderful! Let me guess… You\nlike to collect things, don't you?$",,,
+PokedexRating_Text_LessThan100,I'm impressed!\nIt must have been difficult to do!$,,,
+PokedexRating_Text_LessThan110,You've finally hit 100 species!\nI can't believe how good you are!$,,,
+PokedexRating_Text_LessThan120,You even have the evolved forms\nof Pokémon! Super!$,,,
+PokedexRating_Text_LessThan130,Excellent! Trade with friends to\nget some more!$,,,
+PokedexRating_Text_LessThan140,Outstanding!\nYou've become a real pro at this!$,,,
+PokedexRating_Text_LessThan150,I have nothing left to say!\nYou're the Pokémon professor now!$,,,
+PokedexRating_Text_Complete,Your Pokédex is entirely complete!\nCongratulations!!$,,,
+PokedexRating_Text_NationalDexSeenXOwnedY,And your NATIONAL Pokédex is:\p{STR_VAR_1} Pokémon seen and\n{STR_VAR_2} Pokémon owned.$,,,
+PokedexRating_Text_LookForwardToFilledNationalDex,I'll be looking forward to seeing\nyou fill the NATIONAL Pokédex!$,,,
+PokedexRating_Text_YouveCompletedDex,"Finally…\pYou've finally completed the\nPokédex!\pIt's magnificent!\nTruly, this is a fantastic feat!$",,,
+PokedexRating_Text_Wroooaaarrr,Wroooooooaaaaaarrrr!$,,,
+PokedexRating_Text_ThankYouMadeDreamReality,"Thank you, {PLAYER}!\nSincerely, thank you!\lYou've made my dream a reality!$",,,
+PokedexRating_Text_LoveSeeingYourPokedex,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, welcome!\pTell me, how is your Pokédex\ncoming along?\pWahaha!\pActually, I know how it is, but I\nlove seeing it anyway!\pLet's see…$",,,

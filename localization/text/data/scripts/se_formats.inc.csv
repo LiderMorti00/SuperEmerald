@@ -1,0 +1,8 @@
+key,en,es,status,notes
+SE_FMT_Text_WhichRules,Which rules would you like to\nbattle under?$,,,
+SE_FMT_Text_WhichRecords,Which rules' records would you\nlike to see?$,,,
+SE_FMT_Text_SummaryStandard,{STR_VAR_1} rules: Mega Evolution\nand Z-Moves. Dynamax and\lTerastallization are not allowed.$,,,
+SE_FMT_Text_SummaryTactical,"{STR_VAR_1} rules: One Mega Evolution,\nZ-Move, Dynamax or Terastallization\lper Trainer and battle. Choose\lwisely!$",,,
+SE_FMT_Text_SummaryFree,"{STR_VAR_1} rules: One Mega Evolution,\none Z-Move, one Dynamax and one\lTerastallization per Trainer and\lbattle.$",,,
+SE_FMT_Text_Confirm,These rules have their own records.\nBattle with these rules?$,,,
+SE_FMT_Text_ComeAgain,We hope to see you again.$,¡Vuelve siempre que quieras!$,,PBH adapted

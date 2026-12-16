@@ -1,0 +1,9 @@
+key,en,es,status,notes
+LilycoveCity_DepartmentStoreRooftop_Text_SetDatesForClearOutSales,"Don't they have set dates for their\nclear-out sales?\pI watch TV, but they never show any\ncommercials.$",¿Todavía no saben cuándo\nvan a hacer la liquidación?\pAquí nadie sabe decirme nada…$,,PBH
+LilycoveCity_DepartmentStoreRooftop_Text_BeenWaitingForClearOutSale,"Yes! I've been waiting a long time for\nthis clear-out sale.\pThey have items that you can only get\nhere. I'm going to load up, that I am!$",He estado esperando un montón\na que se pusieran de liquidación.\p¡Ahora voy a aprovechar para cambiar\ntoda la decoración de mi casa!$,,PBH
+LilycoveCity_DepartmentStoreRooftop_Text_BoneDryThirsty,Ohh… I'm bone-dry thirsty!$,Uf… ¡Qué sed tengo!$,,PBH
+LilycoveCity_DepartmentStoreRooftop_Text_WhichDrinkWouldYouLike,It's a VENDING MACHINE.\nWhich drink would you like?$,Es una Máquina Expendedora.\nNo sé si beber algo…$,,PBH adapted
+LilycoveCity_DepartmentStoreRooftop_Text_CanOfDrinkDroppedDown,Clang!\pA can of {STR_VAR_1} dropped down.$,¡Clang!\pHa caído una lata de {STR_VAR_1}.$,,PBH
+LilycoveCity_DepartmentStoreRooftop_Text_ExtraCanOfDrinkDroppedDown,Clang!\pScore! An extra can of {STR_VAR_1}\ndropped down!$,¡Clang!\p¡Qué suerte! ¡Ha caído otra\nlata de {STR_VAR_1}!$,,PBH
+LilycoveCity_DepartmentStoreRooftop_Text_NotEnoughMoney,Not enough money…$,No tengo bastante dinero…$,,PBH
+LilycoveCity_DepartmentStoreRooftop_Text_DecidedAgainstBuyingDrink,Decided against buying a drink.$,Mejor no compro nada de beber…$,,PBH

@@ -1,0 +1,7 @@
+key,en,es,status,notes
+GraniteCave_StevensRoom_Text_ImStevenLetterForMe,"My name is Steven.\pI'm interested in rare stones,\nso I travel here and there.\pOh?\nA LETTER for me?$","Soy Máximo.\pSoy un aficionado a las rocas extrañas,\npor eso viajo mucho.\p¿Y eso?\n¿Es una Carta para mí?$",,PBH adapted
+GraniteCave_StevensRoom_Text_ThankYouTakeThis,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, thank you.\pYou went through all this trouble to\ndeliver that. I need to thank you.\pLet me see…\nI'll give you this TM.\pIt contains my favorite move,\nSTEEL WING.$",,,
+GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Pokémon appear quite\ncapable.\pIf you keep training, you could even\nbecome the champion of the Pokémon\lLEAGUE one day. That's what I think.\pI know, since we've gotten to know each\nother, let's register one another in\lour PokéNavs.\p… … … … … …$",,,
+GraniteCave_StevensRoom_Text_RegisteredSteven,Registered Steven\nin the PokéNav.$,Acabas de registrar a Máximo\nen el Pokénav.$,,PBH adapted
+GraniteCave_StevensRoom_Text_IveGotToHurryAlong,"One more thing. I found some odd\nstone fragments deep in this cave.\pI think they fell from the sky.\nThere may be more all over Hoenn.\pI'd like to find out what they are.\nWell, I'd better get going.$",,,
+GraniteCave_StevensRoom_Text_OhBagIsFull,"Oh, your Bag is full…\nThat's too bad, then.$","Oh, la Mochila está llena…\nQué mala pata…$",,PBH adapted

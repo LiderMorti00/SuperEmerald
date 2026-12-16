@@ -1,0 +1,17 @@
+key,en,es,status,notes
+sText_RivalsName,RIVAL's NAME?,,,
+sText_AlphabetUpperLower,ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!,,,
+[KEYBOARD_LETTERS_LOWER]@24f6c418,abcdef .,,,
+[KEYBOARD_LETTERS_LOWER]@fae670c2,"ghijkl ,",,,
+[KEYBOARD_LETTERS_LOWER]@b3e63ca6,mnopqrs ,,,
+[KEYBOARD_LETTERS_LOWER]@4724695a,tuvwxyz ,,,
+[KEYBOARD_LETTERS_UPPER]@ba01083e,ABCDEF .,,,
+[KEYBOARD_LETTERS_UPPER]@c994a7a8,"GHIJKL ,",,,
+[KEYBOARD_LETTERS_UPPER]@f4874b1a,MNOPQRS ,,,
+[KEYBOARD_LETTERS_UPPER]@3a794880,TUVWXYZ ,,,
+sText_MoveOkBack,{DPAD_NONE}MOVE  {A_BUTTON}OK  {B_BUTTON}BACK,{DPAD_NONE}Mover  {A_BUTTON}OK  {B_BUTTON}Volver,,PBH
+title@005923c4,YOUR NAME?,,,
+title@8d6324ad,BOX NAME?,,,
+title@cbf572f3,{STR_VAR_1}'s nickname?,,,
+title@116c848e,Tell him the words.,,,
+title@c5014498,Enter code:,,,

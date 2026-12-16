@@ -1,0 +1,9 @@
+key,en,es,status,notes
+OlivineCity_Gym_Text_JasmineSteelTypeIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jasmine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Thank you for your help at the\nLIGHTHOUSE…\pBut this is different.\nPlease allow me to introduce myself.\pI am Jasmine, a gym leader.\nI use the STEEL-type.\p…Do you know about the STEEL-type?\pIt's a type that was only recently\ndiscovered.\p…Um… May I begin?$",,,
+OlivineCity_Gym_Text_Lass,Jasmine is so gentle outside the gym.\nWait until you see her battle!$,,,
+OlivineCity_Gym_Text_Lass2,"You are amazing…\nYou should aim even higher, since\lyou have such potential.\pHave you been to Mahogany Town?$",,,
+OlivineCity_Gym_Text_Gent,"Listen carefully when Jasmine speaks.\pHer voice is soft, but her Pokémon\nnever miss a command.$",,,
+OlivineCity_Gym_Text_Gent2,"Impressive!\nYou should continue your journey to\ldifferent places.\pSince you can use SURF, why don't you\ntry it on the Lake of Rage?$",,,
+OlivineCity_Gym_Text_GymGuideText,"Jasmine's Skarmory scatters spikes.\pThe more you switch Pokémon, the\nmore those spikes can hurt.\pSave some strength for Steelix, too!$",,,
+OlivineCity_Gym_Text_GymStatue,Olivine City POKéMON GYM\pJasmine's Certified Trainers:\nGold$,,,
+OlivineCity_Gym_Text_GymStatueCertified,"Olivine City POKéMON GYM\pJasmine's Certified Trainers:\nGold, {PLAYER}$",,,

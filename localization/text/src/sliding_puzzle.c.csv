@@ -1,0 +1,8 @@
+key,en,es,status,notes
+sText_MoveQuit,{DPAD_NONE} Move {B_BUTTON} Quit,,,
+sText_MovePickUpQuit,{DPAD_NONE} Move {A_BUTTON} Pick Up {B_BUTTON} Quit,,,
+sText_MoveFixedQuit,{DPAD_NONE} Move   Fixed Piece   {B_BUTTON} Quit,,,
+sText_MovePlaceRotateQuit,{DPAD_NONE} Move {A_BUTTON} Place {L_BUTTON}{R_BUTTON} Rotate {B_BUTTON} Quit,,,
+sText_MoveSwapRotateQuit,{DPAD_NONE} Move {A_BUTTON} Swap {L_BUTTON}{R_BUTTON} Rotate {B_BUTTON} Quit,,,
+sText_MoveRotateQuit,{DPAD_NONE} Move {L_BUTTON}{R_BUTTON} Rotate {B_BUTTON} Quit,,,
+sText_Continue,{A_BUTTON}{B_BUTTON} Continue,,,

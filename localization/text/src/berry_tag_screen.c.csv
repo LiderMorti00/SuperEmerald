@@ -1,0 +1,9 @@
+key,en,es,status,notes
+[BERRY_FIRMNESS_VERY_SOFT],Very soft,Muy suave,,PBH
+[BERRY_FIRMNESS_SOFT],Soft,Suave,,PBH
+[BERRY_FIRMNESS_HARD],Hard,Duro,,PBH
+[BERRY_FIRMNESS_VERY_HARD],Very hard,Muy duro,,PBH
+[BERRY_FIRMNESS_SUPER_HARD],Super hard,Super duro,,PBH
+sText_SizeSlash,SIZE /,TAMAÑO /,,PBH
+sText_FirmSlash,FIRM /,DUREZA /,,PBH
+sText_BerryTag,BERRY TAG,FICHA BAYA,,PBH

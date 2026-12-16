@@ -1,0 +1,23 @@
+key,en,es,status,notes
+sText_Var1CantBeHeldHere,The {STR_VAR_1} can't be held\nhere.,,,
+sText_DepositHowManyVar1,Deposit how many\n{STR_VAR_1}?,,,
+sText_DepositedVar2Var1s,Deposited {STR_VAR_2}\n{STR_VAR_1}.,,,
+sText_NoRoomForItems,There's no room to\nstore items.,,,
+sText_CantStoreImportantItems,Important items\ncan't be stored in\nthe PC!,,,
+sText_NothingToSort,There's nothing to sort!,,,
+[ACTION_CHECK],CHECK,Comprobar,,PBH
+[ACTION_WALK],WALK,Caminar,,PBH
+[ACTION_DESELECT],DESELECT,Anular,,PBH
+[ACTION_CHECK_TAG],CHECK TAG,Ver ficha,,PBH
+[ACTION_SHOW],SHOW,Mostrar,,PBH
+[ACTION_BY_NAME],Name,,,
+[ACTION_BY_TYPE],Type,{COLOR GREEN}{SHADOW LIGHT_GREEN}Tipo,,PBH adapted
+[ACTION_BY_AMOUNT],Amount,,,
+[ACTION_BY_INDEX],Index,,,
+BagMenu_Print,Register it to\nwhich SELECT slot?\n{UP_ARROW}{LEFT_ARROW}{RIGHT_ARROW}{DOWN_ARROW} Slot {B_BUTTON} Back,,,
+sText_SortItemsHow,Sort items how?,,,
+sText_ItemsSorted,Items sorted by {STR_VAR_1}!,,,
+[SORT_ALPHABETICALLY],name,,,
+[SORT_BY_TYPE],type,{COLOR GREEN}{SHADOW LIGHT_GREEN}Tipo,,PBH adapted
+[SORT_BY_AMOUNT],amount,,,
+[SORT_BY_INDEX],index,,,

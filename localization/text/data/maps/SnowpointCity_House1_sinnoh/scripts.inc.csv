@@ -1,0 +1,7 @@
+key,en,es,status,notes
+SnowpointCity_House1_EventScript_SNTradeGaspar_Thanks,Thank you! Please take good care of my\nPOKéMON!$,,,
+SnowpointCity_House1_EventScript_SNTradeGaspar_WrongT,That's not a {STR_VAR_1}…$,,,
+SnowpointCity_House1_EventScript_SNTradeGaspar_NoT,Oh… That's too bad.$,,,
+SnowpointCity_House1_EventScript_SNTradeGaspar_Ask,Do you have a {STR_VAR_1}? Would you\ntrade it for my {STR_VAR_2}?$,,,
+SnowpointCity_House1_EventScript_SNTradeGaspar_DoneT,"Our Pokémon are getting along great\nwith their new trainers, don't you\lthink?$",,,
+SnowpointCity_House1_Text_PtNpc2,"Thanks to Pokémon, we got to be\nfriends, didn't we?$",,,

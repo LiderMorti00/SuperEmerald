@@ -1,0 +1,11 @@
+key,en,es,status,notes
+SE_Text_PalmerOnHisWay,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Excuse me, but…\pOur TOWER TYCOON, Palmer, is on his\nway here in hopes of battling you.\pHe should be arriving very shortly.$",,,
+SE_Text_PalmerReady,You will be facing the TOWER TYCOON.\nAre you prepared?$,,,
+SE_Text_PalmerGreeting,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey! I'm Palmer, the TOWER TYCOON!\pI keep hearing about a trainer who\ncame all the way from Hoenn.\pIs that really you? Ha! Then I can't\nwait any longer!\pTrainers who've come this far always\nmake my heart pound!$",,,
+SE_Text_PalmerLetsGo,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Show me everything you've got!$,,,
+SE_Text_PalmerSilverWon,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ha! That was a fantastic\nbattle! You earned this.\pLet me see your FRONTIER PASS!$,,,
+SE_Text_PalmerUntilNextTime,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Keep on winning, and I'll be back\nwith my true team.\pSee you at the top of the TOWER!$",,,
+SE_Text_PalmerGoldIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You came back! I knew you\nwould!\pThis time I'm using my strongest\nPokémon. No holding back!$,,,
+SE_Text_PalmerLetsGoGold,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Here I come!$,,,
+SE_Text_PalmerGoldWon,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bravo! You're the strongest\ntrainer I've ever faced!\pYour FRONTIER PASS, please!$",,,
+SE_Text_PalmerWishBattleAgain,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ha ha! My son Barry is going to be\nso jealous when I tell him about this!\pCome back anytime. I'd love to battle\nyou again!$,,,

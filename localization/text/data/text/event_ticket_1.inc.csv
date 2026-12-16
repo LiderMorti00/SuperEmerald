@@ -1,0 +1,9 @@
+key,en,es,status,notes
+EventTicket_Text_ShowOldSeaMap,The ferry to Slateport is…\pI beg your pardon?\nCan we sail to this place on the map?\pI know someone who will help you better.\nPlease wait.$,El ferry para Ciudad Portual va a…\p¿Disculpa? ¿Que si podemos\nviajar a este punto del mapa?\pConozco a alguien que puede ayudarte.\nEspera un momento.$,,PBH adapted
+EventTicket_Text_ThatPass,The ferry to Slateport is…\pOh?\nThat PASS…$,El ferry para Ciudad Portual va a…\p¿Eh?\nEse Ticket…$,,PBH adapted
+EventTicket_Text_ShowEonTicket,"Aye, mate, are you the one who brought\nthat mighty odd PASS?\pI'll tell you, you're trying to reach a\ntiny spit of an island far in the south.\pThere's no telling what we'll encounter\nonce we reach there, aye.\lThat shivers my timbers!\pAll aboard!$","Eh, oye, ¿tú eres quien trajo ese\nTicket más raro que un perro verde?\pTe voy a decir una cosa: intentas llegar\na una islita perdida en un mar del sur.\pNi idea de lo que puede haber allí,\noye… ¡Me da escalofríos pensarlo!\p¡Todos a bordo!$",,PBH adapted
+EventTicket_Text_SouthernIslandSailBack,"Aye, mate, there's nothing here to\nsee or do on this forgettable island.\pWhat say we sail back to Lilycove?$","Eh, oye, no hay absolutamente nada que\nhacer en esta isla perdida en el mar.\p¿Y si volvemos a Calagua?$",,PBH adapted
+EventTicket_Text_SailHome,"Aye, right, then!\nSail home we will!$",¡Estupendo!\n¡Rumbo a casa!$,,PBH
+EventTicket_Text_AsYouLike,"Aye, right, as you like, then.$","Bah, bueno, tú sabrás lo que quieres…$",,PBH
+SouthernIsland_Interior_Text_Sign,“All dreams are but another reality.\nNever forget…”$,“Los sueños son un mundo aparte.\nRecuérdalo…”$,,PBH
+SouthernIsland_Exterior_Text_Sign,“Those whose memories fade seek to\ncarve them in their hearts…”$,"“Si quieres evitar olvidar tus\nrecuerdos, guárdalos en el corazón…”$",,PBH

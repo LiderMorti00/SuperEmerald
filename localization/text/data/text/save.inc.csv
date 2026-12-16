@@ -1,0 +1,7 @@
+key,en,es,status,notes
+gText_ConfirmSave,Would you like to save the game?$,¿Quieres guardar la partida?$,,PBH
+gText_AlreadySavedFile,There is already a saved file.\nIs it okay to overwrite it?$,Ya hay una partida guardada.\n¿Quieres sobrescribirla?$,,PBH
+gText_SavingDontTurnOff,SAVING…\nDON'T TURN OFF THE POWER.$,Guardando…\nNo apagues la consola.$,,PBH
+gText_PlayerSavedGame,{PLAYER} saved the game.$,{PLAYER} guardó la partida.$,,PBH
+gText_DifferentSaveFile,"WARNING!\pThere is a different game file that\nis already saved.\pIf you save now, the other file's\nadventure, including items and\lPOKéMON, will be entirely lost.\pAre you sure you want to save now\nand overwrite the other save file?$","¡Atención!\pYa hay una partida guardada.\pSi guardas, perderás los datos\nde la partida incluyendo los\lobjetos y los Pokémon.\p¿Seguro que quieres guardar ahora\ny sobrescribir los otros datos?$",,PBH adapted
+gText_SaveError,Save error.\pPlease exchange the\nbackup memory.$,Error al guardar.\pCambia la memoria\nde seguridad.$,,PBH

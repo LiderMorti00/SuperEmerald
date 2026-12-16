@@ -1,0 +1,4 @@
+key,en,es,status,notes
+FiveIsland_Meadow_Text_EnteredPasswordAnotherNeeded,{PLAYER} entered a password.\p“Goldeen need log.”\p… …  … …  … …\pAnother password is needed to\nopen the door…$,,,
+FiveIsland_Meadow_Text_EnteredPasswordDoorOpened,"{PLAYER} entered two passwords.\p“Goldeen need log.”\n“Yes, nah, Chansey.”\p… …  … …  … …\pThe WAREHOUSE's door opened!$",,,
+FiveIsland_Meadow_Text_WarehouseDoorAlreadyOpen,The WAREHOUSE's door is already\nopen.$,,,

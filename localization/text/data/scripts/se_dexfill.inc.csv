@@ -1,0 +1,11 @@
+key,en,es,status,notes
+SE_Text_Starters_UNOVA,"I study Pokémon from the Unova region.\pThese three were born at our lab,\nbut they need a trainer to grow up.\pSnivy, Tepig and Oshawott…\nPlease take care of all three!$",,,
+SE_Text_Starters_KALOS,"I study Pokémon from the Kalos region.\pThese three were born at our lab,\nbut they need a trainer to grow up.\pChespin, Fennekin and Froakie…\nPlease take care of all three!$",,,
+SE_Text_Starters_PALDEA,"I study Pokémon from the Paldea region.\pThese three were born at our lab,\nbut they need a trainer to grow up.\pSprigatito, Fuecoco and Quaxly…\nPlease take care of all three!$",,,
+SE_Text_Starters_GALAR,"I study Pokémon from the Galar region.\pThese three were born at our lab,\nbut they need a trainer to grow up.\pGrookey, Scorbunny and Sobble…\nPlease take care of all three!$",,,
+SE_Text_Starters_ALOLA,"I study Pokémon from the Alola region.\pThese three were born at our lab,\nbut they need a trainer to grow up.\pRowlet, Litten and Popplio…\nPlease take care of all three!$",,,
+SE_Text_StarterReceived,{PLAYER} received {STR_VAR_1}!$,,,
+SE_Text_StarterNoRoom,"Oh, you'll need room for three\nPokémon in your party or PC boxes.\pCome back when you've made room!$",,,
+SE_Text_StartersGiven,They grow strong with a trainer\nwho travels as much as you do!$,,,
+SE_Text_StartersAfter,How are the three Pokémon doing?\nI'm sure they're in good hands.$,,,
+SE_Text_LegendFled,{STR_VAR_1} vanished…\nIt might come back here later.$,,,

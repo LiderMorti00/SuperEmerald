@@ -1,0 +1,9 @@
+key,en,es,status,notes
+gText_WouldYouLikeToRestYourPkmn,"Hello, and welcome to\nthe Pokémon CENTER.\pWe restore your tired Pokémon\nto full health.\pWould you like to rest your Pokémon?$",Hola. Éste es el Centro Pokémon.\pNosotros curamos a los Pokémon\ndebilitados.\p¿Quieres que nos ocupemos\nde los Pokémon de tu equipo?$,,PBH adapted
+gText_IllTakeYourPkmn,"Okay, I'll take your Pokémon\nfor a few seconds.$",Muy bien. Ten un poco de paciencia.\nSerá sólo un momento.$,,PBH adapted
+gText_RestoredPkmnToFullHealth,Thank you for waiting.\pWe've restored your Pokémon\nto full health.$,Gracias por esperar.\pMisión cumplida. Somos especialistas\nen devolver la forma a los Pokémon.$,,PBH adapted
+gText_WeHopeToSeeYouAgain,We hope to see you again!$,¡Vuelve cuando quieras!$,,PBH
+gText_WelcomeCutShort,"Hello, and welcome to\nthe Pokémon CENTER.\pWe restore your tired Pokémon\nto full health.\pWould you like to…$",Hola. Éste es el Centro Pokémon.\pNosotros curamos a los Pokémon\ndebilitados.\p¿Quieres que…?$,,PBH adapted
+gText_NoticesGoldCard,"Th-that card…\nCould it be… The GOLD CARD?!\pOh, the gold color is brilliant!\nThe four stars seem to sparkle!\pI've seen several trainers with\na SILVER CARD before, but, {PLAYER},\lyou're the first trainer I've ever\lseen with a GOLD CARD!\pOkay, {PLAYER}, please allow me\nthe honor of resting your Pokémon!$","Esa Ficha…\n¿Es…? ¡¿Es de color Oro?!\p¡Oh, ese color es resplandenciente!\n¡Las cuatro estrellas brillan tanto!\pYa he visto a varios Entrenadores\ncon una Ficha de color Plata, pero,\l{PLAYER}, ¡nunca antes había visto\la nadie con una Ficha de color Oro!\pMuy bien, {PLAYER}, concédeme\nel honor de curar a tus Pokémon.$",,PBH adapted
+gText_YouWantTheUsual,"I'm delighted to see you, {PLAYER}!\nYou want the usual, am I right?$","¡Qué alegría verte, {PLAYER}!\nLo de siempre, ¿no?$",,PBH
+gText_ThankYouForWaiting,Thank you for waiting.$,Gracias por esperar.$,,PBH

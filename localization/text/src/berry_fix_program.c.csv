@@ -1,0 +1,10 @@
+key,en,es,status,notes
+sText_BerryProgramUpdate,Berry Program Update,Actualización del programa de bayas,,PBH
+sText_RubySapphire,Ruby/Sapphire,Rubí/Zafiro,,PBH
+sText_Emerald,Emerald,Esmeralda,,PBH
+sText_BerryProgramWillBeUpdatedPressA,The Berry Program on your POKéMON\nRuby/Sapphire Game Pak will be updated.\n{COLOR RED}{SHADOW LIGHT_RED}Press the A Button.,Se va a actualizar el programa\nde bayas del cartucho de Pokémon\nRubí o Zafiro.\n{COLOR 4}{SHADOW 5}Pulsa el Botón A.,,PBH
+sText_EnsureGBAConnectionMatches,Please ensure the connection of your\nGame Boy Advance system matches this.\n{COLOR RED}{SHADOW LIGHT_RED}YES: Press the A Button.\nNO: Turn off the power and try again.,¿Has conectado las consolas\ncomo te mostramos?\n{COLOR 4}{SHADOW 5}Sí: pulsa el Botón A.\nNo: apágalas (Off) y prueba de nuevo.,,PBH adapted
+sText_TurnOffPowerHoldingStartSelect,"Please turn on the power of POKéMON\nRuby/Sapphire while holding START and\nSELECT simultaneously. Then, ensure\nthe picture above appears.",Enciende (On) la consola del cartucho\nde Pokémon Rubí o Zafiro mientras\nmantienes pulsados Start y Select\nhasta que aparezca esta imagen.,,PBH adapted
+sText_TransmittingPleaseWait,Transmitting. Please wait.\n{COLOR RED}{SHADOW LIGHT_RED}Please do not turn off the power or\nunplug the Game Boy Advance Game\nLink Cable.,Transmitiendo datos…\n{COLOR 4}{SHADOW 5}No apagues (Off) la consola\nGame Boy Advance ni desconectes el\ncable Game Link de Game Boy Advance.,,PBH adapted
+sText_PleaseFollowInstructionsOnScreen,Please follow the instructions on your\nPOKéMON Ruby/Sapphire screen.,Sigue las instrucciones que aparezcan\nen la pantalla de la consola del\ncartucho de Pokémon Rubí o Zafiro.,,PBH
+sText_TransmissionFailureTryAgain,Transmission failure.\n{COLOR RED}{SHADOW LIGHT_RED}Please try again.,Error de transmisión.\n{COLOR 4}{SHADOW 5}Inténtalo de nuevo.,,PBH

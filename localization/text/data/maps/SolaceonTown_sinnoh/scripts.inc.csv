@@ -1,0 +1,13 @@
+key,en,es,status,notes
+SolaceonTown_Text_PtNpc1,"Howdy, traveling trainer. Take it easy,\nslow, and casual.$",,,
+SolaceonTown_Text_PtNpc1_SNVar0,"Howdy, traveling trainer. There's\nnothing here.\pWell, nothing but plenty of time to\nthink, anyway.\pOh, right. We have the ruins here. Why\nnot take a tour through that?$",,,
+SolaceonTown_Text_PtNpc2,"I'm too little, so I don't know how to\nbattle very good.\pThe nice Day-Care Lady is raising my\nPokémon for me.$",,,
+SolaceonTown_Text_PtNpc3,"Breathing in this refreshing air… It\nperks up Pokémon, don't you think?$",,,
+SolaceonTown_Text_PtNpc4,"Every Sunday, I visit the Lost Tower…$",,,
+SolaceonTown_Text_PtNpc5,"Your encounters with Pokémon can be\nconsidered your shared history.\pYour Pokédex records the species\nyou've caught.\pI like to keep a journal of where\nI met each of my partners, too.$",,,
+SolaceonTown_Text_PtNpc6,"There used to be nothing here but a\nroad that went straight through.\pOver time, Pokémon and people just\ngathered, and the town came to be.$",,,
+SolaceonTown_EventScript_SNMon1Buneary_Text,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bun! Buneary!$,,,
+SolaceonTown_EventScript_SNMonPachirisu_Text,{TEXT_COLORS RED LIGHT_RED WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pachi! Pachiri!$,,,
+SolaceonTown_Text_PtSign1,Solaceon Town Free of Worry!$,,,
+SolaceonTown_Text_PtSign2,POKéMON Day Care Let Us Raise Your\nPOKéMON$,,,
+SolaceonTown_Text_PtSign3,POKéMON News Press Wanted: Pro\nPOKéMON Catcher!$,,,

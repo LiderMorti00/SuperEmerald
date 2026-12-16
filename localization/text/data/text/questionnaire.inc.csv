@@ -1,0 +1,9 @@
+key,en,es,status,notes
+Questionnaire_Text_FillOut,There is a questionnaire.\nWould you like to fill it out?$,Hay un cuestionario.\n¿Quieres rellenarlo?$,,PBH
+Questionnaire_Text_ThankYou,Thank you for taking the time to\nfill out our questionnaire.\pYour feedback will be used for\nfuture reference.$,Gracias por rellenar el\ncuestionario. Usaremos tus\lrespuestas a modo de referencia.$,,PBH
+Questionnaire_Text_YouKnowThoseWordsGift,"Oh, hello!\nYou know those words?\pThat means you must know about\nthe MYSTERY GIFT.\pFrom now on, you should be\nreceiving MYSTERY GIFTS!$","Hola, ¿conoces las palabras?\pPues entonces debes de saber\nde qué va el Regalo Misterioso.\p¡A partir de ahora, podrás recibir\nRegalos Misteriosos!$",,PBH adapted
+Questionnaire_Text_YouCanAccessMysteryGift,"Once you save your game, you can\naccess the MYSTERY GIFT.$","Una vez guardes la partida, podrás\nacceder al Regalo Misterioso.$",,PBH adapted
+Questionnaire_Text_YouKnowThoseWordsEvent,"Oh, hello!\nYou know those words?\pThat means you must know about\nthe MYSTERY EVENT.$","Hola, ¿conoces las palabras?\pPues entonces debes de saber\nde qué van los Eventos Misteriosos.$",,PBH adapted
+Questionnaire_Text_YouCanAccessMysteryEvent,"Once you save your game, you can\naccess the MYSTERY EVENT.$","Una vez guardes la partida, podrás\nacceder a los Eventos Misteriosos.$",,PBH adapted
+MysteryGift_Text_TheresATicketForYou,Thank you for using the MYSTERY\nEVENT System.\pYou must be {PLAYER}.\nThere is a ticket here for you.$,"Gracias por usar el sistema\nde los Eventos Misteriosos.\pDebes de ser {PLAYER}, ¿no?\pPues tenemos un ticket para ti.$",,PBH adapted
+MysteryGift_Text_TryUsingItAtLilycovePort,It appears to be for use at\nthe Lilycove City port.\pWhy not give it a try and see what\nit is about?$,Parece que puedes usarlo en el\nPuerto de Ciudad Calagua.\p¿Por qué no curioseas un poco\npara ver de qué se trata?$,,PBH adapted

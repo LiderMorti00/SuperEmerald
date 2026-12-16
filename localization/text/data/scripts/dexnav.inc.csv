@@ -1,0 +1,6 @@
+key,en,es,status,notes
+sText_NotFoundNearby,It couldn't be found nearby.\nTry looking in a different area!$,No se pudo encontrar cerca.\n¡Intenta buscar en otra zona!$,,PBH
+sText_TryMovingSlower,"The Pokémon got away!\pUp close, hold {A_BUTTON} while you walk\nto sneak up on it, and don't run.$",,,
+sText_PokemonGotAway,The Pokémon got away!$,¡El Pokémon escapó!$,,PBH
+sText_LostSignal,There is no reaction.\nThe signal was lost!$,No hay reacción.\n¡Se perdió la señal!$,,PBH
+sText_TooDark,It's too dark to search\nfor a Pokémon!$,Es demasido oscuro para\nbuscar un Pokémon!$,,PBH

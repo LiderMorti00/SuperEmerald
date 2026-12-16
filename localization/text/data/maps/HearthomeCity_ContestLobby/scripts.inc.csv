@@ -1,0 +1,4 @@
+key,en,es,status,notes
+SE_LisiaTour_Text_LisiaBefore,{TEXT_COLORS RED LIGHT_RED WHITE}Lisia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Juan's helping me put on a\nContest tour. Ask him about the\lfirst show in Lilycove City!$,,,
+SE_LisiaTour_Text_LisiaInvite,{TEXT_COLORS RED LIGHT_RED WHITE}Lisia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You made it! Altaria and I\nhave been practicing since Lilycove.\pTake first place in this Cuteness\nContest to finish the tour.\pReady to go on stage?$,,,
+SE_LisiaTour_Text_LisiaAfter,{TEXT_COLORS RED LIGHT_RED WHITE}Lisia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The crowd loved your finale!\nI'm writing to Juan about it tonight.\pCome back for a regular Contest.\nWe'd love to share the stage again!$,,,

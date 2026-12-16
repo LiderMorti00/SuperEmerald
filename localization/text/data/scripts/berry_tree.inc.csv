@@ -1,0 +1,35 @@
+key,en,es,status,notes
+BerryTree_Text_ItsSoftLoamySoil,"It's soft, loamy soil.$",Es un suelo suave y fértil.$,,PBH
+BerryTree_Text_WantToPlant,"It's soft, loamy soil.\nWant to plant a berry?$",Es un suelo suave y fértil.\n¿Quieres plantar una Baya?$,,PBH adapted
+BerryTree_Text_PlantedOneBerry,"{PLAYER} planted one {STR_VAR_1} in\nthe soft, loamy soil.$",{PLAYER} plantó una {STR_VAR_1} en\nel suelo suave y fértil.$,,PBH
+BerryTree_Text_BerryGrowthStage1,This is where you planted the\n{STR_VAR_1}!$,¡Aquí plantaste el\n{STR_VAR_1}!$,,PBH
+BerryTree_Text_BerryGrowthStage1#1,One {STR_VAR_1} was planted here.$,Se plantó una {STR_VAR_1} aquí.$,,PBH
+BerryTree_Text_BerryGrowthStage2,The {STR_VAR_1} is sprouting!$,¡La {STR_VAR_1} está brotando!$,,PBH
+BerryTree_Text_BerryGrowthStage2#1,{STR_VAR_1} has sprouted.$,{STR_VAR_1} ha brotado.$,,PBH
+BerryTree_Text_BerryGrowthStage3,The {STR_VAR_1}'s seedling is growing well!$,¡El brote de {STR_VAR_1} está creciendo\nbien!$,,PBH adapted
+BerryTree_Text_BerryGrowthStage3#1,This {STR_VAR_1} plant is growing taller.$,¡Esta planta de {STR_VAR_1} está\ncreciendo más alta!$,,PBH adapted
+BerryTree_Text_BerryGrowthStageTrunk,The {STR_VAR_1}'s trunk is getting bigger!$,¡El tronco de {STR_VAR_1} está\ncreciendo más grande!$,,PBH adapted
+BerryTree_Text_BerryGrowthStageBudding,The {STR_VAR_1} tree has buds!$,¡El árbol de {STR_VAR_1} tiene capullos!$,,PBH
+BerryTree_Text_BerryGrowthStage4,The {STR_VAR_1} tree is in bloom!$,¡El árbol de {STR_VAR_1} está en flor!$,,PBH
+BerryTree_Text_BerryGrowthStage4#1,These {STR_VAR_1} flowers are blooming\n{STR_VAR_2}.$,Estas flores de {STR_VAR_1} están\nfloreciendo {STR_VAR_2}.$,,PBH adapted
+BerryTree_Text_CareAdverbGreat,very beautifully$,muy bellamente$,,PBH
+BerryTree_Text_CareAdverbPoor,cutely$,lindamente$,,PBH
+BerryTree_Text_CareAdverbGood,prettily$,hermosamente$,,PBH
+BerryTree_Text_WantToPick,You found {STR_VAR_2} {STR_VAR_1}!\pDo you want to pick the\n{STR_VAR_1}?$,¡Encontraste {STR_VAR_2} {STR_VAR_1}!\p¿Quieres recoger el\n{STR_VAR_1}?$,,PBH
+BerryTree_Text_PickedTheBerry,{PLAYER} picked the {STR_VAR_2} {STR_VAR_1}.$,{PLAYER} recogió el {STR_VAR_2}\n{STR_VAR_1}.$,,PBH adapted
+BerryTree_Text_PutAwayBerry,{PLAYER} put away the {STR_VAR_1}\nin the Bag's berries POCKET.\pThe soil returned to its soft and\nloamy state.$,{PLAYER} guardó el {STR_VAR_1}\nen el Bolsillo de Bayas de la Mochila.\pEl suelo volvió a su estado suave y\nfértil.$,,PBH adapted
+BerryTree_Text_BerryPocketFull,The Bag's berries POCKET is full.\pThe {STR_VAR_1} couldn't be taken.$,El Bolsillo de Bayas de la Mochila está\nlleno.\pNo se pudo tomar el {STR_VAR_1}.$,,PBH adapted
+BerryTree_Text_BerryLeftUnpicked,{PLAYER} left the {STR_VAR_1}\nunpicked.$,{PLAYER} dejó el {STR_VAR_1}\nsin recoger.$,,PBH
+BerryTree_Text_WantToWater,Want to water the {STR_VAR_1} with the\nWAILMER PAIL?$,¿Quieres regar el {STR_VAR_1} con la\nWailmegadera?$,,PBH
+BerryTree_Text_WateredTheBerry,{PLAYER} watered the {STR_VAR_1}.$,{PLAYER} regó el {STR_VAR_1}.$,,PBH
+BerryTree_Text_PlantIsDelighted,The plant seems to be delighted.$,La planta parece estar encantada.$,,PBH
+BerryTree_Text_WantToPick_Mutation,You found {STR_VAR_2} {STR_VAR_1}\nand 1 {STR_VAR_3}!\pDo you want to pick them?$,,,
+BerryTree_Text_BerryLeftUnpicked_Mutation,{PLAYER} left the {STR_VAR_1}\nand the {STR_VAR_3} unpicked.$,,,
+BerryTree_Text_BerryPocketFull_Mutation,The Bag's berries POCKET is full.\pThe {STR_VAR_1} and the\n{STR_VAR_3} couldn't be taken.$,,,
+BerryTree_Text_PickedTheBerry_Mutation,{PLAYER} picked the {STR_VAR_2} {STR_VAR_1}\nand the {STR_VAR_3}.$,,,
+BerryTree_Text_PutAwayBerry_Mutation,{PLAYER} put away the {STR_VAR_1}\nand the {STR_VAR_3} in the Bag's\lberries POCKET.\pThe soil returned to its soft and\nloamy state.$,,,
+BerryTree_Text_WantToMulch,"It's soft, loamy soil.\nPut down some fertilizer?$",,,
+BerryTree_Text_ScatteredMulch,"{PLAYER} scattered the {STR_VAR_1}\non the soft, loamy soil.$",,,
+BerryTree_Text_WeedIsGrowing,A weed is growing here.\nDo you want to pull it out?$,,,
+BerryTree_Text_PulledOutTheWeed,{PLAYER} pulled out the weed!$,,,
+BerryTree_Text_APokemonAppeared,A Pokémon appeared!$,,,

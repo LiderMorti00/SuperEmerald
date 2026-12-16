@@ -1,0 +1,4 @@
+key,en,es,status,notes
+AbandonedShip_CaptainsOffice_Text_NoSuccessFindingScanner,"I'm investigating this ship on behalf\nof Capt. Stern.\pHe also asked me to find a SCANNER,\nbut I haven't had any success…$","Estoy investigando este barco\nen nombre del Cap. Babor.\pTambién me ha pedido que encuentre\nun Escáner, pero no lo he visto aún…$",,PBH adapted
+AbandonedShip_CaptainsOffice_Text_OhCanYouDeliverScanner,"Oh! That's a SCANNER!\pListen, can I get you to deliver that\nto Capt. Stern?\pI want to investigate this ship a\nlittle more.$","¡Ahí va! ¡Eso es un Escáner!\pEscucha, ¿puedes llevárselo\ntú al Cap. Babor?\pTodavía no he terminado\nde investigar el barco…$",,PBH adapted
+AbandonedShip_CaptainsOffice_Text_ThisIsSSCactus,This ship is called S.S. CACTUS.\nIt seems to be from an earlier era.$,Este barco se llama S.S. Cactus.\nEs más antiguo que andar “palante”…$,,PBH adapted

@@ -1,0 +1,245 @@
+key,en,es,status,notes
+sText_Ability,Ability,Habilidad,,PBH
+sText_HeldItem,Held Item,Obj Equipado,,PBH
+sText_HoldEffect,Hold Effect,efecto al llevar,,PBH
+sMainListItems@e386d7f9,Moves,,,
+sMainListItems@09423807,PP,,,
+sMainListItems@7b3ab756,Types,,,
+sMainListItems@ae238413,Stats,,,
+sMainListItems@e34cc003,Stat Stages,,,
+sMainListItems@5d530dab,Status1,,,
+sMainListItems@a253dacb,Volatiles,,,
+sMainListItems@30513844,Hazards,,,
+sMainListItems@7de63e13,Side Status,,,
+sMainListItems@09085b07,AI,,,
+sMainListItems@818ea096,AI Pts/Dmg,,,
+sMainListItems@64336aed,AI Info,,,
+sMainListItems@c5a4ac63,AI Party,,,
+sMainListItems@ef3fbf70,Various,,,
+COMPOUND_STRING@b7073adc,Lose Battle,,,
+COMPOUND_STRING@40b20b95,Win Battle,,,
+sStatsListItems@d8ed46d1,HP Current,,,
+sStatsListItems@a8a1034d,HP Max,,,
+sStatsListItems@41431f2b,Attack,Ataque,,PBH adapted
+sStatsListItems@6958dbb3,Defense,Defensa,,PBH adapted
+sStatsListItems@e24130f1,Speed,,,
+sStatsListItems@1f6cf532,Sp. Atk,,,
+sStatsListItems@38ae4532,Sp. Def,,,
+sStatus1ListItems@503cbccd,Sleep,sueño,,PBH adapted
+sStatus1ListItems@706d8041,Poison,,,
+sStatus1ListItems@29ffc7a7,Burn,quemaduras,,PBH adapted
+sStatus1ListItems@af63b143,Freeze,Congelar,,PBH adapted
+sStatus1ListItems@403f447d,Paralysis,parálisis,,PBH adapted
+sStatus1ListItems@6425e2cd,Toxic Poison,,,
+sStatus1ListItems@2e4504ef,Toxic Counter,,,
+sStatus1ListItems@07a55468,Frostbite,,,
+sVolatileStatusListItems@cd910876,Confusion,,,
+sVolatileStatusListItems@3f6634a5,Flinched,,,
+sVolatileStatusListItems@5c450982,Torment,Tormento,,PBH adapted
+sVolatileStatusListItems@f285fdb8,Powder,,,
+sVolatileStatusListItems@d07631e0,DefenseCurl,,,
+sVolatileStatusListItems@985ff32b,Rage,Furia,,PBH adapted
+sVolatileStatusListItems@7f444357,DestinyBond,,,
+sVolatileStatusListItems@f94b44d0,EscapePrevention,,,
+sVolatileStatusListItems@3800224e,Cursed,,,
+sVolatileStatusListItems@dafdd063,Foresight,Profecía,,PBH adapted
+sVolatileStatusListItems@ecb5989b,CriticalHitBoost,,,
+sVolatileStatusListItems@38f44412,Electrified,Electrizado,,PBH adapted
+sVolatileStatusListItems@b3a9f3aa,MudSport,,,
+sVolatileStatusListItems@52228f45,WaterSport,,,
+COMPOUND_STRING@e8332c31,Salt Cure,Salazón,,PBH adapted
+COMPOUND_STRING@37858a50,Syrup Bomb,Bomba caramelo,,PBH adapted
+COMPOUND_STRING@cb55d995,Glaive Rush,Asalto espadón,,PBH adapted
+COMPOUND_STRING@e8cc4a57,Leech Seed,Drenadoras,,PBH adapted
+COMPOUND_STRING@68051540,Lock On,,,
+COMPOUND_STRING@facea6ec,Perish Song,Canto mortal,,PBH adapted
+COMPOUND_STRING@1c109a21,Minimize,Reducción,,PBH adapted
+COMPOUND_STRING@0f2fa217,Charge,Carga,,PBH adapted
+COMPOUND_STRING@ca7cfe2b,Root,,,
+COMPOUND_STRING@c806fc55,Yawn,Bostezo,,PBH adapted
+COMPOUND_STRING@13014e12,Imprison,Sellar,,PBH adapted
+COMPOUND_STRING@db0daede,Grudge,,,
+COMPOUND_STRING@d505b5f6,Gastro Acid,Bilis,,PBH adapted
+COMPOUND_STRING@a02a545b,Embargo,,,
+COMPOUND_STRING@083d0288,Smack Down,Antiaéreo,,PBH adapted
+COMPOUND_STRING@7d93f7f0,Telekinesis,Telequinesis,,PBH adapted
+COMPOUND_STRING@458c7542,Miracle Eye,Gran ojo,,PBH adapted
+COMPOUND_STRING@ac01e357,Heal Block,Anticura,,PBH adapted
+COMPOUND_STRING@614b4f14,Aqua Ring,Acua aro,,PBH adapted
+COMPOUND_STRING@c8e26aa2,Power Trick,Truco fuerza,,PBH adapted
+sHazardsListItems@5370b302,Spikes,,,
+sHazardsListItems@e2b39d1c,Sticky Web,Red viscosa,,PBH adapted
+sHazardsListItems@e30df7c7,Toxic Spikes,Púas tóxicas,,PBH adapted
+sHazardsListItems@10a8b048,Stealth Rock,Trampa rocas,,PBH adapted
+sHazardsListItems@0ee0a088,Steelsurge,,,
+sSideStatusListItems@11cd6f15,Reflect,Reflejo,,PBH adapted
+sSideStatusListItems@9dbc6c84,Light Screen,Pantalla luz,,PBH adapted
+sSideStatusListItems@a4b41a1d,Safeguard,Velo sagrado,,PBH adapted
+sSideStatusListItems@04e601ae,Mist,Neblina,,PBH adapted
+sSideStatusListItems@57de4cba,Tailwind,Viento afín,,PBH adapted
+sSideStatusListItems@215f31a3,Aurora Veil,Velo aurora,,PBH adapted
+sSideStatusListItems@85fc3a5a,Lucky Chant,Conjuro,,PBH adapted
+sSideStatusListItems@0dbee3c1,Damage Non-Types,,,
+sSideStatusListItems@e5f3011f,Rainbow,Arcoíris,,PBH adapted
+sSideStatusListItems@0bd894b9,Sea of Fire,,,
+sSideStatusListItems@a8375b08,Swamp,,,
+sAIListItems@6e21a2b4,Check Bad Move,,,
+sAIListItems@80dca3bf,Try to Faint,,,
+sAIListItems@79533ab4,Check Viability,,,
+sAIListItems@c970ccb8,Force Setup First Turn,,,
+sAIListItems@cdd8a8b9,Risky,,,
+sAIListItems@2fa3dab3,Try to 2HKO,,,
+sAIListItems@294c940e,Prefer Baton Pass,,,
+sAIListItems@c3686863,Double Battle,Combate Doble,,PBH adapted
+sAIListItems@d3cb13b5,HP Aware,,,
+sAIListItems@99492217,Powerful Status,,,
+sAIListItems@57b6dd8f,Negate Unaware,,,
+sAIListItems@bfc6d1b5,Will Suicide,,,
+sAIListItems@70f43458,Prefer Status Moves,,,
+COMPOUND_STRING@ae3e7b13,Stall,Rezagado,,PBH adapted
+COMPOUND_STRING@1ed480a0,Smart Switching,,,
+COMPOUND_STRING@77872d27,Ace Pokémon,,,
+COMPOUND_STRING@a20c8176,Omniscient,,,
+COMPOUND_STRING@eda1ed10,Smart Mon Choices,,,
+COMPOUND_STRING@be005c4a,Conservative,,,
+COMPOUND_STRING@b9243637,Sequence Switching,,,
+COMPOUND_STRING@e2f39234,Double Ace Pokémon,,,
+COMPOUND_STRING@8415dcb7,Weigh Ability Prediction,,,
+COMPOUND_STRING@14b78ff5,Prefer Highest Damage Move,,,
+COMPOUND_STRING@7bb83334,Predict Switch,,,
+COMPOUND_STRING@bd8d934c,Predict Incoming Mon,,,
+COMPOUND_STRING@c60d2a3d,Dynamic Func,,,
+COMPOUND_STRING@1e8e436e,Roaming,,,
+COMPOUND_STRING@e7b3476b,Safari,,,
+COMPOUND_STRING@901a4ebf,First Battle,,,
+sVariousListItems@52873bfe,Show HP,,,
+sVariousListItems@d2018b52,Substitute HP,,,
+sVariousListItems@4d5384d3,In Love,,,
+AddTextPrinterParameterized,Score/Dmg,,,
+AddTextPrinterParameterized3,Switching to ,,,
+sTextAll,All,,,
+[HOLD_EFFECT_RESTORE_HP],Restore Hp,,,
+[HOLD_EFFECT_CURE_PAR],Cure Par,,,
+[HOLD_EFFECT_CURE_SLP],Cure Slp,,,
+[HOLD_EFFECT_CURE_PSN],Cure Psn,,,
+[HOLD_EFFECT_CURE_BRN],Cure Brn,,,
+[HOLD_EFFECT_CURE_FRZ],Cure Frz,,,
+[HOLD_EFFECT_RESTORE_PP],Restore Pp,,,
+[HOLD_EFFECT_CURE_CONFUSION],Cure Confusion,,,
+[HOLD_EFFECT_CURE_STATUS],Cure Status,,,
+[HOLD_EFFECT_CONFUSE_FLAVOR],Confuse Flavor,,,
+[HOLD_EFFECT_ATTACK_UP],Attack Up,,,
+[HOLD_EFFECT_DEFENSE_UP],Defense Up,,,
+[HOLD_EFFECT_SPEED_UP],Speed Up,,,
+[HOLD_EFFECT_SP_ATTACK_UP],Sp Attack Up,,,
+[HOLD_EFFECT_SP_DEFENSE_UP],Sp Defense Up,,,
+[HOLD_EFFECT_CRITICAL_UP],Critical Up,,,
+[HOLD_EFFECT_RANDOM_STAT_UP],Random Stat Up,,,
+[HOLD_EFFECT_EVASION_UP],Evasion Up,,,
+[HOLD_EFFECT_WHITE_HERB],Restore Stats,,,
+[HOLD_EFFECT_MACHO_BRACE],Macho Brace,Brazal firme,,PBH adapted
+[HOLD_EFFECT_EXP_SHARE],Exp Share,,,
+[HOLD_EFFECT_QUICK_CLAW],Quick Claw,Garra rápida,,PBH adapted
+[HOLD_EFFECT_FRIENDSHIP_UP],Friendship Up,,,
+[HOLD_EFFECT_MENTAL_HERB],Mental Herb,Hierba mental,,PBH adapted
+[HOLD_EFFECT_CHOICE_BAND],Choice Band,Cinta elección,,PBH adapted
+[HOLD_EFFECT_FLINCH],Flinch,,,
+[HOLD_EFFECT_DOUBLE_PRIZE],Double Prize,,,
+[HOLD_EFFECT_REPEL],Repel,Repelente,,PBH adapted
+[HOLD_EFFECT_SOUL_DEW],Soul Dew,Rocío bondad,,PBH adapted
+[HOLD_EFFECT_DEEP_SEA_TOOTH],Deep Sea Tooth,Diente marino,,PBH adapted
+[HOLD_EFFECT_DEEP_SEA_SCALE],Deep Sea Scale,Escama marina,,PBH adapted
+[HOLD_EFFECT_CAN_ALWAYS_RUN],Can Always Run,,,
+[HOLD_EFFECT_PREVENT_EVOLVE],Prevent Evolve,,,
+[HOLD_EFFECT_FOCUS_BAND],Focus Band,Cinta aguante,,PBH adapted
+[HOLD_EFFECT_LUCKY_EGG],Lucky Egg,Huevo suerte,,PBH adapted
+[HOLD_EFFECT_SCOPE_LENS],Scope Lens,Periscopio,,PBH adapted
+[HOLD_EFFECT_LEFTOVERS],Leftovers,Restos,,PBH adapted
+[HOLD_EFFECT_LIGHT_BALL],Light Ball,Bola luminosa,,PBH adapted
+[HOLD_EFFECT_TYPE_POWER],Type Power,,,
+[HOLD_EFFECT_SHELL_BELL],Shell Bell,Cascabel concha,,PBH adapted
+[HOLD_EFFECT_LUCKY_PUNCH],Lucky Punch,Puño suerte,,PBH adapted
+[HOLD_EFFECT_METAL_POWDER],Metal Powder,Polvo metálico,,PBH adapted
+[HOLD_EFFECT_THICK_CLUB],Thick Club,Hueso grueso,,PBH adapted
+[HOLD_EFFECT_LEEK],Leek,Puerro,,PBH adapted
+[HOLD_EFFECT_CHOICE_SCARF],Choice Scarf,Bufanda elección,,PBH adapted
+[HOLD_EFFECT_CHOICE_SPECS],Choice Specs,Gafas elección,,PBH adapted
+[HOLD_EFFECT_DAMP_ROCK],Damp Rock,Roca lluvia,,PBH adapted
+[HOLD_EFFECT_GRIP_CLAW],Grip Claw,Garra garfio,,PBH adapted
+[HOLD_EFFECT_HEAT_ROCK],Heat Rock,Roca calor,,PBH adapted
+[HOLD_EFFECT_ICY_ROCK],Icy Rock,Roca helada,,PBH adapted
+[HOLD_EFFECT_LIGHT_CLAY],Light Clay,Refleluz,,PBH adapted
+[HOLD_EFFECT_SMOOTH_ROCK],Smooth Rock,Roca suave,,PBH adapted
+[HOLD_EFFECT_POWER_HERB],Power Herb,Hierba única,,PBH adapted
+[HOLD_EFFECT_BIG_ROOT],Big Root,Raíz grande,,PBH adapted
+[HOLD_EFFECT_EXPERT_BELT],Expert Belt,Cinta experto,,PBH adapted
+[HOLD_EFFECT_LIFE_ORB],Life Orb,Vidasfera,,PBH adapted
+[HOLD_EFFECT_METRONOME],Metronome,Metrónomo,,PBH adapted
+[HOLD_EFFECT_MUSCLE_BAND],Muscle Band,Cinta fuerte,,PBH adapted
+[HOLD_EFFECT_WIDE_LENS],Wide Lens,Lupa,,PBH adapted
+[HOLD_EFFECT_WISE_GLASSES],Wise Glasses,Gafas especiales,,PBH adapted
+[HOLD_EFFECT_ZOOM_LENS],Zoom Lens,Telescopio,,PBH adapted
+[HOLD_EFFECT_LAGGING_TAIL],Lagging Tail,Cola plúmbea,,PBH adapted
+[HOLD_EFFECT_FOCUS_SASH],Focus Sash,Banda aguante,,PBH adapted
+[HOLD_EFFECT_FLAME_ORB],Flame Orb,Llamasfera,,PBH adapted
+[HOLD_EFFECT_TOXIC_ORB],Toxic Orb,Toxisfera,,PBH adapted
+[HOLD_EFFECT_STICKY_BARB],Sticky Barb,Toxiestrella,,PBH adapted
+[HOLD_EFFECT_IRON_BALL],Iron Ball,,,
+[HOLD_EFFECT_BLACK_SLUDGE],Black Sludge,Lodo negro,,PBH adapted
+[HOLD_EFFECT_DESTINY_KNOT],Destiny Knot,Lazo destino,,PBH adapted
+[HOLD_EFFECT_SHED_SHELL],Shed Shell,Muda concha,,PBH adapted
+[HOLD_EFFECT_QUICK_POWDER],Quick Powder,Polvo veloz,,PBH adapted
+[HOLD_EFFECT_ADAMANT_ORB],Adamant Orb,Diamansfera,,PBH adapted
+[HOLD_EFFECT_LUSTROUS_ORB],Lustrous Orb,Lustresfera,,PBH adapted
+[HOLD_EFFECT_GRISEOUS_ORB],Griseous Orb,Griseosfera,,PBH adapted
+[HOLD_EFFECT_ENIGMA_BERRY],Enigma Berry,Baya Enigma,,PBH adapted
+[HOLD_EFFECT_RESIST_BERRY],Resist Berry,,,
+[HOLD_EFFECT_POWER_ITEM],Power Item,,,
+[HOLD_EFFECT_RESTORE_PCT_HP],Restore Pct Hp,,,
+[HOLD_EFFECT_MICLE_BERRY],Micle Berry,Baya Lagro,,PBH adapted
+[HOLD_EFFECT_CUSTAP_BERRY],Custap Berry,Baya Chiri,,PBH adapted
+[HOLD_EFFECT_JABOCA_BERRY],Jaboca Berry,Baya Jaboca,,PBH adapted
+[HOLD_EFFECT_ROWAP_BERRY],Rowap Berry,Baya Magua,,PBH adapted
+[HOLD_EFFECT_KEE_BERRY],Kee Berry,Baya Biglia,,PBH adapted
+[HOLD_EFFECT_MARANGA_BERRY],Maranga Berry,Baya Maranga,,PBH adapted
+[HOLD_EFFECT_PLATE],Plate,Armadura,,PBH adapted
+[HOLD_EFFECT_FLOAT_STONE],Float Stone,Piedra pómez,,PBH adapted
+[HOLD_EFFECT_EVIOLITE],Eviolite,Mineral evolutivo,,PBH adapted
+[HOLD_EFFECT_ASSAULT_VEST],Assault Vest,Chaleco asalto,,PBH adapted
+[HOLD_EFFECT_DRIVE],Drive,,,
+[HOLD_EFFECT_GEMS],Gems,,,
+[HOLD_EFFECT_ROCKY_HELMET],Rocky Helmet,Casco dentado,,PBH adapted
+[HOLD_EFFECT_AIR_BALLOON],Air Balloon,Globo helio,,PBH adapted
+[HOLD_EFFECT_RED_CARD],Red Card,Tarjeta roja,,PBH adapted
+[HOLD_EFFECT_RING_TARGET],Ring Target,Blanco,,PBH adapted
+[HOLD_EFFECT_BINDING_BAND],Binding Band,Banda atadura,,PBH adapted
+[HOLD_EFFECT_EJECT_BUTTON],Eject Button,Botón escape,,PBH adapted
+[HOLD_EFFECT_ABSORB_BULB],Absorb Bulb,Túberculo,,PBH adapted
+[HOLD_EFFECT_CELL_BATTERY],Cell Battery,Pila,,PBH adapted
+[HOLD_EFFECT_MEGA_STONE],Mega Stone,,,
+[HOLD_EFFECT_SAFETY_GOGGLES],Safety Goggles,Gafa protectora,,PBH adapted
+[HOLD_EFFECT_LUMINOUS_MOSS],Luminous Moss,Musgo brillante,,PBH adapted
+[HOLD_EFFECT_SNOWBALL],Snowball,Bola de nieve,,PBH adapted
+[HOLD_EFFECT_WEAKNESS_POLICY],Weakness Policy,Seguro debilidad,,PBH adapted
+[HOLD_EFFECT_PRIMAL_ORB],Primal Orb,,,
+[HOLD_EFFECT_PROTECTIVE_PADS],Protective Pads,Paracontacto,,PBH adapted
+[HOLD_EFFECT_TERRAIN_EXTENDER],Terrain Extender,Cubresuelos,,PBH adapted
+[HOLD_EFFECT_TERRAIN_SEED],Seeds,,,
+[HOLD_EFFECT_ADRENALINE_ORB],Adrenaline Orb,Nerviosfera,,PBH adapted
+[HOLD_EFFECT_MEMORY],Memory,,,
+[HOLD_EFFECT_Z_CRYSTAL],Z-Crystal,,,
+[HOLD_EFFECT_UTILITY_UMBRELLA],Utility Umbrella,Parasol multiuso,,PBH adapted
+[HOLD_EFFECT_EJECT_PACK],Eject Pack,Mochila escape,,PBH adapted
+[HOLD_EFFECT_ROOM_SERVICE],Room Service,Servicio raro,,PBH adapted
+[HOLD_EFFECT_BLUNDER_POLICY],Blunder Policy,Seguro fallo,,PBH adapted
+[HOLD_EFFECT_HEAVY_DUTY_BOOTS],Heavy Duty Boots,,,
+[HOLD_EFFECT_THROAT_SPRAY],Throat Spray,Espray bucal,,PBH adapted
+[HOLD_EFFECT_ABILITY_SHIELD],Ability Shield,Cápsula habilidad,,PBH adapted
+[HOLD_EFFECT_CLEAR_AMULET],Clear Amulet,Amuleto puro,,PBH adapted
+[HOLD_EFFECT_MIRROR_HERB],Mirror Herb,Hierba copia,,PBH adapted
+[HOLD_EFFECT_PUNCHING_GLOVE],Punching Glove,Guante de boxeo,,PBH adapted
+[HOLD_EFFECT_COVERT_CLOAK],Covert Cloak,Capa furtiva,,PBH adapted
+[HOLD_EFFECT_LOADED_DICE],Loaded Dice,Dado trucado,,PBH adapted
+[HOLD_EFFECT_BOOSTER_ENERGY],Booster Energy,Energía pot.,,PBH adapted
+[HOLD_EFFECT_OGERPON_MASK],Ogerpon Mask,,,
+[HOLD_EFFECT_BERSERK_GENE],Berserk Gene,Gen loco,,PBH adapted

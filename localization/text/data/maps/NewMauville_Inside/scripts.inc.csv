@@ -1,0 +1,4 @@
+key,en,es,status,notes
+NewMauville_Inside_Text_GeneratorRadiatingHeat,The generator is radiating heat that\ncan be felt even at a distance.\pIt looks like it should be turned off\nas soon as possible.$,El generador está irradiando\nuna gran cantidad de calor.\pSe diría que habría que apagarlo\nlo antes posible…$,,PBH
+NewMauville_Inside_Text_GeneratorQuietedDown,The generator quieted down.$,El generador está apagado.$,,PBH
+NewMauville_Inside_Text_SteppedOnSwitchGeneratorStopped,{PLAYER} stepped on the switch.\pClick…\p… … … … … … … …\n… … … … … … … …\pThe generator appears to have\nstopped…$,{PLAYER} pisó el interruptor.\pClic…\p(…)\pParece que el generador\nse ha apagado…$,,PBH

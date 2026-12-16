@@ -1,0 +1,7 @@
+key,en,es,status,notes
+RustboroCity_House1_Text_IllTradeIfYouWant,"Huh? My Pokémon is cute?\nSure, I knew that.\pBut if you really want, I'm willing\nto trade it to you.\pI'll trade you my {STR_VAR_2} for\na {STR_VAR_1} if you want.$","¿Qué? ¿Que mi Pokémon es una monada?\nEso ya lo sabía yo.\pPues, si te hace mucha ilusión, podría\nincluso dártelo a cambio de algo.\pSi quieres, te cambio mi {STR_VAR_2}\npor un {STR_VAR_1}.$",,PBH adapted
+RustboroCity_House1_Text_PleaseBeGoodToMyPokemon,Eheheh…\nPlease be good to my Pokémon.$,"Je, je, je…\nPórtate bien con mi Pokémon.$",,PBH adapted
+RustboroCity_House1_Text_DoesntLookLikeMonToMe,Huh? That doesn't look anything like\na {STR_VAR_1} to me.$,¿Eh? ¿Qué eso es un {STR_VAR_1}?\nPues a mí no me lo parece en absoluto…$,,PBH
+RustboroCity_House1_Text_YouDontWantToThatsOkay,"Oh, if you don't want to, that's okay.\nBut my Pokémon is cute, you know…$","Ah, pues si no quieres, peor para ti.\nPorque mi Pokémon es una monada…$",,PBH adapted
+RustboroCity_House1_Text_AnyPokemonCanBeCute,Any Pokémon can be cute if you raise\nit with care and kindness.$,Cualquier Pokémon puede ser mono\nsi lo crías con cariño y esmero.$,,PBH adapted
+RustboroCity_House1_Text_AllSortsOfPlaces,"In all sorts of places, there are all\nsorts of Pokémon and people.\pI find that fascinating, so I go to all\nsorts of places.$","En cada lugar hay gente y Pokémon\ndiferentes.\pEs muy curioso, por eso voy siempre\nde aquí para allá.$",,PBH adapted

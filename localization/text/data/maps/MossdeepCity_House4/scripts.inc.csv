@@ -1,0 +1,6 @@
+key,en,es,status,notes
+MossdeepCity_House4_Text_BrotherLikesToFindBases,My little brother says he likes to go\nfind people's SECRET BASES.$,Mi hermano pequeño dice que quiere\nencontrar las Bases Secretas\lde otros Entrenadores.$,,PBH adapted
+MossdeepCity_House4_Text_BrotherLikesToVisitBasesAndBattle,My little brother says he likes to\nvisit people's SECRET BASES and have\lPokémon battles.$,Mi hermano pequeño dice que le gusta\nvisitar las Bases Secretas de otros\lEntrenadores y desafiarlos.$,,PBH adapted
+MossdeepCity_House4_Text_YouMadeSecretBaseNearX,Was it you who made a SECRET BASE\nnear {STR_VAR_1}?$,¿Tú tienes una Base Secreta\nen la {STR_VAR_1}?$,,PBH adapted
+MossdeepCity_House4_Text_MakeSecretBase,You should make a SECRET BASE\nsomewhere. I'll go find it!$,Deberías crear una Base Secreta\nen alguna parte. ¡Yo iría a buscarla!$,,PBH adapted
+MossdeepCity_House4_Text_Skitty,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Miyaan?$,,,

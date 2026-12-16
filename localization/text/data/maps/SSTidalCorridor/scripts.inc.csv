@@ -1,0 +1,17 @@
+key,en,es,status,notes
+SSTidalCorridor_Text_ScottBattleFrontierInvite,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Scott:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, hi, hi!\n{PLAYER}{KUN}, {PLAYER}{KUN}!\pSomething's come up, so I have to\ndisembark, but am I glad to see you!\pCongratulations, League champion!\pThere's a place I'd like to invite\nsomeone like you.\pIt's the…\nBattle Frontier!\pWhat's the place like?\nYou'll understand when you see it!\pI've spoken with the ship's CAPTAIN\nabout this.\pThe next time you take a ferry,\nyou should be able to sail to\lthe Battle Frontier.\pOkay, {PLAYER}{KUN}, I'll be waiting for you\nat the Battle Frontier!$",,,
+SSTidal_Text_FastCurrentsHopeYouEnjoyVoyage,This ferry is built to plow through\nfast-running currents.\pWe hope you enjoy your voyage with us.\nFeel free to explore the ship.$,Este ferry ha sido construido para\nnavegar en las corrientes rápidas.\pOs deseamos un agradable viaje.\nNo dudéis en visitar el barco.$,,PBH
+SSTidal_Text_HopeYouEnjoyVoyage,We hope you enjoy your voyage on\nour ferry.$,Os deseamos un agradable viaje\nen nuestro ferry.$,,PBH
+SSTidal_Text_MadeLandInSlateport,We have made land in Slateport City.\nThank you for sailing with us.$,Hemos arribado a Ciudad Portual.\nGracias por navegar con nosotros.$,,PBH adapted
+SSTidal_Text_MadeLandInLilycove,We have made land in Lilycove City.\nThank you for sailing with us.$,Hemos arribado a Ciudad Calagua.\nGracias por navegar con nosotros.$,,PBH adapted
+SSTidalCorridor_Text_CanRestInCabin2,"It'll be some time before we make land,\nI reckon.\pYou can rest up in your cabin if you'd\nlike. Your cabin's No. 2.\pThe bed in there is soft and plushy.\nI can attest to how comfy it is!$",Creo que aún tardaremos algún tiempo\nen llegar a puerto.\pPuedes descansar en un camarote si\nlo deseas. El tuyo es el n.º 2.\pTiene una cama blandita y cómoda.\n¡Vas a dormir como un bebé!$,,PBH
+SSTidalCorridor_Text_WeveArrived,We've arrived!$,¡Hemos llegado a puerto!$,,PBH
+SSTidalCorridor_Text_VisitOtherCabins,Go visit other cabins.\nTrainers bored of the boat trip will\lbe itching to battle.$,"Visita otros camarotes, si quieres.\nSin duda habrá Entrenadores aburridos\ldel viaje que estarán deseando luchar.$",,PBH adapted
+SSTidalCorridor_Text_EnjoyYourCruise,Enjoy your cruise!$,¡Disfruta del crucero!$,,PBH
+SSTidalCorridor_Text_HorizonSpreadsBeyondPorthole,The horizon spreads beyond\nthe porthole.$,La línea del horizonte se pierde\nen el infinito.$,,PBH
+SSTidalCorridor_Text_BrineyWelcomeAboard,"{TEXT_COLORS RED LIGHT_RED WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome aboard, {PLAYER}{KUN}!\pThey made me honorary captain of\nthe S.S. Tidal!\pYou can call me CAPTAIN Briney now!\pYou know, I retired once before,\nbut when I saw this majestic ship…\pLet me just say, it stirred my sleeping\nsoul as a sailor!$",,,
+SSTidalCorridor_Text_Peeko,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pihyo pihyohyo…$,,,
+SSTidalCorridor_Text_Cabin1,Cabin 1$,Camarote 1$,,PBH
+SSTidalCorridor_Text_Cabin2,Cabin 2$,Camarote 2$,,PBH
+SSTidalCorridor_Text_Cabin3,Cabin 3$,Camarote 3$,,PBH
+SSTidalCorridor_Text_Cabin4,Cabin 4$,Camarote 4$,,PBH

@@ -1,0 +1,12 @@
+key,en,es,status,notes
+Route228_House1_EventScript_SNUltimate_Done,Splendid! Use that move well.$,,,
+Route228_House1_EventScript_SNUltimate_ByeT,Come back anytime.$,,,
+Route228_House1_EventScript_SNUltimate_WhichMon,Which Pokémon should learn it?$,,,
+Route228_House1_EventScript_SNUltimate_Cancel,CANCEL$,,,
+Route228_House1_EventScript_SNUltimate_N2,HYDRO CANNON$,Hidrocañón$,,PBH adapted
+Route228_House1_EventScript_SNUltimate_N1,BLAST BURN$,Anillo ígneo$,,PBH adapted
+Route228_House1_EventScript_SNUltimate_N0,FRENZY PLANT$,Planta feroz$,,PBH adapted
+Route228_House1_EventScript_SNUltimate_Which,Which move shall I teach?$,,,
+Route228_House1_EventScript_SNUltimate_Friend,Hmm… The Pokémon at the head of your\nparty doesn't trust you completely\lyet. Come back when your bond is\lperfect.$,,,
+Route228_House1_EventScript_SNUltimate_Hello,The ultimate moves! Shall I teach them\nto your Pokémon? Only a fully evolved\lstarter Pokémon that trusts you\lcompletely can learn them.$,,,
+Route228_House1_Text_PtSign1,"To the POKéMON listed here, the\nultimate moves may be taught!\pThe blazing fire POKéMON Charizard\nTyphlosion\pBlaziken Infernape\pThe restless water POKéMON Blastoise\nFeraligatr\pSwampert Empoleon\pThe quiet grass POKéMON Venusaur\nMeganium\pSceptile Torterra$",,,

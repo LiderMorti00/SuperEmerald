@@ -1,0 +1,4 @@
+key,en,es,status,notes
+Route218_East_Text_PtNpc1,Boy… I sure am thirsty…$,,,
+Route218_East_EventScript_SNFisher_Ask,"Yes, sir! An OLD ROD is a good thing!\pYou think so too, am I right?$",,,
+Route218_East_EventScript_SNFisher_After,"First, you face any body of water, then\nyou use your fishing rod.\pNext, you focus! If a Pokémon bites,\n“!” appears.\pThat's your cue to reel it in!$",,,

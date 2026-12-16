@@ -1,0 +1,5 @@
+key,en,es,status,notes
+PokemonLeague_LancesRoom_Text_Intro,"I'm Karen of the Elite Four.\pYou're {PLAYER}? How amusing.\pI love dark-type Pokémon.\pI find their wild, tough image\nso appealing. And they're so\lstrong.\pThink you can take them?\nJust try to entertain me.{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
+PokemonLeague_LancesRoom_Text_RematchIntro,"Well, well. {PLAYER} again.\pStrong Pokémon. Weak Pokémon.\nThat is only the selfish\lperception of people.\pTruly skilled trainers should try\nto win with their favorites.\pShow me how far you have come!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
+PokemonLeague_LancesRoom_Text_Defeat,"Well, aren't you good.\nI like that in a trainer.$",,,
+PokemonLeague_LancesRoom_Text_PostBattle,Strong Pokémon. Weak Pokémon.\nThat is only the selfish\lperception of people.\pTruly skilled trainers should try\nto win with their favorites.\pI like your style. You understand\nwhat's important.\pGo on--the champion is waiting.$,,,

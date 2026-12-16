@@ -1,0 +1,12 @@
+key,en,es,status,notes
+VioletGym_Text_Falkner_Intro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Falkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Falkner, the Violet Pokémon\ngym leader!\pPeople say you can clip\nFLYING-type Pokémon's wings\pwith a jolt of electricity…\nI won't allow such insults to bird\lPokémon!\pI'll show you the real power\nof the magnificent bird Pokémon!$",,,
+VioletGym_Text_BirdKeeperAbe_After,"This is pathetic, losing to some\nrookie trainer…$",,,
+VioletGym_Text_BirdKeeperAbe_Beaten,This can't be true!$,,,
+VioletGym_Text_BirdKeeperAbe_Seen,Let me see if you are good\nenough to face Falkner!$,,,
+VioletGym_Text_BirdKeeperRod_After,Falkner's skills are for real!\pDon't get cocky just because\nyou beat me!$,,,
+VioletGym_Text_BirdKeeperRod_Beaten,Gaaah!$,,,
+VioletGym_Text_BirdKeeperRod_Seen,The keyword is guts!\pThose here are training night and\nday to become bird Pokémon masters.\pCome on!$,,,
+VioletGym_Text_GymGuide_Intro,Falkner's birds can swoop in fast.\pSave an ELECTRIC or ROCK move for\nhis Pidgeot. It's holding a berry!$,,,
+VioletGym_Text_GymGuide_Win,"You grounded Falkner's team!\pThat ZEPHYRBADGE looks good on\nyou, {PLAYER}.$",,,
+VioletCity_Gym_Text_GymStatue,Violet City POKéMON GYM\pFalkner's Certified Trainers:\nGold$,,,
+VioletCity_Gym_Text_GymStatueCertified,"Violet City POKéMON GYM\pFalkner's Certified Trainers:\nGold, {PLAYER}$",,,

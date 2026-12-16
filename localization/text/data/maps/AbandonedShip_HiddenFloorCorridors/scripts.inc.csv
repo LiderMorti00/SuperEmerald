@@ -1,0 +1,6 @@
+key,en,es,status,notes
+AbandonedShip_HiddenFloorCorridors_Text_Rm1DoorIsLocked,The door is locked.\p“RM. 1” is painted on the door.$,La puerta está cerrada.\pEn la puerta pone “Cabina 1”.$,,PBH adapted
+AbandonedShip_HiddenFloorCorridors_Text_Rm2DoorIsLocked,The door is locked.\p“RM. 2” is painted on the door.$,La puerta está cerrada.\pEn la puerta pone “Cabina 2”.$,,PBH adapted
+AbandonedShip_HiddenFloorCorridors_Text_Rm4DoorIsLocked,The door is locked.\p“RM. 4” is painted on the door.$,La puerta está cerrada.\pEn la puerta pone “Cabina 4”.$,,PBH adapted
+AbandonedShip_HiddenFloorCorridors_Text_Rm6DoorIsLocked,The door is locked.\p“RM. 6” is painted on the door.$,La puerta está cerrada.\pEn la puerta pone “Cabina 6”.$,,PBH adapted
+AbandonedShip_HiddenFloorCorridors_Text_InsertedKey,"{PLAYER} inserted and turned the\nKEY.\pThe inserted KEY stuck fast,\nbut the door opened.$","{PLAYER} ha metido la Llave\ny la ha hecho girar.\pLa Llave se ha quedado atascada,\npero la puerta se ha abierto.$",,PBH adapted

@@ -1,0 +1,28 @@
+key,en,es,status,notes
+sText_BerryBlenderStart,Starting up the BERRY BLENDER.\pPlease select a BERRY from your BAG\nto put in the BERRY BLENDER.\p,,,
+sText_WasMade, was made!,,,
+[BLENDER_MISTER],MISTER,Señor,,PBH
+[BLENDER_LADDIE],LADDIE,Señora,,PBH
+[BLENDER_LASSIE],LASSIE,Señorita,,PBH
+[BLENDER_MASTER],MASTER,Maestro,,PBH
+[BLENDER_DUDE],DUDE,Pibe,,PBH
+[BLENDER_MISS],MISS,Dama,,PBH
+sText_CommunicationStandby,Communication standby…,Esperando conexión…,,PBH adapted
+sText_WouldLikeToBlendAnotherBerry,Would you like to blend another BERRY?,,,
+sText_RunOutOfBerriesForBlending,You've run out of BERRIES for\nblending in the BERRY BLENDER.\p,,,
+sText_YourPokeblockCaseIsFull,Your {POKEBLOCK} CASE is full.\p,,,
+sText_HasNoBerriesToPut, has no BERRIES to put in\nthe BERRY BLENDER.,,,
+sText_ApostropheSPokeblockCaseIsFull,'s {POKEBLOCK} CASE is full.\p,,,
+sText_BlendingResults,RESULTS OF BLENDING,,,
+sText_SpaceBerry, BERRY,,,
+sText_Time,Time:,,,
+sText_Min, min. , min ,,PBH adapted
+sText_Sec, sec., segundos,,PBH adapted
+sText_MaximumSpeed,MAXIMUM SPEED,,,
+sText_RPM, RPM,,,
+sText_Ranking,RANKING,,,
+sText_TheLevelIs,The level is ,,,
+sText_TheFeelIs,", and the feel is ",,,
+sText_SavingDontTurnOff2,SAVING…\nDON'T TURN OFF THE POWER.,Guardando…\nNo apagues la consola.,,PBH
+sText_BlenderMaxSpeedRecord,BERRY BLENDER\nMAXIMUM SPEED RECORD!,Licuabayas\n¡Récord de velocidad!,,PBH
+sText_234Players,2 PLAYERS\n3 PLAYERS\n4 PLAYERS,2 Jugad.\n3 Jugad.\n4 Jugad.,,PBH

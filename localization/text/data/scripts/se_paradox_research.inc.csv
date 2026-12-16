@@ -1,0 +1,8 @@
+key,en,es,status,notes
+SE_TERA_Text_ParadoxReturn,I'm going back to the Safari Zone\nto study some reports from Paldea.\pCome see me at the gate.$,,,
+SE_TERA_Text_ParadoxNeedDonphan,Have you heard of Paradox Pokémon?\nSome resemble familiar species.\pI'd like to compare one of them\nwith a Donphan from Johto.\pCould you show me a Donphan\nin your party?$,,,
+SE_TERA_Text_ParadoxPast,Your Donphan's tusks are much\nshorter than a Great Tusk's.\pI've been caring for one from\nPaldea. Would you take it along\land observe how it behaves?$,,,
+SE_TERA_Text_ParadoxBringTusk,Bring a Great Tusk in your party\nwhen you're ready to compare it\lwith another Paradox Pokémon.$,,,
+SE_TERA_Text_ParadoxIron,"See how Great Tusk walks?\nIron Treads rolls instead.\pBoth resemble Donphan, but they're\neach a species in their own right.\pWould you care for Iron Treads\nand observe it, too?$",,,
+SE_TERA_Text_ParadoxComplete,Thank you for helping with my\nresearch. Now you can observe both\lPokémon for yourself.$,,,
+SE_TERA_Text_ParadoxLater,Of course. Come back when you're\nready to take it with you.$,,,

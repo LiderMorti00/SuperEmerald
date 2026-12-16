@@ -1,0 +1,5 @@
+key,en,es,status,notes
+PokemonLeague_BerthaRoom_Text_Defeat,"You're quite something, youngster.\pI like how you and your Pokémon earned\nthe win by working as one.\pThat's what makes you so strong.\pAhahaha! I think that you can go as\nfar as you want.$",,,
+PokemonLeague_BerthaRoom_Text_PostBattleSpeech,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bertha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The trainer in the next room is a much\nmore formidable opponent.\pYou really must have your wits about\nyou.\pHowever, I think you can go as far as\nyou desire. Ahahaha!$",,,
+PokemonLeague_BerthaRoom_Text_IntroSpeech,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bertha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well.\pYou're quite the adorable trainer, but\nyou've also got a spine.\pAhaha! I'm Bertha.\pI have a preference for Ground-type\nPokémon.\pWell, would you show this old lady how\nmuch you've learned?$",,,
+PokemonLeague_BerthaRoom_Text_SERematchIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bertha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well. Back again,\nyoungster?\pAhaha! This old lady has been looking\nforward to it.\pShow me how much stronger you've\nbecome!$",,,

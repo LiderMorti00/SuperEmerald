@@ -1,0 +1,56 @@
+key,en,es,status,notes
+gText_SaveFileCorrupted,The save file is corrupted. The\nprevious save file will be loaded.,La partida está dañada. Se\ncargará la partida previa.,,PBH
+gText_SaveFileErased,The save file has been erased\ndue to corruption or damage.,Se ha borrado la partida\npor corrupción o daño.,,PBH
+gText_BatteryRunDry,"The internal battery has run dry.\nThe game can be played.\pHowever, clock-based events will\nno longer occur.","Se ha agotado la pila itnerna.\nPuedes seguir jugando.\pSin embargo, no habrá más\neventos temporales.",,PBH
+gText_MainMenuNewGame,NEW GAME,Nueva partida,,PBH
+gText_MainMenuContinue,CONTINUE,Continuar,,PBH
+gText_MainMenuOption,OPTION,Opciones,,PBH
+gText_MainMenuMysteryGift,MYSTERY GIFT,Regalo misterioso,,PBH
+gText_MainMenuMysteryEvents,MYSTERY EVENTS,Evento misterioso,,PBH
+gText_WirelessNotConnected,The Wireless Adapter is not\nconnected.,El adaptador inalámbrico\nno está conectado.,,PBH
+gText_MysteryGiftCantUse,MYSTERY GIFT can't be used while\nthe Wireless Adapter is attached.,El regalo misterioso no es compatible\ncon el adaptador inalámbrico.,,PBH
+gText_MysteryEventsCantUse,MYSTERY EVENTS can't be used while\nthe Wireless Adapter is attached.,No se puede acceder a eventos\ncon el adaptador conectado.,,PBH
+gText_ContinueMenuPlayer,PLAYER,Jugador,,PBH
+gText_ContinueMenuTime,TIME,Tiempo,,PBH
+gText_ContinueMenuPokedex,POKéDEX,Pokédex,,PBH
+gText_ContinueMenuBadges,BADGES,Medallas,,PBH
+sMalePresetNames@980aca19,STU,,,
+sMalePresetNames@60cced3e,MILTON,,,
+sMalePresetNames@6c95f119,TOM,,,
+sMalePresetNames@21f76e09,KENNY,,,
+sMalePresetNames@89c4c42c,REID,,,
+sMalePresetNames@ff472ee9,JUDE,,,
+sMalePresetNames@355489ce,JAXSON,,,
+sMalePresetNames@e106ffce,EASTON,,,
+sMalePresetNames@b26cc34d,WALKER,,,
+sMalePresetNames@0ed4e2fa,TERU,,,
+sMalePresetNames@dd6a74aa,JOHNNY,,,
+sMalePresetNames@13205877,BRETT,,,
+sMalePresetNames@42269c24,SETH,,,
+sMalePresetNames@c05cc5a3,TERRY,,,
+sMalePresetNames@28251794,CASEY,,,
+sMalePresetNames@d8fb4ea1,DARREN,,,
+sMalePresetNames@c6cf562e,LANDON,,,
+sMalePresetNames@4cae1c29,COLLIN,,,
+sMalePresetNames@8d02f05e,STANLEY,,,
+sMalePresetNames@c07c8bf5,QUINCY,,,
+sFemalePresetNames@cd682ea5,KIMMY,,,
+sFemalePresetNames@39999cc7,TIARA,,,
+sFemalePresetNames@455f63b8,BELLA,,,
+sFemalePresetNames@87e08a2d,JAYLA,,,
+sFemalePresetNames@c23379d3,ALLIE,,,
+sFemalePresetNames@7deb7255,LIANNA,,,
+sFemalePresetNames@1d754b24,SARA,,,
+sFemalePresetNames@d707b60c,MONICA,,,
+sFemalePresetNames@34770233,CAMILA,,,
+sFemalePresetNames@960a1ae3,AUBREE,,,
+sFemalePresetNames@0586092a,RUTHIE,,,
+sFemalePresetNames@be761ddb,HAZEL,,,
+sFemalePresetNames@5be5f955,NADINE,,,
+sFemalePresetNames@43cf2984,TANJA,,,
+sFemalePresetNames@7ee1c56a,YASMIN,,,
+sFemalePresetNames@d31ef876,NICOLA,,,
+sFemalePresetNames@c02d4e6d,LILLIE,,,
+sFemalePresetNames@c05ccda3,TERRA,,,
+sFemalePresetNames@45134ab5,LUCY,,,
+sFemalePresetNames@67ae86db,HALIE,,,

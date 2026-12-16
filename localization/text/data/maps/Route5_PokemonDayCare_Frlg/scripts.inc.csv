@@ -1,0 +1,16 @@
+key,en,es,status,notes
+Route5_PokemonDayCare_Text_WantMeToRaiseMon,I run the DAY-CARE service.\pWould you like me to raise one of\nyour Pokémon?$,,,
+Route5_PokemonDayCare_Text_ComeAgain,Come again.$,,,
+Route5_PokemonDayCare_Text_WhichMonShouldIRaise,Which Pokémon should I raise?$,,,
+Route5_PokemonDayCare_Text_ComeAnytimeYouLike,Fine.\nCome anytime you like.$,,,
+Route5_PokemonDayCare_Text_LookAfterMonForAWhile,"Fine, I'll look after your\n{STR_VAR_1} for a while.$",,,
+Route5_PokemonDayCare_Text_ComeSeeMeInAWhile,Come see me in a while.$,,,
+Route5_PokemonDayCare_Text_MonNeedsToSpendMoreTime,You're back already?\pYour {STR_VAR_1} needs to spend\nsome more time with me.$,,,
+Route5_PokemonDayCare_Text_OweMeXForMonsReturn,You owe me ¥{STR_VAR_2} for the return\nof this Pokémon.$,,,
+Route5_PokemonDayCare_Text_ThankYouHeresMon,Thank you!\nHere's your Pokémon.$,,,
+Route5_PokemonDayCare_Text_PlayerGotMonBack,{PLAYER} got {STR_VAR_1} back\nfrom the DAY-CARE MAN.$,,,
+Route5_PokemonDayCare_Text_OnlyHaveOneMonWithYou,Oh? You only have one Pokémon\nwith you.$,,,
+Route5_PokemonDayCare_Text_WhatWillYouBattleWith,"If you leave me that Pokémon,\nwhat will you battle with?$",,,
+Route5_PokemonDayCare_Text_MonHasGrownByXLevels,"Your {STR_VAR_1} has grown a lot.\nYes, quite a lot, I'd say.\pLet me see…\nBy level, it's grown by {STR_VAR_2}.\pAren't I great?$",,,
+Route5_PokemonDayCare_Text_YouveGotNoRoomForIt,You can't take this Pokémon back\nif you've got no room for it.$,,,
+Route5_PokemonDayCare_Text_DontHaveEnoughMoney,You don't have enough money.$,No tienes suficiente dinero.{PAUSE_UNTIL_PRESS}$,,PBH adapted

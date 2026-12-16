@@ -1,0 +1,5 @@
+key,en,es,status,notes
+sText_AuroraTicketForYou,Thank you for using the MYSTERY\nGIFT System.\pYou must be {PLAYER}.\nThere is a ticket here for you.$,"Gracias por usar el sistema\ndel Regalo Misterioso.\pDebes de ser {PLAYER}, ¿no?\pPues tenemos un ticket para ti.$",,PBH adapted
+sText_AuroraTicketUseAtPort,It appears to be for use at the\nLilycove City port.\pWhy not give it a try and see what\nit is about?$,Parece que puedes usarlo en el\npuerto de Ciudad Calagua.\p¿Por qué no curioseas un poco\npara ver de qué va la cosa?$,,PBH adapted
+sText_AuroraTicketThankYou,Thank you for using the MYSTERY\nGIFT System.$,Gracias por usar el sistema\ndel Regalo Misterioso.$,,PBH adapted
+sText_AuroraTicketBagFull,"Oh, I'm sorry, {PLAYER}.\nYour BAG's KEY ITEMS POCKET is full.\pPlease store something on your PC,\nthen come back for this.$","Lo siento, {PLAYER}. El Bolsillo\nde los Objetos Clave está lleno.\pGuarda algo en el PC y vuelve\nmás tarde.$",,PBH adapted

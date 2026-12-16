@@ -1,0 +1,17 @@
+key,en,es,status,notes
+gText_NoRibbonWinners,There are no RIBBON winners.,,,
+[POKENAV_MENUITEM_MAP],Check the map of this region,,,
+[POKENAV_MENUITEM_CONDITION],Check POKéMON in detail.,Mira los Pokémon en detalle.,,PBH
+[POKENAV_MENUITEM_MATCH_CALL],Call a registered TRAINER.,Llama a un entrenador registrado.,,PBH
+[POKENAV_MENUITEM_RIBBONS],Check obtained RIBBONS.,Chequea cintas obtenidas.,,PBH
+[POKENAV_MENUITEM_SWITCH_OFF],Put away the POKéNAV.,Apaga el PokéNav.,,PBH
+[POKENAV_MENUITEM_CONDITION_PARTY],Check party POKéMON in detail.,Mira tu equipo en detalle.,,PBH
+[POKENAV_MENUITEM_CONDITION_SEARCH],Check all POKéMON in detail.,Busca la condición de cualquier Pokémon.,,PBH
+[POKENAV_MENUITEM_CONDITION_CANCEL],Return to the POKéNAV menu.,Vuelve al menú.,,PBH
+[POKENAV_MENUITEM_CONDITION_SEARCH_COOL],Find cool POKéMON.,Encuentra Pokémon carismáticos.,,PBH
+[POKENAV_MENUITEM_CONDITION_SEARCH_BEAUTY],Find beautiful POKéMON.,Encuentra Pokémon bellos.,,PBH
+[POKENAV_MENUITEM_CONDITION_SEARCH_CUTE],Find cute POKéMON.,Encuentra Pokémon dulces.,,PBH
+[POKENAV_MENUITEM_CONDITION_SEARCH_SMART],Find smart POKéMON.,Encuentra Pokémon ingeniosos.,,PBH
+[POKENAV_MENUITEM_CONDITION_SEARCH_TOUGH],Find tough POKéMON.,Encuentra Pokémon duros.,,PBH
+[POKENAV_MENUITEM_CONDITION_SEARCH_CANCEL],Return to the CONDITION menu.,Vuelve al menú.,,PBH
+[POKENAV_MENUITEM_JOURNAL],Check your objectives and quests.,,,

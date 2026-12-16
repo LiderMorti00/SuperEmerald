@@ -1,0 +1,24 @@
+key,en,es,status,notes
+[29],You have no POKéMON.,,,
+sText_Trade4,TRADE,,,
+[MENU_SUMMARY],SUMMARY,Sumario,,PBH
+[MENU_SWITCH],SWITCH,Cambiar,,PBH
+[MENU_ITEM],ITEM,Objeto,,PBH
+[MENU_TAKE_ITEM],TAKE,Recoger,,PBH
+[MENU_MOVE_ITEM],MOVE,Mover,,PBH
+[MENU_MAIL],MAIL,Correo,,PBH
+[MENU_READ],READ,Leer,,PBH
+[MENU_SHIFT],SHIFT,Cambiar,,PBH
+[MENU_SEND_OUT],SEND OUT,Enviar,,PBH
+[MENU_ENTER],ENTER,Entrar,,PBH
+[MENU_NO_ENTRY],NO ENTRY,No entrar,,PBH
+[MENU_STORE],STORE,Guardar,,PBH
+[MENU_CATALOG_BULB],Light bulb,Bombilla,,PBH
+[MENU_CATALOG_OVEN],Microwave oven,Microondas,,PBH
+[MENU_CATALOG_WASHING],Washing machine,Lavadora,,PBH
+[MENU_CATALOG_FRIDGE],Refrigerator,Frigorífico,,PBH
+[MENU_CATALOG_FAN],Electric fan,Ventilador,,PBH
+[MENU_CATALOG_MOWER],Lawn mower,Cortacésped,,PBH
+[MENU_CHANGE_FORM],Change form,Cambiar forma,,PBH
+[MENU_CHANGE_ABILITY],Change Ability,Cambiar habilidad,,PBH
+[MENU_HM_LIST],FIELD MOVES,,,

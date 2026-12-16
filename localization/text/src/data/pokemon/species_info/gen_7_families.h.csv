@@ -1,0 +1,255 @@
+key,en,es,status,notes
+[SPECIES_ROWLET].speciesName,Rowlet,,,
+categoryName@63ceed98,Grass Quill,Pluma hoja,,PBH adapted
+description@8d730997,"This wary Pokémon uses photosynthesis\nto store up energy during the day, while\nbecoming active at night. Silently it\nglides, drawing near to its target.","Es cauteloso, desconfiado y de\nnaturaleza nocturna. Durante el día\nacumula energía mediante la fotosíntesis.",,PBH
+[SPECIES_DARTRIX].speciesName,Dartrix,,,
+categoryName@731aa40c,Blade Quill,Pluma filo,,PBH
+description@1b8f6926,"A bit of a dandy, it spends its free time\npreening its wings. Its preoccupation\nwith any dirt on its plumage can leave\nit unable to battle.",Ataca a sus presas y enemigos lanzándoles\nplumas sorprendentemente afiladas.\nAcierta prácticamente siempre.,,PBH
+[SPECIES_DECIDUEYE].speciesName,Decidueye,,,
+categoryName@3fc828f2,Arrow Quill,Pluma flecha,,PBH
+description@0f287084,"Decidueye is cool and cautious.\nIt fires arrow quills from its wings with\nsuch precision, they can pierce a pebble\nat distances of over a hundred yards.","Aunque es extremadamente cauteloso y\ncalmado por naturaleza, si lo pillan por\nsorpresa, el pánico se apodera de él.",,PBH
+description@f3551891,The air stored inside the rachises\nof Decidueye's feathers insulates\nthe Pokémon against Hisui's extreme\ncold.,El aire almacenado dentro de los raquis\nde las plumas de Decidueye aísla\nal Pokémon contra el frío\nextremo de Hisui.,,PBH
+[SPECIES_LITTEN].speciesName,Litten,,,
+categoryName@ee3d8888,Fire Cat,Gato fuego,,PBH adapted
+description@963bfc6f,"While grooming itself, it builds up fur\ninside its stomach. It sets the fur alight\nand spews fiery attacks, which change\nbased on how it coughs.",Prende las bolas de pelo que se forman\nen su estómago tras acicalarse.\nLas llamas que escupe tienen formas\nvariopintas.,,PBH
+[SPECIES_TORRACAT].speciesName,Torracat,,,
+description@261a73f4,"At its throat, it bears a bell of fire. The\nbell rings brightly whenever this Pokémon\nspits fire. With a single punch, it can bend\nan iron bar right over.","Se enorgullece de la fuerza de sus\npatas delanteras, con las que es\ncapaz de doblar barras de acero de un\nsolo golpe.",,PBH
+[SPECIES_INCINEROAR].speciesName,Incineroar,,,
+categoryName@350efbd8,Heel,Rudo,,PBH
+description@3961c685,"This Pokémon has a violent, selfish\ndisposition. If it's not in the mood to\nlisten, it will ignore its Trainer's orders\nwith complete nonchalance.","Posee un carácter rudo y egoísta. Si un\nEntrenador no le cae en gracia, ignora\nsus órdenes con total impasibilidad.",,PBH
+[SPECIES_POPPLIO].speciesName,Popplio,,,
+categoryName@ed4caa6e,Sea Lion,León marino,,PBH adapted
+description@fecd0ad0,"This Pokémon snorts body fluids from\nits nose, blowing balloons to smash into\nits foes. It practices diligently so it can\nlearn to make big bubbles.",Monta sobre las burbujas de agua para\nrealizar grandes saltos. Su estilo de\ncombate es bastante acrobático.,,PBH
+[SPECIES_BRIONNE].speciesName,Brionne,,,
+categoryName@23e37110,Pop Star,Fama,,PBH adapted
+description@0a44f6dc,"It cares deeply for its companions.\nWhen its Trainer is feeling down, it\nperforms a cheery dance with a sequence\nof water balloons  to try and help.",Un bailarín consumado. Crea globos de\nagua con los que golpea a sus rivales una\ny otra vez sin dejar de bailar.,,PBH
+[SPECIES_PRIMARINA].speciesName,Primarina,,,
+categoryName@044dd694,Soloist,Solista,,PBH
+description@1ee8077a,It controls its water balloons with song.\nThe melody is learned from others of\nits kind and is passed down from one\ngeneration to the next.,Primarina considera los combates como\nun escenario ideal donde abatir a su\npresa con un canto y un baile que\nderrochan elegancia.,,PBH
+[SPECIES_PIKIPEK].speciesName,Pikipek,,,
+categoryName@c8d636df,Woodpecker,Carpintero,,PBH
+description@6fe3aa1e,"This Pokémon feeds on berries, whose\nleftover seeds become the ammunition for\nthe attacks it fires off from its mouth.\nIt uses holes in trees for nesting.",Hace agujeros en los árboles a una\nvelocidad de 16 picotazos por segundo\ny los utiliza como despensa o como\nsu nido.,,PBH
+[SPECIES_TRUMBEAK].speciesName,Trumbeak,,,
+categoryName@4cad6d42,Bugle Beak,Trompeta,,PBH
+description@f022fba0,"By bending its beak, it can produce a\nvariety of calls and brand itself a noisy\nnuisance for its neighbors. It eats\nberries and stores their seeds in its beak.",Almacena en su pico las semillas de las\nbayas de las que se alimenta para usarlas\ncomo arma contra enemigos y posibles\npresas.,,PBH
+[SPECIES_TOUCANNON].speciesName,Toucannon,,,
+categoryName@5854debe,Cannon,Cañón,,PBH
+description@dc68efbc,"When it battles, within its beak, its\ninternal gases ignite, explosively\nlaunching seeds with enough power to\npulverize boulders.",Hace estallar los gases de su interior\npara disparar semillas por el pico con\nuna potencia capaz de pulverizar\nrocas enormes.,,PBH
+[SPECIES_YUNGOOS].speciesName,Yungoos,,,
+categoryName@643bf61f,Loitering,Patrulla,,PBH
+description@6b5101bb,"With its sharp fangs, it will bite anything.\nIt wanders around in a never-ending\nsearch for food. At dusk, it collapses\nand falls asleep on the spot.","Sus afilados colmillos lo atraviesan todo.\nNo es autóctono de Alola, sino que\nproviene de otra región.",,PBH
+[SPECIES_GUMSHOOS].speciesName,Gumshoos,,,
+categoryName@cc12870a,Stakeout,Vigilante,,PBH
+[SPECIES_GRUBBIN].speciesName,Grubbin,,,
+[SPECIES_GRUBBIN].categoryName,Larva,,,
+description@e9499588,"They often gather near places frequented\nby electric Pokémon in order to avoid being\nattacked by bird Pokémon, though it\nnormally lives underground.",Con sus duras mandíbulas arranca la\ncorteza de los árboles y sorbe la savia.\nSuele habitar bajo tierra.,,PBH
+[SPECIES_CHARJABUG].speciesName,Charjabug,,,
+categoryName@2eda024d,Battery,Batería,,PBH
+description@27f731a7,"From the food it digests, it generates\nelectricity, and it stores this energy in\nits electric sac. On camping trips, people\nare grateful to have one around.",Al hacer la digestión genera energía\neléctrica que almacena en la bolsa que\nposee para tal efecto.,,PBH
+[SPECIES_VIKAVOLT].speciesName,Vikavolt,,,
+categoryName@89942442,Stag Beetle,Escarabajo,,PBH
+[SPECIES_CRABRAWLER].speciesName,Crabrawler,,,
+categoryName@eeb37836,Boxing,Púgil,,PBH
+description@c12371cb,"While guarding its weak points with its\npincers, it looks for an opening and\nunleashes punches. When it loses, it\nfoams at the mouth and faints.","Suele perder las pinzas por usarlas\ndemasiado, pero enseguida le vuelven a\ncrecer. Estas tienen poca carne, pero\nes muy apreciada.",,PBH
+[SPECIES_CRABOMINABLE].speciesName,Crabominable,,,
+categoryName@27081df2,Woolly Crab,Cangrejopelo,,PBH
+description@0d08a5f3,"It aimed for the top but got lost and\nended up on a snowy mountain. Being forced\nto endure the cold, this Pokémon evolved\nand grew thick fur.","Tras perderse intentando coronar una\nalta montaña, desarrolló una capa\nde pelo para protegerse del frío.",,PBH
+description@6033ebcb,"It can pulverize reinforced concrete with\na light swing of one of its fists, each of\nwhich is covered in a thick layer of ice.",,,
+[SPECIES_ORICORIO_BAILE].speciesName,Oricorio,,,
+categoryName@fac3d165,Dancing,Danza,,PBH
+description@50256c78,It wins the hearts of its enemies\nwith its passionate dancing and then\nuses the opening it creates to\nburn them up with blazing flames.,Gana los corazones de sus enemigos\ncon su apasionada danza y luego\nutiliza la apertura que crea para\nquemarlos con llamas ardientes.,,PBH
+description@0e14c8ee,"This form of Oricorio has sipped\nyellow nectar. It uses nimble steps to\napproach opponents, then knocks\nthem out with electric punches.","Esta forma de Oricorio ha bebido\nnectar amarillo. Usa pasos ágiles para\nacercarse a los oponentes, y luego\nlos noquea con golpes eléctricos.",,PBH
+description@4e2917ba,"This form of Oricorio has sipped\npink nectar. It elevates its mind with\nthe gentle steps of its dance, then\nunleashes its psychic energy.",Esta forma de Oricorio ha bebido\nnectar rosa. Eleva su mente con\nlos suaves pasos de su danza y luego\ndesata su energía psíquica.,,PBH
+description@9c9f56eb,"It charms its opponents with its\nrefined dancing. When they let their\nguard down, it places a curse on\nthem that will bring on their demise.","Encanta a sus oponentes con su\ndanza refinada. Cuando bajan la\nguardia, les lanza una maldición\nque traerá su perdición.",,PBH
+[SPECIES_CUTIEFLY].speciesName,Cutiefly,,,
+categoryName@aefdeef2,Bee Fly,Mosca abeja,,PBH
+description@4816ae50,Myriads of Cutiefly flutter above the\nheads of people who have auras resembling\nthose of flowers. It can identify which\nflowers are about to bloom.,Se alimenta de néctar y polen. Es capaz\nde detectar los capullos que están a\npunto de abrirse.,,PBH
+[SPECIES_RIBOMBEE].speciesName,Ribombee,,,
+[SPECIES_ROCKRUFF].speciesName,Rockruff,,,
+categoryName@87092973,Puppy,Perrito,,PBH adapted
+[SPECIES_LYCANROC_MIDDAY].speciesName,Lycanroc,,,
+categoryName@9b160c02,Wolf,Lobo,,PBH
+description@9068d136,"It has a calm and collected\ndemeanor. It swiftly closes in on its prey,\nthen slices them with the rocks in\nits mane.","Tiene un comportamiento tranquilo y\nsereno. Se acerca rápidamente a su presa,\ny luego la corta con las rocas de su\nmanga.",,PBH
+description@aa1d727d,This Pokémon uses its rocky mane\nto slash any who approach. It will\neven disobey its Trainer if it dislikes\nthe orders it was given.,Este Pokémon usa su melena rocosa\npara cortar a cualquiera que se acerque.\nIncluso desobedecerá a su Entrenador si no\nle gustan las órdenes que recibe.,,PBH
+description@707914f2,These Pokémon have both calm and\nferocious qualities. It's said that\nthis form of Lycanroc is the most\ntroublesome to raise.,Estos Pokémon tienen cualidades tanto\ntranquilas como feroces. Se dice que\nesta forma de Lycanroc es la más\nproblemática de criar.,,PBH
+[SPECIES_WISHIWASHI_SOLO].speciesName,Wishiwashi,,,
+categoryName@a4383c69,Small Fry,Pececillo,,PBH adapted
+description@b8c3ee10,"Individually, they're incredibly\nweak. It's by gathering up into\nschools that they're able to confront\nopponents.","Individualmente, son increíblemente\ndébiles. Es al reunirse en\ncardúmenes que pueden enfrentarse\na sus oponentes.",,PBH
+description@927d511d,"When facing tough opponents, they\nget into formation. But if they get\nwounded in battle, they'll scatter\nand become solitary again.","Cuando se enfrentan a oponentes difíciles, se\ncolocan en formación. Pero si resultan\nheridos en combate, se dispersan\ny vuelven a volverse solitarios.",,PBH
+[SPECIES_MAREANIE].speciesName,Mareanie,,,
+categoryName@5fab6398,Brutal Star,Estrellatroz,,PBH
+description@c339d0d2,It's found crawling on beaches and\nseafloors. The coral that grows on\nCorsola's head is as good as a five-star\nbanquet to this Pokémon.,"Salvo la cabeza, cualquier parte del\ncuerpo que le arranquen es capaz de\nregenerarse en tan solo una noche de\ndescanso.",,PBH
+[SPECIES_TOXAPEX].speciesName,Toxapex,,,
+description@eee9fcb9,"Those attacked by Toxapex's poison will\nsuffer intense pain for three days and\nthree nights. Post-recovery, there will be\nsome aftereffects.",Se arrastra por el lecho marino con\nsus doce extremidades. Deja siempre\nuna estela de restos de Corsola por\ndonde pasa.,,PBH
+[SPECIES_MUDBRAY].speciesName,Mudbray,,,
+categoryName@f0e30d2a,Donkey,Asno,,PBH
+description@af12c724,"The mud stuck to Mudbray's hooves\nenhances its grip and its powerful running\ngait. Eating dirt, making mud, and playing\nin the mire form its daily routine.","El lodo que impregna sus patas le otorga\nuna fuerte tracción, lo que le permite\nalcanzar altas velocidades al correr.",,PBH
+[SPECIES_MUDSDALE].speciesName,Mudsdale,,,
+categoryName@ca477f32,Draft Horse,Caballo tiro,,PBH
+description@a843db33,"Its heavy, mud-covered kicks are its\nbest means of attack, and it can reduce\nlarge trucks to scrap without breaking\na sweat.","Su especialidad son los ataques a\nbase de patadas con lodo endurecido,\ncon las que puede reducir a chatarra un\ncamión de gran tamaño.",,PBH
+[SPECIES_DEWPIDER].speciesName,Dewpider,,,
+categoryName@25c27046,Water Bubble,Pompa,,PBH
+description@cba450e8,"It crawls onto the land in search of food.\nWhen it comes across enemies or potential\nprey, this Pokémon smashes its\nwater-bubble-covered head into them.","Solo puede respirar el oxígeno presente\nen el agua, por lo que utiliza una\nburbuja para respirar en tierra firme.",,PBH
+[SPECIES_ARAQUANID].speciesName,Araquanid,,,
+[SPECIES_FOMANTIS].speciesName,Fomantis,,,
+categoryName@4003341c,Sickle Grass,Filo hoja,,PBH
+description@cc63922e,"During the day, it sleeps and soaks up\nlight. They give off a sweet and refreshing\nscent. Cutiefly often gather near the tall\ngrass where Fomantis are hiding.","Mientras que de día duerme\ntranquilamente a la luz del sol, al\ncaer la noche busca un sitio más seguro\npara dormir.",,PBH
+[SPECIES_LURANTIS].speciesName,Lurantis,,,
+categoryName@5c559cbc,Bloom Sickle,Filo flor,,PBH
+[SPECIES_MORELULL].speciesName,Morelull,,,
+categoryName@24830209,Illuminate,Luminiscente,,PBH
+description@2315ffd5,"As it drowses the day away, it nourishes\nitself by sucking from tree roots.\nIt wakens at the fall of night, wandering\noff in search of a new tree.","Cuando titila, esparce esporas luminosas\na su alrededor. Todo aquel que ve esta\nluz cae en un profundo sueño.",,PBH
+[SPECIES_SHIINOTIC].speciesName,Shiinotic,,,
+description@a593bfe4,Forests where Shiinotic live are\ntreacherous to enter at night.\nPeople confused by its strange lights\ncan never find their way home again.,"Duerme a su presa y le arrebata la\nvitalidad con sus brazos. Si otro\nShiinotic se encuentra en apuros, le\ntransmite sus fuerzas.",,PBH
+[SPECIES_SALANDIT].speciesName,Salandit,,,
+categoryName@800ca14b,Toxic Lizard,Lagartoxina,,PBH
+description@e5998aeb,"It burns its bodily fluids to create a\nsweet-smelling poisonous gas. When its\nenemies become disoriented from inhaling\nthe gas, it attacks them.",Aturde a sus oponentes con un gas\nvenenoso que produce al quemar sus\nfluidos corporales y luego se abalanza\nsobre ellos.,,PBH
+[SPECIES_SALAZZLE].speciesName,Salazzle,,,
+[SPECIES_STUFFUL].speciesName,Stufful,,,
+categoryName@8314117d,Flailing,Rabieta,,PBH adapted
+description@b8ceaa39,"Despite its adorable appearance, when it\ngets angry and flails about, its arms and\nlegs could knock a pro wrestler sprawling.\nIt's an incredibly dangerous Pokémon.","Pese a su aspecto encantador, cuando\nse enoja, sus pataletas son tan feroces\nque pueden derribar hasta a un\nluchador profesional.",,PBH
+[SPECIES_BEWEAR].speciesName,Bewear,,,
+categoryName@5c1eb139,Strong Arm,Brazo Fuerte,,PBH adapted
+description@e4b1d748,This Pokémon has the habit of hugging its\ncompanions. Many Trainers have left this\nworld after their spines were squashed\nby its hug.,Es un Pokémon muy peligroso por su\nfuerza descomunal. Normalmente se\ndesaconseja penetrar en su hábitat.,,PBH
+[SPECIES_BOUNSWEET].speciesName,Bounsweet,,,
+categoryName@86094fb7,Fruit,Fruto,,PBH
+description@c5d87122,A delectable aroma pours from its body. \nBounsweet's sweat can be watered down\ninto a juice with just the right amount\nof sweetness.,"Atraídos por el apetitoso aroma que\ndesprende su cuerpo, los Toucannon\nlos engullen con avidez sin ni\nsiquiera masticar.",,PBH
+[SPECIES_STEENEE].speciesName,Steenee,,,
+description@a359a7ff,"The sepals on its head developed to\nprotect its body. These are quite hard, so\neven if pecked by bird Pokémon, this\nPokémon is totally fine.",Se desplaza dando saltos que hacen\nbotar el cáliz de su cabeza. Recibir\nun golpe de sus sépalos duele bastante.,,PBH
+[SPECIES_TSAREENA].speciesName,Tsareena,,,
+description@cd9ffa27,"Its long, striking legs aren't just for\nshow but to be used to kick with skill.\nIn victory, it shows off by kicking the\ndefeated, laughing boisterously.",Propina bellas patadas con elegancia.\nUna sola bastaría para dejar fuera de\ncombate a un campeón de kickboxing.,,PBH
+[SPECIES_COMFEY].speciesName,Comfey,,,
+categoryName@e0d3e9b0,Posy Picker,Recogeflores,,PBH
+description@15cebccc,"It attaches flowers to its nutritious\nvine. Baths prepared with the flowers\nfrom its vine have a relaxing effect, so\nthis Pokémon is a hit with many people.","Prende flores en su tallo, que es muy\nmuy rico en nutrientes. Las flores se\nrevitalizan y desprenden una agradable\nfragancia.",,PBH
+[SPECIES_ORANGURU].speciesName,Oranguru,,,
+categoryName@342b6324,Sage,Sabio,,PBH adapted
+description@bf29de9a,"Deep in the jungle, high in the lofty\ncanopy, this Pokémon abides. On rare\noccasions, it shows up at the beach to\nmatch wits with Slowking.",Es un Pokémon famoso por su astucia\ne ingenio. Desprecia a los Entrenadores\nnovatos y prefiere a los más veteranos.,,PBH
+[SPECIES_PASSIMIAN].speciesName,Passimian,,,
+categoryName@d71fce4e,Teamwork,Cooperación,,PBH adapted
+description@a6c1f4ee,"They battle with hard berries for weapons.\nThey form groups of about 20 individuals.\nTheir techniques are passed from the boss\nto the group, generation upon generation.",Suele ir en grupos de unos veinte\nejemplares. Sus miembros permanecen\nsiempre unidos y nunca se abandonan\nunos a otros.,,PBH
+[SPECIES_WIMPOD].speciesName,Wimpod,,,
+[SPECIES_WIMPOD].categoryName,Turn Tail,Huidizo,,PBH
+description@d5197314,"This Pokémon is a coward. As it desperately\ndashes off, the flailing of its many legs\nleaves a sparkling clean path in its wake.\nIt lives on beaches and seabeds.","Cuando se asusta, huye despavorido\nmoviendo rápidamente sus múltiples patas.\nDeja el suelo limpio y pulido allí\npor donde pasa.",,PBH
+[SPECIES_GOLISOPOD].speciesName,Golisopod,,,
+categoryName@373531cb,Hard Scale,Blindaje,,PBH
+description@2bde590f,"It battles skillfully with its six arms,\nwith a flashing slash of its giant sharp\nclaws, it cleaves seawater--or even\nair--right in two.","Gracias a su destreza y sus enormes\ny afiladas garras, puede cortar hasta el\naire y el agua de un solo tajo.",,PBH
+description@ef210d1d,"It uses four of its arms to fiercely\nassail its foes. Once they've been pushed\nto the brink of defeat, it finishes them\noff with the arms it kept hidden.",,,
+[SPECIES_SANDYGAST].speciesName,Sandygast,,,
+categoryName@5006c073,Sand Heap,Montearena,,PBH
+description@c1fbab0e,"It takes control of anyone who puts a\nhand in its mouth, to add to the pile\nof its sand-mound body. This Pokémon\nembodies the grudges of the departed.","Siente mucho apego por la pala de\nsu cabeza. Si un niño intenta quitarsela,\nse enfurece y pelea por ella.",,PBH
+[SPECIES_PALOSSAND].speciesName,Palossand,,,
+categoryName@fc0965f1,Sand Castle,Castiarena,,PBH
+description@07e1044e,"Possessed people controlled by this\nPokémon transformed its sand mound into\na castle. As it evolved, its power to curse\ngrew ever stronger.","Manipulando a la gente ha conseguido\ntransformarse en todo un castillo de\narena, lo que ha aumentado su poder\nmaligno.",,PBH
+[SPECIES_PYUKUMUKU].speciesName,Pyukumuku,,,
+categoryName@f878f915,Sea Cucumber,Pepino mar,,PBH adapted
+description@5c04c96b,"It lives in shallow seas, such as areas\nnear a beach. The sticky mucous that\ncovers their bodies can be used to soothe\nsunburned skin. How convenient!","Su cuerpo está recubierto de fluidos\nviscosos. Si alguien lo pisa, resbalará\ny Pyukumuku lo golpeará furioso.",,PBH
+[SPECIES_TYPE_NULL].speciesName,Type: Null,Código 0,,PBH
+[SPECIES_TYPE_NULL].categoryName,Synthetic,Multigénico,,PBH
+description@4ea8126e,"Due to the danger that this synthetic\nPokémon may go on a rampage, it wears a\ncontrol mask to restrain its capabilities.\nIt has some hidden special power.",Fue creado a imagen de un Pokémon\nmitológico. Lleva una máscara de\ncontención para evitar que su poder\nse descontrole.,,PBH
+[SPECIES_SILVALLY_NORMAL].speciesName,Silvally,,,
+speciesName,Minior,,,
+categoryName@bf888bf5,Meteor,Meteoro,,PBH
+[SPECIES_KOMALA].speciesName,Komala,,,
+[SPECIES_KOMALA].categoryName,Drowsing,Duermevela,,PBH
+description@4dd0a4fd,"It is born asleep, and it dies asleep.\nAll its movements are apparently no more\nthan the results of it tossing and turning\nin its dreams.",Pasa la vida entera sumido en un\nprofundo sueño. Toda su actividad parece\nreflejar los sueños que tiene en\nese momento.,,PBH
+[SPECIES_TURTONATOR].speciesName,Turtonator,,,
+categoryName@ef11405e,Blast Turtle,Tortugabomba,,PBH
+description@315d755b,The shell on its back is chemically\nunstable and explodes violently if struck.\nThe hole in its stomach is its weak point.\nIt gushes fire from its nostrils.,Posee un caparazón que estalla al\ncontacto. El orificio que se aprecia en\nsu vientre es su punto débil.,,PBH
+[SPECIES_TOGEDEMARU].speciesName,Togedemaru,,,
+categoryName@320c2e29,Roly-Poly,Bolita,,PBH
+[SPECIES_MIMIKYU_DISGUISED].speciesName,Mimikyu,,,
+categoryName@ecd0e39a,Disguise,Disfraz,,PBH
+[SPECIES_BRUXISH].speciesName,Bruxish,,,
+categoryName@b11f2241,Gnash Teeth,Rechinante,,PBH
+description@feeceea4,It stuns its prey with its psychic powers\nand then grinds them to mush with its\nstrong teeth. Even Shellder's shell is no\nmatch for it.,"Cuando la protuberancia que tiene en\nla cabeza emite poderes psíquicos, se\nescucha como un ruido de dientes\nrechinando muy molesto.",,PBH
+[SPECIES_DRAMPA].speciesName,Drampa,,,
+categoryName@0104d16d,Placid,Sosiego,,PBH
+description@fc5aae8e,This Pokémon is friendly to people and\nloves children most of all. It comes from\ndeep in the mountains to play with\nchildren it likes in town.,"Si un niño con el que ha trabado amistad\nsufre las burlas de otro niño, busca\nla casa del abusón y le prende fuego.",,PBH
+categoryName@0a234606,Imposing,,,
+description@df407e03,"Drampa's cells have been\ninvigorated, allowing it to regain\nits youth. It manipulates the\natmosphere to summon storms.",,,
+[SPECIES_DHELMISE].speciesName,Dhelmise,,,
+[SPECIES_DHELMISE].categoryName,Sea Creeper,Alga Ancla,,PBH adapted
+description@f49207c8,The soul of seaweed adrift in the waves\nbecame reborn as this Pokémon.\nIt maintains itself with new infusions of\nseabed detritus and seaweed.,Los giros de su enorme ancla son\ncapaces de noquear al mismísimo Wailord\nde un solo golpe. El alga verde es\nsu verdadero cuerpo.,,PBH
+[SPECIES_JANGMO_O].speciesName,Jangmo-o,,,
+categoryName@2706ad62,Scaly,Escamas,,PBH
+description@0057889b,It expresses its feelings by smacking its\nscales. Metallic sounds echo through the\ntall mountains where Jangmo-o live. They\ngrow little by little battling one another.,Se expresa golpeando sus escamas\nSonidos metálicos resuenan a través\nde las altas montañas donde viven.\nCrecen paulatinamente entre luchas.,,PBH
+[SPECIES_HAKAMO_O].speciesName,Hakamo-o,,,
+description@5298b741,It sheds and regrows its scales on a\ncontinuous basis. The scales become\nharder each time they're regrown. Its\nscaly punches tear its foes to shreds.,"Desprende y regenera sus escamas\ncontinuamente, y estas se vuelven\nmás duras cada vez. Con sus golpes\ndesgarran a sus enemigos en pedazos.",,PBH
+[SPECIES_KOMMO_O].speciesName,Kommo-o,,,
+[SPECIES_TAPU_KOKO].speciesName,Tapu Koko,,,
+categoryName@ea5cf0e7,Land Spirit,Dios nativo,,PBH
+description@6ed6ebd5,It confuses its enemies by flying too\nquickly for the eye to follow. It has a\nhair-trigger temper but forgets what\nmade it angry an instant later.,"Confunde a sus enemigos volando más\nrápido de lo que el ojo puede seguirlo.\nTiene un temperamento explosivo, pero\nolvida lo que le enfadó instantáneamente.",,PBH
+[SPECIES_TAPU_LELE].speciesName,Tapu Lele,,,
+description@8a3c16a2,"A fragrant aroma of flowers follows it.\nAs it flutters about, it scatters its\nstrangely glowing scales. Touching them\nis said to restore good health.","Un fragante aroma de flores lo sigue.\nMientras revolotea, dispersa sus\nextrañas escamas brillantes. Se dice que\ntocarlas restaura la buena salud.",,PBH
+[SPECIES_TAPU_BULU].speciesName,Tapu Bulu,,,
+description@5c9d4dcb,"It causes vegetation to grow, and then\nit absorbs energy from the growth.\nIt pulls large trees up by the roots and\nswings them around at its enemies.","Hace que la vegetación crezca, y luego\nabsorbe energía del crecimiento.\nArranca grandes árboles de raíz y\nlos agita contra sus enemigos.",,PBH
+[SPECIES_TAPU_FINI].speciesName,Tapu Fini,,,
+description@90b0048c,People say it can create pure water that\nwill wash away any corruption. The dense\nfog it creates brings the downfall and\ndestruction of its confused enemies.,Dicen que puede crear agua pura que\nlavará cualquier corrupción. La densa\nniebla que crea provoca la caída y\ndestrucción de sus enemigos confundidos.,,PBH
+[SPECIES_COSMOG].speciesName,Cosmog,,,
+[SPECIES_COSMOG].categoryName,Nebula,,,
+description@5d20173c,"In ages past, it was called the child of\nthe stars. It's said to be a Pokémon from\nanother world, but no specific details\nare known.",Su cuerpo se compone de una materia\ngaseosa inestable. Crece poco a poco\nal acumular las motas de polvo que\nflotan en el aire.,,PBH
+[SPECIES_COSMOEM].speciesName,Cosmoem,,,
+[SPECIES_COSMOEM].categoryName,Protostar,Protostrella,,PBH
+description@b04b5035,"Motionless as if dead, its body is faintly\nwarm to the touch. There's something\naccumulating around the black core\nwithin its hard shell.",Se dice que es un Pokémon procedente\nde otro mundo. Alrededor del núcleo\nnegro que alberga su duro caparazón\nparece acumularse algo.,,PBH
+[SPECIES_SOLGALEO].speciesName,Solgaleo,,,
+[SPECIES_SOLGALEO].categoryName,Sunne,Corona solar,,PBH adapted
+description@92e151cf,It is said to live in another world.\nThe intense light it radiates from the\nsurface of its body can make the darkest\nof nights light up like midday.,Aparece en obras de la literatura\nantigua en las que se refieren a él\ncomo “la criatura que se nutre\ndel Sol”.,,PBH
+[SPECIES_LUNALA].speciesName,Lunala,,,
+[SPECIES_LUNALA].categoryName,Moone,Corona lunar,,PBH adapted
+description@bdd277b1,"When its third eye activates, away it flies\nto another world. This Pokémon devours\nlight, drawing the moonless dark veil of\nnight over the brightness of day.",Aparece en obras de la literatura\nantigua en las que se refieren a él\ncomo “la criatura que evoca a\nla Luna”.,,PBH
+[SPECIES_NIHILEGO].speciesName,Nihilego,,,
+[SPECIES_NIHILEGO].categoryName,Parasite,Parásito,,PBH adapted
+description@3db234ce,"One of several mysterious Ultra Beasts.\nIt's unclear whether or not this Pokémon\nis sentient, but sometimes it can be\nobserved behaving like a young girl.",Un Ultraente envuelto en misterio.\nSe dice que las víctimas a las que\nposee se vuelven agresivas.,,PBH
+[SPECIES_BUZZWOLE].speciesName,Buzzwole,,,
+categoryName@1045b82e,Swollen,Hinchado,,PBH
+description@aa905162,"This life-form called an Ultra Beast\nappeared from another world. It shows\noff its body, but whether that display\nis a boast or a threat remains unclear.",Un Ultraente procedente de otro mundo.\nSe desconoce si exhibe su robusto\ncuerpo a modo de amenaza o para que\nlo admiren.,,PBH
+[SPECIES_PHEROMOSA].speciesName,Pheromosa,,,
+[SPECIES_PHEROMOSA].categoryName,Lissome,Elegancia,,PBH adapted
+description@3862097b,"One of the dangerous Ultra Beasts,\nit refuses to touch anything, perhaps\nbecause it senses some uncleanness\nin this world.","Este Ultraente se muestra reacio al\ncontacto, probablemente porque percibe\ninmundicia en todo cuanto le rodea.",,PBH
+[SPECIES_XURKITREE].speciesName,Xurkitree,,,
+[SPECIES_XURKITREE].categoryName,Glowing,Luminaria,,PBH adapted
+description@893dd1ed,"One of the mysterious life-forms known\nas Ultra Beasts. Astonishing electric\nshocks emanate from its entire body,\naccording to witnesses.","Este Ultraente surgió de un Ultraumbral.\nSe cree que la electricidad es su fuente\nde energía, ya que una vez asaltó una\ncentral eléctrica.",,PBH
+[SPECIES_CELESTEELA].speciesName,Celesteela,,,
+categoryName@512957aa,Launch,Lanzamiento,,PBH
+description@30dddf23,"It appeared from the Ultra Wormhole.\nOne kind of Ultra Beast, witnesses saw\nit flying across the sky by expelling gas\nfrom its two arms.",Varios testigos afirman haber visto\ncomo este Ultraente carbonizaba un\nbosque entero con el gas expelido por\nsus extremidades.,,PBH
+[SPECIES_KARTANA].speciesName,Kartana,,,
+[SPECIES_KARTANA].categoryName,Drawn Sword,Desenvaine,,PBH adapted
+description@2fc870a2,"This Ultra Beast came from the\nUltra Wormhole. It seems not to attack\nenemies on its own, but its sharp body is\na dangerous weapon in itself.",Varios testigos han observado como\neste Ultraente cortaba en dos una\nenorme torre de acero como si fuera\nmantequilla.,,PBH
+[SPECIES_GUZZLORD].speciesName,Guzzlord,,,
+[SPECIES_GUZZLORD].categoryName,Junkivore,Tragaldabas,,PBH adapted
+description@ed608ba6,"A dangerous Ultra Beast, it has gobbled\nmountains and swallowed whole buildings,\naccording to reports. But for some reason\nits droppings have never been found.",Se dice que este Ultraente ha sido\navistado devorando montañas enteras y\ntragándose prominentes edificios.,,PBH
+[SPECIES_NECROZMA].speciesName,Necrozma,,,
+categoryName@ef0e868a,Prism,Prisma,,PBH
+description@f1a956aa,"Reminiscent of the Ultra Beasts, this\nlife-form, apparently asleep underground,\nis thought to have come from another\nworld in ancient times.","Se dice que yacía en el interior de la\ntierra. Se cree que esta criatura,\nparecida a un Ultraente, vino de otro\nmundo hace muchísimo tiempo.",,PBH
+description@b6d393bc,This is its form while it is devouring\nthe light of Solgaleo. It pounces on\nfoes and then slashes them with the\nclaws on its four limbs and back.,Esta es su forma mientras devora la\nluz de Solgaleo. Ataca a sus enemigos\ny luego los desgarran con las garras en\nsus cuatro extremidades y su espalda.,,PBH
+description@538ddf6f,This is its form while it's\ndevouring the light of Lunala. It grasps\nfoes in its giant claws and rips them\napart with brute force.,Esta es su forma mientras devora la\nluz de Lunala. Agarra a sus enemigos\ncon sus enormes garras y los destruye\ncon fuerza bruta.,,PBH
+description@a44b54ce,"The light pouring out from all over\nits body affects living things and\nnature, impacting them in various\nways.","La luz que emana de todo su cuerpo\nafecta a los seres vivos y a la\nnaturaleza, impactándolos de diversas\nmaneras.",,PBH
+[SPECIES_MAGEARNA].speciesName,Magearna,,,
+[SPECIES_MAGEARNA].categoryName,Artificial,,,
+description@545642b6,"This artificial Pokémon, constructed more\nthan 500 years ago, can understand human\nspeech but cannot itself speak. Its true\nself is its Soul-Heart, an artificial soul.",Pokémon artificial creado hace más de\n500 años. Es capaz de entender el\nlenguaje humano pero carece de\nla facultad del habla.,,PBH
+description@8cd53738,This is its form from almost 500\nyears ago. Its body is nothing more\nthan a container-its artificial heart\nis the actual life-form.,Esta es su forma de hace casi 500\naños. Su cuerpo no es más que un\ncontenedor; su corazón artificial\nes el verdadero organismo.,,PBH
+description@50a97399,This is Magearna once a previously hidden\nmode activates. The emotions Magearna had\nbegun to feel now hide away as it fells\nfoe after foe.,,,
+description@901dd4fd,A mechanism to remove Magearna's\nlimitations has lain secretly within\nMagearna for 500 years. This mechanism\nis triggered by a Mega Stone.,,,
+[SPECIES_MARSHADOW].speciesName,Marshadow,,,
+categoryName@b23e705b,Gloomdwellr,Morasombra,,PBH
+description@20faf1f6,"Able to conceal itself in the shadows of\nothers, it never appears before humans,\nso its very existence is the stuff of myth.\nThis Pokémon is craven and cowering.","Debido a que siempre se ha ocultado\nen las sombras y no le gusta dejarse ver,\nsu misma existencia es todo un misterio.",,PBH
+[SPECIES_POIPOLE].speciesName,Poipole,,,
+[SPECIES_POIPOLE].categoryName,Poison Pin,Pin veneno,,PBH
+description@562aa752,This Ultra Beast is well enough\nliked to be chosen as a\nfirst partner in its own world.,"En su mundo, este Ultraente se considera\ntan entrañable como para ser elegido\ncompañero de viaje.",,PBH
+[SPECIES_NAGANADEL].speciesName,Naganadel,,,
+description@2352e8f0,It stores hundreds of liters of poisonous\nliquid inside its body. It is one of the\norganisms known as UBs.,Una de las temibles criaturas conocidas\ncomo Ultraentes. En su cuerpo almacena\ncientos de litros de veneno.,,PBH
+[SPECIES_STAKATAKA].speciesName,Stakataka,,,
+categoryName@a2a78f9c,Rampart,Muro,,PBH
+description@4463d94f,It appeared from an Ultra Wormhole. Each\none appears to be made up of many life-\nforms stacked one on top of each other.,Extraña criatura que podría ser un\nUltraente. Parece un muro rocoso\nhasta que se mueve de repente y ataca.,,PBH
+[SPECIES_BLACEPHALON].speciesName,Blacephalon,,,
+categoryName@88bd5462,Fireworks,Pirotecnia,,PBH
+description@f01770be,It slithers toward people and explode\nits head without warning. It is\none kind of Ultra Beast.,Un Ultraente surgido de un Ultraumbral.\nCrea una explosión para sorprender al\noponente y aprovecha para absorber\nsu energía vital.,,PBH
+[SPECIES_ZERAORA].speciesName,Zeraora,,,
+[SPECIES_ZERAORA].categoryName,Thunderclap,,,
+description@2b5d0f90,"It approaches its enemies at the speed\nof lightning, then tears them limb from\nlimb with its sharp claws.","Hace jirones al rival con sus\ngarras electrificadas. Aunque\nlo esquive, acaba electrocutado\npor las descargas.",,PBH
+description@29c22eed,"It stores up 10 lightning strikes' worth\nof electricity. When it stops limiting\nitself, it's in the strongest class of\nelectric Pokémon.",,,
+[SPECIES_MELTAN].speciesName,Meltan,,,
+[SPECIES_MELTAN].categoryName,Hex Nut,Tuerca,,PBH
+description@9b286d41,"It melts particles of iron and other metals\nfound in the subsoil, so it can absorb them\ninto its body of molten steel.",Está compuesto de acero líquido.\nFunde las partículas de metales\ndel subsuelo para luego nutrirse\nde ellas.,,PBH
+[SPECIES_MELMETAL].speciesName,Melmetal,,,
+description@1fac7475,"Revered long ago for its capacity to\ncreate iron from nothing, for some reason\nit has come back to life after 3,000 years.","En la antigüedad se le veneraba por\nsu poder de crear hierro. Después\nde tres milenios, ha regresado.",,PBH

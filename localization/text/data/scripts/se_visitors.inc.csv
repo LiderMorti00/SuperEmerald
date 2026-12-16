@@ -1,0 +1,11 @@
+key,en,es,status,notes
+SE_Text_VisitorKabu,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kabu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Kabu, the Gym Leader of\nMotostoke, in the Galar region.\pI came to Kanto to run along\nCycling Road, west of this city.\pAfter a long run, a good meal is\npart of the training!$",,,
+SE_Text_VisitorKabuNoPwt,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kabu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} They say leaders from all over\nmeet at a tournament in Johto.\lI'll go there when I'm ready.$,,,
+SE_Text_VisitorKabuPwt,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kabu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you've seen the PWT too.\nI'll be in the Galar Leaders Cup.\lMy flames won't hold back!$,,,
+SE_Text_VisitorKofu,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kofu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vamonos! I'm Kofu, Gym Leader of\nCascarrafa, and a chef from Paldea!\pThis store in Veilstone sells\nspices from every corner of Sinnoh.\pWith these, my seafood dishes will\nbe a whole new taste!$",,,
+SE_Text_VisitorKofuNoPwt,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kofu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Next, I'm off to a tournament in\nJohto. Leaders from every region\lwill be there!$",,,
+SE_Text_VisitorKofuPwt,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kofu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You've been to the PWT? Find me\nin the Paldea Leaders Cup. I'll\lserve you a spicy battle!$,,,
+SE_Text_VisitorIono,"{TEXT_COLORS RED LIGHT_RED WHITE}Iono:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey-hey! Iono here, streamer\nand Gym Leader from Paldea!\pI'm making a report on Sinnoh's\nContests for my channel.\pCute moves, cool moves… Contests\nare made for streaming!$",,,
+SE_Text_VisitorIonoNoPwt,"{TEXT_COLORS RED LIGHT_RED WHITE}Iono:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} After this, I'm off to a big\ntournament in Johto. Stay tuned!$",,,
+SE_Text_VisitorIonoPwt,"{TEXT_COLORS RED LIGHT_RED WHITE}Iono:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Next stream: The Paldea Leaders\nCup at the PWT! Come and battle me\llive, okay?$",,,
+SE_Text_BattleParkPlans,I heard there are plans to expand\nthis Battle Park.\pThe PWT site in Johto too! Both\ncould become Battle Frontiers!$,,,

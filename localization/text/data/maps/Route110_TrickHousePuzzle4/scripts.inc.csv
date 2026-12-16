@@ -1,0 +1,11 @@
+key,en,es,status,notes
+Route110_TrickHousePuzzle4_Text_WroteSecretCodeLockOpened,{PLAYER} wrote down the secret code\non the door.\p“Trick Master is cool.”\n… … … … … … … …\pThe lock clicked open!$,{PLAYER} escribió el código secreto\nen la puerta.\p“El Maestro Treta\nes guay.”\lY…\p¡la puerta se ha abierto!$,,PBH adapted
+Route110_TrickHousePuzzle4_Text_CoraIntro,It's too much bother to think this out.\nI only wanted to battle!$,Me duele la cabeza de pensar…\n¡Luchar cuesta menos trabajo!$,,PBH
+Route110_TrickHousePuzzle4_Text_CoraDefeat,"Even though I lost, I still like battling\nthe best!$",Me da igual haber perdido…\n¡Luchar sigue siendo lo mejor!$,,PBH
+Route110_TrickHousePuzzle4_Text_CoraPostBattle,Wouldn't you agree? You would go\nanywhere if trainers were there.$,¡Por supuesto! Yo iría a cualquier sitio\ndonde hubiera un Entrenador.$,,PBH adapted
+Route110_TrickHousePuzzle4_Text_YujiIntro,"Heh! Boulders like this, I can brush\naside with one finger!$","¡Eh, tú! ¿Ves estas rocas tan gordas?\n¡Pues yo las muevo con el dedo meñique!$",,PBH
+Route110_TrickHousePuzzle4_Text_YujiDefeat,"I can push boulders, but I can't solve\nthe puzzle…$","Puedo mover rocas, pero no\npuedo resolver acertijos…$",,PBH
+Route110_TrickHousePuzzle4_Text_YujiPostBattle,It's not good enough to be brawny…\nYou have to use your head. Be brainy!$,"No basta con ser musculoso,\n¡también hay que ser ingenioso!$",,PBH
+Route110_TrickHousePuzzle4_Text_PaulaIntro,"The Trick House is getting trickier,\nisn't it?$","La Casa Treta es cada vez más\ntraicionera, ¿no te parece?$",,PBH adapted
+Route110_TrickHousePuzzle4_Text_PaulaDefeat,Aaak!$,¡Ayyyy!$,,PBH
+Route110_TrickHousePuzzle4_Text_PaulaPostBattle,Has anyone made it to the end?$,Yo creo que nadie ha logrado\nllegar hasta el final…$,,PBH

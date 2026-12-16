@@ -1,0 +1,8 @@
+key,en,es,status,notes
+Route10_PokemonCenter_1F_Text_EveryTypeStrongerThanOthers,The types of Pokémon match up\ndifferently with each other.\pEvery type is stronger than some\ntypes and weaker than others.$,,,
+Route10_PokemonCenter_1F_Text_NuggetUselessSoldFor5000,A NUGGET is totally useless.\nSo I sold it for ¥5000.$,,,
+Route10_PokemonCenter_1F_Text_HeardGhostsHauntLavender,I heard that ghosts haunt\nLavender Town.$,,,
+Route10_PokemonCenter_1F_Text_GiveEverstoneIfCaught20Mons,"Oh… {PLAYER}!\nI've been looking for you!\pIt's me, one of the ever-present\nAIDES to Prof. Oak.\pIf your Pokédex has complete data\non twenty species, I'm supposed to\lgive you a reward from Prof. Oak.\pHe entrusted me with this\nEVERSTONE.\pSo, {PLAYER}, let me ask you.\pHave you gathered data on at least\ntwenty kinds of Pokémon?$",,,
+Route10_PokemonCenter_1F_Text_GreatHereYouGo,Great! You have caught or owned\n{STR_VAR_3} kinds of Pokémon!\pCongratulations!\nHere you go!$,,,
+Route10_PokemonCenter_1F_Text_ReceivedEverstoneFromAide,{PLAYER} received the EVERSTONE\nfrom the AIDE.$,,,
+Route10_PokemonCenter_1F_Text_ExplainEverstone,"Making Pokémon evolve certainly\ncan add to the Pokédex.\pHowever, at times, you may not\nwant a certain Pokémon to evolve.\pIn that case, give the EVERSTONE\nto that Pokémon.\pIt will prevent evolution according\nto the professor.$",,,

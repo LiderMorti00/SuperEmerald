@@ -1,0 +1,13 @@
+key,en,es,status,notes
+FiveIsland_ResortGorgeous_House_Text_PleaseHearMyWish,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh?\nDo I know you from somewhere?\pOh, but that doesn't matter.\pI am exquisitely bored.\nPlease, hear my wish.$",,,
+FiveIsland_ResortGorgeous_House_Text_WishToSeeMonPlease,"I wish to see a Pokémon.\nA darling {STR_VAR_1}.\pI want to see one right away.\nPlease, make my wish come true.$",,,
+FiveIsland_ResortGorgeous_House_Text_OhImTiredOfWaiting,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, I'm tired of this.\nI'm tired of waiting for you.\pI'll forgive you this time, but\nplease don't fail me next time.$",,,
+FiveIsland_ResortGorgeous_House_Text_MonYouCaughtForMeThankYou,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hello, there.\pOh, my gracious. That must be the\n{STR_VAR_1} you caught for me.\pGiggle…\nI see a resemblance to you.\pThank you so kindly.\p… …  … …  … …\nIs something the matter?\pYou may leave.\p… …  … …  … …\nOh, fine. I understand now.\pSebastian!\nI need you here this instant!$",,,
+FiveIsland_ResortGorgeous_House_Text_ButlerYesMyLady,"{TEXT_COLORS RED LIGHT_RED WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yes, my lady.$",,,
+FiveIsland_ResortGorgeous_House_Text_SelphyGiveTokenOfAppreciation,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} See to it that this person\nis given a token of appreciation.$,,,
+FiveIsland_ResortGorgeous_House_Text_ButlerIShallDoAsYouBid,"{TEXT_COLORS RED LIGHT_RED WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I shall do as you bid,\nmy lady.$",,,
+FiveIsland_ResortGorgeous_House_Text_ButlerPleaseAcceptThisAsHerThanks,{TEXT_COLORS RED LIGHT_RED WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I sincerely thank you for\npleasing Lady Selphy.\pPlease accept this as her thanks…$,,,
+FiveIsland_ResortGorgeous_House_Text_ButlerBagAppearsToBeFull,{TEXT_COLORS RED LIGHT_RED WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag appears to be\nunfortunately full.$,,,
+FiveIsland_ResortGorgeous_House_Text_OhHowDisappointing,Oh…\nHow disappointing.$,,,
+FiveIsland_ResortGorgeous_House_Text_SelphyWishYouBestOfLuck,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I wish you the best of\nluck.$,,,
+FiveIsland_ResortGorgeous_House_Text_LadySelphySmileHasBrillianceOfSun,"{TEXT_COLORS RED LIGHT_RED WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The smile of Lady Selphy\nhas the brilliance of the sun.\pPlease, I beg you to bring joy\nto Lady Selphy.$",,,

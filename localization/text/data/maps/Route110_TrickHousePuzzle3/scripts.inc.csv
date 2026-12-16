@@ -1,0 +1,11 @@
+key,en,es,status,notes
+Route110_TrickHousePuzzle3_Text_WroteSecretCodeLockOpened,{PLAYER} wrote down the secret code\non the door.\p“Trick Master is coveted.”\n… … … … … … … …\pThe lock clicked open!$,{PLAYER} escribió el código secreto\nen la puerta.\p“El Maestro Treta\nes lo más.”\lY…\p¡la puerta se ha abierto!$,,PBH adapted
+Route110_TrickHousePuzzle3_Text_JustinIntro,I keep coming back to this same place!$,¡No paro de dar vueltas en círculo!$,,PBH
+Route110_TrickHousePuzzle3_Text_JustinDefeat,"I'm already having trouble, and then\nyou have to beat me? It's not fair!$","Como si no tuviera bastantes problemas,\nvienes tú a derrotarme. ¡No es justo!$",,PBH
+Route110_TrickHousePuzzle3_Text_JustinPostBattle,It's full of doors here!\nIt's too small and dark in here! Help!$,¡Aquí hay demasiadas puertas!\n¡Es pequeño y está oscuro! ¡Socorro!$,,PBH
+Route110_TrickHousePuzzle3_Text_MarthaIntro,I don't know what's going on here.\nI'm starting to feel sad…$,No sé de dónde vengo ni adónde voy\ny me está entrando un mal rollo…$,,PBH
+Route110_TrickHousePuzzle3_Text_MarthaDefeat,You… You're awful!$,"Y tú, tú… ¡eres una mala persona!$",,PBH
+Route110_TrickHousePuzzle3_Text_MarthaPostBattle,"I know I'm weak!\nAnd, I have no sense of direction!$",Ya sé que tengo que mejorar…\n¡Y aprender a orientarme también!$,,PBH
+Route110_TrickHousePuzzle3_Text_AlanIntro,I don't get it. What would anyone want\nwith a house this bizarre?$,No lo entiendo. ¿Quién en su sano\njuicio querría una casa tan rara?$,,PBH
+Route110_TrickHousePuzzle3_Text_AlanDefeat,I don't get it.\nHow did I lose?$,No lo entiendo.\n¿Cómo he podido perder?$,,PBH
+Route110_TrickHousePuzzle3_Text_AlanPostBattle,I don't get it.\nHow many traps are in this house?\pYou may be the one to solve that.$,No lo entiendo.\n¿Cuántas trampas hay en esta casa?\pA ver si tú sabes la respuesta…$,,PBH

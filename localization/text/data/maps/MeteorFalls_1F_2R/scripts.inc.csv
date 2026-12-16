@@ -1,0 +1,19 @@
+key,en,es,status,notes
+MeteorFalls_1F_2R_Text_NicolasIntro,This is where we DRAGON users do our\ntraining.\pThe champion even visits.\nNow do you see how special it is here?$,Aquí es donde los amantes de los\nDragones entrenamos.\pA veces viene el Campeón de visita.\n¿Ves como somos algo especial?$,,PBH adapted
+MeteorFalls_1F_2R_Text_NicolasDefeat,Urgh!\nI didn't expect you to be so strong!$,¡Uf!\n¡No esperaba que fueras tan fuerte!$,,PBH
+MeteorFalls_1F_2R_Text_NicolasPostBattle,The road ahead remains long and harsh.\pWhen will my Pokémon and I become\nthe best?$,Te aguarda un camino largo y difícil.\p¿Cuándo lograré llegar triunfante\nhasta el final con mis Pokémon?$,,PBH adapted
+MeteorFalls_1F_2R_Text_NicolasRegister,I want to know more about your power.\nLet me register you in my PokéNav.$,Quiero saber más sobre tus habilidades.\nDéjame registrarte en mi Pokénav.$,,PBH adapted
+MeteorFalls_1F_2R_Text_NicolasRematchIntro,"Since we met, we have trained hard\nwith our sights on number one.\pHelp us see how much stronger we've\nbecome!$","Desde que nos conocimos, hemos\nentrenado duro para ser los mejores.\p¡Veamos cuánto hemos mejorado!$",,PBH
+MeteorFalls_1F_2R_Text_NicolasPostRematch,"You've obviously kept up your\nPokémon training.\pSo long as you remain strong, I, too,\ncan become stronger!$",Se ve que has estado entrenando\nmucho con tus Pokémon.\p¡Pero yo también puedo mejorar!$,,PBH adapted
+MeteorFalls_1F_2R_Text_JohnIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've always battled Pokémon\ntogether as a twosome.\lWe've confidence in ourselves.$,,,
+MeteorFalls_1F_2R_Text_JohnDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, my.\nWe've lost, dear wife.$",,,
+MeteorFalls_1F_2R_Text_JohnPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've been married for\nfifty years.\pCome to think of it, I've yet to beat\nmy dear wife in a battle.$",,,
+MeteorFalls_1F_2R_Text_JohnNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well, what a young trainer!\pWill you battle with us? If so, you'll\nhave to return with more Pokémon.$",,,
+MeteorFalls_1F_2R_Text_JohnRegister,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Young trainer, if the chance\narises, will you battle with us again?$",,,
+MeteorFalls_1F_2R_Text_JayIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jay:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've been married for\nfifty years.\pThe bond we share as a couple could\nnever be broken.$,,,
+MeteorFalls_1F_2R_Text_JayDefeat,"Jay: Oh, dear.\nWe've lost, my dear husband.$","Nela: Oh…\nHemos perdido, querido.$",,PBH adapted
+MeteorFalls_1F_2R_Text_JayPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jay:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fifty years of marriage…\pIf we ever argued, we always settled\nit with a Pokémon battle…$",,,
+MeteorFalls_1F_2R_Text_JayNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jay:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well, aren't you a young\ntrainer?\pIf you'd care to battle with us, you'll\nhave to come back with more Pokémon.$",,,
+MeteorFalls_1F_2R_Text_JohnPostRematch,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Married for fifty years…\pOn reflection, the dear wife and I,\nwe battled day in and day out…$",,,
+MeteorFalls_1F_2R_Text_JayRematchIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jay:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've been married for\nfifty years.\pWe've supported each other all that\ntime. We've made ourselves strong.$,,,
+MeteorFalls_1F_2R_Text_JayPostRematch,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jay:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fifty years of marriage…\nMany things have happened.\pI hope that we will continue to make\nhappy memories together.$,,,

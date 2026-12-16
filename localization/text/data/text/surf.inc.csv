@@ -1,0 +1,4 @@
+key,en,es,status,notes
+gText_WantToUseSurf,The water is dyed a deep blue…\nWould you like to SURF?$,El agua tiene buena pinta…\n¿Quieres hacer Surf?$,,PBH
+gText_PlayerUsedSurf,{STR_VAR_1} used SURF!$,¡{STR_VAR_1} usó Surf!$,,PBH
+Text_CurrentTooFast,The current is much too fast!\nSURF can't be used here…$,¡La corriente es muy rápida!\nNo puedes hacer Surf aquí…$,,PBH

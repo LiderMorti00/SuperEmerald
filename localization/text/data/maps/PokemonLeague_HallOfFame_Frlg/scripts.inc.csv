@@ -1,0 +1,3 @@
+key,en,es,status,notes
+PokemonLeague_HallOfFame_Text_LanceCongratulationsAgain,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lance:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Once again, {PLAYER}, your name\njoins the Hall of Fame.\pThis time, you earned all sixteen\nbadges of Johto and Kanto first.\pYou and your Pokémon have truly\nearned this honor. Congratulations!$",,,
+PokemonLeague_HallOfFame_Text_OakCongratulations,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lance:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This is the Pokémon\nHall of Fame.\pHere we honor the LEAGUE\nchampions for all eternity.\pTheir courageous Pokémon are also\ninducted here.\pToday, I am honored to welcome\na new champion, {PLAYER}.\pCongratulations, {PLAYER}, you and\nyour Pokémon are HALL OF FAMERS!$",,,

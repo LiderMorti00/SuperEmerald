@@ -1,0 +1,7 @@
+key,en,es,status,notes
+FortreeCity_House2_Text_HiddenPowersArousedByNature,People… Pokémon…\pTheir hidden powers are aroused by\nliving in natural environments…$,Los poderes ocultos de la gente y de\nlos Pokémon salen a la luz cuando\lviven en contacto con la naturaleza.$,,PBH adapted
+FortreeCity_House2_Text_CoinInWhichHand,"Let this old woman see if your hidden\npower has awoken…\pI hold a coin in my hand.\pNow, tell me, have I palmed it in\nthe right hand? Or in the left?$","Deja que compruebe si tus poderes\nocultos han despertado…\pTengo una moneda en una mano.\pAhora dime, ¿está en la mano derecha?\n¿O quizás en la izquierda?$",,PBH
+FortreeCity_House2_Text_CorrectTryAgainWhichHand,"Oh! Yes, correct!\pWe shall try again.\pIn which hand have I palmed the coin?\nThe right or left?$",¡Has acertado!\pVolvamos a intentarlo.\p¿Dónde guardo la moneda?\n¿En la mano derecha o en la izquierda?$,,PBH
+FortreeCity_House2_Text_YourHiddenPowerHasAwoken,"Oh! Splendid!\nYour hidden power has awoken!\pHere, take this and awaken the hidden\npower of your Pokémon.$","¡Magnífico!\n¡Tus poderes ocultos están activos!\pMira, te voy a dar esto para que puedas\nhacer lo mismo con tus Pokémon.$",,PBH adapted
+FortreeCity_House2_Text_ExplainHiddenPower,HIDDEN POWER is a move that changes\nwith the Pokémon.$,Poder Oculto es un movimiento\nque se adapta a cada Pokémon.$,,PBH adapted
+FortreeCity_House2_Text_YouGuessedWrong,"No, too bad.\nYou guessed wrong.$",Pues no. Te has equivocado.$,,PBH

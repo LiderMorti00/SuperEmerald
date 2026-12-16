@@ -1,0 +1,18 @@
+key,en,es,status,notes
+sText_NextObjective,NEXT OBJECTIVE,,,
+sText_TravelJournal,TRAVEL JOURNAL,,,
+sText_NoEntries,Nothing here yet.,,,
+sText_Done,DONE,PELIGROSO,,PBH adapted
+sText_Locked,LOCKED,,,
+sText_Discovered,DISCOVERED,,,
+sText_Available,AVAILABLE,,,
+[JOURNAL_SECTION_MAIN],Main Quests,,,
+[JOURNAL_SECTION_SIDE],Side Quests,,,
+[JOURNAL_SECTION_HELP],Helping People,,,
+[JOURNAL_SECTION_ACTIVITIES],Activities,,,
+[JOURNAL_SECTION_LEGENDARIES],Legendary Pokemon,,,
+sHoenn,HOENN,Hoenn,,PBH adapted
+sJohto,JOHTO,,,
+sKanto,KANTO,,,
+sSevii,SEVII,,,
+sSinnoh,SINNOH,,,

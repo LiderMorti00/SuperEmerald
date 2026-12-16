@@ -1,0 +1,8 @@
+key,en,es,status,notes
+SN_HoneyTree_Text_Wait,The bark is slathered with HONEY…$,,,
+SN_HoneyTree_Text_Mon,A wild {STR_VAR_1} appeared from the\ntree you slathered with HONEY!$,,,
+SN_HoneyTree_Text_Done,The bark was slathered with HONEY.$,,,
+SN_HoneyTree_Text_Ask,Slather the bark with HONEY?$,,,
+SN_HoneyTree_Text_Scent,There is a sweet scent in the air…$,,,
+FloaromaMeadow_Text_HoneySell,Want some of my HONEY?$,,,
+FloaromaMeadow_Text_HoneyInfo,Slather that HONEY on a sweet-smelling\ntree. It might attract Pokémon.$,,,

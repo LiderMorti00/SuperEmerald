@@ -1,0 +1,6 @@
+key,en,es,status,notes
+PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, a visitor! You're the\ntrainer from Hoenn, aren't you?\pMy son Red left on his journey\nyears ago… He hardly ever visits.\pYou look tired. Why don't you and\nyour Pokémon take a quick rest?$",,,
+PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There! You and your\nPokémon are looking great.\pIf you ever meet Red, tell him\nto call his mother!$",,,
+PalletTown_PlayersHouse_1F_Text_MovieOnTVFourBoysOnRailroad,"There's a movie on TV.\nFour boys are walking on railroad\ltracks.\p…I better go, too.$",,,
+PalletTown_PlayersHouse_1F_Text_MovieOnTVGirlOnBrickRoad,"There's a movie on TV.\nA girl with her hair in pigtails is\lwalking up a brick road.\p…I better go, too.$",,,
+PalletTown_PlayersHouse_1F_Text_OopsWrongSide,"Oops, wrong side…$",,,

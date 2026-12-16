@@ -1,0 +1,4 @@
+key,en,es,status,notes
+OreburghCity_House2_Text_PtNpc1,"Have you ever seen or heard about\ndifferently colored Pokémon?\pFor instance, a regular Pikachu has a\nyellow body, correct?\pWell, the different-colored Pikachu\nhas a sort of orange body.$",,,
+OreburghCity_House2_Text_PtNpc2,You know how Pokémon have different\nnatures like we have personalities?\pI don't think it's surprising to see\nPokémon in different colors.$,,,
+OreburghCity_House2_Text_PtNpc3,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikaaah!$,,,

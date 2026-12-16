@@ -1,0 +1,7 @@
+key,en,es,status,notes
+DebugBXPY_Text_0,yes$,,,
+BXPY_Script_CheckErrors_Text_0,You have too many Pokémon in your\nparty. You cannot have more than\l{STR_VAR_1}.$,,,
+BXPY_Script_CheckErrors_Text_1,You must have {STR_VAR_1} healthy\nPokémon in your party to battle!$,,,
+BXPY_Script_CheckErrors_Text_2,All of the Pokémon in your party must be\nof unique species.\l{STR_VAR_1}\lappear more than once.$,,,
+BXPY_Script_CheckErrors_Text_3,All of the held items in your party must\nbe unique.\l{STR_VAR_1}\lappear more than once.$,,,
+BXPY_Script_CheckErrors_Text_4,Some Pokémon are restricted from\nentering. You cannot bring\l{STR_VAR_1}.$,,,

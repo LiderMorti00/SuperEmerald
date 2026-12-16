@@ -1,0 +1,8 @@
+key,en,es,status,notes
+ResortArea_Text_PtNpc2,Nothing is too good for my Pokémon.\nThere's no mountain too high to climb.\pThat's how I look at it.$,,,
+ResortArea_Text_PtNpc3,"You know how you can dig up cool stuff\nin the UNDERGROUND?\pPeople are saying they're digging up\nnew, different stuff.$",,,
+ResortArea_Text_PtNpc4,"Nobody believes me, but something\nlurks in the Resort Area.\pIt's the hidden ruler of the area! You\nhave to believe me!\pIf you believe me, whip out your Super\nRod and go fishing.\pWho knows, you may just catch the\nmind-blowing ruler!$",,,
+ResortArea_Text_SNVillaNo,"What, I still strike you as shady? I\ndaresay I can't blame you, though.\pAn offer to get a Villa for free… That\ndoes throw up red flags, I agree.$",,,
+ResortArea_Text_SNVilla2,"Whew, that's a load off my mind.\pThe original owner was from Hoenn, see?\pThe owner collected up all the rare\nstones of Sinnoh and went back home.\pI somehow got saddled with this place\nas if it were some gift.\pThere's no figuring what rich folks will\nthink of next.\pStill, I thank you for helping me out.\nCome with me, will you?\pNone too shabby, you have to agree.\nStep inside for a look-see.$",,,
+ResortArea_Text_SNVilla1,"Psst, hey, traveler! Yes, you! I want\nyou to have this Villa!\pOh, wait, no, no, no! It's not what\nyou're thinking!\pThis is no scam, see. In fact, you'll be\ndoing me a favor!\pSee, I was given this Villa. But, to be\nhonest, I don't need it, either.\pSo don't say a word. Just nod and this\nVilla is yours!$",,,
+ResortArea_EventScript_SNPtACETRAINERF_Text,"Oh, how I long to become a member of\nthe Ribbon Syndicate.\pMy dearest Pokémon will be treated to\ndreamy experiences!$",,,

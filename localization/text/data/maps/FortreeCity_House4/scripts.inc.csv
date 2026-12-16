@@ -1,0 +1,7 @@
+key,en,es,status,notes
+FortreeCity_House4_Text_BringsWorldCloserTogether,"By being together with Pokémon,\npeople make more and more friends.\pAnd that brings the world closer\ntogether. I think it's wonderful!$","Cuando va con sus Pokémon,\nla gente hace muchos amigos.\pAsí, todos tienen cada vez más\namigos y son más felices.\l¿No te parece maravilloso?$",,PBH adapted
+FortreeCity_House4_Text_GoBirdPokemon,"There!\nGo, BIRD Pokémon!$","¡Adelante, Pokémon Pájaro!$",,PBH adapted
+FortreeCity_House4_Text_AskedWingullToRunErrand,"Heheh, I asked my Wingull to run\nan errand for me.$","Je, je, he mandado a mi Wingull\na hacerme un recado.$",,PBH adapted
+FortreeCity_House4_Text_WelcomeWingullTakeMentalHerb,"Good!\nWelcome back, Wingull!\pHuh? What is this?\nWhat is it holding?\pA MENTAL HERB?\nIt must have picked it up somewhere.\pBut I'm not a trainer, so you can\nhave it.$","¡Muy bien, Wingull!\p¿Eh? ¿Qué llevas ahí?\p¿Una Hierba Mental?\n¿De dónde la habrá cogido?\pA mí no me sirve porque no soy\nEntrenador. Toma, para ti.$",,PBH adapted
+FortreeCity_House4_Text_FriendsFarAwayThanksToWingull,"Thanks to my Wingull, I have friends\nwho live far away.$","Gracias a mi Wingull, he hecho amigos\npor todas partes.$",,PBH adapted
+FortreeCity_House4_Text_Wingull,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wingull:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pihyoh!$,,,

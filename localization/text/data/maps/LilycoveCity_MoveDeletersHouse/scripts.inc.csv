@@ -1,0 +1,10 @@
+key,en,es,status,notes
+LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove,"Uh…\nOh, yes, I'm the move DELETER.\pI can make Pokémon forget their moves.\pWould you like me to do that?$","Eh… Ah, hola.\nSoy el Quita-Movimientos.\pPuedo hacer que los Pokémon\nolviden sus movimientos.\p¿Quieres que me ocupe de los tuyos?$",,PBH adapted
+LilycoveCity_MoveDeletersHouse_Text_WhichMonShouldForget,Which Pokémon should forget a move?$,¿Qué Pokémon debería olvidar\nalgún movimiento?$,,PBH adapted
+LilycoveCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten,Which move should be forgotten?$,¿Qué movimiento debería\nolvidar?$,,PBH
+LilycoveCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove,{STR_VAR_1} knows only one move\nso it can't be forgotten…$,Parece que {STR_VAR_1} sólo sabe\nun movimiento…$,,PBH
+LilycoveCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten,Hm! {STR_VAR_1}'s {STR_VAR_2}?\nThat move should be forgotten?$,Ajá. ¿{STR_VAR_2} de {STR_VAR_1}?\n¿Ése quieres? ¿De verdad?$,,PBH
+LilycoveCity_MoveDeletersHouse_Text_MonHasForgottenMove,It worked to perfection!\p{STR_VAR_1} has forgotten\n{STR_VAR_2} completely.$,¡Ha salido de perlas!\p{STR_VAR_1} ha olvidado\ncompletamente {STR_VAR_2}.$,,PBH
+LilycoveCity_MoveDeletersHouse_Text_ComeAgain,Come again if there are moves that\nneed to be forgotten.$,Vuelve por aquí si quieres que tus\nPokémon olviden algún movimiento.$,,PBH adapted
+LilycoveCity_MoveDeletersHouse_Text_EggCantForgetMoves,What?\nNo egg should know any moves.$,¿Cómo?\nUn Huevo no puede saber\lningún movimiento.$,,PBH adapted
+LilycoveCity_MoveDeletersHouse_Text_CantForgetSurf,Hm!\pYour {STR_VAR_1} doesn't seem willing\nto forget SURF.$,¡Ajá!\pTu {STR_VAR_1} no tiene\nganas de olvidar Surf.$,,PBH adapted

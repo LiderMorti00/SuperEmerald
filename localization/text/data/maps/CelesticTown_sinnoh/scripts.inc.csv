@@ -1,0 +1,11 @@
+key,en,es,status,notes
+CelesticTown_Text_PtNpc1,Howdy! Studying up on local history?$,,,
+CelesticTown_Text_PtNpc2,"Hey, do you know what they say?\pThey say a Pokémon created the\nSinnoh region.$",,,
+CelesticTown_Text_PtNpc3,"There's no Pokémon Mart in this town…\pInstead, you can buy and sell items in\nthis house here.$",,,
+CelesticTown_EventScript_SNCEL_GRUNT_Post,Too much to handle… I can't do\nanything here…\pThis place is nothing! I'll be happily\nrid of this place!$,,,
+CelesticTown_EventScript_SNCEL_GRUNT_Defeat,Too much to handle…$,,,
+CelesticTown_EventScript_SNCEL_GRUNT_Intro,"You dare to oppose Team Galactic?\pThat means you're taking on the world…\nNo, the universe, even!$",,,
+CelesticTown_Text_SNVerySmart,"That's right! Very smart! You know\nwhat's good for you!\pTeam Galactic has come out to the\nboonies like this for everyone's sake.\pYour cooperation is appreciated. Now,\nwhere is my partner…?$",,,
+CelesticTown_Text_SNWillYouMess,"This town is insignificant! There's\nnothing of value here.\pIt doesn't need to exist, so I'll blow it\nup with a Galactic Bomb!\pIf you try to mess with me, I'll shut\nyou down with a Pokémon battle.\pSo, what's it going to be? Are you going\nto mess with me?$",,,
+CelesticTown_Text_SNOddSpaceman,"There's an odd spaceman in front of\nthe ruins.\pThere isn't anything there, but that\nonly seemed to make him get angry.\pHe's saying he will blow the town up\nwith a bomb…\pThe nerve of it all…\pIf only I were younger, I'd punish that\nspaceman with my Pokémon…$",,,
+CelesticTown_Text_PtSign1,Celestic Town The Past Lives$,,,

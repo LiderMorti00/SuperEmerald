@@ -1,0 +1,16 @@
+key,en,es,status,notes
+ViridianCity_School_Text_TryingToMemorizeNotes,Whew! I'm trying to memorize all my\nnotes.$,,,
+ViridianCity_School_Text_ReadBlackboardCarefully,Okay!\pBe sure to read what's on the\nblackboard carefully!$,,,
+ViridianCity_School_Text_NotebookFirstPage,Let's check out the notebook.\pFirst page…\pPoké Balls are used to catch\nPokémon.\pUp to six Pokémon can be carried\nin your party.\pPeople who raise and battle\nwith Pokémon are called trainers.$,,,
+ViridianCity_School_Text_NotebookSecondPage,"Second page…\pA healthy Pokémon may be hard to\ncatch, so weaken it first.\pPoison, burn, or cause another\nstatus problem to weaken it.$",,,
+ViridianCity_School_Text_NotebookThirdPage,"Third page…\pPokémon trainers seek others to\nengage in Pokémon battles.\pTo trainers, the taste of victory\nis sweet, indeed.\pBattles are constantly waged at\nPokémon gyms everywhere.$",,,
+ViridianCity_School_Text_NotebookFourthPage,Fourth page…\pThe ultimate goal for all Pokémon\ntrainers is simple.\pIt is to defeat the top eight\nPokémon gym leaders.\pDo so to earn the right to face…\pThe Elite Four of the Pokémon\nLEAGUE!$,,,
+ViridianCity_School_Text_TurnThePage,Turn the page?$,,,
+ViridianCity_School_Text_HeyDontLookAtMyNotes,Girl: Hey!\nDon't look at my notes!$,,,
+ViridianCity_School_Text_BlackboardListsStatusProblems,The blackboard lists Pokémon\nSTATUS problems during battles.$,,,
+ViridianCity_School_Text_ReadWhichTopic,Which topic do you want to read?$,¿Sobre qué tema te gustaría leer?$,,PBH adapted
+ViridianCity_School_Text_ExplainSleep,A Pokémon can't attack if it's\nasleep.\pPokémon will stay asleep even\nafter battles.\pUse AWAKENING to awaken one\nfrom sleep.$,,,
+ViridianCity_School_Text_ExplainBurn,A burn reduces ATTACK power.\nIt also causes ongoing HP loss.\pA burn remains after a battle.\nUse BURN HEAL to cure a burn.$,,,
+ViridianCity_School_Text_ExplainPoison,"When poisoned, a Pokémon's health\nsteadily drops.\pPoison lingers after battles.\nUse an ANTIDOTE to cure poison!$",,,
+ViridianCity_School_Text_ExplainFreeze,A frozen Pokémon becomes\nhelplessly immobile.\pIt stays frozen even after the\nbattle ends.\pUse ICE HEAL to thaw out the\nsuffering Pokémon.$,,,
+ViridianCity_School_Text_ExplainParalysis,Paralysis reduces SPEED and may\nprevent the Pokémon from moving.\pParalysis remains after battles.\nUse PARLYZ HEAL for treatment.$,,,

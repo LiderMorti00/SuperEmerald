@@ -1,0 +1,10 @@
+key,en,es,status,notes
+sText_ResetStats,Reset Lowered Stats,,,
+sText_StatsPlus,+ All Stats,,,
+sText_StatsPlus2,++ All Stats,,,
+sText_CritHitsPlus,+ Critical Hit Chance,,,
+sText_FollowMe,Follow Me,Señuelo,,PBH adapted
+sText_RecoverHP,Recover HP,,,
+sText_HealAllyHP,Heal Replacement HP,,,
+sText_PowerColon,Power: ,,,
+sText_NoAdditionalEffect,No Additional Effect,,,

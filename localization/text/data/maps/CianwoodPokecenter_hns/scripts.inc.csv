@@ -1,0 +1,6 @@
+key,en,es,status,notes
+CianwoodCity_Text_PokecenterSuperNerd,"I love showing off the Pokémon\nthat I've raised.\pDon't you?\pI'm going to get into a bunch of\nbattles, and show off my Pokémon!$",,,
+CianwoodCity_Text_GymGuide,"The Pokémon gym trainers here are\nmacho bullies.\pIf I stick around, they might\ncome after me.\pHere's some advice: The gym leader\nuses the FIGHTING-type.\pSo you should confound him with\npsychic Pokémon.\pWipe out his Pokémon before they\ncan use their physical strength.\pAnd those boulders in the middle\nof the gym?\pIf you don't move them correctly,\nyou won't reach the gym leader.\pIf you get stuck, go outside.$",,,
+CianwoodCity_Text_GymGuideWin,{PLAYER}! You won!\nI could tell by looking at you!$,,,
+CianwoodCity_Text_PokecenterLass,Did you meet the POKéMANIAC?\pHe's always bragging about his\nrare Pokémon.$,,,
+CianwoodPokemoncenter_Text_Fisher2,My WATER Pokémon carried me here\nfrom Olivine. Now it's their turn\lto rest.$,,,

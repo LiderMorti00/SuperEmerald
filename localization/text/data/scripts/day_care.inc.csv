@@ -1,0 +1,33 @@
+key,en,es,status,notes
+Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon,"I'm the DAY-CARE MAN.\pI help take care of the precious\nPokémon of trainers.\pIf you'd like me to raise your Pokémon,\nhave a word with my wife.$","Soy el Encargado de la Guardería.\pAyudo a los Entrenadores a cuidar\nde sus preciosos Pokémon.\pSi quieres que me encargue del tuyo,\nve a hablar con mi mujer.$",,PBH adapted
+Route117_Text_DoYouWantEgg,"Ah, it's you!\pWe were raising your Pokémon,\nand my goodness, were we surprised!\pYour Pokémon had an egg!\pWe don't know how it got there,\nbut your Pokémon had it.\pYou do want it, yes?$","¡Ah, eres tú!\p¡Hemos cuidado de tu Pokémon y vaya\nsorpresa que nos hemos llevado!\p¡Tu Pokémon ha tenido un Huevo!\pNo sabemos cómo ha sucedido,\npero es de tu Pokémon, seguro.\p¿Lo quieres?$",,PBH adapted
+Route117_Text_YourMonIsDoingFine,"Ah, it's you! Good to see you.\nYour {STR_VAR_1}'s doing fine.$","¡Ah, eres tú! Me alegro de verte.\nTu {STR_VAR_1} está estupendamente.$",,PBH
+Route117_Text_IllKeepIt,"Well then, I'll keep it.\nThanks!$","Muy bien, entonces me seguiré\nocupando de él. ¡Gracias!$",,PBH
+Route117_Text_YouHaveNoRoomForIt,You have no room for it…\nCome back when you've made room.$,No tienes sitio para él…\nVuelve cuando lo tengas.$,,PBH
+Route117_Text_ReceivedEgg,{PLAYER} received the egg from\nthe DAY-CARE MAN.$,{PLAYER} recibió el Huevo del\nEncargado de la Guardería.$,,PBH adapted
+Route117_Text_TakeGoodCareOfIt,Take good care of it.$,Cuídalo bien.$,,PBH
+Route117_Text_FriendlyWithOtherTrainersMon,"By the way, about your {STR_VAR_1},\nit seemed to be friendly with\l{STR_VAR_2}'s {STR_VAR_3}.\pI may even have seen it receiving\na piece of MAIL.$","Por cierto, con respecto a tu\n{STR_VAR_1}, parece que se ha hecho\lamigo del {STR_VAR_3} de {STR_VAR_2}.\pEs incluso posible que haya\nrecibido una Carta.$",,PBH adapted
+Route117_Text_SeeWifeIfYouWantToPickUpMon,"If you want to pick up your Pokémon,\nhave a word with my wife.$",,,
+Route117_Text_YourMonsAreDoingFine,"Ah, it's you! Your {STR_VAR_1} and\n{STR_VAR_2} are doing fine.$","¡Ah, eres tú! Tu {STR_VAR_1} y el\n{STR_VAR_2} están muy bien.$",,PBH
+Route117_Text_IWillKeepDoYouWantIt,"I really will keep it.\nYou do want this, yes?$",Yo me lo quedaría.\nPero imagino que lo quieres.$,,PBH
+Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon,I'm the DAY-CARE LADY.\pWe can raise Pokémon for you.\pWould you like us to raise one?$,Soy la Encargada de la Guardería.\pPodemos ocuparnos de tus Pokémon.\p¿Quieres que cuidemos de alguno?$,,PBH adapted
+Route117_PokemonDayCare_Text_WhichMonShouldWeRaise,Which Pokémon should we raise for\nyou?$,¿Qué Pokémon quieres que cuidemos?$,,PBH adapted
+Route117_PokemonDayCare_Text_WellRaiseYourMon,"Fine, we'll raise your {STR_VAR_1}\nfor a while.\pCome back for it later.$","Estupendo, nos ocuparemos de tu\n{STR_VAR_1} cuanto sea necesario.\pVuelve cuando quieras.$",,PBH
+Route117_PokemonDayCare_Text_WeCanRaiseOneMore,We can raise two of your Pokémon.\nWould you like us to raise one more?$,Podemos cuidar a dos de tus Pokémon.\n¿Quieres que cuidemos de otro más?$,,PBH adapted
+Route117_PokemonDayCare_Text_HusbandWasLookingForYou,My husband was looking for you.$,Mi marido te estaba buscando.$,,PBH
+Route117_PokemonDayCare_Text_FineThenComeAgain,"Oh, fine, then.\nCome again.$",Muy bien.\nVuelve cuando quieras.$,,PBH
+Route117_PokemonDayCare_Text_NotEnoughMoney,You don't have enough money…$,No tienes bastante dinero.$,,PBH
+Route117_PokemonDayCare_Text_TakeOtherOneBackToo,"Will you take back the other one,\ntoo?$",¿Quieres llevarte el otro también?$,,PBH
+Route117_PokemonDayCare_Text_ComeAgain,Fine.\nCome again.$,Muy bien.\nVuelve cuando quieras.$,,PBH
+Route117_PokemonDayCare_Text_GoodToSeeYou,"Ah, it's you! Good to see you.\nYour Pokémon can only be doing good!$","¡Ah, eres tú! Me alegro de verte.\nY tú te alegrarás de saber esto…$",,PBH adapted
+Route117_PokemonDayCare_Text_YourMonHasGrownXLevels,"By level, your {STR_VAR_1} has\ngrown by {STR_VAR_2}.$",Tu {STR_VAR_1} ha crecido\nestos niveles: ¡{STR_VAR_2}!$,,PBH
+Route117_PokemonDayCare_Text_YourTeamIsFull,"Your Pokémon team is full.\nMake room, then come see me.$",Tu equipo Pokémon está lleno.\nHaz un hueco y vuelve a verme.$,,PBH adapted
+Route117_PokemonDayCare_Text_TakeBackWhichMon,Which Pokémon will you take back?$,,,
+Route117_PokemonDayCare_Text_ItWillCostX,"If you want your {STR_VAR_1} back,\nit will cost ¥{STR_VAR_2}.$","Si quieres llevarte a tu {STR_VAR_1},\ntendrás que pagar {STR_VAR_2}¥.$",,PBH
+Route117_PokemonDayCare_Text_HeresYourMon,Perfect!\nHere's your Pokémon.$,¡Perfecto!\nAquí tienes a tu Pokémon.$,,PBH adapted
+Route117_PokemonDayCare_Text_TookBackMon,{PLAYER} took back {STR_VAR_1} from\nthe DAY-CARE LADY.$,{PLAYER} recogió a {STR_VAR_1} de\nla Guardería Pokémon.$,,PBH adapted
+Route117_PokemonDayCare_Text_YouHaveJustOneMon,Oh? But you have just one\nPokémon.\pCome back another time.$,"Anda, pero si sólo tienes un Pokémon…\pVuelve cuando tengas alguno más.$",,PBH adapted
+Route117_PokemonDayCare_Text_TakeYourMonBack,Will you take your Pokémon back?$,¿Quieres recoger un Pokémon?$,,PBH adapted
+Route117_PokemonDayCare_Text_WhatWillYouBattleWith,"If you leave me that Pokémon,\nwhat will you battle with?\pCome back another time.$","Si me dejas ese Pokémon,\nno podrás entablar combates.\pVuelve en otra ocasión.$",,PBH adapted
+Text_EggHatchHuh,Huh?$,¿Y esto?$,,PBH
+Route117_PokemonDayCare_Text_YoullBeLeftWithJustOne,"Huh?\nNow, now.\pIf you leave that Pokémon with\nme, you'll be left with just one.\pYou will be better off if you catch\nsome more, I dare say.$","¿Eh?\nA ver, a ver.\pSi me dejas ese Pokémon aquí, \nsólo te quedarás con uno en forma.\pSerá mejor que atrapes alguno más,\nvamos, digo yo.$",,PBH adapted

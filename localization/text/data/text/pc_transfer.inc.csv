@@ -1,0 +1,15 @@
+key,en,es,status,notes
+gText_PkmnTransferredSomeonesPC,{STR_VAR_2} was transferred to\nSOMEONE'S PC.\pIt was placed in \nBOX “{STR_VAR_1}.”$,{STR_VAR_2} fue enviado al PC\nde alguien.\pSe ha guardado en la Caja\n“{STR_VAR_1}”.$,,PBH adapted
+gText_PkmnTransferredLanettesPC,{STR_VAR_2} was transferred to\n,{STR_VAR_2} fue enviado al PC\n,,PBH
+gText_PkmnTransferredLanettesPC#1,Bill's PC.\p,de Bill.\p,,PBH adapted
+gText_PkmnTransferredLanettesPC#2,Lanette's PC.\p,de Aredia.\p,,PBH adapted
+gText_PkmnTransferredLanettesPC#3,It was placed in \nBOX “{STR_VAR_1}.”$,Se ha guardado en la Caja \n“{STR_VAR_1}.”$,,PBH adapted
+gText_PkmnTransferredSomeonesPCBoxFull,BOX “{STR_VAR_3}” on\nSOMEONE'S PC was full.\p{STR_VAR_2} was transferred to\nBOX “{STR_VAR_1}.”$,La Caja “{STR_VAR_3}” del PC\nde alguien estaba llena.\p{STR_VAR_2} fue enviado a la Caja\n“{STR_VAR_1}”.$,,PBH adapted
+gText_PkmnTransferredLanettesPCBoxFull,BOX “{STR_VAR_3}” on\n,La Caja “{STR_VAR_3}” del PC\n,,PBH adapted
+gText_PkmnTransferredLanettesPCBoxFull#1,Bill's PC was full.\p,de Bill esta llena.\p,,PBH adapted
+gText_PkmnTransferredLanettesPCBoxFull#2,Lanette's PC was full.\p,de Aredia esta llena.\p,,PBH adapted
+gText_PkmnTransferredLanettesPCBoxFull#3,{STR_VAR_2} was transferred to\nBOX “{STR_VAR_1}.”$,{STR_VAR_2} ha sido enviado a la Caja\n“{STR_VAR_1}.”$,,PBH adapted
+gText_PkmnSentToPCAfterCatch,{STR_VAR_2} was sent to\n{B_PC_CREATOR_NAME} PC.\pIt was placed in \nBOX “{STR_VAR_1}”.$,{STR_VAR_2} fue enviado\na {B_PC_CREATOR_NAME} PC.\pFue colcoado en \nCaja “{STR_VAR_1}”.$,,PBH
+gText_PlayerObtainedTheMon,{PLAYER} obtained\nthe {STR_VAR_1}!$,,,
+gText_NoMoreRoomForPokemon,There's no more room for Pokémon!\pThe Pokémon BOXES are full and\ncan't accept any more!$,¡No queda sitio para más Pokémon!\p¡Las Cajas Pokémon están llenas!$,,PBH adapted
+gText_NicknameThisPokemon,Do you want to give a nickname to\nthis {STR_VAR_1}?$,¿Quieres darle un mote\na tu {STR_VAR_1}?$,,PBH

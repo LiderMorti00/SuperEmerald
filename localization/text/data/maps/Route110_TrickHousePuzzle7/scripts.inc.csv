@@ -1,0 +1,20 @@
+key,en,es,status,notes
+Route110_TrickHousePuzzle7_Text_WroteSecretCodeLockOpened,{PLAYER} wrote down the secret code\non the door.\p“Trick Master is huggable.”\n… … … … … … … …\pThe lock clicked open!$,{PLAYER} escribió el código secreto\nen la puerta.\p“El Maestro Treta\nes achuchable.”\lY…\p¡la puerta se ha abierto!$,,PBH adapted
+Route110_TrickHousePuzzle7_Text_JoshuaIntro,The Trick Master always vanishes\nlike smoke. How does he do it?$,El Maestro Treta siempre desaparece\ncomo un fantasma. ¿Cómo lo hace?$,,PBH adapted
+Route110_TrickHousePuzzle7_Text_JoshuaDefeat,Aiyeeeh! You're much too strong!\nHow do you do it?$,¡Ayyyy! ¡Eres muy fuerte!\n¿Cómo lo haces?$,,PBH
+Route110_TrickHousePuzzle7_Text_JoshuaPostBattle,"I wish I could appear and disappear as\nif I were smoke, too.$",Ojalá pudiera aparecer y desaparecer\ncomo un fantasma yo también…$,,PBH
+Route110_TrickHousePuzzle7_Text_PatriciaIntro,Going around the same spot…\nIt begets ill fortune…$,Dar vueltas alrededor de un círculo\nmágico atrae a los malos espíritus…$,,PBH
+Route110_TrickHousePuzzle7_Text_PatriciaDefeat,Defeated!\nIt's a bad sign…$,¡Me has derrotado!\nEso no puede ser bueno…$,,PBH
+Route110_TrickHousePuzzle7_Text_PatriciaPostBattle,I've circled the same spot over ten\ntimes now… It's ill fortune…$,He dado como diez vueltas en círculo…\nHabré atraído a algún mal espíritu…$,,PBH
+Route110_TrickHousePuzzle7_Text_AlexisIntro,Whoever wins will get through here\nfirst. That's the feeling I get.$,"Si ganas, pasarás por aquí\nantes que yo, lo presiento…$",,PBH
+Route110_TrickHousePuzzle7_Text_AlexisDefeat,"Oh!\nWell, go ahead, then!$","¡Oh!…\nEn fin, tú sigue adelante…$",,PBH
+Route110_TrickHousePuzzle7_Text_AlexisPostBattle,You're solving all the puzzles in the\nTrick House. That's the feeling I get.$,"Estás resolviendo los acertijos\nde la Casa Treta. Vamos, eso creo…$",,PBH adapted
+Route110_TrickHousePuzzle7_Text_MarielaIntro,"Nufufufu, here at last!\nLet's get right with it!$","¡Jo, jo, jo! ¡Por fin!\n¡Venga, acabemos de una vez!$",,PBH
+Route110_TrickHousePuzzle7_Text_MarielaDefeat,You're so casual about winning!$,Ganas de pura chiripa.$,,PBH
+Route110_TrickHousePuzzle7_Text_MarielaPostBattle,Humph! I'm not upset!\nNot me!$,¡Bah! ¡A mí no me afecta perder!\n¡Para nada!$,,PBH
+Route110_TrickHousePuzzle7_Text_AlvaroIntro,I ever so closely watched you coming!$,¡Presentía que no tardarías en llegar!$,,PBH
+Route110_TrickHousePuzzle7_Text_AlvaroDefeat,This outcome I didn't see coming…$,Lástima que no predijera el resultado…$,,PBH
+Route110_TrickHousePuzzle7_Text_AlvaroPostBattle,"Well, anyway, we both picked a weird\nplace to get acquainted.\pAs one weirdo to another,\nlet's do our best!$","Lo cierto es que hemos elegido un sitio\nun poco raro para conocernos, ¿verdad?\pClaro que los dos somos un pelín raros…\nEn fin, ¡suerte!$",,PBH
+Route110_TrickHousePuzzle7_Text_EverettIntro,It's awfully cramped in here…$,Qué poco espacio hay aquí…$,,PBH
+Route110_TrickHousePuzzle7_Text_EverettDefeat,"Oh, yes, strong you are.$",Ciertamente hay que reconocer tu valor.$,,PBH
+Route110_TrickHousePuzzle7_Text_EverettPostBattle,"I was hoping to switch places with you\nwhen I beat you, but…$","Pensaba cambiarte el sitio si ganaba,\npero…$",,PBH
