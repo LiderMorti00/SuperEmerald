@@ -1,43 +1,43 @@
 key,en,es,status,notes
-Route212_South_Text_JuanPost,Fishing and battling are delicate\nthings--as am I. Is that wrong?$,,,
-Route212_South_Text_JuanDefeat,How do you like that? Both my catch\nand the win got away!$,,,
-Route212_South_Text_JuanIntro,Can't you see I'm fishing? Don't talk!\nYou'll spook the fish!$,,,
-Route212_South_Text_JoshPost,"If you know of any ladies that like\nfishing, help me reel 'em in!$",,,
-Route212_South_Text_JoshDefeat,"Sure, so I lost. But I'll keep on\nfishing.$",,,
-Route212_South_Text_JoshIntro,"I wish some fishing-loving lady'd come\nalong. But no, it's all just trainers.$",,,
-Route212_South_Text_TravisPost,"Yup, a kid like you should be running\naround outside, rain or shine.$",,,
-Route212_South_Text_TravisDefeat,Oof. Just got trampled right under\nyour feet that time!$,,,
-Route212_South_Text_TravisIntro,Water Pokémon sure get happy when it\nrains. So do I!$,,,
-Route212_South_Text_TaylorPost,"Even if a battle gets heated, don't\nbreak branches off trees or anything.$",,,
-Route212_South_Text_TaylorDefeat,You've got energy to burn!$,,,
-Route212_South_Text_TaylorIntro,"Hi, trainer! Can you keep up with me?$",,,
-Route212_South_Text_AllisonPost,I love how natural it is here. I wish I\ncould live out here.$,,,
-Route212_South_Text_AllisonDefeat,We've got to get tougher than this…$,,,
-Route212_South_Text_AllisonIntro,Protect the natural environment.\nThat's what we Rangers do!$,,,
-Route212_South_Text_JeffreyPost,"Listen, people and Pokémon, we're all a\npart of Mother Nature.$",,,
-Route212_South_Text_JeffreyDefeat,Good. You seem to be a kindhearted\ntrainer.$,,,
-Route212_South_Text_JeffreyIntro,"Heya, trainer! Are you being good to\nMother Nature?$",,,
-Route212_South_Text_DannyPost,I mistook your toughness as\nshadiness! It's an honest mistake!$,,,
-Route212_South_Text_DannyDefeat,Defeated by sneakiness…$,,,
-Route212_South_Text_DannyIntro,Your whole atmosphere is shady.\nCooperate in this investigation!$,,,
-Route212_South_Text_StefanoPost,It feels good to mope here after a\nloss… Ufufufufu…$,,,
-Route212_South_Text_StefanoDefeat,Ufufufufu… You had to beat me…$,,,
-Route212_South_Text_StefanoIntro,I find it reassuring to be on this damp\nsoil…$,,,
-Route212_South_Text_DeanPost,"Oh, what have we here? That's a\nPokédex!\pIt records Pokémon data upon sight?\nI've never seen one before!\pI heard you can move the sun or moon\nicon to check the Pokémon habitat map\lby time of day!$",,,
-Route212_South_Text_DeanDefeat,Youch! You sure showed me how tough\nyou were.$,,,
-Route212_South_Text_DeanIntro,"I'm proud of my Pokémon! Here, I'll\nshow you why!$",,,
-Route212_South_Text_ShaunPost,"A huge variety of Pokémon live in the\nGreat Marsh.\pYou see, countless years ago, this\nwhole area was under the sea.$",,,
-Route212_South_Text_ShaunDefeat,Our research has arrived at this one\nconclusion: You're a tough one!$,,,
-Route212_South_Text_ShaunIntro,Oh? Here comes a nice-looking trainer.\nThis is worth evaluation.$,,,
-Route212_South_Text_AlexaPost,"I want to show off my pretty parasol,\nbut it will get dirty in the rain.\pOh, such a big dilemma!$",,,
-Route212_South_Text_AlexaDefeat,"Like rain, my tears flow from losing…\nThey call me the Rain Woman…$",,,
-Route212_South_Text_AlexaIntro,There are Pokémon that grow stronger\nwhen it's raining.$,,,
-Route212_South_Text_SabrinaPost,"If it rained every day, I could have my\numbrella open all the time.$",,,
-Route212_South_Text_SabrinaDefeat,It's not very easy trying to battle\nwhile holding an umbrella.$,,,
-Route212_South_Text_SabrinaIntro,"When it rains, I get more tense!$",,,
-Route212_South_Text_PtNpc1,You can zip across fallen logs like\nbridges on your BIKE.$,,,
-Route212_South_Text_PtNpc2,"…Am I stuck in the bog?\pOf course not. How silly! This is a\nfull-body mud pack.\pIf it weren't, I would be squirming and\nstruggling to get out!$",,,
-Route212_South_Text_PtNpc3,"You've been to the Great Marsh? How\nabout the Pokémon Mansion?\pWherever I go, I get to meet new and\ndifferent Pokémon.\pI feel so privileged and happy about\nthat.$",,,
-Route212_South_Text_PtSign1,Rt. 212 Pastoria City$,,,
-Route212_South_Text_PtSign2,Shards Wanted POKéMON Moves Taught$,,,
-Route212_South_Text_PtSign3,"TRAINER Tips If you get stuck in the\nbog, you can count on being there a\lwhile.\pThere's no need to panic. Just\nstruggle and squirm for a bit.\pBicycles cannot be ridden on marshy\nground, incidentally.$",,,
+Route212_South_Text_JuanPost,Fishing and battling are delicate\nthings--as am I. Is that wrong?$,"La pesca y los combates son cosas\ndelicadas, como yo. ¿Tiene algo de\lmalo?$",,SE
+Route212_South_Text_JuanDefeat,How do you like that? Both my catch\nand the win got away!$,¿Qué te parece? ¡Se me han escapado la\npesca y la victoria!$,,SE
+Route212_South_Text_JuanIntro,Can't you see I'm fishing? Don't talk!\nYou'll spook the fish!$,¿No ves que estoy pescando? ¡No\nhables! ¡Asustarás a los peces!$,,SE
+Route212_South_Text_JoshPost,"If you know of any ladies that like\nfishing, help me reel 'em in!$","Si conoces a alguna chica a la que le\nguste pescar, ¡ayúdame a conquistarla!$",,SE
+Route212_South_Text_JoshDefeat,"Sure, so I lost. But I'll keep on\nfishing.$","Vale, he perdido. Pero seguiré pescando.$",,SE
+Route212_South_Text_JoshIntro,"I wish some fishing-loving lady'd come\nalong. But no, it's all just trainers.$","Ojalá viniera alguna chica a la que le\nguste pescar. Pero no, solo hay\lEntrenadores.$",,SE
+Route212_South_Text_TravisPost,"Yup, a kid like you should be running\naround outside, rain or shine.$","Sí, alguien tan joven debería correr al\naire libre, llueva o haga sol.$",,SE
+Route212_South_Text_TravisDefeat,Oof. Just got trampled right under\nyour feet that time!$,Uf. ¡Esta vez me has pasado por encima!$,,SE
+Route212_South_Text_TravisIntro,Water Pokémon sure get happy when it\nrains. So do I!$,A los Pokémon de agua les encanta la\nlluvia. ¡A mí también!$,,SE
+Route212_South_Text_TaylorPost,"Even if a battle gets heated, don't\nbreak branches off trees or anything.$","Aunque el combate se caliente, no\nrompas ramas de los árboles ni nada.$",,SE
+Route212_South_Text_TaylorDefeat,You've got energy to burn!$,¡Tienes energía de sobra!$,,SE
+Route212_South_Text_TaylorIntro,"Hi, trainer! Can you keep up with me?$",¡Hola! ¿Puedes seguirme el ritmo?$,,SE
+Route212_South_Text_AllisonPost,I love how natural it is here. I wish I\ncould live out here.$,Me encanta lo natural que es esto.\nOjalá pudiera vivir aquí.$,,SE
+Route212_South_Text_AllisonDefeat,We've got to get tougher than this…$,Tenemos que hacernos más fuertes…$,,SE
+Route212_South_Text_AllisonIntro,Protect the natural environment.\nThat's what we Rangers do!$,Proteger el medio ambiente. ¡Eso es lo\nque hacemos los guardas!$,,SE
+Route212_South_Text_JeffreyPost,"Listen, people and Pokémon, we're all a\npart of Mother Nature.$","Escuchad, personas y Pokémon, todos\nsomos parte de la madre naturaleza.$",,SE
+Route212_South_Text_JeffreyDefeat,Good. You seem to be a kindhearted\ntrainer.$,Bien. Pareces tener buen corazón.$,,SE
+Route212_South_Text_JeffreyIntro,"Heya, trainer! Are you being good to\nMother Nature?$","¡Eh, hola! ¿Tratas bien a la madre\nnaturaleza?$",,SE
+Route212_South_Text_DannyPost,I mistook your toughness as\nshadiness! It's an honest mistake!$,¡He confundido tu fuerza con malas\nintenciones! ¡Un error sin mala fe!$,,SE
+Route212_South_Text_DannyDefeat,Defeated by sneakiness…$,Derrotado por las artimañas…$,,SE
+Route212_South_Text_DannyIntro,Your whole atmosphere is shady.\nCooperate in this investigation!$,Todo tu aire es sospechoso. ¡Coopera\ncon esta investigación!$,,SE
+Route212_South_Text_StefanoPost,It feels good to mope here after a\nloss… Ufufufufu…$,Da gusto deprimirse aquí después de\nperder… Ufufufufu…$,,SE
+Route212_South_Text_StefanoDefeat,Ufufufufu… You had to beat me…$,Ufufufufu… Tenías que vencerme…$,,SE
+Route212_South_Text_StefanoIntro,I find it reassuring to be on this damp\nsoil…$,Me reconforta estar sobre esta tierra\nhúmeda…$,,SE
+Route212_South_Text_DeanPost,"Oh, what have we here? That's a\nPokédex!\pIt records Pokémon data upon sight?\nI've never seen one before!\pI heard you can move the sun or moon\nicon to check the Pokémon habitat map\lby time of day!$","Oh, ¿qué tenemos aquí? ¡Es una\nPokédex!\p¿Registra datos de Pokémon al verlos?\n¡Nunca había visto una!\p¡He oído que puedes mover el icono del\nsol o la luna para ver el mapa de\lhábitats según la hora del día!$",,SE
+Route212_South_Text_DeanDefeat,Youch! You sure showed me how tough\nyou were.$,¡Ay! Sí que me has demostrado lo fuerte\nque eres.$,,SE
+Route212_South_Text_DeanIntro,"I'm proud of my Pokémon! Here, I'll\nshow you why!$",¡Estoy orgulloso de mis Pokémon! ¡Ya\nverás por qué!$,,SE
+Route212_South_Text_ShaunPost,"A huge variety of Pokémon live in the\nGreat Marsh.\pYou see, countless years ago, this\nwhole area was under the sea.$","En el Gran Pantano vive una enorme\nvariedad de Pokémon.\pVerás, hace innumerables años, toda\nesta zona estaba bajo el mar.$",,SE
+Route212_South_Text_ShaunDefeat,Our research has arrived at this one\nconclusion: You're a tough one!$,Nuestra investigación ha llegado a una\nconclusión: ¡eres dur{OA} de pelar!$,,SE
+Route212_South_Text_ShaunIntro,Oh? Here comes a nice-looking trainer.\nThis is worth evaluation.$,¿Oh? Aquí viene alguien con buena\npinta. Merece una evaluación.$,,SE
+Route212_South_Text_AlexaPost,"I want to show off my pretty parasol,\nbut it will get dirty in the rain.\pOh, such a big dilemma!$","Quiero lucir mi bonita sombrilla, pero se\nensuciará con la lluvia.\p¡Oh, qué dilema tan grande!$",,SE
+Route212_South_Text_AlexaDefeat,"Like rain, my tears flow from losing…\nThey call me the Rain Woman…$","Como la lluvia, mis lágrimas fluyen al\nperder… Me llaman la Mujer Lluvia…$",,SE
+Route212_South_Text_AlexaIntro,There are Pokémon that grow stronger\nwhen it's raining.$,Hay Pokémon que se fortalecen cuando\nllueve.$,,SE
+Route212_South_Text_SabrinaPost,"If it rained every day, I could have my\numbrella open all the time.$","Si lloviera todos los días, podría llevar\nel paraguas abierto todo el rato.$",,SE
+Route212_South_Text_SabrinaDefeat,It's not very easy trying to battle\nwhile holding an umbrella.$,No es muy fácil luchar sujetando un\nparaguas.$,,SE
+Route212_South_Text_SabrinaIntro,"When it rains, I get more tense!$","¡Cuando llueve, me pongo más tensa!$",,SE
+Route212_South_Text_PtNpc1,You can zip across fallen logs like\nbridges on your BIKE.$,En BICI puedes cruzar los troncos\ncaídos como si fueran puentes.$,,SE
+Route212_South_Text_PtNpc2,"…Am I stuck in the bog?\pOf course not. How silly! This is a\nfull-body mud pack.\pIf it weren't, I would be squirming and\nstruggling to get out!$","…¿Me he quedado atascada en el\npantano?\pPor supuesto que no. ¡Qué tontería!\nEs una mascarilla de barro integral.\p¡Si no, estaría retorciéndome para\nsalir!$",,SE
+Route212_South_Text_PtNpc3,"You've been to the Great Marsh? How\nabout the Pokémon Mansion?\pWherever I go, I get to meet new and\ndifferent Pokémon.\pI feel so privileged and happy about\nthat.$","¿Has estado en el Gran Pantano? ¿Y en\nla Mansión Pokémon?\pVaya donde vaya, conozco Pokémon\nnuevos y distintos.\pMe siento tan afortunado y feliz por\nello.$",,SE
+Route212_South_Text_PtSign1,Rt. 212 Pastoria City$,Ruta 212 Ciudad Pradera$,,SE
+Route212_South_Text_PtSign2,Shards Wanted POKéMON Moves Taught$,Se buscan partes: Se enseñan\nmovimientos POKéMON$,,SE
+Route212_South_Text_PtSign3,"TRAINER Tips If you get stuck in the\nbog, you can count on being there a\lwhile.\pThere's no need to panic. Just\nstruggle and squirm for a bit.\pBicycles cannot be ridden on marshy\nground, incidentally.$","CONSEJOS PARA ENTRENADORES Si te\natascas en el pantano, puede que pases\lun rato ahí.\pNo hace falta asustarse. Solo forcejea\nun poco.\pPor cierto, no se puede ir en bici por\nterreno pantanoso.$",,SE

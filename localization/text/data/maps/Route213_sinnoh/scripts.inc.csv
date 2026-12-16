@@ -1,34 +1,34 @@
 key,en,es,status,notes
-Route213_Text_SheltinPost,"When you're out at sea, Water-type\nPokémon look more lively.$",,,
-Route213_Text_SheltinDefeat,I lost at sea! But I swim here the\nwhole year round!$,,,
-Route213_Text_SheltinIntro,I swim the whole year round. I'm not\nlosing a battle at sea!$,,,
-Route213_Text_EvanPost,Look at my lips… They're the color of\nprunes!$,,,
-Route213_Text_EvanDefeat,"The chill of the sea, and the coldness\nof defeat…\pIt's a double whammy.$",,,
-Route213_Text_EvanIntro,Brr… I'm starting to get chilly. I\ncould use a win to get warmed up.$,,,
-Route213_Text_MaryPost,There aren't many sea routes that you\ncan swim in Sinnoh.\pIt makes me want to take a vacation in\nthe Hoenn region.$,,,
-Route213_Text_MaryDefeat,What's saltier? My tears or the sea…$,,,
-Route213_Text_MaryIntro,"Hello, there! Aren't you going to swim?$",,,
-Route213_Text_HaleyPost,"Maybe I should switch to surfing,\ntoo…$",,,
-Route213_Text_HaleyDefeat,You sure schooled me there.$,,,
-Route213_Text_HaleyIntro,"Hi, wave-riding trainer! How about a\nbattle on the sea?$",,,
-Route213_Text_JaredPost,Mom blew up my inflatable tube for me.\nI ran out of breath just opening it!$,,,
-Route213_Text_JaredDefeat,It's not easy trying to move holding\non to this inflatable tube.$,,,
-Route213_Text_JaredIntro,Isn't this nice? I love my inflatable\ntube!$,,,
-Route213_Text_ChelseaPost,That cloud looks like giant ice cream!\nI bet it tastes yummy!$,,,
-Route213_Text_ChelseaDefeat,Losing made me all hungry now.$,,,
-Route213_Text_ChelseaIntro,"Ehehe… I can battle, too!$",,,
-Route213_Text_CyndyPost,You're so much more of a trainer than\nyou look!$,,,
-Route213_Text_CyndyDefeat,"Oh, my gosh! You attack that\nsavagely?$",,,
-Route213_Text_CyndyIntro,Let me demonstrate my technique. It's\nhow this grown-up battles.$,,,
-Route213_Text_KennethPost,Go on. Don't be shy about going up to\npeople to hear what they have to\lsay…\pJust don't you talk to me.$,,,
-Route213_Text_KennethDefeat,You need to have more respect for a\ngrown-up…$,,,
-Route213_Text_KennethIntro,Waah! Now! Just now! I was just about\nto reel it in!$,,,
-Route213_Text_PaulPost,"Maybe I'll go work out down at the\nrestaurant again.\pThat place gets different people in\nevery day, and they all like battles.$",,,
-Route213_Text_PaulDefeat,"You're good, pip-squeak!$",,,
-Route213_Text_PaulIntro,"Traveling alone, are you? That's\nimpressive! How about we battle?$",,,
-Route213_Text_PtNpc1,There's a fancy hotel in a fancy place\nwith a fancy restaurant.\pThe fancy restaurant's filled with\nfancy people who think of themselves\las being too fancy to battle alone.$,,,
-Route213_Text_PtNpc2,I'd rather be in a pool than the sea.\pThe salty tang of the sea tastes like\nmy tears after a hard day at work…$,,,
-Route213_Text_PtNpc3,"There's something on top of this big\ncliff here!\pMy instincts tell me that, but how am I\nsupposed to climb up?$",,,
-Route213_Text_PtSign1,Rt. 213 Pastoria City$,,,
-Route213_Text_PtSign2,Dr. Footstep's House Footprints\nReveal All$,,,
-Route213_Text_PtSign3,Hotel Grand Lake Another World on\nLake Valor$,,,
+Route213_Text_SheltinPost,"When you're out at sea, Water-type\nPokémon look more lively.$","En alta mar, los Pokémon de tipo Agua\nparecen más animados.$",,SE
+Route213_Text_SheltinDefeat,I lost at sea! But I swim here the\nwhole year round!$,¡He perdido en el mar! ¡Pero si nado aquí\ntodo el año!$,,SE
+Route213_Text_SheltinIntro,I swim the whole year round. I'm not\nlosing a battle at sea!$,Nado todo el año. ¡No pienso perder un\ncombate en el mar!$,,SE
+Route213_Text_EvanPost,Look at my lips… They're the color of\nprunes!$,Mírame los labios… ¡Están morados!$,,SE
+Route213_Text_EvanDefeat,"The chill of the sea, and the coldness\nof defeat…\pIt's a double whammy.$",El frío del mar y la frialdad de la\nderrota…\pEs un doble golpe.$,,SE
+Route213_Text_EvanIntro,Brr… I'm starting to get chilly. I\ncould use a win to get warmed up.$,Brrr… Empiezo a tener frío. Me vendría\nbien una victoria para entrar en calor.$,,SE
+Route213_Text_MaryPost,There aren't many sea routes that you\ncan swim in Sinnoh.\pIt makes me want to take a vacation in\nthe Hoenn region.$,En Sinnoh no hay muchas rutas marinas\nen las que se pueda nadar.\pMe dan ganas de irme de vacaciones a la\nregión de Hoenn.$,,SE
+Route213_Text_MaryDefeat,What's saltier? My tears or the sea…$,"¿Qué es más salado, mis lágrimas o el\nmar…?$",,SE
+Route213_Text_MaryIntro,"Hello, there! Aren't you going to swim?$",¡Hola! ¿No vas a nadar?$,,SE
+Route213_Text_HaleyPost,"Maybe I should switch to surfing,\ntoo…$",Quizá debería pasarme al surf yo\ntambién…$,,SE
+Route213_Text_HaleyDefeat,You sure schooled me there.$,Me has dado una buena lección.$,,SE
+Route213_Text_HaleyIntro,"Hi, wave-riding trainer! How about a\nbattle on the sea?$","¡Hola, surfista! ¿Qué tal un combate en\nel mar?$",,SE
+Route213_Text_JaredPost,Mom blew up my inflatable tube for me.\nI ran out of breath just opening it!$,Mamá me infló el flotador. ¡Yo me quedé\nsin aliento solo para abrirlo!$,,SE
+Route213_Text_JaredDefeat,It's not easy trying to move holding\non to this inflatable tube.$,No es fácil moverse agarrado a este\nflotador.$,,SE
+Route213_Text_JaredIntro,Isn't this nice? I love my inflatable\ntube!$,¿A que es genial? ¡Me encanta mi\nflotador!$,,SE
+Route213_Text_ChelseaPost,That cloud looks like giant ice cream!\nI bet it tastes yummy!$,¡Esa nube parece un helado gigante!\n¡Seguro que está riquísimo!$,,SE
+Route213_Text_ChelseaDefeat,Losing made me all hungry now.$,Perder me ha dado hambre.$,,SE
+Route213_Text_ChelseaIntro,"Ehehe… I can battle, too!$",Jejeje… ¡Yo también sé luchar!$,,SE
+Route213_Text_CyndyPost,You're so much more of a trainer than\nyou look!$,¡Entrenas mucho mejor de lo que\naparentas!$,,SE
+Route213_Text_CyndyDefeat,"Oh, my gosh! You attack that\nsavagely?$","¡Ay, madre mía! ¿Atacas con tanta\nferocidad?$",,SE
+Route213_Text_CyndyIntro,Let me demonstrate my technique. It's\nhow this grown-up battles.$,Deja que te muestre mi técnica. Así\nlucha un adulto.$,,SE
+Route213_Text_KennethPost,Go on. Don't be shy about going up to\npeople to hear what they have to\lsay…\pJust don't you talk to me.$,Venga. No te cortes al acercarte a la\ngente a escuchar lo que tiene que\ldecir…\pPero a mí no me hables.$,,SE
+Route213_Text_KennethDefeat,You need to have more respect for a\ngrown-up…$,Deberías tener más respeto a los\nmayores…$,,SE
+Route213_Text_KennethIntro,Waah! Now! Just now! I was just about\nto reel it in!$,¡Aaah! ¡Ahora! ¡Justo ahora! ¡Estaba a\npunto de sacarlo!$,,SE
+Route213_Text_PaulPost,"Maybe I'll go work out down at the\nrestaurant again.\pThat place gets different people in\nevery day, and they all like battles.$","Quizá vuelva a entrenar al restaurante.\pAllí va gente distinta cada día, y a\ntodos les gustan los combates.$",,SE
+Route213_Text_PaulDefeat,"You're good, pip-squeak!$","¡Qué nivel, renacuajo!$",,SE
+Route213_Text_PaulIntro,"Traveling alone, are you? That's\nimpressive! How about we battle?$",¿Viajas sin compañía? ¡Qué\nimpresionante! ¿Qué tal si luchamos?$,,SE
+Route213_Text_PtNpc1,There's a fancy hotel in a fancy place\nwith a fancy restaurant.\pThe fancy restaurant's filled with\nfancy people who think of themselves\las being too fancy to battle alone.$,Hay un hotel elegante en un sitio\nelegante con un restaurante elegante.\pEl restaurante elegante está lleno de\ngente elegante que se cree demasiado\lelegante para luchar sin pareja.$,,SE
+Route213_Text_PtNpc2,I'd rather be in a pool than the sea.\pThe salty tang of the sea tastes like\nmy tears after a hard day at work…$,Prefiero una piscina al mar.\pEl sabor salado del mar me sabe a mis\nlágrimas tras un día duro de trabajo…$,,SE
+Route213_Text_PtNpc3,"There's something on top of this big\ncliff here!\pMy instincts tell me that, but how am I\nsupposed to climb up?$","¡Hay algo en lo alto de este gran\nacantilado!\pMi instinto me lo dice, pero ¿cómo voy\na subir?$",,SE
+Route213_Text_PtSign1,Rt. 213 Pastoria City$,Ruta 213 Ciudad Pradera$,,SE
+Route213_Text_PtSign2,Dr. Footstep's House Footprints\nReveal All$,Casa del Doctor Huella: Las huellas\nlo revelan todo$,,SE
+Route213_Text_PtSign3,Hotel Grand Lake Another World on\nLake Valor$,Hotel Gran Lago: Otro mundo en el\nLago Valor$,,SE

@@ -1,4 +1,4 @@
 key,en,es,status,notes
-Route218_East_Text_PtNpc1,Boy… I sure am thirsty…$,,,
-Route218_East_EventScript_SNFisher_Ask,"Yes, sir! An OLD ROD is a good thing!\pYou think so too, am I right?$",,,
-Route218_East_EventScript_SNFisher_After,"First, you face any body of water, then\nyou use your fishing rod.\pNext, you focus! If a Pokémon bites,\n“!” appears.\pThat's your cue to reel it in!$",,,
+Route218_East_Text_PtNpc1,Boy… I sure am thirsty…$,Vaya… Qué sed tengo…$,,SE
+Route218_East_EventScript_SNFisher_Ask,"Yes, sir! An OLD ROD is a good thing!\pYou think so too, am I right?$","¡Sí, señor! ¡La CAÑA VIEJA es algo\nbueno!\pTú también lo crees, ¿verdad?$",,SE
+Route218_East_EventScript_SNFisher_After,"First, you face any body of water, then\nyou use your fishing rod.\pNext, you focus! If a Pokémon bites,\n“!” appears.\pThat's your cue to reel it in!$","Primero, ponte frente al agua y luego\nusa la caña.\p¡Después, concéntrate! Si un Pokémon\npica, aparece “¡!”.\p¡Esa es tu señal para tirar!$",,SE

@@ -1,13 +1,13 @@
 key,en,es,status,notes
-Route218_Text_TonyPost,I'm too torn up to sing anymore… I am\nso cool that way…$,,,
-Route218_Text_TonyDefeat,Can you hear it? That's my guitar\nweeping…$,,,
-Route218_Text_TonyIntro,Let it rock! It's the rhythm of battle!$,,,
-Route218_Text_SkylerPost,You've got what it takes to be a\ntrainer among trainers!$,,,
-Route218_Text_SkylerDefeat,Anchors away!$,,,
-Route218_Text_SkylerIntro,A man of the sea is also a man of\nPokémon!$,,,
-Route218_Text_MiguelPost,"Oh, right… My shouting is scaring away\nthe Pokémon.$",,,
-Route218_Text_MiguelDefeat,Gwaaah! This is hurting!$,,,
-Route218_Text_MiguelIntro,"Outdoor fishing for the win!\pShouting doesn't help my fishing any,\nbut shout I must!$",,,
-Route218_Text_LucPost,"I was counting on strength in\nnumbers, but…\pPacking it in and going home sounds\ngood at a time like this…$",,,
-Route218_Text_LucDefeat,Can't catch a fish! Can't catch a\nbreak!$,,,
-Route218_Text_LucIntro,"Yeah, yeah… Nothing's biting!$",,,
+Route218_Text_TonyPost,I'm too torn up to sing anymore… I am\nso cool that way…$,Estoy demasiado destrozado para\nseguir cantando… Así de guay soy…$,,SE
+Route218_Text_TonyDefeat,Can you hear it? That's my guitar\nweeping…$,¿Lo oyes? Es mi guitarra llorando…$,,SE
+Route218_Text_TonyIntro,Let it rock! It's the rhythm of battle!$,¡Que suene el rock! ¡Es el ritmo del\ncombate!$,,SE
+Route218_Text_SkylerPost,You've got what it takes to be a\ntrainer among trainers!$,¡Tienes lo necesario para destacar\nentre los Entrenadores!$,,SE
+Route218_Text_SkylerDefeat,Anchors away!$,¡Leven anclas!$,,SE
+Route218_Text_SkylerIntro,A man of the sea is also a man of\nPokémon!$,¡Un hombre de mar también es un hombre\nde Pokémon!$,,SE
+Route218_Text_MiguelPost,"Oh, right… My shouting is scaring away\nthe Pokémon.$","Ah, claro… Mis gritos espantan a los\nPokémon.$",,SE
+Route218_Text_MiguelDefeat,Gwaaah! This is hurting!$,¡Uaaah! ¡Esto duele!$,,SE
+Route218_Text_MiguelIntro,"Outdoor fishing for the win!\pShouting doesn't help my fishing any,\nbut shout I must!$","¡Viva la pesca al aire libre!\pGritar no ayuda a pescar, ¡pero tengo\nque gritar!$",,SE
+Route218_Text_LucPost,"I was counting on strength in\nnumbers, but…\pPacking it in and going home sounds\ngood at a time like this…$","Contaba con la fuerza del número,\npero…\pRecoger e irse a casa suena bien en\nun momento así…$",,SE
+Route218_Text_LucDefeat,Can't catch a fish! Can't catch a\nbreak!$,¡No pesco nada! ¡No tengo suerte!$,,SE
+Route218_Text_LucIntro,"Yeah, yeah… Nothing's biting!$","Sí, sí… ¡No pica nada!$",,SE

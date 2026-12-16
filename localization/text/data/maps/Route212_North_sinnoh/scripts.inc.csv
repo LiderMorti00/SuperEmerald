@@ -1,30 +1,30 @@
 key,en,es,status,notes
-Route212_North_Text_JasonPost,"Oh, no. My Pokémon is worn out.\pI'd better let it sleep it off in the\nbed I had sent from overseas.$",,,
-Route212_North_Text_JasonDefeat,"What? Over already? Well, that's fine.\pRich people like me don't fight.$",,,
-Route212_North_Text_JasonIntro,"My Pokémon sleeps in a bed I got from\noverseas.\pI'm very well off, if you haven't\nnoticed!$",,,
-Route212_North_Text_MelissaPost,You… You must have one fantastic\nteacher to be so good.$,,,
-Route212_North_Text_MelissaDefeat,Oh! How terrible of you…$,,,
-Route212_North_Text_MelissaIntro,I'd like to begin now. Are you quite\nprepared?$,,,
-Route212_North_Text_JeremyPost,Hahaha! I was invited by the master of\nthe Pokémon Mansion.\pHe's promised to show me through his\nprized garden of Pokémon.$,,,
-Route212_North_Text_JeremyDefeat,Bravo! Your technique is impeccable\nfor someone so young.$,,,
-Route212_North_Text_JeremyIntro,"If it pleases you, may I challenge you\nto a battle?$",,,
-Route212_North_Text_ReinaPost,"Usually, I'll have matches with\nmembers of my social club.$",,,
-Route212_North_Text_ReinaDefeat,"Oh, dear… That wasn't anything like\nbattling with my friends.$",,,
-Route212_North_Text_ReinaIntro,I've never battled a young trainer\nlike yourself. It's quite nerve\lwracking.$,,,
-Route212_North_Text_BobbyPost,Out so late? Does your mother know\nyou're out so late?$,,,
-Route212_North_Text_BobbyDefeat,"You've got tough partners with you.\nCarry on, citizen. Carry on.$",,,
-Route212_North_Text_BobbyIntro,"Hold it right there, citizen! Walking\naround at night is unsafe!$",,,
-Route212_North_Text_AlexPost,Don't go hanging out with any\nshady-looking characters! You hear?$,,,
-Route212_North_Text_AlexDefeat,"Now, just hold on. I didn't say that\nyou were shady looking!$",,,
-Route212_North_Text_AlexIntro,I'm keeping my eyes open for crime.\nAnyone arousing suspicion here?$,,,
-Route212_North_Text_DylanPost,"Oops, I'd better get back to my beat\nbefore the boss radios me…$",,,
-Route212_North_Text_DylanDefeat,"I need to explain, all right? It was\ntoo dark and hard to see.$",,,
-Route212_North_Text_DylanIntro,Let's enjoy a fierce battle in the\nchilly night winds! Brrrr! Refreshing!$,,,
-Route212_North_Text_CalebPost,Your toughness is too much! I'm in\nserious trouble!$,,,
-Route212_North_Text_CalebDefeat,Big trouble! Officer in need of\nassistance!$,,,
-Route212_North_Text_CalebIntro,"Whether there are problems or not, or\nif crimes have been committed or not,\lI still go out on patrol.$",,,
-Route212_North_Text_PtNpc1,Mr. Backlot in the Pokémon Mansion\nlooks forward to seeing visitors.\pHe must be able to wait around\nbecause he wants to brag about\lsomething.$,,,
-Route212_North_Text_PtNpc2,"There are good trees that you can\nsmear with HONEY, and some you can't.\pIf you want to lure rare Pokémon, you\nhave to find an attractive tree.$",,,
-Route212_North_Text_PtSign1,Rt. 212 Hearthome City$,,,
-Route212_North_Text_PtSign2,POKéMON Mansion Please Visit for\nPOKéMON Viewings$,,,
+Route212_North_Text_JasonPost,"Oh, no. My Pokémon is worn out.\pI'd better let it sleep it off in the\nbed I had sent from overseas.$","Oh, no. Mi Pokémon está agotado.\pMás me vale dejar que duerma en la cama\nque me traje del extranjero.$",,SE
+Route212_North_Text_JasonDefeat,"What? Over already? Well, that's fine.\pRich people like me don't fight.$","¿Qué? ¿Ya se ha acabado? Bueno, da\nigual.\pLa gente rica como yo no se pelea.$",,SE
+Route212_North_Text_JasonIntro,"My Pokémon sleeps in a bed I got from\noverseas.\pI'm very well off, if you haven't\nnoticed!$","Mi Pokémon duerme en una cama que me\ntraje del extranjero.\p¡Por si no te habías dado cuenta, estoy\nforrado!$",,SE
+Route212_North_Text_MelissaPost,You… You must have one fantastic\nteacher to be so good.$,Tú… Debes de tener un maestro\nfantástico para tener tanto nivel.$,,SE
+Route212_North_Text_MelissaDefeat,Oh! How terrible of you…$,¡Oh! Qué terrible…$,,SE
+Route212_North_Text_MelissaIntro,I'd like to begin now. Are you quite\nprepared?$,Me gustaría empezar ya. ¿Estás\npreparad{OA}?$,,SE
+Route212_North_Text_JeremyPost,Hahaha! I was invited by the master of\nthe Pokémon Mansion.\pHe's promised to show me through his\nprized garden of Pokémon.$,¡Jajaja! Me ha invitado el dueño de la\nMansión Pokémon.\pMe ha prometido enseñarme su preciado\njardín de Pokémon.$,,SE
+Route212_North_Text_JeremyDefeat,Bravo! Your technique is impeccable\nfor someone so young.$,¡Bravo! Tu técnica es impecable para\nalguien tan joven.$,,SE
+Route212_North_Text_JeremyIntro,"If it pleases you, may I challenge you\nto a battle?$","Si te parece bien, ¿puedo retarte a un\ncombate?$",,SE
+Route212_North_Text_ReinaPost,"Usually, I'll have matches with\nmembers of my social club.$",Normalmente lucho con los miembros de\nmi club social.$,,SE
+Route212_North_Text_ReinaDefeat,"Oh, dear… That wasn't anything like\nbattling with my friends.$","Oh, vaya… No se ha parecido en nada a\nluchar con mis amigos.$",,SE
+Route212_North_Text_ReinaIntro,I've never battled a young trainer\nlike yourself. It's quite nerve\lwracking.$,Nunca había luchado con alguien tan\njoven como tú. Me pone bastante\lnervioso.$,,SE
+Route212_North_Text_BobbyPost,Out so late? Does your mother know\nyou're out so late?$,¿Por ahí tan tarde? ¿Sabe tu madre que\nestás fuera a estas horas?$,,SE
+Route212_North_Text_BobbyDefeat,"You've got tough partners with you.\nCarry on, citizen. Carry on.$",Llevas compañeros duros contigo.\nAdelante. Adelante.$,,SE
+Route212_North_Text_BobbyIntro,"Hold it right there, citizen! Walking\naround at night is unsafe!$",¡Alto ahí! ¡Pasear de noche\nes peligroso!$,,SE
+Route212_North_Text_AlexPost,Don't go hanging out with any\nshady-looking characters! You hear?$,¡No te juntes con gente de aspecto\nsospechoso! ¿Me oyes?$,,SE
+Route212_North_Text_AlexDefeat,"Now, just hold on. I didn't say that\nyou were shady looking!$",Espera un momento. ¡No he dicho que\ntengas aspecto sospechoso!$,,SE
+Route212_North_Text_AlexIntro,I'm keeping my eyes open for crime.\nAnyone arousing suspicion here?$,Estoy atento a los delitos. ¿Hay\nalguien sospechoso por aquí?$,,SE
+Route212_North_Text_DylanPost,"Oops, I'd better get back to my beat\nbefore the boss radios me…$","Uy, más me vale volver a mi ronda antes\nde que me llame el jefe por radio…$",,SE
+Route212_North_Text_DylanDefeat,"I need to explain, all right? It was\ntoo dark and hard to see.$","Tengo que explicarlo, ¿vale? Estaba\ndemasiado oscuro y no se veía bien.$",,SE
+Route212_North_Text_DylanIntro,Let's enjoy a fierce battle in the\nchilly night winds! Brrrr! Refreshing!$,¡Disfrutemos de un combate feroz bajo\nel frío viento nocturno! ¡Brrr! ¡Qué\lrefrescante!$,,SE
+Route212_North_Text_CalebPost,Your toughness is too much! I'm in\nserious trouble!$,¡Tienes demasiado nivel! ¡Estoy en un\nbuen lío!$,,SE
+Route212_North_Text_CalebDefeat,Big trouble! Officer in need of\nassistance!$,¡Gran problema! ¡Agente necesita ayuda!$,,SE
+Route212_North_Text_CalebIntro,"Whether there are problems or not, or\nif crimes have been committed or not,\lI still go out on patrol.$","Haya problemas o no, y se hayan\ncometido delitos o no, yo salgo de\lpatrulla.$",,SE
+Route212_North_Text_PtNpc1,Mr. Backlot in the Pokémon Mansion\nlooks forward to seeing visitors.\pHe must be able to wait around\nbecause he wants to brag about\lsomething.$,"El Sr. Backlot, de la Mansión Pokémon,\nestá deseando recibir visitas.\pDebe de esperar con paciencia porque\nquiere presumir de algo.$",,SE
+Route212_North_Text_PtNpc2,"There are good trees that you can\nsmear with HONEY, and some you can't.\pIf you want to lure rare Pokémon, you\nhave to find an attractive tree.$","Hay árboles buenos en los que untar\nMIEL y otros en los que no.\pSi quieres atraer Pokémon raros, tienes\nque encontrar un árbol atractivo.$",,SE
+Route212_North_Text_PtSign1,Rt. 212 Hearthome City$,Ruta 212 Ciudad Corazón$,,SE
+Route212_North_Text_PtSign2,POKéMON Mansion Please Visit for\nPOKéMON Viewings$,Mansión POKéMON: Visítenos para ver\nPOKéMON$,,SE
 Route212_North_Text_PtSign3,TRAINER Tips The items in the Bag can\nbe reorganized by pressing SELECT.$,Pistas para Entrenadores\pPuedes reorganizar los objetos de la\nMochila pulsando el Botón Select.$,,PBH adapted

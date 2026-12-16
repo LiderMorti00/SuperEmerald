@@ -1,6 +1,6 @@
 key,en,es,status,notes
-Route222_House2_Text_JanetPost,Pika…\pI'll need a lot more practice to become\na real Pikachu…$,,,
-Route222_House2_Text_JanetDefeat,Pikachu…$,,,
-Route222_House2_Text_JanetIntro,Bika bikabika! Pigachu!$,,,
-Route222_House2_Text_PtNpc1_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikachuu!$,,,
-Route222_House2_Text_PtNpc6_0,Eehehe! I'm going for the Pokémon\nChampionship with only Pikachu!$,,,
+Route222_House2_Text_JanetPost,Pika…\pI'll need a lot more practice to become\na real Pikachu…$,Pika…\pTendré que practicar mucho más para\nser un Pikachu de verdad…$,,SE
+Route222_House2_Text_JanetDefeat,Pikachu…$,Pikachu…$,,SE
+Route222_House2_Text_JanetIntro,Bika bikabika! Pigachu!$,¡Bika bikabika! ¡Pigachu!$,,SE
+Route222_House2_Text_PtNpc1_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikachuu!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pikachuu!$,,SE
+Route222_House2_Text_PtNpc6_0,Eehehe! I'm going for the Pokémon\nChampionship with only Pikachu!$,¡Jejeje! ¡Voy a por el Campeonato\nPokémon solo con Pikachu!$,,SE

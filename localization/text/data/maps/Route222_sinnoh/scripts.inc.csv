@@ -1,8 +1,8 @@
 key,en,es,status,notes
-Route222_Text_BrettPost,I've gone down in defeat. Whatever\nmore is there to say?$,,,
-Route222_Text_BrettDefeat,A bittersweet smile is on my lips.$,,,
-Route222_Text_BrettIntro,"Well, I am fishing, but…\pVery well! I accept your challenge!$",,,
-Route222_Text_AlecPost,"I like to fish. You're a traveler.\pFarewell, until we meet again!$",,,
+Route222_Text_BrettPost,I've gone down in defeat. Whatever\nmore is there to say?$,He caído derrotado. ¿Qué más se puede\ndecir?$,,SE
+Route222_Text_BrettDefeat,A bittersweet smile is on my lips.$,Tengo una sonrisa agridulce en los\nlabios.$,,SE
+Route222_Text_BrettIntro,"Well, I am fishing, but…\pVery well! I accept your challenge!$","Bueno, estoy pescando, pero…\p¡Muy bien! ¡Acepto tu desafío!$",,SE
+Route222_Text_AlecPost,"I like to fish. You're a traveler.\pFarewell, until we meet again!$","Me gusta pescar. Tú estás de viaje.\p¡Adiós, hasta que volvamos a vernos!$",,SE
 Route222_Text_AlecDefeat,You've bested this fisherman\ntraveler.$,,,
 Route222_Text_AlecIntro,"Hi, traveler! How would you like to\nbattle?$",,,
 Route222_Text_GeorgePost,Thanks for that! It was a good change\nof pace for me.$,,,

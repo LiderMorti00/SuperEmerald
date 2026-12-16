@@ -1,5 +1,5 @@
 key,en,es,status,notes
-Route213_Access_Text_PtNpc1,Footprints are left in the sand when\nyou walk on a beach.\pPokémon seem to enjoy leaving\nfootprints as much as people.$,,,
-Route213_Access_Text_PtNpc2_Yes,I guess you're someone who's in the\nknow.\pI hear it's a fun place with facilities\nfor battling through under different\lsets of rules.$,,,
-Route213_Access_Text_PtNpc2_No,I guess you're someone who's kind of\nout of the loop.\pI hear it's a fun place with facilities\nfor battling consecutively under\ldifferent sets of rules.$,,,
-Route213_Access_Text_PtNpc2,"Listen, do you know about the battle\nFRONTIER?$",,,
+Route213_Access_Text_PtNpc1,Footprints are left in the sand when\nyou walk on a beach.\pPokémon seem to enjoy leaving\nfootprints as much as people.$,"Al caminar por la playa, se quedan\nhuellas en la arena.\pA los Pokémon parece que les gusta\ndejar huellas tanto como a la gente.$",,SE
+Route213_Access_Text_PtNpc2_Yes,I guess you're someone who's in the\nknow.\pI hear it's a fun place with facilities\nfor battling through under different\lsets of rules.$,Parece que estás al tanto.\pDicen que es un sitio divertido con\ninstalaciones para luchar con distintas\lreglas.$,,SE
+Route213_Access_Text_PtNpc2_No,I guess you're someone who's kind of\nout of the loop.\pI hear it's a fun place with facilities\nfor battling consecutively under\ldifferent sets of rules.$,Parece que no estás muy al tanto.\pDicen que es un sitio divertido con\ninstalaciones para luchar seguido con\ldistintas reglas.$,,SE
+Route213_Access_Text_PtNpc2,"Listen, do you know about the battle\nFRONTIER?$","Oye, ¿conoces el Frente de Batalla?$",,SE

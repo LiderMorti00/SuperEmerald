@@ -10,27 +10,27 @@ Route212_House_EventScript_SNShardTutor_C11,"KNOCK OFF costs 4 Red, 4 Blue Shard
 Route212_House_EventScript_SNShardTutor_C10,"TRICK costs 4 Blue, 4 Yellow Shards. Is\nthat all right?$",TRUCO cuesta 4 Partes Azules y 4\nAmarillas. ¿Te parece bien?$,,SE
 Route212_House_EventScript_SNShardTutor_C9,"VACUUM WAVE costs 2 Red, 4 Blue, 2\nGreen Shards. Is that all right?$","ONDA VACÍO cuesta 2 Partes Rojas, 4\nAzules y 2 Verdes. ¿Te parece bien?$",,SE
 Route212_House_EventScript_SNShardTutor_C8,"ZEN HEADBUTT costs 4 Blue, 4 Yellow\nShards. Is that all right?$",CABEZAZO ZEN cuesta 4 Partes Azules y\n4 Amarillas. ¿Te parece bien?$,,SE
-Route212_House_EventScript_SNShardTutor_C7,"AIR CUTTER costs 2 Red, 4 Blue, 2 Green\nShards. Is that all right?$",,,
-Route212_House_EventScript_SNShardTutor_C6,"OMINOUS WIND costs 6 Blue, 2 Green\nShards. Is that all right?$",,,
-Route212_House_EventScript_SNShardTutor_C5,"ICE PUNCH costs 2 Red, 6 Blue Shards.\nIs that all right?$",,,
-Route212_House_EventScript_SNShardTutor_C4,"FIRE PUNCH costs 2 Red, 6 Blue Shards.\nIs that all right?$",,,
-Route212_House_EventScript_SNShardTutor_C3,"THUNDER PUNCH costs 2 Red, 6 Blue\nShards. Is that all right?$",,,
-Route212_House_EventScript_SNShardTutor_C2,"ICY WIND costs 6 Blue, 2 Green Shards.\nIs that all right?$",,,
-Route212_House_EventScript_SNShardTutor_C1,FURY CUTTER costs 8 Blue Shards. Is\nthat all right?$,,,
-Route212_House_EventScript_SNShardTutor_C0,"DIVE costs 2 Red, 4 Blue, 2 Yellow\nShards. Is that all right?$",,,
-Route212_House_EventScript_SNShardTutor_Cancel,CANCEL$,,,
-Route212_House_EventScript_SNShardTutor_N12,SUCKER PUNCH$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N11,KNOCK OFF$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N10,TRICK$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N9,VACUUM WAVE$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N8,ZEN HEADBUTT$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N7,AIR CUTTER$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N6,OMINOUS WIND$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N5,ICE PUNCH$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N4,FIRE PUNCH$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N3,THUNDER PUNCH$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N2,ICY WIND$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N1,FURY CUTTER$,,,no-PBH
-Route212_House_EventScript_SNShardTutor_N0,DIVE$,,,no-PBH
+Route212_House_EventScript_SNShardTutor_C7,"AIR CUTTER costs 2 Red, 4 Blue, 2 Green\nShards. Is that all right?$","AIRE AFILADO cuesta 2 Partes Rojas, 4\nAzules y 2 Verdes. ¿Te parece bien?$",,SE
+Route212_House_EventScript_SNShardTutor_C6,"OMINOUS WIND costs 6 Blue, 2 Green\nShards. Is that all right?$",VIENTO ACIAGO cuesta 6 Partes Azules y\n2 Verdes. ¿Te parece bien?$,,SE
+Route212_House_EventScript_SNShardTutor_C5,"ICE PUNCH costs 2 Red, 6 Blue Shards.\nIs that all right?$",PUÑO HIELO cuesta 2 Partes Rojas y 6\nAzules. ¿Te parece bien?$,,SE
+Route212_House_EventScript_SNShardTutor_C4,"FIRE PUNCH costs 2 Red, 6 Blue Shards.\nIs that all right?$",PUÑO FUEGO cuesta 2 Partes Rojas y 6\nAzules. ¿Te parece bien?$,,SE
+Route212_House_EventScript_SNShardTutor_C3,"THUNDER PUNCH costs 2 Red, 6 Blue\nShards. Is that all right?$",PUÑO TRUENO cuesta 2 Partes Rojas y 6\nAzules. ¿Te parece bien?$,,SE
+Route212_House_EventScript_SNShardTutor_C2,"ICY WIND costs 6 Blue, 2 Green Shards.\nIs that all right?$",VIENTO HIELO cuesta 6 Partes Azules y\n2 Verdes. ¿Te parece bien?$,,SE
+Route212_House_EventScript_SNShardTutor_C1,FURY CUTTER costs 8 Blue Shards. Is\nthat all right?$,CORTE FURIA cuesta 8 Partes Azules.\n¿Te parece bien?$,,SE
+Route212_House_EventScript_SNShardTutor_C0,"DIVE costs 2 Red, 4 Blue, 2 Yellow\nShards. Is that all right?$","BUCEO cuesta 2 Partes Rojas, 4 Azules y\n2 Amarillas. ¿Te parece bien?$",,SE
+Route212_House_EventScript_SNShardTutor_Cancel,CANCEL$,CANCELAR$,,SE
+Route212_House_EventScript_SNShardTutor_N12,SUCKER PUNCH$,GOLPE BAJO$,,SE
+Route212_House_EventScript_SNShardTutor_N11,KNOCK OFF$,DESARME$,,SE
+Route212_House_EventScript_SNShardTutor_N10,TRICK$,TRUCO$,,SE
+Route212_House_EventScript_SNShardTutor_N9,VACUUM WAVE$,ONDA VACÍO$,,SE
+Route212_House_EventScript_SNShardTutor_N8,ZEN HEADBUTT$,CABEZAZO ZEN$,,SE
+Route212_House_EventScript_SNShardTutor_N7,AIR CUTTER$,AIRE AFILADO$,,SE
+Route212_House_EventScript_SNShardTutor_N6,OMINOUS WIND$,VIENTO ACIAGO$,,SE
+Route212_House_EventScript_SNShardTutor_N5,ICE PUNCH$,PUÑO HIELO$,,SE
+Route212_House_EventScript_SNShardTutor_N4,FIRE PUNCH$,PUÑO FUEGO$,,SE
+Route212_House_EventScript_SNShardTutor_N3,THUNDER PUNCH$,PUÑO TRUENO$,,SE
+Route212_House_EventScript_SNShardTutor_N2,ICY WIND$,VIENTO HIELO$,,SE
+Route212_House_EventScript_SNShardTutor_N1,FURY CUTTER$,CORTE FURIA$,,SE
+Route212_House_EventScript_SNShardTutor_N0,DIVE$,BUCEO$,,SE
 Route212_House_EventScript_SNShardTutor_Which,Which move should I teach?$,¿Qué movimiento quieres que aprenda?$,,PBH adapted
-Route212_House_Text_PtNpc3_0,"My daddy collects shards.\pIf you find any, please bring them\nto us!$",,,
+Route212_House_Text_PtNpc3_0,"My daddy collects shards.\pIf you find any, please bring them\nto us!$","Mi papá colecciona partes.\p¡Si encuentras alguna, tráenosla, por\nfavor!$",,SE

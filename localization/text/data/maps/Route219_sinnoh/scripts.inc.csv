@@ -1,8 +1,8 @@
 key,en,es,status,notes
-Route219_Text_TrentonPost,I wish professor Rowan would give me\na Pokédex.\pBut that old guy looks kind of scary.$,,,
-Route219_Text_TrentonDefeat,I'm drifting away…$,,,
-Route219_Text_TrentonIntro,I love my inflatable tube. So I admire\njellyfish Pokémon!$,,,
-Route219_Text_MarielPost,My mommy said that professor Rowan is\nreally kindhearted.$,,,
-Route219_Text_MarielDefeat,"They weren't tough, my Pokémon…$",,,
-Route219_Text_MarielIntro,I can't swim without my inflatable\ntube. But my Pokémon might be strong!$,,,
-Route219_Text_PtSign1,Rt. 219 Sandgem Beach$,,,
+Route219_Text_TrentonPost,I wish professor Rowan would give me\na Pokédex.\pBut that old guy looks kind of scary.$,Ojalá el profesor Serbal me diera una\nPokédex.\pPero ese viejo da un poco de miedo.$,,SE
+Route219_Text_TrentonDefeat,I'm drifting away…$,Me voy a la deriva…$,,SE
+Route219_Text_TrentonIntro,I love my inflatable tube. So I admire\njellyfish Pokémon!$,Me encanta mi flotador. ¡Por eso admiro\na los Pokémon medusa!$,,SE
+Route219_Text_MarielPost,My mommy said that professor Rowan is\nreally kindhearted.$,Mi mamá dice que el profesor Serbal es\nmuy buena persona.$,,SE
+Route219_Text_MarielDefeat,"They weren't tough, my Pokémon…$","No eran duros, mis Pokémon…$",,SE
+Route219_Text_MarielIntro,I can't swim without my inflatable\ntube. But my Pokémon might be strong!$,No puedo nadar sin mi flotador. ¡Pero\nmis Pokémon pueden ser fuertes!$,,SE
+Route219_Text_PtSign1,Rt. 219 Sandgem Beach$,Ruta 219 Playa Arena$,,SE

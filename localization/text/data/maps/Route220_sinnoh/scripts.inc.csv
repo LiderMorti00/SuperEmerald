@@ -1,22 +1,22 @@
 key,en,es,status,notes
-Route220_Text_ErikPost,I forgot to do my stretching\nexercises…$,,,
-Route220_Text_ErikDefeat,Yow-ow-ow-ow! My leg's cramped up!$,,,
-Route220_Text_ErikIntro,"On your marks, get set, go!\p…When I say that, let's start.$",,,
-Route220_Text_VincentPost,"Listen, I have something important to\nsay to you.\pDon't drown in your own talent.$",,,
-Route220_Text_VincentDefeat,I let my momentum falter…$,,,
-Route220_Text_VincentIntro,OK! Get your breathing in order! OK!\nYou're ready to go!$,,,
-Route220_Text_JessicaPost,"Well, Pokémon's one thing, but you\nshould take up swimming, too!$",,,
-Route220_Text_JessicaDefeat,Sunk like a stone!$,,,
-Route220_Text_JessicaIntro,"Swimming is a workout for your entire\nbody.\pJump in and swim! Swim, you!$",,,
-Route220_Text_EricaPost,I've got that sinking feeling…$,,,
-Route220_Text_EricaDefeat,"The sea is salty, but all I taste is\nbitterness…$",,,
-Route220_Text_EricaIntro,"The human body floats more easily in\nthe sea, so it's easy to swim!$",,,
-Route220_Text_AdrianPost,It's what I live for! Pokémon!$,,,
-Route220_Text_AdrianDefeat,"Oh, yeah, that was fun! I learned\nsomething good!$",,,
-Route220_Text_AdrianIntro,I only live to swim. Teach me what's so\nfun about Pokémon!$,,,
-Route220_Text_KatelynPost,"If it were an underwater Pokémon\nshow, I would have shined.$",,,
-Route220_Text_KatelynDefeat,"I lost, but at least I had fun.$",,,
-Route220_Text_KatelynIntro,"I may not look it now, but I'm a star.\nI'm always with my Pokémon.$",,,
-Route220_Text_ClairePost,I bought the wrong size of bikini. It's\na little too snug…$,,,
-Route220_Text_ClaireDefeat,Psssssh!$,,,
-Route220_Text_ClaireIntro,I bought a new bikini! It's this year's\nnewest model!$,,,
+Route220_Text_ErikPost,I forgot to do my stretching\nexercises…$,Se me olvidó hacer los estiramientos…$,,SE
+Route220_Text_ErikDefeat,Yow-ow-ow-ow! My leg's cramped up!$,"¡Ay, ay, ay, ay! ¡Me ha dado un\ncalambre en la pierna!$",,SE
+Route220_Text_ErikIntro,"On your marks, get set, go!\p…When I say that, let's start.$","Preparados, listos, ¡ya!\p…Cuando diga eso, empezamos.$",,SE
+Route220_Text_VincentPost,"Listen, I have something important to\nsay to you.\pDon't drown in your own talent.$","Escucha, tengo algo importante que\ndecirte.\pNo te ahogues en tu propio talento.$",,SE
+Route220_Text_VincentDefeat,I let my momentum falter…$,He dejado que mi impulso flaquee…$,,SE
+Route220_Text_VincentIntro,OK! Get your breathing in order! OK!\nYou're ready to go!$,¡Vale! ¡Pon en orden la respiración!\n¡Vale! ¡Listo para salir!$,,SE
+Route220_Text_JessicaPost,"Well, Pokémon's one thing, but you\nshould take up swimming, too!$","Bueno, los Pokémon están bien, ¡pero\ndeberías nadar también!$",,SE
+Route220_Text_JessicaDefeat,Sunk like a stone!$,¡Me he hundido como una piedra!$,,SE
+Route220_Text_JessicaIntro,"Swimming is a workout for your entire\nbody.\pJump in and swim! Swim, you!$","Nadar ejercita todo el cuerpo.\p¡Tírate y nada! ¡Nada, venga!$",,SE
+Route220_Text_EricaPost,I've got that sinking feeling…$,Me estoy hundiendo…$,,SE
+Route220_Text_EricaDefeat,"The sea is salty, but all I taste is\nbitterness…$","El mar es salado, pero a mí solo me\nsabe amargo…$",,SE
+Route220_Text_EricaIntro,"The human body floats more easily in\nthe sea, so it's easy to swim!$","En el mar el cuerpo humano flota más\nfácilmente, ¡así que es fácil nadar!$",,SE
+Route220_Text_AdrianPost,It's what I live for! Pokémon!$,¡Es mi razón de vivir! ¡Los Pokémon!$,,SE
+Route220_Text_AdrianDefeat,"Oh, yeah, that was fun! I learned\nsomething good!$","¡Oh, sí, ha sido divertido! ¡He\naprendido algo bueno!$",,SE
+Route220_Text_AdrianIntro,I only live to swim. Teach me what's so\nfun about Pokémon!$,Solo vivo para nadar. ¡Enséñame qué\ntienen de divertido los Pokémon!$,,SE
+Route220_Text_KatelynPost,"If it were an underwater Pokémon\nshow, I would have shined.$","Si fuera un espectáculo de Pokémon\nsubmarinos, habría brillado.$",,SE
+Route220_Text_KatelynDefeat,"I lost, but at least I had fun.$","He perdido, pero al menos me he\ndivertido.$",,SE
+Route220_Text_KatelynIntro,"I may not look it now, but I'm a star.\nI'm always with my Pokémon.$","Puede que ahora no lo parezca, pero soy\nuna estrella. Siempre estoy con mis\lPokémon.$",,SE
+Route220_Text_ClairePost,I bought the wrong size of bikini. It's\na little too snug…$,Me compré un biquini de la talla\nequivocada. Me queda un poco justo…$,,SE
+Route220_Text_ClaireDefeat,Psssssh!$,¡Psssssh!$,,SE
+Route220_Text_ClaireIntro,I bought a new bikini! It's this year's\nnewest model!$,¡Me he comprado un biquini nuevo! ¡Es el\nmodelo más nuevo de este año!$,,SE
