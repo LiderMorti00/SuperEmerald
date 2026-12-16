@@ -12,9 +12,9 @@ BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLv50,Excuse me!\pYou don't
 BattleFrontier_BattleDomeLobby_Text_ShowYouToBattleDome,I will now show you to\nthe Battle Dome.$,"Venga, pasemos a la Cúpula Batalla.$",,PBH adapted
 BattleFrontier_BattleDomeLobby_Text_DidntSaveBeforeQuitting,"Excuse me!\pYou didn't save before you quit your\nchallenge last time.\pBecause of that, your challenge so far\nhas been disqualified. Sorry!$","Huy, qué pena…\pSe te olvidó guardar la partida antes\nde abandonar el desafío…\pEso quiere decir que, ejem, se te ha\ndescalificado por el momento…$",,PBH
 BattleFrontier_BattleDomeLobby_Text_CongratsForWinningTourney,Congratulations for winning\nyour Battle Tournament!$,¡Enhorabuena por conquistar\nun torneo tan difícil!$,,PBH
-BattleFrontier_BattleDomeLobby_Text_HereIsYourPrize,Here is your prize for your Battle\nTournament victory.$,,,
+BattleFrontier_BattleDomeLobby_Text_HereIsYourPrize,Here is your prize for your Battle\nTournament victory.$,Aquí tienes tu premio por ganar\nel Torneo Batalla.$,,SE
 BattleFrontier_BattleDomeLobby_Text_ReceivedPrize,{PLAYER} received the prize\n{STR_VAR_1}.$,{PLAYER} recibió el premio\n{STR_VAR_1}.$,,PBH
-BattleFrontier_BattleDomeLobby_Text_BagFullMakeRoom,"Oh, your Bag appears to be full.\pPlease make room in your Bag, then come\nsee me.$",,,
+BattleFrontier_BattleDomeLobby_Text_BagFullMakeRoom,"Oh, your Bag appears to be full.\pPlease make room in your Bag, then come\nsee me.$","Vaya, parece que tienes la Mochila\nllena.\pHaz sitio en la Mochila y vuelve a verme.$",,SE
 BattleFrontier_BattleDomeLobby_Text_ThankYouForPlaying,Thank you for playing!$,¡Gracias por participar!$,,PBH
 BattleFrontier_BattleDomeLobby_Text_RecordWillBeSaved,Your record will be saved.\nPlease wait.$,Vamos a guardar tu récord.\nEspera unos instantes.$,,PBH
 BattleFrontier_BattleDomeLobby_Text_WeveBeenWaitingForYou,We've been waiting for you!$,¡Te estábamos esperando!$,,PBH

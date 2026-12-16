@@ -1,6 +1,6 @@
 key,en,es,status,notes
 BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize,"Hello, this is the EXCHANGE SERVICE\nCORNER.\pWe exchange the Battle Points you\nhave collected for lovely prizes.\pPlease choose a prize from this list.$","Hola, éste es el Centro del Servicio\nde Canje.\pAquí podemos cambiar tus Puntos\nde Batalla por fabulosos premios.\pElige el premio que desees de la lista.$",,PBH adapted
-BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize,Please choose a prize from this list.$,,,
+BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize,Please choose a prize from this list.$,Elige un premio de esta lista.$,,SE
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmPurchase,You've chosen the {STR_VAR_1}.\nIs that correct?$,Has elegido {STR_VAR_1}.\n¿Es esto correcto?$,,PBH
 BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC,Thank you!\nWe'll send it to your PC at home.$,Estupendo. El envío llegará\ndirectamente a tu PC.$,,PBH
 BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize,Here is your prize!$,¡Aquí tienes tu premio!$,,PBH

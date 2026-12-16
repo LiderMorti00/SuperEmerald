@@ -1,5 +1,5 @@
 key,en,es,status,notes
-FallarborTown_ContestHall_Text_DoAllRightInPreliminary,"We do all right in the preliminary round,\nbut we can never win the appeals…\pMaybe it means I have to watch what\nother contestants are doing…$",,,
-FallarborTown_ContestHall_Text_MonAllTheseRibbons,See!\nMy Pokémon won all these ribbons!\pHave your Pokémon earned any ribbons?\nYou can check them on your PokéNav.$,,,
+FallarborTown_ContestHall_Text_DoAllRightInPreliminary,"We do all right in the preliminary round,\nbut we can never win the appeals…\pMaybe it means I have to watch what\nother contestants are doing…$","En la ronda preliminar nos va bien,\npero nunca ganamos las exhibiciones…\pQuizá debería fijarme en lo que hacen\nlos demás participantes…$",,SE
+FallarborTown_ContestHall_Text_MonAllTheseRibbons,See!\nMy Pokémon won all these ribbons!\pHave your Pokémon earned any ribbons?\nYou can check them on your PokéNav.$,¡Mira! ¡Mi Pokémon ha ganado todas\nestas cintas!\p¿Tus Pokémon han ganado alguna cinta?\nPuedes verlas en tu PokéNav.$,,SE
 FallarborTown_ContestHall_Text_CantWinEverywhere,"I can't beat gym leaders…\pI can't win any contests…\pI've been here, there, and everywhere,\nand it's all for naught…$","I can’t beat Gym Leaders…\pI can’t win any Contests…\pI’ve been here, there, and everywhere,\nand it’s all for naught…$",,PBH adapted
-FallarborTown_ContestHall_Text_SuperRankStage,Pokémon contests\nSUPER RANK STAGE!$,,,
+FallarborTown_ContestHall_Text_SuperRankStage,Pokémon contests\nSUPER RANK STAGE!$,Concursos Pokémon\n¡ESCENARIO NIVEL ALTO!$,,SE

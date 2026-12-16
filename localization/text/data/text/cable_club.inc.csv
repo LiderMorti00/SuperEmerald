@@ -4,7 +4,7 @@ CableClub_Text_WhichService,Which of our services do you wish\nto use?$,¿Qué p
 CableClub_Text_TradeUsingLinkCable,Trade POKéMON with another player\nusing a GBA Game Link cable.$,Intercambiar Pkmn con otro jugador\nusando el cable Game Link de Gba.$,,PBH adapted
 CableClub_Text_BattleUsingLinkCable,You may battle another TRAINER\nusing a GBA Game Link cable.$,"Usando el cable Game Link de Gba,\npodrás luchar contra alguien.$",,PBH adapted
 CableClub_Text_RecordCornerUsingLinkCable,You can use the RECORD CORNER with\nothers using a GBA Game Link cable.$,Usa un cable Game Link de Gba para\njugar en el Centro de Récords.$,,PBH adapted
-CableClub_Text_CloseThisMenu,Close this menu.$,,,
+CableClub_Text_CloseThisMenu,Close this menu.$,Cerrar este menú.$,,SE
 CableClub_Text_NeedTwoMonsForDoubleBattle,"For a Double Battle, you must\nhave at least two Pokémon.$","Para un Combate Doble, necesitas\ntener al menos dos Pokémon.$",,PBH adapted
 CableClub_Text_NeedTwoMonsToTrade,"For trading, you must have at\nleast two Pokémon with you.$","Para intercambiar Pokémon,\nnecesitas tener al menos dos.$",,PBH adapted
 CableClub_Text_CantTradeEnigmaBerry,A Pokémon holding the {STR_VAR_1}\nberry can't be traded.$,No puedes intercambiar el Pokémon\nque tiene la Baya {STR_VAR_1}.$,,PBH adapted
@@ -12,7 +12,7 @@ gText_PleaseWaitForLink,Please wait.\n… … B Button: Cancel$,Espera unos inst
 gText_ConfirmLinkWhenPlayersReady,When all players are ready…\nA Button: Confirm\lB Button: Cancel$,Cuando todos estén listos…\nBotón A: confirmar   Botón B: cancelar$,,PBH
 gText_ConfirmStartLinkWithXPlayers,Start link with {STR_VAR_1} players.\nA Button: Confirm\lB Button: Cancel$,Comenzar conexión con {STR_VAR_1}\njugadores… Botón A: confirmar Botón B:\lcancelar$,,PBH adapted
 gText_AwaitingLinkup,Awaiting linkup…\n… … B Button: Cancel$,Esperando conexión…\n(…) Botón B: cancelar$,,PBH
-CableClub_Text_OkayToSaveProgress,Your progress must be saved before\nlinking. Is it okay to save?$,,,
+CableClub_Text_OkayToSaveProgress,Your progress must be saved before\nlinking. Is it okay to save?$,Antes de conectar hay que guardar\nla partida. ¿Quieres guardar?$,,SE
 CableClub_Text_PleaseEnter,Please enter.$,Adelante.$,,PBH
 CableClub_Text_DirectYouToYourRoom,I'll direct you to your room now.$,Te voy a llevar a tu sala.$,,PBH
 Text_SomeoneIsNotReadyToLink,Someone is not ready to link.\pPlease come back after everyone\nhas made preparations.$,Uno de los jugadores no está listo\npara realizar la conexión.\pVuelve cuando todos estéis listos.$,,PBH
@@ -42,21 +42,21 @@ RecordCorner_Text_PlayerSentOverOneX,{STR_VAR_1} sent over one\n{STR_VAR_2}.$,¡
 CableClub_Text_CantMixWithJapaneseGame,"Sorry, there is a transmission error.\pYou may not mix records with  \nJapanese Ruby or Sapphire games.\pAlso, you can't mix records with\nJapanese Emerald and overseas Ruby\lor Sapphire games at the same time.$",Hay un error de conexión.\pNo puedes mezclar récords con las\nversiones japonesas de Pokémon\lRubí y Zafiro.\pTampoco puedes mezclar a la vez\nrécords con la versión japonesa\lde Pokémon Esmeralda y cualquier\lversión de Rubí y Zafiro.$,,PBH adapted
 CableClub_Text_AdapterNotConnected,The Wireless Adapter is not\nconnected properly.$,El Conector inalámbrico de Gba\nno está bien conectado.$,,PBH adapted
 CableClub_Text_ParticipantsStepUpToCounter,Participants are asked to step up\nto the reception counter.$,Los participantes deben pasar\npor el mostrador de recepción.$,,PBH
-CableClub_Text_Hello,Hello!$,,,
-CableClub_Text_PleaseWait,Please wait.$,,,
+CableClub_Text_Hello,Hello!$,¡Hola!$,,SE
+CableClub_Text_PleaseWait,Please wait.$,"Espera, por favor.$",,SE
 CableClub_Text_YouMayTradeHere,You may trade your POKéMON here\nwith another TRAINER.$,Aquí puedes intercambiar Pokémon\ncon un amigo.$,,PBH adapted
 CableClub_Text_YouMayBattleHere,You may battle with your friends\nhere.$,Aquí puedes luchar contra tus amigos.$,,PBH
 CableClub_Text_CanMakeBerryPowder,Two to five TRAINERS can make\nBERRY POWDER together.$,"Para hacer Polvo de Baya, hacen\nfalta de dos a cinco Entrenadores.$",,PBH adapted
 CableClub_Text_CanMixRecords,The records of two to four players\ncan be mixed together.$,Se pueden mezclar los récords\nde dos a cuatro jugadores.$,,PBH
 CableClub_Text_GuideToVariousServices,A guide to the WIRELESS CLUB's\nvarious services.$,A guide to the Wireless Club’s\nvarious services.$,,PBH adapted
 CableClub_Text_CancelSelectedItem,Cancels the selected MENU item.$,Cancelar la selección.$,,PBH
-CableClub_Text_WhichBattleMode,Which battle mode would you like?$,,,
-CableClub_Text_ReturnsToPreviousStep,Returns to the previous step.$,,,
+CableClub_Text_WhichBattleMode,Which battle mode would you like?$,¿Qué modalidad de combate prefieres?$,,SE
+CableClub_Text_ReturnsToPreviousStep,Returns to the previous step.$,Vuelve al paso anterior.$,,SE
 CableClub_Text_NeedBerryForBerryCrush,"To use the berry CRUSH service,\nyou must have at least one berry.$","Para usar el Machacabayas,\nnecesitas al menos una Baya.$",,PBH adapted
 CableClub_Text_NeedTwoMonsForUnionRoom,"To enter the Union Room, you must\nhave at least two Pokémon.$","Para entrar en la Sala Unión,\ndebes tener al menos dos Pokémon.$",,PBH adapted
 CableClub_Text_NoEnigmaBerryInUnionRoom,No Pokémon holding the {STR_VAR_1}\nberry may enter the Union Room.$,Los Pokémon que tienen Bayas\n{STR_VAR_1} no pueden entrar en la\lSala Unión.$,,PBH adapted
 CableClub_Text_UnionRoomAdapterNotConnected,"This is the Pokémon WIRELESS CLUB\nUnion Room.\pUnfortunately, your Wireless\nAdapter is not connected properly.\pPlease do come again.$","Ésta es la Sala Unión del Club\nInalámbrico Pokémon.\pVaya, tu Conector inalámbrico\nde Gba no está bien conectado…\pVuelve más tarde.$",,PBH adapted
-CableClub_Text_OhExcuseMe,Oh…\nExcuse me!$,,,
+CableClub_Text_OhExcuseMe,Oh…\nExcuse me!$,Oh…\n¡Disculpa!$,,SE
 CableClub_Text_PlayerIsWaiting,It appears as if {STR_VAR_1} is playing\nright now.\lGo for it!$,¡Parece que {STR_VAR_1} está jugando\nahora mismo! ¡Conéctate!$,,PBH
 MossdeepCity_GameCorner_1F_Text_DescribeWhichGame,"I can explain game rules to you,\nif you'd like.\pWhich game should I describe?$","Si quieres, te explico las reglas.\p¿De qué juego te hablo?$",,PBH
 MossdeepCity_GameCorner_1F_Text_PokemonJumpInfo,"“Pokémon JUMP”\pMake your Pokémon skip the VINE WHIP\nrope with the A Button.\pOnly mini Pokémon around 28 inches\nor less may participate.\pPokémon that only swim, burrow,\nor fly are not good at jumping.\pAs a result, those Pokémon may not\nparticipate.\pGood things happen if everyone\njumps in time.$","“Salto Pokémon”\pConsigue que a tus Pokémon no los\natrape la Liana usando el Botón A.\pSólo pueden participar los Pokémon\nque midan unos 70 cm o menos.\pA los Pokémon que naden despacio,\ncaven o vuelen no se les dará muy\lbien lo de saltar.\pPor ello, estos Pokémon no deben\nparticipar.\pSi todos saltan a la vez,\npueden ocurrir cosas estupendas.$",,PBH adapted
@@ -68,11 +68,11 @@ MossdeepCity_GameCorner_1F_Text_AdapterNotConnected,The Wireless Adapter isn't c
 MossdeepCity_GameCorner_1F_Text_PlayWhichGame,"All right, which game did you want\nto play?$",¿A qué juego quieres jugar?$,,PBH
 MossdeepCity_GameCorner_1F_Text_EnterWhichPokemon,Which Pokémon would you like to\nenter?$,¿Con qué Pokémon quieres\nparticipar?$,,PBH adapted
 MossdeepCity_GameCorner_1F_Text_AllGoodToGo,"Okay, you're all good to go.\nDon't let the others beat you!$",¡Muy bien! ¡Pues adelante!\n¡No te dejes ganar!$,,PBH
-MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain,Are you leaving now?\nDo come again!$,,,
+MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain,Are you leaving now?\nDo come again!$,¿Ya te vas?\n¡Vuelve cuando quieras!$,,SE
 MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon,It doesn't look like you have any\nPokémon that you can enter…\pWould you like me to explain what\nkinds of Pokémon can enter?$,Creo que no tienes Pokémon\naptos para participar…\p¿Quieres que te diga cuáles son\nlos que pueden participar?$,,PBH adapted
 MossdeepCity_GameCorner_1F_Text_ShortJumpingPokemonAllowed,"“Pokémon JUMP” is open to Pokémon\naround 28 inches or less.\pWhat you can't enter are those\nPokémon that can't jump.\pYou know, like Pokémon that only\nswim, burrow, or fly.\pThat's all you need to know.$","En “Salto Pokémon” pueden\nparticipar los Pokémon que midan\lunos 70 cm o menos.\pLos Pokémon que no pueden saltar\nno pueden participar.\pEs decir, los Pokémon que sólo\nnadan, cavan o vuelan.\pBueno, pues ya lo sabes.$",,PBH adapted
 MossdeepCity_GameCorner_1F_Text_OnlyDodrioAllowed,Dodrio berry-PICKING is a game that \nonly Dodrio may enter.$,Para jugar a “Dodrio A Por Bayas”\nnecesitas a Dodrio.$,,PBH adapted
-MossdeepCity_GameCorner_1F_Text_RetryPlease,"Could you retry this from the start\nagain, please?$",,,
+MossdeepCity_GameCorner_1F_Text_RetryPlease,"Could you retry this from the start\nagain, please?$",¿Podrías volver a intentarlo\ndesde el principio?$,,SE
 CableClub_Text_WelcomeWhichDirectCornerRoom,Welcome to the Pokémon WIRELESS\nCLUB DIRECT CORNER.\pYou may interact directly with\nyour friends here.\pWhich room would you like to\nenter?$,Ésta es la Zona Directa del Club\nInalámbrico Pokémon.\pAquí puedes comunicarte\ndirectamente con tus amigos.\p¿En qué sala quieres entrar?$,,PBH adapted
 CableClub_Text_TradePokemon,Would you like to trade Pokémon?$,¿Quieres cambiar Pokémon?$,,PBH adapted
 CableClub_Text_PlayWhichBattleMode,Which Battle Mode would you like\nto play?$,¿Qué modo de combate quieres?$,,PBH

@@ -4,9 +4,9 @@ BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge,I urge you to enjo
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreOneMon,"Ah, you're a lucky one.\nI'm in somewhat-good spirits now.\pI will restore one of your Pokémon\nto full health.$",Pocos tienen tanta fortuna como tú.\nPero hoy me siento generoso.\pVoy a devolver la forma a tus Pokémon.$,,PBH adapted
 BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell,The best of luck to you.\nFarewell.$,Que la fortuna te acompañe.\nAdiós.$,,PBH
 BattleFrontier_BattlePikeRoomNormal_Text_CareForBattleWillRestoreMons,Excuse me…\pWould you care for a battle?\nI'll restore your Pokémon if you win.$,Excuse me…\pWould you care for a battle?\nI’ll restore your Pokémon if you win.$,,PBH adapted
-BattleFrontier_BattlePikeRoomNormal_Text_NowShallWe,"Very well…\nNow, shall we?$",,,
-BattleFrontier_BattlePikeRoomNormal_Text_HowUnsportingOfYou,I see…\nHow unsporting of you…$,,,
-BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised,"Magnificent…\pAs promised, I shall restore your\nPokémon to full health.$",,,
+BattleFrontier_BattlePikeRoomNormal_Text_NowShallWe,"Very well…\nNow, shall we?$",Muy bien…\n¿Empezamos?$,,SE
+BattleFrontier_BattlePikeRoomNormal_Text_HowUnsportingOfYou,I see…\nHow unsporting of you…$,Ya veo…\nQué poco deportivo…$,,SE
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised,"Magnificent…\pAs promised, I shall restore your\nPokémon to full health.$","Magnífico…\pTal como te prometí, curaré por\ncompleto a tus Pokémon.$",,SE
 BattleFrontier_BattlePikeRoomNormal_Text_WatchOut,"Oh, my!\pWatch out!$","¡Eh, tú!\p¡Ten cuidado!$",,PBH
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaStop,"Now, now!\nKirlia, stop that!$","¡Eh, eh!\n¡Kirlia, ya está bien!$",,PBH adapted
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsStop,"Now, now!\nDusclops, stop that!$","¡Eh, eh!\n¡Dusclops, ya vale!$",,PBH adapted
@@ -36,6 +36,6 @@ BattleFrontier_BattlePikeRoomNormal_Text_IWontForget,"…You, I won't forget…\
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomNoHeal,"I welcome you…\pGiggle…\nYou seem to be bereft of luck…\pIf only you hadn't chosen this room,\nyour Pokémon could have been healed…$","Es un placer…\p¡Ji, ji!…\nParece que la fortuna te es esquiva…\pSi hubieses elegido otra sala, habrías\npodido curar a alguno de tus Pokémon…$",,PBH adapted
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealOne,"I welcome you…\pSince you have chosen this room, I will\nrestore one Pokémon to full health…$","Enhorabuena…\pPor haber elegido esta sala, devolveré\nla forma a uno de tus Pokémon…$",,PBH adapted
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo,"I welcome you…\pSince you have chosen this room, I will\nrestore two Pokémon to full health…$","Enhorabuena…\pPor haber elegido esta sala, devolveré\nla forma a dos de tus Pokémon…$",,PBH adapted
-BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons,"I welcome you…\pGiggle…\nYou should thank your lucky stars…\pSince you have chosen this room,\nall your Pokémon will be restored…$",,,
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons,"I welcome you…\pGiggle…\nYou should thank your lucky stars…\pSince you have chosen this room,\nall your Pokémon will be restored…$","Te doy la bienvenida…\pJi, ji…\nDa gracias a tu buena estrella…\pComo has elegido esta sala,\ntodos tus Pokémon se curarán…$",,SE
 BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster,I shall go fetch our master…$,Voy corriendo a buscar a nuestra jefa…$,,PBH
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreTwoMons,"Ah, you're a lucky one!\nI'm in good spirits now.\pI will restore two of your Pokémon\nto full health!$","¡Vaya, la fortuna te acompaña!\nHoy estoy de muy buen humor.\p¡Devolveré la forma a dos de tus\nPokémon!$",,PBH adapted

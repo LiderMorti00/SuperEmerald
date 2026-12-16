@@ -31,20 +31,20 @@ SE_TERA_Text_ResearcherDone,Done! {STR_VAR_1}'s Tera Type is\nnow {STR_VAR_2}.$,
 SE_TERA_Text_ResearcherBye,Come back anytime.$,,,
 SE_TERA_Text_BPShardsConfirm,5 {STR_VAR_2} Tera Shards for\n12 BP?$,,,
 SE_TERA_Text_TypeNormal,Normal$,,,
-SE_TERA_Text_TypeFire,Fire$,,,
-SE_TERA_Text_TypeWater,Water$,,,
-SE_TERA_Text_TypeGrass,Grass$,,,
+SE_TERA_Text_TypeFire,Fire$,,,no-PBH
+SE_TERA_Text_TypeWater,Water$,,,no-PBH
+SE_TERA_Text_TypeGrass,Grass$,,,no-PBH
 SE_TERA_Text_TypeElectric,Electric$,,,
 SE_TERA_Text_TypeIce,Ice$,,,
-SE_TERA_Text_TypeFighting,Fighting$,,,
+SE_TERA_Text_TypeFighting,Fighting$,,,no-PBH
 SE_TERA_Text_TypePoison,Poison$,,,
-SE_TERA_Text_TypeGround,Ground$,,,
-SE_TERA_Text_TypeFlying,Flying$,,,
+SE_TERA_Text_TypeGround,Ground$,,,no-PBH
+SE_TERA_Text_TypeFlying,Flying$,,,no-PBH
 SE_TERA_Text_TypePsychic,Psychic$,,,
-SE_TERA_Text_TypeBug,Bug$,,,
-SE_TERA_Text_TypeRock,Rock$,,,
-SE_TERA_Text_TypeGhost,Ghost$,,,
-SE_TERA_Text_TypeDragon,Dragon$,,,
-SE_TERA_Text_TypeDark,Dark$,,,
-SE_TERA_Text_TypeSteel,Steel$,,,
-SE_TERA_Text_TypeFairy,Fairy$,,,
+SE_TERA_Text_TypeBug,Bug$,,,no-PBH
+SE_TERA_Text_TypeRock,Rock$,,,no-PBH
+SE_TERA_Text_TypeGhost,Ghost$,,,no-PBH
+SE_TERA_Text_TypeDragon,Dragon$,,,no-PBH
+SE_TERA_Text_TypeDark,Dark$,,,no-PBH
+SE_TERA_Text_TypeSteel,Steel$,,,no-PBH
+SE_TERA_Text_TypeFairy,Fairy$,,,no-PBH

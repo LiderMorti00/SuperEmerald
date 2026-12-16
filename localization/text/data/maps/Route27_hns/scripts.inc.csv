@@ -13,7 +13,7 @@ Route27_Text_CooltrainermBlakeAfter,"If you prevail on this harsh trek,\nthe tru
 Route27_Text_CooltrainermBlakeBeaten,Yow!$,,,
 Route27_Text_CooltrainermBlakeSeen,You look pretty strong.\nLet me battle you!$,,,
 Route27_Text_PsychicGilbertAfter,"With your skills, you'll do well at\nthe LEAGUE.\pThat's what my premonition says.$",,,
-Route27_Text_PsychicGilbertBeaten,You're too much!$,,,
+Route27_Text_PsychicGilbertBeaten,You're too much!$,,,no-PBH
 Route27_Text_PsychicGilbertSeen,Don't say a thing!\pLet me guess what you're thinking.\pMmmmmmm…\pI got it! You're on the Pokémon\nLEAGUE challenge!$,,,
 Route27_Text_CooltrainerfReenaAfter,"You're just a kid, but you're not\nto be underestimated either.$",,,
 Route27_Text_ReenaRematchDefeat,Oh! You're much too strong!$,,,

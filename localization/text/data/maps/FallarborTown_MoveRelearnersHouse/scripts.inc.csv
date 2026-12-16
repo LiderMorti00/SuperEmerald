@@ -1,6 +1,6 @@
 key,en,es,status,notes
-FallarborTown_MoveRelearnersHouse_Text_ImTheMoveTutor,I'm the move TUTOR.\pI teach Egg Moves to Pokémon that\ncan learn them by breeding.\pI'll do it for a HEART SCALE.\nI'm collecting those now.$,,,
-FallarborTown_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove,"Oh! That's it! That's an honest to\ngoodness HEART SCALE!\pLet me guess, you want me to teach\nan Egg Move?$",,,
+FallarborTown_MoveRelearnersHouse_Text_ImTheMoveTutor,I'm the move TUTOR.\pI teach Egg Moves to Pokémon that\ncan learn them by breeding.\pI'll do it for a HEART SCALE.\nI'm collecting those now.$,Soy el Tutor de Movimientos.\pEnseño movimientos huevo a los Pokémon\nque pueden aprenderlos por crianza.\pLo hago a cambio de una Escama Corazón.\nAhora las estoy coleccionando.$,,SE
+FallarborTown_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove,"Oh! That's it! That's an honest to\ngoodness HEART SCALE!\pLet me guess, you want me to teach\nan Egg Move?$","¡Oh! ¡Eso es! ¡Una Escama Corazón\nauténtica!\pDéjame adivinar: quieres que le enseñe\nun movimiento huevo, ¿verdad?$",,SE
 FallarborTown_MoveRelearnersHouse_Text_TutorWhichMon,Which Pokémon needs tutoring?$,¿Qué Pokémon quieres que lo aprenda?$,,PBH adapted
 FallarborTown_MoveRelearnersHouse_Text_TeachWhichMove,Which move should I teach?$,¿Qué movimiento quieres que aprenda?$,,PBH
 FallarborTown_MoveRelearnersHouse_Text_DontHaveMoveToTeachPokemon,Sorry…\pIt doesn't appear as if I have any move\nI can teach that Pokémon.$,Perdona…\pParece que no puedo enseñar ningún\nmovimiento a ese Pokémon…$,,PBH adapted

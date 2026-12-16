@@ -1,4 +1,4 @@
 key,en,es,status,notes
 DewfordTown_House1_Text_LotToBeSaidForLivingOnIsland,There's a lot to be said for living on\na small island like this in harmony with\lPokémon and the family.$,"La vida en una islita como ésta, en paz\ny armonía con los Pokémon y tu familia,\lda para hablar largo y tendido.$",,PBH adapted
 DewfordTown_House1_Text_LifeGoesSlowlyOnIsland,"I left the major port of Slateport\nCITY when I married my husband here.\pLife goes by slowly on this little\nisland. But being surrounded by the\lbeautiful sea--that's happiness, too.$","Yo soy de Ciudad Portual, pero\nme vine a vivir aquí cuando me casé.\pEl tiempo pasa despacio en esta isla,\npero, tras el estrés de vivir en un gran\lpuerto, sienta bien esta tranquilidad.$",,PBH adapted
-DewfordTown_House1_Text_Zigzagoon,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Guguuh!$,,,
+DewfordTown_House1_Text_Zigzagoon,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Guguuh!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Guguuh!$,,SE

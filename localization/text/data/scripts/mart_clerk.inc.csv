@@ -1,4 +1,4 @@
 key,en,es,status,notes
 gText_HowMayIServeYou,Welcome!\pHow may I serve you?$,¡Hola!\p¿En qué puedo ayudarte?$,,PBH adapted
-gText_PleaseComeAgain,Please come again!$,,,
+gText_PleaseComeAgain,Please come again!$,,,no-PBH
 gText_PlayerWhatCanIDoForYou,"{PLAYER}{KUN}, welcome!\pWhat can I do for you?$",,,

@@ -10,7 +10,7 @@ SSTidalCorridor_Text_VisitOtherCabins,Go visit other cabins.\nTrainers bored of 
 SSTidalCorridor_Text_EnjoyYourCruise,Enjoy your cruise!$,¡Disfruta del crucero!$,,PBH
 SSTidalCorridor_Text_HorizonSpreadsBeyondPorthole,The horizon spreads beyond\nthe porthole.$,La línea del horizonte se pierde\nen el infinito.$,,PBH
 SSTidalCorridor_Text_BrineyWelcomeAboard,"{TEXT_COLORS RED LIGHT_RED WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome aboard, {PLAYER}{KUN}!\pThey made me honorary captain of\nthe S.S. Tidal!\pYou can call me CAPTAIN Briney now!\pYou know, I retired once before,\nbut when I saw this majestic ship…\pLet me just say, it stirred my sleeping\nsoul as a sailor!$","{TEXT_COLORS RED LIGHT_RED WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, {PLAYER}{KUN}!\p¡Me han hecho capitán honorario\ndel S.S. Marea!\p¡Ahora soy el Capitán Arenque!\p¿Sabes? Yo estaba retirado, pero al\nver este barco tan majestuoso…\pse me despertó el bichito del mar.\n¡Tengo alma de marinero!$",,PBH adapted
-SSTidalCorridor_Text_Peeko,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pihyo pihyohyo…$,,,
+SSTidalCorridor_Text_Peeko,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pihyo pihyohyo…$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pihyo pihyohyo…$,,SE
 SSTidalCorridor_Text_Cabin1,Cabin 1$,Camarote 1$,,PBH
 SSTidalCorridor_Text_Cabin2,Cabin 2$,Camarote 2$,,PBH
 SSTidalCorridor_Text_Cabin3,Cabin 3$,Camarote 3$,,PBH

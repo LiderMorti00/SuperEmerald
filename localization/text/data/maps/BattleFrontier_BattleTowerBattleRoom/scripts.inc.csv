@@ -1,6 +1,6 @@
 key,en,es,status,notes
 BattleFrontier_BattleTowerBattleRoom_Text_RestoreMonsToFullHealth,We will restore your Pokémon to\nfull health.$,Vamos a devolver la forma\na esos Pokémon.$,,PBH adapted
-BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent,You will be facing opponent no. {STR_VAR_1}.\nAre you ready?$,,,
+BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent,You will be facing opponent no. {STR_VAR_1}.\nAre you ready?$,Te enfrentarás al rival n.º {STR_VAR_1}.\n¿Todo listo?$,,SE
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor2ndOpponent,You will be facing opponent no. 2.\nAre you ready?$,"Ahora, el segundo rival.\n¿Continuamos?$",,PBH
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor3rdOpponent,You will be facing opponent no. 3.\nAre you ready?$,"Ahora, el tercer rival.\n¿Continuamos?$",,PBH
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor4thOpponent,You will be facing opponent no. 4.\nAre you ready?$,"Ahora, el cuarto rival.\n¿Continuamos?$",,PBH

@@ -2,5 +2,5 @@ key,en,es,status,notes
 SE_Text_ShipWhere,Where would you like to sail?$,,,
 SE_Text_ChoiceSevii,Sevii Islands$,,,
 SE_Text_ChoiceLilycove,Lilycove$,,,
-SE_Text_ChoiceFrontier,Battle Frontier$,,,
+SE_Text_ChoiceFrontier,Battle Frontier$,,,no-PBH
 SE_Text_ChoiceExit,EXIT$,,,

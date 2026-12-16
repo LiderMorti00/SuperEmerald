@@ -1,6 +1,6 @@
 key,en,es,status,notes
 SE_Text_CruiseOlivine,Olivine City$,,,
-SE_Text_CruiseSlateport,Slateport City$,,,
+SE_Text_CruiseSlateport,Slateport City$,,,no-PBH
 SE_Text_CruiseVermilion,Vermilion City$,,,
 SE_Text_CruiseCanalave,Canalave City$,,,
 SE_Text_CruiseDepart,Welcome aboard! This ship is bound\nfor {STR_VAR_1}.\pWe will make an announcement when\nwe arrive. Please enjoy the voyage!$,,,

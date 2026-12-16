@@ -24,7 +24,7 @@ Route123_BerryMastersHouse_Text_HeardAGoodSayingLately,"The way my husband grows
 Route123_BerryMastersHouse_Text_InspirationalTakeThis,"Ah! What a remarkable saying!\nInspirational, it is!\pI want you to have this.$",¡Oh! ¡Qué expresión tan excepcional!\n¡Realmente inspirada!\pToma esto en agradecimiento.$,,PBH
 Route123_BerryMastersHouse_Text_GoodSayingTakeThis,Oh! A good saying it is.\nYou're quite remarkable.\pI want you to have this.$,¡Oh! ¡Qué expresión tan buena!\nSe te da bastante bien.\pToma esto en agradecimiento.$,,PBH
 Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife,Our four grandchildren should become\nmore accomplished than my husband.\pJoy never goes out of my life!$,Nuestros cuatro nietos un día serán\ntan buenos como mi marido.\p¡Tengo una vida maravillosa!$,,PBH
-Route123_BerryMastersHouse_Text_Ah,Ah…$,,,
+Route123_BerryMastersHouse_Text_Ah,Ah…$,Ah…$,,SE
 Route104_PrettyPetalFlowerShop_Text_ThisIsPrettyPetalFlowerShop,Hello!\pThis is the PRETTY PETAL flower shop.\nSpreading flowers all over the world!$,"¡Hola!\pÉsta es la floristería Pitiminí, la que\nreparte flores a diestro y siniestro.$",,PBH adapted
 Route104_PrettyPetalFlowerShop_Text_LearnAboutBerries,"{PLAYER}{KUN}, would you like to learn about\nberries?$","{PLAYER}{KUN}, ¿quieres saber algo sobre\nlas Bayas?$",,PBH adapted
 Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries,"Your name is?\p{PLAYER}{KUN}.\nThat's a nice name.\p{PLAYER}{KUN}, would you like to learn about\nberries?$","¿Cómo te llamas?\pAh, {PLAYER}{KUN}…\n¡Qué nombre tan bonito!\p{PLAYER}{KUN}, ¿quieres saber algo sobre\nlas Bayas?$",,PBH adapted

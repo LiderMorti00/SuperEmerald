@@ -1,76 +1,76 @@
 key,en,es,status,notes
 text@5ea1571e,OPPONENT,Ver al rival,,PBH adapted
-text@af64044c,I,,,
-text@cbd77c1a,YOU,,,
-text@624dd59b,YOURS,,,
+text@af64044c,I,I,,EN: Easy Chat
+text@cbd77c1a,YOU,YOU,,EN: Easy Chat
+text@624dd59b,YOURS,YOURS,,EN: Easy Chat
 text@97eba119,SON,hijo,,PBH adapted
 text@13714e56,YOUR,aliado,,PBH adapted
-text@1352e5c5,YOU'RE,,,
-text@135ff5c5,YOU'VE,,,
-text@4b7ecb31,MOTHER,,,
-text@2dc77fe5,GRANDFATHER,,,
-text@29142ba9,UNCLE,,,
-text@fe4ecb54,FATHER,,,
+text@1352e5c5,YOU'RE,YOU'RE,,EN: Easy Chat
+text@135ff5c5,YOU'VE,YOU'VE,,EN: Easy Chat
+text@4b7ecb31,MOTHER,MOTHER,,EN: Easy Chat
+text@2dc77fe5,GRANDFATHER,GRANDFATHER,,EN: Easy Chat
+text@29142ba9,UNCLE,UNCLE,,EN: Easy Chat
+text@fe4ecb54,FATHER,FATHER,,EN: Easy Chat
 text@15e96f19,BOY,Chico,,PBH adapted
-text@fabd6815,ADULT,,,
-text@2257dbbb,BROTHER,,,
-text@216105a1,SISTER,,,
-text@255976db,GRANDMOTHER,,,
-text@f124b38b,AUNT,,,
+text@fabd6815,ADULT,ADULT,,EN: Easy Chat
+text@2257dbbb,BROTHER,BROTHER,,EN: Easy Chat
+text@216105a1,SISTER,SISTER,,EN: Easy Chat
+text@255976db,GRANDMOTHER,GRANDMOTHER,,EN: Easy Chat
+text@f124b38b,AUNT,AUNT,,EN: Easy Chat
 text@51582c78,PARENT,Maternal,,PBH adapted
-text@1e856319,MAN,,,
-text@09167f07,ME,,,
+text@1e856319,MAN,MAN,,EN: Easy Chat
+text@09167f07,ME,ME,,EN: Easy Chat
 text@e4dea77d,GIRL,Chica,,PBH adapted
-text@ae5ba6a7,BABE,,,
+text@ae5ba6a7,BABE,BABE,,EN: Easy Chat
 text@0bbba094,FAMILY,Pareja,,PBH adapted
-text@49c05a19,HER,,,
-text@49e93119,HIM,,,
-text@09277307,HE,,,
+text@49c05a19,HER,HER,,EN: Easy Chat
+text@49e93119,HIM,HIM,,EN: Easy Chat
+text@09277307,HE,HE,,EN: Easy Chat
 text@7f90f4a7,PLACE,COLOCAR,,PBH adapted
 text@d4be4401,DAUGHTER,hija,,PBH adapted
-text@49e92319,HIS,,,
-text@4a3740d8,HE'S,,,
-text@ce1911f5,AREN'T,,,
-text@27e574eb,SIBLINGS,,,
-text@50af9f19,KID,,,
-text@08d29a14,CHILDREN,,,
-text@1e524119,MR.,,,
-text@dd7a5eaf,MRS.,,,
-text@135c7669,MYSELF,,,
-text@15b5b3ae,I WAS,,,
-text@30f4cfd6,TO ME,,,
-text@09166307,MY,,,
-text@c1b7b5d0,I AM,,,
-text@b73550d0,I'VE,,,
-text@753bfc19,WHO,,,
-text@e510c0a0,SOMEONE,,,
-text@4f46a0c3,WHO WAS,,,
-text@d9c189c1,TO WHOM,,,
-text@b238c9fa,WHOSE,,,
-text@8ca2672a,WHO IS,,,
-text@3da66bd0,IT'S,,,
-text@97cc1eb5,LADY,,,
+text@49e92319,HIS,HIS,,EN: Easy Chat
+text@4a3740d8,HE'S,HE'S,,EN: Easy Chat
+text@ce1911f5,AREN'T,AREN'T,,EN: Easy Chat
+text@27e574eb,SIBLINGS,SIBLINGS,,EN: Easy Chat
+text@50af9f19,KID,KID,,EN: Easy Chat
+text@08d29a14,CHILDREN,CHILDREN,,EN: Easy Chat
+text@1e524119,MR.,MR.,,EN: Easy Chat
+text@dd7a5eaf,MRS.,MRS.,,EN: Easy Chat
+text@135c7669,MYSELF,MYSELF,,EN: Easy Chat
+text@15b5b3ae,I WAS,I WAS,,EN: Easy Chat
+text@30f4cfd6,TO ME,TO ME,,EN: Easy Chat
+text@09166307,MY,MY,,EN: Easy Chat
+text@c1b7b5d0,I AM,I AM,,EN: Easy Chat
+text@b73550d0,I'VE,I'VE,,EN: Easy Chat
+text@753bfc19,WHO,WHO,,EN: Easy Chat
+text@e510c0a0,SOMEONE,SOMEONE,,EN: Easy Chat
+text@4f46a0c3,WHO WAS,WHO WAS,,EN: Easy Chat
+text@d9c189c1,TO WHOM,TO WHOM,,EN: Easy Chat
+text@b238c9fa,WHOSE,WHOSE,,EN: Easy Chat
+text@8ca2672a,WHO IS,WHO IS,,EN: Easy Chat
+text@3da66bd0,IT'S,IT'S,,EN: Easy Chat
+text@97cc1eb5,LADY,LADY,,EN: Easy Chat
 text@217a88bf,FRIEND,Otros entrenadores,,PBH adapted
 text@18d4698b,ALLY,amigo,,PBH adapted
-text@989588c4,PERSON,,,
+text@989588c4,PERSON,PERSON,,EN: Easy Chat
 text@31d32672,DUDE,Pibe,,PBH adapted
-text@3a6b7bfa,THEY,,,
-text@fee6aa51,THEY WERE,,,
-text@6f631ba8,TO THEM,,,
-text@95d4d7cd,THEIR,,,
-text@61bc0982,THEY'RE,,,
-text@61ca2982,THEY'VE,,,
-text@09387307,WE,,,
-text@8a0c59a6,BEEN,,,
-text@3145c9d6,TO US,,,
-text@2f93d919,OUR,,,
-text@eb3b019c,WE'RE,,,
-text@e2980dc6,RIVAL,,,
-text@eb48119c,WE'VE,,,
-text@93de26d0,WOMAN,,,
-text@97e1ea19,SHE,,,
-text@9f3f1f57,SHE WAS,,,
-text@8285862a,TO HER,,,
-text@4b5158d8,HERS,,,
-text@69860c07,SHE IS,,,
-text@744ddd24,SOME,,,
+text@3a6b7bfa,THEY,THEY,,EN: Easy Chat
+text@fee6aa51,THEY WERE,THEY WERE,,EN: Easy Chat
+text@6f631ba8,TO THEM,TO THEM,,EN: Easy Chat
+text@95d4d7cd,THEIR,THEIR,,EN: Easy Chat
+text@61bc0982,THEY'RE,THEY'RE,,EN: Easy Chat
+text@61ca2982,THEY'VE,THEY'VE,,EN: Easy Chat
+text@09387307,WE,WE,,EN: Easy Chat
+text@8a0c59a6,BEEN,BEEN,,EN: Easy Chat
+text@3145c9d6,TO US,TO US,,EN: Easy Chat
+text@2f93d919,OUR,OUR,,EN: Easy Chat
+text@eb3b019c,WE'RE,WE'RE,,EN: Easy Chat
+text@e2980dc6,RIVAL,RIVAL,,EN: Easy Chat
+text@eb48119c,WE'VE,WE'VE,,EN: Easy Chat
+text@93de26d0,WOMAN,WOMAN,,EN: Easy Chat
+text@97e1ea19,SHE,SHE,,EN: Easy Chat
+text@9f3f1f57,SHE WAS,SHE WAS,,EN: Easy Chat
+text@8285862a,TO HER,TO HER,,EN: Easy Chat
+text@4b5158d8,HERS,HERS,,EN: Easy Chat
+text@69860c07,SHE IS,SHE IS,,EN: Easy Chat
+text@744ddd24,SOME,SOME,,EN: Easy Chat

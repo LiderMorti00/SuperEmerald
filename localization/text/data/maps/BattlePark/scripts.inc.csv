@@ -1,10 +1,10 @@
 key,en,es,status,notes
-BattlePark_Text_TowerSign,"Battle Tower\nGather, All Ye Greatest!$",,,
-BattlePark_Text_AceTrainerM,"In the battle ROOMS, the seventh\ntrainer you face is the room's boss.\pYou'll need to stay focused if you\nwant to win!$",,,
-BattlePark_Text_AceTrainerF,"If you get a big win streak at the\nBattle Tower, you get to battle\lsome real superstars.$",,,
-BattlePark_Text_RichBoy,Mwahahaha! We earned a lot of BP\nat the Battle Tower.\pNow I can trade them for loads of\nprizes at Hoenn's Battle Frontier!$,,,
-BattlePark_Text_Kid,Aah.$,,,
-BattlePark_Text_Babysitter,I'm a babysitting trainer!\pI'm off to the Battle Tower\nwith my beloved son!$,,,
-BattlePark_Text_BattleGirl,I heard that the world's best\ngather here for battles.\pThis is my chance to get global\nfame and recognition!$,,,
-BattlePark_Text_Maniac,"The types of Pokémon!\pThe moves to be taught and used!\pThe items to be held!\pTo become number one here, there is\nno detail that can be overlooked!$",,,
-BattlePark_Text_Gentleman,I'd love to team up with a BEAUTY\nfor a Multi Battle.\pBut this TOWER only has SINGLE\nand Double Battles… How sad.$,,,
+BattlePark_Text_TowerSign,"Battle Tower\nGather, All Ye Greatest!$",Torre Batalla\n¡Reúnanse aquí los mejores!$,,SE
+BattlePark_Text_AceTrainerM,"In the battle ROOMS, the seventh\ntrainer you face is the room's boss.\pYou'll need to stay focused if you\nwant to win!$","En las salas de combate, el séptimo\nEntrenador es el jefe de la sala.\p¡Tendrás que mantener la concentración\nsi quieres ganar!$",,SE
+BattlePark_Text_AceTrainerF,"If you get a big win streak at the\nBattle Tower, you get to battle\lsome real superstars.$","Si consigues una buena racha de\nvictorias en la Torre Batalla, podrás\lluchar contra auténticas estrellas.$",,SE
+BattlePark_Text_RichBoy,Mwahahaha! We earned a lot of BP\nat the Battle Tower.\pNow I can trade them for loads of\nprizes at Hoenn's Battle Frontier!$,"¡Mua, ja, ja! Hemos ganado un montón de\nPB en la Torre Batalla.\p¡Ahora puedo canjearlos por un montón\nde premios en el Frente Batalla de\lHoenn!$",,SE
+BattlePark_Text_Kid,Aah.$,Aah.$,,SE
+BattlePark_Text_Babysitter,I'm a babysitting trainer!\pI'm off to the Battle Tower\nwith my beloved son!$,¡Soy una Entrenadora niñera!\p¡Me voy a la Torre Batalla\ncon mi querido hijo!$,,SE
+BattlePark_Text_BattleGirl,I heard that the world's best\ngather here for battles.\pThis is my chance to get global\nfame and recognition!$,Dicen que aquí se reúnen los mejores\ndel mundo para combatir.\p¡Es mi oportunidad de conseguir\nfama y reconocimiento mundial!$,,SE
+BattlePark_Text_Maniac,"The types of Pokémon!\pThe moves to be taught and used!\pThe items to be held!\pTo become number one here, there is\nno detail that can be overlooked!$","¡Los tipos de los Pokémon!\p¡Los movimientos que enseñar y usar!\p¡Los objetos que llevar!\pPara ser el número uno aquí, ¡no se\npuede pasar por alto ningún detalle!$",,SE
+BattlePark_Text_Gentleman,I'd love to team up with a BEAUTY\nfor a Multi Battle.\pBut this TOWER only has SINGLE\nand Double Battles… How sad.$,Me encantaría formar equipo con una\nBella en un Combate Múltiple.\pPero esta Torre solo tiene Combates\nIndividuales y Dobles… Qué pena.$,,SE

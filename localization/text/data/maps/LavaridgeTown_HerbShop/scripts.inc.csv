@@ -1,7 +1,7 @@
 key,en,es,status,notes
 LavaridgeTown_HerbShop_Text_WelcomeToHerbShop,"Welcome to the HERB SHOP, home of\neffective and inexpensive medicine!$",Hola. Éste es el Herbolario. Nuestras\nmedicinas son baratas y eficaces.$,,PBH adapted
-LavaridgeTown_HerbShop_Text_GoGoggles,Your friend left some Go-Goggles\nhere for you.$,,,
-LavaridgeTown_HerbShop_Text_GoGogglesExplain,They'll protect your eyes from\nsandstorms in the desert.$,,,
+LavaridgeTown_HerbShop_Text_GoGoggles,Your friend left some Go-Goggles\nhere for you.$,Tu amigo te ha dejado aquí unas\nGafas Aislantes.$,,SE
+LavaridgeTown_HerbShop_Text_GoGogglesExplain,They'll protect your eyes from\nsandstorms in the desert.$,Te protegerán los ojos de las\ntormentas de arena del desierto.$,,SE
 LavaridgeTown_HerbShop_Text_YouveComeToLookAtHerbalMedicine,You've come to look at herbal medicine\nin Lavaridge?\pThat's rather commendable.\pI like you! Take this!$,¿Has venido a comprar hierbas\nmedicinales a Lavacalda?\pHaces bien. Son muy recomendables.\p¡Me has gustado! ¡Toma esto!$,,PBH adapted
 LavaridgeTown_HerbShop_Text_ExplainCharcoal,"That CHARCOAL I gave you, it's used\nfor making herbal medicine.\pIt also does wonders when held by\na Pokémon.\pIt intensifies the power of FIRE-type\nmoves.$",El Carbón que te he dado sirve\npara preparar una medicina natural.\pTambién hace maravillas cuando\nse lo das a un Pokémon.\pIntensifica la potencia de los\nmovimientos de tipo Fuego.$,,PBH adapted
 LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike,Herbal medicine works impressively well.\nBut your Pokémon will dislike you for it.\lIt must be horribly bitter!$,"Las hierbas medicinales funcionan\nincreíblemente bien, pero, si le das\luna a un Pokémon, te tendrá manía.\l¡El sabor es superamargo!$",,PBH adapted

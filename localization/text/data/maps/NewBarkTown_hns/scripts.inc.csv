@@ -3,7 +3,7 @@ NewBarkTown_Text_FatManState3,Yo! Welcome to New Bark Town!\pI hear Prof. Elm di
 NewBarkTown_Text_LassState5,You came all the way from Hoenn?\nYour family must miss you!$,,,
 NewBarkTown_Text_Wooper,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wooper:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Woooooop.$,,,
 NewBarkTown_Text_Sign,New Bark Town\pThe Town Where the Winds of\na New Beginning Blow$,,,
-NewBarkTown_Text_Door,The door is locked.$,,,
+NewBarkTown_Text_Door,The door is locked.$,,,no-PBH
 NewBarkTown_Text_PlayersHouse,Gold's HOUSE$,,,
 NewBarkTown_Text_ElmsHouse,Prof. Elm's HOUSE$,,,
 NewBarkTown_Text_LabSign,Prof. Elm's LAB$,,,

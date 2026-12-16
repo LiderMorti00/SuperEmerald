@@ -1,19 +1,19 @@
 key,en,es,status,notes
-PokemonWorldTournamentPreBattleRoom_Text_ReadyForRound1,Your round-of-16 match is next.\nAre you ready?$,,,
-PokemonWorldTournamentPreBattleRoom_Text_ReadyForRound2,Your quarterfinal match is next.\nAre you ready?$,,,
+PokemonWorldTournamentPreBattleRoom_Text_ReadyForRound1,Your round-of-16 match is next.\nAre you ready?$,Ahora viene tu combate de octavos.\n¿Todo listo?$,,SE
+PokemonWorldTournamentPreBattleRoom_Text_ReadyForRound2,Your quarterfinal match is next.\nAre you ready?$,Ahora viene tu combate de cuartos.\n¿Todo listo?$,,SE
 PokemonWorldTournamentPreBattleRoom_Text_ReadyForSemifinals,Your semifinal match is next.\nAre you ready?$,La semifinal está a punto de comenzar. \nTodos te esperan tras esta puerta.\p¿Qué quieres hacer?$,,PBH adapted
 PokemonWorldTournamentPreBattleRoom_Text_ReadyForFinals,Your final match is next.\nAre you ready?$,¡La final está a punto de comenzar! \nTodos te esperan tras esta puerta.\p¿Qué quieres hacer?$,,PBH adapted
 PokemonWorldTournamentPreBattleRoom_Text_RightThisWay,"Right this way, please.$","Por aquí, por favor.$",,PBH adapted
 PokemonWorldTournamentPreBattleRoom_Text_RestoreMonsToFullHealth,Thank you for competing!\pI'll restore your Pokémon to\nfull health.$,¡Gracias por poner tanto esfuerzo!\nVoy a devolver la forma a tus Pokémon.$,,PBH adapted
-PokemonWorldTournamentPreBattleRoom_Text_Round1Complete,All round-of-16 matches have been\ncompleted.\pThese are the teams that advanced!$,,,
-PokemonWorldTournamentPreBattleRoom_Text_Round2Complete,All quarterfinal matches have been\ncompleted.\pThese are the teams that advanced!$,,,
+PokemonWorldTournamentPreBattleRoom_Text_Round1Complete,All round-of-16 matches have been\ncompleted.\pThese are the teams that advanced!$,Han terminado todos los combates\nde octavos.\p¡Estos son los equipos clasificados!$,,SE
+PokemonWorldTournamentPreBattleRoom_Text_Round2Complete,All quarterfinal matches have been\ncompleted.\pThese are the teams that advanced!$,Han terminado todos los combates\nde cuartos.\p¡Estos son los equipos clasificados!$,,SE
 PokemonWorldTournamentPreBattleRoom_Text_SemifinalsComplete,All semifinal matches have been\ncompleted.\pThese are the teams that advanced!$,La semifinal ha concluido para todos.\n¡Éstos son los equipos que continúan!$,,PBH adapted
-PokemonWorldTournamentPreBattleRoom_Text_CongratsReadyForRound2,Congratulations for getting through\nthe 1st round.\pThe 2nd round is next.\nAre you ready?$,,,
-PokemonWorldTournamentPreBattleRoom_Text_CongratsReadyForSemifinals,Congratulations for advancing\nto the semifinals.\pThe best four teams meet in this round.\nAre you ready?$,,,
+PokemonWorldTournamentPreBattleRoom_Text_CongratsReadyForRound2,Congratulations for getting through\nthe 1st round.\pThe 2nd round is next.\nAre you ready?$,Enhorabuena por superar\nla primera ronda.\pAhora viene la segunda.\n¿Todo listo?$,,SE
+PokemonWorldTournamentPreBattleRoom_Text_CongratsReadyForSemifinals,Congratulations for advancing\nto the semifinals.\pThe best four teams meet in this round.\nAre you ready?$,Enhorabuena por llegar\na las semifinales.\pEn esta ronda se enfrentan los cuatro\nmejores equipos. ¿Todo listo?$,,SE
 PokemonWorldTournamentPreBattleRoom_Text_CongratsReadyForFinals,Congratulations for advancing\nto the final match.\pYou're one win from the championship.\nAre you ready?$,Congratulations for advancing\nto the final match.\pYou’re one win from the championship.\nAre you ready?$,,PBH adapted
 PokemonWorldTournamentPreBattleRoom_Text_PlayersNextOpponentIsTrainer,{PLAYER}'s next opponent\nis this trainer.$,Éste es el próximo rival de {PLAYER}:$,,PBH adapted
-PokemonWorldTournamentPreBattleRoom_Text_TourneyInRound1,The tournament is in the round of 16.$,,,
-PokemonWorldTournamentPreBattleRoom_Text_TourneyInRound2,The tournament is in the quarterfinals.$,,,
+PokemonWorldTournamentPreBattleRoom_Text_TourneyInRound1,The tournament is in the round of 16.$,El torneo está en octavos de final.$,,SE
+PokemonWorldTournamentPreBattleRoom_Text_TourneyInRound2,The tournament is in the quarterfinals.$,El torneo está en cuartos de final.$,,SE
 PokemonWorldTournamentPreBattleRoom_Text_TourneyInSemifinals,The tournament is in the semifinals.$,Estamos en las semifinales del torneo.$,,PBH adapted
 PokemonWorldTournamentPreBattleRoom_Text_TourneyInFinals,The tournament is up to the final.$,Estamos en la final del torneo.$,,PBH adapted
 PokemonWorldTournamentPreBattleRoom_Text_SaveAndQuitGame,Would you like to save and\nquit the game?$,¿Quieres guardar la partida\ny dejar de jugar?$,,PBH adapted

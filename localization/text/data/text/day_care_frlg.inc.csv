@@ -11,7 +11,7 @@ DayCare_Text_IWillKeepDoYouWantIt,"I really will keep it.\nYou do want this, yes
 DayCare_Text_WouldYouLikeUsToRaiseMon,I'm the DAY-CARE LADY.\pWe can raise Pokémon for you.\pWould you like us to raise one?$,Soy la Encargada de la Guardería.\pPodemos ocuparnos de tus Pokémon.\p¿Quieres que cuidemos de alguno?$,,PBH adapted
 DayCare_Text_WhichMonShouldWeRaise,Which Pokémon should we raise for\nyou?$,¿Qué Pokémon quieres que cuidemos?$,,PBH adapted
 DayCare_Text_WellRaiseYourMon,"Fine, we'll raise your {STR_VAR_1}\nfor a while.\pCome back for it later.$","Estupendo, nos ocuparemos de tu\n{STR_VAR_1} cuanto sea necesario.\pVuelve cuando quieras.$",,PBH adapted
-DayCare_Text_WeCanRaiseOneMore,We can raise two of your Pokémon.\pWould you like us to raise one\nmore Pokémon for you?$,,,
+DayCare_Text_WeCanRaiseOneMore,We can raise two of your Pokémon.\pWould you like us to raise one\nmore Pokémon for you?$,Podemos criar a dos de tus Pokémon.\p¿Quieres que criemos otro Pokémon\nmás?$,,SE
 DayCare_Text_HusbandWasLookingForYou,My husband was looking for you.$,Mi marido te estaba buscando.$,,PBH adapted
 DayCare_Text_FineThenComeAgain,"Oh, fine, then.\nCome again.$",Muy bien.\nVuelve cuando quieras.$,,PBH adapted
 DayCare_Text_NotEnoughMoney,You don't have enough money…$,No tienes bastante dinero.$,,PBH adapted
@@ -19,7 +19,7 @@ DayCare_Text_TakeOtherOneBackToo,"Will you take back the other one,\ntoo?$",¿Qu
 DayCare_Text_ComeAgain,Fine.\nCome again.$,Muy bien.\nVuelve cuando quieras.$,,PBH adapted
 DayCare_Text_GoodToSeeYou,"Ah, it's you!\nGood to see you.\pYour Pokémon can only be doing\ngood!$","¡Ah, eres tú! Me alegro de verte.\nY tú te alegrarás de saber esto…$",,PBH adapted
 DayCare_Text_YourMonHasGrownXLevels,"By level, your {STR_VAR_1} has\ngrown by {STR_VAR_2}.$",Tu {STR_VAR_1} ha crecido\nestos niveles: ¡{STR_VAR_2}!$,,PBH adapted
-DayCare_Text_YourPartyIsFull,"Your Pokémon party is full.\nMake room, then come see me.$",,,
+DayCare_Text_YourPartyIsFull,"Your Pokémon party is full.\nMake room, then come see me.$",Tu equipo Pokémon está lleno.\nHaz sitio y vuelve a verme.$,,SE
 DayCare_Text_ItWillCostX,"If you want your {STR_VAR_1} back,\nit will cost ¥{STR_VAR_2}.$","Si quieres llevarte a tu {STR_VAR_1},\ntendrás que pagar {STR_VAR_2}¥.$",,PBH adapted
 DayCare_Text_HeresYourMon,Perfect!\nHere's your Pokémon.$,¡Perfecto!\nAquí tienes a tu Pokémon.$,,PBH adapted
 DayCare_Text_TookBackMon,{PLAYER} took back {STR_VAR_1} from\nthe DAY-CARE LADY.$,{PLAYER} recogió a {STR_VAR_1} de\nla Guardería Pokémon.$,,PBH adapted

@@ -1,4 +1,4 @@
 key,en,es,status,notes
 FortreeCity_House5_Text_TreeHousesAreGreat,The tree houses of Fortree are great!\pI think it's the number one town for\nliving together with Pokémon.$,"Las casas de Arborada son geniales.\pÉste es el mejor pueblo para vivir con\nlos Pokémon…, ¡encima de un árbol!$",,PBH adapted
 FortreeCity_House5_Text_AdaptedToNature,Pokémon and people have adapted to\nnature for survival.\pThere's no need to make nature\nconform to the way we want to live.$,"Los Pokémon y la gente han tenido\nque adaptarse para sobrevivir.\pEs normal, ¡la naturaleza\nno va a adaptarse a nosotros!$",,PBH adapted
-FortreeCity_House5_Text_Zigzagoon,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bufuu!$,,,
+FortreeCity_House5_Text_Zigzagoon,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bufuu!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Bufuu!$,,SE

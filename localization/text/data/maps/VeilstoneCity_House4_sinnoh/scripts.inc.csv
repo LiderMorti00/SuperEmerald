@@ -1,8 +1,8 @@
 key,en,es,status,notes
 VeilstoneCity_House4_Text_SNWin,"Bravo! A winner is you!\pFor our winner, I have here… A Coin\nCase!$",,,
 VeilstoneCity_House4_Text_SNLose,Boo! Poor show! I challenge you to\nchallenge it again!$,,,
-VeilstoneCity_House4_Text_SNRight,RIGHT$,,,
-VeilstoneCity_House4_Text_SNLeft,LEFT$,,,
+VeilstoneCity_House4_Text_SNRight,RIGHT$,,,no-PBH
+VeilstoneCity_House4_Text_SNLeft,LEFT$,,,no-PBH
 VeilstoneCity_House4_Text_SNWhich,"Now, which hand is that Coin in? My left\nor right?$",,,
 VeilstoneCity_House4_Text_SNSpin,"Spin, spin, spin, spin, spin…$",,,
 VeilstoneCity_House4_Text_SNWatch,You there. Watch this Coin.$,,,

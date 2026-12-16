@@ -1,5 +1,5 @@
 key,en,es,status,notes
-SlateportCity_Text_EvolutionClerkClosed,"I sell items that help Pokémon\nevolve.\pCome back with the Balance Badge,\nand I'll show you my stock.$",,,
+SlateportCity_Text_EvolutionClerkClosed,"I sell items that help Pokémon\nevolve.\pCome back with the Balance Badge,\nand I'll show you my stock.$",Vendo objetos que ayudan a los\nPokémon a evolucionar.\pVuelve con la Medalla Equilibrio\ny te enseñaré mi género.$,,SE
 SlateportCity_Text_EnergyGuruSellWhatYouNeed,I'm the ENERGY GURU! I'll go for it and\nsell you what you need!$,"¡Soy Curro!\n¡Se me va la olla y te vendo todo\llo que necesitas barato, barato!$",,PBH adapted
 SlateportCity_Text_OhYourPokemon,Oh?\nYour {STR_VAR_1}…$,¿Eh?\nTu {STR_VAR_1}…$,,PBH
 SlateportCity_Text_PleaseGiveItThisEffortRibbon,"Went for it stupendously!\pAs its reward, please give it this\nEffort Ribbon.$","¡Se esfuerza cantidad, sí, señor!\pComo recompensa, dale esta\nCinta Esfuerzo.$",,PBH adapted

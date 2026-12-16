@@ -8,16 +8,16 @@ key,en,es,status,notes
 [6].trainerName,Keith,Imanol,,PBH adapted
 [7].trainerName,GRAYSON,GRUSO,,PBH adapted
 [8].trainerName,Glenn,Ladis,,PBH adapted
-[9].trainerName,LILIANA,,,
-[10].trainerName,ELISE,,,
+[9].trainerName,LILIANA,LILIANA,,nombre
+[10].trainerName,ELISE,ELISE,,nombre
 [11].trainerName,ZOEY,ZOIRA,,PBH adapted
 [12].trainerName,MANUEL,MANEL,,PBH adapted
 [13].trainerName,RUSS,RUCHIO,,PBH adapted
 [14].trainerName,DUSTIN,DIDI,,PBH adapted
 [15].trainerName,TINA,TERE,,PBH adapted
 [16].trainerName,Gillian,Galenia,,PBH adapted
-[17].trainerName,ZOE,,,
-[18].trainerName,CHEN,,,
+[17].trainerName,ZOE,ZOE,,nombre
+[18].trainerName,CHEN,CHEN,,nombre
 [19].trainerName,Al,Achi,,PBH adapted
 [20].trainerName,Mitch,Melchor,,PBH adapted
 [21].trainerName,Anne,Amparo,,PBH adapted
@@ -31,7 +31,7 @@ key,en,es,status,notes
 [29].trainerName,CARLIE,CARLE,,PBH adapted
 [30].trainerName,Gordon,Gil,,PBH adapted
 [31].trainerName,AYDEN,DADEN,,PBH adapted
-[32].trainerName,Marco,,,
+[32].trainerName,Marco,Marco,,nombre
 [33].trainerName,CIERRA,CERIA,,PBH adapted
 [34].trainerName,Marcy,Marcela,,PBH adapted
 [35].trainerName,KATHY,CORA,,PBH adapted
@@ -44,13 +44,13 @@ key,en,es,status,notes
 [42].trainerName,Rafael,Fael,,PBH adapted
 [43].trainerName,Oliver,Ismael,,PBH adapted
 [44].trainerName,PAYTON,SEREO,,PBH adapted
-[45].trainerName,PAMELA,,,
+[45].trainerName,PAMELA,PAMELA,,nombre
 [46].trainerName,ELIZA,ELVIA,,PBH adapted
 [47].trainerName,MARISA,MARUCHI,,PBH adapted
 [48].trainerName,Lewis,Lauren,,PBH adapted
-[49].trainerName,Yoshi,,,
+[49].trainerName,Yoshi,Yoshi,,nombre
 [50].trainerName,Destin,Diego,,PBH adapted
-[51].trainerName,KEON,,,
+[51].trainerName,KEON,KEON,,nombre
 [52].trainerName,STUART,KIAN,,PBH adapted
 [53].trainerName,NESTOR,KIUN,,PBH adapted
 [54].trainerName,DERRICK,DERIL,,PBH adapted
@@ -73,13 +73,13 @@ key,en,es,status,notes
 [71].trainerName,AMELIA,LAREA,,PBH adapted
 [72].trainerName,JILLIAN,GALARA,,PBH adapted
 [73].trainerName,ABBIE,ABRIL,,PBH adapted
-[74].trainerName,Briana,,,
+[74].trainerName,Briana,Briana,,nombre
 [75].trainerName,ANTONIO,RECO,,PBH adapted
-[76].trainerName,JADEN,,,
+[76].trainerName,JADEN,JADEN,,nombre
 [77].trainerName,DAKOTA,DANEO,,PBH adapted
 [78].trainerName,BRAYDEN,BRAIDEN,,PBH adapted
-[79].trainerName,CORSON,,,
-[80].trainerName,TREVIN,,,
+[79].trainerName,CORSON,CORSON,,nombre
+[80].trainerName,TREVIN,TREVIN,,nombre
 [81].trainerName,Patrick,Tricio,,PBH adapted
 [82].trainerName,KADEN,CADEN,,PBH adapted
 [83].trainerName,Maxwell,Dolfo,,PBH adapted
@@ -96,24 +96,24 @@ key,en,es,status,notes
 [94].trainerName,RAMON,MONCHU,,PBH adapted
 [95].trainerName,Arthur,Armando,,PBH adapted
 [96].trainerName,ALONDRA,LONDRA,,PBH adapted
-[97].trainerName,ADRIANA,,,
+[97].trainerName,ADRIANA,ADRIANA,,nombre
 [98].trainerName,MALIK,VADEO,,PBH adapted
 [99].trainerName,JILL,GILDA,,PBH adapted
 [100].trainerName,Erik,Enric,,PBH adapted
 [101].trainerName,YAZMIN,LLAIRA,,PBH adapted
-[102].trainerName,Jamal,,,
+[102].trainerName,Jamal,Jamal,,nombre
 [103].trainerName,LESLIE,LESLI,,PBH adapted
 [104].trainerName,DAVE,DARO,,PBH adapted
 [105].trainerName,CARLO,CARLOS,,PBH adapted
-[106].trainerName,Emilia,,,
+[106].trainerName,Emilia,Emilia,,nombre
 [107].trainerName,Dalia,Dalina,,PBH adapted
 [108].trainerName,HITOMI,HITOM,,PBH adapted
 [109].trainerName,Ricardo,Loren,,PBH adapted
-[110].trainerName,SHIZUKA,,,
-[111].trainerName,Joana,,,
+[110].trainerName,SHIZUKA,SHIZUKA,,nombre
+[111].trainerName,Joana,Joana,,nombre
 [112].trainerName,Kelly,Eli,,PBH adapted
 [113].trainerName,Rayna,Rania,,PBH adapted
-[114].trainerName,Evan,,,
+[114].trainerName,Evan,Evan,,nombre
 [115].trainerName,JORDAN,MENDRO,,PBH adapted
 [116].trainerName,Joel,Jimeno,,PBH adapted
 [117].trainerName,KRISTEN,DRILDA,,PBH adapted
@@ -127,7 +127,7 @@ key,en,es,status,notes
 [125].trainerName,Kendra,Candi,,PBH adapted
 [126].trainerName,Molly,Mila,,PBH adapted
 [127].trainerName,JAZMIN,JAZMINA,,PBH adapted
-[128].trainerName,Kelsey,,,
+[128].trainerName,Kelsey,Kelsey,,nombre
 [129].trainerName,JALEN,DUREL,,PBH adapted
 [130].trainerName,GRIFFEN,TRIFEN,,PBH adapted
 [131].trainerName,XANDER,CUAR,,PBH adapted
@@ -139,14 +139,14 @@ key,en,es,status,notes
 [137].trainerName,Emily,Emili,,PBH adapted
 [138].trainerName,JORDYN,JOLEA,,PBH adapted
 [139].trainerName,Sofia,Petunia,,PBH adapted
-[140].trainerName,Braden,,,
+[140].trainerName,Braden,Braden,,nombre
 [141].trainerName,KAYDEN,CAIDEN,,PBH adapted
 [142].trainerName,Cooper,Cureo,,PBH adapted
 [143].trainerName,Julia,Geno,,PBH adapted
-[144].trainerName,Amara,,,
+[144].trainerName,Amara,Amara,,nombre
 [145].trainerName,LYNN,LIN,,PBH adapted
-[146].trainerName,Jovan,,,
-[147].trainerName,DOMINIC,,,
+[146].trainerName,Jovan,Jovan,,nombre
+[147].trainerName,DOMINIC,DOMINIC,,nombre
 [148].trainerName,NIKOLAS,NICO,,PBH adapted
 [149].trainerName,VALERIA,LERITA,,PBH adapted
 [150].trainerName,DELANEY,DELINA,,PBH adapted
@@ -155,13 +155,13 @@ key,en,es,status,notes
 [153].trainerName,Damian,Dami,,PBH adapted
 [154].trainerName,BRODY,BRODI,,PBH adapted
 [155].trainerName,Graham,Drego,,PBH adapted
-[156].trainerName,Tylor,,,
+[156].trainerName,Tylor,Tylor,,nombre
 [157].trainerName,JAREN,JARE,,PBH adapted
 [158].trainerName,Cordell,Juaco,,PBH adapted
 [159].trainerName,JAZLYN,JALIZA,,PBH adapted
 [160].trainerName,Zachery,Zaro,,PBH adapted
 [161].trainerName,JOHAN,LUISMI,,PBH adapted
-[162].trainerName,Shea,,,
+[162].trainerName,Shea,Shea,,nombre
 [163].trainerName,KAILA,CAILA,,PBH adapted
 [164].trainerName,ISIAH,ISERO,,PBH adapted
 [165].trainerName,Garrett,Monti,,PBH adapted
@@ -169,7 +169,7 @@ key,en,es,status,notes
 [167].trainerName,Megan,Mabel,,PBH adapted
 [168].trainerName,Issac,Chechu,,PBH adapted
 [169].trainerName,QUINTON,LUISMA,,PBH adapted
-[170].trainerName,Salma,,,
+[170].trainerName,Salma,Salma,,nombre
 [171].trainerName,ANSLEY,SELA,,PBH adapted
 [172].trainerName,Holden,Holi,,PBH adapted
 [173].trainerName,LUCA,MONE,,PBH adapted
@@ -177,14 +177,14 @@ key,en,es,status,notes
 [175].trainerName,GUNNAR,KETON,,PBH adapted
 [176].trainerName,Craig,Yeroe,,PBH adapted
 [177].trainerName,PIERCE,LERO,,PBH adapted
-[178].trainerName,REGINA,,,
-[179].trainerName,Alison,,,
+[178].trainerName,REGINA,REGINA,,nombre
+[179].trainerName,Alison,Alison,,nombre
 [180].trainerName,HANK,HILARIO,,PBH adapted
 [181].trainerName,Earl,Enaro,,PBH adapted
-[182].trainerName,RAMIRO,,,
+[182].trainerName,RAMIRO,RAMIRO,,nombre
 [183].trainerName,HUNTER,TARIO,,PBH adapted
-[184].trainerName,Aiden,,,
-[185].trainerName,XAVIER,,,
+[184].trainerName,Aiden,Aiden,,nombre
+[185].trainerName,XAVIER,XAVIER,,nombre
 [186].trainerName,Clinton,Celes,,PBH adapted
 [187].trainerName,JESSE,JERO,,PBH adapted
 [188].trainerName,EDUARDO,DUARDO,,PBH adapted
@@ -193,12 +193,12 @@ key,en,es,status,notes
 [191].trainerName,Arnold,Avelino,,PBH adapted
 [192].trainerName,Jarrett,Jarano,,PBH adapted
 [193].trainerName,GARETT,GRETO,,PBH adapted
-[194].trainerName,Emanuel,,,
-[195].trainerName,GUSTAVO,,,
+[194].trainerName,Emanuel,Emanuel,,nombre
+[195].trainerName,GUSTAVO,GUSTAVO,,nombre
 [196].trainerName,KAMERON,RUDEO,,PBH adapted
 [197].trainerName,ALFREDO,ALFRED,,PBH adapted
 [198].trainerName,Ruben,Rube,,PBH adapted
-[199].trainerName,Lamar,,,
+[199].trainerName,Lamar,Lamar,,nombre
 [200].trainerName,JAXON,JULIO,,PBH adapted
 [201].trainerName,Logan,Lolo,,PBH adapted
 [202].trainerName,EMILEE,EMILINA,,PBH adapted
@@ -206,7 +206,7 @@ key,en,es,status,notes
 [204].trainerName,Armando,Mandi,,PBH adapted
 [205].trainerName,Skyler,Nerio,,PBH adapted
 [206].trainerName,Ruth,Renata,,PBH adapted
-[207].trainerName,MELODY,,,
+[207].trainerName,MELODY,MELODY,,nombre
 [208].trainerName,PEDRO,PETRO,,PBH adapted
 [209].trainerName,Erick,Eric,,PBH adapted
 [210].trainerName,Elaine,Eliana,,PBH adapted
@@ -237,22 +237,22 @@ key,en,es,status,notes
 [236].trainerName,TREVON,TREVINO,,PBH adapted
 [237].trainerName,MATEO,MAT,,PBH adapted
 [238].trainerName,Bret,Bastin,,PBH adapted
-[239].trainerName,Raul,,,
-[240].trainerName,Kay,,,
-[241].trainerName,Elena,,,
+[239].trainerName,Raul,Raul,,nombre
+[240].trainerName,Kay,Kay,,nombre
+[241].trainerName,Elena,Elena,,nombre
 [242].trainerName,ALANA,ALINA,,PBH adapted
 [243].trainerName,ALEXAS,ALEXIO,,PBH adapted
 [244].trainerName,WESTON,VESTON,,PBH adapted
 [245].trainerName,Jasper,Jaren,,PBH adapted
-[246].trainerName,NADIA,,,
+[246].trainerName,NADIA,NADIA,,nombre
 [247].trainerName,Miranda,Mirela,,PBH adapted
-[248].trainerName,Emma,,,
+[248].trainerName,Emma,Emma,,nombre
 [249].trainerName,Rolando,Rolan,,PBH adapted
 [250].trainerName,Stanly,Silvano,,PBH adapted
 [251].trainerName,Dario,Fermino,,PBH adapted
 [252].trainerName,KARLEE,CARLINA,,PBH adapted
 [253].trainerName,JAYLIN,JAIDI,,PBH adapted
-[254].trainerName,INGRID,,,
+[254].trainerName,INGRID,INGRID,,nombre
 [255].trainerName,DELILAH,DELILA,,PBH adapted
 [256].trainerName,Carly,Cari,,PBH adapted
 [257].trainerName,Lexie,Lexi,,PBH adapted
@@ -270,20 +270,20 @@ key,en,es,status,notes
 [269].trainerName,Samir,Samel,,PBH adapted
 [270].trainerName,FIONA,GRACITA,,PBH adapted
 [271].trainerName,GLORIA,GERTRU,,PBH adapted
-[272].trainerName,Nico,,,
+[272].trainerName,Nico,Nico,,nombre
 [273].trainerName,Jeremy,Adolfo,,PBH adapted
-[274].trainerName,CAITLIN,,,
+[274].trainerName,CAITLIN,CAITLIN,,nombre
 [275].trainerName,Reena,Romina,,PBH adapted
-[276].trainerName,AVERY,,,
+[276].trainerName,AVERY,AVERY,,nombre
 [277].trainerName,Liam,Lino,,PBH adapted
 [278].trainerName,Theo,Felipo,,PBH adapted
 [279].trainerName,Bailey,Benito,,PBH adapted
 [280].trainerName,HUGO,HUGUE,,PBH adapted
-[281].trainerName,Bryce,,,
+[281].trainerName,Bryce,Bryce,,nombre
 [282].trainerName,Gideon,Gil,,PBH adapted
 [283].trainerName,TRISTON,TRISO,,PBH adapted
 [284].trainerName,Charles,Charli,,PBH adapted
-[285].trainerName,Raymond,,,
+[285].trainerName,Raymond,Raymond,,nombre
 [286].trainerName,Dirk,Gaspar,,PBH adapted
 [287].trainerName,Harold,Horacio,,PBH adapted
 [288].trainerName,Omar,Otilio,,PBH adapted
@@ -293,7 +293,7 @@ key,en,es,status,notes
 [292].trainerName,Andre,Andi,,PBH adapted
 [293].trainerName,FERRIS,FLOREN,,PBH adapted
 [294].trainerName,ALIVIA,LIRIA,,PBH adapted
-[295].trainerName,Paige,,,
+[295].trainerName,Paige,Paige,,nombre
 [296].trainerName,Anya,Ania,,PBH adapted
 [297].trainerName,Dawn,Arrate,,PBH adapted
 [298].trainerName,ABBY,MARGA,,PBH adapted

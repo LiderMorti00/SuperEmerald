@@ -5,13 +5,13 @@ BattleFrontier_BattleFactoryLobby_Text_ExplainSinglesChallenge,"The Battle Swap 
 BattleFrontier_BattleFactoryLobby_Text_LookForwardToNextVisit,We look forward to your next visit.$,Esperamos que vuelvas\npronto por aquí.$,,PBH
 BattleFrontier_BattleFactoryLobby_Text_WhichLevelMode,Which level do you wish to challenge?\nLevel 50 or Open Level?$,¿En qué nivel deseas participar?\n¿Nivel 50 o nivel libre?$,,PBH
 BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge,"Before you begin your challenge,\nI need to save the game. Is that okay?$","Antes de comenzar,\ntengo que guardar la partida, ¿vale?$",,PBH
-BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping,"Okay, I will hold your Pokémon for\nsafekeeping while you compete.$",,,
+BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping,"Okay, I will hold your Pokémon for\nsafekeeping while you compete.$",De acuerdo. Te guardaré tus Pokémon\nmientras compites.$,,SE
 BattleFrontier_BattleFactoryLobby_Text_StepThisWay,Please step this way.$,Pasa por aquí.$,,PBH
 BattleFrontier_BattleFactoryLobby_Text_ReturnMonsSaveResults,Thank you for participating!\pI will return your Pokémon in exchange\nfor our rental Pokémon.\pI must also save the event results.\nPlease wait.$,"¡Gracias por participar!\pVoy a devolverte tus Pokémon\na cambio de los que te prestamos.\pY voy a guardar también tus resultados.\nUn momento, por favor.$",,PBH adapted
-BattleFrontier_BattleFactoryLobby_Text_ReturnMons,I will return your Pokémon in exchange\nfor our rental Pokémon.$,,,
+BattleFrontier_BattleFactoryLobby_Text_ReturnMons,I will return your Pokémon in exchange\nfor our rental Pokémon.$,Te devolveré tus Pokémon a cambio\nde nuestros Pokémon de alquiler.$,,SE
 BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins,Congratulations! You've won seven\nstraight Battle Swap matches!$,¡Bravo! ¡Has ganado siete encuentros\nseguidos de Combate con Trueque!$,,PBH adapted
-BattleFrontier_BattleFactoryLobby_Text_AwardBattlePointsForStreak,"In recognition of your 7-win streak,\nwe award you these Battle Point(s).$",,,
-BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints,"Oh, oh, oh!\pYour Battle Points are maxed.\pPlease come back after using\nsome Battle Points.$",,,
+BattleFrontier_BattleFactoryLobby_Text_AwardBattlePointsForStreak,"In recognition of your 7-win streak,\nwe award you these Battle Point(s).$","En reconocimiento a tu racha de\n7 victorias, te entregamos estos PB.$",,SE
+BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints,"Oh, oh, oh!\pYour Battle Points are maxed.\pPlease come back after using\nsome Battle Points.$","¡Vaya, vaya, vaya!\pHas llegado al máximo de PB.\pVuelve cuando hayas gastado\nalgunos.$",,SE
 BattleFrontier_BattleFactoryLobby_Text_WaitingForYouToResume,"We've been waiting for you!\pBefore we resume your challenge,\nI must save the game.$","¡Te estábamos esperando!\pAntes de continuar el desafío,\ndebo guardar la partida.$",,PBH
 BattleFrontier_BattleFactoryLobby_Text_DidntSaveBeforeQuitting,"I'm sorry to say this, but you didn't\nsave before you quit playing last time.\pAs a result, you have been disqualified\nfrom your challenge.$","Siento decírtelo, pero no guardaste\nla partida la última vez que jugaste.\pAsí que se te ha descalificado.\nLo siento.$",,PBH
 BattleFrontier_BattleFactoryLobby_Text_WellReturnMons,We'll return your personal Pokémon.$,We’ll return your personal Pokémon.$,,PBH adapted

@@ -1,70 +1,70 @@
 key,en,es,status,notes
-text@e2dd4c02,WILL,,,
-text@1ea787ff,WILL BE HERE,,,
-text@091d3407,OR,,,
-text@d17472c7,TIMES,,,
-text@7590c64c,WONDER,,,
-text@aa00aeea,IS IT?,,,
-text@09130f07,BE,,,
-text@41f9695a,GIMME,,,
-text@340ebce8,COULD,,,
-text@b15d08dc,LIKELY TO,,,
-text@4e80d6d0,WOULD,,,
-text@09242507,IS,,,
-text@3b46dcd3,ISN'T IT?,,,
+text@e2dd4c02,WILL,WILL,,EN: Easy Chat
+text@1ea787ff,WILL BE HERE,WILL BE HERE,,EN: Easy Chat
+text@091d3407,OR,OR,,EN: Easy Chat
+text@d17472c7,TIMES,TIMES,,EN: Easy Chat
+text@7590c64c,WONDER,WONDER,,EN: Easy Chat
+text@aa00aeea,IS IT?,IS IT?,,EN: Easy Chat
+text@09130f07,BE,BE,,EN: Easy Chat
+text@41f9695a,GIMME,GIMME,,EN: Easy Chat
+text@340ebce8,COULD,COULD,,EN: Easy Chat
+text@b15d08dc,LIKELY TO,LIKELY TO,,EN: Easy Chat
+text@4e80d6d0,WOULD,WOULD,,EN: Easy Chat
+text@09242507,IS,IS,,EN: Easy Chat
+text@3b46dcd3,ISN'T IT?,ISN'T IT?,,EN: Easy Chat
 text@fc894427,LET'S,¡Vamos!,,PBH adapted
-text@b4f2d3bc,OTHER,,,
+text@b4f2d3bc,OTHER,OTHER,,EN: Easy Chat
 text@fa65c819,ARE,no pueden,,PBH adapted
-text@75242819,WAS,,,
-text@7b50f302,WERE,,,
-text@ec511ecd,THOSE,,,
-text@50c12b54,ISN'T,,,
-text@89d2b1d0,WON'T,,,
-text@824b4b94,CAN'T,,,
-text@0b7ef119,CAN,,,
-text@dcb8d005,DON'T,,,
-text@08fe3907,DO,,,
-text@f04bf672,DOES,,,
-text@dbfe0202,WHOM,,,
-text@a27086fa,WHICH,,,
-text@352d77ad,WASN'T,,,
-text@798cbb31,WEREN'T,,,
+text@75242819,WAS,WAS,,EN: Easy Chat
+text@7b50f302,WERE,WERE,,EN: Easy Chat
+text@ec511ecd,THOSE,THOSE,,EN: Easy Chat
+text@50c12b54,ISN'T,ISN'T,,EN: Easy Chat
+text@89d2b1d0,WON'T,WON'T,,EN: Easy Chat
+text@824b4b94,CAN'T,CAN'T,,EN: Easy Chat
+text@0b7ef119,CAN,CAN,,EN: Easy Chat
+text@dcb8d005,DON'T,DON'T,,EN: Easy Chat
+text@08fe3907,DO,DO,,EN: Easy Chat
+text@f04bf672,DOES,DOES,,EN: Easy Chat
+text@dbfe0202,WHOM,WHOM,,EN: Easy Chat
+text@a27086fa,WHICH,WHICH,,EN: Easy Chat
+text@352d77ad,WASN'T,WASN'T,,EN: Easy Chat
+text@798cbb31,WEREN'T,WEREN'T,,EN: Easy Chat
 text@6e7206d9,HAVE,Tiene,,PBH adapted
-text@64614b1e,HAVEN'T,,,
-text@af63fc4c,A,,,
-text@09085807,AN,,,
-text@36f71619,NOT,,,
-text@95bc84cd,THERE,,,
-text@2fb60419,OK?,,,
-text@09461907,SO,,,
-text@27cba016,MAYBE,,,
-text@44b2344a,ABOUT,,,
-text@d6bb4ebf,OVER,,,
-text@09241e07,IT,,,
-text@f9ffdb19,ALL,,,
-text@f3287819,FOR,,,
+text@64614b1e,HAVEN'T,HAVEN'T,,EN: Easy Chat
+text@af63fc4c,A,A,,EN: Easy Chat
+text@09085807,AN,AN,,EN: Easy Chat
+text@36f71619,NOT,NOT,,EN: Easy Chat
+text@95bc84cd,THERE,THERE,,EN: Easy Chat
+text@2fb60419,OK?,OK?,,EN: Easy Chat
+text@09461907,SO,SO,,EN: Easy Chat
+text@27cba016,MAYBE,MAYBE,,EN: Easy Chat
+text@44b2344a,ABOUT,ABOUT,,EN: Easy Chat
+text@d6bb4ebf,OVER,OVER,,EN: Easy Chat
+text@09241e07,IT,IT,,EN: Easy Chat
+text@f9ffdb19,ALL,ALL,,EN: Easy Chat
+text@f3287819,FOR,FOR,,EN: Easy Chat
 text@091d3807,ON,{COLOR GREEN}{SHADOW LIGHT_GREEN}Sí,,PBH adapted
 text@2fc09b19,OFF,{COLOR GREEN}{SHADOW LIGHT_GREEN}No,,PBH adapted
-text@09087507,AS,,,
-text@09351907,TO,,,
-text@e32e4802,WITH,,,
-text@4b7f0b75,BETTER,,,
-text@15c53e6d,EVER,,,
-text@d65063aa,SINCE,,,
-text@091d4007,OF,,,
-text@dd681d65,BELONGS TO,,,
-text@09086e07,AT,,,
-text@09241807,IN,,,
-text@2f93db19,OUT,,,
-text@6c95f319,TOO,,,
-text@52a59ab5,LIKE,,,
-text@e0446c19,DID,,,
-text@e7b8f269,DIDN'T,,,
-text@c5261f2f,DOESN'T,,,
-text@3599873c,WITHOUT,,,
-text@eca5a126,AFTER,,,
-text@ed2b8b04,BEFORE,,,
-text@a25f8bfa,WHILE,,,
-text@3a5e88fa,THAN,,,
-text@1c00cfbf,ONCE,,,
-text@cc30391e,ANYWHERE,,,
+text@09087507,AS,AS,,EN: Easy Chat
+text@09351907,TO,TO,,EN: Easy Chat
+text@e32e4802,WITH,WITH,,EN: Easy Chat
+text@4b7f0b75,BETTER,BETTER,,EN: Easy Chat
+text@15c53e6d,EVER,EVER,,EN: Easy Chat
+text@d65063aa,SINCE,SINCE,,EN: Easy Chat
+text@091d4007,OF,OF,,EN: Easy Chat
+text@dd681d65,BELONGS TO,BELONGS TO,,EN: Easy Chat
+text@09086e07,AT,AT,,EN: Easy Chat
+text@09241807,IN,IN,,EN: Easy Chat
+text@2f93db19,OUT,OUT,,EN: Easy Chat
+text@6c95f319,TOO,TOO,,EN: Easy Chat
+text@52a59ab5,LIKE,LIKE,,EN: Easy Chat
+text@e0446c19,DID,DID,,EN: Easy Chat
+text@e7b8f269,DIDN'T,DIDN'T,,EN: Easy Chat
+text@c5261f2f,DOESN'T,DOESN'T,,EN: Easy Chat
+text@3599873c,WITHOUT,WITHOUT,,EN: Easy Chat
+text@eca5a126,AFTER,AFTER,,EN: Easy Chat
+text@ed2b8b04,BEFORE,BEFORE,,EN: Easy Chat
+text@a25f8bfa,WHILE,WHILE,,EN: Easy Chat
+text@3a5e88fa,THAN,THAN,,EN: Easy Chat
+text@1c00cfbf,ONCE,ONCE,,EN: Easy Chat
+text@cc30391e,ANYWHERE,ANYWHERE,,EN: Easy Chat
