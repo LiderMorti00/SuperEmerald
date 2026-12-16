@@ -190,12 +190,32 @@ u8 *CopyItemName(enum Item itemId, u8 *dst)
 
 const u8 sText_s[] =_("s");
 
+#if GAME_LANGUAGE == LANGUAGE_SPANISH
+// Spanish plurals change more than the ending ("Poción" -> "Pociones",
+// "Baya Aranja" -> "Bayas Aranja"), so the Spanish build keeps a full table.
+static const u8 *const sItemPluralNamesEs[ITEMS_COUNT] =
+{
+#include "data/item_plurals_es.h"
+};
+#endif
+
 u8 *CopyItemNameHandlePlural(enum Item itemId, u8 *dst, u32 quantity)
 {
     if (quantity == 1)
     {
         return StringCopy(dst, GetItemName(itemId));
     }
+#if GAME_LANGUAGE == LANGUAGE_SPANISH
+    else if (sItemPluralNamesEs[SanitizeItemId(itemId)] != NULL)
+    {
+        return StringCopy(dst, sItemPluralNamesEs[SanitizeItemId(itemId)]);
+    }
+    else
+    {
+        u8 *end = StringCopy(dst, GetItemName(itemId));
+        return StringCopy(end, sText_s);
+    }
+#else
     else if (DoesItemHavePluralName(itemId))
     {
         return StringCopy(dst, GetItemPluralName(itemId));
@@ -205,6 +225,7 @@ u8 *CopyItemNameHandlePlural(enum Item itemId, u8 *dst, u32 quantity)
         u8 *end = StringCopy(dst, GetItemName(itemId));
         return StringCopy(end, sText_s);
     }
+#endif
 }
 
 bool32 IsBagPocketNonEmpty(enum Pocket pocketId)

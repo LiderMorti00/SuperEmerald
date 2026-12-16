@@ -313,7 +313,26 @@ def check_row(cs, file, row, lang, field_text):
             w = cs.width(seg)
             if w > limit:
                 errs.append("line is %dpx wide, limit %dpx: %s" % (w, limit, seg))
+    box = BOXES.get(file)
+    if box and row["key"].endswith(".description"):
+        width, lines = box
+        segs = tr.split("\\n")
+        if len(segs) > lines:
+            errs.append("description has %d lines, the box holds %d" % (len(segs), lines))
+        for seg in segs:
+            if cs.width(seg) > width:
+                errs.append("description line is %dpx wide, the box holds %dpx: %s" % (cs.width(seg), width, seg))
     return errs, warns
+
+
+# Fixed-size boxes: (pixel width, lines). Bag description window is 14 tiles
+# printed at x=3; move descriptions are shown in the summary/battle info boxes;
+# ability descriptions are one line on the summary screen.
+BOXES = {
+    "src/data/items.h": (109, 3),
+    "src/data/moves_info.h": (154, 2),
+    "src/data/abilities.h": (147, 1),
+}
 
 
 def is_field_text(file, row):

@@ -49,7 +49,7 @@ key,en,es,status,notes
 [ABILITY_ROUGH_SKIN].name,Rough Skin,Piel Tosca,,PBH
 [ABILITY_ROUGH_SKIN].description,Damages foe on contact.,,,
 [ABILITY_WONDER_GUARD].name,Wonder Guard,Superguarda,,PBH
-[ABILITY_WONDER_GUARD].description,Only “supereffective” hits.,Solo “super efectivo” le daña.,,PBH adapted
+[ABILITY_WONDER_GUARD].description,Only “supereffective” hits.,Solo lo daña lo eficaz.,,PBH adapted
 [ABILITY_LEVITATE].name,Levitate,Levitación,,PBH
 [ABILITY_LEVITATE].description,Not hit by Ground attacks.,Inmune a Tierra.,,PBH
 [ABILITY_EFFECT_SPORE].name,Effect Spore,Efecto Espora,,PBH
@@ -108,7 +108,7 @@ key,en,es,status,notes
 [ABILITY_TRUANT].name,Truant,Ausente,,PBH
 [ABILITY_TRUANT].description,Moves only every two turns.,Interviene cada 2 turnos.,,PBH
 [ABILITY_HUSTLE].name,Hustle,Entusiasmo,,PBH
-[ABILITY_HUSTLE].description,Trades accuracy for power.,Cambia precisión por ataque.,,PBH
+[ABILITY_HUSTLE].description,Trades accuracy for power.,"+Ataque, -precisión.",,PBH
 [ABILITY_CUTE_CHARM].name,Cute Charm,Gran Encanto,,PBH
 [ABILITY_CUTE_CHARM].description,May infatuate on contact.,,,
 [ABILITY_PLUS].name,Plus,Más,,PBH
@@ -213,7 +213,7 @@ key,en,es,status,notes
 [ABILITY_UNAWARE].name,Unaware,Ignorante,,PBH
 [ABILITY_UNAWARE].description,Ignores foes' stat changes.,,,
 [ABILITY_TINTED_LENS].name,Tinted Lens,Cromolente,,PBH
-[ABILITY_TINTED_LENS].description,Ups “not very effective”.,Potencia ataques no eficaces.,,PBH
+[ABILITY_TINTED_LENS].description,Ups “not very effective”.,Potencia lo poco eficaz.,,PBH
 [ABILITY_FILTER].name,Filter,Filtro,,PBH
 [ABILITY_FILTER].description,Weakens “supereffective”.,Reduce supereficaces.,,PBH
 [ABILITY_SLOW_START].name,Slow Start,Inicio Lento,,PBH
@@ -304,7 +304,7 @@ key,en,es,status,notes
 [ABILITY_RATTLED].name,Rattled,Cobardía,,PBH
 [ABILITY_RATTLED].description,Raises Speed when scared.,Sube velocidad con susto.,,PBH
 [ABILITY_MAGIC_BOUNCE].name,Magic Bounce,Espejo Mágico,,PBH
-[ABILITY_MAGIC_BOUNCE].description,Reflects status moves.,Refleja movientos de estado.,,PBH
+[ABILITY_MAGIC_BOUNCE].description,Reflects status moves.,Devuelve mov. de estado.,,PBH
 [ABILITY_SAP_SIPPER].name,Sap Sipper,Herbívoro,,PBH
 [ABILITY_SAP_SIPPER].description,Ups Attack if hit by Grass.,,,
 [ABILITY_PRANKSTER].name,Prankster,Bromista,,PBH
@@ -337,7 +337,7 @@ key,en,es,status,notes
 [ABILITY_STRONG_JAW].name,Strong Jaw,Mandíbula Fuerte,,PBH
 [ABILITY_STRONG_JAW].description,Boosts biting moves.,Potencia mordiscos.,,PBH
 [ABILITY_REFRIGERATE].name,Refrigerate,Piel Helada,,PBH
-[ABILITY_REFRIGERATE].description,Normal moves become Ice.,Ataques Normales pasan a Hielo.,,PBH
+[ABILITY_REFRIGERATE].description,Normal moves become Ice.,Lo Normal pasa a Hielo.,,PBH
 [ABILITY_SWEET_VEIL].name,Sweet Veil,Velo Dulce,,PBH
 [ABILITY_SWEET_VEIL].description,Protects allies from sleep.,,,
 [ABILITY_STANCE_CHANGE].name,Stance Change,Cambio Táctico,,PBH
@@ -353,11 +353,11 @@ key,en,es,status,notes
 [ABILITY_TOUGH_CLAWS].name,Tough Claws,Garra Dura,,PBH
 [ABILITY_TOUGH_CLAWS].description,Powers up contact moves.,,,
 [ABILITY_PIXILATE].name,Pixilate,Piel Feérica,,PBH
-[ABILITY_PIXILATE].description,Normal moves become Fairy.,Ataques Normales pasan a Hada.,,PBH
+[ABILITY_PIXILATE].description,Normal moves become Fairy.,Lo Normal pasa a Hada.,,PBH
 [ABILITY_GOOEY].name,Gooey,Baba,,PBH
 [ABILITY_GOOEY].description,Contact lowers foe's Speed.,,,
 [ABILITY_AERILATE].name,Aerilate,Piel Celeste,,PBH
-[ABILITY_AERILATE].description,Normal moves become Flying.,Ataques Normales pasan a Volador.,,PBH
+[ABILITY_AERILATE].description,Normal moves become Flying.,Lo Normal pasa a Volador.,,PBH
 [ABILITY_PARENTAL_BOND].name,Parental Bond,Amor Filial,,PBH
 [ABILITY_PARENTAL_BOND].description,Parent & child each attack.,,,
 [ABILITY_DARK_AURA].name,Dark Aura,Aura Oscura,,PBH
@@ -386,7 +386,7 @@ key,en,es,status,notes
 [ABILITY_STAKEOUT].name,Stakeout,Vigilante,,PBH
 [ABILITY_STAKEOUT].description,Stronger on foe's switch in.,,,
 [ABILITY_WATER_BUBBLE].name,Water Bubble,Pompa,,PBH
-[ABILITY_WATER_BUBBLE].description,Guards from Fire and burns.,Protege de Fuego y quemaduras.,,PBH adapted
+[ABILITY_WATER_BUBBLE].description,Guards from Fire and burns.,Evita Fuego y quemaduras.,,PBH adapted
 [ABILITY_STEELWORKER].name,Steelworker,Acero Templado,,PBH
 [ABILITY_STEELWORKER].description,Ups Steel-type moves.,,,
 [ABILITY_BERSERK].name,Berserk,Cólera,,PBH
@@ -422,7 +422,7 @@ key,en,es,status,notes
 [ABILITY_DANCER].name,Dancer,Pareja de Baile,,PBH
 [ABILITY_DANCER].description,Dances along with others.,Copia bailes.,,PBH
 [ABILITY_BATTERY].name,Battery,Batería,,PBH
-[ABILITY_BATTERY].description,Boosts ally's Sp. Atk.,Sube ataque especial aliado.,,PBH
+[ABILITY_BATTERY].description,Boosts ally's Sp. Atk.,Sube el At. Esp. aliado.,,PBH
 [ABILITY_FLUFFY].name,Fluffy,Peluche,,PBH
 [ABILITY_FLUFFY].description,"Halves contact, heat hurts.",,,
 [ABILITY_DAZZLING].name,Dazzling,Cuerpo Vívido,,PBH
@@ -486,11 +486,11 @@ key,en,es,status,notes
 [ABILITY_STEELY_SPIRIT].name,Steely Spirit,Alma Acerada,,PBH
 [ABILITY_STEELY_SPIRIT].description,Ups allies' Steel moves.,,,
 [ABILITY_PERISH_BODY].name,Perish Body,Cuerpo Mortal,,PBH
-[ABILITY_PERISH_BODY].description,Foe faints in 3 turns if hit.,Debilita al rival en 3 turnos.,,PBH
+[ABILITY_PERISH_BODY].description,Foe faints in 3 turns if hit.,"Si lo tocan, ambos caen.",,PBH
 [ABILITY_WANDERING_SPIRIT].name,Wandering Spirit,Alma Errante,,PBH
 [ABILITY_WANDERING_SPIRIT].description,Swaps Abilities on contact.,,,
 [ABILITY_GORILLA_TACTICS].name,Gorilla Tactics,Monotema,,PBH
-[ABILITY_GORILLA_TACTICS].description,Ups Attack and locks move.,Sube ataque pero solo 1 movimiento.,,PBH
+[ABILITY_GORILLA_TACTICS].description,Ups Attack and locks move.,"Más Ataque, un solo mov.",,PBH
 [ABILITY_NEUTRALIZING_GAS].name,Neutralizing Gas,Gas Reactivo,,PBH
 [ABILITY_NEUTRALIZING_GAS].description,Nullifies others' Abilities.,,,
 [ABILITY_PASTEL_VEIL].name,Pastel Veil,Velo Pastel,,PBH
@@ -511,8 +511,8 @@ key,en,es,status,notes
 [ABILITY_GRIM_NEIGH].name,Grim Neigh,Relincho Negro,,PBH
 [ABILITY_GRIM_NEIGH].description,Raises Sp. Atk after KOs.,,,
 [ABILITY_AS_ONE_ICE_RIDER].name,As One,Unidad Ecuestre,,PBH
-[ABILITY_AS_ONE_ICE_RIDER].description,Unnerve and Chilling Neigh.,Nerviosismo + Relincho negro.,,PBH
-[ABILITY_AS_ONE_SHADOW_RIDER].description,Unnerve and Grim Neigh.,Nerviosismo + Relincho blanco.,,PBH
+[ABILITY_AS_ONE_ICE_RIDER].description,Unnerve and Chilling Neigh.,Nerviosismo + Relincho B.,,PBH
+[ABILITY_AS_ONE_SHADOW_RIDER].description,Unnerve and Grim Neigh.,Nerviosismo + Relincho N.,,PBH
 [ABILITY_LINGERING_AROMA].name,Lingering Aroma,Olor Persistente,,PBH
 [ABILITY_SEED_SOWER].name,Seed Sower,Disemillar,,PBH
 [ABILITY_SEED_SOWER].description,Makes field grassy if hit.,,,
@@ -565,7 +565,7 @@ key,en,es,status,notes
 [ABILITY_SUPREME_OVERLORD].name,Supreme Overlord,General Supremo,,PBH
 [ABILITY_SUPREME_OVERLORD].description,Fainted partners up power.,,,
 [ABILITY_COSTAR].name,Costar,Unísono,,PBH
-[ABILITY_COSTAR].description,Copies ally's stat changes.,Copia cambios aliados de estadísticas.,,PBH
+[ABILITY_COSTAR].description,Copies ally's stat changes.,Copia cambios del aliado.,,PBH
 [ABILITY_TOXIC_DEBRIS].name,Toxic Debris,Capa Tóxica,,PBH
 [ABILITY_TOXIC_DEBRIS].description,Lays poison spikes if hit.,,,
 [ABILITY_ARMOR_TAIL].name,Armor Tail,Cola Armadura,,PBH
