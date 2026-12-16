@@ -1,22 +1,22 @@
 key,en,es,status,notes
-Route38_Text_SailorHarryAfter,All kinds of people around\nthe world live happily with\lPokémon.$,,,
-Route38_Text_SailorHarryBeaten,Your skill is world class!$,,,
-Route38_Text_SailorHarrySeen,"I've been overseas, so I\nknow about all sorts of\lPokémon!$",,,
-Route38_Text_LassDana1Seen,"You seem to be good at\nPokémon.\pIf you are, how about\ngiving me some advice?$",,,
-Route38_Text_LassDana1Beaten,I see. So you can battle\nthat way.$,,,
-Route38_Text_LassDanaAfter,I know something good!\pMoomoo FARM's milk is\nfamous for its flavor.$,,,
-Route38_Text_BeautyOliviaAfter,"I brought my empty bottles, but the\nfarmer says Moomoo is sick.\pI hope she's back on her feet soon.$",,,
-Route38_Text_BeautyOliviaFarmOpen,Moomoo's well again! I bought enough\nmilk to last me all the way home.$,,,
-Route38_Text_BeautyOliviaBeaten,We drink MOOMOO MILK every\nday.$,,,
-Route38_Text_BeautyOliviaSeen,Don't you think my Pokémon\nand I are beautiful?$,,,
-Route38_Text_BirdKeeperTobyAfter,I plan to train in Cianwood City\nto teach my Pokémon how to FLY.$,,,
-Route38_Text_BirdKeeperTobyBeaten,I feel like just flying\naway now.$,,,
-Route38_Text_BirdKeeperTobySeen,"Fly high into the sky,\nmy beloved bird Pokémon!$",,,
-Route38_Text_SchoolboyChadAfter,"I have to take so many\ntests, I don't have much\ltime for Pokémon.\pSo when I do get to play,\nI really concentrate.$",,,
-Route38_Text_ChadRematchDefeat,"I didn't study enough,\nI guess.$",,,
-Route38_Text_ChadRematchIntro,Let me try something\nI learned today.$,,,
-Route38_Text_BeautyValerieAfter,"When I see Pokémon, it\nseems to soothe my nerves.$",,,
-Route38_Text_BeautyValerieBeaten,I'm glad I got to see\nyour Pokémon!$,,,
-Route38_Text_BeautyValerieSeen,Hi! Aren't you a cute\ntrainer!\pMay I see your Pokémon?$,,,
-Route38_Text_Sign,Route 38\pOlivine City - Ecruteak City$,,,
-Route38_Text_WaterSign,NO SWIMMING OR FISHING.\nWATER FOR FARMING ONLY.\p-Ecruteak COUNCIL$,,,
+Route38_Text_SailorHarryAfter,All kinds of people around\nthe world live happily with\lPokémon.$,En todo el mundo hay gente de todo\ntipo que vive feliz con Pokémon.$,,SE
+Route38_Text_SailorHarryBeaten,Your skill is world class!$,¡Tienes un nivel de talla mundial!$,,SE
+Route38_Text_SailorHarrySeen,"I've been overseas, so I\nknow about all sorts of\lPokémon!$","He estado en el extranjero, así que\nsé de toda clase de Pokémon.$",,SE
+Route38_Text_LassDana1Seen,"You seem to be good at\nPokémon.\pIf you are, how about\ngiving me some advice?$","Parece que se te dan bien los\nPokémon.\pSi es así, ¿me das algún consejo?$",,SE
+Route38_Text_LassDana1Beaten,I see. So you can battle\nthat way.$,Ya veo. Así que se puede luchar\nde esa manera.$,,SE
+Route38_Text_LassDanaAfter,I know something good!\pMoomoo FARM's milk is\nfamous for its flavor.$,¡Sé algo bueno!\pLa leche de la GRANJA Mu-mu es\nfamosa por su sabor.$,,SE
+Route38_Text_BeautyOliviaAfter,"I brought my empty bottles, but the\nfarmer says Moomoo is sick.\pI hope she's back on her feet soon.$","He traído mis botellas vacías, pero el\ngranjero dice que Mu-mu está enferma.\pEspero que se recupere pronto.$",,SE
+Route38_Text_BeautyOliviaFarmOpen,Moomoo's well again! I bought enough\nmilk to last me all the way home.$,¡Mu-mu vuelve a estar bien! He comprado\nleche para todo el viaje de vuelta.$,,SE
+Route38_Text_BeautyOliviaBeaten,We drink MOOMOO MILK every\nday.$,Bebemos LECHE MU-MU todos los días.$,,SE
+Route38_Text_BeautyOliviaSeen,Don't you think my Pokémon\nand I are beautiful?$,¿No crees que mis Pokémon y yo somos\npreciosos?$,,SE
+Route38_Text_BirdKeeperTobyAfter,I plan to train in Cianwood City\nto teach my Pokémon how to FLY.$,Pienso entrenar en Ciudad Orquídea\npara enseñar VUELO a mis Pokémon.$,,SE
+Route38_Text_BirdKeeperTobyBeaten,I feel like just flying\naway now.$,Ahora mismo me iría volando.$,,SE
+Route38_Text_BirdKeeperTobySeen,"Fly high into the sky,\nmy beloved bird Pokémon!$","¡Vuela alto en el cielo, mi querido\nPokémon pájaro!$",,SE
+Route38_Text_SchoolboyChadAfter,"I have to take so many\ntests, I don't have much\ltime for Pokémon.\pSo when I do get to play,\nI really concentrate.$","Tengo tantos exámenes que no me\nqueda mucho tiempo para los Pokémon.\pAsí que cuando juego, me concentro\nde verdad.$",,SE
+Route38_Text_ChadRematchDefeat,"I didn't study enough,\nI guess.$",Supongo que no estudié lo bastante.$,,SE
+Route38_Text_ChadRematchIntro,Let me try something\nI learned today.$,Déjame probar algo que he aprendido\nhoy.$,,SE
+Route38_Text_BeautyValerieAfter,"When I see Pokémon, it\nseems to soothe my nerves.$",Ver Pokémon me calma los nervios.$,,SE
+Route38_Text_BeautyValerieBeaten,I'm glad I got to see\nyour Pokémon!$,¡Me alegra haber visto tus Pokémon!$,,SE
+Route38_Text_BeautyValerieSeen,Hi! Aren't you a cute\ntrainer!\pMay I see your Pokémon?$,¡Hola! ¡Qué Entrenador tan mono!\p¿Puedo ver tus Pokémon?$,,SE
+Route38_Text_Sign,Route 38\pOlivine City - Ecruteak City$,Ruta 38\pCiudad Olivo - Ciudad Iris$,,SE
+Route38_Text_WaterSign,NO SWIMMING OR FISHING.\nWATER FOR FARMING ONLY.\p-Ecruteak COUNCIL$,PROHIBIDO NADAR O PESCAR.\nAGUA SOLO PARA RIEGO.\p-AYUNTAMIENTO de Ciudad Iris$,,SE

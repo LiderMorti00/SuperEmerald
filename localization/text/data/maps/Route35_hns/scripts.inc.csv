@@ -1,30 +1,30 @@
 key,en,es,status,notes
-Route35_Text_PicnickerKimAfter,The gym badges are pretty. I collect\nthem.$,,,
-Route35_Text_PicnickerKimBeaten,Oh. I couldn't win…$,,,
-Route35_Text_PicnickerKimSeen,Are you going to the gym? Me too!$,,,
-Route35_Text_BirdKeeperBryanAfter,"Some Pokémon flee right away.\pTry catching them with Kurt's\nFAST BALL.\pWhenever I find a Aspear Berry, I\ntake it to Kurt.\pHe turns it into a custom BALL.$",,,
-Route35_Text_BirdKeeperBryanBeaten,Yikes! Not fast enough!$,,,
-Route35_Text_BirdKeeperBryanSeen,What kinds of BALLS do you use?$,,,
-Route35_Text_PicnickerBrookeAfter,I can count on my Pokémon more than\nmy boyfriend.$,,,
-Route35_Text_PicnickerBrookeBeaten,"Oh, my! You're so strong!$",,,
-Route35_Text_PicnickerBrookeSeen,"My boyfriend's weak, so I can't rely\non him.$",,,
-Route35_Text_CamperElliotAfter,I was humiliated in front of my\ngirlfriend…$,,,
-Route35_Text_CamperElliotBeaten,I wish you would have lost for me…$,,,
-Route35_Text_CamperElliotSeen,I'm gonna show my girlfriend I'm\nhot stuff!$,,,
-Route35_Text_CamperIvanAfter,Music on the radio changes the\nmoods of wild Pokémon.$,,,
-Route35_Text_CamperIvanBeaten,I give!$,,,
-Route35_Text_CamperIvanSeen,I've been getting Pokémon data off\nmy radio. I think I'm good.$,,,
-Route35_Text_FirebreatherWaltAfter,The Pokémon March on the radio\nlures wild Pokémon.$,,,
-Route35_Text_FirebreatherWaltBeaten,Ow! I scorched the tip of my nose!$,,,
-Route35_Text_FirebreatherWaltSeen,I'm practicing my fire breathing.$,,,
-Route35_Text_JugglerIrwinAfter,I was going to dazzle you with my\nprize Pokémon.\pBut your prowess electrified me!$,,,
-Route35_Text_JugglerIrwinBeaten,Whew! That was a jolt!$,,,
-Route35_Text_JugglerIrwinSeen,Behold my graceful BALL dexterity!$,,,
-Route35_Text_OfficerDirkAfter,"You know, night time is fun in its\nown ways.\pBut don't overdo it, OK?$",,,
-Route35_Text_OfficerDirkBeaten,Whoops!$,,,
-Route35_Text_OfficerDirkSeen,Danger lurks in the night!$,,,
-Route35_Text_BugCatcherArnieAfter,My Venonat won me the Bug-Catching\nContest at the National Park.$,,,
-Route35_Text_ArnieRematchDefeat,Huh? I shouldn't have lost that…$,,,
-Route35_Text_ArnieRematchIntro,I'll go anywhere if bug Pokémon\nappear there.$,,,
-Route35_Text_Sign2,National Park Gate$,,,
-Route35_Text_Sign,Route 35$,,,
+Route35_Text_PicnickerKimAfter,The gym badges are pretty. I collect\nthem.$,Las medallas de Gimnasio son bonitas.\nLas colecciono.$,,SE
+Route35_Text_PicnickerKimBeaten,Oh. I couldn't win…$,Oh. No he podido ganar…$,,SE
+Route35_Text_PicnickerKimSeen,Are you going to the gym? Me too!$,¿Vas al Gimnasio? ¡Yo también!$,,SE
+Route35_Text_BirdKeeperBryanAfter,"Some Pokémon flee right away.\pTry catching them with Kurt's\nFAST BALL.\pWhenever I find a Aspear Berry, I\ntake it to Kurt.\pHe turns it into a custom BALL.$","Algunos Pokémon huyen enseguida.\pPrueba a capturarlos con una RAPID\nBALL de César.\pCuando encuentro una Baya Perasi,\nse la llevo a César.\pÉl la convierte en una BALL especial.$",,SE
+Route35_Text_BirdKeeperBryanBeaten,Yikes! Not fast enough!$,¡Ay! ¡No he sido lo bastante rápido!$,,SE
+Route35_Text_BirdKeeperBryanSeen,What kinds of BALLS do you use?$,¿Qué clases de BALLS usas?$,,SE
+Route35_Text_PicnickerBrookeAfter,I can count on my Pokémon more than\nmy boyfriend.$,Me fío más de mis Pokémon que de\nmi novio.$,,SE
+Route35_Text_PicnickerBrookeBeaten,"Oh, my! You're so strong!$",¡Madre mía! ¡Qué fuerte eres!$,,SE
+Route35_Text_PicnickerBrookeSeen,"My boyfriend's weak, so I can't rely\non him.$","Mi novio es débil, así que no puedo\ncontar con él.$",,SE
+Route35_Text_CamperElliotAfter,I was humiliated in front of my\ngirlfriend…$,Me han humillado delante de mi\nnovia…$,,SE
+Route35_Text_CamperElliotBeaten,I wish you would have lost for me…$,Ojalá hubieras perdido por mí…$,,SE
+Route35_Text_CamperElliotSeen,I'm gonna show my girlfriend I'm\nhot stuff!$,¡Voy a demostrarle a mi novia que\nsoy lo más!$,,SE
+Route35_Text_CamperIvanAfter,Music on the radio changes the\nmoods of wild Pokémon.$,La música de la radio cambia el humor\nde los Pokémon salvajes.$,,SE
+Route35_Text_CamperIvanBeaten,I give!$,¡Me rindo!$,,SE
+Route35_Text_CamperIvanSeen,I've been getting Pokémon data off\nmy radio. I think I'm good.$,He sacado datos de Pokémon de mi\nradio. Creo que soy bueno.$,,SE
+Route35_Text_FirebreatherWaltAfter,The Pokémon March on the radio\nlures wild Pokémon.$,La Marcha Pokémon de la radio atrae\na los Pokémon salvajes.$,,SE
+Route35_Text_FirebreatherWaltBeaten,Ow! I scorched the tip of my nose!$,¡Ay! ¡Me he chamuscado la punta de\nla nariz!$,,SE
+Route35_Text_FirebreatherWaltSeen,I'm practicing my fire breathing.$,Estoy practicando a escupir fuego.$,,SE
+Route35_Text_JugglerIrwinAfter,I was going to dazzle you with my\nprize Pokémon.\pBut your prowess electrified me!$,Iba a deslumbrarte con mi Pokémon\nestrella.\p¡Pero tu destreza me ha electrizado!$,,SE
+Route35_Text_JugglerIrwinBeaten,Whew! That was a jolt!$,¡Uf! ¡Menuda descarga!$,,SE
+Route35_Text_JugglerIrwinSeen,Behold my graceful BALL dexterity!$,¡Contempla mi elegante destreza\ncon las BALLS!$,,SE
+Route35_Text_OfficerDirkAfter,"You know, night time is fun in its\nown ways.\pBut don't overdo it, OK?$","¿Sabes? La noche tiene su gracia.\pPero no te pases, ¿vale?$",,SE
+Route35_Text_OfficerDirkBeaten,Whoops!$,¡Uy!$,,SE
+Route35_Text_OfficerDirkSeen,Danger lurks in the night!$,¡El peligro acecha en la noche!$,,SE
+Route35_Text_BugCatcherArnieAfter,My Venonat won me the Bug-Catching\nContest at the National Park.$,Gané el Concurso de Captura de Bichos\ndel Parque Nacional con mi Venonat.$,,SE
+Route35_Text_ArnieRematchDefeat,Huh? I shouldn't have lost that…$,¿Eh? No debería haber perdido…$,,SE
+Route35_Text_ArnieRematchIntro,I'll go anywhere if bug Pokémon\nappear there.$,Voy a donde sea si aparecen Pokémon\nbicho.$,,SE
+Route35_Text_Sign2,National Park Gate$,Caseta del Parque Nacional$,,SE
+Route35_Text_Sign,Route 35$,Ruta 35$,,SE

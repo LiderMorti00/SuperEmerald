@@ -1,10 +1,10 @@
 key,en,es,status,notes
-Route42_Text_FisherTullyAfter,I want to become the trainer\nCHAMP using the Pokémon I\lcaught myself.\pThat's the best part of fishing!$,,,
-Route42_Text_PokemaniacShaneAfter,"You're working on a Pokédex?\pWow, you must know some\npretty rare Pokémon!\pMay I please see it?\nPlease?$",,,
-Route42_Text_PokemaniacShaneBeaten,I should have used my\nMOON STONE…$,,,
-Route42_Text_PokemaniacShaneSeen,"HEY!\pThis is my secret place!\nGet lost, you outsider!$",,,
-Route42_Text_HikerBenjaminAfter,Losing feels insignificant\nif you look up at the big sky!$,,,
-Route42_Text_HikerBenjaminBeaten,Gahahah! That was a good\nbattle!$,,,
-Route42_Text_HikerBenjaminSeen,"Ah, it's good to be outside!\nI feel so free!$",,,
-Route42_Text_MtMortarSign1,Mt. Mortar\pWATERFALL CAVE INSIDE$,,,
-Route42_Text_Sign1,Route 42\pEcruteak City - Mahogany Town$,,,
+Route42_Text_FisherTullyAfter,I want to become the trainer\nCHAMP using the Pokémon I\lcaught myself.\pThat's the best part of fishing!$,Quiero ser CAMPEÓN con los Pokémon\nque yo mismo he pescado.\p¡Eso es lo mejor de la pesca!$,,SE
+Route42_Text_PokemaniacShaneAfter,"You're working on a Pokédex?\pWow, you must know some\npretty rare Pokémon!\pMay I please see it?\nPlease?$","¿Estás con una Pokédex?\p¡Hala, seguro que conoces Pokémon\nmuy raros!\p¿Me la dejas ver?\n¿Por favor?$",,SE
+Route42_Text_PokemaniacShaneBeaten,I should have used my\nMOON STONE…$,Debería haber usado mi PIEDRA LUNAR…$,,SE
+Route42_Text_PokemaniacShaneSeen,"HEY!\pThis is my secret place!\nGet lost, you outsider!$","¡EH!\p¡Este es mi sitio secreto!\n¡Largo de aquí, intruso!$",,SE
+Route42_Text_HikerBenjaminAfter,Losing feels insignificant\nif you look up at the big sky!$,¡Perder parece insignificante si\nmiras el inmenso cielo!$,,SE
+Route42_Text_HikerBenjaminBeaten,Gahahah! That was a good\nbattle!$,¡Juajaja! ¡Buen combate!$,,SE
+Route42_Text_HikerBenjaminSeen,"Ah, it's good to be outside!\nI feel so free!$","¡Ah, qué bien se está al aire libre!\n¡Me siento libre!$",,SE
+Route42_Text_MtMortarSign1,Mt. Mortar\pWATERFALL CAVE INSIDE$,Monte Mortero\pCUEVA CASCADA DENTRO$,,SE
+Route42_Text_Sign1,Route 42\pEcruteak City - Mahogany Town$,Ruta 42\pCiudad Iris - Pueblo Caoba$,,SE

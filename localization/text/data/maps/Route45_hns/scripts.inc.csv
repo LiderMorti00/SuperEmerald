@@ -1,26 +1,26 @@
 key,en,es,status,notes
-Route45_Text_HikerErikAfter,I'll head back to Blackthorn's\nIce Path and train some more.$,,,
-Route45_Text_HikerErikBeaten,"Oh, I lost that!$",,,
-Route45_Text_HikerErikSeen,Be prepared for anything!\pLet me see if your Pokémon have\nbeen raised properly!$,,,
-Route45_Text_CooltrainermRyanAfter,I see you're raising your Pokémon\nwith care.\pThe bond you build will save you\nin tough situations.$,,,
-Route45_Text_CooltrainermRyanBeaten,You've won my respect.$,,,
-Route45_Text_CooltrainermRyanSeen,What are your thoughts on\nraising Pokémon?$,,,
-Route45_Text_HikerMichaelAfter,"Boy, do I love HP UP! Mmmm, yum!\pI keep drinking my Pokémon's!\pI can't help it!$",,,
-Route45_Text_HikerMichaelBeaten,My Pokémon weren't spunky enough!$,,,
-Route45_Text_HikerMichaelSeen,"Yo! You're spunky! But you know\nwhat?\pWhen it comes to sheer\nspunkiness, I'm the man!$",,,
-Route45_Text_CooltrainerfKellyAfter,"I'm not in favor of overly\npowerful moves.\pI want to win, but I also don't\nwant to harm Pokémon.$",,,
-Route45_Text_CooltrainerfKellyBeaten,Fine. I lost.$,,,
-Route45_Text_CooltrainerfKellySeen,What is your battle strategy?\pIt is foolish to use strong moves\nindiscriminately.$,,,
-Route45_Text_BlackbeltKenjiSeen,I was training here alone.\pBehold the fruits of my labor!$,,,
-Route45_Text_BlackbeltKenjiBeaten,Waaaargh!$,,,
-Route45_Text_BlackbeltKenjiAfter,This calls for extreme measures.\pI must take to the hills and train\nin solitude.$,,,
-Route45_Text_HikerTimothyAfter,The best thing to ever happen to\nme was discovering Pokémon.$,,,
-Route45_Text_HikerTimothyBeaten,Losses… They're there too!$,,,
-Route45_Text_HikerTimothySeen,Why do I climb mountains?\pBecause they're there.\pWhy do I train Pokémon?\pBecause they're there!$,,,
-Route45_Text_HikerParryAfter,"I'm not much good at thinking,\nsee?\pSo, I just plow ahead with power!$",,,
-Route45_Text_ParryRematchDefeat,Wahahah! I'm the big loser!$,,,
-Route45_Text_ParryRematchIntro,My Pokémon are power packed!$,,,
-Route45_Text_CamperQuentinAfter,"Have you been to the Trainer Hill?\pI never, ever lose there, but…$",,,
-Route45_Text_CamperQuentinBeaten,I was tough at the Trainer Hill…$,,,
-Route45_Text_CamperQuentinSeen,"I'm really, really tough!$",,,
-Route45_Text_Sign,Route 45\nMOUNTAIN RD. AHEAD$,,,
+Route45_Text_HikerErikAfter,I'll head back to Blackthorn's\nIce Path and train some more.$,Volveré a la Ruta Helada de Endrino\na entrenar un poco más.$,,SE
+Route45_Text_HikerErikBeaten,"Oh, I lost that!$","¡Oh, esa la he perdido!$",,SE
+Route45_Text_HikerErikSeen,Be prepared for anything!\pLet me see if your Pokémon have\nbeen raised properly!$,¡Prepárate para todo!\p¡Déjame ver si has criado bien a tus\nPokémon!$,,SE
+Route45_Text_CooltrainermRyanAfter,I see you're raising your Pokémon\nwith care.\pThe bond you build will save you\nin tough situations.$,Veo que crías a tus Pokémon con\ncariño.\pEl vínculo que creas te salvará en\nsituaciones difíciles.$,,SE
+Route45_Text_CooltrainermRyanBeaten,You've won my respect.$,Te has ganado mi respeto.$,,SE
+Route45_Text_CooltrainermRyanSeen,What are your thoughts on\nraising Pokémon?$,¿Qué opinas sobre la crianza de\nPokémon?$,,SE
+Route45_Text_HikerMichaelAfter,"Boy, do I love HP UP! Mmmm, yum!\pI keep drinking my Pokémon's!\pI can't help it!$","¡Cómo me gusta el MÁS PS! ¡Mmm, qué rico!\p¡Me bebo los de mis Pokémon!\p¡No lo puedo evitar!$",,SE
+Route45_Text_HikerMichaelBeaten,My Pokémon weren't spunky enough!$,¡Mis Pokémon no tenían bastante brío!$,,SE
+Route45_Text_HikerMichaelSeen,"Yo! You're spunky! But you know\nwhat?\pWhen it comes to sheer\nspunkiness, I'm the man!$","¡Eh! ¡Tienes brío! ¿Pero sabes qué?\p¡En cuestión de brío puro,\nno me gana nadie!$",,SE
+Route45_Text_CooltrainerfKellyAfter,"I'm not in favor of overly\npowerful moves.\pI want to win, but I also don't\nwant to harm Pokémon.$","No me gustan los movimientos\ndemasiado poderosos.\pQuiero ganar, pero tampoco quiero\nhacer daño a los Pokémon.$",,SE
+Route45_Text_CooltrainerfKellyBeaten,Fine. I lost.$,Bien. He perdido.$,,SE
+Route45_Text_CooltrainerfKellySeen,What is your battle strategy?\pIt is foolish to use strong moves\nindiscriminately.$,¿Cuál es tu estrategia de combate?\pEs absurdo usar movimientos fuertes\nsin ton ni son.$,,SE
+Route45_Text_BlackbeltKenjiSeen,I was training here alone.\pBehold the fruits of my labor!$,Estaba entrenando aquí a solas.\p¡Contempla el fruto de mi esfuerzo!$,,SE
+Route45_Text_BlackbeltKenjiBeaten,Waaaargh!$,¡Uaaaargh!$,,SE
+Route45_Text_BlackbeltKenjiAfter,This calls for extreme measures.\pI must take to the hills and train\nin solitude.$,Esto requiere medidas extremas.\pDebo irme a las montañas y entrenar\nen soledad.$,,SE
+Route45_Text_HikerTimothyAfter,The best thing to ever happen to\nme was discovering Pokémon.$,Lo mejor que me ha pasado en la vida\nfue descubrir los Pokémon.$,,SE
+Route45_Text_HikerTimothyBeaten,Losses… They're there too!$,Las derrotas… ¡También están ahí!$,,SE
+Route45_Text_HikerTimothySeen,Why do I climb mountains?\pBecause they're there.\pWhy do I train Pokémon?\pBecause they're there!$,¿Por qué subo montañas?\pPorque están ahí.\p¿Por qué entreno Pokémon?\p¡Porque están ahí!$,,SE
+Route45_Text_HikerParryAfter,"I'm not much good at thinking,\nsee?\pSo, I just plow ahead with power!$","No se me da muy bien pensar, ¿sabes?\pAsí que tiro adelante con fuerza bruta.$",,SE
+Route45_Text_ParryRematchDefeat,Wahahah! I'm the big loser!$,¡Juajaja! ¡He perdido a lo grande!$,,SE
+Route45_Text_ParryRematchIntro,My Pokémon are power packed!$,¡Mis Pokémon están cargados de poder!$,,SE
+Route45_Text_CamperQuentinAfter,"Have you been to the Trainer Hill?\pI never, ever lose there, but…$","¿Has estado en la Colina Desafío?\pAllí no pierdo nunca, pero…$",,SE
+Route45_Text_CamperQuentinBeaten,I was tough at the Trainer Hill…$,En la Colina Desafío era fuerte…$,,SE
+Route45_Text_CamperQuentinSeen,"I'm really, really tough!$","¡Soy muy, muy fuerte!$",,SE
+Route45_Text_Sign,Route 45\nMOUNTAIN RD. AHEAD$,Ruta 45\nCAMINO DE MONTAÑA ADELANTE$,,SE

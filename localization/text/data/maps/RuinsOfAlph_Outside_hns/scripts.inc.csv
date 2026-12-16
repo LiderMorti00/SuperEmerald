@@ -1,14 +1,14 @@
 key,en,es,status,notes
-RuinsOfAlph_Outside_Text_PsychicNathan_After,I like thinking here.$,,,
-RuinsOfAlph_Outside_Text_PsychicNathan_Seen,Hmmm… This is a strange place.$,,,
-RuinsOfAlph_Outside_Text_SuperNerdStan_After,The RUINS are from about 1500\nyears ago.\pNobody knows who built them.\pIt's also not known if the Pokémon\nstatues have any meaning.\pIt's all one big mystery…$,,,
-RuinsOfAlph_Outside_Text_SuperNerdStan_Beaten,Sorry…\nI'm frustrated by our lack of\preal understanding…$,,,
-RuinsOfAlph_Outside_Text_SuperNerdStan_Seen,What do you want? I'm studying--\ndon't disturb me!$,,,
-RuinsOfAlph_Outside_Text_Quagsire,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Quagsire:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quag Quag$,,,
-RuinsOfAlph_Outside_Text_Youngster1,"There are many kinds of Unown, so\nwe use them for our secret codes.$",,,
-RuinsOfAlph_Outside_Text_Fisher1,"While exploring the RUINS, we\nsuddenly noticed an odd presence.\pWe all got scared and ran away.\nYou should be careful too.$",,,
-RuinsOfAlph_Outside_Text_Fisher2,The RUINS hide a huge secret!\p…I think…$,,,
-RuinsOfAlph_Outside_Text_Youngster2,A… H… E… A… D… Hmm…\pWhat?\pI'm decoding this message!$,,,
-RuinsOfAlph_Outside_Text_MainSign,Ruins of Alph\nVISITORS WELCOME$,,,
-RuinsOfAlph_Outside_Text_ResearchSign,Ruins of Alph RESEARCH CENTER\pTHE AUTHORITY ON THE\nRuins of Alph$,,,
-RuinsOfAlph_Outside_Text_MysteryChamberSign,MYSTERY STONE PANEL CHAMBER$,,,
+RuinsOfAlph_Outside_Text_PsychicNathan_After,I like thinking here.$,Me gusta pensar aquí.$,,SE
+RuinsOfAlph_Outside_Text_PsychicNathan_Seen,Hmmm… This is a strange place.$,Mmm… Este sitio es extraño.$,,SE
+RuinsOfAlph_Outside_Text_SuperNerdStan_After,The RUINS are from about 1500\nyears ago.\pNobody knows who built them.\pIt's also not known if the Pokémon\nstatues have any meaning.\pIt's all one big mystery…$,Las RUINAS son de hace unos 1500\naños.\pNadie sabe quién las construyó.\pTampoco se sabe si las estatuas de\nPokémon significan algo.\pTodo es un gran misterio…$,,SE
+RuinsOfAlph_Outside_Text_SuperNerdStan_Beaten,Sorry…\nI'm frustrated by our lack of\preal understanding…$,Lo siento…\nMe frustra que no lo entendamos\pde verdad…$,,SE
+RuinsOfAlph_Outside_Text_SuperNerdStan_Seen,What do you want? I'm studying--\ndon't disturb me!$,¿Qué quieres? Estoy estudiando.\n¡No me molestes!$,,SE
+RuinsOfAlph_Outside_Text_Quagsire,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Quagsire:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quag Quag$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Quagsire:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quag Quag$,,SE
+RuinsOfAlph_Outside_Text_Youngster1,"There are many kinds of Unown, so\nwe use them for our secret codes.$","Hay muchas clases de Unown, así que\nlos usamos para nuestros códigos\lsecretos.$",,SE
+RuinsOfAlph_Outside_Text_Fisher1,"While exploring the RUINS, we\nsuddenly noticed an odd presence.\pWe all got scared and ran away.\nYou should be careful too.$","Mientras explorábamos las RUINAS,\nnotamos de pronto una presencia rara.\pNos asustamos y salimos corriendo.\nTú también deberías tener cuidado.$",,SE
+RuinsOfAlph_Outside_Text_Fisher2,The RUINS hide a huge secret!\p…I think…$,¡Las RUINAS esconden un gran secreto!\p…Creo…$,,SE
+RuinsOfAlph_Outside_Text_Youngster2,A… H… E… A… D… Hmm…\pWhat?\pI'm decoding this message!$,A… D… E… L… A… Mmm…\p¿Qué?\p¡Estoy descifrando este mensaje!$,,SE
+RuinsOfAlph_Outside_Text_MainSign,Ruins of Alph\nVISITORS WELCOME$,Ruinas Alfa\nVISITANTES BIENVENIDOS$,,SE
+RuinsOfAlph_Outside_Text_ResearchSign,Ruins of Alph RESEARCH CENTER\pTHE AUTHORITY ON THE\nRuins of Alph$,CENTRO DE INVESTIGACIÓN de las Ruinas\nAlfa\pLA AUTORIDAD EN LAS\nRuinas Alfa$,,SE
+RuinsOfAlph_Outside_Text_MysteryChamberSign,MYSTERY STONE PANEL CHAMBER$,CÁMARA DE LOS PANELES DE PIEDRA\nMISTERIOSOS$,,SE

@@ -1,13 +1,13 @@
 key,en,es,status,notes
-RuinsOfAlph_PuzzleAndRewardChambers_Text_Statue,It's a replica of an ancient\nPOKéMON.$,,,
-RuinsOfAlph_PuzzleAndRewardChambers_Text_UnownText,It's Unown text!$,,,
-RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist1,Welcome to this chamber.\pThere are sliding panels that depict\na Pokémon drawn by the ancients.\pSlide the panels around to form\nthe picture.\pTo the left is a description of\nthe Pokémon.\pScientists in the lab are examin-\n-ing some newly found patterns.$,,,
-RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist2,A hole just opened up in the floor!\nI'd better tell the others.$,,,
-RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist3,Now a hole in the wall too?!\nThis is getting spooky.$,,,
-RuinsOfAlph_PuzzleAndRewardChambers_Text_Hooh,A Pokémon that flew gracefully on\nrainbow-colored wings.$,,,
-RuinsOfAlph_PuzzleAndRewardChambers_Text_Kabuto,A Pokémon that hid on the sea floor.\nEyes on its back scanned the area.$,,,
-RuinsOfAlph_PuzzleAndRewardChambers_Text_Omanyte,This Pokémon drifted in the sea\nby twisting its ten tentacles.$,,,
-RuinsOfAlph_PuzzleAndRewardChambers_Text_Aerodactyl,This flying Pokémon attacked its\nprey with saw-like fangs.$,,,
-RuinsOfAlph_PuzzleAndRewardChambers_Text_Mon,Some kind of ancient sensor.\nWhat is it looking for?$,,,
-RuinsOfAlph_PuzzleAndRewardChambers_Text_Reward,The chamber reacts!\nThe way is open.$,,,
-RuinsOfAlph_PuzzleAndRewardChambers_Text_Solved,The way is open.$,,,
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Statue,It's a replica of an ancient\nPOKéMON.$,Es una réplica de un antiguo\nPOKéMON.$,,SE
+RuinsOfAlph_PuzzleAndRewardChambers_Text_UnownText,It's Unown text!$,¡Es texto Unown!$,,SE
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist1,Welcome to this chamber.\pThere are sliding panels that depict\na Pokémon drawn by the ancients.\pSlide the panels around to form\nthe picture.\pTo the left is a description of\nthe Pokémon.\pScientists in the lab are examin-\n-ing some newly found patterns.$,Te damos la bienvenida a esta cámara.\pHay paneles deslizantes que muestran\nun Pokémon dibujado por los antiguos.\pDesliza los paneles para formar\nla imagen.\pA la izquierda hay una descripción\ndel Pokémon.\pEn el laboratorio están examinando\nunos dibujos recién descubiertos.$,,SE
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist2,A hole just opened up in the floor!\nI'd better tell the others.$,¡Se acaba de abrir un agujero en el\nsuelo! Mejor aviso a los demás.$,,SE
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist3,Now a hole in the wall too?!\nThis is getting spooky.$,¡¿Y ahora un agujero en la pared?!\nEsto empieza a dar miedo.$,,SE
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Hooh,A Pokémon that flew gracefully on\nrainbow-colored wings.$,Un Pokémon que volaba con elegancia\ncon alas de los colores del arcoíris.$,,SE
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Kabuto,A Pokémon that hid on the sea floor.\nEyes on its back scanned the area.$,Un Pokémon que se ocultaba en el fondo\ndel mar. Los ojos de su espalda\lvigilaban.$,,SE
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Omanyte,This Pokémon drifted in the sea\nby twisting its ten tentacles.$,Este Pokémon iba a la deriva por el\nmar retorciendo sus diez tentáculos.$,,SE
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Aerodactyl,This flying Pokémon attacked its\nprey with saw-like fangs.$,Este Pokémon volador atacaba a sus\npresas con colmillos como sierras.$,,SE
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Mon,Some kind of ancient sensor.\nWhat is it looking for?$,Una especie de sensor antiguo.\n¿Qué estará buscando?$,,SE
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Reward,The chamber reacts!\nThe way is open.$,¡La cámara reacciona!\nEl camino está abierto.$,,SE
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Solved,The way is open.$,El camino está abierto.$,,SE

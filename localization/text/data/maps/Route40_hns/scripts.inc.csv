@@ -1,16 +1,16 @@
 key,en,es,status,notes
-Route40_Text_SwimmerfElaineAfter,I'd say I'm a better swimmer\nthan you. Yeah!$,,,
-Route40_Text_SwimmerfElaineBeaten,I lost that one!$,,,
-Route40_Text_SwimmerfElaineSeen,Are you going to Cianwood?\pHow about a quick battle\nfirst?$,,,
-Route40_Text_StandingYoungster,The gate here leads to the Pokémon\nWorld Tournament.\pI like to watch trainers from all\nover the world battle there!$,,,
-Route40_Text_Lass1,"Although you can't see it from here,\nCianwood is across the sea.$",,,
-Route40_Text_SwimmermSimonAfter,Cianwood City is a good\ndistance away from here.$,,,
-Route40_Text_SwimmermSimonBeaten,OK! Uncle! I give!$,,,
-Route40_Text_SwimmermSimonSeen,You have to warm up before\ngoing into the water.\pThat's basic.$,,,
-Route40_Text_SwimmerfPaulaAfter,"While I float like this,\nthe waves carry me along.$",,,
-Route40_Text_SwimmerfPaulaBeaten,"Ooh, I'm feeling dizzy!$",,,
-Route40_Text_SwimmerfPaulaSeen,No inner tube for me.\pI'm hanging on to a sea\nPokémon!$,,,
-Route40_Text_SwimmermRandallAfter,Swimming exercises your\nentire body. It's healthy.$,,,
-Route40_Text_SwimmermRandallBeaten,Uh-oh. I lost…$,,,
-Route40_Text_SwimmermRandallSeen,"Hey, you're young and fit!\pDon't ride your Pokémon!\nSwim!$",,,
-Route40_Text_Monica,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Monica:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Glad to meet you.\nI'm Monica of the WEEKDAY FAMILY.\pMonday is my favorite day. I like to\nstart the week here by the sea.$,,,
+Route40_Text_SwimmerfElaineAfter,I'd say I'm a better swimmer\nthan you. Yeah!$,Yo diría que nado mejor que tú.\n¡Sí!$,,SE
+Route40_Text_SwimmerfElaineBeaten,I lost that one!$,¡Esa la he perdido!$,,SE
+Route40_Text_SwimmerfElaineSeen,Are you going to Cianwood?\pHow about a quick battle\nfirst?$,¿Vas a Orquídea?\p¿Qué tal un combate rápido antes?$,,SE
+Route40_Text_StandingYoungster,The gate here leads to the Pokémon\nWorld Tournament.\pI like to watch trainers from all\nover the world battle there!$,Esta caseta lleva al Torneo Pokémon\nMundial.\p¡Me gusta ver luchar allí a gente\nde todo el mundo!$,,SE
+Route40_Text_Lass1,"Although you can't see it from here,\nCianwood is across the sea.$","Aunque desde aquí no se ve, Orquídea\nestá al otro lado del mar.$",,SE
+Route40_Text_SwimmermSimonAfter,Cianwood City is a good\ndistance away from here.$,Ciudad Orquídea queda bastante lejos\nde aquí.$,,SE
+Route40_Text_SwimmermSimonBeaten,OK! Uncle! I give!$,¡Vale! ¡Me rindo! ¡Basta!$,,SE
+Route40_Text_SwimmermSimonSeen,You have to warm up before\ngoing into the water.\pThat's basic.$,Hay que calentar antes de meterse\nen el agua.\pEs lo básico.$,,SE
+Route40_Text_SwimmerfPaulaAfter,"While I float like this,\nthe waves carry me along.$","Mientras floto así, las olas me\nllevan.$",,SE
+Route40_Text_SwimmerfPaulaBeaten,"Ooh, I'm feeling dizzy!$","¡Uy, me estoy mareando!$",,SE
+Route40_Text_SwimmerfPaulaSeen,No inner tube for me.\pI'm hanging on to a sea\nPokémon!$,Yo no uso flotador.\p¡Me agarro a un Pokémon marino!$,,SE
+Route40_Text_SwimmermRandallAfter,Swimming exercises your\nentire body. It's healthy.$,Nadar ejercita todo el cuerpo.\nEs sano.$,,SE
+Route40_Text_SwimmermRandallBeaten,Uh-oh. I lost…$,Vaya. He perdido…$,,SE
+Route40_Text_SwimmermRandallSeen,"Hey, you're young and fit!\pDon't ride your Pokémon!\nSwim!$","¡Eh, tienes juventud y energía!\p¡No vayas a lomos de tu Pokémon!\n¡Nada!$",,SE
+Route40_Text_Monica,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Monica:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Glad to meet you.\nI'm Monica of the WEEKDAY FAMILY.\pMonday is my favorite day. I like to\nstart the week here by the sea.$,"{TEXT_COLORS RED LIGHT_RED WHITE}Luna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Encantada de conocerte.\nSoy Luna, de la FAMILIA DE LOS DÍAS.\pEl lunes es mi día favorito. Me gusta\nempezar la semana aquí, junto al mar.$",,SE

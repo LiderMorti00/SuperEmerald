@@ -1,21 +1,21 @@
 key,en,es,status,notes
-Route39_Text_PsychicNormanAfter,You know how Pokémon have\ndifferent abilities?\pPeople are like that too.\nEveryone has different\lpotential.$,,,
-Route39_Text_PsychicNormanBeaten,"Ooh, your Pokémon have\npotential.$",,,
-Route39_Text_PsychicNormanSeen,Let me see what your\nPokémon are capable of.$,,,
-Route39_Text_PokefanFRuthAfter,Do you know about baby\nPokémon?\pI bet they're just adorable!$,,,
-Route39_Text_PokefanFRuthBeaten,I don't mind losing.$,,,
-Route39_Text_PokefanFRuthSeen,Such darling Pokémon.\pLet's show our Pokémon\ntogether at the same time.$,,,
-Route39_Text_PokefanMDerekSeen,This is a good time to brag\nabout my Pikachu!$,,,
-Route39_Text_PokefanMDerekBeaten,I had no time to show off\nPikachu…$,,,
-Route39_Text_PokefanMDerekAfter,I'm not listening to your\nbragging!\pWe POKé FANS have a policy\nof not listening to bragging!$,,,
-Route39_Text_SailorEugeneAfter,My Pokémon were caught and\nraised overseas.\pThey're my companions on\nthose long voyages.$,,,
-Route39_Text_SailorEugeneBeaten,Awaaargh!$,,,
-Route39_Text_SailorEugeneSeen,I just got back to Olivine.\pSo how about a Pokémon battle?$,,,
-Route39_Text_Miltank,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mooo!$,,,
-Route39_Text_PokefanFJaimeAfter,"I met Umbreon at night right\nhere on Route 39.\pI'm not sure why, but it\nseems to like it when I\ltrain here.\pIt seems to become friendlier\nby training here than\lanywhere else.$",,,
-Route39_Text_PokefanFJaimeBeaten,"Oh, how disappointing…$",,,
-Route39_Text_PokefanFJaimeSeen,You came at just the right\ntime.\pLet's battle.$,,,
-Route39_Text_Woman,That shadow… Maybe it was a giant\nPidgey?$,,,
-Route39_Text_TrainerTips,TRAINER TIPS\pUse HEADBUTT on trees to shake\nPOKéMON out.\pDifferent kinds of POKéMON\ndrop out of trees.\pOnly some trees shake when\nyou hit them!$,,,
-Route39_Text_Sign,Route 39\pOlivine City - Ecruteak City$,,,
-Route39_Text_MoomooFarmSign,Moomoo FARM\pEnjoy Our Fresh and Tasty Milk$,,,
+Route39_Text_PsychicNormanAfter,You know how Pokémon have\ndifferent abilities?\pPeople are like that too.\nEveryone has different\lpotential.$,¿Sabes que cada Pokémon tiene\nhabilidades distintas?\pCon las personas pasa igual.\nCada cual tiene su potencial.$,,SE
+Route39_Text_PsychicNormanBeaten,"Ooh, your Pokémon have\npotential.$","Oh, tus Pokémon tienen potencial.$",,SE
+Route39_Text_PsychicNormanSeen,Let me see what your\nPokémon are capable of.$,Déjame ver de qué son capaces tus\nPokémon.$,,SE
+Route39_Text_PokefanFRuthAfter,Do you know about baby\nPokémon?\pI bet they're just adorable!$,¿Conoces los Pokémon bebé?\p¡Seguro que son adorables!$,,SE
+Route39_Text_PokefanFRuthBeaten,I don't mind losing.$,No me importa perder.$,,SE
+Route39_Text_PokefanFRuthSeen,Such darling Pokémon.\pLet's show our Pokémon\ntogether at the same time.$,Qué Pokémon tan encantadores.\pEnseñemos nuestros Pokémon a la vez.$,,SE
+Route39_Text_PokefanMDerekSeen,This is a good time to brag\nabout my Pikachu!$,¡Es buen momento para presumir de\nmi Pikachu!$,,SE
+Route39_Text_PokefanMDerekBeaten,I had no time to show off\nPikachu…$,No me ha dado tiempo a presumir\nde Pikachu…$,,SE
+Route39_Text_PokefanMDerekAfter,I'm not listening to your\nbragging!\pWe POKé FANS have a policy\nof not listening to bragging!$,¡No pienso escuchar cómo presumes!\p¡Los POKéFANS tenemos por norma no\nescuchar a quien presume!$,,SE
+Route39_Text_SailorEugeneAfter,My Pokémon were caught and\nraised overseas.\pThey're my companions on\nthose long voyages.$,Mis Pokémon los capturé y crié en el\nextranjero.\pSon mis compañeros en esos largos\nviajes.$,,SE
+Route39_Text_SailorEugeneBeaten,Awaaargh!$,¡Aaaaargh!$,,SE
+Route39_Text_SailorEugeneSeen,I just got back to Olivine.\pSo how about a Pokémon battle?$,Acabo de volver a Olivo.\p¿Qué tal un combate Pokémon?$,,SE
+Route39_Text_Miltank,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mooo!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Muuu!$,,SE
+Route39_Text_PokefanFJaimeAfter,"I met Umbreon at night right\nhere on Route 39.\pI'm not sure why, but it\nseems to like it when I\ltrain here.\pIt seems to become friendlier\nby training here than\lanywhere else.$","Conocí a Umbreon de noche, aquí mismo,\nen la Ruta 39.\pNo sé por qué, pero parece que le\ngusta que entrene aquí.\pParece que gana más confianza\nentrenando aquí que en cualquier otro\lsitio.$",,SE
+Route39_Text_PokefanFJaimeBeaten,"Oh, how disappointing…$","Oh, qué decepción…$",,SE
+Route39_Text_PokefanFJaimeSeen,You came at just the right\ntime.\pLet's battle.$,Has llegado en el momento justo.\pLuchemos.$,,SE
+Route39_Text_Woman,That shadow… Maybe it was a giant\nPidgey?$,Esa sombra… ¿Sería un Pidgey gigante?$,,SE
+Route39_Text_TrainerTips,TRAINER TIPS\pUse HEADBUTT on trees to shake\nPOKéMON out.\pDifferent kinds of POKéMON\ndrop out of trees.\pOnly some trees shake when\nyou hit them!$,CONSEJOS PARA ENTRENADORES\pUsa GOLPE CABEZA en los árboles para\nhacer caer POKéMON.\pDe los árboles caen distintos POKéMON.\p¡Solo algunos árboles se mueven al\ngolpearlos!$,,SE
+Route39_Text_Sign,Route 39\pOlivine City - Ecruteak City$,Ruta 39\pCiudad Olivo - Ciudad Iris$,,SE
+Route39_Text_MoomooFarmSign,Moomoo FARM\pEnjoy Our Fresh and Tasty Milk$,GRANJA Mu-mu\pDisfruta de nuestra leche fresca\ny sabrosa$,,SE

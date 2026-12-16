@@ -1,31 +1,31 @@
 key,en,es,status,notes
-Route34_Text_YoungsterSamuel_After,"I'm going to train even harder.\pAfter all, I'm trying to become\na gym leader.$",,,
-Route34_Text_YoungsterSamuel_Beaten,Beaten by a passing stranger!$,,,
-Route34_Text_YoungsterSamuel_Seen,Hey! I'm looking for Mankey!$,,,
-Route34_Text_PokefanBrandon_After,My Pokémon came back with new moves.\pThat confounded me to no end!$,,,
-Route34_Text_PokefanBrandon_Beaten,Why does it end this way?$,,,
-Route34_Text_PokefanBrandon_Seen,I just got my Pokémon back from\nDAY-CARE.\pLet's see how much stronger it got!$,,,
-Route34_Text_CamperTodd_After,"Maybe I should take one to DAY-CARE,\nor maybe use some items…$",,,
-Route34_Text_ToddRematchDefeat,Did I screw up my training?$,,,
-Route34_Text_ToddRematchIntro,I'm confident in my ability to\nraise Pokémon.\pWant to see?$,,,
-Route34_Text_YoungsterIan_After,I'm trying hard so I can be the\nstar in my class.$,,,
-Route34_Text_YoungsterIan_Beaten,No! There are better trainers…$,,,
-Route34_Text_YoungsterIan_Seen,I'm the best in my class at\nPokémon.$,,,
-Route34_Text_CooltrainerJenn_After2,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sunlight makes your body\nstronger.$,,,
-Route34_Text_CooltrainerJenn_Beaten,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So sorry, Irene! Dear Sis!$",,,
-Route34_Text_CooltrainerJenn_Seen,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What the…?\nWhat are you doing?$,,,
-Route34_Text_CooltrainerIrene_After2,{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Isn't this beach great?\pIt's our secret little getaway!$,,,
-Route34_Text_CooltrainerIrene_Beaten,{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohhh! You're too strong!$,,,
-Route34_Text_CooltrainerIrene_Seen,{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Who are you?!$,,,
-Route34_Text_CooltrainerKate_After,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm sorry we jumped you.\pWe never expected anyone to find\nus here. You sure startled us.$,,,
-Route34_Text_CooltrainerKate_Beaten,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No! I can't believe I lost.$,,,
-Route34_Text_CooltrainerKate_Seen,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I must pay you back for\ntaking care of my sisters!$,,,
-Route34_Text_OfficerKeith_After,"Yep, nothing wrong today.\pBe good and stay out of trouble.$",,,
-Route34_Text_OfficerKeith_Win,You're a tough little kid.$,,,
-Route34_Text_OfficerKeith_Seen,Who goes there?\nWhat are you up to?$,,,
-Route34_Text_PicnickerGina_After,You're too strong to be a\npractice partner.$,,,
-Route34_Text_PicnickerGina_Beaten,"Oh, no! I just can't win…$",,,
-Route34_Text_PicnickerGina_Seen,Are you a trainer?\pLet's have a practice battle.$,,,
-Route34_Text_TrainerTips,TRAINER TIPS\pBERRY trees grow new BERRIES\nseveral times a day.\pNote which trees bear which\nBERRIES.$,,,
-Route34_Text_Sign_DayCare,DAY-CARE\pLET US RAISE YOUR POKéMON FOR YOU!$,,,
-Route34_Text_Sign_Route34,Route 34\nGoldenrod City - Azalea Town\pIlex Forest SOMEWHERE BETWEEN$,,,
+Route34_Text_YoungsterSamuel_After,"I'm going to train even harder.\pAfter all, I'm trying to become\na gym leader.$","Voy a entrenar aún más duro.\pAl fin y al cabo, quiero ser Líder\nde Gimnasio.$",,SE
+Route34_Text_YoungsterSamuel_Beaten,Beaten by a passing stranger!$,¡Me ha vencido alguien que pasaba\npor aquí!$,,SE
+Route34_Text_YoungsterSamuel_Seen,Hey! I'm looking for Mankey!$,¡Eh! ¡Estoy buscando a Mankey!$,,SE
+Route34_Text_PokefanBrandon_After,My Pokémon came back with new moves.\pThat confounded me to no end!$,Mi Pokémon volvió con movimientos\nnuevos.\p¡Me dejó desconcertado del todo!$,,SE
+Route34_Text_PokefanBrandon_Beaten,Why does it end this way?$,¿Por qué acaba siempre así?$,,SE
+Route34_Text_PokefanBrandon_Seen,I just got my Pokémon back from\nDAY-CARE.\pLet's see how much stronger it got!$,Acaban de devolverme mi Pokémon de la\nGUARDERÍA.\p¡Veamos cuánto se ha fortalecido!$,,SE
+Route34_Text_CamperTodd_After,"Maybe I should take one to DAY-CARE,\nor maybe use some items…$","Quizá debería llevar uno a la\nGUARDERÍA, o usar algunos objetos…$",,SE
+Route34_Text_ToddRematchDefeat,Did I screw up my training?$,¿Habré fallado con el entrenamiento?$,,SE
+Route34_Text_ToddRematchIntro,I'm confident in my ability to\nraise Pokémon.\pWant to see?$,Confío en mi habilidad para criar\nPokémon.\p¿Quieres verlo?$,,SE
+Route34_Text_YoungsterIan_After,I'm trying hard so I can be the\nstar in my class.$,Me esfuerzo mucho para ser la\nestrella de mi clase.$,,SE
+Route34_Text_YoungsterIan_Beaten,No! There are better trainers…$,¡No! Hay quien entrena mejor…$,,SE
+Route34_Text_YoungsterIan_Seen,I'm the best in my class at\nPokémon.$,Soy el mejor de mi clase en Pokémon.$,,SE
+Route34_Text_CooltrainerJenn_After2,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sunlight makes your body\nstronger.$,{TEXT_COLORS RED LIGHT_RED WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} La luz del sol fortalece\nel cuerpo.$,,SE
+Route34_Text_CooltrainerJenn_Beaten,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So sorry, Irene! Dear Sis!$","{TEXT_COLORS RED LIGHT_RED WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Lo siento, Irene! ¡Hermana!$",,SE
+Route34_Text_CooltrainerJenn_Seen,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What the…?\nWhat are you doing?$,{TEXT_COLORS RED LIGHT_RED WHITE}Jenn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Pero qué…?\n¿Qué haces?$,,SE
+Route34_Text_CooltrainerIrene_After2,{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Isn't this beach great?\pIt's our secret little getaway!$,{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿A que esta playa es genial?\p¡Es nuestro pequeño refugio secreto!$,,SE
+Route34_Text_CooltrainerIrene_Beaten,{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohhh! You're too strong!$,{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ohhh! ¡Eres demasiado fuerte!$,,SE
+Route34_Text_CooltrainerIrene_Seen,{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Who are you?!$,{TEXT_COLORS RED LIGHT_RED WHITE}Irene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡¿Quién eres?!$,,SE
+Route34_Text_CooltrainerKate_After,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm sorry we jumped you.\pWe never expected anyone to find\nus here. You sure startled us.$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Siento que te hayamos asaltado.\pNunca pensamos que nadie nos\nencontraría aquí. Nos has asustado.$,,SE
+Route34_Text_CooltrainerKate_Beaten,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No! I can't believe I lost.$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡No! No puedo creer que haya\nperdido.$,,SE
+Route34_Text_CooltrainerKate_Seen,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I must pay you back for\ntaking care of my sisters!$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tengo que devolverte lo que\nles has hecho a mis hermanas!$,,SE
+Route34_Text_OfficerKeith_After,"Yep, nothing wrong today.\pBe good and stay out of trouble.$","Sí, hoy todo en orden.\pPórtate bien y no te metas en líos.$",,SE
+Route34_Text_OfficerKeith_Win,You're a tough little kid.$,Tienes mucha fuerza para tu edad.$,,SE
+Route34_Text_OfficerKeith_Seen,Who goes there?\nWhat are you up to?$,¿Quién va?\n¿Qué estás tramando?$,,SE
+Route34_Text_PicnickerGina_After,You're too strong to be a\npractice partner.$,Eres demasiado fuerte para practicar\nconmigo.$,,SE
+Route34_Text_PicnickerGina_Beaten,"Oh, no! I just can't win…$","¡Oh, no! No consigo ganar…$",,SE
+Route34_Text_PicnickerGina_Seen,Are you a trainer?\pLet's have a practice battle.$,¿Entrenas Pokémon?\p¡Hagamos un combate de práctica!$,,SE
+Route34_Text_TrainerTips,TRAINER TIPS\pBERRY trees grow new BERRIES\nseveral times a day.\pNote which trees bear which\nBERRIES.$,CONSEJOS PARA ENTRENADORES\pLos árboles de BAYAS dan BAYAS nuevas\nvarias veces al día.\pApunta qué árbol da qué BAYA.$,,SE
+Route34_Text_Sign_DayCare,DAY-CARE\pLET US RAISE YOUR POKéMON FOR YOU!$,GUARDERÍA\p¡DÉJANOS CRIAR A TUS POKéMON!$,,SE
+Route34_Text_Sign_Route34,Route 34\nGoldenrod City - Azalea Town\pIlex Forest SOMEWHERE BETWEEN$,Ruta 34\nCiudad Trigal - Pueblo Azalea\pEncinar POR EL CAMINO$,,SE

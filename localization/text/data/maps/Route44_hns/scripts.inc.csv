@@ -1,24 +1,24 @@
 key,en,es,status,notes
-Route44_Text_PsychicPhilAfter,It's important to have conviction\non your side.$,,,
-Route44_Text_PsychicPhilBeaten,Arrgh… That's a shocking loss…$,,,
-Route44_Text_PsychicPhilSeen,"I'm gonna win, for sure!$",,,
-Route44_Text_FisherEdgarAfter,That's 100 wins to 101 losses.\pI won't battle again for a while.$,,,
-Route44_Text_FisherEdgarBeaten,Hmmmm… This isn't right.$,,,
-Route44_Text_FisherEdgarSeen,I fish until I can't anymore.\pI also battle until I drop.\pThat's my relationship with my\nPokémon.$,,,
-Route44_Text_FisherWilton1Seen,Aack!\pYou made me lose a Poliwag!\nWhat are you going to do about it?$,,,
-Route44_Text_FisherWilton1Beaten,Just forget about it.$,,,
-Route44_Text_FisherWiltonHugePoliwag,That Poliwag that got away…\nit was huge.\pI swear it must've been\n16 feet long!$,,,
-Route44_Text_PokemaniacZachAfter,"If a Pokémon has different colors\nfrom usual, it's more valuable.\pWhat? You mean that's not true?$",,,
-Route44_Text_PokemaniacZachBeaten,"Oooh, your Pokémon are so\nappealing.$",,,
-Route44_Text_PokemaniacZachSeen,I'll do anything to get my hands\non rare Pokémon!$,,,
-Route44_Text_CooltrainermAllenAfter,Wow. You have a lot of badges.\pNo wonder you're so tough.\pI wonder if Ecruteak GYM's Morty\nis still in training?\pHe really hammered me.$,,,
-Route44_Text_CooltrainermAllenBeaten,Tch! It's a total loss on my part.$,,,
-Route44_Text_CooltrainermAllenSeen,"I can tell you're a good trainer\nby looking at you.\pI'm good at Pokémon, and I can\nsee that you are too.$",,,
-Route44_Text_CooltrainerfCybilAfter,We all get better by experiencing\nmany battles.\pI battled a lot to become what I\nam today--an elite.$,,,
-Route44_Text_CooltrainerfCybilBeaten,Nope! This won't do at all.$,,,
-Route44_Text_CooltrainerfCybilSeen,You look strong.\pGood trainers seek tough\nopponents instinctively.$,,,
-Route44_Text_BirdKeeperVanceBirds,"Articuno, Zapdos and Moltres are\nthe three legendary bird Pokémon.\pI heard there are other legendary\nbirds, though.$",,,
-Route44_Text_VanceRematchDefeat,Whew! You're hot stuff.$,,,
-Route44_Text_VanceRematchIntro,Do you know about the legendary\nbird Pokémon?$,,,
-Route44_Text_Sign1,Route 44\nIce Path AHEAD$,,,
-Route44_Text_Sign2,Route 44\pMahogany Town - Blackthorn City$,,,
+Route44_Text_PsychicPhilAfter,It's important to have conviction\non your side.$,Es importante tener convicción.$,,SE
+Route44_Text_PsychicPhilBeaten,Arrgh… That's a shocking loss…$,Argh… Qué derrota tan impactante…$,,SE
+Route44_Text_PsychicPhilSeen,"I'm gonna win, for sure!$","¡Voy a ganar, seguro!$",,SE
+Route44_Text_FisherEdgarAfter,That's 100 wins to 101 losses.\pI won't battle again for a while.$,Llevo 100 victorias y 101 derrotas.\pNo volveré a luchar en un tiempo.$,,SE
+Route44_Text_FisherEdgarBeaten,Hmmmm… This isn't right.$,Mmmm… Esto no está bien.$,,SE
+Route44_Text_FisherEdgarSeen,I fish until I can't anymore.\pI also battle until I drop.\pThat's my relationship with my\nPokémon.$,Pesco hasta que no puedo más.\pY lucho hasta caer rendido.\pEsa es mi relación con mis Pokémon.$,,SE
+Route44_Text_FisherWilton1Seen,Aack!\pYou made me lose a Poliwag!\nWhat are you going to do about it?$,¡Aaah!\p¡Me has hecho perder un Poliwag!\n¿Qué vas a hacer al respecto?$,,SE
+Route44_Text_FisherWilton1Beaten,Just forget about it.$,Olvídalo.$,,SE
+Route44_Text_FisherWiltonHugePoliwag,That Poliwag that got away…\nit was huge.\pI swear it must've been\n16 feet long!$,Ese Poliwag que se escapó…\nera enorme.\p¡Juro que debía de medir cinco\nmetros!$,,SE
+Route44_Text_PokemaniacZachAfter,"If a Pokémon has different colors\nfrom usual, it's more valuable.\pWhat? You mean that's not true?$","Si un Pokémon tiene colores distintos\nde lo normal, vale más.\p¿Qué? ¿Que eso no es verdad?$",,SE
+Route44_Text_PokemaniacZachBeaten,"Oooh, your Pokémon are so\nappealing.$","Oooh, tus Pokémon son tan atractivos.$",,SE
+Route44_Text_PokemaniacZachSeen,I'll do anything to get my hands\non rare Pokémon!$,¡Haría cualquier cosa por conseguir\nPokémon raros!$,,SE
+Route44_Text_CooltrainermAllenAfter,Wow. You have a lot of badges.\pNo wonder you're so tough.\pI wonder if Ecruteak GYM's Morty\nis still in training?\pHe really hammered me.$,"Hala. Tienes muchas medallas.\pNo me extraña que seas tan fuerte.\p¿Seguirá entrenando Morti, el del\nGIMNASIO de Ciudad Iris?\pMe dio una buena paliza.$",,SE
+Route44_Text_CooltrainermAllenBeaten,Tch! It's a total loss on my part.$,¡Tch! He perdido por completo.$,,SE
+Route44_Text_CooltrainermAllenSeen,"I can tell you're a good trainer\nby looking at you.\pI'm good at Pokémon, and I can\nsee that you are too.$","Se nota a simple vista que entrenas\nbien.\pSe me dan bien los Pokémon, y veo\nque a ti también.$",,SE
+Route44_Text_CooltrainerfCybilAfter,We all get better by experiencing\nmany battles.\pI battled a lot to become what I\nam today--an elite.$,Todos mejoramos viviendo muchos\ncombates.\pLuché mucho para llegar a lo que soy\nhoy: la élite.$,,SE
+Route44_Text_CooltrainerfCybilBeaten,Nope! This won't do at all.$,¡No! Esto no puede ser.$,,SE
+Route44_Text_CooltrainerfCybilSeen,You look strong.\pGood trainers seek tough\nopponents instinctively.$,Pareces fuerte.\pLos buenos Entrenadores buscan\nrivales duros por instinto.$,,SE
+Route44_Text_BirdKeeperVanceBirds,"Articuno, Zapdos and Moltres are\nthe three legendary bird Pokémon.\pI heard there are other legendary\nbirds, though.$","Articuno, Zapdos y Moltres son los tres\nPokémon pájaro legendarios.\pAunque dicen que hay otros pájaros\nlegendarios.$",,SE
+Route44_Text_VanceRematchDefeat,Whew! You're hot stuff.$,¡Uf! Eres lo más.$,,SE
+Route44_Text_VanceRematchIntro,Do you know about the legendary\nbird Pokémon?$,¿Conoces a los Pokémon pájaro\nlegendarios?$,,SE
+Route44_Text_Sign1,Route 44\nIce Path AHEAD$,Ruta 44\nRuta Helada ADELANTE$,,SE
+Route44_Text_Sign2,Route 44\pMahogany Town - Blackthorn City$,Ruta 44\pPueblo Caoba - Ciudad Endrino$,,SE

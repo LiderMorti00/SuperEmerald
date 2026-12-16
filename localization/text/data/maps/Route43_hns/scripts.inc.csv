@@ -1,21 +1,21 @@
 key,en,es,status,notes
-Route43_Text_CamperSpencerAfter,The Lake of Rage is calm again.\nWe're going to camp there tonight!$,,,
-Route43_Text_CamperSpencerBeaten,Losing isn't fun at all…$,,,
-Route43_Text_CamperSpencerSeen,I can do so much with my\nPokémon--it's super-fun!$,,,
-Route43_Text_PicnickerTiffanyWantsPicnic,I'm having a picnic with Pokémon.\pWon't you join us?$,,,
-Route43_Text_TiffanyRematchDefeat,I played too much!$,,,
-Route43_Text_TiffanyRematchIntro,Are you going to Lake of Rage too?\pLet's play for a little while!$,,,
-Route43_Text_PokemaniacBenAfter,What else do I like besides\nPokémon?\pMary on the radio. I bet she's\ncute!$,,,
-Route43_Text_PokemaniacBenBeaten,How could you do this to me?$,,,
-Route43_Text_PokemaniacBenSeen,I love Pokémon!\pThat's why I started--and why I'll\nkeep on collecting Pokémon!$,,,
-Route43_Text_FisherMarvinAfter,Kurt's LURE BALL is the best for\ncatching hooked Pokémon.\pIt's much more effective than a\nUltra Ball.$,,,
-Route43_Text_FisherMarvinBeaten,"I lost, but I feel better anyway.$",,,
-Route43_Text_FisherMarvinSeen,I'm in a slump.\pMaybe it's the gear I'm using.\pLet's battle for a change of pace!$,,,
-Route43_Text_PokemaniacRonAfter,It's okay for people to like\ndifferent types of Pokémon.\pPokémon isn't just about having the\nmost powerful one.$,,,
-Route43_Text_PokemaniacRonBeaten,My Nidoking did pretty right on!$,,,
-Route43_Text_PokemaniacRonSeen,Would you get this?\pSome rude trainer made fun of my\nPokémon!\pDarn it! My Pokémon's great!$,,,
-Route43_Text_PokemaniacBrentAfter,I'd be happy just to own a single\nrare Pokémon.$,,,
-Route43_Text_BrentRematchDefeat,"Oh, my poor Pokémon! Darlings!$",,,
-Route43_Text_BrentRematchIntro,Hey! Do you have any rare\nPokémon?$,,,
-Route43_Sign2,Route 43\pLake of Rage - Mahogany Town$,,,
-Route43_TrainerTips,"TRAINER TIPS\pAll POKéMON have pros and cons\ndepending on their types.\pIf their types differ, a higher-\nlevel POKéMON may lose in battle.\pLearn which types are strong and\nweak against your POKéMON's type.$",,,
+Route43_Text_CamperSpencerAfter,The Lake of Rage is calm again.\nWe're going to camp there tonight!$,El Lago de la Furia vuelve a estar\nen calma. ¡Esta noche acampamos allí!$,,SE
+Route43_Text_CamperSpencerBeaten,Losing isn't fun at all…$,Perder no tiene ninguna gracia…$,,SE
+Route43_Text_CamperSpencerSeen,I can do so much with my\nPokémon--it's super-fun!$,Con mis Pokémon puedo hacer muchas\ncosas. ¡Es superdivertido!$,,SE
+Route43_Text_PicnickerTiffanyWantsPicnic,I'm having a picnic with Pokémon.\pWon't you join us?$,Estoy de pícnic con mis Pokémon.\p¿Te unes?$,,SE
+Route43_Text_TiffanyRematchDefeat,I played too much!$,¡He jugado demasiado!$,,SE
+Route43_Text_TiffanyRematchIntro,Are you going to Lake of Rage too?\pLet's play for a little while!$,¿Tú también vas al Lago de la Furia?\p¡Juguemos un rato!$,,SE
+Route43_Text_PokemaniacBenAfter,What else do I like besides\nPokémon?\pMary on the radio. I bet she's\ncute!$,"¿Qué me gusta además de los Pokémon?\pRosa, la de la radio. ¡Seguro que\nes mona!$",,SE
+Route43_Text_PokemaniacBenBeaten,How could you do this to me?$,¿Cómo has podido hacerme esto?$,,SE
+Route43_Text_PokemaniacBenSeen,I love Pokémon!\pThat's why I started--and why I'll\nkeep on collecting Pokémon!$,¡Me encantan los Pokémon!\p¡Por eso empecé a coleccionarlos y\npor eso seguiré haciéndolo!$,,SE
+Route43_Text_FisherMarvinAfter,Kurt's LURE BALL is the best for\ncatching hooked Pokémon.\pIt's much more effective than a\nUltra Ball.$,La CEBO BALL de César es la mejor para\ncapturar Pokémon que pican el anzuelo.\pEs mucho más eficaz que una Ultra Ball.$,,SE
+Route43_Text_FisherMarvinBeaten,"I lost, but I feel better anyway.$","He perdido, pero aun así me siento\nmejor.$",,SE
+Route43_Text_FisherMarvinSeen,I'm in a slump.\pMaybe it's the gear I'm using.\pLet's battle for a change of pace!$,Estoy en horas bajas.\pQuizá sea el equipo que uso.\p¡Luchemos para variar!$,,SE
+Route43_Text_PokemaniacRonAfter,It's okay for people to like\ndifferent types of Pokémon.\pPokémon isn't just about having the\nmost powerful one.$,Está bien que a cada uno le gusten\ntipos distintos de Pokémon.\pLos Pokémon no consisten solo en\ntener el más poderoso.$,,SE
+Route43_Text_PokemaniacRonBeaten,My Nidoking did pretty right on!$,¡Mi Nidoking lo ha hecho muy bien!$,,SE
+Route43_Text_PokemaniacRonSeen,Would you get this?\pSome rude trainer made fun of my\nPokémon!\pDarn it! My Pokémon's great!$,¿Te lo puedes creer?\p¡Alguien muy maleducado se ha burlado\nde mis Pokémon!\p¡Rayos! ¡Mis Pokémon son geniales!$,,SE
+Route43_Text_PokemaniacBrentAfter,I'd be happy just to own a single\nrare Pokémon.$,Me conformaría con tener un solo\nPokémon raro.$,,SE
+Route43_Text_BrentRematchDefeat,"Oh, my poor Pokémon! Darlings!$","¡Oh, mis pobres Pokémon! ¡Mis tesoros!$",,SE
+Route43_Text_BrentRematchIntro,Hey! Do you have any rare\nPokémon?$,¡Eh! ¿Tienes algún Pokémon raro?$,,SE
+Route43_Sign2,Route 43\pLake of Rage - Mahogany Town$,Ruta 43\pLago de la Furia - Pueblo Caoba$,,SE
+Route43_TrainerTips,"TRAINER TIPS\pAll POKéMON have pros and cons\ndepending on their types.\pIf their types differ, a higher-\nlevel POKéMON may lose in battle.\pLearn which types are strong and\nweak against your POKéMON's type.$","CONSEJOS PARA ENTRENADORES\pTodos los POKéMON tienen ventajas e\ninconvenientes según su tipo.\pSi los tipos son distintos, un POKéMON\nde más nivel puede perder el combate.\pAprende qué tipos son fuertes y\ndébiles contra el tipo de tus POKéMON.$",,SE

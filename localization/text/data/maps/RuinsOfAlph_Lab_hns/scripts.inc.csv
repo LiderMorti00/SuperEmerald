@@ -1,12 +1,12 @@
 key,en,es,status,notes
-RuinsOfAlph_Lab_Text_Scientist2,There are odd patterns drawn on\non the walls of the RUINS.\pThey must be the keys for\nunraveling the RUINS' mystery.$,,,
-RuinsOfAlph_Lab_Text_Scientist1,The RUINS are about 1500 years old.\pBut it's not known why they were\nbuilt--or by whom.$,,,
+RuinsOfAlph_Lab_Text_Scientist2,There are odd patterns drawn on\non the walls of the RUINS.\pThey must be the keys for\nunraveling the RUINS' mystery.$,En las paredes de las RUINAS hay\ndibujos extraños.\pDeben de ser la clave para desvelar\nel misterio de las RUINAS.$,,SE
+RuinsOfAlph_Lab_Text_Scientist1,The RUINS are about 1500 years old.\pBut it's not known why they were\nbuilt--or by whom.$,Las RUINAS tienen unos 1500 años.\pPero no se sabe por qué se\nconstruyeron ni quién lo hizo.$,,SE
 RuinsOfAlph_Lab_Text_DevelopDeviceToResurrectFossils,"I've been trying to develop a device\nthat resurrects Pokémon from fossils…\pAnd, it's working!$",Llevo siglos intentando crear\nun dispositivo para reanimar Pokémon\la partir de sus fósiles…\p¡Y por fin lo he conseguido!$,,PBH adapted
-RuinsOfAlph_Lab_Text_Fossils,Fossils found within the RUINS.\nMaybe there are more somewhere…$,,,
-RuinsOfAlph_Lab_Text_ReviveThisFossil,Oh! That's a {STR_VAR_1}!\nShall I bring it back to life?$,,,
-RuinsOfAlph_Lab_Text_BringFossil,"If you find a fossil, bring it to me.\nI can revive any kind of fossil!$",,,
-RuinsOfAlph_Lab_Text_FossilTakes,Leave it to me! It will take a little\nwhile. Go for a walk and come back!$,,,
-RuinsOfAlph_Lab_Text_FossilWorking,The machine is still working.\nPlease come back a bit later.$,,,
-RuinsOfAlph_Lab_Text_FossilDone,There you are! The fossil came back\nto life as {STR_VAR_1}!$,,,
-RuinsOfAlph_Lab_Text_ReceivedFossilMon,{PLAYER} received {STR_VAR_1}!$,,,
-RuinsOfAlph_Lab_Text_FossilNoRoom,Your party is full. Come back when\nyou have room for one more Pokémon.$,,,
+RuinsOfAlph_Lab_Text_Fossils,Fossils found within the RUINS.\nMaybe there are more somewhere…$,Fósiles hallados en las RUINAS.\nQuizá haya más en algún sitio…$,,SE
+RuinsOfAlph_Lab_Text_ReviveThisFossil,Oh! That's a {STR_VAR_1}!\nShall I bring it back to life?$,¡Oh! ¡Es un {STR_VAR_1}!\n¿Lo devuelvo a la vida?$,,SE
+RuinsOfAlph_Lab_Text_BringFossil,"If you find a fossil, bring it to me.\nI can revive any kind of fossil!$","Si encuentras un fósil, tráemelo.\n¡Puedo revivir cualquier clase de fósil!$",,SE
+RuinsOfAlph_Lab_Text_FossilTakes,Leave it to me! It will take a little\nwhile. Go for a walk and come back!$,¡Déjamelo a mí! Tardará un poco.\n¡Ve a dar un paseo y vuelve!$,,SE
+RuinsOfAlph_Lab_Text_FossilWorking,The machine is still working.\nPlease come back a bit later.$,"La máquina sigue funcionando.\nVuelve un poco más tarde, por favor.$",,SE
+RuinsOfAlph_Lab_Text_FossilDone,There you are! The fossil came back\nto life as {STR_VAR_1}!$,¡Aquí está! ¡El fósil ha vuelto a la\nvida como {STR_VAR_1}!$,,SE
+RuinsOfAlph_Lab_Text_ReceivedFossilMon,{PLAYER} received {STR_VAR_1}!$,¡{PLAYER} recibió {STR_VAR_1}!$,,SE
+RuinsOfAlph_Lab_Text_FossilNoRoom,Your party is full. Come back when\nyou have room for one more Pokémon.$,Tu equipo está lleno. Vuelve cuando\ntengas sitio para otro Pokémon.$,,SE

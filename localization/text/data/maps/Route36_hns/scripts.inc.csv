@@ -1,13 +1,13 @@
 key,en,es,status,notes
-Route36_Text_Lass1,"Be careful at night on this route!\pI saw a Pokémon that looked like\nGrowlithe, but it had a scary aura\lto it.$",,,
-Route36_Text_Lass2_ClearedSudowoodo,That odd tree disappeared without\na trace.\pOh! That tree was really a\nPokémon?$,,,
-Route36_Text_MeetArthur,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Arthur:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thursday belongs to me.\pMy brothers and sisters each have a\nfavorite spot. Route 36 is mine.$,,,
-Route36_Text_RockSmashGuy1,Wa-hey!\pI was going to snap that tree\nwith my straight-arm punch.\pBut I couldn't! I'm a failure!$,,,
-Route36_Text_PsychicMarkAfter,I'd be strong if only I could tell\nwhat my opponent was thinking.$,,,
-Route36_Text_PsychicMarkBeaten,I misread you!$,,,
-Route36_Text_PsychicMarkSeen,I'm going to read your thoughts!$,,,
-Route36_Text_SchoolboyAlan1Seen,"Thanks to my studies, I'm ready\nfor any Pokémon!$",,,
-Route36_Text_SchoolboyAlan1Beaten,Oops! Computation error?$,,,
-Route36_Text_SchoolboyAlanAfter,Darn. I study five hours a day too.\pThere's more to learning than just\nreading books.$,,,
-Route36_Text_Sign_RuinsNorth,Ruins of Alph\nNORTH ENTRANCE$,,,
-Route36_Text_Tips1,"TRAINER TIPS\nPOKéMON stats vary--even within\lthe same species.\pTheir stats may be similar at first.\pHowever, differences will become\npronounced as the POKéMON grow.$",,,
+Route36_Text_Lass1,"Be careful at night on this route!\pI saw a Pokémon that looked like\nGrowlithe, but it had a scary aura\lto it.$","¡Ten cuidado de noche en esta ruta!\pVi un Pokémon parecido a Growlithe,\npero tenía un aura que daba miedo.$",,SE
+Route36_Text_Lass2_ClearedSudowoodo,That odd tree disappeared without\na trace.\pOh! That tree was really a\nPokémon?$,Ese árbol raro desapareció sin dejar\nrastro.\p¡Oh! ¿Ese árbol era un Pokémon?$,,SE
+Route36_Text_MeetArthur,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Arthur:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thursday belongs to me.\pMy brothers and sisters each have a\nfavorite spot. Route 36 is mine.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Josué:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El jueves es mío.\pCada hermano tiene su rincón favorito.\nEl mío es la Ruta 36.$,,SE
+Route36_Text_RockSmashGuy1,Wa-hey!\pI was going to snap that tree\nwith my straight-arm punch.\pBut I couldn't! I'm a failure!$,¡Uaaah!\pIba a partir ese árbol con mi puñetazo\nde brazo recto.\p¡Pero no pude! ¡Soy un fracaso!$,,SE
+Route36_Text_PsychicMarkAfter,I'd be strong if only I could tell\nwhat my opponent was thinking.$,Sería fuerte si pudiera saber lo que\npiensa mi rival.$,,SE
+Route36_Text_PsychicMarkBeaten,I misread you!$,¡Te he leído mal!$,,SE
+Route36_Text_PsychicMarkSeen,I'm going to read your thoughts!$,¡Voy a leerte el pensamiento!$,,SE
+Route36_Text_SchoolboyAlan1Seen,"Thanks to my studies, I'm ready\nfor any Pokémon!$","¡Gracias a mis estudios, estoy listo\npara cualquier Pokémon!$",,SE
+Route36_Text_SchoolboyAlan1Beaten,Oops! Computation error?$,¡Uy! ¿Error de cálculo?$,,SE
+Route36_Text_SchoolboyAlanAfter,Darn. I study five hours a day too.\pThere's more to learning than just\nreading books.$,Vaya. Y eso que estudio cinco horas\nal día.\pAprender no es solo leer libros.$,,SE
+Route36_Text_Sign_RuinsNorth,Ruins of Alph\nNORTH ENTRANCE$,Ruinas Alfa\nENTRADA NORTE$,,SE
+Route36_Text_Tips1,"TRAINER TIPS\nPOKéMON stats vary--even within\lthe same species.\pTheir stats may be similar at first.\pHowever, differences will become\npronounced as the POKéMON grow.$","CONSEJOS PARA ENTRENADORES\nLas características de los POKéMON\lvarían, incluso dentro de una especie.\pAl principio pueden ser parecidas.\pPero las diferencias se notarán más\na medida que los POKéMON crezcan.$",,SE

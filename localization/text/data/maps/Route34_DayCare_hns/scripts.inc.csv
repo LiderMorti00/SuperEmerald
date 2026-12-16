@@ -3,7 +3,7 @@ Route34_Text_SeeWifeIfYoudLikeMeToRaiseMon,"I'm the DAY-CARE MAN.\pI help take c
 Route34_DayCare_Text_WouldYouLikeUsToRaiseAMon,I'm the DAY-CARE LADY.\pWe can raise Pokémon for you.\pWould you like us to raise one?$,Soy la Encargada de la Guardería.\pPodemos ocuparnos de tus Pokémon.\p¿Quieres que cuidemos de alguno?$,,PBH adapted
 Route34_DayCare_Text_Ditto,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ditto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tto!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ditto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tto!$,,SE
 Route34_DayCare_Text_ClerkBefore,I'm the DAY-CARE couple's son.\pI grew up watching Ditto play.\pSome days I could swear we had two\nEevee in here!$,Soy el hijo de la pareja de la\nGUARDERÍA.\pCrecí viendo jugar a Ditto.\p¡Algunos días juraría que aquí\nteníamos dos Eevee!$,,SE
-Route34_DayCare_Text_Bookshelf1,A BABY POKéMON encyclopedia!\pVOLUME 1: ALL ABOUT ABILITIES$,,,
-Route34_DayCare_Text_Bookshelf2,A BABY POKéMON encyclopedia!\pVOLUME 2: TYPICAL TYPES$,,,
-Route34_DayCare_Text_Bookshelf4,A BABY POKéMON encyclopedia!\pVOLUME 4: ADORABLE ACTIONS$,,,
-Route34_DayCare_Text_Bookshelf3,A BABY POKéMON encyclopedia!\pVOLUME 3: BABIES' CRIES$,,,
+Route34_DayCare_Text_Bookshelf1,A BABY POKéMON encyclopedia!\pVOLUME 1: ALL ABOUT ABILITIES$,¡Una enciclopedia de POKéMON BEBÉ!\pTOMO 1: TODO SOBRE LAS HABILIDADES$,,SE
+Route34_DayCare_Text_Bookshelf2,A BABY POKéMON encyclopedia!\pVOLUME 2: TYPICAL TYPES$,¡Una enciclopedia de POKéMON BEBÉ!\pTOMO 2: TIPOS TÍPICOS$,,SE
+Route34_DayCare_Text_Bookshelf4,A BABY POKéMON encyclopedia!\pVOLUME 4: ADORABLE ACTIONS$,¡Una enciclopedia de POKéMON BEBÉ!\pTOMO 4: GESTOS ADORABLES$,,SE
+Route34_DayCare_Text_Bookshelf3,A BABY POKéMON encyclopedia!\pVOLUME 3: BABIES' CRIES$,¡Una enciclopedia de POKéMON BEBÉ!\pTOMO 3: LLANTOS DE BEBÉ$,,SE

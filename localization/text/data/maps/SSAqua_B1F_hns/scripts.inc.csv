@@ -1,29 +1,29 @@
 key,en,es,status,notes
-SSAqua_B1F_Text_SailorJeffAfter,I guess I can't win if I don't\nget serious.$,,,
-SSAqua_B1F_Text_SailorJeffBeaten,"Win or lose, my break's over!$",,,
-SSAqua_B1F_Text_SailorJeffSeen,Nothing beats a battle when\nI'm on my break.$,,,
-SSAqua_B1F_Text_BlackbeltWaiAfter,I couldn't find the KARATE KING\nin Johto.\pHe's supposed to be training in\na cave somewhere.$,,,
-SSAqua_B1F_Text_BlackbeltWaiBeaten,Rocked and rolled over!$,,,
-SSAqua_B1F_Text_BlackbeltWaiSeen,I'm building up my legs by\nbracing\pagainst the ship's rocking!$,,,
-SSAqua_B1F_Text_SchoolboyNateAfter,Radios pick up strange signals\ninside the RUINS.$,,,
-SSAqua_B1F_Text_SchoolboyNateBeaten,Yaargh!$,,,
-SSAqua_B1F_Text_SchoolboyNateSeen,Do you know the Ruins of Alph?$,,,
-SSAqua_B1F_Text_TeacherShirleyAfter,We're on a field trip to the\nRUINS outside Violet.$,,,
-SSAqua_B1F_Text_TeacherShirleyBeaten,Aaack!$,,,
-SSAqua_B1F_Text_TeacherShirleySeen,Don't lay a finger on my\nstudents!$,,,
-SSAqua_B1F_Text_SchoolboyRickyAfter,I read that there are four of\nthose stone panels.$,,,
-SSAqua_B1F_Text_SchoolboyRickyBeaten,I was done in!$,,,
-SSAqua_B1F_Text_SchoolboyRickySeen,There are some odd stone panels\nin the Ruins of Alph.$,,,
-SSAqua_B1F_Text_PicnickerDebraAfter,"Saffron, Celadon… I hear there\nare many big cities in Kanto.$",,,
-SSAqua_B1F_Text_PicnickerDebraBeaten,Yow! You're too strong!$,,,
-SSAqua_B1F_Text_PicnickerDebraSeen,I'm so bored. Want to battle?$,,,
-SSAqua_B1F_Text_SailorKennethAfter,Eight badges! They must prove\nthat you've beaten\pgym leaders.\pNo wonder you're so good!$,,,
-SSAqua_B1F_Text_SailorKennethBeaten,My lack of training is obvious…$,,,
-SSAqua_B1F_Text_SailorKennethSeen,"I'm a sailor man!\pBut I'm training Pokémon, so I\ncan become the CHAMP!$",,,
-SSAqua_B1F_Text_FastShipOnDutySailorDirections,The dining room is up ahead.\pThe stairs at the end lead to\nthe CAPTAIN's cabin.$,,,
-SSAqua_B1F_Text_FisherJonahAfter,I plan to fish off\nVermilion's pier.$,,,
-SSAqua_B1F_Text_FisherJonahBeaten,I… I'm not bored anymore…$,,,
-SSAqua_B1F_Text_FisherJonahSeen,"Even though we're out on the\nsea, I can't fish!\pThis is boring! Let's battle!$",,,
+SSAqua_B1F_Text_SailorJeffAfter,I guess I can't win if I don't\nget serious.$,Supongo que no puedo ganar si no me\nlo tomo en serio.$,,SE
+SSAqua_B1F_Text_SailorJeffBeaten,"Win or lose, my break's over!$","¡Gane o pierda, se acabó mi descanso!$",,SE
+SSAqua_B1F_Text_SailorJeffSeen,Nothing beats a battle when\nI'm on my break.$,No hay nada como un combate en mi\nrato de descanso.$,,SE
+SSAqua_B1F_Text_BlackbeltWaiAfter,I couldn't find the KARATE KING\nin Johto.\pHe's supposed to be training in\na cave somewhere.$,No encontré al REY DEL KÁRATE en\nJohto.\pSe supone que entrena en alguna\ncueva.$,,SE
+SSAqua_B1F_Text_BlackbeltWaiBeaten,Rocked and rolled over!$,¡Me han zarandeado!$,,SE
+SSAqua_B1F_Text_BlackbeltWaiSeen,I'm building up my legs by\nbracing\pagainst the ship's rocking!$,¡Fortalezco las piernas aguantando\nel balanceo del barco!$,,SE
+SSAqua_B1F_Text_SchoolboyNateAfter,Radios pick up strange signals\ninside the RUINS.$,Las radios captan señales extrañas\ndentro de las RUINAS.$,,SE
+SSAqua_B1F_Text_SchoolboyNateBeaten,Yaargh!$,¡Yaaargh!$,,SE
+SSAqua_B1F_Text_SchoolboyNateSeen,Do you know the Ruins of Alph?$,¿Conoces las Ruinas Alfa?$,,SE
+SSAqua_B1F_Text_TeacherShirleyAfter,We're on a field trip to the\nRUINS outside Violet.$,Estamos de excursión a las RUINAS de\nlas afueras de Malva.$,,SE
+SSAqua_B1F_Text_TeacherShirleyBeaten,Aaack!$,¡Aaah!$,,SE
+SSAqua_B1F_Text_TeacherShirleySeen,Don't lay a finger on my\nstudents!$,¡No toques a mis alumnos!$,,SE
+SSAqua_B1F_Text_SchoolboyRickyAfter,I read that there are four of\nthose stone panels.$,He leído que hay cuatro de esos\npaneles de piedra.$,,SE
+SSAqua_B1F_Text_SchoolboyRickyBeaten,I was done in!$,¡Me han derrotado!$,,SE
+SSAqua_B1F_Text_SchoolboyRickySeen,There are some odd stone panels\nin the Ruins of Alph.$,En las Ruinas Alfa hay unos paneles\nde piedra muy raros.$,,SE
+SSAqua_B1F_Text_PicnickerDebraAfter,"Saffron, Celadon… I hear there\nare many big cities in Kanto.$","Azafrán, Azulona… Dicen que en Kanto\nhay muchas ciudades grandes.$",,SE
+SSAqua_B1F_Text_PicnickerDebraBeaten,Yow! You're too strong!$,¡Ay! ¡Eres demasiado fuerte!$,,SE
+SSAqua_B1F_Text_PicnickerDebraSeen,I'm so bored. Want to battle?$,Me aburro muchísimo. ¿Luchamos?$,,SE
+SSAqua_B1F_Text_SailorKennethAfter,Eight badges! They must prove\nthat you've beaten\pgym leaders.\pNo wonder you're so good!$,¡Ocho medallas! Deben de demostrar que\nhas vencido a\plos Líderes de Gimnasio.\p¡No me extraña que tengas tanto nivel!$,,SE
+SSAqua_B1F_Text_SailorKennethBeaten,My lack of training is obvious…$,Se nota mi falta de entrenamiento…$,,SE
+SSAqua_B1F_Text_SailorKennethSeen,"I'm a sailor man!\pBut I'm training Pokémon, so I\ncan become the CHAMP!$",¡Soy un hombre de mar!\pPero entreno Pokémon para llegar a\nser CAMPEÓN.$,,SE
+SSAqua_B1F_Text_FastShipOnDutySailorDirections,The dining room is up ahead.\pThe stairs at the end lead to\nthe CAPTAIN's cabin.$,El comedor está más adelante.\pLa escalera del final lleva al\ncamarote del CAPITÁN.$,,SE
+SSAqua_B1F_Text_FisherJonahAfter,I plan to fish off\nVermilion's pier.$,Pienso pescar en el muelle de Carmín.$,,SE
+SSAqua_B1F_Text_FisherJonahBeaten,I… I'm not bored anymore…$,Ya… Ya no me aburro…$,,SE
+SSAqua_B1F_Text_FisherJonahSeen,"Even though we're out on the\nsea, I can't fish!\pThis is boring! Let's battle!$",¡Estamos en alta mar y no puedo\npescar!\p¡Qué aburrimiento! ¡Luchemos!$,,SE
 SSAqua_B1F_Text_JugglerFritzAfter,"No more ships for me.\nNext time,\pI'm taking the Magnet Train.$",,,
 SSAqua_B1F_Text_JugglerFritzBeaten,I can't move anymore…$,,,
 SSAqua_B1F_Text_JugglerFritzSeen,Urrf… I'm seasick!$,,,

@@ -1,11 +1,11 @@
 key,en,es,status,notes
-Route37_Text_TwinsAnnAndAnne1_After,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ann:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can tell what my sister and\nmy Pokémon are thinking.$,,,
-Route37_Text_TwinsAnnAndAnne1_Beaten,{TEXT_COLORS RED LIGHT_RED WHITE}Ann & Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nnn… A little too\nstrong.$,,,
-Route37_Text_TwinsAnnAndAnne1_Seen,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ann:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Anne and I are in this\ntogether!$,,,
-Route37_Text_TwinsAnnAndAnne2_After,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We share the same feelings as\nour Pokémon.$,,,
-Route37_Text_TwinsAnnAndAnne2_Seen,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ann and I are in this\ntogether!$,,,
-Route37_Text_PsychicGreg_After,Putting Pokémon to sleep or paralyz-\ning them are good battle techniques.$,,,
-Route37_Text_PsychicGreg_Beaten,I lost. That's pretty sad…$,,,
-Route37_Text_PsychicGreg_Seen,Pokémon can't do a thing if they are\nasleep.\pI'll show you how scary that is!$,,,
-Route37_Text_Sunny_Meet,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sunny:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sunday is my favorite day!\pFrom here it's just a short walk\nto Ecruteak City.$,,,
-Route37_Text_Sign,Route 37\nEcruteak City AHEAD$,,,
+Route37_Text_TwinsAnnAndAnne1_After,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ann:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can tell what my sister and\nmy Pokémon are thinking.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ann:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sé lo que piensan mi hermana\ny mis Pokémon.$,,SE
+Route37_Text_TwinsAnnAndAnne1_Beaten,{TEXT_COLORS RED LIGHT_RED WHITE}Ann & Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nnn… A little too\nstrong.$,{TEXT_COLORS RED LIGHT_RED WHITE}Ann y Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mmm… Un poco\ndemasiado fuerte.$,,SE
+Route37_Text_TwinsAnnAndAnne1_Seen,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ann:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Anne and I are in this\ntogether!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ann:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Anne y yo estamos juntas\nen esto!$,,SE
+Route37_Text_TwinsAnnAndAnne2_After,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We share the same feelings as\nour Pokémon.$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sentimos lo mismo que nuestros\nPokémon.$,,SE
+Route37_Text_TwinsAnnAndAnne2_Seen,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ann and I are in this\ntogether!$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ann y yo estamos juntas\nen esto!$,,SE
+Route37_Text_PsychicGreg_After,Putting Pokémon to sleep or paralyz-\ning them are good battle techniques.$,Dormir o paralizar a los Pokémon son\nbuenas técnicas de combate.$,,SE
+Route37_Text_PsychicGreg_Beaten,I lost. That's pretty sad…$,He perdido. Qué pena…$,,SE
+Route37_Text_PsychicGreg_Seen,Pokémon can't do a thing if they are\nasleep.\pI'll show you how scary that is!$,Los Pokémon dormidos no pueden hacer\nnada.\p¡Te enseñaré lo terrible que es!$,,SE
+Route37_Text_Sunny_Meet,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sunny:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sunday is my favorite day!\pFrom here it's just a short walk\nto Ecruteak City.$,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Domingo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡El domingo es mi día\nfavorito!\pDesde aquí, Ciudad Iris está a un\npaseo.$",,SE
+Route37_Text_Sign,Route 37\nEcruteak City AHEAD$,Ruta 37\nCiudad Iris ADELANTE$,,SE
