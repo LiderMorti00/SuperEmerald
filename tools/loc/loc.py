@@ -259,6 +259,7 @@ class Charset:
     def width(self, line):
         line = re.sub(r"^\{TEXT_COLORS [A-Z_ ]+\}[^{]*\{TEXT_COLORS [A-Z_ ]+\} ?", "", line)
         line = re.sub(r"\{(PLAYER|RIVAL)\}", "MMMMMMM", line)
+        line = line.replace("{OA}", "o")
         line = re.sub(r"\{STR_VAR_\d\}", "MMMMMMMMMM", line)
         line = re.sub(r"\{[^}]*\}", "", line).replace("\\\"", "\"").replace("$", "")
         w = 0
@@ -284,6 +285,8 @@ def check_row(cs, file, row, lang, field_text):
         errs.append("must %s with '$' like the English text" % ("end" if en.endswith("$") else "not end"))
     if re.search(r'(?<!\\)"', tr):
         errs.append('unescaped " (write \\")')
+    if "{OA}" in tr and not field_text:
+        errs.append("{OA} only works in message box text (data/maps, data/scripts, data/text)")
     bad = cs.bad_chars(tr)
     if bad:
         errs.append("characters not in charmap.txt: " + " ".join(bad))
@@ -295,6 +298,9 @@ def check_row(cs, file, row, lang, field_text):
     if missing:
         warns.append("placeholders not used: " + " ".join(sorted(missing)))
     if field_text:
+        en_max = max(pg.count("\\n") for pg in en.split("\\p"))
+        if any(pg.count("\\n") > max(1, en_max) for pg in tr.split("\\p")):
+            errs.append("a page has more than two lines; use \\l to scroll or \\p for a new page")
         limit = max(208, max((cs.width(s) for s in re.split(r"\\[nlp]", en)), default=0))
         for seg in re.split(r"\\[nlp]", tr):
             w = cs.width(seg)

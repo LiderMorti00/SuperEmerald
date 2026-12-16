@@ -270,6 +270,7 @@
 #define PLACEHOLDER_ID_KYOGRE        0xC
 #define PLACEHOLDER_ID_GROUDON       0xD
 #define PLACEHOLDER_ID_REGION        0xE
+#define PLACEHOLDER_ID_OA            0xF // "o" or "a" by player gender, for Spanish text
 
 // battle placeholders are located in battle_message.h
 

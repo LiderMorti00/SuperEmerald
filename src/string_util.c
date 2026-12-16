@@ -570,6 +570,15 @@ static const u8 *ExpandPlaceholder_Region(void)
         return gText_Hoenn;
 }
 
+// Spanish adjective endings that agree with the player: "Bienvenid{OA}".
+static const u8 *ExpandPlaceholder_GenderEnding(void)
+{
+    if (gSaveBlock2Ptr->playerGender == MALE)
+        return COMPOUND_STRING("o");
+    else
+        return COMPOUND_STRING("a");
+}
+
 const u8 *GetExpandedPlaceholder(u32 id)
 {
     typedef const u8 *(*ExpandPlaceholderFunc)(void);
@@ -591,6 +600,7 @@ const u8 *GetExpandedPlaceholder(u32 id)
         [PLACEHOLDER_ID_KYOGRE]       = ExpandPlaceholder_Kyogre,
         [PLACEHOLDER_ID_GROUDON]      = ExpandPlaceholder_Groudon,
         [PLACEHOLDER_ID_REGION]       = ExpandPlaceholder_Region,
+        [PLACEHOLDER_ID_OA]           = ExpandPlaceholder_GenderEnding,
     };
 
     if (id >= ARRAY_COUNT(funcs))
