@@ -1,5 +1,5 @@
 key,en,es,status,notes
-gText_NoRibbonWinners,There are no RIBBON winners.,,,
+gText_NoRibbonWinners,There are no RIBBON winners.,No hay ganadores de Cintas.,,HnS adapted
 [POKENAV_MENUITEM_MAP],Check the map of this region,,,
 [POKENAV_MENUITEM_CONDITION],Check POKéMON in detail.,Mira los Pokémon en detalle.,,PBH
 [POKENAV_MENUITEM_MATCH_CALL],Call a registered TRAINER.,Llama a un entrenador registrado.,,PBH

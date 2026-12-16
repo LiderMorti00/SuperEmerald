@@ -3,7 +3,7 @@ SnowpointCity_House2_Text_PtNpc1,I hope you'll use trendy sayings in a\ntrendy w
 SnowpointCity_House2_EventScript_SNShardTutor_ByeT,Come back whenever you have Shards to\nshare!$,,,
 SnowpointCity_House2_EventScript_SNShardTutor_Hello,"If you'd share your colored Shards\nwith me, I can teach your Pokémon some\lmoves. Would you like me to teach a\lmove?$",,,
 SnowpointCity_House2_EventScript_SNShardTutor_Done,There! Your Pokémon learned the move.\nThank you for the Shards!$,,,
-SnowpointCity_House2_EventScript_SNShardTutor_WhichMon,Which Pokémon should learn it?$,,,
+SnowpointCity_House2_EventScript_SNShardTutor_WhichMon,Which Pokémon should learn it?$,¿Qué Pokémon quieres que lo aprenda?\p$,,HnS adapted
 SnowpointCity_House2_EventScript_SNShardTutor_PoorT,You don't have enough Shards for that\nmove.$,,,
 SnowpointCity_House2_EventScript_SNShardTutor_C7,"UPROAR costs 6 Yellow, 2 Green Shards.\nIs that all right?$",,,
 SnowpointCity_House2_EventScript_SNShardTutor_C6,"SWIFT costs 2 Blue, 2 Yellow, 4 Green\nShards. Is that all right?$",,,

@@ -1,7 +1,7 @@
 key,en,es,status,notes
-ViridianCity_Mart_Text_YouCameFromPallet,Hey!\nYou came from Pallet Town?$,,,
-ViridianCity_Mart_Text_TakeThisToProfOak,"You know Prof. Oak, right?\pHis order came in.\nCan I get you to take it to him?$",,,
-ViridianCity_Mart_Text_ReceivedOaksParcelFromClerk,{PLAYER} received Oak's PARCEL\nfrom the Pokémon MART clerk.$,,,
-ViridianCity_Mart_Text_SayHiToOakForMe,"Okay, thanks! Please say hi to\nProf. Oak for me, too.$",,,
-ViridianCity_Mart_Text_ShopDoesGoodBusinessInAntidotes,"This shop does good business in\nANTIDOTES, I've heard.$",,,
-ViridianCity_Mart_Text_GotToBuySomePotions,I've got to buy some POTIONS.\pYou never know when your Pokémon\nwill need quick healing.$,,,
+ViridianCity_Mart_Text_YouCameFromPallet,Hey!\nYou came from Pallet Town?$,¡Oye!\n¿Vienes de Pueblo Paleta?$,,HnS adapted
+ViridianCity_Mart_Text_TakeThisToProfOak,"You know Prof. Oak, right?\pHis order came in.\nCan I get you to take it to him?$",¿Conoces al Profesor Oak?\pTiene correo.\n¿Se lo puedes llevar?$,,HnS adapted
+ViridianCity_Mart_Text_ReceivedOaksParcelFromClerk,{PLAYER} received Oak's PARCEL\nfrom the Pokémon MART clerk.$,¡El empleado de la Tienda Pkmn le\ndio a {PLAYER} el Correo de Oak!$,,HnS adapted
+ViridianCity_Mart_Text_SayHiToOakForMe,"Okay, thanks! Please say hi to\nProf. Oak for me, too.$","¡Bueno, gracias!\n¡Saluda al Prof. Oak de mi parte!$",,HnS adapted
+ViridianCity_Mart_Text_ShopDoesGoodBusinessInAntidotes,"This shop does good business in\nANTIDOTES, I've heard.$","En esta tienda venden muchos\nAntídotos, creo.$",,HnS adapted
+ViridianCity_Mart_Text_GotToBuySomePotions,I've got to buy some POTIONS.\pYou never know when your Pokémon\nwill need quick healing.$,Yo tengo algunas Pociones.\pNunca sabes cuándo pueden\nnecesitarlas tus Pokémon.$,,HnS adapted

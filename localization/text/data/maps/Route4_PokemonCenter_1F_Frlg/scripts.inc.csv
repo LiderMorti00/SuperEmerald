@@ -1,12 +1,12 @@
 key,en,es,status,notes
-Route4_PokemonCenter_1F_Text_CanHaveSixMonsWithYou,"Okay, set six Poké Balls in my\nbelt…\pYeah, that'll do it. At most, you\ncan have six Pokémon with you.$",,,
+Route4_PokemonCenter_1F_Text_CanHaveSixMonsWithYou,"Okay, set six Poké Balls in my\nbelt…\pYeah, that'll do it. At most, you\ncan have six Pokémon with you.$",Tengo 6 Poké Balls en mi cinturón.\pPuedes llevar 6 Pokémon como\nmucho.$,,HnS adapted
 Route4_PokemonCenter_1F_Text_TeamRocketAttacksCerulean,"Team Rocket used to attack Cerulean\ncitizens all the time…\pThankfully, those days are over.\nThey're hardly in the news anymore.$",,,
-Route4_PokemonCenter_1F_Text_LaddieBuyMagikarpForJust500,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello there, laddie!\nHave I got a deal just for you!\pI'll let you have a secret Pokémon\n- a Magikarp - for just ¥500!\pSo, you'll buy it, am I right?$",,,
-Route4_PokemonCenter_1F_Text_SweetieBuyMagikarpForJust500,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello there, sweetie pie!\nHave I got a deal just for you!\pI'll let you have a secret Pokémon\n- a Magikarp - for just ¥500!\pSo, you'll buy it, am I right?$",,,
-Route4_PokemonCenter_1F_Text_PaidOutrageouslyForMagikarp,{PLAYER} paid an outrageous ¥500\nand bought the Magikarp…$,,,
-Route4_PokemonCenter_1F_Text_OnlyDoingThisAsFavorToYou,No? You say no? I'm only doing this\nas a favor to you!$,,,
-Route4_PokemonCenter_1F_Text_NoRoomForMorePokemon,"There's no more room for any more\nPokémon, it looks like.$",,,
-Route4_PokemonCenter_1F_Text_YoullNeedMoreMoney,You'll need more money than that!$,,,
-Route4_PokemonCenter_1F_Text_IDontGiveRefunds,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, I don't give refunds.\nYou knew what you were getting!$",,,
-Route4_PokemonCenter_1F_Text_ShouldStoreMonsUsingPC,"Sometimes, you'll have too many\nPokémon with you to add any more.\pIn that case, you should just\nstore some using any PC.$",,,
-Route4_PokemonCenter_1F_Text_ItsANewspaper,It's a newspaper.$,,,
+Route4_PokemonCenter_1F_Text_LaddieBuyMagikarpForJust500,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello there, laddie!\nHave I got a deal just for you!\pI'll let you have a secret Pokémon\n- a Magikarp - for just ¥500!\pSo, you'll buy it, am I right?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hombre:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, majo!\n¡Tengo una oferta sólo para ti!\p¡Te daré un Magikarp por 500¥\nde nada!\p¿Qué dices?$",,HnS adapted
+Route4_PokemonCenter_1F_Text_SweetieBuyMagikarpForJust500,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello there, sweetie pie!\nHave I got a deal just for you!\pI'll let you have a secret Pokémon\n- a Magikarp - for just ¥500!\pSo, you'll buy it, am I right?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hombre:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, maja!\n¡Tengo una oferta sólo para ti!\p¡Te daré un Magikarp por 500¥\nde nada!\p¿Qué dices?$",,HnS adapted
+Route4_PokemonCenter_1F_Text_PaidOutrageouslyForMagikarp,{PLAYER} paid an outrageous ¥500\nand bought the Magikarp…$,{PLAYER} pagó la cantidad de 500¥\ny compró el Magikarp...$,,HnS adapted
+Route4_PokemonCenter_1F_Text_OnlyDoingThisAsFavorToYou,No? You say no? I'm only doing this\nas a favor to you!$,¿No? ¡Pues lo hacía como favor!$,,HnS
+Route4_PokemonCenter_1F_Text_NoRoomForMorePokemon,"There's no more room for any more\nPokémon, it looks like.$",Mmmm... Tienes demasiados Pokémon.\nNo queda sitio para éste...$,,HnS adapted
+Route4_PokemonCenter_1F_Text_YoullNeedMoreMoney,You'll need more money than that!$,¡No tienes suficiente dinero!$,,HnS
+Route4_PokemonCenter_1F_Text_IDontGiveRefunds,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, I don't give refunds.\nYou knew what you were getting!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hombre:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bueno, yo no devuelvo\ndinero. ¡Sabías lo que comprabas!$",,HnS adapted
+Route4_PokemonCenter_1F_Text_ShouldStoreMonsUsingPC,"Sometimes, you'll have too many\nPokémon with you to add any more.\pIn that case, you should just\nstore some using any PC.$","A veces llevarás demasiados Pokémon\ny no podrás añadir más.\pEn ese caso, guarda algunos en\ncualquier PC.$",,HnS adapted
+Route4_PokemonCenter_1F_Text_ItsANewspaper,It's a newspaper.$,Es un periódico.$,,HnS

@@ -736,7 +736,7 @@ sText_TerrainReturnedToNormal,The terrain returned to normal!,¡El terreno volvi
 [STRINGID_ABILITYSHIELDPROTECTS],{B_ATK_NAME_WITH_PREFIX}'s Ability is protected by the effects of its {B_LAST_ITEM}!,¡La habilidad de {B_ATK_NAME_WITH_PREFIX} está protegida por los efectos de su {B_LAST_ITEM}!,,PBH
 [STRINGID_MONTOOSCAREDTOMOVE],{B_ATK_NAME_WITH_PREFIX} is too scared to move!,¡{B_ATK_NAME_WITH_PREFIX} tiene demasiado miedo para moverse!,,SE
 [STRINGID_GHOSTGETOUTGETOUT],Ghost: Get out…… Get out……,Fantasma: Fuera… Fuera…,,SE
-[STRINGID_SILPHSCOPEUNVEILED],SILPH SCOPE unveiled the GHOST's\nidentity!,¡El Scope Silph reveló la identidad\ndel Fantasma!,,SE
+[STRINGID_SILPHSCOPEUNVEILED],SILPH SCOPE unveiled the GHOST's\nidentity!,¡El Visor Silph reveló la identidad\ndel Fantasma!,,SE
 [STRINGID_GHOSTWASMAROWAK],The GHOST was Marowak!\p,¡El Fantasma era Marowak!\p,,SE
 [STRINGID_TRAINER1MON1COMEBACK],"{B_TRAINER1_NAME}: {B_OPPONENT_MON1_NAME}, come back!","{B_TRAINER1_NAME}: ¡{B_OPPONENT_MON1_NAME}, vuelve!",,SE
 [STRINGID_THREWROCK],{B_PLAYER_NAME} threw a ROCK\nat the {B_OPPONENT_MON1_NAME}!,¡{B_PLAYER_NAME} lanzó una roca\na {B_OPPONENT_MON1_NAME}!,,SE

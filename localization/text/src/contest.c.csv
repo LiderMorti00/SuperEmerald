@@ -1,45 +1,45 @@
 key,en,es,status,notes
-gText_LinkStandby4,Link standby!,,,
-gText_AppealNumWhichMoveWillBePlayed,Appeal no. {STR_VAR_1}!\nWhich move will be played?,,,
-gText_AppealNumButItCantParticipate,Appeal no. {STR_VAR_1}!\nBut it can't participate!,,,
-gText_MonAppealedWithMove,{STR_VAR_1} appealed with\n{STR_VAR_2}!,,,
-gText_MonWasWatchingOthers,{STR_VAR_1} was watching\nthe others.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_AllOutOfAppealTime,We're all out of\nAppeal Time!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_JudgeLookedAtMonExpectantly,The JUDGE looked at\n{STR_VAR_1} expectantly.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_AppealComboWentOverWell,The appeal combo went\nover well.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_AppealComboWentOverVeryWell,The appeal combo went\nover very well.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_AppealComboWentOverExcellently,The appeal combo went\nover excellently.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_MonWasTooNervousToMove,{STR_VAR_1} was too\nnervous to move.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_CouldntImproveItsCondition,But it couldn't improve\nits condition…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_BadConditionResultedInWeakAppeal,Its bad condition\nresulted in a weak appeal.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_MonWasUnaffected,{STR_VAR_1} was\nunaffected.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_RepeatedAppeal,{STR_VAR_1} disappointed\nby repeating an appeal.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_MonsXWentOverGreat,{STR_VAR_1}'s {STR_VAR_3}\nwent over great.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_MonsXDidntGoOverWell,{STR_VAR_1}'s {STR_VAR_3}\ndidn't go over well here…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_MonsXGotTheCrowdGoing,{STR_VAR_1}'s {STR_VAR_3}\ngot the crowd going.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_MonCantAppealNextTurn,{STR_VAR_1} can't appeal\nnext turn…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_AttractedCrowdsAttention,It attracted the crowd's\nattention.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_CrowdContinuesToWatchMon,The crowd continues to\nwatch {STR_VAR_3}.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
-gText_MonsMoveIsIgnored,{STR_VAR_1}'s\n{STR_VAR_2} is ignored.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,,
+gText_LinkStandby4,Link standby!,Conectando…,,HnS
+gText_AppealNumWhichMoveWillBePlayed,Appeal no. {STR_VAR_1}!\nWhich move will be played?,¡Exhibición n.º {STR_VAR_1}!\n¿Qué ataque vas a usar?,,HnS
+gText_AppealNumButItCantParticipate,Appeal no. {STR_VAR_1}!\nBut it can't participate!,¡Exhibición n.º {STR_VAR_1}!\n¡Pero no puede participar!,,HnS
+gText_MonAppealedWithMove,{STR_VAR_1} appealed with\n{STR_VAR_2}!,¡{STR_VAR_1} se exhibe\ncon {STR_VAR_2}!,,HnS
+gText_MonWasWatchingOthers,{STR_VAR_1} was watching\nthe others.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},{STR_VAR_1} estaba\nmirando a los otros.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_AllOutOfAppealTime,We're all out of\nAppeal Time!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},¡Se ha acabado el tiempo\nde exhibición!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_JudgeLookedAtMonExpectantly,The JUDGE looked at\n{STR_VAR_1} expectantly.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},El Juez miró a {STR_VAR_1}\ninteresado.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS adapted
+gText_AppealComboWentOverWell,The appeal combo went\nover well.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},El combo de exhibición\nfuncionó bien.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_AppealComboWentOverVeryWell,The appeal combo went\nover very well.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},El combo de exhibición\nfuncionó muy bien.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_AppealComboWentOverExcellently,The appeal combo went\nover excellently.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},El combo de exhibición\nfuncionó de maravilla.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_MonWasTooNervousToMove,{STR_VAR_1} was too\nnervous to move.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},{STR_VAR_1} no se pudo\nmover de puro nervio.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_CouldntImproveItsCondition,But it couldn't improve\nits condition…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},Pero no pudo mejorar\nsu forma.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_BadConditionResultedInWeakAppeal,Its bad condition\nresulted in a weak appeal.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},Su exhibición fue mala\ndebido a su baja forma.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_MonWasUnaffected,{STR_VAR_1} was\nunaffected.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},{STR_VAR_1} no se vio\nafectado.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_RepeatedAppeal,{STR_VAR_1} disappointed\nby repeating an appeal.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},{STR_VAR_1} decepcionó\nal repetir su exhibición.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_MonsXWentOverGreat,{STR_VAR_1}'s {STR_VAR_3}\nwent over great.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},¡Triunfo de {STR_VAR_1}\ncon {STR_VAR_3}!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_MonsXDidntGoOverWell,{STR_VAR_1}'s {STR_VAR_3}\ndidn't go over well here…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},{STR_VAR_1} ha fallado\ncon {STR_VAR_3}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_MonsXGotTheCrowdGoing,{STR_VAR_1}'s {STR_VAR_3}\ngot the crowd going.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},¡{STR_VAR_1} emociona\ncon {STR_VAR_3}!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_MonCantAppealNextTurn,{STR_VAR_1} can't appeal\nnext turn…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},{STR_VAR_1} no puede usar\nel próximo turno.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_AttractedCrowdsAttention,It attracted the crowd's\nattention.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},Atrajo la atención\ndel público.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_CrowdContinuesToWatchMon,The crowd continues to\nwatch {STR_VAR_3}.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},El público sigue\nobservando a {STR_VAR_3}.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
+gText_MonsMoveIsIgnored,{STR_VAR_1}'s\n{STR_VAR_2} is ignored.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},{STR_VAR_1}:\n{STR_VAR_2} no vale.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F},,HnS
 [CONTEST_CATEGORY_COOL].name,COOL,Carisma,,PBH adapted
-[CONTEST_CATEGORY_COOL].condition,coolness,,,
-[CONTEST_CATEGORY_COOL].generic,COOL Move,,,
-[CONTEST_CATEGORY_COOL].negativeTrait,shyness,,,
-[CONTEST_CATEGORY_BEAUTY].name,BEAUTY,,,
-[CONTEST_CATEGORY_BEAUTY].condition,beauty,,,
-[CONTEST_CATEGORY_BEAUTY].generic,BEAUTY Move,,,
-[CONTEST_CATEGORY_BEAUTY].negativeTrait,anxiety,,,
+[CONTEST_CATEGORY_COOL].condition,coolness,El carisma,,HnS
+[CONTEST_CATEGORY_COOL].generic,COOL Move,M. Carisma,,HnS adapted
+[CONTEST_CATEGORY_COOL].negativeTrait,shyness,timidez,,HnS
+[CONTEST_CATEGORY_BEAUTY].name,BEAUTY,BELLEZA,,HnS
+[CONTEST_CATEGORY_BEAUTY].condition,beauty,La belleza,,HnS
+[CONTEST_CATEGORY_BEAUTY].generic,BEAUTY Move,M. Belleza,,HnS adapted
+[CONTEST_CATEGORY_BEAUTY].negativeTrait,anxiety,ansiedad,,HnS
 [CONTEST_CATEGORY_CUTE].name,CUTE,Dulzura,,PBH adapted
-[CONTEST_CATEGORY_CUTE].condition,cuteness,,,
-[CONTEST_CATEGORY_CUTE].generic,CUTE Move,,,
-[CONTEST_CATEGORY_CUTE].negativeTrait,laziness,,,
+[CONTEST_CATEGORY_CUTE].condition,cuteness,La dulzura,,HnS
+[CONTEST_CATEGORY_CUTE].generic,CUTE Move,M. Dulzura,,HnS adapted
+[CONTEST_CATEGORY_CUTE].negativeTrait,laziness,pereza,,HnS
 [CONTEST_CATEGORY_SMART].name,SMART,Ingenio,,PBH adapted
-[CONTEST_CATEGORY_SMART].condition,smartness,,,
-[CONTEST_CATEGORY_SMART].generic,SMART Move,,,
-[CONTEST_CATEGORY_SMART].negativeTrait,hesitancy,,,
+[CONTEST_CATEGORY_SMART].condition,smartness,El ingenio,,HnS
+[CONTEST_CATEGORY_SMART].generic,SMART Move,M. Ingenio,,HnS adapted
+[CONTEST_CATEGORY_SMART].negativeTrait,hesitancy,indecisión,,HnS
 [CONTEST_CATEGORY_TOUGH].name,TOUGH,Dureza,,PBH adapted
-[CONTEST_CATEGORY_TOUGH].condition,toughness,,,
-[CONTEST_CATEGORY_TOUGH].generic,TOUGH Move,,,
+[CONTEST_CATEGORY_TOUGH].condition,toughness,La dureza,,HnS
+[CONTEST_CATEGORY_TOUGH].generic,TOUGH Move,M. Dureza,,HnS adapted
 [CONTEST_CATEGORY_TOUGH].negativeTrait,fear,Miedoso,,PBH adapted
 sRoundResultTexts@120afbb5,{STR_VAR_1} failed to\nstand out at all…{PAUSE_UNTIL_PRESS},{STR_VAR_1} no ha\ndestacado en absoluto…{PAUSE_UNTIL_PRESS},,PBH
 sRoundResultTexts@e6f86989,{STR_VAR_1} didn't stand\nout very much…{PAUSE_UNTIL_PRESS},{STR_VAR_1} no ha\ndestacado mucho…{PAUSE_UNTIL_PRESS},,PBH

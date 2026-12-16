@@ -1,5 +1,5 @@
 key,en,es,status,notes
-SafariZone_West_Text_RestHouse,REST HOUSE$,,,
-SafariZone_West_Text_PleaseFindWardensLostTeeth,REQUEST NOTICE\pPlease find the SAFARI WARDEN's\nlost GOLD TEETH.\lThey're around here somewhere.\pReward offered!\nContact: WARDEN$,,,
-SafariZone_West_Text_SearchForSecretHouse,TRAINER TIPS\pZone Exploration Campaign!\nThe Search for the SECRET HOUSE!$,,,
-SafariZone_West_Text_AreaSign,AREA 3\nEAST: CENTER AREA$,,,
+SafariZone_West_Text_RestHouse,REST HOUSE$,CASA DE REPOSO$,,HnS
+SafariZone_West_Text_PleaseFindWardensLostTeeth,REQUEST NOTICE\pPlease find the SAFARI WARDEN's\nlost GOLD TEETH.\lThey're around here somewhere.\pReward offered!\nContact: WARDEN$,Aviso\pEncuentra los Dentadura de Oro\nperdidos del Guarda del Safari.\lEstán por aquí.\p¡Se ofrece recompensa!\nContactar con el Guarda.$,,HnS adapted
+SafariZone_West_Text_SearchForSecretHouse,TRAINER TIPS\pZone Exploration Campaign!\nThe Search for the SECRET HOUSE!$,CONSEJOS PARA ENTRENADORES\p¡Operación Exploración de la zona!\n¡La búsqueda de la Casa Secreta!$,,HnS adapted
+SafariZone_West_Text_AreaSign,AREA 3\nEAST: CENTER AREA$,ZONA 3\nESTE: ZONA CENTRAL$,,HnS

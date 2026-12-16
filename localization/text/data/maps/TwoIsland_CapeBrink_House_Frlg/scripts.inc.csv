@@ -1,10 +1,10 @@
 key,en,es,status,notes
-Text_UltimateMoveThatMon,I perfected the ultimate move of\nits type…\pBut will no one take it for\nfuture use?\p…Hm? Hmmm!\pY-you…\nTh-that {STR_VAR_1}…$,,,
-Text_JustMistaken,…No…\nI was just mistaken.$,,,
-Text_AllowMeToTeachMonUltimateMove,Oh! This is the one!\nThis is the Pokémon!\pThis {STR_VAR_1} is worthy of\nlearning my ultimate move!\pWill you allow it?\pWill you allow your {STR_VAR_1} to\nlearn my {STR_VAR_2}?$,,,
-Text_YouRejectIt,"Gaah! You reject it?\nNo, I won't be dissuaded!$",,,
-Text_LetMeConferUltimateMove,"You will allow it?\pThen, let me confer my ultimate\n{STR_VAR_2} on your {STR_VAR_1}.\pGgggrah-awooo!$",,,
-Text_TaughtMove,"Gasp, gasp, gasp…\pI didn't think I could teach that\nmove while I still lived…$",,,
-Text_MakeBestUseOfMove,I implore you to make the best\nuse of that move and gain power!$,,,
-Text_PassedOnEverythingIKnow,"Gasp, gasp, gasp…\pI have no regrets now.\nI've passed on everything I know.\pNow I can live out my life knowing\nmy work is done.$",,,
-Text_FeelRejuvenated,"After I passed on my knowledge to\nyou, I felt so much relief.\pIn fact, I feel rejuvenated,\nas if I were younger again!$",,,
+Text_UltimateMoveThatMon,I perfected the ultimate move of\nits type…\pBut will no one take it for\nfuture use?\p…Hm? Hmmm!\pY-you…\nTh-that {STR_VAR_1}…$,"He perfeccionado el último\nmovimiento de este tipo...\pBueno, y ahora, ¿a quién se lo\nenseño?\pMmmm...\pEse {STR_VAR_1} tuyo...$",,HnS
+Text_JustMistaken,…No…\nI was just mistaken.$,"No, no...\nMe he equivocado...$",,HnS
+Text_AllowMeToTeachMonUltimateMove,Oh! This is the one!\nThis is the Pokémon!\pThis {STR_VAR_1} is worthy of\nlearning my ultimate move!\pWill you allow it?\pWill you allow your {STR_VAR_1} to\nlearn my {STR_VAR_2}?$,"¡Anda, éste es!\n¡Éste es el Pokémon!\p¡Este {STR_VAR_1} se merece\naprender mi último movimiento!\p¿Te parece bien?\p¿Quieres que le enseñe\nmi {STR_VAR_2} a tu {STR_VAR_1}?$",,HnS adapted
+Text_YouRejectIt,"Gaah! You reject it?\nNo, I won't be dissuaded!$","¡Aah! ¿Lo rechazas?\n¡No, no me disuadirás!$",,HnS
+Text_LetMeConferUltimateMove,"You will allow it?\pThen, let me confer my ultimate\n{STR_VAR_2} on your {STR_VAR_1}.\pGgggrah-awooo!$","¿Lo permites?\pEntonces, déjame conferir mi\n{STR_VAR_2} definitivo a tu\l{STR_VAR_1}.\p¡Ggggrah-auuuu!$",,HnS
+Text_TaughtMove,"Gasp, gasp, gasp…\pI didn't think I could teach that\nmove while I still lived…$",Qué emoción...\pNo pensé que llegara a enseñar\nal final el movimiento...$,,HnS
+Text_MakeBestUseOfMove,I implore you to make the best\nuse of that move and gain power!$,¡Te imploro que aproveches al\nmáximo ese movimiento y ganes poder!$,,HnS
+Text_PassedOnEverythingIKnow,"Gasp, gasp, gasp…\pI have no regrets now.\nI've passed on everything I know.\pNow I can live out my life knowing\nmy work is done.$","Uf, uf, uf…\pAhora no tengo remordimientos.\nHe transmitido todo lo que sé.\pAhora puedo vivir el resto de mi vida\nsabiendo que mi labor está hecha.$",,HnS
+Text_FeelRejuvenated,"After I passed on my knowledge to\nyou, I felt so much relief.\pIn fact, I feel rejuvenated,\nas if I were younger again!$","Tras transmitirte mi saber, sentí\nmucho alivio.\pDe hecho, ¡me siento rejuvenecido,\ncomo si volviera a ser joven!$",,HnS

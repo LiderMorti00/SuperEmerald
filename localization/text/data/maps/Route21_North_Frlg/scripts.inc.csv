@@ -1,10 +1,10 @@
 key,en,es,status,notes
-Route21_North_Text_RonaldIntro,You want to know if the fish are\nbiting?$,,,
-Route21_North_Text_RonaldDefeat,Dang!$,,,
-Route21_North_Text_RonaldPostBattle,I can't catch anything good.\nNot one good Pokémon to be had!$,,,
-Route21_North_Text_WadeIntro,I got a big haul!\nWanna go for it?$,,,
-Route21_North_Text_WadeDefeat,"Heheh, Magikarp just don't make\nthe grade, do they?$",,,
-Route21_North_Text_WadePostBattle,I seem to only catch Magikarp!$,,,
-Route21_North_Text_SpencerIntro,The sea cleanses my body and soul!$,,,
-Route21_North_Text_SpencerDefeat,Ayah!$,,,
-Route21_North_Text_SpencerPostBattle,"The sea is great and all, but I\nlike the mountains, too.$",,,
+Route21_North_Text_RonaldIntro,You want to know if the fish are\nbiting?$,¿Quieres saber si los peces pican?$,,HnS
+Route21_North_Text_RonaldDefeat,Dang!$,"¡Vale, vale!$",,HnS
+Route21_North_Text_RonaldPostBattle,I can't catch anything good.\nNot one good Pokémon to be had!$,¡No puedo pescar nada bueno!\n¡No hay ni un Pokémon bueno!$,,HnS adapted
+Route21_North_Text_WadeIntro,I got a big haul!\nWanna go for it?$,¡Tengo una gran red!\n¿Quieres probarla?$,,HnS
+Route21_North_Text_WadeDefeat,"Heheh, Magikarp just don't make\nthe grade, do they?$","¡Magikarp, qué bochorno!$",,HnS adapted
+Route21_North_Text_WadePostBattle,I seem to only catch Magikarp!$,¡Se ve que sólo pesco Magikarp!$,,HnS adapted
+Route21_North_Text_SpencerIntro,The sea cleanses my body and soul!$,¡El mar limpia mi cuerpo y mi\nalma!$,,HnS
+Route21_North_Text_SpencerDefeat,Ayah!$,¡Aaayyy!$,,HnS
+Route21_North_Text_SpencerPostBattle,"The sea is great and all, but I\nlike the mountains, too.$","¡He conseguido a mi Pokémon\nen el mar, y aquí lo entreno!$",,HnS adapted

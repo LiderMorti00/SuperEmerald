@@ -1,29 +1,29 @@
 key,en,es,status,notes
-Route9_Text_AliciaIntro,You have Pokémon with you!\nYou're mine!$,,,
-Route9_Text_AliciaDefeat,You deceived me…$,,,
-Route9_Text_AliciaPostBattle,The tunnel coming up is pitch-black\ninside.\pYou'll need FLASH to get through\nthere.$,,,
-Route9_Text_ChrisIntro,Who's that walking there with those\ngood-looking Pokémon?$,,,
-Route9_Text_ChrisDefeat,Out like a light!$,,,
-Route9_Text_ChrisPostBattle,Keep walking!$,,,
-Route9_Text_DrewIntro,I'm taking the Rock Tunnel to\ngo to Lavender…$,,,
-Route9_Text_DrewDefeat,Can't measure up…$,,,
-Route9_Text_DrewPostBattle,"Are you off to Rock Tunnel, too?$",,,
-Route9_Text_CaitlinIntro,Don't you dare patronize me!$,,,
-Route9_Text_CaitlinDefeat,No!\nYou're too much.$,,,
-Route9_Text_CaitlinPostBattle,You're obviously talented.\nGood luck to you!$,,,
-Route9_Text_JeremyIntro,"Bwahaha!\nGreat! I was bored, eh!$",,,
-Route9_Text_JeremyDefeat,"Keep it coming, eh!\pOh wait.\nI'm out of Pokémon!$",,,
-Route9_Text_JeremyPostBattle,"You sure had guts standing up to\nme there, eh?$",,,
-Route9_Text_BriceIntro,Hahaha!\nAren't you a little toughie!$,,,
-Route9_Text_BriceDefeat,What's that?$,,,
-Route9_Text_BricePostBattle,Hahaha!\nKids should be tough!$,,,
-Route9_Text_BrentIntro,I got up early every day to raise\nmy Pokémon from cocoons!$,,,
-Route9_Text_BrentDefeat,WHAT?\pWhat a total waste of time!$,,,
-Route9_Text_BrentPostBattle,I have to collect more than bugs\nto get stronger…$,,,
-Route9_Text_AlanIntro,Hahahaha!\nBring it on!$,,,
-Route9_Text_AlanDefeat,Hahahaha!\nYou beat me fair!$,,,
-Route9_Text_AlanPostBattle,Hahahaha!\nUs hearty guys always laugh!$,,,
-Route9_Text_ConnerIntro,"Go, my super BUG Pokémon!$",,,
-Route9_Text_ConnerDefeat,My bugs…$,,,
-Route9_Text_ConnerPostBattle,"If you don't like BUG Pokémon,\nyou bug me!$",,,
-Route9_Text_RouteSign,Route 9\nCerulean City - Rock Tunnel$,,,
+Route9_Text_AliciaIntro,You have Pokémon with you!\nYou're mine!$,¡Tienes algunos Pokémon!\n¡En guardia!$,,HnS adapted
+Route9_Text_AliciaDefeat,You deceived me…$,¡Me has dejado...!$,,HnS
+Route9_Text_AliciaPostBattle,The tunnel coming up is pitch-black\ninside.\pYou'll need FLASH to get through\nthere.$,El túnel que hay cerca de aquí\nestá muy oscuro.\pNecesitarás Destello para poder\ncruzarlo sin problemas.$,,HnS adapted
+Route9_Text_ChrisIntro,Who's that walking there with those\ngood-looking Pokémon?$,¿Quién anda por ahí con esos\nPokémon con tan buen aspecto?$,,HnS adapted
+Route9_Text_ChrisDefeat,Out like a light!$,¡Esto se acabó!$,,HnS
+Route9_Text_ChrisPostBattle,Keep walking!$,¡Sigue caminando!$,,HnS
+Route9_Text_DrewIntro,I'm taking the Rock Tunnel to\ngo to Lavender…$,¡Tomaré el Túnel Roca para ir\na Pueblo Lavanda!$,,HnS adapted
+Route9_Text_DrewDefeat,Can't measure up…$,¡Soy muy malo! ¡Buaaa!$,,HnS
+Route9_Text_DrewPostBattle,"Are you off to Rock Tunnel, too?$",¿Vas a ir también al Túnel Roca?$,,HnS adapted
+Route9_Text_CaitlinIntro,Don't you dare patronize me!$,¡No te atrevas a tratarme con\ncondescendencia!$,,HnS
+Route9_Text_CaitlinDefeat,No!\nYou're too much.$,¡Eres demasiado!$,,HnS
+Route9_Text_CaitlinPostBattle,You're obviously talented.\nGood luck to you!$,¡Tienes madera!\n¡Buena suerte!$,,HnS
+Route9_Text_JeremyIntro,"Bwahaha!\nGreat! I was bored, eh!$",¡Ja!\n¡Qué bien! ¡Me estaba aburriendo!$,,HnS
+Route9_Text_JeremyDefeat,"Keep it coming, eh!\pOh wait.\nI'm out of Pokémon!$","¡Sigue luchando!\pEspera, ¡si no tengo más Pokémon!$",,HnS adapted
+Route9_Text_JeremyPostBattle,"You sure had guts standing up to\nme there, eh?$","Tuviste agallas al plantarme cara\nahí, ¿eh?$",,HnS
+Route9_Text_BriceIntro,Hahaha!\nAren't you a little toughie!$,¡Jajaja!\n¡Vaya duro pequeñajo!$,,HnS
+Route9_Text_BriceDefeat,What's that?$,¿Qué ha pasado?$,,HnS
+Route9_Text_BricePostBattle,Hahaha!\nKids should be tough!$,"¡Vaya, sí que tienen fuerza\nlos niños de hoy!$",,HnS
+Route9_Text_BrentIntro,I got up early every day to raise\nmy Pokémon from cocoons!$,¡Madrugo todos los días para\ncuidar a mis Pokémon Capullo!$,,HnS adapted
+Route9_Text_BrentDefeat,WHAT?\pWhat a total waste of time!$,¿Qué?\p¡Qué gran pérdida de tiempo!$,,HnS adapted
+Route9_Text_BrentPostBattle,I have to collect more than bugs\nto get stronger…$,Tengo que recoger algo más que\nbichos para ser más fuerte...$,,HnS
+Route9_Text_AlanIntro,Hahahaha!\nBring it on!$,"¡Jajajaja!\n¡Venga, ven!$",,HnS
+Route9_Text_AlanDefeat,Hahahaha!\nYou beat me fair!$,¡Jajajaja!\n¡Me has ganado limpiamente!$,,HnS
+Route9_Text_AlanPostBattle,Hahahaha!\nUs hearty guys always laugh!$,¡Jajaja!\n¡Los más fuertes siempre reímos!$,,HnS
+Route9_Text_ConnerIntro,"Go, my super BUG Pokémon!$",¡Adelante mis geniales Pokémon\nBicho!$,,HnS adapted
+Route9_Text_ConnerDefeat,My bugs…$,Mis bichos...$,,HnS
+Route9_Text_ConnerPostBattle,"If you don't like BUG Pokémon,\nyou bug me!$",Desde luego a ti no te gustan\nlos Pokémon Bicho...$,,HnS adapted
+Route9_Text_RouteSign,Route 9\nCerulean City - Rock Tunnel$,Ruta 9:\nCiudad Celeste - Túnel Roca$,,HnS adapted

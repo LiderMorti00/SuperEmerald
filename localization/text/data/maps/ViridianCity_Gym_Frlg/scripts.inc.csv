@@ -6,31 +6,31 @@ ViridianCity_Gym_Text_GiovanniPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blu
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blue:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The EARTHBADGE is proof that\nyou beat every gym in Kanto.\pWith it, you can face the stronger\nElite Four and enter Mt. Silver.\pHere, take this TM too.$",,,
 ViridianCity_Gym_Text_ReceivedTM26FromGiovanni,{PLAYER} received TM26\nfrom Blue.$,,,
 ViridianCity_Gym_Text_ExplainTM26,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blue:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} TM26 contains EARTHQUAKE.\pIt's a powerful attack that causes\na massive tremor.$,,,
-ViridianCity_Gym_Text_YouDoNotHaveSpace,You do not have space for this!$,,,
-ViridianCity_Gym_Text_YujiIntro,Heh!\nYou must be running out of steam\lby now!$,,,
-ViridianCity_Gym_Text_YujiDefeat,I ran out of gas!$,,,
-ViridianCity_Gym_Text_YujiPostBattle,You'll need power to keep up with\nour gym leader.$,,,
-ViridianCity_Gym_Text_AtsushiIntro,Rrrroar!\nI'm working myself into a rage!$,,,
-ViridianCity_Gym_Text_AtsushiDefeat,Wargh!$,,,
-ViridianCity_Gym_Text_AtsushiPostBattle,I'm still not worthy!$,,,
-ViridianCity_Gym_Text_JasonIntro,"Pokémon and I, we make wonderful\nmusic together!$",,,
-ViridianCity_Gym_Text_JasonDefeat,You are in perfect harmony!$,,,
-ViridianCity_Gym_Text_JasonPostBattle,Do you know the identity of our\ngym leader?$,,,
-ViridianCity_Gym_Text_KiyoIntro,Karate is the ultimate form of\nmartial arts!$,,,
-ViridianCity_Gym_Text_KiyoDefeat,Aiyah!$,,,
-ViridianCity_Gym_Text_KiyoPostBattle,If my Pokémon were as good at\nkarate as I…$,,,
-ViridianCity_Gym_Text_WarrenIntro,The truly talented win with style.$,,,
-ViridianCity_Gym_Text_WarrenDefeat,I lost my grip!$,,,
-ViridianCity_Gym_Text_WarrenPostBattle,The leader will scold me for\nlosing this way…$,,,
-ViridianCity_Gym_Text_TakashiIntro,I'm the KARATE KING!\nYour fate rests with me!$,,,
-ViridianCity_Gym_Text_TakashiDefeat,Ayah!$,,,
-ViridianCity_Gym_Text_TakashiPostBattle,The Pokémon League?\nYou? Don't get cocky!$,,,
-ViridianCity_Gym_Text_ColeIntro,Your Pokémon will cower at the\ncrack of my whip!$,,,
-ViridianCity_Gym_Text_ColeDefeat,Yowch!\nWhiplash!$,,,
-ViridianCity_Gym_Text_ColePostBattle,Wait!\nI was just careless!$,,,
-ViridianCity_Gym_Text_SamuelIntro,"Viridian Gym was closed for a\nlong time.\pBut now, our leader is back!$",,,
-ViridianCity_Gym_Text_SamuelDefeat,I was beaten?$,,,
-ViridianCity_Gym_Text_SamuelPostBattle,You can go on to the Pokémon\nLEAGUE only by defeating our gym\lleader!$,,,
+ViridianCity_Gym_Text_YouDoNotHaveSpace,You do not have space for this!$,¡Llevas muchas cosas!$,,HnS
+ViridianCity_Gym_Text_YujiIntro,Heh!\nYou must be running out of steam\lby now!$,¡Je!\n¡Ya debes de estar sin fuerzas!$,,HnS
+ViridianCity_Gym_Text_YujiDefeat,I ran out of gas!$,¡Me he quedado sin fuerza!$,,HnS
+ViridianCity_Gym_Text_YujiPostBattle,You'll need power to keep up with\nour gym leader.$,¡Necesitas potencia para luchar\ncontra el Líder del Gimnasio!$,,HnS adapted
+ViridianCity_Gym_Text_AtsushiIntro,Rrrroar!\nI'm working myself into a rage!$,¡Grrrr!\n¡Me estoy poniendo furioso!$,,HnS
+ViridianCity_Gym_Text_AtsushiDefeat,Wargh!$,¡Rargh!$,,HnS
+ViridianCity_Gym_Text_AtsushiPostBattle,I'm still not worthy!$,¡Aún no soy digno!$,,HnS
+ViridianCity_Gym_Text_JasonIntro,"Pokémon and I, we make wonderful\nmusic together!$",¡Mis Pokémon y yo hacemos\nmuy buena música!$,,HnS adapted
+ViridianCity_Gym_Text_JasonDefeat,You are in perfect harmony!$,¡Estás en perfecta armonía!$,,HnS
+ViridianCity_Gym_Text_JasonPostBattle,Do you know the identity of our\ngym leader?$,¿Sabes quién es el Líder de\nnuestro Gimnasio?$,,HnS adapted
+ViridianCity_Gym_Text_KiyoIntro,Karate is the ultimate form of\nmartial arts!$,¡El karate es lo máximo en artes\nmarciales!$,,HnS
+ViridianCity_Gym_Text_KiyoDefeat,Aiyah!$,¡Ayyyy!$,,HnS
+ViridianCity_Gym_Text_KiyoPostBattle,If my Pokémon were as good at\nkarate as I…$,¡Si mis Pokémon fueran tan buenos\nen kárate como yo…!$,,HnS adapted
+ViridianCity_Gym_Text_WarrenIntro,The truly talented win with style.$,¡Los más hábiles ganan con estilo!$,,HnS
+ViridianCity_Gym_Text_WarrenDefeat,I lost my grip!$,¡He perdido el control!$,,HnS
+ViridianCity_Gym_Text_WarrenPostBattle,The leader will scold me for\nlosing this way…$,El Líder me regañará por\nperder de esta manera…$,,HnS adapted
+ViridianCity_Gym_Text_TakashiIntro,I'm the KARATE KING!\nYour fate rests with me!$,¡Soy el Rey del Karate!\n¡Te tengo en mis manos!$,,HnS adapted
+ViridianCity_Gym_Text_TakashiDefeat,Ayah!$,¡Aaah!$,,HnS
+ViridianCity_Gym_Text_TakashiPostBattle,The Pokémon League?\nYou? Don't get cocky!$,¿La Liga Pokémon? ¿Tú?\n¿Pero quién te crees que eres?$,,HnS adapted
+ViridianCity_Gym_Text_ColeIntro,Your Pokémon will cower at the\ncrack of my whip!$,¡Tus Pokémon se acobardarán ante\nel chasquido de mi látigo!$,,HnS adapted
+ViridianCity_Gym_Text_ColeDefeat,Yowch!\nWhiplash!$,¡Ay!\n¡Latigazo!$,,HnS
+ViridianCity_Gym_Text_ColePostBattle,Wait!\nI was just careless!$,¡Espera!\n¡No he tenido ningún cuidado!$,,HnS
+ViridianCity_Gym_Text_SamuelIntro,"Viridian Gym was closed for a\nlong time.\pBut now, our leader is back!$","¡El Gimnasio de Verde estuvo\ncerrado mucho tiempo, pero nuestro\lLíder ha vuelto!$",,HnS adapted
+ViridianCity_Gym_Text_SamuelDefeat,I was beaten?$,¿Me has ganado?$,,HnS
+ViridianCity_Gym_Text_SamuelPostBattle,You can go on to the Pokémon\nLEAGUE only by defeating our gym\lleader!$,¡Accederás a la Liga Pokémon\nsi ganas a nuestro Líder!$,,HnS adapted
 ViridianCity_Gym_Text_GymGuyAdvice,"Yo!\nHey there, champion!\pThe Viridian leader is Blue,\nProf. Oak's grandson.\pHe was the champion once, so this\nwill be the toughest of all the\lgym leaders.$",,,
 ViridianCity_Gym_Text_GymGuyPostVictory,"Blow me away! You beat Blue, the\nformer champion!$",,,
 ViridianCity_Gym_Text_GymStatue,Viridian POKéMON GYM\nLeader: Blue\pWinning Trainers:\nRed$,,,

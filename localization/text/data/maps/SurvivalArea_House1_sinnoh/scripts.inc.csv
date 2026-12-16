@@ -2,7 +2,7 @@ key,en,es,status,notes
 SurvivalArea_House1_EventScript_SNShardTutor_ByeT,Come back whenever you have Shards to\nshare!$,,,
 SurvivalArea_House1_EventScript_SNShardTutor_Hello,"If you'd share your colored Shards\nwith me, I can teach your Pokémon some\lmoves. Would you like me to teach a\lmove?$",,,
 SurvivalArea_House1_EventScript_SNShardTutor_Done,There! Your Pokémon learned the move.\nThank you for the Shards!$,,,
-SurvivalArea_House1_EventScript_SNShardTutor_WhichMon,Which Pokémon should learn it?$,,,
+SurvivalArea_House1_EventScript_SNShardTutor_WhichMon,Which Pokémon should learn it?$,¿Qué Pokémon quieres que lo aprenda?\p$,,HnS adapted
 SurvivalArea_House1_EventScript_SNShardTutor_PoorT,You don't have enough Shards for that\nmove.$,,,
 SurvivalArea_House1_EventScript_SNShardTutor_C16,"HEAT WAVE costs 4 Red, 2 Blue, 2 Green\nShards. Is that all right?$",,,
 SurvivalArea_House1_EventScript_SNShardTutor_C15,"BOUNCE costs 4 Red, 2 Yellow, 2 Green\nShards. Is that all right?$",,,

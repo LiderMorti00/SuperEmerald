@@ -1,8 +1,8 @@
 key,en,es,status,notes
-SilphCo_5F_Text_RocketsInUproarAboutIntruder,"Team Rocket is in an uproar over\nsome intruder.\pThat's you, right?$",,,
+SilphCo_5F_Text_RocketsInUproarAboutIntruder,"Team Rocket is in an uproar over\nsome intruder.\pThat's you, right?$","El Team Rocket está buscando\na un intruso.\pTe buscan a ti, ¿no?$",,HnS adapted
 SilphCo_5F_Text_SilphSecurity,We tightened security after the\nbreak-in. Staff use a CARD KEY.$,,,
-SilphCo_5F_Text_PorygonFirstVRMon,"It's a POKéMON REPORT!\pPOKéMON LAB created Porygon,\nthe first virtual-reality POKéMON.$",,,
-SilphCo_5F_Text_Over350TechniquesConfirmed,It's a POKéMON REPORT!\pOver 350 POKéMON techniques have\nbeen confirmed.$,,,
-SilphCo_5F_Text_SomeMonsEvolveWhenTraded,It's a POKéMON REPORT!\pSome POKéMON have been confirmed\nto evolve when they are traded.$,,,
-SilphCo_5F_Text_FloorSign,Silph Co. Head Office\n5F$,,,
+SilphCo_5F_Text_PorygonFirstVRMon,"It's a POKéMON REPORT!\pPOKéMON LAB created Porygon,\nthe first virtual-reality POKéMON.$","¡Un Informe sobre los Pokémon!\pPorygon, el primer Pokémon\nvirtual, se creó en el Laboratorio\lPokémon.$",,HnS adapted
+SilphCo_5F_Text_Over350TechniquesConfirmed,It's a POKéMON REPORT!\pOver 350 POKéMON techniques have\nbeen confirmed.$,¡Un Informe sobre los Pokémon!\p¡Confirmadas más de 350 técnicas\nPokémon!$,,HnS adapted
+SilphCo_5F_Text_SomeMonsEvolveWhenTraded,It's a POKéMON REPORT!\pSome POKéMON have been confirmed\nto evolve when they are traded.$,¡Un Informe sobre los Pokémon!\pSe ha confirmado que algunos\nPokémon evolucionan cuando\lse realiza un intercambio.$,,HnS adapted
+SilphCo_5F_Text_FloorSign,Silph Co. Head Office\n5F$,Oficina Central de Silph S.a.\nP4$,,HnS adapted
 SilphCo_5F_Text_RocketBossLookingForStrongMons,Those thugs that took over our\nbuilding…\pTheir BOSS said he was looking for\nstrong Pokémon.\pI'm glad our PRESIDENT came through\nit all safely.$,,,

@@ -1,16 +1,16 @@
 key,en,es,status,notes
-SevenIsland_SevaultCanyon_Entrance_Text_MiahIntro,Kyahaha!\nI'll flick you away effortlessly!$,,,
-SevenIsland_SevaultCanyon_Entrance_Text_MiahDefeat,Tch!\nToo strong for me!$,,,
-SevenIsland_SevaultCanyon_Entrance_Text_MiahPostBattle,"What's that?\nI don't act the way I look?\pHeh, that's a part of my strategy!$",,,
-SevenIsland_SevaultCanyon_Entrance_Text_MasonIntro,Howdy!\nAre you a member of my fan club?$,,,
-SevenIsland_SevaultCanyon_Entrance_Text_MasonDefeat,"Oh, so you're not a fan…\pWell, I can change that.\nLet me sing for you!$",,,
-SevenIsland_SevaultCanyon_Entrance_Text_MasonPostBattle,"Lalalah…\nMy Pokémon, I send them out,\lall the girls scream and shout!$",,,
-SevenIsland_SevaultCanyon_Entrance_Text_NicolasIntro,This island is too spread out…\nIt's not easy patrolling the place.$,,,
-SevenIsland_SevaultCanyon_Entrance_Text_NicolasDefeat,Uh-huh…$,,,
-SevenIsland_SevaultCanyon_Entrance_Text_NicolasPostBattle,"Trainers like you from cities,\nthey sure are tough.\pYou'll be headed for the TOWER,\nwon't you?$",,,
-SevenIsland_SevaultCanyon_Entrance_Text_MadelineIntro,I punish people who abuse\nPokémon!$,,,
-SevenIsland_SevaultCanyon_Entrance_Text_MadelineDefeat,You don't seem to be a problem\ntrainer.$,,,
-SevenIsland_SevaultCanyon_Entrance_Text_MadelinePostBattle,"If you treat your Pokémon with\nkindness, they'll understand.$",,,
+SevenIsland_SevaultCanyon_Entrance_Text_MiahIntro,Kyahaha!\nI'll flick you away effortlessly!$,¡Kiajaja!\n¡Te quitaré de en medio sin esfuerzo!$,,HnS
+SevenIsland_SevaultCanyon_Entrance_Text_MiahDefeat,Tch!\nToo strong for me!$,¡Tch!\n¡Demasiado fuerte para mí!$,,HnS
+SevenIsland_SevaultCanyon_Entrance_Text_MiahPostBattle,"What's that?\nI don't act the way I look?\pHeh, that's a part of my strategy!$","¿Cómo? ¿Que las apariencias\nengañan?\p¡Eh, es parte de mi estrategia!$",,HnS
+SevenIsland_SevaultCanyon_Entrance_Text_MasonIntro,Howdy!\nAre you a member of my fan club?$,"¡Hola, cara de bola!\n¿Eres de mi club de fans?$",,HnS
+SevenIsland_SevaultCanyon_Entrance_Text_MasonDefeat,"Oh, so you're not a fan…\pWell, I can change that.\nLet me sing for you!$","O sea, que de fan nada...\pPues ¿qué le vamos a hacer?\n¿Y si te canto un poco?$",,HnS
+SevenIsland_SevaultCanyon_Entrance_Text_MasonPostBattle,"Lalalah…\nMy Pokémon, I send them out,\lall the girls scream and shout!$","Lalalá…\nSaco a mis Pokémon,\ly todas las chicas gritan sin parar.$",,HnS adapted
+SevenIsland_SevaultCanyon_Entrance_Text_NicolasIntro,This island is too spread out…\nIt's not easy patrolling the place.$,"Esta isla tiene una extensión muy\nparticular, no es fácil patrullar.$",,HnS
+SevenIsland_SevaultCanyon_Entrance_Text_NicolasDefeat,Uh-huh…$,Ajá…$,,HnS
+SevenIsland_SevaultCanyon_Entrance_Text_NicolasPostBattle,"Trainers like you from cities,\nthey sure are tough.\pYou'll be headed for the TOWER,\nwon't you?$","Los Entrenadores de ciudad,\ncomo tú, deben de ser fuertes.\pTú irás a la Torre, ¿no?$",,HnS adapted
+SevenIsland_SevaultCanyon_Entrance_Text_MadelineIntro,I punish people who abuse\nPokémon!$,¡La gente que se pasa con los\nPokémon se las ve conmigo!$,,HnS adapted
+SevenIsland_SevaultCanyon_Entrance_Text_MadelineDefeat,You don't seem to be a problem\ntrainer.$,No pareces un Entrenador\nproblemático.$,,HnS adapted
+SevenIsland_SevaultCanyon_Entrance_Text_MadelinePostBattle,"If you treat your Pokémon with\nkindness, they'll understand.$","Si tratas a los Pokémon con\namabilidad, reaccionarán bien.$",,HnS adapted
 SevenIsland_SevaultCanyon_Entrance_Text_EveIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll team up with Jon and\nbattle together.$,,,
 SevenIsland_SevaultCanyon_Entrance_Text_EveDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me and Jon, we lost.\nEhehe.$",,,
 SevenIsland_SevaultCanyon_Entrance_Text_EvePostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going to work harder with\nJon.$,,,
@@ -19,4 +19,4 @@ SevenIsland_SevaultCanyon_Entrance_Text_JonIntro,"{TEXT_COLORS RED LIGHT_RED WHI
 SevenIsland_SevaultCanyon_Entrance_Text_JonDefeat,"{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I'm with Eve,\nit doesn't feel like I've lost!$",,,
 SevenIsland_SevaultCanyon_Entrance_Text_JonPostBattle,"{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I'm with Eve, I feel\ngiddy whether I win or lose.\pIt's magical!$",,,
 SevenIsland_SevaultCanyon_Entrance_Text_JonNotEnoughMons,"{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If it's with Eve, I'll be\nhappy to battle with you.\pSo, I'd like to make it a\ntwo-on-two battle, if I may.$",,,
-SevenIsland_SevaultCanyon_Entrance_Text_RouteSign,Sevault Canyon ENTRANCE\pTRAINERS are asked to refrain from\ndamaging plants in the CANYON.$,,,
+SevenIsland_SevaultCanyon_Entrance_Text_RouteSign,Sevault Canyon ENTRANCE\pTRAINERS are asked to refrain from\ndamaging plants in the CANYON.$,Entrada al Cañón Sétano\pSe ruega a los Entrenadores\nrespetar la vegetación del Cañón.$,,HnS adapted

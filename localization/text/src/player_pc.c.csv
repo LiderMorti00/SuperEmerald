@@ -2,7 +2,7 @@ key,en,es,status,notes
 sText_WithdrawItem,WITHDRAW ITEM,Recoger objeto,,PBH
 sText_DepositItem,DEPOSIT ITEM,Guardar objeto,,PBH
 sText_TossItem,TOSS ITEM,Tirar objeto,,PBH
-sText_Mailbox,MAILBOX,,,
+sText_Mailbox,MAILBOX,BUZÓN,,HnS
 sText_WithdrawHowManyItems,Withdraw how many\n{STR_VAR_1}?,¿Cuántos {STR_VAR_1}\nquieres guardar?,,PBH
 sText_WithdrawXItems,Withdrew {STR_VAR_2}\n{STR_VAR_1}.,Recogiste {STR_VAR_2}\n{STR_VAR_1}.,,PBH
 sText_NoRoomInBag,There is no more\nroom in the BAG.,No hay espacio en\nla mochila.,,PBH

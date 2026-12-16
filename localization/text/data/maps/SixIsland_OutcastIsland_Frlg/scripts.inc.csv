@@ -1,13 +1,13 @@
 key,en,es,status,notes
-SixIsland_OutcastIsland_Text_TylorIntro,I'm having no luck at all.\nA battle'd be a change of pace!$,,,
-SixIsland_OutcastIsland_Text_TylorDefeat,"Nope, no luck at all…$",,,
-SixIsland_OutcastIsland_Text_TylorPostBattle,"I can't very well go home without\ncatching something, though.$",,,
-SixIsland_OutcastIsland_Text_MymoIntro,Gasp… Gasp…\pI swam here from Six ISLE PORT\nin one go.$,,,
-SixIsland_OutcastIsland_Text_MymoDefeat,Gasp…\nGasp…$,,,
-SixIsland_OutcastIsland_Text_MymoPostBattle,I'm only at the halfway point…\nI'm beat…$,,,
-SixIsland_OutcastIsland_Text_NicoleIntro,"It's not so easy sending Pokémon\nout while swimming, you know?$",,,
-SixIsland_OutcastIsland_Text_NicoleDefeat,I didn't lose to you at swimming.\nThis doesn't bother me.$,,,
-SixIsland_OutcastIsland_Text_NicolePostBattle,Are you headed for the island up\npast here?\pI didn't see anything interesting\nthere.$,,,
+SixIsland_OutcastIsland_Text_TylorIntro,I'm having no luck at all.\nA battle'd be a change of pace!$,¡Qué mala suerte tengo hoy!\n¡Igual la cosa cambia si luchamos!$,,HnS
+SixIsland_OutcastIsland_Text_TylorDefeat,"Nope, no luck at all…$","Nada, hoy no tengo suerte…$",,HnS
+SixIsland_OutcastIsland_Text_TylorPostBattle,"I can't very well go home without\ncatching something, though.$",¡Pero es que no puedo volver\na casa con las manos vacías!$,,HnS
+SixIsland_OutcastIsland_Text_MymoIntro,Gasp… Gasp…\pI swam here from Six ISLE PORT\nin one go.$,Ufff... Ufff...\pVengo nadando desde el Puerto\nde Isla Exta sin parar.$,,HnS adapted
+SixIsland_OutcastIsland_Text_MymoDefeat,Gasp…\nGasp…$,Ufff...\nUfff...$,,HnS
+SixIsland_OutcastIsland_Text_MymoPostBattle,I'm only at the halfway point…\nI'm beat…$,Solo voy por la mitad…\nEstoy agotado…$,,HnS
+SixIsland_OutcastIsland_Text_NicoleIntro,"It's not so easy sending Pokémon\nout while swimming, you know?$","No es fácil sacar Pokémon mientras\nse nada, ¿lo sabías?$",,HnS adapted
+SixIsland_OutcastIsland_Text_NicoleDefeat,I didn't lose to you at swimming.\nThis doesn't bother me.$,"He perdido, pero seguro que\nnadando no me ganas.$",,HnS
+SixIsland_OutcastIsland_Text_NicolePostBattle,Are you headed for the island up\npast here?\pI didn't see anything interesting\nthere.$,¿Vas a la isla que hay al norte?\nYo no vi nada de interés.$,,HnS
 SixIsland_OutcastIsland_Text_AvaIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ava:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Let's have a two-on-two\nmarine battle!$,,,
 SixIsland_OutcastIsland_Text_AvaDefeat,"Ava: Oh, you're amazing!\nEven better, you're on your own!$",,,
 SixIsland_OutcastIsland_Text_AvaPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ava:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You know, I do prefer the\nsea over any pool.$",,,

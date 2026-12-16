@@ -8,13 +8,13 @@ gText_SelectWithoutRegisteredItem,An item in the BAG can be\nregistered to SELEC
 gText_PokemonTrainerSchoolEmail,There's an e-mail from POKéMON TRAINER\nSCHOOL.\p… … … … … …\pA POKéMON may learn up to four moves.\pA TRAINER's expertise is tested on the\nmove sets chosen for POKéMON.\p… … … … … …$,Tienes un correo electrónico de la\nEscuela de Entrenadores Pokémon.\pA ver…\p“Un Pokémon puede aprender\nhasta cuatro movimientos.\pLa habilidad de un Entrenador\nse aprecia por la combinación\lde movimientos de sus Pokémon.”\pQué interesante…$,,PBH adapted
 gText_PlayerHouseBootPC,{PLAYER} booted up the PC.$,{PLAYER} encendió el PC.$,,PBH
 gText_PokeblockLinkCanceled,The link was canceled.$,Se ha cancelado la conexión.$,,PBH
-gText_UnusedNicknameReceivedPokemon,Want to give a nickname to\nthe {STR_VAR_2} you received?$,,,
+gText_UnusedNicknameReceivedPokemon,Want to give a nickname to\nthe {STR_VAR_2} you received?$,¿Quieres ponerle un mote al\n{STR_VAR_2} que has recibido?$,,HnS
 gText_PlayerWhitedOut,{PLAYER} is out of usable\nPOKéMON!\p{PLAYER} whited out!$,¡A {PLAYER} no le quedan Pokémon!\p¡{PLAYER} perdió el conocimiento!$,,PBH adapted
 gText_FirstShouldRestoreMonsHealth,"First, you should restore your\nPOKéMON to full health.$","Primero, deberías restaurar la\nsalud de tus Pokémon al máximo.$",,PBH adapted
 gText_MonsHealedShouldBuyPotions,"Your POKéMON have been healed\nto perfect health.\pIf your POKéMON's energy, HP,\nis down, please come see us.\pIf you're planning to go far in the\nfield, you should buy some POTIONS\lat the POKéMON MART.\pWe hope you excel!$","Tus Pokémon han sido curados\na plena salud.\pSi la energía o los PS de tus Pokémon\nestán bajos, ven a vernos.\pSi planeas recorrer largas distancias,\ndeberías comprar algunas Pociones\len la Tienda Pokémon.\p¡Esperamos que destaques!$",,PBH adapted
 gText_MonsHealed,Your POKéMON have been healed\nto perfect health.\pWe hope you excel!$,Tus Pokémon han sido curados\na plena salud.\p¡Esperamos que destaques!$,,PBH adapted
 gText_HadQuiteAnExperienceTakeRest,MOM: {PLAYER}!\nWelcome home.\pIt sounds like you had quite\nan experience.\pMaybe you should take a quick\nrest.$,Mamá: {PLAYER}!\nBienvenido a casa.\pParece que tuviste toda\nuna experiencia.\pTal vez deberías descansar un poco.$,,PBH adapted
-gText_MomExplainHPGetPotions,"MOM: Oh, good! You and your\nPOKéMON are looking great.\pI just heard from {STR_VAR_1}.\pHe said that POKéMON's energy is\nmeasured in HP.\pIf your POKéMON lose their HP,\nyou can restore them at any\lPOKéMON CENTER.\pIf you're going to travel far away,\nthe smart TRAINER stocks up on\lPOTIONS at the POKéMON MART.\pMake me proud, honey!\pTake care!$",,,
+gText_MomExplainHPGetPotions,"MOM: Oh, good! You and your\nPOKéMON are looking great.\pI just heard from {STR_VAR_1}.\pHe said that POKéMON's energy is\nmeasured in HP.\pIf your POKéMON lose their HP,\nyou can restore them at any\lPOKéMON CENTER.\pIf you're going to travel far away,\nthe smart TRAINER stocks up on\lPOTIONS at the POKéMON MART.\pMake me proud, honey!\pTake care!$","Mamá: ¡Qué bien! Tus Pokémon y tú\nestáis estupendos.\pAcabo de hablar con {STR_VAR_1}.\pMe ha dicho que la energía de los\nPokémon se mide en PS.\pSi tus Pokémon pierden PS,\npuedes curarlos en cualquier\lCentro Pokémon.\pSi vas a viajar lejos, el Entrenador\nprevisor se abastece de\lPociones en la Tienda Pokémon.\p¡Hazme sentir orgullosa, cariño!\p¡Cuídate!$",,HnS adapted
 gText_RegisteredTrainerinPokeNav,Registered {STR_VAR_1} {STR_VAR_2}\nin the POKéNAV.$,Acabas de registrar a {STR_VAR_1}\n{STR_VAR_2} en el Pokénav.$,,PBH adapted
 gText_ComeBackWithSecretPower,"Do you know the TM SECRET POWER?\pOur group, we love the TM SECRET\nPOWER.\pOne of our members will give it to you.\nCome back and show me if you get it.\pWe'll accept you as a member and sell\nyou good stuff in secrecy.$","¿Conoces la MT Daño Secreto?\pNuestro grupo adora esta MT.\pUno de nuestros miembros te la va\na dar. Cuando la tengas, vuelve aquí.\pTe aceptaremos como miembro\ny te venderemos unas cosas geniales.$",,PBH adapted
 gText_PokerusExplanation,"Your POKéMON may be infected with\nPOKéRUS.\pLittle is known about the POKéRUS\nexcept that they are microscopic life-\lforms that attach to POKéMON.\pWhile infected, POKéMON are said to\ngrow exceptionally well.$","Es posible que algún Pokémon esté\ninfectado por el Pokérus.\pNo se sabe gran cosa del Pokérus, salvo\nque son formas de vida microscópicas\lque infectan a los Pokémon.\pAl parecer, los Pokémon infectados\nmejoran de una forma extraordinaria.$",,PBH adapted
@@ -22,13 +22,13 @@ gText_DoorOpenedFarAway,It sounded as if a door opened\nsomewhere far away.$,Par
 gText_BigHoleInTheWall,There is a big hole in the wall.$,Hay un gran agujero en la pared.$,,PBH
 gText_SorryWirelessClubAdjustments,I'm terribly sorry.\nThe POKéMON WIRELESS CLUB is\lundergoing adjustments now.$,"Lo siento, pero el Club\nInalámbrico Pokémon no está\ldisponible todavía.$",,PBH adapted
 gText_UndergoingAdjustments,It appears to be undergoing\nadjustments…$,Se ve que están dándole\nlos últimos retoques…$,,PBH
-gText_SorryTradeCenterInspections,I'm terribly sorry. The TRADE CENTER\nis undergoing inspections.$,,,
-gText_SorryRecordCornerPreparation,I'm terribly sorry. The RECORD CORNER\nis under preparation.$,,,
+gText_SorryTradeCenterInspections,I'm terribly sorry. The TRADE CENTER\nis undergoing inspections.$,Lo siento mucho. El Centro de Cambio\nestá en inspección.$,,HnS adapted
+gText_SorryRecordCornerPreparation,I'm terribly sorry. The RECORD CORNER\nis under preparation.$,Lo siento mucho. El Centro de Récords\nestá en preparación.$,,HnS adapted
 gText_PlayerHandedOverTheItem,{PLAYER} handed over the\n{STR_VAR_1}.$,¡{PLAYER} entregó {STR_VAR_1}!$,,PBH
 gText_ThankYouForAccessingMysteryGift,Thank you for accessing the\nMYSTERY GIFT System.$,Gracias por acceder al sistema\ndel Regalo Misterioso.$,,PBH adapted
 gText_PlayerFoundOneTMHM,{PLAYER} found one {STR_VAR_1}\n{STR_VAR_2}!$,¡{PLAYER} encontró {STR_VAR_1}\n{STR_VAR_2}!$,,PBH
-gText_PlayerFoundTMHMs,{PLAYER} found {STR_VAR_3} {STR_VAR_1}\n{STR_VAR_2}!$,,,
+gText_PlayerFoundTMHMs,{PLAYER} found {STR_VAR_3} {STR_VAR_1}\n{STR_VAR_2}!$,¡{PLAYER} encontró {STR_VAR_3}\n{STR_VAR_1} {STR_VAR_2}!$,,HnS
 gText_Sudowoodo_Attacked,The weird tree doesn't like the\nWAILMER PAIL!\pThe weird tree attacked!$,¡Al árbol extraño no le gusta\nel Cubo Wailmer!\p¡El árbol extraño atacó!$,,PBH adapted
 gText_LegendaryFlewAway,The {STR_VAR_1} flew away!$,¡El {STR_VAR_1} se ha marchado!$,,PBH
-gText_WantWhichFloor,Which floor do you want?$,,,
-Text_Gyaoo,Gyaoo!$,,,
+gText_WantWhichFloor,Which floor do you want?$,¿A qué planta quieres ir?$,,HnS
+Text_Gyaoo,Gyaoo!$,¡Gyaoo!$,,HnS

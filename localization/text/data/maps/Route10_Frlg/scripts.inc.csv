@@ -1,22 +1,22 @@
 key,en,es,status,notes
-Route10_Text_MarkIntro,"Wow, you came all the way here?\nMaybe you're a POKéMANIAC, too?\lWant to see my collection?$",,,
-Route10_Text_MarkDefeat,Humph.\nI'm not angry!$,,,
-Route10_Text_MarkPostBattle,I have more rare Pokémon at home!$,,,
-Route10_Text_ClarkIntro,Ha-hahah-ah-ha!$,,,
-Route10_Text_ClarkDefeat,Ha-haha!\nNot laughing!\lHa-hay fever! Haha-ha-choo!$,,,
-Route10_Text_ClarkPostBattle,Haha-ha-choo!\nHa-choo!\lSnort! Snivel!$,,,
-Route10_Text_HermanIntro,"Hi, kid!\nWant to see my Pokémon?$",,,
-Route10_Text_HermanDefeat,"Oh, no!\nMy Pokémon!$",,,
-Route10_Text_HermanPostBattle,I don't like you.\nI don't like anyone better than me!$,,,
-Route10_Text_HeidiIntro,I've been out at a Pokémon gym\na few times.\p…But I always lose.$,,,
-Route10_Text_HeidiDefeat,Ohh!\nAfter all my training!$,,,
-Route10_Text_HeidiPostBattle,I noticed some POKéMANIACS\nprowling around.\pCan you imagine? Them?\nUp here in the mountains?$,,,
-Route10_Text_TrentIntro,Ah!\nThis mountain air is delicious!$,,,
-Route10_Text_TrentDefeat,That cleared my head!$,,,
-Route10_Text_TrentPostBattle,I feel bloated on mountain air!$,,,
-Route10_Text_CarolIntro,I'm feeling a bit faint.\nI haven't hiked in some time.$,,,
-Route10_Text_CarolDefeat,I'm too tired.\nI wasn't up for it.$,,,
-Route10_Text_CarolPostBattle,The Pokémon here in the mountains\nare so chunky…\pI wish there were pink Pokémon\nwith a floral pattern!$,,,
-Route10_Text_RockTunnelDetourToLavender,Rock Tunnel\nDetour to Lavender Town$,,,
-Route10_Text_RockTunnel,Rock Tunnel$,,,
-Route10_Text_PowerPlant,Power Plant$,,,
+Route10_Text_MarkIntro,"Wow, you came all the way here?\nMaybe you're a POKéMANIAC, too?\lWant to see my collection?$",¿Eres como los Pokémaníacos?\n¿Quieres ver mi colección?$,,HnS adapted
+Route10_Text_MarkDefeat,Humph.\nI'm not angry!$,¿Qué?\n¡No estoy enfadado!$,,HnS
+Route10_Text_MarkPostBattle,I have more rare Pokémon at home!$,¡En casa tengo más Pokémon\nsuperraros!$,,HnS adapted
+Route10_Text_ClarkIntro,Ha-hahah-ah-ha!$,¡Ja-jajá-já!$,,HnS
+Route10_Text_ClarkDefeat,Ha-haha!\nNot laughing!\lHa-hay fever! Haha-ha-choo!$,¡Ja-jaja!\n¡No me estoy riendo!\l¡Es a-a-a-lergia! ¡Ja-ja-ja-chís!$,,HnS
+Route10_Text_ClarkPostBattle,Haha-ha-choo!\nHa-choo!\lSnort! Snivel!$,¡Ja-ja-ja-chís!\n¡Achís!\l¡Ñic! ¡Snif!$,,HnS
+Route10_Text_HermanIntro,"Hi, kid!\nWant to see my Pokémon?$","¡Eh, hola!\n¿Quieres ver mis Pokémon?$",,HnS adapted
+Route10_Text_HermanDefeat,"Oh, no!\nMy Pokémon!$","¡Oh, no!\n¡Mis Pokémon!$",,HnS adapted
+Route10_Text_HermanPostBattle,I don't like you.\nI don't like anyone better than me!$,No me caes bien.\n¡No me gusta nadie mejor que yo!$,,HnS
+Route10_Text_HeidiIntro,I've been out at a Pokémon gym\na few times.\p…But I always lose.$,He estado varias veces en un\nGimnasio Pokémon.\p¡Y he perdido siempre!$,,HnS adapted
+Route10_Text_HeidiDefeat,Ohh!\nAfter all my training!$,¡Oh!\n¡Después de todo mi entrenamiento!$,,HnS
+Route10_Text_HeidiPostBattle,I noticed some POKéMANIACS\nprowling around.\pCan you imagine? Them?\nUp here in the mountains?$,"Vi a unos Pokémaníacos merodeando.\p¿Te lo imaginas? ¿Ellos?\n¿Aquí arriba, en las montañas?$",,HnS adapted
+Route10_Text_TrentIntro,Ah!\nThis mountain air is delicious!$,¡Ah!\n¡Me encanta el aire de montaña!$,,HnS
+Route10_Text_TrentDefeat,That cleared my head!$,¡Me ha despejado la cabeza!$,,HnS
+Route10_Text_TrentPostBattle,I feel bloated on mountain air!$,A mí el aire de la montaña\nme atonta.$,,HnS
+Route10_Text_CarolIntro,I'm feeling a bit faint.\nI haven't hiked in some time.$,Me siento un poco mareado.\nHace tiempo que no hago senderismo.$,,HnS
+Route10_Text_CarolDefeat,I'm too tired.\nI wasn't up for it.$,Estoy demasiado cansado.\nNo estaba para esto.$,,HnS
+Route10_Text_CarolPostBattle,The Pokémon here in the mountains\nare so chunky…\pI wish there were pink Pokémon\nwith a floral pattern!$,¡Estos Pokémon son tan toscos!\p¡Debería haber alguno rosa con\nbonitas flores!$,,HnS adapted
+Route10_Text_RockTunnelDetourToLavender,Rock Tunnel\nDetour to Lavender Town$,Túnel Roca\nDesvío hacia Pueblo Lavanda.$,,HnS adapted
+Route10_Text_RockTunnel,Rock Tunnel$,Túnel Roca$,,HnS adapted
+Route10_Text_PowerPlant,Power Plant$,Central Energía$,,HnS adapted

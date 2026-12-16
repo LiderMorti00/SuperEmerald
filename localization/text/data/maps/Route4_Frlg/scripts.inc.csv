@@ -1,16 +1,16 @@
 key,en,es,status,notes
-Route4_Text_TrippedOverGeodude,"Ouch! I tripped over a rocky\nPokémon, Geodude!$",,,
-Route4_Text_CrissyIntro,I came to Mt. Moon in search of\nmushroom Pokémon.$,,,
-Route4_Text_CrissyDefeat,After all I did to catch them!$,,,
-Route4_Text_CrissyPostBattle,There might not be any more\nmushrooms here.\pI think I got them all.$,,,
-Route4_Text_MtMoonEntrance,Mt. Moon\nTunnel Entrance$,,,
-Route4_Text_RouteSign,Route 4\nMt. Moon - Cerulean City$,,,
-Text_MegaPunchTeach,"A punch of roaring ferocity!\pPacked with destructive power!\pWhen the chips are down,\nMEGA PUNCH is the ultimate attack!\lYou agree, yes?\pNow!\nLet me teach it to your Pokémon!$",,,
-Text_MegaPunchDeclined,You'll be back when you understand\nthe worth of MEGA PUNCH.$,,,
-Text_MegaPunchWhichMon,Fine!\nWhich Pokémon will learn it?$,,,
-Text_MegaPunchTaught,"Now, we are comrades in the way of\npunching!\pYou should go before you're seen\nby the misguided fool who trains\lonly his silly kicking over there.$",,,
-Text_MegaKickTeach,"A kick of brutal ferocity!\pPacked with destructive power!\pWhen you get right down to it,\nMEGA KICK is the ultimate attack!\lDon't you agree?\pOkay!\nI'll teach it to your Pokémon!$",,,
-Text_MegaKickDeclined,You'll come crawling back when you\nrealize the value of MEGA KICK.$,,,
-Text_MegaKickWhichMon,All right!\nWhich Pokémon wants to learn it?$,,,
-Text_MegaKickTaught,"Now, we are soul mates in the way\nof kicking!\pYou should run before you're seen\nby the deluded nitwit who trains\lonly simple punching over there.$",,,
-Route4_Text_PeopleLikeAndRespectBrock,"Oh, wow, that's the BOULDERBADGE!\nYou got it from Brock, didn't you?\pBrock is cool. He's not just tough.\nPeople like and respect him.\pI want to become a gym leader\nlike him.$",,,
+Route4_Text_TrippedOverGeodude,"Ouch! I tripped over a rocky\nPokémon, Geodude!$","¡Auch! ¡Tropecé con un Pokémon\nrocoso, Geodude!$",,HnS adapted
+Route4_Text_CrissyIntro,I came to Mt. Moon in search of\nmushroom Pokémon.$,Vine al Monte Moon en busca de\nPokémon seta.$,,HnS adapted
+Route4_Text_CrissyDefeat,After all I did to catch them!$,¡Oh! ¡Mi pobre hongo Pokémon!$,,HnS adapted
+Route4_Text_CrissyPostBattle,There might not be any more\nmushrooms here.\pI think I got them all.$,¡Puede que no haya más hongos\npor aquí!\pCreo que ya los tengo todos.$,,HnS
+Route4_Text_MtMoonEntrance,Mt. Moon\nTunnel Entrance$,Monte Moon:\nEntrada al túnel$,,HnS adapted
+Route4_Text_RouteSign,Route 4\nMt. Moon - Cerulean City$,Ruta 4:\nMonte Moon - Ciudad Celeste$,,HnS adapted
+Text_MegaPunchTeach,"A punch of roaring ferocity!\pPacked with destructive power!\pWhen the chips are down,\nMEGA PUNCH is the ultimate attack!\lYou agree, yes?\pNow!\nLet me teach it to your Pokémon!$","¡Un puñetazo con rabia\ncontenida!\p¡Condimentado con fuerza\ndescomunal!\p¡Cuando no queda energía,\nMegapuño es el ataque definitivo!\p¿Qué?\n¿Se lo enseño a algún Pokémon?$",,HnS adapted
+Text_MegaPunchDeclined,You'll be back when you understand\nthe worth of MEGA PUNCH.$,Volverás cuando entiendas el valor\nde Megapuño.$,,HnS adapted
+Text_MegaPunchWhichMon,Fine!\nWhich Pokémon will learn it?$,¿A qué Pokémon quieres que se\nlo enseñe?$,,HnS adapted
+Text_MegaPunchTaught,"Now, we are comrades in the way of\npunching!\pYou should go before you're seen\nby the misguided fool who trains\lonly his silly kicking over there.$","¡Ya usamos los puños de la\nmisma forma!\p¡Hala, vete antes de que le entren\nganas de luchar a mi colega:\les un flipado de las patadas!$",,HnS
+Text_MegaKickTeach,"A kick of brutal ferocity!\pPacked with destructive power!\pWhen you get right down to it,\nMEGA KICK is the ultimate attack!\lDon't you agree?\pOkay!\nI'll teach it to your Pokémon!$","¡Una patada de feroz brutalidad!\p¡Cargada de poder destructivo!\pAl fin y al cabo, ¡Megapatada es\nel ataque definitivo!\l¿No te parece?\p¡Vale!\n¡Se lo enseñaré a tu Pokémon!$",,HnS adapted
+Text_MegaKickDeclined,You'll come crawling back when you\nrealize the value of MEGA KICK.$,Volverás arrastrándote cuando\ncomprendas el valor de Megapatada.$,,HnS adapted
+Text_MegaKickWhichMon,All right!\nWhich Pokémon wants to learn it?$,¿A qué Pokémon quieres que se\nlo enseñe?$,,HnS adapted
+Text_MegaKickTaught,"Now, we are soul mates in the way\nof kicking!\pYou should run before you're seen\nby the deluded nitwit who trains\lonly simple punching over there.$","¡Ya damos patadas de la\nmisma forma!\p¡Hala, vete antes de que le entren\nganas de luchar a mi colega:\les un flipado de los puñetazos!$",,HnS
+Route4_Text_PeopleLikeAndRespectBrock,"Oh, wow, that's the BOULDERBADGE!\nYou got it from Brock, didn't you?\pBrock is cool. He's not just tough.\nPeople like and respect him.\pI want to become a gym leader\nlike him.$","¡Anda, la Medalla Roca!\nTe la ha dado Brock, ¿no?\pBrock es, además de fuerte, guay.\nTodos lo respetan y admiran mucho.\pYo quiero ser Líder de Gimnasio\ncomo él.$",,HnS adapted

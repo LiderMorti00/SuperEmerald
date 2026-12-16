@@ -1,5 +1,5 @@
 key,en,es,status,notes
-sText_OhABite,Oh! A bite!,,,
-sText_PokemonOnHook,A POKéMON's on the hook!{PAUSE_UNTIL_PRESS},,,
-sText_NotEvenANibble,Not even a nibble…{PAUSE_UNTIL_PRESS},,,
-sText_ItGotAway,It got away…{PAUSE_UNTIL_PRESS},,,
+sText_OhABite,Oh! A bite!,¡Oh! ¡Han picado!,,HnS
+sText_PokemonOnHook,A POKéMON's on the hook!{PAUSE_UNTIL_PRESS},¡Un Pokémon ha picado el anzuelo!{PAUSE_UNTIL_PRESS},,HnS adapted
+sText_NotEvenANibble,Not even a nibble…{PAUSE_UNTIL_PRESS},No pican…{PAUSE_UNTIL_PRESS},,HnS
+sText_ItGotAway,It got away…{PAUSE_UNTIL_PRESS},Se ha escapado…{PAUSE_UNTIL_PRESS},,HnS

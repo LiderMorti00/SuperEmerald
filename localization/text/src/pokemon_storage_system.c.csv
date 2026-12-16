@@ -1,7 +1,7 @@
 key,en,es,status,notes
-gText_JustOnePkmn,There is just one POKéMON with you.,,,
-gText_PartyFull,Your party is full!,,,
-gText_Box,BOX,,,
+gText_JustOnePkmn,There is just one POKéMON with you.,Sólo llevas contigo un Pokémon.,,HnS adapted
+gText_PartyFull,Your party is full!,¡Tu equipo está completo!,,HnS
+gText_Box,BOX,CAJA,,HnS
 [OPTION_WITHDRAW]@7ed6456c,WITHDRAW POKéMON,RETIRAR POKéMON,,PBH
 [OPTION_WITHDRAW]@a021c58c,Move POKéMON stored in BOXES to\nyour party.,Mueve el Pokémon almacenado en las Cajas\na tu equipo.,,PBH adapted
 [OPTION_DEPOSIT]@7d135b06,DEPOSIT POKéMON,DEPOSITAR POKéMON,,PBH
@@ -79,4 +79,4 @@ gPCText_Give,GIVE,Dar,,PBH adapted
 [MENU_POKECENTER],POKéCENTER,POKéCENTRO,,PBH
 [MENU_MACHINE],MACHINE,MAQUINA,,PBH
 [MENU_SIMPLE],SIMPLE,SENCILLO,,PBH
-[MENU_SELECT],SELECT,,,
+[MENU_SELECT],SELECT,ELEGIR,,HnS

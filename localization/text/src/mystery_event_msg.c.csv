@@ -8,5 +8,5 @@ gText_MysteryEventRareWord,A rare word has been added.,Se ha añadido una palabr
 gText_MysteryEventSentOver,{STR_VAR_1} was sent over!,¡Se ha enviado {STR_VAR_1}!,,PBH
 gText_MysteryEventFullParty,Your party is full.\n{STR_VAR_1} could not be sent over.,Tu equipo está completo.\nNo se puede enviar {STR_VAR_1}.,,PBH
 gText_MysteryEventNewTrainer,A new TRAINER has arrived in\nHOENN.,Ha llegado un nuevo Entrenador\na Hoenn.,,PBH adapted
-gText_MysteryEventNewAdversaryInBattleTower,A new adversary has arrived in the\nBATTLE TOWER.,,,
+gText_MysteryEventNewAdversaryInBattleTower,A new adversary has arrived in the\nBATTLE TOWER.,Ha llegado un nuevo rival\na la Torre Batalla.,,HnS adapted
 gText_MysteryEventCantBeUsed,This data can't be used in\nthis version.,No se pueden usar estos datos\nen esta versión.,,PBH

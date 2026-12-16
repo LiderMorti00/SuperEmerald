@@ -1,35 +1,35 @@
 key,en,es,status,notes
-Route15_Text_KindraIntro,I just got some Pokémon in trades.\nCan I try them out on you?$,,,
-Route15_Text_KindraDefeat,Not good enough!$,,,
-Route15_Text_KindraPostBattle,You can't change the nickname of\nany Pokémon you get in a trade.\pOnly the Original trainer can get\nthe nickname changed.$,,,
-Route15_Text_BeckyIntro,"You look gentle, so I think I can\nbeat you.\pI'll give it a go!$",,,
-Route15_Text_BeckyDefeat,"No, wrong!$",,,
-Route15_Text_BeckyPostBattle,I'm afraid of BIKERS. They look so\nugly and mean!$,,,
-Route15_Text_EdwinIntro,"When I whistle, I can summon bird\nPokémon.$",,,
-Route15_Text_EdwinDefeat,Ow!\nThat's tragic!$,,,
-Route15_Text_EdwinPostBattle,"Maybe I'm not cut out for battles.\nI'm not the right type, I guess.$",,,
-Route15_Text_ChesterIntro,"Hmm? My birds are shivering!\nYou're good, aren't you?$",,,
-Route15_Text_ChesterDefeat,Just as I thought!$,,,
-Route15_Text_ChesterPostBattle,"This is so obvious, you should know\nthis, but…\pMoves like EARTHQUAKE and FISSURE\nhave no effect on bird Pokémon.$",,,
-Route15_Text_GraceIntro,"Oh, you're a little cutie!\nSo like a darling Pokémon!$",,,
-Route15_Text_GraceDefeat,"You looked so cute, too!$",,,
-Route15_Text_GracePostBattle,I forgive you.\nI can take it.\lI'm a big girl now.$,,,
-Route15_Text_OliviaIntro,I raise Pokémon for protection\nbecause I live alone.$,,,
-Route15_Text_OliviaDefeat,Pokémon isn't about winning or\nlosing for me.$,,,
-Route15_Text_OliviaPostBattle,I love having my Pokémon greet me\nwhen I get home.\pIt's so reassuring.$,,,
-Route15_Text_ErnestIntro,"Hey, kid! C'mon!\nI just got these off some loser!$",,,
-Route15_Text_ErnestDefeat,Why not?$,,,
-Route15_Text_ErnestPostBattle,Life's too short.\nIt's cool to live as an outlaw.\lTeam Rocket RULES!$,,,
-Route15_Text_AlexIntro,"Fork over all your cash when you\nlose to me, kid!$",,,
-Route15_Text_AlexDefeat,That can't be true!$,,,
-Route15_Text_AlexPostBattle,I was just joking about the money.\nDon't take me all serious.$,,,
-Route15_Text_CeliaIntro,What's cool and happening?\nTrading Pokémon!$,,,
-Route15_Text_CeliaDefeat,I said trade!$,,,
-Route15_Text_CeliaPostBattle,I trade Pokémon with my friends\nall the time.$,,,
-Route15_Text_YazminIntro,Want to play with my Pokémon?$,,,
-Route15_Text_YazminDefeat,I was too impatient!$,,,
-Route15_Text_YazminPostBattle,I'll go train with weaker people.$,,,
-Route15_Text_RouteSign,Route 15\nWest to Fuchsia City$,,,
+Route15_Text_KindraIntro,I just got some Pokémon in trades.\nCan I try them out on you?$,¡Déjame probar los Pokémon\nque acabo de cambiar!$,,HnS adapted
+Route15_Text_KindraDefeat,Not good enough!$,¡No ha sido suficiente!$,,HnS
+Route15_Text_KindraPostBattle,You can't change the nickname of\nany Pokémon you get in a trade.\pOnly the Original trainer can get\nthe nickname changed.$,No puedes variar el mote de ningún\nPokémon que hayas cambiado.\p¡El Entrenador original es el\núnico que puede!$,,HnS adapted
+Route15_Text_BeckyIntro,"You look gentle, so I think I can\nbeat you.\pI'll give it a go!$",¡Pareces manejable!\n¡Creo que podría vencerte!\p¡Voy a intentarlo!$,,HnS
+Route15_Text_BeckyDefeat,"No, wrong!$","No, ¡muy mal!$",,HnS
+Route15_Text_BeckyPostBattle,I'm afraid of BIKERS. They look so\nugly and mean!$,"¡Me dan miedo los Motoristas,\nson gamberros, horribles!$",,HnS adapted
+Route15_Text_EdwinIntro,"When I whistle, I can summon bird\nPokémon.$",¡Silbando puedo llamar a los\npájaros Pokémon!$,,HnS adapted
+Route15_Text_EdwinDefeat,Ow!\nThat's tragic!$,¡Ay!\n¡Qué tragedia!$,,HnS
+Route15_Text_EdwinPostBattle,"Maybe I'm not cut out for battles.\nI'm not the right type, I guess.$",Puede que no esté hecho para\nluchar contra otros.$,,HnS
+Route15_Text_ChesterIntro,"Hmm? My birds are shivering!\nYou're good, aren't you?$","Mis pájaros están temblando.\nEres muy fuerte, ¿no?$",,HnS
+Route15_Text_ChesterDefeat,Just as I thought!$,¡Lo que pensaba!$,,HnS
+Route15_Text_ChesterPostBattle,"This is so obvious, you should know\nthis, but…\pMoves like EARTHQUAKE and FISSURE\nhave no effect on bird Pokémon.$","No sé si decirte esto, supongo\nque ya lo sabes...\p¿Sabías que los movimientos\ncomo Terremoto o Fisura\lno afectan a los pájaros?$",,HnS adapted
+Route15_Text_GraceIntro,"Oh, you're a little cutie!\nSo like a darling Pokémon!$","¡Oh, qué cosita más mona!\n¡Eres como un Pokémon adorable!$",,HnS adapted
+Route15_Text_GraceDefeat,"You looked so cute, too!$",¡Tú también parecías tan mono!$,,HnS
+Route15_Text_GracePostBattle,I forgive you.\nI can take it.\lI'm a big girl now.$,Te perdono.\nPuedo con ello.\lYa soy una chica mayor.$,,HnS
+Route15_Text_OliviaIntro,I raise Pokémon for protection\nbecause I live alone.$,¡Cuido Pokémon porque vivo sola\ny hacen que me sienta segura!$,,HnS adapted
+Route15_Text_OliviaDefeat,Pokémon isn't about winning or\nlosing for me.$,"Para mí, los Pokémon no son\nganar o perder.$",,HnS adapted
+Route15_Text_OliviaPostBattle,I love having my Pokémon greet me\nwhen I get home.\pIt's so reassuring.$,¡Me gusta ir a casa para estar\ncon mis Pokémon!\pEs una tranquilidad...$,,HnS adapted
+Route15_Text_ErnestIntro,"Hey, kid! C'mon!\nI just got these off some loser!$",¡Oye! ¡Ven aquí!\n¡Mira esto!$,,HnS
+Route15_Text_ErnestDefeat,Why not?$,¿Por qué no?$,,HnS
+Route15_Text_ErnestPostBattle,Life's too short.\nIt's cool to live as an outlaw.\lTeam Rocket RULES!$,"¡Sólo se vive una vez, y yo vivo\ncomo un forajido!\l¡Normas del Team Rocket!$",,HnS adapted
+Route15_Text_AlexIntro,"Fork over all your cash when you\nlose to me, kid!$","¡Suelta todo tu dinero si pierdes\ncontra mí, chaval!$",,HnS
+Route15_Text_AlexDefeat,That can't be true!$,¡No puede ser!$,,HnS
+Route15_Text_AlexPostBattle,I was just joking about the money.\nDon't take me all serious.$,"¡Oye, que lo del dinero era broma!\n¡No me hagas caso!$",,HnS
+Route15_Text_CeliaIntro,What's cool and happening?\nTrading Pokémon!$,¿Qué mola?\n¡Cambiar Pokémon!$,,HnS adapted
+Route15_Text_CeliaDefeat,I said trade!$,¡He dicho cambiar!$,,HnS
+Route15_Text_CeliaPostBattle,I trade Pokémon with my friends\nall the time.$,¡Cambio Pokémon con mis amigos!$,,HnS adapted
+Route15_Text_YazminIntro,Want to play with my Pokémon?$,¿Quieres jugar con mis Pokémon?$,,HnS adapted
+Route15_Text_YazminDefeat,I was too impatient!$,¡Estaba demasiado impaciente!$,,HnS
+Route15_Text_YazminPostBattle,I'll go train with weaker people.$,¡Me entrenaré con gente más débil!$,,HnS
+Route15_Text_RouteSign,Route 15\nWest to Fuchsia City$,"Ruta 15:\nCiudad Fucsia, al oeste$",,HnS adapted
 Route15_Text_MyaIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're perfect.\nHelp me train my little brother?$,,,
 Route15_Text_MyaDefeat,"Mya: Ron, you have to focus!\nConcentrate on what you're doing!$",,,
 Route15_Text_MyaPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, we'll turn it up.\nI'll add to our training menu!$",,,

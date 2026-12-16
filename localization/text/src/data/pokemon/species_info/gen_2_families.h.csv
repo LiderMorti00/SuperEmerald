@@ -123,10 +123,10 @@ description@237d91c0,"Wooper usually live in water but come\nout onto land seeki
 [SPECIES_QUAGSIRE].speciesName,Quagsire,Quagsire,,nombre
 description@847c7224,"A Quagsire hunts by leaving its mouth wide\nopen in water and waiting for its prey to\nblunder in. Because it doesn't move, it\ndoes not get very hungry.","Quagsire caza dejando las fauces\nabiertas en el agua y esperando a que su\npresa entre sin darse cuenta. Como se\nqueda quieto, no pasa mucha hambre.",,PBH adapted
 categoryName@5589cb6f,Poison Fish,Pez Veneno,,PBH
-description@cfce1c22,"After losing a territorial struggle,\nWooper began living on land.\nThe Pokémon changed over time, developing\na poisonous film to protect its body.",,,
+description@cfce1c22,"After losing a territorial struggle,\nWooper began living on land.\nThe Pokémon changed over time, developing\na poisonous film to protect its body.","Tras perder una disputa territorial,\nWooper empezó a vivir en tierra. Con el\ntiempo, desarrolló una película venenosa\npara protegerse.",,HnS
 [SPECIES_CLODSIRE].speciesName,Clodsire,Clodsire,,nombre
 categoryName@5a5a1c1c,Spiny Fish,Pez Púas,,PBH
-description@423f6280,"When attacked, this Pokémon will\nretaliate by sticking thick spines out\nfrom its body. It's a risky move\nthat puts everything on the line.",,,
+description@423f6280,"When attacked, this Pokémon will\nretaliate by sticking thick spines out\nfrom its body. It's a risky move\nthat puts everything on the line.","Si le atacan, responde sacando gruesas\npúas de su cuerpo. Es un movimiento\narriesgado en el que se lo juega todo.",,HnS
 [SPECIES_MURKROW].speciesName,Murkrow,Murkrow,,nombre
 categoryName@86dcb8d3,Darkness,Oscuridad,,PBH
 description@48c00639,Murkrow were feared as the alleged\nbearers of ill fortune. It shows strong\ninterest in anything that sparkles. It will\neven try to steal rings from women.,Murkrow ha sido temido y repudiado por\ntodos porque se cree que da mala suerte.\nLe encanta todo lo que resplandece. \nA las mujeres les roba los anillos.,,PBH adapted
@@ -151,7 +151,7 @@ description@6dd5de21,"Usually docile, a Wobbuffet strikes back\nferociously if i
 categoryName@bf5fedba,Long Neck,Grancuello,,PBH
 description@01f44220,"A Girafarig is an herbivore--it eats\ngrass and tree shoots. While it is eating,\nits tail makes chewing and swallowing\nmotions as if it were also eating.","Girafarig es herbívoro: come hierba\ny brotes de los árboles. Mientras se\nalimenta, mueve la cola como si también\nmasticara y tragara con ella.",,PBH adapted
 [SPECIES_FARIGIRAF].speciesName,Farigiraf,Farigiraf,,nombre
-description@a50c940e,"Now that the brain waves from the\nhead and tail are synced up, the\npsychic power of this Pokémon is 10\ntimes stronger than Girafarig's.",,,
+description@a50c940e,"Now that the brain waves from the\nhead and tail are synced up, the\npsychic power of this Pokémon is 10\ntimes stronger than Girafarig's.","Ahora que las ondas cerebrales de la\ncabeza y la cola están sincronizadas, su\npoder psíquico es diez veces el de\nGirafarig.",,HnS
 [SPECIES_PINECO].speciesName,Pineco,Pineco,,nombre
 categoryName@a3677c38,Bagworm,Larva,,PBH
 description@d52a88bb,"A Pineco hangs from a tree branch and\nwaits for prey. While eating, if it is\ndisturbed by someone shaking its tree, it\nfalls on the ground and suddenly explodes.","Permanece colgado de la rama de un árbol\nesperando a su presa. Si alguien sacude el\nárbol en el que está comiendo y le molesta,\nse tira al suelo y explota sin más.",,PBH adapted

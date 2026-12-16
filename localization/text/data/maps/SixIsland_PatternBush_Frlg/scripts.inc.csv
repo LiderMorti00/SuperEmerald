@@ -1,37 +1,37 @@
 key,en,es,status,notes
-SixIsland_PatternBush_Text_BethanyIntro,"I'm curious, how do you raise your\nPokémon?$",,,
-SixIsland_PatternBush_Text_BethanyDefeat,You raise your Pokémon with a\nwhole lot of love!$,,,
-SixIsland_PatternBush_Text_BethanyPostBattle,"In the same way your mother raised\nyou full of love, you should raise\lyour Pokémon.$",,,
-SixIsland_PatternBush_Text_AllisonIntro,I'm working to preserve the natural\necology of Pokémon here.$,,,
-SixIsland_PatternBush_Text_AllisonDefeat,"Oh, for someone so young, you are\ntremendous!$",,,
-SixIsland_PatternBush_Text_AllisonPostBattle,I'm not saying that you shouldn't\ncatch Pokémon.\pI just want people to raise their\nPokémon responsibly.$,,,
-SixIsland_PatternBush_Text_GarretIntro,I caught a BUG Pokémon that lives\nonly around here!$,,,
-SixIsland_PatternBush_Text_GarretDefeat,Heheh…\nIsn't my Pokémon awesome?$,,,
+SixIsland_PatternBush_Text_BethanyIntro,"I'm curious, how do you raise your\nPokémon?$","Oye, que me pica la curiosidad,\n¿cómo crías a tus Pokémon?$",,HnS adapted
+SixIsland_PatternBush_Text_BethanyDefeat,You raise your Pokémon with a\nwhole lot of love!$,¡Veo que con mucho cariño!$,,HnS adapted
+SixIsland_PatternBush_Text_BethanyPostBattle,"In the same way your mother raised\nyou full of love, you should raise\lyour Pokémon.$",Hay que criarlos con el mismo\ncariño con el que una madre cría\la sus pequeños.$,,HnS adapted
+SixIsland_PatternBush_Text_AllisonIntro,I'm working to preserve the natural\necology of Pokémon here.$,Yo me encargo de preservar el\nentorno natural de los Pokémon.$,,HnS adapted
+SixIsland_PatternBush_Text_AllisonDefeat,"Oh, for someone so young, you are\ntremendous!$","¡Oh, para ser tan joven,\neres formidable!$",,HnS
+SixIsland_PatternBush_Text_AllisonPostBattle,I'm not saying that you shouldn't\ncatch Pokémon.\pI just want people to raise their\nPokémon responsibly.$,¡Yo no he dicho que no debas\natrapar Pokémon!\pSólo quiero que la gente los críe\nde forma responsable.$,,HnS adapted
+SixIsland_PatternBush_Text_GarretIntro,I caught a BUG Pokémon that lives\nonly around here!$,He atrapado un Pokémon del tipo\nBicho que sólo vive por aquí.$,,HnS adapted
+SixIsland_PatternBush_Text_GarretDefeat,Heheh…\nIsn't my Pokémon awesome?$,"Je, je, je...\n¿No es impresionante mi Pokémon?$",,HnS adapted
 SixIsland_PatternBush_Text_GarretPostBattle,There's a girl near the BUSH who\nmeasures Pinsir for trainers.$,,,
-SixIsland_PatternBush_Text_JonahIntro,"You know, it just doesn't feel right\nif I don't use BUG Pokémon.$",,,
-SixIsland_PatternBush_Text_JonahDefeat,"It's okay, losing is a fun part of\nPokémon's appeal, too.$",,,
-SixIsland_PatternBush_Text_JonahPostBattle,"By the way, “appeal” is a weird\nword, if you think about it.\pLike, is it like an orange peel?\nOr like a ringing bell?$",,,
-SixIsland_PatternBush_Text_VanceIntro,"Yeah, yeah, yeah!\nLook at all the BUG Pokémon!$",,,
-SixIsland_PatternBush_Text_VanceDefeat,I got beat while I was still busy\ncelebrating!$,,,
-SixIsland_PatternBush_Text_VancePostBattle,I'm going to bring my little brother\nhere next time.$,,,
-SixIsland_PatternBush_Text_NashIntro,"Look, look! There are funny\npatterns on the ground.$",,,
+SixIsland_PatternBush_Text_JonahIntro,"You know, it just doesn't feel right\nif I don't use BUG Pokémon.$","¿Sabes? Si no uso Pokémon del tipo\nBicho, no disfruto los combates.$",,HnS adapted
+SixIsland_PatternBush_Text_JonahDefeat,"It's okay, losing is a fun part of\nPokémon's appeal, too.$","No pasa nada, perder tiene también\nsu encanto.$",,HnS adapted
+SixIsland_PatternBush_Text_JonahPostBattle,"By the way, “appeal” is a weird\nword, if you think about it.\pLike, is it like an orange peel?\nOr like a ringing bell?$","Por cierto, “atractivo” es una\npalabra rara, si lo piensas.\p¿Es como una cáscara de naranja?\n¿O como una campana que suena?$",,HnS
+SixIsland_PatternBush_Text_VanceIntro,"Yeah, yeah, yeah!\nLook at all the BUG Pokémon!$","¡Mira qué Pokémon del tipo Bicho\ntengo! ¡Sí, señor!$",,HnS adapted
+SixIsland_PatternBush_Text_VanceDefeat,I got beat while I was still busy\ncelebrating!$,¡Me han ganado en plena euforia!$,,HnS
+SixIsland_PatternBush_Text_VancePostBattle,I'm going to bring my little brother\nhere next time.$,"La próxima vez, me vengo con mi\nhermano pequeño.$",,HnS
+SixIsland_PatternBush_Text_NashIntro,"Look, look! There are funny\npatterns on the ground.$",¡Mira al suelo!\nQué dibujos más raros... ¿verdad?$,,HnS
 SixIsland_PatternBush_Text_NashDefeat,Super awesome!$,¡Flipo en colores!$,,PBH adapted
-SixIsland_PatternBush_Text_NashPostBattle,The funny patterns on the ground…\pThey look like the patterns on my\ngrandpa's clothes.$,,,
-SixIsland_PatternBush_Text_CordellIntro,"I bet you think I'm just some guy,\ndon't you, eh?$",,,
-SixIsland_PatternBush_Text_CordellDefeat,"I bet you think I'm weak,\ndon't you, eh?$",,,
-SixIsland_PatternBush_Text_CordellPostBattle,"Ayup, you townies come around all\nso dandy with a hat that flashy…\pHow about giving me that?$",,,
-SixIsland_PatternBush_Text_DaliaIntro,Take a deep breath.\nIsn't the air delicious?$,,,
-SixIsland_PatternBush_Text_DaliaDefeat,"If you'd like, I can teach you how\nto breathe properly.$",,,
-SixIsland_PatternBush_Text_DaliaPostBattle,"First, exhale.\nBlow everything out.\pWhen you can't exhale anymore,\ninhale the clean air!\pIsn't it refreshing?$",,,
-SixIsland_PatternBush_Text_JoanaIntro,I love BUG Pokémon.\nThat's why I'm here all the time.\pAm I the only girl like that?$,,,
-SixIsland_PatternBush_Text_JoanaDefeat,"I lost, but I'm still laughing.\nAm I the only girl like that?$",,,
-SixIsland_PatternBush_Text_JoanaPostBattle,I'm going to keep on collecting\nBUG Pokémon.\pAm I the only girl like that?$,,,
-SixIsland_PatternBush_Text_RileyIntro,This is a good spot.\nI'll pitch my tent here.$,,,
-SixIsland_PatternBush_Text_RileyDefeat,Wimped out…$,,,
-SixIsland_PatternBush_Text_RileyPostBattle,I'm going to observe the night sky\nhere.$,,,
-SixIsland_PatternBush_Text_MarcyIntro,"Oh, yuck!\nI think a bug stung me!$",,,
-SixIsland_PatternBush_Text_MarcyDefeat,It wasn't a bug.\nI cut my shin on some grass.$,,,
-SixIsland_PatternBush_Text_MarcyPostBattle,A little cut like that…\nA little spit's enough to cure it!$,,,
-SixIsland_PatternBush_Text_LaytonIntro,Have you noticed something odd\nabout these parts?$,,,
-SixIsland_PatternBush_Text_LaytonDefeat,Have you taken a good look around\nyour feet?$,,,
-SixIsland_PatternBush_Text_LaytonPostBattle,There are places here in PATTERN\nBUSH where grass won't grow.\pWhat could be the cause of such\na phenomenon?$,,,
+SixIsland_PatternBush_Text_NashPostBattle,The funny patterns on the ground…\pThey look like the patterns on my\ngrandpa's clothes.$,Los dibujos tan raros del suelo...\p¡Se parecen al estampado de\nla ropa de mi abuelo!$,,HnS
+SixIsland_PatternBush_Text_CordellIntro,"I bet you think I'm just some guy,\ndon't you, eh?$","Seguro que piensas que soy un tipo\ncualquiera, ¿eh?$",,HnS
+SixIsland_PatternBush_Text_CordellDefeat,"I bet you think I'm weak,\ndon't you, eh?$","Crees que soy débil, ¿no?$",,HnS
+SixIsland_PatternBush_Text_CordellPostBattle,"Ayup, you townies come around all\nso dandy with a hat that flashy…\pHow about giving me that?$","Anda, los de ciudad venís tan\npresumidos con un sombrero tan\lllamativo…\p¿Qué tal si me lo das?$",,HnS
+SixIsland_PatternBush_Text_DaliaIntro,Take a deep breath.\nIsn't the air delicious?$,"¡Mmmm, respira hondo!\nQué aire tan puro...$",,HnS
+SixIsland_PatternBush_Text_DaliaDefeat,"If you'd like, I can teach you how\nto breathe properly.$","Si quieres, puedo enseñarte a\nrespirar como es debido.$",,HnS
+SixIsland_PatternBush_Text_DaliaPostBattle,"First, exhale.\nBlow everything out.\pWhen you can't exhale anymore,\ninhale the clean air!\pIsn't it refreshing?$","Espira...\nHasta que no te quede aire...\pCuando no puedas espirar más,\n¡inspira!\p¿No es una sensación de frescor\nfantástica?$",,HnS
+SixIsland_PatternBush_Text_JoanaIntro,I love BUG Pokémon.\nThat's why I'm here all the time.\pAm I the only girl like that?$,Me encantan los Pokémon del tipo\nBicho. Por eso estoy siempre aquí.\pSupongo que no seré la única...$,,HnS adapted
+SixIsland_PatternBush_Text_JoanaDefeat,"I lost, but I'm still laughing.\nAm I the only girl like that?$",No pienso perder la sonrisa.\nSupongo que no soy la única...$,,HnS
+SixIsland_PatternBush_Text_JoanaPostBattle,I'm going to keep on collecting\nBUG Pokémon.\pAm I the only girl like that?$,Voy a seguir coleccionando\nPokémon del tipo Bicho.\pSupongo que no soy la única...$,,HnS adapted
+SixIsland_PatternBush_Text_RileyIntro,This is a good spot.\nI'll pitch my tent here.$,Este sitio es estupendo.\nVoy a colocar la tienda aquí.$,,HnS
+SixIsland_PatternBush_Text_RileyDefeat,Wimped out…$,Qué paliza...$,,HnS
+SixIsland_PatternBush_Text_RileyPostBattle,I'm going to observe the night sky\nhere.$,Me quedaré aquí para observar\nlas estrellas.$,,HnS
+SixIsland_PatternBush_Text_MarcyIntro,"Oh, yuck!\nI think a bug stung me!$",¡Puaj!\n¡Creo que me ha picado un bicho!$,,HnS
+SixIsland_PatternBush_Text_MarcyDefeat,It wasn't a bug.\nI cut my shin on some grass.$,"No ha sido ningún bicho, me he\ncortado con el césped.$",,HnS
+SixIsland_PatternBush_Text_MarcyPostBattle,A little cut like that…\nA little spit's enough to cure it!$,Un corte tan pequeño…\n¡Un poco de saliva basta para curarlo!$,,HnS
+SixIsland_PatternBush_Text_LaytonIntro,Have you noticed something odd\nabout these parts?$,¿Has visto algo raro por aquí?$,,HnS
+SixIsland_PatternBush_Text_LaytonDefeat,Have you taken a good look around\nyour feet?$,¿Has mirado bien\nalrededor de tus pies?$,,HnS
+SixIsland_PatternBush_Text_LaytonPostBattle,There are places here in PATTERN\nBUSH where grass won't grow.\pWhat could be the cause of such\na phenomenon?$,"Hay sitios en el Bosquejo,\nen los que no crece la hierba.\p¿Por qué será?$",,HnS adapted

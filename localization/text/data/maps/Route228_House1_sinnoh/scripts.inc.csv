@@ -1,7 +1,7 @@
 key,en,es,status,notes
 Route228_House1_EventScript_SNUltimate_Done,Splendid! Use that move well.$,,,
 Route228_House1_EventScript_SNUltimate_ByeT,Come back anytime.$,,,
-Route228_House1_EventScript_SNUltimate_WhichMon,Which Pokémon should learn it?$,,,
+Route228_House1_EventScript_SNUltimate_WhichMon,Which Pokémon should learn it?$,¿Qué Pokémon quieres que lo aprenda?\p$,,HnS adapted
 Route228_House1_EventScript_SNUltimate_Cancel,CANCEL$,,,
 Route228_House1_EventScript_SNUltimate_N2,HYDRO CANNON$,,,no-PBH
 Route228_House1_EventScript_SNUltimate_N1,BLAST BURN$,,,no-PBH

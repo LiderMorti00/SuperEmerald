@@ -1,6 +1,6 @@
 key,en,es,status,notes
-Route1_Text_WorkAtPokeMartTakeSample,"Hi!\nI work at a Pokémon MART.\pIt's part of a convenient chain\nselling all sorts of items.\pPlease, visit us in Viridian City.\pI know, I'll give you a sample.\nHere you go!$",,,
-Route1_Text_ComeSeeUsIfYouNeedPokeBalls,Please come see us if you need\nPoké Balls for catching Pokémon.$,,,
-Route1_Text_PutPotionAway,{PLAYER} put the POTION away in\nthe Bag's items POCKET.$,,,
-Route1_Text_CanJumpFromLedges,"See those ledges along the road?\pIt's a bit scary, but you can jump\nfrom them.\pYou can get back to Pallet Town\nquicker that way.$",,,
-Route1_Text_RouteSign,Route 1\nPallet Town - Viridian City$,,,
+Route1_Text_WorkAtPokeMartTakeSample,"Hi!\nI work at a Pokémon MART.\pIt's part of a convenient chain\nselling all sorts of items.\pPlease, visit us in Viridian City.\pI know, I'll give you a sample.\nHere you go!$","¡Hola!\nTrabajo en una Tienda Pokémon.\pTenemos muchas cosas. Visítanos\nen Ciudad Verde.\p¡Mira, te daré una muestra!\n¡Aquí tienes!$",,HnS adapted
+Route1_Text_ComeSeeUsIfYouNeedPokeBalls,Please come see us if you need\nPoké Balls for catching Pokémon.$,¡También tenemos Poké Balls\npara capturar los Pokémon!$,,HnS adapted
+Route1_Text_PutPotionAway,{PLAYER} put the POTION away in\nthe Bag's items POCKET.$,{PLAYER} puso la Poción\nen el Bolsillo de Objetos\lde la Mochila.$,,HnS adapted
+Route1_Text_CanJumpFromLedges,"See those ledges along the road?\pIt's a bit scary, but you can jump\nfrom them.\pYou can get back to Pallet Town\nquicker that way.$","¿Ves esos bordes del camino?\pDan miedo, pero puedes saltar\npor encima de ellos.\p¡De esa forma podrás volver más\nrápidamente a Pueblo Paleta!$",,HnS adapted
+Route1_Text_RouteSign,Route 1\nPallet Town - Viridian City$,Ruta 1:\nPueblo Paleta - Ciudad Verde$,,HnS adapted

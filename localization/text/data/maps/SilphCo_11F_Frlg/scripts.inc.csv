@@ -1,10 +1,10 @@
 key,en,es,status,notes
 SilphCo_11F_Text_GiovanniReward,The police returned the crates.\nYour Master Ball was with them.$,,,
 SilphCo_11F_Text_GiftForVisitingChampion,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome to Silph!\pI hear you're the champion of\nHoenn. I'd like you to have this.$,,,
-SilphCo_11F_Text_ObtainedMasterBallFromPresident,{PLAYER} obtained a Master Ball\nfrom the PRESIDENT!$,,,
-SilphCo_11F_Text_ThatsOurSecretPrototype,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You can't buy that\nanywhere.\pIt's our secret prototype Master\nBall.\pIt will catch any Pokémon without\nfail!\pYou should be quiet about using it,\nthough.$",,,
-SilphCo_11F_Text_YouHaveNoRoomForThis,You have no room for this.$,,,
+SilphCo_11F_Text_ObtainedMasterBallFromPresident,{PLAYER} obtained a Master Ball\nfrom the PRESIDENT!$,¡{PLAYER} recibió una Master\nBall del Presidente!$,,HnS adapted
+SilphCo_11F_Text_ThatsOurSecretPrototype,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You can't buy that\nanywhere.\pIt's our secret prototype Master\nBall.\pIt will catch any Pokémon without\nfail!\pYou should be quiet about using it,\nthough.$",{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presidente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡No puedes comprarla\nen ningún sitio!\p¡Es nuestro prototipo secreto\nde la Master Ball!\p¡Puede atrapar a cualquier tipo\nde Pokémon!\pPero mejor que no se lo digas\na nadie.$,,HnS adapted
+SilphCo_11F_Text_YouHaveNoRoomForThis,You have no room for this.$,No tienes sitio para esto.$,,HnS
 SilphCo_11F_Text_WelcomeBack,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome back!\nOur researchers have been busy.$,,,
 SilphCo_11F_Text_AfterGiovanni,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} With Giovanni gone,\nSilph's research is back on track.\pThank you for bringing our work\nback from Celadon.$",,,
 SilphCo_11F_Text_SilphOpenToVisitors,{TEXT_COLORS RED LIGHT_RED WHITE}Secretary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome!\pSilph is open to visitors again.\nIt's good to see people back here.$,,,
-SilphCo_11F_Text_FloorSign,Silph Co. Head Office\n11F$,,,
+SilphCo_11F_Text_FloorSign,Silph Co. Head Office\n11F$,Oficina Central de Silph S.a.\nP10$,,HnS adapted

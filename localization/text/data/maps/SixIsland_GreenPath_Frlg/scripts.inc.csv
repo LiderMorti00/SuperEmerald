@@ -1,6 +1,6 @@
 key,en,es,status,notes
-SixIsland_GreenPath_Text_JaclynIntro,"…Huh?\pI was envisioning my house, but\nthis is where I TELEPORT?$",,,
-SixIsland_GreenPath_Text_JaclynDefeat,Big boo-boo!$,,,
-SixIsland_GreenPath_Text_JaclynPostBattle,I am so scatterbrained!\pI need to focus so I can TELEPORT\nproperly to my house!$,,,
-SixIsland_GreenPath_Text_LeftRouteSign,Green Path\nPattern Bush AHEAD$,,,
-SixIsland_GreenPath_Text_RightRouteSign,"Green Path\nThink Green, Keep Nature Clean!$",,,
+SixIsland_GreenPath_Text_JaclynIntro,"…Huh?\pI was envisioning my house, but\nthis is where I TELEPORT?$","¿Mmm?...\pMe pareció haber elegido mi casa\ncon Teletransporte, pero...\l¿dónde estoy?$",,HnS adapted
+SixIsland_GreenPath_Text_JaclynDefeat,Big boo-boo!$,¡Auuuuuch!$,,HnS
+SixIsland_GreenPath_Text_JaclynPostBattle,I am so scatterbrained!\pI need to focus so I can TELEPORT\nproperly to my house!$,No sé muy bien dónde estoy...\pDebo centrarme en Teletransporte\npara volver a mi casa...$,,HnS adapted
+SixIsland_GreenPath_Text_LeftRouteSign,Green Path\nPattern Bush AHEAD$,Vía Verde\nHacia el Bosquejo$,,HnS adapted
+SixIsland_GreenPath_Text_RightRouteSign,"Green Path\nThink Green, Keep Nature Clean!$",Vía Verde\n¡Hay que tener respeto\lhasta por el último seto!$,,HnS adapted

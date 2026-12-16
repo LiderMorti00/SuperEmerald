@@ -1,10 +1,10 @@
 key,en,es,status,notes
-PokemonTower_4F_Text_PaulaIntro,Ghost! No!\nKwaaah!$,,,
-PokemonTower_4F_Text_PaulaDefeat,Where is the ghost?$,,,
-PokemonTower_4F_Text_PaulaPostBattle,I must have been dreaming…$,,,
-PokemonTower_4F_Text_LaurelIntro,Be cursed with me!\nKwaaah!$,,,
-PokemonTower_4F_Text_LaurelDefeat,What!$,,,
+PokemonTower_4F_Text_PaulaIntro,Ghost! No!\nKwaaah!$,¡Un Ghost!\n¡No! ¡Guaaah!$,,HnS adapted
+PokemonTower_4F_Text_PaulaDefeat,Where is the ghost?$,¿Dónde está Ghost?$,,HnS adapted
+PokemonTower_4F_Text_PaulaPostBattle,I must have been dreaming…$,Debo de haber estado soñando…$,,HnS
+PokemonTower_4F_Text_LaurelIntro,Be cursed with me!\nKwaaah!$,¡Sé maldito conmigo!\n¡Kuaaah!$,,HnS
+PokemonTower_4F_Text_LaurelDefeat,What!$,¿Qué?$,,HnS
 PokemonTower_4F_Text_LaurelPostBattle,The spirits here are so restless…\nWhat could be keeping them here?$,,,
-PokemonTower_4F_Text_JodyIntro,Huhuhu…\nBeat me not!$,,,
-PokemonTower_4F_Text_JodyDefeat,Huh?\nWho? What?$,,,
-PokemonTower_4F_Text_JodyPostBattle,May the departed Pokémon rest in\npeace…$,,,
+PokemonTower_4F_Text_JodyIntro,Huhuhu…\nBeat me not!$,Uuuuu…\n¡No me venzas!$,,HnS
+PokemonTower_4F_Text_JodyDefeat,Huh?\nWho? What?$,¿Eh?\n¿Quién? ¿Qué?$,,HnS
+PokemonTower_4F_Text_JodyPostBattle,May the departed Pokémon rest in\npeace…$,Que los Pokémon difuntos descansen\nen paz…$,,HnS adapted

@@ -1,6 +1,6 @@
 key,en,es,status,notes
-sText_GetsAPokeBlockQuestion, gets a {POKEBLOCK}?,,,
-sText_WasEnhanced,was enhanced!,,,
-sText_NothingChanged,Nothing changed!,,,
-sText_WontEatAnymore,It won't eat anymore…,,,
-sText_NatureSlash,NATURE/,,,
+sText_GetsAPokeBlockQuestion, gets a {POKEBLOCK}?,: ¿darle un {POKEBLOCK}?,,HnS
+sText_WasEnhanced,was enhanced!,ha mejorado!,,HnS
+sText_NothingChanged,Nothing changed!,¡Nada ha cambiado!,,HnS
+sText_WontEatAnymore,It won't eat anymore…,No comerá nada más…,,HnS
+sText_NatureSlash,NATURE/,NATUR./,,HnS

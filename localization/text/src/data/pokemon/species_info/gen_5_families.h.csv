@@ -133,7 +133,7 @@ description@c9e92b39,It increases the power of its punches\nby vibrating the bum
 categoryName@15bc78e9,Judo,,,
 description@a31123a3,"When it tightens its belt, it becomes\nstronger. Wild Throh use vines to weave\ntheir own belts. It changes belts as it\ngets more powerful.",Su carácter le empuja a sentir ansias\nde lanzar por los aires a rivales mayores\nque él. Forman manadas de cinco.,,PBH
 [SPECIES_SAWK].speciesName,Sawk,Sawk,,nombre
-categoryName@2c591550,Karate,,,
+categoryName@2c591550,Karate,Kárate,,HnS
 description@e7703e00,The sound of Sawk punching boulders\nand trees can be heard all the way from\nthe mountains where they train.\nDisturbing their training angers them.,"La potencia de sus puñetazos aumenta\nsi se aprieta el cinturón. Si le molestan\ncuando se entrena, se enfada.",,PBH
 [SPECIES_SEWADDLE].speciesName,Sewaddle,Sewaddle,,nombre
 categoryName@23f26c68,Sewing,Sastre,,PBH
@@ -444,7 +444,7 @@ description@e966dab2,"Lacking sight, it's unaware of its\nsurroundings, so it bu
 [SPECIES_ZWEILOUS].speciesName,Zweilous,Zweilous,,nombre
 description@40bf6666,"After it has eaten up all the food in its\nterritory, it moves on to another area.\nWhichever head eats more than the other\ngets to be the leader.",Cambia de morada siempre que termina\ncon la comida de una zona.\nSus dos cabezas se llevan fatal.,,PBH
 [SPECIES_HYDREIGON].speciesName,Hydreigon,Hydreigon,,nombre
-categoryName@d3f66562,Brutal,,,
+categoryName@d3f66562,Brutal,Voraz,,HnS
 description@f1969e56,This brutal Pokémon travels the skies on\nits six wings. The heads on their arms do\nnot have brains. They use all three heads\nto consume and destroy everything.,Vuela ayudado por sus seis alas y\nataca todo aquello que encuentra a\nsu paso. Es muy agresivo.,,PBH
 [SPECIES_LARVESTA].speciesName,Larvesta,Larvesta,,nombre
 [SPECIES_LARVESTA].categoryName,Torch,Antorcha,,PBH

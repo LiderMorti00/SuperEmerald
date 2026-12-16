@@ -1,5 +1,5 @@
 key,en,es,status,notes
-Route16_House_Text_FoundMySecretRetreat,"Oh, dear.\nYou've found my secret retreat.\pPlease don't tell anyone I'm here.\nI'll make it up to you with this!$",,,
+Route16_House_Text_FoundMySecretRetreat,"Oh, dear.\nYou've found my secret retreat.\pPlease don't tell anyone I'm here.\nI'll make it up to you with this!$","¡Oh!\n¡Has encontrado mi escondite!\pPor favor, no le digas a nadie que\nestoy aquí, ¡te ayudaré!$",,HnS
 Route16_House_Text_ExplainHM02,"My Fearow dropped that feather.\nIt sharpens Flying-type moves.\pPlease, put it to good use.$",,,
-Route16_House_Text_DontHaveAnyRoomForThis,You don't have any room for this.$,,,
+Route16_House_Text_DontHaveAnyRoomForThis,You don't have any room for this.$,No tienes sitio para esto.$,,HnS
 Route16_House_Text_Fearow,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fearow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kyueen!$,,,

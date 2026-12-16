@@ -1,4 +1,4 @@
 key,en,es,status,notes
-Route18_EastEntrance_1F_Text_NeedBicycleForCyclingRoad,You need a BICYCLE to go out on\nCycling Road!$,,,
-Route18_EastEntrance_1F_Text_CyclingRoadAllUphillFromHere,Cycling Road is all uphill from\nhere.$,,,
-Route18_EastEntrance_1F_Text_ExcuseMe,Excuse me!$,,,
+Route18_EastEntrance_1F_Text_NeedBicycleForCyclingRoad,You need a BICYCLE to go out on\nCycling Road!$,¡Necesitas una Bici para ir\npor el Camino de Bicis!$,,HnS adapted
+Route18_EastEntrance_1F_Text_CyclingRoadAllUphillFromHere,Cycling Road is all uphill from\nhere.$,Desde aquí todo el Camino\nde Bicis va cuesta arriba.$,,HnS adapted
+Route18_EastEntrance_1F_Text_ExcuseMe,Excuse me!$,¡Perdona!$,,HnS

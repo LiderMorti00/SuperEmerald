@@ -1,25 +1,25 @@
 key,en,es,status,notes
-VermilionCity_Gym_Text_LtSurgeIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lt. Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, kid! What do you think you're\ndoing here?\pYou won't live long in combat!\nNot with your puny power!\pI tell you, kid, electric Pokémon\nsaved me during the war!\pThey zapped my enemies into\nparalysis!\pThe same as I'll do to you!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,,
-VermilionCity_Gym_Text_LtSurgePostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lt. Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A little word of advice, kid!\pElectricity is sure powerful!\pBut, it's useless against GROUND-\ntype Pokémon!$",,,
-VermilionCity_Gym_Text_ExplainThunderBadgeTakeThis,"The THUNDERBADGE cranks up your\nPokémon's SPEED!\pIt also lets your Pokémon FLY\nlightning-quick anytime, kid!\pYou're special, kid!\nTake this!$",,,
-VermilionCity_Gym_Text_ReceivedTM34FromLtSurge,{PLAYER} received TM34\nfrom Lt. Surge.$,,,
-VermilionCity_Gym_Text_ExplainTM34,TM34 contains SHOCK WAVE!\pTeach it to an ELECTRIC Pokémon!$,,,
-VermilionCity_Gym_Text_MakeRoomInYourBag,"Yo, kid, make room in your Bag!$",,,
-VermilionCity_Gym_Text_LtSurgeDefeat,"Now that's a shocker!\pYou're the real deal, kid!\pFine, then, take the THUNDERBADGE!$",,,
-VermilionCity_Gym_Text_TuckerIntro,"When I was in the Army, Lt. Surge\nwas my strict CO.\pHe was a hard taskmaster.$",,,
-VermilionCity_Gym_Text_TuckerDefeat,Stop!\nYou're very good!$,,,
-VermilionCity_Gym_Text_TuckerPostBattle,It's not easy opening that door.\pLt. Surge was always famous for\nhis cautious nature in the Army.$,,,
-VermilionCity_Gym_Text_BailyIntro,"I'm a lightweight, but I'm good\nwith electricity!\pThat's why I joined this gym.$",,,
-VermilionCity_Gym_Text_BailyDefeat,Fried!$,,,
-VermilionCity_Gym_Text_BailyPostBattle,"Okay, I'll talk!\pLt. Surge said he hid door\nswitches inside something.$",,,
-VermilionCity_Gym_Text_DwayneIntro,This is no place for kids!\nNot even if you're good!$,,,
-VermilionCity_Gym_Text_DwayneDefeat,Wow!\nSurprised me!$,,,
-VermilionCity_Gym_Text_DwaynePostBattle,"Lt. Surge installed the traps in\nthe gym himself.\pHe set up double locks everywhere.\nLet me give you a hint.\pWhen you open the first lock, the\nsecond lock is right next to it.$",,,
+VermilionCity_Gym_Text_LtSurgeIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lt. Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, kid! What do you think you're\ndoing here?\pYou won't live long in combat!\nNot with your puny power!\pI tell you, kid, electric Pokémon\nsaved me during the war!\pThey zapped my enemies into\nparalysis!\pThe same as I'll do to you!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teniente Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh, chaval! ¿Qué crees que haces\naquí?\p¡No durarás en combate!\n¡No con tu poder tan escaso!\p¡Te lo digo, chaval, los Pokémon\neléctricos me salvaron en la guerra!\p¡Paralizaron a mis enemigos\ncon descargas!\p¡Lo mismo que haré contigo!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$",,HnS adapted
+VermilionCity_Gym_Text_LtSurgePostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lt. Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A little word of advice, kid!\pElectricity is sure powerful!\pBut, it's useless against GROUND-\ntype Pokémon!$",{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teniente Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Te daré un pequeño consejo!\p¡La electricidad es muy potente!\p¡Pero no afecta a los Pokémon\ndel tipo Tierra!$,,HnS adapted
+VermilionCity_Gym_Text_ExplainThunderBadgeTakeThis,"The THUNDERBADGE cranks up your\nPokémon's SPEED!\pIt also lets your Pokémon FLY\nlightning-quick anytime, kid!\pYou're special, kid!\nTake this!$",¡La Medalla Trueno aumenta la\nVelocidad de tus Pokémon!\p¡Y permite volar a tus Pokémon\ncuando quieran!\p¡Tú eres muy especial!\n¡Toma esto!$,,HnS adapted
+VermilionCity_Gym_Text_ReceivedTM34FromLtSurge,{PLAYER} received TM34\nfrom Lt. Surge.$,¡{PLAYER} recibió la MT34\nde manos de Lt. Surge!$,,HnS adapted
+VermilionCity_Gym_Text_ExplainTM34,TM34 contains SHOCK WAVE!\pTeach it to an ELECTRIC Pokémon!$,¡MT34 contiene Onda Voltio!\p¡Enséñaselo a un Pokémon\neléctrico!$,,HnS adapted
+VermilionCity_Gym_Text_MakeRoomInYourBag,"Yo, kid, make room in your Bag!$",¡Más vale que le hagas sitio!$,,HnS adapted
+VermilionCity_Gym_Text_LtSurgeDefeat,"Now that's a shocker!\pYou're the real deal, kid!\pFine, then, take the THUNDERBADGE!$","¡Guau!\p¡Tú sí que eres fuerte!\p¡Anda, toma la Medalla Trueno!$",,HnS adapted
+VermilionCity_Gym_Text_TuckerIntro,"When I was in the Army, Lt. Surge\nwas my strict CO.\pHe was a hard taskmaster.$","¡Cuando estaba en el ejército,\nel Lt. Surge era muy estricto!$",,HnS adapted
+VermilionCity_Gym_Text_TuckerDefeat,Stop!\nYou're very good!$,¡Alto!\n¡Eres muy bueno!$,,HnS
+VermilionCity_Gym_Text_TuckerPostBattle,It's not easy opening that door.\pLt. Surge was always famous for\nhis cautious nature in the Army.$,No es fácil abrir esta puerta...\p¡El Lt. Surge siempre fue muy\ncauteloso en el ejército!$,,HnS adapted
+VermilionCity_Gym_Text_BailyIntro,"I'm a lightweight, but I'm good\nwith electricity!\pThat's why I joined this gym.$","¡No es que yo sea muy fuerte,\npero soy muy bueno con la\lelectricidad!$",,HnS adapted
+VermilionCity_Gym_Text_BailyDefeat,Fried!$,¡Qué paliza!$,,HnS
+VermilionCity_Gym_Text_BailyPostBattle,"Okay, I'll talk!\pLt. Surge said he hid door\nswitches inside something.$","¡Vale, hablaré!\p¡Lt. Surge dijo que ocultaría los\nbotones de la puerta dentro de\lalgo!$",,HnS adapted
+VermilionCity_Gym_Text_DwayneIntro,This is no place for kids!\nNot even if you're good!$,¡Este lugar no es para niños!\n¡Por muy fuerte que seas!$,,HnS
+VermilionCity_Gym_Text_DwayneDefeat,Wow!\nSurprised me!$,¡Uau!\n¡Me has sorprendido!$,,HnS
+VermilionCity_Gym_Text_DwaynePostBattle,"Lt. Surge installed the traps in\nthe gym himself.\pHe set up double locks everywhere.\nLet me give you a hint.\pWhen you open the first lock, the\nsecond lock is right next to it.$","Lt. Surge colocó cerraduras\ndobles en el Gimnasio.\p¡Las puso por todos sitios!\n¡Te daré una pista!\p¡Tras abrir la 1.ª cerradura, la\n2.ª está al lado!$",,HnS adapted
 VermilionCity_Gym_Text_GymGuyAdvice,"Yo!\nHey there, champion!\pLt. Surge has a nickname.\pPeople refer to him as the\nLightning American!\pHe's an expert on electric\nPokémon.\pBIRD/WATER-type Pokémon match\npoorly against the ELECTRIC type.\pBeware of paralysis, too.\pLt. Surge is very cautious.\pHe's locked himself in, so it won't\nbe easy getting to him.$",,,
-VermilionCity_Gym_Text_GymGuyPostVictory,Whew!\nThat match was electric!$,,,
+VermilionCity_Gym_Text_GymGuyPostVictory,Whew!\nThat match was electric!$,¡Uau!\n¡Vaya pelea tan eléctrica!$,,HnS
 VermilionCity_Gym_Text_GymStatue,"Vermilion POKéMON GYM\nLeader: Lt. Surge\pWinning Trainers:\nRed, {RIVAL}$",,,
 VermilionCity_Gym_Text_GymStatuePlayerWon,"Vermilion POKéMON GYM\nLeader: Lt. Surge\pWinning Trainers:\nRed, {RIVAL}, {PLAYER}$",,,
-VermilionCity_Gym_Text_NopeOnlyTrashHere,Nope!\nThere's only trash here.$,,,
-VermilionCity_Gym_Text_SwitchUnderTrashFirstLockOpened,Hey! There's a switch under the\ntrash! Turn it on!\pThe first electric lock opened!$,,,
-VermilionCity_Gym_Text_SecondLockOpened,The second electric lock opened!\nThe motorized door opened!$,,,
-VermilionCity_Gym_Text_OnlyTrashLocksWereReset,Nope!\nThere's only trash here.\pHey!\nThe electric locks were reset!$,,,
+VermilionCity_Gym_Text_NopeOnlyTrashHere,Nope!\nThere's only trash here.$,"¡No, aquí sólo hay basura!$",,HnS
+VermilionCity_Gym_Text_SwitchUnderTrashFirstLockOpened,Hey! There's a switch under the\ntrash! Turn it on!\pThe first electric lock opened!$,¡Oye! ¡Hay un botón debajo de la\nbasura!\p¡Púlsalo!\nAbierto primer cierre eléctrico.$,,HnS
+VermilionCity_Gym_Text_SecondLockOpened,The second electric lock opened!\nThe motorized door opened!$,Abierto segundo cierre eléctrico.\p¡Abierta la puerta mecánica!$,,HnS
+VermilionCity_Gym_Text_OnlyTrashLocksWereReset,Nope!\nThere's only trash here.\pHey!\nThe electric locks were reset!$,¡No! Aquí sólo hay basura.\p¡Las cerraduras eléctricas fueron\nreajustadas!$,,HnS

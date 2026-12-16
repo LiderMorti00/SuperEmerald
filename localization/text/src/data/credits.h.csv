@@ -1,42 +1,42 @@
 key,en,es,status,notes
-sCreditsText_PkmnEmeraldVersion,POKéMON EMERALD VERSION,,,
-sCreditsText_Credits,Credits,,,
-sCreditsText_ExecutiveDirector,Executive Director,,,
+sCreditsText_PkmnEmeraldVersion,POKéMON EMERALD VERSION,POKéMON EDICIÓN ESMERALDA,,HnS
+sCreditsText_Credits,Credits,Créditos,,HnS
+sCreditsText_ExecutiveDirector,Executive Director,Director ejecutivo,,HnS
 sCreditsText_Director,Director,,,
-sCreditsText_ArtDirector,Art Director,,,
-sCreditsText_BattleDirector,Battle Director,,,
-sCreditsText_MainProgrammer,Main Programmer,,,
-sCreditsText_BattleSystemPgrms,Battle System Programmers,,,
-sCreditsText_FieldSystemPgrms,Field System Programmer,,,
-sCreditsText_Programmers,Programmers,,,
-sCreditsText_MainGraphicDesigner,Main Graphic Designer,,,
-sCreditsText_GraphicDesigners,Graphic Designers,,,
-sCreditsText_PkmnDesigners,POKéMON Designers,,,
-sCreditsText_MusicComposition,Music Composition,,,
-sCreditsText_SoundEffectsAndPkmnVoices,Sound Effects & POKéMON Voices,,,
-sCreditsText_GameDesigners,Game Designers,,,
-sCreditsText_ScenarioPlot,Scenario Plot,,,
-sCreditsText_Scenario,Scenario,,,
-sCreditsText_ScriptDesigners,Script Designers,,,
-sCreditsText_MapDesigners,Map Designers,,,
-sCreditsText_MapDataDesigners,Map Data Designers,,,
-sCreditsText_ParametricDesigners,Parametric Designers,,,
-sCreditsText_PokedexText,POKéDEX Text,,,
-sCreditsText_EnvAndToolPgrms,Environment & Tool Programmers,,,
-sCreditsText_NCLProductTesting,NCL Product Testing,,,
-sCreditsText_SpecialThanks,Special Thanks,,,
-sCreditsText_Coordinators,Coordinators,,,
-sCreditsText_Producers,Producers,,,
-sCreditsText_ExecProducers,Executive Producers,,,
-sCreditsText_InfoSupervisors,Information Supervisors,,,
-sCreditsText_TaskManagers,Task Managers,,,
-sCreditsText_BrailleCodeCheck,Braille Code Check,,,
-sCreditsText_WorldDirector,World Director,,,
-sCreditsText_BattleFrontierData,Battle Frontier Data,,,
-sCreditsText_SupportProgrammers,Support Programmers,,,
-sCreditsText_Artwork,Artwork,,,
-sCreditsText_LeadProgrammer,Lead Programmer,,,
-sCreditsText_LeadGraphicArtist,Lead Graphic Artist,,,
+sCreditsText_ArtDirector,Art Director,Director artístico,,HnS
+sCreditsText_BattleDirector,Battle Director,Director de combate,,HnS
+sCreditsText_MainProgrammer,Main Programmer,Programador principal,,HnS
+sCreditsText_BattleSystemPgrms,Battle System Programmers,Prog. sistema de combate,,HnS
+sCreditsText_FieldSystemPgrms,Field System Programmer,Prog. sistema de campo,,HnS
+sCreditsText_Programmers,Programmers,Programadores,,HnS
+sCreditsText_MainGraphicDesigner,Main Graphic Designer,Diseño gráfico principal,,HnS
+sCreditsText_GraphicDesigners,Graphic Designers,Diseño gráfico,,HnS
+sCreditsText_PkmnDesigners,POKéMON Designers,Diseño de Pokémon,,HnS adapted
+sCreditsText_MusicComposition,Music Composition,Composición musical,,HnS
+sCreditsText_SoundEffectsAndPkmnVoices,Sound Effects & POKéMON Voices,Efectos y voces Pokémon,,HnS adapted
+sCreditsText_GameDesigners,Game Designers,Diseño del juego,,HnS
+sCreditsText_ScenarioPlot,Scenario Plot,Argumento,,HnS
+sCreditsText_Scenario,Scenario,Guion,,HnS
+sCreditsText_ScriptDesigners,Script Designers,Diseño de scripts,,HnS
+sCreditsText_MapDesigners,Map Designers,Diseño de mapas,,HnS
+sCreditsText_MapDataDesigners,Map Data Designers,Datos de mapas,,HnS
+sCreditsText_ParametricDesigners,Parametric Designers,Diseño paramétrico,,HnS
+sCreditsText_PokedexText,POKéDEX Text,Textos de la Pokédex,,HnS adapted
+sCreditsText_EnvAndToolPgrms,Environment & Tool Programmers,Programación de herramientas,,HnS
+sCreditsText_NCLProductTesting,NCL Product Testing,Pruebas Ncl,,HnS adapted
+sCreditsText_SpecialThanks,Special Thanks,Agradecimientos,,HnS
+sCreditsText_Coordinators,Coordinators,Coordinadores,,HnS
+sCreditsText_Producers,Producers,Productores,,HnS
+sCreditsText_ExecProducers,Executive Producers,Productores ejecutivos,,HnS
+sCreditsText_InfoSupervisors,Information Supervisors,Supervisión de info.,,HnS
+sCreditsText_TaskManagers,Task Managers,Gestión de tareas,,HnS
+sCreditsText_BrailleCodeCheck,Braille Code Check,Revisión braille,,HnS
+sCreditsText_WorldDirector,World Director,Director del mundo,,HnS
+sCreditsText_BattleFrontierData,Battle Frontier Data,Datos Zona Batalla,,HnS
+sCreditsText_SupportProgrammers,Support Programmers,Programación de apoyo,,HnS
+sCreditsText_Artwork,Artwork,Ilustraciones,,HnS
+sCreditsText_LeadProgrammer,Lead Programmer,Programador jefe,,HnS
+sCreditsText_LeadGraphicArtist,Lead Graphic Artist,Artista gráfico jefe,,HnS
 sCreditsText_SatoshiTajiri,Satoshi Tajiri,,,
 sCreditsText_JunichiMasuda,Junichi Masuda,,,
 sCreditsText_KenSugimori,Ken Sugimori,,,
@@ -115,7 +115,7 @@ sCreditsText_TsunekazIshihara,Tsunekaz Ishihara,,,
 sCreditsText_SatoruIwata,Satoru Iwata,,,
 sCreditsText_KazuyaSuyama,Kazuya Suyama,,,
 sCreditsText_SatoshiMitsuhara,Satoshi Mitsuhara,,,
-sCreditsText_JapanBrailleLibrary,Japan Braille Library,,,
+sCreditsText_JapanBrailleLibrary,Japan Braille Library,Biblioteca Braille Japón,,HnS
 sCreditsText_TomotakaKomura,Tomotaka Komura,,,
 sCreditsText_MikikoOhhashi,Mikiko Ohhashi,,,
 sCreditsText_DaisukeHoshino,Daisuke Hoshino,,,
@@ -128,13 +128,13 @@ sCreditsText_KazukiYoshihara,Kazuki Yoshihara,,,
 sCreditsText_RetsujiNomoto,Retsuji Nomoto,,,
 sCreditsText_AzusaTajima,Azusa Tajima,,,
 sCreditsText_ShusakuEgami,Shusaku Egami,,,
-sCreditsText_PackageAndManual,Package & Manual Illustration,,,
-sCreditsText_EnglishVersion,English Version Coordinators,,,
-sCreditsText_Translator,Translator,,,
-sCreditsText_TextEditor,Text Editor,,,
-sCreditsText_NCLCoordinator,NCL Coordinator,,,
-sCreditsText_GraphicDesigner,Graphic Designer,,,
-sCreditsText_NOAProductTesting,NOA Product Testing,,,
+sCreditsText_PackageAndManual,Package & Manual Illustration,Ilustración de caja y manual,,HnS
+sCreditsText_EnglishVersion,English Version Coordinators,Coordinación versión inglesa,,HnS
+sCreditsText_Translator,Translator,Traducción,,HnS
+sCreditsText_TextEditor,Text Editor,Edición de texto,,HnS
+sCreditsText_NCLCoordinator,NCL Coordinator,Coordinación Ncl,,HnS adapted
+sCreditsText_GraphicDesigner,Graphic Designer,Diseño gráfico,,HnS
+sCreditsText_NOAProductTesting,NOA Product Testing,Pruebas de producto Noa,,HnS adapted
 sCreditsText_HideyukiNakajima,Hideyuki Nakajima,,,
 sCreditsText_HidenoriSaeki,Hidenori Saeki,,,
 sCreditsText_YokoWatanabe,Yoko Watanabe,,,
@@ -148,11 +148,11 @@ sCreditsText_SouichiYamamoto,Souichi Yamamoto,,,
 sCreditsText_YuichiroIto,Yuichiro Ito,,,
 sCreditsText_ThomasHertzog,Thomas Hertzog,,,
 sCreditsText_MikaKurosawa,Mika Kurosawa,,,
-sCreditsText_NationalFederationBlind,National Federation of the Blind,,,
+sCreditsText_NationalFederationBlind,National Federation of the Blind,Federación Nac. de Ciegos,,HnS
 sCreditsText_PatriciaAMaurer,Patricia A. Maurer,,,
-sCreditsText_EuropeanBlindUnion,European Blind Union,,,
-sCreditsText_AustralianBrailleAuthority,Australian Braille Authority,,,
-sCreditsText_RoyalNewZealandFederationBlind,Royal New Zealand Federation for the Blind,,,
+sCreditsText_EuropeanBlindUnion,European Blind Union,Unión Europea de Ciegos,,HnS
+sCreditsText_AustralianBrailleAuthority,Australian Braille Authority,Autoridad Braille Australia,,HnS
+sCreditsText_RoyalNewZealandFederationBlind,Royal New Zealand Federation for the Blind,Fed. Ciegos Nueva Zelanda,,HnS
 sCreditsText_MotoyasuTojima,Motoyasu Tojima,,,
 sCreditsText_NicolaPrattBarlow,Nicola Pratt-Barlow,,,
 sCreditsText_ShellieDow,Shellie Dow,,,

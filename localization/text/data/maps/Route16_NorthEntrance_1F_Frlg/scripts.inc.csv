@@ -1,5 +1,5 @@
 key,en,es,status,notes
-Route16_NorthEntrance_1F_Text_NoPedestriansOnCyclingRoad,No pedestrians are allowed on\nCycling Road!$,,,
-Route16_NorthEntrance_1F_Text_CyclingRoadIsDownhillCourse,Cycling Road is a downhill course\nby the sea. It's a great ride.$,,,
-Route16_NorthEntrance_1F_Text_ExcuseMeWaitUp,"Excuse me!\nWait up, please!$",,,
-Route16_NorthEntrance_1F_Text_HowdYouGetInGoodEffort,How'd you get in?\nGood effort!$,,,
+Route16_NorthEntrance_1F_Text_NoPedestriansOnCyclingRoad,No pedestrians are allowed on\nCycling Road!$,¡Los peatones no pueden andar\npor el Camino de Bicis!$,,HnS adapted
+Route16_NorthEntrance_1F_Text_CyclingRoadIsDownhillCourse,Cycling Road is a downhill course\nby the sea. It's a great ride.$,El Camino de Bicis va cuesta\nabajo junto al mar. ¡Es estupendo!$,,HnS adapted
+Route16_NorthEntrance_1F_Text_ExcuseMeWaitUp,"Excuse me!\nWait up, please!$",¡Perdona!\n¡Espera!$,,HnS
+Route16_NorthEntrance_1F_Text_HowdYouGetInGoodEffort,How'd you get in?\nGood effort!$,¿Cómo has llegado hasta aquí?\n¡Bien hecho!$,,HnS

@@ -1,27 +1,27 @@
 key,en,es,status,notes
-Route3_Text_TunnelFromCeruleanTiring,Whew… I better take a rest…\nGroan…\pThat tunnel from Cerulean takes a\nlot out of you!$,,,
-Route3_Text_ColtonIntro,Hey!\nI saw you in Viridian Forest!$,,,
-Route3_Text_ColtonDefeat,You beat me again!$,,,
-Route3_Text_ColtonPostBattle,There are other kinds of Pokémon\nthan the ones you find in forests.$,,,
-Route3_Text_BenIntro,Hi!\nI like shorts!\pThey're delightfully comfy and\neasy to wear!$,,,
-Route3_Text_BenDefeat,I don't believe it!$,,,
-Route3_Text_BenPostBattle,Are you using a Pokémon CENTER's\nPC for storing your Pokémon?\pEach BOX can hold up to\n30 Pokémon.$,,,
-Route3_Text_JaniceIntro,"Excuse me!\nYou looked at me, didn't you?$",,,
-Route3_Text_JaniceDefeat,You're mean!$,,,
-Route3_Text_JanicePostBattle,You shouldn't be staring if you\ndon't want to battle!$,,,
-Route3_Text_GregIntro,Are you a trainer?\nLet's get with it right away!$,,,
-Route3_Text_GregDefeat,"If I had new Pokémon, I would've\nwon!$",,,
-Route3_Text_GregPostBattle,"If a Pokémon BOX on the PC gets\nfull, just switch to another BOX.$",,,
-Route3_Text_SallyIntro,That look you gave me…\nIt's so intriguing!$,,,
-Route3_Text_SallyDefeat,Be nice!$,,,
-Route3_Text_SallyPostBattle,You can avoid battles by not\nletting trainers see you.$,,,
-Route3_Text_CalvinIntro,Hey! You're not wearing shorts!\nWhat's wrong with you?$,,,
-Route3_Text_CalvinDefeat,Lost!\nLost! Lost!$,,,
-Route3_Text_CalvinPostBattle,"I always wear shorts, even in\nwinter. That's my policy.$",,,
-Route3_Text_JamesIntro,I'll battle you with the Pokémon\nI just caught.$,,,
-Route3_Text_JamesDefeat,Done like dinner!$,,,
-Route3_Text_JamesPostBattle,Trained Pokémon are stronger than\nthe wild ones.$,,,
-Route3_Text_RobinIntro,Eek!\nDid you touch me?$,,,
-Route3_Text_RobinDefeat,That's it?$,,,
-Route3_Text_RobinPostBattle,Route 4 is at the foot of\nMt. Moon.$,,,
-Route3_Text_RouteSign,Route 3\nMt. Moon AHEAD$,,,
+Route3_Text_TunnelFromCeruleanTiring,Whew… I better take a rest…\nGroan…\pThat tunnel from Cerulean takes a\nlot out of you!$,¡Uff!... Voy a descansar.\nUfff...\p¡Ese túnel a Celeste es agotador!$,,HnS adapted
+Route3_Text_ColtonIntro,Hey!\nI saw you in Viridian Forest!$,¡Nos vimos en el Bosque Verde!$,,HnS adapted
+Route3_Text_ColtonDefeat,You beat me again!$,¡Has ganado otra vez!$,,HnS
+Route3_Text_ColtonPostBattle,There are other kinds of Pokémon\nthan the ones you find in forests.$,¡Hay otros tipos de Pokémon\ndiferentes a los del bosque!$,,HnS adapted
+Route3_Text_BenIntro,Hi!\nI like shorts!\pThey're delightfully comfy and\neasy to wear!$,¡Hola!\n¡Me gustan los pantalones cortos!\p¡Son muy cómodos!$,,HnS
+Route3_Text_BenDefeat,I don't believe it!$,¡No me lo puedo creer!$,,HnS
+Route3_Text_BenPostBattle,Are you using a Pokémon CENTER's\nPC for storing your Pokémon?\pEach BOX can hold up to\n30 Pokémon.$,¿Estás guardando a tus Pokémon\nen el PC?\p¡Cada Caja puede tener 30\nPokémon!$,,HnS adapted
+Route3_Text_JaniceIntro,"Excuse me!\nYou looked at me, didn't you?$","Estabas mirándome, ¿verdad?$",,HnS
+Route3_Text_JaniceDefeat,You're mean!$,¡Eres de lo que no hay!$,,HnS
+Route3_Text_JanicePostBattle,You shouldn't be staring if you\ndon't want to battle!$,¡Deja de mirarme si no quieres\nluchar!$,,HnS
+Route3_Text_GregIntro,Are you a trainer?\nLet's get with it right away!$,¿Entrenas Pokémon?\n¡Pues luchemos!$,,HnS adapted
+Route3_Text_GregDefeat,"If I had new Pokémon, I would've\nwon!$",¡Con nuevos Pokémon te habría\nganado!$,,HnS adapted
+Route3_Text_GregPostBattle,"If a Pokémon BOX on the PC gets\nfull, just switch to another BOX.$","¡Si una Caja de Pokémon del PC\nestá llena, cambia a otra Caja!$",,HnS adapted
+Route3_Text_SallyIntro,That look you gave me…\nIt's so intriguing!$,Esa mirada que me echaste…\n¡Es tan intrigante!$,,HnS
+Route3_Text_SallyDefeat,Be nice!$,¡Sé amable!$,,HnS
+Route3_Text_SallyPostBattle,You can avoid battles by not\nletting trainers see you.$,"¡Para evitar luchar, procura que\nno te vean!$",,HnS adapted
+Route3_Text_CalvinIntro,Hey! You're not wearing shorts!\nWhat's wrong with you?$,¡Oye!\n¡No llevas pantalón corto!$,,HnS
+Route3_Text_CalvinDefeat,Lost!\nLost! Lost!$,¡He perdido!\n¡He perdido!$,,HnS
+Route3_Text_CalvinPostBattle,"I always wear shorts, even in\nwinter. That's my policy.$",Llevo pantalones cortos hasta\nen invierno.$,,HnS
+Route3_Text_JamesIntro,I'll battle you with the Pokémon\nI just caught.$,¡Puedes luchar contra mis nuevos\nPokémon!$,,HnS adapted
+Route3_Text_JamesDefeat,Done like dinner!$,¡Estoy acabado!$,,HnS
+Route3_Text_JamesPostBattle,Trained Pokémon are stronger than\nthe wild ones.$,¡Los Pokémon entrenados son más\nfuertes que los salvajes!$,,HnS adapted
+Route3_Text_RobinIntro,Eek!\nDid you touch me?$,¡Oye!\n¿Por qué me has tocado?$,,HnS
+Route3_Text_RobinDefeat,That's it?$,¿Eso es todo?$,,HnS
+Route3_Text_RobinPostBattle,Route 4 is at the foot of\nMt. Moon.$,La Ruta 4 está debajo del MT.\nMoon.$,,HnS adapted
+Route3_Text_RouteSign,Route 3\nMt. Moon AHEAD$,Ruta 3:\nHacia el Monte Moon$,,HnS adapted

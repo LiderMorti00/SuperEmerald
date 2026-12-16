@@ -1,35 +1,35 @@
 key,en,es,status,notes
-ThreeIsland_Text_IslandSign,Three Island\nKin Island of Family Bonding$,,,
-ThreeIsland_Text_IslandBelongsToUs,"Hyahoo!\pFrom this day on, this island\nbelongs to us!$",,,
-ThreeIsland_Text_GoBackToKanto,We don't need you people bringing\nyour noise and trouble here!\pWe're asking you to go back to\nKanto!$,,,
-ThreeIsland_Text_BossIsOnHisWay,"Hey, go cry somewhere else.\nOur boss is on his way.\pWhen he gets here, we'll give you\na k-rad motorbike show you won't\lsoon forget!$",,,
-ThreeIsland_Text_GetOffIslandNow,W-what!? Not on your life!\nGet off the island now!$,,,
-ThreeIsland_Text_WhosGonnaMakeMe,Who's gonna make me?$,,,
-ThreeIsland_Text_AreYouBossGoBackToKanto,Are you the boss?\nGo back to Kanto right now!$,,,
-ThreeIsland_Text_JustGotHerePal,"Hah?\pI just got here, pal.\pWhat's with the hostile attitude?\nIt's mighty cold of you!$",,,
-ThreeIsland_Text_FollowersRaisingHavoc,Your gang of followers have been\nraising havoc on their bikes.\pDo you have any idea how much\ntrouble they've caused us on the\lisland?$,,,
-ThreeIsland_Text_OughtToBeThankingUs,"No, man, I don't get it at all.\pLook at this place.\nWhat do you do for entertainment?\pYou ought to be thanking us for\nlivening up this sleepy village.\pBut hey, if you insist, you can try\nmaking us leave.$",,,
-ThreeIsland_Text_YouCowardsToughInPack,Grr… You cowards…\nSo tough in a pack…$,,,
-ThreeIsland_Text_WannaMakeSomethingOfYourStaring,"You, what are you staring at?\nDon't you know it's not polite?\pYou wanna make something of it\nor what?$",,,
-ThreeIsland_Text_ThatsSmart,That's smart.\nKeep your nose out of this.$,,,
-ThreeIsland_Text_Biker1Intro,"Heh, I like your guts.\nYou'll be losing money to me, but…$",,,
-ThreeIsland_Text_Biker1Defeat,Wha…\nWhat is this kid?!$,,,
-ThreeIsland_Text_Biker1PostBattle,"Aww, man…\nDon't you dare laugh!$",,,
-ThreeIsland_Text_Biker2Intro,Aren't you from Kanto?\nYou should be on our side!$,,,
-ThreeIsland_Text_Biker2Defeat,Stop fooling around!$,,,
-ThreeIsland_Text_Biker2PostBattle,"What's the matter with you,\ngetting all hot like that?\pTotally uncool, man!$",,,
-ThreeIsland_Text_Biker3Intro,"We invited the boss out here,\nbut you had to mess it up!\pYou embarrassed us, man!$",,,
-ThreeIsland_Text_Biker3PostBattle,"Boss, I'm telling you, you've gotta\ndo something about this kid!$",,,
-ThreeIsland_Text_PaxtonIntro,"I've been watching you, and I'd say\nyou've done enough.\pWhat are you, their friend or\nsomething?\pThen I guess you'll be battling me\nin their place.$",,,
-ThreeIsland_Text_PaxtonDefeat,"All right, enough!\nWe'll leave like you wanted!\pWe'll be happy to see the last of\nthis boring island!$",,,
-ThreeIsland_Text_PaxtonPostBattle,"Humph! Yeah, go right on hanging\naround with these hayseeds!$",,,
-ThreeIsland_Text_ThankYouOhYourMonGotHurt,"Thank you! Those goons were\nnothing but bad trouble.\pOh, look, your Pokémon got hurt\non my account.$",,,
-ThreeIsland_Text_GivenFullRestore,{PLAYER} was given\na FULL RESTORE.$,,,
-ThreeIsland_Text_OhYourBagIsFull,Oh?\nYour Bag is full.$,,,
-ThreeIsland_Text_YouveGotImpressiveMons,You've got seriously impressive\nPokémon with you.$,,,
-ThreeIsland_Text_LostelleWentOffTowardsBondBridge,It'd be fantastic if someone as\nstrong as you lived here.\pI hope you'll at least stay here\na while.\p…I beg your pardon?\nYou're looking for Lostelle?\pLostelle went off towards BOND\nBRIDGE a while ago.$,,,
+ThreeIsland_Text_IslandSign,Three Island\nKin Island of Family Bonding$,Isla Tera\nIsla familiar para familiares.$,,HnS adapted
+ThreeIsland_Text_IslandBelongsToUs,"Hyahoo!\pFrom this day on, this island\nbelongs to us!$","¡Eeeeeh!\p¡A partir de hoy, esta isla\nnos pertenece!$",,HnS
+ThreeIsland_Text_GoBackToKanto,We don't need you people bringing\nyour noise and trouble here!\pWe're asking you to go back to\nKanto!$,¡Aquí no queremos a nadie que nos\nmoleste y nos traiga problemas!\p¡Marchaos A Kanto!$,,HnS adapted
+ThreeIsland_Text_BossIsOnHisWay,"Hey, go cry somewhere else.\nOur boss is on his way.\pWhen he gets here, we'll give you\na k-rad motorbike show you won't\lsoon forget!$","Vete a chillar a otra parte,\nnuestro jefe está en camino.\p¡Cuando llegue, vas a ver de lo\nque somos capaces con las motos!\p¡Vas a flipar!$",,HnS
+ThreeIsland_Text_GetOffIslandNow,W-what!? Not on your life!\nGet off the island now!$,¿Cómo? ¡Ni se os ocurra!\n¡Fuera de la Isla Ahora Mismo!$,,HnS adapted
+ThreeIsland_Text_WhosGonnaMakeMe,Who's gonna make me?$,¿Quién me va a obligar?$,,HnS
+ThreeIsland_Text_AreYouBossGoBackToKanto,Are you the boss?\nGo back to Kanto right now!$,¿Eres tú el jefe?\n¡A Kanto ahora mismo!$,,HnS adapted
+ThreeIsland_Text_JustGotHerePal,"Hah?\pI just got here, pal.\pWhat's with the hostile attitude?\nIt's mighty cold of you!$","¿Eh?\pAcabo de llegar, colega.\p¿A qué viene esa actitud hostil?\n¡Qué frío eres!$",,HnS
+ThreeIsland_Text_FollowersRaisingHavoc,Your gang of followers have been\nraising havoc on their bikes.\pDo you have any idea how much\ntrouble they've caused us on the\lisland?$,Tu pandillita se ha puesto en plan\nchulo con las motos y se ha pasado\lun pelín.\pY a la gente de la isla no le ha\nhecho nada de gracia.$,,HnS
+ThreeIsland_Text_OughtToBeThankingUs,"No, man, I don't get it at all.\pLook at this place.\nWhat do you do for entertainment?\pYou ought to be thanking us for\nlivening up this sleepy village.\pBut hey, if you insist, you can try\nmaking us leave.$","Me dejas a cuadros.\p¡Pero si aquí se aburren hasta\nlas piedras!\pDeberíais estar agradecidos de\nque hayamos dado vidilla a este\lmuermo de isla.\pPero bueno, si insistes en que\nnos vayamos...$",,HnS
+ThreeIsland_Text_YouCowardsToughInPack,Grr… You cowards…\nSo tough in a pack…$,Grrrr... Sois unos cobardes...\nY unos pesados...$,,HnS
+ThreeIsland_Text_WannaMakeSomethingOfYourStaring,"You, what are you staring at?\nDon't you know it's not polite?\pYou wanna make something of it\nor what?$",Pero ¿qué miras? ¿Nunca te han\ndicho que no se debe mirar tan\ldescaradamente a nadie?\p¿Quieres algo o qué?$,,HnS
+ThreeIsland_Text_ThatsSmart,That's smart.\nKeep your nose out of this.$,Listo. No te metas en esto.$,,HnS
+ThreeIsland_Text_Biker1Intro,"Heh, I like your guts.\nYou'll be losing money to me, but…$","Je, me gustan tus agallas.\nPerderás dinero conmigo, pero…$",,HnS
+ThreeIsland_Text_Biker1Defeat,Wha…\nWhat is this kid?!$,¡¿Qué…\n¿Qué es este chaval?!$,,HnS
+ThreeIsland_Text_Biker1PostBattle,"Aww, man…\nDon't you dare laugh!$","Ay, tío…\n¡No te atrevas a reírte!$",,HnS
+ThreeIsland_Text_Biker2Intro,Aren't you from Kanto?\nYou should be on our side!$,Pero ¿tú no eres de Kanto?\n¡Pues deberías estar de nuestro\llado!$,,HnS adapted
+ThreeIsland_Text_Biker2Defeat,Stop fooling around!$,¡Deja de hacer el tonto!$,,HnS
+ThreeIsland_Text_Biker2PostBattle,"What's the matter with you,\ngetting all hot like that?\pTotally uncool, man!$","¿Qué te pasa, poniéndote así de\nacalorado?\p¡Qué poco guay, tío!$",,HnS
+ThreeIsland_Text_Biker3Intro,"We invited the boss out here,\nbut you had to mess it up!\pYou embarrassed us, man!$",Le dijimos a nuestro jefe que\nviniera ¡y tú incordiando!\p¡Eres un petardo!$,,HnS
+ThreeIsland_Text_Biker3PostBattle,"Boss, I'm telling you, you've gotta\ndo something about this kid!$","Jefe, ¡no podemos dejar que\nnos saquen los colores!$",,HnS
+ThreeIsland_Text_PaxtonIntro,"I've been watching you, and I'd say\nyou've done enough.\pWhat are you, their friend or\nsomething?\pThen I guess you'll be battling me\nin their place.$","He estado observándote y creo que\nte has pasado.\p¿Pero tú, de parte de quién estás?\pAhora te las quieres ver conmigo,\n¿no?$",,HnS
+ThreeIsland_Text_PaxtonDefeat,"All right, enough!\nWe'll leave like you wanted!\pWe'll be happy to see the last of\nthis boring island!$","¡Muy bien, basta!\n¡Nos iremos como querías!\p¡Estaremos encantados de ver el\nfinal de esta isla tan aburrida!$",,HnS
+ThreeIsland_Text_PaxtonPostBattle,"Humph! Yeah, go right on hanging\naround with these hayseeds!$","¡Bah! ¡Sí, sigue juntándote con\nestos paletos!$",,HnS
+ThreeIsland_Text_ThankYouOhYourMonGotHurt,"Thank you! Those goons were\nnothing but bad trouble.\pOh, look, your Pokémon got hurt\non my account.$","¡Muchas gracias! ¡La gentuza esa\nha revolucionado al personal!\pAnda, tus Pokémon están heridos\npor mi culpa...$",,HnS adapted
+ThreeIsland_Text_GivenFullRestore,{PLAYER} was given\na FULL RESTORE.$,{PLAYER} recibió\nun Restau. Todo.$,,HnS adapted
+ThreeIsland_Text_OhYourBagIsFull,Oh?\nYour Bag is full.$,¿Eh?\nTu Mochila está llena.$,,HnS adapted
+ThreeIsland_Text_YouveGotImpressiveMons,You've got seriously impressive\nPokémon with you.$,Llevas contigo unos Pokémon\nverdaderamente impresionantes.$,,HnS adapted
+ThreeIsland_Text_LostelleWentOffTowardsBondBridge,It'd be fantastic if someone as\nstrong as you lived here.\pI hope you'll at least stay here\na while.\p…I beg your pardon?\nYou're looking for Lostelle?\pLostelle went off towards BOND\nBRIDGE a while ago.$,Sería estupendo que alguien como\ntú viviera aquí.\pEspero que te quedes un tiempo\nal menos.\p¿Cómo?\n¿Que estás buscando a Pedrita?\pPedrita se fue en dirección al\nPuente Unión hace un rato...$,,HnS adapted
 ThreeIsland_Text_WouldntWantToSeeBikersHereAgain,"Three Island is actually the most\npopulous of the islands here.\pStill, it could be less sleepy.\pThose BIKERS were awful when they\nfirst showed up. At least they've\lcalmed down now.$",,,
-ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame,"I'm going to train my Doduo in the\nBerry Forest.\pWhen it evolves, I'm going to play\na game on Two Island.$",,,
+ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame,"I'm going to train my Doduo in the\nBerry Forest.\pWhen it evolves, I'm going to play\na game on Two Island.$","Voy a entrenar a mi Doduo en el\nBosque Baya.\pCuando evolucione, participaré\nen algún juego en Isla Secunda.$",,HnS adapted
 ThreeIsland_Text_Doduo,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Doduo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gigiih!$,,,
 SE_ThreeIsland_Text_Biker1Intro,We ride all the way from Kanto\njust to race on these roads!\pYou look like a tough one.\nLet's see what you've got!$,,,
 SE_ThreeIsland_Text_Biker1Defeat,Whoa! You're the real deal!$,,,

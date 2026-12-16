@@ -1,29 +1,29 @@
 key,en,es,status,notes
-Text_SnorlaxWokeUp,Snorlax woke up!\pIt attacked in a grumpy rage!$,,,
-Text_PlayedPokeFlute,{PLAYER} played the POKé FLUTE.$,,,
-Route12_Text_NedIntro,Yeah!\nI got a bite here!$,,,
-Route12_Text_NedDefeat,Tch!\nJust a small fry…$,,,
-Route12_Text_NedPostBattle,Hang on!\nMy line's snagged!$,,,
-Route12_Text_ChipIntro,Be patient.\nFishing is a waiting game.$,,,
-Route12_Text_ChipDefeat,That one got away!$,,,
-Route12_Text_ChipPostBattle,"With a better Rod, I could catch\nbetter Pokémon…$",,,
-Route12_Text_JustinIntro,I'm searching for a MOON STONE.\nHave you found one?$,,,
-Route12_Text_JustinDefeat,Oww!$,,,
-Route12_Text_JustinPostBattle,"I could have made my Pokémon\nevolve with a MOON STONE.\pI would have won then, I bet.$",,,
-Route12_Text_LucaIntro,"Electricity is my specialty.\pI don't know a thing about Pokémon\nof the sea, though.$",,,
-Route12_Text_LucaDefeat,Unplugged!$,,,
-Route12_Text_LucaPostBattle,"Water conducts electricity, so you\nshould zap sea Pokémon.$",,,
-Route12_Text_HankIntro,The FISHING FOOL versus Pokémon\nKID!$,,,
-Route12_Text_HankDefeat,Touch too much!$,,,
-Route12_Text_HankPostBattle,"I guess you get to be good at\nwhat you like.\pWell, you beat me at Pokémon,\nbut you can't top me at fishing.$",,,
-Route12_Text_ElliotIntro,"I love fishing, don't get me wrong.\pBut it'd be best if I also had more\nwork.$",,,
-Route12_Text_ElliotDefeat,It's not easy…$,,,
-Route12_Text_ElliotPostBattle,It's all right.\nLosing doesn't bug me anymore.$,,,
-Route12_Text_AndrewIntro,What's catching?\pYou never know what you could\ncatch!$,,,
-Route12_Text_AndrewDefeat,Lost it!$,,,
-Route12_Text_AndrewPostBattle,"What, Magikarp?\pI catch them all the time, sure.\nBut, boy are they wimpy.$",,,
-Route12_Text_RouteSign,Route 12 \nNorth to Lavender$,,,
-Route12_Text_SportfishingArea,SPORTFISHING AREA$,,,
+Text_SnorlaxWokeUp,Snorlax woke up!\pIt attacked in a grumpy rage!$,¡Snorlax se ha despertado!\p¡Se ha enfadado mucho\ny te quiere atacar!$,,HnS adapted
+Text_PlayedPokeFlute,{PLAYER} played the POKé FLUTE.$,{PLAYER} tocó la Poké Flauta.$,,HnS adapted
+Route12_Text_NedIntro,Yeah!\nI got a bite here!$,¡Sí!\n¡Ha picado algo!$,,HnS
+Route12_Text_NedDefeat,Tch!\nJust a small fry…$,¡Bah!\nSolo un pececillo…$,,HnS
+Route12_Text_NedPostBattle,Hang on!\nMy line's snagged!$,¡Alto!\n¡Mi sedal está enganchado!$,,HnS
+Route12_Text_ChipIntro,Be patient.\nFishing is a waiting game.$,¡Ten paciencia!\n¡Pescar requiere tiempo!$,,HnS
+Route12_Text_ChipDefeat,That one got away!$,¡Ése se escapó!$,,HnS
+Route12_Text_ChipPostBattle,"With a better Rod, I could catch\nbetter Pokémon…$",¡Con una Caña mejor podría pescar\nmejores Pokémon!$,,HnS adapted
+Route12_Text_JustinIntro,I'm searching for a MOON STONE.\nHave you found one?$,¿Has encontrado una Piedra Lunar?$,,HnS adapted
+Route12_Text_JustinDefeat,Oww!$,¡Auuuu!$,,HnS
+Route12_Text_JustinPostBattle,"I could have made my Pokémon\nevolve with a MOON STONE.\pI would have won then, I bet.$",¡Podría haber transformado a mis\nPokémon con una Piedra Lunar!\p¡Y podría haber ganado!$,,HnS adapted
+Route12_Text_LucaIntro,"Electricity is my specialty.\pI don't know a thing about Pokémon\nof the sea, though.$",¡Soy un experto en electricidad!\pPero no sé nada sobre los Pokémon\nde mar.$,,HnS adapted
+Route12_Text_LucaDefeat,Unplugged!$,¡Se acabó!$,,HnS
+Route12_Text_LucaPostBattle,"Water conducts electricity, so you\nshould zap sea Pokémon.$",El agua conduce la electricidad.\n¡Deberías poder atrapar a los\lPokémon de mar!$,,HnS adapted
+Route12_Text_HankIntro,The FISHING FOOL versus Pokémon\nKID!$,¡El Pescador Loco contra alguien\nque no tiene idea sobre Pokémon!$,,HnS adapted
+Route12_Text_HankDefeat,Touch too much!$,¡Has tocado demasiado!$,,HnS
+Route12_Text_HankPostBattle,"I guess you get to be good at\nwhat you like.\pWell, you beat me at Pokémon,\nbut you can't top me at fishing.$","¡Me has ganado con los Pokémon,\npero yo soy muy bueno pescando!\pSupongo que hay que hacer lo que\nmejor se le da a cada uno...$",,HnS adapted
+Route12_Text_ElliotIntro,"I love fishing, don't get me wrong.\pBut it'd be best if I also had more\nwork.$","A mí me encanta pescar, ¡pero\nes que no pican ni a la de tres!$",,HnS
+Route12_Text_ElliotDefeat,It's not easy…$,No es fácil...$,,HnS
+Route12_Text_ElliotPostBattle,It's all right.\nLosing doesn't bug me anymore.$,Está bien.\nPerder ya no me importa.$,,HnS
+Route12_Text_AndrewIntro,What's catching?\pYou never know what you could\ncatch!$,¡Nunca se sabe lo que puedes\npescar!$,,HnS
+Route12_Text_AndrewDefeat,Lost it!$,¡He perdido!$,,HnS
+Route12_Text_AndrewPostBattle,"What, Magikarp?\pI catch them all the time, sure.\nBut, boy are they wimpy.$","Es fácil pescar Magikarp,\n¡son tan débiles!$",,HnS adapted
+Route12_Text_RouteSign,Route 12 \nNorth to Lavender$,"Ruta 12:\nLavanda, al norte$",,HnS adapted
+Route12_Text_SportfishingArea,SPORTFISHING AREA$,ZONA DE PESCA$,,HnS
 Route12_Text_JesIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If I win, I'm going to\npropose to Gia.$",,,
 Route12_Text_JesDefeat,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, please, why couldn't you\nlet us win?$",,,
 Route12_Text_JesPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, Gia, forgive me,\nmy love!$",,,

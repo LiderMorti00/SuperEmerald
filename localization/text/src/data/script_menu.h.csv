@@ -65,8 +65,8 @@ MultichoiceList_UnusedAshVendor@f3bdb06a,YELLOW FLUTE,Flauta amarilla,,PBH adapt
 MultichoiceList_UnusedAshVendor@eee491c1,RED FLUTE,Flauta roja,,PBH adapted
 MultichoiceList_UnusedAshVendor@7c231570,WHITE FLUTE,Flauta blanca,,PBH adapted
 MultichoiceList_UnusedAshVendor@a520cd14,BLACK FLUTE,Flauta negra,,PBH adapted
-MultichoiceList_UnusedAshVendor@17803606,GLASS CHAIR,,,
-MultichoiceList_UnusedAshVendor@db545e2d,GLASS DESK,,,
+MultichoiceList_UnusedAshVendor@17803606,GLASS CHAIR,SILLA CRISTAL,,HnS
+MultichoiceList_UnusedAshVendor@db545e2d,GLASS DESK,MESA CRISTAL,,HnS
 MultichoiceList_GameCornerDolls@cc6a4a75,"Treecko DOLL 1,000 COINS","Muñeco Treecko 1,000 Monedas",,PBH adapted
 MultichoiceList_GameCornerDolls@1caffa9e,"Torchic DOLL 1,000 COINS","Muñeco Torchic 1,000 Monedas",,PBH adapted
 MultichoiceList_GameCornerDolls@f0a9882e,"Mudkip DOLL   1,000 COINS","Muñeco Mudkip 1,000 Monedas",,PBH adapted
@@ -163,27 +163,27 @@ MultichoiceList_WheresRayquaza@6a7d9328,Sky Pillar,Pilar Celeste,,PBH adapted
 MultichoiceList_WheresRayquaza@c9fa72a6,Don't remember,No recuerdo,,PBH
 MultichoiceList_BerryPlot@f03907bd,FERTILIZE,ABONAR,,PBH
 MultichoiceList_BerryPlot@8eb3eabc,PLANT BERRY,PLANTAR BAYA,,PBH
-sMultichoiceList_BikeShop@9c9f4a76,"BICYCLE{CLEAR_TO 73}{FONT_SMALL}¥1,000,000",,,
-sMultichoiceList_BikeShop@11dbf1a0,NO THANKS,,,
+sMultichoiceList_BikeShop@9c9f4a76,"BICYCLE{CLEAR_TO 73}{FONT_SMALL}¥1,000,000",BICI{CLEAR_TO 0x49}{FONT_SMALL}¥1.000.000,,HnS adapted
+sMultichoiceList_BikeShop@11dbf1a0,NO THANKS,"NO, GRACIAS",,HnS
 sMultichoiceList_Eeveelutions@48346cd8,Eevee,,,
 sMultichoiceList_Eeveelutions@94295a77,Flareon,,,
 sMultichoiceList_Eeveelutions@03c20b37,Jolteon,,,
 sMultichoiceList_Eeveelutions@cc7f3f19,Vaporeon,,,
-sMultichoiceList_Eeveelutions@6dded6a1,Quit looking.,,,
-gText_SeviiIslands,Sevii Islands,,,
-gText_OneIsland,One Island,,,
-gText_TwoIsland,Two Island,,,
-gText_ThreeIsland,Three Island,,,
+sMultichoiceList_Eeveelutions@6dded6a1,Quit looking.,No mirar.,,HnS
+gText_SeviiIslands,Sevii Islands,Islas Sete,,HnS adapted
+gText_OneIsland,One Island,Isla Prima,,HnS adapted
+gText_TwoIsland,Two Island,Isla Secunda,,HnS adapted
+gText_ThreeIsland,Three Island,Isla Tera,,HnS adapted
 gText_Vermilion,Vermilion,,,
-sMultichoiceList_GameCornerPokemonPrizes@5871cf95,Abra{CLEAR_TO 85}{FONT_SMALL} 180 COINS,,,
-sMultichoiceList_GameCornerPokemonPrizes@eea9b1d8,Clefairy{CLEAR_TO 85}{FONT_SMALL} 500 COINS,,,
-sMultichoiceList_GameCornerPokemonPrizes@84340be4,"Dratini{CLEAR_TO 75}{FONT_SMALL} 2,800 COINS",,,
-sMultichoiceList_GameCornerPokemonPrizes@edbebd40,"Scyther{CLEAR_TO 75}{FONT_SMALL} 5,500 COINS",,,
-sMultichoiceList_GameCornerPokemonPrizes@fa9569f5,"Porygon{CLEAR_TO 75}{FONT_SMALL} 9,999 COINS",,,
+sMultichoiceList_GameCornerPokemonPrizes@5871cf95,Abra{CLEAR_TO 85}{FONT_SMALL} 180 COINS,Abra{CLEAR_TO 0x55}{FONT_SMALL} 180 Fichas,,HnS adapted
+sMultichoiceList_GameCornerPokemonPrizes@eea9b1d8,Clefairy{CLEAR_TO 85}{FONT_SMALL} 500 COINS,Clefairy{CLEAR_TO 0x55}{FONT_SMALL} 500 Fichas,,HnS adapted
+sMultichoiceList_GameCornerPokemonPrizes@84340be4,"Dratini{CLEAR_TO 75}{FONT_SMALL} 2,800 COINS",Dratini{CLEAR_TO 0x4B}{FONT_SMALL} 2.800 Fichas,,HnS adapted
+sMultichoiceList_GameCornerPokemonPrizes@edbebd40,"Scyther{CLEAR_TO 75}{FONT_SMALL} 5,500 COINS",Scyther{CLEAR_TO 0x4B}{FONT_SMALL} 5.500 Fichas,,HnS adapted
+sMultichoiceList_GameCornerPokemonPrizes@fa9569f5,"Porygon{CLEAR_TO 75}{FONT_SMALL} 9,999 COINS",Porygon{CLEAR_TO 0x4B}{FONT_SMALL} 9.999 Fichas,,HnS adapted
 sMultichoiceList_GameCornerTMPrizes@a1214112,"TM13{CLEAR_TO 72}{FONT_SMALL}4,000 COINS","MT13{CLEAR_TO 0x48}4,000 MONEDAS",,PBH adapted
-sMultichoiceList_GameCornerTMPrizes@7424d15a,"TM23{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",,,
+sMultichoiceList_GameCornerTMPrizes@7424d15a,"TM23{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",MT23{CLEAR_TO 0x48}{FONT_SMALL}3.500 FICHAS,,HnS adapted
 sMultichoiceList_GameCornerTMPrizes@c9ca8f6d,"TM24{CLEAR_TO 72}{FONT_SMALL}4,000 COINS","MT24{CLEAR_TO 0x48}4,000 MONEDAS",,PBH adapted
-sMultichoiceList_GameCornerTMPrizes@a3415d07,"TM30{CLEAR_TO 72}{FONT_SMALL}4,500 COINS",,,
+sMultichoiceList_GameCornerTMPrizes@a3415d07,"TM30{CLEAR_TO 72}{FONT_SMALL}4,500 COINS",MT30{CLEAR_TO 0x48}{FONT_SMALL}4.500 FICHAS,,HnS adapted
 sMultichoiceList_GameCornerTMPrizes@3eec7d92,"TM59{CLEAR_TO 72}{FONT_SMALL}4,500 COINS",,,
 sMultichoiceList_GameCornerTMPrizesJohto@8e89e4ad,"TM29{CLEAR_TO 72}{FONT_SMALL}3,500 COINS","MT29{CLEAR_TO 0x48}3,500 MONEDAS",,PBH adapted
 sMultichoiceList_GameCornerTMPrizesJohto@f853f199,"TM36{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",,,
@@ -195,21 +195,21 @@ sMultichoiceList_GameCornerTMPrizesSinnoh@e619ffaa,"TM75{CLEAR_TO 72}{FONT_SMALL
 sMultichoiceList_GameCornerTMPrizesSinnoh@d04b97a5,"TM04{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",,,
 sMultichoiceList_GameCornerTMPrizesSinnoh@db5bd59f,"TM90{CLEAR_TO 72}{FONT_SMALL}4,000 COINS",,,
 sMultichoiceList_GameCornerTMPrizesSinnoh@1e27d367,"TM52{CLEAR_TO 72}{FONT_SMALL}4,500 COINS",,,
-sMultichoiceList_GameCornerBattleItemPrizes@d0b1598b,SMOKE BALL{CLEAR_TO 90}{FONT_SMALL}800 COINS,,,
-sMultichoiceList_GameCornerBattleItemPrizes@47d9dec1,"MIRACLE SEED{CLEAR_TO 80}{FONT_SMALL}1,000 COINS",,,
-sMultichoiceList_GameCornerBattleItemPrizes@3ebc7445,"CHARCOAL{CLEAR_TO 80}{FONT_SMALL}1,000 COINS",,,
-sMultichoiceList_GameCornerBattleItemPrizes@9cd28c03,"MYSTIC WATER{CLEAR_TO 80}{FONT_SMALL}1,000 COINS",,,
-sMultichoiceList_GameCornerBattleItemPrizes@3ad0a4ff,"YELLOW FLUTE{CLEAR_TO 80}{FONT_SMALL}1,600 COINS",,,
+sMultichoiceList_GameCornerBattleItemPrizes@d0b1598b,SMOKE BALL{CLEAR_TO 90}{FONT_SMALL}800 COINS,BOLA HUMO{CLEAR_TO 0x5A}{FONT_SMALL}800 FICHAS,,HnS adapted
+sMultichoiceList_GameCornerBattleItemPrizes@47d9dec1,"MIRACLE SEED{CLEAR_TO 80}{FONT_SMALL}1,000 COINS",SEM. MILAGRO{CLEAR_TO 0x50}{FONT_SMALL}1.000 FICHAS,,HnS adapted
+sMultichoiceList_GameCornerBattleItemPrizes@3ebc7445,"CHARCOAL{CLEAR_TO 80}{FONT_SMALL}1,000 COINS",CARBÓN{CLEAR_TO 0x50}{FONT_SMALL}1.000 FICHAS,,HnS adapted
+sMultichoiceList_GameCornerBattleItemPrizes@9cd28c03,"MYSTIC WATER{CLEAR_TO 80}{FONT_SMALL}1,000 COINS",AGUA MÍSTICA{CLEAR_TO 0x50}{FONT_SMALL}1.000 FICHAS,,HnS adapted
+sMultichoiceList_GameCornerBattleItemPrizes@3ad0a4ff,"YELLOW FLUTE{CLEAR_TO 80}{FONT_SMALL}1,600 COINS",FL. AMARILLA{CLEAR_TO 0x50}{FONT_SMALL}1.600 FICHAS,,HnS adapted
 sMultichoiceList_DeptStoreElevator@07eb7007,5F,P4,,PBH adapted
 sMultichoiceList_DeptStoreElevator@07ee5207,4F,P3,,PBH adapted
 sMultichoiceList_DeptStoreElevator@07ff5007,3F,P2,,PBH adapted
 sMultichoiceList_DeptStoreElevator@08033207,2F,P1,,PBH adapted
 sMultichoiceList_DeptStoreElevator@07f88007,1F,PB,,PBH adapted
-sMultichoiceList_GameCornerCoinPurchaseCounter@b1f4aad6,"{FONT_SMALL} 50 COINS{CLEAR_TO 69}¥1,000",,,
-sMultichoiceList_GameCornerCoinPurchaseCounter@4a1ff7a1,"{FONT_SMALL}500 COINS{CLEAR_TO 64}¥10,000",,,
-sMultichoiceList_LinkedDirectUnion@4a246c9f,LINKED GAME PLAY,,,
-sMultichoiceList_LinkedDirectUnion@1ea14828,DIRECT CORNER,,,
-sMultichoiceList_LinkedDirectUnion@62b59d32,Union Room,,,
+sMultichoiceList_GameCornerCoinPurchaseCounter@b1f4aad6,"{FONT_SMALL} 50 COINS{CLEAR_TO 69}¥1,000",{FONT_SMALL} 50 FICHAS{CLEAR_TO 0x45}¥1.000,,HnS adapted
+sMultichoiceList_GameCornerCoinPurchaseCounter@4a1ff7a1,"{FONT_SMALL}500 COINS{CLEAR_TO 64}¥10,000",{FONT_SMALL}500 FICHAS{CLEAR_TO 0x40}¥10.000,,HnS adapted
+sMultichoiceList_LinkedDirectUnion@4a246c9f,LINKED GAME PLAY,JUEGO CONECTADO,,HnS
+sMultichoiceList_LinkedDirectUnion@1ea14828,DIRECT CORNER,ZONA DIRECTA,,HnS
+sMultichoiceList_LinkedDirectUnion@62b59d32,Union Room,Sala Unión,,HnS adapted
 sMultichoiceList_CeladonVendingMachine@720fb9b6,FRESH WATER{CLEAR_TO 87}{FONT_SMALL}¥200,Agua fresca{CLEAR_TO 0x48}¥200,,PBH adapted
 sMultichoiceList_CeladonVendingMachine@af58f44c,SODA POP{CLEAR_TO 87}{FONT_SMALL}¥300,Refresco{CLEAR_TO 0x48}¥300,,PBH adapted
 sMultichoiceList_CeladonVendingMachine@50312ea0,LEMONADE{CLEAR_TO 87}{FONT_SMALL}¥350,Limonada{CLEAR_TO 0x48}¥350,,PBH adapted
@@ -219,13 +219,13 @@ sText_Lemonade,LEMONADE,Limonada,,PBH adapted
 sText_HelixFossil,HELIX FOSSIL,Fósil hélix,,PBH adapted
 sText_DomeFossil,DOME FOSSIL,Fósil domo,,PBH adapted
 sText_OldAmber,OLD AMBER,Ámbar viejo,,PBH adapted
-sMultichoiceList_Mushrooms@f888ea1e,2 TINYMUSHROOMS,,,
-sMultichoiceList_Mushrooms@e5109637,1 BIG MUSHROOM,,,
+sMultichoiceList_Mushrooms@f888ea1e,2 TINYMUSHROOMS,2 MINISETAS,,HnS
+sMultichoiceList_Mushrooms@e5109637,1 BIG MUSHROOM,1 SETA GRANDE,,HnS
 sMultichoiceList_TrainerCardIconTint@caf3b705,BLACK,Negro,,PBH adapted
 sMultichoiceList_TrainerCardIconTint@d422ed19,PINK,Rosa,,PBH adapted
 sMultichoiceList_TrainerCardIconTint@baa1298b,SEPIA,,,
-sText_Eggs,EGGS,,,
-sText_Victories,VICTORIES,,,
+sText_Eggs,EGGS,HUEVOS,,HnS
+sText_Victories,VICTORIES,VICTORIAS,,HnS
 [6]@506caf0d,SUPER,,,
 [7]@35cf1995,HYPER,,,
 [8],MASTER,,,

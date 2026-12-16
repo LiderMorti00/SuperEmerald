@@ -1,4 +1,4 @@
 key,en,es,status,notes
-SixIsland_Text_IslandSign,Six Island\nFortune Island of Aged Wisdom$,,,
-SixIsland_Text_ThatWayToWaterPathRuinValley,Keep going this way and you'll get\nto the Water Path.\pStay on that and you'll get to\nthe Ruin Valley.$,,,
-SixIsland_Text_SkyAtNightIsFantastic,"When you're this far away from the\ncity, the sky at night is fantastic.$",,,
+SixIsland_Text_IslandSign,Six Island\nFortune Island of Aged Wisdom$,Isla Exta\nIsla de la fortuna y el saber.$,,HnS adapted
+SixIsland_Text_ThatWayToWaterPathRuinValley,Keep going this way and you'll get\nto the Water Path.\pStay on that and you'll get to\nthe Ruin Valley.$,"Si sigues por aquí, llegarás a la\nVía Acuática.\pCuando alcances la Vía,\nve hacia el sur si quieres ir\lal Valle de las Ruinas.$",,HnS adapted
+SixIsland_Text_SkyAtNightIsFantastic,"When you're this far away from the\ncity, the sky at night is fantastic.$","Al estar tan lejos de las ciudades,\npor la noche el cielo se ve muy\ldespejado.$",,HnS

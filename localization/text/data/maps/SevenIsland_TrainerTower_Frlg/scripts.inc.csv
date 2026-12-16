@@ -1,9 +1,9 @@
 key,en,es,status,notes
-SevenIsland_TrainerTower_Text_DarioIntro,I sensed your approach.$,,,
-SevenIsland_TrainerTower_Text_DarioDefeat,Give up…$,,,
-SevenIsland_TrainerTower_Text_DarioPostBattle,"In your future, I sense that you\nwill meet many others.\pI think you will be linked to each\nother by a strange power.$",,,
-SevenIsland_TrainerTower_Text_RodetteIntro,"Somewhere on this island, peculiar\nPokémon are sleeping.$",,,
-SevenIsland_TrainerTower_Text_RodetteDefeat,What an amazing trainer!$,,,
-SevenIsland_TrainerTower_Text_RodettePostBattle,"Somewhere on this island, peculiar\nPokémon are sleeping.\pCould it be that they're waiting\nfor you?$",,,
-SevenIsland_TrainerTower_Text_TrainerTowerSign,"Trainer Tower ENTRANCE\nRise to the Challenge, TRAINERS!$",,,
-SevenIsland_TrainerTower_Text_TrainerTowerAhead,Trainer Tower AHEAD$,,,
+SevenIsland_TrainerTower_Text_DarioIntro,I sensed your approach.$,Percibí tu llegada.$,,HnS
+SevenIsland_TrainerTower_Text_DarioDefeat,Give up…$,Me rindo...$,,HnS
+SevenIsland_TrainerTower_Text_DarioPostBattle,"In your future, I sense that you\nwill meet many others.\pI think you will be linked to each\nother by a strange power.$",Siento que te vas a encontrar\ncon mucha gente.\pEstablecerás cierta conexión\nmediante una extraña fuerza.$,,HnS
+SevenIsland_TrainerTower_Text_RodetteIntro,"Somewhere on this island, peculiar\nPokémon are sleeping.$","En alguna parte de esta isla,\nhay extraños Pokémon durmiendo.$",,HnS adapted
+SevenIsland_TrainerTower_Text_RodetteDefeat,What an amazing trainer!$,¡Tú sí que sabes entrenar Pokémon!$,,HnS adapted
+SevenIsland_TrainerTower_Text_RodettePostBattle,"Somewhere on this island, peculiar\nPokémon are sleeping.\pCould it be that they're waiting\nfor you?$","En alguna parte de esta isla,\nhay extraños Pokémon durmiendo.\p¿Te estarán esperando?$",,HnS adapted
+SevenIsland_TrainerTower_Text_TrainerTowerSign,"Trainer Tower ENTRANCE\nRise to the Challenge, TRAINERS!$","Entrada A La Torre Desafío\n¡A por todas, Entrenadores!$",,HnS adapted
+SevenIsland_TrainerTower_Text_TrainerTowerAhead,Trainer Tower AHEAD$,Hacia la Torre Desafío$,,HnS adapted

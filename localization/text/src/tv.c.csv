@@ -1,10 +1,10 @@
 key,en,es,status,notes
-sText_Good,Good,,,
-sText_VeryGood,Very good,,,
+sText_Good,Good,bueno,,HnS
+sText_VeryGood,Very good,muy bueno,,HnS
 sText_Excellent,Excellent,Genial,,PBH adapted
-sText_SoSo,So-so,,,
+sText_SoSo,So-so,regular,,HnS
 sText_Bad,Bad,Malo,,PBH adapted
-sText_TheWorst,The worst,,,
-sText_Slots,SLOTS,,,
-sText_Roulette,ROULETTE,,,
-sText_Jackpot,jackpot,,,
+sText_TheWorst,The worst,asqueroso,,HnS
+sText_Slots,SLOTS,TRAGAPERRAS,,HnS
+sText_Roulette,ROULETTE,RULETA,,HnS
+sText_Jackpot,jackpot,bote,,HnS

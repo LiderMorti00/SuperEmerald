@@ -1,13 +1,13 @@
 key,en,es,status,notes
-SevenIsland_TanobyRuins_Text_BrandonIntro,Do you know anything about this\nstone chamber?$,,,
-SevenIsland_TanobyRuins_Text_BrandonDefeat,That was uncalled for.\nYou didn't have to be so rough.$,,,
-SevenIsland_TanobyRuins_Text_BrandonPostBattle,"The Tanoby Ruins date back at\nleast 1,500 years.\pBut it's a baffling mystery as to\nwhy it was built in the first place.$",,,
-SevenIsland_TanobyRuins_Text_BenjaminIntro,A mystic Pokémon is said to sleep\ninside here.$,,,
-SevenIsland_TanobyRuins_Text_BenjaminDefeat,I'm not much good in battle.$,,,
+SevenIsland_TanobyRuins_Text_BrandonIntro,Do you know anything about this\nstone chamber?$,¿Sabes algo de esta cámara\nde piedra?$,,HnS
+SevenIsland_TanobyRuins_Text_BrandonDefeat,That was uncalled for.\nYou didn't have to be so rough.$,Eso no hacía falta.\nNo tenías que ser tan brusco.$,,HnS
+SevenIsland_TanobyRuins_Text_BrandonPostBattle,"The Tanoby Ruins date back at\nleast 1,500 years.\pBut it's a baffling mystery as to\nwhy it was built in the first place.$",Las Ruinas Sete tienen unos\n1.500 años.\pPero nadie ha conseguido averiguar\ncuál es su razón de ser.$,,HnS adapted
+SevenIsland_TanobyRuins_Text_BenjaminIntro,A mystic Pokémon is said to sleep\ninside here.$,Dicen que aquí dentro duerme\nun mítico Pokémon.$,,HnS adapted
+SevenIsland_TanobyRuins_Text_BenjaminDefeat,I'm not much good in battle.$,A mí lo de los combates no se me\nda bien.$,,HnS
 SevenIsland_TanobyRuins_Text_BenjaminPostBattle,"I hear there are other ruins like\nthe one here.\pMight they be the resting places\nof other mystic Pokémon?\pSome say fallen stars rest in the\nchambers, a different color in\leach one, like a rainbow in stone.$",,,
-SevenIsland_TanobyRuins_Text_EdnaIntro,Clifford is teaching me how to\npaint.$,,,
-SevenIsland_TanobyRuins_Text_EdnaDefeat,We might get in trouble for being\nnoisy here.$,,,
-SevenIsland_TanobyRuins_Text_EdnaPostBattle,I said that I wanted to paint an\nold building.\pSo Clifford brought me here.$,,,
-SevenIsland_TanobyRuins_Text_CliffordIntro,"Today, in addition to our lesson,\nwe came to see the chamber.$",,,
-SevenIsland_TanobyRuins_Text_CliffordDefeat,"My, how extraordinary.$",,,
-SevenIsland_TanobyRuins_Text_CliffordPostBattle,"Ah, so you are studying Pokémon\non your own…\pYes, you certainly are quite the\nextraordinary person, indeed.$",,,
+SevenIsland_TanobyRuins_Text_EdnaIntro,Clifford is teaching me how to\npaint.$,Clen me está enseñando a\npintar.$,,HnS adapted
+SevenIsland_TanobyRuins_Text_EdnaDefeat,We might get in trouble for being\nnoisy here.$,Igual nos llaman la atención\npor haber hecho tanto ruido.$,,HnS
+SevenIsland_TanobyRuins_Text_EdnaPostBattle,I said that I wanted to paint an\nold building.\pSo Clifford brought me here.$,Yo quería pintar un edificio\nantiguo.\pPor eso me trajo Clen hasta aquí.$,,HnS adapted
+SevenIsland_TanobyRuins_Text_CliffordIntro,"Today, in addition to our lesson,\nwe came to see the chamber.$","Hoy, como complemento a la clase,\nhemos venido a visitar la cámara.$",,HnS
+SevenIsland_TanobyRuins_Text_CliffordDefeat,"My, how extraordinary.$",Qué barbaridad...$,,HnS
+SevenIsland_TanobyRuins_Text_CliffordPostBattle,"Ah, so you are studying Pokémon\non your own…\pYes, you certainly are quite the\nextraordinary person, indeed.$","Ah, así que estudias a los Pokémon\npor tu cuenta…\pSí, desde luego eres una persona\nextraordinaria, sin duda.$",,HnS adapted

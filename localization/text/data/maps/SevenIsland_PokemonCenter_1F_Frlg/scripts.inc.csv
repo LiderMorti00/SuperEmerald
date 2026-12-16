@@ -1,4 +1,4 @@
 key,en,es,status,notes
-SevenIsland_PokemonCenter_1F_Text_EventsDependingOnConnections,"On this island, different events\noccur depending on connections.\pWhat are those connections?\pThey are for you to discover on\nyour own.$",,,
-SevenIsland_PokemonCenter_1F_Text_DidYouRideSeagallopHere,"Did you ride a Seagallop ferry\nto get here?\pThere are at least ten of those\nhigh-speed ships.\pI don't know where they all go,\nthough.$",,,
-SevenIsland_PokemonCenter_1F_Text_CheckOutTrainerTower,"If you're confident, you should\ncheck out Trainer Tower.$",,,
+SevenIsland_PokemonCenter_1F_Text_EventsDependingOnConnections,"On this island, different events\noccur depending on connections.\pWhat are those connections?\pThey are for you to discover on\nyour own.$","En la isla, ocurren distintas cosas\nsegún las conexiones.\p¿Que qué son las conexiones?\pEso tendrás que descubrirlo sin\nayuda de nadie.$",,HnS
+SevenIsland_PokemonCenter_1F_Text_DidYouRideSeagallopHere,"Did you ride a Seagallop ferry\nto get here?\pThere are at least ten of those\nhigh-speed ships.\pI don't know where they all go,\nthough.$",¿Has venido a bordo del Surcamar?\pCreo que en total hay diez barcos\nrápidos de esos.\pPero no sé las rutas que cubren.$,,HnS adapted
+SevenIsland_PokemonCenter_1F_Text_CheckOutTrainerTower,"If you're confident, you should\ncheck out Trainer Tower.$","Si te sientes con fuerzas, deberías\nvisitar la Torre Desafío.$",,HnS adapted

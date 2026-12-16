@@ -5,7 +5,7 @@ sText_InflictingDamageIsKey,Oak: Inflicting damage on the foe\nis the key to any
 sText_KeepAnEyeOnHP,Oak: Keep your eyes on your\nPOKéMON's HP.\pIt will faint if the HP drops to\n“0.”\p,,,
 sText_LoweringStats,Oak: Lowering the foe's stats\nwill put you at an advantage.\p,,,
 sText_OakNoRunningFromATrainer,Oak: No! There's no running away\nfrom a TRAINER POKéMON battle!\p,,,
-sText_TheTrainerThat,"The TRAINER that makes the other\nTRAINER's POKéMON faint by lowering\ltheir HP to “0,” wins.\p",,,
-sText_TryBattling,"But rather than talking about it,\nyou'll learn more from experience.\pTry battling and see for yourself.\p",,,
+sText_TheTrainerThat,"The TRAINER that makes the other\nTRAINER's POKéMON faint by lowering\ltheir HP to “0,” wins.\p",Gana el Entrenador que debilita a los\nPokémon del otro Entrenador\lreduciendo sus PS a “0”.\p,,HnS adapted
+sText_TryBattling,"But rather than talking about it,\nyou'll learn more from experience.\pTry battling and see for yourself.\p","Pero en vez de hablar tanto,\naprenderás más con la experiencia.\pLucha y compruébalo tú.\p",,HnS
 sText_WinEarnsPrizeMoney,"Oak: Hm! Excellent!\pIf you win, you earn prize money,\nand your POKéMON will grow!\pBattle other TRAINERS and make\nyour POKéMON strong!\p",,,
-gText_WhatWillOldManDo,What will the\nold man do?,,,
+gText_WhatWillOldManDo,What will the\nold man do?,¿Qué hará\nel anciano?,,HnS

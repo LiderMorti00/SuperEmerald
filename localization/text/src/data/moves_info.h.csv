@@ -1,5 +1,5 @@
 key,en,es,status,notes
-gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,,,
+gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,Este movimiento no se puede\nusar. Su efecto está en desarrollo.,,HnS adapted
 [MOVE_POUND].name,Pound,Destructor,,PBH
 [MOVE_POUND].description,Pounds the foe with\nforelegs or tail.,Golpea con las patas\no la cola.,,PBH
 [MOVE_KARATE_CHOP].name,Karate Chop,Golpe Kárate,,PBH
@@ -363,7 +363,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,,
 [MOVE_SCARY_FACE].name,Scary Face,Cara Susto,,PBH
 [MOVE_SCARY_FACE].description,Frightens with a scary face\nto harshly lower Speed.,,,
 [MOVE_FEINT_ATTACK].name,Feint Attack,Finta,,PBH
-[MOVE_FEINT_ATTACK].description,"Draws the foe close, then\nstrikes without fail.",,,
+[MOVE_FEINT_ATTACK].description,"Draws the foe close, then\nstrikes without fail.",Acerca al enemigo para que el\ngolpe no falle.,,HnS
 [MOVE_SWEET_KISS].name,Sweet Kiss,Beso Dulce,,PBH
 [MOVE_SWEET_KISS].description,Demands a kiss with a cute\nlook. Causes confusion.,,,
 [MOVE_BELLY_DRUM].name,Belly Drum,Tambor,,PBH
@@ -395,7 +395,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,,
 [MOVE_SANDSTORM].description,Causes a sandstorm that\nrages for 5 turns.,,,
 [MOVE_GIGA_DRAIN].name,Giga Drain,Gigadrenado,,PBH
 [MOVE_ENDURE].name,Endure,Aguante,,PBH
-[MOVE_ENDURE].description,"Endures any attack for\n1 turn, leaving at least 1 HP.",,,
+[MOVE_ENDURE].description,"Endures any attack for\n1 turn, leaving at least 1 HP.",Aguanta cualquier\nataque 1 turno con\nal menos 1 PS.,,HnS adapted
 [MOVE_CHARM].name,Charm,Encanto,,PBH
 [MOVE_CHARM].description,Charms the foe and harshly\nlowers its Attack.,,,
 [MOVE_ROLLOUT].name,Rollout,Rodar,,PBH

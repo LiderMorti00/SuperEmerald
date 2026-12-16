@@ -1,35 +1,35 @@
 key,en,es,status,notes
-Route19_Text_RichardIntro,I have to exercise and warm up\nbefore going out for a swim.$,,,
-Route19_Text_RichardDefeat,All warmed up!$,,,
-Route19_Text_RichardPostBattle,"Thanks, kid!\nI'm ready for a swim.$",,,
-Route19_Text_ReeceIntro,Wait! Slow down!\nYou'll have a heart attack!$,,,
-Route19_Text_ReeceDefeat,Ooh!\nThat's chilly!$,,,
-Route19_Text_ReecePostBattle,Watch out for Tentacool.\nThey sting so painfully.$,,,
-Route19_Text_MatthewIntro,I love swimming!\nWhat about you?$,,,
-Route19_Text_MatthewDefeat,Belly flop!$,,,
-Route19_Text_MatthewPostBattle,I can beat even marine Pokémon\nat swimming.$,,,
-Route19_Text_DouglasIntro,What's beyond the horizon?$,,,
-Route19_Text_DouglasDefeat,Glub!$,,,
-Route19_Text_DouglasPostBattle,I see a couple of islands over\nyonder!$,,,
-Route19_Text_DavidIntro,"I tried diving for Pokémon, but it\nwas a no-go.$",,,
-Route19_Text_DavidDefeat,Help!$,,,
-Route19_Text_DavidPostBattle,I guess you have to fish for sea\nPokémon.$,,,
-Route19_Text_TonyIntro,I look at the sea to forget all\nthe bad things that happened.$,,,
-Route19_Text_TonyDefeat,Ooh!\nTraumatic!$,,,
-Route19_Text_TonyPostBattle,I'm looking at the sea to forget\nthe bad thing that happened!$,,,
-Route19_Text_AnyaIntro,"Oh, I just love your ride!\nCan I have it if I win?$",,,
-Route19_Text_AnyaDefeat,Oh! I lost!$,,,
-Route19_Text_AnyaPostBattle,It's still a long way to go to\nSeafoam Islands…\pI want to go back to Fuchsia…$,,,
-Route19_Text_AliceIntro,Swimming's great!\nSunburns aren't!$,,,
-Route19_Text_AliceDefeat,Shocker!$,,,
-Route19_Text_AlicePostBattle,My boyfriend wanted to swim to\nSeafoam Islands.$,,,
-Route19_Text_AxleIntro,"Ahoy, there!\nThese waters are treacherous!$",,,
-Route19_Text_AxleDefeat,Ooh!\nDangerous!$,,,
-Route19_Text_AxlePostBattle,"M-my legs! They cramped up!\nGlub, glub…$",,,
-Route19_Text_ConnieIntro,I swam here with my friends…\nI'm tired…$,,,
-Route19_Text_ConnieDefeat,I'm exhausted…$,,,
-Route19_Text_ConniePostBattle,"If I were to ride a Pokémon on\nthe sea, I'd like a Lapras.\pLapras is so big, I bet it\nwould keep me dry on water.$",,,
-Route19_Text_RouteSign,SEA Route 19\nFuchsia City - Seafoam Islands$,,,
+Route19_Text_RichardIntro,I have to exercise and warm up\nbefore going out for a swim.$,Tengo que hacer ejercicio y calentar\nantes de salir a nadar.$,,HnS
+Route19_Text_RichardDefeat,All warmed up!$,¡Ya estoy calentado!$,,HnS
+Route19_Text_RichardPostBattle,"Thanks, kid!\nI'm ready for a swim.$","¡Gracias, chaval!\nEstoy listo para nadar.$",,HnS
+Route19_Text_ReeceIntro,Wait! Slow down!\nYou'll have a heart attack!$,¡Espera! ¡Más despacio!\n¡Te va a dar un infarto!$,,HnS
+Route19_Text_ReeceDefeat,Ooh!\nThat's chilly!$,¡Uuh!\n¡Qué fría!$,,HnS
+Route19_Text_ReecePostBattle,Watch out for Tentacool.\nThey sting so painfully.$,"¡Cuidado con Tentacool!\n¡Como te pique, no veas!$",,HnS adapted
+Route19_Text_MatthewIntro,I love swimming!\nWhat about you?$,¡Me gusta nadar!\n¿Y a ti?$,,HnS
+Route19_Text_MatthewDefeat,Belly flop!$,¡Planchazo!$,,HnS
+Route19_Text_MatthewPostBattle,I can beat even marine Pokémon\nat swimming.$,¡Puedo ganar a los Pokémon\nnadando!$,,HnS adapted
+Route19_Text_DouglasIntro,What's beyond the horizon?$,¿Qué habrá más allá del horizonte?$,,HnS
+Route19_Text_DouglasDefeat,Glub!$,¡Glup!$,,HnS
+Route19_Text_DouglasPostBattle,I see a couple of islands over\nyonder!$,¡Veo un par de islas!$,,HnS
+Route19_Text_DavidIntro,"I tried diving for Pokémon, but it\nwas a no-go.$","Intenté bucear en busca de Pokémon,\npero no hubo manera.$",,HnS adapted
+Route19_Text_DavidDefeat,Help!$,¡Socorro!$,,HnS
+Route19_Text_DavidPostBattle,I guess you have to fish for sea\nPokémon.$,¡Tienes que pescar a los Pokémon\ndel mar!$,,HnS adapted
+Route19_Text_TonyIntro,I look at the sea to forget all\nthe bad things that happened.$,¡Miro al mar para olvidar!$,,HnS
+Route19_Text_TonyDefeat,Ooh!\nTraumatic!$,¡Uuh!\n¡Traumático!$,,HnS
+Route19_Text_TonyPostBattle,I'm looking at the sea to forget\nthe bad thing that happened!$,¡Miro al mar para olvidar!$,,HnS
+Route19_Text_AnyaIntro,"Oh, I just love your ride!\nCan I have it if I win?$",¡Qué Pokémon tan guay!\n¿Me lo darás si gano?$,,HnS adapted
+Route19_Text_AnyaDefeat,Oh! I lost!$,¡Oh! ¡He perdido!$,,HnS
+Route19_Text_AnyaPostBattle,It's still a long way to go to\nSeafoam Islands…\pI want to go back to Fuchsia…$,Queda un largo camino hasta\nlas Islas Espuma...\pYo quiero volver a Fucsia...$,,HnS adapted
+Route19_Text_AliceIntro,Swimming's great!\nSunburns aren't!$,¡Nadar es genial! ¡Pero no me\ngusta quemarme al sol!$,,HnS
+Route19_Text_AliceDefeat,Shocker!$,¡Qué horror!$,,HnS
+Route19_Text_AlicePostBattle,My boyfriend wanted to swim to\nSeafoam Islands.$,Mi novio quería nadar hasta\nlas Islas Espuma.$,,HnS adapted
+Route19_Text_AxleIntro,"Ahoy, there!\nThese waters are treacherous!$",¡Estas aguas son traicioneras!$,,HnS
+Route19_Text_AxleDefeat,Ooh!\nDangerous!$,¡Qué peligro!$,,HnS
+Route19_Text_AxlePostBattle,"M-my legs! They cramped up!\nGlub, glub…$",¡Me ha dado un calambre! ¡Glup!$,,HnS
+Route19_Text_ConnieIntro,I swam here with my friends…\nI'm tired…$,"He venido nadando hasta aquí,\npero ya me he cansado.$",,HnS
+Route19_Text_ConnieDefeat,I'm exhausted…$,Estoy agotada...$,,HnS
+Route19_Text_ConniePostBattle,"If I were to ride a Pokémon on\nthe sea, I'd like a Lapras.\pLapras is so big, I bet it\nwould keep me dry on water.$","Si tuviera que montarme en un\nPokémon para surcar el mar,\lelegiría a Lapras.\pLapras es enorme, si te subes\nencima, seguro que no te mojas.$",,HnS adapted
+Route19_Text_RouteSign,SEA Route 19\nFuchsia City - Seafoam Islands$,Ruta Marina 19:\nCiudad Fucsia - Islas Espuma$,,HnS adapted
 Route19_Text_LiaIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm looking after my brother.\nHe just became a trainer.$,,,
 Route19_Text_LiaDefeat,Lia: That's no way to treat my\nlittle brother!$,,,
 Route19_Text_LiaPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you have a younger\nbrother?\pI hope you're teaching him all\nsorts of things.$,,,

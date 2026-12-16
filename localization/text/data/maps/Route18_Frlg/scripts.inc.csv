@@ -1,12 +1,12 @@
 key,en,es,status,notes
-Route18_Text_WiltonIntro,I always check every grassy area\nfor new Pokémon.$,,,
-Route18_Text_WiltonDefeat,Tch!$,,,
-Route18_Text_WiltonPostBattle,I wish I had a BIKE!$,,,
-Route18_Text_RamiroIntro,Kurukkoo!\nHow do you like my birdcall?$,,,
-Route18_Text_RamiroDefeat,I had to bug you!$,,,
-Route18_Text_RamiroPostBattle,I collect sea Pokémon on weekends\nbecause the sea is so close.$,,,
-Route18_Text_JacobIntro,This is my turf!\nGet out of here!$,,,
+Route18_Text_WiltonIntro,I always check every grassy area\nfor new Pokémon.$,Compruebo siempre las zonas de\nhierba en busca de nuevos Pokémon.$,,HnS adapted
+Route18_Text_WiltonDefeat,Tch!$,¡Tch!$,,HnS
+Route18_Text_WiltonPostBattle,I wish I had a BIKE!$,¡Ojalá tuviera una Bicicleta!$,,HnS adapted
+Route18_Text_RamiroIntro,Kurukkoo!\nHow do you like my birdcall?$,¡Kurukkoo!\n¿Te gusta mi reclamo de pájaro?$,,HnS
+Route18_Text_RamiroDefeat,I had to bug you!$,¡Tenía que molestarte!$,,HnS
+Route18_Text_RamiroPostBattle,I collect sea Pokémon on weekends\nbecause the sea is so close.$,¡También recojo Pokémon del mar\nlos fines de semana!$,,HnS adapted
+Route18_Text_JacobIntro,This is my turf!\nGet out of here!$,¡Es mi césped!\n¡Fuera de aquí!$,,HnS
 Route18_Text_JacobDefeat,Darn!$,¡Cáspita!$,,PBH adapted
-Route18_Text_JacobPostBattle,This is my fave area for catching\nPokémon.$,,,
-Route18_Text_RouteSign,Route 18\nCeladon City - Fuchsia City$,,,
-Route18_Text_CyclingRoadSign,Cycling Road\nNo pedestrians permitted!$,,,
+Route18_Text_JacobPostBattle,This is my fave area for catching\nPokémon.$,¡Es mi zona preferida para atrapar\nPokémon!$,,HnS adapted
+Route18_Text_RouteSign,Route 18\nCeladon City - Fuchsia City$,Ruta 18:\nCiudad Azulona - Ciudad Fucsia$,,HnS adapted
+Route18_Text_CyclingRoadSign,Cycling Road\nNo pedestrians permitted!$,Camino de Bicis\n¡Prohibido el paso a los peatones!$,,HnS adapted

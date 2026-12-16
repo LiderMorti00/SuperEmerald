@@ -1,19 +1,19 @@
 key,en,es,status,notes
-Route21_South_Text_JackIntro,I caught my Pokémon at sea.$,,,
-Route21_South_Text_JackDefeat,Diver!!\nDown!!$,,,
-Route21_South_Text_JackPostBattle,Where'd you catch your Pokémon?$,,,
-Route21_South_Text_JeromeIntro,"Right now, I'm in a triathlon meet.$",,,
-Route21_South_Text_JeromeDefeat,Pant…\nPant… Pant…$,,,
-Route21_South_Text_JeromePostBattle,"I'm beat! But, I still have the\nbike race and marathon left!$",,,
-Route21_South_Text_RolandIntro,Ahh!\nFeel the sun and the wind!$,,,
-Route21_South_Text_RolandDefeat,Yow!\nI lost!$,,,
-Route21_South_Text_RolandPostBattle,I'm sunburnt to a crisp!$,,,
-Route21_South_Text_ClaudeIntro,"Hey, don't scare away the fish!$",,,
-Route21_South_Text_ClaudeDefeat,Sorry! I'm just so frustrated from\nnot catching anything.$,,,
-Route21_South_Text_ClaudePostBattle,"Sheesh, I haven't caught a thing.\nCould this place actually be a\lgiant pool or something?$",,,
-Route21_South_Text_NolanIntro,Keep me company till I get a hit.$,,,
-Route21_South_Text_NolanDefeat,That burned some time.$,,,
-Route21_South_Text_NolanPostBattle,Oh wait!\nI got a bite! Yeah!$,,,
+Route21_South_Text_JackIntro,I caught my Pokémon at sea.$,Capturé mis Pokémon en el mar.$,,HnS adapted
+Route21_South_Text_JackDefeat,Diver!!\nDown!!$,¡¡Buceador!!\n¡¡Abajo!!$,,HnS
+Route21_South_Text_JackPostBattle,Where'd you catch your Pokémon?$,¿Dónde atrapaste tus Pokémon?$,,HnS adapted
+Route21_South_Text_JeromeIntro,"Right now, I'm in a triathlon meet.$",¡Ahora estoy en un encuentro\nde triatlón!$,,HnS
+Route21_South_Text_JeromeDefeat,Pant…\nPant… Pant…$,Ufff...\nUfff... Ufff...$,,HnS
+Route21_South_Text_JeromePostBattle,"I'm beat! But, I still have the\nbike race and marathon left!$",¡Me has ganado! ¡Pero aún falta\nel ciclismo y la maratón!$,,HnS
+Route21_South_Text_RolandIntro,Ahh!\nFeel the sun and the wind!$,¡Ah!\n¡Siente el sol y el viento!$,,HnS
+Route21_South_Text_RolandDefeat,Yow!\nI lost!$,¡Auuu!\n¡He perdido!$,,HnS
+Route21_South_Text_RolandPostBattle,I'm sunburnt to a crisp!$,¡Estoy quemado como un chicharrón!$,,HnS
+Route21_South_Text_ClaudeIntro,"Hey, don't scare away the fish!$",¡Eh!\n¡No asustes a los peces!$,,HnS
+Route21_South_Text_ClaudeDefeat,Sorry! I'm just so frustrated from\nnot catching anything.$,¡Perdona!\n¡No lo hice adrede!$,,HnS
+Route21_South_Text_ClaudePostBattle,"Sheesh, I haven't caught a thing.\nCould this place actually be a\lgiant pool or something?$","Vaya, no he pescado nada.\n¿Podría ser este sitio una piscina\lgigante o algo así?$",,HnS
+Route21_South_Text_NolanIntro,Keep me company till I get a hit.$,Hazme compañía hasta que pique algo.$,,HnS
+Route21_South_Text_NolanDefeat,That burned some time.$,Qué forma de matar el tiempo...$,,HnS
+Route21_South_Text_NolanPostBattle,Oh wait!\nI got a bite! Yeah!$,¡Eh!\n¡Algo ha picado! ¡Sí!$,,HnS
 Route21_North_Text_LilIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lil:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Huh? A battle?\nIan, can't you do it alone?$",,,
 Route21_North_Text_LilDefeat,"Lil: Oh, see?\nWe lost. Happy now?$",,,
 Route21_North_Text_LilPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lil:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm tired.\nCan't we go home already?$,,,

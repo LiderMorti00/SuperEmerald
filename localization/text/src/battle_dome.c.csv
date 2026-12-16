@@ -1,96 +1,96 @@
 key,en,es,status,notes
-sBattleDomePotentialTexts@053ca67e,The best candidate to be a champ!,,,
-sBattleDomePotentialTexts@d0c3602c,A sure-finalist team.,,,
-sBattleDomePotentialTexts@db655403,A likely top-three finisher.,,,
-sBattleDomePotentialTexts@70e0c69a,A candidate to finish first.,,,
-sBattleDomePotentialTexts@4e94376e,A team with top-class potential.,,,
-sBattleDomePotentialTexts@38910ebc,The dark horse team this tournament.,,,
-sBattleDomePotentialTexts@c574a0ff,A better-than-average team.,,,
-sBattleDomePotentialTexts@5820b5ee,This tournament's average team.,,,
-sBattleDomePotentialTexts@62f87904,A team with average potential.,,,
-sBattleDomePotentialTexts@dbe86c3a,A weaker-than-average team.,,,
-sBattleDomePotentialTexts@f65bb64e,A team looking for its first win.,,,
-sBattleDomePotentialTexts@3b36715e,One win will make this team proud.,,,
-sBattleDomePotentialTexts@0e8f38b2,"Overall, a weak team.",,,
-sBattleDomePotentialTexts@0e1de96f,A team with very low potential.,,,
-tleDomePotentialTexts,A team unlikely to win the tournament.,,,
-COMPOUND_STRING@00c2cc50,The team most unlikely to win.,,,
-COMPOUND_STRING@cf6567fd,"The perfect, invincible superstar!",,,
-[0]@93098ae6,Willing to risk total disaster at times.,,,
-[1]@7dd564f1,Skilled at enduring long battles.,,,
-[2]@d3d2ad6e,Varies tactics to suit the opponent.,,,
-[3]@7c71ba48,Has a tough winning pattern.,,,
-[4]@ad81659f,Occasionally uses a very rare move.,,,
-[5]@a19d51c9,Uses startling and disruptive moves.,,,
-[6]@9a607e1f,Constantly watches HP in battle.,,,
-[7],Good at storing then loosing power.,,,
-[8],Skilled at enfeebling foes.,,,
-[9],Prefers tactics that rely on luck.,,,
-[10],Attacks with a regal atmosphere.,,,
-[11],"Attacks with powerful, low-PP moves.",,,
-[12],"Skilled at enfeebling, then attacking.",,,
-[13],Battles while enduring all attacks.,,,
-[14],Skilled at upsetting foes emotionally.,,,
-[15],Uses strong and straightforward moves.,,,
-[16],Aggressively uses strong moves.,,,
-[17],Battles while cleverly dodging attacks.,,,
-[18],Skilled at using upsetting attacks.,,,
-[19],Uses many popular moves.,,,
-[20],Has moves for powerful combinations.,,,
-[21],Uses high-probability attacks.,,,
-[22],Aggressively uses spectacular moves.,,,
-[23],Emphasizes offense over defense.,,,
-[24],Emphasizes defense over offense.,,,
-[25],Attacks quickly with strong moves.,,,
-[26],Often uses moves with added effects.,,,
-[27],Uses a well-balanced mix of moves.,,,
-[28],This is sample message 1.,,,
-[29],This is sample message 2.,,,
-[30],This is sample message 3.,,,
-[31],This is sample message 4.,,,
-sBattleDomeOpponentStatsTexts@985b4745,Emphasizes HP and ATTACK.,,,
-sBattleDomeOpponentStatsTexts@8b8ce33b,Emphasizes HP and DEFENSE.,,,
-sBattleDomeOpponentStatsTexts@048d789e,Emphasizes HP and SPEED.,,,
-sBattleDomeOpponentStatsTexts@7d60f97e,Emphasizes HP and SP. ATTACK.,,,
-sBattleDomeOpponentStatsTexts@cfd3fb73,Emphasizes HP and SP. DEFENSE.,,,
-sBattleDomeOpponentStatsTexts@03c08c12,Emphasizes ATTACK and DEFENSE.,,,
-sBattleDomeOpponentStatsTexts@b1951489,Emphasizes ATTACK and SPEED.,,,
-sBattleDomeOpponentStatsTexts@5a1db5d4,Emphasizes ATTACK and SP. ATTACK.,,,
-sBattleDomeOpponentStatsTexts@63d3bfb7,Emphasizes ATTACK and SP. DEFENSE.,,,
-sBattleDomeOpponentStatsTexts@1f37f636,Emphasizes DEFENSE and SPEED.,,,
-sBattleDomeOpponentStatsTexts@cc9a30e8,Emphasizes DEFENSE and SP. ATTACK.,,,
-sBattleDomeOpponentStatsTexts@3cbf018b,Emphasizes DEFENSE and SP. DEFENSE.,,,
+sBattleDomePotentialTexts@053ca67e,The best candidate to be a champ!,Tiene todas las papeletas para ganar.,,HnS
+sBattleDomePotentialTexts@d0c3602c,A sure-finalist team.,Tiene madera para estar en la final.,,HnS
+sBattleDomePotentialTexts@db655403,A likely top-three finisher.,Puede acabar entre los tres primeros.,,HnS
+sBattleDomePotentialTexts@70e0c69a,A candidate to finish first.,Puede acabar en primer lugar.,,HnS
+sBattleDomePotentialTexts@4e94376e,A team with top-class potential.,Posee un enorme potencial.,,HnS
+sBattleDomePotentialTexts@38910ebc,The dark horse team this tournament.,Posible revelación de este torneo.,,HnS
+sBattleDomePotentialTexts@c574a0ff,A better-than-average team.,Sobresale de la media.,,HnS
+sBattleDomePotentialTexts@5820b5ee,This tournament's average team.,Está dentro de la media.,,HnS
+sBattleDomePotentialTexts@62f87904,A team with average potential.,Sus aspiraciones son modestas.,,HnS
+sBattleDomePotentialTexts@dbe86c3a,A weaker-than-average team.,Es algo débil como rival.,,HnS
+sBattleDomePotentialTexts@f65bb64e,A team looking for its first win.,Busca su primera victoria.,,HnS
+sBattleDomePotentialTexts@3b36715e,One win will make this team proud.,No aspira a más que una victoria.,,HnS
+sBattleDomePotentialTexts@0e8f38b2,"Overall, a weak team.","En general, mediocre.",,HnS
+sBattleDomePotentialTexts@0e1de96f,A team with very low potential.,Tiene escaso potencial.,,HnS
+tleDomePotentialTexts,A team unlikely to win the tournament.,No tiene la menor posibilidad de ganar.,,HnS adapted
+COMPOUND_STRING@00c2cc50,The team most unlikely to win.,¡La estrella prácticamente invencible!,,HnS
+COMPOUND_STRING@cf6567fd,"The perfect, invincible superstar!",Se centra en la Velocidad y la Def. Esp.,,HnS adapted
+[0]@93098ae6,Willing to risk total disaster at times.,Lo arriesga todo si es necesario.,,HnS adapted
+[1]@7dd564f1,Skilled at enduring long battles.,Hábil en combates de larga duración.,,HnS adapted
+[2]@d3d2ad6e,Varies tactics to suit the opponent.,Varía de táctica según su rival.,,HnS adapted
+[3]@7c71ba48,Has a tough winning pattern.,Es difícil romper su esquema de lucha.,,HnS adapted
+[4]@ad81659f,Occasionally uses a very rare move.,A veces usa un movimiento muy extraño.,,HnS adapted
+[5]@a19d51c9,Uses startling and disruptive moves.,Sorprende con ataques muy dañinos.,,HnS adapted
+[6]@9a607e1f,Constantly watches HP in battle.,Nunca pierde de vista sus PS.,,HnS adapted
+[7],Good at storing then loosing power.,Acumula energía antes de soltarla.,,HnS adapted
+[8],Skilled at enfeebling foes.,Sabe cómo agotar a sus rivales.,,HnS adapted
+[9],Prefers tactics that rely on luck.,Usa tácticas basadas en la suerte.,,HnS adapted
+[10],Attacks with a regal atmosphere.,Ataca con aire de superioridad.,,HnS adapted
+[11],"Attacks with powerful, low-PP moves.",Usa fuertes movimientos de pocos PP.,,HnS adapted
+[12],"Skilled at enfeebling, then attacking.",Primero agota y luego ataca.,,HnS adapted
+[13],Battles while enduring all attacks.,Combate resistiendo todos los ataques.,,HnS adapted
+[14],Skilled at upsetting foes emotionally.,Agota emocionalmente a su rival.,,HnS adapted
+[15],Uses strong and straightforward moves.,Usa movimientos enérgicos y directos.,,HnS adapted
+[16],Aggressively uses strong moves.,Usa movimientos potentes y agresivos.,,HnS adapted
+[17],Battles while cleverly dodging attacks.,Hábil esquivando los ataques del rival.,,HnS adapted
+[18],Skilled at using upsetting attacks.,Sus ataques siembran el desconcierto.,,HnS adapted
+[19],Uses many popular moves.,Usa movimientos muy comunes.,,HnS adapted
+[20],Has moves for powerful combinations.,Hábil en la combinación de movimientos.,,HnS adapted
+[21],Uses high-probability attacks.,Suele lanzar ataques certeros.,,HnS adapted
+[22],Aggressively uses spectacular moves.,Ataca con movimientos espectaculares.,,HnS adapted
+[23],Emphasizes offense over defense.,Prefiere el ataque a la defensa.,,HnS adapted
+[24],Emphasizes defense over offense.,Prefiere la defensa al ataque.,,HnS adapted
+[25],Attacks quickly with strong moves.,Sorprende con movimientos rápidos.,,HnS adapted
+[26],Often uses moves with added effects.,Usa movimientos con efectos añadidos.,,HnS adapted
+[27],Uses a well-balanced mix of moves.,Combina bien los movimientos.,,HnS adapted
+[28],This is sample message 1.,Mensaje de prueba 1.,,HnS adapted
+[29],This is sample message 2.,Mensaje de prueba 2.,,HnS adapted
+[30],This is sample message 3.,Mensaje de prueba 3.,,HnS adapted
+[31],This is sample message 4.,Mensaje de prueba 4.,,HnS adapted
+sBattleDomeOpponentStatsTexts@985b4745,Emphasizes HP and ATTACK.,Se centra en los PS y el Ataque.,,HnS adapted
+sBattleDomeOpponentStatsTexts@8b8ce33b,Emphasizes HP and DEFENSE.,Se centra en los PS y la Defensa.,,HnS adapted
+sBattleDomeOpponentStatsTexts@048d789e,Emphasizes HP and SPEED.,Se centra en los PS y la Velocidad.,,HnS adapted
+sBattleDomeOpponentStatsTexts@7d60f97e,Emphasizes HP and SP. ATTACK.,Se centra en los PS y el Ataque Esp.,,HnS adapted
+sBattleDomeOpponentStatsTexts@cfd3fb73,Emphasizes HP and SP. DEFENSE.,Se centra en los PS y la Defensa Esp.,,HnS adapted
+sBattleDomeOpponentStatsTexts@03c08c12,Emphasizes ATTACK and DEFENSE.,Se centra en el Ataque y la Defensa.,,HnS adapted
+sBattleDomeOpponentStatsTexts@b1951489,Emphasizes ATTACK and SPEED.,Se centra en el Ataque y la Velocidad.,,HnS adapted
+sBattleDomeOpponentStatsTexts@5a1db5d4,Emphasizes ATTACK and SP. ATTACK.,Se centra en el Ataque y el Ataque Esp.,,HnS adapted
+sBattleDomeOpponentStatsTexts@63d3bfb7,Emphasizes ATTACK and SP. DEFENSE.,Se centra en el Ataque y la Defensa Esp.,,HnS adapted
+sBattleDomeOpponentStatsTexts@1f37f636,Emphasizes DEFENSE and SPEED.,Se centra en la Defensa y la Velocidad.,,HnS adapted
+sBattleDomeOpponentStatsTexts@cc9a30e8,Emphasizes DEFENSE and SP. ATTACK.,Se centra en la Defensa y el Ataque Esp.,,HnS adapted
+sBattleDomeOpponentStatsTexts@3cbf018b,Emphasizes DEFENSE and SP. DEFENSE.,Se centra en la Defensa y la Def. Esp.,,HnS adapted
 sBattleDomeOpponentStatsTexts@233eeeee,Emphasizes SPEED and SP. ATTACK.,,,
 sBattleDomeOpponentStatsTexts@9c60debc,Emphasizes SPEED and SP. DEFENSE.,,,
-pponentStatsTexts,Emphasizes SP. ATTACK and SP. DEFENSE.,,,
-COMPOUND_STRING@7b46e871,Emphasizes HP.,,,
-COMPOUND_STRING@68a077d0,Emphasizes ATTACK.,,,
-COMPOUND_STRING@3fe2ae12,Emphasizes DEFENSE.,,,
-COMPOUND_STRING@e8650831,Emphasizes SPEED.,,,
-COMPOUND_STRING@72a8be42,Emphasizes SP. ATTACK.,,,
-COMPOUND_STRING@6fe476af,Emphasizes SP. DEFENSE.,,,
-COMPOUND_STRING@1c1231d9,Neglects HP and ATTACK.,,,
-COMPOUND_STRING@6550e157,Neglects HP and DEFENSE.,,,
-COMPOUND_STRING@901d8687,Neglects HP and SPEED.,,,
-COMPOUND_STRING@784cfc82,Neglects HP and SP. ATTACK.,,,
-COMPOUND_STRING@a4baa89f,Neglects HP and SP. DEFENSE.,,,
-COMPOUND_STRING@e6116859,Neglects ATTACK and DEFENSE.,,,
-COMPOUND_STRING@01ebb474,Neglects ATTACK and SPEED.,,,
-COMPOUND_STRING@8cdba363,Neglects ATTACK and SP. ATTACK.,,,
-COMPOUND_STRING@b44ee124,Neglects ATTACK and SP. DEFENSE.,,,
-COMPOUND_STRING@bcee9662,Neglects DEFENSE and SPEED.,,,
-COMPOUND_STRING@82b68b73,Neglects DEFENSE and SP. ATTACK.,,,
-COMPOUND_STRING@37da2ff1,Neglects DEFENSE and SP. DEFENSE.,,,
-COMPOUND_STRING@d875cc0e,Neglects SPEED and SP. ATTACK.,,,
-COMPOUND_STRING@02ecc15c,Neglects SPEED and SP. DEFENSE.,,,
-COMPOUND_STRING@fadd2e07,Neglects SP. ATTACK and SP. DEFENSE.,,,
-COMPOUND_STRING@a5ea2815,Neglects HP.,,,
-COMPOUND_STRING@23a67ab5,Neglects ATTACK.,,,
-COMPOUND_STRING@ce90206d,Neglects DEFENSE.,,,
-COMPOUND_STRING@76354ade,Neglects SPEED.,,,
-COMPOUND_STRING@b5889d9f,Neglects SP. ATTACK.,,,
-COMPOUND_STRING@a85ee282,Neglects SP. DEFENSE.,,,
-[42],Raises POKéMON in a well-balanced way.,,,
+pponentStatsTexts,Emphasizes SP. ATTACK and SP. DEFENSE.,Se centra en el At. Esp. y la Def. Esp.,,HnS adapted
+COMPOUND_STRING@7b46e871,Emphasizes HP.,Se centra en los PS.,,HnS
+COMPOUND_STRING@68a077d0,Emphasizes ATTACK.,Se centra en el Ataque.,,HnS adapted
+COMPOUND_STRING@3fe2ae12,Emphasizes DEFENSE.,Se centra en la Defensa.,,HnS adapted
+COMPOUND_STRING@e8650831,Emphasizes SPEED.,Se centra en la Velocidad.,,HnS adapted
+COMPOUND_STRING@72a8be42,Emphasizes SP. ATTACK.,Se centra en el Ataque Esp.,,HnS adapted
+COMPOUND_STRING@6fe476af,Emphasizes SP. DEFENSE.,Se centra en la Defensa Esp.,,HnS adapted
+COMPOUND_STRING@1c1231d9,Neglects HP and ATTACK.,Descuida los PS y el Ataque.,,HnS adapted
+COMPOUND_STRING@6550e157,Neglects HP and DEFENSE.,Descuida los PS y la Defensa.,,HnS adapted
+COMPOUND_STRING@901d8687,Neglects HP and SPEED.,Descuida los PS y la Velocidad.,,HnS adapted
+COMPOUND_STRING@784cfc82,Neglects HP and SP. ATTACK.,Descuida los PS y el Ataque Esp.,,HnS adapted
+COMPOUND_STRING@a4baa89f,Neglects HP and SP. DEFENSE.,Descuida los PS y la Defensa Esp.,,HnS adapted
+COMPOUND_STRING@e6116859,Neglects ATTACK and DEFENSE.,Descuida el Ataque y la Defensa.,,HnS adapted
+COMPOUND_STRING@01ebb474,Neglects ATTACK and SPEED.,Descuida el Ataque y la Velocidad.,,HnS adapted
+COMPOUND_STRING@8cdba363,Neglects ATTACK and SP. ATTACK.,Descuida el Ataque y el Ataque Esp.,,HnS adapted
+COMPOUND_STRING@b44ee124,Neglects ATTACK and SP. DEFENSE.,Descuida el Ataque y la Defensa Esp.,,HnS adapted
+COMPOUND_STRING@bcee9662,Neglects DEFENSE and SPEED.,Descuida la Defensa y la Velocidad.,,HnS adapted
+COMPOUND_STRING@82b68b73,Neglects DEFENSE and SP. ATTACK.,Descuida la Defensa y el Ataque Esp.,,HnS adapted
+COMPOUND_STRING@37da2ff1,Neglects DEFENSE and SP. DEFENSE.,Descuida la Defensa y la Defensa Esp.,,HnS adapted
+COMPOUND_STRING@d875cc0e,Neglects SPEED and SP. ATTACK.,Descuida la Velocidad y el Ataque Esp.,,HnS adapted
+COMPOUND_STRING@02ecc15c,Neglects SPEED and SP. DEFENSE.,Descuida la Velocidad y la Defensa Esp.,,HnS adapted
+COMPOUND_STRING@fadd2e07,Neglects SP. ATTACK and SP. DEFENSE.,Descuida el Ataque Esp. y la Def. Esp.,,HnS adapted
+COMPOUND_STRING@a5ea2815,Neglects HP.,Descuida los PS.,,HnS
+COMPOUND_STRING@23a67ab5,Neglects ATTACK.,Descuida el Ataque.,,HnS adapted
+COMPOUND_STRING@ce90206d,Neglects DEFENSE.,Descuida la Defensa.,,HnS adapted
+COMPOUND_STRING@76354ade,Neglects SPEED.,Descuida la Velocidad.,,HnS adapted
+COMPOUND_STRING@b5889d9f,Neglects SP. ATTACK.,Descuida el Ataque Esp.,,HnS adapted
+COMPOUND_STRING@a85ee282,Neglects SP. DEFENSE.,Descuida la Defensa Esp.,,HnS adapted
+[42],Raises POKéMON in a well-balanced way.,Cría Pokémon de manera equilibrada.,,HnS adapted
 sBattleDomeMatchNumberTexts@717eda0a,"Round 1, Match 1",,,
 sBattleDomeMatchNumberTexts@717ed90a,"Round 1, Match 2",,,
 sBattleDomeMatchNumberTexts@717ed80a,"Round 1, Match 3",,,
@@ -119,11 +119,11 @@ sPwtMatchNumberTexts@869a4e4d,Quarterfinal Match 2,,,
 sPwtMatchNumberTexts@869a4f4d,Quarterfinal Match 3,,,
 sPwtMatchNumberTexts@869a504d,Quarterfinal Match 4,,,
 [0]@256735fc,Let the battle begin!,,,
-[1]@92ac55b3,{STR_VAR_1} won using {STR_VAR_2}!,,,
-[2]@6c204e25,{STR_VAR_1} became the champ!,,,
-[3]@994cf179,{STR_VAR_1} won by default!,,,
-[4]@ec418c9d,{STR_VAR_1} won outright by default!,,,
-[5]@d7b9667c,{STR_VAR_1} won without using a move!,,,
-[6]@426ed98b,{STR_VAR_1} won outright with no moves!,,,
+[1]@92ac55b3,{STR_VAR_1} won using {STR_VAR_2}!,¡{STR_VAR_1} ganó con {STR_VAR_2}!,,HnS adapted
+[2]@6c204e25,{STR_VAR_1} became the champ!,¡{STR_VAR_1} ganó el encuentro!,,HnS adapted
+[3]@994cf179,{STR_VAR_1} won by default!,¡{STR_VAR_1} ganó por abandono!,,HnS adapted
+[4]@ec418c9d,{STR_VAR_1} won outright by default!,¡{STR_VAR_1} ganó la final por abandono!,,HnS adapted
+[5]@d7b9667c,{STR_VAR_1} won without using a move!,¡{STR_VAR_1} ganó sin moverse!,,HnS adapted
+[6]@426ed98b,{STR_VAR_1} won outright with no moves!,¡{STR_VAR_1} ganó la final sin moverse!,,HnS adapted
 SE_IsPwt@22a316df,Round of 16,,,
 SE_IsPwt@4eb96bb8,Quarterfinal,,,

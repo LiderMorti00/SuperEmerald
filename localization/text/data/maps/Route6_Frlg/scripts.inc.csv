@@ -1,19 +1,19 @@
 key,en,es,status,notes
-Route6_Text_RickyIntro,Who's there?\nQuit listening in on us!$,,,
-Route6_Text_RickyDefeat,I just can't win!$,,,
-Route6_Text_RickyPostBattle,Whisper…\nWhisper…$,,,
-Route6_Text_NancyIntro,Excuse me!\nThis is a private conversation!$,,,
-Route6_Text_NancyDefeat,Ugh!\nI hate losing.$,,,
-Route6_Text_KeigoIntro,There aren't many bugs out here.$,,,
-Route6_Text_KeigoDefeat,No!\nYou're kidding!$,,,
-Route6_Text_KeigoPostBattle,"I like bugs, so I'm going back to\nViridian Forest.$",,,
-Route6_Text_JeffIntro,Huh?\nYou want to talk to me?$,,,
-Route6_Text_JeffDefeat,This stinks…\nI couldn't beat your challenge…$,,,
-Route6_Text_JeffPostBattle,I should bring more Pokémon with\nme. I'll feel safer that way.$,,,
-Route6_Text_IsabelleIntro,"Me?\nWell, okay. I'll play!$",,,
-Route6_Text_IsabelleDefeat,Things just didn't work…$,,,
-Route6_Text_IsabellePostBattle,I want to get stronger.\nWhat's your secret?$,,,
-Route6_Text_ElijahIntro,I've never seen you around.\nAre you good?$,,,
-Route6_Text_ElijahDefeat,You're too good!$,,,
-Route6_Text_ElijahPostBattle,"Are my Pokémon weak?\nOr, am I just bad?\lWhich do you think?$",,,
-Route6_Text_UndergroundPathSign,Underground Path\nCerulean City - Vermilion City$,,,
+Route6_Text_RickyIntro,Who's there?\nQuit listening in on us!$,¿Quién está ahí?\n¡Deja de espiarnos!$,,HnS
+Route6_Text_RickyDefeat,I just can't win!$,"¡Sencillamente, no puedo ganar!$",,HnS
+Route6_Text_RickyPostBattle,Whisper…\nWhisper…$,(Pues sí que...)$,,HnS
+Route6_Text_NancyIntro,Excuse me!\nThis is a private conversation!$,¡Perdona!\n¡Esta conversación es privada!$,,HnS
+Route6_Text_NancyDefeat,Ugh!\nI hate losing.$,¡Odio perder!$,,HnS
+Route6_Text_KeigoIntro,There aren't many bugs out here.$,No hay muchos bichos por aquí.$,,HnS
+Route6_Text_KeigoDefeat,No!\nYou're kidding!$,¡No!\n¿Estás de broma?$,,HnS
+Route6_Text_KeigoPostBattle,"I like bugs, so I'm going back to\nViridian Forest.$",Me gustan los bichos. Voy a\nregresar al Bosque Verde.$,,HnS adapted
+Route6_Text_JeffIntro,Huh?\nYou want to talk to me?$,¿Qué?\n¿Quieres hablar conmigo?$,,HnS
+Route6_Text_JeffDefeat,This stinks…\nI couldn't beat your challenge…$,Qué fastidio…\nNo he podido superar tu desafío…$,,HnS
+Route6_Text_JeffPostBattle,I should bring more Pokémon with\nme. I'll feel safer that way.$,Debería llevar más Pokémon\nconmigo. Me sentiré más seguro.$,,HnS adapted
+Route6_Text_IsabelleIntro,"Me?\nWell, okay. I'll play!$",¿Yo?\nPues vale. ¡Jugaré!$,,HnS
+Route6_Text_IsabelleDefeat,Things just didn't work…$,Simplemente no ha funcionado…$,,HnS
+Route6_Text_IsabellePostBattle,I want to get stronger.\nWhat's your secret?$,¡Quiero ser más fuerte!\n¿Cuál es tu secreto?$,,HnS
+Route6_Text_ElijahIntro,I've never seen you around.\nAre you good?$,¡Jamás te había visto por aquí!\n¿Eres fuerte?$,,HnS
+Route6_Text_ElijahDefeat,You're too good!$,¡Eres demasiado fuerte!$,,HnS
+Route6_Text_ElijahPostBattle,"Are my Pokémon weak?\nOr, am I just bad?\lWhich do you think?$",¿Es débil mi Pokémon o soy yo\nmuy malo?$,,HnS adapted
+Route6_Text_UndergroundPathSign,Underground Path\nCerulean City - Vermilion City$,Vía Subterránea:\nCiudad Celeste - Ciudad Carmín$,,HnS adapted

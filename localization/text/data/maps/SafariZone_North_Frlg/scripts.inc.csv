@@ -1,6 +1,6 @@
 key,en,es,status,notes
-SafariZone_North_Text_RestHouse,REST HOUSE$,,,
-SafariZone_North_Text_SecretHouseStillAhead,TRAINER TIPS\pThe SECRET HOUSE is still ahead.$,,,
-SafariZone_North_Text_Area2,AREA 2$,,,
-SafariZone_North_Text_ZigzagThroughTallGrass,TRAINER TIPS\pPOKéMON hide in tall grass.\pZigzag through grassy areas to\nflush them out.$,,,
-SafariZone_North_Text_WinFreeHMFindSecretHouse,TRAINER TIPS\pWin a free HM for finding the\nSECRET HOUSE.$,,,
+SafariZone_North_Text_RestHouse,REST HOUSE$,CASA DE REPOSO$,,HnS
+SafariZone_North_Text_SecretHouseStillAhead,TRAINER TIPS\pThe SECRET HOUSE is still ahead.$,CONSEJOS PARA ENTRENADORES\p¡La Casa Secreta sigue estando\njusto delante!$,,HnS adapted
+SafariZone_North_Text_Area2,AREA 2$,ZONA 2$,,HnS
+SafariZone_North_Text_ZigzagThroughTallGrass,TRAINER TIPS\pPOKéMON hide in tall grass.\pZigzag through grassy areas to\nflush them out.$,CONSEJOS PARA ENTRENADORES\p¡Los Pokémon se ocultan entre la\nalta hierba!\pZigzaguea por zonas de hierba para\nque salgan.$,,HnS adapted
+SafariZone_North_Text_WinFreeHMFindSecretHouse,TRAINER TIPS\pWin a free HM for finding the\nSECRET HOUSE.$,CONSEJOS PARA ENTRENADORES\p¡Encuentra la Casa Secreta\ny ganarás una MO!$,,HnS adapted

@@ -1,24 +1,24 @@
 key,en,es,status,notes
-SaffronCity_Dojo_Text_MasterKoichiIntro,Grunt!\pI am the KARATE MASTER!\nI am the leader here!\pYou wish to challenge us?\nExpect no mercy!\pFwaaa!$,,,
-SaffronCity_Dojo_Text_MasterKoichiDefeat,Hwa!\nArrgh! Beaten!$,,,
-SaffronCity_Dojo_Text_ChoosePrizedFightingMon,"Indeed, I have lost!\pBut, I beseech you, do not take\nour emblem as your trophy!\pIn return, I will give you a prized\nFIGHTING Pokémon!\pChoose whichever one you like!$",,,
-SaffronCity_Dojo_Text_StayAndTrainWithUs,Grunt!\nStay and train at karate with us!$,,,
-SaffronCity_Dojo_Text_MikeIntro,Hoargh!\nTake your shoes off!$,,,
+SaffronCity_Dojo_Text_MasterKoichiIntro,Grunt!\pI am the KARATE MASTER!\nI am the leader here!\pYou wish to challenge us?\nExpect no mercy!\pFwaaa!$,¡Grrrrr!\p¡Soy el Maestro Karateka!\n¡Y aquí yo soy el Líder!\p¿Quieres desafiarnos?\n¡No tendremos piedad!\p¡Fuaaa!$,,HnS adapted
+SaffronCity_Dojo_Text_MasterKoichiDefeat,Hwa!\nArrgh! Beaten!$,¡Fuaa!\n¡Arg! ¡Nos has vencido!$,,HnS
+SaffronCity_Dojo_Text_ChoosePrizedFightingMon,"Indeed, I have lost!\pBut, I beseech you, do not take\nour emblem as your trophy!\pIn return, I will give you a prized\nFIGHTING Pokémon!\pChoose whichever one you like!$","¡Pues sí, he perdido!\p¡Pero te suplico que no te lleves\nnuestro emblema como trofeo!\p¡A cambio te daré un valioso y\nfuerte Pokémon!\p¡Elige el que quieras!$",,HnS adapted
+SaffronCity_Dojo_Text_StayAndTrainWithUs,Grunt!\nStay and train at karate with us!$,¡Hola! ¡Quédate y practica karate\ncon nosotros!$,,HnS
+SaffronCity_Dojo_Text_MikeIntro,Hoargh!\nTake your shoes off!$,¡Hoaargh!\n¡Quítate los zapatos!$,,HnS
 SaffronCity_Dojo_Text_MikeDefeat,I give up!$,¡Me rindo!$,,PBH adapted
-SaffronCity_Dojo_Text_MikePostBattle,You wait 'til you see our MASTER!\nI'm a small fry compared to him!$,,,
-SaffronCity_Dojo_Text_HidekiIntro,I hear you're good!\nShow me!$,,,
-SaffronCity_Dojo_Text_HidekiDefeat,Judge!\nOne point!$,,,
-SaffronCity_Dojo_Text_HidekiPostBattle,Our MASTER is a pro fighter.\nBe prepared to lose!$,,,
-SaffronCity_Dojo_Text_AaronIntro,Hiyah!\nI have no fear for anything tough!\pI shatter boulders for training\nevery day!$,,,
-SaffronCity_Dojo_Text_AaronDefeat,Yow!\nStubbed fingers!$,,,
-SaffronCity_Dojo_Text_AaronPostBattle,The only thing that frightens us is\npsychic power!$,,,
-SaffronCity_Dojo_Text_HitoshiIntro,Hwaah!\pYou're trespassing in our\nFighting Dojo!$,,,
-SaffronCity_Dojo_Text_HitoshiDefeat,Oof!\nI give up!$,,,
-SaffronCity_Dojo_Text_HitoshiPostBattle,The prime fighters across the land\ntrain here.$,,,
-SaffronCity_Dojo_Text_YouWantHitmonlee,You want the hard-kicking\nHitmonlee?$,,,
-SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster,{PLAYER} received the {STR_VAR_1}\nfrom the KARATE MASTER.$,,,
-SaffronCity_Dojo_Text_YouWantHitmonchan,You want the piston-punching\nHitmonchan?$,,,
-SaffronCity_Dojo_Text_BetterNotGetGreedy,Better not get greedy…$,,,
-SaffronCity_Dojo_Text_EnemiesOnEverySide,Enemies on every side!$,,,
-SaffronCity_Dojo_Text_GoesAroundComesAround,What goes around comes around.$,,,
-SaffronCity_Dojo_Text_FightingDojo,Fighting Dojo$,,,
+SaffronCity_Dojo_Text_MikePostBattle,You wait 'til you see our MASTER!\nI'm a small fry compared to him!$,¡Espera a ver a nuestro Maestro!\p¡Yo soy una birria comparado\ncon él!$,,HnS adapted
+SaffronCity_Dojo_Text_HidekiIntro,I hear you're good!\nShow me!$,¡Dicen que eres fuerte!\n¡Demuéstramelo!$,,HnS
+SaffronCity_Dojo_Text_HidekiDefeat,Judge!\nOne point!$,¡Juez!\n¡Un punto!$,,HnS
+SaffronCity_Dojo_Text_HidekiPostBattle,Our MASTER is a pro fighter.\nBe prepared to lose!$,¡Nuestro Maestro es un karateka\nprofesional!$,,HnS adapted
+SaffronCity_Dojo_Text_AaronIntro,Hiyah!\nI have no fear for anything tough!\pI shatter boulders for training\nevery day!$,¡No me asustas nada!\n¡Rompo rocas para entrenarme!$,,HnS
+SaffronCity_Dojo_Text_AaronDefeat,Yow!\nStubbed fingers!$,¡Ay!\n¡Me he machacado los dedos!$,,HnS
+SaffronCity_Dojo_Text_AaronPostBattle,The only thing that frightens us is\npsychic power!$,¡Sólo nos asustan los poderes\npsíquicos!$,,HnS
+SaffronCity_Dojo_Text_HitoshiIntro,Hwaah!\pYou're trespassing in our\nFighting Dojo!$,¡Ehhh!\p¡No puedes entrar en nuestro Dojo-\nKarate!$,,HnS adapted
+SaffronCity_Dojo_Text_HitoshiDefeat,Oof!\nI give up!$,¡Uuuf!\n¡Me rindo!$,,HnS
+SaffronCity_Dojo_Text_HitoshiPostBattle,The prime fighters across the land\ntrain here.$,Los mejores luchadores del país\nentrenan aquí.$,,HnS
+SaffronCity_Dojo_Text_YouWantHitmonlee,You want the hard-kicking\nHitmonlee?$,¿Quieres la dura patada de\nHitmonlee?$,,HnS adapted
+SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster,{PLAYER} received the {STR_VAR_1}\nfrom the KARATE MASTER.$,¡{PLAYER} obtuvo a {STR_VAR_1}\nde manos del Maestro de Karate!$,,HnS adapted
+SaffronCity_Dojo_Text_YouWantHitmonchan,You want the piston-punching\nHitmonchan?$,¿Quieres el superpuñetazo de\nHitmonchan?$,,HnS adapted
+SaffronCity_Dojo_Text_BetterNotGetGreedy,Better not get greedy…$,Mejor no ser avaricioso…$,,HnS
+SaffronCity_Dojo_Text_EnemiesOnEverySide,Enemies on every side!$,¡Hay enemigos por todas partes!$,,HnS
+SaffronCity_Dojo_Text_GoesAroundComesAround,What goes around comes around.$,Lo que se siembra se recoge.$,,HnS
+SaffronCity_Dojo_Text_FightingDojo,Fighting Dojo$,Dojo-Karate$,,HnS adapted

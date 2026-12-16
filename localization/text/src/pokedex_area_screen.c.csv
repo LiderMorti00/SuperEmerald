@@ -1,6 +1,6 @@
 key,en,es,status,notes
-gText_Morning,{DPAD_UPDOWN} MORNING,,,
-gText_Day,{DPAD_UPDOWN} DAY,,,
-gText_Evening,{DPAD_UPDOWN} EVENING,,,
-gText_Night,{DPAD_UPDOWN} NIGHT,,,
-gText_AreaUnknown,AREA UNKNOWN,,,
+gText_Morning,{DPAD_UPDOWN} MORNING,{DPAD_UPDOWN} MAÑANA,,HnS
+gText_Day,{DPAD_UPDOWN} DAY,{DPAD_UPDOWN} DÍA,,HnS
+gText_Evening,{DPAD_UPDOWN} EVENING,{DPAD_UPDOWN} TARDE,,HnS
+gText_Night,{DPAD_UPDOWN} NIGHT,{DPAD_UPDOWN} NOCHE,,HnS
+gText_AreaUnknown,AREA UNKNOWN,SIN DATOS,,HnS

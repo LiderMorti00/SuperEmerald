@@ -1,6 +1,6 @@
 key,en,es,status,notes
-VermilionCity_House2_Text_DoYouHaveMonWantToTradeForMyMon,Hi!\nDo you have a {STR_VAR_1}?\pWant to trade it for my\n{STR_VAR_2}?$,,,
-VermilionCity_House2_Text_ThatsTooBad,That's too bad.$,,,
-VermilionCity_House2_Text_ThisIsNoMon,"…This is no {STR_VAR_1}.\pIf you get one, please trade it\nto me!$",,,
-VermilionCity_House2_Text_ThankYou,Thank you!$,,,
-VermilionCity_House2_Text_HowIsMyOldMon,How is my old {STR_VAR_2}?\pMy {STR_VAR_1} is doing great!$,,,
+VermilionCity_House2_Text_DoYouHaveMonWantToTradeForMyMon,Hi!\nDo you have a {STR_VAR_1}?\pWant to trade it for my\n{STR_VAR_2}?$,¡Hola! ¿Tienes un {STR_VAR_1}?\p¿Quieres cambiarlo por\nmi {STR_VAR_2}?$,,HnS
+VermilionCity_House2_Text_ThatsTooBad,That's too bad.$,¡Qué pena!$,,HnS
+VermilionCity_House2_Text_ThisIsNoMon,"…This is no {STR_VAR_1}.\pIf you get one, please trade it\nto me!$","Éste no es un {STR_VAR_1}.\p¡Si consigues uno, cámbiamelo!$",,HnS
+VermilionCity_House2_Text_ThankYou,Thank you!$,¡Gracias!$,,HnS
+VermilionCity_House2_Text_HowIsMyOldMon,How is my old {STR_VAR_2}?\pMy {STR_VAR_1} is doing great!$,¿Cómo está mi viejo {STR_VAR_2}?\p¡Mi {STR_VAR_1} está fenomenal!$,,HnS

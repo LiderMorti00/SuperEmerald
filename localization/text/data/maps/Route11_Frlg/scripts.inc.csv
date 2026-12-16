@@ -1,32 +1,32 @@
 key,en,es,status,notes
-Route11_Text_HugoIntro,"Win, lose, or draw!$",,,
-Route11_Text_HugoDefeat,Atcha!\nDidn't go my way!$,,,
-Route11_Text_HugoPostBattle,Pokémon is life!\nAnd to live is to play games!$,,,
-Route11_Text_JasperIntro,Competition!\nI can't get enough!$,,,
-Route11_Text_JasperDefeat,I had a chance!$,,,
-Route11_Text_JasperPostBattle,You can't be a coward in the world\nof Pokémon!$,,,
-Route11_Text_EddieIntro,"Let's go, but don't cheat!$",,,
-Route11_Text_EddieDefeat,Huh?\nThat's not right!$,,,
-Route11_Text_EddiePostBattle,I did my best.\nI have no regrets.$,,,
-Route11_Text_BraxtonIntro,Careful!\nI'm laying down some cables!$,,,
-Route11_Text_BraxtonDefeat,That was electric!$,,,
-Route11_Text_BraxtonPostBattle,Spread the word to save energy!$,,,
-Route11_Text_DillonIntro,"I just became a trainer.\nBut, I think I can win.$",,,
-Route11_Text_DillonDefeat,My Pokémon couldn't win…\nHaven't they grown enough?$,,,
-Route11_Text_DillonPostBattle,What now?\nLeave me alone!$,,,
-Route11_Text_DirkIntro,Fwahaha!\nI have never lost!$,,,
-Route11_Text_DirkDefeat,My first loss!$,,,
-Route11_Text_DirkPostBattle,"You were just lucky, that's all.$",,,
-Route11_Text_DarianIntro,I have never won before…$,,,
-Route11_Text_DarianDefeat,I saw this coming…$,,,
-Route11_Text_DarianPostBattle,"I was unlucky, as always.$",,,
-Route11_Text_YasuIntro,I'm the best in my class.\nI train every morning.$,,,
-Route11_Text_YasuDefeat,Darn!\nMy Pokémon need to be stronger!$,,,
-Route11_Text_YasuPostBattle,There's a fat Pokémon that comes\ndown from the mountains.\pI bet it'd be strong if you can\ncatch it.$,,,
-Route11_Text_BernieIntro,Watch out for live wires!$,,,
-Route11_Text_BernieDefeat,Whoa!\nYou spark plug!$,,,
-Route11_Text_BerniePostBattle,"Well, better get back to work.$",,,
-Route11_Text_DaveIntro,I raised my Pokémon carefully.\nThey should be ready by now!$,,,
-Route11_Text_DaveDefeat,"Bye-bye!\nThank you, and good-bye!$",,,
-Route11_Text_DavePostBattle,Tch…\nI better go find stronger ones!$,,,
-Route11_Text_DiglettsCave,Diglett's Cave$,,,
+Route11_Text_HugoIntro,"Win, lose, or draw!$","¡Gane, pierda o empate!$",,HnS
+Route11_Text_HugoDefeat,Atcha!\nDidn't go my way!$,¡Vaya!\n¡No ha salido como quería!$,,HnS
+Route11_Text_HugoPostBattle,Pokémon is life!\nAnd to live is to play games!$,¡Los Pokémon son vida!\n¡Y vivir es jugar!$,,HnS adapted
+Route11_Text_JasperIntro,Competition!\nI can't get enough!$,¡Competición!\n¡No me canso de competir!$,,HnS
+Route11_Text_JasperDefeat,I had a chance!$,¡He perdido la oportunidad!$,,HnS
+Route11_Text_JasperPostBattle,You can't be a coward in the world\nof Pokémon!$,¡No se puede ser cobarde\nen el mundo de los Pokémon!$,,HnS adapted
+Route11_Text_EddieIntro,"Let's go, but don't cheat!$","¡Vamos allá, pero no hagas\ntrampas!$",,HnS
+Route11_Text_EddieDefeat,Huh?\nThat's not right!$,¿Qué?\n¡No puede ser!$,,HnS
+Route11_Text_EddiePostBattle,I did my best.\nI have no regrets.$,¡He hecho lo que he podido!\n¡Y no me arrepiento!$,,HnS
+Route11_Text_BraxtonIntro,Careful!\nI'm laying down some cables!$,¡Cuidado!\n¡Estoy colocando unos cables!$,,HnS
+Route11_Text_BraxtonDefeat,That was electric!$,¡Electrizante!$,,HnS
+Route11_Text_BraxtonPostBattle,Spread the word to save energy!$,¡Di a todos que ahorren energía!$,,HnS
+Route11_Text_DillonIntro,"I just became a trainer.\nBut, I think I can win.$",¡Me acabo de hacer Entrenador!\n¡Pero creo que puedo ganar!$,,HnS adapted
+Route11_Text_DillonDefeat,My Pokémon couldn't win…\nHaven't they grown enough?$,Mis Pokémon no pudieron ganar…\n¿No habrán crecido lo suficiente?$,,HnS adapted
+Route11_Text_DillonPostBattle,What now?\nLeave me alone!$,¿Qué quieres?\n¡Déjame en paz!$,,HnS
+Route11_Text_DirkIntro,Fwahaha!\nI have never lost!$,"¡Ja, ja, ja!\n¡No he perdido nunca!$",,HnS
+Route11_Text_DirkDefeat,My first loss!$,¡La primera vez que pierdo!$,,HnS
+Route11_Text_DirkPostBattle,"You were just lucky, that's all.$",¡Has tenido mucha suerte!$,,HnS
+Route11_Text_DarianIntro,I have never won before…$,Nunca he ganado...$,,HnS
+Route11_Text_DarianDefeat,I saw this coming…$,Lo veía venir...$,,HnS
+Route11_Text_DarianPostBattle,"I was unlucky, as always.$","Tuve mala suerte, como siempre.$",,HnS
+Route11_Text_YasuIntro,I'm the best in my class.\nI train every morning.$,¡Soy el mejor de mi clase!$,,HnS
+Route11_Text_YasuDefeat,Darn!\nMy Pokémon need to be stronger!$,¡Vaya! ¡Mis Pokémon deberían\nser más fuertes!$,,HnS adapted
+Route11_Text_YasuPostBattle,There's a fat Pokémon that comes\ndown from the mountains.\pI bet it'd be strong if you can\ncatch it.$,Hay un Pokémon muy gordo\nque baja de las montañas.\pSeguro que es muy fuerte.$,,HnS adapted
+Route11_Text_BernieIntro,Watch out for live wires!$,¡Cuidado con esos cables!$,,HnS
+Route11_Text_BernieDefeat,Whoa!\nYou spark plug!$,¡Uau!\n¡Eres una chispa!$,,HnS
+Route11_Text_BerniePostBattle,"Well, better get back to work.$",¡Más vale que vuelva al trabajo!$,,HnS
+Route11_Text_DaveIntro,I raised my Pokémon carefully.\nThey should be ready by now!$,¡Mis Pokémon ya deberían\nestar listos!$,,HnS adapted
+Route11_Text_DaveDefeat,"Bye-bye!\nThank you, and good-bye!$","¡Adiós!\n¡Gracias, y hasta luego!$",,HnS
+Route11_Text_DavePostBattle,Tch…\nI better go find stronger ones!$,¡Voy a buscarme unos más fuertes!$,,HnS
+Route11_Text_DiglettsCave,Diglett's Cave$,Cueva Diglett$,,HnS adapted

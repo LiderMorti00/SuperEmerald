@@ -1,10 +1,10 @@
 key,en,es,status,notes
-sText_PyramidFloor1,PYRAMID FLOOR 1,,,
-sText_PyramidFloor2,PYRAMID FLOOR 2,,,
-sText_PyramidFloor3,PYRAMID FLOOR 3,,,
-sText_PyramidFloor4,PYRAMID FLOOR 4,,,
-sText_PyramidFloor5,PYRAMID FLOOR 5,,,
-sText_PyramidFloor6,PYRAMID FLOOR 6,,,
-sText_PyramidFloor7,PYRAMID FLOOR 7,,,
-sText_Pyramid,PYRAMID,,,
+sText_PyramidFloor1,PYRAMID FLOOR 1,PIRÁMIDE- NV. 1,,HnS
+sText_PyramidFloor2,PYRAMID FLOOR 2,PIRÁMIDE- NV. 2,,HnS
+sText_PyramidFloor3,PYRAMID FLOOR 3,PIRÁMIDE- NV. 3,,HnS
+sText_PyramidFloor4,PYRAMID FLOOR 4,PIRÁMIDE- NV. 4,,HnS
+sText_PyramidFloor5,PYRAMID FLOOR 5,PIRÁMIDE- NV. 5,,HnS
+sText_PyramidFloor6,PYRAMID FLOOR 6,PIRÁMIDE- NV. 6,,HnS
+sText_PyramidFloor7,PYRAMID FLOOR 7,PIRÁMIDE- NV. 7,,HnS
+sText_Pyramid,PYRAMID,PIRÁMIDE,,HnS
 StringCopy,CELADON DEPT.,,,

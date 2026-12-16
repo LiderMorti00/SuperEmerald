@@ -1,4 +1,4 @@
 key,en,es,status,notes
-SafariZone_Center_Text_RestHouse,REST HOUSE$,,,
-SafariZone_Center_Text_PressStartToCheckTime,TRAINER TIPS\pPress START to check\nremaining time.$,,,
-SafariZone_Center_Text_CenterArea,CENTER AREA$,,,
+SafariZone_Center_Text_RestHouse,REST HOUSE$,CASA de DESCANSO$,,HnS
+SafariZone_Center_Text_PressStartToCheckTime,TRAINER TIPS\pPress START to check\nremaining time.$,CONSEJOS PARA ENTRENADORES\pPulsa Start para ver\nel tiempo restante.$,,HnS adapted
+SafariZone_Center_Text_CenterArea,CENTER AREA$,ZONA CENTRAL$,,HnS

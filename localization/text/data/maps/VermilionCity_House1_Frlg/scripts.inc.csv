@@ -1,8 +1,8 @@
 key,en,es,status,notes
-VermilionCity_House1_Text_ImFishingGuruDoYouLikeToFish,"I'm the FISHING GURU!\pI simply looove fishing!\nI can't bear to go without.\pTell me, do you like to fish?$",,,
-VermilionCity_House1_Text_TakeThisAndFish,"Grand! I like your style.\nI think we can be friends.\pTake this and fish, young friend!$",,,
-VermilionCity_House1_Text_ReceivedOldRodFromFishingGuru,{PLAYER} received an OLD ROD from\nthe FISHING GURU.$,,,
-VermilionCity_House1_Text_FishingIsAWayOfLife,"Fishing is a way of life!\nIt is like the finest poetry.\pFrom the seas to rivers, go out\nand land the big one, my friend.$",,,
-VermilionCity_House1_Text_OhThatsSoDisappointing,Oh…\nThat's so disappointing…$,,,
-VermilionCity_House1_Text_HowAreTheFishBiting,"Hello there, {PLAYER}!\pHow are the fish biting?$",,,
-VermilionCity_House1_Text_NoRoomForNiceGift,"Oh, no!\pI had a nice gift for you, but you\nhave no room for it!$",,,
+VermilionCity_House1_Text_ImFishingGuruDoYouLikeToFish,"I'm the FISHING GURU!\pI simply looove fishing!\nI can't bear to go without.\pTell me, do you like to fish?$","¡Yo soy el Gurú Pescador!\p¡Me encanta pescar!\n¡Es lo más!\pY a ti, ¿te gusta pescar?$",,HnS adapted
+VermilionCity_House1_Text_TakeThisAndFish,"Grand! I like your style.\nI think we can be friends.\pTake this and fish, young friend!$","¡Fenomenal!\n¡Me gusta tu estilo!\p¡Toma esto y pesca, anda!$",,HnS
+VermilionCity_House1_Text_ReceivedOldRodFromFishingGuru,{PLAYER} received an OLD ROD from\nthe FISHING GURU.$,¡{PLAYER} recibió una Caña Vieja\nde manos del Gurú Pescador!$,,HnS adapted
+VermilionCity_House1_Text_FishingIsAWayOfLife,"Fishing is a way of life!\nIt is like the finest poetry.\pFrom the seas to rivers, go out\nand land the big one, my friend.$","¡La pesca es una forma de vida!\n¡Es un arte!\p¡En el mar, en los ríos, da igual,\nhay que pescar el más grande!$",,HnS
+VermilionCity_House1_Text_OhThatsSoDisappointing,Oh…\nThat's so disappointing…$,Oh...\nEstoy tan decepcionado...$,,HnS
+VermilionCity_House1_Text_HowAreTheFishBiting,"Hello there, {PLAYER}!\pHow are the fish biting?$","¡Hola, {PLAYER}!\p¿Cómo va esa pesca?$",,HnS
+VermilionCity_House1_Text_NoRoomForNiceGift,"Oh, no!\pI had a nice gift for you, but you\nhave no room for it!$","¡Oh, no!\p¡Tenía un regalo para ti, pero no\ntienes sitio!$",,HnS

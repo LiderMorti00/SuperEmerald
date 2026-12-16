@@ -1,12 +1,12 @@
 key,en,es,status,notes
 SilphCo_7F_Text_LaprasNeedsTrainer,We raised a Lapras here at Silph.\pI'd like it to see the world with\na trainer from Hoenn. Will you\llook after it?$,,,
-SilphCo_7F_Text_ObtainedLaprasFromEmployee,{PLAYER} obtained a Lapras from\nthe Silph employee!$,,,
-SilphCo_7F_Text_ExplainLapras,"It's a Lapras.\nIt's a very intelligent Pokémon.\pWe kept it in our lab, but it will\nbe much better off with you.\pI think you will be a good trainer\nfor Lapras!\pIt's a good swimmer.\nIt'll give you a lift across water!$",,,
+SilphCo_7F_Text_ObtainedLaprasFromEmployee,{PLAYER} obtained a Lapras from\nthe Silph employee!$,¡{PLAYER} obtuvo un Lapras\ndel empleado de Silph S.a.!$,,HnS adapted
+SilphCo_7F_Text_ExplainLapras,"It's a Lapras.\nIt's a very intelligent Pokémon.\pWe kept it in our lab, but it will\nbe much better off with you.\pI think you will be a good trainer\nfor Lapras!\pIt's a good swimmer.\nIt'll give you a lift across water!$","Es un Lapras.\nEs muy inteligente.\pLo teníamos en el laboratorio,\npero estará mucho mejor contigo.\pSeguro que lo entrenarás muy bien.\pEs muy buen nadador.\n¡Podría llevarte incluso!$",,HnS adapted
 SilphCo_7F_Text_LaprasFarewell,I hope Lapras gets to swim in the\nwaters around Hoenn someday.$,,,
-SilphCo_7F_Text_RocketsAfterMasterBall,"Team Rocket was after the Master\nBall, which catches any Pokémon.$",,,
+SilphCo_7F_Text_RocketsAfterMasterBall,"Team Rocket was after the Master\nBall, which catches any Pokémon.$",¡El Team Rocket buscaba la Master\nBall para poder atrapar cualquier\ltipo de Pokémon!$,,HnS adapted
 SilphCo_7F_Text_CanceledMasterBallProject,We kept the Master Ball project\nunder wraps after the break-in.$,,,
-SilphCo_7F_Text_BadIfTeamRocketTookOver,It would be bad if Team Rocket\ntook over Silph or our Pokémon.$,,,
+SilphCo_7F_Text_BadIfTeamRocketTookOver,It would be bad if Team Rocket\ntook over Silph or our Pokémon.$,¡Sería horrible que el Team\nRocket se hiciera con Silph S.a.\lo con nuestros Pokémon!$,,HnS adapted
 SilphCo_7F_Text_RocketsGone,Team Rocket is gone from Silph.\nNow we can get back to work.$,,,
-SilphCo_7F_Text_ReallyDangerousHere,You!\nIt's really dangerous here!\pYou came to save me?\nYou can't!$,,,
+SilphCo_7F_Text_ReallyDangerousHere,You!\nIt's really dangerous here!\pYou came to save me?\nYou can't!$,¡Oye!\n¡Este lugar es muy peligroso!\p¿Has venido a salvarme?\n¡Pues no puedes!$,,HnS
 SilphCo_7F_Text_VisitorsWelcome,We've had visitors again since\nSilph reopened. Welcome!$,,,
-SilphCo_7F_Text_FloorSign,Silph Co. Head Office\n7F$,,,
+SilphCo_7F_Text_FloorSign,Silph Co. Head Office\n7F$,Oficina Central de Silph S.a.\nP6$,,HnS adapted

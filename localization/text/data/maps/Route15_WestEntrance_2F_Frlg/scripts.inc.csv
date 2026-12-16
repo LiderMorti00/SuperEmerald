@@ -1,7 +1,7 @@
 key,en,es,status,notes
 Route15_WestEntrance_2F_Text_GiveItemIfCaughtEnough,"Hello! I help Prof. Oak survey\nthe Pokémon of Kanto.\pIf your Kanto Pokédex has data\non {STR_VAR_1} species, I'm supposed to\lgive you a reward.\pProf. Oak entrusted me with the\n{STR_VAR_2} for you.\pSo, {PLAYER}, let me ask you.\pHave you gathered data on at least\n{STR_VAR_1} kinds of Pokémon?$",,,
-Route15_WestEntrance_2F_Text_GreatHereYouGo,Great! You have caught or owned\n{STR_VAR_3} kinds of Pokémon!\pCongratulations!\nHere you go!$,,,
-Route15_WestEntrance_2F_Text_ReceivedItemFromAide,{PLAYER} received the {STR_VAR_2}\nfrom the AIDE.$,,,
-Route15_WestEntrance_2F_Text_ExplainExpShare,EXP. SHARE is an item to be held\nby a Pokémon.\pThe Pokémon will receive a share\nof the EXP. Points without having\lto battle.$,,,
-Route15_WestEntrance_2F_Text_LargeShiningBird,"Let's see what the binoculars have\nto show…\pA large, shining bird is flying\ntoward the sea.$",,,
-Route15_WestEntrance_2F_Text_SmallIslandOnHorizon,Let's see what the binoculars have\nto show…\pIt looks like a small island on\nthe horizon!$,,,
+Route15_WestEntrance_2F_Text_GreatHereYouGo,Great! You have caught or owned\n{STR_VAR_3} kinds of Pokémon!\pCongratulations!\nHere you go!$,¡Bien! ¡Has logrado {STR_VAR_3} tipos\nde Pokémon!\p¡Enhorabuena!\n¡Aquí tienes!$,,HnS adapted
+Route15_WestEntrance_2F_Text_ReceivedItemFromAide,{PLAYER} received the {STR_VAR_2}\nfrom the AIDE.$,¡{PLAYER} obtuvo {STR_VAR_2}\nde manos del Ayudante!$,,HnS adapted
+Route15_WestEntrance_2F_Text_ExplainExpShare,EXP. SHARE is an item to be held\nby a Pokémon.\pThe Pokémon will receive a share\nof the EXP. Points without having\lto battle.$,"Repartir Exp. es un objeto\nque puede llevar un Pokémon.\pDará puntos de Experiencia\nal Pokémon que lo lleve, aunque\lno luche.$",,HnS adapted
+Route15_WestEntrance_2F_Text_LargeShiningBird,"Let's see what the binoculars have\nto show…\pA large, shining bird is flying\ntoward the sea.$",Has usado los prismáticos...\pUn pájaro grande y brillante vuela\nhacia el mar.$,,HnS
+Route15_WestEntrance_2F_Text_SmallIslandOnHorizon,Let's see what the binoculars have\nto show…\pIt looks like a small island on\nthe horizon!$,Has usado los prismáticos...\p¡Parece que hay una pequeña isla!$,,HnS

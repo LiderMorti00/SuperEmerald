@@ -1,24 +1,24 @@
 key,en,es,status,notes
-ViridianForest_Text_FriendsItchingToBattle,I came here with some friends to\ncatch us some BUG Pokémon!\pThey're all itching to get into\nsome Pokémon battles!$,,,
-ViridianForest_Text_RickIntro,Hey! You have Pokémon!\nCome on!\lLet's battle 'em!$,,,
-ViridianForest_Text_RickDefeat,No!\nCATERPIE can't hack it!$,,,
-ViridianForest_Text_RickPostBattle,"Ssh! You'll scare the bugs away.\nAnother time, okay?$",,,
-ViridianForest_Text_DougIntro,Yo!\nYou can't jam out if you're a\lPokémon trainer!$,,,
-ViridianForest_Text_DougDefeat,Huh?\nI ran out of Pokémon!$,,,
-ViridianForest_Text_DougPostBattle,That totally stinks! I'm going to\ncatch some stronger ones!$,,,
-ViridianForest_Text_SammyIntro,"Hey, wait up!\nWhat's the hurry? Why the rush?$",,,
-ViridianForest_Text_SammyDefeat,I give!\nYou're good at this!$,,,
-ViridianForest_Text_SammyPostBattle,"Sometimes, you can find stuff on\nthe ground.\pI'm looking for the stuff I\ndropped. Can you help me?$",,,
-ViridianForest_Text_AnthonyIntro,"I might be little, but I won't like\nit if you go easy on me!$",,,
-ViridianForest_Text_AnthonyDefeat,"Oh, boo.\nNothing went right.$",,,
-ViridianForest_Text_AnthonyPostBattle,I lost some of my allowance…$,,,
-ViridianForest_Text_CharlieIntro,Did you know that Pokémon evolve?$,,,
-ViridianForest_Text_CharlieDefeat,Oh!\nI lost!$,,,
-ViridianForest_Text_CharliePostBattle,BUG Pokémon evolve quickly.\nThey're a lot of fun!$,,,
-ViridianForest_Text_RanOutOfPokeBalls,"I was throwing Poké Balls to\ncatch Pokémon, and I ran out.\pThat's why you can never have too\nmany Poké Balls.$",,,
-ViridianForest_Text_AvoidGrassyAreasWhenWeak,"TRAINER TIPS\pIf your POKéMON are weak and you\nwant to avoid battles, stay away\lfrom grassy areas!$",,,
-ViridianForest_Text_UseAntidoteForPoison,"For poison, use ANTIDOTE!\nGet it at POKéMON MARTS!$",,,
-ViridianForest_Text_ContactOakViaPCToRatePokedex,TRAINER TIPS\pContact Prof. Oak via a PC to\nget your POKéDEX evaluated!$,,,
-ViridianForest_Text_CantCatchOwnedMons,TRAINER TIPS\pYou can't catch a POKéMON that\nbelongs to someone else.\pThrow POKé BALLS only at wild\nPOKéMON to catch them!$,,,
-ViridianForest_Text_WeakenMonsBeforeCapture,"TRAINER TIPS\pWeaken POKéMON before attempting\ncapture!\pWhen healthy, they may escape!$",,,
-ViridianForest_Text_LeavingViridianForest,LEAVING Viridian Forest\nPewter City AHEAD$,,,
+ViridianForest_Text_FriendsItchingToBattle,I came here with some friends to\ncatch us some BUG Pokémon!\pThey're all itching to get into\nsome Pokémon battles!$,¡Vine aquí con unos amigos a\ncapturar Pokémon Bicho!\p¡Todos tienen ganas de meterse en\ncombates Pokémon!$,,HnS adapted
+ViridianForest_Text_RickIntro,Hey! You have Pokémon!\nCome on!\lLet's battle 'em!$,¡Eh! ¡Tienes Pokémon!\n¡Venga!\l¡Vamos a combatir!$,,HnS adapted
+ViridianForest_Text_RickDefeat,No!\nCATERPIE can't hack it!$,¡No!\n¡Caterpie no ha podido con ellos!$,,HnS adapted
+ViridianForest_Text_RickPostBattle,"Ssh! You'll scare the bugs away.\nAnother time, okay?$","¡Ssh! Vas a espantar a los bichos.\nOtro día, ¿vale?$",,HnS
+ViridianForest_Text_DougIntro,Yo!\nYou can't jam out if you're a\lPokémon trainer!$,¡Eh!\n¡Si eres Entrenador Pokémon no\lpuedes montar un buen concierto!$,,HnS adapted
+ViridianForest_Text_DougDefeat,Huh?\nI ran out of Pokémon!$,¿Eh?\n¡Me he quedado sin Pokémon!$,,HnS adapted
+ViridianForest_Text_DougPostBattle,That totally stinks! I'm going to\ncatch some stronger ones!$,¡Qué rabia! ¡Voy a atrapar\nalgunos más fuertes!$,,HnS
+ViridianForest_Text_SammyIntro,"Hey, wait up!\nWhat's the hurry? Why the rush?$","¡Eh, espera!\n¿Por qué tienes tanta prisa?$",,HnS
+ViridianForest_Text_SammyDefeat,I give!\nYou're good at this!$,¡Me rindo!\n¡Eres muy bueno!$,,HnS
+ViridianForest_Text_SammyPostBattle,"Sometimes, you can find stuff on\nthe ground.\pI'm looking for the stuff I\ndropped. Can you help me?$",A veces puedes encontrar cosas en\nel suelo.\pEstoy buscando lo que se me cayó.\n¿Me ayudas?$,,HnS
+ViridianForest_Text_AnthonyIntro,"I might be little, but I won't like\nit if you go easy on me!$","Puede que sea pequeño, ¡pero no me\ngustará que me trates con suavidad!$",,HnS
+ViridianForest_Text_AnthonyDefeat,"Oh, boo.\nNothing went right.$","Vaya, qué fastidio.\nNada ha salido bien.$",,HnS
+ViridianForest_Text_AnthonyPostBattle,I lost some of my allowance…$,He perdido parte de mi paga…$,,HnS
+ViridianForest_Text_CharlieIntro,Did you know that Pokémon evolve?$,¿Sabías que los Pokémon evolucionan?$,,HnS adapted
+ViridianForest_Text_CharlieDefeat,Oh!\nI lost!$,¡Oh!\n¡He perdido!$,,HnS
+ViridianForest_Text_CharliePostBattle,BUG Pokémon evolve quickly.\nThey're a lot of fun!$,Los Pokémon Bicho evolucionan\nrápido. ¡Son muy divertidos!$,,HnS adapted
+ViridianForest_Text_RanOutOfPokeBalls,"I was throwing Poké Balls to\ncatch Pokémon, and I ran out.\pThat's why you can never have too\nmany Poké Balls.$",Estaba lanzando Poké Balls para\ncapturar Pokémon y me quedé sin ellas.\pPor eso nunca se tienen demasiadas\nPoké Balls.$,,HnS adapted
+ViridianForest_Text_AvoidGrassyAreasWhenWeak,"TRAINER TIPS\pIf your POKéMON are weak and you\nwant to avoid battles, stay away\lfrom grassy areas!$","CONSEJOS PARA ENTRENADORES\pSi tus Pokémon están débiles y quieres\nevitar combates, ¡aléjate de las\lzonas de hierba!$",,HnS adapted
+ViridianForest_Text_UseAntidoteForPoison,"For poison, use ANTIDOTE!\nGet it at POKéMON MARTS!$",¡Usa Antídoto contra el veneno!\n¡Consíguelo en las Tiendas Pokémon!$,,HnS adapted
+ViridianForest_Text_ContactOakViaPCToRatePokedex,TRAINER TIPS\pContact Prof. Oak via a PC to\nget your POKéDEX evaluated!$,CONSEJOS PARA ENTRENADORES\p¡Contacta con el Prof. Oak desde\nun PC para evaluar tu Pokédex!$,,HnS adapted
+ViridianForest_Text_CantCatchOwnedMons,TRAINER TIPS\pYou can't catch a POKéMON that\nbelongs to someone else.\pThrow POKé BALLS only at wild\nPOKéMON to catch them!$,CONSEJOS PARA ENTRENADORES\pNo puedes capturar un Pokémon que\npertenece a otro Entrenador.\p¡Lanza Poké Balls solo a Pokémon\nsalvajes para capturarlos!$,,HnS adapted
+ViridianForest_Text_WeakenMonsBeforeCapture,"TRAINER TIPS\pWeaken POKéMON before attempting\ncapture!\pWhen healthy, they may escape!$","CONSEJOS PARA ENTRENADORES\p¡Debilita a los Pokémon antes de\nintentar capturarlos!\p¡Si están sanos, pueden escapar!$",,HnS adapted
+ViridianForest_Text_LeavingViridianForest,LEAVING Viridian Forest\nPewter City AHEAD$,"Saliendo del Bosque Verde\nCiudad Plateada, Siguiendo Adelante$",,HnS adapted

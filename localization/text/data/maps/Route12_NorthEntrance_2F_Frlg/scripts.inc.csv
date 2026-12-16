@@ -1,7 +1,7 @@
 key,en,es,status,notes
-Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreMale,My Pokémon's ashes are stored in\nPokémon Tower.\pYou can have this TM.\nI don't need it anymore…$,,,
-Route12_NorthEntrance_2F_Text_ReceivedTM27FromLittleGirl,{PLAYER} received TM27\nfrom the little girl.$,,,
-Route12_NorthEntrance_2F_Text_ExplainTM27,"TM27 is a move called RETURN…\pIf you treat your Pokémon good,\nit will return your love by working\lits hardest in battle.$",,,
-Route12_NorthEntrance_2F_Text_DontHaveRoomForThis,You don't have room for this.$,,,
-Route12_NorthEntrance_2F_Text_TheresManFishing,Let's see what the binoculars have\nto show…\pThere's a man fishing!$,,,
-Route12_NorthEntrance_2F_Text_ItsPokemonTower,Let's see what the binoculars have\nto show…\pIt's Pokémon Tower!$,,,
+Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreMale,My Pokémon's ashes are stored in\nPokémon Tower.\pYou can have this TM.\nI don't need it anymore…$,Las cenizas de mis Pokémon están\nguardadas en la Torre Pokémon.\pPuedes quedarte con mi MT. Ya no\nla necesito...$,,HnS adapted
+Route12_NorthEntrance_2F_Text_ReceivedTM27FromLittleGirl,{PLAYER} received TM27\nfrom the little girl.$,¡{PLAYER} obtuvo la MT27\nde manos de la chica!$,,HnS
+Route12_NorthEntrance_2F_Text_ExplainTM27,"TM27 is a move called RETURN…\pIf you treat your Pokémon good,\nit will return your love by working\lits hardest in battle.$","¡La MT27 es un ataque que se\nllama Retroceso!\pSi tratas bien a tus Pokémon,\naumentará sus efectos en\lcombate.$",,HnS adapted
+Route12_NorthEntrance_2F_Text_DontHaveRoomForThis,You don't have room for this.$,¡No tienes sitio para esto!$,,HnS
+Route12_NorthEntrance_2F_Text_TheresManFishing,Let's see what the binoculars have\nto show…\pThere's a man fishing!$,Has usado los prismáticos...\p¡Un hombre está pescando!$,,HnS
+Route12_NorthEntrance_2F_Text_ItsPokemonTower,Let's see what the binoculars have\nto show…\pIt's Pokémon Tower!$,Has usado los prismáticos...\p¡Es la Torre Pokémon!$,,HnS adapted

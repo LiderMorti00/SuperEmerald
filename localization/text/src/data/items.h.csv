@@ -636,7 +636,7 @@ key,en,es,status,notes
 [ITEM_BANETTITE].name,Banettite,Banettita,,PBH
 [ITEM_BANETTITE].description,This stone enables\nBanette to Mega\nEvolve in battle.,Esta piedra permite\nque Banette megaevolucione\nen batalla.,,PBH
 [ITEM_ABSOLITE].name,Absolite,Absolita,,PBH
-[ITEM_ABSOLITE].description,This stone enables\nAbsol to Mega\nEvolve in battle.,,,
+[ITEM_ABSOLITE].description,This stone enables\nAbsol to Mega\nEvolve in battle.,Permite a Absol\nmegaevolucionar.,,HnS adapted
 [ITEM_GLALITITE].name,Glalitite,Glalita,,PBH
 [ITEM_GLALITITE].description,This stone enables\nGlalie to Mega\nEvolve in battle.,Esta piedra permite\nque Glalie megaevolucione\nen batalla.,,PBH
 [ITEM_SALAMENCITE].name,Salamencite,Salamencita,,PBH
@@ -650,9 +650,9 @@ key,en,es,status,notes
 [ITEM_LOPUNNITE].name,Lopunnite,Lopunnita,,PBH
 [ITEM_LOPUNNITE].description,This stone enables\nLopunny to Mega\nEvolve in battle.,Esta piedra permite\nque Lopunny megaevolucione\nen batalla.,,PBH
 [ITEM_GARCHOMPITE].name,Garchompite,Garchompita,,PBH
-[ITEM_GARCHOMPITE].description,This stone enables\nGarchomp to Mega\nEvolve in battle.,,,
+[ITEM_GARCHOMPITE].description,This stone enables\nGarchomp to Mega\nEvolve in battle.,Permite a Garchomp\nmegaevolucionar.,,HnS adapted
 [ITEM_LUCARIONITE].name,Lucarionite,Lucarionita,,PBH
-[ITEM_LUCARIONITE].description,This stone enables\nLucario to Mega\nEvolve in battle.,,,
+[ITEM_LUCARIONITE].description,This stone enables\nLucario to Mega\nEvolve in battle.,Permite a Lucario\nmegaevolucionar.,,HnS adapted
 [ITEM_ABOMASITE].name,Abomasite,Abomasnowita,,PBH
 [ITEM_ABOMASITE].description,This stone enables\nAbomasnow to Mega\nEvolve in battle.,Esta piedra permite que\nAbomasnow megaevolucione\nen batalla.,,PBH
 [ITEM_GALLADITE].name,Galladite,Galladita,,PBH
@@ -714,39 +714,39 @@ key,en,es,status,notes
 [ITEM_FALINKSITE].name,Falinksite,Falinksita,,PBH
 [ITEM_FALINKSITE].description,This stone enables\nFalinks to Mega\nEvolve in battle.,Esta piedra permite\nque Falinks megaevolucione\nen batalla.,,PBH
 [ITEM_HEATRANITE].name,Heatranite,,,
-[ITEM_HEATRANITE].description,This stone enables\nHeatran to Mega\nEvolve in battle.,,,
-[ITEM_DARKRANITE].name,Darkranite,,,
-[ITEM_DARKRANITE].description,This stone enables\nDarkrai to Mega\nEvolve in battle.,,,
-[ITEM_ZERAORITE].name,Zeraorite,,,
-[ITEM_ZERAORITE].description,This stone enables\nZeraora to Mega\nEvolve in battle.,,,
-[ITEM_RAICHUNITE_X].name,Raichunite X,,,
-[ITEM_RAICHUNITE_X].description,This stone enables\nRaichu to Mega\nEvolve in battle.,,,
-[ITEM_RAICHUNITE_Y].name,Raichunite Y,,,
-[ITEM_CHIMECHITE].name,Chimechite,,,
-[ITEM_CHIMECHITE].description,This stone enables\nChimecho to Mega\nEvolve in battle.,,,
-[ITEM_ABSOLITE_Z].name,Absolite Z,,,
-[ITEM_STARAPTITE].name,Staraptite,,,
-[ITEM_STARAPTITE].description,This stone enables\nStaraptor to Mega\nEvolve in battle.,,,
-[ITEM_GARCHOMPITE_Z].name,Garchompite Z,,,
-[ITEM_LUCARIONITE_Z].name,Lucarionite Z,,,
-[ITEM_GOLURKITE].name,Golurkite,,,
-[ITEM_GOLURKITE].description,This stone enables\nGolurk to Mega\nEvolve in battle.,,,
-[ITEM_MEOWSTICITE].name,Meowsticite,,,
-[ITEM_MEOWSTICITE].description,This stone enables\nMeowstic to Mega\nEvolve in battle.,,,
-[ITEM_CRABOMINITE].name,Crabominite,,,
-[ITEM_CRABOMINITE].description,This stone enables\nCrabominable to\nMega in battle.,,,
-[ITEM_GOLISOPITE].name,Golisopite,,,
-[ITEM_GOLISOPITE].description,This stone enables\nGolisopod to Mega\nEvolve in battle.,,,
-[ITEM_MAGEARNITE].name,Magearnite,,,
-[ITEM_MAGEARNITE].description,This stone enables\nMagearna to Mega\nEvolve in battle.,,,
-[ITEM_SCOVILLAINITE].name,Scovillainite,,,
-[ITEM_SCOVILLAINITE].description,This stone enables\nScovillain to Mega\nEvolve in battle.,,,
-[ITEM_BAXCALIBRITE].name,Baxcalibrite,,,
-[ITEM_BAXCALIBRITE].description,This stone enables\nBaxcalibur to Mega\nEvolve in battle.,,,
-[ITEM_TATSUGIRINITE].name,Tatsugirinite,,,
-[ITEM_TATSUGIRINITE].description,This stone enables\nTatsugiri to Mega\nEvolve in battle.,,,
-[ITEM_GLIMMORANITE].name,Glimmoranite,,,
-[ITEM_GLIMMORANITE].description,This stone enables\nGlimmora to Mega\nEvolve in battle.,,,
+[ITEM_HEATRANITE].description,This stone enables\nHeatran to Mega\nEvolve in battle.,Permite a Heatran\nmegaevolucionar.,,HnS
+[ITEM_DARKRANITE].name,Darkranite,Darkrainita,,HnS adapted
+[ITEM_DARKRANITE].description,This stone enables\nDarkrai to Mega\nEvolve in battle.,Permite a Darkrai\nmegaevolucionar.,,HnS
+[ITEM_ZERAORITE].name,Zeraorite,Zeraoranita,,HnS adapted
+[ITEM_ZERAORITE].description,This stone enables\nZeraora to Mega\nEvolve in battle.,Permite a Zeraora\nmegaevolucionar.,,HnS
+[ITEM_RAICHUNITE_X].name,Raichunite X,Raichunita X,,HnS adapted
+[ITEM_RAICHUNITE_X].description,This stone enables\nRaichu to Mega\nEvolve in battle.,Permite a Raichu\nmegaevolucionar.,,HnS adapted
+[ITEM_RAICHUNITE_Y].name,Raichunite Y,Raichunita Y,,HnS adapted
+[ITEM_CHIMECHITE].name,Chimechite,Chimechita,,HnS adapted
+[ITEM_CHIMECHITE].description,This stone enables\nChimecho to Mega\nEvolve in battle.,Permite a Chimecho\nmegaevolucionar.,,HnS
+[ITEM_ABSOLITE_Z].name,Absolite Z,Absolita Z,,HnS adapted
+[ITEM_STARAPTITE].name,Staraptite,Staraptorita,,HnS adapted
+[ITEM_STARAPTITE].description,This stone enables\nStaraptor to Mega\nEvolve in battle.,Permite a Staraptor\nmegaevolucionar.,,HnS
+[ITEM_GARCHOMPITE_Z].name,Garchompite Z,Garchompita Z,,HnS adapted
+[ITEM_LUCARIONITE_Z].name,Lucarionite Z,Lucarita Z,,HnS adapted
+[ITEM_GOLURKITE].name,Golurkite,Golurkita,,HnS adapted
+[ITEM_GOLURKITE].description,This stone enables\nGolurk to Mega\nEvolve in battle.,Permite a Golurk\nmegaevolucionar.,,HnS
+[ITEM_MEOWSTICITE].name,Meowsticite,Meowsticita,,HnS adapted
+[ITEM_MEOWSTICITE].description,This stone enables\nMeowstic to Mega\nEvolve in battle.,Permite a Meowstic\nmegaevolucionar.,,HnS
+[ITEM_CRABOMINITE].name,Crabominite,Crabominablita,,HnS adapted
+[ITEM_CRABOMINITE].description,This stone enables\nCrabominable to\nMega in battle.,Permite a\nCrabominable\nmegaevolucionar.,,HnS
+[ITEM_GOLISOPITE].name,Golisopite,Golisopodita,,HnS adapted
+[ITEM_GOLISOPITE].description,This stone enables\nGolisopod to Mega\nEvolve in battle.,Permite a Golisopod\nmegaevolucionar.,,HnS
+[ITEM_MAGEARNITE].name,Magearnite,Magearnita,,HnS adapted
+[ITEM_MAGEARNITE].description,This stone enables\nMagearna to Mega\nEvolve in battle.,Permite a Magearna\nmegaevolucionar.,,HnS
+[ITEM_SCOVILLAINITE].name,Scovillainite,Scovillainita,,HnS adapted
+[ITEM_SCOVILLAINITE].description,This stone enables\nScovillain to Mega\nEvolve in battle.,Permite a Scovillain\nmegaevolucionar.,,HnS
+[ITEM_BAXCALIBRITE].name,Baxcalibrite,Baxcaliburita,,HnS adapted
+[ITEM_BAXCALIBRITE].description,This stone enables\nBaxcalibur to Mega\nEvolve in battle.,Permite a\nBaxcalibur\nmegaevolucionar.,,HnS
+[ITEM_TATSUGIRINITE].name,Tatsugirinite,Tatsugirita,,HnS adapted
+[ITEM_TATSUGIRINITE].description,This stone enables\nTatsugiri to Mega\nEvolve in battle.,Permite a Tatsugiri\nmegaevolucionar.,,HnS
+[ITEM_GLIMMORANITE].name,Glimmoranite,Glimmoranita,,HnS adapted
+[ITEM_GLIMMORANITE].description,This stone enables\nGlimmora to Mega\nEvolve in battle.,Permite a Glimmora\nmegaevolucionar.,,HnS
 [ITEM_NORMAL_GEM].name,Normal Gem,Gema Normal,,PBH
 [ITEM_NORMAL_GEM].description,Boosts the power\nof a Normal-\ntype move once.,,,
 [ITEM_FIRE_GEM].name,Fire Gem,Gema Fuego,,PBH
@@ -1413,7 +1413,7 @@ key,en,es,status,notes
 [ITEM_TM63].name,TM63,MT63,,PBH
 [ITEM_TM63].description,Prevents the foe\nfrom using any\nitems.,Impide que el enemigo use\nobjetos.,,PBH adapted
 [ITEM_TM64].name,TM64,MT64,,PBH
-[ITEM_TM64].description,Inflicts severe\ndamage but makes\nthe user faint.,,,
+[ITEM_TM64].description,Inflicts severe\ndamage but makes\nthe user faint.,"Causa mucho daño,\npero el usuario se\ndebilita.",,HnS
 [ITEM_TM65].name,TM65,MT65,,PBH
 [ITEM_TM65].description,Slashes with a\nshadow claw. High\ncritical-hit ratio.,,,
 [ITEM_TM66].name,TM66,MT66,,PBH
@@ -1431,11 +1431,11 @@ key,en,es,status,notes
 [ITEM_TM72].name,TM72,MT72,,PBH
 [ITEM_TM72].description,Gains power if\nthe user was hit\nfirst this turn.,,,
 [ITEM_TM73].name,TM73,MT73,,PBH
-[ITEM_TM73].description,A weak jolt of\nelectricity that\nparalyzes the foe.,,,
+[ITEM_TM73].description,A weak jolt of\nelectricity that\nparalyzes the foe.,Descarga eléctrica\ndébil que paraliza\nal rival.,,HnS
 [ITEM_TM74].name,TM74,MT74,,PBH
 [ITEM_TM74].description,A fast spin that\nhits harder if\nthe foe is faster.,,,
 [ITEM_TM75].name,TM75,MT75,,PBH
-[ITEM_TM75].description,A fighting dance\nthat sharply\nraises Attack.,,,
+[ITEM_TM75].description,A fighting dance\nthat sharply\nraises Attack.,Danza de combate\nque sube mucho el\nAtaque.,,HnS adapted
 [ITEM_TM76].name,TM76,MT76,,PBH
 [ITEM_TM76].description,Sets floating\nstones that hurt a\nfoe switching in.,Esparce rocas que hieren\ncuando el enemigo cambia.,,PBH adapted
 [ITEM_TM77].name,TM77,MT77,,PBH
@@ -1445,7 +1445,7 @@ key,en,es,status,notes
 [ITEM_TM79].name,TM79,MT79,,PBH
 [ITEM_TM79].description,Attacks with a\nhorrible aura. May\ncause flinching.,Ataca con un aura oscura.\nPuede causar retroceso.,,PBH adapted
 [ITEM_TM80].name,TM80,MT80,,PBH
-[ITEM_TM80].description,Large boulders are\nhurled. May cause\nflinching.,,,
+[ITEM_TM80].description,Large boulders are\nhurled. May cause\nflinching.,Lanza grandes\nrocas. Puede hacer\nretroceder.,,HnS
 [ITEM_TM81].name,TM81,MT81,,PBH
 [ITEM_TM81].description,Slashes the foe\nwith claws crossed\nlike scissors.,,,
 [ITEM_TM82].name,TM82,MT82,,PBH
@@ -1753,9 +1753,9 @@ key,en,es,status,notes
 [ITEM_POKESHI_DOLL].description,A wooden toy in the\nimage of a Pokémon.\nIt can be sold.,,,
 [ITEM_JOHTO_TICKET].name,Johto Ticket,,,
 [ITEM_JOHTO_TICKET].description,A ticket for the\nS.S. TIDAL's voyage\nto Olivine City.,,,
-[ITEM_SILVER_WING].name,Silver Wing,,,
+[ITEM_SILVER_WING].name,Silver Wing,Ala Plateada,,HnS adapted
 [ITEM_SILVER_WING].description,"A strange, silver\nfeather that\nsparkles in light.",,,
-[ITEM_RAINBOW_WING].name,Rainbow Wing,,,
+[ITEM_RAINBOW_WING].name,Rainbow Wing,Ala Arcoíris,,HnS adapted
 [ITEM_RAINBOW_WING].description,A mystical feather\nof rainbow colors\nthat sparkles.,,,
 [ITEM_CANALAVE_TICKET].name,Canalave Ticket,,,
 [ITEM_CANALAVE_TICKET].description,A ticket for the\nship's voyage to\nCanalave City.,,,
@@ -1763,7 +1763,7 @@ key,en,es,status,notes
 [ITEM_COUPON_1].description,A coupon from the\nPOKéNAV campaign.\nCollect all three!,,,
 [ITEM_COUPON_2].name,Coupon 2,,,
 [ITEM_COUPON_3].name,Coupon 3,,,
-[ITEM_SECRET_POTION].name,SecretPotion,,,
+[ITEM_SECRET_POTION].name,SecretPotion,Poción Secreta,,HnS adapted
 [ITEM_SECRET_POTION].description,A rare medicine\nmade at the\nPokémon CENTER.,,,
 [ITEM_LUNAR_WING].name,Lunar Wing,,,
 [ITEM_LUNAR_WING].description,A feather that\nglows like the moon.\nWards off dreams.,,,
@@ -1771,7 +1771,7 @@ key,en,es,status,notes
 [ITEM_SUITE_KEY].description,A key to a suite\nat the Hotel Grand\nLake.,,,
 [ITEM_GS_BALL].name,GS Ball,,,
 [ITEM_GS_BALL].description,A mysterious Ball\nfound in the Ruins\nof Alph.,,,
-[ITEM_PASS].name,Pass,,,
+[ITEM_PASS].name,Pass,Magnetopase,,HnS adapted
 [ITEM_PASS].pluralName,Passes,,,
 [ITEM_PASS].description,A ticket for the\nMagnet Train that\nlinks two regions.,,,
 [ITEM_COMBINED_BIKE].name,Combined Bike,,,

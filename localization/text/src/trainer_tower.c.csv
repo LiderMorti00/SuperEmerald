@@ -1,2 +1,2 @@
 key,en,es,status,notes
-gText_XMinYZSec,{STR_VAR_1}MIN. {STR_VAR_2}.{STR_VAR_3}SEC.,,,
+gText_XMinYZSec,{STR_VAR_1}MIN. {STR_VAR_2}.{STR_VAR_3}SEC.,{STR_VAR_1}MIN. {STR_VAR_2}.{STR_VAR_3}SEG.,,HnS

@@ -41,7 +41,7 @@ description@6b5101bb,"With its sharp fangs, it will bite anything.\nIt wanders a
 [SPECIES_GUMSHOOS].speciesName,Gumshoos,Gumshoos,,nombre
 categoryName@cc12870a,Stakeout,Vigilante,,PBH
 [SPECIES_GRUBBIN].speciesName,Grubbin,Grubbin,,nombre
-[SPECIES_GRUBBIN].categoryName,Larva,,,
+[SPECIES_GRUBBIN].categoryName,Larva,Pupa,,HnS
 description@e9499588,"They often gather near places frequented\nby electric Pokémon in order to avoid being\nattacked by bird Pokémon, though it\nnormally lives underground.",Con sus duras mandíbulas arranca la\ncorteza de los árboles y sorbe la savia.\nSuele habitar bajo tierra.,,PBH
 [SPECIES_CHARJABUG].speciesName,Charjabug,Charjabug,,nombre
 categoryName@2eda024d,Battery,Batería,,PBH
@@ -186,7 +186,7 @@ description@5c9d4dcb,"It causes vegetation to grow, and then\nit absorbs energy 
 [SPECIES_TAPU_FINI].speciesName,Tapu Fini,Tapu Fini,,nombre
 description@90b0048c,People say it can create pure water that\nwill wash away any corruption. The dense\nfog it creates brings the downfall and\ndestruction of its confused enemies.,Dicen que puede crear agua pura que\nlavará cualquier corrupción. La densa\nniebla que crea provoca la caída y\ndestrucción de sus enemigos confundidos.,,PBH
 [SPECIES_COSMOG].speciesName,Cosmog,Cosmog,,nombre
-[SPECIES_COSMOG].categoryName,Nebula,,,
+[SPECIES_COSMOG].categoryName,Nebula,Nebulosa,,HnS
 description@5d20173c,"In ages past, it was called the child of\nthe stars. It's said to be a Pokémon from\nanother world, but no specific details\nare known.",Su cuerpo se compone de una materia\ngaseosa inestable. Crece poco a poco\nal acumular las motas de polvo que\nflotan en el aire.,,PBH
 [SPECIES_COSMOEM].speciesName,Cosmoem,Cosmoem,,nombre
 [SPECIES_COSMOEM].categoryName,Protostar,Protostrella,,PBH

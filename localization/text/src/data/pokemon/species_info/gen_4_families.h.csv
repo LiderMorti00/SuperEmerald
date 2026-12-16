@@ -142,7 +142,7 @@ description@3f2781cf,A Pokémon that was formed by 108 spirits.\nIts constant mi
 categoryName@5f5d4e3c,Land Shark,Terrascualo,,PBH
 description@f1feec3b,It nests in horizontal holes warmed by\ngeothermal heat. Foes who stray too\nclose can expect to be pounced on\nand bitten.,"Anida en pequeños agujeros en las\nparedes de cuevas. Cuando una presa\npasa cerca, salta sobre ella.",,PBH
 [SPECIES_GABITE].speciesName,Gabite,Gabite,,nombre
-categoryName@dffc5e9c,Cave,,,
+categoryName@dffc5e9c,Cave,Cueva,,HnS
 description@8994b93d,"Shiny objects are its passion. It can be\nfound in its cave, scarcely moving,\nits gaze fixed on the jewels it's amassed\nor Carbink it has caught.",Le gustan las cosas brillantes.\nBusca tesoros en cuevas y se\nlleva el botín a su nido.,,PBH
 [SPECIES_GARCHOMP].speciesName,Garchomp,Garchomp,,nombre
 categoryName@49fc3dae,Mach,Carrera,,PBH adapted
@@ -213,7 +213,7 @@ description@16c7bf81,Radiant light caused Dialga to take on a\nform bearing a st
 [SPECIES_PALKIA].speciesName,Palkia,Palkia,,nombre
 [SPECIES_PALKIA].categoryName,Spatial,Espacial,,PBH adapted
 description@29d356e5,Palkia has the ability to distort space.\nIts total control over the boundaries of\nspace enable it to transport itself to\nfaraway places and other dimensions.,Tiene la habilidad de distorsionar el\nespacio. La mitología de Sinnoh lo\ndescribe como una deidad.,,PBH
-description@8668fbd3,It soars across the sky in a form that\nresembles the creator of all things.\nPerhaps this imitation of appearance is a\nstrategy for gaining Arceus's powers.,,,
+description@8668fbd3,It soars across the sky in a form that\nresembles the creator of all things.\nPerhaps this imitation of appearance is a\nstrategy for gaining Arceus's powers.,Surca el cielo con una forma que recuerda\nal creador de todo. Quizá imita su aspecto\npara obtener los poderes de Arceus.,,HnS
 [SPECIES_HEATRAN].speciesName,Heatran,Heatran,,nombre
 categoryName@486dd18c,Lava Dome,Domo Lava,,PBH
 description@a00347ea,"Boiling blood, like magma, circulates\nthrough its body. It dwells in volcanic\ncaves, using its cross-shaped feet\nto crawl on ceilings and walls.",Su sangre fluye ardiendo como si\nfuera magma. Vive en los cráteres\nde los volcanes,,PBH

@@ -1,5 +1,5 @@
 key,en,es,status,notes
-sText_StowCase,Stow CASE.,,,
+sText_StowCase,Stow CASE.,Guardar Tubo,,HnS adapted
 sText_ThrowAwayVar1,Throw away this\n{STR_VAR_1}?,¿Tirar el {STR_VAR_1}?,,PBH adapted
 sText_Var1ThrownAway,The {STR_VAR_1}\nwas thrown away.,Tiraste el\n{STR_VAR_1}.{PAUSE_UNTIL_PRESS},,PBH adapted
 [PBLOCK_CLR_RED],RED {POKEBLOCK},{POKEBLOCK} rojo,,PBH

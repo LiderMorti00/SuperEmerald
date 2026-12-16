@@ -13,6 +13,6 @@ sText_UsedVar2WildRepelled,{PLAYER} used the\n{STR_VAR_2}.\pWild POKéMON will b
 sText_PlayedPokeFluteCatchy,"Played the POKé FLUTE.\pNow, that's a catchy tune!{PAUSE_UNTIL_PRESS}",Tocaste la pokéflauta.\p¡Vaya melodía pegadiza!{PAUSE_UNTIL_PRESS},,PBH
 sText_PlayedPokeFlute,Played the POKé FLUTE.,Tocaste la Pokéflauta.,,PBH
 sText_PokeFluteAwakenedMon,The POKé FLUTE awakened sleeping\nPOKéMON.{PAUSE_UNTIL_PRESS},La Pokéflauta despertó a los\nPokémon dormidos.{PAUSE_UNTIL_PRESS},,PBH
-sText_CantThrowPokeBall_TwoMons,Cannot throw a ball!\nThere are two Pokémon out there!\p,,,
-sText_CantThrowPokeBall_SemiInvulnerable,Cannot throw a ball!\nThere's no Pokémon in sight!\p,,,
-sText_CantThrowPokeBall_Disabled,POKé BALLS cannot be used\nright now!\p,,,
+sText_CantThrowPokeBall_TwoMons,Cannot throw a ball!\nThere are two Pokémon out there!\p,¡No puedes lanzar una Ball!\n¡Hay dos Pokémon delante!\p,,HnS
+sText_CantThrowPokeBall_SemiInvulnerable,Cannot throw a ball!\nThere's no Pokémon in sight!\p,¡No puedes lanzar una Ball!\n¡No se ve ningún Pokémon!\p,,HnS
+sText_CantThrowPokeBall_Disabled,POKé BALLS cannot be used\nright now!\p,¡Ahora no se pueden usar\nPoké Balls!\p,,HnS adapted

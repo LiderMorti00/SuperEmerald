@@ -1,5 +1,5 @@
 key,en,es,status,notes
-SilphCo_9F_Text_YouShouldTakeQuickNap,You look tired.\nYou should take a quick nap.$,,,
-SilphCo_9F_Text_DontGiveUp,Don't give up!$,,,
+SilphCo_9F_Text_YouShouldTakeQuickNap,You look tired.\nYou should take a quick nap.$,Tienes cara de cansancio.\nDeberías echarte una siestecita.$,,HnS
+SilphCo_9F_Text_DontGiveUp,Don't give up!$,¡No te rindas!$,,HnS
 SilphCo_9F_Text_StaffRestArea,This is the staff rest area.$,,,
-SilphCo_9F_Text_FloorSign,Silph Co. Head Office\n9F$,,,
+SilphCo_9F_Text_FloorSign,Silph Co. Head Office\n9F$,Oficina Central de Silph S.a.\nP8$,,HnS adapted

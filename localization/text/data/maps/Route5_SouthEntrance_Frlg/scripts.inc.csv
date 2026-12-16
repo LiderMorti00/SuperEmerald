@@ -1,5 +1,5 @@
 key,en,es,status,notes
-Route5_SouthEntrance_Text_ThirstyOnGuardDuty,"I'm on guard duty.\nGee, I'm thirsty, though!\pOh, wait there, the road's closed.$",,,
-Route5_SouthEntrance_Text_ThatTeaLooksTasty,"Oh, that TEA…\nIt looks awfully tasty…$",,,
-Route5_SouthEntrance_Text_ThanksIllShareTeaWithGuards,"Huh? I can have this drink?\nGee, thanks!\l… …\lGlug, glug…\l… …\lGulp…\lIf you want to go to Saffron\lCITY…\l… …\lYou can go on through.\pI'll share this TEA with the other\nguards!$",,,
-Route5_SouthEntrance_Text_HiHowsItGoing,"Hi, how's it going?$",,,
+Route5_SouthEntrance_Text_ThirstyOnGuardDuty,"I'm on guard duty.\nGee, I'm thirsty, though!\pOh, wait there, the road's closed.$",Estoy de guardia. ¡Uauu!\n¡Qué sed tengo!\pEspera. La ruta está cerrada.$,,HnS
+Route5_SouthEntrance_Text_ThatTeaLooksTasty,"Oh, that TEA…\nIt looks awfully tasty…$","Mmm, ese Té que llevas ahí...\nTiene una pinta buenísima...$",,HnS adapted
+Route5_SouthEntrance_Text_ThanksIllShareTeaWithGuards,"Huh? I can have this drink?\nGee, thanks!\l… …\lGlug, glug…\l… …\lGulp…\lIf you want to go to Saffron\lCITY…\l… …\lYou can go on through.\pI'll share this TEA with the other\nguards!$","¿Cómo? ¿Que me lo puedo tomar?\n¡Vaya, gracias!\l... ...\lGlug, glug...\l... ...\lGulp...\lSi quieres ir a Ciudad Azafrán...\lPor mí puedes pasar.\pLe daré un poco de Té a mis\ncompañeros.$",,HnS adapted
+Route5_SouthEntrance_Text_HiHowsItGoing,"Hi, how's it going?$",¡Hola! ¿Qué tal?$,,HnS

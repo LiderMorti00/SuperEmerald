@@ -1,37 +1,37 @@
 key,en,es,status,notes
-Route17_Text_RaulIntro,There's no getting rich quick in\nbattling kids.$,,,
-Route17_Text_RaulDefeat,Burned out!$,,,
-Route17_Text_RaulPostBattle,You can find good stuff lying\naround on Cycling Road.\pThere's good money in picking them\nup and selling them.$,,,
-Route17_Text_IsaiahIntro,"I'm mighty proud of my bod, kiddo.\nCome on!$",,,
-Route17_Text_IsaiahDefeat,Whoo!$,,,
-Route17_Text_IsaiahPostBattle,I could belly-bump you outta\nhere!$,,,
-Route17_Text_VirgilIntro,You heading to Fuchsia?$,,,
+Route17_Text_RaulIntro,There's no getting rich quick in\nbattling kids.$,¡No compensa luchar con niños!$,,HnS
+Route17_Text_RaulDefeat,Burned out!$,¡Qué chasco!$,,HnS
+Route17_Text_RaulPostBattle,You can find good stuff lying\naround on Cycling Road.\pThere's good money in picking them\nup and selling them.$,¡Por el Camino de Bicis\nhay cosas estupendas!\p¡Se puede ganar mucha pasta\nvendiendo lo que se encuentra!$,,HnS adapted
+Route17_Text_IsaiahIntro,"I'm mighty proud of my bod, kiddo.\nCome on!$","Estoy muy orgulloso de mi cuerpo,\nchaval. ¡Venga!$",,HnS
+Route17_Text_IsaiahDefeat,Whoo!$,¡Uauuu!$,,HnS
+Route17_Text_IsaiahPostBattle,I could belly-bump you outta\nhere!$,¡Podría echarte de aquí de un\nbarrigazo!$,,HnS
+Route17_Text_VirgilIntro,You heading to Fuchsia?$,¿Te diriges a Ciudad Fucsia?$,,HnS adapted
 Route17_Text_VirgilDefeat,Crash and burn!$,¡Me has dejado atrás del todo!$,,PBH adapted
-Route17_Text_VirgilPostBattle,I love racing downhill!$,,,
-Route17_Text_BillyIntro,"We're BIKERS!\nWe rule the roads, man!$",,,
-Route17_Text_BillyDefeat,Smoked!$,,,
-Route17_Text_BillyPostBattle,Are you looking for adventure?$,,,
-Route17_Text_NikolasIntro,Let Voltorb electrify you!$,,,
-Route17_Text_NikolasDefeat,Grounded out!$,,,
-Route17_Text_NikolasPostBattle,I got my Voltorb at the abandoned\nPower Plant.$,,,
-Route17_Text_ZeekIntro,"I leveled up my Pokémon, but it\nwon't evolve. Why?$",,,
-Route17_Text_ZeekDefeat,"Why, you!$",,,
-Route17_Text_ZeekPostBattle,Maybe some Pokémon need element\nSTONES to evolve.$,,,
-Route17_Text_JamalIntro,I need a little exercise!$,,,
-Route17_Text_JamalDefeat,Whew!\nGood workout!$,,,
-Route17_Text_JamalPostBattle,I'm sure I lost weight there!$,,,
-Route17_Text_CoreyIntro,Be a rebel!$,,,
-Route17_Text_CoreyDefeat,Aaaargh!$,,,
-Route17_Text_CoreyPostBattle,Be ready to fight for your beliefs!$,,,
-Route17_Text_JaxonIntro,Nice BIKE!\nHow's it handle?$,,,
-Route17_Text_JaxonDefeat,Shoot!$,,,
-Route17_Text_JaxonPostBattle,The slope makes it hard to steer.$,,,
-Route17_Text_WilliamIntro,"Get lost, kid!\nI'm bushed!$",,,
-Route17_Text_WilliamDefeat,Are you satisfied?$,,,
-Route17_Text_WilliamPostBattle,I need to catch a few z's!$,,,
-Route17_Text_WatchOutForDiscardedItems,It's a notice.\pWatch out for discarded items.$,,,
-Route17_Text_SameSpeciesGrowDifferentRates,TRAINER TIPS\pAll POKéMON are unique.\pEven POKéMON of the same species\nand level grow at different rates.$,,,
-Route17_Text_PressBToStayInPlace,TRAINER TIPS\pPress the B Button to stay in place\nwhile on a slope.$,,,
-Route17_Text_RouteSign,Route 17\nCeladon City - Fuchsia City$,,,
-Route17_Text_DontThrowGameThrowBalls,"It's a notice!\pDon't throw the game, throw POKé\nBALLS instead!$",,,
-Route17_Text_CyclingRoadSign,Cycling Road\nSlope ends here!$,,,
+Route17_Text_VirgilPostBattle,I love racing downhill!$,¡Me encanta correr cuesta abajo!$,,HnS
+Route17_Text_BillyIntro,"We're BIKERS!\nWe rule the roads, man!$",¡Somos los Motoristas!\n¡Las estrellas de la autopista!$,,HnS adapted
+Route17_Text_BillyDefeat,Smoked!$,¡Qué trompazo!$,,HnS
+Route17_Text_BillyPostBattle,Are you looking for adventure?$,¿Vas en busca de aventuras?$,,HnS
+Route17_Text_NikolasIntro,Let Voltorb electrify you!$,¡Deja que Voltorb te dé un poco\nde su energía!$,,HnS adapted
+Route17_Text_NikolasDefeat,Grounded out!$,¡Qué bajón!$,,HnS
+Route17_Text_NikolasPostBattle,I got my Voltorb at the abandoned\nPower Plant.$,¡Atrapé mis Voltorb en la\nCentral de Energía abandonada!$,,HnS adapted
+Route17_Text_ZeekIntro,"I leveled up my Pokémon, but it\nwon't evolve. Why?$",¡Mi Pokémon no evoluciona!\n¿Por qué será?$,,HnS adapted
+Route17_Text_ZeekDefeat,"Why, you!$",¡Tú tienes la culpa!$,,HnS
+Route17_Text_ZeekPostBattle,Maybe some Pokémon need element\nSTONES to evolve.$,Puede que ciertos Pokémon\nnecesiten Piedras para\levolucionar.$,,HnS adapted
+Route17_Text_JamalIntro,I need a little exercise!$,¡Necesito un poco de ejercicio!$,,HnS
+Route17_Text_JamalDefeat,Whew!\nGood workout!$,¡Uf!\n¡Buen entrenamiento!$,,HnS
+Route17_Text_JamalPostBattle,I'm sure I lost weight there!$,¡Seguro que he perdido peso!$,,HnS
+Route17_Text_CoreyIntro,Be a rebel!$,¡Sé rebelde!$,,HnS
+Route17_Text_CoreyDefeat,Aaaargh!$,¡Aaaargh!$,,HnS
+Route17_Text_CoreyPostBattle,Be ready to fight for your beliefs!$,¡Prepárate para luchar por tus ideas!$,,HnS
+Route17_Text_JaxonIntro,Nice BIKE!\nHow's it handle?$,¡Bonita Bici!\n¿Cómo se conduce?$,,HnS adapted
+Route17_Text_JaxonDefeat,Shoot!$,¡Caramba!$,,HnS
+Route17_Text_JaxonPostBattle,The slope makes it hard to steer.$,¡La pendiente dificulta\nla conducción!$,,HnS
+Route17_Text_WilliamIntro,"Get lost, kid!\nI'm bushed!$","¡Lárgate, chaval!\n¡Estoy agotado!$",,HnS
+Route17_Text_WilliamDefeat,Are you satisfied?$,¿Te has quedado a gusto?$,,HnS
+Route17_Text_WilliamPostBattle,I need to catch a few z's!$,¡Necesito dormir un rato!$,,HnS
+Route17_Text_WatchOutForDiscardedItems,It's a notice.\pWatch out for discarded items.$,¡Aviso!\p¡Ojo con las cosas que hay\npor el suelo!$,,HnS
+Route17_Text_SameSpeciesGrowDifferentRates,TRAINER TIPS\pAll POKéMON are unique.\pEven POKéMON of the same species\nand level grow at different rates.$,CONSEJOS PARA ENTRENADORES\pTodo Pokémon es único.\pHasta los Pokémon del mismo tipo\ny nivel crecen a diferente ritmo.$,,HnS adapted
+Route17_Text_PressBToStayInPlace,TRAINER TIPS\pPress the B Button to stay in place\nwhile on a slope.$,CONSEJOS PARA ENTRENADORES\pPulsa el Botón B para no moverte\nsobre una pendiente.$,,HnS adapted
+Route17_Text_RouteSign,Route 17\nCeladon City - Fuchsia City$,Ruta 17:\nCiudad Azulona - Ciudad Fucsia$,,HnS adapted
+Route17_Text_DontThrowGameThrowBalls,"It's a notice!\pDon't throw the game, throw POKé\nBALLS instead!$","¡Aviso!\p¡No tires el juego, mejor tira\nPoké Balls!$",,HnS adapted
+Route17_Text_CyclingRoadSign,Cycling Road\nSlope ends here!$,Camino de Bicis\n¡La pendiente termina aquí!$,,HnS adapted

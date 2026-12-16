@@ -1,13 +1,13 @@
 key,en,es,status,notes
 sText_PleaseStartOver,Please start over from the beginning.,Hay que empezar de nuevo.,,PBH
 sText_WirelessSearchCanceled,The WIRELESS COMMUNICATION\nSYSTEM search has been canceled.,Se ha cancelado la Comunicación\nInalámbrica.,,PBH adapted
-sText_AwaitingCommunucation2,Awaiting communication\nfrom another player.,,,
+sText_AwaitingCommunucation2,Awaiting communication\nfrom another player.,Esperando comunicación\nde otro jugador.,,HnS
 sText_AwaitingCommunication,{STR_VAR_1}! Awaiting\ncommunication from another player.,"Para la opción\n{STR_VAR_1},\lfaltan jugadores por comunicarse.",,PBH
 sText_AwaitingLinkPressStart,{STR_VAR_1}! Awaiting link!\nPress START when everyone's ready.,"Para la opción\n{STR_VAR_1},\lpulsa Start cuando estéis listos.",,PBH adapted
 sText_1PlayerNeeded,1 player\nneeded.,Falta 1\njugador.,,PBH
 sText_2PlayersNeeded,2 players\nneeded.,Faltan 2\njugadores.,,PBH
 sText_3PlayersNeeded,3 players\nneeded.,Faltan 3\njugadores.,,PBH
-sText_4PlayersNeeded,4 players\nneeded.,,,
+sText_4PlayersNeeded,4 players\nneeded.,Se necesitan\n4 jugadores.,,HnS
 sText_2PlayerMode,2-PLAYER\nMODE,MODO DE 2\nJUGADORES,,PBH
 sText_3PlayerMode,3-PLAYER\nMODE,MODO DE 3\nJUGADORES,,PBH
 sText_4PlayerMode,4-PLAYER\nMODE,MODO DE 4\nJUGADORES,,PBH
@@ -36,7 +36,7 @@ sText_WirelessLinkDropped,The WIRELESS COMMUNICATION\nSYSTEM link has been dropp
 sText_LinkWithFriendDropped,The link with your friend has been\ndropped…,Se ha perdido la comunicación\ncon tu amigo…,,PBH
 sText_PlayerRepliedNo2,"{STR_VAR_1} replied, “No…”",{STR_VAR_1} contesta\nque “No”…,,PBH
 sText_DoYouWantXMode,Do you want the {STR_VAR_2}\nMODE?,¿Eliges {STR_VAR_2}?,,PBH
-sText_CommunicatingPleaseWait,Communicating…\nPlease wait.,,,
+sText_CommunicatingPleaseWait,Communicating…\nPlease wait.,"Comunicando…\nEspera, por favor.",,HnS
 sText_AwaitingPlayersResponseAboutTrade,Awaiting {STR_VAR_1}'s response about\nthe trade…,Esperando la respuesta de {STR_VAR_1}\npara el intercambio…,,PBH
 sText_Communicating,Communicating{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\n{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.,Comunicando{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\n{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.,,PBH
 sText_CommunicatingWithPlayer,Communicating with {STR_VAR_1}{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\n{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.,Comunicando con {STR_VAR_1}{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\n{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.,,PBH
@@ -48,7 +48,7 @@ sText_HiDoSomethingAgainFemale,"{STR_VAR_1}: Oh! {PLAYER}, hello!\nWould you lik
 sText_DoSomethingMale,Want to do something?,¿Quieres hacer algo?,,PBH
 sText_DoSomethingFemale,Would you like to do something?,¿Te gustaría hacer algo?,,PBH
 sText_DoSomethingAgainMale,{STR_VAR_1}: What would you like to\ndo now?,{STR_VAR_1}: ¿Qué\nte apetecería hacer?,,PBH
-sText_DoSomethingAgainFemale,{STR_VAR_1}: Want to do anything else?,,,
+sText_DoSomethingAgainFemale,{STR_VAR_1}: Want to do anything else?,{STR_VAR_1}: ¿Quieres hacer algo más?,,HnS
 sText_SomebodyHasContactedYou,Somebody has contacted you.{PAUSE 60},Se están comunicando contigo.{PAUSE 60},,PBH
 sText_PlayerHasContactedYou,{STR_VAR_1} has contacted you.{PAUSE 60},{STR_VAR_1} está\nen conexión contigo.{PAUSE 60},,PBH
 sText_AwaitingResponseFromTrainer,Awaiting a response from\nthe other TRAINER…,Esperando respuesta del otro\nEntrenador…,,PBH adapted
@@ -119,8 +119,8 @@ sText_FemaleTraded2,I finally got that POKéMON I\nwanted in a trade!\p,¡Qué g
 sText_XCheckedTradingBoard,{STR_VAR_1} checked the\nTRADING BOARD.\p,{STR_VAR_1} echó un ojo al Panel\nde los Intercambios.\p,,PBH adapted
 sText_RegisterMonAtTradingBoard,Welcome to the TRADING BOARD.\pYou may register your POKéMON\nand offer it up for a trade.\pWould you like to register one of\nyour POKéMON?,Éste es el Panel de los\nIntercambios.\pAquí se pueden registrar Pokémon\ny ofrecerlos para intercambio.\p¿Quieres registrar a algún\nPokémon?,,PBH adapted
 sText_TradingBoardInfo,"This TRADING BOARD is used for\noffering a POKéMON for a trade.\pAll you need to do is register a\nPOKéMON for a trade.\pAnother TRAINER may offer a party\nPOKéMON in return for the trade.\pWe hope you will register POKéMON\nand trade them with many, many\lother TRAINERS.\pWould you like to register one of\nyour POKéMON?","El Panel de los Intercambios\nse usa para ofrecer Pokémon\lpara intercambio.\pLo único que hay que hacer es\nregistrar al Pokémon que quieras\lintercambiar.\pHabrá algún Entrenador\nque ofrezca otro a cambio.\pEsperamos que registres a muchos\ny hagas un montón de intercambios.\p¿Qué, te animas?",,PBH adapted
-sText_ThankYouForRegistering,We have registered your POKéMON for\ntrade on the TRADING BOARD.\pThank you for using this service!\p,,,
-sText_NobodyHasRegistered,Nobody has registered any POKéMON\nfor trade on the TRADING BOARD.\p\n,,,
+sText_ThankYouForRegistering,We have registered your POKéMON for\ntrade on the TRADING BOARD.\pThank you for using this service!\p,Hemos registrado tus Pokémon para\nintercambiarlos en el Tablón de Cambios.\p¡Gracias por usar este servicio!\p,,HnS adapted
+sText_NobodyHasRegistered,Nobody has registered any POKéMON\nfor trade on the TRADING BOARD.\p\n,Nadie ha registrado Pokémon para\nintercambiar en el Tablón de Cambios.\p\n,,HnS adapted
 sText_ChooseRequestedMonType,Please choose the type of POKéMON\nthat you would like in the trade.\n,Elige el tipo de Pokémon que\nte gustaría recibir.\n,,PBH adapted
 sText_WhichMonWillYouOffer,Which of your party POKéMON will\nyou offer in trade?\p,¿A qué miembro de tu equipo\nPokémon ofreces en el intercambio?\p,,PBH adapted
 sText_RegistrationCanceled,Registration has been canceled.\p,Se ha cancelado el registro.\p,,PBH
@@ -129,10 +129,10 @@ sText_TradeCanceled,The trade has been canceled.\p,Se ha cancelado el intercambi
 sText_CancelRegistrationOfMon,Cancel the registration of your\nLv. {STR_VAR_2} {STR_VAR_1}?,¿Cancelas el registro\nde tu {STR_VAR_1} de nivel {STR_VAR_2}?,,PBH
 sText_CancelRegistrationOfEgg,Cancel the registration of your\nEGG?,¿Cancelas el registro\nde tu Huevo?,,PBH adapted
 sText_RegistrationCanceled2,The registration has been canceled.\p,Se ha cancelado el registro.\p,,PBH
-sText_TradeTrainersWillBeListed,TRAINERS wishing to make a trade\nwill be listed.,,,
-sText_ChooseTrainerToTradeWith2,Please choose the TRAINER with whom\nyou would like to trade POKéMON.,,,
+sText_TradeTrainersWillBeListed,TRAINERS wishing to make a trade\nwill be listed.,Se mostrarán los Entrenadores que\nquieren hacer un intercambio.,,HnS adapted
+sText_ChooseTrainerToTradeWith2,Please choose the TRAINER with whom\nyou would like to trade POKéMON.,Elige al Entrenador con quien\nquieres intercambiar Pokémon.,,HnS adapted
 sText_AskTrainerToMakeTrade,Would you like to ask {STR_VAR_1} to\nmake a trade?,¿Quieres preguntarle a {STR_VAR_1}\nsi quiere realizar un intercambio?,,PBH
-sText_NotRegisteredAMonForTrade,You have not registered a POKéMON\nfor trading.\p,,,
+sText_NotRegisteredAMonForTrade,You have not registered a POKéMON\nfor trading.\p,No has registrado ningún Pokémon\npara intercambiar.\p,,HnS adapted
 sText_DontHaveTypeTrainerWants,You don't have a {STR_VAR_2}-type\nPOKéMON that {STR_VAR_1} wants.\p,"{STR_VAR_1} quiere un\nPkmn de tipo {STR_VAR_2},\ly no tienes…\p",,PBH adapted
 sText_DontHaveEggTrainerWants,You don't have an EGG that\n{STR_VAR_1} wants.\p,"{STR_VAR_1} quiere un Huevo,\ny tú no tienes…\p",,PBH adapted
 sText_PlayerCantTradeForYourMon,{STR_VAR_1} can't make a trade for\nyour POKéMON right now.\p,"Ahora mismo, {STR_VAR_1} no\npuede ofrecerte nada\lpor tu Pokémon.\p",,PBH adapted
@@ -164,7 +164,7 @@ sText_MustHaveTwoMonsForDoubleBattle,"For a DOUBLE BATTLE, you must have\nat lea
 sText_AwaitingPlayersResponse,Awaiting {STR_VAR_1}'s response…,Esperando respuesta de {STR_VAR_1}…,,PBH
 sText_PlayerHasBeenAskedToRegisterYouPleaseWait,{STR_VAR_1} has been asked to register\nyou as a member. Please wait.,Se le ha pedido a {STR_VAR_1}\nque te registre en el grupo…,,PBH
 sText_AwaitingResponseFromWirelessSystem,Awaiting a response from the\nWIRELESS COMMUNICATION SYSTEM.,Esperando respuesta del sistema\nde Comunicación Inalámbrica…,,PBH adapted
-sText_PleaseWaitForOtherTrainersToGather,Please wait for other TRAINERS to\ngather and get ready.,,,
+sText_PleaseWaitForOtherTrainersToGather,Please wait for other TRAINERS to\ngather and get ready.,Espera a que otros Entrenadores\nse reúnan y se preparen.,,HnS adapted
 sText_NoCardsSharedRightNow,No CARDS appear to be shared \nright now.,En este momento no parece que\nse estén compartiendo Tarjetas.,,PBH adapted
 sText_NoNewsSharedRightNow,No NEWS appears to be shared\nright now.,En este momento no parece que\nse estén compartiendo Noticias.,,PBH adapted
 sText_Battle,BATTLE,COMBATE,,PBH

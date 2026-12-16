@@ -25,7 +25,7 @@ sText_Stats_FLUCTUATING,FLUCTUATING,Fluctuante,,PBH
 sText_Stats_MEDIUM_SLOW,MED. SLOW,Med. lento,,PBH
 sText_Stats_FAST,FAST,Rápido,,PBH
 sText_Stats_SLOW,SLOW,Lento,,PBH
-sText_Stats_ContestHeart,H,,,
+sText_Stats_ContestHeart,H,C,,HnS
 sText_Stats_eggGroup,EGG G1:,Huevo G1:,,PBH
 sText_Stats_eggGroup_MONSTER,MONSTER,Monstruo,,PBH
 sText_Stats_eggGroup_WATER_1,WATER {CIRCLE_1},Agua {CIRCLE_1},,PBH
@@ -73,68 +73,68 @@ StringCopy@92233665, (Galar),,,
 StringCopy@7b59b2b1, (Hisui),,,
 StringCopy@30705500, (Paldea),,,
 StringExpandPlaceholders@c592307e,Unknown,Desconocido,,PBH adapted
-StringAppend@b016b952,", in battle",,,
-StringExpandPlaceholders@964a50cc,Trading,,,
+StringAppend@b016b952,", in battle",", en combate",,HnS
+StringExpandPlaceholders@964a50cc,Trading,Intercambio,,HnS
 StringAppend@840661ec, or Linking Cord,,,
-StringExpandPlaceholders@a934d739,{STR_VAR_2} is used,,,
-StringCopy@941d049b,Splits from ,,,
-StringExpandPlaceholders@bf0bef03,End battle,,,
-StringCopy@477a0af1,Spin ,,,
-StringAppend@176ea615,CW <5s,,,
-StringAppend@299b0015,CW >5s,,,
-StringAppend@bdac9a82,CCW <5s,,,
-StringAppend@ce0ae482,CCW >5s,,,
-StringAppend@4aa78e6e,CW/CCW >10s,,,
+StringExpandPlaceholders@a934d739,{STR_VAR_2} is used,Usar {STR_VAR_2},,HnS
+StringCopy@941d049b,Splits from ,Viene de ,,HnS
+StringExpandPlaceholders@bf0bef03,End battle,Al luchar,,HnS
+StringCopy@477a0af1,Spin ,Girar ,,HnS
+StringAppend@176ea615,CW <5s,H <5 s,,HnS
+StringAppend@299b0015,CW >5s,H >5 s,,HnS
+StringAppend@bdac9a82,CCW <5s,Ah <5 s,,HnS adapted
+StringAppend@ce0ae482,CCW >5s,Ah >5 s,,HnS adapted
+StringAppend@4aa78e6e,CW/CCW >10s,H/Ah >10 s,,HnS adapted
 StringAppend@49f85aae,Male,Chico,,PBH adapted
 StringAppend@040f253d,Female,Chica,,PBH adapted
 StringAppend@6329a2ca,friendship ,,,
-StringAppend@f2670fec,Atk > Def,,,
-StringAppend@52e55318,Atk = Def,,,
-StringAppend@615b1243,Atk < Def,,,
+StringAppend@f2670fec,Atk > Def,Atq > Def,,HnS
+StringAppend@52e55318,Atk = Def,Atq = Def,,HnS
+StringAppend@615b1243,Atk < Def,Atq < Def,,HnS
 StringAppend@c658daf9,Morning,Mañana,,PBH adapted
 StringAppend@e0955919,Day,Día,,PBH adapted
 StringAppend@0a642812,Evening,Tarde,,PBH adapted
 StringAppend@0f3699a7,Night,Noche,,PBH adapted
-StringAppend@5a29c8fe,NOT Morning,,,
-StringAppend@6b273b18,NOT Day,,,
-StringAppend@e4c8a8a4,NOT Evening,,,
-StringAppend@62ca99b5,holds ,,,
-StringAppend@84b7b308,Sweet,,,
-StringAppend@13bfdb68,random %,,,
+StringAppend@5a29c8fe,NOT Morning,No mañana,,HnS adapted
+StringAppend@6b273b18,NOT Day,No día,,HnS adapted
+StringAppend@e4c8a8a4,NOT Evening,No tarde,,HnS adapted
+StringAppend@62ca99b5,holds ,lleva ,,HnS
+StringAppend@84b7b308,Sweet,Dulce,,HnS
+StringAppend@13bfdb68,random %,% aleatorio,,HnS
 StringAppend@c981ca60,beauty ,,,
 StringAppend@bfb2a812,coolness ,,,
 StringAppend@f459e6fd,smartness ,,,
 StringAppend@97f76981,toughness ,,,
 StringAppend@a426f373,cuteness ,,,
 StringAppend@4ca285a5, in party,En Equipo,,PBH adapted
-StringAppend@2b9fd319,in ,,,
-StringAppend@e2d8c7a8,knows ,,,
-StringAppend@86dfffd4,traded with ,,,
-StringAppend@3d7cee81,-type in party,,,
+StringAppend@2b9fd319,in ,en ,,HnS
+StringAppend@e2d8c7a8,knows ,sabe ,,HnS
+StringAppend@86dfffd4,traded with ,cambio con ,,HnS
+StringAppend@3d7cee81,-type in party, tipo en eq.,,HnS
 StringAppend@7b1a69f4,weather ,Clima,,PBH adapted
-StringAppend@8bc602fe, move,,,
+StringAppend@8bc602fe, move, mov.,,HnS
 StringAppend@6ce3b057,not possible in this game,,,
 StringAppend@23b04020,outside ,,,
 StringAppend@b1eb7adf,Kanto,,,
 StringAppend@0844a3e6,Johto,,,
 StringAppend@808d8de1,Hoenn,Hoenn,,PBH adapted
 StringAppend@80e7ccf0,Sinnoh,,,
-StringAppend@1d4298b5,Unova,,,
+StringAppend@1d4298b5,Unova,Teselia,,HnS
 StringAppend@a3001cdf,Kalos,,,
 StringAppend@8eb41005,the Sevii Islands,,,
 StringAppend@e94d9423,Galar,,,
 StringAppend@85a5fe52,Paldea,,,
-StringAppend@534ee313, nature,,,
-StringAppend@2f5ff73b,amped natures,,,
-StringAppend@e8adad83,low-Key natures,,,
-StringAppend@b1519c51,takes >= ,,,
-StringAppend@c95c4bea, recoil dmg,,,
-StringAppend@f951b211, current dmg,,,
-StringAppend@3d70d3e0, critical hits,,,
-StringAppend@c3dc789f,use move ,,,
-StringAppend@0bd09ca2, times,,,
-StringAppend@6f1fd4f8,defeat ,,,
-StringAppend@d5d479a2, that hold ,,,
-StringAppend@dbd2963a,after ,,,
-StringAppend@53b70fca, steps,,,
-StringAppend@61151f97, in bag,,,
+StringAppend@534ee313, nature, naturaleza,,HnS
+StringAppend@2f5ff73b,amped natures,nat. activas,,HnS
+StringAppend@e8adad83,low-Key natures,nat. tranquilas,,HnS
+StringAppend@b1519c51,takes >= ,recibe >= ,,HnS
+StringAppend@c95c4bea, recoil dmg, retroceso,,HnS
+StringAppend@f951b211, current dmg, daño actual,,HnS
+StringAppend@3d70d3e0, critical hits, críticos,,HnS
+StringAppend@c3dc789f,use move ,usar mov. ,,HnS
+StringAppend@0bd09ca2, times, veces,,HnS
+StringAppend@6f1fd4f8,defeat ,vence a ,,HnS
+StringAppend@d5d479a2, that hold , que lleven ,,HnS
+StringAppend@dbd2963a,after ,tras ,,HnS
+StringAppend@53b70fca, steps, pasos,,HnS
+StringAppend@61151f97, in bag, en mochila,,HnS

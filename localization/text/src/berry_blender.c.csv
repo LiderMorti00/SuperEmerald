@@ -1,6 +1,6 @@
 key,en,es,status,notes
-sText_BerryBlenderStart,Starting up the BERRY BLENDER.\pPlease select a BERRY from your BAG\nto put in the BERRY BLENDER.\p,,,
-sText_WasMade, was made!,,,
+sText_BerryBlenderStart,Starting up the BERRY BLENDER.\pPlease select a BERRY from your BAG\nto put in the BERRY BLENDER.\p,Encendiendo la Licuabayas…\pSaca una Baya de la Mochila\ny échala en la Licuabayas.\p,,HnS adapted
+sText_WasMade, was made!, preparado.,,HnS
 [BLENDER_MISTER],MISTER,Señor,,PBH
 [BLENDER_LADDIE],LADDIE,Señora,,PBH
 [BLENDER_LASSIE],LASSIE,Señorita,,PBH
@@ -8,21 +8,21 @@ sText_WasMade, was made!,,,
 [BLENDER_DUDE],DUDE,Pibe,,PBH
 [BLENDER_MISS],MISS,Dama,,PBH
 sText_CommunicationStandby,Communication standby…,Esperando conexión…,,PBH adapted
-sText_WouldLikeToBlendAnotherBerry,Would you like to blend another BERRY?,,,
-sText_RunOutOfBerriesForBlending,You've run out of BERRIES for\nblending in the BERRY BLENDER.\p,,,
-sText_YourPokeblockCaseIsFull,Your {POKEBLOCK} CASE is full.\p,,,
-sText_HasNoBerriesToPut, has no BERRIES to put in\nthe BERRY BLENDER.,,,
-sText_ApostropheSPokeblockCaseIsFull,'s {POKEBLOCK} CASE is full.\p,,,
-sText_BlendingResults,RESULTS OF BLENDING,,,
-sText_SpaceBerry, BERRY,,,
-sText_Time,Time:,,,
+sText_WouldLikeToBlendAnotherBerry,Would you like to blend another BERRY?,¿Quieres echar otra Baya?,,HnS adapted
+sText_RunOutOfBerriesForBlending,You've run out of BERRIES for\nblending in the BERRY BLENDER.\p,Te has quedado sin Bayas\npara echar en la Licuabayas.\p,,HnS adapted
+sText_YourPokeblockCaseIsFull,Your {POKEBLOCK} CASE is full.\p,El Tubo de {POKEBLOCK}S está lleno.\p,,HnS adapted
+sText_HasNoBerriesToPut, has no BERRIES to put in\nthe BERRY BLENDER., no tiene Bayas para echar\nen la Licuabayas.,,HnS adapted
+sText_ApostropheSPokeblockCaseIsFull,'s {POKEBLOCK} CASE is full.\p, tiene el Tubo de {POKEBLOCK}S lleno.\p,,HnS adapted
+sText_BlendingResults,RESULTS OF BLENDING,RESULTADOS DE LA MEZCLA,,HnS
+sText_SpaceBerry, BERRY,,,HnS
+sText_Time,Time:,Tiempo:,,HnS
 sText_Min, min. , min ,,PBH adapted
 sText_Sec, sec., segundos,,PBH adapted
-sText_MaximumSpeed,MAXIMUM SPEED,,,
+sText_MaximumSpeed,MAXIMUM SPEED,VELOC. MÁXIMA,,HnS
 sText_RPM, RPM,,,
-sText_Ranking,RANKING,,,
-sText_TheLevelIs,The level is ,,,
-sText_TheFeelIs,", and the feel is ",,,
+sText_Ranking,RANKING,CLASIFICACIÓN,,HnS
+sText_TheLevelIs,The level is ,La eficacia es ,,HnS
+sText_TheFeelIs,", and the feel is ", y la masa es ,,HnS
 sText_SavingDontTurnOff2,SAVING…\nDON'T TURN OFF THE POWER.,Guardando…\nNo apagues la consola.,,PBH
 sText_BlenderMaxSpeedRecord,BERRY BLENDER\nMAXIMUM SPEED RECORD!,Licuabayas\n¡Récord de velocidad!,,PBH
 sText_234Players,2 PLAYERS\n3 PLAYERS\n4 PLAYERS,2 Jugad.\n3 Jugad.\n4 Jugad.,,PBH

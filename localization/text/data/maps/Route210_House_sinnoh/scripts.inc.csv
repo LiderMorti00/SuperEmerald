@@ -1,7 +1,7 @@
 key,en,es,status,notes
 Route210_House_EventScript_SNDracoMeteor_Done,Splendid! Use that move well.$,,,
 Route210_House_EventScript_SNDracoMeteor_ByeT,Come back anytime.$,,,
-Route210_House_EventScript_SNDracoMeteor_WhichMon,Which Pokémon should learn it?$,,,
+Route210_House_EventScript_SNDracoMeteor_WhichMon,Which Pokémon should learn it?$,¿Qué Pokémon quieres que lo aprenda?\p$,,HnS adapted
 Route210_House_EventScript_SNDracoMeteor_Cancel,CANCEL$,,,
 Route210_House_EventScript_SNDracoMeteor_N0,DRACO METEOR$,,,no-PBH
 Route210_House_EventScript_SNDracoMeteor_Which,Which move shall I teach?$,,,
