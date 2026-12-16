@@ -1532,7 +1532,7 @@ key,en,es,status,notes
 [ITEM_BICYCLE].description,A folding bicycle\nthat is faster than\nthe Running Shoes.,Bici plegable con\nla que irás más\nrápido que a pie.,,PBH
 [ITEM_MACH_BIKE].name,Mach Bike,Bici Carrera,,PBH
 [ITEM_MACH_BIKE].description,A folding bicycle\nthat doubles your\nspeed or better.,Una bicicleta\nplegable que duplica\ntu velocidad o más.,,PBH
-[ITEM_ACRO_BIKE].name,Acro Bike,Acro Bici,,PBH
+[ITEM_ACRO_BIKE].name,Acro Bike,Bici Acrobática,,PBH
 [ITEM_ACRO_BIKE].description,A folding bicycle\ncapable of jumps\nand wheelies.,Bici plegable con\nla que puedes saltar\ny hacer caballitos.,,PBH
 [ITEM_OLD_ROD].name,Old Rod,Caña Vieja,,PBH
 [ITEM_OLD_ROD].description,Use by any body of\nwater to fish for\nwild Pokémon.,Úsala en el agua\npara pescar Pokémon\nsalvajes.,,PBH
@@ -1627,7 +1627,7 @@ key,en,es,status,notes
 [ITEM_SILPH_SCOPE].description,Silph Co's scope\nmakes unseeable\nPokémon visible.,Hace que los Pokémon\ninvisibles sean\nvisibles.,,PBH adapted
 [ITEM_TRI_PASS].name,Tri-Pass,Tri-ticket,,PBH
 [ITEM_TRI_PASS].pluralName,Tri-Passes,Tri-ticketes,,
-[ITEM_TRI_PASS].description,"A pass for ferries\nbetween One, Two,\nand Three Island.","Billete de ferri\npara las Islas Prima,\nSecunda y Tres.",,PBH
+[ITEM_TRI_PASS].description,"A pass for ferries\nbetween One, Two,\nand Three Island.","Billete de ferri\npara las Islas Prima,\nSecunda y Tera.",,PBH
 [ITEM_RAINBOW_PASS].name,Rainbow Pass,Iris-ticket,,PBH
 [ITEM_RAINBOW_PASS].pluralName,Rainbow Passes,Iris-ticketes,,
 [ITEM_RAINBOW_PASS].description,For ferries serving\nVermilion and the\nSevii Islands.,Para los ferris que\nvan a Ciudad Carmín\ny Archi7.,,PBH

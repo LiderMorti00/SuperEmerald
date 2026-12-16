@@ -1,18 +1,18 @@
 key,en,es,status,notes
-sText_NextObjective,NEXT OBJECTIVE,,,
-sText_TravelJournal,TRAVEL JOURNAL,,,
-sText_NoEntries,Nothing here yet.,,,
+sText_NextObjective,NEXT OBJECTIVE,PRÓXIMO OBJETIVO,,SE
+sText_TravelJournal,TRAVEL JOURNAL,DIARIO DE VIAJE,,SE
+sText_NoEntries,Nothing here yet.,Aún no hay nada.,,SE
 sText_Done,DONE,PELIGROSO,,PBH adapted
-sText_Locked,LOCKED,,,
-sText_Discovered,DISCOVERED,,,
-sText_Available,AVAILABLE,,,
-[JOURNAL_SECTION_MAIN],Main Quests,,,
-[JOURNAL_SECTION_SIDE],Side Quests,,,
-[JOURNAL_SECTION_HELP],Helping People,,,
-[JOURNAL_SECTION_ACTIVITIES],Activities,,,
-[JOURNAL_SECTION_LEGENDARIES],Legendary Pokemon,,,
+sText_Locked,LOCKED,BLOQUEADO,,SE
+sText_Discovered,DISCOVERED,DESCUBIERTO,,SE
+sText_Available,AVAILABLE,DISPONIBLE,,SE
+[JOURNAL_SECTION_MAIN],Main Quests,Historia principal,,SE
+[JOURNAL_SECTION_SIDE],Side Quests,Misiones secundarias,,SE
+[JOURNAL_SECTION_HELP],Helping People,Ayudar a la gente,,SE
+[JOURNAL_SECTION_ACTIVITIES],Activities,Actividades,,SE
+[JOURNAL_SECTION_LEGENDARIES],Legendary Pokemon,Pokémon legendarios,,SE
 sHoenn,HOENN,Hoenn,,PBH adapted
-sJohto,JOHTO,,,
-sKanto,KANTO,,,
-sSevii,SEVII,,,
-sSinnoh,SINNOH,,,
+sJohto,JOHTO,JOHTO,,SE
+sKanto,KANTO,KANTO,,SE
+sSevii,SEVII,SETE,,SE
+sSinnoh,SINNOH,SINNOH,,SE

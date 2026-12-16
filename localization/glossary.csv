@@ -232,7 +232,7 @@ Sendoff Spring,Fuente Despedida,lugar,WikiDex: Lista de localizaciones en todos 
 Spring Path,Senda Fuente,lugar,WikiDex: Lista de localizaciones en todos los idiomas
 Fullmoon Island,Isla Plenilunio,lugar,WikiDex: Lista de localizaciones en todos los idiomas
 Newmoon Island,Isla Lunanueva,lugar,WikiDex: Lista de localizaciones en todos los idiomas
-Stark Mountain,Montaña Dura,lugar,WikiDex: Lista de localizaciones en todos los idiomas
+Stark Mountain,Monte Abrupto,lugar,WikiDex: Lista de localizaciones en todos los idiomas
 Flower Paradise,Paraíso Floral,lugar,WikiDex: Lista de localizaciones en todos los idiomas
 Seabreak Path,Vía Costera,lugar,WikiDex: Lista de localizaciones en todos los idiomas
 Oreburgh Gate,Puerta Pirita,lugar,WikiDex: Lista de localizaciones en todos los idiomas
@@ -321,7 +321,6 @@ Arthur,Josué,personaje,WikiDex: Hermanos semanales
 Frieda,Vicki,personaje,WikiDex: Hermanos semanales
 Name Rater,Evaluador de Nombres,personaje,pokemonwiki
 Sunny,Domingo,personaje,WikiDex: Hermanos semanales
-Janine,Sachiko,personaje,WikiDex
 Soulbadge,Medalla Alma,objeto,WikiDex
 Volcanobadge,Medalla Volcán,objeto,WikiDex
 Rainbowbadge,Medalla Arcoíris,objeto,WikiDex
@@ -329,9 +328,6 @@ Cascadebadge,Medalla Cascada,objeto,WikiDex
 Zephyrbadge,Medalla Céfiro,objeto,WikiDex
 Tri-Pass,Tri-ticket,objeto,PBH
 Moomoo Milk,Leche Mu-mu,objeto,WikiDex
-Lanette,Aria,personaje,WikiDex
-Kindle Road,Camino Candente,lugar,WikiDex
-Ember Spa,Balneario Ascuas,lugar,SE
 Knot Island,Isla Nudo,lugar,WikiDex
 Rainbow Pass,Iris-ticket,objeto,PBH
 Will,Mento,personaje,WikiDex
@@ -343,9 +339,6 @@ Hulbury,Pueblo Amura,lugar,WikiDex
 Lake of Truth,Lago Veraz,lugar,WikiDex
 Unova,Teselia,lugar,WikiDex
 Earthbadge,Medalla Tierra,objeto,WikiDex
-Blue,Azul,personaje,WikiDex
-Red,Rojo,personaje,WikiDex
-Copycat,Imitadora,personaje,WikiDex
 Team Galactic,Equipo Galaxia,org,WikiDex
 Mine Badge,Medalla Mina,objeto,WikiDex
 Forest Badge,Medalla Bosque,objeto,WikiDex
@@ -353,48 +346,24 @@ Adamant Orb,Diamansfera,objeto,WikiDex
 Lustrous Orb,Lustresfera,objeto,WikiDex
 Lunar Wing,Pluma Lunar,objeto,WikiDex
 Old Charm,Talismán,objeto,WikiDex
-Underground Man,Hombre Topo,personaje,WikiDex
-Mr. Fuego,Sr. Fuego,personaje,SE
 Star Piece,Trozo Estrella,objeto,WikiDex
 Gracidea,Gracídea,objeto,WikiDex
-Snowpoint City,Ciudad Puntaneva,lugar,WikiDex
-Jubilife City,Ciudad Jubileo,lugar,WikiDex
-Valley Windworks,Valle Eólico,lugar,WikiDex
 Battle Zone,Zona Batalla,lugar,WikiDex
-Fight Area,Área Lucha,lugar,WikiDex
-Survival Area,Área Supervivencia,lugar,WikiDex
-Old Chateau,Vieja Mansión,lugar,WikiDex
-Great Marsh,Gran Pantano,lugar,WikiDex
 Fen Badge,Medalla Ciénaga,objeto,WikiDex
 Relic Badge,Medalla Reliquia,objeto,WikiDex
-Pastoria City,Ciudad Pradera,lugar,WikiDex
-Pal Park,Parque Compi,lugar,WikiDex
-Lost Tower,Torre Perdida,lugar,WikiDex
-Solaceon Town,Pueblo Sosiego,lugar,WikiDex
 Catching Charm,Amuleto Captura,objeto,SE
-Crasher Wake,Mananti,personaje,WikiDex
-Twinleaf Town,Pueblo Hojaverde,lugar,WikiDex
-Sandgem Town,Pueblo Arena,lugar,WikiDex
 Ribbon Syndicate,Club Cinta,lugar,SE
-Wayward Cave,Cueva Extravío,lugar,WikiDex
 Odd Keystone,Piedra Espíritu,objeto,WikiDex
 Hallowed Tower,Torre Sagrada,lugar,WikiDex
 Echo Man,Hombre Eco,personaje,SE
 Berry Master,Maestro Bayas,personaje,WikiDex
-Sunyshore City,Ciudad Marina,lugar,WikiDex
 Snowbound Lodge,Refugio Nevado,lugar,SE
-Dr. Footstep,Doctor Huella,personaje,WikiDex
 Hotel Grand Lake,Hotel Gran Lago,lugar,WikiDex
-Stark Mountain,Monte Abrupto,lugar,WikiDex
 Distortion World,Mundo Distorsión,lugar,WikiDex
 Icicle Badge,Medalla Carámbano,objeto,WikiDex
 Beacon Badge,Medalla Faro,objeto,WikiDex
-Snowpoint Temple,Templo Puntaneva,lugar,WikiDex
-Solaceon Ruins,Ruinas Sosiego,lugar,WikiDex
 Vista Lighthouse,Faro Mirador,lugar,WikiDex
 Magma Stone,Piedra Magma,objeto,WikiDex
-Buck,Buck,personaje,WikiDex
-Marley,Marley,personaje,WikiDex
 Cobble Badge,Medalla Adoquín,objeto,WikiDex
 Sticky Barb,Toxiestrella,objeto,WikiDex
 White Flute,Flauta Blanca,objeto,WikiDex

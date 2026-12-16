@@ -313,15 +313,15 @@ def check_row(cs, file, row, lang, field_text):
             w = cs.width(seg)
             if w > limit:
                 errs.append("line is %dpx wide, limit %dpx: %s" % (w, limit, seg))
-    box = BOXES.get(file)
-    if box and row["key"].endswith(".description"):
-        width, lines = box
+    for pattern, width, lines in BOXES.get(file, ()):
+        if not re.search(pattern, row["key"]):
+            continue
         segs = tr.split("\\n")
         if len(segs) > lines:
-            errs.append("description has %d lines, the box holds %d" % (len(segs), lines))
+            errs.append("text has %d lines, the box holds %d" % (len(segs), lines))
         for seg in segs:
             if cs.width(seg) > width:
-                errs.append("description line is %dpx wide, the box holds %dpx: %s" % (cs.width(seg), width, seg))
+                errs.append("line is %dpx wide, the box holds %dpx: %s" % (cs.width(seg), width, seg))
     return errs, warns
 
 
@@ -329,9 +329,12 @@ def check_row(cs, file, row, lang, field_text):
 # printed at x=3; move descriptions are shown in the summary/battle info boxes;
 # ability descriptions are one line in the 160 px summary window.
 BOXES = {
-    "src/data/items.h": (109, 3),
-    "src/data/moves_info.h": (154, 2),
-    "src/data/abilities.h": (158, 1),
+    "src/data/items.h": [(r"\.description$", 109, 3)],
+    "src/data/moves_info.h": [(r"\.description$", 154, 2)],
+    "src/data/abilities.h": [(r"\.description$", 158, 1)],
+    # PokéNav journal card: 28-tile window, text printed at x=4 from y=40.
+    "src/se_journal_data.c": [(r"^text@", 212, 5), (r"^place@", 212, 1)],
+    "src/se_journal_side.c": [(r"^text@", 212, 5), (r"^place@", 212, 1)],
 }
 
 

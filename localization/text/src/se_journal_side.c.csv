@@ -1,196 +1,196 @@
 key,en,es,status,notes
-sTrials@7e472772,SEVII · ONE ISLAND,,,
-sTrials@44d8eb29,"Seven trials, in any order. Next on\nBurnet's list: Kiawe, on the summit\nof Mt. Ember.",,,
-sTrials@02a542c9,SEVII · TWO ISLAND,,,
-sTrials@cba64624,"Seven trials, in any order. Next on\nBurnet's list: Sophocles, at Cape\nBrink.",,,
-sTrials@5e7c8188,SEVII · THREE ISLAND,,,
-sTrials@fdd097b3,"Seven trials, in any order. Next on\nBurnet's list: Mallow, in Berry\nForest.",,,
-sTrials@1aedfb56,SEVII · FOUR ISLAND,,,
-sTrials@521fda44,"Seven trials, in any order. Next on\nBurnet's list: Lana, by Icefall Cave.",,,
-sTrials@d11689a6,SEVII · FIVE ISLAND,,,
-sTrials@a2e224ef,"Seven trials, in any order. Next on\nBurnet's list: Ilima, in the town of\nFive Island.",,,
-COMPOUND_STRING@9c8a13a8,SEVII · SIX ISLAND,,,
-COMPOUND_STRING@338583be,"Seven trials, in any order. Next on\nBurnet's list: Olivia, in Ruin\nValley.",,,
-COMPOUND_STRING@e02b4692,SEVII · SEVEN ISLAND,,,
-COMPOUND_STRING@f8c10a37,"Seven trials, in any order. Next on\nBurnet's list: Mina, on Seven Island.",,,
-SE_Journal_Add@4da7619f,Kukui's Expedition,,,
-text@e3c697b2,"Meet Prof. Kukui at his house in One\nIsland Town, west of the Pokémon\nCenter.",,,
-text@4fa51a45,All seven trials are done. Report to\nBurnet at Kukui's house on One\nIsland.,,,
-text@ffa23ff1,Kukui wants a battle. Talk to him\nat his house on One Island.,,,
-place@a9be8abd,SEVII ISLANDS,,,
-text@03981a30,The expedition's report is filed.\nBurnet still has notes about the\nislands.,,,
-SE_Journal_Add@be18a03d,Magnolia's Research,,,
-place@30e57275,SINNOH · BATTLE PARK,,,
-text@91496dbf,"Try Dynamax in a practice battle with\nHop, Magnolia's assistant, in the\nBattle Park of the Fight Area.",,,
-text@a81fe57b,Leon is waiting for an exhibition\nmatch in the Battle Park.,,,
-text@b1907c27,Talk to Leon in the Battle Park.,,,
-text@440abfdb,Hop and Leon are always up for\nanother Dynamax battle.,,,
-SE_Journal_Add@9d085dfc,Wally's Journey,,,
-place@bf66445a,KANTO · CELADON CITY,,,
-text@f46cef05,Wally headed east to Kanto. Look for\nhim in Celadon City.,,,
-place@bd546998,SINNOH · HEARTHOME CITY,,,
-text@51cc3e95,Wally is in Hearthome City. He wants\nto battle after you win the Sinnoh\nLeague.,,,
-text@7aed3f6c,Battle Wally in Hearthome City.,,,
-place@9a440b79,HOENN · VERDANTURF TOWN,,,
-text@1e675313,Wally went home to Verdanturf Town.,,,
-SE_Journal_Add@0d25a945,Steven's Journey,,,
-place@21f16fd2,KANTO · PEWTER CITY,,,
-text@fc7ad535,Steven went to study stones in\nKanto. Look for him in Pewter City.,,,
-place@9c4f7942,SINNOH · OREBURGH CITY,,,
-text@7f9ab7c6,Steven is in Oreburgh City. He wants\nto battle after you win the Sinnoh\nLeague.,,,
-text@bbe2d976,Battle Steven in Oreburgh City.,,,
-text@7eb668f2,"You battled Steven, champion to\nchampion.",,,
-SE_Journal_Add@e789c9b6,Terastallization,,,
-place@9b592997,JOHTO · SAFARI ZONE GATE,,,
-text@d31cc424,Geeta is waiting for another try at\nthe Johto Safari Zone gate.,,,
-text@afe6b0b0,Geeta showed you Terastallization.\nThe Tera Orb stays charged\nbetween battles.,,,
-SE_Journal_Add@ae9e3dd9,Mega Evolution,,,
-place@66962a4b,HOENN · PETALBURG CITY,,,
-text@d47909a0,Steven is waiting for you outside the\nPetalburg City Gym.,,,
+sTrials@7e472772,SEVII · ONE ISLAND,SETE · ISLA PRIMA,,SE
+sTrials@44d8eb29,"Seven trials, in any order. Next on\nBurnet's list: Kiawe, on the summit\nof Mt. Ember.","Siete pruebas, en cualquier orden.\nLa siguiente de la lista de Pimpinela:\nKiawe, en la cima del Monte Ascuas.",,SE
+sTrials@02a542c9,SEVII · TWO ISLAND,SETE · ISLA SECUNDA,,SE
+sTrials@cba64624,"Seven trials, in any order. Next on\nBurnet's list: Sophocles, at Cape\nBrink.","Siete pruebas, en cualquier orden.\nLa siguiente de la lista de Pimpinela:\nChris, en el Cabo Extremo.",,SE
+sTrials@5e7c8188,SEVII · THREE ISLAND,SETE · ISLA TERA,,SE
+sTrials@fdd097b3,"Seven trials, in any order. Next on\nBurnet's list: Mallow, in Berry\nForest.","Siete pruebas, en cualquier orden.\nLa siguiente de la lista de Pimpinela:\nLulú, en el Bosque Baya.",,SE
+sTrials@1aedfb56,SEVII · FOUR ISLAND,SETE · ISLA QUARTA,,SE
+sTrials@521fda44,"Seven trials, in any order. Next on\nBurnet's list: Lana, by Icefall Cave.","Siete pruebas, en cualquier orden.\nLa siguiente de la lista de Pimpinela:\nNereida, junto a la Cueva Glaciada.",,SE
+sTrials@d11689a6,SEVII · FIVE ISLAND,SETE · ISLA INTA,,SE
+sTrials@a2e224ef,"Seven trials, in any order. Next on\nBurnet's list: Ilima, in the town of\nFive Island.","Siete pruebas, en cualquier orden.\nLa siguiente de la lista de Pimpinela:\nLiam, en el pueblo de Isla Inta.",,SE
+COMPOUND_STRING@9c8a13a8,SEVII · SIX ISLAND,SETE · ISLA EXTA,,SE
+COMPOUND_STRING@338583be,"Seven trials, in any order. Next on\nBurnet's list: Olivia, in Ruin\nValley.","Siete pruebas, en cualquier orden.\nLa siguiente de la lista de Pimpinela:\nMayla, en el Valle Ruinas.",,SE
+COMPOUND_STRING@e02b4692,SEVII · SEVEN ISLAND,SETE · ISLA SÉTIMA,,SE
+COMPOUND_STRING@f8c10a37,"Seven trials, in any order. Next on\nBurnet's list: Mina, on Seven Island.","Siete pruebas, en cualquier orden.\nLa siguiente de la lista de Pimpinela:\nMina, en Isla Sétima.",,SE
+SE_Journal_Add@4da7619f,Kukui's Expedition,La expedición de Kukui,,SE
+text@e3c697b2,"Meet Prof. Kukui at his house in One\nIsland Town, west of the Pokémon\nCenter.","Reúnete con el Prof. Kukui en su casa\ndel pueblo de Isla Prima, al oeste\ndel Centro Pokémon.",,SE
+text@4fa51a45,All seven trials are done. Report to\nBurnet at Kukui's house on One\nIsland.,"Has superado las siete pruebas.\nInforma a Pimpinela en la casa de\nKukui, en Isla Prima.",,SE
+text@ffa23ff1,Kukui wants a battle. Talk to him\nat his house on One Island.,Kukui quiere combatir. Habla con él\nen su casa de Isla Prima.,,SE
+place@a9be8abd,SEVII ISLANDS,ISLAS SETE,,SE
+text@03981a30,The expedition's report is filed.\nBurnet still has notes about the\nislands.,El informe de la expedición está\nentregado. Pimpinela aún tiene\nnotas sobre las islas.,,SE
+SE_Journal_Add@be18a03d,Magnolia's Research,La investigación de Magnolia,,SE
+place@30e57275,SINNOH · BATTLE PARK,SINNOH · PARQUE BATALLA,,SE
+text@91496dbf,"Try Dynamax in a practice battle with\nHop, Magnolia's assistant, in the\nBattle Park of the Fight Area.","Prueba el Dinamax en un combate de\npráctica con Paul, el ayudante de\nMagnolia, en el Parque Batalla de\nla Zona Combate.",,SE
+text@a81fe57b,Leon is waiting for an exhibition\nmatch in the Battle Park.,Lionel te espera para un combate de\nexhibición en el Parque Batalla.,,SE
+text@b1907c27,Talk to Leon in the Battle Park.,Habla con Lionel en el Parque\nBatalla.,,SE
+text@440abfdb,Hop and Leon are always up for\nanother Dynamax battle.,Paul y Lionel siempre están\ndispuestos a otro combate Dinamax.,,SE
+SE_Journal_Add@9d085dfc,Wally's Journey,El viaje de Blasco,,SE
+place@bf66445a,KANTO · CELADON CITY,KANTO · CIUDAD AZULONA,,SE
+text@f46cef05,Wally headed east to Kanto. Look for\nhim in Celadon City.,"Blasco se fue al este, a Kanto.\nBúscalo en Ciudad Azulona.",,SE
+place@bd546998,SINNOH · HEARTHOME CITY,SINNOH · CIUDAD CORAZÓN,,SE
+text@51cc3e95,Wally is in Hearthome City. He wants\nto battle after you win the Sinnoh\nLeague.,Blasco está en Ciudad Corazón.\nQuiere combatir cuando ganes la Liga\nde Sinnoh.,,SE
+text@7aed3f6c,Battle Wally in Hearthome City.,Combate contra Blasco en Ciudad\nCorazón.,,SE
+place@9a440b79,HOENN · VERDANTURF TOWN,HOENN · PUEBLO VERDEGAL,,SE
+text@1e675313,Wally went home to Verdanturf Town.,Blasco ha vuelto a su casa en Pueblo\nVerdegal.,,SE
+SE_Journal_Add@0d25a945,Steven's Journey,El viaje de Máximo,,SE
+place@21f16fd2,KANTO · PEWTER CITY,KANTO · CIUDAD PLATEADA,,SE
+text@fc7ad535,Steven went to study stones in\nKanto. Look for him in Pewter City.,Máximo fue a estudiar piedras a\nKanto. Búscalo en Ciudad Plateada.,,SE
+place@9c4f7942,SINNOH · OREBURGH CITY,SINNOH · CIUDAD PIRITA,,SE
+text@7f9ab7c6,Steven is in Oreburgh City. He wants\nto battle after you win the Sinnoh\nLeague.,Máximo está en Ciudad Pirita. Quiere\ncombatir cuando ganes la Liga de\nSinnoh.,,SE
+text@bbe2d976,Battle Steven in Oreburgh City.,Combate contra Máximo en Ciudad\nPirita.,,SE
+text@7eb668f2,"You battled Steven, champion to\nchampion.","Combatiste contra Máximo, de\ncampeón a campeón.",,SE
+SE_Journal_Add@e789c9b6,Terastallization,Teracristalización,,SE
+place@9b592997,JOHTO · SAFARI ZONE GATE,JOHTO · ENTRADA ZONA SAFARI,,SE
+text@d31cc424,Geeta is waiting for another try at\nthe Johto Safari Zone gate.,Ságita espera otro intento en la\nentrada de la Zona Safari de Johto.,,SE
+text@afe6b0b0,Geeta showed you Terastallization.\nThe Tera Orb stays charged\nbetween battles.,Ságita te mostró la teracristalización.\nEl Orbe Teracristal se queda\ncargado entre combates.,,SE
+SE_Journal_Add@ae9e3dd9,Mega Evolution,Megaevolución,,SE
+place@66962a4b,HOENN · PETALBURG CITY,HOENN · CIUDAD PETALIA,,SE
+text@d47909a0,Steven is waiting for you outside the\nPetalburg City Gym.,Máximo te espera fuera del Gimnasio\nde Ciudad Petalia.,,SE
 place@14af8ee9,HOENN,Hoenn,,PBH adapted
-text@fcdf2da5,Steven gave you the Mega Ring. Mega\nStones can be found all over Hoenn.,,,
-SE_Journal_Add@f16b7980,The GS Ball,,,
-place@8de704ce,JOHTO · ILEX FOREST,,,
-text@35eed41d,The shrine of Ilex Forest is quiet\nagain.,,,
-text@d4472278,The GS Ball rests in the shrine of\nIlex Forest. Visit the shrine again.,,,
-text@cbd111a2,You found a strange GS Ball in the\nRuins of Alph. Take it to the old\nshrine in Ilex Forest.,,,
-SE_Journal_Add@7f39c565,The Falling Star,,,
-place@e79c197d,HOENN · BIRTH ISLAND,,,
-text@8fcddad9,Rayquaza destroyed the meteoroid.\nSomething fell toward Birth Island.\nProf. Cozmo knows the way there.,,,
-place@98eedd4f,HOENN · MOSSDEEP CITY,,,
-text@697c507f,Rayquaza destroyed the meteoroid.\nThe Space Center in Mossdeep City\nmay have news.,,,
-place@ffbcf6c9,HOENN · SKY PILLAR,,,
-text@c64b372f,Zinnia will call Rayquaza from the\ntop of Sky Pillar. Meet her there.,,,
-text@b50670da,Zinnia warned of a meteoroid heading\nfor Hoenn. Meet her at the Space\nCenter in Mossdeep City.,,,
-place@8b659235,HOENN · METEOR FALLS,,,
-text@7ca148c4,Strange lights were seen over\nMeteor Falls. Someone is waiting\ninside.,,,
-SE_Journal_Add@ad966c0f,The Ancient Orbs,,,
-place@dd1c61e2,HOENN · MT. PYRE,,,
-text@0f5b6ef3,The old woman of Mt. Pyre entrusted\nyou with an orb. Its Pokémon returns\nto its true form while holding it.,,,
-text@241989a2,You faced a super-ancient Pokémon.\nThe old woman at the summit of\nMt. Pyre may want to hear about it.,,,
-SE_Journal_Add@be775386,Geeta's Paradox Research,,,
-text@6e82b5bd,You helped Geeta compare Donphan\nwith two different Paradox Pokémon.,,,
-text@447ee932,Show Geeta a Great Tusk in your\nparty for the next comparison.,,,
-text@5ad98799,Show Geeta a Donphan in your party.\nShe's back at the Safari Zone gate.,,,
-text@911574e4,Look for it in the grass on this\nroute. Check again if it moves.,,,
-Side_SinnohRoamer@2475141b,Mesprit on the Move,,,
-Side_SinnohRoamer@2216cbf1,Cresselia on the Move,,,
-SE_Journal_Add@ff86cef9,Mr. Stone's Letter,,,
-place@5b75d0fb,HOENN · RUSTBORO CITY,,,
-text@78ba22f7,"Mr. Stone, Devon Corp. 3F: Deliver\nhis Letter to Steven in Granite Cave.\nThen report back to him.",,,
-text@47856682,Report back to Mr. Stone on the third\nfloor of Devon Corp. in Rustboro City.,,,
-text@713fb81e,Mr. Stone thanked you for delivering\nthe Letter.,,,
-SE_Journal_Add@d6788e8d,Wattson's Request,,,
-place@236c69cf,HOENN · MAUVILLE CITY,,,
-text@8d2a9a90,You shut down the generator in New\nMauville for Wattson.,,,
-text@5ea3d31f,Report back to Wattson in Mauville\nCity.,,,
-place@4497cd36,HOENN · NEW MAUVILLE,,,
-text@5f291b59,Shut down the generator in New\nMauville with the Basement Key. Then\nreport back to Wattson. Surf east\non Route 110 to get there.,,,
-SE_Journal_Add@56435bcc,The Sick Miltank,,,
-place@ffdc9a48,JOHTO · ROUTE 39,,,
-text@93519f9c,The farm's twins: Moomoo is sick.\nFeed Oran Berries to the Miltank in\nthe Moomoo Farm barn.,,,
-text@5b2646fd,Moomoo is healthy again. Talk to the\nfarmer's wife at Moomoo Farm.,,,
-text@e91a6b89,Moomoo is healthy and the farm sells\nMoomoo Milk again.,,,
-SE_Journal_Add@ee5d66ed,The Stolen Moon Stone,,,
-place@febbe5d6,KANTO · MT. MOON,,,
-text@ba5e06e7,The Pewter Museum's curator: Find\nthe thief in the striped shirt. He\nran toward Mt. Moon.,,,
-place@35984e2f,KANTO · ROUTE 24,,,
-text@e9ab4c82,"The thief got away again, north past\nCerulean City.",,,
-text@52ecdcd0,You got the Moon Stone back. Return\nit to the curator of the Pewter\nMuseum.,,,
-text@92bc3174,The Moon Stone is back in the Pewter\nMuseum.,,,
-SE_Journal_Add@fb9c8125,Restless Spirits,,,
-place@745984b0,KANTO · LAVENDER TOWN,,,
-text@e6387a4c,The elder of the Volunteer House:\nHelp the possessed channelers in\nPokémon Tower. The first is on 3F.,,,
-text@65c47da7,"Two channelers are still possessed,\nhigher up in Pokémon Tower.",,,
-text@9f8391fa,"One channeler is still possessed, on\nthe top floor of Pokémon Tower.",,,
-text@c3c39a4b,The tower is quiet. Tell the elder\nin Lavender's Volunteer Pokémon\nHouse.,,,
-text@a4a17869,The spirits of Pokémon Tower are at\nrest.,,,
-SE_Journal_Add@ec462182,The Eevee Fan,,,
-text@c906a410,You showed the Eevee fan all eight\nEeveelutions.,,,
-text@7dbb8eed,A fan in the Celadon Condominiums\nwants to see every Eeveelution.\nBring them in your party.,,,
-SE_Journal_Add@4b22199f,The Old Chateau's TV,,,
-place@699c16cc,SINNOH · OLD CHATEAU,,,
-text@b2d924f7,The collector gave you his Rotom\nCatalog.,,,
-text@aa059d8b,The collector at the entrance wants\nto see the ghost in the old TV.\nCatch it upstairs and show him.,,,
-sRequests@07c7903f,Hoenn Pokémon,,,
-sRequests@0fb10c7e,JOHTO · GOLDENROD CITY,,,
-sRequests@97963b14,The researcher in the Pokémon\nCenter wants to see a Wingull or a\nPelipper in your party.,,,
-sRequests@093249ed,The researcher in the Pokémon\nCenter wants to see a Spinda in your\nparty.,,,
-sRequests@84adb452,The researcher in the Pokémon\nCenter wants to see an Absol in your\nparty.,,,
-sRequests@51a67073,Johto Pokémon,,,
-sRequests@768312f2,The researcher in the Pokémon\nCenter wants to see a Girafarig or\na Farigiraf in your party.,,,
-sRequests@93267845,The researcher in the Pokémon\nCenter wants to see a Sneasel or a\nWeavile in your party.,,,
-COMPOUND_STRING@9cead994,The researcher in the Pokémon\nCenter wants to see a Mantine or a\nMantyke in your party.,,,
-COMPOUND_STRING@985a2392,Kanto Pokémon,,,
-COMPOUND_STRING@25147f6f,The researcher in the Pokémon\nCenter wants to see a Tauros in your\nparty.,,,
-COMPOUND_STRING@07d83549,The researcher in the Pokémon\nCenter wants to see a Kangaskhan in\nyour party.,,,
-COMPOUND_STRING@69be7477,The researcher in the Pokémon\nCenter wants to see a Chansey or a\nBlissey in your party.,,,
-text@2174d6d5,The researcher has seen all three\nPokémon.,,,
-SE_Journal_Add@63a3c84e,Rydel's Errands,,,
-text@1c958b11,Rydel gave you the Combined Bike.\nPress A while riding to switch\nbetween Mach and Acro.,,,
-text@f535e814,Both errands are done. Report back\nto Rydel at Rydel's Cycles in\nMauville City.,,,
-place@311a46ba,HOENN · ROUTE 110,,,
-text@4cd7f472,"Rydel, Mauville City: Ride the\nCycling Road on Route 110 in under\na minute on the Mach Bike.",,,
-place@311a4dba,HOENN · ROUTE 119,,,
-text@6dd7bb01,"Rydel, Mauville City: Ride 20 steps\nalong the white rails of Route 119\non the Acro Bike.",,,
+text@fcdf2da5,Steven gave you the Mega Ring. Mega\nStones can be found all over Hoenn.,Máximo te dio el Mega-aro. Hay\nmegapiedras por todo Hoenn.,,SE
+SE_Journal_Add@f16b7980,The GS Ball,La GS Ball,,SE
+place@8de704ce,JOHTO · ILEX FOREST,JOHTO · ENCINAR,,SE
+text@35eed41d,The shrine of Ilex Forest is quiet\nagain.,El santuario del Encinar vuelve a\nestar en calma.,,SE
+text@d4472278,The GS Ball rests in the shrine of\nIlex Forest. Visit the shrine again.,La GS Ball descansa en el santuario\ndel Encinar. Vuelve a visitarlo.,,SE
+text@cbd111a2,You found a strange GS Ball in the\nRuins of Alph. Take it to the old\nshrine in Ilex Forest.,Encontraste una extraña GS Ball en\nlas Ruinas Alfa. Llévala al viejo\nsantuario del Encinar.,,SE
+SE_Journal_Add@7f39c565,The Falling Star,La estrella fugaz,,SE
+place@e79c197d,HOENN · BIRTH ISLAND,HOENN · ISLA ORIGEN,,SE
+text@8fcddad9,Rayquaza destroyed the meteoroid.\nSomething fell toward Birth Island.\nProf. Cozmo knows the way there.,Rayquaza destruyó el meteoroide.\nAlgo cayó hacia la Isla Origen. El\nProf. Cozmo conoce el camino.,,SE
+place@98eedd4f,HOENN · MOSSDEEP CITY,HOENN · CIUDAD ALGARIA,,SE
+text@697c507f,Rayquaza destroyed the meteoroid.\nThe Space Center in Mossdeep City\nmay have news.,Rayquaza destruyó el meteoroide. Puede\nque en el Centro Espacial de Algaria\nsepan algo.,,SE
+place@ffbcf6c9,HOENN · SKY PILLAR,HOENN · PILAR CELESTE,,SE
+text@c64b372f,Zinnia will call Rayquaza from the\ntop of Sky Pillar. Meet her there.,Zinnia llamará a Rayquaza desde la\ncima del Pilar Celeste. Reúnete con\nella allí.,,SE
+text@b50670da,Zinnia warned of a meteoroid heading\nfor Hoenn. Meet her at the Space\nCenter in Mossdeep City.,Zinnia avisó de un meteoroide que se\ndirige a Hoenn. Reúnete con ella en\nel Centro Espacial de Algaria.,,SE
+place@8b659235,HOENN · METEOR FALLS,HOENN · CASCADA METEORO,,SE
+text@7ca148c4,Strange lights were seen over\nMeteor Falls. Someone is waiting\ninside.,Se han visto luces extrañas sobre la\nCascada Meteoro. Alguien espera\ndentro.,,SE
+SE_Journal_Add@ad966c0f,The Ancient Orbs,Las esferas antiguas,,SE
+place@dd1c61e2,HOENN · MT. PYRE,HOENN · MONTE PÍRICO,,SE
+text@0f5b6ef3,The old woman of Mt. Pyre entrusted\nyou with an orb. Its Pokémon returns\nto its true form while holding it.,La anciana del Monte Pírico te confió\nuna esfera. Su Pokémon recupera su\nforma original si la lleva.,,SE
+text@241989a2,You faced a super-ancient Pokémon.\nThe old woman at the summit of\nMt. Pyre may want to hear about it.,Te enfrentaste a un Pokémon\nprimigenio. A la anciana de la cima\ndel Monte Pírico le interesará.,,SE
+SE_Journal_Add@be775386,Geeta's Paradox Research,La investigación paradoja de Ságita,,SE
+text@6e82b5bd,You helped Geeta compare Donphan\nwith two different Paradox Pokémon.,Ayudaste a Ságita a comparar a\nDonphan con dos Pokémon paradoja\ndistintos.,,SE
+text@447ee932,Show Geeta a Great Tusk in your\nparty for the next comparison.,Enséñale a Ságita un Colmilargo de\ntu equipo para la siguiente\ncomparación.,,SE
+text@5ad98799,Show Geeta a Donphan in your party.\nShe's back at the Safari Zone gate.,Enséñale a Ságita un Donphan de tu\nequipo. Está otra vez en la entrada\nde la Zona Safari.,,SE
+text@911574e4,Look for it in the grass on this\nroute. Check again if it moves.,Búscalo en la hierba de esta ruta.\nVuelve a mirar si se mueve.,,SE
+Side_SinnohRoamer@2475141b,Mesprit on the Move,Mesprit en movimiento,,SE
+Side_SinnohRoamer@2216cbf1,Cresselia on the Move,Cresselia en movimiento,,SE
+SE_Journal_Add@ff86cef9,Mr. Stone's Letter,La carta del Sr. Peñas,,SE
+place@5b75d0fb,HOENN · RUSTBORO CITY,HOENN · CIUDAD FÉRRICA,,SE
+text@78ba22f7,"Mr. Stone, Devon Corp. 3F: Deliver\nhis Letter to Steven in Granite Cave.\nThen report back to him.","Sr. Peñas, 3.ª planta de Devon S.A.:\nentrega su carta a Máximo en la\nCueva Granito. Luego infórmale.",,SE
+text@47856682,Report back to Mr. Stone on the third\nfloor of Devon Corp. in Rustboro City.,"Informa al Sr. Peñas en la 3.ª\nplanta de Devon S.A., en Ciudad\nFérrica.",,SE
+text@713fb81e,Mr. Stone thanked you for delivering\nthe Letter.,El Sr. Peñas te agradeció que\nentregaras la carta.,,SE
+SE_Journal_Add@d6788e8d,Wattson's Request,El encargo de Erico,,SE
+place@236c69cf,HOENN · MAUVILLE CITY,HOENN · CIUDAD MALVALONA,,SE
+text@8d2a9a90,You shut down the generator in New\nMauville for Wattson.,Apagaste el generador de\nMalvalanova para Erico.,,SE
+text@5ea3d31f,Report back to Wattson in Mauville\nCity.,Informa a Erico en Ciudad\nMalvalona.,,SE
+place@4497cd36,HOENN · NEW MAUVILLE,HOENN · MALVALANOVA,,SE
+text@5f291b59,Shut down the generator in New\nMauville with the Basement Key. Then\nreport back to Wattson. Surf east\non Route 110 to get there.,Apaga el generador de Malvalanova con\nla Llave del Sótano y luego informa a\nErico. Surfea al este por la Ruta 110\npara llegar.,,SE
+SE_Journal_Add@56435bcc,The Sick Miltank,La Miltank enferma,,SE
+place@ffdc9a48,JOHTO · ROUTE 39,JOHTO · RUTA 39,,SE
+text@93519f9c,The farm's twins: Moomoo is sick.\nFeed Oran Berries to the Miltank in\nthe Moomoo Farm barn.,Las gemelas de la granja: Mu-mu está\nenferma. Da Bayas Aranja a la Miltank\ndel establo de la Granja Mu-mu.,,SE
+text@5b2646fd,Moomoo is healthy again. Talk to the\nfarmer's wife at Moomoo Farm.,Mu-mu vuelve a estar sana. Habla con\nla mujer del granjero en la Granja\nMu-mu.,,SE
+text@e91a6b89,Moomoo is healthy and the farm sells\nMoomoo Milk again.,Mu-mu está sana y la granja vuelve\na vender Leche Mu-mu.,,SE
+SE_Journal_Add@ee5d66ed,The Stolen Moon Stone,La Piedra Lunar robada,,SE
+place@febbe5d6,KANTO · MT. MOON,KANTO · MONTE MOON,,SE
+text@ba5e06e7,The Pewter Museum's curator: Find\nthe thief in the striped shirt. He\nran toward Mt. Moon.,El conservador del Museo de Plateada:\nencuentra al ladrón de la camiseta de\nrayas. Huyó hacia el Monte Moon.,,SE
+place@35984e2f,KANTO · ROUTE 24,KANTO · RUTA 24,,SE
+text@e9ab4c82,"The thief got away again, north past\nCerulean City.","El ladrón volvió a escapar, al norte\npasada Ciudad Celeste.",,SE
+text@52ecdcd0,You got the Moon Stone back. Return\nit to the curator of the Pewter\nMuseum.,Recuperaste la Piedra Lunar.\nDevuélvela al conservador del Museo\nde Plateada.,,SE
+text@92bc3174,The Moon Stone is back in the Pewter\nMuseum.,La Piedra Lunar vuelve a estar en el\nMuseo de Plateada.,,SE
+SE_Journal_Add@fb9c8125,Restless Spirits,Espíritus inquietos,,SE
+place@745984b0,KANTO · LAVENDER TOWN,KANTO · PUEBLO LAVANDA,,SE
+text@e6387a4c,The elder of the Volunteer House:\nHelp the possessed channelers in\nPokémon Tower. The first is on 3F.,El anciano de la Casa de Acogida:\nayuda a las médiums poseídas de la\nTorre Pokémon. La primera está en P3.,,SE
+text@65c47da7,"Two channelers are still possessed,\nhigher up in Pokémon Tower.",Aún quedan dos médiums poseídas más\narriba en la Torre Pokémon.,,SE
+text@9f8391fa,"One channeler is still possessed, on\nthe top floor of Pokémon Tower.","Aún queda una médium poseída, en la\núltima planta de la Torre Pokémon.",,SE
+text@c3c39a4b,The tower is quiet. Tell the elder\nin Lavender's Volunteer Pokémon\nHouse.,La torre está en calma. Díselo al\nanciano de la Casa de Acogida\nPokémon de Lavanda.,,SE
+text@a4a17869,The spirits of Pokémon Tower are at\nrest.,Los espíritus de la Torre Pokémon\ndescansan en paz.,,SE
+SE_Journal_Add@ec462182,The Eevee Fan,La fan de Eevee,,SE
+text@c906a410,You showed the Eevee fan all eight\nEeveelutions.,Le enseñaste a la fan de Eevee las\nocho evoluciones de Eevee.,,SE
+text@7dbb8eed,A fan in the Celadon Condominiums\nwants to see every Eeveelution.\nBring them in your party.,Una fan del Edificio Azulona quiere\nver todas las evoluciones de Eevee.\nLlévalas en tu equipo.,,SE
+SE_Journal_Add@4b22199f,The Old Chateau's TV,La tele de la Vieja Mansión,,SE
+place@699c16cc,SINNOH · OLD CHATEAU,SINNOH · VIEJA MANSIÓN,,SE
+text@b2d924f7,The collector gave you his Rotom\nCatalog.,El coleccionista te dio su Catálogo\nRotom.,,SE
+text@aa059d8b,The collector at the entrance wants\nto see the ghost in the old TV.\nCatch it upstairs and show him.,El coleccionista de la entrada quiere\nver al fantasma de la vieja tele.\nCaptúralo arriba y enséñaselo.,,SE
+sRequests@07c7903f,Hoenn Pokémon,Pokémon de Hoenn,,SE
+sRequests@0fb10c7e,JOHTO · GOLDENROD CITY,JOHTO · CIUDAD TRIGAL,,SE
+sRequests@97963b14,The researcher in the Pokémon\nCenter wants to see a Wingull or a\nPelipper in your party.,La investigadora del Centro Pokémon\nquiere ver un Wingull o un Pelipper\nen tu equipo.,,SE
+sRequests@093249ed,The researcher in the Pokémon\nCenter wants to see a Spinda in your\nparty.,La investigadora del Centro Pokémon\nquiere ver un Spinda en tu equipo.,,SE
+sRequests@84adb452,The researcher in the Pokémon\nCenter wants to see an Absol in your\nparty.,La investigadora del Centro Pokémon\nquiere ver un Absol en tu equipo.,,SE
+sRequests@51a67073,Johto Pokémon,Pokémon de Johto,,SE
+sRequests@768312f2,The researcher in the Pokémon\nCenter wants to see a Girafarig or\na Farigiraf in your party.,La investigadora del Centro Pokémon\nquiere ver un Girafarig o un\nFarigiraf en tu equipo.,,SE
+sRequests@93267845,The researcher in the Pokémon\nCenter wants to see a Sneasel or a\nWeavile in your party.,La investigadora del Centro Pokémon\nquiere ver un Sneasel o un Weavile\nen tu equipo.,,SE
+COMPOUND_STRING@9cead994,The researcher in the Pokémon\nCenter wants to see a Mantine or a\nMantyke in your party.,La investigadora del Centro Pokémon\nquiere ver un Mantine o un Mantyke\nen tu equipo.,,SE
+COMPOUND_STRING@985a2392,Kanto Pokémon,Pokémon de Kanto,,SE
+COMPOUND_STRING@25147f6f,The researcher in the Pokémon\nCenter wants to see a Tauros in your\nparty.,La investigadora del Centro Pokémon\nquiere ver un Tauros en tu equipo.,,SE
+COMPOUND_STRING@07d83549,The researcher in the Pokémon\nCenter wants to see a Kangaskhan in\nyour party.,La investigadora del Centro Pokémon\nquiere ver un Kangaskhan en tu\nequipo.,,SE
+COMPOUND_STRING@69be7477,The researcher in the Pokémon\nCenter wants to see a Chansey or a\nBlissey in your party.,La investigadora del Centro Pokémon\nquiere ver un Chansey o un Blissey\nen tu equipo.,,SE
+text@2174d6d5,The researcher has seen all three\nPokémon.,La investigadora ha visto los tres\nPokémon.,,SE
+SE_Journal_Add@63a3c84e,Rydel's Errands,Los recados de Anacleto,,SE
+text@1c958b11,Rydel gave you the Combined Bike.\nPress A while riding to switch\nbetween Mach and Acro.,Anacleto te dio la Bici Combinada.\nPulsa A mientras pedaleas para\ncambiar entre Carrera y Acrobática.,,SE
+text@f535e814,Both errands are done. Report back\nto Rydel at Rydel's Cycles in\nMauville City.,Has hecho los dos recados. Informa\na Anacleto en su tienda de bicis\nde Ciudad Malvalona.,,SE
+place@311a46ba,HOENN · ROUTE 110,HOENN · RUTA 110,,SE
+text@4cd7f472,"Rydel, Mauville City: Ride the\nCycling Road on Route 110 in under\na minute on the Mach Bike.","Anacleto, Ciudad Malvalona: recorre\nel Camino Bici de la Ruta 110 en\nmenos de un minuto con la Bici\nCarrera.",,SE
+place@311a4dba,HOENN · ROUTE 119,HOENN · RUTA 119,,SE
+text@6dd7bb01,"Rydel, Mauville City: Ride 20 steps\nalong the white rails of Route 119\non the Acro Bike.","Anacleto, Ciudad Malvalona: avanza\n20 pasos por los raíles blancos de\nla Ruta 119 con la Bici Acrobática.",,SE
 [0],Slateport,Portual,,PBH adapted
-[1],Goldenrod,,,
-[2],Vermilion,,,
-[3],One Island,,,
-[4],Jubilife,,,
-SE_Journal_Add@bdf11b79,Wonder Trade,,,
-place@4a2b83ba,POKéMON CENTERS,,,
-StringCopy@07c86347,Wonder Pokéfans trade once a day.\nReady now: ,,,
-StringCopy@59df286f,none. Come back\ntomorrow.,,,
-Activity@92c865f3,Contests,,,
-COMPOUND_STRING@5c8fdf01,HOENN · LILYCOVE CITY,,,
-COMPOUND_STRING@28399c30,"Enter your Pokémon in Cool, Beauty,\nCute, Smart or Tough contests at the\nContest Hall.",,,
+[1],Goldenrod,Trigal,,SE
+[2],Vermilion,Carmín,,SE
+[3],One Island,Isla Prima,,SE
+[4],Jubilife,Jubileo,,SE
+SE_Journal_Add@bdf11b79,Wonder Trade,Intercambio Prodigioso,,SE
+place@4a2b83ba,POKéMON CENTERS,CENTROS POKéMON,,SE
+StringCopy@07c86347,Wonder Pokéfans trade once a day.\nReady now: ,Los Pokéfans del intercambio cambian\nuna vez al día. Listos ahora: ,,SE
+StringCopy@59df286f,none. Come back\ntomorrow.,ninguno. Vuelve\nmañana.,,SE
+Activity@92c865f3,Contests,Concursos,,SE
+COMPOUND_STRING@5c8fdf01,HOENN · LILYCOVE CITY,HOENN · CIUDAD CALAGUA,,SE
+COMPOUND_STRING@28399c30,"Enter your Pokémon in Cool, Beauty,\nCute, Smart or Tough contests at the\nContest Hall.","Presenta a tus Pokémon a concursos\nde Carisma, Belleza, Dulzura, Ingenio\no Dureza en la Sala de Concursos.",,SE
 Activity@b7f04ca2,Trick House,Casa Treta,,PBH adapted
-COMPOUND_STRING@29383f18,"The Trick Master's puzzle house, on\nRoute 110 between Slateport and\nMauville. New puzzles open with badges.",,,
-Activity@431754ba,Battle Tents,,,
-COMPOUND_STRING@334b604b,"Three battle challenges in Slateport,\nVerdanturf and Fallarbor, with\nrental or your own Pokémon.",,,
+COMPOUND_STRING@29383f18,"The Trick Master's puzzle house, on\nRoute 110 between Slateport and\nMauville. New puzzles open with badges.","La casa de acertijos del Maestro Treta,\nen la Ruta 110 entre Portual y\nMalvalona. Las medallas abren nuevos\nacertijos.",,SE
+Activity@431754ba,Battle Tents,Tiendas de Batalla,,SE
+COMPOUND_STRING@334b604b,"Three battle challenges in Slateport,\nVerdanturf and Fallarbor, with\nrental or your own Pokémon.","Tres desafíos de combate en Portual,\nVerdegal y Pardal, con Pokémon de\nalquiler o los tuyos.",,SE
 Activity@2120910f,Trainer Hill,Colina Desafío,,PBH adapted
-COMPOUND_STRING@311a45ba,HOENN · ROUTE 111,,,
-FlagGet@210a3c00,"Climb the floors of Trainer Hill\nagainst the clock, north of Mauville\non Route 111.",,,
-COMPOUND_STRING@6cbcc884,Trainer Hill opens after you become\nthe champion of Hoenn.,,,
-Activity@7e608160,Game Corners,,,
-COMPOUND_STRING@bd7ab062,ALL REGIONS,,,
-COMPOUND_STRING@fff3c949,"Win coins at the slots and trade them\nfor prizes. Each Game Corner has its\nown TMs, Veilstone's too.",,,
-Activity@9132418d,Fossil Revival,,,
-COMPOUND_STRING@391a7e29,JOHTO · RUINS OF ALPH,,,
-VarGet,A fossil is being revived. Pick it up\nat the lab of the Ruins of Alph.,,,
-COMPOUND_STRING@c763fe2a,The scientists at the lab of the\nRuins of Alph revive fossils.,,,
-Activity@bc36c20b,Hoenn Safari Zone,,,
-COMPOUND_STRING@311d4dba,HOENN · ROUTE 121,,,
-COMPOUND_STRING@8c59432f,"Catch rare Pokémon with Safari\nBalls. The entrance is on Route 121,\nwest of Lilycove City.",,,
+COMPOUND_STRING@311a45ba,HOENN · ROUTE 111,HOENN · RUTA 111,,SE
+FlagGet@210a3c00,"Climb the floors of Trainer Hill\nagainst the clock, north of Mauville\non Route 111.","Sube las plantas de la Colina\nDesafío contrarreloj, al norte de\nMalvalona por la Ruta 111.",,SE
+COMPOUND_STRING@6cbcc884,Trainer Hill opens after you become\nthe champion of Hoenn.,La Colina Desafío abre cuando tienes\nel título de Campeón de Hoenn.,,SE
+Activity@7e608160,Game Corners,Casinos,,SE
+COMPOUND_STRING@bd7ab062,ALL REGIONS,TODAS LAS REGIONES,,SE
+COMPOUND_STRING@fff3c949,"Win coins at the slots and trade them\nfor prizes. Each Game Corner has its\nown TMs, Veilstone's too.","Gana fichas en las tragaperras y\ncámbialas por premios. Cada Casino\ntiene sus MT, también Rocavelo.",,SE
+Activity@9132418d,Fossil Revival,Regeneración de fósiles,,SE
+COMPOUND_STRING@391a7e29,JOHTO · RUINS OF ALPH,JOHTO · RUINAS ALFA,,SE
+VarGet,A fossil is being revived. Pick it up\nat the lab of the Ruins of Alph.,Se está regenerando un fósil.\nRecógelo en el laboratorio de las\nRuinas Alfa.,,SE
+COMPOUND_STRING@c763fe2a,The scientists at the lab of the\nRuins of Alph revive fossils.,Los científicos del laboratorio de\nlas Ruinas Alfa regeneran fósiles.,,SE
+Activity@bc36c20b,Hoenn Safari Zone,Zona Safari de Hoenn,,SE
+COMPOUND_STRING@311d4dba,HOENN · ROUTE 121,HOENN · RUTA 121,,SE
+COMPOUND_STRING@8c59432f,"Catch rare Pokémon with Safari\nBalls. The entrance is on Route 121,\nwest of Lilycove City.","Captura Pokémon raros con Safari\nBalls. La entrada está en la Ruta\n121, al oeste de Ciudad Calagua.",,SE
 Activity@56aef8ef,Battle Frontier,Frente Batalla,,PBH adapted
-COMPOUND_STRING@ae211ea4,HOENN · BATTLE FRONTIER,,,
-COMPOUND_STRING@e88aa9c3,Seven facilities with their Frontier\nBrains. Sail there from Slateport\nor Lilycove.,,,
-COMPOUND_STRING@29a05282,You need the S.S. Ticket to sail to\nthe Battle Frontier. Your dad has it\nfor you at home in Littleroot Town.,,,
-Activity@6335b871,World Tournament,,,
-COMPOUND_STRING@ffe6a348,JOHTO · ROUTE 40,,,
-COMPOUND_STRING@803b63b5,"Six-on-six cups at level 50 under\nStandard, Tactical or Free rules.\nThe Alola cup needs Burnet's report.",,,
-Activity@e3ec6c47,Johto Safari Zone,,,
-COMPOUND_STRING@a1230acd,Catch Pokémon from faraway places\nwith Safari Balls. The gate is west\nof Cianwood City.,,,
-Activity@757770f7,Tera Types,,,
-COMPOUND_STRING@ec400e46,A researcher at the gate changes a\nPokémon's Tera Type for 10 Tera\nShards of the new type.,,,
-Activity@2cc1663d,Type Master,,,
-COMPOUND_STRING@628c0a20,JOHTO · NATIONAL PARK,,,
-COMPOUND_STRING@b7c8a609,Show the Type Master a Pokémon of\ntoday's type for a reward. The type\nchanges every day.,,,
-Activity@27d254a9,Kanto Safari Zone,,,
-COMPOUND_STRING@36c3d256,KANTO · FUCHSIA CITY,,,
-COMPOUND_STRING@1c66dd27,"Catch Pokémon with Safari Balls in\nthe Safari Zone, at the north end of\nFuchsia City.",,,
-Activity@13c9420a,Mansion Hotel,,,
-COMPOUND_STRING@2999633c,KANTO · CINNABAR ISLAND,,,
-COMPOUND_STRING@871ac65e,Battle the daily Trainers on the\nterraces of the Pokémon Mansion\nHotel. Agatha is on the top floor.,,,
-Activity@74a953c6,Super Contests,,,
-COMPOUND_STRING@6c5a4e01,Enter your Pokémon in contests at\nthe Hearthome City Contest Hall.,,,
-Activity@ef40639e,Great Marsh,,,
-COMPOUND_STRING@1a410dbd,SINNOH · PASTORIA CITY,,,
-COMPOUND_STRING@b4a19617,Sinnoh's Safari Zone. Look for rare\nPokémon in the mud with Safari\nBalls.,,,
-Activity@ece7cceb,Battle Tower,,,
-COMPOUND_STRING@57f6aa72,SINNOH · FIGHT AREA,,,
-COMPOUND_STRING@0985f941,"Win streaks of battles, singles or\ndoubles, and a Dynamax Challenge\nwith its own record.",,,
-Activity@9f852d00,Battle Park,,,
-FlagGet@0e5fec0c,"Dynamax battles with Hop and Leon,\nnext to the Battle Tower.",,,
-COMPOUND_STRING@2cfb52c0,The park next to the Battle Tower.\nSomething new may open here after\nthe Sinnoh League.,,,
+COMPOUND_STRING@ae211ea4,HOENN · BATTLE FRONTIER,HOENN · FRENTE BATALLA,,SE
+COMPOUND_STRING@e88aa9c3,Seven facilities with their Frontier\nBrains. Sail there from Slateport\nor Lilycove.,Siete instalaciones con sus Ases del\nFrente. Navega hasta allí desde\nPortual o Calagua.,,SE
+COMPOUND_STRING@29a05282,You need the S.S. Ticket to sail to\nthe Battle Frontier. Your dad has it\nfor you at home in Littleroot Town.,"Necesitas el Ticket del Barco para ir al\nFrente Batalla. Tu padre te lo ha\ndejado en casa, en Villa Raíz.",,SE
+Activity@6335b871,World Tournament,Torneo Mundial,,SE
+COMPOUND_STRING@ffe6a348,JOHTO · ROUTE 40,JOHTO · RUTA 40,,SE
+COMPOUND_STRING@803b63b5,"Six-on-six cups at level 50 under\nStandard, Tactical or Free rules.\nThe Alola cup needs Burnet's report.","Copas de seis contra seis a nivel 50\ncon reglas Estándar, Táctica o\nLibre. La copa Alola necesita el\ninforme de Pimpinela.",,SE
+Activity@e3ec6c47,Johto Safari Zone,Zona Safari de Johto,,SE
+COMPOUND_STRING@a1230acd,Catch Pokémon from faraway places\nwith Safari Balls. The gate is west\nof Cianwood City.,Captura Pokémon de lugares lejanos\ncon Safari Balls. La entrada está al\noeste de Ciudad Orquídea.,,SE
+Activity@757770f7,Tera Types,Teratipos,,SE
+COMPOUND_STRING@ec400e46,A researcher at the gate changes a\nPokémon's Tera Type for 10 Tera\nShards of the new type.,Una investigadora de la entrada\ncambia el teratipo de un Pokémon\npor 10 Teralitos del nuevo tipo.,,SE
+Activity@2cc1663d,Type Master,Maestro de Tipos,,SE
+COMPOUND_STRING@628c0a20,JOHTO · NATIONAL PARK,JOHTO · PARQUE NACIONAL,,SE
+COMPOUND_STRING@b7c8a609,Show the Type Master a Pokémon of\ntoday's type for a reward. The type\nchanges every day.,Enseña al Maestro de Tipos un Pokémon\ndel tipo del día y te premiará. El\ntipo cambia cada día.,,SE
+Activity@27d254a9,Kanto Safari Zone,Zona Safari de Kanto,,SE
+COMPOUND_STRING@36c3d256,KANTO · FUCHSIA CITY,KANTO · CIUDAD FUCSIA,,SE
+COMPOUND_STRING@1c66dd27,"Catch Pokémon with Safari Balls in\nthe Safari Zone, at the north end of\nFuchsia City.","Captura Pokémon con Safari Balls en\nla Zona Safari, al norte de Ciudad\nFucsia.",,SE
+Activity@13c9420a,Mansion Hotel,Hotel Mansión,,SE
+COMPOUND_STRING@2999633c,KANTO · CINNABAR ISLAND,KANTO · ISLA CANELA,,SE
+COMPOUND_STRING@871ac65e,Battle the daily Trainers on the\nterraces of the Pokémon Mansion\nHotel. Agatha is on the top floor.,Combate contra los Entrenadores del\ndía en las terrazas del Hotel Mansión\nPokémon. Agatha está arriba del todo.,,SE
+Activity@74a953c6,Super Contests,Superconcursos,,SE
+COMPOUND_STRING@6c5a4e01,Enter your Pokémon in contests at\nthe Hearthome City Contest Hall.,Presenta a tus Pokémon a concursos\nen la Sala de Concursos de Ciudad\nCorazón.,,SE
+Activity@ef40639e,Great Marsh,Gran Pantano,,SE
+COMPOUND_STRING@1a410dbd,SINNOH · PASTORIA CITY,SINNOH · CIUDAD PRADERA,,SE
+COMPOUND_STRING@b4a19617,Sinnoh's Safari Zone. Look for rare\nPokémon in the mud with Safari\nBalls.,La Zona Safari de Sinnoh. Busca\nPokémon raros en el barro con Safari\nBalls.,,SE
+Activity@ece7cceb,Battle Tower,Torre Batalla,,SE
+COMPOUND_STRING@57f6aa72,SINNOH · FIGHT AREA,SINNOH · ZONA COMBATE,,SE
+COMPOUND_STRING@0985f941,"Win streaks of battles, singles or\ndoubles, and a Dynamax Challenge\nwith its own record.","Gana rachas de combates, individuales\no dobles, y un Desafío Dinamax con\nsu propio récord.",,SE
+Activity@9f852d00,Battle Park,Parque Batalla,,SE
+FlagGet@0e5fec0c,"Dynamax battles with Hop and Leon,\nnext to the Battle Tower.","Combates Dinamax con Paul y Lionel,\njunto a la Torre Batalla.",,SE
+COMPOUND_STRING@2cfb52c0,The park next to the Battle Tower.\nSomething new may open here after\nthe Sinnoh League.,El parque junto a la Torre Batalla.\nQuizá se abra algo nuevo aquí tras\nla Liga de Sinnoh.,,SE

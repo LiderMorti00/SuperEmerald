@@ -1,229 +1,229 @@
 key,en,es,status,notes
 SE_Journal_Add@808d8de1,Hoenn,Hoenn,,PBH adapted
-place@60bc1855,HOENN · GRANITE CAVE,,,
-text@c51ccfcd,Deliver the Letter to Steven.\nEnter Granite Cave from Dewford Town.\nMr. Briney sails there from his\ncottage on Route 104.,,,
-place@1bf4a356,HOENN · DEWFORD TOWN,,,
-text@81456327,Challenge Brawly at the Dewford\nTown Gym.,,,
-place@c9606acc,HOENN · SLATEPORT CITY,,,
-text@67c40044,Sail to Slateport with Mr. Briney.\nTalk to Dock at Stern's Shipyard\nto clear the museum entrance.,,,
-text@b6ace504,Find Capt. Stern upstairs in the\nOceanic Museum. Bring him the\nDevon Parts.,,,
-place@236c69cf,HOENN · MAUVILLE CITY,,,
-text@d0a6dedd,Challenge Wattson at the Mauville\nCity Gym. Go north from Slateport\nalong Route 110.,,,
-place@8b659235,HOENN · METEOR FALLS,,,
-text@0409cd95,"Follow Team Magma to Meteor Falls.\nFrom Route 112, cross Fiery Path,\nthen take Routes 113 and 114\npast Fallarbor Town.",,,
-place@d10fc79a,HOENN · MT. CHIMNEY,,,
-text@fa0d760a,Stop Team Magma at the top of\nMt. Chimney. Ride the cable car\nfrom Route 112.,,,
-place@8d680fc7,HOENN · LAVARIDGE TOWN,,,
-text@dc1477e9,Challenge Flannery at the Lavaridge\nTown Gym. Walk down Jagged Pass\nfrom Mt. Chimney.,,,
-place@66962a4b,HOENN · PETALBURG CITY,,,
-text@c37de81b,"Challenge your father, Norman, at\nthe Petalburg City Gym.",,,
-text@adcbb60a,Visit Wally's house in Petalburg\nCity. His father wants to see you.,,,
-place@311a4dba,HOENN · ROUTE 119,,,
-text@af30d55b,"Surf east of Mauville on Route 118,\nthen go north to Route 119. Check\non the Weather Institute.",,,
-place@311d4cba,HOENN · ROUTE 120,,,
-text@e42f4f11,"Something invisible blocks Fortree\nCity's Gym. Look for Steven on the\nbridge of Route 120, east of Fortree.",,,
-place@e61475fe,HOENN · FORTREE CITY,,,
-text@9c211d1f,Use the Devon Scope on what blocks\nthe Fortree City Gym.,,,
-text@fad4cd76,Challenge Winona at the Fortree\nCity Gym.,,,
-place@dd1c61e2,HOENN · MT. PYRE,,,
-text@37711938,Team Aqua is heading for Mt. Pyre.\nGo east to Route 122 and climb to\nthe summit.,,,
-text@f6ef5282,Talk to the old woman at the summit\nof Mt. Pyre.,,,
-place@45ebc0a0,HOENN · JAGGED PASS,,,
-text@3b1cc0b0,"Stop Team Magma in their hideout.\nUse the Magma Emblem on Jagged Pass,\nbetween Mt. Chimney and Lavaridge.",,,
-text@d562590a,Team Aqua is after Capt. Stern's\nsubmarine. Hurry to Slateport\nHarbor.,,,
-place@5c8fdf01,HOENN · LILYCOVE CITY,,,
-text@67e10e6a,Raid the Team Aqua Hideout. Surf\nfrom Lilycove City's east shore to\nthe cave in the cove.,,,
-place@98eedd4f,HOENN · MOSSDEEP CITY,,,
-text@76eb834c,Challenge Tate & Liza at the\nMossdeep City Gym. Surf east from\nLilycove along Route 124.,,,
-text@7d86eda2,Team Magma is at the Mossdeep Space\nCenter. Stop them there.,,,
-text@d2a7b675,Visit Steven at his house in\nMossdeep City.,,,
-place@60717cd2,HOENN · SEAFLOOR CAVERN,,,
-text@89042bf6,Find Team Aqua's submarine. Dive in\nthe deep water of Route 128 and\nenter Seafloor Cavern.,,,
-place@609c6172,HOENN · SOOTOPOLIS CITY,,,
-text@24b650fa,Go to Sootopolis City. Dive on\nRoute 126 and surface inside the\ncrater.,,,
-text@12895153,"Find Wallace in the Cave of Origin,\nin Sootopolis City.",,,
-place@ffbcf6c9,HOENN · SKY PILLAR,,,
-text@b00b161e,"Meet Wallace at Sky Pillar. Surf to\nRoute 131, east of Pacifidlog Town.",,,
-text@4d780f98,Climb to the top of Sky Pillar\nand find Rayquaza.,,,
-text@9c622629,Hurry back to Sootopolis City.,,,
-text@cc933d58,Speak to Archie and Maxie near the\nSootopolis City Gym.,,,
-text@fb91f013,Speak to Wallace outside the Gym.\nHe has Waterfall for you.,,,
-text@1033883f,Challenge Wallace at the Sootopolis\nCity Gym.,,,
-place@6204b6af,HOENN · EVER GRANDE CITY,,,
-text@6ccd857c,Challenge the Pokémon League. Surf\nto Ever Grande City on Route 128\nand cross Victory Road.,,,
-text@18c5fe63,Visit Norman at the Petalburg City\nGym. He wants to talk to the new\nchampion.,,,
+place@60bc1855,HOENN · GRANITE CAVE,HOENN · CUEVA GRANITO,,SE
+text@c51ccfcd,Deliver the Letter to Steven.\nEnter Granite Cave from Dewford Town.\nMr. Briney sails there from his\ncottage on Route 104.,Entrega la Carta a Máximo. Entra en\nla Cueva Granito desde Pueblo\nAzuliza. El Sr. Arenque navega hasta\nallí desde su casa en la Ruta 104.,,SE
+place@1bf4a356,HOENN · DEWFORD TOWN,HOENN · PUEBLO AZULIZA,,SE
+text@81456327,Challenge Brawly at the Dewford\nTown Gym.,Desafía a Marcial en el Gimnasio de\nPueblo Azuliza.,,SE
+place@c9606acc,HOENN · SLATEPORT CITY,HOENN · CIUDAD PORTUAL,,SE
+text@67c40044,Sail to Slateport with Mr. Briney.\nTalk to Dock at Stern's Shipyard\nto clear the museum entrance.,Navega a Ciudad Portual con el Sr.\nArenque. Habla con Muéllez en el\nAstillero para despejar la entrada\ndel museo.,,SE
+text@b6ace504,Find Capt. Stern upstairs in the\nOceanic Museum. Bring him the\nDevon Parts.,Busca al Capitán Babor en la planta\nde arriba del Museo Oceanográfico.\nLlévale las Piezas Devon.,,SE
+place@236c69cf,HOENN · MAUVILLE CITY,HOENN · CIUDAD MALVALONA,,SE
+text@d0a6dedd,Challenge Wattson at the Mauville\nCity Gym. Go north from Slateport\nalong Route 110.,Desafía a Erico en el Gimnasio de\nCiudad Malvalona. Ve al norte desde\nCiudad Portual por la Ruta 110.,,SE
+place@8b659235,HOENN · METEOR FALLS,HOENN · CASCADA METEORO,,SE
+text@0409cd95,"Follow Team Magma to Meteor Falls.\nFrom Route 112, cross Fiery Path,\nthen take Routes 113 and 114\npast Fallarbor Town.","Sigue al Equipo Magma a la Cascada\nMeteoro. Desde la Ruta 112, cruza la\nSenda Ígnea y toma las Rutas 113 y\n114, pasando por Pueblo Pardal.",,SE
+place@d10fc79a,HOENN · MT. CHIMNEY,HOENN · MONTE CENIZO,,SE
+text@fa0d760a,Stop Team Magma at the top of\nMt. Chimney. Ride the cable car\nfrom Route 112.,Detén al Equipo Magma en la cima\ndel Monte Cenizo. Sube en el\nteleférico desde la Ruta 112.,,SE
+place@8d680fc7,HOENN · LAVARIDGE TOWN,HOENN · PUEBLO LAVACALDA,,SE
+text@dc1477e9,Challenge Flannery at the Lavaridge\nTown Gym. Walk down Jagged Pass\nfrom Mt. Chimney.,Desafía a Candela en el Gimnasio de\nPueblo Lavacalda. Baja por el\nDesfiladero desde el Monte Cenizo.,,SE
+place@66962a4b,HOENN · PETALBURG CITY,HOENN · CIUDAD PETALIA,,SE
+text@c37de81b,"Challenge your father, Norman, at\nthe Petalburg City Gym.","Desafía a tu padre, Norman, en el\nGimnasio de Ciudad Petalia.",,SE
+text@adcbb60a,Visit Wally's house in Petalburg\nCity. His father wants to see you.,Visita la casa de Blasco en Ciudad\nPetalia. Su padre quiere verte.,,SE
+place@311a4dba,HOENN · ROUTE 119,HOENN · RUTA 119,,SE
+text@af30d55b,"Surf east of Mauville on Route 118,\nthen go north to Route 119. Check\non the Weather Institute.",Surfea al este de Malvalona por la\nRuta 118 y ve al norte hasta la\nRuta 119. Pasa por el Instituto\nMeteorológico.,,SE
+place@311d4cba,HOENN · ROUTE 120,HOENN · RUTA 120,,SE
+text@e42f4f11,"Something invisible blocks Fortree\nCity's Gym. Look for Steven on the\nbridge of Route 120, east of Fortree.","Algo invisible bloquea el Gimnasio\nde Ciudad Arborada. Busca a Máximo\nen el puente de la Ruta 120, al este\nde Arborada.",,SE
+place@e61475fe,HOENN · FORTREE CITY,HOENN · CIUDAD ARBORADA,,SE
+text@9c211d1f,Use the Devon Scope on what blocks\nthe Fortree City Gym.,Usa el Detector Devon en lo que\nbloquea el Gimnasio de Ciudad\nArborada.,,SE
+text@fad4cd76,Challenge Winona at the Fortree\nCity Gym.,Desafía a Alana en el Gimnasio de\nCiudad Arborada.,,SE
+place@dd1c61e2,HOENN · MT. PYRE,HOENN · MONTE PÍRICO,,SE
+text@37711938,Team Aqua is heading for Mt. Pyre.\nGo east to Route 122 and climb to\nthe summit.,El Equipo Aqua se dirige al Monte\nPírico. Ve al este hasta la Ruta 122\ny sube hasta la cima.,,SE
+text@f6ef5282,Talk to the old woman at the summit\nof Mt. Pyre.,Habla con la anciana de la cima del\nMonte Pírico.,,SE
+place@45ebc0a0,HOENN · JAGGED PASS,HOENN · DESFILADERO,,SE
+text@3b1cc0b0,"Stop Team Magma in their hideout.\nUse the Magma Emblem on Jagged Pass,\nbetween Mt. Chimney and Lavaridge.","Detén al Equipo Magma en su guarida.\nUsa el Signo Magma en el Desfiladero,\nentre el Monte Cenizo y Lavacalda.",,SE
+text@d562590a,Team Aqua is after Capt. Stern's\nsubmarine. Hurry to Slateport\nHarbor.,El Equipo Aqua va tras el submarino\ndel Capitán Babor. Corre al puerto\nde Ciudad Portual.,,SE
+place@5c8fdf01,HOENN · LILYCOVE CITY,HOENN · CIUDAD CALAGUA,,SE
+text@67e10e6a,Raid the Team Aqua Hideout. Surf\nfrom Lilycove City's east shore to\nthe cave in the cove.,Asalta la Guarida del Equipo Aqua.\nSurfea desde la costa este de Ciudad\nCalagua hasta la cueva de la cala.,,SE
+place@98eedd4f,HOENN · MOSSDEEP CITY,HOENN · CIUDAD ALGARIA,,SE
+text@76eb834c,Challenge Tate & Liza at the\nMossdeep City Gym. Surf east from\nLilycove along Route 124.,Desafía a Vito y Leti en el Gimnasio\nde Ciudad Algaria. Surfea al este\ndesde Calagua por la Ruta 124.,,SE
+text@7d86eda2,Team Magma is at the Mossdeep Space\nCenter. Stop them there.,El Equipo Magma está en el Centro\nEspacial de Algaria. Detenlos allí.,,SE
+text@d2a7b675,Visit Steven at his house in\nMossdeep City.,Visita a Máximo en su casa de Ciudad\nAlgaria.,,SE
+place@60717cd2,HOENN · SEAFLOOR CAVERN,HOENN · CAVERNA ABISAL,,SE
+text@89042bf6,Find Team Aqua's submarine. Dive in\nthe deep water of Route 128 and\nenter Seafloor Cavern.,Encuentra el submarino del Equipo\nAqua. Bucea en las aguas profundas\nde la Ruta 128 y entra en la\nCaverna Abisal.,,SE
+place@609c6172,HOENN · SOOTOPOLIS CITY,HOENN · ARRECÍPOLIS,,SE
+text@24b650fa,Go to Sootopolis City. Dive on\nRoute 126 and surface inside the\ncrater.,Ve a Arrecípolis. Bucea en la Ruta\n126 y sal a la superficie dentro del\ncráter.,,SE
+text@12895153,"Find Wallace in the Cave of Origin,\nin Sootopolis City.","Busca a Plubio en la Cueva Origen,\nen Arrecípolis.",,SE
+place@ffbcf6c9,HOENN · SKY PILLAR,HOENN · PILAR CELESTE,,SE
+text@b00b161e,"Meet Wallace at Sky Pillar. Surf to\nRoute 131, east of Pacifidlog Town.","Reúnete con Plubio en el Pilar\nCeleste. Surfea hasta la Ruta 131,\nal este de Pueblo Oromar.",,SE
+text@4d780f98,Climb to the top of Sky Pillar\nand find Rayquaza.,Sube a la cima del Pilar Celeste\ny encuentra a Rayquaza.,,SE
+text@9c622629,Hurry back to Sootopolis City.,Vuelve rápido a Arrecípolis.,,SE
+text@cc933d58,Speak to Archie and Maxie near the\nSootopolis City Gym.,Habla con Aquiles y Magno cerca del\nGimnasio de Arrecípolis.,,SE
+text@fb91f013,Speak to Wallace outside the Gym.\nHe has Waterfall for you.,Habla con Plubio fuera del Gimnasio.\nTiene Cascada para ti.,,SE
+text@1033883f,Challenge Wallace at the Sootopolis\nCity Gym.,Desafía a Plubio en el Gimnasio de\nArrecípolis.,,SE
+place@6204b6af,HOENN · EVER GRANDE CITY,HOENN · CIUDAD COLOSALIA,,SE
+text@6ccd857c,Challenge the Pokémon League. Surf\nto Ever Grande City on Route 128\nand cross Victory Road.,Desafía a la Liga Pokémon. Surfea\nhasta Ciudad Colosalia por la Ruta\n128 y cruza la Calle Victoria.,,SE
+text@18c5fe63,Visit Norman at the Petalburg City\nGym. He wants to talk to the new\nchampion.,Visita a Norman en el Gimnasio de\nCiudad Petalia. Quiere hablar con\nquien es campeón.,,SE
 place@14af8ee9,HOENN,Hoenn,,PBH adapted
-text@f9e091d2,You are the champion of Hoenn.,,,
-sJohtoGyms@abbef0a4,JOHTO · OLIVINE CITY,,,
-sJohtoGyms@9860e15e,Challenge Jasmine at the Olivine City\nGym.,,,
-sJohtoGyms@a1bd0130,JOHTO · CIANWOOD CITY,,,
-sJohtoGyms@3fcf3bf1,Challenge Chuck at the Cianwood City\nGym. Surf west from Olivine.,,,
-sJohtoGyms@d26aec28,JOHTO · ECRUTEAK CITY,,,
-sJohtoGyms@e61fc977,"Challenge Morty at the Ecruteak City\nGym, north of Olivine.",,,
-sJohtoGyms@0fb10c7e,JOHTO · GOLDENROD CITY,,,
-sJohtoGyms@bd87ab20,Challenge Whitney at the Goldenrod\nCity Gym.,,,
-sJohtoGyms@b96fd078,JOHTO · AZALEA TOWN,,,
-sJohtoGyms@a9ddc649,"Challenge Bugsy at the Azalea Town\nGym, past Ilex Forest.",,,
-sJohtoGyms@b454bbd2,JOHTO · VIOLET CITY,,,
-sJohtoGyms@40b963c6,Challenge Falkner at the Violet City\nGym.,,,
-COMPOUND_STRING@6d538e2c,JOHTO · MAHOGANY TOWN,,,
-COMPOUND_STRING@22113f08,"Challenge Pryce at the Mahogany Town\nGym, east of Ecruteak.",,,
-COMPOUND_STRING@c2bc8b5d,JOHTO · BLACKTHORN CITY,,,
-COMPOUND_STRING@2ac8b6dc,Challenge Clair at the Blackthorn City\nGym. Cross the Ice Path from\nRoute 44.,,,
-sKantoGyms@e19d1b85,KANTO · VERMILION CITY,,,
-sKantoGyms@7da171cd,Challenge Lt. Surge at the Vermilion\nCity Gym.,,,
-sKantoGyms@55cff8b3,KANTO · SAFFRON CITY,,,
-sKantoGyms@494f2e45,"Challenge Sabrina at the Saffron City\nGym, north of Vermilion.",,,
-sKantoGyms@bf66445a,KANTO · CELADON CITY,,,
-sKantoGyms@46c0c98c,"Challenge Erika at the Celadon City\nGym, west of Saffron.",,,
-sKantoGyms@b9723438,KANTO · CERULEAN CITY,,,
-sKantoGyms@d1c26e2d,"Challenge Misty at the Cerulean City\nGym, north of Saffron.",,,
-sKantoGyms@21f16fd2,KANTO · PEWTER CITY,,,
-sKantoGyms@4c12053b,Challenge Brock at the Pewter City\nGym. Cross Mt. Moon from Route 4.,,,
-sKantoGyms@36c3d256,KANTO · FUCHSIA CITY,,,
-sKantoGyms@7e4aa8e6,"Challenge Janine at the Fuchsia City\nGym, in the south of Kanto.",,,
-COMPOUND_STRING@2999633c,KANTO · CINNABAR ISLAND,,,
-COMPOUND_STRING@e64694f4,Challenge Blaine at the Cinnabar\nIsland Gym. Surf south from Pallet\nTown or Fuchsia City.,,,
-COMPOUND_STRING@6e74e107,KANTO · VIRIDIAN CITY,,,
-COMPOUND_STRING@f9e60eeb,Challenge the leader of the Viridian\nCity Gym. It opens once you have the\nother seven Kanto badges.,,,
-sSinnohGyms@9c4f7942,SINNOH · OREBURGH CITY,,,
-sSinnohGyms@6ce00d8f,Challenge Roark at the Oreburgh City\nGym. Go east from Jubilife through\nOreburgh Gate.,,,
-sSinnohGyms@12cea4be,SINNOH · ETERNA CITY,,,
-sSinnohGyms@ca7c7a37,"Challenge Gardenia at the Eterna City\nGym, past Eterna Forest.",,,
-sSinnohGyms@13e1b385,SINNOH · VEILSTONE CITY,,,
-sSinnohGyms@76abd46a,"Challenge Maylene at the Veilstone\nCity Gym, east of Mt. Coronet.",,,
-sSinnohGyms@1a410dbd,SINNOH · PASTORIA CITY,,,
-sSinnohGyms@1687471f,Challenge Crasher Wake at the\nPastoria City Gym.,,,
-sSinnohGyms@bd546998,SINNOH · HEARTHOME CITY,,,
-sSinnohGyms@fd405123,Challenge Fantina at the Hearthome\nCity Gym.,,,
-sSinnohGyms@58edda05,SINNOH · CANALAVE CITY,,,
-sSinnohGyms@ab1c8b94,Challenge Byron at the Canalave City\nGym.,,,
-COMPOUND_STRING@280e94f7,SINNOH · SNOWPOINT CITY,,,
-COMPOUND_STRING@3f356099,"Challenge Candice at the Snowpoint\nCity Gym, at the north end of\nSinnoh.",,,
-COMPOUND_STRING@62474120,SINNOH · SUNYSHORE CITY,,,
-COMPOUND_STRING@45db0fbd,"Challenge Volkner at the Sunyshore\nCity Gym, east of Route 222.",,,
-SE_Journal_Add@0844a3e6,Johto,,,
-text@114dbaa7,"Sail to Olivine City, in Johto.\nTalk to the sailor at Slateport\nHarbor.",,,
-place@1433b659,JOHTO · INDIGO PLATEAU,,,
-text@698ddc02,"Challenge the Indigo League. From\nNew Bark Town, go east on Route 27,\nthrough Tohjo Falls and north on\nRoute 26.",,,
-place@59dd23a4,JOHTO · NEW BARK TOWN,,,
-text@8d69cd11,Visit Prof. Elm at his lab in New\nBark Town.,,,
-place@c81aa2da,JOHTO,,,
-text@6b0772f7,You are the champion of Johto.,,,
-SE_Journal_Add@b1eb7adf,Kanto,,,
-text@03b9e831,"Sail to Vermilion City, in Kanto.\nTalk to the sailor at Olivine Port,\nor take the Magnet Train from\nGoldenrod City.",,,
-text@45c91326,Meet Prof. Oak at Vermilion Harbor.,,,
-place@d8e0c7fd,KANTO · INDIGO PLATEAU,,,
-text@6b158673,Return to the Indigo Plateau for the\nKanto League rematch.,,,
-place@9a7a431e,JOHTO · MT. SILVER,,,
-text@0cfabcbe,"Climb Mt. Silver. Its path starts at\nthe League Reception Gate, west on\nRoute 28.",,,
-place@06b039e4,KANTO · PALLET TOWN,,,
-text@d1ba85cd,Visit Prof. Oak at his lab in Pallet\nTown.,,,
-place@c6dd3beb,KANTO,,,
-text@d0f62eeb,You are the champion of Kanto.,,,
-SE_Journal_Add@80e7ccf0,Sinnoh,,,
-place@e13e6f9e,HOENN · LITTLEROOT TOWN,,,
-text@128bd97a,You need the Canalave Ticket. Get it\nfrom Prof. Birch at his lab in\nLittleroot Town.,,,
-text@c3e31b54,"Sail to Canalave City, in Sinnoh.\nShips leave from Slateport, Olivine\nand Vermilion.",,,
-place@e7980e22,SINNOH · SANDGEM TOWN,,,
-text@f442d43e,"Visit Prof. Rowan in Sandgem Town.\nGo east from Canalave to Jubilife\nCity, then south.",,,
-place@2b4214be,SINNOH · POKéMON LEAGUE,,,
-text@f326533c,Challenge the Pokémon League. Surf\nnorth from Sunyshore on Route 223\nto Victory Road.,,,
-place@d53fe695,SINNOH,,,
-text@a0c582b2,You are the champion of Sinnoh.,,,
-SE_Journal_Add@5e9a8d48,Team Rocket's Return,,,
-text@fd910396,Ask the officer in Goldenrod City\nwhat he knows about Slowpoke Well.,,,
-text@d461f4e6,Look for the Rocket executive at\nSlowpoke Well in Azalea Town.,,,
-place@dfd2d65f,JOHTO · LAKE OF RAGE,,,
-text@50bb72bb,"Find Petrel at the Lake of Rage,\nnorth of Mahogany Town.",,,
-text@522c89bb,Find Ariana in the storage room of\nGoldenrod's Underground.,,,
-text@9d624559,Stop Archer at the Goldenrod Radio\nTower.,,,
-text@b074df8a,Enter the Rocket hideout under\nMahogany Town's souvenir shop.,,,
-text@632abb07,You need a ferry pass for Five\nIsland. Ask Bill at his cottage\nnorth of Cerulean City.,,,
-place@d11689a6,SEVII · FIVE ISLAND,,,
-text@c6400184,Search the warehouse on Five Island.\nThe ferry leaves from Vermilion\nCity.,,,
-text@484da8ca,Find Giovanni in the hideout under\nthe Celadon Game Corner.,,,
-text@5a9a3a71,The case is closed. Visit the Silph\nCo. president in Saffron City.,,,
-place@b93ee0d0,JOHTO AND KANTO,,,
-text@e3a061f6,Team Rocket is gone for good.,,,
-SE_Journal_Add@40ceb509,Looker's Last Case,,,
-text@8227f467,Looker asked you to come back after\nyou win the Sinnoh League. He waits\nin Veilstone City.,,,
-text@585aff52,Report to Looker in Veilstone City.,,,
-place@5e024b87,SINNOH · LAKE VERITY,,,
-text@6a64dead,Find Mars at Lake Verity.,,,
-place@efe4caef,SINNOH · LAKE ACUITY,,,
-text@a76ca93a,Find Jupiter at Lake Acuity.,,,
-place@8dbe2232,SINNOH · LAKE VALOR,,,
-text@1b443f18,Find Saturn at Lake Valor.,,,
-text@dbd8be41,Find Charon in Veilstone's Galactic\nWarehouse.,,,
-text@74ca732b,Report back to Looker in Veilstone\nCity.,,,
-text@0d3091fc,Visit the old Galactic Building in\nEterna City.,,,
-text@afa833d8,Find Cyrus at Galactic HQ in\nVeilstone City.,,,
-text@e984f83b,Tell Looker in Veilstone City that\nCyrus has given up.,,,
-text@2fd5429b,Looker is keeping something for you\nin Veilstone City.,,,
-text@cae32784,Team Galactic's case is closed.,,,
-SE_Journal_Add@3319acae,The Seventeen Plates,,,
-place@5f968156,SINNOH · HALL OF ORIGIN,,,
-text@665706ed,The Plates answered in the Hall of\nOrigin. Tell Cynthia in Celestic\nTown what happened.,,,
-text@894cfe25,"You have all seventeen Plates. Take\nthem to the Hall of Origin, beyond\nthe altar of Spear Pillar.",,,
-place@43c147f7,SINNOH · CELESTIC TOWN,,,
-text@b6bed655,Cynthia asked you to gather all\nseventeen Plates. They are scattered\nall over Sinnoh.,,,
-SE_Journal_Add@5b2170f2,Lisia's Contest Tour,,,
-text@9b8e907f,You won the finale of Lisia's\nCuteness Contest tour.,,,
-text@a4f456b1,Speak to Lisia at the Contest Hall\nand win the tour's finale.,,,
-text@162f299f,Ask Juan at the Contest Hall\nand place ahead of Lisia.,,,
-SE_Journal_Add@1bc45945,Echoes of Mt. Coronet,,,
-text@b0343d87,Cynthia recorded both accounts at\nthe ruins in Celestic Town.,,,
-text@8708c22c,Speak to Cynthia inside the ruins.\nShe has a question about Mt. Coronet.,,,
-place@9eb2e535,SINNOH · MT. CORONET,,,
-text@6ba92fd8,Read the altar at Spear Pillar and\nthe stones deep in Turnback Cave.\nEither inscription can come first.,,,
-place@1df9e68d,SINNOH · SPEAR PILLAR,,,
-text@e239b91b,Read the inscription at the altar\non Mt. Coronet.,,,
-place@6fa03813,SINNOH · TURNBACK CAVE,,,
-text@fb8fbf3b,Read the stones in the deepest room.\nThe cave entrance is at Sendoff Spring.,,,
-text@2b44c4a4,Take both inscriptions back to\nCynthia inside the ruins.,,,
-sJournalLegends@3514e2f6,Ask the Weather Institute about\nunusual sunlight to find Terra Cave.,,,
-sJournalLegends@f627cef0,Ask the Weather Institute about\nheavy rain to find Marine Cave.,,,
-sJournalLegends@4acc7ff3,Return to the summit of Sky Pillar.\nBring a Mach Bike for the cracked\nfloors on this visit.,,,
-COMPOUND_STRING@19cf73c9,HOENN · FARAWAY ISLAND,,,
-COMPOUND_STRING@ee8f14ad,Bring the Old Sea Map to a ferry\nattendant in Slateport or Lilycove.\nLook in the tall grass on the island.,,,
-COMPOUND_STRING@e79c197d,HOENN · BIRTH ISLAND,,,
-COMPOUND_STRING@61348073,Bring the Aurora Ticket to a ferry\nattendant in Slateport or Lilycove.\nFollow the moving triangle.,,,
-COMPOUND_STRING@bf510680,JOHTO · WHIRL ISLANDS,,,
-COMPOUND_STRING@01c30beb,Take Jasmine's Silver Wing into the\nWhirl Islands and find the deepest\nchamber.,,,
-COMPOUND_STRING@7fb82352,JOHTO · BELL TOWER,,,
-COMPOUND_STRING@f9457787,Take Morty's Rainbow Wing to the\ntop of the Bell Tower in Ecruteak.,,,
-COMPOUND_STRING@0b65fcb6,KANTO · SEAFOAM ISLANDS,,,
-COMPOUND_STRING@9d520722,"Search the lowest floor of the\nSeafoam Islands, west of Route 19.",,,
-COMPOUND_STRING@b05329ce,KANTO · POWER PLANT,,,
-COMPOUND_STRING@9cdbc2d8,Follow the water on Route 10\nto the Power Plant.,,,
-COMPOUND_STRING@fe583438,KANTO · CERULEAN CAVE,,,
-COMPOUND_STRING@915fb00e,Surf to the cave northwest of\nCerulean City and explore the\nlowest floor.,,,
-COMPOUND_STRING@84502850,SEVII · KINDLE ROAD,,,
-COMPOUND_STRING@f259244a,"After Burnet's report, look along\nKindle Road on One Island.",,,
-COMPOUND_STRING@fc592e9e,SEVII · TREASURE BEACH,,,
-COMPOUND_STRING@9e4ba98d,"After Burnet's report, look on\nTreasure Beach on One Island.",,,
-COMPOUND_STRING@0eee09db,SEVII · BERRY FOREST,,,
-COMPOUND_STRING@c27dabe0,"After Burnet's report, explore\nBerry Forest on Three Island.",,,
-COMPOUND_STRING@0ef49e9b,SEVII · MEMORIAL PILLAR,,,
-COMPOUND_STRING@dbd5b240,"After Burnet's report, head to\nMemorial Pillar from Five Isle Meadow.",,,
-COMPOUND_STRING@57800639,SEVII · CAPE BRINK,,,
-COMPOUND_STRING@f81b0208,"After Burnet's report, search\nCape Brink on Two Island.",,,
-COMPOUND_STRING@3e382621,Climb Mt. Coronet to Spear Pillar.\nLook to the left of the altar.,,,
-COMPOUND_STRING@cd624693,Climb Mt. Coronet to Spear Pillar.\nLook to the right of the altar.,,,
-COMPOUND_STRING@64c670fe,Find Turnback Cave past Sendoff\nSpring. Read the pillars to track your\nprogress through the cave.,,,
-COMPOUND_STRING@cf0b5cab,"After the Sinnoh League, inspect\nthe altar at Spear Pillar.",,,
-text@27721603,Every legendary Pokémon met in this\nregion is in your Pokédex.,,,
-text@c45e5dc3,Legendary and mythical Pokémon wait\nin far corners of this region. The\nPokédex counts those you caught.,,,
-LegendCounter@2edc74f5,Legends of Hoenn,,,
-LegendCounter@2afab746,Legends of Johto,,,
-LegendCounter@4cfc1603,Legends of Kanto,,,
-LegendCounter@74a7fdcf,Legends of Sevii,,,
-COMPOUND_STRING@a9be8abd,SEVII ISLANDS,,,
-LegendCounter@501e737e,Legends of Sinnoh,,,
-text@9abe42ff,Registered as caught in the Pokédex.,,,
-COMPOUND_STRING@cb99c6e4,You finished the encounter.\nCaught data is still missing.,,,
-SE_Journal_Add@9b1de77f,Journey's End,,,
-place@f03aa64f,MAIN STORY COMPLETE,,,
-text@1f74b437,Norman is proud of you. There's\nstill plenty to see and do in every\nregion.,,,
-text@eb963a46,Visit Norman at the Petalburg City\nGym. He wants to hear about your\njourney.,,,
+text@f9e091d2,You are the champion of Hoenn.,Tienes el título de Campeón de\nHoenn.,,SE
+sJohtoGyms@abbef0a4,JOHTO · OLIVINE CITY,JOHTO · CIUDAD OLIVO,,SE
+sJohtoGyms@9860e15e,Challenge Jasmine at the Olivine City\nGym.,Desafía a Yasmina en el Gimnasio de\nCiudad Olivo.,,SE
+sJohtoGyms@a1bd0130,JOHTO · CIANWOOD CITY,JOHTO · CIUDAD ORQUÍDEA,,SE
+sJohtoGyms@3fcf3bf1,Challenge Chuck at the Cianwood City\nGym. Surf west from Olivine.,Desafía a Aníbal en el Gimnasio de\nCiudad Orquídea. Surfea al oeste\ndesde Olivo.,,SE
+sJohtoGyms@d26aec28,JOHTO · ECRUTEAK CITY,JOHTO · CIUDAD IRIS,,SE
+sJohtoGyms@e61fc977,"Challenge Morty at the Ecruteak City\nGym, north of Olivine.","Desafía a Morti en el Gimnasio de\nCiudad Iris, al norte de Olivo.",,SE
+sJohtoGyms@0fb10c7e,JOHTO · GOLDENROD CITY,JOHTO · CIUDAD TRIGAL,,SE
+sJohtoGyms@bd87ab20,Challenge Whitney at the Goldenrod\nCity Gym.,Desafía a Blanca en el Gimnasio de\nCiudad Trigal.,,SE
+sJohtoGyms@b96fd078,JOHTO · AZALEA TOWN,JOHTO · PUEBLO AZALEA,,SE
+sJohtoGyms@a9ddc649,"Challenge Bugsy at the Azalea Town\nGym, past Ilex Forest.","Desafía a Antón en el Gimnasio de\nPueblo Azalea, pasado el Encinar.",,SE
+sJohtoGyms@b454bbd2,JOHTO · VIOLET CITY,JOHTO · CIUDAD MALVA,,SE
+sJohtoGyms@40b963c6,Challenge Falkner at the Violet City\nGym.,Desafía a Pegaso en el Gimnasio de\nCiudad Malva.,,SE
+COMPOUND_STRING@6d538e2c,JOHTO · MAHOGANY TOWN,JOHTO · PUEBLO CAOBA,,SE
+COMPOUND_STRING@22113f08,"Challenge Pryce at the Mahogany Town\nGym, east of Ecruteak.","Desafía a Fredo en el Gimnasio de\nPueblo Caoba, al este de Iris.",,SE
+COMPOUND_STRING@c2bc8b5d,JOHTO · BLACKTHORN CITY,JOHTO · CIUDAD ENDRINO,,SE
+COMPOUND_STRING@2ac8b6dc,Challenge Clair at the Blackthorn City\nGym. Cross the Ice Path from\nRoute 44.,Desafía a Débora en el Gimnasio de\nCiudad Endrino. Cruza la Ruta\nHelada desde la Ruta 44.,,SE
+sKantoGyms@e19d1b85,KANTO · VERMILION CITY,KANTO · CIUDAD CARMÍN,,SE
+sKantoGyms@7da171cd,Challenge Lt. Surge at the Vermilion\nCity Gym.,Desafía al Teniente Surge en el\nGimnasio de Ciudad Carmín.,,SE
+sKantoGyms@55cff8b3,KANTO · SAFFRON CITY,KANTO · CIUDAD AZAFRÁN,,SE
+sKantoGyms@494f2e45,"Challenge Sabrina at the Saffron City\nGym, north of Vermilion.","Desafía a Sabrina en el Gimnasio de\nCiudad Azafrán, al norte de Carmín.",,SE
+sKantoGyms@bf66445a,KANTO · CELADON CITY,KANTO · CIUDAD AZULONA,,SE
+sKantoGyms@46c0c98c,"Challenge Erika at the Celadon City\nGym, west of Saffron.","Desafía a Erika en el Gimnasio de\nCiudad Azulona, al oeste de Azafrán.",,SE
+sKantoGyms@b9723438,KANTO · CERULEAN CITY,KANTO · CIUDAD CELESTE,,SE
+sKantoGyms@d1c26e2d,"Challenge Misty at the Cerulean City\nGym, north of Saffron.","Desafía a Misty en el Gimnasio de\nCiudad Celeste, al norte de Azafrán.",,SE
+sKantoGyms@21f16fd2,KANTO · PEWTER CITY,KANTO · CIUDAD PLATEADA,,SE
+sKantoGyms@4c12053b,Challenge Brock at the Pewter City\nGym. Cross Mt. Moon from Route 4.,Desafía a Brock en el Gimnasio de\nCiudad Plateada. Cruza el Monte Moon\ndesde la Ruta 4.,,SE
+sKantoGyms@36c3d256,KANTO · FUCHSIA CITY,KANTO · CIUDAD FUCSIA,,SE
+sKantoGyms@7e4aa8e6,"Challenge Janine at the Fuchsia City\nGym, in the south of Kanto.","Desafía a Sachiko en el Gimnasio de\nCiudad Fucsia, en el sur de Kanto.",,SE
+COMPOUND_STRING@2999633c,KANTO · CINNABAR ISLAND,KANTO · ISLA CANELA,,SE
+COMPOUND_STRING@e64694f4,Challenge Blaine at the Cinnabar\nIsland Gym. Surf south from Pallet\nTown or Fuchsia City.,Desafía a Blaine en el Gimnasio de\nIsla Canela. Surfea al sur desde\nPueblo Paleta o Ciudad Fucsia.,,SE
+COMPOUND_STRING@6e74e107,KANTO · VIRIDIAN CITY,KANTO · CIUDAD VERDE,,SE
+COMPOUND_STRING@f9e60eeb,Challenge the leader of the Viridian\nCity Gym. It opens once you have the\nother seven Kanto badges.,Desafía al Líder del Gimnasio de\nCiudad Verde. Abre cuando tengas las\notras siete medallas de Kanto.,,SE
+sSinnohGyms@9c4f7942,SINNOH · OREBURGH CITY,SINNOH · CIUDAD PIRITA,,SE
+sSinnohGyms@6ce00d8f,Challenge Roark at the Oreburgh City\nGym. Go east from Jubilife through\nOreburgh Gate.,Desafía a Roco en el Gimnasio de\nCiudad Pirita. Ve al este desde\nJubileo por la Puerta Pirita.,,SE
+sSinnohGyms@12cea4be,SINNOH · ETERNA CITY,SINNOH · CIUDAD VETUSTA,,SE
+sSinnohGyms@ca7c7a37,"Challenge Gardenia at the Eterna City\nGym, past Eterna Forest.","Desafía a Gardenia en el Gimnasio de\nCiudad Vetusta, pasado el Bosque\nVetusto.",,SE
+sSinnohGyms@13e1b385,SINNOH · VEILSTONE CITY,SINNOH · CIUDAD ROCAVELO,,SE
+sSinnohGyms@76abd46a,"Challenge Maylene at the Veilstone\nCity Gym, east of Mt. Coronet.","Desafía a Brega en el Gimnasio de\nCiudad Rocavelo, al este del Monte\nCorona.",,SE
+sSinnohGyms@1a410dbd,SINNOH · PASTORIA CITY,SINNOH · CIUDAD PRADERA,,SE
+sSinnohGyms@1687471f,Challenge Crasher Wake at the\nPastoria City Gym.,Desafía a Mananti en el Gimnasio de\nCiudad Pradera.,,SE
+sSinnohGyms@bd546998,SINNOH · HEARTHOME CITY,SINNOH · CIUDAD CORAZÓN,,SE
+sSinnohGyms@fd405123,Challenge Fantina at the Hearthome\nCity Gym.,Desafía a Fantina en el Gimnasio de\nCiudad Corazón.,,SE
+sSinnohGyms@58edda05,SINNOH · CANALAVE CITY,SINNOH · CIUDAD CANAL,,SE
+sSinnohGyms@ab1c8b94,Challenge Byron at the Canalave City\nGym.,Desafía a Acerón en el Gimnasio de\nCiudad Canal.,,SE
+COMPOUND_STRING@280e94f7,SINNOH · SNOWPOINT CITY,SINNOH · CIUDAD PUNTANEVA,,SE
+COMPOUND_STRING@3f356099,"Challenge Candice at the Snowpoint\nCity Gym, at the north end of\nSinnoh.","Desafía a Inverna en el Gimnasio de\nCiudad Puntaneva, en el extremo\nnorte de Sinnoh.",,SE
+COMPOUND_STRING@62474120,SINNOH · SUNYSHORE CITY,SINNOH · CIUDAD MARINA,,SE
+COMPOUND_STRING@45db0fbd,"Challenge Volkner at the Sunyshore\nCity Gym, east of Route 222.","Desafía a Lectro en el Gimnasio de\nCiudad Marina, al este de la Ruta\n222.",,SE
+SE_Journal_Add@0844a3e6,Johto,Johto,,SE
+text@114dbaa7,"Sail to Olivine City, in Johto.\nTalk to the sailor at Slateport\nHarbor.","Navega a Ciudad Olivo, en Johto.\nHabla con el marinero del puerto de\nCiudad Portual.",,SE
+place@1433b659,JOHTO · INDIGO PLATEAU,JOHTO · MESETA AÑIL,,SE
+text@698ddc02,"Challenge the Indigo League. From\nNew Bark Town, go east on Route 27,\nthrough Tohjo Falls and north on\nRoute 26.","Desafía a la Liga Añil. Desde Pueblo\nPrimavera, ve al este por la Ruta 27,\ncruza las Cataratas Tohjo y sube al\nnorte por la Ruta 26.",,SE
+place@59dd23a4,JOHTO · NEW BARK TOWN,JOHTO · PUEBLO PRIMAVERA,,SE
+text@8d69cd11,Visit Prof. Elm at his lab in New\nBark Town.,Visita al Prof. Elm en su laboratorio\nde Pueblo Primavera.,,SE
+place@c81aa2da,JOHTO,JOHTO,,SE
+text@6b0772f7,You are the champion of Johto.,Tienes el título de Campeón de\nJohto.,,SE
+SE_Journal_Add@b1eb7adf,Kanto,Kanto,,SE
+text@03b9e831,"Sail to Vermilion City, in Kanto.\nTalk to the sailor at Olivine Port,\nor take the Magnet Train from\nGoldenrod City.","Navega a Ciudad Carmín, en Kanto.\nHabla con el marinero del puerto de\nOlivo o toma el Magnetotrén en\nCiudad Trigal.",,SE
+text@45c91326,Meet Prof. Oak at Vermilion Harbor.,Reúnete con el Prof. Oak en el\npuerto de Ciudad Carmín.,,SE
+place@d8e0c7fd,KANTO · INDIGO PLATEAU,KANTO · MESETA AÑIL,,SE
+text@6b158673,Return to the Indigo Plateau for the\nKanto League rematch.,Vuelve a la Meseta Añil para la\nrevancha de la Liga de Kanto.,,SE
+place@9a7a431e,JOHTO · MT. SILVER,JOHTO · MONTE PLATEADO,,SE
+text@0cfabcbe,"Climb Mt. Silver. Its path starts at\nthe League Reception Gate, west on\nRoute 28.","Sube al Monte Plateado. El camino\nempieza en la entrada de la Liga,\nal oeste por la Ruta 28.",,SE
+place@06b039e4,KANTO · PALLET TOWN,KANTO · PUEBLO PALETA,,SE
+text@d1ba85cd,Visit Prof. Oak at his lab in Pallet\nTown.,Visita al Prof. Oak en su\nlaboratorio de Pueblo Paleta.,,SE
+place@c6dd3beb,KANTO,KANTO,,SE
+text@d0f62eeb,You are the champion of Kanto.,Tienes el título de Campeón de\nKanto.,,SE
+SE_Journal_Add@80e7ccf0,Sinnoh,Sinnoh,,SE
+place@e13e6f9e,HOENN · LITTLEROOT TOWN,HOENN · VILLA RAÍZ,,SE
+text@128bd97a,You need the Canalave Ticket. Get it\nfrom Prof. Birch at his lab in\nLittleroot Town.,Necesitas el Ticket Canal. Pídeselo\nal Prof. Abedul en su laboratorio de\nVilla Raíz.,,SE
+text@c3e31b54,"Sail to Canalave City, in Sinnoh.\nShips leave from Slateport, Olivine\nand Vermilion.","Navega a Ciudad Canal, en Sinnoh.\nHay barcos desde Portual, Olivo y\nCarmín.",,SE
+place@e7980e22,SINNOH · SANDGEM TOWN,SINNOH · PUEBLO ARENA,,SE
+text@f442d43e,"Visit Prof. Rowan in Sandgem Town.\nGo east from Canalave to Jubilife\nCity, then south.",Visita al Prof. Serbal en Pueblo\nArena. Ve al este desde Canal hasta\nCiudad Jubileo y luego al sur.,,SE
+place@2b4214be,SINNOH · POKéMON LEAGUE,SINNOH · LIGA POKéMON,,SE
+text@f326533c,Challenge the Pokémon League. Surf\nnorth from Sunyshore on Route 223\nto Victory Road.,Desafía a la Liga Pokémon. Surfea al\nnorte desde Ciudad Marina por la\nRuta 223 hasta la Calle Victoria.,,SE
+place@d53fe695,SINNOH,SINNOH,,SE
+text@a0c582b2,You are the champion of Sinnoh.,Tienes el título de Campeón de\nSinnoh.,,SE
+SE_Journal_Add@5e9a8d48,Team Rocket's Return,El regreso del Team Rocket,,SE
+text@fd910396,Ask the officer in Goldenrod City\nwhat he knows about Slowpoke Well.,Pregunta al policía de Ciudad Trigal\nqué sabe del Pozo Slowpoke.,,SE
+text@d461f4e6,Look for the Rocket executive at\nSlowpoke Well in Azalea Town.,Busca al jefe del Team Rocket en el\nPozo Slowpoke de Pueblo Azalea.,,SE
+place@dfd2d65f,JOHTO · LAKE OF RAGE,JOHTO · LAGO DE LA FURIA,,SE
+text@50bb72bb,"Find Petrel at the Lake of Rage,\nnorth of Mahogany Town.","Busca a Petrel en el Lago de la\nFuria, al norte de Pueblo Caoba.",,SE
+text@522c89bb,Find Ariana in the storage room of\nGoldenrod's Underground.,Busca a Atenea en el almacén del\nsubterráneo de Ciudad Trigal.,,SE
+text@9d624559,Stop Archer at the Goldenrod Radio\nTower.,Detén a Atlas en la Torre Radio de\nCiudad Trigal.,,SE
+text@b074df8a,Enter the Rocket hideout under\nMahogany Town's souvenir shop.,Entra en la guarida Rocket bajo la\ntienda de recuerdos de Pueblo Caoba.,,SE
+text@632abb07,You need a ferry pass for Five\nIsland. Ask Bill at his cottage\nnorth of Cerulean City.,Necesitas un pase de ferri para\nIsla Inta. Pregunta a Bill en su\ncasa al norte de Ciudad Celeste.,,SE
+place@d11689a6,SEVII · FIVE ISLAND,SETE · ISLA INTA,,SE
+text@c6400184,Search the warehouse on Five Island.\nThe ferry leaves from Vermilion\nCity.,Registra el almacén de Isla Inta.\nEl ferri sale de Ciudad Carmín.,,SE
+text@484da8ca,Find Giovanni in the hideout under\nthe Celadon Game Corner.,Busca a Giovanni en la guarida bajo\nel Casino de Ciudad Azulona.,,SE
+text@5a9a3a71,The case is closed. Visit the Silph\nCo. president in Saffron City.,El caso está cerrado. Visita al\npresidente de Silph S.A. en Ciudad\nAzafrán.,,SE
+place@b93ee0d0,JOHTO AND KANTO,JOHTO Y KANTO,,SE
+text@e3a061f6,Team Rocket is gone for good.,El Team Rocket se ha ido para\nsiempre.,,SE
+SE_Journal_Add@40ceb509,Looker's Last Case,El último caso de Handsome,,SE
+text@8227f467,Looker asked you to come back after\nyou win the Sinnoh League. He waits\nin Veilstone City.,Handsome te pidió que volvieras\ntras ganar la Liga de Sinnoh. Te\nespera en Ciudad Rocavelo.,,SE
+text@585aff52,Report to Looker in Veilstone City.,Preséntate ante Handsome en Ciudad\nRocavelo.,,SE
+place@5e024b87,SINNOH · LAKE VERITY,SINNOH · LAGO VERAZ,,SE
+text@6a64dead,Find Mars at Lake Verity.,Busca a Venus en el Lago Veraz.,,SE
+place@efe4caef,SINNOH · LAKE ACUITY,SINNOH · LAGO AGUDEZA,,SE
+text@a76ca93a,Find Jupiter at Lake Acuity.,Busca a Ceres en el Lago Agudeza.,,SE
+place@8dbe2232,SINNOH · LAKE VALOR,SINNOH · LAGO VALOR,,SE
+text@1b443f18,Find Saturn at Lake Valor.,Busca a Saturno en el Lago Valor.,,SE
+text@dbd8be41,Find Charon in Veilstone's Galactic\nWarehouse.,Busca a Plutón en el Almacén\nGalaxia de Rocavelo.,,SE
+text@74ca732b,Report back to Looker in Veilstone\nCity.,Vuelve a informar a Handsome en\nCiudad Rocavelo.,,SE
+text@0d3091fc,Visit the old Galactic Building in\nEterna City.,Visita el viejo Edificio Galaxia de\nCiudad Vetusta.,,SE
+text@afa833d8,Find Cyrus at Galactic HQ in\nVeilstone City.,Busca a Helio en el Edificio Galaxia\nde Ciudad Rocavelo.,,SE
+text@e984f83b,Tell Looker in Veilstone City that\nCyrus has given up.,Dile a Handsome en Ciudad Rocavelo\nque Helio se ha rendido.,,SE
+text@2fd5429b,Looker is keeping something for you\nin Veilstone City.,Handsome te guarda algo en Ciudad\nRocavelo.,,SE
+text@cae32784,Team Galactic's case is closed.,El caso del Equipo Galaxia está\ncerrado.,,SE
+SE_Journal_Add@3319acae,The Seventeen Plates,Las diecisiete Tablas,,SE
+place@5f968156,SINNOH · HALL OF ORIGIN,SINNOH · SALA DEL ORIGEN,,SE
+text@665706ed,The Plates answered in the Hall of\nOrigin. Tell Cynthia in Celestic\nTown what happened.,Las Tablas respondieron en la Sala\ndel Origen. Cuéntale a Cintia en\nPueblo Caelestis lo que ha pasado.,,SE
+text@894cfe25,"You have all seventeen Plates. Take\nthem to the Hall of Origin, beyond\nthe altar of Spear Pillar.","Tienes las diecisiete Tablas.\nLlévalas a la Sala del Origen, más\nallá del altar de las Columnas\nLanza.",,SE
+place@43c147f7,SINNOH · CELESTIC TOWN,SINNOH · PUEBLO CAELESTIS,,SE
+text@b6bed655,Cynthia asked you to gather all\nseventeen Plates. They are scattered\nall over Sinnoh.,Cintia te pidió que reunieras las\ndiecisiete Tablas. Están repartidas\npor todo Sinnoh.,,SE
+SE_Journal_Add@5b2170f2,Lisia's Contest Tour,La gira de Concursos de Ariana,,SE
+text@9b8e907f,You won the finale of Lisia's\nCuteness Contest tour.,Has ganado la final de la gira de\nConcursos de Dulzura de Ariana.,,SE
+text@a4f456b1,Speak to Lisia at the Contest Hall\nand win the tour's finale.,Habla con Ariana en la Sala de\nConcursos y gana la final de la gira.,,SE
+text@162f299f,Ask Juan at the Contest Hall\nand place ahead of Lisia.,Pregunta a Galano en la Sala de\nConcursos y queda por delante de\nAriana.,,SE
+SE_Journal_Add@1bc45945,Echoes of Mt. Coronet,Ecos del Monte Corona,,SE
+text@b0343d87,Cynthia recorded both accounts at\nthe ruins in Celestic Town.,Cintia anotó ambos relatos en las\nruinas de Pueblo Caelestis.,,SE
+text@8708c22c,Speak to Cynthia inside the ruins.\nShe has a question about Mt. Coronet.,Habla con Cintia dentro de las\nruinas. Tiene una pregunta sobre el\nMonte Corona.,,SE
+place@9eb2e535,SINNOH · MT. CORONET,SINNOH · MONTE CORONA,,SE
+text@6ba92fd8,Read the altar at Spear Pillar and\nthe stones deep in Turnback Cave.\nEither inscription can come first.,Lee el altar de las Columnas Lanza y\nlas piedras del fondo de la Cueva\nRetorno. Da igual cuál leas antes.,,SE
+place@1df9e68d,SINNOH · SPEAR PILLAR,SINNOH · COLUMNAS LANZA,,SE
+text@e239b91b,Read the inscription at the altar\non Mt. Coronet.,Lee la inscripción del altar del\nMonte Corona.,,SE
+place@6fa03813,SINNOH · TURNBACK CAVE,SINNOH · CUEVA RETORNO,,SE
+text@fb8fbf3b,Read the stones in the deepest room.\nThe cave entrance is at Sendoff Spring.,Lee las piedras de la sala más\nprofunda. La entrada de la cueva\nestá en la Fuente Despedida.,,SE
+text@2b44c4a4,Take both inscriptions back to\nCynthia inside the ruins.,"Lleva ambas inscripciones a Cintia,\ndentro de las ruinas.",,SE
+sJournalLegends@3514e2f6,Ask the Weather Institute about\nunusual sunlight to find Terra Cave.,Pregunta en el Instituto Meteorológico\npor un sol inusual para encontrar la\nCueva Terrena.,,SE
+sJournalLegends@f627cef0,Ask the Weather Institute about\nheavy rain to find Marine Cave.,Pregunta en el Instituto Meteorológico\npor lluvias intensas para encontrar\nla Cueva Marina.,,SE
+sJournalLegends@4acc7ff3,Return to the summit of Sky Pillar.\nBring a Mach Bike for the cracked\nfloors on this visit.,Vuelve a la cima del Pilar Celeste.\nEsta vez lleva una Bici Carrera para\nlos suelos agrietados.,,SE
+COMPOUND_STRING@19cf73c9,HOENN · FARAWAY ISLAND,HOENN · ISLA SUPREMA,,SE
+COMPOUND_STRING@ee8f14ad,Bring the Old Sea Map to a ferry\nattendant in Slateport or Lilycove.\nLook in the tall grass on the island.,Lleva el Mapa Viejo a un empleado del\nferri de Portual o Calagua. Busca en\nla hierba alta de la isla.,,SE
+COMPOUND_STRING@e79c197d,HOENN · BIRTH ISLAND,HOENN · ISLA ORIGEN,,SE
+COMPOUND_STRING@61348073,Bring the Aurora Ticket to a ferry\nattendant in Slateport or Lilycove.\nFollow the moving triangle.,Lleva el Ori-ticket a un empleado\ndel ferri de Portual o Calagua.\nSigue al triángulo que se mueve.,,SE
+COMPOUND_STRING@bf510680,JOHTO · WHIRL ISLANDS,JOHTO · ISLAS REMOLINO,,SE
+COMPOUND_STRING@01c30beb,Take Jasmine's Silver Wing into the\nWhirl Islands and find the deepest\nchamber.,Lleva el Ala Plateada de Yasmina a\nlas Islas Remolino y encuentra la\ncámara más profunda.,,SE
+COMPOUND_STRING@7fb82352,JOHTO · BELL TOWER,JOHTO · TORRE CAMPANA,,SE
+COMPOUND_STRING@f9457787,Take Morty's Rainbow Wing to the\ntop of the Bell Tower in Ecruteak.,Lleva el Ala Arcoíris de Morti a lo\nalto de la Torre Campana de Iris.,,SE
+COMPOUND_STRING@0b65fcb6,KANTO · SEAFOAM ISLANDS,KANTO · ISLAS ESPUMA,,SE
+COMPOUND_STRING@9d520722,"Search the lowest floor of the\nSeafoam Islands, west of Route 19.","Explora el piso más bajo de las\nIslas Espuma, al oeste de la Ruta 19.",,SE
+COMPOUND_STRING@b05329ce,KANTO · POWER PLANT,KANTO · CENTRAL DE ENERGÍA,,SE
+COMPOUND_STRING@9cdbc2d8,Follow the water on Route 10\nto the Power Plant.,Sigue el agua de la Ruta 10 hasta\nla Central de Energía.,,SE
+COMPOUND_STRING@fe583438,KANTO · CERULEAN CAVE,KANTO · CUEVA CELESTE,,SE
+COMPOUND_STRING@915fb00e,Surf to the cave northwest of\nCerulean City and explore the\nlowest floor.,Surfea hasta la cueva al noroeste de\nCiudad Celeste y explora el piso más\nbajo.,,SE
+COMPOUND_STRING@84502850,SEVII · KINDLE ROAD,SETE · CAMINO CANDENTE,,SE
+COMPOUND_STRING@f259244a,"After Burnet's report, look along\nKindle Road on One Island.","Tras el informe de Pimpinela, busca\npor el Camino Candente de Isla Prima.",,SE
+COMPOUND_STRING@fc592e9e,SEVII · TREASURE BEACH,SETE · PLAYA TESORO,,SE
+COMPOUND_STRING@9e4ba98d,"After Burnet's report, look on\nTreasure Beach on One Island.","Tras el informe de Pimpinela, busca\nen la Playa Tesoro de Isla Prima.",,SE
+COMPOUND_STRING@0eee09db,SEVII · BERRY FOREST,SETE · BOSQUE BAYA,,SE
+COMPOUND_STRING@c27dabe0,"After Burnet's report, explore\nBerry Forest on Three Island.","Tras el informe de Pimpinela, explora\nel Bosque Baya de Isla Tera.",,SE
+COMPOUND_STRING@0ef49e9b,SEVII · MEMORIAL PILLAR,SETE · PILAR RECUERDO,,SE
+COMPOUND_STRING@dbd5b240,"After Burnet's report, head to\nMemorial Pillar from Five Isle Meadow.","Tras el informe de Pimpinela, ve al\nPilar Recuerdo desde el Prado Isla\nInta.",,SE
+COMPOUND_STRING@57800639,SEVII · CAPE BRINK,SETE · CABO EXTREMO,,SE
+COMPOUND_STRING@f81b0208,"After Burnet's report, search\nCape Brink on Two Island.","Tras el informe de Pimpinela, busca\nen el Cabo Extremo de Isla Secunda.",,SE
+COMPOUND_STRING@3e382621,Climb Mt. Coronet to Spear Pillar.\nLook to the left of the altar.,Sube por el Monte Corona hasta las\nColumnas Lanza. Mira a la izquierda\ndel altar.,,SE
+COMPOUND_STRING@cd624693,Climb Mt. Coronet to Spear Pillar.\nLook to the right of the altar.,Sube por el Monte Corona hasta las\nColumnas Lanza. Mira a la derecha\ndel altar.,,SE
+COMPOUND_STRING@64c670fe,Find Turnback Cave past Sendoff\nSpring. Read the pillars to track your\nprogress through the cave.,Busca la Cueva Retorno pasada la\nFuente Despedida. Lee los pilares\npara saber cuánto has avanzado.,,SE
+COMPOUND_STRING@cf0b5cab,"After the Sinnoh League, inspect\nthe altar at Spear Pillar.","Tras la Liga de Sinnoh, examina el\naltar de las Columnas Lanza.",,SE
+text@27721603,Every legendary Pokémon met in this\nregion is in your Pokédex.,Todos los Pokémon legendarios de\nesta región están en tu Pokédex.,,SE
+text@c45e5dc3,Legendary and mythical Pokémon wait\nin far corners of this region. The\nPokédex counts those you caught.,Hay Pokémon legendarios y míticos en\nlos rincones de esta región. La\nPokédex cuenta los que capturaste.,,SE
+LegendCounter@2edc74f5,Legends of Hoenn,Leyendas de Hoenn,,SE
+LegendCounter@2afab746,Legends of Johto,Leyendas de Johto,,SE
+LegendCounter@4cfc1603,Legends of Kanto,Leyendas de Kanto,,SE
+LegendCounter@74a7fdcf,Legends of Sevii,Leyendas de Sete,,SE
+COMPOUND_STRING@a9be8abd,SEVII ISLANDS,ISLAS SETE,,SE
+LegendCounter@501e737e,Legends of Sinnoh,Leyendas de Sinnoh,,SE
+text@9abe42ff,Registered as caught in the Pokédex.,Registrado como capturado en la\nPokédex.,,SE
+COMPOUND_STRING@cb99c6e4,You finished the encounter.\nCaught data is still missing.,Terminaste el encuentro. Aún faltan\nlos datos de captura.,,SE
+SE_Journal_Add@9b1de77f,Journey's End,Fin del viaje,,SE
+place@f03aa64f,MAIN STORY COMPLETE,HISTORIA COMPLETADA,,SE
+text@1f74b437,Norman is proud of you. There's\nstill plenty to see and do in every\nregion.,Norman está orgulloso de ti. Aún\nqueda mucho por ver y hacer en cada\nregión.,,SE
+text@eb963a46,Visit Norman at the Petalburg City\nGym. He wants to hear about your\njourney.,Visita a Norman en el Gimnasio de\nCiudad Petalia. Quiere que le\ncuentes tu viaje.,,SE
