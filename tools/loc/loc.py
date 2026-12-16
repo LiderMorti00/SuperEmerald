@@ -287,6 +287,13 @@ def check_row(cs, file, row, lang, field_text):
         errs.append('unescaped " (write \\")')
     if "{OA}" in tr and not field_text:
         errs.append("{OA} only works in message box text (data/maps, data/scripts, data/text)")
+    known = set(re.findall(r"\{[^}]*\}", en)) | {"{OA}"}
+    for code in sorted(set(re.findall(r"\{[^}]*\}", tr)) - known):
+        words = code[1:-1].split()
+        if not words or "\\" in code or not (words[0] in cs.consts or re.fullmatch(r"0x[0-9A-Fa-f]+", words[0])):
+            errs.append("unknown control code " + code)
+    if tr.count("{") != tr.count("}"):
+        errs.append("unbalanced { }")
     bad = cs.bad_chars(tr)
     if bad:
         errs.append("characters not in charmap.txt: " + " ".join(bad))
