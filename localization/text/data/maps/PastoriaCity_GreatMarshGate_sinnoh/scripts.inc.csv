@@ -1,19 +1,19 @@
 key,en,es,status,notes
-PastoriaCity_GreatMarshGate_Text_SNAsk,Would you like to play the Safari\nGame? It costs ¥500.$,,,
-PastoriaCity_GreatMarshGate_Text_SNPay,"That will be ¥500, please.\pHere are your SAFARI BALLS.$",,,
+PastoriaCity_GreatMarshGate_Text_SNAsk,Would you like to play the Safari\nGame? It costs ¥500.$,¿Quieres jugar al Juego Safari? Cuesta\n¥500.$,,SE
+PastoriaCity_GreatMarshGate_Text_SNPay,"That will be ¥500, please.\pHere are your SAFARI BALLS.$","Son ¥500, por favor.\pAquí tienes tus SAFARI BALLS.$",,SE
 PastoriaCity_GreatMarshGate_Text_SNBalls,{PLAYER} received 30 SAFARI BALLS.$,{PLAYER} recibió 30 Safari Balls.$,,PBH adapted
-PastoriaCity_GreatMarshGate_Text_SNEnjoyMarsh,Please enjoy the Great Marsh!$,,,
-PastoriaCity_GreatMarshGate_Text_SNFull,Your PC boxes are full. Please make\nsome room before you play.$,,,
-PastoriaCity_GreatMarshGate_Text_SNNoMoney,"I'm sorry, but you don't have\nenough money.$",,,
-PastoriaCity_GreatMarshGate_Text_SNGameOver,Your Safari Game is over.\nPlease come again!$,,,
-PastoriaCity_GreatMarshGate_Text_SNLeaveEarly,Are you going to leave the\nGreat Marsh early?$,,,
-PastoriaCity_GreatMarshGate_Text_SNReturnBalls,Please return any SAFARI BALLS\nyou have left.$,,,
-PastoriaCity_GreatMarshGate_Text_PtNpc1_0,"Howdy. You're playing the Safari Game?\pHow would you like to try my game out\nat the same time?\pThe rule--yep, there's only one--is\nreal simple.\pAll you have to do is capture five or\nmore Pokémon in one Safari Game.\pIf you can do that, I'll give you\nsomething real rare!$",,,
-PastoriaCity_GreatMarshGate_Text_PtNpc1_1,"Rare Candies make a Pokémon grow\nstronger in a snap.\pUse 'em well, and come back to the\nGreat Marsh anytime, y'hear?$",,,
-PastoriaCity_GreatMarshGate_Text_SNCowgirlWin,"So, how many Pokémon did you catch in\nyour Safari Game? At least five?\pAyup! You've done that all right! Isn't\nthat something!\pWell, here you are, then.$",,,
-PastoriaCity_GreatMarshGate_Text_SNExplain,"When you enter the Great Marsh, you\nstart with 30 Safari Balls.\pThat's the only kind of Ball you're\nallowed to use in the Safari Game.\pThe game is over when you run out of\nSafari Balls, or when you've walked\p500 steps.\pPlease do enjoy the untamed nature of\nthe Great Marsh!$",,,
-PastoriaCity_GreatMarshGate_Text_SNEnjoy,I see. Enjoy your Safari Game!$,,,
-PastoriaCity_GreatMarshGate_Text_SNFirst,Welcome to the Great Marsh! Is this\nyour first Safari Game?$,,,
-PastoriaCity_GreatMarshGate_Text_SNBinocularsEmpty,No wild Pokémon in sight yet.$,,,
-PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T2,{PLAYER} looked through the\nbinoculars… A wild {STR_VAR_1} can be\lseen in the Great Marsh right now!$,,,
-PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T1,"Use a pair of binoculars to look out\nover the Great Marsh.\pYou can see what kinds of Pokémon can\nbe caught, and where they are.$",,,
+PastoriaCity_GreatMarshGate_Text_SNEnjoyMarsh,Please enjoy the Great Marsh!$,¡Disfruta del Gran Pantano!$,,SE
+PastoriaCity_GreatMarshGate_Text_SNFull,Your PC boxes are full. Please make\nsome room before you play.$,"Las cajas de tu PC están llenas. Haz\nsitio antes de jugar, por favor.$",,SE
+PastoriaCity_GreatMarshGate_Text_SNNoMoney,"I'm sorry, but you don't have\nenough money.$","Lo siento, pero no tienes suficiente\ndinero.$",,SE
+PastoriaCity_GreatMarshGate_Text_SNGameOver,Your Safari Game is over.\nPlease come again!$,Tu Juego Safari ha terminado.\n¡Vuelve cuando quieras!$,,SE
+PastoriaCity_GreatMarshGate_Text_SNLeaveEarly,Are you going to leave the\nGreat Marsh early?$,¿Vas a salir antes del Gran Pantano?$,,SE
+PastoriaCity_GreatMarshGate_Text_SNReturnBalls,Please return any SAFARI BALLS\nyou have left.$,"Devuelve las SAFARI BALLS que te\nqueden, por favor.$",,SE
+PastoriaCity_GreatMarshGate_Text_PtNpc1_0,"Howdy. You're playing the Safari Game?\pHow would you like to try my game out\nat the same time?\pThe rule--yep, there's only one--is\nreal simple.\pAll you have to do is capture five or\nmore Pokémon in one Safari Game.\pIf you can do that, I'll give you\nsomething real rare!$","Hola. ¿Vas a jugar al Juego Safari?\p¿Qué te parece probar a la vez mi\njuego?\pLa regla (sí, solo hay una) es muy\nsencilla.\pSolo tienes que capturar cinco o más\nPokémon en un Juego Safari.\pSi lo consigues, ¡te daré algo muy raro!$",,SE
+PastoriaCity_GreatMarshGate_Text_PtNpc1_1,"Rare Candies make a Pokémon grow\nstronger in a snap.\pUse 'em well, and come back to the\nGreat Marsh anytime, y'hear?$","Los Caramelos Raros hacen que un\nPokémon se fortalezca en un momento.\pÚsalos bien, y vuelve al Gran Pantano\ncuando quieras, ¿eh?$",,SE
+PastoriaCity_GreatMarshGate_Text_SNCowgirlWin,"So, how many Pokémon did you catch in\nyour Safari Game? At least five?\pAyup! You've done that all right! Isn't\nthat something!\pWell, here you are, then.$","Bueno, ¿cuántos Pokémon has capturado\nen tu Juego Safari? ¿Al menos cinco?\p¡Sí, señor! ¡Lo has conseguido! ¡Qué\nbarbaridad!\pBueno, aquí tienes.$",,SE
+PastoriaCity_GreatMarshGate_Text_SNExplain,"When you enter the Great Marsh, you\nstart with 30 Safari Balls.\pThat's the only kind of Ball you're\nallowed to use in the Safari Game.\pThe game is over when you run out of\nSafari Balls, or when you've walked\p500 steps.\pPlease do enjoy the untamed nature of\nthe Great Marsh!$","Al entrar en el Gran Pantano, empiezas\ncon 30 Safari Balls.\pEs el único tipo de Ball que se puede\nusar en el Juego Safari.\pEl juego termina cuando te quedas sin\nSafari Balls o cuando has dado\p500 pasos.\p¡Disfruta de la naturaleza salvaje del\nGran Pantano!$",,SE
+PastoriaCity_GreatMarshGate_Text_SNEnjoy,I see. Enjoy your Safari Game!$,Ya veo. ¡Disfruta del Juego Safari!$,,SE
+PastoriaCity_GreatMarshGate_Text_SNFirst,Welcome to the Great Marsh! Is this\nyour first Safari Game?$,¡Te damos la bienvenida al Gran\nPantano! ¿Es tu primer Juego Safari?$,,SE
+PastoriaCity_GreatMarshGate_Text_SNBinocularsEmpty,No wild Pokémon in sight yet.$,Aún no se ve ningún Pokémon salvaje.$,,SE
+PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T2,{PLAYER} looked through the\nbinoculars… A wild {STR_VAR_1} can be\lseen in the Great Marsh right now!$,{PLAYER} miró por los prismáticos…\n¡Ahora mismo se ve un {STR_VAR_1}\lsalvaje en el Gran Pantano!$,,SE
+PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T1,"Use a pair of binoculars to look out\nover the Great Marsh.\pYou can see what kinds of Pokémon can\nbe caught, and where they are.$",Usa unos prismáticos para mirar el\nGran Pantano.\pVerás qué clases de Pokémon se pueden\ncapturar y dónde están.$,,SE

@@ -1,7 +1,7 @@
 key,en,es,status,notes
-LostTower_3F_Text_LeonardPost,The desire to do battle lingers on…\pDo such spirits of Pokémon still roam\nwithin these walls?$,,,
-LostTower_3F_Text_LeonardDefeat,Hunh?! What was I just doing?!$,,,
-LostTower_3F_Text_LeonardIntro,I can't explain it… Being here compels\nme to battle!$,,,
-LostTower_3F_Text_KirbyPost,I'm not doing my Pokémon any favors by\nruining its memory like this…\pI can't be wallowing around forever. I\ngotta move on and turn the page.$,,,
-LostTower_3F_Text_KirbyDefeat,Gwaaaaaah!$,,,
-LostTower_3F_Text_KirbyIntro,"My Pokémon were taken from me… Team\nGalactic did it…\pEver since, I've never forgiven their\nfaces…$",,,
+LostTower_3F_Text_LeonardPost,The desire to do battle lingers on…\pDo such spirits of Pokémon still roam\nwithin these walls?$,El deseo de luchar persiste…\p¿Aún vagarán entre estas paredes esos\nespíritus de Pokémon?$,,SE
+LostTower_3F_Text_LeonardDefeat,Hunh?! What was I just doing?!$,¡¿Eh?! ¿¡Qué estaba haciendo!?$,,SE
+LostTower_3F_Text_LeonardIntro,I can't explain it… Being here compels\nme to battle!$,No lo puedo explicar… ¡Estar aquí me\nempuja a luchar!$,,SE
+LostTower_3F_Text_KirbyPost,I'm not doing my Pokémon any favors by\nruining its memory like this…\pI can't be wallowing around forever. I\ngotta move on and turn the page.$,No le hago ningún favor a mi Pokémon\nestropeando su recuerdo así…\pNo puedo regodearme en la pena para\nsiempre. Tengo que pasar página.$,,SE
+LostTower_3F_Text_KirbyDefeat,Gwaaaaaah!$,¡Uaaaaaah!$,,SE
+LostTower_3F_Text_KirbyIntro,"My Pokémon were taken from me… Team\nGalactic did it…\pEver since, I've never forgiven their\nfaces…$","Me quitaron a mis Pokémon… Fue el\nEquipo Galaxia…\pDesde entonces, nunca les he\nperdonado…$",,SE

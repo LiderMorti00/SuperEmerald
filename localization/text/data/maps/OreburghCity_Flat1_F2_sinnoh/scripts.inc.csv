@@ -1,6 +1,6 @@
 key,en,es,status,notes
-OreburghCity_Flat1_F2_Text_PtNpc1,Giving nicknames to Pokémon is the\nway to go.\pIt makes you feel as if they're your\nvery own.$,,,
-OreburghCity_Flat1_F2_Text_PtNpc2,But he named our Psyduck “Yellow”\njust because of its color…\pI don't understand the logic behind\nthat at all.$,,,
-OreburghCity_Flat1_F2_Text_PtNpc3,"Are you catching Pokémon? Here, take\nthis if you'd like.$",,,
-OreburghCity_Flat1_F2_Text_PtNpc3_Received,The DUSK BALL is a Poké Ball designed\nfor use in darkness.\pIt works better if you use it at night\nor in a cave.$,,,
-OreburghCity_Flat1_F2_Text_PtNpc4,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Yellow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Duuuck?$,,,
+OreburghCity_Flat1_F2_Text_PtNpc1,Giving nicknames to Pokémon is the\nway to go.\pIt makes you feel as if they're your\nvery own.$,Poner motes a los Pokémon es lo mejor.\pHace que los sientas tuyos de verdad.$,,SE
+OreburghCity_Flat1_F2_Text_PtNpc2,But he named our Psyduck “Yellow”\njust because of its color…\pI don't understand the logic behind\nthat at all.$,Pero llamó “Amarillo” a nuestro Psyduck\nsolo por su color…\pNo entiendo la lógica de eso en\nabsoluto.$,,SE
+OreburghCity_Flat1_F2_Text_PtNpc3,"Are you catching Pokémon? Here, take\nthis if you'd like.$","¿Estás capturando Pokémon? Toma esto,\nsi quieres.$",,SE
+OreburghCity_Flat1_F2_Text_PtNpc3_Received,The DUSK BALL is a Poké Ball designed\nfor use in darkness.\pIt works better if you use it at night\nor in a cave.$,La OCASO BALL es una Poké Ball diseñada\npara usarse a oscuras.\pFunciona mejor si la usas de noche o en\nuna cueva.$,,SE
+OreburghCity_Flat1_F2_Text_PtNpc4,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Yellow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Duuuck?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amarillo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Duuuck?$,,SE

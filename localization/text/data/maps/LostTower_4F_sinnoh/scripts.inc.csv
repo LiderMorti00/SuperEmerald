@@ -1,8 +1,8 @@
 key,en,es,status,notes
-LostTower_4F_Text_RebekahPost,"I won't ever forget the Pokémon that\nI've spent time with, however fleeting.$",,,
-LostTower_4F_Text_RebekahDefeat,My sorrow has deepened…$,,,
-LostTower_4F_Text_RebekahIntro,"I need to shake off my sorrow… Please,\nbattle with me!$",,,
-LostTower_4F_Text_MikeNatPost,That was a good battle.$,,,
-LostTower_4F_Text_MikeNatNotEnough,You need two Pokémon to battle us!$,,,
-LostTower_4F_Text_MikeNatDefeat,I lost!$,,,no-PBH
-LostTower_4F_Text_MikeNatIntro,Let's battle!$,,,
+LostTower_4F_Text_RebekahPost,"I won't ever forget the Pokémon that\nI've spent time with, however fleeting.$","Nunca olvidaré a los Pokémon con los\nque he pasado tiempo, por breve que\lfuera.$",,SE
+LostTower_4F_Text_RebekahDefeat,My sorrow has deepened…$,Mi pena se ha hecho más honda…$,,SE
+LostTower_4F_Text_RebekahIntro,"I need to shake off my sorrow… Please,\nbattle with me!$","Tengo que sacudirme la pena… ¡Por\nfavor, lucha conmigo!$",,SE
+LostTower_4F_Text_MikeNatPost,That was a good battle.$,Ha sido un buen combate.$,,SE
+LostTower_4F_Text_MikeNatNotEnough,You need two Pokémon to battle us!$,¡Necesitas dos Pokémon para luchar\ncontra nosotros!$,,SE
+LostTower_4F_Text_MikeNatDefeat,I lost!$,¡He perdido!$,,SE
+LostTower_4F_Text_MikeNatIntro,Let's battle!$,¡Luchemos!$,,SE

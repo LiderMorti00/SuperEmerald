@@ -1,25 +1,25 @@
 key,en,es,status,notes
-OreburghCity_MiningMuseum_Text_PtNpc1_0,Whoa! So this is coal? I never expected\nsomething this big!\pAnd that color! It really is as black as\nthey say!$,,,
-OreburghCity_MiningMuseum_Text_PtNpc2_0,Wow! The Pokémon that carried this\nmust be terribly strong!$,,,
-OreburghCity_MiningMuseum_Text_PtNpc3_0,"Well, how about that!\pThe Oreburgh Mine extends under the\nseafloor!$",,,
-OreburghCity_MiningMuseum_EventScript_SNFossil_None,"Bring me a Fossil, any Fossil! The\nUNDERGROUND Man in Eterna City digs\lthem up, you know.$",,,
-OreburghCity_MiningMuseum_EventScript_SNFossil_Care,"Take good care of it, yes!$",,,
-OreburghCity_MiningMuseum_EventScript_SNFossil_Got,{PLAYER} received {STR_VAR_2}!$,,,
-OreburghCity_MiningMuseum_EventScript_SNFossil_Work,"Very well! Now, the extraction!$",,,
-OreburghCity_MiningMuseum_EventScript_SNFossil_FullT,"You have no room for another Pokémon!\nMake some room, please.$",,,
-OreburghCity_MiningMuseum_EventScript_SNFossil_Ask,Ah! That is a {STR_VAR_1}! A {STR_VAR_2}\nsleeps inside it! Shall I restore it?$,,,
-OreburghCity_MiningMuseum_EventScript_SNFossil_Hello,"I am the one who brings Fossils back to\nlife! Show me a Fossil, and I will\lextract the Pokémon within it, yes!$",,,
-OreburghCity_MiningMuseum_Text_PtNpc5_0,Hello! Welcome to the Oreburgh Mining\nMuseum!$,,,
-OreburghCity_MiningMuseum_Text_PtNpc6_0,"It's a little far from here, but there is\na city called Eterna City.\pI've heard a curious person named the\nUNDERGROUND Man lives there.\pWith a name like that, he must be an\nauthority on the UNDERGROUND.$",,,
-OreburghCity_MiningMuseum_Text_PtNpc7_0,"Mining must take a strong mind, not\njust a tough body.\pThink about it. You're in darkness,\ndigging desperately through rock.$",,,
-OreburghCity_MiningMuseum_Text_PtSign7,Samples of coal from different regions\nare displayed.$,,,
-OreburghCity_MiningMuseum_Text_PtSign9,The box contains categorized samples\nof coal.$,,,
-OreburghCity_MiningMuseum_Text_PtSign1,"How Coal Is Made 1\p“In a time long before history,\nvegetative matter was swept along\pby rain and rivers. It came to be buried\nunder the ground.”$",,,
-OreburghCity_MiningMuseum_Text_PtSign3,How Coal Is Made 2\p“The buried plant matter was forced\never deeper under the ground\pdue to tremors and fissures caused by\nthe shifting landmasses.”$,,,
-OreburghCity_MiningMuseum_Text_PtSign5,"How Coal Is Made 3\p“Deep under the ground, the plant\nmatter was subjected to heavy\ppressure and the heat of magma. It\ngradually turned into coal.”$",,,
-OreburghCity_MiningMuseum_Text_PtSign17,The everyday items and tools of past\nmine workers are displayed.$,,,
-OreburghCity_MiningMuseum_Text_PtSign11,Different kinds of lamps are displayed.\pThey appear to have been worn on\nsomeone's head while underground.$,,,
-OreburghCity_MiningMuseum_Text_PtSign14,Badly scarred wooden tools are\ndisplayed.\pThey apparently dug out coal using\nthese tools in the olden days.$,,,
-OreburghCity_MiningMuseum_Text_SNCoalLump,An enormous lump of coal dug out of\nthe Oreburgh Mine is on display.\pIt's as black as can be!$,,,
-OreburghCity_MiningMuseum_Text_PtNpc8_0,The history of Oreburgh Mine…\pYou could call it a history of effort\nand friendship between people and\lPokémon.$,,,
-OreburghCity_MiningMuseum_Text_SNRocket,"A model of a rocket is on display.\p“Someday, fuel made from Oreburgh\ncoal may launch rockets like this.”$",,,
+OreburghCity_MiningMuseum_Text_PtNpc1_0,Whoa! So this is coal? I never expected\nsomething this big!\pAnd that color! It really is as black as\nthey say!$,¡Hala! ¿Así que esto es carbón? ¡No\nesperaba algo tan grande!\p¡Y ese color! ¡De verdad es tan negro\ncomo dicen!$,,SE
+OreburghCity_MiningMuseum_Text_PtNpc2_0,Wow! The Pokémon that carried this\nmust be terribly strong!$,¡Hala! ¡El Pokémon que cargó con esto\ndebe de ser fortísimo!$,,SE
+OreburghCity_MiningMuseum_Text_PtNpc3_0,"Well, how about that!\pThe Oreburgh Mine extends under the\nseafloor!$","¡Vaya, mira tú!\p¡La Mina de Pirita se extiende bajo el\nfondo del mar!$",,SE
+OreburghCity_MiningMuseum_EventScript_SNFossil_None,"Bring me a Fossil, any Fossil! The\nUNDERGROUND Man in Eterna City digs\lthem up, you know.$","¡Tráeme un fósil, el que sea! El HOMBRE\nTOPO de Ciudad Vetusta los desentierra,\l¿sabes?$",,SE
+OreburghCity_MiningMuseum_EventScript_SNFossil_Care,"Take good care of it, yes!$","¡Cuídalo bien, sí!$",,SE
+OreburghCity_MiningMuseum_EventScript_SNFossil_Got,{PLAYER} received {STR_VAR_2}!$,¡{PLAYER} recibió {STR_VAR_2}!$,,SE
+OreburghCity_MiningMuseum_EventScript_SNFossil_Work,"Very well! Now, the extraction!$","¡Muy bien! ¡Ahora, la extracción!$",,SE
+OreburghCity_MiningMuseum_EventScript_SNFossil_FullT,"You have no room for another Pokémon!\nMake some room, please.$","¡No tienes sitio para otro Pokémon!\nHaz sitio, por favor.$",,SE
+OreburghCity_MiningMuseum_EventScript_SNFossil_Ask,Ah! That is a {STR_VAR_1}! A {STR_VAR_2}\nsleeps inside it! Shall I restore it?$,¡Ah! ¡Es un {STR_VAR_1}! ¡Dentro duerme\nun {STR_VAR_2}! ¿Lo restauro?$,,SE
+OreburghCity_MiningMuseum_EventScript_SNFossil_Hello,"I am the one who brings Fossils back to\nlife! Show me a Fossil, and I will\lextract the Pokémon within it, yes!$","¡Soy quien devuelve los fósiles a la\nvida! ¡Enséñame un fósil y extraeré el\lPokémon que contiene, sí!$",,SE
+OreburghCity_MiningMuseum_Text_PtNpc5_0,Hello! Welcome to the Oreburgh Mining\nMuseum!$,¡Hola! ¡Te damos la bienvenida al Museo\nde la Minería de Pirita!$,,SE
+OreburghCity_MiningMuseum_Text_PtNpc6_0,"It's a little far from here, but there is\na city called Eterna City.\pI've heard a curious person named the\nUNDERGROUND Man lives there.\pWith a name like that, he must be an\nauthority on the UNDERGROUND.$","Está un poco lejos de aquí, pero hay\nuna ciudad llamada Ciudad Vetusta.\pHe oído que allí vive un tipo curioso\nllamado el HOMBRE TOPO.\pCon ese nombre, debe de ser toda una\nautoridad en el SUBSUELO.$",,SE
+OreburghCity_MiningMuseum_Text_PtNpc7_0,"Mining must take a strong mind, not\njust a tough body.\pThink about it. You're in darkness,\ndigging desperately through rock.$","La minería exige una mente fuerte, no\nsolo un cuerpo duro.\pPiénsalo. Estás a oscuras, excavando\ndesesperadamente en la roca.$",,SE
+OreburghCity_MiningMuseum_Text_PtSign7,Samples of coal from different regions\nare displayed.$,Hay muestras de carbón de distintas\nregiones expuestas.$,,SE
+OreburghCity_MiningMuseum_Text_PtSign9,The box contains categorized samples\nof coal.$,La caja contiene muestras de carbón\nclasificadas.$,,SE
+OreburghCity_MiningMuseum_Text_PtSign1,"How Coal Is Made 1\p“In a time long before history,\nvegetative matter was swept along\pby rain and rivers. It came to be buried\nunder the ground.”$","Cómo se forma el carbón 1\p“En una época muy anterior a la\nhistoria, la materia vegetal fue\parrastrada por la lluvia y los ríos.\nAcabó enterrada bajo tierra”.$",,SE
+OreburghCity_MiningMuseum_Text_PtSign3,How Coal Is Made 2\p“The buried plant matter was forced\never deeper under the ground\pdue to tremors and fissures caused by\nthe shifting landmasses.”$,Cómo se forma el carbón 2\p“La materia vegetal enterrada se\nhundió cada vez más bajo tierra\ppor los temblores y grietas causados\npor el movimiento de los continentes”.$,,SE
+OreburghCity_MiningMuseum_Text_PtSign5,"How Coal Is Made 3\p“Deep under the ground, the plant\nmatter was subjected to heavy\ppressure and the heat of magma. It\ngradually turned into coal.”$","Cómo se forma el carbón 3\p“En lo hondo de la tierra, la materia\nvegetal sufrió una gran\ppresión y el calor del magma. Poco a\npoco se convirtió en carbón”.$",,SE
+OreburghCity_MiningMuseum_Text_PtSign17,The everyday items and tools of past\nmine workers are displayed.$,Hay objetos cotidianos y herramientas\nde antiguos mineros expuestos.$,,SE
+OreburghCity_MiningMuseum_Text_PtSign11,Different kinds of lamps are displayed.\pThey appear to have been worn on\nsomeone's head while underground.$,Hay distintos tipos de lámparas\nexpuestas.\pParece que se llevaban en la cabeza\nbajo tierra.$,,SE
+OreburghCity_MiningMuseum_Text_PtSign14,Badly scarred wooden tools are\ndisplayed.\pThey apparently dug out coal using\nthese tools in the olden days.$,Hay herramientas de madera muy\nestropeadas expuestas.\pAntiguamente sacaban el carbón con\nestas herramientas.$,,SE
+OreburghCity_MiningMuseum_Text_SNCoalLump,An enormous lump of coal dug out of\nthe Oreburgh Mine is on display.\pIt's as black as can be!$,Hay expuesto un enorme trozo de carbón\nextraído de la Mina de Pirita.\p¡Es negrísimo!$,,SE
+OreburghCity_MiningMuseum_Text_PtNpc8_0,The history of Oreburgh Mine…\pYou could call it a history of effort\nand friendship between people and\lPokémon.$,La historia de la Mina de Pirita…\pPodría llamarse una historia de\nesfuerzo y amistad entre personas y\lPokémon.$,,SE
+OreburghCity_MiningMuseum_Text_SNRocket,"A model of a rocket is on display.\p“Someday, fuel made from Oreburgh\ncoal may launch rockets like this.”$","Hay expuesta una maqueta de un cohete.\p“Algún día, el combustible del carbón de\nPirita podría lanzar cohetes así”.$",,SE

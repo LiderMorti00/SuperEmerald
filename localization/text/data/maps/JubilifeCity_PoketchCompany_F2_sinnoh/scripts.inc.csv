@@ -1,5 +1,5 @@
 key,en,es,status,notes
 JubilifeCity_PoketchCompany_F2_Text_PtNpc1,We'll try to think like a trainer and\nfind what PokéNav apps would be good.$,Intentaremos pensar como alguien que\nentrena para encontrar qué\laplicaciones de PokéNav vendrían bien.$,,SE
 JubilifeCity_PoketchCompany_F2_Text_PtNpc2,My child runs the PokéNav branch\nhere in Jubilife.\pWe get visitors from Hoenn who\nalready know every menu.\pI still ask for help finding the\nmap sometimes!$,Mi hijo dirige la sucursal de PokéNav\naquí en Jubileo.\pNos visita gente de Hoenn que ya se\nsabe todos los menús.\p¡Yo aún pido ayuda para encontrar el\nmapa a veces!$,,SE
-JubilifeCity_PoketchCompany_F2_Text_PtNpc3,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cleffy?$,,,
-JubilifeCity_PoketchCompany_F2_Text_PtNpc4,{TEXT_COLORS RED LIGHT_RED WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Patchii?$,,,
+JubilifeCity_PoketchCompany_F2_Text_PtNpc3,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cleffy?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cleffy?$,,SE
+JubilifeCity_PoketchCompany_F2_Text_PtNpc4,{TEXT_COLORS RED LIGHT_RED WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Patchii?$,{TEXT_COLORS RED LIGHT_RED WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Patchii?$,,SE

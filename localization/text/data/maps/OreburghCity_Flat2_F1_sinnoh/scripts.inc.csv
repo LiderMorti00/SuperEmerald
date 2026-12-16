@@ -1,10 +1,10 @@
 key,en,es,status,notes
-OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Thanks,Thank you! Please take good care of my\nPOKéMON!$,,,
-OreburghCity_Flat2_F1_EventScript_SNTradeKazza_WrongT,That's not a {STR_VAR_1}…$,,,
-OreburghCity_Flat2_F1_EventScript_SNTradeKazza_NoT,Oh… That's too bad.$,,,
-OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Ask,Do you have a {STR_VAR_1}? Would you\ntrade it for my {STR_VAR_2}?$,,,
-OreburghCity_Flat2_F1_EventScript_SNTradeKazza_DoneT,"Our Pokémon are getting along great\nwith their new trainers, don't you\lthink?$",,,
-OreburghCity_Flat2_F1_Text_PtNpc2_Yes,"Really?! …Wait.\pMy Abra just teleported behind me.\nI don't think it wants to go…\pSorry, never mind! Forget I asked!$",,,
-OreburghCity_Flat2_F1_Text_PtNpc2_No,"Oh, OK… Well, I can't make you trade\nme.\pBut if you change your mind, I'll be\nright here waiting!$",,,
-OreburghCity_Flat2_F1_Text_PtNpc2,"Listen, listen. Do you have a Pokémon\ncalled Machop?\pWould you be willing to trade your\nMachop for my Abra?$",,,
-OreburghCity_Flat2_F1_Text_PtNpc3,"When you trade a Pokémon, the item\nit's holding is traded as well.\pThat's pretty cool, huh?\pIt means you can send an item as a\ngift along with your Pokémon in a\ltrade!$",,,
+OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Thanks,Thank you! Please take good care of my\nPOKéMON!$,"¡Gracias! ¡Cuida bien de mi POKéMON,\npor favor!$",,SE
+OreburghCity_Flat2_F1_EventScript_SNTradeKazza_WrongT,That's not a {STR_VAR_1}…$,Eso no es un {STR_VAR_1}…$,,SE
+OreburghCity_Flat2_F1_EventScript_SNTradeKazza_NoT,Oh… That's too bad.$,Oh… Qué pena.$,,SE
+OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Ask,Do you have a {STR_VAR_1}? Would you\ntrade it for my {STR_VAR_2}?$,¿Tienes un {STR_VAR_1}? ¿Me lo cambias\npor mi {STR_VAR_2}?$,,SE
+OreburghCity_Flat2_F1_EventScript_SNTradeKazza_DoneT,"Our Pokémon are getting along great\nwith their new trainers, don't you\lthink?$","Nuestros Pokémon se llevan genial con\nsus nuevos Entrenadores, ¿no crees?$",,SE
+OreburghCity_Flat2_F1_Text_PtNpc2_Yes,"Really?! …Wait.\pMy Abra just teleported behind me.\nI don't think it wants to go…\pSorry, never mind! Forget I asked!$","¿¡De verdad!? …Espera.\pMi Abra se acaba de teletransportar\ndetrás de mí. No creo que quiera irse…\p¡Perdona, olvídalo! ¡Haz como si no te\nlo hubiera pedido!$",,SE
+OreburghCity_Flat2_F1_Text_PtNpc2_No,"Oh, OK… Well, I can't make you trade\nme.\pBut if you change your mind, I'll be\nright here waiting!$","Oh, vale… Bueno, no puedo obligarte a\ncambiar.\p¡Pero si cambias de idea, aquí estaré\nesperando!$",,SE
+OreburghCity_Flat2_F1_Text_PtNpc2,"Listen, listen. Do you have a Pokémon\ncalled Machop?\pWould you be willing to trade your\nMachop for my Abra?$","Oye, oye. ¿Tienes un Pokémon llamado\nMachop?\p¿Me cambiarías tu Machop por mi Abra?$",,SE
+OreburghCity_Flat2_F1_Text_PtNpc3,"When you trade a Pokémon, the item\nit's holding is traded as well.\pThat's pretty cool, huh?\pIt means you can send an item as a\ngift along with your Pokémon in a\ltrade!$","Cuando intercambias un Pokémon, el\nobjeto que lleva también se\lintercambia.\pEs genial, ¿eh?\p¡Así puedes enviar un objeto como\nregalo junto con tu Pokémon!$",,SE

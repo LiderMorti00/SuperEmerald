@@ -1,9 +1,9 @@
 key,en,es,status,notes
-OreburghGate_1F_Text_DianaPost,Getting through that cave feels like\nan adventure.$,,,
-OreburghGate_1F_Text_DianaDefeat,"Well, I guess losing is something to\ncommemorate, too…$",,,
-OreburghGate_1F_Text_DianaIntro,"To celebrate my getting through this\ncave, I'm going to battle you!$",,,
-OreburghGate_1F_Text_CurtisPost,Pokémon can appear anywhere in a\ncave. It's not like the tall grass by\lroads.$,,,
-OreburghGate_1F_Text_CurtisDefeat,Hmm… Insufficiently raised?$,,,
-OreburghGate_1F_Text_CurtisIntro,We trainers will accept challenges\nanywhere! It's what we do.$,,,
-OreburghGate_1F_Text_PtNpc1,"Those stairs up north lead down to\nthe gate's basement.\pThere's treasure down there, but\nyou'll need ROCK SMASH and STRENGTH\lto reach all of it!$",,,
-OreburghGate_1F_Text_Hiker,"That PokéNav! That look on your face!\nYou're new around here, aren't you?\pBut it's all good! You're a new fellow\nfriend of Pokémon!\pIf your Pokémon know ROCK SMASH, the\nboulders in this gate are no problem.\pWith your Hoenn badges, they can\nalready use it outside of battle!$",,,
+OreburghGate_1F_Text_DianaPost,Getting through that cave feels like\nan adventure.$,Atravesar esa cueva parece toda una\naventura.$,,SE
+OreburghGate_1F_Text_DianaDefeat,"Well, I guess losing is something to\ncommemorate, too…$","Bueno, supongo que perder también es\nalgo digno de celebrar…$",,SE
+OreburghGate_1F_Text_DianaIntro,"To celebrate my getting through this\ncave, I'm going to battle you!$","¡Para celebrar que he atravesado esta\ncueva, voy a luchar contigo!$",,SE
+OreburghGate_1F_Text_CurtisPost,Pokémon can appear anywhere in a\ncave. It's not like the tall grass by\lroads.$,"En una cueva, los Pokémon pueden\naparecer en cualquier sitio. No es como\lla hierba alta de los caminos.$",,SE
+OreburghGate_1F_Text_CurtisDefeat,Hmm… Insufficiently raised?$,Mmm… ¿Poco entrenamiento?$,,SE
+OreburghGate_1F_Text_CurtisIntro,We trainers will accept challenges\nanywhere! It's what we do.$,¡Los Entrenadores aceptamos desafíos\nen cualquier sitio! Es lo nuestro.$,,SE
+OreburghGate_1F_Text_PtNpc1,"Those stairs up north lead down to\nthe gate's basement.\pThere's treasure down there, but\nyou'll need ROCK SMASH and STRENGTH\lto reach all of it!$","Esa escalera del norte baja al sótano\nde la puerta.\pAhí abajo hay tesoros, ¡pero te harán\nfalta GOLPE ROCA y FUERZA para\lllegar a todos!$",,SE
+OreburghGate_1F_Text_Hiker,"That PokéNav! That look on your face!\nYou're new around here, aren't you?\pBut it's all good! You're a new fellow\nfriend of Pokémon!\pIf your Pokémon know ROCK SMASH, the\nboulders in this gate are no problem.\pWith your Hoenn badges, they can\nalready use it outside of battle!$","¡Ese PokéNav! ¡Esa cara! No eres de por\naquí, ¿verdad?\p¡Pero no pasa nada! ¡Ya formas\nparte de los amigos de los Pokémon!\pSi tus Pokémon conocen GOLPE ROCA, las\nrocas de esta puerta no son problema.\p¡Con tus medallas de Hoenn ya pueden\nusarlo fuera de los combates!$",,SE

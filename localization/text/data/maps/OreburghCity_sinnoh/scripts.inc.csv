@@ -1,22 +1,22 @@
 key,en,es,status,notes
-OreburghCity_Text_PtNpc1,Up ahead there's a huge mountain that\ntowers above everything.\pIt divides Sinnoh into two distinct\nhalves.$,,,
-OreburghCity_Text_PtNpc2,"Roark, our gym leader, works in the\nmine whenever he isn't at the gym.$",,,
-OreburghCity_Text_PtNpc3,Everyone's proud of the mine.\pThey're digging for coal under the sea\nas we speak…\pIt's amazing how they do it!$,,,
-OreburghCity_Text_PtNpc4,"Have you met Roark yet?\pHe may be young, but he's one tough\ngym leader!$",,,
-OreburghCity_Text_PtNpc5,These vents exchange the hot air\ndown below with the fresh air outside.\pLooking down them gives me the urge\nto start yelling into 'em! Hello!$,,,
-OreburghCity_Text_PtNpc6_After,Feeling hale and hearty puts a smile\non my face. And that makes me happy.$,,,
-OreburghCity_Text_PtNpc6,"There's no question. This is hard, hard\nwork.\pBut working alongside Pokémon… It\ngives me a boost somehow.\pHere, take one of these.$",,,
-OreburghCity_Text_PtNpc7,"When I run around with my Running\nShoes on, I'm the center of attention!\p…At least that's what it feels like.\nThere's always someone looking at me.$",,,
-OreburghCity_Text_PtNpc8,This pile of dirty sand is called a slag\nheap.\pIt's the waste from sorting coal.$,,,
-OreburghCity_Text_PtNpc9,"Chop, chop, Machop! Chop, chop away on\nrocks! -~$",,,
-OreburghCity_Text_PtNpc10,Have you seen the vents? They\nrelease steam from down below.$,,,
-OreburghCity_Text_PtNpc11,"TMs are single use only, but HMs can be\nused over and over.\pIt's tricky trying to decide which\nPokémon should learn what moves.$",,,
-OreburghCity_Text_PtNpc12,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Macho! Chopo!$,,,
-OreburghCity_Text_PtNpc13,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pigyooh!$,,,
-OreburghCity_Text_PtNpc14,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwooh! Gogogooh!$,,,
-OreburghCity_Text_PtNpc15,"Natural time capsules buried many,\nmany years ago…\pThat's what Fossils are.$",,,
-OreburghCity_Text_Sign4,Oreburgh City\pThe energetic town of coal.$,,,
-OreburghCity_Text_Sign6,Oreburgh City POKéMON GYM\pLeader: Roark\pThe rock-solid POKéMON pro!$,,,
-OreburghCity_Text_Sign7,Oreburgh Mine\pCoal mining site. Watch your step!$,,,
-OreburghCity_Text_Sign3,Oreburgh Gate$,,,
-OreburghCity_Text_Sign5,Oreburgh City POKéMON GYM\pLeader: Roark\pThe rock-hard TRAINER!$,,,
+OreburghCity_Text_PtNpc1,Up ahead there's a huge mountain that\ntowers above everything.\pIt divides Sinnoh into two distinct\nhalves.$,Más adelante hay una enorme montaña\nque se alza sobre todo.\pDivide Sinnoh en dos mitades\nclaramente distintas.$,,SE
+OreburghCity_Text_PtNpc2,"Roark, our gym leader, works in the\nmine whenever he isn't at the gym.$","Roco, nuestro Líder, trabaja en la mina\ncuando no está en el Gimnasio.$",,SE
+OreburghCity_Text_PtNpc3,Everyone's proud of the mine.\pThey're digging for coal under the sea\nas we speak…\pIt's amazing how they do it!$,Todo el mundo está orgulloso de la\nmina.\pAhora mismo están extrayendo carbón\nbajo el mar…\p¡Es increíble cómo lo hacen!$,,SE
+OreburghCity_Text_PtNpc4,"Have you met Roark yet?\pHe may be young, but he's one tough\ngym leader!$","¿Ya conoces a Roco?\p¡Puede que sea joven, pero es un Líder\nde Gimnasio muy duro!$",,SE
+OreburghCity_Text_PtNpc5,These vents exchange the hot air\ndown below with the fresh air outside.\pLooking down them gives me the urge\nto start yelling into 'em! Hello!$,Estos respiraderos intercambian el aire\ncaliente de abajo por el aire fresco de\lfuera.\p¡Al mirarlos me dan ganas de gritar por\nellos! ¡Holaaa!$,,SE
+OreburghCity_Text_PtNpc6_After,Feeling hale and hearty puts a smile\non my face. And that makes me happy.$,Sentirme sano y fuerte me hace sonreír.\nY eso me hace feliz.$,,SE
+OreburghCity_Text_PtNpc6,"There's no question. This is hard, hard\nwork.\pBut working alongside Pokémon… It\ngives me a boost somehow.\pHere, take one of these.$","No hay duda. Es un trabajo muy, muy\nduro.\pPero trabajar junto a los Pokémon…\nMe da ánimos, no sé cómo.\pToma, coge uno de estos.$",,SE
+OreburghCity_Text_PtNpc7,"When I run around with my Running\nShoes on, I'm the center of attention!\p…At least that's what it feels like.\nThere's always someone looking at me.$","Cuando corro con mis Deportivas, ¡soy\nel centro de atención!\p…Al menos eso parece. Siempre hay\nalguien mirándome.$",,SE
+OreburghCity_Text_PtNpc8,This pile of dirty sand is called a slag\nheap.\pIt's the waste from sorting coal.$,Este montón de arena sucia se llama\nescombrera.\pSon los residuos de clasificar el\ncarbón.$,,SE
+OreburghCity_Text_PtNpc9,"Chop, chop, Machop! Chop, chop away on\nrocks! -~$","¡Pica, pica, Machop! ¡Pica, pica las\nrocas! -~$",,SE
+OreburghCity_Text_PtNpc10,Have you seen the vents? They\nrelease steam from down below.$,¿Has visto los respiraderos? Sueltan\nvapor de ahí abajo.$,,SE
+OreburghCity_Text_PtNpc11,"TMs are single use only, but HMs can be\nused over and over.\pIt's tricky trying to decide which\nPokémon should learn what moves.$","Las MT son de un solo uso, pero las MO\nse pueden usar una y otra vez.\pCuesta decidir qué Pokémon debe\naprender qué movimientos.$",,SE
+OreburghCity_Text_PtNpc12,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Macho! Chopo!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Macho! ¡Chopo!$,,SE
+OreburghCity_Text_PtNpc13,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pigyooh!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pigyuuh!$,,SE
+OreburghCity_Text_PtNpc14,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwooh! Gogogooh!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Guooh! ¡Gogogooh!$,,SE
+OreburghCity_Text_PtNpc15,"Natural time capsules buried many,\nmany years ago…\pThat's what Fossils are.$","Cápsulas del tiempo naturales,\nenterradas hace muchísimos años…\pEso son los fósiles.$",,SE
+OreburghCity_Text_Sign4,Oreburgh City\pThe energetic town of coal.$,Ciudad Pirita\pLa enérgica ciudad del carbón.$,,SE
+OreburghCity_Text_Sign6,Oreburgh City POKéMON GYM\pLeader: Roark\pThe rock-solid POKéMON pro!$,GIMNASIO POKéMON DE CIUDAD PIRITA\pLíder: Roco\p¡El experto POKéMON duro como la roca!$,,SE
+OreburghCity_Text_Sign7,Oreburgh Mine\pCoal mining site. Watch your step!$,Mina de Pirita\pExplotación de carbón. ¡Cuidado dónde\npisas!$,,SE
+OreburghCity_Text_Sign3,Oreburgh Gate$,Puerta de Pirita$,,SE
+OreburghCity_Text_Sign5,Oreburgh City POKéMON GYM\pLeader: Roark\pThe rock-hard TRAINER!$,GIMNASIO POKéMON DE CIUDAD PIRITA\pLíder: Roco\p¡El ENTRENADOR duro como la roca!$,,SE

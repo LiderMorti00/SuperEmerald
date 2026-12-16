@@ -1,11 +1,11 @@
 key,en,es,status,notes
-MtCoronet_1F_TunnelRoom_Text_GruntPost,"Mt. Coronet…\pI might be just a grunt, but even I can\ntell it has a weird energy!$",,,
-MtCoronet_1F_TunnelRoom_Text_GruntDefeat,Where do you get that power?!$,,,
-MtCoronet_1F_TunnelRoom_Text_GruntIntro,"A trainer? All the way down here?\nOK, let's see how tough you are.$",,,
-MtCoronet_1F_TunnelRoom_Text_Grunt2Post,"The closer you are to the peak, the\ncloser you are to space!\pI still come up here to think about\nwhat Team Galactic left behind.$",,,
-MtCoronet_1F_TunnelRoom_Text_Grunt2Defeat,You turned the tables on me… I call\ninterference…$,,,
-MtCoronet_1F_TunnelRoom_Text_Grunt2Intro,"Team Galactic may be finished, but\nI can still battle!$",,,
-MtCoronet_1F_TunnelRoom_Text_Grunt3Post,Someone's joy is another person's\nsorrow…\pEveryone be happy and laughing? How\nridiculous!\pTeam Galactic should be doing all the\nlaughing!$,,,
-MtCoronet_1F_TunnelRoom_Text_Grunt3Defeat,"See? You've left me brokenhearted,\ntoo…$",,,
-MtCoronet_1F_TunnelRoom_Text_Grunt3Intro,"Say, listen, do you realize you're\nbreaking hearts by being successful?\pSome of us still haven't moved on\nsince Team Galactic fell.$",,,
-MtCoronet_1F_TunnelRoom_Text_PtNpc1,I used to wear a Galactic uniform.\pI come here to hike now. I knew\nthese tunnels better than I knew\lwhat our boss was planning.\pSome of the others still train here.\nI just like the quiet.$,,,
+MtCoronet_1F_TunnelRoom_Text_GruntPost,"Mt. Coronet…\pI might be just a grunt, but even I can\ntell it has a weird energy!$","El Monte Corona…\p¡Puede que solo sea un recluta, pero\nhasta yo noto que tiene una energía\lrara!$",,SE
+MtCoronet_1F_TunnelRoom_Text_GruntDefeat,Where do you get that power?!$,¿¡De dónde sacas ese poder!?$,,SE
+MtCoronet_1F_TunnelRoom_Text_GruntIntro,"A trainer? All the way down here?\nOK, let's see how tough you are.$","¿Alguien que entrena? ¿Aquí abajo?\nVale, veamos lo fuerte que eres.$",,SE
+MtCoronet_1F_TunnelRoom_Text_Grunt2Post,"The closer you are to the peak, the\ncloser you are to space!\pI still come up here to think about\nwhat Team Galactic left behind.$","¡Cuanto más cerca de la cima, más\ncerca del espacio!\pTodavía subo aquí a pensar en lo que\ndejó atrás el Equipo Galaxia.$",,SE
+MtCoronet_1F_TunnelRoom_Text_Grunt2Defeat,You turned the tables on me… I call\ninterference…$,Le has dado la vuelta a la tortilla…\n¡Eso es trampa…!$,,SE
+MtCoronet_1F_TunnelRoom_Text_Grunt2Intro,"Team Galactic may be finished, but\nI can still battle!$","¡Puede que el Equipo Galaxia se haya\nacabado, pero yo aún puedo luchar!$",,SE
+MtCoronet_1F_TunnelRoom_Text_Grunt3Post,Someone's joy is another person's\nsorrow…\pEveryone be happy and laughing? How\nridiculous!\pTeam Galactic should be doing all the\nlaughing!$,La alegría de uno es la pena de otro…\p¿Todo el mundo feliz y riendo? ¡Qué\nridículo!\p¡El que debería reírse es el Equipo\nGalaxia!$,,SE
+MtCoronet_1F_TunnelRoom_Text_Grunt3Defeat,"See? You've left me brokenhearted,\ntoo…$",¿Ves? Tú también me has roto el\ncorazón…$,,SE
+MtCoronet_1F_TunnelRoom_Text_Grunt3Intro,"Say, listen, do you realize you're\nbreaking hearts by being successful?\pSome of us still haven't moved on\nsince Team Galactic fell.$","Oye, escucha, ¿te das cuenta de que\nrompes corazones con tus éxitos?\pAlgunos aún no lo hemos superado desde\nque cayó el Equipo Galaxia.$",,SE
+MtCoronet_1F_TunnelRoom_Text_PtNpc1,I used to wear a Galactic uniform.\pI come here to hike now. I knew\nthese tunnels better than I knew\lwhat our boss was planning.\pSome of the others still train here.\nI just like the quiet.$,Antes llevaba el uniforme Galaxia.\pAhora vengo aquí de excursión. Conocía\nestos túneles mejor que los planes de\lnuestro jefe.\pAlgunos de los otros aún entrenan aquí.\nA mí solo me gusta la tranquilidad.$,,SE
