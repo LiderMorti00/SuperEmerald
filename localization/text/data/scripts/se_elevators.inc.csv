@@ -1,3 +1,3 @@
 key,en,es,status,notes
-SE_Text_LighthouseTop,TOP$,,,
-SE_Text_ElevatorWhichFloor,Which floor would you like?$,,,
+SE_Text_LighthouseTop,TOP$,ÁTICO$,,SE
+SE_Text_ElevatorWhichFloor,Which floor would you like?$,¿A qué planta quieres ir?$,,SE
