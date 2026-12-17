@@ -20,6 +20,7 @@
 
 #include <cstring>
 #include "c_file.h"
+#include "../loc_override.h"
 #include "../../include/config/overworld.h"
 
 CFile::CFile(std::string path)
@@ -261,6 +262,7 @@ void CFile::CheckIncbin()
         // INCBIN_COMP; include *compressed* version of file
         if (incbinType == 3)
             path = path.append(".smol");
+        path = LocOverridePath(path);
 
         SkipWhitespace();
 
@@ -363,7 +365,7 @@ void CFile::CheckIncgfx()
         FATAL_INPUT_ERROR("expected ')' or ','");
     }
 
-    Incgfx incgfx = { path, extensions, arguments };
+    Incgfx incgfx = { LocOverridePath(path), extensions, arguments };
     m_incgfxs.emplace(incgfx);
 }
 

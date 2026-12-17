@@ -28,6 +28,7 @@
 #include <cerrno>
 #include "preproc.h"
 #include "c_file.h"
+#include "../loc_override.h"
 #include "loc.h"
 #include "char_util.h"
 #include "utf8.h"
@@ -555,6 +556,7 @@ void CFile::TryConvertIncbin()
         // INCBIN_COMP; include *compressed* version of file
         if (incbinType == 3)
             path = path.append(".smol");
+        path = LocOverridePath(path);
 
         int fileSize;
         std::unique_ptr<unsigned char[]> buffer = ReadWholeFile(path, fileSize);
@@ -625,7 +627,7 @@ void CFile::TryConvertIncgfx()
     m_pos++;
 
     SkipWhitespace();
-    auto source = ReadString();
+    auto source = LocOverridePath(ReadString());
 
     SkipWhitespace();
     if (m_buffer[m_pos] != ',')

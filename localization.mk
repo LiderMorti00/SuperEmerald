@@ -28,6 +28,9 @@ else
   LOC_SUFFIX        := -$(LANG_ROM)
   LOC_PREPROC_FLAGS := -t $(LOC_BUILD_DIR)/strings
   LOC_CPPFLAGS      := -DGAME_LANGUAGE=$(LOC_GAME_LANGUAGE_$(LANG_ROM))
+  # Translated graphics: preproc and scaninc read localization/graphics/<lang>/X
+  # instead of X when it exists (see tools/loc_override.h).
+  export LOC_OVERRIDE_DIR := localization/graphics/$(LANG_ROM)
 endif
 
 FILE_NAME := $(FILE_NAME)$(LOC_SUFFIX)
