@@ -17,7 +17,7 @@ description@0aa63026,"It loves to eat roasted berries, but\nsometimes it gets to
 description@d59728fa,"The more it eats, the more fuel it has\nto make the fire in its stomach stronger.\nWhen it is angered, the intensity of the\nflame increases.","Cuando las llamas de su interior se\navivan, aumenta su velocidad y agilidad.\nEmite humo si está en peligro.",,PBH
 [SPECIES_EMBOAR].speciesName,Emboar,Emboar,,nombre
 description@6c9fa015,It is adept at using many different moves.\nIt can throw a fire punch by setting its\nfists on fire with its fiery chin.\nIt cares deeply about its friends.,El hecho de que su barba prenda en llamas\nes indicio de que tiene ganas de luchar.\nDomina numerosos movimientos.,,PBH
-description@7ece0a14,"Brandishing a blazing flame\nshaped like a serpentine spear,\nit rushes in to save its\nimperiled allies.",,,
+description@7ece0a14,"Brandishing a blazing flame\nshaped like a serpentine spear,\nit rushes in to save its\nimperiled allies.",Blande una llama con forma de lanza\nserpenteante y se lanza a salvar a\nsus aliados en apuros.,,SE
 [SPECIES_OSHAWOTT].speciesName,Oshawott,Oshawott,,nombre
 categoryName@aeb894b7,Sea Otter,Nutria,,PBH adapted
 description@deac9c44,"The scalchop on its stomach isn't just\nused for battle, it can be used to break\nopen hard berries as well. It is made\nfrom the same element as its claws.","Ataca con la vieira de su ombligo.\nEn cuanto para un ataque, pasa al\ncontraataque sin dilación.",,PBH
@@ -47,7 +47,7 @@ description@fbeec3c8,"Intelligent, good-natured, and valiant,\nthere could be no
 categoryName@6769c924,Devious,Malicioso,,PBH adapted
 description@83b405e7,"Their deceptively cute act is the\nperfect ruse. They steal from people for\nfun, but their victims can't help but\nforgive them.","Distrae a su oponente con movimientos\ngráciles y sustrae sus pertenencias.\nCuando se enfada, ataca con las garras.",,PBH
 [SPECIES_LIEPARD].speciesName,Liepard,Liepard,,nombre
-categoryName@54e33100,Cruel,,,
+categoryName@54e33100,Cruel,Cruel,,SE
 description@70284595,Many Trainers are drawn to their\nbeautiful form and fur. These Pokémon\nvanish and appear unexpectedly.\nThey run silently in the night.,"Se aproxima evitando que lo detecten.\nCon sigilo, se acerca a su rival por la\nespalda y lo ataca.",,PBH
 [SPECIES_PANSAGE].speciesName,Pansage,Pansage,,nombre
 categoryName@656e6660,Grass Monkey,Mono hierba,,PBH adapted
@@ -59,7 +59,7 @@ description@601062e1,"Ill tempered, it attacks enemies by\nswinging its barbed t
 categoryName@9900e64d,High Temp,Ardiente,,PBH adapted
 description@6bd5fd9e,"The fire within the tuft on its head can\nreach up to 600ºF. Very intelligent,\nit roasts berries before eating them.\nIt likes to help people.","Vive en cuevas volcánicas. El interior de\nsu mata de pelo arde, llegando a alcanzar\nhasta 300 ºC.",,PBH
 [SPECIES_SIMISEAR].speciesName,Simisear,Simisear,,nombre
-categoryName@cace221a,Ember,,,
+categoryName@cace221a,Ember,Ascuas,,SE
 description@92dc7909,It loves sweets because they become\nenergy for the fire burning inside its\nbody. It scatters embers from its head\nand tail to sear its opponents.,"Le pirran los dulces, pues le aportan la\nenergía que necesita para avivar las\nllamas de su interior.",,PBH
 [SPECIES_PANPOUR].speciesName,Panpour,Panpour,,nombre
 categoryName@604beaf0,Spray,Salpicadura,,PBH adapted
@@ -109,7 +109,7 @@ description@d7b4e874,It can dig through the ground at a\nspeed of 30 mph by spin
 [SPECIES_EXCADRILL].speciesName,Excadrill,Excadrill,,nombre
 categoryName@7003c53c,Subterrene,Subterráne,,PBH
 description@c69fd6ee,"More than 300 feet below the surface,\nthey build mazelike nests. Their activity\ncan be destructive to subway tunnels,\nbut it can also help with construction.",Su taladro ha evolucionado y es capaz\nde atravesar una lámina de hierro.\nEs muy útil para construir túneles.,,PBH
-description@54ccb03c,"If this Pokémon brings its arms and\nhead together to form a streamlined\nshape and spins at high speeds,\nit can destroy anything.",,,
+description@54ccb03c,"If this Pokémon brings its arms and\nhead together to form a streamlined\nshape and spins at high speeds,\nit can destroy anything.","Si junta los brazos y la cabeza en una\nforma aerodinámica y gira a gran\nvelocidad, puede destruir cualquier\ncosa.",,SE
 [SPECIES_AUDINO].speciesName,Audino,Audino,,nombre
 categoryName@ef98f89e,Hearing,Escucha,,PBH
 description@5421e34e,"Its auditory sense is astounding.\nUsing the feelers on its ears, it can tell\nhow someone is feeling or when an egg\nmight hatch.","Al tocar a alguien con las antenas de\nsus orejas, conoce su estado de ánimo y\nde salud por los latidos del corazón.",,PBH
@@ -130,7 +130,7 @@ description@25f6f5e1,"It lives in the water and on land.\nWhen they vibrate the 
 [SPECIES_SEISMITOAD].speciesName,Seismitoad,Seismitoad,,nombre
 description@c9e92b39,It increases the power of its punches\nby vibrating the bumps on its fists.\nThey can also shoot paralyzing liquid\nfrom their head bumps.,Despide un líquido paralizador por los\nbultos de su cabeza. Atormenta a sus\noponentes con enormes vibraciones.,,PBH
 [SPECIES_THROH].speciesName,Throh,Throh,,nombre
-categoryName@15bc78e9,Judo,,,
+categoryName@15bc78e9,Judo,Judo,,SE
 description@a31123a3,"When it tightens its belt, it becomes\nstronger. Wild Throh use vines to weave\ntheir own belts. It changes belts as it\ngets more powerful.",Su carácter le empuja a sentir ansias\nde lanzar por los aires a rivales mayores\nque él. Forman manadas de cinco.,,PBH
 [SPECIES_SAWK].speciesName,Sawk,Sawk,,nombre
 categoryName@2c591550,Karate,Kárate,,HnS
@@ -153,7 +153,7 @@ description@9f1d92af,"Storing energy for evolution, it sits.\nBut when attacked,
 [SPECIES_SCOLIPEDE].speciesName,Scolipede,Scolipede,,nombre
 categoryName@f8682318,Megapede,Megaciempiés,,PBH
 description@0aa3992c,"With quick movements, it chases down\nits foes, attacking relentlessly with its\nhorns until it prevails. Then it finishes\nthem off with deadly poison.",Las garras del cuello contienen un potente\nveneno capaz de acabar con sus rivales.\nEs muy agresivo.,,PBH
-description@c2909ee3,"Its deadly venom gives off a faint\nglow. The venom affects Scolipede's\nmind, honing its viciousness.",,,
+description@c2909ee3,"Its deadly venom gives off a faint\nglow. The venom affects Scolipede's\nmind, honing its viciousness.",Su veneno mortal desprende un leve\nbrillo. Ese veneno afecta a la mente\nde Scolipede y aviva su crueldad.,,SE
 [SPECIES_COTTONEE].speciesName,Cottonee,Cottonee,,nombre
 categoryName@5605fade,Cotton Puff,Bolalgodón,,PBH
 description@6daa2607,"When it finds others of its kind, they all\nstick together. When enough of them\nhave collected, the mass resembles a\ncumulonimbus cloud.","Se deja llevar por las ráfagas de viento.\nCuando llueve, su cuerpo pesa mucho,\nasí que se guarece bajo árboles grandes.",,PBH
@@ -197,7 +197,7 @@ description@debe76f3,"The colder they get, the more\nenergetic they are. They fr
 description@8bd9cb26,"On days when blizzards blow\nthrough, it comes down to where people\nlive. It stashes food in the snowball on\nits head, taking it home for later.","En los días en que soplan ventiscas,\nbaja a donde viven las personas. Guarda\ncomida en la bola de nieve de su cabeza,\n llevándola a casa para más tarde.",,PBH
 description@2967f284,"Darmanitan takes this form when\nenraged. It won't stop spewing flames\nuntil its rage has settled, even if\nits body starts to melt.","Darmanitan toma esta forma cuando está\nenfadado. No dejará de lanzar llamas\nhasta que su ira se haya calmado, incluso\nsi su cuerpo comienza a derretirse.",,PBH
 [SPECIES_MARACTUS].speciesName,Maractus,Maractus,,nombre
-categoryName@58549bd6,Cactus,,,
+categoryName@58549bd6,Cactus,Cactus,,SE
 description@81fb7bc8,"Arid regions are their habitat.\nWhen it moves rhythmically, it makes a\nsound similar to maracas, making the\nsurprised Pokémon flee.",Espanta a los Pokémon pájaro con un\nbaile rápido y haciendo ruido para\nevitar que picoteen las semillas de\nsus flores.,,PBH
 [SPECIES_DWEBBLE].speciesName,Dwebble,Dwebble,,nombre
 categoryName@20cb3480,Rock Inn,Casapiedra,,PBH
@@ -211,7 +211,7 @@ description@b18b5bf6,"Its skin has a rubbery elasticity, so it\ncan reduce damag
 [SPECIES_SCRAFTY].speciesName,Scrafty,Scrafty,,nombre
 categoryName@ed4a864f,Hoodlum,Gamberro,,PBH
 description@69037b74,"Groups of them beat up anything that\nenters their territory. The one with the\nbiggest crest is the group leader, and\nis the most respected.",Ataca en grupo con violencia a todo\naquel que se interne en su territorio.\nLanza ácido por la boca.,,PBH
-description@f3a8cbbb,"Mega Evolution has caused Scrafty's\nshed skin to turn white, growing\ntough and supple. Of course, this\nPokémon is still as feisty as ever.",,,
+description@f3a8cbbb,"Mega Evolution has caused Scrafty's\nshed skin to turn white, growing\ntough and supple. Of course, this\nPokémon is still as feisty as ever.","La megaevolución ha vuelto blanca la\npiel mudada de Scrafty, que es dura y\nflexible. Aun así, sigue igual de\npeleón.",,SE
 [SPECIES_SIGILYPH].speciesName,Sigilyph,Sigilyph,,nombre
 categoryName@3e4bce0a,Avianoid,Pseudopájaro,,PBH
 description@1dc7e9ab,"The guardians of an ancient city, they\nalways fly the same route while keeping\nwatch for invaders. They use their\npsychic power to attack enemies.","Conserva recuerdos de cuando defendía\ncierta ciudad milenaria, por eso vuela\nsiempre trazando la misma ruta.",,PBH
@@ -252,7 +252,7 @@ description@c18b349c,"Derives power from resentment,\nwhich rises as energy atop
 categoryName@24a57c81,Baneful Fox,Maldizorro,,PBH
 description@f99259d8,"Heedless of its own safety,\nZoroark attacks its nemeses with a bitter\nenergy so intense, it lacerates\nZoroark's own body.","Sin preocuparse por su propia seguridad,\nataca a sus rivales con una energía\ntan amarga que llega a lacerar el\npropio cuerpo de Zoroark.",,PBH
 [SPECIES_MINCCINO].speciesName,Minccino,Minccino,,nombre
-categoryName@953aaf0a,Chinchilla,,,
+categoryName@953aaf0a,Chinchilla,Chinchilla,,SE
 description@ff8336c8,"These Pokémon prefer a tidy habitat.\nThey greet one another by rubbing each\nother with their tails, which are always\nkept well groomed and clean.","Se saludan haciéndose mimos con la\ncola. Por eso, se acicalan con esmero\npara que su cola esté siempre limpia\ny arreglada.",,PBH
 [SPECIES_CINCCINO].speciesName,Cinccino,Cinccino,,nombre
 categoryName@26bb9e62,Scarf,Estola,,PBH adapted
@@ -270,7 +270,7 @@ description@fd53eddd,"Starry skies thousands of light-years\naway are visible in
 categoryName@00b21f9c,Cell,Célula,,PBH
 description@6597cfd7,"Because their bodies are enveloped\nin a special liquid, they are fine in any\nenvironment, no matter how severe. They\ncan use telepathy to talk with others.",Desata su poder psíquico para ahuyentar\nenemigos. Se comunica con sus compañeros\npor telepatía.,,PBH
 [SPECIES_DUOSION].speciesName,Duosion,Duosion,,nombre
-categoryName@1b350603,Mitosis,,,
+categoryName@1b350603,Mitosis,Mitosis,,SE
 description@f226f140,"When their brains, now divided in two,\nare thinking the same thoughts,\nthese Pokémon exhibit their maximized\npsychic power.","Dado que su cerebro está dividido en dos,\na veces tiene conflictos a la hora de\ndecidir qué hacer.",,PBH
 [SPECIES_REUNICLUS].speciesName,Reuniclus,Reuniclus,,nombre
 categoryName@13275b72,Multiplying,Ampliación,,PBH
@@ -349,7 +349,7 @@ description@14a0ce5c,"These Pokémon move in schools.\nOne alone can emit only a
 description@57fe0787,These Pokémon have a big appetite.\nIt wraps itself around its prey and\nparalyzes it with electricity from the\nround spots on its sides. Then it chomps.,Las motas redondas componen su aparato\nelectrificador. Enrolla a su rival y\ndeja que la corriente fluya por ellas.,,PBH
 [SPECIES_EELEKTROSS].speciesName,Eelektross,Eelektross,,nombre
 description@493cb5ae,"They crawl out of the ocean using their\narms. They will attack prey on shore and\nimmediately drag it into the ocean, with\ntheir sucker mouths.",Sale del mar con la fuerza de sus brazos\ny ataca a sus presas en la costa.\nLuego se las lleva de vuelta al mar.,,PBH
-description@e72611ad,It now generates 10 times the\nelectricity it did before Mega\nEvolving. It discharges this energy\nfrom its false Eelektrik made of mucus.,,,
+description@e72611ad,It now generates 10 times the\nelectricity it did before Mega\nEvolving. It discharges this energy\nfrom its false Eelektrik made of mucus.,Ahora genera 10 veces más\nelectricidad que antes de\nmegaevolucionar. La descarga por su\nfalso Eelektrik de mucosidad.,,SE
 [SPECIES_ELGYEM].speciesName,Elgyem,Elgyem,,nombre
 categoryName@e534cb74,Cerebral,Cerebro,,PBH adapted
 description@d6bcb9ea,"It psychically squeezes the brain of\nits foe, causing unendurable headaches.\nRumors of its origin are linked to a UFO\ncrash site in the desert 50 years ago.",Apareció de la nada en un lejano\ndesierto hace 50 años. Hasta entonces\nnadie lo había visto.,,PBH
@@ -364,7 +364,7 @@ description@5be47c59,"This ominous Pokémon is feared.\nThrough cities it wander
 [SPECIES_CHANDELURE].speciesName,Chandelure,Chandelure,,nombre
 categoryName@65f0c304,Luring,Señuelo,,PBH
 description@569a42c2,"Being consumed in Chandelure's flame burns\nup the spirit, leaving the body behind.\nBy waving the flames on its arms, it puts\nits foes into a hypnotic trance.",Absorbe almas y las quema. Mece las\nllamas de sus brazos para hipnotizar a\nsus enemigos.,,PBH
-description@c7bbd88f,One of its eyes is a window linking\nour world with the afterlife.\nThis Pokémon draws in hatred and\nconverts it into power.,,,
+description@c7bbd88f,One of its eyes is a window linking\nour world with the afterlife.\nThis Pokémon draws in hatred and\nconverts it into power.,Uno de sus ojos es una ventana entre\nnuestro mundo y el más allá. Absorbe\nel odio y lo convierte en poder.,,SE
 [SPECIES_AXEW].speciesName,Axew,Axew,,nombre
 [SPECIES_AXEW].categoryName,Tusk,Colmillo,,PBH
 description@c17db3e8,"They mark their territory by leaving\ngashes in trees with their tusks. If a\ntusk breaks, a new one grows in quickly,\nharder and sturdier than the last.","Usa sus colmillos para romper las\nbayas que come. Estos se regeneran\nuna y otra vez, por eso son tan\nfuertes y afilados.",,PBH
@@ -405,7 +405,7 @@ categoryName@d1f9f78b,Automaton,Autómata,,PBH
 description@0c5714e2,These Pokémon are thought to have\nbeen created by the science of an\nancient and mysterious civilization.\nIt's been active for thousands of years.,"Se mueve gracias a la energía que\nquema dentro de su cuerpo, pero el\norigen de esta energía es incierto.",,PBH
 [SPECIES_GOLURK].speciesName,Golurk,Golurk,,nombre
 description@31ecc869,Golurk were created to protect people\nand Pokémon by an ancient civilisation.\nRemoving the seal on its chest makes its\ninternal energy go out of control.,Vuela a la velocidad del sonido.\nPierde el control de su energía si se\nle retira el sello del pecho.,,PBH
-description@54608d65,The energy within Golurk has been\nstimulated by Mega Evolution.\nThe Pokémon could explode at any moment.,,,
+description@54608d65,The energy within Golurk has been\nstimulated by Mega Evolution.\nThe Pokémon could explode at any moment.,La megaevolución ha estimulado la\nenergía de Golurk. Podría explotar en\ncualquier momento.,,SE
 [SPECIES_PAWNIARD].speciesName,Pawniard,Pawniard,,nombre
 categoryName@9a96a01c,Sharp Blade,Tajo,,PBH adapted
 description@8d9c82b4,"Ignoring their injuries, groups attack by\nsinking the blades that cover their bodies\ninto their prey. If battling dulls them, it\nsharpens them on stones by the river.",Lucha bajo las órdenes de Bisharp.\nSe agarra a sus oponentes y les inflinge\ndaño utilizando sus cuchillas.,,PBH
@@ -493,4 +493,4 @@ categoryName@417fbeb3,Melody,Melodía,,PBH
 description@d5860b2c,The melodies sung by Meloetta have the\npower to make Pokémon that hear them\nhappy or sad. Many famous songs have been\ninspired by the tunes that Meloetta plays.,Sus melodías tienen el poder\nde hacer que los que las escuchan\nse sientan felices o tristes. Ha\ninspirado muchas canciones famosas.,,PBH
 description@f4433646,Meloetta's melodies are sung with\na special vocalization method that can\ncontrol the feelings of those who hear it.,Las melodías son cantadas con\nun método vocal especial que puede\ncontrolar los sentimientos.,,PBH
 [SPECIES_GENESECT].speciesName,Genesect,Genesect,,nombre
-[SPECIES_GENESECT].categoryName,Paleozoic,,,
+[SPECIES_GENESECT].categoryName,Paleozoic,Paleozoico,,SE

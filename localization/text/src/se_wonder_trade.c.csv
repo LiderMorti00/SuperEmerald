@@ -1,11 +1,11 @@
 key,en,es,status,notes
-sOtNames@18bc6e8b,ALEX,,,
-sOtNames@1e6a3819,MIA,,,
-sOtNames@50cb5219,KAI,,,
+sOtNames@18bc6e8b,ALEX,ALEX,,SE
+sOtNames@1e6a3819,MIA,MIA,,SE
+sOtNames@50cb5219,KAI,KAI,,SE
 sOtNames@50d614c6,NORA,NORALA,,PBH adapted
-sOtNames@2582ab19,LEO,,,
-sOtNames@72ec59d1,IRIS,,,
-sOtNames@97c99e19,SAM,,,
-sOtNames@450266b5,LUNA,,,
-StringCopy, more battle,,,
-COMPOUND_STRING, more battles,,,
+sOtNames@2582ab19,LEO,LEO,,SE
+sOtNames@72ec59d1,IRIS,IRIS,,SE
+sOtNames@97c99e19,SAM,SAM,,SE
+sOtNames@450266b5,LUNA,LUNA,,SE
+StringCopy, more battle, combate más,,SE
+COMPOUND_STRING, more battles, combates más,,SE

@@ -27,7 +27,7 @@ key,en,es,status,notes
 [6].lostTexts@fbcbc864,That's it! You've done it!\nYou kept working for this!,¡Eso es todo! ¡Lo has logrado!\n¡Seguiste trabajando para esto!,,PBH adapted
 [6].wonTexts@ff27a05d,Hey! What's wrong with you!\nLet's see some effort! Get up!,"¿Qué te pasa!\n¡Vamos, muestra algo de esfuerzo!",,PBH adapted
 [6].wonTexts@e6028448,Hey! Don't you give up now!\nGet up! Don't lose faith in yourself!,"¡No te rindas ahora!\n¡Continúa, no pierdas la fe!",,PBH adapted
-lostTexts@bf390e77,Ha! What a fantastic battle!,,,
-lostTexts@86de5004,Bravo! You're the real deal!,,,
-wonTexts@953a6c7d,A good fight! Come back again!,,,
-wonTexts@73be908d,That was a real thrill!,,,
+lostTexts@bf390e77,Ha! What a fantastic battle!,¡Ja! ¡Qué combate más fantástico!,,SE
+lostTexts@86de5004,Bravo! You're the real deal!,¡Bravo! ¡Eres de verdad!,,SE
+wonTexts@953a6c7d,A good fight! Come back again!,¡Buen combate! ¡Vuelve otra vez!,,SE
+wonTexts@73be908d,That was a real thrill!,¡Ha sido emocionante!,,SE

@@ -124,7 +124,7 @@ description@88dce756,Hordes of Slaking gather around trees\nwhen fruits come int
 categoryName@0f109238,Trainee,Aprendiz,,PBH
 description@a64d3cb1,"It makes its nest at the roots of a mighty\ntree. Using its whiskerlike antennae, it\nprobes its surroundings in the\npitch-black darkness of soil.",Hace su nido en las raíces de un árbol\nresistente. Tiene unas antenas con forma\nde bigotes que usa para examinar\nel oscuro terreno que le rodea.,,PBH
 [SPECIES_NINJASK].speciesName,Ninjask,Ninjask,,nombre
-categoryName@bfbe0fa7,Ninja,,,
+categoryName@bfbe0fa7,Ninja,Ninja,,SE
 description@a4a3226c,"Because it darts about vigorously at high\nspeed, it is very difficult to see. Hearing\nits distinctive cries for too long induces\na headache.","Como se mueve de un lado a otro a una\nvelocidad de vértigo, es casi imposible\nverlo. Oír su zumbido durante mucho\ntiempo llega a dar dolor de cabeza.",,PBH
 [SPECIES_SHEDINJA].speciesName,Shedinja,Shedinja,,nombre
 [SPECIES_SHEDINJA].categoryName,Shed,Muda,,PBH adapted
@@ -251,7 +251,7 @@ description@73efb8c8,"It looses ultrasonic waves by rubbing its\nwings together.
 categoryName@15c5fa10,Mystic,Místico,,PBH
 description@19cab315,"The flapping of its wings sounds like\nsinging. To prevent detection by enemies,\nit hides itself by flapping up a cloud of\ndesert sand.","El aleteo de sus alas es muy melódico.\nPara evitar que el enemigo lo descubra,\nlevanta con las alas una nube de arena\ndel desierto, tras la cual se oculta.",,PBH
 [SPECIES_CACNEA].speciesName,Cacnea,Cacnea,,nombre
-categoryName@58549bd6,Cactus,,,
+categoryName@58549bd6,Cactus,Cactus,,SE
 description@6bca5178,"Cacnea live in deserts with virtually no\nrainfall. It battles by swinging its thick,\nspiked arms. Once a year, a yellow flower\nblooms.","Cacnea vive en desiertos donde nunca\nllueve. Para luchar, balancea los brazos,\nmuy gruesos y cubiertos de pinchos.\nUna vez al año, le brota una flor amarilla.",,PBH
 [SPECIES_CACTURNE].speciesName,Cacturne,Cacturne,,nombre
 categoryName@338e2cd0,Scarecrow,Espantajo,,PBH
@@ -342,12 +342,12 @@ description@1fd5b128,"There is an orb inside its mouth.\nWhen it hops, the orb b
 speciesName@e20e8edf,Chimecho,Chimecho,,nombre
 categoryName@5a3edac6,Wind Chime,Campanilla,,PBH
 description@d42edaa3,They fly about very actively when the hot\nseason arrives. They communicate among\nthemselves using seven different and\ndistinguishing cries.,Se ponen a volar sin parar cuando llega\nla estación cálida. Se comunica con otros\na través de siete tipos de grito distintos\nmuy característicos.,,PBH
-description@1e396b25,"It vibrates its entire body to attack in\nall directions using sound waves. Any who\nhear the vibrations get so confused, they\nforget who they are.",,,
+description@1e396b25,"It vibrates its entire body to attack in\nall directions using sound waves. Any who\nhear the vibrations get so confused, they\nforget who they are.",Hace vibrar todo su cuerpo para atacar\nen todas direcciones con ondas sonoras.\nQuien las oye se confunde tanto que\nolvida quién es.,,SE
 [SPECIES_ABSOL].speciesName,Absol,Absol,,nombre
 categoryName@344b5145,Disaster,Catástrofe,,PBH
 description@eeb35369,It sharply senses even subtle changes in\nthe sky and the land to predict natural\ndisasters. It is a long-lived Pokémon that\nhas a life-span of 100 years.,Detecta con precisión cualquier cambio\nproducido en la atmósfera o la tierra y\npredice catástrofes naturales. Es un\nPokémon longevo que vive 100 años.,,PBH
 description@f7043480,"As the energy of Mega Evolution fills it,\nits fur bristles. What you see on its back\nare not true wings, and this Pokémon isn't\nable to fly.","A medida que la energía de la Mega lo\nllena, su pelaje se eriza. Lo que se ve en\nsu espalda no son alas reales, y\nno es capaz de volar.",,PBH
-description@ae3d408d,"Using fur that it has made into sharp,\nclawlike shapes, it cuts down foes with\na single blow. This is an act of kindness\nto keep them from suffering.",,,
+description@ae3d408d,"Using fur that it has made into sharp,\nclawlike shapes, it cuts down foes with\na single blow. This is an act of kindness\nto keep them from suffering.",Con el pelaje convertido en garras\nafiladas derriba a sus rivales de un\nsolo golpe. Así evita que sufran.,,SE
 [SPECIES_SNORUNT].speciesName,Snorunt,Snorunt,,nombre
 categoryName@e34374b8,Snow Hat,Gorro nieve,,PBH
 description@53bbf9b6,"They tend to move about in groups of\naround five Snorunt. In snowy regions,\nit is said that when they are seen late at\nnight, snowfall will arrive by morning.","Tienden a desplazarse en grupos de cinco\nSnorunt. En las zonas de nieve se dice\nque, cuando se les ve entrada la noche, es\nporque va a nevar a la mañana siguiente.",,PBH
@@ -358,7 +358,7 @@ description@5f136035,The power of Mega Evolution was so strong\nthat it smashed 
 [SPECIES_FROSLASS].speciesName,Froslass,Froslass,,nombre
 [SPECIES_FROSLASS].categoryName,Snow Land,Tierra fría,,PBH adapted
 description@b7c2dce1,"When it finds people or Pokémon it likes,\nit freezes them and takes them to its\nchilly den, where they become its\ndecorations.",Congela a sus enemigos con un aliento\ngélido de 50 grados bajo cero.\nEstá hueco por dentro.,,PBH
-description@44780a53,"This Pokémon can use eerie cold\nair imbued with ghost energy to\nfreeze even insubstantial things,\nsuch as flames or the wind.",,,
+description@44780a53,"This Pokémon can use eerie cold\nair imbued with ghost energy to\nfreeze even insubstantial things,\nsuch as flames or the wind.","Usa un aire gélido cargado de energía\nfantasmal para congelar incluso cosas\nintangibles, como las llamas o el\nviento.",,SE
 [SPECIES_SPHEAL].speciesName,Spheal,Spheal,,nombre
 categoryName@3e241e9d,Clap,Aplauso,,PBH
 description@4d633eef,"It is completely covered with plushy fur.\nAs a result, it never feels the cold even\nwhen it is rolling about on ice floes or\ndiving in the sea.","Está cubierto por completo con un grueso\npelaje. Gracias a él, nunca siente frío:\nni cuando rueda sobre placas de hielo\nni cuando bucea en el mar.",,PBH
@@ -407,13 +407,13 @@ description@5eda5e29,"When it knows it can't win, it digs the\nclaws on its legs
 [SPECIES_REGIROCK].categoryName,Rock Peak,Pico roca,,PBH adapted
 description@fcaf66bc,"A Pokémon that is made entirely of rocks\nand boulders. If parts of its body chip off\nin battle, Regirock repairs itself by\nadding new rocks.","Está enteramente formado por rocas\ny cantos rodados. Si se le desprendieran\npartes del cuerpo en combate, Regirock\nse repararía agregando rocas nuevas.",,PBH
 [SPECIES_REGICE].speciesName,Regice,Regice,,nombre
-[SPECIES_REGICE].categoryName,Iceberg,,,
+[SPECIES_REGICE].categoryName,Iceberg,Iceberg,,SE
 description@0480bd9e,"Its entire body is made of Antarctic ice.\nAfter extensive studies, researchers\nbelieve the ice was formed during an\nice age.",Está formado en su totalidad por hielo\nde la Antártica. Todas las investigaciones\nparecen indicar que dicho hielo procede\nde alguna glaciación.,,PBH
 [SPECIES_REGISTEEL].speciesName,Registeel,Registeel,,nombre
 categoryName@888fb6d1,Iron,Hierro,,PBH
 description@e059f520,"Its body is harder than any other kind of\nmetal. The body metal is composed of a\nmysterious substance. Not only is it hard,\nit shrinks and stretches flexibly.","Su cuerpo está compuesto del metal\nmás duro que hay; una misteriosa\nsustancia que, además de ser muy sólida,\nse contrae y dilata con facilidad.",,PBH
 [SPECIES_LATIAS].speciesName,Latias,Latias,,nombre
-[SPECIES_LATIAS].categoryName,Eon,,,
+[SPECIES_LATIAS].categoryName,Eon,Eón,,SE
 description@f9e3e18f,They make a small herd of only several\nmembers. They rarely make contact with\npeople or other Pokémon. They disappear\nif they sense enemies.,"Es parte de una manada de pequeño\ntamaño. Rara vez entra en contacto con\nla gente o con otros Pokémon. Si siente\nla presencia del enemigo, desaparece.",,PBH
 description@80fc4e86,"Its body is smaller than Mega Latios's\nbody. It is more agile and can make very\nsharp turns. When it Mega Evolves, its\ndefensive strength grows substantially.","Es más pequeño que Mega Latios.\nEs más ágil y puede hacer giros\nmuy bruscos. Cuando Mega Evoluciona, su\nfuerza defensiva crece mucho.",,PBH
 [SPECIES_LATIOS].speciesName,Latios,Latios,,nombre

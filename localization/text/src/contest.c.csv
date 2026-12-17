@@ -47,5 +47,5 @@ sRoundResultTexts@18bdecc2,{STR_VAR_1} caught a\nlittle attention.{PAUSE_UNTIL_P
 sRoundResultTexts@08fd8f83,{STR_VAR_1} attracted a\nlot of attention.{PAUSE_UNTIL_PRESS},{STR_VAR_1} logró atraer\nmucho la atención.{PAUSE_UNTIL_PRESS},,PBH
 sRoundResultTexts@536fb0dd,{STR_VAR_1} commanded\ntotal attention.{PAUSE_UNTIL_PRESS},{STR_VAR_1} ha logrado\natraer toda la atención.{PAUSE_UNTIL_PRESS},,PBH
 sRoundResultTexts@18e7b929,{STR_VAR_1} hasn't made\nits appeal.{PAUSE_UNTIL_PRESS},{STR_VAR_1} no se ha\nexhibido.{PAUSE_UNTIL_PRESS},,PBH
-StringCopy@090f9807,C.,,,
-StringCopy@0912fa07,B.,,,
+StringCopy@090f9807,C.,C.,,SE
+StringCopy@0912fa07,B.,B.,,SE

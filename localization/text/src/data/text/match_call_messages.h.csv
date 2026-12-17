@@ -305,7 +305,7 @@ gText_MatchCallEliteFour_Drake_Strategy,Harness strong abilities.,Usar la fuerza
 gText_MatchCallEliteFour_Drake_Pokemon,The raw power of DRAGONS!,¡Del poderoso tipo Dragón!,,PBH adapted
 gText_MatchCallEliteFour_Drake_Intro1,I dedicate myself to the,Me he dedicado a los,,PBH
 gText_MatchCallEliteFour_Drake_Intro2,Pokémon that saved me.,Pokémon que me salvaron.,,PBH adapted
-gText_MatchCallChampion_Wallace_Strategy,"Hard as steel, never bending.",,,
-gText_MatchCallChampion_Wallace_Pokemon,Rare and sturdy Pokémon.,,,
-gText_MatchCallChampion_Wallace_Intro1,The champion who searches,,,
-gText_MatchCallChampion_Wallace_Intro2,for rare stones.,,,
+gText_MatchCallChampion_Wallace_Strategy,"Hard as steel, never bending.","Duro como el acero, nunca se dobla.",,SE
+gText_MatchCallChampion_Wallace_Pokemon,Rare and sturdy Pokémon.,Pokémon raros y resistentes.,,SE
+gText_MatchCallChampion_Wallace_Intro1,The champion who searches,El campeón que busca,,SE
+gText_MatchCallChampion_Wallace_Intro2,for rare stones.,piedras raras.,,SE

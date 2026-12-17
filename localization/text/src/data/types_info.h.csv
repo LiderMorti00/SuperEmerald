@@ -1,7 +1,7 @@
 key,en,es,status,notes
 [TYPE_NONE].name,None,No,,PBH
 [TYPE_NONE].generic,a move,un movimiento,,HnS
-[TYPE_NORMAL].name,Normal,,,
+[TYPE_NORMAL].name,Normal,Normal,,SE
 [TYPE_NORMAL].generic,a NORMAL move,un mov. Normal,,HnS adapted
 [TYPE_FIGHTING].name,Fighting,Lucha,,PBH
 [TYPE_FIGHTING].generic,a FIGHTING move,un mov. Lucha,,HnS adapted

@@ -1,5 +1,5 @@
 key,en,es,status,notes
-sDigits,0123456789ABCDEF,,,
+sDigits,0123456789ABCDEF,0123456789ABCDEF,,SE
 sDialogueSpellings@a3c9a1a2,POKéMON,Pokémon,,PBH adapted
 sDialogueSpellings@b1163b2b,Pokémon,Pokémon,,PBH adapted
 sDialogueSpellings@1d082c0b,POKEMON,Pokémon,,PBH adapted
@@ -7,7 +7,7 @@ sDialogueSpellings@f3493ea2,POKéDEX,Pokédex,,PBH adapted
 sDialogueSpellings@0095982b,Pokédex,Pokédex,,PBH adapted
 sDialogueSpellings@bd9052a2,POKéNAV,Pokénav,,PBH adapted
 sDialogueSpellings@e0e5cc2c,PokéNav,Pokénav,,PBH adapted
-sDialogueSpellings@b74fb2ba,POKéNAVS,,,
-sDialogueSpellings@10e5d877,PokéNavs,,,
+sDialogueSpellings@b74fb2ba,POKéNAVS,POKéNAVS,,SE
+sDialogueSpellings@10e5d877,PokéNavs,PokéNavs,,SE
 IsInJohto,Silver,Plata,,PBH adapted
-IsInSinnoh,Barry,,,
+IsInSinnoh,Barry,Israel,,SE

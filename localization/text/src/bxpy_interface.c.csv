@@ -1,10 +1,10 @@
 key,en,es,status,notes
-StringAppend@c59ff531,{START_BUTTON} Start Battle,,,
-StringAppend@3253a518,Select {STR_VAR_1} Pokemon.,,,
-StringAppend@92f5ad0a, {A_BUTTON} Select,,,
-StringAppend@598fe70d, {A_BUTTON} Summary,,,
-StringAppend@52f7b575, {SELECT_BUTTON} See Partners,,,
-StringAppend@6f01a004, {SELECT_BUTTON} See {PLAYER},,,
-sText_RemoveMenu,Remove\nSummary\nCancel,,,
-sText_AddMenu,Add\nSummary\nCancel,,,
-sText_FullMenu,Summary\nCancel,,,
+StringAppend@c59ff531,{START_BUTTON} Start Battle,{START_BUTTON} Combatir,,SE
+StringAppend@3253a518,Select {STR_VAR_1} Pokemon.,Elige {STR_VAR_1} Pokémon.,,SE
+StringAppend@92f5ad0a, {A_BUTTON} Select, {A_BUTTON} Elegir,,SE
+StringAppend@598fe70d, {A_BUTTON} Summary, {A_BUTTON} Datos,,SE
+StringAppend@52f7b575, {SELECT_BUTTON} See Partners, {SELECT_BUTTON} Ver compañeros,,SE
+StringAppend@6f01a004, {SELECT_BUTTON} See {PLAYER}, {SELECT_BUTTON} Ver a {PLAYER},,SE
+sText_RemoveMenu,Remove\nSummary\nCancel,Quitar\nDatos\nSalir,,SE
+sText_AddMenu,Add\nSummary\nCancel,Añadir\nDatos\nSalir,,SE
+sText_FullMenu,Summary\nCancel,Datos\nSalir,,SE

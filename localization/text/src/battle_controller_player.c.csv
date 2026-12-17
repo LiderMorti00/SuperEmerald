@@ -3,5 +3,5 @@ key,en,es,status,notes
 [7]@edbbc154,PWR: ,Pot: ,,PBH
 [7]@c290f850,ACC: ,Pre: ,,PBH
 sFramesText, frames thinking\n, fotogramas pensando\n,,HnS
-sCyclesText, cycles,,,
+sCyclesText, cycles, ciclos,,SE
 StringCopy,Partner will use:\n,El compañero usará:\n,,PBH

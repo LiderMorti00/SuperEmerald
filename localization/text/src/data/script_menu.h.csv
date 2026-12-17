@@ -1,7 +1,7 @@
 key,en,es,status,notes
 MultichoiceList_BrineyOnDewford@2b48ddbb,Petalburg,Petalia,,PBH adapted
 MultichoiceList_BrineyOnDewford@8c74e42b,Slateport,Portual,,PBH adapted
-gText_Info2,INFO,,,
+gText_Info2,INFO,INFO,,SE
 MultichoiceList_EnterInfo,ENTER,ENTRAR,,PBH
 MultichoiceList_ContestInfo@75e25bca,What's a CONTEST?,¿Qué es un concurso?,,PBH
 MultichoiceList_ContestInfo@e4b9785b,Types of CONTESTS,Tipos de concurso.,,PBH
@@ -12,7 +12,7 @@ gText_Registry,REGISTRY,Registro,,PBH adapted
 MultichoiceList_Bike@5f983daf,MACH,CARRERA,,PBH
 MultichoiceList_Bike@9a6a1e8b,ACRO,ACROBÁTICA,,PBH
 MultichoiceList_StatusInfo@8d967619,PSN,ENV,,PBH
-MultichoiceList_StatusInfo@8d666a19,PAR,,,
+MultichoiceList_StatusInfo@8d666a19,PAR,PAR,,SE
 MultichoiceList_StatusInfo@97ef9519,SLP,DOR,,PBH
 MultichoiceList_StatusInfo@16153a19,BRN,QUE,,PBH
 MultichoiceList_StatusInfo@f3028219,FRZ,CON,,PBH
@@ -20,20 +20,20 @@ MultichoiceList_BrineyOffDewford,Dewford,Azuliza,,PBH adapted
 MultichoiceList_ViewedPaintings@a5f942e0,Saw it,Visto,,PBH
 MultichoiceList_ViewedPaintings@d76beec4,Not yet,Aún no,,PBH
 MultichoiceList_ChallengeInfo,CHALLENGE,DESAFÍO,,PBH
-MultichoiceList_Mechadoll1_Q1@08bca1cc,Oddish,,,
-MultichoiceList_Mechadoll1_Q1@8657b2ca,Poochyena,,,
-MultichoiceList_Mechadoll1_Q1@42736237,Taillow,,,
-MultichoiceList_Mechadoll1_Q2@f0e4d63d,Azurill,,,
-MultichoiceList_Mechadoll1_Q2@38885dc7,Lotad,,,
-MultichoiceList_Mechadoll1_Q2@e44fd98b,Wingull,,,
-MultichoiceList_Mechadoll1_Q3@31448303,Dustox,,,
-MultichoiceList_Mechadoll1_Q3@619a381a,Zubat,,,
-MultichoiceList_Mechadoll1_Q3@7660b6be,Nincada,,,
-MultichoiceList_Mechadoll2_Q1@ffea6f78,Ralts,,,
-MultichoiceList_Mechadoll2_Q1@199a6463,Zigzagoon,,,
-MultichoiceList_Mechadoll2_Q1@307077e4,Slakoth,,,
-MultichoiceList_Mechadoll2_Q2,Shroomish,,,
-MultichoiceList_Mechadoll2_Q3,Carvanha,,,
+MultichoiceList_Mechadoll1_Q1@08bca1cc,Oddish,Oddish,,SE
+MultichoiceList_Mechadoll1_Q1@8657b2ca,Poochyena,Poochyena,,SE
+MultichoiceList_Mechadoll1_Q1@42736237,Taillow,Taillow,,SE
+MultichoiceList_Mechadoll1_Q2@f0e4d63d,Azurill,Azurill,,SE
+MultichoiceList_Mechadoll1_Q2@38885dc7,Lotad,Lotad,,SE
+MultichoiceList_Mechadoll1_Q2@e44fd98b,Wingull,Wingull,,SE
+MultichoiceList_Mechadoll1_Q3@31448303,Dustox,Dustox,,SE
+MultichoiceList_Mechadoll1_Q3@619a381a,Zubat,Zubat,,SE
+MultichoiceList_Mechadoll1_Q3@7660b6be,Nincada,Nincada,,SE
+MultichoiceList_Mechadoll2_Q1@ffea6f78,Ralts,Ralts,,SE
+MultichoiceList_Mechadoll2_Q1@199a6463,Zigzagoon,Zigzagoon,,SE
+MultichoiceList_Mechadoll2_Q1@307077e4,Slakoth,Slakoth,,SE
+MultichoiceList_Mechadoll2_Q2,Shroomish,Shroomish,,SE
+MultichoiceList_Mechadoll2_Q3,Carvanha,Carvanha,,SE
 MultichoiceList_Mechadoll3_Q1@5a8f6fa9,BURN HEAL,Antiquemar,,PBH
 MultichoiceList_Mechadoll3_Q1@f329f926,HARBOR MAIL,Correo puerto,,PBH
 MultichoiceList_Mechadoll3_Q1@e433a2ab,Same price,Mismo precio,,PBH
@@ -70,38 +70,38 @@ MultichoiceList_UnusedAshVendor@db545e2d,GLASS DESK,MESA CRISTAL,,HnS
 MultichoiceList_GameCornerDolls@cc6a4a75,"Treecko DOLL 1,000 COINS","Muñeco Treecko 1,000 Monedas",,PBH adapted
 MultichoiceList_GameCornerDolls@1caffa9e,"Torchic DOLL 1,000 COINS","Muñeco Torchic 1,000 Monedas",,PBH adapted
 MultichoiceList_GameCornerDolls@f0a9882e,"Mudkip DOLL   1,000 COINS","Muñeco Mudkip 1,000 Monedas",,PBH adapted
-MultichoiceList_GameCornerTMs@78c4edae,"TM84{CLEAR_TO 72}3,000 COINS",,,
-MultichoiceList_GameCornerTMs@83302eca,"TM81{CLEAR_TO 72}3,500 COINS",,,
+MultichoiceList_GameCornerTMs@78c4edae,"TM84{CLEAR_TO 72}3,000 COINS",MT84{CLEAR_TO 72}3.000 FICHAS,,SE
+MultichoiceList_GameCornerTMs@83302eca,"TM81{CLEAR_TO 72}3,500 COINS",MT81{CLEAR_TO 72}3.500 FICHAS,,SE
 MultichoiceList_GameCornerTMs@5b487371,"TM35{CLEAR_TO 72}4,000 COINS","MT35{CLEAR_TO 0x48}4,000 MONEDAS",,PBH adapted
-MultichoiceList_GameCornerTMs@ce97e9a5,"TM53{CLEAR_TO 72}4,000 COINS",,,
-MultichoiceList_GameCornerTMs@e6ea4f9d,"TM79{CLEAR_TO 72}4,000 COINS",,,
+MultichoiceList_GameCornerTMs@ce97e9a5,"TM53{CLEAR_TO 72}4,000 COINS",MT53{CLEAR_TO 72}4.000 FICHAS,,SE
+MultichoiceList_GameCornerTMs@e6ea4f9d,"TM79{CLEAR_TO 72}4,000 COINS",MT79{CLEAR_TO 72}4.000 FICHAS,,SE
 MultichoiceList_GameCornerCoins@e1aa51da,"  50 COINS    ¥1,000","  50 MONEDAS    ¥1,000",,PBH
 MultichoiceList_GameCornerCoins@f944bc7a,"500 COINS  ¥10,000","500 MONEDAS  ¥10,000",,PBH
 MultichoiceList_HowsFishing@43b124b5,Excellent,Genial,,PBH
 MultichoiceList_HowsFishing@3927c05b,Not so good,Mejorable,,PBH
 gText_LilycoveCity,Lilycove City,Ciudad Calagua,,PBH adapted
-sText_SfrVermilionCity,Vermilion City,,,
+sText_SfrVermilionCity,Vermilion City,Ciudad Carmín,,SE
 MultichoiceList_RightLeft@366991b9,Right,Derecha,,PBH
 MultichoiceList_RightLeft@a5c371b4,Left,Izquierda,,PBH
-gText_RedShard,RED SHARD,,,
-gText_YellowShard,YELLOW SHARD,,,
-gText_BlueShard,BLUE SHARD,,,
-gText_GreenShard,GREEN SHARD,,,
+gText_RedShard,RED SHARD,PARTE ROJA,,SE
+gText_YellowShard,YELLOW SHARD,PARTE AMARILLA,,SE
+gText_BlueShard,BLUE SHARD,PARTE AZUL,,SE
+gText_GreenShard,GREEN SHARD,PARTE VERDE,,SE
 gText_Opponent,OPPONENT,Ver al rival,,PBH adapted
-gText_Tourney_Tree,TOURNEY TREE,,,
+gText_Tourney_Tree,TOURNEY TREE,CUADRO TORNEO,,SE
 gText_ReadyToStart,READY TO START,Empezar,,PBH adapted
-gText_Record2,RECORD,,,
+gText_Record2,RECORD,RÉCORD,,SE
 gText_Rest,REST,Descanso,,PBH adapted
 gText_Retire,RETIRE,Retirada,,PBH adapted
 MultichoiceList_Tent@9e1a44fe,RED TENT,TIENDA ROJA,,PBH
 MultichoiceList_Tent@ea8d4a13,BLUE TENT,TIENDA AZUL,,PBH
 gText_TradeCenter,TRADE CENTER,Centro de cambio,,PBH adapted
 gText_Colosseum,COLOSSEUM,Coliseo,,PBH adapted
-gText_RecordCorner,RECORD CORNER,,,
+gText_RecordCorner,RECORD CORNER,SALA RÉCORD,,SE
 MultichoiceList_BattleMode@84c12584,SINGLE BATTLE,COMBATE INDIVIDUAL,,PBH
 MultichoiceList_BattleMode@8d341ebe,DOUBLE BATTLE,COMBATE DOBLE,,PBH
 MultichoiceList_BattleMode@605a6c41,MULTI BATTLE,COMBATE MÚLTIPLE,,PBH
-gText_BerryCrush3,BERRY CRUSH,,,
+gText_BerryCrush3,BERRY CRUSH,TRITURABAYAS,,SE
 MultichoiceList_WirelessMinigame@ee5d2738,POKéMON JUMP,Salto Pokémon,,PBH
 MultichoiceList_WirelessMinigame@24be2349,Dodrio BERRY-PICKING,Recolección bayas,,PBH adapted
 MultichoiceList_LinkLeader@20864e10,JOIN GROUP,ENTRÓ AL GRUPO,,PBH
@@ -165,16 +165,16 @@ MultichoiceList_BerryPlot@f03907bd,FERTILIZE,ABONAR,,PBH
 MultichoiceList_BerryPlot@8eb3eabc,PLANT BERRY,PLANTAR BAYA,,PBH
 sMultichoiceList_BikeShop@9c9f4a76,"BICYCLE{CLEAR_TO 73}{FONT_SMALL}¥1,000,000",BICI{CLEAR_TO 0x49}{FONT_SMALL}¥1.000.000,,HnS adapted
 sMultichoiceList_BikeShop@11dbf1a0,NO THANKS,"NO, GRACIAS",,HnS
-sMultichoiceList_Eeveelutions@48346cd8,Eevee,,,
-sMultichoiceList_Eeveelutions@94295a77,Flareon,,,
-sMultichoiceList_Eeveelutions@03c20b37,Jolteon,,,
-sMultichoiceList_Eeveelutions@cc7f3f19,Vaporeon,,,
+sMultichoiceList_Eeveelutions@48346cd8,Eevee,Eevee,,SE
+sMultichoiceList_Eeveelutions@94295a77,Flareon,Flareon,,SE
+sMultichoiceList_Eeveelutions@03c20b37,Jolteon,Jolteon,,SE
+sMultichoiceList_Eeveelutions@cc7f3f19,Vaporeon,Vaporeon,,SE
 sMultichoiceList_Eeveelutions@6dded6a1,Quit looking.,No mirar.,,HnS
 gText_SeviiIslands,Sevii Islands,Islas Sete,,HnS adapted
 gText_OneIsland,One Island,Isla Prima,,HnS adapted
 gText_TwoIsland,Two Island,Isla Secunda,,HnS adapted
 gText_ThreeIsland,Three Island,Isla Tera,,HnS adapted
-gText_Vermilion,Vermilion,,,
+gText_Vermilion,Vermilion,Carmín,,SE
 sMultichoiceList_GameCornerPokemonPrizes@5871cf95,Abra{CLEAR_TO 85}{FONT_SMALL} 180 COINS,Abra{CLEAR_TO 0x55}{FONT_SMALL} 180 Fichas,,HnS adapted
 sMultichoiceList_GameCornerPokemonPrizes@eea9b1d8,Clefairy{CLEAR_TO 85}{FONT_SMALL} 500 COINS,Clefairy{CLEAR_TO 0x55}{FONT_SMALL} 500 Fichas,,HnS adapted
 sMultichoiceList_GameCornerPokemonPrizes@84340be4,"Dratini{CLEAR_TO 75}{FONT_SMALL} 2,800 COINS",Dratini{CLEAR_TO 0x4B}{FONT_SMALL} 2.800 Fichas,,HnS adapted
@@ -184,17 +184,17 @@ sMultichoiceList_GameCornerTMPrizes@a1214112,"TM13{CLEAR_TO 72}{FONT_SMALL}4,000
 sMultichoiceList_GameCornerTMPrizes@7424d15a,"TM23{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",MT23{CLEAR_TO 0x48}{FONT_SMALL}3.500 FICHAS,,HnS adapted
 sMultichoiceList_GameCornerTMPrizes@c9ca8f6d,"TM24{CLEAR_TO 72}{FONT_SMALL}4,000 COINS","MT24{CLEAR_TO 0x48}4,000 MONEDAS",,PBH adapted
 sMultichoiceList_GameCornerTMPrizes@a3415d07,"TM30{CLEAR_TO 72}{FONT_SMALL}4,500 COINS",MT30{CLEAR_TO 0x48}{FONT_SMALL}4.500 FICHAS,,HnS adapted
-sMultichoiceList_GameCornerTMPrizes@3eec7d92,"TM59{CLEAR_TO 72}{FONT_SMALL}4,500 COINS",,,
+sMultichoiceList_GameCornerTMPrizes@3eec7d92,"TM59{CLEAR_TO 72}{FONT_SMALL}4,500 COINS",MT59{CLEAR_TO 72}{FONT_SMALL}4.500 FICHAS,,SE
 sMultichoiceList_GameCornerTMPrizesJohto@8e89e4ad,"TM29{CLEAR_TO 72}{FONT_SMALL}3,500 COINS","MT29{CLEAR_TO 0x48}3,500 MONEDAS",,PBH adapted
-sMultichoiceList_GameCornerTMPrizesJohto@f853f199,"TM36{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",,,
-sMultichoiceList_GameCornerTMPrizesJohto@cfd7a270,"TM80{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",,,
-sMultichoiceList_GameCornerTMPrizesJohto@43648a79,"TM89{CLEAR_TO 72}{FONT_SMALL}4,000 COINS",,,
-sMultichoiceList_GameCornerTMPrizesJohto@c918470d,"TM71{CLEAR_TO 72}{FONT_SMALL}4,500 COINS",,,
-sMultichoiceList_GameCornerTMPrizesSinnoh@b152364e,"TM61{CLEAR_TO 72}{FONT_SMALL}3,000 COINS",,,
-sMultichoiceList_GameCornerTMPrizesSinnoh@e619ffaa,"TM75{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",,,
-sMultichoiceList_GameCornerTMPrizesSinnoh@d04b97a5,"TM04{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",,,
-sMultichoiceList_GameCornerTMPrizesSinnoh@db5bd59f,"TM90{CLEAR_TO 72}{FONT_SMALL}4,000 COINS",,,
-sMultichoiceList_GameCornerTMPrizesSinnoh@1e27d367,"TM52{CLEAR_TO 72}{FONT_SMALL}4,500 COINS",,,
+sMultichoiceList_GameCornerTMPrizesJohto@f853f199,"TM36{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",MT36{CLEAR_TO 72}{FONT_SMALL}3.500 FICHAS,,SE
+sMultichoiceList_GameCornerTMPrizesJohto@cfd7a270,"TM80{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",MT80{CLEAR_TO 72}{FONT_SMALL}3.500 FICHAS,,SE
+sMultichoiceList_GameCornerTMPrizesJohto@43648a79,"TM89{CLEAR_TO 72}{FONT_SMALL}4,000 COINS",MT89{CLEAR_TO 72}{FONT_SMALL}4.000 FICHAS,,SE
+sMultichoiceList_GameCornerTMPrizesJohto@c918470d,"TM71{CLEAR_TO 72}{FONT_SMALL}4,500 COINS",MT71{CLEAR_TO 72}{FONT_SMALL}4.500 FICHAS,,SE
+sMultichoiceList_GameCornerTMPrizesSinnoh@b152364e,"TM61{CLEAR_TO 72}{FONT_SMALL}3,000 COINS",MT61{CLEAR_TO 72}{FONT_SMALL}3.000 FICHAS,,SE
+sMultichoiceList_GameCornerTMPrizesSinnoh@e619ffaa,"TM75{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",MT75{CLEAR_TO 72}{FONT_SMALL}3.500 FICHAS,,SE
+sMultichoiceList_GameCornerTMPrizesSinnoh@d04b97a5,"TM04{CLEAR_TO 72}{FONT_SMALL}3,500 COINS",MT04{CLEAR_TO 72}{FONT_SMALL}3.500 FICHAS,,SE
+sMultichoiceList_GameCornerTMPrizesSinnoh@db5bd59f,"TM90{CLEAR_TO 72}{FONT_SMALL}4,000 COINS",MT90{CLEAR_TO 72}{FONT_SMALL}4.000 FICHAS,,SE
+sMultichoiceList_GameCornerTMPrizesSinnoh@1e27d367,"TM52{CLEAR_TO 72}{FONT_SMALL}4,500 COINS",MT52{CLEAR_TO 72}{FONT_SMALL}4.500 FICHAS,,SE
 sMultichoiceList_GameCornerBattleItemPrizes@d0b1598b,SMOKE BALL{CLEAR_TO 90}{FONT_SMALL}800 COINS,BOLA HUMO{CLEAR_TO 0x5A}{FONT_SMALL}800 FICHAS,,HnS adapted
 sMultichoiceList_GameCornerBattleItemPrizes@47d9dec1,"MIRACLE SEED{CLEAR_TO 80}{FONT_SMALL}1,000 COINS",SEM. MILAGRO{CLEAR_TO 0x50}{FONT_SMALL}1.000 FICHAS,,HnS adapted
 sMultichoiceList_GameCornerBattleItemPrizes@3ebc7445,"CHARCOAL{CLEAR_TO 80}{FONT_SMALL}1,000 COINS",CARBÓN{CLEAR_TO 0x50}{FONT_SMALL}1.000 FICHAS,,HnS adapted
@@ -223,35 +223,35 @@ sMultichoiceList_Mushrooms@f888ea1e,2 TINYMUSHROOMS,2 MINISETAS,,HnS
 sMultichoiceList_Mushrooms@e5109637,1 BIG MUSHROOM,1 SETA GRANDE,,HnS
 sMultichoiceList_TrainerCardIconTint@caf3b705,BLACK,Negro,,PBH adapted
 sMultichoiceList_TrainerCardIconTint@d422ed19,PINK,Rosa,,PBH adapted
-sMultichoiceList_TrainerCardIconTint@baa1298b,SEPIA,,,
+sMultichoiceList_TrainerCardIconTint@baa1298b,SEPIA,SEPIA,,SE
 sText_Eggs,EGGS,HUEVOS,,HnS
 sText_Victories,VICTORIES,VICTORIAS,,HnS
-[6]@506caf0d,SUPER,,,
-[7]@35cf1995,HYPER,,,
-[8],MASTER,,,
+[6]@506caf0d,SUPER,SÚPER,,SE
+[7]@35cf1995,HYPER,HÍPER,,SE
+[8],MASTER,MASTER,,SE
 [9],COOL,Carisma,,PBH adapted
-[10],BEAUTY,,,
+[10],BEAUTY,BELLEZA,,SE
 [11],CUTE,Dulzura,,PBH adapted
 [12],SMART,Ingenio,,PBH adapted
 [13],TOUGH,Dureza,,PBH adapted
 [14],ITEMS,Objetos,,PBH adapted
 [15],KEY ITEMS,Obj. clave,,PBH adapted
-[16],POKé BALLS,,,
+[16],POKé BALLS,POKé BALLS,,SE
 [17],TMs & HMs,MT / MO,,PBH adapted
 [18],BERRIES,Bayas,,PBH adapted
 [19],SINGLE,Individual,,PBH adapted
 [20],DOUBLE,Doble,,PBH adapted
 [21],MULTI,Múltiple,,PBH adapted
-[38],COINS,,,
-[39],ZEPHYRBADGE,,,
-[40],HIVEBADGE,,,
-[41],PLAINBADGE,,,
-[42],FOGBADGE,,,
-[43],STORMBADGE,,,
-[44],MINERALBADGE,,,
-[45],GLACIERBADGE,,,
-[46],RISINGBADGE,,,
-[4],Four Island,,,
-[5],Five Island,,,
-[6]@42593334,Six Island,,,
-[7]@74350868,Seven Island,,,
+[38],COINS,FICHAS,,SE
+[39],ZEPHYRBADGE,MEDALLA CÉFIRO,,SE
+[40],HIVEBADGE,MEDALLA COLMENA,,SE
+[41],PLAINBADGE,MEDALLA LLANURA,,SE
+[42],FOGBADGE,MEDALLA NIEBLA,,SE
+[43],STORMBADGE,MEDALLA TORMENTA,,SE
+[44],MINERALBADGE,MEDALLA MINERAL,,SE
+[45],GLACIERBADGE,MEDALLA GLACIAR,,SE
+[46],RISINGBADGE,MEDALLA DRAGÓN,,SE
+[4],Four Island,Isla Quarta,,SE
+[5],Five Island,Isla Inta,,SE
+[6]@42593334,Six Island,Isla Exta,,SE
+[7]@74350868,Seven Island,Isla Sétima,,SE

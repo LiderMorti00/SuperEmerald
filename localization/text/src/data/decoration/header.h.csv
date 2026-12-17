@@ -147,7 +147,7 @@ key,en,es,status,notes
 [74].name,SKY POSTER,PÓSTER CIELO,,PBH adapted
 [74].description,A large poster with\na WINGULL print.,Póster grande\nde Wingull.,,PBH adapted
 [75].name,KISS POSTER,PÓSTER BESO,,PBH adapted
-[75].description,A large poster with\na SMOOCHUM print.,,,
+[75].description,A large poster with\na SMOOCHUM print.,Un póster grande\ncon un estampado\nde SMOOCHUM.,,SE
 [76].name,PICHU DOLL,MUÑECO PICHU,,PBH adapted
 [76].description,A PICHU doll.\nPlace it on a mat\nor a desk.,Muñeco de Pichu.\nPonlo en una\nmesa o tapete.,,PBH adapted
 [77].name,PIKACHU DOLL,MUÑECO PIKACHU,,PBH adapted
@@ -155,23 +155,23 @@ key,en,es,status,notes
 [78].name,MARILL DOLL,MUÑECO MARILL,,PBH adapted
 [78].description,A MARILL doll.\nPlace it on a mat\nor a desk.,Muñeco de Marill.\nPonlo en una\nmesa o tapete.,,PBH adapted
 [79].name,TOGEPI DOLL,MUÑECO TOGEPI,,PBH adapted
-[79].description,A TOGEPI doll.\nPlace it on a mat\nor a desk.,,,
+[79].description,A TOGEPI doll.\nPlace it on a mat\nor a desk.,Un muñeco de\nTOGEPI. Ponlo en\nuna esterilla o mesa.,,SE
 [80].name,CYNDAQUIL DOLL,MUÑ. CYNDAQUIL,,PBH adapted
-[80].description,A CYNDAQUIL doll.\nPlace it on a mat\nor a desk.,,,
+[80].description,A CYNDAQUIL doll.\nPlace it on a mat\nor a desk.,Un muñeco de\nCYNDAQUIL. Ponlo en\nuna esterilla o mesa.,,SE
 [81].name,CHIKORITA DOLL,MUÑ. CHIKORITA,,PBH adapted
-[81].description,A CHIKORITA doll.\nPlace it on a mat\nor a desk.,,,
+[81].description,A CHIKORITA doll.\nPlace it on a mat\nor a desk.,Un muñeco de\nCHIKORITA. Ponlo en\nuna esterilla o mesa.,,SE
 [82].name,TOTODILE DOLL,MUÑ. TOTODILE,,PBH adapted
-[82].description,A TOTODILE doll.\nPlace it on a mat\nor a desk.,,,
+[82].description,A TOTODILE doll.\nPlace it on a mat\nor a desk.,Un muñeco de\nTOTODILE. Ponlo en\nuna esterilla o mesa.,,SE
 [83].name,JIGGLYPUFF DOLL,MUÑ. JIGGLYPUFF,,PBH adapted
 [83].description,A JIGGLYPUFF doll.\nPlace it on a mat\nor a desk.,Muñeco de Jiggly-\nPuff. Ponlo en una\nmesa o tapete.,,PBH adapted
 [84].name,MEOWTH DOLL,MUÑECO MEOWTH,,PBH adapted
-[84].description,A MEOWTH doll.\nPlace it on a mat\nor a desk.,,,
+[84].description,A MEOWTH doll.\nPlace it on a mat\nor a desk.,Un muñeco de\nMEOWTH. Ponlo en\nuna esterilla o mesa.,,SE
 [85].name,CLEFAIRY DOLL,MUÑECO CLEFAIRY,,PBH adapted
-[85].description,A CLEFAIRY doll.\nPlace it on a mat\nor a desk.,,,
+[85].description,A CLEFAIRY doll.\nPlace it on a mat\nor a desk.,Un muñeco de\nCLEFAIRY. Ponlo en\nuna esterilla o mesa.,,SE
 [86].name,DITTO DOLL,MUÑECO DITTO,,PBH adapted
-[86].description,A DITTO doll.\nPlace it on a mat\nor a desk.,,,
+[86].description,A DITTO doll.\nPlace it on a mat\nor a desk.,Un muñeco de\nDITTO. Ponlo en\nuna esterilla o mesa.,,SE
 [87].name,SMOOCHUM DOLL,MUÑECO SMOOCHUM,,PBH adapted
-[87].description,A SMOOCHUM doll.\nPlace it on a mat\nor a desk.,,,
+[87].description,A SMOOCHUM doll.\nPlace it on a mat\nor a desk.,Un muñeco de\nSMOOCHUM. Ponlo en\nuna esterilla o mesa.,,SE
 [88].name,TREECKO DOLL,MUÑECO TREECKO,,PBH adapted
 [88].description,A TREECKO doll.\nPlace it on a mat\nor a desk.,Muñeco de\nTreecko. Ponlo en\nuna mesa o tapete.,,PBH adapted
 [89].name,TORCHIC DOLL,MUÑECO TORCHIC,,PBH adapted
@@ -203,7 +203,7 @@ key,en,es,status,notes
 [102].name,ROUND CUSHION,COJÍN REDONDO,,PBH adapted
 [102].description,A MARILL cushion.\nPlace it on a mat\nor a desk.,Cojín de Marill.\nPonlo en una mesa\no tapete.,,PBH adapted
 [103].name,KISS CUSHION,COJÍN BESO,,PBH adapted
-[103].description,A SMOOCHUM\ncushion. Place it on\na mat or a desk.,,,
+[103].description,A SMOOCHUM\ncushion. Place it on\na mat or a desk.,Un cojín de\nSMOOCHUM. Ponlo en\nuna esterilla o mesa.,,SE
 [104].name,ZIGZAG CUSHION,COJÍN ZIGZAGOON,,PBH adapted
 [104].description,A ZIGZAGOON\ncushion. Place it on\na mat or a desk.,Cojín de Zigza-\nGoon. Ponlo en\nuna mesa o tapete.,,PBH adapted
 [105].name,SPIN CUSHION,COJÍN SPINDA,,PBH adapted
@@ -219,7 +219,7 @@ key,en,es,status,notes
 [110].name,WATER CUSHION,COJÍN AGUA,,PBH adapted
 [110].description,A water-mark\ncushion. Place it on\na mat or a desk.,Cojín estampado de\nagua. Ponlo en una\nmesa o tapete.,,PBH adapted
 [111].name,SNORLAX DOLL,MUÑECO SNORLAX,,PBH adapted
-[111].description,A large doll.\nPlace it on a mat\nor a desk.,,,
+[111].description,A large doll.\nPlace it on a mat\nor a desk.,Un muñeco grande.\nPonlo en una\nesterilla o mesa.,,SE
 [112].name,RHYDON DOLL,MUÑECO RHYDON,,PBH adapted
 [113].name,LAPRAS DOLL,MUÑECO LAPRAS,,PBH adapted
 [114].name,VENUSAUR DOLL,MUÑECO VENUSAUR,,PBH adapted

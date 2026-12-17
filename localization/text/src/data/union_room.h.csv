@@ -168,7 +168,7 @@ sText_PleaseWaitForOtherTrainersToGather,Please wait for other TRAINERS to\ngath
 sText_NoCardsSharedRightNow,No CARDS appear to be shared \nright now.,En este momento no parece que\nse estén compartiendo Tarjetas.,,PBH adapted
 sText_NoNewsSharedRightNow,No NEWS appears to be shared\nright now.,En este momento no parece que\nse estén compartiendo Noticias.,,PBH adapted
 sText_Battle,BATTLE,COMBATE,,PBH
-sText_Chat2,CHAT,,,
+sText_Chat2,CHAT,CHAT,,SE
 sText_Greetings,GREETINGS,ENCUENTR.,,PBH
 sText_Exit,EXIT,SALIR,,PBH
 sText_Info,INFO,INFO.,,PBH

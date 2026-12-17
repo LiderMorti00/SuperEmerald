@@ -7,7 +7,7 @@ description@398a05e4,A Bayleef's neck is ringed by curled-up\nleaves. Inside eac
 [SPECIES_MEGANIUM].speciesName,Meganium,Meganium,,nombre
 categoryName@34dc07d8,Herb,Hierba,,PBH
 description@1f4954d2,"The fragrance of a Meganium's flower\nsoothes and calms emotions. In battle,\nit gives off more of its becalming scent\nto blunt the foe's fighting spirit.","La fragancia de su flor aplaca y suaviza\nlos ánimos. Al luchar, libera más cantidad\nde esencia calmante para anular el\nespíritu de combate de su oponente.",,PBH adapted
-description@40fc2cd7,This Pokémon can fire a tremendously\npowerful Solar Beam from its four\nflowers. Another name for this is\nMega Sol Cannon.,,,
+description@40fc2cd7,This Pokémon can fire a tremendously\npowerful Solar Beam from its four\nflowers. Another name for this is\nMega Sol Cannon.,Puede disparar un Rayo Solar\npotentísimo desde sus cuatro flores.\nTambién se lo conoce como Mega\nCañón Solar.,,SE
 [SPECIES_CYNDAQUIL].speciesName,Cyndaquil,Cyndaquil,,nombre
 categoryName@9645b0d4,Fire Mouse,Ratónfuego,,PBH
 description@21b7a2b5,"It flares flames from its back to protect\nitself. The fire burns vigorously if the\nPokémon is angry. When it is tired,\nit sputters with incomplete combustion.","Se protege con el fuego que le arde en\nel lomo. Si está enfadado, las llamas son\nfieras, pero, si está cansado, solo suelta\nchispas que no llegan a inflamarse.",,PBH adapted
@@ -25,8 +25,8 @@ description@0a04d6c4,"Despite its small body, Totodile's jaws\nare very powerful
 description@517ec876,"Once its jaws clamp down on its foe, it will\nabsolutely not let go. Because the tips of\nits fangs are forked back like fishhooks,\nthey become irremovably embedded.","Si le clava los colmillos a su presa,\nes imposible que huya, porque crecen\nhacia adentro con forma de anzuelo:\nuna vez hincados no hay escapatoria.",,PBH adapted
 [SPECIES_FERALIGATR].speciesName,Feraligatr,Feraligatr,,nombre
 description@35fa175c,"It opens its huge mouth to intimidate\nenemies. In battle, it runs using its thick\nand powerful hind legs to charge the\nfoe with incredible speed.","Intimida a su rival abriendo sus grandes\nfauces. Al luchar, golpea el suelo con\nsus gruesas y fuertes patas traseras, y\ncarga rápidamente contra el enemigo.",,PBH adapted
-categoryName@0702aaa1,Double Jaw,,,
-description@6560705f,"With its arms and hoodlike fin, this\nPokémon forms a gigantic set of jaws\nwith a bite 10 times as powerful\nas Mega Feraligatr's actual jaws.",,,
+categoryName@0702aaa1,Double Jaw,Doble Fauce,,SE
+description@6560705f,"With its arms and hoodlike fin, this\nPokémon forms a gigantic set of jaws\nwith a bite 10 times as powerful\nas Mega Feraligatr's actual jaws.",Con los brazos y su aleta en forma de\ncapucha forma unas fauces gigantes que\nmuerden 10 veces más fuerte que sus\nmandíbulas reales.,,SE
 [SPECIES_SENTRET].speciesName,Sentret,Sentret,,nombre
 categoryName@7d573c62,Scout,Explorador,,PBH
 description@90b66662,"They take turns standing guard when it\nis time to sleep. The sentry awakens the\nothers if it senses danger. If one becomes\nseparated, it turns sleepless with fear.","No duerme a menos que otro haga guardia.\nEl que hace de centinela lo despertará\nsi hay peligro. Si se separa de su manada,\nes incapaz de dormir, presa del miedo.",,PBH adapted
@@ -208,7 +208,7 @@ categoryName@0a938419,Peat,Turba,,PBH
 description@93ced781,Swampy terrain gives Ursaluna its burly\nphysique and newfound capacity to\nmanipulate peat at will.,"El terreno pantanoso de Hisui\nfavoreció el desarrollo de su\nconstitución robusta, así como\nsu capacidad de manipular.",,PBH adapted
 description@a309275b,It crossed the sea and drifted\nashore in a new land. Surviving in this\nplace led it to take on a unique\nappearance and gain special powers.,Se protege el cuerpo con una\ncapa de barro tan dura como el\nhierro. Su ojo izquierdo le\npermite ver en la oscuridad.,,PBH adapted
 [SPECIES_SLUGMA].speciesName,Slugma,Slugma,,nombre
-categoryName@81f2eab4,Lava,,,
+categoryName@81f2eab4,Lava,Lava,,SE
 description@33cd4711,"It is a species of Pokémon that lives in\nvolcanic areas. If its body cools, its skin\nhardens and immobilizes it. To avoid that,\nit sleeps near magma.","Es una especie de Pokémon que vive en\nzonas volcánicas. Si su cuerpo se enfría,\nla piel se le endurece y lo inmoviliza. Para\nevitarlo, duerme cerca de donde hay magma.",,PBH adapted
 [SPECIES_MAGCARGO].speciesName,Magcargo,Magcargo,,nombre
 description@eab7bcc8,The shell on its back is made of hardened\nmagma. Tens of thousands of years spent\nliving in volcanic craters have turned\nMagcargo's bodies into magma.,El caparazón que lleva es magma\nsolidificado. Los miles de años que lleva\nviviendo en cráteres volcánicos han hecho\ndel cuerpo de Magcargo puro magma.,,PBH adapted
@@ -222,7 +222,7 @@ description@142ab76b,A Piloswine is covered by a thick coat\nof long hair for en
 categoryName@81d276fa,Twin Tusk,2colmillos,,PBH
 description@ebf44f22,"A frozen Mamoswine was dug from ice\ndating back 10,000 years. It woke up to\nmuch amazement. This Pokémon has been\naround for a long, long, long time.",Sus impresionantes colmillos están hechos\nde hielo. Su población se redujo tras\nla glaciación.,,PBH adapted
 speciesName@5feceef6,Corsola,Corsola,,nombre
-categoryName@8abe30f4,Coral,,,
+categoryName@8abe30f4,Coral,Coral,,SE
 description@9fb3f582,"Corsola live in warm southern seas.\nIf the sea becomes polluted, the beautiful\ncoral stalks become discolored and crumble\naway in tatters.","Corsola vive en las cálidas aguas de los\nmares del Sur. Cuando hay contaminación,\nlas bellas ramas coralinas que le cubren\nse decoloran y se caen a pedazos.",,PBH adapted
 description@bc9a63ca,"Sudden climate change wiped out this\nancient kind of Corsola. With its branches,\nit absorbs others' life-force. It curses\nthose unaware that kick it by accident.","Un cambio climático acabó con esta\nantigua especie. Con sus ramas,\nabsorbe la fuerza vital de otros.\nMaldice a aquellos que la pisen.",,PBH adapted
 [SPECIES_CURSOLA].speciesName,Cursola,Cursola,,nombre
@@ -243,7 +243,7 @@ description@0da6a59f,"On sunny days, schools of Mantine can be\nseen elegantly l
 [SPECIES_SKARMORY].speciesName,Skarmory,Skarmory,,nombre
 categoryName@96b3267c,Armor Bird,Coraza-Ave,,PBH
 description@a0d520ec,A Pokémon that has a body and wings of\nsteel. People in the past used feathers\nfallen from Skarmory to make swords and\nknives.,"Tiene el cuerpo y las alas de acero.\nHace mucho, la gente usaba las plumas\nque se le caían a Skarmory para\nforjar espadas y cuchillos.",,PBH adapted
-description@1e8a991b,"Due to the effects of Mega Evolution,\nits pincers have taken a more\ndiabolical form, ripping anything\nthey pierce to shreds.",,,
+description@1e8a991b,"Due to the effects of Mega Evolution,\nits pincers have taken a more\ndiabolical form, ripping anything\nthey pierce to shreds.","Por la megaevolución, sus pinzas han\nadoptado una forma diabólica que\ndesgarra todo lo que atraviesa.",,SE
 [SPECIES_HOUNDOUR].speciesName,Houndour,Houndour,,nombre
 categoryName@ac895c73,Dark,Siniestro,,PBH
 description@4040769d,Houndour communicate with each other\nusing a variety of cries to corner their\nprey. This Pokémon's remarkable teamwork\nis simply unparalleled.,Se comunica con sus compañeros de caza\nmediante aullidos para acorralar a las\npresas. Su capacidad de trabajo en equipo\nes sencillamente ejemplar.,,PBH adapted
@@ -273,7 +273,7 @@ description@579c5653,Raikou embodies the speed of lightning.\nIts roars send sho
 [SPECIES_ENTEI].speciesName,Entei,Entei,,nombre
 description@ac03b6d4,Entei embodies the passion of magma.\nIt is thought to have been born in the\neruption of a volcano. It blasts fire that\nconsumes all that it touches.,"Contiene el furor del magma. Se cree que\nnació de la erupción de un volcán. Escupe\nráfagas de llamaradas que devoran todo\nlo que tocan, reduciéndolo a cenizas.",,PBH adapted
 [SPECIES_SUICUNE].speciesName,Suicune,Suicune,,nombre
-categoryName@756bb304,Aurora,,,
+categoryName@756bb304,Aurora,Aurora,,SE
 description@1bc8c8ed,Suicune embodies the compassion of\na pure spring of water. It runs across\nthe land with gliding elegance. It has the\npower to purify dirty water.,Emana la pureza de los manantiales.\nSuele ir corriendo por el campo con\ngran elegancia. Este Pokémon tiene el\npoder de purificar el agua contaminada.,,PBH adapted
 [SPECIES_LARVITAR].speciesName,Larvitar,Larvitar,,nombre
 categoryName@d505ba5e,Rock Skin,Piel roca,,PBH

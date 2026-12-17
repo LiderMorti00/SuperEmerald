@@ -7,7 +7,7 @@ categoryName@5a4b6839,Spiny Armor,Corazaespín,,PBH
 description@1c9dea72,"They strengthen the sturdy shell covering\ntheir bodies by running into one another.\nThey are very kind and won't start fights,\nbut will counterattack with sharp quills.",Desvía los ataques de los enemigos con\nla robusta coraza que cubre su cuerpo\ny contraataca con sus dos afilados\ncuernos.,,PBH
 [SPECIES_CHESNAUGHT].speciesName,Chesnaught,Chesnaught,,nombre
 description@eec8a570,"It shields its allies from danger with\nits own body. When it takes a defensive\nposture with its fists guarding its face,\nit can withstand a bomb blast.","Cuando adopta una postura defensiva\njuntando ambos puños delante de la cara,\nes capaz de resistir incluso el impacto\ndirecto de una bomba.",,PBH
-description@13f718e7,It has fortified armor and a\nwill to defend at all costs.\nBoth are absurdly strong.,,,
+description@13f718e7,It has fortified armor and a\nwill to defend at all costs.\nBoth are absurdly strong.,Tiene una armadura reforzada y la\nvoluntad de defender a toda costa.\nAmbas son increíblemente fuertes.,,SE
 [SPECIES_FENNEKIN].speciesName,Fennekin,Fennekin,,nombre
 categoryName@f2bba219,Fox,Zorro,,PBH
 description@c2eb2899,"As it walks, it munches on a twig to fill\nitself with energy in place of a snack.\nIt intimidates opponents by puffing hot\nair out of its roomy ears.","Mordisquea una ramita mientras camina,\ncomo si de un aperitivo se tratase.\nIntimida a su enemigo expulsando aire\ncaliente por las orejas.",,PBH
@@ -15,15 +15,15 @@ description@c2eb2899,"As it walks, it munches on a twig to fill\nitself with ene
 description@22a25c99,"Braixen has a twig stuck in its tail.\nWhen the twig is plucked from its tail,\nfriction sets the twig alight. The flame\nis used to send signals to its allies.","Tiene una rama enredada en la cola.\nCuando la saca, la rama prende fuego\nal hacer fricción con su pelaje y se\nlanza al ataque con ella.",,PBH
 [SPECIES_DELPHOX].speciesName,Delphox,Delphox,,nombre
 description@3e8047a1,"It gazes into the flame at the tip of its\nbranch to achieve a focused state, which\nallows it to see into the future. It uses\npsychic power to incinerate its foes.",Fija la mirada en la llama que arde en\nla punta de su bastón para concentrarse\ny prever sucesos que tienen lugar\nen el futuro.,,PBH
-description@6db73345,It wields flaming branches to\ndazzle its opponents before\nincinerating them with a\nhuge fireball.,,,
+description@6db73345,It wields flaming branches to\ndazzle its opponents before\nincinerating them with a\nhuge fireball.,Deslumbra a sus rivales con ramas en\nllamas antes de calcinarlos con una\nenorme bola de fuego.,,SE
 [SPECIES_FROAKIE].speciesName,Froakie,Froakie,,nombre
 categoryName@28d1c198,Bubble Frog,Burburrana,,PBH adapted
 description@200fd445,"It protects its skin by covering its body\nin bubbles it secretes from its chest and\nback. Beneath its happy-go-lucky air, it\nkeeps a watchful eye on its surroundings.","Secreta burbujas tanto por la espalda\ncomo por el pecho. Gracias a la\nelasticidad de estas, puede parar\nataques y reducir el daño recibido.",,PBH
 [SPECIES_FROGADIER].speciesName,Frogadier,Frogadier,,nombre
 description@489361a6,"It can throw bubble-covered pebbles with\nprecise control, hitting empty cans up to\na hundred feet away. Frogadier's swiftness\nis unparalleled.","Puede lanzar piedras envueltas en\nburbujas con tal puntería, que acierta\nlatas vacías a 30 metros de distancia.",,PBH
 [SPECIES_GRENINJA].speciesName,Greninja,Greninja,,nombre
-categoryName@bfbe0fa7,Ninja,,,
-description@fed5d5b2,"This Pokémon spins a giant\nshuriken at high speed to make it\nfloat, then clings to it upside\ndown to catch opponents unawares.",,,
+categoryName@bfbe0fa7,Ninja,Ninja,,SE
+description@fed5d5b2,"This Pokémon spins a giant\nshuriken at high speed to make it\nfloat, then clings to it upside\ndown to catch opponents unawares.",Hace girar un shuriken gigante a gran\nvelocidad para flotar y se agarra a\nél boca abajo para sorprender a sus\nrivales.,,SE
 [SPECIES_BUNNELBY].speciesName,Bunnelby,Bunnelby,,nombre
 categoryName@6009ce87,Digging,Excavador,,PBH adapted
 description@bac22526,It has ears like shovels. Digging holes\nstrengthens its ears so much that they\ncan sever thick roots effortlessly.\nBunnelby dig the whole night through.,Usa sus grandes orejas para excavar en\nla tierra y así crear madrigueras.\nPuede pasarse una noche entera cavando\nsin parar.,,PBH
@@ -69,7 +69,7 @@ description@77493e22,They set off on their own from their pride\nand live by the
 [SPECIES_PYROAR].speciesName,Pyroar,Pyroar,,nombre
 categoryName@23a651a8,Royal,Regio,,PBH adapted
 description@4be7967a,The male with the largest mane of fire\nis the leader of the pride. The females\nprotect the pride's cubs. They viciously\nthreaten any challenger.,El macho con la melena de fuego más\ngrande de toda la manada es el líder\nde sus compañeros.,,PBH
-description@a44ac595,"This Pokémon spews flames hotter\nthan 18,000 degrees Fahrenheit.\nIt swings around its grand, blazing\nmane as it protects its allies.",,,
+description@a44ac595,"This Pokémon spews flames hotter\nthan 18,000 degrees Fahrenheit.\nIt swings around its grand, blazing\nmane as it protects its allies.",Escupe llamas de más de 10 000 grados.\nAgita su gran melena ardiente mientras\nprotege a sus aliados.,,SE
 [SPECIES_FLABEBE_RED].speciesName,Flabébé,Flabébé,,nombre
 [SPECIES_FLABEBE_RED].categoryName,Single Bloom,Monoflor,,PBH adapted
 description@a959edc8,"This Flabébé rides a red flower.\nImmediately after birth, this Pokémon\nbegins flying around in search of a\nflower it likes.","Este Flabébé monta una flor roja.\nInmediatamente después de nacer, este\nPokémon comienza a volar en busca de\nuna flor que le guste.",,PBH adapted
@@ -91,7 +91,7 @@ description@ba4b92b9,This Pokémon battles by drawing\nforth the power of yellow
 description@40afbb0b,"In times long past, castle\ngovernors would lovingly raise Florges to\ncare for their castles' exquisite\ngardens.","En tiempos antiguos, los gobernadores\nsolían criar a Florges con cariño\npara cuidar los exquisitos jardines\nde sus castillos.",,PBH adapted
 description@15e17821,"Blue pigments were tremendously\nexpensive in the past, so paintings\nof blue Florges are highly valuable.","En el pasado, los pigmentos azules eran\ntremendamente costosos, por lo que las\npinturas de Florges azules son\naltamente valiosas.",,PBH adapted
 description@4ea4bc07,A flower garden made by a white-\nflowered Florges will be beautifully\ndecorated with flowering plants of\nmany different colors.,Un jardín de flores creado por un\nFlorges de flores blancas estará\nbellamente decorado con plantas en flor\nde muchos colores diferentes.,,PBH adapted
-description@12b12f8f,The Eternal Flower has absorbed\nall the energy from Mega\nEvolution. The flower now attacks\nenemies on its own.,,,
+description@12b12f8f,The Eternal Flower has absorbed\nall the energy from Mega\nEvolution. The flower now attacks\nenemies on its own.,La Flor Eterna ha absorbido toda la\nenergía de la megaevolución. Ahora la\nflor ataca a los enemigos por sí sola.,,SE
 [SPECIES_SKIDDO].speciesName,Skiddo,Skiddo,,nombre
 categoryName@c9af69f9,Mount,Montura,,PBH adapted
 description@7c7a54d0,"If it has sunshine and water, it doesn't\nneed to eat, because it can generate\nenergy from the leaves on its back.\nIt has a placid disposition.",Se dice que fue la primera especie de\nPokémon que se acostumbró a vivir con\nlos seres humanos. Tiene una naturaleza\nmuy afable.,,PBH
@@ -112,7 +112,7 @@ description@c78a1e70,It has enough psychic energy to blast\neverything within 30
 [SPECIES_MEOWSTIC_M].categoryName,Constraint,Autocontrol,,PBH
 description@1c56a1c5,The defensive instinct of the\nmales is strong. It's when they're\nprotecting themselves or their partners\nthat they unleash their full power.,El instinto defensivo de los machos es\nfuerte. Es cuando están protegiéndose\na sí mismos o a sus aliados que\ndesatan todo su poder.,,PBH
 description@b131d629,"Females are a bit more selfish and\naggressive than males. If they\ndon't get what they want, they will\ntorment you with their psychic abilities.","Las hembras son un poco más egoístas\ny agresivas que los machos. Si no\nobtienen lo que quieren, te\natormentarán con sus habilidades.",,PBH
-description@19581122,Mega Meowstic can use its psychic power\nto compress or expand anything. It\noverwhelms foes by contorting space\nitself.,,,
+description@19581122,Mega Meowstic can use its psychic power\nto compress or expand anything. It\noverwhelms foes by contorting space\nitself.,Mega Meowstic puede comprimir o\nexpandir cualquier cosa con su poder\npsíquico. Abruma a sus rivales\nretorciendo el propio espacio.,,SE
 [SPECIES_HONEDGE].speciesName,Honedge,Honedge,,nombre
 categoryName@2d872b08,Sword,Tizona,,PBH adapted
 description@704f4cd1,"If anyone dares to grab its hilt, it\nwraps a blue cloth around that person's\narm and drains that person's life\nenergy completely.","Si alguien osa empuñarlo, se enrolla\nen el brazo del desafortunado con su\npaño azul y le absorbe toda la energía\nhasta que pierde el sentido.",,PBH
@@ -123,7 +123,7 @@ categoryName@8ccf1121,Royal Sword,Espada real,,PBH
 description@a86b17ab,"In this defensive stance,\nAegislash uses its steel body and a force\nfield of spectral power to reduce the\ndamage of any attack.","En esta postura defensiva, Aegislash\nusa su cuerpo de acero y un campo\nde fuerza espectral para reducir el\ndaño de cualquier ataque.",,PBH
 description@b3530ba5,"Once upon a time, a king with an\nAegislash reigned over the land. His\nPokémon eventually drained him of\nlife, and his kingdom fell with him.","Érase una vez un rey con un\nAegislash que gobernaba la tierra. Su\nPokémon eventualmente le drenó la\nvida, y su reino cayó con él.",,PBH
 [SPECIES_SPRITZEE].speciesName,Spritzee,Spritzee,,nombre
-categoryName@e1ea0089,Perfume,,,
+categoryName@e1ea0089,Perfume,Perfume,,SE
 description@97db6d39,"In the past, rather than using perfume,\nroyal ladies carried a Spritzee that would\nwaft a fragrance they liked. Its fragrance\nchanges depending on what it has eaten.",Su cuerpo emana una fragancia que\nembelesa a quien la huele. La fragancia\nes diferente según los alimentos\nque ingiere.,,PBH
 [SPECIES_AROMATISSE].speciesName,Aromatisse,Aromatisse,,nombre
 categoryName@764caa2a,Fragrance,Fragancia,,PBH adapted
@@ -140,20 +140,20 @@ description@d059ff08,"It flashes the light-emitting spots on its\nbody, which dr
 [SPECIES_MALAMAR].speciesName,Malamar,Malamar,,nombre
 categoryName@064f55fd,Overturning,Revolución,,PBH
 description@753aa846,"It lures prey close with hypnotic motions,\nthen wraps its tentacles around it before\nfinishing it off with digestive fluids. It\nforces others to do whatever it wants.",Tiene a su disposición los poderes\nhipnóticos más poderosos de entre todos\nlos Pokémon. Controla al enemigo a su\nvoluntad.,,PBH
-description@5781fcd5,It uses its colorful lights to\noverwrite the personality and\nmemories of others-and to\ncontrol them.,,,
+description@5781fcd5,It uses its colorful lights to\noverwrite the personality and\nmemories of others-and to\ncontrol them.,Con sus luces de colores sobrescribe\nla personalidad y los recuerdos de\nlos demás para controlarlos.,,SE
 [SPECIES_BINACLE].speciesName,Binacle,Binacle,,nombre
 categoryName@54099594,Two-Handed,Dos manos,,PBH adapted
 description@4e1e55ab,"They stretch and then contract, yanking\ntheir rocks along with them in bold hops.\nThey eat seaweed that washes up on\nthe shoreline.","Dos Binacle conviven en la misma roca,\npero cuando se produce un altercado\nentre ambos, uno de ellos se muda a otra.",,PBH
 [SPECIES_BARBARACLE].speciesName,Barbaracle,Barbaracle,,nombre
 categoryName@a83ccd5f,Collective,Combinación,,PBH
 description@4e5ffde3,"Barbaracle's legs and hands have minds\nof their own, and they will move\nindependently. But they usually follow\nthe head's orders.","Si bien todas las extremidades de\nBarbaracle tienen cerebro propio y se\nmueven a su antojo, suelen seguir\nórdenes que imparte la cabeza.",,PBH
-description@2a7c5a03,It uses its many arms to toy\nwith its opponents. This\nkeeps the head extremely busy.,,,
+description@2a7c5a03,It uses its many arms to toy\nwith its opponents. This\nkeeps the head extremely busy.,Usa sus muchos brazos para jugar con\nsus rivales. Eso mantiene la cabeza\nmuy ocupada.,,SE
 [SPECIES_SKRELP].speciesName,Skrelp,Skrelp,,nombre
 categoryName@a66bc527,Mock Kelp,Pseudoalga,,PBH
 description@c5990849,"Camouflaged as rotten kelp, it hides\nfrom foes while storing up power for its\nevolution. They spray liquid poison on\nprey that approach unawares.",Adopta la apariencia de algas podridas\ny lanza un líquido venenoso a las\npresas desprevenidas que pasan cerca.,,PBH
 [SPECIES_DRAGALGE].speciesName,Dragalge,Dragalge,,nombre
 description@14487a98,"Their poison is strong enough to eat\nthrough the hull of a tanker. Tales are\ntold of ships that wander into seas where\nDragalge live, never to return.","Según se dice, los barcos que se\naventuran en aguas donde habitan\nDragalge desaparecen del mapa y no\nregresan a puerto.",,PBH
-description@4f07219e,It spits a liquid that causes the\nregenerative power of cells to run\nwild. The liquid is deadly poison\nto everything other than itself.,,,
+description@4f07219e,It spits a liquid that causes the\nregenerative power of cells to run\nwild. The liquid is deadly poison\nto everything other than itself.,Escupe un líquido que desboca el\npoder regenerador de las células. Es\nun veneno mortal para todo salvo\npara sí mismo.,,SE
 [SPECIES_CLAUNCHER].speciesName,Clauncher,Clauncher,,nombre
 categoryName@fa79496f,Water Gun,Proyectagua,,PBH
 description@4880052a,"Through controlled expulsions of internal\ngas, it can expel water like a pistol shot.\nAt close distances, it can even shatter\nlarge rocks.",Abate a enemigos voladores disparando\nagua a presión con su enorme pinza como\nsi de una pistola se tratara.,,PBH
@@ -172,14 +172,14 @@ description@99b1d254,"Its immense jaws have enough destructive\nforce that it ca
 categoryName@f179c28b,Despot,Tirano,,PBH
 description@e7ac9619,"Thanks to its gargantuan jaws, which could\nshred thick metal plates as if they were\npaper, it was invincible in the ancient\nworld it once inhabited.","Hace 100 millones de años, este Pokémon\nse comportaba como un rey, sin nadie\nque osase hacerle frente.",,PBH
 [SPECIES_AMAURA].speciesName,Amaura,Amaura,,nombre
-categoryName@627804a4,Tundra,,,
+categoryName@627804a4,Tundra,Tundra,,SE
 description@edf1730d,This ancient Pokémon was restored from\npart of its body that had been frozen in\nice for over 100 million years. It lived in a\ncold land where there were no predators.,"Pokémon que ha sido regenerado a partir\nde un trozo de su antiguo cuerpo, que\nquedó congelado hace unos 100 millones\nde años.",,PBH
 [SPECIES_AURORUS].speciesName,Aurorus,Aurorus,,nombre
 description@a593a821,"Using the diamond-shaped crystals on its\nbody it can instantly create a wall of ice\nto block an opponent's attack, or encase\nthem in ice.","Gracias a sus cristales con forma de\nrombo, puede crear al momento una\nbarrera de hielo para bloquear el ataque\nde su enemigo.",,PBH
 [SPECIES_HAWLUCHA].speciesName,Hawlucha,Hawlucha,,nombre
 categoryName@b239159d,Wrestling,Lucha libre,,PBH
 description@6396d7e6,"With its wings, it controls its position in\nthe air. Its proficient fighting skills\nenable it to keep up with big bruisers\nlike Machamp and Hariyama.",Controla su posición en el aire con\nlas alas. Lanza ataques desde gran\naltura que resultan difíciles de evitar.,,PBH
-description@f5765ecc,Mega Evolution has pumped up all\nits muscles. Hawlucha flexes to\nshow off its strength.,,,
+description@f5765ecc,Mega Evolution has pumped up all\nits muscles. Hawlucha flexes to\nshow off its strength.,La megaevolución ha hinchado todos\nsus músculos. Hawlucha los flexiona\npara presumir de fuerza.,,SE
 [SPECIES_DEDENNE].speciesName,Dedenne,Dedenne,,nombre
 categoryName@532d261c,Antenna,Antenas,,PBH
 description@69e9d483,"Its whiskers serve as antennas.\nBy sending and receiving electrical\nwaves, it can communicate with others\nover vast distances.","Sus bigotes hacen función de antenas,\npor lo que puede enviar y recibir ondas\neléctricas para comunicarse a grandes\ndistancias.",,PBH
@@ -222,7 +222,7 @@ description@87095cde,A supersized Pumpkaboo evolves\ninto a supersized Gourgeist
 categoryName@36b7064c,Ice Chunk,Témpano,,PBH adapted
 description@39edada1,It blocks opponents' attacks with the ice\nthat shields its body. It uses cold air to\nrepair any cracks with new ice. They live\nin herds on snowy mountains.,"Envuelve su cuerpo en una capa de\nhielo que le permite evitar los ataques\ndel enemigo. Si se resquebraja, la\nrecompone con aire gélido.",,PBH
 [SPECIES_AVALUGG].speciesName,Avalugg,Avalugg,,nombre
-categoryName@3ba0b659,Iceberg,,,
+categoryName@3ba0b659,Iceberg,Iceberg,,SE
 description@f104c5ba,The way several Bergmite huddle on its\nback make it look like an aircraft carrier\nmade of ice. Its cumbersome frame crushes\nanything that stands in its way.,"Parece un portaaviones de hielo, por\nel aspecto que presenta al llevar varios\nBergmite en su espalda.",,PBH
 description@2d885ebe,The armor of ice covering its lower\njaw puts steel to shame and can\nshatter rocks with ease.,La armadura de hielo que cubre su\nmandíbula inferior pone al acero en\nvergüenza y puede romper rocas\ncon facilidad.,,PBH
 [SPECIES_NOIBAT].speciesName,Noibat,Noibat,,nombre
@@ -238,7 +238,7 @@ description@6ce51c3f,"When its life comes to an end, its wings\nand tail spread 
 [SPECIES_ZYGARDE_50].speciesName,Zygarde,Zygarde,,nombre
 [SPECIES_ZYGARDE_50].categoryName,Order,Equilibrio,,PBH adapted
 description@2047fa8c,"This is Zygarde's perfected form.\nFrom the orifice on its chest, it\nradiates high-powered energy that\neliminates everything.","Esta es la forma perfeccionada de\nZygarde. Desde el orificio en su pecho,\nirradia energía de alta potencia\nque elimina todo a su alrededor.",,PBH
-description@51ec7403,"In response to people's emotions\nduring an unprecedented crisis,\nZygarde Mega Evolves and calms the\nsituation with its unmatched power.",,,
+description@51ec7403,"In response to people's emotions\nduring an unprecedented crisis,\nZygarde Mega Evolves and calms the\nsituation with its unmatched power.","Ante las emociones de la gente en una\ncrisis sin precedentes, Zygarde\nmegaevoluciona y calma la situación\ncon su poder sin igual.",,SE
 [SPECIES_DIANCIE].speciesName,Diancie,Diancie,,nombre
 description@83d5fc8c,"A sudden transformation of Carbink,\nits pink, glimmering body is said to be\nthe loveliest sight in the whole world.\nIt creates diamonds between its hands.",Puede crear una gran cantidad de\ndiamantes en un instante comprimiendo\ncon las manos el carbono que flota\nen el aire.,,PBH
 description@5c1dd589,"The impurities upon its body's surface\nhave fallen away, sparkling so brilliantly\nthat cannot be observed directly.\nIt is known as “the Royal Pink Princess”.","Las impurezas de su cuerpo se han caído,\nbrillando con tal intensidad que no\npuede observarse directamente. Es\nconocida como “la Princesa Rosa Real”.",,PBH

@@ -123,10 +123,10 @@ key,en,es,status,notes
 [SE_PWT_TRAINER_TULIP].trainerName,Tulip,Tulip,,nombre
 [SE_PWT_TRAINER_GRUSHA].trainerName,Grusha,Grusha,,nombre
 [SE_PWT_TRAINER_GEETA].trainerName,Geeta,Geeta,,nombre
-[SE_PWT_TRAINER_SURGE],Lt.Surge,,,
-[SE_PWT_TRAINER_GIOVANNI],Giovanni,,,
-[SE_PWT_TRAINER_FLANNERY],Flannery,,,
-[SE_PWT_TRAINER_GARDENIA],Gardenia,,,
-[SE_PWT_TRAINER_SOPHOCLES],Sophocles,,,
-[SE_PWT_TRAINER_ALLISTER],Allister,,,
-[SE_PWT_TRAINER_BRASSIUS],Brassius,,,
+[SE_PWT_TRAINER_SURGE],Lt.Surge,Surge,,SE
+[SE_PWT_TRAINER_GIOVANNI],Giovanni,Giovanni,,SE
+[SE_PWT_TRAINER_FLANNERY],Flannery,Candela,,SE
+[SE_PWT_TRAINER_GARDENIA],Gardenia,Gardenia,,SE
+[SE_PWT_TRAINER_SOPHOCLES],Sophocles,Chris,,SE
+[SE_PWT_TRAINER_ALLISTER],Allister,Allister,,SE
+[SE_PWT_TRAINER_BRASSIUS],Brassius,Brais,,SE

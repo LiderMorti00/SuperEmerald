@@ -1,7 +1,7 @@
 key,en,es,status,notes
-sText_UnkHeightMetric,???.? m,,,
+sText_UnkHeightMetric,???.? m,???.? m,,SE
 sText_UnkWeight,????.? lbs.,"???,? kg",,PBH adapted
-sText_UnkWeightMetric,???.? kg.,,,
+sText_UnkWeightMetric,???.? kg.,???.? kg.,,SE
 sText_PokedexRegistration,POKéDEX registration completed.,Registro de Pokédex completo.,,PBH adapted
 sText_HTHeight,HT,Altura,,PBH adapted
 sText_WTWeight,WT,Peso,,PBH adapted
@@ -18,7 +18,7 @@ sText_ListByBodyColor,List by body color.\nSpotted POKéMON only.,Ordenar por co
 sText_ListByType,List by type.\nOwned POKéMON only.,Ordenar por tipo.\nSólo Pokémon capturados.,,PBH adapted
 sText_ExecuteSearchSwitch,Execute search/switch.,Realizar la búsqueda.,,PBH adapted
 sText_DexSearchDontSpecify,DON'T SPECIFY.,Cualquiera,,PBH adapted
-sText_DexSearchTypeNone,NONE,,,
+sText_DexSearchTypeNone,NONE,NINGUNO,,SE
 [DEX_MODE_HOENN]@60c18b30,HOENN region's POKéDEX,Pokédex de la región de Hoenn,,PBH adapted
 [DEX_MODE_HOENN]@8e2e5ff6,HOENN DEX,Dex Hoenn,,PBH adapted
 [DEX_MODE_NATIONAL]@6d6b06d2,National edition POKéDEX,Edición nacional de Pokédex,,PBH adapted
@@ -35,19 +35,19 @@ sText_DexSearchTypeNone,NONE,,,
 [ORDER_TALLEST]@7db220f2,TALLEST MODE,Más altos,,PBH adapted
 [ORDER_SMALLEST]@c3b9e7d8,Owned POKéMON are listed from the\nsmallest to the tallest.,Pokémon capturados ordenados\nde menor a mayor altura.,,PBH adapted
 [ORDER_SMALLEST]@508da93d,SMALLEST MODE,Más bajos,,PBH adapted
-[NAME_ABC],ABC,,,
-[NAME_DEF],DEF,,,
-[NAME_GHI],GHI,,,
-[NAME_JKL],JKL,,,
-[NAME_MNO],MNO,,,
-[NAME_PQR],PQR,,,
-[NAME_STU],STU,,,
-[NAME_VWX],VWX,,,
-[NAME_YZ],YZ,,,
+[NAME_ABC],ABC,ABC,,SE
+[NAME_DEF],DEF,DEF,,SE
+[NAME_GHI],GHI,GHI,,SE
+[NAME_JKL],JKL,JKL,,SE
+[NAME_MNO],MNO,MNO,,SE
+[NAME_PQR],PQR,PQR,,SE
+[NAME_STU],STU,STU,,SE
+[NAME_VWX],VWX,VWX,,SE
+[NAME_YZ],YZ,YZ,,SE
 text,RED,Rojo,,PBH adapted
 COMPOUND_STRING@d9e4d3a7,BLUE,Azul,,PBH adapted
 COMPOUND_STRING@167d9ee3,YELLOW,Amarillo,,PBH adapted
-COMPOUND_STRING@ba0f1684,GREEN,,,
+COMPOUND_STRING@ba0f1684,GREEN,VERDE,,SE
 COMPOUND_STRING@caf3b705,BLACK,Negro,,PBH adapted
 COMPOUND_STRING@6a0dbe77,BROWN,Marrón,,PBH adapted
 COMPOUND_STRING@83d43ca3,PURPLE,Morado,,PBH adapted

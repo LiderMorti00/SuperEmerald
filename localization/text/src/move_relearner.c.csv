@@ -1,31 +1,31 @@
 key,en,es,status,notes
-StringCopy@96b6f7aa,Teach {STR_VAR_2}?\n,¿Le enseñas {STR_VAR_2}?,,PBH adapted
-StringCopy@77add2d1, will be paid.,,,
-StringCopy@4d8798c7,The shards shown will be paid.,,,
-StringCopy@b14309c6,"It's free, but only once.",,,
-StringCopy@32bb5cd1,It's free.,,,
-StringCopy@c33db617, BP,PB,,PBH adapted
-StringCopy@9ff1de19,Red,Rojo,,PBH adapted
-StringCopy@ecf3d3a7,Blue,Azul,,PBH adapted
-StringCopy@6baf7888,Yellow,Amarillo,,PBH adapted
-StringCopy@cf00d78f,Green,,,
-StringCopy@064b1e48, Shards,,,
-StringCopy@16a0d65e,"free, only once",,,
-COMPOUND_STRING,free,,,
-StringCopy@8b9d25e7,"Learned by level: Free.\n{SELECT_BUTTON} TM, EGG and TUTOR moves",,,
-StringCopy@b60d780a,{STR_VAR_1} already\nknows this move.,,,
-StringCopy@60e07ade,Egg move: Breed it or visit\nthe Move Tutor in Fallarbor.,,,
-StringCopy@89024713,: {STR_VAR_1}\nalready knows this move.,,,
-StringCopy@1fc48f65, is not in your BAG.\nFind it to teach this move.,,,
-StringCopy@db7d6254, is in your BAG.\n{A_BUTTON} Teach it,,,
-StringCopy@d3b8ba99,Talk to the tutor at\n,,,
-StringCopy@d9905d9b, first.,,,
-StringCopy@8e8b9c9e, (you have ,,,
-StringCopy@132e0673, BP),,,
-StringCopy@bc1a0d02, (not enough),,,
-StringCopy@95f23385,taught already (only once).,,,
-StringCopy@45e2676e,only to a very friendly POKéMON.,,,
-switch,EGG MOVES,,,
-text@5790d424,TM MOVES,,,
-text@b3420df6,TUTOR MOVES,,,
+StringCopy@96b6f7aa,Teach {STR_VAR_2}?\n,¿Enseñar {STR_VAR_2}?\n,,PBH adapted
+StringCopy@77add2d1, will be paid., de coste.,,SE
+StringCopy@4d8798c7,The shards shown will be paid.,Se pagarán las partes indicadas.,,SE
+StringCopy@b14309c6,"It's free, but only once.","Es gratis, pero solo una vez.",,SE
+StringCopy@32bb5cd1,It's free.,Es gratis.,,SE
+StringCopy@c33db617, BP, PB,,PBH adapted
+StringCopy@9ff1de19,Red,Rojas,,PBH adapted
+StringCopy@ecf3d3a7,Blue,Azules,,PBH adapted
+StringCopy@6baf7888,Yellow,Amarillas,,PBH adapted
+StringCopy@cf00d78f,Green,Verdes,,SE
+StringCopy@064b1e48, Shards, (partes),,SE
+StringCopy@16a0d65e,"free, only once","gratis, solo una vez",,SE
+COMPOUND_STRING,free,gratis,,SE
+StringCopy@8b9d25e7,"Learned by level: Free.\n{SELECT_BUTTON} TM, EGG and TUTOR moves","Por nivel: gratis.\n{SELECT_BUTTON} Movs. MT, HUEVO y TUTOR",,SE
+StringCopy@b60d780a,{STR_VAR_1} already\nknows this move.,{STR_VAR_1} ya conoce\neste movimiento.,,SE
+StringCopy@60e07ade,Egg move: Breed it or visit\nthe Move Tutor in Fallarbor.,Mov. huevo: críalo o visita al\nTutor de Movimientos de Pardal.,,SE
+StringCopy@89024713,: {STR_VAR_1}\nalready knows this move.,: {STR_VAR_1}\nya conoce este movimiento.,,SE
+StringCopy@1fc48f65, is not in your BAG.\nFind it to teach this move., no está en tu MOCHILA.\nBúscala para enseñar el movimiento.,,SE
+StringCopy@db7d6254, is in your BAG.\n{A_BUTTON} Teach it, está en tu MOCHILA.\n{A_BUTTON} Enseñar,,SE
+StringCopy@d3b8ba99,Talk to the tutor at\n,Habla primero con el tutor de\n,,SE
+StringCopy@d9905d9b, first.,.,,SE
+StringCopy@8e8b9c9e, (you have , (tienes ,,SE
+StringCopy@132e0673, BP), PB),,SE
+StringCopy@bc1a0d02, (not enough), (no basta),,SE
+StringCopy@95f23385,taught already (only once).,ya enseñado (solo una vez).,,SE
+StringCopy@45e2676e,only to a very friendly POKéMON.,solo a un POKéMON muy amistoso.,,SE
+switch,EGG MOVES,MOVS. HUEVO,,SE
+text@5790d424,TM MOVES,MOVS. MT,,SE
+text@b3420df6,TUTOR MOVES,MOVS. TUTOR,,SE
 text@c42e981f,LEVEL MOVES,Mov. por nivel,,PBH adapted

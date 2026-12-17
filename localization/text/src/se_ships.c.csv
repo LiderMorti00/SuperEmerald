@@ -1,55 +1,55 @@
 key,en,es,status,notes
-[1],OLIVINE,,,
+[1],OLIVINE,OLIVO,,SE
 [2],SLATEPORT,PORTUAL,,PBH adapted
-[3],VERMILION,,,
-[4],CANALAVE,,,
-[5],SEVII ISLANDS,,,
-[6],LILYCOVE,,,
+[3],VERMILION,CARMÍN,,SE
+[4],CANALAVE,CANAL,,SE
+[5],SEVII ISLANDS,ISLAS SETE,,SE
+[6],LILYCOVE,CALAGUA,,SE
 [7],BATTLE FRONTIER,Frente Batalla,,PBH adapted
 [8]@071f826f,SOUTHERN ISLAND,Isla del sur,,PBH adapted
 [9],BIRTH ISLAND,Isla Origen,,PBH adapted
 [10],FARAWAY ISLAND,Isla Suprema,,PBH adapted
 [11],NAVEL ROCK,Roca Ombligo,,PBH adapted
-switch,Ask Norman,,,
-text@46f32792,After JOHTO LEAGUE,,,
-FlagGet@e56d3ffc,Ask Prof. Birch,,,
-text@9966c7f7,Pass from Bill,,,
-FlagGet@2cfb782f,Meet Scott aboard,,,
-text@e8f59d00,After HOENN LEAGUE,,,
-GetPortForMapSec,SLATEPORT HARBOR,,,
-text@81f91e09,LILYCOVE HARBOR,,,
-text@fc2f6978,VERMILION HARBOR,,,
-text@365d7c38,OLIVINE PORT,,,
-text@10f773b1,CANALAVE PORT,,,
-sText_AgainTomorrow,  Again tomorrow,,,
-[16]@69e50177,BROCK,,,
-[16]@6f4a11d4,MISTY,,,
-[16]@064cb23f,LT. SURGE,,,
-[16]@86b8cf51,ERIKA,,,
-[16]@9500d4de,KOGA,,,
-[16]@f4dff5fe,SABRINA,,,
-[16]@627a0973,BLAINE,,,
+switch,Ask Norman,Pregunta a Norman,,SE
+text@46f32792,After JOHTO LEAGUE,Tras la LIGA DE JOHTO,,SE
+FlagGet@e56d3ffc,Ask Prof. Birch,Pregunta al Prof. Abedul,,SE
+text@9966c7f7,Pass from Bill,Pase de Bill,,SE
+FlagGet@2cfb782f,Meet Scott aboard,Habla con Scott a bordo,,SE
+text@e8f59d00,After HOENN LEAGUE,Tras la LIGA DE HOENN,,SE
+GetPortForMapSec,SLATEPORT HARBOR,PUERTO DE PORTUAL,,SE
+text@81f91e09,LILYCOVE HARBOR,PUERTO DE CALAGUA,,SE
+text@fc2f6978,VERMILION HARBOR,PUERTO DE CARMÍN,,SE
+text@365d7c38,OLIVINE PORT,PUERTO DE OLIVO,,SE
+text@10f773b1,CANALAVE PORT,PUERTO DE CANAL,,SE
+sText_AgainTomorrow,  Again tomorrow,  Mañana otra vez,,SE
+[16]@69e50177,BROCK,BROCK,,SE
+[16]@6f4a11d4,MISTY,MISTY,,SE
+[16]@064cb23f,LT. SURGE,TTE. SURGE,,SE
+[16]@86b8cf51,ERIKA,ERIKA,,SE
+[16]@9500d4de,KOGA,KOGA,,SE
+[16]@f4dff5fe,SABRINA,SABRINA,,SE
+[16]@627a0973,BLAINE,BLAINE,,SE
 [16]@d9e4d3a7,BLUE,Azul,,PBH adapted
-[16]@686102c1,FALKNER,,,
-[16]@197aa33d,BUGSY,,,
-[16]@696d2935,WHITNEY,,,
-[16]@474ebf06,MORTY,,,
-[16]@ba2587d1,CHUCK,,,
-[16]@7357c0d3,JASMINE,,,
-[16]@386bdd7e,PRYCE,,,
-[16]@7bc242f0,CLAIR,,,
-[8]@f092d1b3,ROARK,,,
-[8]@cfc482eb,GARDENIA,,,
-[8]@9f8bcb02,WAKE,,,
-[8]@9cf6cbe7,MAYLENE,,,
-[8]@e74874d9,FANTINA,,,
-[8]@eaf17e81,CANDICE,,,
-[8]@e55e81a1,BYRON,,,
-[8]@7e2a294e,VOLKNER,,,
-AddLine@8cb276da,Ships sail after the,,,
-AddLine@f2231ba7,HOENN LEAGUE.,,,
-AddLine@d9955428,the S.S. Tidal,,,
-AddRematch@67867d3c,ELITE FOUR,,,
-AddRematch@13ec2222,ORO (outside),,,
-AddLine@120c80ec,At the DOJO today:,,,
-AddRematch@f03b97aa,LUCAS,,,
+[16]@686102c1,FALKNER,PEGASO,,SE
+[16]@197aa33d,BUGSY,ANTÓN,,SE
+[16]@696d2935,WHITNEY,BLANCA,,SE
+[16]@474ebf06,MORTY,MORTI,,SE
+[16]@ba2587d1,CHUCK,ANÍBAL,,SE
+[16]@7357c0d3,JASMINE,YASMINA,,SE
+[16]@386bdd7e,PRYCE,FREDO,,SE
+[16]@7bc242f0,CLAIR,DÉBORA,,SE
+[8]@f092d1b3,ROARK,ROCO,,SE
+[8]@cfc482eb,GARDENIA,GARDENIA,,SE
+[8]@9f8bcb02,WAKE,MANANTI,,SE
+[8]@9cf6cbe7,MAYLENE,BREGA,,SE
+[8]@e74874d9,FANTINA,FANTINA,,SE
+[8]@eaf17e81,CANDICE,INVERNA,,SE
+[8]@e55e81a1,BYRON,ACERÓN,,SE
+[8]@7e2a294e,VOLKNER,LECTRO,,SE
+AddLine@8cb276da,Ships sail after the,Los barcos zarpan tras la,,SE
+AddLine@f2231ba7,HOENN LEAGUE.,LIGA DE HOENN.,,SE
+AddLine@d9955428,the S.S. Tidal,el M.S. Marea,,SE
+AddRematch@67867d3c,ELITE FOUR,ALTO MANDO,,SE
+AddRematch@13ec2222,ORO (outside),ORO (fuera),,SE
+AddLine@120c80ec,At the DOJO today:,Hoy en el DOJO:,,SE
+AddRematch@f03b97aa,LUCAS,LEÓN,,SE

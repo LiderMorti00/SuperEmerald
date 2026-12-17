@@ -14,12 +14,12 @@ sText_YourPokeblockCaseIsFull,Your {POKEBLOCK} CASE is full.\p,El Tubo de {POKEB
 sText_HasNoBerriesToPut, has no BERRIES to put in\nthe BERRY BLENDER., no tiene Bayas para echar\nen la Licuabayas.,,HnS adapted
 sText_ApostropheSPokeblockCaseIsFull,'s {POKEBLOCK} CASE is full.\p, tiene el Tubo de {POKEBLOCK}S lleno.\p,,HnS adapted
 sText_BlendingResults,RESULTS OF BLENDING,RESULTADOS DE LA MEZCLA,,HnS
-sText_SpaceBerry, BERRY,,,HnS
+sText_SpaceBerry, BERRY, BAYA,,HnS
 sText_Time,Time:,Tiempo:,,HnS
 sText_Min, min. , min ,,PBH adapted
 sText_Sec, sec., segundos,,PBH adapted
 sText_MaximumSpeed,MAXIMUM SPEED,VELOC. MÁXIMA,,HnS
-sText_RPM, RPM,,,
+sText_RPM, RPM, RPM,,SE
 sText_Ranking,RANKING,CLASIFICACIÓN,,HnS
 sText_TheLevelIs,The level is ,La eficacia es ,,HnS
 sText_TheFeelIs,", and the feel is ", y la masa es ,,HnS

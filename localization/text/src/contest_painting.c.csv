@@ -4,7 +4,7 @@ gContestHallPaintingCaption,{STR_VAR_1}\n{STR_VAR_2}'s {STR_VAR_3},{STR_VAR_1}\n
 [1],SUPER RANK,Rango Super,,PBH adapted
 [2],HYPER RANK,Rango Hyper,,PBH adapted
 [3],MASTER RANK,Rango Master,,PBH adapted
-[4],LINK,,,
+[4],LINK,CONEXIÓN,,SE
 text,Nonstop supercool--\nthe inestimable {STR_VAR_1},"El magnífico, imparable\ny superguay {STR_VAR_1}",,HnS
 COMPOUND_STRING@f6e17e52,"Hey, there!\nThe good-looking POKéMON {STR_VAR_1}",¡Aquí está!\nEl guapísimo {STR_VAR_1},,HnS
 COMPOUND_STRING@babc9523,"The marvelous, wonderful, and\nvery great {STR_VAR_1}","El maravilloso, fantástico y\nestupendo {STR_VAR_1}",,HnS

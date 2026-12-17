@@ -133,7 +133,7 @@ categoryName@4901d75d,Spicy Pepper,Habanero,,PBH
 description@fc477293,"The more sunlight this Pokémon\nbathes in, the more spicy chemicals are\nproduced by its body, and thus the\nspicier its moves become.","Cuanto más sol recibe este Pokémon, más\nproductos químicos picantes produce su\ncuerpo, y por lo tanto, sus movimientos se\nvuelven más picantes.",,PBH
 [SPECIES_SCOVILLAIN].speciesName,Scovillain,Scovillain,,nombre
 description@ed4fe6e9,"The green head has turned vicious\ndue to the spicy chemicals\nstimulating its brain. Once it goes on a\nrampage, there is no stopping it.","La cabeza verde se ha vuelto feroz debido\na los productos químicos picantes que\nestimulan su cerebro. Una vez que se\ndesata, no hay forma de detenerlo.",,PBH
-description@3a2f1a63,Mega Evolution has dialed up this\nPokémon's spiciness. It swings its\n“necktie” around to wallop its foes.,,,
+description@3a2f1a63,Mega Evolution has dialed up this\nPokémon's spiciness. It swings its\n“necktie” around to wallop its foes.,La megaevolución ha subido el picante\nde este Pokémon. Agita su “corbata”\npara golpear a sus rivales.,,SE
 [SPECIES_RELLOR].speciesName,Rellor,Rellor,,nombre
 [SPECIES_RELLOR].categoryName,Rolling,Pelotero,,PBH
 description@58e03246,This Pokémon creates a mud ball by\nmixing sand and dirt with psychic\nenergy. It treasures its mud ball more\nthan its own life.,Crea una bola de barro mezclando arena\ny tierra con energía psíquica. Valora\nsu bola de barro más que su propia vida.,,PBH
@@ -185,14 +185,14 @@ categoryName@3004aa19,Ore,Mineral,,PBH adapted
 description@b48c9e40,Glimmet's toxic mineral crystals\nlook just like flower petals. This\nPokémon scatters poisonous powder like\npollen to protect itself.,Los cristales minerales tóxicos de Glimmet\nse parecen a pétalos de flores. Este\nPokémon esparce polvo venenoso como\npolen para protegerse.,,PBH
 [SPECIES_GLIMMORA].speciesName,Glimmora,Glimmora,,nombre
 description@11fc4938,Glimmora's petals are made of\ncrystallized poison energy. It has\nrecently become evident that these\npetals resemble Tera Jewels.,"Los pétalos de Glimmora están hechos de\nveneno cristalizado. Actualmente,\nse ha vuelto evidente que estos\npétalos se asemejan a Joyas Tera.",,PBH
-description@3c150ec5,Glimmora's petals-now larger and\nseparated from its main body-rotate\naround it to provide defense while\ncattering poisonous fragments.,,,
+description@3c150ec5,Glimmora's petals-now larger and\nseparated from its main body-rotate\naround it to provide defense while\ncattering poisonous fragments.,"Sus pétalos, ahora más grandes y\nseparados del cuerpo, giran a su\nalrededor para defenderlo mientras\nesparce fragmentos venenosos.",,SE
 [SPECIES_GREAVARD].speciesName,Greavard,Greavard,,nombre
 categoryName@d095e4c5,Ghost Dog,Can Fantasma,,PBH adapted
 description@207c7ccf,"This friendly Pokémon doesn't like\nbeing alone. Pay it even the\nslightest bit of attention, and it will\nfollow you forever.","Este Pokémon amigable no le gusta\nestar solo. Dale aunque sea un poco\nde atención, y te seguirá para siempre.",,PBH
 [SPECIES_HOUNDSTONE].speciesName,Houndstone,Houndstone,,nombre
 description@3756dea7,"Houndstone spends most of its\ntime sleeping in graveyards. Among all\nthe dog Pokémon, this one is most\nloyal to its master.","Houndstone pasa la mayor parte de su\ntiempo durmiendo en cementerios. De todos\nlos Pokémon tipo perro, este es el más leal\na su entrenador.",,PBH
 [SPECIES_FLAMIGO].speciesName,Flamigo,Flamigo,,nombre
-categoryName@076c0c69,Synchronize,,,
+categoryName@076c0c69,Synchronize,Sincronía,,SE
 description@bbae4a9f,"Thanks to a behavior of theirs\nknown as “synchronizing,” an entire\nflock of these Pokémon can attack\nsimultaneously in perfect harmony.",Presenta conducta sincrónica\nque le permite a la colonia\natacar simultáneamente como\nuna única entidad.,,PBH
 [SPECIES_CETODDLE].speciesName,Cetoddle,Cetoddle,,nombre
 categoryName@a5ae80a1,Terra Whale,Geoballena,,PBH adapted
@@ -210,9 +210,9 @@ categoryName@8319b74b,Mimicry,Mimetismo,,PBH
 description@8f0448a4,This is a small dragon Pokémon. It\nlives inside the mouth of Dondozo to\nprotect itself from enemies on the\noutside.,Este es un pequeño Pokémon dragón.\nVive dentro de la boca de Dondozo\npara protegerse de los enemigos\nen el exterior.,,PBH
 description@87673538,"This Pokémon tricks its opponents\nby playing dead. It is small and\nweak, but it uses its smarts to survive.",Este es un pequeño Pokémon dragón.\nVive dentro de la boca de Dondozo\npara protegerse de los enemigos\nen el exterior.,,PBH
 description@400f8506,It's one of the most intelligent\ndragon Pokémon. It camouflages itself\nby inflating its throat sac.,Este es un pequeño Pokémon dragón.\nVive dentro de la boca de Dondozo\npara protegerse de los enemigos\nen el exterior.,,PBH
-description@5eac0b5b,"Tatsugiri's brain has been invigorated\nby Mega Evolution, making it even\nwilier. It can create and command\ncopies of itself.",,,
-description@fe646b37,"It solidifies the energy of Mega Evolution,\nbuilding up an overflowing pile to launch\nas projectiles. These projectiles explode\non contact.",,,
-description@38028766,"Using the energy of Mega Evolution, it\ncreates a dish to ride upon, allowing it\nto move with total freedom-even through\nthe air.",,,
+description@5eac0b5b,"Tatsugiri's brain has been invigorated\nby Mega Evolution, making it even\nwilier. It can create and command\ncopies of itself.",La megaevolución ha estimulado el\ncerebro de Tatsugiri y lo ha vuelto\naún más astuto. Puede crear y dirigir\ncopias de sí mismo.,,SE
+description@fe646b37,"It solidifies the energy of Mega Evolution,\nbuilding up an overflowing pile to launch\nas projectiles. These projectiles explode\non contact.",Solidifica la energía de la\nmegaevolución y la acumula para\nlanzarla como proyectiles que\nexplotan al contacto.,,SE
+description@38028766,"Using the energy of Mega Evolution, it\ncreates a dish to ride upon, allowing it\nto move with total freedom-even through\nthe air.","Con la energía de la megaevolución\ncrea un plato sobre el que se monta\npara moverse con total libertad,\nincluso por el aire.",,SE
 [SPECIES_GREAT_TUSK].speciesName,Great Tusk,Colmilargo,,PBH
 categoryName@79034d87,Paradox,Paradoja,,PBH
 description@b3a700ae,Sightings of this Pokémon have\noccurred in recent years. The name\nGreat Tusk was taken from a creature\nlisted in a certain book.,Avistamientos de este Pokémon han\nocurrido en años recientes. El nombre\nColmilargo fue tomado de una criatura\nmencionada en un cierto libro.,,PBH
@@ -246,7 +246,7 @@ description@3df287c2,"Arctibax freezes the air around it,\nprotecting its face w
 [SPECIES_BAXCALIBUR].speciesName,Baxcalibur,Baxcalibur,,nombre
 categoryName@e0f8c280,Ice Dragon,Dragón Hielo,,PBH
 description@72fa0c98,It launches itself into battle by\nflipping upside down and spewing\nfrigid air from its mouth. It finishes\nopponents off with its dorsal blade.,Se lanza al combate volteándose boca\nabajo y expulsando aire gélido\npor la boca. Remata a los oponentes\ncon su hoja dorsal.,,PBH
-description@08a9daf2,Baxcalibur's dorsal blade has grown even\nmore massive thanks to Mega Evolution.\nThis Pokémon fires beams from the hilt\nat its solar plexus.,,,
+description@08a9daf2,Baxcalibur's dorsal blade has grown even\nmore massive thanks to Mega Evolution.\nThis Pokémon fires beams from the hilt\nat its solar plexus.,La hoja dorsal de Baxcalibur ha\ncrecido aún más gracias a la\nmegaevolución. Dispara rayos desde\nla empuñadura de su plexo solar.,,SE
 [SPECIES_GIMMIGHOUL_CHEST].speciesName,Gimmighoul,Gimmighoul,,nombre
 [SPECIES_GIMMIGHOUL_CHEST].categoryName,Coin Chest,Cofre,,PBH
 description@43b7fb33,It lives inside an old treasure\nchest. Sometimes it gets left in shop\ncorners since no one realizes it's\nactually a Pokémon.,"Vive dentro de un antiguo cofre del\ntesoro. A veces, lo dejan en rincones de\ntiendas porque nadie se da cuenta de que\nen realidad es un Pokémon.",,PBH
@@ -277,7 +277,7 @@ description@e9912da8,This ferocious creature is shrouded in\nmystery. It's named
 [SPECIES_IRON_LEAVES].speciesName,Iron Leaves,Ferroverdor,,PBH
 description@8e7c954f,"According to the few eyewitness accounts\nthat exist, it used its shining blades\nto julienne large trees and boulders.","Según los pocos testimonios presenciales\nque hay, usaba sus cuchillas brillantes\npara cortar en juliana grandes árboles\ny montañas.",,PBH
 [SPECIES_POLTCHAGEIST_COUNTERFEIT].speciesName,Poltchageist,Poltchageist,,nombre
-[SPECIES_POLTCHAGEIST_COUNTERFEIT].categoryName,Matcha,,,
+[SPECIES_POLTCHAGEIST_COUNTERFEIT].categoryName,Matcha,Matcha,,SE
 description@fbed0258,"Supposedly, the regrets of a tea\nceremony master who died before\nperfecting his craft lingered in some\nmatcha and became a Pokémon.",Los remordimientos de un maestro de\nceremonias del té que murió antes de\nperfeccionar su arte quedaron en algún\nmatcha y se convirtieron en un Pokémon.,,PBH
 description@1425db2e,It has taken up residence in a very\nexpensive tea caddy. It takes an\nexpert to distinguish the expensive\ntea caddies from the cheap ones.,Se ha establecido en una caja de té muy\ncara. Se necesita un experto para\ndistinguir las cajas de té\ncaras de las baratas.,,PBH
 [SPECIES_SINISTCHA_UNREMARKABLE].speciesName,Sinistcha,Sinistcha,,nombre
@@ -291,7 +291,7 @@ description@fddebcca,The chain is made from toxins that\nenhance capabilities. I
 [SPECIES_FEZANDIPITI].speciesName,Fezandipiti,Fezandipiti,,nombre
 description@d984db2d,Fezandipiti owes its beautiful looks and\nlovely voice to the toxic stimulants\nemanating from the chain wrapped around\nits body.,Fezandipiti debe su aspecto hermoso y\nsu encantadora voz a los estimulantes\ntóxicos que emanan de la cadena enrollada\nalrededor de su cuerpo.,,PBH
 [SPECIES_OGERPON_TEAL].speciesName,Ogerpon,Ogerpon,,nombre
-[SPECIES_OGERPON_TEAL].categoryName,Mask,,,
+[SPECIES_OGERPON_TEAL].categoryName,Mask,Máscara,,SE
 [SPECIES_GOUGING_FIRE].speciesName,Gouging Fire,Flamariete,,PBH
 description@b27b45b7,"There are scant few reports of\nthis creature being sighted.\nOne short video shows it rampaging,\nand spouting pillars of flame.",Hay escasos informes de\navistamientos de esta criatura.\nUn breve vídeo muestra cómo\narrasa y emite columnas de llamas.,,PBH
 [SPECIES_RAGING_BOLT].speciesName,Raging Bolt,Electrofuria,,PBH

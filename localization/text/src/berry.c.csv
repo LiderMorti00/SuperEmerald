@@ -32,7 +32,7 @@ key,en,es,status,notes
 [BERRY_ID_FIGY].name,Figy,Higog,,PBH adapted
 [BERRY_ID_FIGY].description1,"The Berry, which looks chewed up,","La Baya, que parece masticada,",,PBH adapted
 [BERRY_ID_FIGY].description2,brims with spicy substances.,rebosa de sustancias picantes.,,PBH adapted
-[BERRY_ID_WIKI].name,Wiki,,,
+[BERRY_ID_WIKI].name,Wiki,Wiki,,SE
 [BERRY_ID_WIKI].description1,The Berry is said to have grown lumpy,Se dice que la Baya se ha vuelto grumosa,,PBH adapted
 [BERRY_ID_WIKI].description2,to help Pokémon grip it.,para ayudar a los Pokémon a agarrarla.,,PBH adapted
 [BERRY_ID_MAGO].name,Mago,Ango,,PBH adapted
@@ -122,7 +122,7 @@ key,en,es,status,notes
 [BERRY_ID_CHOPLE].name,Chople,Pomaro,,PBH adapted
 [BERRY_ID_CHOPLE].description1,Contains a substance that generates,Contiene una sustancia que genera,,PBH adapted
 [BERRY_ID_CHOPLE].description2,heat. Can even fire up a chilly heart.,calor. Puede incluso encender un corazón frío.,,PBH adapted
-[BERRY_ID_KEBIA].name,Kebia,,,
+[BERRY_ID_KEBIA].name,Kebia,Kebia,,SE
 [BERRY_ID_KEBIA].description1,"Brilliant green on the outside, inside","De color verde brillante por fuera, en",,PBH adapted
 [BERRY_ID_KEBIA].description2,it is packed with black-colored flesh.,su interior está llena de pulpa negra.,,PBH adapted
 [BERRY_ID_SHUCA].name,Shuca,Acardo,,PBH adapted
@@ -131,7 +131,7 @@ key,en,es,status,notes
 [BERRY_ID_COBA].name,Coba,Kouba,,PBH adapted
 [BERRY_ID_COBA].description1,This Berry is said to be a cross of,Se dice que esta baya es un cruce de,,PBH adapted
 [BERRY_ID_COBA].description2,two Berries blown in from far away.,dos bayas sopladas desde lejos.,,PBH adapted
-[BERRY_ID_PAYAPA].name,Payapa,,,
+[BERRY_ID_PAYAPA].name,Payapa,Payapa,,SE
 [BERRY_ID_PAYAPA].description1,"Said to sense human emotions, it swells","Se dice que percibe las emociones humanas,",,PBH adapted
 [BERRY_ID_PAYAPA].description2,roundly when a person approaches.,se hincha redondeadamente cuando alguien se acerca.,,PBH adapted
 [BERRY_ID_TANGA].name,Tanga,Yecana,,PBH adapted
@@ -152,10 +152,10 @@ key,en,es,status,notes
 [BERRY_ID_BABIRI].name,Babiri,Baribá,,PBH adapted
 [BERRY_ID_BABIRI].description1,Very tough with a strong flavor. It,Muy dura con un sabor fuerte. Se,,PBH adapted
 [BERRY_ID_BABIRI].description2,was used to make medicine in the past.,usaba para hacer medicina en el pasado.,,PBH adapted
-[BERRY_ID_CHILAN].name,Chilan,,,
+[BERRY_ID_CHILAN].name,Chilan,Chilan,,SE
 [BERRY_ID_CHILAN].description1,It can be made into a whistle that,Puede convertirse en una flauta que,,PBH adapted
 [BERRY_ID_CHILAN].description2,produces an indescribable sound.,produce un sonido indescriptible.,,PBH adapted
-[BERRY_ID_LIECHI].name,Liechi,,,
+[BERRY_ID_LIECHI].name,Liechi,Lichi,,SE
 [BERRY_ID_LIECHI].description1,A mysterious Berry. It is rumored to,Una baya misteriosa. Se rumorea que,,PBH adapted
 [BERRY_ID_LIECHI].description2,contain the power of the sea.,contiene el poder del mar.,,PBH adapted
 [BERRY_ID_GANLON].name,Ganlon,Gonlan,,PBH adapted
@@ -173,7 +173,7 @@ key,en,es,status,notes
 [BERRY_ID_STARF].name,Starf,Arabol,,PBH adapted
 [BERRY_ID_STARF].description1,"So strong, it was abandoned at the","Tan fuerte, que fue abandonado en el",,PBH adapted
 [BERRY_ID_STARF].description2,world's edge. Considered a mirage.,borde del mundo. Considerado un espejismo.,,PBH adapted
-[BERRY_ID_ENIGMA].name,Enigma,,,
+[BERRY_ID_ENIGMA].name,Enigma,Enigma,,SE
 [BERRY_ID_ENIGMA].description1,A completely enigmatic Berry.,Una baya completamente enigmática.,,PBH adapted
 [BERRY_ID_ENIGMA].description2,Appears to have the power of stars.,Parece tener el poder de las estrellas.,,PBH adapted
 [BERRY_ID_MICLE].name,Micle,Lagro,,PBH adapted
@@ -182,7 +182,7 @@ key,en,es,status,notes
 [BERRY_ID_CUSTAP].name,Custap,Chiri,,PBH adapted
 [BERRY_ID_CUSTAP].description1,The flesh underneath the Custap,La pulpa debajo de la piel de la Baya Custap,,PBH adapted
 [BERRY_ID_CUSTAP].description2,Berry's skin is sweet and creamy soft.,es dulce y cremosa.,,PBH adapted
-[BERRY_ID_JABOCA].name,Jaboca,,,
+[BERRY_ID_JABOCA].name,Jaboca,Jaboca,,SE
 [BERRY_ID_JABOCA].description1,The drupelets that make up this berry,Los drupas que componen esta baya,,PBH adapted
 [BERRY_ID_JABOCA].description2,pop rythmically if handled roughly.,rebotan rítmicamente si se manejan bruscamente.,,PBH adapted
 [BERRY_ID_ROWAP].name,Rowap,Magua,,PBH adapted
@@ -194,6 +194,6 @@ key,en,es,status,notes
 [BERRY_ID_KEE].name,Kee,Biglia,,PBH adapted
 [BERRY_ID_KEE].description1,A berry that is incredibly spicy at,Una baya que es increíblemente picante al,,PBH adapted
 [BERRY_ID_KEE].description2,"first, then extremely bitter.","principio, y luego extremadamente amarga.",,PBH adapted
-[BERRY_ID_MARANGA].name,Marnga,,,
+[BERRY_ID_MARANGA].name,Marnga,Marnga,,SE
 [BERRY_ID_MARANGA].description1,"Its outside is very bitter, but its","Su exterior es muy amargo, pero su",,PBH adapted
 [BERRY_ID_MARANGA].description2,inside tastes like a sweet drink.,interior sabe como una bebida dulce.,,PBH adapted

@@ -1,6 +1,6 @@
 key,en,es,status,notes
 gText_NoRibbonWinners,There are no RIBBON winners.,No hay ganadores de Cintas.,,HnS adapted
-[POKENAV_MENUITEM_MAP],Check the map of this region,,,
+[POKENAV_MENUITEM_MAP],Check the map of this region,Consulta el mapa de esta región,,SE
 [POKENAV_MENUITEM_CONDITION],Check POKéMON in detail.,Mira los Pokémon en detalle.,,PBH
 [POKENAV_MENUITEM_MATCH_CALL],Call a registered TRAINER.,Llama a un entrenador registrado.,,PBH
 [POKENAV_MENUITEM_RIBBONS],Check obtained RIBBONS.,Chequea cintas obtenidas.,,PBH
@@ -14,4 +14,4 @@ gText_NoRibbonWinners,There are no RIBBON winners.,No hay ganadores de Cintas.,,
 [POKENAV_MENUITEM_CONDITION_SEARCH_SMART],Find smart POKéMON.,Encuentra Pokémon ingeniosos.,,PBH
 [POKENAV_MENUITEM_CONDITION_SEARCH_TOUGH],Find tough POKéMON.,Encuentra Pokémon duros.,,PBH
 [POKENAV_MENUITEM_CONDITION_SEARCH_CANCEL],Return to the CONDITION menu.,Vuelve al menú.,,PBH
-[POKENAV_MENUITEM_JOURNAL],Check your objectives and quests.,,,
+[POKENAV_MENUITEM_JOURNAL],Check your objectives and quests.,Consulta tus objetivos y misiones.,,SE

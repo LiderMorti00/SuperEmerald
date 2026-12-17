@@ -33,7 +33,7 @@ description@25a95a15,"Recognizing their own weakness, they\nmaintain huge flocks
 [SPECIES_STARAPTOR].speciesName,Staraptor,Staraptor,,nombre
 categoryName@3b53be64,Predator,Depredador,,PBH
 description@e8f57197,"When Staravia evolve into Staraptor,\nthey leave the flock to live alone. It has\na savage nature. It will courageously\nchallenge foes that are much larger.",Al evolucionar a Staraptor deja su\nbandada y pasa a vivir en soledad.\nSus alas son inmensas.,,PBH
-description@28d7a784,Mega Staraptor is a top-class flier.\nIt can easily soar through the sky while\ngripping a Steelix that weighs more than\n880 lbs.,,,
+description@28d7a784,Mega Staraptor is a top-class flier.\nIt can easily soar through the sky while\ngripping a Steelix that weighs more than\n880 lbs.,Mega Staraptor es un volador de primera.\nSurca el cielo con facilidad aunque\nlleve agarrado un Steelix de más de\n400 kg.,,SE
 [SPECIES_BIDOOF].speciesName,Bidoof,Bidoof,,nombre
 categoryName@f195c960,Plump Mouse,Gran ratón,,PBH
 description@65b5bdae,A comparison revealed that Bidoof's front\nteeth grow at the same rate as Rattata's.\nIt constantly gnaws on logs and rocks to\nwhittle down its front teeth.,Forman colonias en las riberas de los ríos.\nCerca de su madriguera se pueden ver rocas\ny troncos roídos.,,PBH
@@ -148,15 +148,15 @@ description@8994b93d,"Shiny objects are its passion. It can be\nfound in its cav
 categoryName@49fc3dae,Mach,Carrera,,PBH adapted
 description@1c7d54e8,"When it folds up its body and extends its\nwings, it looks like a jet plane. It is\ncovered in fine scales that reduce drag,\nenabling it to fly at high speeds.","Como sus pequeñas y lisas escamas lo\nhacen muy aerodinámico, puede volar\na una velocidad increíble.",,PBH
 description@37315542,"Excess energy melted its arms and wings\ninto giant scythes, sending it mad with\nrage. It swings its scythes wildly and\nslices the ground to pieces.","La energía en exceso fundió sus brazos\ny alas en enormes hoces, volviendolo\nloco de ira. Balancea sus hoces de forma\nsalvaje y corta el suelo en pedazos.",,PBH
-description@5a09f63a,Garchomp has gained a new Mega-Evolved\nform. It flies around foes at Mach speed\nand cuts them to shreds with its sinister\nwing claws.,,,
+description@5a09f63a,Garchomp has gained a new Mega-Evolved\nform. It flies around foes at Mach speed\nand cuts them to shreds with its sinister\nwing claws.,Garchomp tiene una nueva forma\nmegaevolucionada. Vuela alrededor de sus\nrivales a velocidad Mach y los despedaza\ncon las garras de sus alas.,,SE
 [SPECIES_RIOLU].speciesName,Riolu,Riolu,,nombre
 categoryName@5fdaab58,Emanation,Emanación,,PBH
 description@ee50523c,"It can discern the physical and emotional\nstates of people, Pokémon, and other\nnatural things from the shape of their\naura waves.",Su cuerpo es ágil pero fuerte.\nPuede subir tres montañas y cruzar dos\ncañones en una noche.,,PBH
 [SPECIES_LUCARIO].speciesName,Lucario,Lucario,,nombre
-categoryName@db5f5e8b,Aura,,,
+categoryName@db5f5e8b,Aura,Aura,,SE
 description@d73220ca,"It understands human speech.\nIt is said that no foe can remain invisible\nto Lucario, since it can detect Auras.\nEven foes it could not otherwise see.","Si se ha entrenado bien, puede\npercibir auras e identificar y asimilar\nsentimientos a 1 km.",,PBH
 description@60675b9a,It readies itself to face its enemies by\nfocusing its mental energies. Its fighting\nstyle can be summed up in a single word:\nHeartless.,Se prepara para enfrentar a sus rivales\nconcentrando sus energías mentales. Su\nestilo de lucha se puede resumir en una\nsola palabra: despiadado.,,PBH adapted
-description@c09ebf0c,"By completely cloaking itself in its aura,\nMega Lucario Z can parry all manner of\nattacks, battling as if it were gracefully\ndancing.",,,
+description@c09ebf0c,"By completely cloaking itself in its aura,\nMega Lucario Z can parry all manner of\nattacks, battling as if it were gracefully\ndancing.","Envuelto por completo en su aura, Mega\nLucario Z desvía todo tipo de ataques y\ncombate como si danzara con elegancia.",,SE
 [SPECIES_HIPPOPOTAS].speciesName,Hippopotas,Hippopotas,,nombre
 categoryName@5fead411,Hippo,Hipo,,PBH
 description@f8cb7b8d,"Hippopotas shuts its nostrils tight when\ntravelling through sand. Instead of\nperspiration, it expels grains of sand\nfrom its body.",Se embadurna de arena para protegerse\nde los gérmenes. Se desplaza por la\narena del desierto.,,PBH
@@ -190,7 +190,7 @@ description@2330570d,"During cold seasons, it migrates to the\nmountain's lower 
 description@fd7c4260,It lives a quiet life on mountains that\nare perpetually covered in snow. It hides\nitself by whipping up blizzards.\nIt is also known as “The Ice Monster.”,Es el abominable hombre de las nieves.\nProduce ventiscas en las montañas\ncubiertas de nieve.,,PBH
 description@ebadd1ca,The sprouts on Abomasnow's back grow into\ngreat shafts of ice when it Mega Evolves.\nDislikes associating with others and\nchooses to live quietly deep in mountains.,Los brotes de su espalda crecen\nen grandes columnas de hielo cuando\nMega Evoluciona. Odia juntarse con\notros y elige vivir solo en la montaña.,,PBH
 [SPECIES_ROTOM].speciesName,Rotom,Rotom,,nombre
-[SPECIES_ROTOM].categoryName,Plasma,,,
+[SPECIES_ROTOM].categoryName,Plasma,Plasma,,SE
 description@533f7de1,Its body is composed of plasma and loves\nto surprise others. One boy's invention led\nto the development of many machines that\ncan use of Rotom's unique capabilities.,Su cuerpo está hecho de plasma.\nPuede infiltrarse en dispositivos\nelectrónicos e inutilizarlos.,,PBH
 description@36bc4d59,"If the convection microwave oven is\nnot working properly, then the Rotom\ninhabiting it will become lethargic. It\nmakes mischief by turning up the heat.","Si el microondas de convección no está\nfuncionando correctamente, el Rotom que\nlo habita se volverá letárgico. Luego\nquemará tu ropa favorita en una travesura.",,PBH
 description@067a44a3,"It enjoys coming up with water-based\npranks. The model of washing machine that\nRotom can inspirit has been discontinued,\nso they are now traded at high prices.","Disfruta de hacer travesuras basadas en agua.\nEl modelo de lavadora que Rotom puede inspirar\nha sido descontinuado, por lo que ahora se\ncomercian a altos precios.",,PBH
@@ -207,7 +207,7 @@ description@be39c440,"Although it slumbers at the bottom of a\nlake, its spirit 
 [SPECIES_AZELF].categoryName,Willpower,Voluntad,,PBH adapted
 description@b38df005,"This Pokémon is said to have endowed\nhumans with the determination needed to\ndo things. It is thought that Uxie, Mesprit\nand Azelf all came from the same egg.",Voló y los humanos lograron la\ndeterminación para hacer cosas. Así nació\nla voluntad.,,PBH
 [SPECIES_DIALGA].speciesName,Dialga,Dialga,,nombre
-[SPECIES_DIALGA].categoryName,Temporal,,,
+[SPECIES_DIALGA].categoryName,Temporal,Temporal,,SE
 description@152723c9,A Pokémon spoken of in legend.\nIt completely controls the flow of time.\nIt uses its power to travel at will\nthrough the past and future.,Tiene el poder de controlar el tiempo.\nAparece en los mitos de Sinnoh como una\nvieja deidad.,,PBH
 description@16c7bf81,Radiant light caused Dialga to take on a\nform bearing a striking resemblance to the\ncreator Pokémon. It wields such a colossal\nstrength that this might be its true form.,Radiant light caused Dialga to take on a\nform bearing a striking resemblance to the\ncreator Pokémon. It wields such a Colosal\nstrength that this might be its true form.,,PBH
 [SPECIES_PALKIA].speciesName,Palkia,Palkia,,nombre
@@ -217,7 +217,7 @@ description@8668fbd3,It soars across the sky in a form that\nresembles the creat
 [SPECIES_HEATRAN].speciesName,Heatran,Heatran,,nombre
 categoryName@486dd18c,Lava Dome,Domo Lava,,PBH
 description@a00347ea,"Boiling blood, like magma, circulates\nthrough its body. It dwells in volcanic\ncaves, using its cross-shaped feet\nto crawl on ceilings and walls.",Su sangre fluye ardiendo como si\nfuera magma. Vive en los cráteres\nde los volcanes,,PBH
-description@70f382e9,"It's said that if it goes all out, it\ncan heat its body up to temperatures\nover 1.8 million degrees Fahrenheit.\nThis heat keeps enemies at bay.",,,
+description@70f382e9,"It's said that if it goes all out, it\ncan heat its body up to temperatures\nover 1.8 million degrees Fahrenheit.\nThis heat keeps enemies at bay.","Dicen que, si se esfuerza al máximo,\npuede calentar su cuerpo a más de un\nmillón de grados. Ese calor mantiene\na raya a sus enemigos.",,SE
 [SPECIES_REGIGIGAS].speciesName,Regigigas,Regigigas,,nombre
 [SPECIES_REGIGIGAS].categoryName,Colossal,Colosal,,PBH adapted
 description@d9bc6a25,"There is an enduring legend that\nstates this Pokémon shaped Regirock,\nRegice, and Registeel out of clay, ice,\nand magma.","Se dice que usó rocas, magma y un hielo\nespecial de montaña para crear Pokémon\ncon su aspecto.",,PBH
@@ -226,7 +226,7 @@ description@d9bc6a25,"There is an enduring legend that\nstates this Pokémon sha
 description@f0e4320a,"This Pokémon is said to live in a world\non the reverse side of ours, where common\nknowledge is distorted and strange.\nIt was banished for its violence.","Se dice que vive en un mundo\nreverso del nuestro, que está\ndistorsionado extrañamente.\nFue desterrado por su violencia.",,PBH
 description@f04ff980,Giratina loses its legs upon changing into\nthis form. It's believed it hails from a\nworld where the heavens and the earth\nare as one.,Giratina pierde sus patas al cambiar a\nesta forma. Se cree que proviene de un\nmundo donde los cielos y la tierra\nson uno solo.,,PBH
 [SPECIES_CRESSELIA].speciesName,Cresselia,Cresselia,,nombre
-categoryName@b000fa9e,Lunar,,,
+categoryName@b000fa9e,Lunar,Lunar,,SE
 description@3591834e,Those who sleep holding one of\nCresselia's feathers are assured of\njoyful dreams. It is said to represent\nthe crescent moon.,"En las noches de media luna, la aurora\nde su cola se extiende y ondea más\nhermosa que nunca.",,PBH
 [SPECIES_PHIONE].speciesName,Phione,Phione,,nombre
 [SPECIES_PHIONE].categoryName,Sea Drifter,Marino,,PBH adapted
@@ -237,10 +237,10 @@ description@e17f8071,Water makes up 80% of its body.\nIt starts its life with a 
 [SPECIES_DARKRAI].speciesName,Darkrai,Darkrai,,nombre
 categoryName@88bfae06,Pitch-Black,Oscuridad,,PBH
 description@2ecf548e,"It chases people and Pokémon from its\nterritory by causing them to experience\ndeep, nightmarish slumbers. However,\nit means no harm.",Para protegerse causa pesadillas a\nlos que le rodean. Pero no lo \nhace con intención de hacer daño.,,PBH
-description@39ac6245,"Its dark power blocks out the sun,\nplunging the surrounding area into\ndarkness. There is no escaping its\nevil eye.",,,
+description@39ac6245,"Its dark power blocks out the sun,\nplunging the surrounding area into\ndarkness. There is no escaping its\nevil eye.",Su poder oscuro tapa el sol y sume en\nla oscuridad lo que lo rodea. Nadie\nescapa de su mirada maligna.,,SE
 [SPECIES_SHAYMIN_LAND].speciesName,Shaymin,Shaymin,,nombre
 categoryName@4e154bd2,Gratitude,Gratitud,,PBH
 description@9c3d8fd5,The flowers all over its body bloom if it is\nlovingly hugged and senses gratitude. It\ndissolves toxins in the air to transform\nruined land into a lush field of flowers.,Las flores que le recubren florecen si\nes abrazado y siente gratitud. Disuelve\ntoxinas en el aire para cambiar tierras\nasoladas en hermosos campos florales.,,PBH
 description@e1d56a44,"Upon taking in the scent of a particular\nrare flower, Shaymin is enveloped in light\nand its tiny body transforms, confering\nthe power of flight upon it.","Al tomar el aroma de una flor rara en\nparticular, Shaymin se envuelve en luz\ny su pequeño cuerpo se transforma,\notorgándole el poder de volar.",,PBH
 [SPECIES_ARCEUS_NORMAL].speciesName,Arceus,Arceus,,nombre
-[SPECIES_ARCEUS_NORMAL].categoryName,Alpha,,,
+[SPECIES_ARCEUS_NORMAL].categoryName,Alpha,Alfa,,SE

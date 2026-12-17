@@ -3,7 +3,7 @@ sText_Stats_Buttons,{A_BUTTON}TOGGLE   {DPAD_UPDOWN}MOVES,{A_BUTTON}ALTERNAR   {
 sText_Stats_Buttons_Decapped,{A_BUTTON}Toggle   {DPAD_UPDOWN}Moves,{A_BUTTON}Alternar   {DPAD_UPDOWN}Movs,,PBH
 sText_Stats_HP,HP,PS,,PBH
 sText_Stats_Attack,ATK,ATA,,PBH
-sText_Stats_Defense,DEF,,,
+sText_Stats_Defense,DEF,DEF,,SE
 sText_Stats_Speed,SPE,VEL,,PBH
 sText_Stats_SpAttack,SP.A,A ESP,,PBH
 sText_Stats_SpDefense,SP.D,D ESP,,PBH
@@ -68,14 +68,14 @@ sText_FORMS_Buttons_Decapped_PE,{A_BUTTON}Form Mode  {START_BUTTON}Evos,{A_BUTTO
 sText_FORMS_Buttons_Submenu_PE,{DPAD_NONE}FORMs {A_BUTTON}CHECK {START_BUTTON}EVOs,{DPAD_NONE}Formas {A_BUTTON}Mirar {START_BUTTON}EVOs,,PBH adapted
 sText_FORMS_Buttons_Submenu_Decapped_PE,{DPAD_NONE}Forms {A_BUTTON}Check {START_BUTTON}Evos,{DPAD_NONE}Formas {A_BUTTON}Mirar {START_BUTTON}EVOs,,PBH adapted
 sText_FORMS_NONE,{STR_VAR_1} has no alternate forms.,{STR_VAR_1} no tiene formas alternativas.,,PBH
-StringCopy@5083b71e, (Alola),,,
-StringCopy@92233665, (Galar),,,
-StringCopy@7b59b2b1, (Hisui),,,
-StringCopy@30705500, (Paldea),,,
+StringCopy@5083b71e, (Alola), (Alola),,SE
+StringCopy@92233665, (Galar), (Galar),,SE
+StringCopy@7b59b2b1, (Hisui), (Hisui),,SE
+StringCopy@30705500, (Paldea), (Paldea),,SE
 StringExpandPlaceholders@c592307e,Unknown,Desconocido,,PBH adapted
 StringAppend@b016b952,", in battle",", en combate",,HnS
 StringExpandPlaceholders@964a50cc,Trading,Intercambio,,HnS
-StringAppend@840661ec, or Linking Cord,,,
+StringAppend@840661ec, or Linking Cord, o Cordón Unión,,SE
 StringExpandPlaceholders@a934d739,{STR_VAR_2} is used,Usar {STR_VAR_2},,HnS
 StringCopy@941d049b,Splits from ,Viene de ,,HnS
 StringExpandPlaceholders@bf0bef03,End battle,Al luchar,,HnS
@@ -87,7 +87,7 @@ StringAppend@ce0ae482,CCW >5s,Ah >5 s,,HnS adapted
 StringAppend@4aa78e6e,CW/CCW >10s,H/Ah >10 s,,HnS adapted
 StringAppend@49f85aae,Male,Chico,,PBH adapted
 StringAppend@040f253d,Female,Chica,,PBH adapted
-StringAppend@6329a2ca,friendship ,,,
+StringAppend@6329a2ca,friendship ,amistad ,,SE
 StringAppend@f2670fec,Atk > Def,Atq > Def,,HnS
 StringAppend@52e55318,Atk = Def,Atq = Def,,HnS
 StringAppend@615b1243,Atk < Def,Atq < Def,,HnS
@@ -101,11 +101,11 @@ StringAppend@e4c8a8a4,NOT Evening,No tarde,,HnS adapted
 StringAppend@62ca99b5,holds ,lleva ,,HnS
 StringAppend@84b7b308,Sweet,Dulce,,HnS
 StringAppend@13bfdb68,random %,% aleatorio,,HnS
-StringAppend@c981ca60,beauty ,,,
-StringAppend@bfb2a812,coolness ,,,
-StringAppend@f459e6fd,smartness ,,,
-StringAppend@97f76981,toughness ,,,
-StringAppend@a426f373,cuteness ,,,
+StringAppend@c981ca60,beauty ,belleza ,,SE
+StringAppend@bfb2a812,coolness ,carisma ,,SE
+StringAppend@f459e6fd,smartness ,ingenio ,,SE
+StringAppend@97f76981,toughness ,dureza ,,SE
+StringAppend@a426f373,cuteness ,dulzura ,,SE
 StringAppend@4ca285a5, in party,En Equipo,,PBH adapted
 StringAppend@2b9fd319,in ,en ,,HnS
 StringAppend@e2d8c7a8,knows ,sabe ,,HnS
@@ -113,17 +113,17 @@ StringAppend@86dfffd4,traded with ,cambio con ,,HnS
 StringAppend@3d7cee81,-type in party, tipo en eq.,,HnS
 StringAppend@7b1a69f4,weather ,Clima,,PBH adapted
 StringAppend@8bc602fe, move, mov.,,HnS
-StringAppend@6ce3b057,not possible in this game,,,
-StringAppend@23b04020,outside ,,,
-StringAppend@b1eb7adf,Kanto,,,
-StringAppend@0844a3e6,Johto,,,
+StringAppend@6ce3b057,not possible in this game,no es posible en este juego,,SE
+StringAppend@23b04020,outside ,fuera de ,,SE
+StringAppend@b1eb7adf,Kanto,Kanto,,SE
+StringAppend@0844a3e6,Johto,Johto,,SE
 StringAppend@808d8de1,Hoenn,Hoenn,,PBH adapted
-StringAppend@80e7ccf0,Sinnoh,,,
+StringAppend@80e7ccf0,Sinnoh,Sinnoh,,SE
 StringAppend@1d4298b5,Unova,Teselia,,HnS
-StringAppend@a3001cdf,Kalos,,,
-StringAppend@8eb41005,the Sevii Islands,,,
-StringAppend@e94d9423,Galar,,,
-StringAppend@85a5fe52,Paldea,,,
+StringAppend@a3001cdf,Kalos,Kalos,,SE
+StringAppend@8eb41005,the Sevii Islands,las Islas Sete,,SE
+StringAppend@e94d9423,Galar,Galar,,SE
+StringAppend@85a5fe52,Paldea,Paldea,,SE
 StringAppend@534ee313, nature, naturaleza,,HnS
 StringAppend@2f5ff73b,amped natures,nat. activas,,HnS
 StringAppend@e8adad83,low-Key natures,nat. tranquilas,,HnS

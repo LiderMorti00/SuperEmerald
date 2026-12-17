@@ -60,8 +60,8 @@ sBattleDomeOpponentStatsTexts@63d3bfb7,Emphasizes ATTACK and SP. DEFENSE.,Se cen
 sBattleDomeOpponentStatsTexts@1f37f636,Emphasizes DEFENSE and SPEED.,Se centra en la Defensa y la Velocidad.,,HnS adapted
 sBattleDomeOpponentStatsTexts@cc9a30e8,Emphasizes DEFENSE and SP. ATTACK.,Se centra en la Defensa y el Ataque Esp.,,HnS adapted
 sBattleDomeOpponentStatsTexts@3cbf018b,Emphasizes DEFENSE and SP. DEFENSE.,Se centra en la Defensa y la Def. Esp.,,HnS adapted
-sBattleDomeOpponentStatsTexts@233eeeee,Emphasizes SPEED and SP. ATTACK.,,,
-sBattleDomeOpponentStatsTexts@9c60debc,Emphasizes SPEED and SP. DEFENSE.,,,
+sBattleDomeOpponentStatsTexts@233eeeee,Emphasizes SPEED and SP. ATTACK.,Prioriza VELOCIDAD y AT. ESP.,,SE
+sBattleDomeOpponentStatsTexts@9c60debc,Emphasizes SPEED and SP. DEFENSE.,Prioriza VELOCIDAD y DEF. ESP.,,SE
 pponentStatsTexts,Emphasizes SP. ATTACK and SP. DEFENSE.,Se centra en el At. Esp. y la Def. Esp.,,HnS adapted
 COMPOUND_STRING@7b46e871,Emphasizes HP.,Se centra en los PS.,,HnS
 COMPOUND_STRING@68a077d0,Emphasizes ATTACK.,Se centra en el Ataque.,,HnS adapted
@@ -91,39 +91,39 @@ COMPOUND_STRING@76354ade,Neglects SPEED.,Descuida la Velocidad.,,HnS adapted
 COMPOUND_STRING@b5889d9f,Neglects SP. ATTACK.,Descuida el Ataque Esp.,,HnS adapted
 COMPOUND_STRING@a85ee282,Neglects SP. DEFENSE.,Descuida la Defensa Esp.,,HnS adapted
 [42],Raises POKéMON in a well-balanced way.,Cría Pokémon de manera equilibrada.,,HnS adapted
-sBattleDomeMatchNumberTexts@717eda0a,"Round 1, Match 1",,,
-sBattleDomeMatchNumberTexts@717ed90a,"Round 1, Match 2",,,
-sBattleDomeMatchNumberTexts@717ed80a,"Round 1, Match 3",,,
-sBattleDomeMatchNumberTexts@717ed70a,"Round 1, Match 4",,,
-sBattleDomeMatchNumberTexts@717ed60a,"Round 1, Match 5",,,
-sBattleDomeMatchNumberTexts@717ed50a,"Round 1, Match 6",,,
-sBattleDomeMatchNumberTexts@717ed40a,"Round 1, Match 7",,,
-sBattleDomeMatchNumberTexts@717ed30a,"Round 1, Match 8",,,
-sBattleDomeMatchNumberTexts@7a0edfc9,"Round 2, Match 1",,,
-sBattleDomeMatchNumberTexts@7a0edcc9,"Round 2, Match 2",,,
-sBattleDomeMatchNumberTexts@7a0eddc9,"Round 2, Match 3",,,
-sBattleDomeMatchNumberTexts@7a0ee2c9,"Round 2, Match 4",,,
-sBattleDomeMatchNumberTexts@518025ec,Semifinal Match 1,,,
-sBattleDomeMatchNumberTexts@518026ec,Semifinal Match 2,,,
-sBattleDomeMatchNumberTexts@6ee4cce0,Final Match,,,
-sPwtMatchNumberTexts@af879f7d,"Round of 16, Match 1",,,
-sPwtMatchNumberTexts@af87a07d,"Round of 16, Match 2",,,
-sPwtMatchNumberTexts@af87a17d,"Round of 16, Match 3",,,
-sPwtMatchNumberTexts@af87a27d,"Round of 16, Match 4",,,
-sPwtMatchNumberTexts@af87a37d,"Round of 16, Match 5",,,
-sPwtMatchNumberTexts@af87a47d,"Round of 16, Match 6",,,
-sPwtMatchNumberTexts@af87a57d,"Round of 16, Match 7",,,
-sPwtMatchNumberTexts@af87a67d,"Round of 16, Match 8",,,
-sPwtMatchNumberTexts@869a4d4d,Quarterfinal Match 1,,,
-sPwtMatchNumberTexts@869a4e4d,Quarterfinal Match 2,,,
-sPwtMatchNumberTexts@869a4f4d,Quarterfinal Match 3,,,
-sPwtMatchNumberTexts@869a504d,Quarterfinal Match 4,,,
-[0]@256735fc,Let the battle begin!,,,
+sBattleDomeMatchNumberTexts@717eda0a,"Round 1, Match 1","Ronda 1, combate 1",,SE
+sBattleDomeMatchNumberTexts@717ed90a,"Round 1, Match 2","Ronda 1, combate 2",,SE
+sBattleDomeMatchNumberTexts@717ed80a,"Round 1, Match 3","Ronda 1, combate 3",,SE
+sBattleDomeMatchNumberTexts@717ed70a,"Round 1, Match 4","Ronda 1, combate 4",,SE
+sBattleDomeMatchNumberTexts@717ed60a,"Round 1, Match 5","Ronda 1, combate 5",,SE
+sBattleDomeMatchNumberTexts@717ed50a,"Round 1, Match 6","Ronda 1, combate 6",,SE
+sBattleDomeMatchNumberTexts@717ed40a,"Round 1, Match 7","Ronda 1, combate 7",,SE
+sBattleDomeMatchNumberTexts@717ed30a,"Round 1, Match 8","Ronda 1, combate 8",,SE
+sBattleDomeMatchNumberTexts@7a0edfc9,"Round 2, Match 1","Ronda 2, combate 1",,SE
+sBattleDomeMatchNumberTexts@7a0edcc9,"Round 2, Match 2","Ronda 2, combate 2",,SE
+sBattleDomeMatchNumberTexts@7a0eddc9,"Round 2, Match 3","Ronda 2, combate 3",,SE
+sBattleDomeMatchNumberTexts@7a0ee2c9,"Round 2, Match 4","Ronda 2, combate 4",,SE
+sBattleDomeMatchNumberTexts@518025ec,Semifinal Match 1,"Semifinal, combate 1",,SE
+sBattleDomeMatchNumberTexts@518026ec,Semifinal Match 2,"Semifinal, combate 2",,SE
+sBattleDomeMatchNumberTexts@6ee4cce0,Final Match,Final,,SE
+sPwtMatchNumberTexts@af879f7d,"Round of 16, Match 1","Octavos, combate 1",,SE
+sPwtMatchNumberTexts@af87a07d,"Round of 16, Match 2","Octavos, combate 2",,SE
+sPwtMatchNumberTexts@af87a17d,"Round of 16, Match 3","Octavos, combate 3",,SE
+sPwtMatchNumberTexts@af87a27d,"Round of 16, Match 4","Octavos, combate 4",,SE
+sPwtMatchNumberTexts@af87a37d,"Round of 16, Match 5","Octavos, combate 5",,SE
+sPwtMatchNumberTexts@af87a47d,"Round of 16, Match 6","Octavos, combate 6",,SE
+sPwtMatchNumberTexts@af87a57d,"Round of 16, Match 7","Octavos, combate 7",,SE
+sPwtMatchNumberTexts@af87a67d,"Round of 16, Match 8","Octavos, combate 8",,SE
+sPwtMatchNumberTexts@869a4d4d,Quarterfinal Match 1,"Cuartos, combate 1",,SE
+sPwtMatchNumberTexts@869a4e4d,Quarterfinal Match 2,"Cuartos, combate 2",,SE
+sPwtMatchNumberTexts@869a4f4d,Quarterfinal Match 3,"Cuartos, combate 3",,SE
+sPwtMatchNumberTexts@869a504d,Quarterfinal Match 4,"Cuartos, combate 4",,SE
+[0]@256735fc,Let the battle begin!,¡Que empiece el combate!,,SE
 [1]@92ac55b3,{STR_VAR_1} won using {STR_VAR_2}!,¡{STR_VAR_1} ganó con {STR_VAR_2}!,,HnS adapted
 [2]@6c204e25,{STR_VAR_1} became the champ!,¡{STR_VAR_1} ganó el encuentro!,,HnS adapted
 [3]@994cf179,{STR_VAR_1} won by default!,¡{STR_VAR_1} ganó por abandono!,,HnS adapted
 [4]@ec418c9d,{STR_VAR_1} won outright by default!,¡{STR_VAR_1} ganó la final por abandono!,,HnS adapted
 [5]@d7b9667c,{STR_VAR_1} won without using a move!,¡{STR_VAR_1} ganó sin moverse!,,HnS adapted
 [6]@426ed98b,{STR_VAR_1} won outright with no moves!,¡{STR_VAR_1} ganó la final sin moverse!,,HnS adapted
-SE_IsPwt@22a316df,Round of 16,,,
-SE_IsPwt@4eb96bb8,Quarterfinal,,,
+SE_IsPwt@22a316df,Round of 16,Octavos de final,,SE
+SE_IsPwt@4eb96bb8,Quarterfinal,Cuartos de final,,SE

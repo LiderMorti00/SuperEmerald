@@ -594,7 +594,7 @@ key,en,es,status,notes
 [ABILITY_TERAFORM_ZERO].description,Zeroes weather and terrain.,Elimina clima y terreno.,,PBH
 [ABILITY_POISON_PUPPETEER].name,Poison Puppeteer,Títere Tóxico,,PBH
 [ABILITY_POISON_PUPPETEER].description,Poisoning also confuses.,Envenenar también confunde.,,SE
-[ABILITY_PIERCING_DRILL].name,Piercing Drill,Taladro Perforador,,SE
+[ABILITY_PIERCING_DRILL].name,Piercing Drill,Taladro Perforar,,SE
 [ABILITY_DRAGONIZE].name,Dragonize,Dragonificar,,SE
 [ABILITY_DRAGONIZE].description,Normal moves turn Dragon.,Lo Normal pasa a Dragón.,,SE
 [ABILITY_EELEVATE].name,Eelevate,Anguilevitar,,SE

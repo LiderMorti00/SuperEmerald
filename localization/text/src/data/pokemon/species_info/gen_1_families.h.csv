@@ -70,7 +70,7 @@ description@f63ab301,Its long neck and elongated beak are\nideal for catching pr
 categoryName@6f3641c0,Snake,Serpiente,,PBH
 description@01cb87cf,An Ekans curls itself up in a spiral while\nit rests. This position allows it to quickly\nrespond to an enemy from any direction\nwith a threat from its upraised head.,"Se enrosca para descansar. Esta posición\nle permite responder rápidamente en\ncaso de amenaza, pues le basta erguir\nla cabeza con ferocidad.",,PBH adapted
 [SPECIES_ARBOK].speciesName,Arbok,Arbok,,nombre
-categoryName@019fbdf4,Cobra,,,
+categoryName@019fbdf4,Cobra,Cobra,,SE
 description@0691f396,"This Pokémon has a terrifically strong\nconstricting power. It can even flatten\nsteel oil drums. Once it wraps its body\naround its foe, escaping is impossible.","Es tremendamente fuerte y puede oprimir\ncualquier cosa con su cuerpo, aplastando\nincluso barriles de acero. Una vez atrapa\na su víctima, no hay forma de escapar.",,PBH adapted
 [SPECIES_PICHU].speciesName,Pichu,Pichu,,nombre
 categoryName@250886ac,Tiny Mouse,Ratoncito,,PBH
@@ -78,8 +78,8 @@ categoryName@250886ac,Tiny Mouse,Ratoncito,,PBH
 [SPECIES_RAICHU].speciesName,Raichu,Raichu,,nombre
 description@104ede06,"If it stores too much electricity, its\nbehavior turns aggressive. To avoid this,\nit occasionally discharges excess energy\nand calms itself down.","Si acumula demasiada electricidad, se\nvuelve violento. Para evitarlo, suele\ndescargar los excesos de energía, lo que\nlo mantiene calmado.",,PBH adapted
 description@3f056866,It uses psychokinesis to control\nelectricity. It focuses psychic energy\ninto its tail and rides it like it's surfing.\nAnother name for this Pokémon is 'hodad'.,Utiliza la psicokinesis para usar\nla electricidad. Enfoca la energía\nen su cola y la monta como si\nsurfeara. Támbien se le llama 'hodad',,PBH adapted
-description@66de0179,It resembles an X as it flies through\nthe air with 50 million volts of\nelectricity sparking from its ears and\nforked tail.,,,
-description@4b26b801,It fires bolts of electricity from the\ntip of its tail and from the spiky tufts\nof fur growing out of its temples. This\nelectricity forms the letter Y.,,,
+description@66de0179,It resembles an X as it flies through\nthe air with 50 million volts of\nelectricity sparking from its ears and\nforked tail.,Vuela por el aire formando una X\nmientras de sus orejas y su cola\nbífida saltan chispas de 50 millones\nde voltios.,,SE
+description@4b26b801,It fires bolts of electricity from the\ntip of its tail and from the spiky tufts\nof fur growing out of its temples. This\nelectricity forms the letter Y.,Dispara rayos desde la punta de la\ncola y de los mechones de sus sienes.\nEsa electricidad forma la letra Y.,,SE
 [SPECIES_SANDSHREW].speciesName,Sandshrew,Sandshrew,,nombre
 description@278234b8,"When it curls up in a ball, it can make any\nattack bounce off harmlessly. Its hide has\nturned tough and solid as a result of\nliving in the desert.","Cuando se hace una bola, repele cualquier\nataque. Como vive en el desierto tiene una\npiel tosca y dura.\n",,PBH adapted
 [SPECIES_SANDSLASH].speciesName,Sandslash,Sandslash,,nombre
@@ -108,7 +108,7 @@ categoryName@58b45727,Fairy,Hada,,PBH
 description@394e2264,"On every night of a full moon, they come\nout to play. When dawn arrives, the tired\nClefairy go to sleep nestled up against\neach other in deep and quiet mountains.","Cuando hay luna llena, salen en grupo para\njugar. Al amanecer, los Clefairy, agotados,\nregresan a sus refugios de montaña para\ndormir acurrucados unos contra otros.",,PBH adapted
 [SPECIES_CLEFABLE].speciesName,Clefable,Clefable,,nombre
 description@145c8b74,"A Clefable uses its wings to skip lightly \nas if it were flying. Its bouncy step\nlets it even walk on water. On quiet,\nmoonlit nights, it strolls on lakes.","Usa las alas para dar saltitos y poder\ncaminar por el agua, pero no llega a volar.\nSe sabe que le encanta pasear por los\nlagos en tranquilas noches de luna llena.",,PBH adapted
-description@8b9c8943,It flies by using the power of\nmoonlight to control gravity within\na radius of over 32 feet around it.,,,
+description@8b9c8943,It flies by using the power of\nmoonlight to control gravity within\na radius of over 32 feet around it.,Vuela controlando la gravedad en un\nradio de más de 10 metros gracias al\npoder de la luz de la luna.,,SE
 [SPECIES_VULPIX].speciesName,Vulpix,Vulpix,,nombre
 categoryName@f2bba219,Fox,Zorro,,PBH
 description@402ca87b,"It can freely control fire, making fiery\norbs fly like will-o'-the-wisps. Just\nbefore evolution, its six tails grow hot \nas if on fire.",Puede controlar el fuego a su antojo\ny libera llamas por la boca. Tiene seis\ncolas cuya temperatura sube de forma\nradical justo antes de evolucionar.,,PBH adapted
@@ -203,7 +203,7 @@ description@26b318ab,"Its highly developed muscles never grow\nfatigued, however
 categoryName@a6ab5784,Frog,Rana,,PBH
 description@cf304b60,"The curled hair on its head proves its\nstatus as a king. It is said that the\nlonger and curlier the hair, the more\nrespect it earns from its peers.","El mechón rizado de Politoed confirma\nsu condición de rey. Dicen que cuanto\nmás le crece y más se le riza, mayor es el\nrespeto que recibe de sus súbditos.",,PBH adapted
 [SPECIES_ABRA].speciesName,Abra,Abra,,nombre
-categoryName@8e029919,Psi,,,
+categoryName@8e029919,Psi,Psi,,SE
 description@33e090f0,A Pokémon that sleeps 18 hours a day.\nObservation revealed that it uses\nTeleport to change its location once\nevery hour.,Es un Pokémon que duerme 18 horas al día.\nSe ha demostrado que cada hora utiliza\nTeletransporte para cambiar de sitio.,,PBH adapted
 speciesName@e2e55f70,Kadabra,Kadabra,,nombre
 description@63e251f3,It is rumored that a boy with psychic\nabilities suddenly transformed into\nKadabra while he was assisting research\ninto extrasensory powers.,Dicen que un chico que tenía capacidades\npsíquicas se transformó de repente en\nKadabra mientras ayudaba en un estudio\nsobre poderes extrasensoriales.,,PBH adapted
@@ -224,7 +224,7 @@ categoryName@1f8fc7c9,Flycatcher,Atrapamoscas,,PBH
 description@92c58456,"At night, a Weepinbell hangs on to a tree\nbranch with its hooked rear and sleeps.\nIf it moves around in its sleep, it may\nwake up to find itself on the ground.","Tiene un gancho a modo de extremidad\nsuperior trasera que usa por la noche para\ncolgarse de una rama y dormir. Si se mueve\nmientras duerme, puede acabar en el suelo.",,PBH adapted
 [SPECIES_VICTREEBEL].speciesName,Victreebel,Victreebel,,nombre
 description@d5627578,"The long vine extending from its head is\nwaved about as if it were a living thing to\nattract prey. When an unsuspecting victim\napproaches, it is swallowed whole.","Tiene una enredadera que le sale de la\ncabeza. Cuando la agita y colea, recuerda\na un animal y así consigue atraer a sus\npresas. Si se le acerca un rival, lo engulle.",,PBH adapted
-description@4ad9d885,"The volume of this Pokémon's acid\nhas increased due to Mega Evolution,\nfilling its mouth. If not careful,\nthe acid will overflow and spill out.",,,
+description@4ad9d885,"The volume of this Pokémon's acid\nhas increased due to Mega Evolution,\nfilling its mouth. If not careful,\nthe acid will overflow and spill out.","La megaevolución ha aumentado tanto\nsu ácido que le llena la boca. Si se\ndescuida, el ácido se desborda y se\nderrama.",,SE
 [SPECIES_TENTACOOL].speciesName,Tentacool,Tentacool,,nombre
 categoryName@6d5b17dc,Jellyfish,Medusa,,PBH
 description@a599bd23,"Its body is almost entirely composed of\nwater. It ensnares its foe with its two\nlong tentacles, then stabs with the poison\nstingers at their tips.",Se compone casi enteramente de agua.\nAtrapa a su enemigo con sus dos largos\ntentáculos y le clava los venenosos\naguijones que tiene en los extremos.,,PBH adapted
@@ -301,7 +301,7 @@ description@e2bdb4fe,"At night, it burrows a hole in the seafloor\nwith its broa
 speciesName@9f7b6d0b,Cloyster,Cloyster,,nombre
 description@5ba687cd,"It swims in the sea by swallowing water,\nthen jetting it out toward the rear.\nThe Cloyster shoots spikes from its\nshell using the same system.",Puede nadar por el mar tragando agua y\nexpulsándola por el conducto que tiene en\nla parte trasera. Del mismo modo lanza\nlos pinchos que tiene sobre la concha.,,PBH adapted
 [SPECIES_GASTLY].speciesName,Gastly,Gastly,,nombre
-categoryName@eaf97819,Gas,,,
+categoryName@eaf97819,Gas,Gas,,SE
 description@e6cb3a71,"When exposed to a strong wind, a Gastly's\ngaseous body quickly dwindles away.\nThey cluster under the eaves of houses\nto escape the ravages of wind.",Tiene mucha materia gaseosa. Cuando\nes arrastrado por un vendaval mengua.\nSe agrupan bajo los aleros de las casas\npara resguardarse del viento.,,PBH adapted
 [SPECIES_HAUNTER].speciesName,Haunter,Haunter,,nombre
 description@6a807fda,"If a Haunter beckons you while it is\nfloating in darkness, don't approach it.\nThis Pokémon will try to lick you with its\ntongue and steal your life away.","Es un Pokémon peligroso. Si en la oscuridad\nves a uno flotando y haciéndote señas,\nno te acerques. Este Pokémon intentará\ndarte lametazos para robarte la energía.",,PBH adapted
@@ -384,7 +384,7 @@ description@9089b12f,"It carries a round white rock in its\nbelly pouch. If it g
 [SPECIES_CHANSEY].speciesName,Chansey,Chansey,,nombre
 description@d0add5bb,"Chansey lay nutritionally excellent eggs\nevery day. The eggs are so delicious, they\nare eagerly devoured by even those people\nwho have lost their appetite.",Pone a diario huevos con un enorme valor\nnutritivo. Están tan ricos que hasta quien\nno tenga hambre se los comerá en un abrir\ny cerrar de ojos.,,PBH adapted
 [SPECIES_BLISSEY].speciesName,Blissey,Blissey,,nombre
-[SPECIES_BLISSEY].categoryName,Happiness,,,
+[SPECIES_BLISSEY].categoryName,Happiness,Felicidad,,SE
 description@05f25728,"If it senses sadness with its fluffy fur,\na Blissey will rush over to the sad person,\nhowever far away, to share an egg of\nhappiness that brings a smile to any face.","Percibe la tristeza a través de su sedoso\npelaje. Si ve que alguien está apenado,\nacudirá a su lado y compartirá un\nhuevo de la felicidad para animarle.",,PBH adapted
 [SPECIES_TANGELA].speciesName,Tangela,Tangela,,nombre
 categoryName@7f77e707,Vine,Enredadera,,PBH
@@ -412,7 +412,7 @@ description@72b00b2b,It gathers with others in the night and\nmakes its red core
 [SPECIES_STARMIE].speciesName,Starmie,Starmie,,nombre
 categoryName@c6dd3da4,Mysterious,Misterioso,,PBH
 description@beabc5a7,People in ancient times imagined that\nStarmie were transformed from the\nreflections of stars that twinkled on\ngentle waves at night.,"En otro tiempo, se pensaba que Starmie\nera el resultado de los reflejos de las\nestrellas que centelleaban con suavidad\nen el cielo nocturno.",,PBH adapted
-description@15a82fe4,Its movements have become more\nhumanlike. Whether it's simply\ntrying to communicate or wants to\nsupplant humanity is unclear.,,,
+description@15a82fe4,Its movements have become more\nhumanlike. Whether it's simply\ntrying to communicate or wants to\nsupplant humanity is unclear.,Sus movimientos son más humanos. No\nestá claro si solo intenta\ncomunicarse o si quiere reemplazar a\nla humanidad.,,SE
 [SPECIES_MIME_JR].speciesName,Mime Jr.,Mime Jr.,,nombre
 categoryName@04e006ae,Mime,Mimo,,PBH
 description@35e26079,"In an attempt to confuse its enemy,\nit mimics the enemy's movements.\nOnce mimicked, the foe cannot take\nits eyes off this Pokémon.","Para intentar confundir al rival,\nMime Jr. le copia sus movimientos.\nUna vez que lo ha imitado, este no\npuede apartar su mirada de él.",,PBH adapted
@@ -425,7 +425,7 @@ description@b5e69783,"Its talent is tap-dancing. It can radiate\nchilliness from
 categoryName@35fa1018,Comedian,Cómico,,PBH
 description@24a115b9,It's highly skilled at tap-dancing. It\nwaves its cane of ice in time with its\ngraceful movements.,Es muy habilidoso en el claqué. Agita\nsu bastón de hielo al ritmo\nde sus movimientos elegantes.,,PBH adapted
 [SPECIES_SCYTHER].speciesName,Scyther,Scyther,,nombre
-categoryName@9c77789f,Mantis,,,
+categoryName@9c77789f,Mantis,Mantis,,SE
 description@414899eb,Its blindingly fast speed adds to the\nsharpness of its twin forearm scythes.\nThe scythes can slice through thick logs\nin one wicked stroke.,"Es espectacular ver lo rápido que es. Su\nvelocidad potencia las guadañas que tiene\nen los brazos, de por sí contundentes,\npues rebanan gruesos troncos de un tajo.",,PBH adapted
 [SPECIES_SCIZOR].speciesName,Scizor,Scizor,,nombre
 description@1a9c22c0,A Scizor has a body with the hardness of\nsteel. It is not easily fazed by ordinary\nsorts of attacks. It flaps its wings to\nregulate its body temperature.,Scizor tiene un cuerpo duro como el acero\nen el que los ataques comunes apenas\nhacen mella. Este Pokémon bate las alas\npara regular su temperatura corporal.,,PBH adapted
@@ -505,7 +505,7 @@ description@94ba7da1,"It can control its body temperature\nat will. This enables
 categoryName@83a40e50,Intertwine,Vínculo,,PBH
 description@49606307,"Its ribbonlike feelers give off an aura\nthat weakens hostility in its prey, causing\nthem to let down their guard. A moment\nlater, it pounces.",Enrolla sus apéndices sensoriales con\nforma de cinta en los brazos de su\nquerido entrenador cuando caminan juntos.,,PBH adapted
 [SPECIES_PORYGON].speciesName,Porygon,Porygon,,nombre
-[SPECIES_PORYGON].categoryName,Virtual,,,
+[SPECIES_PORYGON].categoryName,Virtual,Virtual,,SE
 description@67e93138,It is capable of reverting itself entirely\nback to program data in order to enter\ncyberspace. A Porygon is copy-\nprotected so it cannot be duplicated.,"Puede reconvertirse en datos informáticos\ny entrar en el ciberespacio.\nTiene protección anti-copia, así que\nes imposible duplicarlo.",,PBH adapted
 [SPECIES_PORYGON2].speciesName,Porygon2,Porygon2,,nombre
 description@8b025bd2,It was created by humans using the power\nof science. It has been given artificial\nintelligence that enables it to learn new\ngestures and emotions on its own.,Porygon2 fue creado por el hombre gracias\na los avances científicos. Su inteligencia\nartificial le permite aprender gestos y\nemociones totalmente nuevas.,,PBH adapted
@@ -533,7 +533,7 @@ description@62c22987,Snorlax's typical day consists of nothing\nmore than eating
 [SPECIES_ARTICUNO].speciesName,Articuno,Articuno,,nombre
 [SPECIES_ARTICUNO].categoryName,Freeze,Congelar,,PBH adapted
 description@abaf27e2,"Articuno is a legendary bird Pokémon that\ncan control ice. The flapping of its wings\nchills the air. As a result, it is said that\nwhen this Pokémon flies, snow will fall.",Es un legendario pájaro Pokémon que\npuede controlar el hielo. El batir de sus\nalas congela el aire. Dicen que consigue\nhacer nevar cuando vuela.,,PBH adapted
-[SPECIES_ARTICUNO_GALAR].categoryName,Cruel,,,
+[SPECIES_ARTICUNO_GALAR].categoryName,Cruel,Cruel,,SE
 description@73330ed8,It fires beams that immobilize opponents\nas if they had been frozen solid.\nIts feather-like blades of psychic energy\nrip through thick iron sheets like paper.,Dispara rayos que paralizan a los rivales\ncomo si estuvieran congelados.\nSus plumas de energía atraviesan\nplacas de acero como si fueran papel.,,PBH adapted
 [SPECIES_ZAPDOS].speciesName,Zapdos,Zapdos,,nombre
 description@3415504c,Zapdos is a legendary bird Pokémon that\nhas the ability to control electricity.\nIt usually lives in thunderclouds. It gains\npower if it is stricken by lightning bolts.,Es un legendario pájaro Pokémon que tiene\nla habilidad de controlar la electricidad.\nSuele vivir en nubarrones. Gana mucha\nfuerza si le alcanzan los rayos.,,PBH adapted
@@ -549,7 +549,7 @@ description@46396fab,A Dratini continually molts and sloughs\noff its old skin. 
 description@2d0e0185,A Dragonair stores an enormous amount of\nenergy inside its body. It is said to alter\nthe weather around it by loosing energy\nfrom the crystals on its neck and tail.,Acumula gran cantidad de energía.\nDicen que altera el clima descargando\nenergía por las esferas de cristal\nque tiene en el cuello y en la cola.,,PBH adapted
 [SPECIES_DRAGONITE].speciesName,Dragonite,Dragonite,,nombre
 description@05ea3c0d,It can circle the globe in just 16 hours.\nIt is a kindhearted Pokémon that leads\nlost and foundering ships in a storm\nto the safety of land.,Es capaz de dar la vuelta al mundo en solo\n16 horas. Tiene buen corazón: guía a tierra\nfirme a los barcos que se han perdido en\nplena tormenta o van a zozobrar.,,PBH adapted
-description@54272c8d,Mega Evolution has excessively\npowered up this Pokémon's feelings\nof kindness. It finishes off its\nopponents with mercy in its heart.,,,
+description@54272c8d,Mega Evolution has excessively\npowered up this Pokémon's feelings\nof kindness. It finishes off its\nopponents with mercy in its heart.,La megaevolución ha potenciado en\nexceso su bondad. Acaba con sus\nrivales con piedad en el corazón.,,SE
 [SPECIES_MEWTWO].speciesName,Mewtwo,Mewtwo,,nombre
 [SPECIES_MEWTWO].categoryName,Genetic,Genético,,PBH adapted
 description@e1ba25db,"A Pokémon that was created by genetic\nmanipulation. However, even though the\nscientific power of humans made its body,\nthey failed to give it a warm heart.","Fue creado por manipulación genética.\nPero, a pesar de que los científicos\ndieron a Mewtwo un cuerpo, no lograron\ndotarle de un corazón compasivo.",,PBH adapted

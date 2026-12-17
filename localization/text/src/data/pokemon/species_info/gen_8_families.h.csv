@@ -39,7 +39,7 @@ description@06dfc86f,"Smart enough to use tools in battle,\nthese Pokémon have 
 [SPECIES_CORVIKNIGHT].speciesName,Corviknight,Corviknight,,nombre
 description@fdc6bf01,This Pokémon reigns supreme in the skies\nof the Galar region. The black luster of\nits steel body could drive terror into\nthe heart of any foe.,"Debido a su excelente capacidad de vuelo\ny a su gran inteligencia, ejerce de taxi\nvolador en su región.",,PBH
 [SPECIES_BLIPBUG].speciesName,Blipbug,Blipbug,,nombre
-categoryName@c8a666f7,Larva,,,
+categoryName@c8a666f7,Larva,Larva,,SE
 description@f276cd9e,"A constant collector of information,\nthis Pokémon is very smart. Very strong\nis what it isn't.","Siempre está recopilando información,\npor lo que es muy inteligente, aunque\nsu fuerza deja bastante que desear.",,PBH
 [SPECIES_DOTTLER].speciesName,Dottler,Dottler,,nombre
 categoryName@c0dea45a,Radome,Radomo,,PBH
@@ -132,7 +132,7 @@ description@1f59e4f0,"It's very curious, but its means of\ninvestigating things 
 categoryName@b4356f8f,Jujitsu,Jiu-Jitsu,,PBH
 description@d88c897d,A body made up of nothing but muscle makes\nthe grappling moves this Pokémon performs\nwith its tentacles tremendously powerful.,Se aventura en tierra firme para buscar\nrivales contra los que luchar para medir\nsu valía. Tras terminar el combate\nregresa al mar.,,PBH
 [SPECIES_SINISTEA_PHONY].speciesName,Sinistea,Sinistea,,nombre
-[SPECIES_SINISTEA_PHONY].categoryName,Black Tea,,,
+[SPECIES_SINISTEA_PHONY].categoryName,Black Tea,Té Negro,,SE
 description@88b22850,"This Pokémon is said to have been born\nwhen a lonely spirit possessed a cold,\nleftover cup of tea.",Se dice que este Pokémon nació\ncuando un espíritu solitario poseyó\nuna taza de té fría y sobrante.,,PBH
 description@1fa88804,"The swirl pattern in this Pokémon's\nbody is its weakness. If it gets\nstirred, the swirl loses its shape, and\nSinistea gets dizzy.","El patrón de remolino en el cuerpo de\neste Pokémon es su debilidad. Si se\nrevuelve, el remolino pierde su forma y\nSinistea se marea.",,PBH
 [SPECIES_POLTEAGEIST_PHONY].speciesName,Polteageist,Polteageist,,nombre
@@ -154,7 +154,7 @@ description@df2ebe7d,"Through its nose, it sucks in the\nemanations produced by 
 [SPECIES_MORGREM].categoryName,Devious,Malicioso,,PBH adapted
 description@3c668622,"When it gets down on all fours as if to\nbeg for forgiveness, it's trying to lure\nopponents in so that it can stab them\nwith its spear-like hair.","De noche, atrae con astucia a su objetivo\nhasta el bosque. Al parecer, tiene la\ncapacidad de hacer crecer productos\nagrícolas.",,PBH
 [SPECIES_GRIMMSNARL].speciesName,Grimmsnarl,Grimmsnarl,,nombre
-[SPECIES_GRIMMSNARL].categoryName,Bulk Up,,,
+[SPECIES_GRIMMSNARL].categoryName,Bulk Up,Corpulento,,SE
 description@7ebb7381,"With the hair wrapped around its body\nhelping to enhance its muscles, this\nPokémon can overwhelm even Machamp.","Cuando enrolla sus cabellos por todo\nel cuerpo, aumenta su potencia muscular.\nPosee una fuerza capaz de someter a\na Machamp.",,PBH
 [SPECIES_MILCERY].speciesName,Milcery,Milcery,,nombre
 [SPECIES_MILCERY].categoryName,Cream,Nata,,PBH
@@ -163,7 +163,7 @@ description@9d33eec9,This Pokémon was born from sweet-smelling\nparticles in th
 [SPECIES_FALINKS].speciesName,Falinks,Falinks,,nombre
 [SPECIES_FALINKS].categoryName,Formation,Formación,,PBH adapted
 description@5ee2a63c,"Five of them are troopers, and one is the\nbrass. The brass's orders are absolute.","Este Pokémon consta de cinco subalternos\ny un líder, cuyas órdenes obedecen sin\nrechistar.",,PBH
-description@7232a2d5,"Mega Falinks has taken on the\nultimate battle formation, which\ncan be achieved only if the troopers\nand brass have the strongest of bonds.",,,
+description@7232a2d5,"Mega Falinks has taken on the\nultimate battle formation, which\ncan be achieved only if the troopers\nand brass have the strongest of bonds.","Mega Falinks ha adoptado la formación\nde combate definitiva, que solo se\nlogra si la tropa y el mando tienen el\nvínculo más fuerte.",,SE
 [SPECIES_PINCURCHIN].speciesName,Pincurchin,Pincurchin,,nombre
 categoryName@782f6980,Sea Urchin,Erizo de Mar,,PBH
 description@0989d941,"It feeds on seaweed, using its teeth to\nscrape it off rocks. Electric current\nflows from the tips of its spines.",Libera electricidad por la punta de\nlas púas. Con sus afilados dientes raspa\nlas algas pegadas a las rocas para\ningerirlas.,,PBH

@@ -1,6 +1,6 @@
 key,en,es,status,notes
-StringExpandPlaceholders@9a8164af,Something pinged in the wall!\n{STR_VAR_1} confirmed!,,,
-PrintMessage@3c11d3de,Too bad!\nYour Bag is full!,,,
-PrintMessage@bdaf90e5,The wall collapsed!,,,
-PrintMessage@c6ce443b,Everything was dug up!,,,
-StringExpandPlaceholders@08e9c927,{STR_VAR_1}\nwas obtained!,,,
+StringExpandPlaceholders@9a8164af,Something pinged in the wall!\n{STR_VAR_1} confirmed!,¡Algo ha sonado en la pared!\n¡{STR_VAR_1} confirmado!,,SE
+PrintMessage@3c11d3de,Too bad!\nYour Bag is full!,¡Vaya!\n¡Tu MOCHILA está llena!,,SE
+PrintMessage@bdaf90e5,The wall collapsed!,¡La pared se ha derrumbado!,,SE
+PrintMessage@c6ce443b,Everything was dug up!,¡Se ha desenterrado todo!,,SE
+StringExpandPlaceholders@08e9c927,{STR_VAR_1}\nwas obtained!,¡Has obtenido\n{STR_VAR_1}!,,SE

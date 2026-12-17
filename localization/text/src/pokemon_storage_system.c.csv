@@ -29,7 +29,7 @@ gText_PkmnIsSelected,{DYNAMIC 0} is selected.,Has elegido a {DYNAMIC 0}.,,PBH
 [MSG_HOLDING_POKE],You're holding a POKéMON!,¡Ya llevas un Pokémon!,,PBH
 [MSG_WHICH_ONE_WILL_TAKE],Which one will you take?,¿Cuál quieres llevar?,,PBH
 [MSG_CANT_RELEASE_EGG],You can't release an EGG.,No puedes soltar un huevo.,,PBH
-[MSG_CANT_RELEASE_FUSED_MON],Can't release a fused POKéMON.,,,
+[MSG_CANT_RELEASE_FUSED_MON],Can't release a fused POKéMON.,No puedes liberar un POKéMON fusionado.,,SE
 [MSG_CONTINUE_BOX],Continue BOX operations?,¿Hacer más cambios?,,PBH
 [MSG_CAME_BACK],{DYNAMIC 0} came back!,¡{DYNAMIC 0} volvió!,,PBH
 [MSG_WORRIED],Was it worried about you?,¿Estaba preocupado por ti?,,PBH

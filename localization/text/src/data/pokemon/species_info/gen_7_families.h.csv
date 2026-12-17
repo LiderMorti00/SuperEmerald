@@ -54,7 +54,7 @@ description@c12371cb,"While guarding its weak points with its\npincers, it looks
 [SPECIES_CRABOMINABLE].speciesName,Crabominable,Crabominable,,nombre
 categoryName@27081df2,Woolly Crab,Cangrejopelo,,PBH
 description@0d08a5f3,"It aimed for the top but got lost and\nended up on a snowy mountain. Being forced\nto endure the cold, this Pokémon evolved\nand grew thick fur.","Tras perderse intentando coronar una\nalta montaña, desarrolló una capa\nde pelo para protegerse del frío.",,PBH
-description@6033ebcb,"It can pulverize reinforced concrete with\na light swing of one of its fists, each of\nwhich is covered in a thick layer of ice.",,,
+description@6033ebcb,"It can pulverize reinforced concrete with\na light swing of one of its fists, each of\nwhich is covered in a thick layer of ice.","Puede pulverizar hormigón armado con\nun leve golpe de sus puños, cubiertos\nde una gruesa capa de hielo.",,SE
 [SPECIES_ORICORIO_BAILE].speciesName,Oricorio,Oricorio,,nombre
 categoryName@fac3d165,Dancing,Danza,,PBH
 description@50256c78,It wins the hearts of its enemies\nwith its passionate dancing and then\nuses the opening it creates to\nburn them up with blazing flames.,Gana los corazones de sus enemigos\ncon su apasionada danza y luego\nutiliza la apertura que crea para\nquemarlos con llamas ardientes.,,PBH
@@ -133,7 +133,7 @@ description@d5197314,"This Pokémon is a coward. As it desperately\ndashes off, 
 [SPECIES_GOLISOPOD].speciesName,Golisopod,Golisopod,,nombre
 categoryName@373531cb,Hard Scale,Blindaje,,PBH
 description@2bde590f,"It battles skillfully with its six arms,\nwith a flashing slash of its giant sharp\nclaws, it cleaves seawater--or even\nair--right in two.","Gracias a su destreza y sus enormes\ny afiladas garras, puede cortar hasta el\naire y el agua de un solo tajo.",,PBH
-description@ef210d1d,"It uses four of its arms to fiercely\nassail its foes. Once they've been pushed\nto the brink of defeat, it finishes them\noff with the arms it kept hidden.",,,
+description@ef210d1d,"It uses four of its arms to fiercely\nassail its foes. Once they've been pushed\nto the brink of defeat, it finishes them\noff with the arms it kept hidden.","Ataca con fiereza con cuatro brazos.\nCuando lleva a sus rivales al límite,\nlos remata con los brazos ocultos.",,SE
 [SPECIES_SANDYGAST].speciesName,Sandygast,Sandygast,,nombre
 categoryName@5006c073,Sand Heap,Montearena,,PBH
 description@c1fbab0e,"It takes control of anyone who puts a\nhand in its mouth, to add to the pile\nof its sand-mound body. This Pokémon\nembodies the grudges of the departed.","Siente mucho apego por la pala de\nsu cabeza. Si un niño intenta quitarsela,\nse enfurece y pelea por ella.",,PBH
@@ -165,8 +165,8 @@ description@feeceea4,It stuns its prey with its psychic powers\nand then grinds 
 [SPECIES_DRAMPA].speciesName,Drampa,Drampa,,nombre
 categoryName@0104d16d,Placid,Sosiego,,PBH
 description@fc5aae8e,This Pokémon is friendly to people and\nloves children most of all. It comes from\ndeep in the mountains to play with\nchildren it likes in town.,"Si un niño con el que ha trabado amistad\nsufre las burlas de otro niño, busca\nla casa del abusón y le prende fuego.",,PBH
-categoryName@0a234606,Imposing,,,
-description@df407e03,"Drampa's cells have been\ninvigorated, allowing it to regain\nits youth. It manipulates the\natmosphere to summon storms.",,,
+categoryName@0a234606,Imposing,Imponente,,SE
+description@df407e03,"Drampa's cells have been\ninvigorated, allowing it to regain\nits youth. It manipulates the\natmosphere to summon storms.",Las células de Drampa se han\nrevitalizado y ha recuperado su\njuventud. Manipula la atmósfera para\ninvocar tormentas.,,SE
 [SPECIES_DHELMISE].speciesName,Dhelmise,Dhelmise,,nombre
 [SPECIES_DHELMISE].categoryName,Sea Creeper,Alga Ancla,,PBH adapted
 description@f49207c8,The soul of seaweed adrift in the waves\nbecame reborn as this Pokémon.\nIt maintains itself with new infusions of\nseabed detritus and seaweed.,Los giros de su enorme ancla son\ncapaces de noquear al mismísimo Wailord\nde un solo golpe. El alga verde es\nsu verdadero cuerpo.,,PBH
@@ -225,11 +225,11 @@ description@b6d393bc,This is its form while it is devouring\nthe light of Solgal
 description@538ddf6f,This is its form while it's\ndevouring the light of Lunala. It grasps\nfoes in its giant claws and rips them\napart with brute force.,Esta es su forma mientras devora la\nluz de Lunala. Agarra a sus enemigos\ncon sus enormes garras y los destruye\ncon fuerza bruta.,,PBH
 description@a44b54ce,"The light pouring out from all over\nits body affects living things and\nnature, impacting them in various\nways.","La luz que emana de todo su cuerpo\nafecta a los seres vivos y a la\nnaturaleza, impactándolos de diversas\nmaneras.",,PBH
 [SPECIES_MAGEARNA].speciesName,Magearna,Magearna,,nombre
-[SPECIES_MAGEARNA].categoryName,Artificial,,,
+[SPECIES_MAGEARNA].categoryName,Artificial,Artificial,,SE
 description@545642b6,"This artificial Pokémon, constructed more\nthan 500 years ago, can understand human\nspeech but cannot itself speak. Its true\nself is its Soul-Heart, an artificial soul.",Pokémon artificial creado hace más de\n500 años. Es capaz de entender el\nlenguaje humano pero carece de\nla facultad del habla.,,PBH
 description@8cd53738,This is its form from almost 500\nyears ago. Its body is nothing more\nthan a container-its artificial heart\nis the actual life-form.,Esta es su forma de hace casi 500\naños. Su cuerpo no es más que un\ncontenedor; su corazón artificial\nes el verdadero organismo.,,PBH
-description@50a97399,This is Magearna once a previously hidden\nmode activates. The emotions Magearna had\nbegun to feel now hide away as it fells\nfoe after foe.,,,
-description@901dd4fd,A mechanism to remove Magearna's\nlimitations has lain secretly within\nMagearna for 500 years. This mechanism\nis triggered by a Mega Stone.,,,
+description@50a97399,This is Magearna once a previously hidden\nmode activates. The emotions Magearna had\nbegun to feel now hide away as it fells\nfoe after foe.,Este es Magearna con un modo oculto\nactivado. Las emociones que empezaba\na sentir se esconden mientras derriba\nrival tras rival.,,SE
+description@901dd4fd,A mechanism to remove Magearna's\nlimitations has lain secretly within\nMagearna for 500 years. This mechanism\nis triggered by a Mega Stone.,Un mecanismo para quitar los límites\nde Magearna ha permanecido oculto en\nél durante 500 años. Lo activa una\nmegapiedra.,,SE
 [SPECIES_MARSHADOW].speciesName,Marshadow,Marshadow,,nombre
 categoryName@b23e705b,Gloomdwellr,Morasombra,,PBH
 description@20faf1f6,"Able to conceal itself in the shadows of\nothers, it never appears before humans,\nso its very existence is the stuff of myth.\nThis Pokémon is craven and cowering.","Debido a que siempre se ha ocultado\nen las sombras y no le gusta dejarse ver,\nsu misma existencia es todo un misterio.",,PBH
@@ -245,9 +245,9 @@ description@4463d94f,It appeared from an Ultra Wormhole. Each\none appears to be
 categoryName@88bd5462,Fireworks,Pirotecnia,,PBH
 description@f01770be,It slithers toward people and explode\nits head without warning. It is\none kind of Ultra Beast.,Un Ultraente surgido de un Ultraumbral.\nCrea una explosión para sorprender al\noponente y aprovecha para absorber\nsu energía vital.,,PBH
 [SPECIES_ZERAORA].speciesName,Zeraora,Zeraora,,nombre
-[SPECIES_ZERAORA].categoryName,Thunderclap,,,
+[SPECIES_ZERAORA].categoryName,Thunderclap,Trueno,,SE
 description@2b5d0f90,"It approaches its enemies at the speed\nof lightning, then tears them limb from\nlimb with its sharp claws.","Hace jirones al rival con sus\ngarras electrificadas. Aunque\nlo esquive, acaba electrocutado\npor las descargas.",,PBH
-description@29c22eed,"It stores up 10 lightning strikes' worth\nof electricity. When it stops limiting\nitself, it's in the strongest class of\nelectric Pokémon.",,,
+description@29c22eed,"It stores up 10 lightning strikes' worth\nof electricity. When it stops limiting\nitself, it's in the strongest class of\nelectric Pokémon.","Almacena la electricidad de 10 rayos.\nCuando deja de contenerse, es de los\nPokémon eléctricos más fuertes.",,SE
 [SPECIES_MELTAN].speciesName,Meltan,Meltan,,nombre
 [SPECIES_MELTAN].categoryName,Hex Nut,Tuerca,,PBH
 description@9b286d41,"It melts particles of iron and other metals\nfound in the subsoil, so it can absorb them\ninto its body of molten steel.",Está compuesto de acero líquido.\nFunde las partículas de metales\ndel subsuelo para luego nutrirse\nde ellas.,,PBH
