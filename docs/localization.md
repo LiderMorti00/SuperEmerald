@@ -50,6 +50,11 @@ Syntax rules, checked by the build:
   (`á é í ó ú ñ ü ¿ ¡ « »` are).
 * Message box text (`data/maps`, `data/text`, `data/scripts`) must fit in
   208 px per line, measured with the game's font.
+* Fixed boxes are checked too: item descriptions (3 lines × 109 px), move
+  descriptions (2 × 154 px), ability descriptions (1 × 158 px) and PokéNav
+  journal entries (5 × 212 px). See `BOXES` in `tools/loc/loc.py`.
+* `{OA}` prints "o" or "a" by the player's gender (`¡Bienvenid{OA}!`). It only
+  works in message box text.
 * Speaker names use the name bar codes, as in English:
   `{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Nombre:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} `
   (`RED LIGHT_RED` for female speakers).
@@ -72,6 +77,38 @@ translations into errors.
 A stale translation is still used until it is reviewed, so the Spanish ROM
 never shows English for a string that was translated once.
 
+## Graphics with text
+
+A PNG or BIN at `localization/graphics/es/<path>` replaces `<path>` in the
+Spanish build: `preproc` and `scaninc` read `LOC_OVERRIDE_DIR` (set by
+`localization.mk`) and redirect `INCGFX`/`INCBIN` paths whose source exists
+there, including generated files (`x.png` also replaces `x.4bpp`, `x.bin`
+replaces `x.bin.smolTM`). Keep the same size and palette indices as the
+original; the English build never sees these files. `types/move_types.png` is
+the 26 type icons stacked in the order of `graphics_file_rules.mk`.
+
+After adding or removing an override, delete `build/emerald-es/src/*.d` (or
+the whole `build/emerald-es`) so the dependencies are scanned again.
+
+## Code that changes with the language
+
+Grammar that strings alone can't express is handled under
+`#if GAME_LANGUAGE == LANGUAGE_SPANISH`: "salvaje"/"rival" after the Pokémon's
+name in battle, "Base de NOMBRE" for secret bases, no possessive on the ability
+pop-up, and item plurals. `src/data/item_plurals_es.h` is generated: edit a
+`pluralName` row of `items.h.csv` (or the word lists in
+`tools/loc/item_plurals.py`) and run `python3 tools/loc/item_plurals.py --write`.
+
+## What stays in English
+
+* Easy Chat words. The words-by-letter index (`src/data/easy_chat/easy_chat_words_by_letter.h`)
+  is hand-written and the repository has no tool to regenerate it, so the
+  whole Easy Chat system is kept in English (rows noted `EN: Easy Chat`).
+* The debug menu and `test/`.
+* A few graphics: the L/R "MOVE INFO" buttons, the Kanto (FRLG-style) trainer
+  card, some labels of the HGSS Pokédex (MENU, SEARCH, SEEN, OWN) and the
+  Stellar type icon. The "Lv" glyph of the font is kept, as in PBH.
+
 ## Terms
 
 `localization/glossary.csv` lists the Spanish name used for each term
@@ -83,6 +120,10 @@ follow WikiDex; Super Emerald's own terms are recorded there too.
 Part of the Spanish text comes from
 [Pokeemerald Base Hispana](https://github.com/ivaantxo/Pokeemerald-Base-Hispana)
 (rows marked `PBH` in `notes`), adapted to current capitalisation.
+
+Most translated graphics also come from Pokeemerald Base Hispana; the title
+screen, status icons and trainer card headers were adapted to Super Emerald's
+layouts.
 
 Another part comes from
 [Heart & Soul en castellano](https://github.com/SergioBonet/hns_es) by SergioBonet
