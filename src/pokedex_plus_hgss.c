@@ -2350,7 +2350,13 @@ static void PrintStatsScreen_Moves_BottomText(u8 taskId)
 
     if (gTasks[taskId].data[5] == 0)
     {
+#if LOC_LANG_ES
+        // "Potencia" would run under the category icon.
+        PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, COMPOUND_STRING("Pot."),  moves_x, moves_y);
+#else
         PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, gText_Power,  moves_x, moves_y);
+#endif
+#line 2354
         PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, gText_Accuracy2,  moves_x + 66, moves_y);
     }
     else

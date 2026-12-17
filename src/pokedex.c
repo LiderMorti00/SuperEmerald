@@ -4445,7 +4445,10 @@ static u8* ConvertMonWeightToMetricString(u32 weight)
 
     weightString[index++] = CHAR_k;
     weightString[index++] = CHAR_g;
+#if !LOC_LANG_ES
     weightString[index++] = CHAR_PERIOD;
+#endif
+#line 4449
     weightString[index++] = EOS;
     return weightString;
 }

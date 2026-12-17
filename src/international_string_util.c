@@ -84,10 +84,18 @@ int Intl_GetListMenuWidth(const struct ListMenuTemplate *listMenu)
 
 void CopyMonCategoryText(enum Species species, u8 *dest)
 {
+#if LOC_LANG_ES
+    // Spanish: "Pokémon Geco Bosque".
+    u8 *str = StringCopy(dest, gText_Pokemon);
+    *str = CHAR_SPACE;
+    StringCopy(str + 1, GetSpeciesCategory(species));
+#else
     u8 *str = StringCopy(dest, GetSpeciesCategory(species));
     *str = CHAR_SPACE;
     StringCopy(str + 1, gText_Pokemon);
+#endif
 }
+#line 91
 
 u8 *GetStringClearToWidth(u8 *dest, int fontId, const u8 *str, int totalStringWidth)
 {

@@ -1,7 +1,7 @@
 key,en,es,status,notes
 sText_UnkHeightMetric,???.? m,???.? m,,SE
 sText_UnkWeight,????.? lbs.,"???,? kg",,PBH adapted
-sText_UnkWeightMetric,???.? kg.,???.? kg.,,SE
+sText_UnkWeightMetric,???.? kg.,???.? kg,,SE
 sText_PokedexRegistration,POKéDEX registration completed.,Registro de Pokédex completo.,,PBH adapted
 sText_HTHeight,HT,Altura,,PBH adapted
 sText_WTWeight,WT,Peso,,PBH adapted

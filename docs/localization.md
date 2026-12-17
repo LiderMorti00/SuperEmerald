@@ -84,30 +84,46 @@ Spanish build: `preproc` and `scaninc` read `LOC_OVERRIDE_DIR` (set by
 `localization.mk`) and redirect `INCGFX`/`INCBIN` paths whose source exists
 there, including generated files (`x.png` also replaces `x.4bpp`, `x.bin`
 replaces `x.bin.smolTM`). Keep the same size and palette indices as the
-original; the English build never sees these files. `types/move_types.png` is
-the 26 type icons stacked in the order of `graphics_file_rules.mk`.
+original; the English build never sees these files.
 
-After adding or removing an override, delete `build/emerald-es/src/*.d` (or
-the whole `build/emerald-es`) so the dependencies are scanned again.
+A translated image only replaces pixels: palettes (`.gbapal`) always come from
+the original files, so a translated graphic is drawn with exactly the English
+colours. To change a palette on purpose, add `x.pal` next to the override.
+
+`types/move_types.png` is the 26 type icons stacked in the order of
+`graphics_file_rules.mk`. After editing a translated type icon, regenerate it
+with `python3 tools/loc/stack_types.py es`.
+
+Adding or removing an override needs no manual cleanup: `scaninc` records in
+each `.d` which override files it looked for and which existed
+(`LOC_PROBE_*`/`LOC_FOUND_*`). When that set changes, `localization.mk` rescans
+the affected sources and rebuilds their objects on the next `make LANG_ROM=es`.
+After changing `tools/loc_override.h`, rebuild the Spanish ROM from scratch
+(`rm -rf build/emerald-es`).
 
 ## Code that changes with the language
 
 Grammar that strings alone can't express is handled under
 `#if LOC_LANG_ES` (defined only by `make LANG_ROM=es`; `GAME_LANGUAGE` is an enum and can't be compared in `#if`): "salvaje"/"rival" after the Pokémon's
 name in battle, "Base de NOMBRE" for secret bases, no possessive on the ability
-pop-up, and item plurals. `src/data/item_plurals_es.h` is generated: edit a
+pop-up, "Pokémon Geco Bosque" word order, metres/kilograms with a decimal comma
+(`include/config/general.h`), the shorter "Pot." label in the HGSS Pokédex move
+box, and item plurals. `src/data/item_plurals_es.h` is generated: edit a
 `pluralName` row of `items.h.csv` (or the word lists in
 `tools/loc/item_plurals.py`) and run `python3 tools/loc/item_plurals.py --write`.
 
+Each block ends with a `#line` directive so the English line numbers (used in
+assert messages) stay the same and the English ROM is byte-identical.
+
 ## What stays in English
 
-* Easy Chat words. The words-by-letter index (`src/data/easy_chat/easy_chat_words_by_letter.h`)
-  is hand-written and the repository has no tool to regenerate it, so the
-  whole Easy Chat system is kept in English (rows noted `EN: Easy Chat`).
+* Easy Chat words (pending, planned for a later update). The words-by-letter
+  index (`src/data/easy_chat/easy_chat_words_by_letter.h`) is hand-written and
+  the repository has no tool to regenerate it, so the whole Easy Chat system
+  is kept in English for now (rows noted `EN: Easy Chat`).
 * The debug menu and `test/`.
-* A few graphics: the L/R "MOVE INFO" buttons, the Kanto (FRLG-style) trainer
-  card, some labels of the HGSS Pokédex (MENU, SEARCH, SEEN, OWN) and the
-  Stellar type icon. The "Lv" glyph of the font is kept, as in PBH.
+* The "STATS" tab of the HGSS Pokédex (as in PBH) and the "Lv" glyph of the
+  font.
 
 ## Terms
 
@@ -122,7 +138,8 @@ Part of the Spanish text comes from
 (rows marked `PBH` in `notes`), adapted to current capitalisation.
 
 Most translated graphics also come from Pokeemerald Base Hispana; the title
-screen, status icons and trainer card headers were adapted to Super Emerald's
+screen, status icons, trainer card headers, battle L buttons, HGSS Pokédex
+labels and Kanto trainer card were adapted to Super Emerald's
 layouts.
 
 Another part comes from
