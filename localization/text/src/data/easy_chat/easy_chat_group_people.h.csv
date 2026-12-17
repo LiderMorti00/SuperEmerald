@@ -1,33 +1,33 @@
 key,en,es,status,notes
-text@5ea1571e,OPPONENT,Ver al rival,,PBH adapted
+text@5ea1571e,OPPONENT,OPPONENT,,EN: Easy Chat
 text@af64044c,I,I,,EN: Easy Chat
 text@cbd77c1a,YOU,YOU,,EN: Easy Chat
 text@624dd59b,YOURS,YOURS,,EN: Easy Chat
-text@97eba119,SON,hijo,,PBH adapted
-text@13714e56,YOUR,aliado,,PBH adapted
+text@97eba119,SON,SON,,EN: Easy Chat
+text@13714e56,YOUR,YOUR,,EN: Easy Chat
 text@1352e5c5,YOU'RE,YOU'RE,,EN: Easy Chat
 text@135ff5c5,YOU'VE,YOU'VE,,EN: Easy Chat
 text@4b7ecb31,MOTHER,MOTHER,,EN: Easy Chat
 text@2dc77fe5,GRANDFATHER,GRANDFATHER,,EN: Easy Chat
 text@29142ba9,UNCLE,UNCLE,,EN: Easy Chat
 text@fe4ecb54,FATHER,FATHER,,EN: Easy Chat
-text@15e96f19,BOY,Chico,,PBH adapted
+text@15e96f19,BOY,BOY,,EN: Easy Chat
 text@fabd6815,ADULT,ADULT,,EN: Easy Chat
 text@2257dbbb,BROTHER,BROTHER,,EN: Easy Chat
 text@216105a1,SISTER,SISTER,,EN: Easy Chat
 text@255976db,GRANDMOTHER,GRANDMOTHER,,EN: Easy Chat
 text@f124b38b,AUNT,AUNT,,EN: Easy Chat
-text@51582c78,PARENT,Maternal,,PBH adapted
+text@51582c78,PARENT,PARENT,,EN: Easy Chat
 text@1e856319,MAN,MAN,,EN: Easy Chat
 text@09167f07,ME,ME,,EN: Easy Chat
-text@e4dea77d,GIRL,Chica,,PBH adapted
+text@e4dea77d,GIRL,GIRL,,EN: Easy Chat
 text@ae5ba6a7,BABE,BABE,,EN: Easy Chat
-text@0bbba094,FAMILY,Pareja,,PBH adapted
+text@0bbba094,FAMILY,FAMILY,,EN: Easy Chat
 text@49c05a19,HER,HER,,EN: Easy Chat
 text@49e93119,HIM,HIM,,EN: Easy Chat
 text@09277307,HE,HE,,EN: Easy Chat
-text@7f90f4a7,PLACE,COLOCAR,,PBH adapted
-text@d4be4401,DAUGHTER,hija,,PBH adapted
+text@7f90f4a7,PLACE,PLACE,,EN: Easy Chat
+text@d4be4401,DAUGHTER,DAUGHTER,,EN: Easy Chat
 text@49e92319,HIS,HIS,,EN: Easy Chat
 text@4a3740d8,HE'S,HE'S,,EN: Easy Chat
 text@ce1911f5,AREN'T,AREN'T,,EN: Easy Chat
@@ -50,10 +50,10 @@ text@b238c9fa,WHOSE,WHOSE,,EN: Easy Chat
 text@8ca2672a,WHO IS,WHO IS,,EN: Easy Chat
 text@3da66bd0,IT'S,IT'S,,EN: Easy Chat
 text@97cc1eb5,LADY,LADY,,EN: Easy Chat
-text@217a88bf,FRIEND,Otros entrenadores,,PBH adapted
-text@18d4698b,ALLY,amigo,,PBH adapted
+text@217a88bf,FRIEND,FRIEND,,EN: Easy Chat
+text@18d4698b,ALLY,ALLY,,EN: Easy Chat
 text@989588c4,PERSON,PERSON,,EN: Easy Chat
-text@31d32672,DUDE,Pibe,,PBH adapted
+text@31d32672,DUDE,DUDE,,EN: Easy Chat
 text@3a6b7bfa,THEY,THEY,,EN: Easy Chat
 text@fee6aa51,THEY WERE,THEY WERE,,EN: Easy Chat
 text@6f631ba8,TO THEM,TO THEM,,EN: Easy Chat

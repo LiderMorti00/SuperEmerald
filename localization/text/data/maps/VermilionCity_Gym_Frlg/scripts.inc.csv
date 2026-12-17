@@ -7,7 +7,7 @@ VermilionCity_Gym_Text_ExplainTM34,TM34 contains SHOCK WAVE!\pTeach it to an ELE
 VermilionCity_Gym_Text_MakeRoomInYourBag,"Yo, kid, make room in your Bag!$",¡Más vale que le hagas sitio!$,,HnS adapted
 VermilionCity_Gym_Text_LtSurgeDefeat,"Now that's a shocker!\pYou're the real deal, kid!\pFine, then, take the THUNDERBADGE!$","¡Guau!\p¡Tú sí que eres fuerte!\p¡Anda, toma la Medalla Trueno!$",,HnS adapted
 VermilionCity_Gym_Text_TuckerIntro,"When I was in the Army, Lt. Surge\nwas my strict CO.\pHe was a hard taskmaster.$","¡Cuando estaba en el ejército,\nel Lt. Surge era muy estricto!$",,HnS adapted
-VermilionCity_Gym_Text_TuckerDefeat,Stop!\nYou're very good!$,¡Alto!\n¡Eres muy bueno!$,,HnS
+VermilionCity_Gym_Text_TuckerDefeat,Stop!\nYou're very good!$,¡Alto!\n¡Eres muy buen{OA}!$,,HnS
 VermilionCity_Gym_Text_TuckerPostBattle,It's not easy opening that door.\pLt. Surge was always famous for\nhis cautious nature in the Army.$,No es fácil abrir esta puerta...\p¡El Lt. Surge siempre fue muy\ncauteloso en el ejército!$,,HnS adapted
 VermilionCity_Gym_Text_BailyIntro,"I'm a lightweight, but I'm good\nwith electricity!\pThat's why I joined this gym.$","¡No es que yo sea muy fuerte,\npero soy muy bueno con la\lelectricidad!$",,HnS adapted
 VermilionCity_Gym_Text_BailyDefeat,Fried!$,¡Qué paliza!$,,HnS

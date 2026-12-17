@@ -39,7 +39,7 @@ PokedexRating_Text_LessThan100,I'm impressed!\nIt must have been difficult to do
 PokedexRating_Text_LessThan110,You've finally hit 100 species!\nI can't believe how good you are!$,¡Por fin has llegado a 100 especies!\n¡No puedo creer lo bien que lo haces!$,,SE
 PokedexRating_Text_LessThan120,You even have the evolved forms\nof Pokémon! Super!$,¡Si hasta tienes las formas\nevolucionadas! ¡Genial!$,,SE
 PokedexRating_Text_LessThan130,Excellent! Trade with friends to\nget some more!$,¡Excelente! ¡Intercambia con tus\namigos para conseguir más!$,,SE
-PokedexRating_Text_LessThan140,Outstanding!\nYou've become a real pro at this!$,¡Extraordinario!\n¡Ya eres todo un experto en esto!$,,SE
+PokedexRating_Text_LessThan140,Outstanding!\nYou've become a real pro at this!$,¡Extraordinario!\n¡Ya dominas esto de maravilla!$,,SE
 PokedexRating_Text_LessThan150,I have nothing left to say!\nYou're the Pokémon professor now!$,¡No tengo nada más que decir!\n¡Ahora tú eres el profesor Pokémon!$,,SE
 PokedexRating_Text_Complete,Your Pokédex is entirely complete!\nCongratulations!!$,¡Tu Pokédex está completa!\n¡¡Enhorabuena!!$,,SE
 PokedexRating_Text_NationalDexSeenXOwnedY,And your NATIONAL Pokédex is:\p{STR_VAR_1} Pokémon seen and\n{STR_VAR_2} Pokémon owned.$,Y tu Pokédex NACIONAL tiene:\p{STR_VAR_1} Pokémon vistos y\n{STR_VAR_2} Pokémon capturados.$,,SE

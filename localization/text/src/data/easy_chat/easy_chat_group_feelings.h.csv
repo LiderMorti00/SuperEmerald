@@ -1,70 +1,70 @@
 key,en,es,status,notes
-gEasyChatWord_Meet,MEET,ENFADADO,,PBH
-gEasyChatWord_Play,PLAY,ENTRETENIDO,,PBH
-gEasyChatWord_Hurried,HURRIED,VELOCIDAD,,PBH
-gEasyChatWord_Goes,GOES,ENTRETENIDA,,PBH
-gEasyChatWord_Giddy,GIDDY,MAREADO,,PBH
-gEasyChatWord_Happy,HAPPY,MAREADA,,PBH
-gEasyChatWord_Happiness,HAPPINESS,EMOCIONADA,,PBH
-gEasyChatWord_Excite,EXCITE,EMOCIONADO,,PBH
-gEasyChatWord_Important,IMPORTANT,CANSADA,,PBH
-gEasyChatWord_Funny,FUNNY,DÉBIL,,PBH
-gEasyChatWord_Got,GOT,HOGAREÑO,,PBH
-gEasyChatWord_GoHome,GO HOME,HOGAREÑA,,PBH
-gEasyChatWord_Disappointed,DISAPPOINTED,DECEPCIONADO,,PBH
-gEasyChatWord_Disappoints,DISAPPOINTS,DECEPCIONADA,,PBH
-gEasyChatWord_Sad,SAD,TRISTE,,PBH
-gEasyChatWord_Try,TRY,HARTO,,PBH
-gEasyChatWord_Tries,TRIES,HARTA,,PBH
-gEasyChatWord_Hears,HEARS,ATENTO,,PBH
-gEasyChatWord_Think,THINK,ATENTA,,PBH
-gEasyChatWord_Hear,HEAR,ARISCO,,PBH
-gEasyChatWord_Wants,WANTS,ARISCA,,PBH
-gEasyChatWord_Misheard,MISHEARD,HAMBRIENTO,,PBH
-gEasyChatWord_Dislike,DISLIKE,HAMBRIENTA,,PBH
-gEasyChatWord_Angry,ANGRY,MOSQUEADO,,PBH
-gEasyChatWord_Anger,ANGER,MOSQUEADA,,PBH
-gEasyChatWord_Scary,SCARY,ALUCINADO,,PBH
-gEasyChatWord_Lonesome,LONESOME,ALUCINADA,,PBH
-gEasyChatWord_Disappoint,DISAPPOINT,SOLO,,PBH
-gEasyChatWord_Joy,JOY,SOLA,,PBH
-gEasyChatWord_Gets,GETS,COBARDICA,,PBH
-gEasyChatWord_Never,NEVER,MALDITA,,PBH
-gEasyChatWord_Darn,DARN,PREPARADO,,PBH
-gEasyChatWord_Downcast,DOWNCAST,CANSADO,,PBH
-gEasyChatWord_Incredible,INCREDIBLE,INCREÍBLE,,PBH
-gEasyChatWord_Likes,LIKES,SATISFECHO,,PBH
-gEasyChatWord_Dislikes,DISLIKES,SATISFECHA,,PBH
-gEasyChatWord_Boring,BORING,ABURRIDO,,PBH
-gEasyChatWord_Care,CARE,ABURRIDA,,PBH
-gEasyChatWord_Cares,CARES,ENAMORADO,,PBH
-gEasyChatWord_AllRight,ALL RIGHT,ENAMORADA,,PBH
-gEasyChatWord_Adore,ADORE,LOCO,,PBH
-gEasyChatWord_Disaster,DISASTER,LOCA,,PBH
-gEasyChatWord_Enjoy,ENJOY,SIMPÁTICO,,PBH
-gEasyChatWord_Enjoys,ENJOYS,SIMPÁTICA,,PBH
-gEasyChatWord_Eat,EAT,ATONTADO,,PBH
-gEasyChatWord_Lacking,LACKING,ATONTADA,,PBH
-gEasyChatWord_Bad,BAD,MALO,,PBH
-gEasyChatWord_Hard,HARD,MALA,,PBH
+gEasyChatWord_Meet,MEET,MEET,,EN: Easy Chat
+gEasyChatWord_Play,PLAY,PLAY,,EN: Easy Chat
+gEasyChatWord_Hurried,HURRIED,HURRIED,,EN: Easy Chat
+gEasyChatWord_Goes,GOES,GOES,,EN: Easy Chat
+gEasyChatWord_Giddy,GIDDY,GIDDY,,EN: Easy Chat
+gEasyChatWord_Happy,HAPPY,HAPPY,,EN: Easy Chat
+gEasyChatWord_Happiness,HAPPINESS,HAPPINESS,,EN: Easy Chat
+gEasyChatWord_Excite,EXCITE,EXCITE,,EN: Easy Chat
+gEasyChatWord_Important,IMPORTANT,IMPORTANT,,EN: Easy Chat
+gEasyChatWord_Funny,FUNNY,FUNNY,,EN: Easy Chat
+gEasyChatWord_Got,GOT,GOT,,EN: Easy Chat
+gEasyChatWord_GoHome,GO HOME,GO HOME,,EN: Easy Chat
+gEasyChatWord_Disappointed,DISAPPOINTED,DISAPPOINTED,,EN: Easy Chat
+gEasyChatWord_Disappoints,DISAPPOINTS,DISAPPOINTS,,EN: Easy Chat
+gEasyChatWord_Sad,SAD,SAD,,EN: Easy Chat
+gEasyChatWord_Try,TRY,TRY,,EN: Easy Chat
+gEasyChatWord_Tries,TRIES,TRIES,,EN: Easy Chat
+gEasyChatWord_Hears,HEARS,HEARS,,EN: Easy Chat
+gEasyChatWord_Think,THINK,THINK,,EN: Easy Chat
+gEasyChatWord_Hear,HEAR,HEAR,,EN: Easy Chat
+gEasyChatWord_Wants,WANTS,WANTS,,EN: Easy Chat
+gEasyChatWord_Misheard,MISHEARD,MISHEARD,,EN: Easy Chat
+gEasyChatWord_Dislike,DISLIKE,DISLIKE,,EN: Easy Chat
+gEasyChatWord_Angry,ANGRY,ANGRY,,EN: Easy Chat
+gEasyChatWord_Anger,ANGER,ANGER,,EN: Easy Chat
+gEasyChatWord_Scary,SCARY,SCARY,,EN: Easy Chat
+gEasyChatWord_Lonesome,LONESOME,LONESOME,,EN: Easy Chat
+gEasyChatWord_Disappoint,DISAPPOINT,DISAPPOINT,,EN: Easy Chat
+gEasyChatWord_Joy,JOY,JOY,,EN: Easy Chat
+gEasyChatWord_Gets,GETS,GETS,,EN: Easy Chat
+gEasyChatWord_Never,NEVER,NEVER,,EN: Easy Chat
+gEasyChatWord_Darn,DARN,DARN,,EN: Easy Chat
+gEasyChatWord_Downcast,DOWNCAST,DOWNCAST,,EN: Easy Chat
+gEasyChatWord_Incredible,INCREDIBLE,INCREDIBLE,,EN: Easy Chat
+gEasyChatWord_Likes,LIKES,LIKES,,EN: Easy Chat
+gEasyChatWord_Dislikes,DISLIKES,DISLIKES,,EN: Easy Chat
+gEasyChatWord_Boring,BORING,BORING,,EN: Easy Chat
+gEasyChatWord_Care,CARE,CARE,,EN: Easy Chat
+gEasyChatWord_Cares,CARES,CARES,,EN: Easy Chat
+gEasyChatWord_AllRight,ALL RIGHT,ALL RIGHT,,EN: Easy Chat
+gEasyChatWord_Adore,ADORE,ADORE,,EN: Easy Chat
+gEasyChatWord_Disaster,DISASTER,DISASTER,,EN: Easy Chat
+gEasyChatWord_Enjoy,ENJOY,ENJOY,,EN: Easy Chat
+gEasyChatWord_Enjoys,ENJOYS,ENJOYS,,EN: Easy Chat
+gEasyChatWord_Eat,EAT,EAT,,EN: Easy Chat
+gEasyChatWord_Lacking,LACKING,LACKING,,EN: Easy Chat
+gEasyChatWord_Bad,BAD,BAD,,EN: Easy Chat
+gEasyChatWord_Hard,HARD,HARD,,EN: Easy Chat
 gEasyChatWord_Terrible,TERRIBLE,TERRIBLE,,EN: Easy Chat
-gEasyChatWord_Should,SHOULD,ANTIPÁTICO,,PBH
-gEasyChatWord_Nice,NICE,ANTIPÁTICA,,PBH
-gEasyChatWord_Drink,DRINK,SEDIENTO,,PBH
-gEasyChatWord_Surprise,SURPRISE,SEDIENTA,,PBH
-gEasyChatWord_Fear,FEAR,MIEDOSO,,PBH
-gEasyChatWord_Want,WANT,MIEDOSA,,PBH
-gEasyChatWord_Wait,WAIT,VISCOSO,,PBH
-gEasyChatWord_Satisfied,SATISFIED,CONTENTO,,PBH
-gEasyChatWord_See,SEE,CONTENTA,,PBH
-gEasyChatWord_Rare,RARE,RARO,,PBH
-gEasyChatWord_Negative,NEGATIVE,RARA,,PBH
-gEasyChatWord_Done,DONE,PELIGROSO,,PBH
-gEasyChatWord_Danger,DANGER,PELIGROSA,,PBH
-gEasyChatWord_Defeated,DEFEATED,AGOTADO,,PBH
-gEasyChatWord_Beat,BEAT,AGOTADA,,PBH
-gEasyChatWord_Great,GREAT,ROMÁNTICO,,PBH
-gEasyChatWord_Romantic,ROMANTIC,ROMÁNTICA,,PBH
-gEasyChatWord_Question,QUESTION,SOCIABLE,,PBH
-gEasyChatWord_Understand,UNDERSTAND,AGOBIADO,,PBH
-gEasyChatWord_Understands,UNDERSTANDS,AGOBIADA,,PBH
+gEasyChatWord_Should,SHOULD,SHOULD,,EN: Easy Chat
+gEasyChatWord_Nice,NICE,NICE,,EN: Easy Chat
+gEasyChatWord_Drink,DRINK,DRINK,,EN: Easy Chat
+gEasyChatWord_Surprise,SURPRISE,SURPRISE,,EN: Easy Chat
+gEasyChatWord_Fear,FEAR,FEAR,,EN: Easy Chat
+gEasyChatWord_Want,WANT,WANT,,EN: Easy Chat
+gEasyChatWord_Wait,WAIT,WAIT,,EN: Easy Chat
+gEasyChatWord_Satisfied,SATISFIED,SATISFIED,,EN: Easy Chat
+gEasyChatWord_See,SEE,SEE,,EN: Easy Chat
+gEasyChatWord_Rare,RARE,RARE,,EN: Easy Chat
+gEasyChatWord_Negative,NEGATIVE,NEGATIVE,,EN: Easy Chat
+gEasyChatWord_Done,DONE,DONE,,EN: Easy Chat
+gEasyChatWord_Danger,DANGER,DANGER,,EN: Easy Chat
+gEasyChatWord_Defeated,DEFEATED,DEFEATED,,EN: Easy Chat
+gEasyChatWord_Beat,BEAT,BEAT,,EN: Easy Chat
+gEasyChatWord_Great,GREAT,GREAT,,EN: Easy Chat
+gEasyChatWord_Romantic,ROMANTIC,ROMANTIC,,EN: Easy Chat
+gEasyChatWord_Question,QUESTION,QUESTION,,EN: Easy Chat
+gEasyChatWord_Understand,UNDERSTAND,UNDERSTAND,,EN: Easy Chat
+gEasyChatWord_Understands,UNDERSTANDS,UNDERSTANDS,,EN: Easy Chat

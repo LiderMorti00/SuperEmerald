@@ -8,8 +8,8 @@ Route3_Text_CalvinRematchIntro,Hey! What's wrong with you?\nYou're still not wea
 Route3_Text_JamesRematchIntro,I'll battle you with the Pokémon\nI started raising.$,Lucharé contigo con los Pokémon\nque empecé a criar.$,,SE
 Route3_Text_RobinRematchIntro,Eek!\nDid you push me?$,¡Ay!\n¿Me has empujado?$,,SE
 Route4_Text_CrissyRematchIntro,I always catch mushroom Pokémon\non Mt. Moon.$,Siempre capturo Pokémon seta\nen el Monte Moon.$,,SE
-Route6_Text_RickyRematchIntro,Oh! You're that nosy kid who\neavesdropped on us!$,¡Oh! ¡Eres esa cotilla que nos\nestaba escuchando!$,,SE
-Route6_Text_NancyRematchIntro,"Excuse me! Didn't I tell you that\nthis is a private conversation?\pYou shouldn't be listening in,\nyou uncouth person!$","¡Perdona! ¿No te dije que esta\nconversación es privada?\p¡No deberías escuchar a escondidas,\nmaleducado!$",,SE
+Route6_Text_RickyRematchIntro,Oh! You're that nosy kid who\neavesdropped on us!$,¡Oh! ¡Tú nos estabas escuchando\na escondidas!$,,SE
+Route6_Text_NancyRematchIntro,"Excuse me! Didn't I tell you that\nthis is a private conversation?\pYou shouldn't be listening in,\nyou uncouth person!$","¡Perdona! ¿No te dije que esta\nconversación es privada?\p¡No deberías escuchar a escondidas,\nmaleducad{OA}!$",,SE
 Route6_Text_KeigoRematchIntro,"I'm trying to find something good\nthat's not a BUG Pokémon, but…$","Intento encontrar algo bueno que\nno sea un Pokémon BICHO, pero…$",,SE
 Route6_Text_JeffRematchIntro,Huh?\nYou want to go with me again?$,¿Eh?\n¿Quieres volver a jugar conmigo?$,,SE
 Route6_Text_IsabelleRematchIntro,"Me?\nWell, okay. I'll play this once.$","¿Yo?\nBueno, vale. Jugaré esta vez.$",,SE
@@ -36,7 +36,7 @@ Route9_Text_BriceRematchIntro,"Hahaha!\nA little toughie, as always!$","¡Jajaja
 Route9_Text_BrentRematchIntro,I got up early every day to train\nmy Pokémon from cocoons!$,¡Me levantaba temprano cada día para\nentrenar a mis Pokémon desde capullos!$,,SE
 Route9_Text_AlanRematchIntro,Hahahaha!\nI'll win this time!$,¡Jajajaja!\n¡Esta vez ganaré yo!$,,SE
 Route9_Text_ConnerRematchIntro,"Go win, my super BUG Pokémon!$","¡Ganad, mis súper Pokémon BICHO!$",,SE
-Route10_Text_MarkRematchIntro,"Wow, you came here again?\nMaybe you're a POKéMANIAC, too?\lWant to see my collection?$","Vaya, ¿has vuelto?\n¿Quizá tú también eres POKéMANÍACO?\l¿Quieres ver mi colección?$",,SE
+Route10_Text_MarkRematchIntro,"Wow, you came here again?\nMaybe you're a POKéMANIAC, too?\lWant to see my collection?$","Vaya, ¿has vuelto?\n¿Quizá a ti también te\lchiflan los POKéMON?\l¿Quieres ver mi colección?$",,SE
 Route10_Text_ClarkRematchIntro,Ha-hahah-ah-ha!\nI can't stop sneezing!$,¡Ja-jajaj-aj-ja!\n¡No paro de estornudar!$,,SE
 Route10_Text_HermanRematchIntro,"Hi, kid!\nDid I show you my Pokémon?$","¡Hola, chaval!\n¿Te he enseñado mis Pokémon?$",,SE
 Route10_Text_HeidiRematchIntro,I went out to a Pokémon gym again.\p…But I lost as usual.$,"He vuelto a ir a un Gimnasio Pokémon.\p…Pero he perdido, como siempre.$",,SE
@@ -84,7 +84,7 @@ Route14_Text_MalikRematchIntro,"Pokémon battle, right?\nCool! Rumble!$","Un com
 Route14_Text_KiriRematchIntro,"{TEXT_COLORS RED LIGHT_RED WHITE}Kiri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jan, I hope we win today.$","{TEXT_COLORS RED LIGHT_RED WHITE}Kiri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jan, espero que hoy ganemos.$",,SE
 Route14_Text_JanRematchIntro,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Jan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kiri, here we go!\nLet's win for sure this time!$","{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Jan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kiri, ¡allá vamos!\n¡Esta vez ganaremos seguro!$",,SE
 Route15_Text_KindraRematchIntro,I'm going to keep battling with the\nPokémon I got in trades.$,Voy a seguir luchando con los\nPokémon que conseguí intercambiando.$,,SE
-Route15_Text_BeckyRematchIntro,"You look gentle, so I think I can\nbeat you.\pI'll give it one more go!$","Pareces tranquilo, así que creo que\npuedo ganarte.\p¡Lo intentaré una vez más!$",,SE
+Route15_Text_BeckyRematchIntro,"You look gentle, so I think I can\nbeat you.\pI'll give it one more go!$","Pareces tranquil{OA}, así que creo que\npuedo ganarte.\p¡Lo intentaré una vez más!$",,SE
 Route15_Text_EdwinRematchIntro,"When I whistle, bird Pokémon\ngather around.\pThey're amazingly cute!$","Cuando silbo, los Pokémon pájaro\nse reúnen a mi alrededor.\p¡Son monísimos!$",,SE
 Route15_Text_ChesterRematchIntro,"Hmm? My birds are shivering!\nWait, aren't you that trainer…$","¿Mmm? ¡Mis pájaros tiemblan!\nEspera, ¿no eres ese Entrenador…?$",,SE
 Route15_Text_GraceRematchIntro,"Oh, you're a little cutie!\nSo like a darling Pokémon!\lI remember you now!$","¡Oh, qué monada!\n¡Igual que un Pokémon adorable!\l¡Ya me acuerdo de ti!$",,SE
@@ -122,7 +122,7 @@ Route19_Text_MatthewRematchIntro,I love swimming!\nI guess you're the surfing ty
 Route19_Text_DouglasRematchIntro,What's beyond the horizon?\nHave you seen?$,¿Qué hay más allá del horizonte?\n¿Lo has visto?$,,SE
 Route19_Text_DavidRematchIntro,"I tried diving for Pokémon again,\nbut it was a no-go like before.$","He vuelto a bucear en busca de\nPokémon, pero no ha habido suerte.$",,SE
 Route19_Text_TonyRematchIntro,I look at the sea to forget all\nthe bad things that happened.\p…Like losing to you the last time!$,Miro el mar para olvidar todo lo\nmalo que me ha pasado.\p…¡Como perder contra ti la última vez!$,,SE
-Route19_Text_AnyaRematchIntro,You always get to ride your\nPokémon…\pIt looks so relaxing.\nCan I have it if I win?$,Tú siempre vas montado en tu\nPokémon…\pParece muy relajante.\n¿Me lo das si gano?$,,SE
+Route19_Text_AnyaRematchIntro,You always get to ride your\nPokémon…\pIt looks so relaxing.\nCan I have it if I win?$,Tú siempre vas montad{OA} en tu\nPokémon…\pParece muy relajante.\n¿Me lo das si gano?$,,SE
 Route19_Text_AliceRematchIntro,Swimming's great!\nSunburns aren't!$,"¡Nadar es genial!\n¡Quemarse con el sol, no!$",,SE
 Route19_Text_AxleRematchIntro,These waters are treacherous!\nYou shouldn't come back here!$,¡Estas aguas son traicioneras!\n¡No deberías volver aquí!$,,SE
 Route19_Text_ConnieRematchIntro,I swam here with my friends…\nI'm tired…\lMust we really battle again?$,He venido nadando con mis amigos…\nEstoy agotado… ¿De verdad tenemos que\lvolver a luchar?$,,SE
@@ -133,7 +133,7 @@ Route20_Text_ShirleyRematchIntro,Are you jealous that I'm\nvacationing on Seafoa
 Route20_Text_TiffanyRematchIntro,I love floating with the fishes\nhere among the waves.$,Me encanta flotar con los peces\nentre las olas.$,,SE
 Route20_Text_IreneRematchIntro,"Were you on vacation, too?$",¿Tú también estabas de vacaciones?$,,SE
 Route20_Text_DeanRematchIntro,Check out my physique!\pIt's even more buff than ever\nbefore!$,¡Mira qué físico!\p¡Estoy más cachas que nunca!$,,SE
-Route20_Text_DarrinRematchIntro,Why are you riding a Pokémon?\nHaven't you learned to swim yet?$,¿Por qué vas montado en un Pokémon?\n¿Todavía no sabes nadar?$,,SE
+Route20_Text_DarrinRematchIntro,Why are you riding a Pokémon?\nHaven't you learned to swim yet?$,¿Por qué vas montad{OA} en un Pokémon?\n¿Todavía no sabes nadar?$,,SE
 Route20_Text_RogerRematchIntro,I rode my bird Pokémon here.$,He venido montado en mi Pokémon\npájaro.$,,SE
 Route20_Text_NoraRematchIntro,"My boyfriend gave me big pearls.\nAnd, they've grown bigger!$",Mi novio me regaló unas perlas\nenormes. ¡Y han crecido!$,,SE
 Route20_Text_MissyRematchIntro,"I swam here from Cinnabar Island.\nIt wasn't easy, like I said.$","He venido nadando desde Isla Canela.\nNo fue fácil, como te dije.$",,SE
@@ -159,7 +159,7 @@ Route25_Text_NobRematchIntro,A POKéMANIAC lives on the cape.\nHave you seen his
 Route25_Text_WayneRematchIntro,"You're going to see Bill again?\nFirst, we battle!$","¿Vas a ver a Bill otra vez?\n¡Antes, luchemos!$",,SE
 Route24_Text_ShaneRematchIntro,I saw your feat from the grass!$,¡Vi tu hazaña desde la hierba!$,,SE
 Route24_Text_EthanRematchIntro,Okay!\nI'll stomp you!$,¡Vale!\n¡Te aplastaré!$,,SE
-Route24_Text_ReliRematchIntro,You always look so busy…\nAren't you getting tired?$,Siempre se te ve muy ocupado…\n¿No te cansas?$,,SE
+Route24_Text_ReliRematchIntro,You always look so busy…\nAren't you getting tired?$,Siempre se te ve muy ocupad{OA}…\n¿No te cansas?$,,SE
 Route24_Text_TimmyRematchIntro,You really must love coming to\nNUGGET BRIDGE.$,De verdad que te encanta venir\nal PUENTE PEPITA.$,,SE
 Route24_Text_AliRematchIntro,"The time we battled…\pEven though I was the second in\nline, I was the best, wasn't I?$","Cuando luchamos…\pAunque fui el segundo de la fila,\nfui el mejor, ¿verdad?$",,SE
 Route24_Text_CaleRematchIntro,"People call this the NUGGET\nBRIDGE!\pYou've already beaten us, so you're\nnot allowed to take the challenge…\p…But, you're welcome to battle with\nus again.$","¡A esto lo llaman el PUENTE PEPITA!\pComo ya nos has vencido, no puedes\nvolver a hacer el desafío…\p…Pero puedes volver a luchar\ncon nosotros.$",,SE

@@ -12,9 +12,9 @@ text@b15d08dc,LIKELY TO,LIKELY TO,,EN: Easy Chat
 text@4e80d6d0,WOULD,WOULD,,EN: Easy Chat
 text@09242507,IS,IS,,EN: Easy Chat
 text@3b46dcd3,ISN'T IT?,ISN'T IT?,,EN: Easy Chat
-text@fc894427,LET'S,¡Vamos!,,PBH adapted
+text@fc894427,LET'S,LET'S,,EN: Easy Chat
 text@b4f2d3bc,OTHER,OTHER,,EN: Easy Chat
-text@fa65c819,ARE,no pueden,,PBH adapted
+text@fa65c819,ARE,ARE,,EN: Easy Chat
 text@75242819,WAS,WAS,,EN: Easy Chat
 text@7b50f302,WERE,WERE,,EN: Easy Chat
 text@ec511ecd,THOSE,THOSE,,EN: Easy Chat
@@ -29,7 +29,7 @@ text@dbfe0202,WHOM,WHOM,,EN: Easy Chat
 text@a27086fa,WHICH,WHICH,,EN: Easy Chat
 text@352d77ad,WASN'T,WASN'T,,EN: Easy Chat
 text@798cbb31,WEREN'T,WEREN'T,,EN: Easy Chat
-text@6e7206d9,HAVE,Tiene,,PBH adapted
+text@6e7206d9,HAVE,HAVE,,EN: Easy Chat
 text@64614b1e,HAVEN'T,HAVEN'T,,EN: Easy Chat
 text@af63fc4c,A,A,,EN: Easy Chat
 text@09085807,AN,AN,,EN: Easy Chat
@@ -43,8 +43,8 @@ text@d6bb4ebf,OVER,OVER,,EN: Easy Chat
 text@09241e07,IT,IT,,EN: Easy Chat
 text@f9ffdb19,ALL,ALL,,EN: Easy Chat
 text@f3287819,FOR,FOR,,EN: Easy Chat
-text@091d3807,ON,{COLOR GREEN}{SHADOW LIGHT_GREEN}Sí,,PBH adapted
-text@2fc09b19,OFF,{COLOR GREEN}{SHADOW LIGHT_GREEN}No,,PBH adapted
+text@091d3807,ON,ON,,EN: Easy Chat
+text@2fc09b19,OFF,OFF,,EN: Easy Chat
 text@09087507,AS,AS,,EN: Easy Chat
 text@09351907,TO,TO,,EN: Easy Chat
 text@e32e4802,WITH,WITH,,EN: Easy Chat

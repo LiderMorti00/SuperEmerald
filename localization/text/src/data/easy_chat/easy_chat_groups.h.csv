@@ -1,9 +1,9 @@
 key,en,es,status,notes
-[0].name,POKéMON,Pokémon,,PBH adapted
+[0].name,POKéMON,POKéMON,,EN: Easy Chat
 [1].name,TRAINER,TRAINER,,EN: Easy Chat
-[2].name,STATUS,Estado,,PBH adapted
+[2].name,STATUS,STATUS,,EN: Easy Chat
 [3].name,BATTLE,BATTLE,,EN: Easy Chat
-[4].name,GREETINGS,ENCUENTR.,,PBH adapted
+[4].name,GREETINGS,GREETINGS,,EN: Easy Chat
 [5].name,PEOPLE,PEOPLE,,EN: Easy Chat
 [6].name,VOICES,VOICES,,EN: Easy Chat
 [7].name,SPEECH,SPEECH,,EN: Easy Chat
@@ -16,7 +16,7 @@ key,en,es,status,notes
 [14].name,TIME,TIME,,EN: Easy Chat
 [15].name,MISC.,MISC.,,EN: Easy Chat
 [16].name,ADJECTIVES,ADJECTIVES,,EN: Easy Chat
-[17].name,EVENTS,INHIBICIÓN,,PBH adapted
+[17].name,EVENTS,EVENTS,,EN: Easy Chat
 [18].name,MOVE 1,MOVE 1,,EN: Easy Chat
 [19].name,MOVE 2,MOVE 2,,EN: Easy Chat
 [20].name,TRENDY SAYING,TRENDY SAYING,,EN: Easy Chat

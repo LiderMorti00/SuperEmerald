@@ -1,11 +1,11 @@
 key,en,es,status,notes
 SixIsland_WaterPath_Text_RoseIntro,I let a pleasant breeze lead me\nall the way here.$,Dejé que una brisa agradable me\nguiara hasta aquí.$,,HnS
-SixIsland_WaterPath_Text_RoseDefeat,Giggle… You're so cute when you're\ndetermined.$,"Je, je… Estás muy mono cuando\nte esfuerzas.$",,HnS
+SixIsland_WaterPath_Text_RoseDefeat,Giggle… You're so cute when you're\ndetermined.$,"Je, je… Estás muy mon{OA} cuando\nte esfuerzas.$",,HnS
 SixIsland_WaterPath_Text_RosePostBattle,"I want to go to the woods over\nthere, but…\pThere are lots of BUG Pokémon.\nThey scare me a little.$","Me gustaría ir al bosque que hay\npor ahí, pero...\pEstá lleno de Pokémon del tipo\nBicho, y me dan mucho miedo.$",,HnS adapted
 SixIsland_WaterPath_Text_EdwardIntro,I'm practicing in secret so no one\ncan see me.$,Practico en secreto para que\nno me vea nadie.$,,HnS
 SixIsland_WaterPath_Text_EdwardDefeat,"Nobody saw me losing, right?$","No me habrá visto nadie, ¿no?$",,HnS
 SixIsland_WaterPath_Text_EdwardPostBattle,"As a performer, I don't want people\nto know about the effort I put in.$","Como artista, no quiero que la gente\nsepa del esfuerzo que hago.$",,HnS
-SixIsland_WaterPath_Text_SamirIntro,"What, you're suggesting that you're\nsick of seeing SWIMMERS like me?\pAww, don't be hatin'!$","¿Qué, insinúas que estás harto\nde ver Nadadores como yo?\pAy, ¡no me odies!$",,HnS adapted
+SixIsland_WaterPath_Text_SamirIntro,"What, you're suggesting that you're\nsick of seeing SWIMMERS like me?\pAww, don't be hatin'!$","¿Qué, insinúas que estás hart{OA}\nde ver Nadadores como yo?\pAy, ¡no me odies!$",,HnS adapted
 SixIsland_WaterPath_Text_SamirDefeat,"Oh, no, no, no.$","¡Vale, me queda claro!$",,HnS
 SixIsland_WaterPath_Text_SamirPostBattle,I couldn't lift the stigma of being\na SWIMMER…$,No pude quitarme el estigma de\nser Nadador…$,,HnS adapted
 SixIsland_WaterPath_Text_DeniseIntro,"My boyfriend's always busy, so I\ncome swimming by myself.$","Como mi chico está siempre liado,\nme voy a nadar yo sola.$",,HnS

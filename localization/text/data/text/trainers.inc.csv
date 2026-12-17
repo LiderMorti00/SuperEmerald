@@ -1059,7 +1059,7 @@ Route132_Text_RonaldDefeat,Waah!\nI sank in defeat!$,¡Aaaaaah!\n¡Me hundo en l
 Route132_Text_RonaldPostBattle,I never battle when I know I'll win.\nI like to battle at the razor's edge of\lvictory and defeat!$,Nunca lucho si tengo claro que voy a\nganar. Lo que me gusta es la emoción\lde la incertidumbre…$,,PBH
 Route132_Text_KiyoIntro,I contemplate Pokémon 24 hours a day.\nHow could you possibly beat me?$,Estoy con mi Pokémon las 24 horas\ndel día. ¿Cómo pretendes que pierda?$,,PBH adapted
 Route132_Text_KiyoDefeat,I lose.\nI will concede defeat.$,¿He perdido…?\nVaya ridículo que he hecho…$,,PBH
-Route132_Text_KiyoPostBattle,"Urggh…\nYou're a Pokémon fanatic, aren't you?\pYou must contemplate Pokémon 24 hours\na day, don't you?$","Brrr…\nTú eres un fan de los Pokémon, ¿eh?\pTú sí que pasas cada segundo del día\ncon tus Pokémon, ¿eh?$",,PBH adapted
+Route132_Text_KiyoPostBattle,"Urggh…\nYou're a Pokémon fanatic, aren't you?\pYou must contemplate Pokémon 24 hours\na day, don't you?$","Brrr…\nTú eres fan de los Pokémon, ¿eh?\pTú sí que pasas cada segundo del día\ncon tus Pokémon, ¿eh?$",,PBH adapted
 Route132_Text_MakaylaIntro,"I'm always with my husband,\nbut I can win even without him.$","Siempre lucho junto a mi marido,\npero podría ganar sin su ayuda.$",,PBH
 Route132_Text_MakaylaDefeat,"Oh, I guess I wasn't good enough.$","Oh, parece que la unión hace la fuerza.$",,PBH
 Route132_Text_MakaylaPostBattle,That young man over there looks just\nlike my husband when he was young.\pHe's making me blush!$,"Allí hay un muchacho que es idéntico\na mi marido de joven.\p¡Ah, cómo pasa el tiempo!$",,PBH

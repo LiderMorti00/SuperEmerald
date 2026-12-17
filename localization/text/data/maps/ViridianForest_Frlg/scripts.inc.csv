@@ -7,7 +7,7 @@ ViridianForest_Text_DougIntro,Yo!\nYou can't jam out if you're a\lPokémon train
 ViridianForest_Text_DougDefeat,Huh?\nI ran out of Pokémon!$,¿Eh?\n¡Me he quedado sin Pokémon!$,,HnS adapted
 ViridianForest_Text_DougPostBattle,That totally stinks! I'm going to\ncatch some stronger ones!$,¡Qué rabia! ¡Voy a atrapar\nalgunos más fuertes!$,,HnS
 ViridianForest_Text_SammyIntro,"Hey, wait up!\nWhat's the hurry? Why the rush?$","¡Eh, espera!\n¿Por qué tienes tanta prisa?$",,HnS
-ViridianForest_Text_SammyDefeat,I give!\nYou're good at this!$,¡Me rindo!\n¡Eres muy bueno!$,,HnS
+ViridianForest_Text_SammyDefeat,I give!\nYou're good at this!$,¡Me rindo!\n¡Eres muy buen{OA}!$,,HnS
 ViridianForest_Text_SammyPostBattle,"Sometimes, you can find stuff on\nthe ground.\pI'm looking for the stuff I\ndropped. Can you help me?$",A veces puedes encontrar cosas en\nel suelo.\pEstoy buscando lo que se me cayó.\n¿Me ayudas?$,,HnS
 ViridianForest_Text_AnthonyIntro,"I might be little, but I won't like\nit if you go easy on me!$","Puede que sea pequeño, ¡pero no me\ngustará que me trates con suavidad!$",,HnS
 ViridianForest_Text_AnthonyDefeat,"Oh, boo.\nNothing went right.$","Vaya, qué fastidio.\nNada ha salido bien.$",,HnS

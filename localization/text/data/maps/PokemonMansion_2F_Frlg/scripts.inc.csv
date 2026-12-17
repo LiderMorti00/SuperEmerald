@@ -78,7 +78,7 @@ PokemonMansion_2F_Text_Intro_SAILOR_NIGEL,"Ahoy! I sailed from Hulbury\nHarbor. 
 PokemonMansion_2F_Text_Defeat_SAILOR_NIGEL,Blimey! You sank my ship!$,¡Recórcholis! ¡Me has hundido el barco!$,,SE
 PokemonMansion_2F_Text_Post_SAILOR_NIGEL,I'll tell the lads in Galar about\nthis hotel. They'll love it.$,Les hablaré de este hotel a los\nchicos de Galar. Les encantará.$,,SE
 PokemonMansion_2F_Text_Intro_COOLTRAINER_REN,I came from Paldea to find strong\nTrainers. Are you one of them?$,He venido de Paldea a buscar\nEntrenadores fuertes. ¿Eres uno?$,,SE
-PokemonMansion_2F_Text_Defeat_COOLTRAINER_REN,"Yeah, you're the real deal!$","¡Sí, eres auténtico!$",,SE
+PokemonMansion_2F_Text_Defeat_COOLTRAINER_REN,"Yeah, you're the real deal!$","¡Sí, eres auténtic{OA}!$",,SE
 PokemonMansion_2F_Text_Post_COOLTRAINER_REN,"If you want a real challenge, ask\nthe manager upstairs.$","Si quieres un desafío de verdad,\npregunta a la directora de arriba.$",,SE
 PokemonMansion_2F_Text_Intro_LASS_NEMI,"I'm on a school treasure hunt from\nPaldea! Battling counts, right?$","¡Estoy en una búsqueda del tesoro de\nmi escuela de Paldea! Luchar cuenta,\l¿verdad?$",,SE
 PokemonMansion_2F_Text_Defeat_LASS_NEMI,Wow! That's going in my notes!$,¡Hala! ¡Esto va a mis apuntes!$,,SE
