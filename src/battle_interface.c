@@ -2597,7 +2597,7 @@ static void PrintBattlerOnAbilityPopUp(enum BattlerId battler, u8 spriteId1, u8 
         totalChar++;
 
     lastChar = gStringVar1[totalChar - 1];
-#if GAME_LANGUAGE != LANGUAGE_SPANISH
+#if !LOC_LANG_ES
     // English possessive ("Pikachu's"); Spanish shows the name on its own.
     StringAppend(gStringVar1, COMPOUND_STRING("'"));
     if (lastChar != CHAR_S && lastChar != CHAR_s)

@@ -767,7 +767,7 @@ void IsCurSecretBaseOwnedByAnotherPlayer(void)
 
 static u8 *GetSecretBaseName(u8 *dest, u8 secretBaseIdx)
 {
-#if GAME_LANGUAGE == LANGUAGE_SPANISH
+#if LOC_LANG_ES
     // Spanish puts the owner after the noun: "Base de NOMBRE".
     u8 *name = StringCopy(dest, gText_ApostropheSBase);
     *StringCopyN(name, gSaveBlock1Ptr->secretBases[secretBaseIdx].trainerName, GetNameLength(gSaveBlock1Ptr->secretBases[secretBaseIdx].trainerName)) = EOS;
@@ -778,6 +778,7 @@ static u8 *GetSecretBaseName(u8 *dest, u8 secretBaseIdx)
     ConvertInternationalString(dest, gSaveBlock1Ptr->secretBases[secretBaseIdx].language);
     return StringAppend(dest, gText_ApostropheSBase);
 #endif
+#line 773
 }
 
 u8 *GetSecretBaseMapName(u8 *dest)

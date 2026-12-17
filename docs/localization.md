@@ -93,7 +93,7 @@ the whole `build/emerald-es`) so the dependencies are scanned again.
 ## Code that changes with the language
 
 Grammar that strings alone can't express is handled under
-`#if GAME_LANGUAGE == LANGUAGE_SPANISH`: "salvaje"/"rival" after the Pokémon's
+`#if LOC_LANG_ES` (defined only by `make LANG_ROM=es`; `GAME_LANGUAGE` is an enum and can't be compared in `#if`): "salvaje"/"rival" after the Pokémon's
 name in battle, "Base de NOMBRE" for secret bases, no possessive on the ability
 pop-up, and item plurals. `src/data/item_plurals_es.h` is generated: edit a
 `pluralName` row of `items.h.csv` (or the word lists in

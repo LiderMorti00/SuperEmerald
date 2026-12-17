@@ -222,7 +222,7 @@ enum ContestCategories
 #define WONDER_NEWS_TEXT_LENGTH 40
 #define WONDER_CARD_BODY_TEXT_LINES 4
 #define WONDER_NEWS_BODY_TEXT_LINES 10
-#if GAME_LANGUAGE == LANGUAGE_SPANISH
+#if LOC_LANG_ES
 #define TYPE_NAME_LENGTH 10 // "Eléctrico", "Psíquico"
 #else
 #define TYPE_NAME_LENGTH 8

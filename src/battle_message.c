@@ -2887,7 +2887,7 @@ static void GetBattlerNick(enum BattlerId battler, u8 *dst)
     StringGet_Nickname(dst);
 }
 
-#if GAME_LANGUAGE == LANGUAGE_SPANISH
+#if LOC_LANG_ES
 // Spanish puts "salvaje" / "rival" after the name: "Zigzagoon salvaje".
 #define HANDLE_NICKNAME_STRING_CASE(battler)                            \
     GetBattlerNick(battler, text);                                      \
@@ -3418,7 +3418,7 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst, u32 dstSize)
                 }
                 break;
             case B_TXT_26: // ?
-#if GAME_LANGUAGE == LANGUAGE_SPANISH
+#if LOC_LANG_ES
                 GetMonData(&GetBattlerParty(gBattleScripting.battler)[gBattleStruct->scriptPartyIdx], MON_DATA_NICKNAME, text);
                 StringGet_Nickname(text);
                 toCpy = text;

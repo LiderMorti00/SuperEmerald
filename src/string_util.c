@@ -570,6 +570,7 @@ static const u8 *ExpandPlaceholder_Region(void)
         return gText_Hoenn;
 }
 
+#if LOC_LANG_ES
 // Spanish adjective endings that agree with the player: "Bienvenid{OA}".
 static const u8 *ExpandPlaceholder_GenderEnding(void)
 {
@@ -578,6 +579,7 @@ static const u8 *ExpandPlaceholder_GenderEnding(void)
     else
         return COMPOUND_STRING("a");
 }
+#endif
 
 const u8 *GetExpandedPlaceholder(u32 id)
 {
@@ -600,7 +602,9 @@ const u8 *GetExpandedPlaceholder(u32 id)
         [PLACEHOLDER_ID_KYOGRE]       = ExpandPlaceholder_Kyogre,
         [PLACEHOLDER_ID_GROUDON]      = ExpandPlaceholder_Groudon,
         [PLACEHOLDER_ID_REGION]       = ExpandPlaceholder_Region,
+#if LOC_LANG_ES
         [PLACEHOLDER_ID_OA]           = ExpandPlaceholder_GenderEnding,
+#endif
     };
 
     if (id >= ARRAY_COUNT(funcs))
