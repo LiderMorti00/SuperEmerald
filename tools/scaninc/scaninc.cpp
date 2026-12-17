@@ -32,6 +32,7 @@
 #include <fstream>
 #include "scaninc.h"
 #include "source_file.h"
+#include "../loc_override.h"
 
 bool CanOpenFile(std::string path)
 {
@@ -228,6 +229,25 @@ int main(int argc, char **argv)
             output << " " << path;
         }
         output << '\n';
+
+        // Translated-asset probes (see tools/loc_override.h): the Makefile
+        // compares them with the files that exist now and rescans this
+        // object when one was added or removed.
+        if (std::getenv("LOC_OVERRIDE_DIR") != nullptr && !LocProbeSet().empty())
+        {
+            std::string dir = std::getenv("LOC_OVERRIDE_DIR");
+            output << "LOC_PROBE_" << object_file << " :=";
+            for (const std::string &p : LocProbeSet())
+                output << " " << p;
+            output << "\nLOC_FOUND_" << object_file << " :=";
+            for (const std::string &p : LocProbeSet())
+            {
+                std::ifstream f(dir + "/" + p);
+                if (f.good())
+                    output << " " << p;
+            }
+            output << '\n';
+        }
 
         // Dummy rules
         // If a dependency is deleted, make will try to make it, instead of rescanning the dependencies before trying to do that.

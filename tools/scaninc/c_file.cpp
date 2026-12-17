@@ -365,7 +365,7 @@ void CFile::CheckIncgfx()
         FATAL_INPUT_ERROR("expected ')' or ','");
     }
 
-    Incgfx incgfx = { LocOverridePath(path), extensions, arguments };
+    Incgfx incgfx = { LocOverrideGfxSource(path, extensions), extensions, arguments };
     m_incgfxs.emplace(incgfx);
 }
 

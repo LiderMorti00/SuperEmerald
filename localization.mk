@@ -71,3 +71,21 @@ loc-report:
 
 clean-loc:
 	rm -rf $(BUILD_DIR)/loc
+
+# A translated graphic that is added or removed changes which file an object
+# reads. scaninc records the candidate override files of every object in its
+# .d (LOC_PROBE_*) and the ones that existed (LOC_FOUND_*); when that differs
+# from what exists now, the .d is rescanned, which also deletes the object.
+loc_diff = $(strip $(filter-out $1,$2) $(filter-out $2,$1))
+loc_now = $(patsubst $(LOC_OVERRIDE_DIR)/%,%,$(wildcard $(addprefix $(LOC_OVERRIDE_DIR)/,$1)))
+LOC_STALE_OBJS = $(foreach o,$(C_OBJS),$(if $(call loc_diff,$(LOC_FOUND_$(o)),$(call loc_now,$(LOC_PROBE_$(o)))),$(o)))
+define LOC_RESCAN_RULE
+ifneq ($(LOC_OVERRIDE_DIR),)
+LOC_STALE := $$(LOC_STALE_OBJS)
+ifneq ($$(LOC_STALE),)
+$$(LOC_STALE:.o=.d): loc-rescan
+endif
+endif
+endef
+.PHONY: loc-rescan
+loc-rescan:

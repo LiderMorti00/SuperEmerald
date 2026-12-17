@@ -627,7 +627,7 @@ void CFile::TryConvertIncgfx()
     m_pos++;
 
     SkipWhitespace();
-    auto source = LocOverridePath(ReadString());
+    auto source = ReadString();
 
     SkipWhitespace();
     if (m_buffer[m_pos] != ',')
@@ -636,6 +636,7 @@ void CFile::TryConvertIncgfx()
 
     SkipWhitespace();
     auto extensions = ReadString();
+    source = LocOverrideGfxSource(source, extensions);
     if (incgfxType == 3)
     {
 #if OW_GFX_COMPRESS == OGC_FAST
