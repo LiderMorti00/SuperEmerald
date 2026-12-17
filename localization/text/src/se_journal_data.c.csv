@@ -185,10 +185,16 @@ text@2b44c4a4,Take both inscriptions back to\nCynthia inside the ruins.,"Lleva a
 sJournalLegends@3514e2f6,Ask the Weather Institute about\nunusual sunlight to find Terra Cave.,Pregunta en el Instituto Meteorológico\npor un sol inusual para encontrar la\nCueva Terrena.,,SE
 sJournalLegends@f627cef0,Ask the Weather Institute about\nheavy rain to find Marine Cave.,Pregunta en el Instituto Meteorológico\npor lluvias intensas para encontrar\nla Cueva Marina.,,SE
 sJournalLegends@4acc7ff3,Return to the summit of Sky Pillar.\nBring a Mach Bike for the cracked\nfloors on this visit.,Vuelve a la cima del Pilar Celeste.\nEsta vez lleva una Bici Carrera para\nlos suelos agrietados.,,SE
+COMPOUND_STRING@5631b223,HOENN · DESERT RUINS,HOENN · RUINAS DESIERTO,,
+COMPOUND_STRING@82316907,Dive to the Sealed Chamber on Route\n134 to unlock the Desert Ruins.,Bucea hasta la Cámara Sellada de la\nRuta 134 para abrir las Ruinas Desierto.,,
+COMPOUND_STRING@e0a659c7,HOENN · ISLAND CAVE,HOENN · CUEVA INSULAR,,
+COMPOUND_STRING@c9043239,Unlock the ruins from the Sealed\nChamber. Find Island Cave on Route 105.,Abre las ruinas desde la Cámara\nSellada. La Cueva Insular está en la Ruta 105.,,
+COMPOUND_STRING@8f4502ae,HOENN · ANCIENT TOMB,HOENN · TUMBA ANTIGUA,,
+COMPOUND_STRING@487eb648,Unlock the ruins from the Sealed\nChamber. Find Ancient Tomb on Route 120.,Abre las ruinas desde la Cámara\nSellada. La Tumba Antigua está en la Ruta 120.,,
 COMPOUND_STRING@19cf73c9,HOENN · FARAWAY ISLAND,HOENN · ISLA SUPREMA,,SE
-COMPOUND_STRING@ee8f14ad,Bring the Old Sea Map to a ferry\nattendant in Slateport or Lilycove.\nLook in the tall grass on the island.,Lleva el Mapa Viejo a un empleado del\nferri de Portual o Calagua. Busca en\nla hierba alta de la isla.,,SE
+COMPOUND_STRING@235b2103,Bring the Old Sea Map to the ferry\nattendant in Lilycove.\nLook in the tall grass on the island.,Lleva el Mapa Viejo al empleado del\nferry de Ciudad Calagua.\nBusca en la hierba alta de la isla.,,
 COMPOUND_STRING@e79c197d,HOENN · BIRTH ISLAND,HOENN · ISLA ORIGEN,,SE
-COMPOUND_STRING@61348073,Bring the Aurora Ticket to a ferry\nattendant in Slateport or Lilycove.\nFollow the moving triangle.,Lleva el Ori-ticket a un empleado\ndel ferri de Portual o Calagua.\nSigue al triángulo que se mueve.,,SE
+COMPOUND_STRING@f47768db,Bring the Aurora Ticket to the ferry\nattendant in Lilycove.\nFollow the moving triangle.,Lleva el Ori-ticket al empleado del\nferry de Ciudad Calagua.\nSigue al triángulo que se mueve.,,
 COMPOUND_STRING@bf510680,JOHTO · WHIRL ISLANDS,JOHTO · ISLAS REMOLINO,,SE
 COMPOUND_STRING@01c30beb,Take Jasmine's Silver Wing into the\nWhirl Islands and find the deepest\nchamber.,Lleva el Ala Plateada de Yasmina a\nlas Islas Remolino y encuentra la\ncámara más profunda.,,SE
 COMPOUND_STRING@7fb82352,JOHTO · BELL TOWER,JOHTO · TORRE CAMPANA,,SE
@@ -227,3 +233,5 @@ SE_Journal_Add@9b1de77f,Journey's End,Fin del viaje,,SE
 place@f03aa64f,MAIN STORY COMPLETE,HISTORIA COMPLETADA,,SE
 text@1f74b437,Norman is proud of you. There's\nstill plenty to see and do in every\nregion.,Norman está orgulloso de ti. Aún\nqueda mucho por ver y hacer en cada\nregión.,,SE
 text@eb963a46,Visit Norman at the Petalburg City\nGym. He wants to hear about your\njourney.,Visita a Norman en el Gimnasio de\nCiudad Petalia. Quiere que le\ncuentes tu viaje.,,SE
+COMPOUND_STRING@ee8f14ad,Bring the Old Sea Map to a ferry\nattendant in Slateport or Lilycove.\nLook in the tall grass on the island.,Lleva el Mapa Viejo a un empleado del\nferri de Portual o Calagua. Busca en\nla hierba alta de la isla.,obsolete,SE
+COMPOUND_STRING@61348073,Bring the Aurora Ticket to a ferry\nattendant in Slateport or Lilycove.\nFollow the moving triangle.,Lleva el Ori-ticket a un empleado\ndel ferri de Portual o Calagua.\nSigue al triángulo que se mueve.,obsolete,SE

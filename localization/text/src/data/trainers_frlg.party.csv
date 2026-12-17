@@ -3,31 +3,31 @@ key,en,es,status,notes
 [866].trainerName,Regis,Regis,,nombre
 [867].trainerName,Josh,Josh,,nombre
 [868].trainerName,Timmy,Timmy,,nombre
-[869].trainerName,Joe,Joe,,nombre
-[870].trainerName,Shannon,Shannon,,nombre
+[869].trainerName,Joey,Joey,,nombre
+[870].trainerName,Dan,Dan,,nombre
 [871].trainerName,Chad,Chad,,nombre
 [872].trainerName,Tyler,Tyler,,nombre
 [873].trainerName,Owen,Owen,,nombre
 [874].trainerName,Jason,Jason,,nombre
 [875].trainerName,Yasu,Yasu,,nombre
-[876].trainerName,Herman,Herman,,nombre
+[876].trainerName,Dave,Dave,,nombre
 [878].trainerName,Abner,Abner,,nombre
 [879].trainerName,Ellis,Ellis,,nombre
 [880].trainerName,Stacey,Stacey,,nombre
-[881].trainerName,Ander,Ander,,nombre
-[882].trainerName,Bruce,Bruce,,nombre
-[883].trainerName,Zac & Jen,Zac & Jen,,nombre
+[881].trainerName,Colton,Colton,,nombre
+[882].trainerName,Greg,Greg,,nombre
+[883].trainerName,James,James,,nombre
 [884].trainerName,Kent,Kent,,nombre
 [885].trainerName,Robby,Robby,,nombre
 [886].trainerName,Cale,Cale,,nombre
-[887].trainerName,Day & Dani,Day & Dani,,nombre
+[887].trainerName,Keigo,Keigo,,nombre
 [888].trainerName,Elijah,Elijah,,nombre
 [889].trainerName,Brent,Brent,,nombre
 [890].trainerName,Conner,Conner,,nombre
-[891].trainerName,Manford,Manford,,nombre
-[892].trainerName,Otis,Otis,,nombre
-[893].trainerName,Jimmy,Jimmy,,nombre
-[894].trainerName,Hope,Hope,,nombre
+[891].trainerName,Janice,Janice,,nombre
+[892].trainerName,Sally,Sally,,nombre
+[893].trainerName,Robin,Robin,,nombre
+[894].trainerName,Crissy,Crissy,,nombre
 [895].trainerName,Miriam,Miriam,,nombre
 [896].trainerName,Iris,Iris,,nombre
 [897].trainerName,Reli,Reli,,nombre
@@ -35,10 +35,10 @@ key,en,es,status,notes
 [899].trainerName,Ellen,Ellen,,nombre
 [900].trainerName,Ann,Ann,,nombre
 [901].trainerName,Dawn,Dawn,,nombre
-[902].trainerName,Milton,Milton,,nombre
+[902].trainerName,Paige,Paige,,nombre
 [903].trainerName,Andrea,Andrea,,nombre
 [904].trainerName,Megan,Megan,,nombre
-[905].trainerName,Zeke,Zeke,,nombre
+[905].trainerName,Julia,Julia,,nombre
 [906].trainerName,Michelle,Michelle,,nombre
 [907].trainerName,Lisa,Lisa,,nombre
 [908].trainerName,Edmond,Edmond,,nombre
@@ -56,18 +56,19 @@ key,en,es,status,notes
 [920].trainerName,Jeff,Jeff,,nombre
 [921].trainerName,Sid,Sid,,nombre
 [922].trainerName,Dean,Dean,,nombre
-[923].trainerName,Eddie,Eddie,,nombre
+[923].trainerName,Diana,Diana,,nombre
 [924].trainerName,Selina,Selina,,nombre
 [925].trainerName,Isabelle,Isabelle,,nombre
-[926].trainerName,Pat,Pat,,nombre
+[926].trainerName,Kelsey,Kelsey,,nombre
 [927].trainerName,Edna,Edna,,nombre
 [928].trainerName,Heidi,Heidi,,nombre
-[930].trainerName,Robert,Robert,,nombre
+[930].trainerName,Carol,Carol,,nombre
 [931].trainerName,Sofia,Sofia,,nombre
 [932].trainerName,Martha,Martha,,nombre
 [933].trainerName,Tanya,Tanya,,nombre
 [934].trainerName,Hannah,Hannah,,nombre
 [935].trainerName,Mark,Mark,,nombre
+[936].trainerName,Herman,Herman,,
 [937].trainerName,Cooper,Cooper,,nombre
 [938].trainerName,Steve,Steve,,nombre
 [939].trainerName,Winston,Winston,,nombre
@@ -83,31 +84,32 @@ key,en,es,status,notes
 [949].trainerName,Merle,Merle,,nombre
 [950].trainerName,Zac,Zac,,nombre
 [951].trainerName,Marcos,Marcos,,nombre
-[952].trainerName,Dudley,Dudley,,nombre
-[953].trainerName,Kevin,Kevin,,nombre
-[954].trainerName,Laura,Laura,,nombre
+[952].trainerName,Franklin,Franklin,,nombre
+[953].trainerName,Nob,Nob,,nombre
+[954].trainerName,Wayne,Wayne,,nombre
 [955].trainerName,Clarke,Clarke,,nombre
 [956].trainerName,Brice,Brice,,nombre
 [957].trainerName,Jim,Jim,,nombre
 [958].trainerName,Trent,Trent,,nombre
+[959].trainerName,Dudley,Dudley,,
 [960].trainerName,Allen,Allen,,nombre
 [961].trainerName,Eric,Eric,,nombre
 [962].trainerName,Lenny,Lenny,,nombre
 [963].trainerName,Oliver,Oliver,,nombre
 [964].trainerName,Lucas,Lucas,,nombre
-[965].trainerName,Kenny,Kenny,,nombre
-[966].trainerName,Clarice,Clarice,,nombre
-[967].trainerName,Hillary,Hillary,,nombre
-[968].trainerName,Tommy,Tommy,,nombre
+[965].trainerName,Jared,Jared,,nombre
+[966].trainerName,Malik,Malik,,nombre
+[967].trainerName,Ernest,Ernest,,nombre
+[968].trainerName,Alex,Alex,,nombre
 [969].trainerName,Lao,Lao,,nombre
 [970].trainerName,Hideo,Hideo,,nombre
 [971].trainerName,Ruben,Ruben,,nombre
 [972].trainerName,Joel,Joel,,nombre
 [973].trainerName,Reese,Reese,,nombre
-[974].trainerName,Ernest,Ernest,,nombre
 [975].trainerName,Jacob,Jacob,,nombre
 [976].trainerName,Lukas,Lukas,,nombre
-[977].trainerName,Connor,Connor,,nombre
+[977].trainerName,Isaac,Isaac,,nombre
+[978].trainerName,Gerald,Gerald,,
 [979].trainerName,Lowell,Lowell,,nombre
 [980].trainerName,Daniel,Daniel,,nombre
 [981].trainerName,Linden,Linden,,nombre
@@ -146,7 +148,6 @@ key,en,es,status,notes
 [1014].trainerName,Koji,Koji,,nombre
 [1015].trainerName,Luke,Luke,,nombre
 [1016].trainerName,Camron,Camron,,nombre
-[1017].trainerName,Dan,Dan,,nombre
 [1018].trainerName,Aiden,Aiden,,nombre
 [1019].trainerName,Glenn,Glenn,,nombre
 [1020].trainerName,Theron,Theron,,nombre
@@ -157,24 +158,21 @@ key,en,es,status,notes
 [1025].trainerName,Dirk,Dirk,,nombre
 [1026].trainerName,Darian,Darian,,nombre
 [1027].trainerName,Stan,Stan,,nombre
-[1028].trainerName,Moe & Lulu,Moe & Lulu,,nombre
-[1029].trainerName,Julia,Julia,,nombre
-[1030].trainerName,Jo & Zoe,Jo & Zoe,,nombre
+[1028].trainerName,Rich,Rich,,nombre
+[1030].trainerName,Tamia,Tamia,,nombre
 [1031].trainerName,Lori,Lori,,nombre
-[1032].trainerName,Joshua,Joshua,,nombre
-[1033].trainerName,Tim & Sue,Tim & Sue,,nombre
+[1032].trainerName,Lola,Lola,,nombre
+[1033].trainerName,Sheila,Sheila,,nombre
 [1034].trainerName,Nicole,Nicole,,nombre
 [1035].trainerName,Leona,Leona,,nombre
 [1036].trainerName,Mina,Mina,,nombre
-[1037].trainerName,Johnny,Johnny,,nombre
-[1038].trainerName,Kipp,Kipp,,nombre
+[1037].trainerName,Grace,Grace,,nombre
+[1038].trainerName,Olivia,Olivia,,nombre
 [1039].trainerName,Lauren,Lauren,,nombre
 [1040].trainerName,Anya,Anya,,nombre
 [1041].trainerName,Debbie,Debbie,,nombre
 [1042].trainerName,Connie,Connie,,nombre
-[1044].trainerName,Franklin,Franklin,,nombre
 [1045].trainerName,Tyron,Tyron,,nombre
-[1046].trainerName,Jared,Jared,,nombre
 [1047].trainerName,Preston,Preston,,nombre
 [1048].trainerName,Randall,Randall,,nombre
 [1049].trainerName,Justin,Justin,,nombre
@@ -195,7 +193,7 @@ key,en,es,status,notes
 [1066].trainerName,Perry,Perry,,nombre
 [1068].trainerName,Benny,Benny,,nombre
 [1069].trainerName,Colette,Colette,,nombre
-[1070].trainerName,Kay & Tia,Kay & Tia,,nombre
+[1070].trainerName,Chester,Chester,,nombre
 [1071].trainerName,Charles,Charles,,nombre
 [1072].trainerName,Boris,Boris,,nombre
 [1073].trainerName,Bob,Bob,,nombre
@@ -217,10 +215,12 @@ key,en,es,status,notes
 [1089].trainerName,Daisuke,Daisuke,,nombre
 [1090].trainerName,Terry,Terry,,nombre
 [1099].trainerName,Ted,Ted,,nombre
+[1100].trainerName,Connor,Connor,,
 [1102].trainerName,Jose,Jose,,nombre
 [1103].trainerName,Rodney,Rodney,,nombre
 [1104].trainerName,Beau,Beau,,nombre
 [1105].trainerName,Taylor,Taylor,,nombre
+[1106].trainerName,Joshua,Joshua,,
 [1108].trainerName,Ed,Ed,,nombre
 [1110].trainerName,Braydon,Braydon,,nombre
 [1111].trainerName,Ivan,Ivan,,nombre
@@ -239,6 +239,7 @@ key,en,es,status,notes
 [1166].trainerName,Mary,Mary,,nombre
 [1167].trainerName,Caroline,Caroline,,nombre
 [1168].trainerName,Alexa,Alexa,,nombre
+[1169].trainerName,Shannon,Shannon,,
 [1170].trainerName,Naomi,Naomi,,nombre
 [1171].trainerName,Brooke,Brooke,,nombre
 [1172].trainerName,Austina,Austina,,nombre
@@ -261,6 +262,7 @@ key,en,es,status,notes
 [1202].trainerName,Lance,Lance,,WikiDex
 [1205].trainerName,Patricia,Patricia,,nombre
 [1206].trainerName,Carly,Carly,,nombre
+[1207].trainerName,Hope,Hope,,
 [1208].trainerName,Paula,Paula,,nombre
 [1209].trainerName,Laurel,Laurel,,nombre
 [1210].trainerName,Jody,Jody,,nombre
@@ -277,18 +279,17 @@ key,en,es,status,notes
 [1221].trainerName,Eoin,Eoin,,nombre
 [1222].trainerName,Piper,Piper,,nombre
 [1223].trainerName,Ginger,Ginger,,nombre
-[1224].trainerName,Alex,Alex,,nombre
-[1225].trainerName,Tanner,Tanner,,nombre
+[1224].trainerName,Valerie,Valerie,,nombre
+[1225].trainerName,Gwen,Gwen,,nombre
 [1227].trainerName,Lloyd,Lloyd,,nombre
 [1228].trainerName,Cheyenne,Cheyenne,,nombre
 [1229].trainerName,Adrian,Adrian,,nombre
 [1230].trainerName,Dana,Dana,,nombre
 [1231].trainerName,Ariana,Ariana,,nombre
 [1232].trainerName,Leah,Leah,,nombre
-[1233].trainerName,Gail,Gail,,nombre
-[1234].trainerName,Billy,Billy,,nombre
-[1235].trainerName,Eleanor,Eleanor,,nombre
-[1236].trainerName,Boone,Boone,,nombre
+[1234].trainerName,Yazmin,Yazmin,,nombre
+[1235].trainerName,Kindra,Kindra,,nombre
+[1236].trainerName,Becky,Becky,,nombre
 [1237].trainerName,Celia,Celia,,nombre
 [1238].trainerName,Brooks,Brooks,,nombre
 [1239].trainerName,Lamar,Lamar,,nombre
@@ -299,7 +300,7 @@ key,en,es,status,notes
 [1244].trainerName,Ron & Mya,Ron & Mya,,nombre
 [1245].trainerName,Lea & Jed,Lea & Jed,,nombre
 [1246].trainerName,Lia & Luc,Lia & Luc,,nombre
-[1247].trainerName,Nikki,Nikki,,nombre
+[1247].trainerName,Lil & Ian,Lil & Ian,,nombre
 [1261].trainerName,Prof. Oak,Prof. Oak,,nombre
 [1263].trainerName,Jaclyn,Jaclyn,,nombre
 [1264].trainerName,Sharon,Sharon,,nombre
@@ -307,6 +308,7 @@ key,en,es,status,notes
 [1266].trainerName,Alize,Alize,,nombre
 [1267].trainerName,Nicolas,Nicolas,,nombre
 [1268].trainerName,Madeline,Madeline,,nombre
+[1269].trainerName,Nikki,Nikki,,
 [1270].trainerName,Stanly,Stanly,,nombre
 [1271].trainerName,Jacki,Jacki,,nombre
 [1272].trainerName,Daisy,Daisy,,nombre
@@ -322,6 +324,7 @@ key,en,es,status,notes
 [1293].trainerName,Abigail,Abigail,,nombre
 [1294].trainerName,Finn,Finn,,nombre
 [1295].trainerName,Garrett,Garrett,,nombre
+[1296].trainerName,Tommy,Tommy,,
 [1298].trainerName,Shea,Shea,,nombre
 [1299].trainerName,Hugh,Hugh,,nombre
 [1300].trainerName,Bryce,Bryce,,nombre
@@ -369,6 +372,7 @@ key,en,es,status,notes
 [1350].trainerName,Clifford,Clifford,,nombre
 [1351].trainerName,Selphy,Selphy,,nombre
 [1352].trainerName,Lawson,Lawson,,nombre
+[1353].trainerName,Laura,Laura,,
 [1354].trainerName,Bethany,Bethany,,nombre
 [1355].trainerName,Allison,Allison,,nombre
 [1356].trainerName,Garret,Garret,,nombre
@@ -409,7 +413,6 @@ key,en,es,status,notes
 [1514].trainerName,Hau,Hau,,nombre
 [1515].trainerName,Mallow,Mallow,,nombre
 [1516].trainerName,Lana,Lana,,nombre
-[1517].trainerName,Olivia,Olivia,,nombre
 [1519].trainerName,Kukui,Kukui,,nombre
 [1520].trainerName,Burnet,Burnet,,nombre
 [1521].trainerName,Lusamine,Lusamine,,nombre
@@ -419,3 +422,10 @@ key,en,es,status,notes
 [1525].trainerName,Sophocles,Sophocles,,nombre
 [1526].trainerName,Molayne,Molayne,,nombre
 [1527].trainerName,Kahili,Kahili,,nombre
+[974].trainerName,Ernest,Ernest,obsolete,nombre
+[1017].trainerName,Dan,Dan,obsolete,nombre
+[1029].trainerName,Julia,Julia,obsolete,nombre
+[1044].trainerName,Franklin,Franklin,obsolete,nombre
+[1046].trainerName,Jared,Jared,obsolete,nombre
+[1233].trainerName,Gail,Gail,obsolete,nombre
+[1517].trainerName,Olivia,Olivia,obsolete,nombre

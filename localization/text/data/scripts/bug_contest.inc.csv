@@ -14,3 +14,5 @@ BugContest_Text_Third1,"Placing third is {PLAYER}, who\ncaught a wriggling {STR_
 BugContest_Text_Third2,"Placing second is the COOLTRAINER\nBelinda, who caught a writhing\lButterfree!$","En segundo lugar queda la ENTRENADORA\nGUAY Belinda, que capturó un\lButterfree muy inquieto.$",,SE
 BugContest_Text_TakePartInFuture,Thank you for participating!\nWe hope you'll take part in the\lfuture.$,¡Gracias por participar!\nEsperamos que vuelvas a hacerlo\len el futuro.$,,SE
 BugContest_Text_TransferAndReturn,Your chosen BUG Pokémon will now\nbe sent to the PC and your party\lwill be returned to you.$,El Pokémon BICHO que has elegido\nirá al PC y te devolveremos\ltu equipo.$,,SE
+BugContest_Text_TransferToParty,"Your PC is full, so your catch will\njoin the rest of your party.$","Tu PC está lleno, así que tu captura\nse unirá a tu equipo.$",,
+BugContest_Text_NoRoomForCatch,"Your PC and party are full, so we\ncan't send you the Pokémon you caught.$","Tu PC y tu equipo están llenos, así que\nno podemos enviarte el Pokémon que\lhas capturado.$",,

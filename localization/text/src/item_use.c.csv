@@ -1,7 +1,7 @@
 key,en,es,status,notes
 sText_CantDismountBike,You can't dismount your BIKE here.{PAUSE_UNTIL_PRESS},¡No puedes bajarte de la Bici aquí!{PAUSE_UNTIL_PRESS},,PBH adapted
-sText_ItemFinderNearby,Huh?\nThe ITEMFINDER's responding!\pThere's an item buried around here!{PAUSE_UNTIL_PRESS},¿Eh?\n¡El zahorí está reaccionando!\p¡Debe de haber un objeto enterrado por aquí!{PAUSE_UNTIL_PRESS},,PBH
-sText_ItemFinderOnTop,Oh!\nThe ITEMFINDER's shaking wildly!{PAUSE_UNTIL_PRESS},¡Oh!\n¡El zahorí vibra con fuerza!{PAUSE_UNTIL_PRESS},,PBH
+sText_ItemFinderNearby,Huh?\nThe Dowsing Machine responded!\pThere's an item buried around here!{PAUSE_UNTIL_PRESS},¿Eh?\n¡El zahorí está reaccionando!\p¡Debe de haber un objeto enterrado por aquí!{PAUSE_UNTIL_PRESS},,PBH
+sText_ItemFinderOnTop,Oh!\nThe Dowsing Machine is shaking wildly!{PAUSE_UNTIL_PRESS},¡Oh!\n¡El zahorí vibra con fuerza!{PAUSE_UNTIL_PRESS},,PBH
 sText_ItemFinderNothing,… … … …Nope!\nThere's no response.{PAUSE_UNTIL_PRESS},… … … ¡Nada!\nNo hay reacción alguna.{PAUSE_UNTIL_PRESS},,PBH
 sText_CoinCase,Your COINS:\n{STR_VAR_1}{PAUSE_UNTIL_PRESS},Tus monedas:\n{STR_VAR_1}{PAUSE_UNTIL_PRESS},,PBH
 sText_PowderQty,POWDER QTY: {STR_VAR_1}{PAUSE_UNTIL_PRESS},Cant. de polvo: {STR_VAR_1}{PAUSE_UNTIL_PRESS},,PBH

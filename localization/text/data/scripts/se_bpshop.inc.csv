@@ -19,6 +19,9 @@ SE_BPShop_Text_Pwt_TERRAIN_EXTENDER,Terrain Extender 24BP$,Cubresuelos 24PB$,,SE
 SE_BPShop_Text_Pwt_ADRENALINE_ORB,Adrenaline Orb 24BP$,Nerviosfera 24PB$,,SE
 SE_BPShop_Text_Pwt_BINDING_BAND,Binding Band 24BP$,Banda Atadura 24PB$,,SE
 SE_BPShop_Text_Pwt_TERA_SHARDS,5 Tera Shards 12BP$,5 Teralitos 12PB$,,SE
+SE_BPShop_Text_Pwt_RING_TARGET,Ring Target 16BP$,Blanco 16 PB$,,
+SE_BPShop_Text_Pwt_ABILITY_CAPSULE,Ability Capsule 24BP$,Cápsula Habilidad 24 PB$,,
+SE_BPShop_Text_Pwt_ABILITY_PATCH,Ability Patch 48BP$,Parche Habilidad 48 PB$,,
 SE_BPShop_Text_Tower_EXP_CANDY_S,Exp. Candy S 2BP$,Caramelo Exp. S 2PB$,,SE
 SE_BPShop_Text_Tower_EXP_CANDY_M,Exp. Candy M 4BP$,Caramelo Exp. M 4PB$,,SE
 SE_BPShop_Text_Tower_EXP_CANDY_L,Exp. Candy L 8BP$,Caramelo Exp. L 8PB$,,SE
@@ -43,3 +46,19 @@ SE_BPShop_Text_BagFull,"Oh, your Bag has no room for it.$","Vaya, no te cabe en 
 SE_Text_IssueFrontierPass,"Oh, it's your first visit!\nThen you'll need a FRONTIER PASS.\pIt keeps your Battle Points and\nyour recorded battles. Here you are!$","¡Oh, es tu primera visita!\nEntonces necesitarás un PASE FRENTE.\pGuarda tus Puntos de Batalla y tus\ncombates grabados. ¡Aquí tienes!$",,SE
 SE_Text_SameOrganization,"The PWT in Johto, the Battle Park\nin Sinnoh and the Battle Frontier\lin Hoenn are run by the same group.\pThat's why they all share the same\nBattle Points. Use them anywhere!$","El PWT de Johto, el Parque Batalla\nde Sinnoh y el Frente Batalla de\lHoenn los dirige el mismo grupo.\pPor eso comparten los mismos Puntos\nde Batalla. ¡Úsalos donde quieras!$",,SE
 SE_Text_AlreadyHaveFrontierPass,"Oh, I see you already have\na FRONTIER PASS!\pSo you've battled at the PWT in\nJohto or the Battle Park in Sinnoh.\pWe're all part of the same group,\nso your Battle Points count here too.$","¡Oh, veo que ya tienes un PASE FRENTE!\pAsí que has luchado en el PWT de Johto\no en el Parque Batalla de Sinnoh.\pSomos todos del mismo grupo, así que\naquí también valen tus Puntos de\lBatalla.$",,SE
+SE_HyperTraining_Text_Option,Hyper Training$,Entrenamiento extremo$,,
+SE_HyperTraining_Text_PickCap,A Bottle Cap trains one stat.\nA Gold Bottle Cap trains them all.$,La Chapa Plateada entrena una\nestadística y la Dorada todas.$,,
+SE_HyperTraining_Text_Silver,Bottle Cap$,Chapa Plateada$,,
+SE_HyperTraining_Text_Gold,Gold Bottle Cap$,Chapa Dorada$,,
+SE_HyperTraining_Text_WhichMon,Which Pokémon should I train?$,¿Qué Pokémon quieres entrenar?$,,
+SE_HyperTraining_Text_WhichStat,Which stat should I train?$,¿Qué estadística quieres entrenar?$,,
+SE_HyperTraining_Text_HP,HP$,PS$,,
+SE_HyperTraining_Text_Attack,Attack$,Ataque$,,
+SE_HyperTraining_Text_Defense,Defense$,Defensa$,,
+SE_HyperTraining_Text_SpAtk,Sp. Atk$,At. Esp.$,,
+SE_HyperTraining_Text_SpDef,Sp. Def$,Def. Esp.$,,
+SE_HyperTraining_Text_Speed,Speed$,Velocidad$,,
+SE_HyperTraining_Text_Confirm,Trade the cap for Hyper Training?$,¿Cambias la chapa por un\nEntrenamiento extremo?$,,
+SE_HyperTraining_Text_NoCap,You'll need the right Bottle Cap.$,Necesitas la chapa adecuada.$,,
+SE_HyperTraining_Text_Cannot,I can't train those stats on this\nPokémon. Keep your Bottle Cap.$,No puedo entrenar esas estadísticas\nde este Pokémon. Quédate la chapa.$,,
+SE_HyperTraining_Text_Done,Hyper Training is complete!$,¡El Entrenamiento extremo\nse ha completado!$,,

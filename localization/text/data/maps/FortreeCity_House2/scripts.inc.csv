@@ -5,3 +5,6 @@ FortreeCity_House2_Text_CorrectTryAgainWhichHand,"Oh! Yes, correct!\pWe shall tr
 FortreeCity_House2_Text_YourHiddenPowerHasAwoken,"Oh! Splendid!\nYour hidden power has awoken!\pHere, take this and awaken the hidden\npower of your Pokémon.$","¡Magnífico!\n¡Tus poderes ocultos están activos!\pMira, te voy a dar esto para que puedas\nhacer lo mismo con tus Pokémon.$",,PBH adapted
 FortreeCity_House2_Text_ExplainHiddenPower,HIDDEN POWER is a move that changes\nwith the Pokémon.$,Poder Oculto es un movimiento\nque se adapta a cada Pokémon.$,,PBH adapted
 FortreeCity_House2_Text_YouGuessedWrong,"No, too bad.\nYou guessed wrong.$",Pues no. Te has equivocado.$,,PBH
+FortreeCity_House2_Text_CheckHiddenPower,Shall I tell you which type one of\nyour Pokémon's Hidden Power is?$,¿Quieres que te diga de qué tipo es\nel Poder Oculto de uno de tus Pokémon?$,,
+FortreeCity_House2_Text_HiddenPowerType,{STR_VAR_1}'s Hidden Power is\n{STR_VAR_2}-type.$,El Poder Oculto de {STR_VAR_1}\nes de tipo {STR_VAR_2}.$,,
+FortreeCity_House2_Text_EggHiddenPower,Come back after that Egg hatches.$,Vuelve cuando ese Huevo\nhaya eclosionado.$,,
