@@ -26,6 +26,8 @@ text@a81fe57b,Leon is waiting for an exhibition\nmatch in the Battle Park.,Lione
 text@b1907c27,Talk to Leon in the Battle Park.,Habla con Lionel en el Parque\nBatalla.,,SE
 text@440abfdb,Hop and Leon are always up for\nanother Dynamax battle.,Paul y Lionel siempre están\ndispuestos a otro combate Dinamax.,,SE
 SE_Journal_Add@9d085dfc,Wally's Journey,El viaje de Blasco,,SE
+place@d26aec28,JOHTO · ECRUTEAK CITY,JOHTO · CIUDAD IRIS,,
+text@89720f53,Wally left Victory Road to travel.\nLook for him in Ecruteak City.,Blasco dejó Calle Victoria para viajar.\nBúscalo en Ciudad Iris.,,
 place@bf66445a,KANTO · CELADON CITY,KANTO · CIUDAD AZULONA,,SE
 text@f46cef05,Wally headed east to Kanto. Look for\nhim in Celadon City.,"Blasco se fue al este, a Kanto.\nBúscalo en Ciudad Azulona.",,SE
 place@bd546998,SINNOH · HEARTHOME CITY,SINNOH · CIUDAD CORAZÓN,,SE

@@ -232,7 +232,7 @@ u8 *CopyItemNameHandlePlural(enum Item itemId, u8 *dst, u32 quantity)
     }
 }
 #endif
-#line 232
+#line 233
 
 bool32 IsBagPocketNonEmpty(enum Pocket pocketId)
 {

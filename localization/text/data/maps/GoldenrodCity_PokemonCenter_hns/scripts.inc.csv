@@ -5,15 +5,15 @@ GoldenrodCity_PokemonCenter_GrannyText,"I just love living in the big city!\nI m
 GoldenrodCity_PokemonCenter_GameboyKidText2,I told my brother that the roof is\nmade of real gold. He'll believe\lanything!$,Le dije a mi hermano que el tejado es\nde oro de verdad. ¡Se lo cree todo!$,,SE
 GoldenrodCity_PokemonCenter_LinkNpc_Text_Intro,LINK CORNER\pSELECT LINK type.$,CENTRO DE CONEXIÓN\pELIGE el tipo de CONEXIÓN.$,,SE
 GoldenrodCity_PokemonCenter_Text_LinkExplainer,You can use this machine to trade\nor battle with other local players.\pIsn't technology wonderful?$,Con esta máquina puedes intercambiar\no luchar con otros jugadores cercanos.\p¿A que la tecnología es maravillosa?$,,SE
-GoldenrodCity_PokemonCenter_Text_TraitIntro,"I can see into a Pokémon's heart…\nand gently reshape it.\pI can change its nature or its\ngender, free of charge.\pShall I try with one of yours?$","Puedo ver el corazón de un Pokémon…\ny moldearlo con suavidad.\pPuedo cambiar su naturaleza o su sexo,\ngratis.\p¿Pruebo con uno de los tuyos?$",,SE
+GoldenrodCity_PokemonCenter_Text_TraitIntro,"I can see into a Pokémon's heart…\nand gently reshape it.\pI can adjust how its stats grow,\njust like a mint, or change its\lgender. It's free of charge.\pShall I try with one of yours?$","Puedo ver el corazón de un Pokémon…\ny moldearlo con suavidad.\pPuedo ajustar cómo crecen sus\nestadísticas, como una menta, o\lcambiar su sexo. Es gratis.\p¿Pruebo con uno de los tuyos?$",,SE
 GoldenrodCity_PokemonCenter_Text_TraitWhichMon,Which Pokémon?$,¿Qué Pokémon?$,,SE
-GoldenrodCity_PokemonCenter_Text_TraitWhat,{STR_VAR_1} has a {STR_VAR_2} nature.\nWhat should I change?$,{STR_VAR_1} tiene naturaleza\n{STR_VAR_2}. ¿Qué cambio?$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitWhat,{STR_VAR_1}'s stats grow as if it\nhad a {STR_VAR_2} nature.\pWhat should I change?$,{STR_VAR_1} crece como si su\nnaturaleza fuese {STR_VAR_2}.\p¿Qué cambio?$,,SE
 GoldenrodCity_PokemonCenter_Text_OptNature,Nature$,Naturaleza$,,SE
 GoldenrodCity_PokemonCenter_Text_OptGender,Gender$,Sexo$,,SE
-GoldenrodCity_PokemonCenter_Text_TraitWhichNature,Which nature should it have?$,¿Qué naturaleza debería tener?$,,SE
-GoldenrodCity_PokemonCenter_Text_TraitNatureDone,Hmmm… Haaa!\p{STR_VAR_1}'s nature is now\n{STR_VAR_2}!$,Mmm… ¡Jaaa!\p¡La naturaleza de {STR_VAR_1}\nahora es {STR_VAR_2}!$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitWhichNature,Which nature should guide its stats?$,¿Qué naturaleza debe guiar\nsus estadísticas?$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitNatureDone,Hmmm… Haaa!\p{STR_VAR_1}'s stats now grow as if it\nhad a {STR_VAR_2} nature!$,Mmm… ¡Jaaa!\p¡Ahora {STR_VAR_1} crece como si\nsu naturaleza fuese {STR_VAR_2}!$,,SE
 GoldenrodCity_PokemonCenter_Text_TraitGenderDone,Hmmm… Haaa!\p{STR_VAR_1} is now {STR_VAR_2}!$,Mmm… ¡Jaaa!\p¡{STR_VAR_1} ahora es {STR_VAR_2}!$,,SE
-GoldenrodCity_PokemonCenter_Text_TraitSameNature,{STR_VAR_1} already has a\n{STR_VAR_2} nature.$,{STR_VAR_1} ya tiene naturaleza\n{STR_VAR_2}.$,,SE
+GoldenrodCity_PokemonCenter_Text_TraitSameNature,{STR_VAR_1}'s stats already grow as\nif it had a {STR_VAR_2} nature.$,{STR_VAR_1} ya crece como si su\nnaturaleza fuese {STR_VAR_2}.$,,SE
 GoldenrodCity_PokemonCenter_Text_TraitOneGender,"{STR_VAR_1}'s kind has only one\ngender, or none at all.\pThat's beyond my power.$","La especie de {STR_VAR_1} solo tiene\nun sexo, o ninguno.\pEso escapa a mi poder.$",,SE
 GoldenrodCity_PokemonCenter_Text_TraitEgg,An Egg? Its heart is still asleep.\nCome back once it hatches.$,¿Un Huevo? Su corazón aún duerme.\nVuelve cuando eclosione.$,,SE
 GoldenrodCity_PokemonCenter_Text_TraitBye,Come back whenever you like.$,Vuelve cuando quieras.$,,SE
