@@ -23,6 +23,7 @@ Run from the repo root:  python3 tools/sfr/se/check_project.py
  - cycling-bridge rails whose end can't be reached (elevation step at the end of the rail)
  - step-on warps (cave entrances, arrow warps) on tiles the player can't step on
  - walkable cells, reachable from a warp, that draw nothing (the player walks into the void)
+ - static wild encounters that stay on the map after they are caught (audit_statics.py)
 """
 import json, re, glob, os, sys
 from collections import defaultdict
@@ -754,6 +755,12 @@ with contextlib.redirect_stdout(_buf):
     _av.main(False)
 for line in _buf.getvalue().splitlines():
     err('void', line)
+
+_spec = importlib.util.spec_from_file_location('audit_statics', 'tools/sfr/se/audit_statics.py')
+_as = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_as)
+for line in _as.main(False):
+    err('static', line)
 
 for k, m in sorted(bad): print('[%s] %s' % (k, m))
 print('%d problems' % len(bad))
