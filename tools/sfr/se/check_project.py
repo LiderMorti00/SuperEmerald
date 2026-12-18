@@ -23,6 +23,7 @@ Run from the repo root:  python3 tools/sfr/se/check_project.py
  - cycling-bridge rails whose end can't be reached (elevation step at the end of the rail)
  - step-on warps (cave entrances, arrow warps) on tiles the player can't step on
  - walkable cells, reachable from a warp, that draw nothing (the player walks into the void)
+ - static wild encounters that stay on the map after they are caught (audit_statics.py)
 """
 import json, re, glob, os, sys
 from collections import defaultdict
@@ -406,11 +407,21 @@ for j in maps.values():
 _alias = dict(re.findall(r'^\s+(ITEM_\w+) = (ITEM_\w+),', open('include/constants/items.h').read(), re.M))
 _alias.update({k: 'ITEM_TM%02d' % v for k, v in _tm_num.items()})
 _ball_item = {}
+_empty_pickup_scripts = set()
 for f in glob.glob('data/maps/*/scripts.inc') + glob.glob('data/scripts/*.inc'):
     cur = None
+    first_command = False
     for line in open(f):
-        m = re.match(r'^(\w+)::', line)
-        if m: cur = m.group(1); continue
+        m = re.match(r'^(\w+)::?', line)
+        if m:
+            cur = m.group(1)
+            first_command = True
+            continue
+        command = line.strip().split('@', 1)[0].strip()
+        if first_command and command:
+            first_command = False
+            if command in ('end', 'return'):
+                _empty_pickup_scripts.add(cur)
         m = re.match(r'\s*finditem (ITEM_\w+)', line)
         if m and cur: _ball_item.setdefault(cur, m.group(1))
 _DUP_OK = {('GreatMarsh_sinnoh', 'ITEM_POKE_BALL'), ('GreatMarsh_sinnoh', 'ITEM_GREAT_BALL'),
@@ -420,7 +431,13 @@ _DUP_OK = {('GreatMarsh_sinnoh', 'ITEM_POKE_BALL'), ('GreatMarsh_sinnoh', 'ITEM_
 for j in maps.values():
     seen = {}
     for o in j.get('object_events') or []:
-        if 'ITEM_BALL' not in o.get('graphics_id', '') or o.get('flag') == 'FLAG_SE_DUPLICATE_ITEM_REMOVED': continue
+        graphics = o.get('graphics_id', '')
+        if o.get('flag') == 'FLAG_SE_DUPLICATE_ITEM_REMOVED':
+            continue
+        if graphics in ('OBJ_EVENT_GFX_ITEM_BALL', 'OBJ_EVENT_GFX_POKE_BALL') and str(o.get('flag', '')).startswith('FLAG_ITEM_') and o.get('script') in _empty_pickup_scripts:
+            err('item', '%s (%d,%d): visible item has an empty pickup script' % (j['name'], o['x'], o['y']))
+        if 'ITEM_BALL' not in graphics:
+            continue
         it = str(o.get('trainer_sight_or_berry_tree_id'))
         if not it.startswith('ITEM_'): it = _ball_item.get(o.get('script'), '')
         it = _alias.get(it, it)
@@ -738,6 +755,12 @@ with contextlib.redirect_stdout(_buf):
     _av.main(False)
 for line in _buf.getvalue().splitlines():
     err('void', line)
+
+_spec = importlib.util.spec_from_file_location('audit_statics', 'tools/sfr/se/audit_statics.py')
+_as = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_as)
+for line in _as.main(False):
+    err('static', line)
 
 for k, m in sorted(bad): print('[%s] %s' % (k, m))
 print('%d problems' % len(bad))

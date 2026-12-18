@@ -1087,6 +1087,7 @@ SE_EventScript_Lugia::
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SE_EventScript_LugiaRan
 	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, SE_EventScript_LugiaEnd
 	setflag FLAG_SE_LUGIA_DONE
+	goto Common_EventScript_RemoveStaticPokemon
 SE_EventScript_LugiaEnd:
 	release
 	end
@@ -1119,6 +1120,7 @@ SE_EventScript_HoOh::
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SE_EventScript_HoOhRan
 	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, SE_EventScript_HoOhEnd
 	setflag FLAG_SE_HO_OH_DONE
+	goto Common_EventScript_RemoveStaticPokemon
 SE_EventScript_HoOhEnd:
 	release
 	end
@@ -1151,6 +1153,7 @@ SE_EventScript_Suicune::
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SE_EventScript_SuicuneRan
 	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, SE_EventScript_SuicuneEnd
 	setflag FLAG_SE_SUICUNE_DONE
+	goto Common_EventScript_RemoveStaticPokemon
 SE_EventScript_SuicuneEnd:
 	release
 	end
@@ -1663,6 +1666,7 @@ SE_EventScript_FalknerRematch::
 	goto_if_eq VAR_RESULT, NO, SFR_EventScript_KantoRematchDecline
 	cleartrainerflag TRAINER_SE_LEADER_FALKNER_REMATCH
 	trainerbattle_no_intro TRAINER_SE_LEADER_FALKNER_REMATCH, SE_Text_FalknerRematchDefeat
+	buffertrainername STR_VAR_3, TRAINER_SE_LEADER_FALKNER_REMATCH
 	msgbox SFR_Text_KantoRematchAfter, MSGBOX_DEFAULT
 	release
 	end
@@ -1681,6 +1685,7 @@ SE_EventScript_BugsyRematch::
 	goto_if_eq VAR_RESULT, NO, SFR_EventScript_KantoRematchDecline
 	cleartrainerflag TRAINER_SE_LEADER_BUGSY_REMATCH
 	trainerbattle_no_intro TRAINER_SE_LEADER_BUGSY_REMATCH, SE_Text_BugsyRematchDefeat
+	buffertrainername STR_VAR_3, TRAINER_SE_LEADER_BUGSY_REMATCH
 	msgbox SFR_Text_KantoRematchAfter, MSGBOX_DEFAULT
 	release
 	end
@@ -1699,6 +1704,7 @@ SE_EventScript_WhitneyRematch::
 	goto_if_eq VAR_RESULT, NO, SFR_EventScript_KantoRematchDecline
 	cleartrainerflag TRAINER_SE_LEADER_WHITNEY_REMATCH
 	trainerbattle_no_intro TRAINER_SE_LEADER_WHITNEY_REMATCH, SE_Text_WhitneyRematchDefeat
+	buffertrainername STR_VAR_3, TRAINER_SE_LEADER_WHITNEY_REMATCH
 	msgbox SFR_Text_KantoRematchAfter, MSGBOX_DEFAULT
 	release
 	end
@@ -1717,6 +1723,7 @@ SE_EventScript_MortyRematch::
 	goto_if_eq VAR_RESULT, NO, SFR_EventScript_KantoRematchDecline
 	cleartrainerflag TRAINER_SE_LEADER_MORTY_REMATCH
 	trainerbattle_no_intro TRAINER_SE_LEADER_MORTY_REMATCH, SE_Text_MortyRematchDefeat
+	buffertrainername STR_VAR_3, TRAINER_SE_LEADER_MORTY_REMATCH
 	msgbox SFR_Text_KantoRematchAfter, MSGBOX_DEFAULT
 	release
 	end
@@ -1735,6 +1742,7 @@ SE_EventScript_ChuckRematch::
 	goto_if_eq VAR_RESULT, NO, SFR_EventScript_KantoRematchDecline
 	cleartrainerflag TRAINER_SE_LEADER_CHUCK_REMATCH
 	trainerbattle_no_intro TRAINER_SE_LEADER_CHUCK_REMATCH, SE_Text_ChuckRematchDefeat
+	buffertrainername STR_VAR_3, TRAINER_SE_LEADER_CHUCK_REMATCH
 	msgbox SFR_Text_KantoRematchAfter, MSGBOX_DEFAULT
 	release
 	end
@@ -1753,6 +1761,7 @@ SE_EventScript_JasmineRematch::
 	goto_if_eq VAR_RESULT, NO, SFR_EventScript_KantoRematchDecline
 	cleartrainerflag TRAINER_SE_LEADER_JASMINE_REMATCH
 	trainerbattle_no_intro TRAINER_SE_LEADER_JASMINE_REMATCH, SE_Text_JasmineRematchDefeat
+	buffertrainername STR_VAR_3, TRAINER_SE_LEADER_JASMINE_REMATCH
 	msgbox SFR_Text_KantoRematchAfter, MSGBOX_DEFAULT
 	release
 	end
@@ -1771,6 +1780,7 @@ SE_EventScript_PryceRematch::
 	goto_if_eq VAR_RESULT, NO, SFR_EventScript_KantoRematchDecline
 	cleartrainerflag TRAINER_SE_LEADER_PRYCE_REMATCH
 	trainerbattle_no_intro TRAINER_SE_LEADER_PRYCE_REMATCH, SE_Text_PryceRematchDefeat
+	buffertrainername STR_VAR_3, TRAINER_SE_LEADER_PRYCE_REMATCH
 	msgbox SFR_Text_KantoRematchAfter, MSGBOX_DEFAULT
 	release
 	end
@@ -1789,6 +1799,7 @@ SE_EventScript_ClairRematch::
 	goto_if_eq VAR_RESULT, NO, SFR_EventScript_KantoRematchDecline
 	cleartrainerflag TRAINER_SE_LEADER_CLAIR_REMATCH
 	trainerbattle_no_intro TRAINER_SE_LEADER_CLAIR_REMATCH, SE_Text_ClairRematchDefeat
+	buffertrainername STR_VAR_3, TRAINER_SE_LEADER_CLAIR_REMATCH
 	msgbox SFR_Text_KantoRematchAfter, MSGBOX_DEFAULT
 	release
 	end
