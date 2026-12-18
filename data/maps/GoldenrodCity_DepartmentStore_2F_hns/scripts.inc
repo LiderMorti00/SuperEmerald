@@ -6,6 +6,7 @@ GoldenrodCity_DepartmentStore_2F_hns_MapScripts::
 GoldenrodDeptStore2_EventScript_Clerk::
 	lock
 	faceplayer
+	call SE_EventScript_DeptStoreChooseCounter
 	message gText_HowMayIServeYou
 	waitmessage
 	pokemart GoldenrodDeptStore2_Pokemart
