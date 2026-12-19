@@ -92,10 +92,5 @@ GoldenrodDeptStore_Text_2FDirectory::
     .string "Your Travel Companion\p"
     .string "2F TRAINER'S MARKET$"
 
-GoldenrodDeptStore_Text_WhichDrinkWouldYouLike::
-	.string "It's a VENDING MACHINE.\n"
-	.string "Which drink would you like?$"
-
 SE_J_GoldenrodCity_DepartmentStore_2F_hns_GoldenrodDeptStore_EventScript_VendingMachine::
-	msgbox GoldenrodDeptStore_Text_WhichDrinkWouldYouLike, MSGBOX_SIGN
-	end
+	goto LilycoveCity_DepartmentStoreRooftop_EventScript_VendingMachine
