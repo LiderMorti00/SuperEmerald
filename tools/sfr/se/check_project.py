@@ -434,7 +434,9 @@ for j in maps.values():
         graphics = o.get('graphics_id', '')
         if o.get('flag') == 'FLAG_SE_DUPLICATE_ITEM_REMOVED':
             continue
-        if graphics in ('OBJ_EVENT_GFX_ITEM_BALL', 'OBJ_EVENT_GFX_POKE_BALL') and str(o.get('flag', '')).startswith('FLAG_ITEM_') and o.get('script') in _empty_pickup_scripts:
+        if (graphics in ('OBJ_EVENT_GFX_ITEM_BALL', 'OBJ_EVENT_GFX_ITEM_BALL_HNS', 'OBJ_EVENT_GFX_POKE_BALL')
+                and str(o.get('flag', '')).startswith('FLAG_ITEM_')
+                and o.get('script') in _empty_pickup_scripts):
             err('item', '%s (%d,%d): visible item has an empty pickup script' % (j['name'], o['x'], o['y']))
         if 'ITEM_BALL' not in graphics:
             continue
