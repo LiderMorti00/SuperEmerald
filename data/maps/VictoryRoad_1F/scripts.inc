@@ -5,6 +5,7 @@ VictoryRoad_1F_MapScripts::
 VictoryRoad_1F_OnTransition:
 	@ Super Emerald: WALLY leaves for JOHTO (SE_EventScript_WallyJohto) once the player has been there
 	call_if_set FLAG_SE_JOHTO_INITIALIZED, VictoryRoad_1F_EventScript_HideExitWally
+	call_if_unset FLAG_SYS_GAME_CLEAR, VictoryRoad_1F_EventScript_ShowEntranceWally
 	call_if_eq VAR_VICTORY_ROAD_1F_STATE, 1, VictoryRoad_1F_EventScript_SetEntranceWallyPos1
 	call_if_eq VAR_VICTORY_ROAD_1F_STATE, 2, VictoryRoad_1F_EventScript_SetEntranceWallyPos2
 	call_if_eq VAR_VICTORY_ROAD_1F_STATE, 3, VictoryRoad_1F_EventScript_SetEntranceWallyPos3
@@ -12,6 +13,10 @@ VictoryRoad_1F_OnTransition:
 
 VictoryRoad_1F_EventScript_HideExitWally::
 	setflag FLAG_HIDE_VICTORY_ROAD_EXIT_WALLY
+	return
+
+VictoryRoad_1F_EventScript_ShowEntranceWally::
+	clearflag FLAG_HIDE_VICTORY_ROAD_ENTRANCE_WALLY
 	return
 
 VictoryRoad_1F_EventScript_SetEntranceWallyPos1::
@@ -27,26 +32,39 @@ VictoryRoad_1F_EventScript_SetEntranceWallyPos3::
 	return
 
 VictoryRoad_1F_EventScript_WallyBattleTriggerLeft::
-	lockall
-	addobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
+	call VictoryRoad_1F_EventScript_WallyNoticePlayer
 	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, VictoryRoad_1F_Movement_WallyApproachPlayerLeft
 	goto VictoryRoad_1F_EventScript_WallyEntranceBattle
 
 VictoryRoad_1F_EventScript_WallyBattleTriggerCenter::
-	lockall
-	addobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
+	call VictoryRoad_1F_EventScript_WallyNoticePlayer
 	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, VictoryRoad_1F_Movement_WallyApproachPlayerCenter
 	goto VictoryRoad_1F_EventScript_WallyEntranceBattle
 
 VictoryRoad_1F_EventScript_WallyBattleTriggerRight::
-	lockall
-	addobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
+	call VictoryRoad_1F_EventScript_WallyNoticePlayer
 	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, VictoryRoad_1F_Movement_WallyApproachPlayerRight
 	goto VictoryRoad_1F_EventScript_WallyEntranceBattle
 
-VictoryRoad_1F_EventScript_WallyEntranceBattle::
-	waitmovement 0
+VictoryRoad_1F_EventScript_WallyNoticePlayer::
+	goto_if_set FLAG_SYS_GAME_CLEAR, VictoryRoad_1F_EventScript_StopEntranceScene
+	lockall
+	@ A save made in the cave before this update can still have Wally hidden.
+	addobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
+	checkobjectat 31, 4
+	goto_if_eq VAR_RESULT, FALSE, VictoryRoad_1F_EventScript_StopEntranceScene
 	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
+	waitmovement 0
+	playse SE_PIN
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, Common_Movement_ExclamationMark
+	waitmovement 0
+	return
+
+VictoryRoad_1F_EventScript_StopEntranceScene::
+	releaseall
+	end
+
+VictoryRoad_1F_EventScript_WallyEntranceBattle::
 	waitmovement 0
 	msgbox VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_WALLY_VR_1, VictoryRoad_1F_Text_WallyEntranceDefeat
@@ -76,8 +94,17 @@ VictoryRoad_1F_Movement_WallyApproachPlayerRight:
 
 @ Wally stays near the north exit after the first battle until the Hall of Fame.
 VictoryRoad_1F_EventScript_EntranceWally::
+	goto_if_eq VAR_VICTORY_ROAD_1F_STATE, 0, VictoryRoad_1F_EventScript_EntranceWallyGreeting
 	msgbox VictoryRoad_1F_Text_WallyPostEntranceBattle, MSGBOX_NPC
 	end
+
+VictoryRoad_1F_EventScript_EntranceWallyGreeting::
+	msgbox VictoryRoad_1F_Text_WallyGreeting, MSGBOX_NPC
+	end
+
+VictoryRoad_1F_Text_WallyGreeting:
+	.string "Hi, {PLAYER}! I was hoping to see\n"
+	.string "you here!$"
 
 @ This Wally appears and remains at the exit after the Hall of Fame is entered
 VictoryRoad_1F_EventScript_ExitWally::
