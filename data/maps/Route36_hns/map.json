@@ -11,7 +11,6 @@
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
-  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
@@ -37,7 +36,6 @@
   ],
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BATTLE_GIRL_HNS",
       "x": 57,
       "y": 20,
@@ -51,7 +49,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BOY_2_HNS",
       "x": 47,
       "y": 16,
@@ -66,7 +63,6 @@
     },
     {
       "local_id": "LOCALID_ROUTE36_ROCKSMASHGUY",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT_HNS",
       "x": 46,
       "y": 20,
@@ -80,7 +76,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_PSYCHIC_M_HNS",
       "x": 24,
       "y": 24,
@@ -94,7 +89,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LITTLE_BOY_HNS",
       "x": 31,
       "y": 23,
@@ -108,7 +102,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_HOUNDOUR",
       "x": 54,
       "y": 12,
@@ -122,7 +115,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GROWLITHE",
       "x": 57,
       "y": 13,
@@ -136,7 +128,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_HOUNDOUR",
       "x": 58,
       "y": 12,
@@ -150,7 +141,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GROWLITHE",
       "x": 53,
       "y": 13,
@@ -164,7 +154,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GASTLY",
       "x": 61,
       "y": 11,
@@ -178,7 +167,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GASTLY",
       "x": 32,
       "y": 31,
@@ -192,7 +180,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_BELLSPROUT",
       "x": 19,
       "y": 9,
@@ -206,7 +193,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_BELLSPROUT",
       "x": 20,
       "y": 9,
@@ -220,7 +206,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_HOUNDOUR",
       "x": 44,
       "y": 7,
@@ -234,7 +219,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GROWLITHE",
       "x": 44,
       "y": 7,
@@ -248,7 +232,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GASTLY",
       "x": 29,
       "y": 9,
@@ -262,7 +245,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_HOUNDOUR",
       "x": 44,
       "y": 7,
@@ -276,7 +258,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GROWLITHE",
       "x": 44,
       "y": 7,
@@ -290,7 +271,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GASTLY",
       "x": 27,
       "y": 5,
@@ -304,7 +284,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
       "x": 20,
       "y": 13,
@@ -319,7 +298,6 @@
     },
     {
       "local_id": "LOCALID_SE_LEG_IRON_LEAVES",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(IRON_LEAVES)",
       "x": 37,
       "y": 15,
@@ -391,5 +369,6 @@
       "quantity": 1,
       "underfoot": false
     }
-  ]
+  ],
+  "floor_number": 0
 }

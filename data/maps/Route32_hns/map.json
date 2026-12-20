@@ -11,7 +11,6 @@
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
-  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
@@ -33,7 +32,6 @@
   "object_events": [
     {
       "local_id": "LOCALID_ROUTE32_BALDINGMAN",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BALDING_MAN_HNS",
       "x": 26,
       "y": 10,
@@ -47,7 +45,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FAT_MAN_HNS",
       "x": 22,
       "y": 13,
@@ -61,7 +58,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 18,
       "y": 11,
@@ -75,7 +71,6 @@
       "flag": "FLAG_ITEM_ROUTE_32_SUPERPOTION"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 10,
       "y": 30,
@@ -89,7 +84,6 @@
       "flag": "FLAG_ITEM_ROUTE_32_GREATBALL"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 8,
       "y": 70,
@@ -103,7 +97,6 @@
       "flag": "FLAG_ITEM_ROUTE32_TM_BULLET_SEED"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_HNS",
       "x": 22,
       "y": 23,
@@ -117,7 +110,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_PICNICKER_HNS",
       "x": 20,
       "y": 31,
@@ -131,7 +123,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CUTTABLE_TREE_HNS",
       "x": 18,
       "y": 20,
@@ -145,7 +136,6 @@
       "flag": "FLAG_TEMP_1"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CAMPER_HNS",
       "x": 14,
       "y": 45,
@@ -159,7 +149,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FISHERMAN_HNS",
       "x": 25,
       "y": 57,
@@ -173,7 +162,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FISHERMAN_HNS",
       "x": 28,
       "y": 63,
@@ -187,7 +175,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FISHERMAN_HNS",
       "x": 20,
       "y": 56,
@@ -201,7 +188,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_HNS",
       "x": 15,
       "y": 63,
@@ -216,7 +202,6 @@
     },
     {
       "local_id": "LOCALID_SLOWPOKETAIL_MAN",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FAT_MAN_HNS",
       "x": 14,
       "y": 80,
@@ -230,7 +215,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 16,
       "y": 59,
@@ -244,7 +228,6 @@
       "flag": "FLAG_ITEM_ROUTE_32_GREATBALL2"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ROCKER_HNS",
       "x": 24,
       "y": 95,
@@ -258,7 +241,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BATTLE_GIRL_HNS",
       "x": 27,
       "y": 78,
@@ -272,7 +254,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_PIDGEY",
       "x": 23,
       "y": 10,
@@ -286,7 +267,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_EKANS",
       "x": 37,
       "y": 20,
@@ -300,7 +280,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_EKANS",
       "x": 9,
       "y": 20,
@@ -314,7 +293,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_EKANS",
       "x": 3,
       "y": 36,
@@ -328,7 +306,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_EKANS",
       "x": 1,
       "y": 74,
@@ -342,7 +319,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_EKANS",
       "x": 25,
       "y": 71,
@@ -356,7 +332,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MAREEP",
       "x": 27,
       "y": 36,
@@ -370,7 +345,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MAREEP",
       "x": 24,
       "y": 37,
@@ -384,7 +358,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WOOPER",
       "x": 11,
       "y": 91,
@@ -398,7 +371,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WOOPER",
       "x": 20,
       "y": 61,
@@ -412,7 +384,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WOOPER",
       "x": 7,
       "y": 86,
@@ -426,7 +397,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_QUAGSIRE",
       "x": 8,
       "y": 90,
@@ -440,7 +410,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GASTLY",
       "x": 5,
       "y": 46,
@@ -454,7 +423,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GASTLY",
       "x": 21,
       "y": 69,
@@ -468,7 +436,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CUTTABLE_TREE_HNS",
       "x": 22,
       "y": 79,
@@ -482,7 +449,6 @@
       "flag": "FLAG_TEMP_2"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ZUBAT",
       "x": 1,
       "y": 42,
@@ -496,7 +462,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ZUBAT",
       "x": 38,
       "y": 26,
@@ -510,7 +475,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M_HNS",
       "x": 8,
       "y": 58,
@@ -524,7 +488,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_HNS",
       "x": 27,
       "y": 97,
@@ -627,5 +590,6 @@
       "quantity": 1,
       "underfoot": false
     }
-  ]
+  ],
+  "floor_number": 0
 }
