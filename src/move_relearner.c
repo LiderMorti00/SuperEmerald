@@ -22,12 +22,14 @@
 #include "party_menu.h"
 #include "pokemon_storage_system.h"
 #include "pokemon_summary_screen.h"
+#include "scanline_effect.h"
 #include "script.h"
 #include "sound.h"
 #include "sprite.h"
 #include "string_util.h"
 #include "strings.h"
 #include "task.h"
+#include "text.h"
 #include "constants/party_menu.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
@@ -367,8 +369,8 @@ static void Task_WaitForFadeOut(u8 taskId)
 {
     if (!gPaletteFade.active)
     {
+        CleanupOverworldWindowsAndTilemaps();
         SetMainCallback2(CB2_InitLearnMove);
-        gFieldCallback = FieldCB_ContinueScriptHandleMusic;
         DestroyTask(taskId);
     }
 }
@@ -384,10 +386,12 @@ static void CB2_InitLearnMove_Basic(void)
     switch (gMain.state)
     {
     case 0:
+        SetVBlankHBlankCallbacksToNull();
+        ScanlineEffect_Stop();
         ResetSpriteData();
         FreeAllSpritePalettes();
+        DeactivateAllTextPrinters();
         ClearScheduledBgCopiesToVram();
-        SetVBlankCallback(VBlankCB_MoveRelearner);
         gMain.state++;
         break;
     case 1:
@@ -411,6 +415,7 @@ static void CB2_InitLearnMove_Basic(void)
         ShowTeachMoveText();
         MoveRelearnerShowHideHearts(GetCurrentSelectedMove());
         SetBackdropFromColor(RGB_BLACK);
+        SetVBlankCallback(VBlankCB_MoveRelearner);
         BeginNormalPaletteFade(PALETTES_ALL, -2, 16, 0, RGB_BLACK);
         gMain.state++;
         break;
@@ -502,6 +507,9 @@ static void InitMoveRelearnerBackgroundLayers(void)
 static void CB2_MoveRelearnerMain(void)
 {
     RunTasks();
+    if (gMain.callback2 != CB2_MoveRelearnerMain)
+        return;
+
     AnimateSprites();
     BuildOamBuffer();
     RunTextPrinters();
@@ -608,7 +616,11 @@ static void Task_MoveRelearner_Quit(u8 taskId)
     if (gPaletteFade.active)
         return;
 
-    if (gInitialSummaryScreenCallback != NULL)
+    if (gRelearnMode == RELEARN_MODE_SCRIPT)
+    {
+        SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
+    }
+    else if (gInitialSummaryScreenCallback != NULL)
     {
         if (gRelearnMode == RELEARN_MODE_PSS_PAGE_CONTEST_MOVES)
             ShowPokemonSummaryScreen(SUMMARY_MODE_RELEARNER_CONTEST, gParties[B_TRAINER_PLAYER], gTasks[taskId].tPartyIndex, gPartiesCount[B_TRAINER_PLAYER] - 1, gInitialSummaryScreenCallback);

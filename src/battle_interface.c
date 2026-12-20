@@ -722,6 +722,7 @@ u8 CreateSafariPlayerHealthboxSprites(void)
     gSprites[healthboxRightSpriteId].oam.tileNum += 64;
 
     gSprites[healthboxLeftSpriteId].oam.affineParam = healthboxRightSpriteId;
+    gSprites[healthboxLeftSpriteId].hMain_HealthBarSpriteId = SPRITE_NONE;
     gSprites[healthboxRightSpriteId].hOther_HealthBoxSpriteId = healthboxLeftSpriteId;
 
     gSprites[healthboxRightSpriteId].callback = SpriteCB_HealthBoxOther;
@@ -783,7 +784,8 @@ void SetBattleBarStruct(enum BattlerId battler, u8 healthboxSpriteId, s32 maxVal
 void SetHealthboxSpriteInvisible(u8 healthboxSpriteId)
 {
     gSprites[healthboxSpriteId].invisible = TRUE;
-    gSprites[gSprites[healthboxSpriteId].hMain_HealthBarSpriteId].invisible = TRUE;
+    if (gSprites[healthboxSpriteId].hMain_HealthBarSpriteId != SPRITE_NONE)
+        gSprites[gSprites[healthboxSpriteId].hMain_HealthBarSpriteId].invisible = TRUE;
     gSprites[gSprites[healthboxSpriteId].oam.affineParam].invisible = TRUE;
     UpdateIndicatorVisibilityAndType(healthboxSpriteId, TRUE);
 }
@@ -791,7 +793,8 @@ void SetHealthboxSpriteInvisible(u8 healthboxSpriteId)
 void SetHealthboxSpriteVisible(u8 healthboxSpriteId)
 {
     gSprites[healthboxSpriteId].invisible = FALSE;
-    gSprites[gSprites[healthboxSpriteId].hMain_HealthBarSpriteId].invisible = FALSE;
+    if (gSprites[healthboxSpriteId].hMain_HealthBarSpriteId != SPRITE_NONE)
+        gSprites[gSprites[healthboxSpriteId].hMain_HealthBarSpriteId].invisible = FALSE;
     gSprites[gSprites[healthboxSpriteId].oam.affineParam].invisible = FALSE;
     UpdateIndicatorVisibilityAndType(healthboxSpriteId, FALSE);
 }
@@ -818,7 +821,8 @@ static void TryToggleHealboxVisibility(u32 priority, u32 healthboxLeftSpriteId, 
 
     gSprites[healthboxLeftSpriteId].invisible = invisible;
     gSprites[healthboxRightSpriteId].invisible = invisible;
-    gSprites[healthbarSpriteId].invisible = invisible;
+    if (healthbarSpriteId != SPRITE_NONE)
+        gSprites[healthbarSpriteId].invisible = invisible;
 
     UpdateIndicatorVisibilityAndType(healthboxLeftSpriteId, invisible);
 }
@@ -833,7 +837,8 @@ void UpdateOamPriorityInAllHealthboxes(u8 priority, bool32 hideHPBoxes)
 
         gSprites[healthboxLeftSpriteId].oam.priority = priority;
         gSprites[healthboxRightSpriteId].oam.priority = priority;
-        gSprites[healthbarSpriteId].oam.priority = priority;
+        if (healthbarSpriteId != SPRITE_NONE)
+            gSprites[healthbarSpriteId].oam.priority = priority;
 
         UpdateIndicatorOamPriority(healthboxLeftSpriteId, priority);
 

@@ -374,12 +374,13 @@ u32 GetIndicatorPalTag(enum BattlerId battler)
 
 void UpdateIndicatorVisibilityAndType(u32 healthboxId, bool32 invisible)
 {
+    u32 spriteId = GetIndicatorSpriteId(healthboxId);
+    if (spriteId == 0) // The Safari ball counter has no indicator.
+        return;
+
     enum BattlerId battler = gSprites[healthboxId].hMain_Battler;
     u32 palTag = GetIndicatorPalTag(battler);
-    struct Sprite *sprite = &gSprites[GetIndicatorSpriteId(healthboxId)];
-
-    if (GetIndicatorSpriteId(healthboxId) == 0) // safari zone means the player doesn't have an indicator sprite id
-        return;
+    struct Sprite *sprite = &gSprites[spriteId];
 
     if (palTag != TAG_NONE)
     {
@@ -403,7 +404,9 @@ void UpdateIndicatorVisibilityAndType(u32 healthboxId, bool32 invisible)
 
 void UpdateIndicatorOamPriority(u32 healthboxId, u32 oamPriority)
 {
-    gSprites[GetIndicatorSpriteId(healthboxId)].oam.priority = oamPriority;
+    u32 spriteId = GetIndicatorSpriteId(healthboxId);
+    if (spriteId != 0)
+        gSprites[spriteId].oam.priority = oamPriority;
 }
 
 void UpdateIndicatorLevelData(u32 healthboxId, u32 level)

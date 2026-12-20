@@ -63,7 +63,7 @@ GoldenrodCity_PokemonCenter_GameboyKidText2::
 
 GoldenrodCity_PokemonCenter_LinkNpc_Text_Intro::
 	.string "LINK CORNER\p"
-	.string "SELECT LINK type.$"
+	.string "The link terminal is out of service.$"
 
 SE_J_GoldenrodCity_PokemonCenter_hns_GoldenrodCity_PokemonCenter_EventScript_LinkNpc::
 	msgbox GoldenrodCity_PokemonCenter_LinkNpc_Text_Intro, MSGBOX_NPC
@@ -74,9 +74,9 @@ GoldenrodCity_PokemonCenter_EventScript_LinkExplainerNpc::
 	end
 
 GoldenrodCity_PokemonCenter_Text_LinkExplainer::
-	.string "You can use this machine to trade\n"
-	.string "or battle with other local players.\p"
-	.string "Isn't technology wonderful?$"
+	.string "This terminal used to connect local\n"
+	.string "players for trades and battles.\p"
+	.string "It's out of service these days.$"
 
 @ Super Emerald: the Psychic changes a party Pokémon's nature (like a mint) or gender. Free.
 GoldenrodCity_PokemonCenter_EventScript_TraitPsychic::

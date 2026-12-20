@@ -1278,6 +1278,9 @@ void ShowSelectMovePokemonSummaryScreen(struct Pokemon *mons, u8 monIndex, void 
 static void MainCB2(void)
 {
     RunTasks();
+    if (gMain.callback2 != MainCB2)
+        return;
+
     AnimateSprites();
     BuildOamBuffer();
     DoScheduledBgTilemapCopiesToVram();

@@ -78,11 +78,11 @@ GoldenrodCity_Gym_EventScript_Samantha::
 	end
 
 GoldenrodCity_Gym_Text_BeautySamanthaAfter::
-    .string "I taught Meowth moves for taking on\n"
+    .string "I taught Floette moves for taking on\n"
     .string "any type…$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaBeaten::
-    .string "No! Oh, Meowth, I'm so sorry!$"
+    .string "No! Oh, Floette, I'm so sorry!$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaSeen::
     .string "Give it your best shot, or I'll take\n"
