@@ -678,6 +678,39 @@ def _tilefn(l):
         return ((int.from_bytes(a, 'little') & (0x1ff if fr else 0xff)) if a else 0, (v >> 10) & 3, v >> 12)
     return tile
 
+_MB = re.findall(r'^\s+(MB_\w+)', open('include/constants/metatile_behaviors.h').read(), re.M)
+# An indoor exit onto a surfable metatile mounts the player automatically.
+# The Aqua Hideout really does open onto water. Ordinary doors should not.
+_surfable = set(re.findall(
+    r'\[(MB_\w+)\]\s*= [^\n]*TILE_FLAG_SURFABLE',
+    open('src/metatile_behavior.c').read(),
+))
+_surf_behaviors = {i for i, name in enumerate(_MB) if name in _surfable}
+_outdoor_map_types = {'MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_ROUTE', 'MAP_TYPE_OCEAN_ROUTE'}
+for indoors in maps.values():
+    if indoors['map_type'] != 'MAP_TYPE_INDOOR':
+        continue
+    for warp in indoors.get('warp_events') or []:
+        outside = maps.get(warp['dest_map'])
+        if not outside or outside['map_type'] not in _outdoor_map_types:
+            continue
+        if _inc is not None and outside['name'] not in _inc:
+            continue
+        if (indoors['id'], outside['id']) == ('MAP_AQUA_HIDEOUT_1F', 'MAP_LILYCOVE_CITY'):
+            continue
+        warp_id = str(warp['dest_warp_id'])
+        arrivals = outside.get('warp_events') or []
+        if not warp_id.isdigit() or int(warp_id) >= len(arrivals):
+            continue
+        arrival = arrivals[int(warp_id)]
+        tile = _tilefn(_layouts.get(outside['layout']))
+        if tile is None:
+            continue
+        x, y = arrival['x'], arrival['y']
+        block = tile(x, y)
+        if block is not None and block[0] in _surf_behaviors:
+            err('surf', f"{indoors['name']} exits onto {_MB[block[0]]} at {outside['name']} ({x},{y})")
+
 # Stair triggers added by Super Emerald must stay on their warp tile. (Mt. Coronet 4F: the exit
 # was moved to (47,11) but the trigger stayed in the corridor and warped the player early.)
 for d, j in _bydir.items():
@@ -688,7 +721,6 @@ for d, j in _bydir.items():
 
 # Sinnoh shallow water at elevation 1 next to walkable shallow water at elevation 3: the player on
 # the shallow strip can neither walk onto it nor start Surf there (Route 223, Raja's report).
-_MB = re.findall(r'^\s+(MB_\w+)', open('include/constants/metatile_behaviors.h').read(), re.M)
 _SH = _MB.index('MB_SHALLOW_WATER')
 for d, j in _bydir.items():
     if not d.endswith('_sinnoh') or (_inc is not None and d not in _inc): continue
