@@ -521,6 +521,21 @@ for f in glob.glob('src/data/tilesets/headers*.h'):
         a = re.search(r'\.metatileAttributes = (gMetatileAttributes_\w+)', m.group(2))
         if a and a.group(1) in _ts_dir: _ts_hdr[m.group(1)] = _ts_dir[a.group(1)]
 _layouts = {l['id']: l for l in json.load(open('data/layouts/layouts.json'))['layouts'] if 'id' in l}
+# FRLG layouts read four bytes per attribute. A Porymap save in the Emerald
+# format can halve the file, so the engine reads garbage metatile behaviors.
+checked_tileset_formats = set()
+for l in _layouts.values():
+    attribute_size = 4 if l.get('layout_version') == 'frlg' else 2
+    for role in ('primary_tileset', 'secondary_tileset'):
+        directory = _ts_hdr.get(l.get(role))
+        if directory is None or (directory, attribute_size) in checked_tileset_formats:
+            continue
+        checked_tileset_formats.add((directory, attribute_size))
+        metatiles_size = os.path.getsize(os.path.join(directory, 'metatiles.bin'))
+        expected = metatiles_size // 24 * attribute_size  # three layers of four u16 tiles
+        actual = len(_ts_attr[directory])
+        if actual != expected:
+            err('tileset', f'{directory}: expected {expected} attribute bytes, found {actual}')
 for j in maps.values():
     if not j['name'].endswith('_sinnoh'): continue
     l = _layouts.get(j['layout'])

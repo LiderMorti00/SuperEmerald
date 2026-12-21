@@ -294,13 +294,12 @@ u16 SE_WonderTradeCreate(void)
         level = p->maxLevel;
 
     otId = Random32();
-    CreateMon(mon, species, level, Random32(), OTID_STRUCT_PRESET(otId));
+    CreateMonWithIVs(mon, species, level, Random32(), OTID_STRUCT_PRESET(otId), USE_RANDOM_IVS);
     GiveMonInitialMoveset(mon);
     SetMonData(mon, MON_DATA_OT_NAME, sOtNames[Random() % ARRAY_COUNT(sOtNames)]);
     otGender = Random() % 2;
     SetMonData(mon, MON_DATA_OT_GENDER, &otGender);
     SetMonData(mon, MON_DATA_MET_LOCATION, &metLocation);
-    CalculateMonStats(mon);
     gSeWonderTradeActive = TRUE;
     StringCopy(gStringVar2, GetSpeciesName(species));
     return TRUE;

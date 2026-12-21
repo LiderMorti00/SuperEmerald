@@ -212,12 +212,32 @@ static void ClearRoamerLocationHistory(u32 roamerIndex)
     }
 }
 
+// Older saves can still have the fainted Eon Pokémon in an inactive slot.
+static void RestoreFaintedEonRoamer(u32 index)
+{
+    struct Roamer *roamer = ROAMER(index);
+    enum Species species = VarGet(VAR_ROAMER_POKEMON) == 0 ? SPECIES_LATIAS : SPECIES_LATIOS;
+
+    if (index >= LEGACY_ROAMER_COUNT || roamer->active || roamer->hp != 0 || roamer->level == 0
+     || !FlagGet(FLAG_LATIOS_OR_LATIAS_ROAMING) || roamer->species != species
+     || GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
+        return;
+
+    u32 hpIV = roamer->ivs & MAX_IV_MASK;
+    roamer->hp = (2 * GetSpeciesBaseHP(species) + hpIV) * roamer->level / 100 + roamer->level + 10;
+    roamer->statusA = roamer->statusB = 0;
+    roamer->active = TRUE;
+}
+
 void MoveAllRoamersToOtherLocationSets(void)
 {
     u32 i;
 
     for (i = 0; i < ROAMER_COUNT; i++)
+    {
+        RestoreFaintedEonRoamer(i);
         RoamerMoveToOtherLocationSet(i);
+    }
 }
 
 void MoveAllRoamers(void)
@@ -283,15 +303,6 @@ void SE_StartSinnohRoamer(void)
         GetSetPokedexFlag(SpeciesToNationalPokedexNum(sSinnohRoamers[slot].species), FLAG_SET_SEEN);
         gSpecialVar_Result = TRUE;
         return;
-    }
-}
-
-void SE_ResolveSinnohRoamerBattle(u32 index, u32 outcome)
-{
-    if (outcome == B_OUTCOME_WON || outcome == B_OUTCOME_CAUGHT || outcome == B_OUTCOME_DREW)
-    {
-        FlagSet(sSinnohRoamers[index - LEGACY_ROAMER_COUNT].doneFlag);
-        SetRoamerInactive(index);
     }
 }
 
@@ -436,15 +447,28 @@ bool8 TryStartRoamerEncounter(void)
     return FALSE;
 }
 
-void UpdateRoamerHPStatus(struct Pokemon *mon)
+void SE_ResolveRoamerBattle(u32 index, struct Pokemon *mon, u32 outcome)
 {
+    struct Roamer *roamer = ROAMER(index);
     u32 status = GetMonData(mon, MON_DATA_STATUS);
 
-    ROAMER(gEncounteredRoamerIndex)->hp = GetMonData(mon, MON_DATA_HP);
-    ROAMER(gEncounteredRoamerIndex)->statusA = status;
-    ROAMER(gEncounteredRoamerIndex)->statusB = status >> 8;
+    roamer->hp = GetMonData(mon, MON_DATA_HP);
+    if (outcome == B_OUTCOME_CAUGHT)
+    {
+        if (index >= LEGACY_ROAMER_COUNT)
+            FlagSet(sSinnohRoamers[index - LEGACY_ROAMER_COUNT].doneFlag);
+        SetRoamerInactive(index);
+        return;
+    }
 
-    RoamerMoveToOtherLocationSet(gEncounteredRoamerIndex);
+    if (roamer->hp == 0)
+    {
+        roamer->hp = GetMonData(mon, MON_DATA_MAX_HP);
+        status = 0;
+    }
+    roamer->statusA = status;
+    roamer->statusB = status >> 8;
+    RoamerMoveToOtherLocationSet(index);
 }
 
 void SetRoamerInactive(u32 roamerIndex)

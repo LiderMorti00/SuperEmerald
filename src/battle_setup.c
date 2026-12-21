@@ -4,6 +4,7 @@ void SE_CountCompletedBattle(void);
 #include "data.h"
 #include "main.h"
 #include "battle.h"
+#include "battle_ai_util.h"
 #include "battle_frontier.h"
 #include "battle_pike.h"
 #include "battle_pyramid.h"
@@ -30,6 +31,7 @@ void SE_CountCompletedBattle(void);
 #include "item.h"
 #include "load_save.h"
 #include "malloc.h"
+#include "party_menu.h"
 #include "metatile_behavior.h"
 #include "mirage_tower.h"
 #include "palette.h"
@@ -452,8 +454,38 @@ void DoStandardWildBattle_Debug(void)
     //TryUpdateGymLeaderRematchFromWild();
 }
 
+static bool32 IsEncounterSacrificeMove(enum Move move)
+{
+    return move == MOVE_LUNAR_DANCE || IsSelfSacrificeEffect(move);
+}
+
+static void ReplaceEncounterSacrificeMoves(void)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_OPPONENT_A][0];
+    const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(GetMonData(mon, MON_DATA_SPECIES));
+    u32 level = GetMonData(mon, MON_DATA_LEVEL);
+
+    for (u32 slot = 0; slot < MAX_MON_MOVES; slot++)
+    {
+        if (!IsEncounterSacrificeMove(GetMonData(mon, MON_DATA_MOVE1 + slot)))
+            continue;
+
+        // Keep the most recent eligible level-up move that is not already known.
+        enum Move replacement = MOVE_NONE;
+        for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END && learnset[i].level <= level; i++)
+        {
+            enum Move move = learnset[i].move;
+            if (learnset[i].level != 0 && !IsEncounterSacrificeMove(move) && !MonKnowsMove(mon, move))
+                replacement = move;
+        }
+        if (replacement != MOVE_NONE)
+            SetMonMoveSlot(mon, replacement, slot);
+    }
+}
+
 void BattleSetup_StartRoamerBattle(void)
 {
+    ReplaceEncounterSacrificeMoves();
     LockPlayerFieldControls();
     FreezeObjectEvents();
     StopPlayerAvatar();
@@ -592,6 +624,7 @@ void StartMarowakBattle(void)
 
 void BattleSetup_StartLatiBattle(void)
 {
+    ReplaceEncounterSacrificeMoves();
     LockPlayerFieldControls();
     gMain.savedCallback = CB2_EndScriptedWildBattle;
     gBattleTypeFlags = BATTLE_TYPE_LEGENDARY;
@@ -604,6 +637,7 @@ void BattleSetup_StartLatiBattle(void)
 
 void BattleSetup_StartLegendaryBattle(void)
 {
+    ReplaceEncounterSacrificeMoves();
     LockPlayerFieldControls();
     gMain.savedCallback = CB2_EndScriptedWildBattle;
     gBattleTypeFlags = BATTLE_TYPE_LEGENDARY;

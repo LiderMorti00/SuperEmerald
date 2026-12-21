@@ -121,9 +121,9 @@ static const union AnimCmd *const sIconAnims[] = {sIdle, sSelected};
 
 static const struct WindowTemplate sWindows[USM_WINDOW_COUNT] = {
     [USM_LABEL] = {.bg = 0, .tilemapLeft = 0, .tilemapTop = 11, .width = 7, .height = 2, .paletteNum = USM_BG_PALETTE, .baseBlock = 0xb0},
-    [USM_CLOCK] = {.bg = 0, .tilemapLeft = 19, .tilemapTop = 11, .width = 11, .height = 2, .paletteNum = USM_BG_PALETTE, .baseBlock = 0xbe},
-    [USM_HINT] = {.bg = 0, .tilemapLeft = 0, .tilemapTop = 18, .width = 8, .height = 2, .paletteNum = USM_BG_PALETTE, .baseBlock = 0xd4},
-    [USM_INFO] = {.bg = 0, .tilemapLeft = 24, .tilemapTop = 18, .width = 6, .height = 2, .paletteNum = USM_BG_PALETTE, .baseBlock = 0xe4},
+    [USM_CLOCK] = {.bg = 0, .tilemapLeft = 15, .tilemapTop = 11, .width = 15, .height = 2, .paletteNum = USM_BG_PALETTE, .baseBlock = 0xbe},
+    [USM_HINT] = {.bg = 0, .tilemapLeft = 0, .tilemapTop = 18, .width = 8, .height = 2, .paletteNum = USM_BG_PALETTE, .baseBlock = 0xdc},
+    [USM_INFO] = {.bg = 0, .tilemapLeft = 24, .tilemapTop = 18, .width = 6, .height = 2, .paletteNum = USM_BG_PALETTE, .baseBlock = 0xec},
 };
 
 struct UsmState
@@ -252,9 +252,15 @@ static void DrawClock(void)
         [WEEKDAY_THU] = COMPOUND_STRING("Thu"), [WEEKDAY_FRI] = COMPOUND_STRING("Fri"),
         [WEEKDAY_SAT] = COMPOUND_STRING("Sat"),
     };
+    static const u8 *const sPeriods[TIMES_OF_DAY_COUNT] = {
+        [TIME_MORNING] = COMPOUND_STRING(" Morning"),
+        [TIME_DAY] = COMPOUND_STRING(" Day"),
+        [TIME_EVENING] = COMPOUND_STRING(" Evening"),
+        [TIME_NIGHT] = COMPOUND_STRING(" Night"),
+    };
     u8 day;
     enum Weekday weekday;
-    u8 buffer[24];
+    u8 buffer[32];
     u8 *end = buffer;
     RtcCalcLocalTime();
     if (RtcGetCalendarDate(&day, &weekday))
@@ -265,6 +271,7 @@ static void DrawClock(void)
         end = StringCopy(end, COMPOUND_STRING(", "));
     }
     FormatDecimalTimeWithoutSeconds(end, gLocalTime.hours, gLocalTime.minutes, TRUE);
+    StringCopy(end + StringLength(end), sPeriods[GetTimeOfDay()]);
     PrintWindow(USM_CLOCK, buffer, -1);
 }
 
