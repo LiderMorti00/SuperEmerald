@@ -67,6 +67,9 @@ GoldenrodCity_FlowerShop_Mints::
 	.2byte ITEM_RELAXED_MINT
 	.2byte ITEM_SASSY_MINT
 	.2byte ITEM_TIMID_MINT
+	.2byte ITEM_TART_APPLE
+	.2byte ITEM_SWEET_APPLE
+	.2byte ITEM_SYRUPY_APPLE
 	pokemartlistend
 
 GoldenrodCity_FlowerShop_EventScript_MintClerkNotReady::

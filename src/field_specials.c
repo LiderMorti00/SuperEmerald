@@ -2475,7 +2475,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_BF_EXCHANGE_CORNER_HOLD_ITEM_VENDOR:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 10;
+        task->tNumItems = 16;
         task->tLeft = 14;
         task->tTop = 1;
         task->tWidth = 15;
@@ -2639,6 +2639,12 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         COMPOUND_STRING("KING'S ROCK{CLEAR_TO 94}64BP"),
         COMPOUND_STRING("FOCUS BAND{CLEAR_TO 94}64BP"),
         COMPOUND_STRING("SCOPE LENS{CLEAR_TO 94}64BP"),
+        COMPOUND_STRING("FLAME ORB{CLEAR_TO 94}48BP"),
+        COMPOUND_STRING("TOXIC ORB{CLEAR_TO 94}48BP"),
+        COMPOUND_STRING("LIFE ORB{CLEAR_TO 94}64BP"),
+        COMPOUND_STRING("WIDE LENS{CLEAR_TO 94}48BP"),
+        COMPOUND_STRING("ROCKY HELMET{CLEAR_TO 94}64BP"),
+        COMPOUND_STRING("FOCUS SASH{CLEAR_TO 94}48BP"),
         gText_Exit
     },
     [SCROLL_MULTI_BERRY_POWDER_VENDOR] =
