@@ -10,8 +10,8 @@ LostTower_2F_EventScript_Oliver::
 LostTower_2F_Text_OliverPost::
 	.string "I had to come to the Lost Tower on a\n"
 	.string "dare…\p"
-	.string "I have to go to the top and use DEFOG\n"
-	.string "there…$"
+	.string "I promised I'd make it all the way\n"
+	.string "to the top…$"
 
 LostTower_2F_Text_OliverDefeat::
 	.string "Hey… You're no ghost…$"
