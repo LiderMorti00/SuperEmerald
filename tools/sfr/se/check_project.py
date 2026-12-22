@@ -646,10 +646,16 @@ for j in maps.values():
             err('warp', f"{j['name']}: shop/Center warp at ({x},{y}) overlaps a sign")
 
 # Sinnoh stairs that are plain floor tiles (normal/cave/grass behaviors below 0x0D, passable) never fire their warp: the
-# player walks over them. Galactic HQ and Lost Tower had such stairs. They need a coord trigger
+# player walks over them. Galactic HQ had such stairs. They need a coord trigger
 # on the tile that runs `warp`. The Pokemon League room entrances are arrival points only
 # (no way back during the League run), so warp 0 of those rooms is allowed. The Iceberg Ruins
 # entrance (sign script) and the Hall of Origin warp (altar script) are entered by script.
+# Lost Tower's holes drop the player onto ordinary floor on the level below.
+lost_tower_drop_landings = {
+    'LostTower_1F_sinnoh': {(11, 9)},
+    'LostTower_2F_sinnoh': {(10, 12), (6, 12)},
+    'LostTower_3F_sinnoh': {(9, 10), (1, 12)},
+}
 for j in maps.values():
     if not j['name'].endswith('_sinnoh') or not j.get('warp_events') or (_inc is not None and j['name'] not in _inc): continue
     l = _layouts.get(j['layout'])
@@ -662,6 +668,7 @@ for j in maps.values():
         if not (0 <= x < W and 0 <= y < l['height']) or (x, y) in trig: continue
         if i == 0 and re.match(r'PokemonLeague_\w+Room_sinnoh$', j['name']): continue
         if w['dest_map'] in ('MAP_ICEBERG_RUINS_SINNOH', 'MAP_HALL_OF_ORIGIN_SINNOH'): continue
+        if (x, y) in lost_tower_drop_landings.get(j['name'], ()): continue
         v = int.from_bytes(blk[(y * W + x) * 2:(y * W + x) * 2 + 2], 'little'); mt = v & 0x3ff
         a = pa[mt * 2:mt * 2 + 2] if mt < 512 else sa[(mt - 512) * 2:(mt - 512) * 2 + 2]
         if a and a[0] < 0x0D and not (v >> 10) & 3:

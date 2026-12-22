@@ -38,15 +38,3 @@ LostTower_3F_Text_KirbyIntro::
 	.string "Galactic did it…\p"
 	.string "Ever since, I've never forgiven their\n"
 	.string "faces…$"
-
-@ Super Emerald: these stairs are plain cave floor in the Sinnoh tileset, so their warps never
-@ fired (the upper floors could not be reached by them). A trigger on the stairs warps instead.
-LostTower_3F_EventScript_SEStairs2::
-	warp MAP_LOST_TOWER_4F_SINNOH, 2
-	waitstate
-	end
-
-LostTower_3F_EventScript_SEStairs3::
-	warp MAP_LOST_TOWER_4F_SINNOH, 3
-	waitstate
-	end

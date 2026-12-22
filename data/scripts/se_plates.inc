@@ -55,19 +55,15 @@ SE_EventScript_PlatesResonate::
 	goto_if_set FLAG_SE_PLATES_REWARD, Common_EventScript_NopReturn
 	special SE_CountPlates
 	goto_if_ne VAR_0x8004, TRUE, Common_EventScript_NopReturn
-	checkitemspace ITEM_ADAMANT_CRYSTAL
-	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_PlatesResonateNoRoom
-	checkitemspace ITEM_LUSTROUS_GLOBE
-	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_PlatesResonateNoRoom
-	checkitemspace ITEM_GRISEOUS_CORE
+	specialvar VAR_RESULT, SE_CanReceivePlatesRewards
 	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_PlatesResonateNoRoom
 	playse SE_M_HEAL_BELL
 	msgbox SE_Text_PlatesResonate, MSGBOX_DEFAULT
 	waitse
-	setflag FLAG_SE_PLATES_REWARD
 	giveitem ITEM_ADAMANT_CRYSTAL
 	giveitem ITEM_LUSTROUS_GLOBE
 	giveitem ITEM_GRISEOUS_CORE
+	setflag FLAG_SE_PLATES_REWARD
 	msgbox SE_Text_PlatesReturned, MSGBOX_DEFAULT
 	return
 
@@ -133,5 +129,6 @@ SE_Text_PlatesReturned:
 
 SE_Text_PlatesNoRoom:
 	.string "The Plates glowed faintly…\n"
-	.string "Make room in your Bag.$"
+	.string "Make room for all three relics\n"
+	.string "in the Items pocket of your Bag.$"
 

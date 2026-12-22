@@ -424,7 +424,7 @@ static void Side_Plates(struct JournalBuilder *b)
     if (FlagGet(FLAG_SE_PLATES_REWARD))
     {
         e->progress = 17;
-        SET(e, "SINNOH · HALL OF ORIGIN", "The Plates answered in the Hall of\nOrigin. Tell Cynthia in Celestic\nTown what happened.");
+        SET(e, "SINNOH · HALL OF ORIGIN", "Have Giratina hold the Griseous\nCore to see its Origin Forme. Tell\nCynthia what happened in the hall.");
         e->status = JOURNAL_STATUS_DONE;
         return;
     }
