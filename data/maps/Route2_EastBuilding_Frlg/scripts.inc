@@ -1,4 +1,4 @@
-.equ REQUIRED_SEEN_MONS, 10
+.equ REQUIRED_CAUGHT_MONS, 10
 
 Route2_EastBuilding_Frlg_MapScripts::
 	.byte 0
@@ -14,14 +14,16 @@ Route2_EastBuilding_EventScript_Aide::
 	specialvar VAR_RESULT, GetFrlgPokedexCount
 	buffernumberstring STR_VAR_3, VAR_0x8006
 	call Route2_EastBuilding_EventScript_GetAideRequestInfo
-	goto_if_lt VAR_0x8006, REQUIRED_SEEN_MONS, Aide_EventScript_HaventCaughtEnough
+	goto_if_lt VAR_0x8006, REQUIRED_CAUGHT_MONS, Aide_EventScript_HaventCaughtEnough
 	msgbox Route2_EastBuilding_Text_GreatHereYouGo
 	@ Super Emerald: HMs are only found in Hoenn; the aide gives an Everstone instead of HM05
 	checkitemspace ITEM_EVERSTONE
 	goto_if_eq VAR_RESULT, FALSE, Aide_EventScript_NoRoomForItem
 	giveitem ITEM_EVERSTONE
+	goto_if_eq VAR_RESULT, FALSE, Route2_EastBuilding_EventScript_AideEnd
 	setflag FLAG_GOT_HM05
 	msgbox Route2_EastBuilding_Text_ExplainHM05
+Route2_EastBuilding_EventScript_AideEnd::
 	release
 	end
 
@@ -31,7 +33,7 @@ Route2_EastBuilding_EventScript_AlreadyGotHM05::
 	end
 
 Route2_EastBuilding_EventScript_GetAideRequestInfo::
-	buffernumberstring STR_VAR_1, REQUIRED_SEEN_MONS
+	buffernumberstring STR_VAR_1, REQUIRED_CAUGHT_MONS
 	bufferitemname STR_VAR_2, ITEM_EVERSTONE
 	return
 
@@ -42,14 +44,14 @@ Route2_EastBuilding_EventScript_Rocker::
 Route2_EastBuilding_Text_GiveHM05IfSeen10Mons::
 	.string "Hello! I help Prof. Oak survey\n"
 	.string "the Pokémon of Kanto.\p"
-	.string "If your Kanto Pokédex has data\n"
-	.string "on ten species, I'm supposed to\l"
+	.string "If you have caught or owned ten\n"
+	.string "Kanto Pokémon, I'm supposed to\l"
 	.string "give you a reward.\p"
 	.string "Prof. Oak entrusted me with\n"
 	.string "an Everstone for you.\p"
 	.string "So, {PLAYER}, let me ask you.\p"
-	.string "Have you gathered data on at least\n"
-	.string "ten kinds of Pokémon?$"
+	.string "Have you caught or owned at least\n"
+	.string "ten kinds of Kanto Pokémon?$"
 
 Route2_EastBuilding_Text_GreatHereYouGo::
 	.string "Great! You have caught or owned\n"

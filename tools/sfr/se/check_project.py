@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Super Emerald: integration checks that the build doesn't catch.
 Run from the repo root:  python3 tools/sfr/se/check_project.py
- - layouts without border size (Porymap with 'Custom Border Size' off)
+ - malformed layout and border binaries or references to nonexistent metatiles
  - heal locations without respawn map/NPC (Porymap with 'Respawn Map/NPC' off)
  - warps to missing or excluded maps, invalid warp ids, and conflicting destinations on the same tile
  - connections to missing maps / not mirrored
@@ -25,7 +25,7 @@ Run from the repo root:  python3 tools/sfr/se/check_project.py
  - walkable cells, reachable from a warp, that draw nothing (the player walks into the void)
  - static wild encounters that stay on the map after they are caught (audit_statics.py)
 """
-import json, re, glob, os, sys
+import json, re, glob, os, struct, sys
 from collections import defaultdict
 
 bad = []
@@ -524,6 +524,7 @@ _layouts = {l['id']: l for l in json.load(open('data/layouts/layouts.json'))['la
 # FRLG layouts read four bytes per attribute. A Porymap save in the Emerald
 # format can halve the file, so the engine reads garbage metatile behaviors.
 checked_tileset_formats = set()
+metatile_counts = {}
 for l in _layouts.values():
     attribute_size = 4 if l.get('layout_version') == 'frlg' else 2
     for role in ('primary_tileset', 'secondary_tileset'):
@@ -532,10 +533,43 @@ for l in _layouts.values():
             continue
         checked_tileset_formats.add((directory, attribute_size))
         metatiles_size = os.path.getsize(os.path.join(directory, 'metatiles.bin'))
-        expected = metatiles_size // 24 * attribute_size  # three layers of four u16 tiles
+        metatile_counts[directory] = metatiles_size // 24  # three layers of four u16 tiles
+        expected = metatile_counts[directory] * attribute_size
         actual = len(_ts_attr[directory])
         if actual != expected:
             err('tileset', f'{directory}: expected {expected} attribute bytes, found {actual}')
+# The renderer indexes the selected tileset directly for map and border cells.
+for layout in _layouts.values():
+    frlg = layout.get('layout_version') == 'frlg'
+    split = 640 if frlg else 512
+    primary, secondary = (_ts_hdr.get(layout[key]) for key in ('primary_tileset', 'secondary_tileset'))
+    if primary not in metatile_counts or secondary not in metatile_counts:
+        continue
+    limits = metatile_counts[primary], metatile_counts[secondary]
+    border_width = layout.get('border_width', 2) if frlg else 2
+    border_height = layout.get('border_height', 2) if frlg else 2
+    for key, width, height in (
+        ('blockdata_filepath', layout['width'], layout['height']),
+        ('border_filepath', border_width, border_height),
+    ):
+        path = layout[key]
+        if not os.path.exists(path):
+            continue  # Reported by the layout path check.
+        expected = 2 * width * height
+        with open(path, 'rb') as binary:
+            cells = binary.read(expected)
+        if len(cells) != expected:
+            err('layout', f'{path}: expected at least {expected} bytes, found {len(cells)}')
+            continue
+        invalid = set()
+        for (cell,) in struct.iter_unpack('<H', cells):
+            tile = cell & 0x3ff
+            if (tile < split and tile >= limits[0]) or (tile >= split and tile - split >= limits[1]):
+                invalid.add(tile)
+        if invalid:
+            metatiles = ', '.join(f'{tile:#05x}' for tile in sorted(invalid))
+            err('layout', f'{path}: nonexistent metatiles {metatiles}')
+
 for j in maps.values():
     if not j['name'].endswith('_sinnoh'): continue
     l = _layouts.get(j['layout'])
