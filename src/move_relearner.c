@@ -562,9 +562,11 @@ static void UIShowMoveList(u8 taskId)
     gSpecialVar_0x8008 = gTasks[taskId].tPartyIndex;
     gSpecialVar_0x8009 = gTasks[taskId].tMove;
     gSpecialVar_0x800A = gTasks[taskId].tCategory;
-    ShowSelectMovePokemonSummaryScreen(gParties[B_TRAINER_PLAYER], gTasks[taskId].tPartyIndex, CB2_InitLearnMoveReturnFromSelectMove, gTasks[taskId].tMove);
-    DestroyTask(taskId);
+    SetVBlankHBlankCallbacksToNull();
+    ClearScheduledBgCopiesToVram();
     FreeMoveRelearnerResources();
+    DestroyTask(taskId);
+    ShowSelectMovePokemonSummaryScreen(gParties[B_TRAINER_PLAYER], gSpecialVar_0x8008, CB2_InitLearnMoveReturnFromSelectMove, gSpecialVar_0x8009);
 }
 
 static void RedrawMoveList(void)
