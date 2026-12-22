@@ -114,11 +114,16 @@ SlateportCity_BattleTentCorridor_EventScript_PauseChallenge::
 	message BattleFrontier_BattleFactoryPreBattleRoom_Text_SavingDataPleaseWait
 	waitmessage
 	slateporttent_save CHALLENGE_STATUS_PAUSED
+	goto_if_eq VAR_RESULT, FALSE, SlateportCity_BattleTentCorridor_EventScript_PauseSaveFailed
 	playse SE_SAVE
 	waitse
 	fadescreen FADE_TO_BLACK
 	frontier_reset
 	end
+
+SlateportCity_BattleTentCorridor_EventScript_PauseSaveFailed::
+	msgbox FallarborTown_BattleTentBattleRoom_Text_PauseSaveFailed, MSGBOX_DEFAULT
+	goto SlateportCity_BattleTentCorridor_EventScript_AskReadyForOpponent
 
 SlateportCity_BattleTentCorridor_EventScript_ResumeChallenge::
 	special SavePlayerParty

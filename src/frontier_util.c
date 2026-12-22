@@ -2546,10 +2546,13 @@ void ClearRankingHallRecords(void)
 #endif //FREE_RECORD_MIXING_HALL_RECORDS
 }
 
-void SaveGameFrontier(void)
+bool32 SaveGameFrontier(void)
 {
     s32 i;
     struct Pokemon *monsParty = AllocZeroed(sizeof(struct Pokemon) * PARTY_SIZE);
+
+    if (monsParty == NULL)
+        return FALSE;
 
     for (i = 0; i < PARTY_SIZE; i++)
         monsParty[i] = gParties[B_TRAINER_PLAYER][i];
@@ -2558,7 +2561,10 @@ void SaveGameFrontier(void)
     bool8 pwtScaled = gSEPwtPartyScaled;
     LoadPlayerParty();
     SetContinueGameWarpStatusToDynamicWarp();
-    TrySavingData(SAVE_LINK);
+    // A suspended challenge is a new continue point. Commit a complete slot
+    // before allowing the script to reset the game.
+    u8 saveType = gSaveBlock2Ptr->frontier.challengeStatus == CHALLENGE_STATUS_PAUSED ? SAVE_NORMAL : SAVE_LINK;
+    bool32 saved = TrySavingData(saveType) == SAVE_STATUS_OK;
     ClearContinueGameWarpStatus2();
     gPartiesCount[B_TRAINER_PLAYER] = i;
     gSEPwtPartyScaled = pwtScaled;
@@ -2567,6 +2573,7 @@ void SaveGameFrontier(void)
         gParties[B_TRAINER_PLAYER][i] = monsParty[i];
 
     Free(monsParty);
+    return saved;
 }
 
 // Frontier Brain functions.

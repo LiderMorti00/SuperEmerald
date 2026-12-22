@@ -10,10 +10,8 @@
 
 #define POKEDEX_AREA_MAP_BG 3
 
-void LoadPokedexAreaMapGfx(void)
+void LoadPokedexAreaMapGfx(enum RegionMapType regionMapType)
 {
-    enum RegionMapType regionMapType = GetRegionMapType(gMapHeader.regionMapSectionId);
-
     SetBgAttribute(POKEDEX_AREA_MAP_BG, BG_ATTR_METRIC, 0);
     DecompressAndCopyTileDataToVram(POKEDEX_AREA_MAP_BG, gRegionMapInfos[regionMapType].dexMapGfx, 0, 0, 0);
     DecompressAndCopyTileDataToVram(POKEDEX_AREA_MAP_BG, gRegionMapInfos[regionMapType].dexMapTilemap, 0, 0, 1);

@@ -118,11 +118,16 @@ VerdanturfTown_BattleTentBattleRoom_EventScript_PauseChallenge::
 	message BattleFrontier_BattlePalaceBattleRoom_Text_SavingData
 	waitmessage
 	verdanturftent_save CHALLENGE_STATUS_PAUSED
+	goto_if_eq VAR_RESULT, FALSE, VerdanturfTown_BattleTentBattleRoom_EventScript_PauseSaveFailed
 	playse SE_SAVE
 	waitse
 	fadescreen FADE_TO_BLACK
 	frontier_reset
 	end
+
+VerdanturfTown_BattleTentBattleRoom_EventScript_PauseSaveFailed::
+	msgbox FallarborTown_BattleTentBattleRoom_Text_PauseSaveFailed, MSGBOX_DEFAULT
+	goto VerdanturfTown_BattleTentBattleRoom_EventScript_AskContinueChallenge
 
 VerdanturfTown_BattleTentBattleRoom_OnWarp:
 	map_script_2 VAR_TEMP_1, 0, VerdanturfTown_BattleTentBattleRoom_EventScript_SetUpObjects
