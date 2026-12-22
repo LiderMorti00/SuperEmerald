@@ -79,8 +79,12 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign4::
 TurnbackCave_GiratinaRoom_Text_PtSign4::
 	.string "It's a portal leading to the Distortion\n"
 	.string "World…\p"
-	.string "It seems to have closed. The way\n"
-	.string "through is shut tight.$"
+	.string "The portal has closed. The way\n"
+	.string "through is shut tight.\p"
+	.string "An inscription says the Griseous\n"
+	.string "Core calls forth Giratina's true form.\p"
+	.string "The plates of the Original One\n"
+	.string "will light the way.$"
 
 
 SE_Coronet_ReadCave:

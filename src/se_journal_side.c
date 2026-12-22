@@ -655,6 +655,8 @@ static void BuildTrickHouseActivity(struct JournalBuilder *b)
 
 void SE_Journal_BuildActivities(struct JournalBuilder *b)
 {
+    bool32 hasDynamaxBand = FlagGet(FLAG_SE_DMAX_GOT_BAND);
+    bool32 sinnohChampion = FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED);
     bool32 frontierKnown = FlagGet(FLAG_SYS_GAME_CLEAR) || FlagGet(FLAG_LANDMARK_BATTLE_FRONTIER);
     bool32 frontierOpen = FlagGet(FLAG_RECEIVED_SS_TICKET) || FlagGet(FLAG_LANDMARK_BATTLE_FRONTIER);
 
@@ -708,11 +710,13 @@ void SE_Journal_BuildActivities(struct JournalBuilder *b)
              COMPOUND_STRING("Sinnoh's Safari Zone. Look for rare\nPokémon in the mud with Safari\nBalls."),
              FlagGet(FLAG_SE_VISITED_PASTORIA_CITY_SINNOH), TRUE);
     Activity(b, COMPOUND_STRING("Battle Tower"), COMPOUND_STRING("SINNOH · FIGHT AREA"),
-             COMPOUND_STRING("Win streaks of battles, singles or\ndoubles, and a Dynamax Challenge\nwith its own record."),
+             hasDynamaxBand ? COMPOUND_STRING("Build win streaks in Singles,\nDoubles or the Dynamax Challenge.")
+                            : COMPOUND_STRING("Build win streaks in Singles or\nDoubles. The Dynamax Challenge\nrequires the Dynamax Band."),
              FlagGet(FLAG_SE_VISITED_FIGHT_AREA_SINNOH), TRUE);
     Activity(b, COMPOUND_STRING("Battle Park"), COMPOUND_STRING("SINNOH · FIGHT AREA"),
-             FlagGet(FLAG_SE_DMAX_GOT_BAND) ? COMPOUND_STRING("Dynamax battles with Hop and Leon,\nnext to the Battle Tower.")
-                                            : COMPOUND_STRING("The park next to the Battle Tower.\nSomething new may open here after\nthe Sinnoh League."),
-             FlagGet(FLAG_SE_VISITED_FIGHT_AREA_SINNOH), FlagGet(FLAG_SE_DMAX_GOT_BAND));
+             hasDynamaxBand ? COMPOUND_STRING("Dynamax battles with Hop and Leon,\nnext to the Battle Tower.")
+                            : sinnohChampion ? COMPOUND_STRING("Meet Professor Magnolia in the\nFight Area for the Dynamax Band,\nthen look for Hop in the park.")
+                                             : COMPOUND_STRING("The park next to the Battle Tower.\nDynamax battles unlock after\nthe Sinnoh League."),
+             FlagGet(FLAG_SE_VISITED_FIGHT_AREA_SINNOH), TRUE);
     Activity_WonderTrade(b);
 }
