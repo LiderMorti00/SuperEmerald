@@ -154,6 +154,16 @@
       "elevation": 3,
       "item": "ITEM_RED_SHARD",
       "flag": "FLAG_HIDDEN_ITEM_MTCORONET_2F_RED_SHARD"
+    },
+    {
+      "type": "hidden_item",
+      "x": 18,
+      "y": 36,
+      "elevation": 3,
+      "item": "ITEM_CHIMECHITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_CHIMECHITE",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

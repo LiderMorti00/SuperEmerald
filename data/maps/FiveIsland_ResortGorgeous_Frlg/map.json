@@ -200,6 +200,16 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "FiveIsland_ResortGorgeous_EventScript_SelphysHouseSign"
+    },
+    {
+      "type": "hidden_item",
+      "x": 10,
+      "y": 8,
+      "elevation": 3,
+      "item": "ITEM_GOLISOPITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_GOLISOPITE",
+      "quantity": 1,
+      "underfoot": false
     }
   ],
   "region": "REGION_KANTO"

@@ -194,5 +194,16 @@
   ],
   "warp_events": [],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 30,
+      "y": 8,
+      "elevation": 3,
+      "item": "ITEM_SCOVILLAINITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_SCOVILLAINITE",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

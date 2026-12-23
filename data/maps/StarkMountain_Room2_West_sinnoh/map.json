@@ -223,6 +223,16 @@
       "elevation": 3,
       "item": "ITEM_ULTRA_BALL",
       "flag": "FLAG_HIDDEN_ITEM_STARKMOUNTAIN_ROOM2_ULTRA_BALL"
+    },
+    {
+      "type": "hidden_item",
+      "x": 9,
+      "y": 72,
+      "elevation": 3,
+      "item": "ITEM_GLIMMORANITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_GLIMMORANITE",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

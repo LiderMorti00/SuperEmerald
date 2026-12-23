@@ -119,5 +119,16 @@
   ],
   "warp_events": [],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 26,
+      "y": 34,
+      "elevation": 3,
+      "item": "ITEM_BAXCALIBRITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_BAXCALIBRITE",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

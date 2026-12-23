@@ -46,5 +46,16 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 53,
+      "y": 6,
+      "elevation": 3,
+      "item": "ITEM_EXCADRITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_EXCADRITE",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

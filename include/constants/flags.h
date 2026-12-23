@@ -1507,48 +1507,48 @@
 
 #define FLAG_RECEIVED_POKEDEX_FROM_BIRCH            (SYSTEM_FLAGS + 0x84)
 
-#define FLAG_UNUSED_0x8E5                           (SYSTEM_FLAGS + 0x85) // Unused Flag
-#define FLAG_UNUSED_0x8E6                           (SYSTEM_FLAGS + 0x86) // Unused Flag
-#define FLAG_UNUSED_0x8E7                           (SYSTEM_FLAGS + 0x87) // Unused Flag
-#define FLAG_UNUSED_0x8E8                           (SYSTEM_FLAGS + 0x88) // Unused Flag
-#define FLAG_UNUSED_0x8E9                           (SYSTEM_FLAGS + 0x89) // Unused Flag
-#define FLAG_UNUSED_0x8EA                           (SYSTEM_FLAGS + 0x8A) // Unused Flag
-#define FLAG_UNUSED_0x8EB                           (SYSTEM_FLAGS + 0x8B) // Unused Flag
-#define FLAG_UNUSED_0x8EC                           (SYSTEM_FLAGS + 0x8C) // Unused Flag
-#define FLAG_UNUSED_0x8ED                           (SYSTEM_FLAGS + 0x8D) // Unused Flag
-#define FLAG_UNUSED_0x8EE                           (SYSTEM_FLAGS + 0x8E) // Unused Flag
-#define FLAG_UNUSED_0x8EF                           (SYSTEM_FLAGS + 0x8F) // Unused Flag
-#define FLAG_UNUSED_0x8F0                           (SYSTEM_FLAGS + 0x90) // Unused Flag
-#define FLAG_UNUSED_0x8F1                           (SYSTEM_FLAGS + 0x91) // Unused Flag
-#define FLAG_UNUSED_0x8F2                           (SYSTEM_FLAGS + 0x92) // Unused Flag
-#define FLAG_UNUSED_0x8F3                           (SYSTEM_FLAGS + 0x93) // Unused Flag
-#define FLAG_UNUSED_0x8F4                           (SYSTEM_FLAGS + 0x94) // Unused Flag
-#define FLAG_UNUSED_0x8F5                           (SYSTEM_FLAGS + 0x95) // Unused Flag
-#define FLAG_UNUSED_0x8F6                           (SYSTEM_FLAGS + 0x96) // Unused Flag
-#define FLAG_UNUSED_0x8F7                           (SYSTEM_FLAGS + 0x97) // Unused Flag
-#define FLAG_UNUSED_0x8F8                           (SYSTEM_FLAGS + 0x98) // Unused Flag
-#define FLAG_UNUSED_0x8F9                           (SYSTEM_FLAGS + 0x99) // Unused Flag
-#define FLAG_UNUSED_0x8FA                           (SYSTEM_FLAGS + 0x9A) // Unused Flag
-#define FLAG_UNUSED_0x8FB                           (SYSTEM_FLAGS + 0x9B) // Unused Flag
-#define FLAG_UNUSED_0x8FC                           (SYSTEM_FLAGS + 0x9C) // Unused Flag
-#define FLAG_UNUSED_0x8FD                           (SYSTEM_FLAGS + 0x9D) // Unused Flag
-#define FLAG_UNUSED_0x8FE                           (SYSTEM_FLAGS + 0x9E) // Unused Flag
-#define FLAG_UNUSED_0x8FF                           (SYSTEM_FLAGS + 0x9F) // Unused Flag
-#define FLAG_UNUSED_0x900                           (SYSTEM_FLAGS + 0xA0) // Unused Flag
-#define FLAG_UNUSED_0x901                           (SYSTEM_FLAGS + 0xA1) // Unused Flag
-#define FLAG_UNUSED_0x902                           (SYSTEM_FLAGS + 0xA2) // Unused Flag
-#define FLAG_UNUSED_0x903                           (SYSTEM_FLAGS + 0xA3) // Unused Flag
-#define FLAG_UNUSED_0x904                           (SYSTEM_FLAGS + 0xA4) // Unused Flag
-#define FLAG_UNUSED_0x905                           (SYSTEM_FLAGS + 0xA5) // Unused Flag
-#define FLAG_UNUSED_0x906                           (SYSTEM_FLAGS + 0xA6) // Unused Flag
-#define FLAG_UNUSED_0x907                           (SYSTEM_FLAGS + 0xA7) // Unused Flag
-#define FLAG_UNUSED_0x908                           (SYSTEM_FLAGS + 0xA8) // Unused Flag
-#define FLAG_UNUSED_0x909                           (SYSTEM_FLAGS + 0xA9) // Unused Flag
-#define FLAG_UNUSED_0x90A                           (SYSTEM_FLAGS + 0xAA) // Unused Flag
-#define FLAG_UNUSED_0x90B                           (SYSTEM_FLAGS + 0xAB) // Unused Flag
-#define FLAG_UNUSED_0x90C                           (SYSTEM_FLAGS + 0xAC) // Unused Flag
-#define FLAG_UNUSED_0x90D                           (SYSTEM_FLAGS + 0xAD) // Unused Flag
-#define FLAG_UNUSED_0x90E                           (SYSTEM_FLAGS + 0xAE) // Unused Flag
+#define FLAG_SE_HIDDEN_MEGA_ABSOLITE_Z              (SYSTEM_FLAGS + 0x85) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_BARBARACITE             (SYSTEM_FLAGS + 0x86) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_BAXCALIBRITE            (SYSTEM_FLAGS + 0x87) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_CAMERUPTITE             (SYSTEM_FLAGS + 0x88) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_CHANDELURITE            (SYSTEM_FLAGS + 0x89) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_CHIMECHITE              (SYSTEM_FLAGS + 0x8A) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_CLEFABLITE              (SYSTEM_FLAGS + 0x8B) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_CRABOMINITE             (SYSTEM_FLAGS + 0x8C) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_DARKRANITE              (SYSTEM_FLAGS + 0x8D) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_DIANCITE                (SYSTEM_FLAGS + 0x8E) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_DRAGALGITE              (SYSTEM_FLAGS + 0x8F) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_DRAGONINITE             (SYSTEM_FLAGS + 0x90) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_DRAMPANITE              (SYSTEM_FLAGS + 0x91) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_EELEKTROSSITE           (SYSTEM_FLAGS + 0x92) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_EXCADRITE               (SYSTEM_FLAGS + 0x93) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_FALINKSITE              (SYSTEM_FLAGS + 0x94) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_FLOETTITE               (SYSTEM_FLAGS + 0x95) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_FROSLASSITE             (SYSTEM_FLAGS + 0x96) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_GARCHOMPITE_Z           (SYSTEM_FLAGS + 0x97) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_GLIMMORANITE            (SYSTEM_FLAGS + 0x98) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_GOLISOPITE              (SYSTEM_FLAGS + 0x99) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_GOLURKITE               (SYSTEM_FLAGS + 0x9A) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_HAWLUCHANITE            (SYSTEM_FLAGS + 0x9B) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_HEATRANITE              (SYSTEM_FLAGS + 0x9C) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_MAGEARNITE              (SYSTEM_FLAGS + 0x9D) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_MALAMARITE              (SYSTEM_FLAGS + 0x9E) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_MEOWSTICITE             (SYSTEM_FLAGS + 0x9F) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_PYROARITE               (SYSTEM_FLAGS + 0xA0) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_RAICHUNITE_X            (SYSTEM_FLAGS + 0xA1) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_RAICHUNITE_Y            (SYSTEM_FLAGS + 0xA2) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_SCOLIPITE               (SYSTEM_FLAGS + 0xA3) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_SCOVILLAINITE           (SYSTEM_FLAGS + 0xA4) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_SCRAFTINITE             (SYSTEM_FLAGS + 0xA5) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_SHARPEDONITE            (SYSTEM_FLAGS + 0xA6) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_SKARMORITE              (SYSTEM_FLAGS + 0xA7) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_STARAPTITE              (SYSTEM_FLAGS + 0xA8) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_STARMINITE              (SYSTEM_FLAGS + 0xA9) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_TATSUGIRINITE           (SYSTEM_FLAGS + 0xAA) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_VICTREEBELITE           (SYSTEM_FLAGS + 0xAB) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_ZERAORITE               (SYSTEM_FLAGS + 0xAC) // Super Emerald: Mega Stone
+#define FLAG_SE_HIDDEN_MEGA_ZYGARDITE               (SYSTEM_FLAGS + 0xAD) // Super Emerald: Mega Stone
+#define FLAG_SE_RECEIVED_ELM_MEGA_STONES            (SYSTEM_FLAGS + 0xAE) // Super Emerald: Mega Stone
 #define FLAG_UNUSED_0x90F                           (SYSTEM_FLAGS + 0xAF) // Unused Flag
 #define FLAG_UNUSED_0x910                           (SYSTEM_FLAGS + 0xB0) // Unused Flag
 #define FLAG_UNUSED_0x911                           (SYSTEM_FLAGS + 0xB1) // Unused Flag

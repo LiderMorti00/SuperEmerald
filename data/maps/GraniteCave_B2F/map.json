@@ -213,6 +213,16 @@
       "elevation": 3,
       "item": "ITEM_EVERSTONE",
       "flag": "FLAG_HIDDEN_ITEM_GRANITE_CAVE_B2F_EVERSTONE_2"
+    },
+    {
+      "type": "hidden_item",
+      "x": 2,
+      "y": 18,
+      "elevation": 3,
+      "item": "ITEM_DIANCITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_DIANCITE",
+      "quantity": 1,
+      "underfoot": false
     }
   ],
   "region": "REGION_HOENN"

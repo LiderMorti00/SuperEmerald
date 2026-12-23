@@ -35,6 +35,7 @@ SE_J_NewBarkTown_Lab_hns_NewBarkTown_Lab_EventScript_Elm::
 
 @ Super Emerald: after the JOHTO LEAGUE, ELM passes on PROF. BIRCH's message (CANALAVE TICKET)
 NewBarkTown_Lab_EventScript_ElmBirch::
+	call_if_unset FLAG_SE_RECEIVED_ELM_MEGA_STONES, NewBarkTown_Lab_EventScript_ElmMegaStones
 	call_if_eq VAR_SE_ROCKET_QUEST, 0, NewBarkTown_Lab_EventScript_ElmRocket
 	goto_if_set FLAG_SE_RECEIVED_CANALAVE_TICKET, NewBarkTown_Lab_EventScript_ElmTalk
 	msgbox NewBarkTown_Lab_Text_ElmBirch, MSGBOX_DEFAULT
@@ -44,6 +45,38 @@ NewBarkTown_Lab_EventScript_ElmBirch::
 NewBarkTown_Lab_EventScript_ElmRocket::
 	msgbox NewBarkTown_Lab_Text_ElmRocket, MSGBOX_DEFAULT
 	return
+
+@ Super Emerald: Mega Stones for the Johto starters, once per save
+NewBarkTown_Lab_EventScript_ElmMegaStones::
+	msgbox NewBarkTown_Lab_Text_ElmMegaStones, MSGBOX_DEFAULT
+	checkitemspace ITEM_MEGANIUMITE, 1
+	goto_if_eq VAR_RESULT, FALSE, NewBarkTown_Lab_EventScript_ElmMegaStonesNoRoom
+	checkitemspace ITEM_FERALIGITE, 1
+	goto_if_eq VAR_RESULT, FALSE, NewBarkTown_Lab_EventScript_ElmMegaStonesNoRoom
+	giveitem ITEM_MEGANIUMITE
+	giveitem ITEM_FERALIGITE
+	setflag FLAG_SE_RECEIVED_ELM_MEGA_STONES
+	msgbox NewBarkTown_Lab_Text_ElmMegaStonesAfter, MSGBOX_DEFAULT
+	return
+
+NewBarkTown_Lab_EventScript_ElmMegaStonesNoRoom::
+	msgbox NewBarkTown_Lab_Text_ElmMegaStonesNoRoom, MSGBOX_DEFAULT
+	return
+
+NewBarkTown_Lab_Text_ElmMegaStones:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I've been studying Mega\n"
+	.string "Evolution in Johto's first partners.\p"
+	.string "These stones react to Meganium and\n"
+	.string "Feraligatr. I'd like you to have them!$"
+
+NewBarkTown_Lab_Text_ElmMegaStonesAfter:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hold one and use your\n"
+	.string "Mega Ring in battle. Tell me how it\l"
+	.string "goes!$"
+
+NewBarkTown_Lab_Text_ElmMegaStonesNoRoom:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag is full! Make\n"
+	.string "some room and come back to see me.$"
 
 NewBarkTown_Lab_Text_ElmRocket:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} An officer in Goldenrod\n"

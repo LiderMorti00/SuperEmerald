@@ -34,6 +34,11 @@ SE_BPShop_EventScript_PwtMenu::
 	dynmultipush SE_BPShop_Text_Pwt_RING_TARGET, 20
 	dynmultipush SE_BPShop_Text_Pwt_ABILITY_CAPSULE, 21
 	dynmultipush SE_BPShop_Text_Pwt_ABILITY_PATCH, 22
+	dynmultipush SE_BPShop_Text_Pwt_EMBOARITE, 23
+	dynmultipush SE_BPShop_Text_Pwt_CHESNAUGHTITE, 24
+	dynmultipush SE_BPShop_Text_Pwt_DELPHOXITE, 25
+	dynmultipush SE_BPShop_Text_Pwt_GRENINJITE, 26
+	dynmultipush SE_BPShop_Text_Pwt_LUCARIONITE_Z, 27
 	dynmultipush gText_Cancel, 255
 	dynmultistack 14, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	goto_if_eq VAR_RESULT, 0, SE_BPShop_EventScript_Pwt_POWER_WEIGHT
@@ -59,6 +64,11 @@ SE_BPShop_EventScript_PwtMenu::
 	goto_if_eq VAR_RESULT, 20, SE_BPShop_EventScript_Pwt_RING_TARGET
 	goto_if_eq VAR_RESULT, 21, SE_BPShop_EventScript_Pwt_ABILITY_CAPSULE
 	goto_if_eq VAR_RESULT, 22, SE_BPShop_EventScript_Pwt_ABILITY_PATCH
+	goto_if_eq VAR_RESULT, 23, SE_BPShop_EventScript_Pwt_EMBOARITE
+	goto_if_eq VAR_RESULT, 24, SE_BPShop_EventScript_Pwt_CHESNAUGHTITE
+	goto_if_eq VAR_RESULT, 25, SE_BPShop_EventScript_Pwt_DELPHOXITE
+	goto_if_eq VAR_RESULT, 26, SE_BPShop_EventScript_Pwt_GRENINJITE
+	goto_if_eq VAR_RESULT, 27, SE_BPShop_EventScript_Pwt_LUCARIONITE_Z
 	goto SE_BPShop_EventScript_Goodbye
 
 SE_BPShop_EventScript_Pwt_POWER_WEIGHT:
@@ -220,6 +230,46 @@ SE_BPShop_EventScript_Pwt_ABILITY_PATCH:
 
 SE_BPShop_Text_Pwt_ABILITY_PATCH:
 	.string "Ability Patch 48BP$"
+
+SE_BPShop_EventScript_Pwt_EMBOARITE:
+	setvar VAR_0x8009, ITEM_EMBOARITE
+	setvar VAR_0x8008, 48
+	goto SE_BPShop_EventScript_Confirm
+
+SE_BPShop_Text_Pwt_EMBOARITE:
+	.string "Emboarite 48BP$"
+
+SE_BPShop_EventScript_Pwt_CHESNAUGHTITE:
+	setvar VAR_0x8009, ITEM_CHESNAUGHTITE
+	setvar VAR_0x8008, 48
+	goto SE_BPShop_EventScript_Confirm
+
+SE_BPShop_Text_Pwt_CHESNAUGHTITE:
+	.string "Chesnaughtite 48BP$"
+
+SE_BPShop_EventScript_Pwt_DELPHOXITE:
+	setvar VAR_0x8009, ITEM_DELPHOXITE
+	setvar VAR_0x8008, 48
+	goto SE_BPShop_EventScript_Confirm
+
+SE_BPShop_Text_Pwt_DELPHOXITE:
+	.string "Delphoxite 48BP$"
+
+SE_BPShop_EventScript_Pwt_GRENINJITE:
+	setvar VAR_0x8009, ITEM_GRENINJITE
+	setvar VAR_0x8008, 48
+	goto SE_BPShop_EventScript_Confirm
+
+SE_BPShop_Text_Pwt_GRENINJITE:
+	.string "Greninjite 48BP$"
+
+SE_BPShop_EventScript_Pwt_LUCARIONITE_Z:
+	setvar VAR_0x8009, ITEM_LUCARIONITE_Z
+	setvar VAR_0x8008, 48
+	goto SE_BPShop_EventScript_Confirm
+
+SE_BPShop_Text_Pwt_LUCARIONITE_Z:
+	.string "Lucarionite Z 48BP$"
 
 SE_BPShop_EventScript_TowerClerk::
 	lock

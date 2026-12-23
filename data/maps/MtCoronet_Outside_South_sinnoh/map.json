@@ -181,6 +181,16 @@
       "elevation": 3,
       "item": "ITEM_MAX_POTION",
       "flag": "FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_SOUTH_MAX_POTION"
+    },
+    {
+      "type": "hidden_item",
+      "x": 32,
+      "y": 31,
+      "elevation": 3,
+      "item": "ITEM_HAWLUCHANITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_HAWLUCHANITE",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }
