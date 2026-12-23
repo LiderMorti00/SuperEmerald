@@ -99,7 +99,7 @@
       "item": "ITEM_PP_MAX",
       "flag": "FLAG_HIDDEN_ITEM_TWO_ISLAND_CAPE_BRINK_PP_MAX",
       "quantity": 1,
-      "underfoot": false
+      "underfoot": true
     },
     {
       "type": "hidden_item",
