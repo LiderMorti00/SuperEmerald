@@ -329,7 +329,7 @@ static bool8 DrawAreaGlow(void)
     case 3:
         if (!FreeTempTileDataBuffersIfPossible())
         {
-            CpuCopy32(sAreaGlow_Pal, &gPlttBufferUnfaded[BG_PLTT_ID(GLOW_PALETTE)], sizeof(sAreaGlow_Pal));
+            LoadPalette(sAreaGlow_Pal, BG_PLTT_ID(GLOW_PALETTE), sizeof(sAreaGlow_Pal));
             sPokedexAreaScreen->drawAreaGlowState++;
         }
         return TRUE;
@@ -1018,6 +1018,7 @@ static void Task_HandlePokedexAreaScreenInput(u8 taskId)
 
 static void ResetPokedexAreaMapBg(void)
 {
+    HideBg(3);
     SetBgAttribute(3, BG_ATTR_CHARBASEINDEX, 0);
     SetBgAttribute(3, BG_ATTR_PALETTEMODE, 0);
 }

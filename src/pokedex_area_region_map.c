@@ -12,14 +12,17 @@
 
 void LoadPokedexAreaMapGfx(enum RegionMapType regionMapType)
 {
+    const struct RegionMapInfo *map = &gRegionMapInfos[regionMapType];
+
     SetBgAttribute(POKEDEX_AREA_MAP_BG, BG_ATTR_METRIC, 0);
-    DecompressAndCopyTileDataToVram(POKEDEX_AREA_MAP_BG, gRegionMapInfos[regionMapType].dexMapGfx, 0, 0, 0);
-    DecompressAndCopyTileDataToVram(POKEDEX_AREA_MAP_BG, gRegionMapInfos[regionMapType].dexMapTilemap, 0, 0, 1);
+    DecompressAndCopyTileDataToVram(POKEDEX_AREA_MAP_BG, map->dexMapGfx, 0, 0, 0);
+    DecompressAndCopyTileDataToVram(POKEDEX_AREA_MAP_BG, map->dexMapTilemap, 0, 0, 1);
 
     ChangeBgX(POKEDEX_AREA_MAP_BG, 0, BG_COORD_SET);
     ChangeBgY(POKEDEX_AREA_MAP_BG, 0, BG_COORD_SET);
     SetBgAttribute(POKEDEX_AREA_MAP_BG, BG_ATTR_PALETTEMODE, 1);
-    CpuCopy32(gRegionMapInfos[regionMapType].dexMapPalette, &gPlttBufferUnfaded[BG_PLTT_ID(7)], gRegionMapInfos[regionMapType].dexMapPaletteSize);
+    // L/R refresh the map without a palette fade. Update the displayed colors too.
+    LoadPalette(map->dexMapPalette, BG_PLTT_ID(7), map->dexMapPaletteSize);
 }
 
 bool32 TryShowPokedexAreaMap(void)

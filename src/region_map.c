@@ -364,6 +364,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapSinnoh_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapSinnoh_Pal),
         .regionMapPalette = sRegionMapSinnoh_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapSinnoh_Pal),
         .regionMapGfx = sRegionMapSinnoh_Gfx,
         .regionMapTilemap = sRegionMapSinnoh_Tilemap,
     },
@@ -374,6 +375,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapJohto_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapJohto_Pal),
         .regionMapPalette = sRegionMapJohtoKanto_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapJohtoKanto_Pal),
         .regionMapGfx = sRegionMapJohtoKanto_Gfx,
         .regionMapTilemap = sRegionMapJohtoKanto_Tilemap,
     },
@@ -384,6 +386,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMap_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMap_Pal),
         .regionMapPalette = sRegionMapBg_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapBg_Pal),
         .regionMapGfx = sRegionMapBg_GfxLZ,
         .regionMapTilemap = sRegionMapBg_TilemapLZ,
     },
@@ -394,6 +397,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapKanto_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapKanto_Pal),
         .regionMapPalette = sRegionMapJohtoKanto_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapJohtoKanto_Pal),
         .regionMapGfx = sRegionMapJohtoKanto_Gfx,
         .regionMapTilemap = sRegionMapJohtoKanto_Tilemap,
     },
@@ -404,6 +408,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapSevii123_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapSevii123_Pal),
         .regionMapPalette = sRegionMapSevii123_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapSevii123_Pal),
         .regionMapGfx = sRegionMapSevii123_Gfx,
         .regionMapTilemap = sRegionMapSevii123_Tilemap,
     },
@@ -414,6 +419,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapSevii45_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapSevii45_Pal),
         .regionMapPalette = sRegionMapSevii45_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapSevii45_Pal),
         .regionMapGfx = sRegionMapSevii45_Gfx,
         .regionMapTilemap = sRegionMapSevii45_Tilemap,
     },
@@ -424,6 +430,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapSevii67_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapSevii67_Pal),
         .regionMapPalette = sRegionMapSevii67_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapSevii67_Pal),
         .regionMapGfx = sRegionMapSevii67_Gfx,
         .regionMapTilemap = sRegionMapSevii67_Tilemap,
     },
@@ -1249,8 +1256,9 @@ bool8 LoadRegionMapGfx(void)
         regionMapType = GetDisplayedRegionMapType();
         if (sRegionMap->bgManaged)
         {
-            if (!FreeTempTileDataBuffersIfPossible())
-                DecompressAndCopyTileDataToVram(sRegionMap->bgNum, gRegionMapInfos[regionMapType].regionMapTilemap, 0, 0, 1);
+            if (FreeTempTileDataBuffersIfPossible())
+                return TRUE;
+            DecompressAndCopyTileDataToVram(sRegionMap->bgNum, gRegionMapInfos[regionMapType].regionMapTilemap, 0, 0, 1);
         }
         else
         {
@@ -1258,10 +1266,16 @@ bool8 LoadRegionMapGfx(void)
         }
         break;
     case 2:
+    {
+        if (sRegionMap->bgManaged && FreeTempTileDataBuffersIfPossible())
+            return TRUE;
         regionMapType = GetDisplayedRegionMapType();
-        if (!FreeTempTileDataBuffersIfPossible())
-            LoadPalette(gRegionMapInfos[regionMapType].regionMapPalette, BG_PLTT_ID(7), 3 * PLTT_SIZE_4BPP);
+        const struct RegionMapInfo *map = &gRegionMapInfos[regionMapType];
+        LoadPalette(map->regionMapPalette, BG_PLTT_ID(7), map->regionMapPaletteSize);
+        if (map->regionMapPaletteSize < 3 * PLTT_SIZE_4BPP)
+            FillPalette(0, BG_PLTT_ID(7) + map->regionMapPaletteSize / sizeof(u16), 3 * PLTT_SIZE_4BPP - map->regionMapPaletteSize);
         break;
+    }
     case 3:
         DecompressDataWithHeaderWram(sRegionMapCursorSmallGfxLZ, sRegionMap->cursorSmallImage);
         break;

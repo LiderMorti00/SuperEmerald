@@ -19,6 +19,7 @@
 #include "constants/layouts.h"
 #include "constants/metatile_behaviors.h"
 #include "constants/metatile_behaviors_frlg.h"
+#include "constants/metatile_labels.h"
 #include "wild_encounter.h"
 
 struct ConnectionFlags
@@ -577,6 +578,7 @@ static void LoadSavedMapView(void)
     s32 x, y;
     u16 *mapView;
     s32 width;
+    bool32 isFrlg = gMapHeader.mapLayout->isFrlg;
     mapView = gSaveBlock1Ptr->mapView;
     if (SavedMapViewIsEmpty())
         return;
@@ -605,8 +607,19 @@ static void LoadSavedMapView(void)
 
         for (j = x; j < x + MAP_OFFSET_W; j++)
         {
-            if (!SkipCopyingMetatileFromSavedMap(&sBackupMapData[j + width * i], width, yMode))
-                sBackupMapData[j + width * i] = *mapView;
+            u16 *tile = &sBackupMapData[j + width * i];
+            u16 savedTile = UNPACK_METATILE(*mapView);
+
+            // Older saves can contain an Emerald TV metatile over a FRLG television.
+            if (isFrlg
+             && (savedTile == METATILE_Building_TV_On || savedTile == METATILE_Building_TV_Off)
+             && MapGridGetMetatileBehaviorAt(j, i) == MB_TELEVISION)
+            {
+                mapView++;
+                continue;
+            }
+            if (!SkipCopyingMetatileFromSavedMap(tile, width, yMode))
+                *tile = *mapView;
             mapView++;
         }
     }
