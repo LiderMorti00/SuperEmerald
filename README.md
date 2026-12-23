@@ -33,6 +33,7 @@ The PokéNav has a **Travel Journal** (JOURNAL in its menu). It opens on your NE
 - Wild Pokémon, levels and trainer teams from Omega Ruby and Alpha Sapphire (both versions).
 - Wallace is the Sootopolis Gym Leader, Steven is the Champion and Juan is a Contest coordinator in Lilycove.
 - Steven gives the Mega Ring outside the Petalburg Gym after you beat Norman.
+- Every Mega Stone can be obtained. Most are hidden where their Pokémon live, Prof. Elm gives Meganiumite and Feraligite after the Johto League, and the PWT exchange counter sells Emboarite, Chesnaughtite, Delphoxite, Greninjite and Lucarionite Z for 48 BP. Full list: [docs/se/mega_stones.md](docs/se/mega_stones.md).
 
 **Hoenn postgame**
 - Norman gives the Johto Ticket. Prof. Birch gives a Johto starter (level 45, holding an Everstone).
