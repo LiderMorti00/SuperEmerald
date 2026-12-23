@@ -708,12 +708,12 @@ static void LegendCounter(struct JournalBuilder *b, const u8 *title, const u8 *p
     e->progress = caught;
     if (caught >= total)
     {
-        e->text = COMPOUND_STRING("Every legendary Pokémon met in this\nregion is in your Pokédex.");
+        e->text = COMPOUND_STRING("You've caught every Pokémon on this\nregion's Journal list.");
         e->status = JOURNAL_STATUS_DONE;
     }
     else
     {
-        e->text = COMPOUND_STRING("Legendary and mythical Pokémon wait\nin far corners of this region. The\nPokédex counts those you caught.");
+        e->text = COMPOUND_STRING("The Journal has a list for each\nregion. It counts caught entries in\nyour Pokédex, wherever they were\ncaught.");
     }
 }
 

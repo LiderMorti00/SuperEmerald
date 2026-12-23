@@ -2433,29 +2433,32 @@ bool32 SE_RefreshSavedMapObjects(void)
         return TRUE;
     }
 
-    u16 movedPickupFlag = 0;
+    u16 movedObjectFlag = 0;
     switch (map)
     {
+    case MAP_BELLCHIME_TRAIL_HNS:
+        movedObjectFlag = FLAG_SE_LEG_PECHARUNT;
+        break;
     case MAP_AMITY_SQUARE_SINNOH:
-        movedPickupFlag = FLAG_ITEM_AMITYSQUARE_TM43;
+        movedObjectFlag = FLAG_ITEM_AMITYSQUARE_TM43;
         break;
     case MAP_ROUTE204_SINNOH:
-        movedPickupFlag = FLAG_SN_ITEM_ROUTE_110_RARE_CANDY;
+        movedObjectFlag = FLAG_SN_ITEM_ROUTE_110_RARE_CANDY;
         break;
     case MAP_ROUTE207_SINNOH:
-        movedPickupFlag = FLAG_SN_ITEM_GRANITE_CAVE_B2F_RARE_CANDY;
+        movedObjectFlag = FLAG_SN_ITEM_GRANITE_CAVE_B2F_RARE_CANDY;
         break;
     case MAP_ROUTE210_NORTH_SINNOH:
-        movedPickupFlag = FLAG_ITEM_SN_ROUTE210_NORTH_TM30;
+        movedObjectFlag = FLAG_ITEM_SN_ROUTE210_NORTH_TM30;
         break;
     case MAP_ROUTE225_SINNOH:
-        movedPickupFlag = FLAG_SN_ITEM_ROUTE_121_REVIVE;
+        movedObjectFlag = FLAG_SN_ITEM_ROUTE_121_REVIVE;
         break;
     case MAP_STARK_MOUNTAIN_ROOM2_EAST_SINNOH:
-        movedPickupFlag = FLAG_ITEM_STARKMOUNTAIN_ROOM2_MAX_ELIXIR;
+        movedObjectFlag = FLAG_ITEM_STARKMOUNTAIN_ROOM2_MAX_ELIXIR;
         break;
     }
-    if (movedPickupFlag != 0 || map == MAP_ROUTE206_SINNOH)
+    if (movedObjectFlag != 0 || map == MAP_ROUTE206_SINNOH)
     {
         // Refresh the moved objects when Continue loads a save made before the update.
         for (u32 i = 0; i < events->objectEventCount && i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
@@ -2467,9 +2470,9 @@ bool32 SE_RefreshSavedMapObjects(void)
             if (saved->localId != rom->localId || saved->graphicsId != rom->graphicsId
              || (saved->x == rom->x && saved->y == rom->y && saved->elevation == rom->elevation))
                 continue;
-            if (movedPickupFlag != 0)
+            if (movedObjectFlag != 0)
             {
-                if (rom->flagId != movedPickupFlag)
+                if (rom->flagId != movedObjectFlag)
                     continue;
             }
             else if (rom->graphicsId != OBJ_EVENT_GFX_CYCLING_TRIATHLETE_F || rom->y != 49)
