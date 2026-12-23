@@ -68,8 +68,7 @@ SnowpointCity_Text_PtNpc3_0::
 	.string "Your scarf looks nice and warm. I wish I\n"
 	.string "had one like it.$"
 
-@ Super Emerald: she stands in front of the right half of the temple door. After letting the
-@ player pass she steps aside (once per visit), so the door is clear on both tiles.
+@ Move off the right approach to the temple. If the player is to her right, step south.
 SnowpointCity_EventScript_PtNpc4::
 	lock
 	faceplayer
@@ -78,15 +77,15 @@ SnowpointCity_EventScript_PtNpc4::
 	goto_if_set FLAG_TEMP_1, SnowpointCity_EventScript_PtNpc4End
 	setflag FLAG_TEMP_1
 	getplayerxy VAR_0x8004, VAR_0x8005
-	goto_if_ge VAR_0x8004, 18, SnowpointCity_EventScript_PtNpc4StepLeft
+	goto_if_ge VAR_0x8004, 18, SnowpointCity_EventScript_PtNpc4StepDown
 	applymovement VAR_LAST_TALKED, SnowpointCity_Movement_PtNpc4StepRight
 	waitmovement 0
 SnowpointCity_EventScript_PtNpc4End::
 	release
 	end
 
-SnowpointCity_EventScript_PtNpc4StepLeft::
-	applymovement VAR_LAST_TALKED, SnowpointCity_Movement_PtNpc4StepLeft
+SnowpointCity_EventScript_PtNpc4StepDown::
+	applymovement VAR_LAST_TALKED, SnowpointCity_Movement_PtNpc4StepDown
 	waitmovement 0
 	release
 	end
@@ -96,9 +95,9 @@ SnowpointCity_Movement_PtNpc4StepRight:
 	face_left
 	step_end
 
-SnowpointCity_Movement_PtNpc4StepLeft:
-	walk_left
-	face_right
+SnowpointCity_Movement_PtNpc4StepDown:
+	walk_down
+	face_up
 	step_end
 
 SnowpointCity_Text_PtNpc4::

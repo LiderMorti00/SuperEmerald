@@ -67,6 +67,12 @@
 #define FLAG_SE_VISITED_RESORT_AREA_SINNOH       0x3231
 #define FLAG_SN_BG_WELCOMED                      0x3232 // the Battleground expert has welcomed the player
 
+#define FLAG_SE_VISITED_IRON_ISLAND_SINNOH 0x3238
+
+#define FLAG_SE_VISITED_FULLMOON_ISLAND_SINNOH 0x3239
+
+#define FLAG_SE_VISITED_NEWMOON_ISLAND_SINNOH 0x323A
+
 // Daily rematches: Gym Leaders of Kanto and Johto at the Saffron Dojo, and the two Leagues.
 // Cleared every day in DoDailyEvents (src/clock.c).
 #define FLAG_DAILY_SE_DOJO_BROCK                 0x3240

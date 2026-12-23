@@ -46,7 +46,7 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign1::
 
 TurnbackCave_GiratinaRoom_Text_PtSign1::
 	.string "This is…\p"
-	.string "That where life sparkles… That where\n"
+	.string "Where life sparkles… Where\n"
 	.string "life has faded…\p"
 	.string "A place where two worlds overlap…$"
 
@@ -57,7 +57,7 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign2::
 
 TurnbackCave_GiratinaRoom_Text_PtSign2::
 	.string "This is…\p"
-	.string "That where life sparkles… That where\n"
+	.string "Where life sparkles… Where\n"
 	.string "life has faded…\p"
 	.string "A place where two worlds overlap…$"
 
@@ -68,7 +68,7 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign3::
 
 TurnbackCave_GiratinaRoom_Text_PtSign3::
 	.string "This is…\p"
-	.string "That where life sparkles… That where\n"
+	.string "Where life sparkles… Where\n"
 	.string "life has faded…\p"
 	.string "A place where two worlds overlap…$"
 
