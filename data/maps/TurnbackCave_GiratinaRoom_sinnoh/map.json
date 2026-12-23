@@ -15,7 +15,6 @@
   "connections": null,
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_MON_GIRATINA_ALTERED",
       "x": 12,
       "y": 14,
@@ -29,7 +28,6 @@
       "flag": "FLAG_SN_HIDE_GIRATINA"
     },
     {
-      "type": "object",
       "local_id": "LOCALID_SN_GRISEOUS",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 11,
