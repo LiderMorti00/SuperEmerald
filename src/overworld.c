@@ -1679,6 +1679,10 @@ bool8 IsMapTypeOutdoors(enum MapType mapType)
 
 bool8 Overworld_MapTypeAllowsTeleportAndFly(enum MapType mapType)
 {
+    if (gMapHeader.regionMapSectionId == MAPSEC_FULLMOON_ISLAND
+     || gMapHeader.regionMapSectionId == MAPSEC_NEWMOON_ISLAND)
+        return FALSE;
+
     if (mapType == MAP_TYPE_ROUTE
      || mapType == MAP_TYPE_TOWN
      || mapType == MAP_TYPE_OCEAN_ROUTE

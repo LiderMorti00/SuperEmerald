@@ -631,22 +631,6 @@
       "y": 22,
       "respawn_map": "MAP_CANALAVE_CITY_POKEMON_CENTER_1F_SINNOH",
       "respawn_npc": "LOCALID_CANALAVE_CITY_NURSE"
-    },
-    {
-      "id": "HEAL_LOCATION_FULLMOON_ISLAND_SINNOH",
-      "map": "MAP_FULLMOON_ISLAND_SINNOH",
-      "x": 8,
-      "y": 20,
-      "respawn_map": "MAP_CANALAVE_CITY_POKEMON_CENTER_1F_SINNOH",
-      "respawn_npc": "LOCALID_CANALAVE_CITY_NURSE"
-    },
-    {
-      "id": "HEAL_LOCATION_NEWMOON_ISLAND_SINNOH",
-      "map": "MAP_NEWMOON_ISLAND_SINNOH",
-      "x": 23,
-      "y": 20,
-      "respawn_map": "MAP_CANALAVE_CITY_POKEMON_CENTER_1F_SINNOH",
-      "respawn_npc": "LOCALID_CANALAVE_CITY_NURSE"
     }
   ]
 }
