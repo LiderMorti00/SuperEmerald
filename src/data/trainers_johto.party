@@ -1,7 +1,7 @@
 === TRAINER_JOEY_HNS ===
 Name: Joey
 Class: Youngster Frlg
-Pic: Youngster Frlg
+Pic: SE HGSS Youngster
 Gender: Male
 Music: Male
 Double Battle: No
@@ -13,7 +13,7 @@ Level: 48
 === TRAINER_DON_HNS ===
 Name: Don
 Class: Bug Catcher Frlg
-Pic: Bug Catcher
+Pic: SE HGSS Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
@@ -28,7 +28,7 @@ Level: 47
 === TRAINER_MIKEY_HNS ===
 Name: Mikey
 Class: Youngster Frlg
-Pic: Youngster Frlg
+Pic: SE HGSS Youngster
 Gender: Male
 Music: Male
 Double Battle: No
@@ -43,7 +43,7 @@ Level: 48
 === TRAINER_WADE_HNS ===
 Name: Wade
 Class: Bug Catcher Frlg
-Pic: Bug Catcher
+Pic: SE HGSS Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
@@ -58,7 +58,7 @@ Level: 48
 === TRAINER_ALBERT_HNS ===
 Name: Albert
 Class: Youngster Frlg
-Pic: Youngster Frlg
+Pic: SE HGSS Youngster
 Gender: Male
 Music: Male
 Double Battle: No
@@ -73,7 +73,7 @@ Level: 49
 === TRAINER_LIZ_HNS ===
 Name: Liz
 Class: Picnicker Frlg
-Pic: Picnicker
+Pic: SE HGSS Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -85,7 +85,7 @@ Level: 49
 === TRAINER_ROLAND_HNS ===
 Name: Roland
 Class: Camper Frlg
-Pic: Camper
+Pic: SE HGSS Camper
 Gender: Male
 Music: Male
 Double Battle: No
@@ -97,7 +97,7 @@ Level: 49
 === TRAINER_RALPH_HNS ===
 Name: Ralph
 Class: Fisherman Frlg
-Pic: Fisherman
+Pic: SE HGSS Fisherman
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -109,7 +109,7 @@ Level: 49
 === TRAINER_HENRY_HNS ===
 Name: Henry
 Class: Fisherman Frlg
-Pic: Fisherman
+Pic: SE HGSS Fisherman
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -124,7 +124,7 @@ Level: 49
 === TRAINER_JUSTIN_HNS ===
 Name: Justin
 Class: Fisherman Frlg
-Pic: Fisherman
+Pic: SE HGSS Fisherman
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -136,7 +136,7 @@ Level: 49
 === TRAINER_GORDON_HNS ===
 Name: Gordon
 Class: Youngster Frlg
-Pic: Youngster Frlg
+Pic: SE HGSS Youngster
 Gender: Male
 Music: Male
 Double Battle: No
@@ -163,7 +163,7 @@ Level: 49
 === TRAINER_ANTHONY_HNS ===
 Name: Anthony
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -178,7 +178,7 @@ Level: 50
 === TRAINER_SAMUEL_HNS ===
 Name: Samuel
 Class: Youngster Frlg
-Pic: Youngster Frlg
+Pic: SE HGSS Youngster
 Gender: Male
 Music: Male
 Double Battle: No
@@ -208,7 +208,7 @@ Level: 51
 === TRAINER_TODD_HNS ===
 Name: Todd
 Class: Camper Frlg
-Pic: Camper
+Pic: SE HGSS Camper
 Gender: Male
 Music: Male
 Double Battle: No
@@ -220,7 +220,7 @@ Level: 51
 === TRAINER_IAN_HNS ===
 Name: Ian
 Class: Youngster Frlg
-Pic: Youngster Frlg
+Pic: SE HGSS Youngster
 Gender: Male
 Music: Male
 Double Battle: No
@@ -235,7 +235,7 @@ Level: 51
 === TRAINER_JENN_HNS ===
 Name: Jenn
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -250,7 +250,7 @@ Level: 54
 === TRAINER_IRENE_HNS ===
 Name: Irene
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -265,7 +265,7 @@ Level: 54
 === TRAINER_KATE_HNS ===
 Name: Kate
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -292,7 +292,7 @@ Level: 51
 === TRAINER_GINA_HNS ===
 Name: Gina
 Class: Picnicker Frlg
-Pic: Picnicker
+Pic: SE HGSS Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -307,7 +307,7 @@ Level: 51
 === TRAINER_KIM_HNS ===
 Name: Kim
 Class: Picnicker Frlg
-Pic: Picnicker
+Pic: SE HGSS Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -337,7 +337,7 @@ Level: 52
 === TRAINER_BROOKE_HNS ===
 Name: Brooke
 Class: Picnicker Frlg
-Pic: Picnicker
+Pic: SE HGSS Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -349,7 +349,7 @@ Level: 52
 === TRAINER_ELLIOT_HNS ===
 Name: Elliot
 Class: Camper Frlg
-Pic: Camper
+Pic: SE HGSS Camper
 Gender: Male
 Music: Male
 Double Battle: No
@@ -364,7 +364,7 @@ Level: 51
 === TRAINER_IVAN_HNS ===
 Name: Ivan
 Class: Camper Frlg
-Pic: Camper
+Pic: SE HGSS Camper
 Gender: Male
 Music: Male
 Double Battle: No
@@ -427,7 +427,7 @@ Level: 51
 === TRAINER_ARNIE_HNS ===
 Name: Arnie
 Class: Bug Catcher Frlg
-Pic: Bug Catcher
+Pic: SE HGSS Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
@@ -475,7 +475,7 @@ Level: 53
 === TRAINER_ANN_AND_ANNE_HNS ===
 Name: Ann&Anne
 Class: Twins Frlg
-Pic: Twins Frlg
+Pic: SE HGSS Twins
 Gender: Female
 Music: Girl
 Double Battle: Yes
@@ -514,7 +514,7 @@ Level: 54
 === TRAINER_DANA_HNS ===
 Name: Dana
 Class: Lass Frlg
-Pic: Lass
+Pic: SE HGSS Lass
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -862,7 +862,7 @@ Level: 55
 === TRAINER_SHANE_HNS ===
 Name: Shane
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -877,7 +877,7 @@ Level: 54
 === TRAINER_BENJAMIN_HNS ===
 Name: Benjamin
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -892,7 +892,7 @@ Level: 54
 === TRAINER_SPENCER_HNS ===
 Name: Spencer
 Class: Camper Frlg
-Pic: Camper
+Pic: SE HGSS Camper
 Gender: Male
 Music: Male
 Double Battle: No
@@ -907,7 +907,7 @@ Level: 54
 === TRAINER_TIFFANY_HNS ===
 Name: Tiffany
 Class: Picnicker Frlg
-Pic: Picnicker
+Pic: SE HGSS Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -922,7 +922,7 @@ Level: 54
 === TRAINER_BEN_HNS ===
 Name: Ben
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -937,7 +937,7 @@ Level: 54
 === TRAINER_MARVIN_HNS ===
 Name: Marvin
 Class: Fisherman Frlg
-Pic: Fisherman
+Pic: SE HGSS Fisherman
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -952,7 +952,7 @@ Level: 54
 === TRAINER_RON_HNS ===
 Name: Ron
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -967,7 +967,7 @@ Level: 54
 === TRAINER_BRENT_HNS ===
 Name: Brent
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1000,7 +1000,7 @@ Level: 58
 === TRAINER_EDGAR_HNS ===
 Name: Edgar
 Class: Fisherman Frlg
-Pic: Fisherman
+Pic: SE HGSS Fisherman
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1018,7 +1018,7 @@ Level: 58
 === TRAINER_WILTON_HNS ===
 Name: Wilton
 Class: Fisherman Frlg
-Pic: Fisherman
+Pic: SE HGSS Fisherman
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1036,7 +1036,7 @@ Level: 58
 === TRAINER_ZACH_HNS ===
 Name: Zach
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1069,7 +1069,7 @@ Level: 58
 === TRAINER_CYBIL_HNS ===
 Name: Cybil
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -1108,7 +1108,7 @@ Level: 58
 === TRAINER_ERIK_HNS ===
 Name: Erik
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1144,7 +1144,7 @@ Level: 58
 === TRAINER_MICHAEL_HNS ===
 Name: Michael
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1162,7 +1162,7 @@ Level: 58
 === TRAINER_KELLY_HNS ===
 Name: Kelly
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -1204,7 +1204,7 @@ Level: 58
 === TRAINER_TIMOTHY_HNS ===
 Name: Timothy
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1225,7 +1225,7 @@ Level: 58
 === TRAINER_PARRY_HNS ===
 Name: Parry
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1243,7 +1243,7 @@ Level: 61
 === TRAINER_QUENTIN_HNS ===
 Name: Quentin
 Class: Camper Frlg
-Pic: Camper
+Pic: SE HGSS Camper
 Gender: Male
 Music: Male
 Double Battle: No
@@ -1264,7 +1264,7 @@ Level: 58
 === TRAINER_TED_HNS ===
 Name: Ted
 Class: Camper Frlg
-Pic: Camper
+Pic: SE HGSS Camper
 Gender: Male
 Music: Male
 Double Battle: No
@@ -1282,7 +1282,7 @@ Level: 59
 === TRAINER_ERIN_HNS ===
 Name: Erin
 Class: Picnicker Frlg
-Pic: Picnicker
+Pic: SE HGSS Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -1303,7 +1303,7 @@ Level: 59
 === TRAINER_BAILEY_HNS ===
 Name: Bailey
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1327,7 +1327,7 @@ Level: 59
 === TRAINER_DEVIN_HNS ===
 Name: Devin
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1345,7 +1345,7 @@ Level: 55
 === TRAINER_GRANT_HNS ===
 Name: Grant
 Class: Camper Frlg
-Pic: Camper
+Pic: SE HGSS Camper
 Gender: Male
 Music: Male
 Double Battle: No
@@ -1432,7 +1432,7 @@ Level: 60
 === TRAINER_JOYCE_HNS ===
 Name: Joyce
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -1480,7 +1480,7 @@ Level: 62
 === TRAINER_BETH_HNS ===
 Name: Beth
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -1504,7 +1504,7 @@ Level: 60
 === TRAINER_MEGAN_HNS ===
 Name: Megan
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -1606,7 +1606,7 @@ Level: 60
 === TRAINER_REENA_HNS ===
 Name: Reena
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -1630,7 +1630,7 @@ Level: 60
 === TRAINER_SCOTT_HNS ===
 Name: Scott
 Class: Fisherman Frlg
-Pic: Fisherman
+Pic: SE HGSS Fisherman
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1678,7 +1678,7 @@ Level: 49
 === TRAINER_AMY_AND_MAY_HNS ===
 Name: Amy&May
 Class: Twins Frlg
-Pic: Twins Frlg
+Pic: SE HGSS Twins
 Gender: Female
 Music: Girl
 Double Battle: Yes
@@ -1693,7 +1693,7 @@ Level: 50
 === TRAINER_BENNY_HNS ===
 Name: Benny
 Class: Bug Catcher Frlg
-Pic: Bug Catcher
+Pic: SE HGSS Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
@@ -1708,7 +1708,7 @@ Level: 50
 === TRAINER_JOSH_HNS ===
 Name: Josh
 Class: Bug Catcher Frlg
-Pic: Bug Catcher
+Pic: SE HGSS Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
@@ -1720,7 +1720,7 @@ Level: 50
 === TRAINER_AL_HNS ===
 Name: Al
 Class: Bug Catcher Frlg
-Pic: Bug Catcher
+Pic: SE HGSS Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
@@ -1735,7 +1735,7 @@ Level: 50
 === TRAINER_ISSAC_HNS ===
 Name: Issac
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1780,7 +1780,7 @@ Level: 51
 === TRAINER_DONALD_HNS ===
 Name: Donald
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -1945,7 +1945,7 @@ Level: 58
 === TRAINER_CARRIE_HNS ===
 Name: Carrie
 Class: Lass Frlg
-Pic: Lass
+Pic: SE HGSS Lass
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -1984,7 +1984,7 @@ Level: 52
 === TRAINER_BRIDGET_HNS ===
 Name: Bridget
 Class: Lass Frlg
-Pic: Lass
+Pic: SE HGSS Lass
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -2029,7 +2029,7 @@ Level: 57
 === TRAINER_GRUNT_26_HNS ===
 Name: Grunt
 Class: Team Rocket Frlg
-Pic: Rocket Grunt F Frlg
+Pic: SE HGSS Rocket Grunt F
 Gender: Female
 Music: Dangerous
 Double Battle: No
@@ -2152,7 +2152,7 @@ Level: 57
 === TRAINER_GRUNT_28_HNS ===
 Name: Grunt
 Class: Team Rocket Frlg
-Pic: Rocket Grunt F Frlg
+Pic: SE HGSS Rocket Grunt F
 Gender: Female
 Music: Dangerous
 Double Battle: No
@@ -2414,7 +2414,7 @@ Level: 54
 === TRAINER_CONNIE_HNS ===
 Name: Connie
 Class: Lass Frlg
-Pic: Lass
+Pic: SE HGSS Lass
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -2630,7 +2630,7 @@ Level: 59
 === TRAINER_LOLA_HNS ===
 Name: Lola
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -2651,7 +2651,7 @@ Level: 60
 === TRAINER_FRAN_HNS ===
 Name: Fran
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -2807,7 +2807,7 @@ Level: 53
 === TRAINER_DANIEL_HNS ===
 Name: Daniel
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -2819,7 +2819,7 @@ Level: 50
 === TRAINER_RUSSELL_HNS ===
 Name: Russell
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -2846,7 +2846,7 @@ Level: 50
 === TRAINER_LARRY_HNS ===
 Name: Larry
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -2870,7 +2870,7 @@ Level: 49
 === TRAINER_PHILLIP_HNS ===
 Name: Phillip
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -2888,7 +2888,7 @@ Level: 54
 === TRAINER_LEONARD_HNS ===
 Name: Leonard
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -2903,7 +2903,7 @@ Level: 54
 === TRAINER_CALVIN_HNS ===
 Name: Calvin
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -2915,7 +2915,7 @@ Level: 54
 === TRAINER_ANDREW_HNS ===
 Name: Andrew
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -2948,7 +2948,7 @@ Level: 54
 === TRAINER_GWEN_HNS ===
 Name: Gwen
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -2969,7 +2969,7 @@ Level: 54
 === TRAINER_EMMA_HNS ===
 Name: Emma
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -2996,7 +2996,7 @@ Level: 50
 === TRAINER_GRUNT_22_HNS ===
 Name: Grunt
 Class: Team Rocket Frlg
-Pic: Rocket Grunt F Frlg
+Pic: SE HGSS Rocket Grunt F
 Gender: Female
 Music: Dangerous
 Double Battle: No
@@ -3029,7 +3029,7 @@ Level: 50
 === TRAINER_WAYNE_HNS ===
 Name: Wayne
 Class: Bug Catcher Frlg
-Pic: Bug Catcher
+Pic: SE HGSS Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
@@ -3071,7 +3071,7 @@ Level: 52
 === TRAINER_KRISE_HNS ===
 Name: Krise
 Class: Lass Frlg
-Pic: Lass
+Pic: SE HGSS Lass
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -3137,7 +3137,7 @@ Level: 52
 === TRAINER_MILLER_HNS ===
 Name: Miller
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -3164,7 +3164,7 @@ Level: 59
 === TRAINER_ANDRE_HNS ===
 Name: Andre
 Class: Fisherman Frlg
-Pic: Fisherman
+Pic: SE HGSS Fisherman
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -3176,7 +3176,7 @@ Level: 55
 === TRAINER_RAYMOND_HNS ===
 Name: Raymond
 Class: Fisherman Frlg
-Pic: Fisherman
+Pic: SE HGSS Fisherman
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -3188,7 +3188,7 @@ Level: 55
 === TRAINER_LOIS_HNS ===
 Name: Lois
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -3242,7 +3242,7 @@ Level: 60
 === TRAINER_LEA_AND_PIA_HNS ===
 Name: Lea&Pia
 Class: Twins Frlg
-Pic: Twins Frlg
+Pic: SE HGSS Twins
 Gender: Female
 Music: Girl
 Double Battle: Yes
@@ -3263,7 +3263,7 @@ Level: 60
 === TRAINER_CARA_HNS ===
 Name: Cara
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -3350,7 +3350,7 @@ Level: 56
 === TRAINER_GRUNT_29_HNS ===
 Name: Grunt
 Class: Team Rocket Frlg
-Pic: Rocket Grunt F Frlg
+Pic: SE HGSS Rocket Grunt F
 Gender: Female
 Music: Dangerous
 Double Battle: No
@@ -3491,7 +3491,7 @@ Level: 64
 === TRAINER_DEBRA_HNS ===
 Name: Debra
 Class: Picnicker Frlg
-Pic: Picnicker
+Pic: SE HGSS Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
@@ -3524,7 +3524,7 @@ Level: 64
 === TRAINER_JONAH_HNS ===
 Name: Jonah
 Class: Fisherman Frlg
-Pic: Fisherman
+Pic: SE HGSS Fisherman
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -3626,7 +3626,7 @@ Level: 64
 === TRAINER_NOLAND_HNS ===
 Name: Noland
 Class: Hiker Frlg
-Pic: Hiker
+Pic: SE HGSS Hiker
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -3641,7 +3641,7 @@ Level: 63
 === TRAINER_ETHAN_HNS ===
 Name: Ethan
 Class: Pokemaniac Frlg
-Pic: Pokemaniac
+Pic: SE HGSS Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
@@ -3656,7 +3656,7 @@ Level: 64
 === TRAINER_CAROL_HNS ===
 Name: Carol
 Class: Cooltrainer Frlg
-Pic: Cooltrainer F
+Pic: SE HGSS Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
@@ -3710,7 +3710,7 @@ Level: 63
 === TRAINER_KEN_HNS ===
 Name: Ken
 Class: Bug Catcher Frlg
-Pic: Bug Catcher
+Pic: SE HGSS Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
@@ -3725,7 +3725,7 @@ Level: 64
 === TRAINER_MEG_AND_PEG_HNS ===
 Name: Meg&Peg
 Class: Twins Frlg
-Pic: Twins Frlg
+Pic: SE HGSS Twins
 Gender: Female
 Music: Girl
 Double Battle: Yes

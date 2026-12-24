@@ -1835,7 +1835,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_SE_MAHOGANY_GRUNT_2 ===
 Name: Grunt
 Class: Team Rocket Frlg
-Pic: Rocket Grunt F Frlg
+Pic: SE HGSS Rocket Grunt F
 Gender: Female
 Music: Dangerous
 Double Battle: No
@@ -1982,7 +1982,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_SE_WAREHOUSE_GRUNT_2 ===
 Name: Grunt
 Class: Team Rocket Frlg
-Pic: Rocket Grunt F Frlg
+Pic: SE HGSS Rocket Grunt F
 Gender: Female
 Music: Dangerous
 Double Battle: No
@@ -2096,7 +2096,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_SE_CELADON_GRUNT_2 ===
 Name: Grunt
 Class: Team Rocket Frlg
-Pic: Rocket Grunt F Frlg
+Pic: SE HGSS Rocket Grunt F
 Gender: Female
 Music: Dangerous
 Double Battle: No
