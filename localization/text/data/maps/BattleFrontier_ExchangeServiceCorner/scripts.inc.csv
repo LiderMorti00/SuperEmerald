@@ -39,3 +39,9 @@ BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc,"Raises a move's power,
 BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc,A hold item that may cause flinching\nwhen the foe is hit.$,"Al llevarla, puede hacer\nretroceder al rival si lo hieres.$",,PBH
 BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc,A hold item that occasionally\nprevents fainting.$,"Al llevarla, quizá evites debilitarte.$",,PBH
 BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc,A hold item that raises the\ncritical-hit rate.$,"Al llevarlo, aumenta la posibilidad\nde golpe crítico.$",,PBH
+BattleFrontier_ExchangeServiceCorner_Text_FlameOrbDesc,Burns its holder at the end of a\nturn.$,Quema a quien lo lleva al final\nde cada turno.$,,
+BattleFrontier_ExchangeServiceCorner_Text_ToxicOrbDesc,Badly poisons its holder at the end\nof a turn.$,Envenena gravemente a quien lo lleva\nal final de cada turno.$,,
+BattleFrontier_ExchangeServiceCorner_Text_LifeOrbDesc,"Boosts damage dealt by the holder,\nbut costs it HP when it hits.$","Potencia el daño de quien lo lleva,\npero le resta PS al acertar.$",,
+BattleFrontier_ExchangeServiceCorner_Text_WideLensDesc,Slightly boosts the holder's\nmove accuracy.$,Aumenta un poco la precisión de los\nmovimientos de quien lo lleva.$,,
+BattleFrontier_ExchangeServiceCorner_Text_RockyHelmetDesc,Hurts opponents that make contact\nwith the holder.$,Hiere a los rivales que tocan a\nquien lo lleva.$,,
+BattleFrontier_ExchangeServiceCorner_Text_FocusSashDesc,"At full HP, the holder hangs on\nwith 1 HP from a knockout blow.$","Con los PS al máximo, quien lo lleva\naguanta con 1 PS un golpe fatal.$",,

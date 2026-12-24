@@ -2360,7 +2360,7 @@ static void PrintStatsScreen_Moves_BottomText(u8 taskId)
 #else
         PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, gText_Power,  moves_x, moves_y);
 #endif
-#line 2354
+#line 2358
         PrintStatsScreenTextSmall(WIN_STATS_MOVES_BOTTOM, gText_Accuracy2,  moves_x + 66, moves_y);
     }
     else

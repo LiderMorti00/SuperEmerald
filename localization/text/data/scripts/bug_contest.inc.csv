@@ -1,4 +1,5 @@
 key,en,es,status,notes
+BugContest_Text_ConfirmNoSubmission,Leave without keeping a Pokémon\nfrom this contest?$,¿Quieres irte sin quedarte con\nningún Pokémon del concurso?$,,
 BugContest_Text_Judging0,The contest has now concluded.\nPlease pick the Pokémon you would\llike to keep and have judged.$,El concurso ha terminado.\nElige el Pokémon que quieres\lquedarte y presentar al jurado.$,,SE
 BugContest_Text_Judging1,We will now judge the Pokémon\nyou've caught.\p……………….\n……………….\pWe have chosen the winners! Are\nready for this?$,Ahora evaluaremos los Pokémon\nque habéis capturado.\p……………….\n……………….\p¡Ya tenemos a los ganadores!\n¿Todo listo?$,,SE
 BugContest_Text_WrongChoiceMon,Please pick the Pokémon you would\nlike to keep and have judged.$,Elige el Pokémon que quieres\nquedarte y presentar al jurado.$,,SE

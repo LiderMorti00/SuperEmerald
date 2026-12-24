@@ -15,7 +15,7 @@ BlackthornGym_Text_CooltrainerfFranAfterBattleText,Uh-oh… Clair is going to be
 BlackthornGym_Text_CooltrainerfFranBeatenText,Awww… I lost…$,Jo… He perdido…$,,SE
 BlackthornGym_Text_CooltrainerfFranSeenText,I can't allow a nameless trainer\npast me!\pClair would be livid if I did!$,¡No puedo dejar pasar a un Entrenador\ndesconocido!\p¡Débora se pondría furiosa!$,,SE
 BlackthornGym_Text_CooltrainermCodyAfterBattleText,Members of our dragon-user clan\ncan use dragon Pokémon only after\lour MASTER allows it.$,Los miembros de nuestro clan de\ndomadragones solo pueden usar Pokémon\ldragón cuando el MAESTRO lo permite.$,,SE
-BlackthornGym_Text_CooltrainermCodyBeatenText,Rats! If only I had a Dragonite!$,¡Rayos! ¡Si tuviera un Dragonite!$,,SE
+BlackthornGym_Text_CooltrainermCodyBeatenText,"Even with two Dragonite, I lost!$",¡He perdido incluso con dos Dragonite!$,,SE
 BlackthornGym_Text_CooltrainermCodySeenText,I just got access to use DRAGON-\ntype Pokémon!$,¡Acaban de permitirme usar Pokémon\nde tipo DRAGÓN!$,,SE
 BlackthornGym_Text_GymStatue,Blackthorn City POKéMON GYM\pClair's Certified Trainers:\nGold$,GIMNASIO POKéMON DE CIUDAD ENDRINO\pEntrenadores certificados por Débora:\nGold$,,SE
 BlackthornGym_Text_GymStatueCertified,"Blackthorn City POKéMON GYM\pClair's Certified Trainers:\nGold, {PLAYER}$","GIMNASIO POKéMON DE CIUDAD ENDRINO\pEntrenadores certificados por Débora:\nGold, {PLAYER}$",,SE

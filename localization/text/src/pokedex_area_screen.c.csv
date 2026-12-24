@@ -1,4 +1,11 @@
 key,en,es,status,notes
+sAreaRegions@88b2e042,L/R Hoenn,L/R Hoenn,,
+sAreaRegions@028de932,L/R Johto,L/R Johto,,
+sAreaRegions@1bde32e0,L/R Kanto,L/R Kanto,,
+sAreaRegions@fc659a95,L/R Sevii 1-3,L/R Sete 1-3,,
+sAreaRegions@17788f95,L/R Sevii 4-5,L/R Sete 4-5,,
+sAreaRegions@05d42f95,L/R Sevii 6-7,L/R Sete 6-7,,
+sAreaRegions@6bef5fca,L/R Sinnoh,L/R Sinnoh,,
 gText_Morning,{DPAD_UPDOWN} MORNING,{DPAD_UPDOWN} MAÑANA,,HnS
 gText_Day,{DPAD_UPDOWN} DAY,{DPAD_UPDOWN} DÍA,,HnS
 gText_Evening,{DPAD_UPDOWN} EVENING,{DPAD_UPDOWN} TARDE,,HnS

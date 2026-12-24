@@ -144,16 +144,19 @@ SE_Journal_Add@bdf11b79,Wonder Trade,Intercambio Prodigioso,,SE
 place@4a2b83ba,POKéMON CENTERS,CENTROS POKéMON,,SE
 StringCopy@07c86347,Wonder Pokéfans trade once a day.\nReady now: ,Los Pokéfans del intercambio cambian\nuna vez al día. Listos ahora: ,,SE
 StringCopy@59df286f,none. Come back\ntomorrow.,ninguno. Vuelve\nmañana.,,SE
+SE_Journal_Add@b7f04ca2,Trick House,Casa Treta,,PBH adapted
+text@a1e6556a,You have a reward to collect at the\nTrick House on Route 110.,Tienes un premio por recoger en la\nCasa Treta de la Ruta 110.,,
+text@8cb3ee85,You solved all eight Trick House\npuzzles. Check the entrance for\nany unclaimed tent rewards.,Has resuelto los ocho acertijos de la\nCasa Treta. Mira en la entrada si\nquedan tiendas por recoger.,,
+text@9d3a6ea0,A puzzle is ready at the Trick House\non Route 110.,Hay un acertijo listo en la Casa\nTreta de la Ruta 110.,,
+text@a7627136,More progress in Hoenn will unlock\nthe next Trick House puzzle.,Avanza en Hoenn para desbloquear\nel siguiente acertijo de la Casa\nTreta.,,
 Activity@92c865f3,Contests,Concursos,,SE
 COMPOUND_STRING@5c8fdf01,HOENN · LILYCOVE CITY,HOENN · CIUDAD CALAGUA,,SE
 COMPOUND_STRING@28399c30,"Enter your Pokémon in Cool, Beauty,\nCute, Smart or Tough contests at the\nContest Hall.","Presenta a tus Pokémon a concursos\nde Carisma, Belleza, Dulzura, Ingenio\no Dureza en la Sala de Concursos.",,SE
-Activity@b7f04ca2,Trick House,Casa Treta,,PBH adapted
-COMPOUND_STRING@29383f18,"The Trick Master's puzzle house, on\nRoute 110 between Slateport and\nMauville. New puzzles open with badges.","La casa de acertijos del Maestro Treta,\nen la Ruta 110 entre Portual y\nMalvalona. Las medallas abren nuevos\nacertijos.",,SE
 Activity@431754ba,Battle Tents,Tiendas de Batalla,,SE
 COMPOUND_STRING@334b604b,"Three battle challenges in Slateport,\nVerdanturf and Fallarbor, with\nrental or your own Pokémon.","Tres desafíos de combate en Portual,\nVerdegal y Pardal, con Pokémon de\nalquiler o los tuyos.",,SE
 Activity@2120910f,Trainer Hill,Colina Desafío,,PBH adapted
 COMPOUND_STRING@311a45ba,HOENN · ROUTE 111,HOENN · RUTA 111,,SE
-FlagGet@210a3c00,"Climb the floors of Trainer Hill\nagainst the clock, north of Mauville\non Route 111.","Sube las plantas de la Colina\nDesafío contrarreloj, al norte de\nMalvalona por la Ruta 111.",,SE
+FlagGet,"Climb the floors of Trainer Hill\nagainst the clock, north of Mauville\non Route 111.","Sube las plantas de la Colina\nDesafío contrarreloj, al norte de\nMalvalona por la Ruta 111.",,SE
 COMPOUND_STRING@6cbcc884,Trainer Hill opens after you become\nthe champion of Hoenn.,La Colina Desafío abre cuando tienes\nel título de Campeón de Hoenn.,,SE
 Activity@7e608160,Game Corners,Casinos,,SE
 COMPOUND_STRING@bd7ab062,ALL REGIONS,TODAS LAS REGIONES,,SE
@@ -192,7 +195,12 @@ COMPOUND_STRING@1a410dbd,SINNOH · PASTORIA CITY,SINNOH · CIUDAD PRADERA,,SE
 COMPOUND_STRING@b4a19617,Sinnoh's Safari Zone. Look for rare\nPokémon in the mud with Safari\nBalls.,La Zona Safari de Sinnoh. Busca\nPokémon raros en el barro con Safari\nBalls.,,SE
 Activity@ece7cceb,Battle Tower,Torre Batalla,,SE
 COMPOUND_STRING@57f6aa72,SINNOH · FIGHT AREA,SINNOH · ZONA COMBATE,,SE
-COMPOUND_STRING@0985f941,"Win streaks of battles, singles or\ndoubles, and a Dynamax Challenge\nwith its own record.","Gana rachas de combates, individuales\no dobles, y un Desafío Dinamax con\nsu propio récord.",,SE
+COMPOUND_STRING@0ae59301,"Build win streaks in Singles,\nDoubles or the Dynamax Challenge.","Consigue rachas de victorias en\nIndividual, Doble o el Desafío Dinamax.",,
+COMPOUND_STRING@4ad5707e,Build win streaks in Singles or\nDoubles. The Dynamax Challenge\nrequires the Dynamax Band.,Consigue rachas en Individual o\nDoble. El Desafío Dinamax requiere\nla Maximuñequera.,,
 Activity@9f852d00,Battle Park,Parque Batalla,,SE
-FlagGet@0e5fec0c,"Dynamax battles with Hop and Leon,\nnext to the Battle Tower.","Combates Dinamax con Paul y Lionel,\njunto a la Torre Batalla.",,SE
-COMPOUND_STRING@2cfb52c0,The park next to the Battle Tower.\nSomething new may open here after\nthe Sinnoh League.,El parque junto a la Torre Batalla.\nQuizá se abra algo nuevo aquí tras\nla Liga de Sinnoh.,,SE
+COMPOUND_STRING@0e5fec0c,"Dynamax battles with Hop and Leon,\nnext to the Battle Tower.","Combates Dinamax con Paul y Lionel,\njunto a la Torre Batalla.",,SE
+COMPOUND_STRING@b654f0a8,"Meet Professor Magnolia in the\nFight Area for the Dynamax Band,\nthen look for Hop in the park.",Ve a ver a la Prof. Magnolia en la\nZona Combate por la Maximuñequera y\nluego busca a Paul en el parque.,,
+COMPOUND_STRING@c6c542d1,The park next to the Battle Tower.\nDynamax battles unlock after\nthe Sinnoh League.,El parque junto a la Torre Batalla.\nLos combates Dinamax se desbloquean\ntras la Liga Sinnoh.,,
+COMPOUND_STRING@29383f18,"The Trick Master's puzzle house, on\nRoute 110 between Slateport and\nMauville. New puzzles open with badges.","La casa de acertijos del Maestro Treta,\nen la Ruta 110 entre Portual y\nMalvalona. Las medallas abren nuevos\nacertijos.",obsolete,SE
+COMPOUND_STRING@0985f941,"Win streaks of battles, singles or\ndoubles, and a Dynamax Challenge\nwith its own record.","Gana rachas de combates, individuales\no dobles, y un Desafío Dinamax con\nsu propio récord.",obsolete,SE
+COMPOUND_STRING@2cfb52c0,The park next to the Battle Tower.\nSomething new may open here after\nthe Sinnoh League.,El parque junto a la Torre Batalla.\nQuizá se abra algo nuevo aquí tras\nla Liga de Sinnoh.,obsolete,SE

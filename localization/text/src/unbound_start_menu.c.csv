@@ -24,6 +24,10 @@ StringCopy,Floor ,Planta ,,SE
 [WEEKDAY_THU],Thu,Jue,,SE
 [WEEKDAY_FRI],Fri,Vie,,SE
 [WEEKDAY_SAT],Sat,Sáb,,SE
+[TIME_MORNING], Morning, Mañana,,
+[TIME_DAY], Day, Día,,
+[TIME_EVENING], Evening, Tarde,,
+[TIME_NIGHT], Night, Noche,,
 label@ee8878bc,Run: On,Correr: Sí,,SE
 label@958ec0f6,Repel: On,Repel.: Sí,,SE
 PrintWindow@25212a92,{SELECT_BUTTON} Move,{SELECT_BUTTON} Mover,,SE

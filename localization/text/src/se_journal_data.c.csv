@@ -164,7 +164,7 @@ text@2fd5429b,Looker is keeping something for you\nin Veilstone City.,Handsome t
 text@cae32784,Team Galactic's case is closed.,El caso del Equipo Galaxia está\ncerrado.,,SE
 SE_Journal_Add@3319acae,The Seventeen Plates,Las diecisiete Tablas,,SE
 place@5f968156,SINNOH · HALL OF ORIGIN,SINNOH · SALA DEL ORIGEN,,SE
-text@665706ed,The Plates answered in the Hall of\nOrigin. Tell Cynthia in Celestic\nTown what happened.,Las Tablas respondieron en la Sala\ndel Origen. Cuéntale a Cintia en\nPueblo Caelestis lo que ha pasado.,,SE
+text@26c5e19a,Have Giratina hold the Griseous\nCore to see its Origin Forme. Tell\nCynthia what happened in the hall.,Dale a Giratina la Gran Griseosfera\npara ver su Forma Origen. Cuéntale\na Cintia lo que pasó en la sala.,,
 text@894cfe25,"You have all seventeen Plates. Take\nthem to the Hall of Origin, beyond\nthe altar of Spear Pillar.","Tienes las diecisiete Tablas.\nLlévalas a la Sala del Origen, más\nallá del altar de las Columnas\nLanza.",,SE
 place@43c147f7,SINNOH · CELESTIC TOWN,SINNOH · PUEBLO CAELESTIS,,SE
 text@b6bed655,Cynthia asked you to gather all\nseventeen Plates. They are scattered\nall over Sinnoh.,Cintia te pidió que reunieras las\ndiecisiete Tablas. Están repartidas\npor todo Sinnoh.,,SE
@@ -195,6 +195,17 @@ COMPOUND_STRING@19cf73c9,HOENN · FARAWAY ISLAND,HOENN · ISLA SUPREMA,,SE
 COMPOUND_STRING@235b2103,Bring the Old Sea Map to the ferry\nattendant in Lilycove.\nLook in the tall grass on the island.,Lleva el Mapa Viejo al empleado del\nferry de Ciudad Calagua.\nBusca en la hierba alta de la isla.,,
 COMPOUND_STRING@e79c197d,HOENN · BIRTH ISLAND,HOENN · ISLA ORIGEN,,SE
 COMPOUND_STRING@f47768db,Bring the Aurora Ticket to the ferry\nattendant in Lilycove.\nFollow the moving triangle.,Lleva el Ori-ticket al empleado del\nferry de Ciudad Calagua.\nSigue al triángulo que se mueve.,,
+COMPOUND_STRING@cd6bb6c0,"After the Hoenn League, look on the\nraised path south of Ancient Tomb.","Tras la Liga Hoenn, mira en el camino\nelevado al sur de la Tumba Antigua.",,
+COMPOUND_STRING@bc37081a,"After the Hoenn League, take the\noutside path up Mt. Pyre.","Tras la Liga Hoenn, sube al Monte\nPírico por el camino exterior.",,
+COMPOUND_STRING@afcb5801,HOENN · DESERT UNDERPASS,HOENN · GRUTA DESÉRTICA,,
+COMPOUND_STRING@11d69dac,"After the Hoenn League, enter the\ntunnel in the Fossil Maniac's house\non Route 114.","Tras la Liga Hoenn, entra en el túnel\nde la Casa del Fosilmaníaco, en la\nRuta 114.",,
+COMPOUND_STRING@0b46a0b2,"After the Sinnoh League, return to\nthe entrance floor of Meteor Falls.","Tras la Liga Sinnoh, vuelve a la\nplanta de entrada de Cascada Meteoro.",,
+COMPOUND_STRING@28414662,"After the Sinnoh League, search the\nsecond basement of Granite Cave.","Tras la Liga Sinnoh, busca en el\nsegundo sótano de la Cueva Granito.",,
+COMPOUND_STRING@bd8b1020,HOENN · FIERY PATH,HOENN · SENDA ÍGNEA,,
+COMPOUND_STRING@0be317d7,"After the Sinnoh League, explore\nFiery Path.","Tras la Liga Sinnoh, explora la\nSenda Ígnea.",,
+COMPOUND_STRING@1a6e61bf,NAVEL ROCK,ROCA OMBLIGO,,
+COMPOUND_STRING@04ee7a51,Take Wally's Mystic Ticket to the\nLilycove ferry. Look at the summit.,Lleva el Misti-ticket de Blasco al\nferri de Calagua. Mira en la cima.,,
+COMPOUND_STRING@b82a06b3,Take Wally's Mystic Ticket to the\nLilycove ferry. Look downstairs.,Lleva el Misti-ticket de Blasco al\nferri de Calagua. Mira abajo.,,
 COMPOUND_STRING@bf510680,JOHTO · WHIRL ISLANDS,JOHTO · ISLAS REMOLINO,,SE
 COMPOUND_STRING@01c30beb,Take Jasmine's Silver Wing into the\nWhirl Islands and find the deepest\nchamber.,Lleva el Ala Plateada de Yasmina a\nlas Islas Remolino y encuentra la\ncámara más profunda.,,SE
 COMPOUND_STRING@7fb82352,JOHTO · BELL TOWER,JOHTO · TORRE CAMPANA,,SE
@@ -219,8 +230,8 @@ COMPOUND_STRING@3e382621,Climb Mt. Coronet to Spear Pillar.\nLook to the left of
 COMPOUND_STRING@cd624693,Climb Mt. Coronet to Spear Pillar.\nLook to the right of the altar.,Sube por el Monte Corona hasta las\nColumnas Lanza. Mira a la derecha\ndel altar.,,SE
 COMPOUND_STRING@64c670fe,Find Turnback Cave past Sendoff\nSpring. Read the pillars to track your\nprogress through the cave.,Busca la Cueva Retorno pasada la\nFuente Despedida. Lee los pilares\npara saber cuánto has avanzado.,,SE
 COMPOUND_STRING@cf0b5cab,"After the Sinnoh League, inspect\nthe altar at Spear Pillar.","Tras la Liga de Sinnoh, examina el\naltar de las Columnas Lanza.",,SE
-text@27721603,Every legendary Pokémon met in this\nregion is in your Pokédex.,Todos los Pokémon legendarios de\nesta región están en tu Pokédex.,,SE
-text@c45e5dc3,Legendary and mythical Pokémon wait\nin far corners of this region. The\nPokédex counts those you caught.,Hay Pokémon legendarios y míticos en\nlos rincones de esta región. La\nPokédex cuenta los que capturaste.,,SE
+text@7ad14ffc,You've caught every Pokémon on this\nregion's Journal list.,Has capturado todos los Pokémon de\nla lista del Diario de esta región.,,
+text@f4479b8c,"The Journal has a list for each\nregion. It counts caught entries in\nyour Pokédex, wherever they were\ncaught.","El Diario tiene una lista por región.\nCuenta las capturas de tu Pokédex,\nsin importar dónde las hicieras.",,
 LegendCounter@2edc74f5,Legends of Hoenn,Leyendas de Hoenn,,SE
 LegendCounter@2afab746,Legends of Johto,Leyendas de Johto,,SE
 LegendCounter@4cfc1603,Legends of Kanto,Leyendas de Kanto,,SE
@@ -233,5 +244,8 @@ SE_Journal_Add@9b1de77f,Journey's End,Fin del viaje,,SE
 place@f03aa64f,MAIN STORY COMPLETE,HISTORIA COMPLETADA,,SE
 text@1f74b437,Norman is proud of you. There's\nstill plenty to see and do in every\nregion.,Norman está orgulloso de ti. Aún\nqueda mucho por ver y hacer en cada\nregión.,,SE
 text@eb963a46,Visit Norman at the Petalburg City\nGym. He wants to hear about your\njourney.,Visita a Norman en el Gimnasio de\nCiudad Petalia. Quiere que le\ncuentes tu viaje.,,SE
+text@665706ed,The Plates answered in the Hall of\nOrigin. Tell Cynthia in Celestic\nTown what happened.,Las Tablas respondieron en la Sala\ndel Origen. Cuéntale a Cintia en\nPueblo Caelestis lo que ha pasado.,obsolete,SE
+text@27721603,Every legendary Pokémon met in this\nregion is in your Pokédex.,Todos los Pokémon legendarios de\nesta región están en tu Pokédex.,obsolete,SE
+text@c45e5dc3,Legendary and mythical Pokémon wait\nin far corners of this region. The\nPokédex counts those you caught.,Hay Pokémon legendarios y míticos en\nlos rincones de esta región. La\nPokédex cuenta los que capturaste.,obsolete,SE
 COMPOUND_STRING@ee8f14ad,Bring the Old Sea Map to a ferry\nattendant in Slateport or Lilycove.\nLook in the tall grass on the island.,Lleva el Mapa Viejo a un empleado del\nferri de Portual o Calagua. Busca en\nla hierba alta de la isla.,obsolete,SE
 COMPOUND_STRING@61348073,Bring the Aurora Ticket to a ferry\nattendant in Slateport or Lilycove.\nFollow the moving triangle.,Lleva el Ori-ticket a un empleado\ndel ferri de Portual o Calagua.\nSigue al triángulo que se mueve.,obsolete,SE
