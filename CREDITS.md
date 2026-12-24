@@ -164,6 +164,9 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 - Janine sprites provided by LiderMorti00 (converted with `tools/sfr/convert_rmxp_npc.py`)
 - Janine and Karen overworld sprites converted with `tools/sfr/convert_rmxp_npc.py`
 
+### Super Emerald: Gold and Dawn trainer sprites
+- Gold and Dawn front sprites by hyo ([Team Aqua's Asset Repo](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/tree/main/Trainer%20Front%20Sprites/hyo))
+
 ### Super Emerald: game data
 - ORAS and HGSS trainers and ORAS wild Pokémon: [Altissimo1's Pokémon pages](https://github.com/Altissimo1/altissimo1.github.io)
 - HGSS wild Pokémon and Kanto League teams: [pret/pokeheartgold](https://github.com/pret/pokeheartgold)
