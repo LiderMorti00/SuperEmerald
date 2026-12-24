@@ -794,6 +794,10 @@ static void SetTVMetatilesOnMap(int width, int height, u16 metatileId)
     int x;
     int y;
 
+    // FRLG layouts have their own TV art at different metatile IDs.
+    if (gMapHeader.mapLayout->isFrlg)
+        return;
+
     for (y = 0; y < height; y++)
     {
         for (x = 0; x < width; x++)

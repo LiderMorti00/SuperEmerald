@@ -364,7 +364,7 @@
       "type": "hidden_item",
       "x": 16,
       "y": 65,
-      "elevation": 6,
+      "elevation": 5,
       "item": "ITEM_ZINC",
       "flag": "FLAG_SN_HIDDEN_ITEM_ARTISAN_CAVE_B1F_IRON"
     },

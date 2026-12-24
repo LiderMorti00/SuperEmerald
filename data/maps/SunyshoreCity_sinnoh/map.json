@@ -214,9 +214,10 @@
       "type": "hidden_item",
       "x": 62,
       "y": 48,
-      "elevation": 3,
+      "elevation": 4,
       "item": "ITEM_ZAP_PLATE",
-      "flag": "FLAG_HIDDEN_ITEM_SUNYSHORECITY_ZAP_PLATE"
+      "flag": "FLAG_HIDDEN_ITEM_SUNYSHORECITY_ZAP_PLATE",
+      "underfoot": true
     }
   ],
   "floor_number": 0

@@ -5,7 +5,6 @@ LostTower_5F_sinnoh_MapScripts::
 LostTower_5F_EventScript_PtNpc1::
 	lock
 	faceplayer
-	@ Super Emerald: the tower has no fog here and nothing sets the Defog flag, so the gift no longer waits for it.
 	goto_if_set FLAG_RECEIVED_SN_ROUTE_209_LOST_TOWER_5F_SPELL_TAG, LostTower_5F_EventScript_PtNpc1_FantinaIsARegularVisitor
 	msgbox LostTower_5F_Text_PtNpc1_0, MSGBOX_DEFAULT
 	giveitem ITEM_SPELL_TAG, 1
@@ -27,21 +26,9 @@ LostTower_5F_Text_PtNpc1_2::
 	.string "know, she's a regular visitor.$"
 
 LostTower_5F_Text_PtNpc1_0::
-	.string "Oh! The fog is gone and, with it, all\n"
-	.string "doubt in my heart!\p"
-	.string "This is my thanks. Don't be shy! Take\n"
-	.string "it!$"
-
-LostTower_5F_EventScript_PtNpc1_ThisFogObscuresEverything::
-	msgbox LostTower_5F_Text_PtNpc1_1, MSGBOX_DEFAULT
-	release
-	end
-
-LostTower_5F_Text_PtNpc1_1::
-	.string "I can't see! This fog obscures\n"
-	.string "everything!\p"
-	.string "I wish this fog could be blown away like\n"
-	.string "the doubt in my heart!$"
+	.string "So you made it all the way up here.\p"
+	.string "Thank you for paying your respects.\n"
+	.string "I'd like you to have this.$"
 
 LostTower_5F_EventScript_PtNpc2::
 	lock
@@ -71,14 +58,3 @@ LostTower_5F_Text_PtNpc2_2::
 LostTower_5F_Text_PtNpc2_0::
 	.string "Let me make your journey out of this\n"
 	.string "place less frightening. Take this.$"
-
-LostTower_5F_EventScript_PtNpc2_ThisFogObscuresEverything2::
-	msgbox LostTower_5F_Text_PtNpc2_1, MSGBOX_DEFAULT
-	release
-	end
-
-LostTower_5F_Text_PtNpc2_1::
-	.string "I can't see! This fog obscures\n"
-	.string "everything!\p"
-	.string "I wish this fog could be blown away like\n"
-	.string "the doubt in my heart!$"

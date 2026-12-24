@@ -183,5 +183,16 @@
   ],
   "warp_events": [],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 17,
+      "y": 25,
+      "elevation": 3,
+      "item": "ITEM_TATSUGIRINITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_TATSUGIRINITE",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

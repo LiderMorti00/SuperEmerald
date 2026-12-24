@@ -53,6 +53,17 @@
     }
   ],
   "coord_events": [],
-  "bg_events": [],
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 106,
+      "y": 4,
+      "elevation": 0,
+      "item": "ITEM_ZYGARDITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_ZYGARDITE",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ],
   "region": "REGION_HOENN"
 }

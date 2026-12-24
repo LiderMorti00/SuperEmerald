@@ -869,6 +869,14 @@ const u32 gTrainerFrontPic_SEZinnia[] = INCGFX_U32("graphics/trainers/front_pics
 const u16 gTrainerPalette_SEZinnia[] = INCGFX_U16("graphics/trainers/front_pics/se/zinnia.png", ".gbapal");
 const u32 gTrainerFrontPic_SEDreamer[] = INCGFX_U32("graphics/trainers/front_pics/se/dreamer.png", ".4bpp.smol");
 const u16 gTrainerPalette_SEDreamer[] = INCGFX_U16("graphics/trainers/front_pics/se/dreamer.png", ".gbapal");
+const u32 gTrainerFrontPic_SEArcher[] = INCGFX_U32("graphics/trainers/front_pics/se/archer.png", ".4bpp.smol");
+const u16 gTrainerPalette_SEArcher[] = INCGFX_U16("graphics/trainers/front_pics/se/archer.png", ".gbapal");
+const u32 gTrainerFrontPic_SEAriana[] = INCGFX_U32("graphics/trainers/front_pics/se/ariana.png", ".4bpp.smol");
+const u16 gTrainerPalette_SEAriana[] = INCGFX_U16("graphics/trainers/front_pics/se/ariana.png", ".gbapal");
+const u32 gTrainerFrontPic_SEPetrel[] = INCGFX_U32("graphics/trainers/front_pics/se/petrel.png", ".4bpp.smol");
+const u16 gTrainerPalette_SEPetrel[] = INCGFX_U16("graphics/trainers/front_pics/se/petrel.png", ".gbapal");
+const u32 gTrainerFrontPic_SEProton[] = INCGFX_U32("graphics/trainers/front_pics/se/proton.png", ".4bpp.smol");
+const u16 gTrainerPalette_SEProton[] = INCGFX_U16("graphics/trainers/front_pics/se/proton.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohGalacticGruntM[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/galactic_grunt_m.png", ".4bpp.smol");
 const u16 gTrainerPalette_SinnohGalacticGruntM[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/galactic_grunt_m.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohGalacticGruntF[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/galactic_grunt_f.png", ".4bpp.smol");
@@ -2109,5 +2117,21 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_SE_DREAMER] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEDreamer, gTrainerPalette_SEDreamer),
+    },
+    [TRAINER_PIC_SE_ARCHER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEArcher, gTrainerPalette_SEArcher),
+    },
+    [TRAINER_PIC_SE_ARIANA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEAriana, gTrainerPalette_SEAriana),
+    },
+    [TRAINER_PIC_SE_PETREL] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEPetrel, gTrainerPalette_SEPetrel),
+    },
+    [TRAINER_PIC_SE_PROTON] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEProton, gTrainerPalette_SEProton),
     },
 };

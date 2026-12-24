@@ -157,11 +157,16 @@ FallarborTown_BattleTentBattleRoom_EventScript_PauseChallenge::
 	message BattleFrontier_BattleArenaBattleRoom_Text_SavingPleaseWait
 	waitmessage
 	fallarbortent_save CHALLENGE_STATUS_PAUSED
+	goto_if_eq VAR_RESULT, FALSE, FallarborTown_BattleTentBattleRoom_EventScript_PauseSaveFailed
 	playse SE_SAVE
 	waitse
 	fadescreen FADE_TO_BLACK
 	frontier_reset
 	end
+
+FallarborTown_BattleTentBattleRoom_EventScript_PauseSaveFailed::
+	msgbox FallarborTown_BattleTentBattleRoom_Text_PauseSaveFailed, MSGBOX_DEFAULT
+	goto FallarborTown_BattleTentBattleRoom_EventScript_AskContinueChallenge
 
 FallarborTown_BattleTentBattleRoom_EventScript_ResumeChallenge::
 	applymovement LOCALID_FALLARBOR_TENT_BATTLE_ATTENDANT, FallarborTown_BattleTentBattleRoom_Movement_AttendantApproachPlayer
@@ -236,3 +241,7 @@ FallarborTown_BattleTentBattleRoom_EventScript_SetUpObjects::
 	setvar VAR_TEMP_1, 1
 	end
 
+
+FallarborTown_BattleTentBattleRoom_Text_PauseSaveFailed::
+	.string "The game couldn't be saved.\n"
+	.string "You can still continue the challenge.$"

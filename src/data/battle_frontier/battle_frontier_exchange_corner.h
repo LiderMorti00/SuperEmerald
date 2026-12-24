@@ -45,6 +45,12 @@ static const enum Item sFrontierExchangeCorner_HoldItems[] =
     ITEM_KINGS_ROCK,
     ITEM_FOCUS_BAND,
     ITEM_SCOPE_LENS,
+    ITEM_FLAME_ORB,
+    ITEM_TOXIC_ORB,
+    ITEM_LIFE_ORB,
+    ITEM_WIDE_LENS,
+    ITEM_ROCKY_HELMET,
+    ITEM_FOCUS_SASH,
     ITEM_LIST_END
 };
 
@@ -95,5 +101,11 @@ static const u8 *const sFrontierExchangeCorner_HoldItemsDescriptions[] =
     BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc,
     BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc,
     BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc,
+    BattleFrontier_ExchangeServiceCorner_Text_FlameOrbDesc,
+    BattleFrontier_ExchangeServiceCorner_Text_ToxicOrbDesc,
+    BattleFrontier_ExchangeServiceCorner_Text_LifeOrbDesc,
+    BattleFrontier_ExchangeServiceCorner_Text_WideLensDesc,
+    BattleFrontier_ExchangeServiceCorner_Text_RockyHelmetDesc,
+    BattleFrontier_ExchangeServiceCorner_Text_FocusSashDesc,
     gText_Exit
 };

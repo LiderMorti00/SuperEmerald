@@ -11,7 +11,6 @@
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
-  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
@@ -27,7 +26,6 @@
   ],
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_PSYCHIC_M_HNS",
       "x": 11,
       "y": 5,
@@ -41,7 +39,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FISHERMAN_HNS",
       "x": 28,
       "y": 23,
@@ -55,7 +52,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FISHERMAN_HNS",
       "x": 40,
       "y": 5,
@@ -69,7 +65,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD_HNS",
       "x": 49,
       "y": 3,
@@ -83,7 +78,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M_HNS",
       "x": 64,
       "y": 13,
@@ -97,7 +91,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F_HNS",
       "x": 46,
       "y": 22,
@@ -111,7 +104,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 41,
       "y": 12,
@@ -125,7 +117,6 @@
       "flag": "FLAG_ITEM_ROUTE44_ELIXIR"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 69,
       "y": 18,
@@ -139,7 +130,6 @@
       "flag": "FLAG_ITEM_ROUTE44_MAX_REPEL"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 13,
       "y": 3,
@@ -153,7 +143,6 @@
       "flag": "FLAG_ITEM_ROUTE44_ULTRA_BALL"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_POLIWHIRL",
       "x": 18,
       "y": 16,
@@ -167,7 +156,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_POLIWHIRL",
       "x": 19,
       "y": 14,
@@ -181,7 +169,6 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_TANGELA",
       "x": 37,
       "y": 18,
@@ -195,7 +182,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_TANGELA",
       "x": 38,
       "y": 20,
@@ -209,7 +195,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_TANGELA",
       "x": 40,
       "y": 18,
@@ -223,7 +208,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_TANGELA",
       "x": 41,
       "y": 19,
@@ -237,7 +221,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_TANGELA",
       "x": 43,
       "y": 20,
@@ -251,7 +234,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_TANGELA",
       "x": 43,
       "y": 18,
@@ -265,7 +247,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ELECTABUZZ",
       "x": 33,
       "y": 10,
@@ -279,7 +260,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ELECTABUZZ",
       "x": 25,
       "y": 7,
@@ -293,7 +273,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_LICKITUNG",
       "x": 55,
       "y": 5,
@@ -307,7 +286,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_LICKITUNG",
       "x": 56,
       "y": 5,
@@ -321,7 +299,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WEEPINBELL",
       "x": 16,
       "y": 9,
@@ -335,7 +312,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WEEPINBELL",
       "x": 13,
       "y": 11,
@@ -349,7 +325,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_PIDGEOTTO",
       "x": 68,
       "y": 9,
@@ -363,7 +338,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_TANGELA",
       "x": 33,
       "y": 19,
@@ -377,7 +351,6 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
       "x": 7,
       "y": 10,
@@ -391,7 +364,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ROCKER_HNS",
       "x": 17,
       "y": 20,
@@ -406,7 +378,6 @@
     },
     {
       "local_id": "LOCALID_SE_LEG_RAGING_BOLT",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(RAGING_BOLT)",
       "x": 39,
       "y": 15,
@@ -457,5 +428,6 @@
       "quantity": 1,
       "underfoot": false
     }
-  ]
+  ],
+  "floor_number": 0
 }

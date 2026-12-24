@@ -11,7 +11,6 @@
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
-  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
@@ -27,7 +26,6 @@
   ],
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_HNS",
       "x": 16,
       "y": 28,
@@ -42,7 +40,6 @@
     },
     {
       "local_id": "LOCALID_BLACKTHORN_BOY",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BOY_2_HNS",
       "x": 25,
       "y": 27,
@@ -56,7 +53,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FAT_MAN_HNS",
       "x": 27,
       "y": 39,
@@ -70,7 +66,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F_HNS",
       "x": 44,
       "y": 31,
@@ -84,7 +79,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BATTLE_GIRL_HNS",
       "x": 12,
       "y": 40,
@@ -98,7 +92,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT_HNS",
       "x": 33,
       "y": 44,
@@ -113,7 +106,6 @@
     },
     {
       "local_id": "LOCALID_BLACKTHORN_SAGE",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAGE_HNS",
       "x": 25,
       "y": 13,
@@ -127,7 +119,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_DRAGONAIR",
       "x": 21,
       "y": 9,
@@ -141,7 +132,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GRAVELER",
       "x": 9,
       "y": 16,
@@ -155,7 +145,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GRAVELER",
       "x": 2,
       "y": 53,
@@ -169,7 +158,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GLIGAR",
       "x": 36,
       "y": 36,
@@ -183,7 +171,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_URSARING",
       "x": 39,
       "y": 19,
@@ -197,7 +184,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_URSARING",
       "x": 5,
       "y": 34,
@@ -211,7 +197,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_DONPHAN",
       "x": 40,
       "y": 54,
@@ -225,7 +210,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_HORSEA",
       "x": 33,
       "y": 54,
@@ -239,7 +223,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_REMORAID",
       "x": 9,
       "y": 55,
@@ -253,7 +236,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 23,
       "y": 13,
@@ -267,7 +249,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 30,
       "y": 13,
@@ -281,7 +262,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 24,
       "y": 39,
@@ -295,7 +275,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 39,
       "y": 42,
@@ -309,7 +288,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 18,
       "y": 48,
@@ -323,7 +301,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 24,
       "y": 48,
@@ -337,7 +314,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 30,
       "y": 48,
@@ -351,7 +327,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 19,
       "y": 58,
@@ -365,7 +340,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
       "x": 23,
       "y": 58,
@@ -379,7 +353,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SE_GEETA",
       "x": 29,
       "y": 15,
@@ -485,5 +458,6 @@
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "BlackthornCity_EventScript_CitySign"
     }
-  ]
+  ],
+  "floor_number": 0
 }

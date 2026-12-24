@@ -121,7 +121,7 @@ BlackthornGym_Text_CooltrainermCodyAfterBattleText::
     .string "our MASTER allows it.$"
 
 BlackthornGym_Text_CooltrainermCodyBeatenText::
-    .string "Rats! If only I had a Dragonite!$"
+    .string "Even with two Dragonite, I lost!$"
 
 BlackthornGym_Text_CooltrainermCodySeenText::
     .string "I just got access to use DRAGON-\n"

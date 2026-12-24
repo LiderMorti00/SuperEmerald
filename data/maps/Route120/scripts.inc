@@ -10,6 +10,7 @@ Route120_OnResume:
 	end
 
 Route120_EventScript_RemoveKecleonObject::
+	goto_if_eq VAR_LAST_TALKED, LOCALID_SE_LEG_XERNEAS, Common_EventScript_NopReturn
 	call_if_eq VAR_0x8009, 0, Route120_EventScript_RemoveBridgeKecleon
 	call_if_between VAR_0x8009, 1, 5, Route120_EventScript_RemoveKecleon
 	return

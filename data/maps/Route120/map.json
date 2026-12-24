@@ -895,6 +895,16 @@
       "y": 76,
       "elevation": 0,
       "secret_base_id": "SECRET_BASE_SHRUB1_4"
+    },
+    {
+      "type": "hidden_item",
+      "x": 28,
+      "y": 81,
+      "elevation": 3,
+      "item": "ITEM_ABSOLITE_Z",
+      "flag": "FLAG_SE_HIDDEN_MEGA_ABSOLITE_Z",
+      "quantity": 1,
+      "underfoot": false
     }
   ],
   "floor_number": 0,

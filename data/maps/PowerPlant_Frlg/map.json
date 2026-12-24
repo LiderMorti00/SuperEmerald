@@ -201,6 +201,16 @@
       "flag": "FLAG_HIDDEN_ITEM_POWER_PLANT_THUNDER_STONE",
       "quantity": 1,
       "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 41,
+      "y": 9,
+      "elevation": 3,
+      "item": "ITEM_RAICHUNITE_X",
+      "flag": "FLAG_SE_HIDDEN_MEGA_RAICHUNITE_X",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

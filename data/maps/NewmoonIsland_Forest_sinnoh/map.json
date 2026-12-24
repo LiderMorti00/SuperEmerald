@@ -45,5 +45,16 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 4,
+      "y": 5,
+      "elevation": 3,
+      "item": "ITEM_DARKRANITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_DARKRANITE",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

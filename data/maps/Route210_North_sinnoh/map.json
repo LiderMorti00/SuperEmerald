@@ -183,7 +183,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
-      "x": 16,
+      "x": 31,
       "y": 23,
       "elevation": 6,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -209,7 +209,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG",
-      "x": 17,
+      "x": 32,
       "y": 24,
       "elevation": 6,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -248,8 +248,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 12,
-      "y": 23,
+      "x": 29,
+      "y": 24,
       "elevation": 6,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -339,9 +339,9 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 12,
-      "y": 24,
-      "elevation": 6,
+      "x": 13,
+      "y": 16,
+      "elevation": 4,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
@@ -402,10 +402,11 @@
     {
       "type": "hidden_item",
       "x": 45,
-      "y": 3,
-      "elevation": 3,
+      "y": 5,
+      "elevation": 6,
       "item": "ITEM_MEADOW_PLATE",
-      "flag": "FLAG_SN_HIDDEN_ITEM_ROUTE_104_SUPER_POTION"
+      "flag": "FLAG_SN_HIDDEN_ITEM_ROUTE_104_SUPER_POTION",
+      "underfoot": true
     }
   ],
   "floor_number": 0

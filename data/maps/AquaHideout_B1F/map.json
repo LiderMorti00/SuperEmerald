@@ -310,6 +310,17 @@
     }
   ],
   "coord_events": [],
-  "bg_events": [],
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 16,
+      "y": 19,
+      "elevation": 3,
+      "item": "ITEM_SHARPEDONITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_SHARPEDONITE",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ],
   "region": "REGION_HOENN"
 }

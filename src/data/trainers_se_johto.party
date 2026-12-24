@@ -1402,7 +1402,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_SE_PROTON_RETURN ===
 Name: Proton
 Class: Team Rocket Frlg
-Pic: Rocket Grunt M Frlg
+Pic: SE Proton
 Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore
@@ -1452,7 +1452,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_SE_PETREL_RETURN ===
 Name: Petrel
 Class: Team Rocket Frlg
-Pic: Rocket Grunt M Frlg
+Pic: SE Petrel
 Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore
@@ -1502,7 +1502,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_SE_ARIANA_RETURN ===
 Name: Ariana
 Class: Team Rocket Frlg
-Pic: Rocket Grunt F Frlg
+Pic: SE Ariana
 Gender: Female
 Music: Dangerous
 Items: Full Restore / Full Restore
@@ -1562,7 +1562,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_SE_ARCHER_RETURN ===
 Name: Archer
 Class: Team Rocket Frlg
-Pic: Rocket Grunt M Frlg
+Pic: SE Archer
 Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore / Full Restore
@@ -1879,7 +1879,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_SE_ARCHER_FINAL ===
 Name: Archer
 Class: Team Rocket Frlg
-Pic: Rocket Grunt M Frlg
+Pic: SE Archer
 Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore
@@ -1920,7 +1920,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_SE_ARIANA_FINAL ===
 Name: Ariana
 Class: Team Rocket Frlg
-Pic: Rocket Grunt F Frlg
+Pic: SE Ariana
 Gender: Female
 Music: Dangerous
 Items: Full Restore / Full Restore
@@ -2026,7 +2026,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_SE_WAREHOUSE_ADMIN ===
 Name: Proton
 Class: Team Rocket Frlg
-Pic: Rocket Grunt M Frlg
+Pic: SE Proton
 Gender: Male
 Music: Dangerous
 Items: Full Restore / Full Restore

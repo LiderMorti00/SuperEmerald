@@ -46,7 +46,7 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign1::
 
 TurnbackCave_GiratinaRoom_Text_PtSign1::
 	.string "This is…\p"
-	.string "That where life sparkles… That where\n"
+	.string "Where life sparkles… Where\n"
 	.string "life has faded…\p"
 	.string "A place where two worlds overlap…$"
 
@@ -57,7 +57,7 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign2::
 
 TurnbackCave_GiratinaRoom_Text_PtSign2::
 	.string "This is…\p"
-	.string "That where life sparkles… That where\n"
+	.string "Where life sparkles… Where\n"
 	.string "life has faded…\p"
 	.string "A place where two worlds overlap…$"
 
@@ -68,7 +68,7 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign3::
 
 TurnbackCave_GiratinaRoom_Text_PtSign3::
 	.string "This is…\p"
-	.string "That where life sparkles… That where\n"
+	.string "Where life sparkles… Where\n"
 	.string "life has faded…\p"
 	.string "A place where two worlds overlap…$"
 
@@ -77,10 +77,14 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign4::
 	end
 
 TurnbackCave_GiratinaRoom_Text_PtSign4::
-	.string "It's a portal leading to the Distortion\n"
-	.string "World…\p"
-	.string "It seems to have closed. The way\n"
-	.string "through is shut tight.$"
+	.string "This sealed portal once led to\n"
+	.string "the Distortion World.\p"
+	.string "The Griseous Orb boosts Giratina's\n"
+	.string "power. Its form stays the same.\p"
+	.string "To see its Origin Forme, have\n"
+	.string "Giratina hold the Griseous Core.\p"
+	.string "The seventeen Plates reveal the Core\n"
+	.string "at the Hall of Origin.$"
 
 
 SE_Coronet_ReadCave:

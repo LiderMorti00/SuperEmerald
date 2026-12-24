@@ -33,11 +33,15 @@ The PokéNav has a **Travel Journal** (JOURNAL in its menu). It opens on your NE
 - Wild Pokémon, levels and trainer teams from Omega Ruby and Alpha Sapphire (both versions).
 - Wallace is the Sootopolis Gym Leader, Steven is the Champion and Juan is a Contest coordinator in Lilycove.
 - Steven gives the Mega Ring outside the Petalburg Gym after you beat Norman.
+- Every Mega Stone can be obtained. Most are hidden where their Pokémon live, Prof. Elm gives Meganiumite and Feraligite after the Johto League, and the PWT exchange counter sells Emboarite, Chesnaughtite, Delphoxite, Greninjite and Lucarionite Z for 48 BP. Full list: [docs/se/mega_stones.md](docs/se/mega_stones.md).
 
 **Hoenn postgame**
 - Norman gives the Johto Ticket. Prof. Birch gives a Johto starter (level 45, holding an Everstone).
 - Gym Leader rematches up to level 75, Wally rematches, and an Elite Four and Steven rematch with ORAS teams.
-- Event tickets from your rival, Mr. Briney, Prof. Cozmo and Wally; every legendary is at level 75.
+- After the Hoenn League, find level 70 Xerneas on Route 120 (south of Ancient Tomb), Yveltal on the outdoor summit path of Mt. Pyre, and Zygarde in Desert Underpass (through the Fossil Maniac's house on Route 114).
+- After the Sinnoh League, return to Hoenn for Jirachi (Meteor Falls, entrance floor), Diancie (Granite Cave, B2F), and Volcanion (Fiery Path).
+- After the Hoenn League, Wally gives you the Mystic Ticket after his Victory Road rematch. If he has already left for Johto, you can get it when you meet him on his journey. The Lilycove ferry takes you straight to Navel Rock, with level 75 Solgaleo at the summit and level 75 Lunala in the lower chamber. You can take this ferry before travelling to Johto.
+- After encountering Groudon or Kyogre in their postgame caves, speak to the old woman at the summit of Mt. Pyre for the Red Orb or Blue Orb respectively.
 
 **Johto (Heart & Soul maps)**
 - You arrive in Olivine, the city where your family used to live.

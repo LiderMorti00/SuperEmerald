@@ -294,6 +294,16 @@
       "elevation": 3,
       "item": "ITEM_MAX_REVIVE",
       "flag": "FLAG_SN_HIDDEN_ITEM_ROUTE_128_HEART_SCALE_3"
+    },
+    {
+      "type": "hidden_item",
+      "x": 31,
+      "y": 34,
+      "elevation": 3,
+      "item": "ITEM_SCOLIPITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_SCOLIPITE",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

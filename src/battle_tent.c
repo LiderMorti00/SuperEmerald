@@ -21,25 +21,23 @@
 #include "constants/trainers.h"
 
 // This file's functions.
+static void SaveTentChallenge(void);
 static void InitVerdanturfTentChallenge(void);
 static void GetVerdanturfTentPrize(void);
 static void SetVerdanturfTentPrize(void);
 static void SetVerdanturfTentTrainerGfx(void);
 static void BufferVerdanturfTentTrainerIntro(void);
-static void SaveVerdanturfTentChallenge(void);
 static void SetRandomVerdanturfTentPrize(void);
 static void GiveVerdanturfTentPrize(void);
 static void InitFallarborTentChallenge(void);
 static void GetFallarborTentPrize(void);
 static void SetFallarborTentPrize(void);
-static void SaveFallarborTentChallenge(void);
 static void SetRandomFallarborTentPrize(void);
 static void GiveFallarborTentPrize(void);
 static void BufferFallarborTentTrainerName(void);
 static void InitSlateportTentChallenge(void);
 static void GetSlateportTentPrize(void);
 static void SetSlateportTentPrize(void);
-static void SaveSlateportTentChallenge(void);
 static void SetRandomSlateportTentPrize(void);
 static void GiveSlateportTentPrize(void);
 static void SelectInitialRentalMons(void);
@@ -63,7 +61,7 @@ void static (*const sVerdanturfTentFuncs[])(void) =
     [VERDANTURF_TENT_FUNC_SET_PRIZE]          = SetVerdanturfTentPrize,
     [VERDANTURF_TENT_FUNC_SET_OPPONENT_GFX]   = SetVerdanturfTentTrainerGfx,
     [VERDANTURF_TENT_FUNC_GET_OPPONENT_INTRO] = BufferVerdanturfTentTrainerIntro,
-    [VERDANTURF_TENT_FUNC_SAVE]               = SaveVerdanturfTentChallenge,
+    [VERDANTURF_TENT_FUNC_SAVE]               = SaveTentChallenge,
     [VERDANTURF_TENT_FUNC_SET_RANDOM_PRIZE]   = SetRandomVerdanturfTentPrize,
     [VERDANTURF_TENT_FUNC_GIVE_PRIZE]         = GiveVerdanturfTentPrize
 };
@@ -75,7 +73,7 @@ void static (*const sFallarborTentFuncs[])(void) =
     [FALLARBOR_TENT_FUNC_INIT]              = InitFallarborTentChallenge,
     [FALLARBOR_TENT_FUNC_GET_PRIZE]         = GetFallarborTentPrize,
     [FALLARBOR_TENT_FUNC_SET_PRIZE]         = SetFallarborTentPrize,
-    [FALLARBOR_TENT_FUNC_SAVE]              = SaveFallarborTentChallenge,
+    [FALLARBOR_TENT_FUNC_SAVE]              = SaveTentChallenge,
     [FALLARBOR_TENT_FUNC_SET_RANDOM_PRIZE]  = SetRandomFallarborTentPrize,
     [FALLARBOR_TENT_FUNC_GIVE_PRIZE]        = GiveFallarborTentPrize,
     [FALLARBOR_TENT_FUNC_GET_OPPONENT_NAME] = BufferFallarborTentTrainerName
@@ -88,7 +86,7 @@ void static (*const sSlateportTentFuncs[])(void) =
     [SLATEPORT_TENT_FUNC_INIT]                   = InitSlateportTentChallenge,
     [SLATEPORT_TENT_FUNC_GET_PRIZE]              = GetSlateportTentPrize,
     [SLATEPORT_TENT_FUNC_SET_PRIZE]              = SetSlateportTentPrize,
-    [SLATEPORT_TENT_FUNC_SAVE]                   = SaveSlateportTentChallenge,
+    [SLATEPORT_TENT_FUNC_SAVE]                   = SaveTentChallenge,
     [SLATEPORT_TENT_FUNC_SET_RANDOM_PRIZE]       = SetRandomSlateportTentPrize,
     [SLATEPORT_TENT_FUNC_GIVE_PRIZE]             = GiveSlateportTentPrize,
     [SLATEPORT_TENT_FUNC_SELECT_RENT_MONS]       = SelectInitialRentalMons,
@@ -100,6 +98,25 @@ void static (*const sSlateportTentFuncs[])(void) =
 static const u16 sSlateportTentRewards[] = {ITEM_FULL_HEAL};
 
 // code
+static void SaveTentChallenge(void)
+{
+    u32 oldStatus = gSaveBlock2Ptr->frontier.challengeStatus;
+    bool32 oldPaused = gSaveBlock2Ptr->frontier.challengePaused;
+    u16 oldTempStatus = VarGet(VAR_TEMP_CHALLENGE_STATUS);
+
+    ClearEnemyPartyAfterChallenge();
+    gSaveBlock2Ptr->frontier.challengeStatus = gSpecialVar_0x8005;
+    VarSet(VAR_TEMP_CHALLENGE_STATUS, 0);
+    gSaveBlock2Ptr->frontier.challengePaused = TRUE;
+    gSpecialVar_Result = SaveGameFrontier();
+    if (!gSpecialVar_Result)
+    {
+        gSaveBlock2Ptr->frontier.challengeStatus = oldStatus;
+        gSaveBlock2Ptr->frontier.challengePaused = oldPaused;
+        VarSet(VAR_TEMP_CHALLENGE_STATUS, oldTempStatus);
+    }
+}
+
 void CallVerdanturfTentFunction(void)
 {
     sVerdanturfTentFuncs[gSpecialVar_0x8004]();
@@ -133,15 +150,6 @@ static void BufferVerdanturfTentTrainerIntro(void)
 {
     if (TRAINER_BATTLE_PARAM.opponentA < FRONTIER_TRAINERS_COUNT)
         FrontierSpeechToString(gFacilityTrainers[TRAINER_BATTLE_PARAM.opponentA].speechBefore);
-}
-
-static void SaveVerdanturfTentChallenge(void)
-{
-    ClearEnemyPartyAfterChallenge();
-    gSaveBlock2Ptr->frontier.challengeStatus = gSpecialVar_0x8005;
-    VarSet(VAR_TEMP_CHALLENGE_STATUS, 0);
-    gSaveBlock2Ptr->frontier.challengePaused = TRUE;
-    SaveGameFrontier();
 }
 
 static void SetRandomVerdanturfTentPrize(void)
@@ -184,15 +192,6 @@ static void GetFallarborTentPrize(void)
 static void SetFallarborTentPrize(void)
 {
     gSaveBlock2Ptr->frontier.fallarborTentPrize = gSpecialVar_0x8006;
-}
-
-static void SaveFallarborTentChallenge(void)
-{
-    ClearEnemyPartyAfterChallenge();
-    gSaveBlock2Ptr->frontier.challengeStatus = gSpecialVar_0x8005;
-    VarSet(VAR_TEMP_CHALLENGE_STATUS, 0);
-    gSaveBlock2Ptr->frontier.challengePaused = TRUE;
-    SaveGameFrontier();
 }
 
 static void SetRandomFallarborTentPrize(void)
@@ -240,15 +239,6 @@ static void GetSlateportTentPrize(void)
 static void SetSlateportTentPrize(void)
 {
     gSaveBlock2Ptr->frontier.slateportTentPrize = gSpecialVar_0x8006;
-}
-
-static void SaveSlateportTentChallenge(void)
-{
-    ClearEnemyPartyAfterChallenge();
-    gSaveBlock2Ptr->frontier.challengeStatus = gSpecialVar_0x8005;
-    VarSet(VAR_TEMP_CHALLENGE_STATUS, 0);
-    gSaveBlock2Ptr->frontier.challengePaused = TRUE;
-    SaveGameFrontier();
 }
 
 static void SetRandomSlateportTentPrize(void)

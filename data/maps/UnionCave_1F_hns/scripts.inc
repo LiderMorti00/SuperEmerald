@@ -37,9 +37,9 @@ UnionCave_1F_Text_HikerRussellBeaten::
 	.string "Oh, oh, oh!$"
 
 UnionCave_1F_Text_HikerRussellSeen::
-	.string "You're headed to Azalea, are you?\p"
-	.string "Let my Pokémon see if you are good\n"
-	.string "enough to battle.$"
+	.string "Taking the path through UNION CAVE?\p"
+	.string "Let's see how your Pokémon handle\n"
+	.string "a battle down here!$"
 
 UnionCave_1F_EventScript_Item_Awakening::
 	finditem ITEM_AWAKENING

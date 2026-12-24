@@ -860,7 +860,9 @@ void rockSmashRNG(struct ScriptContext *ctx)
     if (headerId != HEADER_NONE)
     {
         timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_ROCKS);
-        encounterChance = WildEncounterOdds(gWildMonHeaders[headerId].encounterTypes[timeOfDay].rockSmashMonsInfo->encounterRate, TRUE);
+        const struct WildPokemonInfo *rockSmashMons = gWildMonHeaders[headerId].encounterTypes[timeOfDay].rockSmashMonsInfo;
+        if (rockSmashMons != NULL)
+            encounterChance = WildEncounterOdds(rockSmashMons->encounterRate, TRUE);
     }
 
     if (OW_ROCK_SMASH_ITEMS >= GEN_6)

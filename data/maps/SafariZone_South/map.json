@@ -120,7 +120,18 @@
     }
   ],
   "coord_events": [],
-  "bg_events": [],
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 14,
+      "y": 17,
+      "elevation": 3,
+      "item": "ITEM_FLOETTITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_FLOETTITE",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ],
   "floor_number": 0,
   "region": "REGION_HOENN"
 }

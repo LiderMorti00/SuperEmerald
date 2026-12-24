@@ -756,3 +756,4 @@ gSpecials::
 	def_special SE_StartSinnohRoamer
 	def_special SE_TryHyperTraining
 	def_special SE_BufferHiddenPowerType
+	def_special SE_CanReceivePlatesRewards

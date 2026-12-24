@@ -623,6 +623,14 @@
       "respawn_npc": "LOCALID_POKEMON_LEAGUE_NORTH_POKEMON_CENTER_1F_LEAGUE_NURSE",
       "respawn_x": 3,
       "respawn_y": 4
+    },
+    {
+      "id": "HEAL_LOCATION_IRON_ISLAND_SINNOH",
+      "map": "MAP_IRON_ISLAND_SINNOH",
+      "x": 4,
+      "y": 22,
+      "respawn_map": "MAP_CANALAVE_CITY_POKEMON_CENTER_1F_SINNOH",
+      "respawn_npc": "LOCALID_CANALAVE_CITY_NURSE"
     }
   ]
 }

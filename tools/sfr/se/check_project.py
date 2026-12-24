@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Super Emerald: integration checks that the build doesn't catch.
 Run from the repo root:  python3 tools/sfr/se/check_project.py
- - layouts without border size (Porymap with 'Custom Border Size' off)
+ - malformed layout and border binaries or references to nonexistent metatiles
  - heal locations without respawn map/NPC (Porymap with 'Respawn Map/NPC' off)
  - warps to missing or excluded maps, invalid warp ids, and conflicting destinations on the same tile
  - connections to missing maps / not mirrored
@@ -25,7 +25,7 @@ Run from the repo root:  python3 tools/sfr/se/check_project.py
  - walkable cells, reachable from a warp, that draw nothing (the player walks into the void)
  - static wild encounters that stay on the map after they are caught (audit_statics.py)
 """
-import json, re, glob, os, sys
+import json, re, glob, os, struct, sys
 from collections import defaultdict
 
 bad = []
@@ -434,7 +434,9 @@ for j in maps.values():
         graphics = o.get('graphics_id', '')
         if o.get('flag') == 'FLAG_SE_DUPLICATE_ITEM_REMOVED':
             continue
-        if graphics in ('OBJ_EVENT_GFX_ITEM_BALL', 'OBJ_EVENT_GFX_POKE_BALL') and str(o.get('flag', '')).startswith('FLAG_ITEM_') and o.get('script') in _empty_pickup_scripts:
+        if (graphics in ('OBJ_EVENT_GFX_ITEM_BALL', 'OBJ_EVENT_GFX_ITEM_BALL_HNS', 'OBJ_EVENT_GFX_POKE_BALL')
+                and str(o.get('flag', '')).startswith('FLAG_ITEM_')
+                and o.get('script') in _empty_pickup_scripts):
             err('item', '%s (%d,%d): visible item has an empty pickup script' % (j['name'], o['x'], o['y']))
         if 'ITEM_BALL' not in graphics:
             continue
@@ -519,6 +521,55 @@ for f in glob.glob('src/data/tilesets/headers*.h'):
         a = re.search(r'\.metatileAttributes = (gMetatileAttributes_\w+)', m.group(2))
         if a and a.group(1) in _ts_dir: _ts_hdr[m.group(1)] = _ts_dir[a.group(1)]
 _layouts = {l['id']: l for l in json.load(open('data/layouts/layouts.json'))['layouts'] if 'id' in l}
+# FRLG layouts read four bytes per attribute. A Porymap save in the Emerald
+# format can halve the file, so the engine reads garbage metatile behaviors.
+checked_tileset_formats = set()
+metatile_counts = {}
+for l in _layouts.values():
+    attribute_size = 4 if l.get('layout_version') == 'frlg' else 2
+    for role in ('primary_tileset', 'secondary_tileset'):
+        directory = _ts_hdr.get(l.get(role))
+        if directory is None or (directory, attribute_size) in checked_tileset_formats:
+            continue
+        checked_tileset_formats.add((directory, attribute_size))
+        metatiles_size = os.path.getsize(os.path.join(directory, 'metatiles.bin'))
+        metatile_counts[directory] = metatiles_size // 24  # three layers of four u16 tiles
+        expected = metatile_counts[directory] * attribute_size
+        actual = len(_ts_attr[directory])
+        if actual != expected:
+            err('tileset', f'{directory}: expected {expected} attribute bytes, found {actual}')
+# The renderer indexes the selected tileset directly for map and border cells.
+for layout in _layouts.values():
+    frlg = layout.get('layout_version') == 'frlg'
+    split = 640 if frlg else 512
+    primary, secondary = (_ts_hdr.get(layout[key]) for key in ('primary_tileset', 'secondary_tileset'))
+    if primary not in metatile_counts or secondary not in metatile_counts:
+        continue
+    limits = metatile_counts[primary], metatile_counts[secondary]
+    border_width = layout.get('border_width', 2) if frlg else 2
+    border_height = layout.get('border_height', 2) if frlg else 2
+    for key, width, height in (
+        ('blockdata_filepath', layout['width'], layout['height']),
+        ('border_filepath', border_width, border_height),
+    ):
+        path = layout[key]
+        if not os.path.exists(path):
+            continue  # Reported by the layout path check.
+        expected = 2 * width * height
+        with open(path, 'rb') as binary:
+            cells = binary.read(expected)
+        if len(cells) != expected:
+            err('layout', f'{path}: expected at least {expected} bytes, found {len(cells)}')
+            continue
+        invalid = set()
+        for (cell,) in struct.iter_unpack('<H', cells):
+            tile = cell & 0x3ff
+            if (tile < split and tile >= limits[0]) or (tile >= split and tile - split >= limits[1]):
+                invalid.add(tile)
+        if invalid:
+            metatiles = ', '.join(f'{tile:#05x}' for tile in sorted(invalid))
+            err('layout', f'{path}: nonexistent metatiles {metatiles}')
+
 for j in maps.values():
     if not j['name'].endswith('_sinnoh'): continue
     l = _layouts.get(j['layout'])
@@ -595,10 +646,16 @@ for j in maps.values():
             err('warp', f"{j['name']}: shop/Center warp at ({x},{y}) overlaps a sign")
 
 # Sinnoh stairs that are plain floor tiles (normal/cave/grass behaviors below 0x0D, passable) never fire their warp: the
-# player walks over them. Galactic HQ and Lost Tower had such stairs. They need a coord trigger
+# player walks over them. Galactic HQ had such stairs. They need a coord trigger
 # on the tile that runs `warp`. The Pokemon League room entrances are arrival points only
 # (no way back during the League run), so warp 0 of those rooms is allowed. The Iceberg Ruins
 # entrance (sign script) and the Hall of Origin warp (altar script) are entered by script.
+# Lost Tower's holes drop the player onto ordinary floor on the level below.
+lost_tower_drop_landings = {
+    'LostTower_1F_sinnoh': {(11, 9)},
+    'LostTower_2F_sinnoh': {(10, 12), (6, 12)},
+    'LostTower_3F_sinnoh': {(9, 10), (1, 12)},
+}
 for j in maps.values():
     if not j['name'].endswith('_sinnoh') or not j.get('warp_events') or (_inc is not None and j['name'] not in _inc): continue
     l = _layouts.get(j['layout'])
@@ -611,6 +668,7 @@ for j in maps.values():
         if not (0 <= x < W and 0 <= y < l['height']) or (x, y) in trig: continue
         if i == 0 and re.match(r'PokemonLeague_\w+Room_sinnoh$', j['name']): continue
         if w['dest_map'] in ('MAP_ICEBERG_RUINS_SINNOH', 'MAP_HALL_OF_ORIGIN_SINNOH'): continue
+        if (x, y) in lost_tower_drop_landings.get(j['name'], ()): continue
         v = int.from_bytes(blk[(y * W + x) * 2:(y * W + x) * 2 + 2], 'little'); mt = v & 0x3ff
         a = pa[mt * 2:mt * 2 + 2] if mt < 512 else sa[(mt - 512) * 2:(mt - 512) * 2 + 2]
         if a and a[0] < 0x0D and not (v >> 10) & 3:
@@ -661,6 +719,39 @@ def _tilefn(l):
         return ((int.from_bytes(a, 'little') & (0x1ff if fr else 0xff)) if a else 0, (v >> 10) & 3, v >> 12)
     return tile
 
+_MB = re.findall(r'^\s+(MB_\w+)', open('include/constants/metatile_behaviors.h').read(), re.M)
+# An indoor exit onto a surfable metatile mounts the player automatically.
+# The Aqua Hideout really does open onto water. Ordinary doors should not.
+_surfable = set(re.findall(
+    r'\[(MB_\w+)\]\s*= [^\n]*TILE_FLAG_SURFABLE',
+    open('src/metatile_behavior.c').read(),
+))
+_surf_behaviors = {i for i, name in enumerate(_MB) if name in _surfable}
+_outdoor_map_types = {'MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_ROUTE', 'MAP_TYPE_OCEAN_ROUTE'}
+for indoors in maps.values():
+    if indoors['map_type'] != 'MAP_TYPE_INDOOR':
+        continue
+    for warp in indoors.get('warp_events') or []:
+        outside = maps.get(warp['dest_map'])
+        if not outside or outside['map_type'] not in _outdoor_map_types:
+            continue
+        if _inc is not None and outside['name'] not in _inc:
+            continue
+        if (indoors['id'], outside['id']) == ('MAP_AQUA_HIDEOUT_1F', 'MAP_LILYCOVE_CITY'):
+            continue
+        warp_id = str(warp['dest_warp_id'])
+        arrivals = outside.get('warp_events') or []
+        if not warp_id.isdigit() or int(warp_id) >= len(arrivals):
+            continue
+        arrival = arrivals[int(warp_id)]
+        tile = _tilefn(_layouts.get(outside['layout']))
+        if tile is None:
+            continue
+        x, y = arrival['x'], arrival['y']
+        block = tile(x, y)
+        if block is not None and block[0] in _surf_behaviors:
+            err('surf', f"{indoors['name']} exits onto {_MB[block[0]]} at {outside['name']} ({x},{y})")
+
 # Stair triggers added by Super Emerald must stay on their warp tile. (Mt. Coronet 4F: the exit
 # was moved to (47,11) but the trigger stayed in the corridor and warped the player early.)
 for d, j in _bydir.items():
@@ -671,7 +762,6 @@ for d, j in _bydir.items():
 
 # Sinnoh shallow water at elevation 1 next to walkable shallow water at elevation 3: the player on
 # the shallow strip can neither walk onto it nor start Surf there (Route 223, Raja's report).
-_MB = re.findall(r'^\s+(MB_\w+)', open('include/constants/metatile_behaviors.h').read(), re.M)
 _SH = _MB.index('MB_SHALLOW_WATER')
 for d, j in _bydir.items():
     if not d.endswith('_sinnoh') or (_inc is not None and d not in _inc): continue

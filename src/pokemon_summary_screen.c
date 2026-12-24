@@ -1278,6 +1278,9 @@ void ShowSelectMovePokemonSummaryScreen(struct Pokemon *mons, u8 monIndex, void 
 static void MainCB2(void)
 {
     RunTasks();
+    if (gMain.callback2 != MainCB2)
+        return;
+
     AnimateSprites();
     BuildOamBuffer();
     DoScheduledBgTilemapCopiesToVram();
@@ -1293,7 +1296,12 @@ static void VBlank(void)
 
 static void CB2_InitSummaryScreen(void)
 {
-    while (MenuHelpers_ShouldWaitForLinkRecv() != TRUE && LoadGraphics() != TRUE && MenuHelpers_IsLinkActive() != TRUE);
+    // Give VBlank a chance to finish a queued VRAM copy before continuing initialization.
+    while (!MenuHelpers_ShouldWaitForLinkRecv() && !LoadGraphics() && !MenuHelpers_IsLinkActive())
+    {
+        if (IsDma3ManagerBusyWithBgCopy())
+            return;
+    }
 }
 
 static bool8 LoadGraphics(void)

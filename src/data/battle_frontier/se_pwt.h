@@ -9294,9 +9294,10 @@ const struct TrainerMon gSEPwtMons[] =
     [1118] = {
         .species = SPECIES_MILOTIC,
         .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_MIRROR_COAT},
-        .heldItem = ITEM_SITRUS_BERRY,
-        .ev = TRAINER_PARTY_EVS(6,0,0,252,252,0),
-        .nature = NATURE_MODEST,
+        .heldItem = ITEM_FLAME_ORB,
+        .ability = ABILITY_MARVEL_SCALE,
+        .ev = TRAINER_PARTY_EVS(252,0,252,0,0,6),
+        .nature = NATURE_BOLD,
         .ball = BALL_POKE
     },
     [1119] = {

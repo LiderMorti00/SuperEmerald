@@ -369,6 +369,16 @@
       "flag": "FLAG_HIDDEN_ITEM_CIANWOOD_HEART_SCALE",
       "quantity": 1,
       "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 15,
+      "y": 53,
+      "elevation": 3,
+      "item": "ITEM_STARMINITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_STARMINITE",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

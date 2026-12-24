@@ -1892,6 +1892,7 @@ Common_EventScript_StopBrineysBoatMusic::
 
 @ Below could be split as ferry.inc aside from the Rusturf tunnel script
 Common_EventScript_FerryDepart::
+	callnative ScriptRecallFollowingPokemon
 	delay 60
 	applymovement VAR_0x8004, Movement_FerryDepart
 	waitmovement 0

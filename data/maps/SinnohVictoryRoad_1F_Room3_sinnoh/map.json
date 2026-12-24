@@ -31,5 +31,16 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 17,
+      "y": 3,
+      "elevation": 3,
+      "item": "ITEM_GARCHOMPITE_Z",
+      "flag": "FLAG_SE_HIDDEN_MEGA_GARCHOMPITE_Z",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

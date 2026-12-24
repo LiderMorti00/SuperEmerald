@@ -424,7 +424,7 @@ static void Side_Plates(struct JournalBuilder *b)
     if (FlagGet(FLAG_SE_PLATES_REWARD))
     {
         e->progress = 17;
-        SET(e, "SINNOH · HALL OF ORIGIN", "The Plates answered in the Hall of\nOrigin. Tell Cynthia in Celestic\nTown what happened.");
+        SET(e, "SINNOH · HALL OF ORIGIN", "Have Giratina hold the Griseous\nCore to see its Origin Forme. Tell\nCynthia what happened in the hall.");
         e->status = JOURNAL_STATUS_DONE;
         return;
     }
@@ -521,6 +521,22 @@ static const struct JournalLegend sJournalLegends[] =
         "Bring the Old Sea Map to the ferry\nattendant in Lilycove.\nLook in the tall grass on the island."),
     LEGEND(DEOXYS, FLAG_ENABLE_SHIP_BIRTH_ISLAND, FLAG_BATTLED_DEOXYS, "HOENN · BIRTH ISLAND",
         "Bring the Aurora Ticket to the ferry\nattendant in Lilycove.\nFollow the moving triangle."),
+    LEGEND(XERNEAS, FLAG_SYS_GAME_CLEAR, FLAG_SE_LEG_XERNEAS, "HOENN · ROUTE 120",
+        "After the Hoenn League, look on the\nraised path south of Ancient Tomb."),
+    LEGEND(YVELTAL, FLAG_SYS_GAME_CLEAR, FLAG_SE_LEG_YVELTAL, "HOENN · MT. PYRE",
+        "After the Hoenn League, take the\noutside path up Mt. Pyre."),
+    LEGEND(ZYGARDE, FLAG_SYS_GAME_CLEAR, FLAG_SE_LEG_ZYGARDE, "HOENN · DESERT UNDERPASS",
+        "After the Hoenn League, enter the\ntunnel in the Fossil Maniac's house\non Route 114."),
+    LEGEND(JIRACHI, FLAG_SE_SINNOH_LEAGUE_CLEARED, FLAG_SE_LEG_JIRACHI, "HOENN · METEOR FALLS",
+        "After the Sinnoh League, return to\nthe entrance floor of Meteor Falls."),
+    LEGEND(DIANCIE, FLAG_SE_SINNOH_LEAGUE_CLEARED, FLAG_SE_LEG_DIANCIE, "HOENN · GRANITE CAVE",
+        "After the Sinnoh League, search the\nsecond basement of Granite Cave."),
+    LEGEND(VOLCANION, FLAG_SE_SINNOH_LEAGUE_CLEARED, FLAG_SE_LEG_VOLCANION, "HOENN · FIERY PATH",
+        "After the Sinnoh League, explore\nFiery Path."),
+    LEGEND(SOLGALEO, FLAG_ENABLE_SHIP_NAVEL_ROCK, FLAG_SE_CAUGHT_SOLGALEO, "NAVEL ROCK",
+        "Take Wally's Mystic Ticket to the\nLilycove ferry. Look at the summit."),
+    LEGEND(LUNALA, FLAG_ENABLE_SHIP_NAVEL_ROCK, FLAG_SE_CAUGHT_LUNALA, "NAVEL ROCK",
+        "Take Wally's Mystic Ticket to the\nLilycove ferry. Look downstairs."),
     LEGEND(LUGIA, FLAG_SE_RECEIVED_SILVER_WING, FLAG_SE_LUGIA_DONE, "JOHTO · WHIRL ISLANDS",
         "Take Jasmine's Silver Wing into the\nWhirl Islands and find the deepest\nchamber."),
     LEGEND(HO_OH, FLAG_SE_RECEIVED_RAINBOW_WING, FLAG_SE_HO_OH_DONE, "JOHTO · BELL TOWER",
@@ -692,12 +708,12 @@ static void LegendCounter(struct JournalBuilder *b, const u8 *title, const u8 *p
     e->progress = caught;
     if (caught >= total)
     {
-        e->text = COMPOUND_STRING("Every legendary Pokémon met in this\nregion is in your Pokédex.");
+        e->text = COMPOUND_STRING("You've caught every Pokémon on this\nregion's Journal list.");
         e->status = JOURNAL_STATUS_DONE;
     }
     else
     {
-        e->text = COMPOUND_STRING("Legendary and mythical Pokémon wait\nin far corners of this region. The\nPokédex counts those you caught.");
+        e->text = COMPOUND_STRING("The Journal has a list for each\nregion. It counts caught entries in\nyour Pokédex, wherever they were\ncaught.");
     }
 }
 

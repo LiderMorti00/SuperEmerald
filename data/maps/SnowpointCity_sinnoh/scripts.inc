@@ -68,38 +68,29 @@ SnowpointCity_Text_PtNpc3_0::
 	.string "Your scarf looks nice and warm. I wish I\n"
 	.string "had one like it.$"
 
-@ Super Emerald: she stands in front of the right half of the temple door. After letting the
-@ player pass she steps aside (once per visit), so the door is clear on both tiles.
+SnowpointCity_EventScript_TempleIntercept::
+	lockall
+	applymovement LOCALID_SNOWPOINT_TEMPLE_GUARD, Common_Movement_FaceLeft
+	waitmovement 0
+	goto SnowpointCity_EventScript_TempleWelcome
+
 SnowpointCity_EventScript_PtNpc4::
 	lock
 	faceplayer
+	goto_if_set FLAG_SE_SNOWPOINT_TEMPLE_APPROVED, SnowpointCity_EventScript_TempleWelcomeBack
+SnowpointCity_EventScript_TempleWelcome::
 	msgbox SnowpointCity_Text_PtNpc4, MSGBOX_DEFAULT
-	closemessage
-	goto_if_set FLAG_TEMP_1, SnowpointCity_EventScript_PtNpc4End
-	setflag FLAG_TEMP_1
-	getplayerxy VAR_0x8004, VAR_0x8005
-	goto_if_ge VAR_0x8004, 18, SnowpointCity_EventScript_PtNpc4StepLeft
-	applymovement VAR_LAST_TALKED, SnowpointCity_Movement_PtNpc4StepRight
-	waitmovement 0
-SnowpointCity_EventScript_PtNpc4End::
+	setflag FLAG_SE_SNOWPOINT_TEMPLE_APPROVED
+	releaseall
+	end
+
+SnowpointCity_EventScript_TempleWelcomeBack::
+	msgbox SnowpointCity_Text_TempleWelcomeBack, MSGBOX_DEFAULT
 	release
 	end
 
-SnowpointCity_EventScript_PtNpc4StepLeft::
-	applymovement VAR_LAST_TALKED, SnowpointCity_Movement_PtNpc4StepLeft
-	waitmovement 0
-	release
-	end
-
-SnowpointCity_Movement_PtNpc4StepRight:
-	walk_right
-	face_left
-	step_end
-
-SnowpointCity_Movement_PtNpc4StepLeft:
-	walk_left
-	face_right
-	step_end
+SnowpointCity_Text_TempleWelcomeBack::
+	.string "Welcome back. Take care inside.$"
 
 SnowpointCity_Text_PtNpc4::
 	.string "Only the chosen may enter the\n"

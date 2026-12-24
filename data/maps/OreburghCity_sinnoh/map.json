@@ -114,8 +114,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_WORKER",
-      "x": 42,
-      "y": 41,
+      "x": 45,
+      "y": 45,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 1,
@@ -192,8 +192,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_MON_MACHOP",
-      "x": 41,
-      "y": 47,
+      "x": 45,
+      "y": 40,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 2,

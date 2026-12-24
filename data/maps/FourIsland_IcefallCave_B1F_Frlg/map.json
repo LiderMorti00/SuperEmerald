@@ -69,5 +69,16 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 21,
+      "y": 9,
+      "elevation": 3,
+      "item": "ITEM_FROSLASSITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_FROSLASSITE",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

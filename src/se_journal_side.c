@@ -613,17 +613,57 @@ static void Activity(struct JournalBuilder *b, const u8 *title, const u8 *place,
         e->status = JOURNAL_STATUS_DISCOVERED;
 }
 
+static void BuildTrickHouseActivity(struct JournalBuilder *b)
+{
+    // Match the unlocks in Route110_TrickHouseEntrance_EventScript_CheckReadyForNextPuzzle.
+    static const u16 sPuzzleUnlockFlags[] =
+    {
+        0, FLAG_BADGE03_GET, FLAG_BADGE04_GET, FLAG_BADGE05_GET,
+        FLAG_BADGE06_GET, FLAG_BADGE07_GET, FLAG_BADGE08_GET, FLAG_SYS_GAME_CLEAR
+    };
+    struct JournalEntry *e;
+    u16 completed = VarGet(VAR_TRICK_HOUSE_LEVEL);
+    bool32 prizePending = VarGet(VAR_TRICK_HOUSE_PRIZE_PICKUP) != 0;
+
+    if (!FlagGet(FLAG_VISITED_MAUVILLE_CITY) && !FlagGet(FLAG_LANDMARK_TRICK_HOUSE))
+        return;
+
+    e = Add(b, JOURNAL_SECTION_ACTIVITIES, COMPOUND_STRING("Trick House"));
+    if (e == NULL)
+        return;
+
+    e->place = COMPOUND_STRING("HOENN · ROUTE 110");
+    if (prizePending)
+    {
+        e->text = COMPOUND_STRING("You have a reward to collect at the\nTrick House on Route 110.");
+    }
+    else if (completed >= ARRAY_COUNT(sPuzzleUnlockFlags))
+    {
+        e->text = COMPOUND_STRING("You solved all eight Trick House\npuzzles. Check the entrance for\nany unclaimed tent rewards.");
+        Done(e);
+    }
+    else if (completed == 0 || FlagGet(sPuzzleUnlockFlags[completed]))
+    {
+        e->text = COMPOUND_STRING("A puzzle is ready at the Trick House\non Route 110.");
+    }
+    else
+    {
+        e->text = COMPOUND_STRING("More progress in Hoenn will unlock\nthe next Trick House puzzle.");
+        e->status = JOURNAL_STATUS_DISCOVERED;
+    }
+}
+
 void SE_Journal_BuildActivities(struct JournalBuilder *b)
 {
+    bool32 hasDynamaxBand = FlagGet(FLAG_SE_DMAX_GOT_BAND);
+    bool32 sinnohChampion = FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED);
     bool32 frontierKnown = FlagGet(FLAG_SYS_GAME_CLEAR) || FlagGet(FLAG_LANDMARK_BATTLE_FRONTIER);
     bool32 frontierOpen = FlagGet(FLAG_RECEIVED_SS_TICKET) || FlagGet(FLAG_LANDMARK_BATTLE_FRONTIER);
 
     Activity(b, COMPOUND_STRING("Contests"), COMPOUND_STRING("HOENN · LILYCOVE CITY"),
              COMPOUND_STRING("Enter your Pokémon in Cool, Beauty,\nCute, Smart or Tough contests at the\nContest Hall."),
              FlagGet(FLAG_VISITED_LILYCOVE_CITY), TRUE);
-    Activity(b, COMPOUND_STRING("Trick House"), COMPOUND_STRING("HOENN · ROUTE 110"),
-             COMPOUND_STRING("The Trick Master's puzzle house, on\nRoute 110 between Slateport and\nMauville. New puzzles open with badges."),
-             FlagGet(FLAG_VISITED_MAUVILLE_CITY), TRUE);
+    BuildTrickHouseActivity(b);
     Activity(b, COMPOUND_STRING("Battle Tents"), COMPOUND_STRING("HOENN"),
              COMPOUND_STRING("Three battle challenges in Slateport,\nVerdanturf and Fallarbor, with\nrental or your own Pokémon."),
              FlagGet(FLAG_VISITED_SLATEPORT_CITY) || FlagGet(FLAG_VISITED_VERDANTURF_TOWN) || FlagGet(FLAG_VISITED_FALLARBOR_TOWN), TRUE);
@@ -670,11 +710,13 @@ void SE_Journal_BuildActivities(struct JournalBuilder *b)
              COMPOUND_STRING("Sinnoh's Safari Zone. Look for rare\nPokémon in the mud with Safari\nBalls."),
              FlagGet(FLAG_SE_VISITED_PASTORIA_CITY_SINNOH), TRUE);
     Activity(b, COMPOUND_STRING("Battle Tower"), COMPOUND_STRING("SINNOH · FIGHT AREA"),
-             COMPOUND_STRING("Win streaks of battles, singles or\ndoubles, and a Dynamax Challenge\nwith its own record."),
+             hasDynamaxBand ? COMPOUND_STRING("Build win streaks in Singles,\nDoubles or the Dynamax Challenge.")
+                            : COMPOUND_STRING("Build win streaks in Singles or\nDoubles. The Dynamax Challenge\nrequires the Dynamax Band."),
              FlagGet(FLAG_SE_VISITED_FIGHT_AREA_SINNOH), TRUE);
     Activity(b, COMPOUND_STRING("Battle Park"), COMPOUND_STRING("SINNOH · FIGHT AREA"),
-             FlagGet(FLAG_SE_DMAX_GOT_BAND) ? COMPOUND_STRING("Dynamax battles with Hop and Leon,\nnext to the Battle Tower.")
-                                            : COMPOUND_STRING("The park next to the Battle Tower.\nSomething new may open here after\nthe Sinnoh League."),
-             FlagGet(FLAG_SE_VISITED_FIGHT_AREA_SINNOH), FlagGet(FLAG_SE_DMAX_GOT_BAND));
+             hasDynamaxBand ? COMPOUND_STRING("Dynamax battles with Hop and Leon,\nnext to the Battle Tower.")
+                            : sinnohChampion ? COMPOUND_STRING("Meet Professor Magnolia in the\nFight Area for the Dynamax Band,\nthen look for Hop in the park.")
+                                             : COMPOUND_STRING("The park next to the Battle Tower.\nDynamax battles unlock after\nthe Sinnoh League."),
+             FlagGet(FLAG_SE_VISITED_FIGHT_AREA_SINNOH), TRUE);
     Activity_WonderTrade(b);
 }

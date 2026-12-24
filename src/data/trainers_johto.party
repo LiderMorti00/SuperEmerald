@@ -2173,7 +2173,7 @@ Level: 58
 === TRAINER_PROTON_2_HNS ===
 Name: Proton
 Class: Team Rocket Frlg
-Pic: Rocket Grunt M Frlg
+Pic: SE Proton
 Gender: Male
 Music: Dangerous
 Double Battle: No
@@ -2223,7 +2223,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_ARIANA_2_HNS ===
 Name: Ariana
 Class: Team Rocket Frlg
-Pic: Rocket Grunt F Frlg
+Pic: SE Ariana
 Gender: Female
 Music: Dangerous
 Double Battle: No

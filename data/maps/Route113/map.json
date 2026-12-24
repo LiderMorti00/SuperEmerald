@@ -460,6 +460,16 @@
       "elevation": 3,
       "item": "ITEM_NUGGET",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_113_NUGGET"
+    },
+    {
+      "type": "hidden_item",
+      "x": 14,
+      "y": 15,
+      "elevation": 3,
+      "item": "ITEM_SCRAFTINITE",
+      "flag": "FLAG_SE_HIDDEN_MEGA_SCRAFTINITE",
+      "quantity": 1,
+      "underfoot": false
     }
   ],
   "region": "REGION_HOENN"
