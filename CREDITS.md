@@ -167,6 +167,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 ### Super Emerald: trainer sprites from Team Aqua's Asset Repo
 - Gold and Dawn front sprites by hyo ([Team Aqua's Asset Repo](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/tree/main/Trainer%20Front%20Sprites/hyo))
 - Archer, Ariana, Petrel and Proton front sprites by Black Fragrant, from [Pokémon FireGold](https://www.pokecommunity.com/threads/pok%C3%A9mon-fire-gold-1-4.473130/) ([Team Aqua's Asset Repo](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/tree/main/Trainer%20Front%20Sprites/Black%20Fragrant))
+- Korrina and Mina front sprites by Kasen ([Team Aqua's Asset Repo](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/tree/main/Trainer%20Front%20Sprites/Kasen))
 - Hex Maniac front sprite redrawn by mudskip, based on KinectedWires' original ([Team Aqua's Asset Repo](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/tree/main/Trainer%20Front%20Sprites/mudskip/Redraws))
 
 ### Super Emerald: game data
