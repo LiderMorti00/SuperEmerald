@@ -877,28 +877,6 @@ const u32 gTrainerFrontPic_SEPetrel[] = INCGFX_U32("graphics/trainers/front_pics
 const u16 gTrainerPalette_SEPetrel[] = INCGFX_U16("graphics/trainers/front_pics/se/petrel.png", ".gbapal");
 const u32 gTrainerFrontPic_SEProton[] = INCGFX_U32("graphics/trainers/front_pics/se/proton.png", ".4bpp.smol");
 const u16 gTrainerPalette_SEProton[] = INCGFX_U16("graphics/trainers/front_pics/se/proton.png", ".gbapal");
-const u32 gTrainerFrontPic_SEHgssHiker[] = INCGFX_U32("graphics/trainers/front_pics/se/hgss_hiker.png", ".4bpp.smol");
-const u16 gTrainerPalette_SEHgssHiker[] = INCGFX_U16("graphics/trainers/front_pics/se/hgss_hiker.png", ".gbapal");
-const u32 gTrainerFrontPic_SEHgssFisherman[] = INCGFX_U32("graphics/trainers/front_pics/se/hgss_fisherman.png", ".4bpp.smol");
-const u16 gTrainerPalette_SEHgssFisherman[] = INCGFX_U16("graphics/trainers/front_pics/se/hgss_fisherman.png", ".gbapal");
-const u32 gTrainerFrontPic_SEHgssBugCatcher[] = INCGFX_U32("graphics/trainers/front_pics/se/hgss_bug_catcher.png", ".4bpp.smol");
-const u16 gTrainerPalette_SEHgssBugCatcher[] = INCGFX_U16("graphics/trainers/front_pics/se/hgss_bug_catcher.png", ".gbapal");
-const u32 gTrainerFrontPic_SEHgssCamper[] = INCGFX_U32("graphics/trainers/front_pics/se/hgss_camper.png", ".4bpp.smol");
-const u16 gTrainerPalette_SEHgssCamper[] = INCGFX_U16("graphics/trainers/front_pics/se/hgss_camper.png", ".gbapal");
-const u32 gTrainerFrontPic_SEHgssPicnicker[] = INCGFX_U32("graphics/trainers/front_pics/se/hgss_picnicker.png", ".4bpp.smol");
-const u16 gTrainerPalette_SEHgssPicnicker[] = INCGFX_U16("graphics/trainers/front_pics/se/hgss_picnicker.png", ".gbapal");
-const u32 gTrainerFrontPic_SEHgssLass[] = INCGFX_U32("graphics/trainers/front_pics/se/hgss_lass.png", ".4bpp.smol");
-const u16 gTrainerPalette_SEHgssLass[] = INCGFX_U16("graphics/trainers/front_pics/se/hgss_lass.png", ".gbapal");
-const u32 gTrainerFrontPic_SEHgssYoungster[] = INCGFX_U32("graphics/trainers/front_pics/se/hgss_youngster.png", ".4bpp.smol");
-const u16 gTrainerPalette_SEHgssYoungster[] = INCGFX_U16("graphics/trainers/front_pics/se/hgss_youngster.png", ".gbapal");
-const u32 gTrainerFrontPic_SEHgssTwins[] = INCGFX_U32("graphics/trainers/front_pics/se/hgss_twins.png", ".4bpp.smol");
-const u16 gTrainerPalette_SEHgssTwins[] = INCGFX_U16("graphics/trainers/front_pics/se/hgss_twins.png", ".gbapal");
-const u32 gTrainerFrontPic_SEHgssRocketGruntF[] = INCGFX_U32("graphics/trainers/front_pics/se/hgss_rocket_grunt_f.png", ".4bpp.smol");
-const u16 gTrainerPalette_SEHgssRocketGruntF[] = INCGFX_U16("graphics/trainers/front_pics/se/hgss_rocket_grunt_f.png", ".gbapal");
-const u32 gTrainerFrontPic_SEHgssCooltrainerF[] = INCGFX_U32("graphics/trainers/front_pics/se/hgss_cooltrainer_f.png", ".4bpp.smol");
-const u16 gTrainerPalette_SEHgssCooltrainerF[] = INCGFX_U16("graphics/trainers/front_pics/se/hgss_cooltrainer_f.png", ".gbapal");
-const u32 gTrainerFrontPic_SEHgssPokemaniac[] = INCGFX_U32("graphics/trainers/front_pics/se/hgss_pokemaniac.png", ".4bpp.smol");
-const u16 gTrainerPalette_SEHgssPokemaniac[] = INCGFX_U16("graphics/trainers/front_pics/se/hgss_pokemaniac.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohGalacticGruntM[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/galactic_grunt_m.png", ".4bpp.smol");
 const u16 gTrainerPalette_SinnohGalacticGruntM[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/galactic_grunt_m.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohGalacticGruntF[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/galactic_grunt_f.png", ".4bpp.smol");
@@ -2155,49 +2133,5 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_SE_PROTON] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEProton, gTrainerPalette_SEProton),
-    },
-    [TRAINER_PIC_SE_HGSS_HIKER] =
-    {
-        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEHgssHiker, gTrainerPalette_SEHgssHiker),
-    },
-    [TRAINER_PIC_SE_HGSS_FISHERMAN] =
-    {
-        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEHgssFisherman, gTrainerPalette_SEHgssFisherman),
-    },
-    [TRAINER_PIC_SE_HGSS_BUG_CATCHER] =
-    {
-        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEHgssBugCatcher, gTrainerPalette_SEHgssBugCatcher),
-    },
-    [TRAINER_PIC_SE_HGSS_CAMPER] =
-    {
-        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEHgssCamper, gTrainerPalette_SEHgssCamper),
-    },
-    [TRAINER_PIC_SE_HGSS_PICNICKER] =
-    {
-        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEHgssPicnicker, gTrainerPalette_SEHgssPicnicker),
-    },
-    [TRAINER_PIC_SE_HGSS_LASS] =
-    {
-        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEHgssLass, gTrainerPalette_SEHgssLass),
-    },
-    [TRAINER_PIC_SE_HGSS_YOUNGSTER] =
-    {
-        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEHgssYoungster, gTrainerPalette_SEHgssYoungster),
-    },
-    [TRAINER_PIC_SE_HGSS_TWINS] =
-    {
-        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEHgssTwins, gTrainerPalette_SEHgssTwins),
-    },
-    [TRAINER_PIC_SE_HGSS_ROCKET_GRUNT_F] =
-    {
-        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEHgssRocketGruntF, gTrainerPalette_SEHgssRocketGruntF),
-    },
-    [TRAINER_PIC_SE_HGSS_COOLTRAINER_F] =
-    {
-        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEHgssCooltrainerF, gTrainerPalette_SEHgssCooltrainerF),
-    },
-    [TRAINER_PIC_SE_HGSS_POKEMANIAC] =
-    {
-        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEHgssPokemaniac, gTrainerPalette_SEHgssPokemaniac),
     },
 };
