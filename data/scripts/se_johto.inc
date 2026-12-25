@@ -1092,9 +1092,10 @@ SE_EventScript_LugiaEnd:
 	release
 	end
 
+@ Knocked out: it flies away and is back the next time you enter the map
 SE_EventScript_LugiaDefeated::
-	setflag FLAG_SE_LUGIA_DONE
-	goto Common_EventScript_RemoveStaticPokemon
+	setvar VAR_0x8004, SPECIES_LUGIA
+	goto Common_EventScript_LegendaryFlewAway
 	end
 
 SE_EventScript_LugiaRan::
@@ -1125,9 +1126,10 @@ SE_EventScript_HoOhEnd:
 	release
 	end
 
+@ Knocked out: it flies away and is back the next time you enter the map
 SE_EventScript_HoOhDefeated::
-	setflag FLAG_SE_HO_OH_DONE
-	goto Common_EventScript_RemoveStaticPokemon
+	setvar VAR_0x8004, SPECIES_HO_OH
+	goto Common_EventScript_LegendaryFlewAway
 	end
 
 SE_EventScript_HoOhRan::
@@ -1158,9 +1160,10 @@ SE_EventScript_SuicuneEnd:
 	release
 	end
 
+@ Knocked out: it flies away and is back the next time you enter the map
 SE_EventScript_SuicuneDefeated::
-	setflag FLAG_SE_SUICUNE_DONE
-	goto Common_EventScript_RemoveStaticPokemon
+	setvar VAR_0x8004, SPECIES_SUICUNE
+	goto Common_EventScript_LegendaryFlewAway
 	end
 
 SE_EventScript_SuicuneRan::
