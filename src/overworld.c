@@ -2,6 +2,7 @@
 #include "bug_contest.h"
 #include "regions.h"
 #include "overworld.h"
+#include "pokedex.h"
 #include "se_duplicate_items.h"
 #include "battle_pyramid.h"
 #include "battle_setup.h"
@@ -586,9 +587,119 @@ static void CopyMapObjectTemplate(struct ObjectEventTemplate *saved, const struc
     }
 }
 
+// Super Emerald: before the December fix, a static legend that fled or fainted
+// set its flag when it vanished, so it never came back. A legend flag is only
+// set on purpose when the legend is caught, so if the Pokédex says it was never
+// caught, clear the flag and let it appear again.
+static const u16 sSELegendFlagSpecies[][2] =
+{
+    {FLAG_SE_LEG_VICTINI, SPECIES_VICTINI},
+    {FLAG_SE_LEG_KELDEO, SPECIES_KELDEO},
+    {FLAG_SE_LEG_MELOETTA, SPECIES_MELOETTA},
+    {FLAG_SE_LEG_COBALION, SPECIES_COBALION},
+    {FLAG_SE_LEG_TERRAKION, SPECIES_TERRAKION},
+    {FLAG_SE_LEG_VIRIZION, SPECIES_VIRIZION},
+    {FLAG_SE_LEG_TORNADUS, SPECIES_TORNADUS},
+    {FLAG_SE_LEG_THUNDURUS, SPECIES_THUNDURUS},
+    {FLAG_SE_LEG_LANDORUS, SPECIES_LANDORUS},
+    {FLAG_SE_LEG_RESHIRAM, SPECIES_RESHIRAM},
+    {FLAG_SE_LEG_ZEKROM, SPECIES_ZEKROM},
+    {FLAG_SE_LEG_KYUREM, SPECIES_KYUREM},
+    {FLAG_SE_LEG_JIRACHI, SPECIES_JIRACHI},
+    {FLAG_SE_LEG_XERNEAS, SPECIES_XERNEAS},
+    {FLAG_SE_LEG_YVELTAL, SPECIES_YVELTAL},
+    {FLAG_SE_LEG_ZYGARDE, SPECIES_ZYGARDE},
+    {FLAG_SE_LEG_DIANCIE, SPECIES_DIANCIE},
+    {FLAG_SE_LEG_HOOPA, SPECIES_HOOPA},
+    {FLAG_SE_LEG_VOLCANION, SPECIES_VOLCANION},
+    {FLAG_SE_LEG_KORAIDON, SPECIES_KORAIDON},
+    {FLAG_SE_LEG_MIRAIDON, SPECIES_MIRAIDON},
+    {FLAG_SE_LEG_TERAPAGOS, SPECIES_TERAPAGOS},
+    {FLAG_SE_LEG_PECHARUNT, SPECIES_PECHARUNT},
+    {FLAG_SE_LEG_TING_LU, SPECIES_TING_LU},
+    {FLAG_SE_LEG_CHIEN_PAO, SPECIES_CHIEN_PAO},
+    {FLAG_SE_LEG_WO_CHIEN, SPECIES_WO_CHIEN},
+    {FLAG_SE_LEG_CHI_YU, SPECIES_CHI_YU},
+    {FLAG_SE_LEG_OKIDOGI, SPECIES_OKIDOGI},
+    {FLAG_SE_LEG_MUNKIDORI, SPECIES_MUNKIDORI},
+    {FLAG_SE_LEG_FEZANDIPITI, SPECIES_FEZANDIPITI},
+    {FLAG_SE_LEG_WALKING_WAKE, SPECIES_WALKING_WAKE},
+    {FLAG_SE_LEG_IRON_LEAVES, SPECIES_IRON_LEAVES},
+    {FLAG_SE_LEG_IRON_BOULDER, SPECIES_IRON_BOULDER},
+    {FLAG_SE_LEG_IRON_CROWN, SPECIES_IRON_CROWN},
+    {FLAG_SE_LEG_RAGING_BOLT, SPECIES_RAGING_BOLT},
+    {FLAG_SE_LEG_GOUGING_FIRE, SPECIES_GOUGING_FIRE},
+    {FLAG_SE_LEG_ZACIAN, SPECIES_ZACIAN},
+    {FLAG_SE_LEG_ZAMAZENTA, SPECIES_ZAMAZENTA},
+    {FLAG_SE_LEG_ETERNATUS, SPECIES_ETERNATUS},
+    {FLAG_SE_LEG_KUBFU, SPECIES_KUBFU},
+    {FLAG_SE_LEG_ZARUDE, SPECIES_ZARUDE},
+    {FLAG_SE_LEG_GLASTRIER, SPECIES_GLASTRIER},
+    {FLAG_SE_LEG_SPECTRIER, SPECIES_SPECTRIER},
+    {FLAG_SE_LEG_CALYREX, SPECIES_CALYREX},
+    {FLAG_SE_LEG_ENAMORUS, SPECIES_ENAMORUS},
+    {FLAG_SE_LEG_MANAPHY, SPECIES_MANAPHY},
+    {FLAG_SE_LEG_BLACEPHALON, SPECIES_BLACEPHALON},
+    {FLAG_SE_LEG_MARSHADOW, SPECIES_MARSHADOW},
+    {FLAG_SE_LEG_TAPU_FINI, SPECIES_TAPU_FINI},
+    {FLAG_SE_LEG_NIHILEGO, SPECIES_NIHILEGO},
+    {FLAG_SE_LEG_POIPOLE, SPECIES_POIPOLE},
+    {FLAG_SE_LEG_TAPU_LELE, SPECIES_TAPU_LELE},
+    {FLAG_SE_LEG_TAPU_KOKO, SPECIES_TAPU_KOKO},
+    {FLAG_SE_LEG_TAPU_BULU, SPECIES_TAPU_BULU},
+    {FLAG_SE_LEG_KARTANA, SPECIES_KARTANA},
+    {FLAG_SE_LEG_BUZZWOLE, SPECIES_BUZZWOLE},
+    {FLAG_SE_LEG_PHEROMOSA, SPECIES_PHEROMOSA},
+    {FLAG_SE_LEG_ZERAORA, SPECIES_ZERAORA},
+    {FLAG_SE_LEG_MAGEARNA, SPECIES_MAGEARNA},
+    {FLAG_SE_LEG_CELESTEELA, SPECIES_CELESTEELA},
+    {FLAG_SE_LEG_XURKITREE, SPECIES_XURKITREE},
+    {FLAG_SE_LEG_COSMOG, SPECIES_COSMOG},
+    {FLAG_SE_LEG_NECROZMA, SPECIES_NECROZMA},
+    {FLAG_SE_LEG_STAKATAKA, SPECIES_STAKATAKA},
+    {FLAG_SE_LEG_GUZZLORD, SPECIES_GUZZLORD},
+    {FLAG_SE_LEG_MELTAN, SPECIES_MELTAN},
+    {FLAG_SE_LEG_TYPE_NULL, SPECIES_TYPE_NULL},
+    {FLAG_SE_LEG_MELMETAL, SPECIES_MELMETAL},
+};
+
+// Ho-Oh, Lugia and Suicune used to be marked as done when knocked out.
+static const u16 sSEJohtoLegendDoneFlags[][2] =
+{
+    {FLAG_SE_LUGIA_DONE,   SPECIES_LUGIA},
+    {FLAG_SE_HO_OH_DONE,   SPECIES_HO_OH},
+    {FLAG_SE_SUICUNE_DONE, SPECIES_SUICUNE},
+};
+
+static void SyncUncaughtLegendFlags(void)
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sSEJohtoLegendDoneFlags); i++)
+    {
+        if (FlagGet(sSEJohtoLegendDoneFlags[i][0])
+         && !GetSetPokedexFlag(SpeciesToNationalPokedexNum(sSEJohtoLegendDoneFlags[i][1]), FLAG_GET_CAUGHT))
+            FlagClear(sSEJohtoLegendDoneFlags[i][0]);
+    }
+
+    for (u32 i = 0; i < gMapHeader.events->objectEventCount; i++)
+    {
+        u16 flagId = gMapHeader.events->objectEvents[i].flagId;
+        if (flagId < FLAG_SE_LEGENDS_START || flagId > FLAG_SE_LEGENDS_END || !FlagGet(flagId))
+            continue;
+        for (u32 j = 0; j < ARRAY_COUNT(sSELegendFlagSpecies); j++)
+        {
+            if (sSELegendFlagSpecies[j][0] != flagId)
+                continue;
+            if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(sSELegendFlagSpecies[j][1]), FLAG_GET_CAUGHT))
+                FlagClear(flagId);
+            break;
+        }
+    }
+}
+
 void LoadObjEventTemplatesFromHeader(void)
 {
     SyncDuplicateItemFlags(); // Super Emerald: old pickups of removed duplicate item balls
+    SyncUncaughtLegendFlags(); // Super Emerald: legends that vanished on older saves
     // Clear map object templates
     CpuFill32(0, gSaveBlock1Ptr->objectEventTemplates, sizeof(gSaveBlock1Ptr->objectEventTemplates));
 
