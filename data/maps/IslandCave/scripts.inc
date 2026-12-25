@@ -107,9 +107,9 @@ IslandCave_EventScript_Regice::
 	release
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 IslandCave_EventScript_DefeatedRegice::
-	setflag FLAG_DEFEATED_REGICE
-	goto Common_EventScript_RemoveStaticPokemon
+	goto IslandCave_EventScript_RanFromRegice
 	end
 
 IslandCave_EventScript_RanFromRegice::

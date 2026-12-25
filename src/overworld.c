@@ -663,21 +663,45 @@ static const u16 sSELegendFlagSpecies[][2] =
     {FLAG_SE_LEG_MELMETAL, SPECIES_MELMETAL},
 };
 
-// Ho-Oh, Lugia and Suicune used to be marked as done when knocked out.
-static const u16 sSEJohtoLegendDoneFlags[][2] =
+// Legends used to be marked as done when knocked out, so they never came back.
+// Now they fly away instead; on older saves, clear the flag again if the
+// Pokédex shows the species was never caught.
+static const u16 sSEDoneLegendFlags[][3] =
 {
-    {FLAG_SE_LUGIA_DONE,   SPECIES_LUGIA},
-    {FLAG_SE_HO_OH_DONE,   SPECIES_HO_OH},
-    {FLAG_SE_SUICUNE_DONE, SPECIES_SUICUNE},
+    {FLAG_SE_LUGIA_DONE,              SPECIES_LUGIA,     SPECIES_NONE},
+    {FLAG_SE_HO_OH_DONE,              SPECIES_HO_OH,     SPECIES_NONE},
+    {FLAG_SE_SUICUNE_DONE,            SPECIES_SUICUNE,   SPECIES_NONE},
+    {FLAG_DEFEATED_KYOGRE,            SPECIES_KYOGRE,    SPECIES_NONE},
+    {FLAG_DEFEATED_GROUDON,           SPECIES_GROUDON,   SPECIES_NONE},
+    {FLAG_DEFEATED_RAYQUAZA,          SPECIES_RAYQUAZA,  SPECIES_NONE},
+    {FLAG_DEFEATED_REGIROCK,          SPECIES_REGIROCK,  SPECIES_NONE},
+    {FLAG_DEFEATED_REGICE,            SPECIES_REGICE,    SPECIES_NONE},
+    {FLAG_DEFEATED_REGISTEEL,         SPECIES_REGISTEEL, SPECIES_NONE},
+    {FLAG_DEFEATED_MEW,               SPECIES_MEW,       SPECIES_NONE},
+    {FLAG_DEFEATED_DEOXYS,            SPECIES_DEOXYS,    SPECIES_NONE},
+    {FLAG_DEOXYS_FLEW_AWAY,           SPECIES_DEOXYS,    SPECIES_NONE},
+    {FLAG_DEFEATED_LATIAS_OR_LATIOS,  SPECIES_LATIAS,    SPECIES_LATIOS},
+    {FLAG_FOUGHT_ARTICUNO,            SPECIES_ARTICUNO,  SPECIES_NONE},
+    {FLAG_FOUGHT_ZAPDOS,              SPECIES_ZAPDOS,    SPECIES_NONE},
+    {FLAG_FOUGHT_MOLTRES,             SPECIES_MOLTRES,   SPECIES_NONE},
+    {FLAG_FOUGHT_MEWTWO,              SPECIES_MEWTWO,    SPECIES_NONE},
+    {FLAG_SE_DEFEATED_SOLGALEO,       SPECIES_SOLGALEO,  SPECIES_NONE},
+    {FLAG_SE_DEFEATED_LUNALA,         SPECIES_LUNALA,    SPECIES_NONE},
 };
+
+static bool32 SESpeciesCaught(u16 species)
+{
+    return species != SPECIES_NONE && GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT);
+}
 
 static void SyncUncaughtLegendFlags(void)
 {
-    for (u32 i = 0; i < ARRAY_COUNT(sSEJohtoLegendDoneFlags); i++)
+    for (u32 i = 0; i < ARRAY_COUNT(sSEDoneLegendFlags); i++)
     {
-        if (FlagGet(sSEJohtoLegendDoneFlags[i][0])
-         && !GetSetPokedexFlag(SpeciesToNationalPokedexNum(sSEJohtoLegendDoneFlags[i][1]), FLAG_GET_CAUGHT))
-            FlagClear(sSEJohtoLegendDoneFlags[i][0]);
+        if (FlagGet(sSEDoneLegendFlags[i][0])
+         && !SESpeciesCaught(sSEDoneLegendFlags[i][1])
+         && !SESpeciesCaught(sSEDoneLegendFlags[i][2]))
+            FlagClear(sSEDoneLegendFlags[i][0]);
     }
 
     for (u32 i = 0; i < gMapHeader.events->objectEventCount; i++)

@@ -74,9 +74,9 @@ DesertRuins_EventScript_Regirock::
 	release
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 DesertRuins_EventScript_DefeatedRegirock::
-	setflag FLAG_DEFEATED_REGIROCK
-	goto Common_EventScript_RemoveStaticPokemon
+	goto DesertRuins_EventScript_RanFromRegirock
 	end
 
 DesertRuins_EventScript_RanFromRegirock::

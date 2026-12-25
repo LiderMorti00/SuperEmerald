@@ -44,9 +44,9 @@ CeruleanCave_B1F_EventScript_Mewtwo::
 	release
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 CeruleanCave_B1F_EventScript_DefeatedMewtwo::
-	setflag FLAG_FOUGHT_MEWTWO
-	goto EventScript_RemoveStaticMon
+	goto CeruleanCave_B1F_EventScript_RanFromMewtwo
 	end
 
 CeruleanCave_B1F_EventScript_RanFromMewtwo::

@@ -49,9 +49,9 @@ MtEmber_Summit_EventScript_Moltres::
 	release
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 MtEmber_Summit_EventScript_DefeatedMoltres::
-	setflag FLAG_FOUGHT_MOLTRES
-	goto EventScript_RemoveStaticMon
+	goto MtEmber_Summit_EventScript_RanFromMoltres
 	end
 
 MtEmber_Summit_EventScript_RanFromMoltres::
