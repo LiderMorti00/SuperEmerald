@@ -89,10 +89,9 @@ BirthIsland_Exterior_Frlg_EventScript_Deoxys::
 	release
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 BirthIsland_Exterior_Frlg_EventScript_DefeatedDeoxys::
-	setflag FLAG_DEOXYS_FLEW_AWAY
-	setvar VAR_0x8004, SPECIES_DEOXYS
-	goto EventScript_MonFlewAway
+	goto BirthIsland_Exterior_Frlg_EventScript_RanFromDeoxys
 	end
 
 BirthIsland_Exterior_Frlg_EventScript_RanFromDeoxys::

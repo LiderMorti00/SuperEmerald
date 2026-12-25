@@ -78,8 +78,8 @@ SE_EventScript_NavelSolgaleo::
 	releaseall
 	end
 
+@ Knocked out: it flies away and is back the next time you enter, like the other legends
 SE_EventScript_NavelSolgaleoDefeated::
-	setflag FLAG_SE_DEFEATED_SOLGALEO
 	goto SE_EventScript_LegendFled
 	end
 
@@ -124,8 +124,8 @@ SE_EventScript_NavelLunala::
 	releaseall
 	end
 
+@ Knocked out: it flies away and is back the next time you enter, like the other legends
 SE_EventScript_NavelLunalaDefeated::
-	setflag FLAG_SE_DEFEATED_LUNALA
 	goto SE_EventScript_LegendFled
 	end
 

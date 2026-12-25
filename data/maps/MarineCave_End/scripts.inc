@@ -47,10 +47,9 @@ MarineCave_End_EventScript_Kyogre::
 	releaseall
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 MarineCave_End_EventScript_DefeatedKyogre::
-	setvar VAR_SHOULD_END_ABNORMAL_WEATHER, 1
-	setflag FLAG_DEFEATED_KYOGRE
-	goto Common_EventScript_RemoveStaticPokemon
+	goto MarineCave_End_EventScript_RanFromKyogre
 	end
 
 MarineCave_End_EventScript_RanFromKyogre::

@@ -140,10 +140,9 @@ FarawayIsland_Interior_EventScript_Mew::
 	release
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 FarawayIsland_Interior_EventScript_MewDefeated::
-	setflag FLAG_DEFEATED_MEW
-	setvar VAR_0x8004, SPECIES_MEW
-	goto Common_EventScript_LegendaryFlewAway
+	goto FarawayIsland_Interior_EventScript_PlayerOrMewRan
 	end
 
 FarawayIsland_Interior_EventScript_PlayerOrMewRan::

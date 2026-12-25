@@ -174,9 +174,9 @@ SeafoamIslands_B4F_EventScript_Articuno::
 	release
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 SeafoamIslands_B4F_EventScript_DefeatedArticuno::
-	setflag FLAG_FOUGHT_ARTICUNO
-	goto EventScript_RemoveStaticMon
+	goto SeafoamIslands_B4F_EventScript_RanFromArticuno
 	end
 
 SeafoamIslands_B4F_EventScript_RanFromArticuno::

@@ -85,10 +85,9 @@ SouthernIsland_Interior_EventScript_Lati::
 	releaseall
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 SouthernIsland_Interior_EventScript_LatiDefeated::
-	setflag FLAG_DEFEATED_LATIAS_OR_LATIOS
-	copyvar VAR_0x8004, VAR_TEMP_4
-	goto Common_EventScript_LegendaryFlewAway
+	goto SouthernIsland_Interior_EventScript_RanFromLati
 	end
 
 SouthernIsland_Interior_EventScript_RanFromLati::

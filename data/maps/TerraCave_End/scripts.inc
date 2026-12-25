@@ -47,10 +47,9 @@ TerraCave_End_EventScript_Groudon::
 	releaseall
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 TerraCave_End_EventScript_DefeatedGroudon::
-	setvar VAR_SHOULD_END_ABNORMAL_WEATHER, 1
-	setflag FLAG_DEFEATED_GROUDON
-	goto Common_EventScript_RemoveStaticPokemon
+	goto TerraCave_End_EventScript_RanFromGroudon
 	end
 
 TerraCave_End_EventScript_RanFromGroudon::

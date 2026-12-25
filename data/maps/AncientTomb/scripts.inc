@@ -74,9 +74,9 @@ AncientTomb_EventScript_Registeel::
 	release
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 AncientTomb_EventScript_DefeatedRegisteel::
-	setflag FLAG_DEFEATED_REGISTEEL
-	goto Common_EventScript_RemoveStaticPokemon
+	goto AncientTomb_EventScript_RanFromRegisteel
 	end
 
 AncientTomb_EventScript_RanFromRegisteel::

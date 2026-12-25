@@ -55,9 +55,9 @@ PowerPlant_EventScript_Zapdos::
 	release
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 PowerPlant_EventScript_DefeatedZapdos::
-	setflag FLAG_FOUGHT_ZAPDOS
-	goto EventScript_RemoveStaticMon
+	goto PowerPlant_EventScript_RanFromZapdos
 	end
 
 PowerPlant_EventScript_RanFromZapdos::

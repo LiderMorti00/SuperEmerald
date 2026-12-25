@@ -58,9 +58,9 @@ SkyPillar_Top_EventScript_Rayquaza::
 	releaseall
 	end
 
+@ Super Emerald: knocked out, it flies away and is back the next time you enter
 SkyPillar_Top_EventScript_DefeatedRayquaza::
-	setflag FLAG_DEFEATED_RAYQUAZA
-	goto SkyPillar_Top_EventScript_DefeatedRayquaza2
+	goto SkyPillar_Top_EventScript_RanFromRayquaza
 	end
 
 SkyPillar_Top_EventScript_RanFromRayquaza::
