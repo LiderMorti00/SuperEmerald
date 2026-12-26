@@ -9,6 +9,7 @@ void SE_StartSinnohRoamer(void);
 void SE_ResolveRoamerBattle(u32 index, struct Pokemon *mon, u32 outcome);
 u16 SE_GetSinnohRoamerMapSection(enum Species species);
 void InitRoamer(void);
+void SE_MarkActiveRoamersSeen(void);
 void UpdateLocationHistoryForRoamer(void);
 void RoamerMoveToOtherLocationSet(u32 roamerIndex);
 void RoamerMove(u32 roamerIndex);
