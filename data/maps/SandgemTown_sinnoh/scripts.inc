@@ -77,5 +77,4 @@ SandgemTown_EventScript_Sign5::
 	end
 
 SandgemTown_Text_Sign5::
-	.string "Sandgem Town\p"
-	.string "Shining, shimmering sands.$"
+	.string "Dawn's House$"

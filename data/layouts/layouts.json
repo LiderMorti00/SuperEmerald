@@ -18076,7 +18076,8 @@
       "primary_tileset": "gTileset_BuildingFrlg",
       "secondary_tileset": "gTileset_GenericBuilding2",
       "border_filepath": "data/layouts/ViridianCity_Leaf_House_Frlg/border.bin",
-      "blockdata_filepath": "data/layouts/ViridianCity_Leaf_House_Frlg/map.bin"
+      "blockdata_filepath": "data/layouts/ViridianCity_Leaf_House_Frlg/map.bin",
+      "layout_version": "frlg"
     }
   ]
 }

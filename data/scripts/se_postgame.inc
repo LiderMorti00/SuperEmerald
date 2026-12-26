@@ -915,6 +915,7 @@ SE_EventScript_OakConfirmKantoStarter::
 	msgbox SFR_Text_OakSoYouWant, MSGBOX_YESNO
 	hidemonpic
 	goto_if_eq VAR_RESULT, NO, SE_EventScript_VermilionOakChoose
+	call SE_EventScript_LeafStoreStarter
 	givemon VAR_0x8004, 45, ITEM_EVERSTONE
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, SE_EventScript_OakKantoStarterParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, SE_EventScript_OakKantoStarterPC
@@ -959,7 +960,7 @@ SE_EventScript_OakKantoStarterEnd::
 	waitmovement 0
 	removeobject LOCALID_VERMILION_SE_OAK
 	setflag FLAG_SE_HIDE_VERMILION_OAK
-	releaseall
+	goto SE_EventScript_LeafVermilionScene
 	end
 
 SE_EventScript_VermilionOakBill::
