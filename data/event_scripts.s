@@ -2332,6 +2332,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/se_dexfill.inc" @ Super Emerald
 	.include "data/scripts/se_navel_rock.inc" @ Super Emerald
 	.include "data/scripts/se_quests.inc" @ Super Emerald
+	.include "data/scripts/se_leaf.inc" @ Super Emerald: Leaf, the Kanto rival
 	.include "data/scripts/se_quests2.inc" @ Super Emerald
 	.include "data/scripts/se_zquest.inc" @ Super Emerald
 	.include "data/scripts/se_dynamax.inc" @ Super Emerald
@@ -2427,3 +2428,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 	.include "data/maps/PalPark_sinnoh/scripts.inc"
 	.include "data/scripts/se_wonder_trade.inc"
+
+	.include "data/maps/ViridianCity_Leaf_House_Frlg/scripts.inc"

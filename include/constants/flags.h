@@ -95,10 +95,10 @@
 #define FLAG_SE_TRICK_HOUSE_RED_TENT_RECEIVED    0x49
 #define FLAG_SE_TRICK_HOUSE_BLUE_TENT_RECEIVED   0x4A
 #define FLAG_SE_ITEM_MAGMA_HIDEOUT_FLAME_ORB    0x4B
-#define FLAG_UNUSED_0x04C    0x4C // Unused Flag
-#define FLAG_UNUSED_0x04D    0x4D // Unused Flag
-#define FLAG_UNUSED_0x04E    0x4E // Unused Flag
-#define FLAG_UNUSED_0x04F    0x4F // Unused Flag
+#define FLAG_SE_QUEST_LEAF_VERMILION 0x4C // Super Emerald: Leaf at the Vermilion dock (never set: VAR_SE_LEAF_QUEST decides)
+#define FLAG_SE_QUEST_LEAF_INDIGO 0x4D // Super Emerald: Leaf at Indigo Plateau
+#define FLAG_SE_QUEST_LEAF_PALLET 0x4E // Super Emerald: Leaf in Pallet Town
+#define FLAG_SE_QUEST_LEAF_HOME 0x4F // Super Emerald: Leaf back home in Viridian City
 
 // Scripts
 #define FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL  0x50

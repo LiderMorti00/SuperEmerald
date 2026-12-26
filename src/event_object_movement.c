@@ -3204,6 +3204,19 @@ static bool32 IsObjectTemplateHidden(u16 flagId)
     if (flagId == REMOVED_ROCK_TEMPLATE_FLAG)
         return TRUE;
 
+    // Super Emerald: Leaf, the Kanto rival. VAR_SE_LEAF_QUEST counts the battles she has lost.
+    switch (flagId)
+    {
+    case FLAG_SE_QUEST_LEAF_VERMILION: // once Prof. Oak has given the Kanto starter
+        return VarGet(VAR_SE_LEAF_QUEST) != 0 || VarGet(VAR_SE_KANTO_ARRIVAL) != 2;
+    case FLAG_SE_QUEST_LEAF_INDIGO: // with the eight Kanto badges, before the League rematch
+        return VarGet(VAR_SE_LEAF_QUEST) > 1 || !FlagGet(FLAG_BADGE16_GET) || FlagGet(FLAG_SE_KANTO_CHAMPION);
+    case FLAG_SE_QUEST_LEAF_PALLET: // after the League rematch
+        return VarGet(VAR_SE_LEAF_QUEST) > 2 || !FlagGet(FLAG_SE_KANTO_CHAMPION);
+    case FLAG_SE_QUEST_LEAF_HOME: // after the last battle
+        return VarGet(VAR_SE_LEAF_QUEST) < 3;
+    }
+
     if ((flagId >= FLAG_SE_QUEST_OBJ_START && flagId <= FLAG_SE_QUEST_OBJ_END)
      || (flagId >= FLAG_SE_QUEST2_OBJ_START && flagId <= FLAG_SE_QUEST2_OBJ_END))
     {
