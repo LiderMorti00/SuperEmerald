@@ -2427,3 +2427,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 	.include "data/maps/PalPark_sinnoh/scripts.inc"
 	.include "data/scripts/se_wonder_trade.inc"
+
+	.include "data/maps/ViridianCity_Leaf_House_Frlg/scripts.inc"
