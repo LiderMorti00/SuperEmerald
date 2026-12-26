@@ -271,8 +271,21 @@ static void CreateInitialRoamerMon(u8 index, enum Species species, u8 level)
     ROAMER(index)->tough = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_TOUGH);
     ROAMER(index)->shiny = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_IS_SHINY);
     ROAMER(index)->active = TRUE;
+    // Super Emerald: a roamer counts as seen as soon as it starts roaming,
+    // so the Pokédex Area map can track it.
+    GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_SET_SEEN);
     sRoamerLocation[index][MAP_GRP] = RoamerMapGroup(index);
     sRoamerLocation[index][MAP_NUM] = RoamerTable(index)[Random() % RoamerNumSets(index)][0];
+}
+
+// Super Emerald: saves from before roamers were marked as seen on release.
+void SE_MarkActiveRoamersSeen(void)
+{
+    for (u32 index = 0; index < ROAMER_COUNT; index++)
+    {
+        if (IsRoamerActive(index) && ROAMER(index)->species && ROAMER(index)->species < NUM_SPECIES)
+            GetSetPokedexFlag(SpeciesToNationalPokedexNum(ROAMER(index)->species), FLAG_SET_SEEN);
+    }
 }
 
 bool8 TryAddRoamer(enum Species species, u8 level)
@@ -300,7 +313,6 @@ void SE_StartSinnohRoamer(void)
 
         CreateInitialRoamerMon(LEGACY_ROAMER_COUNT + slot, sSinnohRoamers[slot].species, 65);
         FlagSet(sSinnohRoamers[slot].roamingFlag);
-        GetSetPokedexFlag(SpeciesToNationalPokedexNum(sSinnohRoamers[slot].species), FLAG_SET_SEEN);
         gSpecialVar_Result = TRUE;
         return;
     }

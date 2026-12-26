@@ -723,7 +723,8 @@ static void SyncUncaughtLegendFlags(void)
 void LoadObjEventTemplatesFromHeader(void)
 {
     SyncDuplicateItemFlags(); // Super Emerald: old pickups of removed duplicate item balls
-    SyncUncaughtLegendFlags(); // Super Emerald: legends that vanished on older saves
+    SyncUncaughtLegendFlags();
+    SE_MarkActiveRoamersSeen(); // Super Emerald: legends that vanished on older saves
     // Clear map object templates
     CpuFill32(0, gSaveBlock1Ptr->objectEventTemplates, sizeof(gSaveBlock1Ptr->objectEventTemplates));
 
