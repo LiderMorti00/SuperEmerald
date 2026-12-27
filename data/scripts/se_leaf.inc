@@ -161,9 +161,9 @@ ViridianCity_Leaf_House_EventScript_Leaf::
 SE_Text_LeafVermilionIntro:
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! So you're the Trainer\n"
 	.string "Prof. Oak was waiting for.\p"
-	.string "I'm Leaf, from Pallet Town. Years\n"
-	.string "ago, I set off on my journey with\l"
-	.string "Red and Blue.\p"
+	.string "I'm Leaf, from Viridian City. Years\n"
+	.string "ago, I set off from Pallet Town\l"
+	.string "with Red and Blue.\p"
 	.string "Red went off to train somewhere,\n"
 	.string "and Blue runs the Viridian Gym now.\p"
 	.string "But I'm still traveling all over\n"

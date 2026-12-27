@@ -404,8 +404,8 @@ SE_Text_LucasVictoryRoadIntro:
 	.string "I finished my study. My conclusion:\n"
 	.string "Pokémon grow to fit where they live,\l"
 	.string "and trainers do too.\p"
-	.string "You've trained in four regions, so\n"
-	.string "you're the perfect test.\p"
+	.string "You've trained in region after\n"
+	.string "region, so you're the perfect test.\p"
 	.string "The Pokémon League is right behind\n"
 	.string "me. One last battle before you go!$"
 
@@ -904,7 +904,7 @@ SE_Text_CynthiaHallOfFame:
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This is where the names of\n"
 	.string "the champions and their Pokémon\l"
 	.string "are recorded forever.\p"
-	.string "Hoenn, Johto and now Sinnoh…\n"
+	.string "From Hoenn all the way to Sinnoh…\n"
 	.string "Your journey is truly legendary.$"
 
 @ ---------------------------------------------------------------------------
