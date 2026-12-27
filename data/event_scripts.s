@@ -1681,6 +1681,7 @@ gStdScripts_End::
 
 EventScript_WhiteOut::
 	call EverGrandeCity_HallOfFame_EventScript_ResetEliteFour
+	call EventScript_ResetEliteFour @ Super Emerald: the Kanto Elite Four too (IS_FRLG is 0 here)
 	goto EventScript_ResetMrBriney
 	end
 

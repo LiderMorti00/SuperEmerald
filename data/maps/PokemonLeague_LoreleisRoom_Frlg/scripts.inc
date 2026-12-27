@@ -26,7 +26,15 @@ PokemonLeague_LoreleisRoom_EventScript_SetDoorOpen::
 
 PokemonLeague_LoreleisRoom_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_POKEMON_LEAGUE_LORELEIS_ROOM
+	@ Super Emerald: older saves could keep the room marked as entered after a loss, which left
+	@ the player stuck on the entrance below the wall. Standing there always means walking in.
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_1, 12, PokemonLeague_LoreleisRoom_EventScript_ResetEntry
 	end
+
+PokemonLeague_LoreleisRoom_EventScript_ResetEntry::
+	setvar VAR_MAP_SCENE_POKEMON_LEAGUE, 0
+	return
 
 PokemonLeague_LoreleisRoom_OnWarp::
 	map_script_2 VAR_TEMP_1, 0, PokemonLeague_LoreleisRoom_EventScript_TurnPlayerNorth
