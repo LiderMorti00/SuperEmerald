@@ -11,7 +11,6 @@
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
-  "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
@@ -22,7 +21,6 @@
   ],
   "object_events": [
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LASS_HNS",
       "x": 37,
       "y": 36,
@@ -36,7 +34,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FISHERMAN_HNS",
       "x": 25,
       "y": 38,
@@ -51,7 +48,6 @@
     },
     {
       "local_id": "LOCALID_LAKEOFRAGE_OLDMAN",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_HNS",
       "x": 32,
       "y": 35,
@@ -65,7 +61,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FISHERMAN_HNS",
       "x": 3,
       "y": 39,
@@ -79,7 +74,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT_HNS",
       "x": 55,
       "y": 15,
@@ -93,7 +87,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F_HNS",
       "x": 16,
       "y": 39,
@@ -108,7 +101,6 @@
     },
     {
       "local_id": "LOCALID_LAKEOFRAGE_GYARADOS",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SHINY_GYARADOS_HNS",
       "x": 32,
       "y": 28,
@@ -122,7 +114,6 @@
       "flag": "FLAG_HIDE_LAKE_OF_RAGE_GYARADOS"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M_HNS",
       "x": 42,
       "y": 2,
@@ -136,7 +127,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 21,
       "y": 3,
@@ -150,7 +140,6 @@
       "flag": "FLAG_ITEM_LAKEOFRAGE_FULL_RESTORE"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 37,
       "y": 1,
@@ -164,7 +153,6 @@
       "flag": "FLAG_ITEM_LAKE_OF_RAGE_TM_SECRET_POWER"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
       "x": 54,
       "y": 9,
@@ -178,7 +166,6 @@
       "flag": "FLAG_ITEM_LAKEOFRAGE_RED_FLUTE"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SKARMORY",
       "x": 52,
       "y": 37,
@@ -192,7 +179,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_FURRET",
       "x": 19,
       "y": 0,
@@ -206,7 +192,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD_HNS",
       "x": 46,
       "y": 32,
@@ -220,7 +205,6 @@
       "flag": "0"
     },
     {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_PETREL_HNS",
       "x": 37,
       "y": 43,
@@ -235,7 +219,6 @@
     },
     {
       "local_id": "LOCALID_SE_LEG_WALKING_WAKE",
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(WALKING_WAKE)",
       "x": 34,
       "y": 36,
@@ -333,5 +316,6 @@
       "quantity": 1,
       "underfoot": false
     }
-  ]
+  ],
+  "floor_number": 0
 }
