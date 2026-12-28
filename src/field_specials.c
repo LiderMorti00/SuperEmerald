@@ -6096,3 +6096,129 @@ bool8 SE_BufferHiddenPowerType(void)
     StringCopy(gStringVar2, gTypesInfo[type].name);
     return TRUE;
 }
+
+// Super Emerald: Cosplay Pikachu, as in ORAS. VAR_0x8004 = party slot, VAR_0x8005 = costume
+// (0 Cosplay, 1 Rock Star, 2 Belle, 3 Pop Star, 4 Ph. D., 5 Libre). Each costume knows its own
+// special move, which replaces the previous costume's move.
+static const u16 sPikachuCostumes[][2] =
+{
+    {SPECIES_PIKACHU_COSPLAY,   MOVE_NONE},
+    {SPECIES_PIKACHU_ROCK_STAR, MOVE_METEOR_MASH},
+    {SPECIES_PIKACHU_BELLE,     MOVE_ICICLE_CRASH},
+    {SPECIES_PIKACHU_POP_STAR,  MOVE_DRAINING_KISS},
+    {SPECIES_PIKACHU_PHD,       MOVE_ELECTRIC_TERRAIN},
+    {SPECIES_PIKACHU_LIBRE,     MOVE_FLYING_PRESS},
+};
+
+static s32 GetPikachuCostume(u32 species)
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sPikachuCostumes); i++)
+    {
+        if (sPikachuCostumes[i][0] == species)
+            return i;
+    }
+    return -1;
+}
+
+bool8 SE_IsCosplayPikachu(void)
+{
+    u32 slot = gSpecialVar_0x8004;
+    if (slot >= gPartiesCount[B_TRAINER_PLAYER])
+        return FALSE;
+
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][slot];
+    if (GetMonData(mon, MON_DATA_IS_EGG))
+        return FALSE;
+
+    GetMonNickname(mon, gStringVar1);
+    return GetPikachuCostume(GetMonData(mon, MON_DATA_SPECIES)) >= 0;
+}
+
+// Moves the remaining moves up so there are no gaps, keeping their PP and PP Ups.
+static void SE_CompactMoves(struct Pokemon *mon)
+{
+    u16 moves[MAX_MON_MOVES], pp[MAX_MON_MOVES];
+    u8 bonuses = GetMonData(mon, MON_DATA_PP_BONUSES), newBonuses = 0;
+    u32 i, n = 0;
+
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        u16 move = GetMonData(mon, MON_DATA_MOVE1 + i);
+        if (move == MOVE_NONE)
+            continue;
+        moves[n] = move;
+        pp[n] = GetMonData(mon, MON_DATA_PP1 + i);
+        newBonuses |= ((bonuses >> (i * 2)) & 3) << (n * 2);
+        n++;
+    }
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        u16 move = i < n ? moves[i] : MOVE_NONE;
+        u16 p = i < n ? pp[i] : 0;
+        SetMonData(mon, MON_DATA_MOVE1 + i, &move);
+        SetMonData(mon, MON_DATA_PP1 + i, &p);
+    }
+    SetMonData(mon, MON_DATA_PP_BONUSES, &newBonuses);
+}
+
+// Returns 0 if nothing changed, 1 if the costume changed, 2 if it changed but the new move
+// didn't fit (four moves and no previous costume move to replace).
+u16 SE_ChangePikachuCostume(void)
+{
+    u32 slot = gSpecialVar_0x8004, costume = gSpecialVar_0x8005;
+    if (slot >= gPartiesCount[B_TRAINER_PLAYER] || costume >= ARRAY_COUNT(sPikachuCostumes))
+        return 0;
+
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][slot];
+    if (GetMonData(mon, MON_DATA_IS_EGG) || GetPikachuCostume(GetMonData(mon, MON_DATA_SPECIES)) < 0)
+        return 0;
+
+    u16 species = sPikachuCostumes[costume][0];
+    enum Move newMove = sPikachuCostumes[costume][1];
+    s32 oldSlot = -1;
+    u32 i, j;
+
+    SetMonData(mon, MON_DATA_SPECIES, &species);
+    CalculateMonStats(mon);
+    StringCopy(gStringVar2, GetMoveName(newMove));
+
+    // The previous costume's move makes room for the new one
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        enum Move move = GetMonData(mon, MON_DATA_MOVE1 + i);
+        for (j = 1; j < ARRAY_COUNT(sPikachuCostumes); j++)
+        {
+            if (move != MOVE_NONE && move == sPikachuCostumes[j][1] && move != newMove)
+            {
+                if (oldSlot < 0 && newMove != MOVE_NONE)
+                {
+                    SetMonMoveSlot(mon, newMove, i);
+                    oldSlot = i;
+                }
+                else
+                {
+                    u16 none = MOVE_NONE;
+                    SetMonData(mon, MON_DATA_MOVE1 + i, &none);
+                }
+            }
+        }
+    }
+    if (newMove != MOVE_NONE && oldSlot < 0 && !MonKnowsMove(mon, newMove))
+    {
+        for (i = 0; i < MAX_MON_MOVES; i++)
+        {
+            if (GetMonData(mon, MON_DATA_MOVE1 + i) == MOVE_NONE)
+            {
+                SetMonMoveSlot(mon, newMove, i);
+                break;
+            }
+        }
+        if (i == MAX_MON_MOVES)
+        {
+            SE_CompactMoves(mon);
+            return 2;
+        }
+    }
+    SE_CompactMoves(mon);
+    return 1;
+}

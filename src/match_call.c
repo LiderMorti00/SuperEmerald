@@ -1113,6 +1113,11 @@ static bool32 SelectMatchCallTrainer(void)
     if (GetRematchTrainerLocation(matchCallId) == gMapHeader.regionMapSectionId && !TrainerIsEligibleForRematch(matchCallId))
         return FALSE;
 
+    // Super Emerald: calls that only chat happen a third as often. Calls that ask for a
+    // rematch (or come from a trainer already waiting for one) are unchanged.
+    if (!TrainerIsEligibleForRematch(matchCallId) && !ShouldTrainerRequestBattle(matchCallId) && (Random() % 3) != 0)
+        return FALSE;
+
     return TRUE;
 }
 

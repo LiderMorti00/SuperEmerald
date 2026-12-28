@@ -757,3 +757,5 @@ gSpecials::
 	def_special SE_TryHyperTraining
 	def_special SE_BufferHiddenPowerType
 	def_special SE_CanReceivePlatesRewards
+	def_special SE_IsCosplayPikachu
+	def_special SE_ChangePikachuCostume

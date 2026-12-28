@@ -41,7 +41,7 @@
 
 // Big groups of forms that aren't always desired when choosing families.
 #define P_PIKACHU_EXTRA_FORMS            FALSE // Super Emerald: saves ROM space
-#define P_COSPLAY_PIKACHU_FORMS          P_PIKACHU_EXTRA_FORMS
+#define P_COSPLAY_PIKACHU_FORMS          TRUE // Super Emerald: Cosplay Pikachu gift in the Lilycove Contest Lobby
 #define P_CAP_PIKACHU_FORMS              P_PIKACHU_EXTRA_FORMS
 
 // Cross-generation evolutions. Includes pre-evolutions.
