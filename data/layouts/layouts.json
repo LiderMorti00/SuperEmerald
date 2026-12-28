@@ -12515,7 +12515,7 @@
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_Johto_General_Hns",
-      "secondary_tileset": "gTileset_WhirlIslands_Hns",
+      "secondary_tileset": "gTileset_SafariZoneJohto_Hns",
       "border_filepath": "data/layouts/SafariZone_Low_Right_hns/border.bin",
       "blockdata_filepath": "data/layouts/SafariZone_Low_Right_hns/map.bin",
       "layout_version": "frlg"
@@ -12541,7 +12541,7 @@
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_Johto_General_Hns",
-      "secondary_tileset": "gTileset_CianwoodCity_Hns",
+      "secondary_tileset": "gTileset_SafariZoneJohto_Hns",
       "border_filepath": "data/layouts/SafariZone_Top_Right_hns/border.bin",
       "blockdata_filepath": "data/layouts/SafariZone_Top_Right_hns/map.bin",
       "layout_version": "frlg"
