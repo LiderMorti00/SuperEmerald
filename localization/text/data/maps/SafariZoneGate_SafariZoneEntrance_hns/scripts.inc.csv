@@ -1,5 +1,6 @@
 key,en,es,status,notes
 SafariZoneGate_SafariZoneEntrance_Text_Baoba,Hi {PLAYER}!\pHow are you enjoying the SAFARI\nZONE?$,"¡Hola, {PLAYER}!\p¿Qué tal en la Zona Safari?$",,SE
+SafariZoneGate_SafariZoneEntrance_Text_BaobaNewArea,Hi {PLAYER}!\pThe construction work is finally\ndone! The new area in the southeast\lis home to Pokémon from Paldea.\pGo and take a look!$,"¡Hola, {PLAYER}!\p¡Por fin hemos terminado las obras!\nEn la nueva zona del sureste viven\lPokémon de Paldea.\p¡Ve a echar un vistazo!$",,SE
 SafariZoneGate_SafariZoneEntrance_Text_Welcome,Welcome to Johto's Safari Zone!\pThere are six habitats here. Look\naround to find different Pokémon\lin the grass and water.$,¡Te damos la bienvenida a la Zona\nSafari de Johto!\pHay seis hábitats. Explora la hierba\ny el agua para encontrar\ldistintos Pokémon.$,,
 SafariZoneGate_SafariZoneEntrance_Text_BoyGiveCase,"Here, you seem like you need this.$","Toma, parece que te hace falta.$",,SE
 SafariZoneGate_SafariZoneEntrance_Text_Boy,"Have you read the charts on the wall?\pOne explains the Safari Game, and\nthe other gives catching tips.$",¿Has leído las tablas de la pared?\pUna explica el Juego Safari y\nla otra da consejos para capturar.$,,SE
