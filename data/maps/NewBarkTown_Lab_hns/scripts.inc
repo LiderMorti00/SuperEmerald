@@ -37,6 +37,7 @@ SE_J_NewBarkTown_Lab_hns_NewBarkTown_Lab_EventScript_Elm::
 NewBarkTown_Lab_EventScript_ElmBirch::
 	call_if_unset FLAG_SE_RECEIVED_ELM_MEGA_STONES, NewBarkTown_Lab_EventScript_ElmMegaStones
 	call_if_eq VAR_SE_ROCKET_QUEST, 0, NewBarkTown_Lab_EventScript_ElmRocket
+	call_if_unset FLAG_SE_HEARD_SAFARI_EXPANSION, NewBarkTown_Lab_EventScript_ElmSafari
 	goto_if_set FLAG_SE_RECEIVED_CANALAVE_TICKET, NewBarkTown_Lab_EventScript_ElmTalk
 	msgbox NewBarkTown_Lab_Text_ElmBirch, MSGBOX_DEFAULT
 	release
@@ -45,6 +46,20 @@ NewBarkTown_Lab_EventScript_ElmBirch::
 NewBarkTown_Lab_EventScript_ElmRocket::
 	msgbox NewBarkTown_Lab_Text_ElmRocket, MSGBOX_DEFAULT
 	return
+
+@ Super Emerald: the Safari Zone's new area opens after the JOHTO LEAGUE
+NewBarkTown_Lab_EventScript_ElmSafari::
+	msgbox NewBarkTown_Lab_Text_ElmSafari, MSGBOX_DEFAULT
+	setflag FLAG_SE_HEARD_SAFARI_EXPANSION
+	return
+
+NewBarkTown_Lab_Text_ElmSafari:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, Baoba from the\n"
+	.string "Safari Zone called me earlier.\p"
+	.string "The construction work there is\n"
+	.string "finally done! There's a new area\l"
+	.string "with Pokémon from the Paldea region.\p"
+	.string "You should go and see them!$"
 
 @ Super Emerald: Mega Stones for the Johto starters, once per save
 NewBarkTown_Lab_EventScript_ElmMegaStones::

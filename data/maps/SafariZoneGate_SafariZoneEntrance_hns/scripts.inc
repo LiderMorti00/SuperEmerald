@@ -1,4 +1,5 @@
 SafariZoneGate_SafariZoneEntrance_hns_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SE_JohtoSafari_OnTransitionExpansion
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, SE_JohtoSafari_OnFrame
 	.byte 0
 
@@ -9,8 +10,21 @@ SafariZoneGate_SafariZoneEntrance_Text_Baoba::
 	.string "ZONE?$"
 
 SE_J_SafariZoneGate_SafariZoneEntrance_hns_SafariZoneGate_SafariZoneEntrance_EventScript_Baoba::
+	goto_if_set FLAG_SE_JOHTO_LEAGUE_CLEARED, SafariZoneGate_SafariZoneEntrance_EventScript_BaobaNewArea
 	msgbox SafariZoneGate_SafariZoneEntrance_Text_Baoba, MSGBOX_NPC
 	end
+
+@ Super Emerald: after the JOHTO LEAGUE the new area is open
+SafariZoneGate_SafariZoneEntrance_EventScript_BaobaNewArea::
+	msgbox SafariZoneGate_SafariZoneEntrance_Text_BaobaNewArea, MSGBOX_NPC
+	end
+
+SafariZoneGate_SafariZoneEntrance_Text_BaobaNewArea::
+	.string "Hi {PLAYER}!\p"
+	.string "The construction work is finally\n"
+	.string "done! The new area in the southeast\l"
+	.string "is home to Pokémon from Paldea.\p"
+	.string "Go and take a look!$"
 
 SafariZoneGate_SafariZoneEntrance_EventScript_WelcomeAttendant::
 	msgbox SafariZoneGate_SafariZoneEntrance_Text_Welcome, MSGBOX_NPC

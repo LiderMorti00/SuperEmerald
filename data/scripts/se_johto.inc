@@ -726,6 +726,17 @@ SE_EventScript_LeagueCleared::
 	call_if_set FLAG_SE_KANTO_COMPLETE, SE_EventScript_KantoLeagueCleared
 	setflag FLAG_SE_JOHTO_LEAGUE_CLEARED
 	setflag FLAG_SE_HIDE_KANTO_GATE_GUARD
+	setflag FLAG_SAFARI_ZONE_WEST_EXPANSION @ the Safari Zone workers leave
+	return
+
+@ Super Emerald: the Safari Zone's new area (Paldea Pokémon) opens after the JOHTO LEAGUE.
+@ Also run on entering the Safari Zone, for saves that beat the League before this existed.
+SE_JohtoSafari_OnTransitionExpansion::
+	call_if_set FLAG_SE_JOHTO_LEAGUE_CLEARED, SE_JohtoSafari_OpenExpansion
+	end
+
+SE_JohtoSafari_OpenExpansion::
+	setflag FLAG_SAFARI_ZONE_WEST_EXPANSION
 	return
 
 SE_EventScript_KantoLeagueCleared::

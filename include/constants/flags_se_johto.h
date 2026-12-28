@@ -35,6 +35,7 @@
 #define FLAG_COMPLETED_HOOH_PUZZLE           0x2724
 #define FLAG_SYS_BUG_CONTEST_MODE            0x2725 // in the Bug-Catching Contest
 #define FLAG_DAILY_BUG_CONTEST_COMPLETED     0x2726 // cleared every day
+#define FLAG_SE_HEARD_SAFARI_EXPANSION       0x2727 // Elm told the player about the new Safari Zone area
 
 // Johto Fly destinations
 #define FLAG_SE_VISITED_NEW_BARK_TOWN        0x2730
