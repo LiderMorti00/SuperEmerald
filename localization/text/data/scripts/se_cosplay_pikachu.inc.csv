@@ -1,0 +1,20 @@
+key,en,es,status,notes
+SE_Text_CosplayFanIntro,"Oh! You look like a great Trainer!\pI raised this Pikachu to dazzle\nthe crowds at Contests, but I'm so\lbusy making costumes that I can't\ltake it on stage anymore.\pWould you like to take Cosplay\nPikachu with you?$","¡Oh! ¡Pareces una gran Entrenadora\no un gran Entrenador!\pCrié a esta Pikachu para deslumbrar\nal público en los Concursos, pero\lestoy tan ocupada haciendo trajes\lque ya no puedo subir al escenario.\p¿Te gustaría llevarte a Pikachu\nCoqueta contigo?$",,SE
+SE_Text_CosplayFanReceived,{PLAYER} received Cosplay {STR_VAR_1}!$,¡{PLAYER} ha recibido a {STR_VAR_1}\nCoqueta!$,,SE
+SE_Text_CosplayFanAfterGift,"Come back anytime, and I'll change\nits costume for you!\pEach costume comes with its own\nspecial move, too!$",¡Vuelve cuando quieras y le\ncambiaré el traje!\p¡Y cada traje viene con su propio\nmovimiento especial!$,,SE
+SE_Text_CosplayFanDecline,Come back anytime!$,¡Vuelve cuando quieras!$,,SE
+SE_Text_CosplayFanNoRoom,"Oh, you don't have room for it.\nMake some space and come back!$","Vaya, no tienes sitio para ella.\n¡Haz hueco y vuelve!$",,SE
+SE_Text_CosplayFanAskCostume,Would you like me to change\nCosplay Pikachu's costume?$,¿Quieres que le cambie el traje\na Pikachu Coqueta?$,,SE
+SE_Text_CosplayFanChoosePikachu,Which one is your Cosplay Pikachu?$,¿Cuál es tu Pikachu Coqueta?$,,SE
+SE_Text_CosplayFanNotPikachu,Hmm… That's not a Cosplay Pikachu.\nMy costumes are made just for it!$,Mmm… Ese no es Pikachu Coqueta.\n¡Mis trajes son solo para ella!$,,SE
+SE_Text_CosplayFanWhichCostume,Which costume should it wear?$,¿Qué traje se pone?$,,SE
+SE_Text_CosplayFanChangedMove,Ta-da! {STR_VAR_1} looks amazing!\pAnd now it knows {STR_VAR_2}!$,¡Tachán! ¡{STR_VAR_1} está\nespectacular!\p¡Y ahora conoce {STR_VAR_2}!$,,SE
+SE_Text_CosplayFanChangedPlain,Ta-da! {STR_VAR_1} is back to its\nclassic look!$,¡Tachán! ¡{STR_VAR_1} vuelve a\nsu look clásico!$,,SE
+SE_Text_CosplayFanChangedNoMove,"Ta-da! {STR_VAR_1} looks amazing!\pIt wanted to learn {STR_VAR_2},\nbut it already knows four moves.\lMake room and change again!$","¡Tachán! ¡{STR_VAR_1} está\nespectacular!\pQuería aprender {STR_VAR_2},\npero ya conoce cuatro movimientos.\l¡Haz hueco y vuelve a cambiarla!$",,SE
+SE_Text_CostumeCosplay,Cosplay$,Coqueta$,,SE
+SE_Text_CostumeRockStar,Rock Star$,Roquera$,,SE
+SE_Text_CostumeBelle,Belle$,Aristócrata$,,SE
+SE_Text_CostumePopStar,Pop Star$,Superstar$,,SE
+SE_Text_CostumePhD,Ph. D.$,Erudita$,,SE
+SE_Text_CostumeLibre,Libre$,Enmascarada$,,SE
+SE_Text_CostumeCancel,Cancel$,Cancelar$,,SE
