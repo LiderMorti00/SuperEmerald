@@ -18,7 +18,7 @@ CanalaveCity_Text_DestCancel,CANCEL$,CANCELAR$,,SE
 CanalaveCity_Text_DestIronIsland,Iron Island$,Isla Hierro$,,SE
 CanalaveCity_Text_DoYouWannaSetSail,"Ahoy! I'm Eldritch, a sailor. Do you\nwanna set sail?$","¡Ah del barco! Soy Eldritch, marinero.\n¿Quieres zarpar?$",,SE
 CanalaveCity_Text_SNCountingOnYou,"We're both counting on you!\pOnly you can awaken my son from his\nawful nightmare…\pPlease, I need the Lunar Wing from\nFullmoon Island to awaken him!\pI went, but I failed to find it…$","¡Contamos contigo!\pSolo tú puedes despertar a mi hijo de\nesa horrible pesadilla…\p¡Por favor, necesito la Pluma Lunar de\nIsla Plenilunio para despertarlo!\pYo fui, pero no la encontré…$",,SE
-CanalaveCity_Text_SNGoingToFullmoon,You… You're going to Fullmoon Island\nfor us?$,¿Tú… vas a ir a Isla Plenilunio por\nnosotros?$,,SE
+CanalaveCity_Text_SNGoingToFullmoon,You… You're going to Fullmoon Island\nfor us?$,¿Irás a Isla Plenilunio por\nnosotros?$,,SE
 CanalaveCity_Text_SNTakeLunarWing,That Lunar Wing… Please! Take it to my\nson…$,Esa Pluma Lunar… ¡Por favor!\n¡Llévasela a mi hijo…!$,,SE
 CanalaveCity_Text_SNComeSailWithMe,Seeing my boy back to normal makes me\nfeel great!\pI've regained my spirit as a sailor!\nCome sail with me later!$,¡Ver a mi hijo como siempre me hace\nsentir genial!\p¡He recuperado mi espíritu de marinero!\n¡Ven a navegar conmigo luego!$,,SE
 CanalaveCity_Text_PtNpc6_0,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Gua?$,,SE

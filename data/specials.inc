@@ -759,3 +759,5 @@ gSpecials::
 	def_special SE_CanReceivePlatesRewards
 	def_special SE_IsCosplayPikachu
 	def_special SE_ChangePikachuCostume
+	def_special SE_CanReceiveGenesectDrives
+	def_special SE_CanReceiveElmMegaStones
