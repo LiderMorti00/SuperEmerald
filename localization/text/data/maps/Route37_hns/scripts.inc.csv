@@ -8,4 +8,4 @@ Route37_Text_PsychicGreg_After,Putting Pokémon to sleep or paralyz-\ning them a
 Route37_Text_PsychicGreg_Beaten,I lost. That's pretty sad…$,He perdido. Qué pena…$,,SE
 Route37_Text_PsychicGreg_Seen,Pokémon can't do a thing if they are\nasleep.\pI'll show you how scary that is!$,Los Pokémon dormidos no pueden hacer\nnada.\p¡Te enseñaré lo terrible que es!$,,SE
 Route37_Text_Sunny_Meet,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sunny:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sunday is my favorite day!\pFrom here it's just a short walk\nto Ecruteak City.$,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Domingo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡El domingo es mi día\nfavorito!\pDesde aquí, Ciudad Iris está a un\npaseo.$",,SE
-Route37_Text_Sign,Route 37\nEcruteak City AHEAD$,Ruta 37\nCiudad Iris ADELANTE$,,SE
+Route37_Text_Sign,Route 37\nEcruteak City AHEAD$,Ruta 37\nCiudad Iris más adelante$,,SE

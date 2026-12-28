@@ -24,7 +24,7 @@ Route212_North_Text_CalebPost,Your toughness is too much! I'm in\nserious troubl
 Route212_North_Text_CalebDefeat,Big trouble! Officer in need of\nassistance!$,¡Gran problema! ¡Agente necesita ayuda!$,,SE
 Route212_North_Text_CalebIntro,"Whether there are problems or not, or\nif crimes have been committed or not,\lI still go out on patrol.$","Haya problemas o no, y se hayan\ncometido delitos o no, yo salgo de\lpatrulla.$",,SE
 Route212_North_Text_PtNpc1,Mr. Backlot in the Pokémon Mansion\nlooks forward to seeing visitors.\pHe must be able to wait around\nbecause he wants to brag about\lsomething.$,"El Sr. Backlot, de la Mansión Pokémon,\nestá deseando recibir visitas.\pDebe de esperar con paciencia porque\nquiere presumir de algo.$",,SE
-Route212_North_Text_PtNpc2,"There are good trees that you can\nsmear with HONEY, and some you can't.\pIf you want to lure rare Pokémon, you\nhave to find an attractive tree.$","Hay árboles buenos en los que untar\nMIEL y otros en los que no.\pSi quieres atraer Pokémon raros, tienes\nque encontrar un árbol atractivo.$",,SE
+Route212_North_Text_PtNpc2,"There are good trees that you can\nsmear with HONEY, and some you can't.\pIf you want to lure rare Pokémon, you\nhave to find an attractive tree.$","Hay árboles buenos en los que untar\nMiel y otros en los que no.\pSi quieres atraer Pokémon raros, tienes\nque encontrar un árbol atractivo.$",,SE
 Route212_North_Text_PtSign1,Rt. 212 Hearthome City$,Ruta 212 Ciudad Corazón$,,SE
-Route212_North_Text_PtSign2,POKéMON Mansion Please Visit for\nPOKéMON Viewings$,Mansión POKéMON: Visítenos para ver\nPOKéMON$,,SE
+Route212_North_Text_PtSign2,POKéMON Mansion Please Visit for\nPOKéMON Viewings$,Mansión Pokémon\nVisítenos para ver Pokémon$,,SE
 Route212_North_Text_PtSign3,TRAINER Tips The items in the Bag can\nbe reorganized by pressing SELECT.$,Pistas para Entrenadores\pPuedes reorganizar los objetos de la\nMochila pulsando el Botón Select.$,,PBH adapted

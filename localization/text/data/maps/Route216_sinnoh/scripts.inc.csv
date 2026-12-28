@@ -10,7 +10,7 @@ Route216_Text_PhilipDefeat,"Huh? It's over, you say?$",¿Eh? ¿Dices que se ha a
 Route216_Text_PhilipIntro,I can withstand this cold. That means\nI can take any kind of attack!$,Puedo aguantar este frío. ¡Eso\nsignifica que puedo aguantar cualquier\lataque!$,,SE
 Route216_Text_BradleyPost,I quite enjoyed that battle! Let us\nmeet again. Slalom!$,¡He disfrutado mucho del combate!\n¡Volvamos a vernos! ¡Eslalon!$,,SE
 Route216_Text_BradleyDefeat,…I've hit an ice patch!$,…¡He pisado hielo!$,,SE
-Route216_Text_BradleyIntro,"I'm skiing right now, but OK. As we\nSkiers say, “Spur thing!”$","Estoy esquiando, pero vale. ¡Como\ndecimos los esquiadores: “¡A\ldeslizarse!”$",,SE
+Route216_Text_BradleyIntro,"I'm skiing right now, but OK. As we\nSkiers say, “Spur thing!”$","Estoy esquiando, pero vale. Como\ndecimos los esquiadores: “¡A\ldeslizarse!”.$",,SE
 Route216_Text_GarrettPost,"If you don't play for keeps, you'll\nlose battles you should be dominating.$","Si no juegas en serio, perderás\ncombates que deberías dominar.$",,SE
 Route216_Text_GarrettDefeat,Good job! That was an excellent\nbattle.$,¡Buen trabajo! Ha sido un combate\nexcelente.$,,SE
 Route216_Text_GarrettIntro,I always play for keeps! This isn't\npractice!$,¡Yo siempre voy en serio! ¡Esto no es\nun entrenamiento!$,,SE
@@ -27,4 +27,4 @@ Route216_Text_AndreaPost,"It's so cold here, but here you are, so\nfull of energ
 Route216_Text_AndreaDefeat,The winds of victory shifted…$,Los vientos de la victoria han\ncambiado…$,,SE
 Route216_Text_AndreaIntro,How do you expect to battle in this\nheavy snow?$,¿Cómo esperas luchar con esta nevada?$,,SE
 Route216_Text_PtSign1,Rt. 216 Mt. Coronet$,Ruta 216 Monte Corona$,,SE
-Route216_Text_PtSign2,Snowbound Lodge A Warm Bed and Little\nElse$,Refugio Nevado: Una cama caliente y\npoco más$,,SE
+Route216_Text_PtSign2,Snowbound Lodge A Warm Bed and Little\nElse$,Refugio Nevado\nUna cama caliente y poco más$,,SE

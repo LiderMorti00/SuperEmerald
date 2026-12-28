@@ -27,7 +27,7 @@ text@b1907c27,Talk to Leon in the Battle Park.,Habla con Lionel en el Parque\nBa
 text@440abfdb,Hop and Leon are always up for\nanother Dynamax battle.,Paul y Lionel siempre están\ndispuestos a otro combate Dinamax.,,SE
 SE_Journal_Add@9d085dfc,Wally's Journey,El viaje de Blasco,,SE
 place@d26aec28,JOHTO · ECRUTEAK CITY,JOHTO · CIUDAD IRIS,,
-text@89720f53,Wally left Victory Road to travel.\nLook for him in Ecruteak City.,Blasco dejó Calle Victoria para viajar.\nBúscalo en Ciudad Iris.,,
+text@89720f53,Wally left Victory Road to travel.\nLook for him in Ecruteak City.,Blasco dejó la Calle Victoria para viajar.\nBúscalo en Ciudad Iris.,,SE
 place@bf66445a,KANTO · CELADON CITY,KANTO · CIUDAD AZULONA,,SE
 text@f46cef05,Wally headed east to Kanto. Look for\nhim in Celadon City.,"Blasco se fue al este, a Kanto.\nBúscalo en Ciudad Azulona.",,SE
 place@bd546998,SINNOH · HEARTHOME CITY,SINNOH · CIUDAD CORAZÓN,,SE
@@ -41,7 +41,7 @@ text@fc7ad535,Steven went to study stones in\nKanto. Look for him in Pewter City
 place@9c4f7942,SINNOH · OREBURGH CITY,SINNOH · CIUDAD PIRITA,,SE
 text@7f9ab7c6,Steven is in Oreburgh City. He wants\nto battle after you win the Sinnoh\nLeague.,Máximo está en Ciudad Pirita. Quiere\ncombatir cuando ganes la Liga de\nSinnoh.,,SE
 text@bbe2d976,Battle Steven in Oreburgh City.,Combate contra Máximo en Ciudad\nPirita.,,SE
-text@7eb668f2,"You battled Steven, champion to\nchampion.","Combatiste contra Máximo, de\ncampeón a campeón.",,SE
+text@7eb668f2,"You battled Steven, champion to\nchampion.","Combatiste contra Máximo, de\nCampeón a Campeón.",,SE
 SE_Journal_Add@e789c9b6,Terastallization,Teracristalización,,SE
 place@9b592997,JOHTO · SAFARI ZONE GATE,JOHTO · ENTRADA ZONA SAFARI,,SE
 text@d31cc424,Geeta is waiting for another try at\nthe Johto Safari Zone gate.,Ságita espera otro intento en la\nentrada de la Zona Safari de Johto.,,SE
@@ -62,8 +62,8 @@ text@8fcddad9,Rayquaza destroyed the meteoroid.\nSomething fell toward Birth Isl
 place@98eedd4f,HOENN · MOSSDEEP CITY,HOENN · CIUDAD ALGARIA,,SE
 text@697c507f,Rayquaza destroyed the meteoroid.\nThe Space Center in Mossdeep City\nmay have news.,Rayquaza destruyó el meteoroide. Puede\nque en el Centro Espacial de Algaria\nsepan algo.,,SE
 place@ffbcf6c9,HOENN · SKY PILLAR,HOENN · PILAR CELESTE,,SE
-text@c64b372f,Zinnia will call Rayquaza from the\ntop of Sky Pillar. Meet her there.,Zinnia llamará a Rayquaza desde la\ncima del Pilar Celeste. Reúnete con\nella allí.,,SE
-text@b50670da,Zinnia warned of a meteoroid heading\nfor Hoenn. Meet her at the Space\nCenter in Mossdeep City.,Zinnia avisó de un meteoroide que se\ndirige a Hoenn. Reúnete con ella en\nel Centro Espacial de Algaria.,,SE
+text@c64b372f,Zinnia will call Rayquaza from the\ntop of Sky Pillar. Meet her there.,Tristana llamará a Rayquaza desde la\ncima del Pilar Celeste. Reúnete con\nella allí.,,SE
+text@b50670da,Zinnia warned of a meteoroid heading\nfor Hoenn. Meet her at the Space\nCenter in Mossdeep City.,Tristana avisó de un meteoroide que se\ndirige a Hoenn. Reúnete con ella en\nel Centro Espacial de Algaria.,,SE
 place@8b659235,HOENN · METEOR FALLS,HOENN · CASCADA METEORO,,SE
 text@7ca148c4,Strange lights were seen over\nMeteor Falls. Someone is waiting\ninside.,Se han visto luces extrañas sobre la\nCascada Meteoro. Alguien espera\ndentro.,,SE
 SE_Journal_Add@ad966c0f,The Ancient Orbs,Las esferas antiguas,,SE
@@ -79,8 +79,8 @@ Side_SinnohRoamer@2475141b,Mesprit on the Move,Mesprit en movimiento,,SE
 Side_SinnohRoamer@2216cbf1,Cresselia on the Move,Cresselia en movimiento,,SE
 SE_Journal_Add@ff86cef9,Mr. Stone's Letter,La carta del Sr. Peñas,,SE
 place@5b75d0fb,HOENN · RUSTBORO CITY,HOENN · CIUDAD FÉRRICA,,SE
-text@78ba22f7,"Mr. Stone, Devon Corp. 3F: Deliver\nhis Letter to Steven in Granite Cave.\nThen report back to him.","Sr. Peñas, 3.ª planta de Devon S.A.:\nentrega su carta a Máximo en la\nCueva Granito. Luego infórmale.",,SE
-text@47856682,Report back to Mr. Stone on the third\nfloor of Devon Corp. in Rustboro City.,"Informa al Sr. Peñas en la 3.ª\nplanta de Devon S.A., en Ciudad\nFérrica.",,SE
+text@78ba22f7,"Mr. Stone, Devon Corp. 3F: Deliver\nhis Letter to Steven in Granite Cave.\nThen report back to him.","Sr. Peñas, 3.ª planta de Devon S. A.:\nentrega su carta a Máximo en la\nCueva Granito. Luego infórmale.",,SE
+text@47856682,Report back to Mr. Stone on the third\nfloor of Devon Corp. in Rustboro City.,"Informa al Sr. Peñas en la 3.ª\nplanta de Devon S. A., en Ciudad\nFérrica.",,SE
 text@713fb81e,Mr. Stone thanked you for delivering\nthe Letter.,El Sr. Peñas te agradeció que\nentregaras la carta.,,SE
 SE_Journal_Add@d6788e8d,Wattson's Request,El encargo de Erico,,SE
 place@236c69cf,HOENN · MAUVILLE CITY,HOENN · CIUDAD MALVALONA,,SE
@@ -92,7 +92,7 @@ SE_Journal_Add@56435bcc,The Sick Miltank,La Miltank enferma,,SE
 place@ffdc9a48,JOHTO · ROUTE 39,JOHTO · RUTA 39,,SE
 text@93519f9c,The farm's twins: Moomoo is sick.\nFeed Oran Berries to the Miltank in\nthe Moomoo Farm barn.,Las gemelas de la granja: Mu-mu está\nenferma. Da Bayas Aranja a la Miltank\ndel establo de la Granja Mu-mu.,,SE
 text@5b2646fd,Moomoo is healthy again. Talk to the\nfarmer's wife at Moomoo Farm.,Mu-mu vuelve a estar sana. Habla con\nla mujer del granjero en la Granja\nMu-mu.,,SE
-text@e91a6b89,Moomoo is healthy and the farm sells\nMoomoo Milk again.,Mu-mu está sana y la granja vuelve\na vender Leche Mu-mu.,,SE
+text@e91a6b89,Moomoo is healthy and the farm sells\nMoomoo Milk again.,Mu-mu está sana y la granja vuelve\na vender Leche Moomoo.,,SE
 SE_Journal_Add@ee5d66ed,The Stolen Moon Stone,La Piedra Lunar robada,,SE
 place@febbe5d6,KANTO · MT. MOON,KANTO · MONTE MOON,,SE
 text@ba5e06e7,The Pewter Museum's curator: Find\nthe thief in the striped shirt. He\nran toward Mt. Moon.,El conservador del Museo de Plateada:\nencuentra al ladrón de la camiseta de\nrayas. Huyó hacia el Monte Moon.,,SE
@@ -141,7 +141,7 @@ text@6dd7bb01,"Rydel, Mauville City: Ride 20 steps\nalong the white rails of Rou
 [3],One Island,Isla Prima,,SE
 [4],Jubilife,Jubileo,,SE
 SE_Journal_Add@bdf11b79,Wonder Trade,Intercambio Prodigioso,,SE
-place@4a2b83ba,POKéMON CENTERS,CENTROS POKéMON,,SE
+place@4a2b83ba,POKéMON CENTERS,CENTROS POKÉMON,,SE
 StringCopy@07c86347,Wonder Pokéfans trade once a day.\nReady now: ,Los Pokéfans del intercambio cambian\nuna vez al día. Listos ahora: ,,SE
 StringCopy@59df286f,none. Come back\ntomorrow.,ninguno. Vuelve\nmañana.,,SE
 SE_Journal_Add@b7f04ca2,Trick House,Casa Treta,,PBH adapted
@@ -168,10 +168,10 @@ COMPOUND_STRING@c763fe2a,The scientists at the lab of the\nRuins of Alph revive 
 Activity@bc36c20b,Hoenn Safari Zone,Zona Safari de Hoenn,,SE
 COMPOUND_STRING@311d4dba,HOENN · ROUTE 121,HOENN · RUTA 121,,SE
 COMPOUND_STRING@8c59432f,"Catch rare Pokémon with Safari\nBalls. The entrance is on Route 121,\nwest of Lilycove City.","Captura Pokémon raros con Safari\nBalls. La entrada está en la Ruta\n121, al oeste de Ciudad Calagua.",,SE
-Activity@56aef8ef,Battle Frontier,Frente Batalla,,PBH adapted
-COMPOUND_STRING@ae211ea4,HOENN · BATTLE FRONTIER,HOENN · FRENTE BATALLA,,SE
+Activity@56aef8ef,Battle Frontier,Frente de Batalla,,PBH adapted
+COMPOUND_STRING@ae211ea4,HOENN · BATTLE FRONTIER,HOENN · FRENTE DE BATALLA,,SE
 COMPOUND_STRING@e88aa9c3,Seven facilities with their Frontier\nBrains. Sail there from Slateport\nor Lilycove.,Siete instalaciones con sus Ases del\nFrente. Navega hasta allí desde\nPortual o Calagua.,,SE
-COMPOUND_STRING@29a05282,You need the S.S. Ticket to sail to\nthe Battle Frontier. Your dad has it\nfor you at home in Littleroot Town.,"Necesitas el Ticket del Barco para ir al\nFrente Batalla. Tu padre te lo ha\ndejado en casa, en Villa Raíz.",,SE
+COMPOUND_STRING@29a05282,You need the S.S. Ticket to sail to\nthe Battle Frontier. Your dad has it\nfor you at home in Littleroot Town.,"Necesitas el Ticket del Barco para ir al\nFrente de Batalla. Tu padre te lo ha\ndejado en casa, en Villa Raíz.",,SE
 Activity@6335b871,World Tournament,Torneo Mundial,,SE
 COMPOUND_STRING@ffe6a348,JOHTO · ROUTE 40,JOHTO · RUTA 40,,SE
 COMPOUND_STRING@803b63b5,"Six-on-six cups at level 50 under\nStandard, Tactical or Free rules.\nThe Alola cup needs Burnet's report.","Copas de seis contra seis a nivel 50\ncon reglas Estándar, Táctica o\nLibre. La copa Alola necesita el\ninforme de Pimpinela.",,SE

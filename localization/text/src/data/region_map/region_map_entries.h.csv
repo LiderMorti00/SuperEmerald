@@ -53,7 +53,7 @@ key,en,es,status,notes
 [MAPSEC_GRANITE_CAVE].name,Granite Cave,Cueva Granito,,PBH adapted
 [MAPSEC_MT_CHIMNEY].name,Mt. Chimney,Monte Cenizo,,PBH adapted
 [MAPSEC_SAFARI_ZONE].name,Safari Zone,Zona Safari,,PBH adapted
-[MAPSEC_BATTLE_FRONTIER].name,Battle Frontier,Frente Batalla,,PBH adapted
+[MAPSEC_BATTLE_FRONTIER].name,Battle Frontier,Frente de Batalla,,PBH adapted
 [MAPSEC_PETALBURG_WOODS].name,Petalburg Woods,Bosque Petalia,,PBH adapted
 [MAPSEC_RUSTURF_TUNNEL].name,Rusturf Tunnel,Túnel Fervergal,,PBH adapted
 [MAPSEC_ABANDONED_SHIP].name,Abandoned Ship,Nao Abandonada,,PBH adapted
@@ -115,11 +115,11 @@ key,en,es,status,notes
 [MAPSEC_ROUTE_25].name,Route 25,Ruta 25,,PBH adapted
 [MAPSEC_VIRIDIAN_FOREST].name,Viridian Forest,Bosque Verde,,PBH adapted
 [MAPSEC_MT_MOON].name,Mt. Moon,Monte Moon,,PBH adapted
-[MAPSEC_S_S_ANNE].name,S.S. Anne,S.s. Anne,,PBH adapted
+[MAPSEC_S_S_ANNE].name,S.S. Anne,S.S. Anne,,PBH adapted
 [MAPSEC_UNDERGROUND_PATH].name,Underground Path,Vía subterránea,,PBH adapted
 [MAPSEC_DIGLETTS_CAVE].name,Diglett's Cave,Cueva Diglett,,PBH adapted
 [MAPSEC_ROCKET_HIDEOUT].name,Rocket Hideout,Guarida Rocket,,PBH adapted
-[MAPSEC_SILPH_CO].name,Silph Co.,Silph S.A.,,PBH adapted
+[MAPSEC_SILPH_CO].name,Silph Co.,Silph S. A.,,PBH adapted
 [MAPSEC_POKEMON_MANSION].name,Mansion Hotel,Hotel Mansión,,WikiDex
 [MAPSEC_POKEMON_LEAGUE].name,Pokémon League,Liga Pokémon,,PBH adapted
 [MAPSEC_ROCK_TUNNEL].name,Rock Tunnel,Túnel Roca,,PBH adapted

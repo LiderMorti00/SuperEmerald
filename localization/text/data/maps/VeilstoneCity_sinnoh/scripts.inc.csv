@@ -10,13 +10,13 @@ VeilstoneCity_Text_PtNpc8,A man spoke to me in a foreign\nlanguage. He really su
 VeilstoneCity_Text_PtNpc9_Yes,Moi aussi! C'est génial!$,Moi aussi! C'est génial!$,,SE
 VeilstoneCity_Text_PtNpc9_No,J'ai du mal à te croire… Il n'y a qu'à\nvous regarder!$,J'ai du mal à te croire… Il n'y a qu'à\nvous regarder!$,,SE
 VeilstoneCity_Text_PtNpc9,"Salut, trainer! Tu aimes les Pokémon?$",Salut! Tu aimes les Pokémon?$,,SE
-VeilstoneCity_Text_PtNpc10_1,"If someone uses EMBARGO on your\nPokémon, it becomes impossible to\puse any items on it.\pAnyway, enjoy your visit to Veilstone,\nthe city of…well, stone.$","Si alguien usa EMBARGO contra tu\nPokémon, no podrás\pusarle ningún objeto.\pEn fin, disfruta de tu visita a\nRocavelo, la ciudad de… bueno, la roca.$",,SE
+VeilstoneCity_Text_PtNpc10_1,"If someone uses EMBARGO on your\nPokémon, it becomes impossible to\puse any items on it.\pAnyway, enjoy your visit to Veilstone,\nthe city of…well, stone.$","Si alguien usa Embargo contra tu\nPokémon, no podrás usarle ningún\lobjeto.\pEn fin, disfruta de tu visita a\nRocavelo, la ciudad de… bueno, la roca.$",,SE
 VeilstoneCity_Text_PtNpc10_0,"Veilstone is the city of stone. We even\nhave meteorites!\pThis has nothing to do with anything,\nbut take this Technical Machine!$","Rocavelo es la ciudad de la roca.\n¡Incluso tenemos meteoritos!\pNo tiene nada que ver, ¡pero toma esta\nMáquina Técnica!$",,SE
-VeilstoneCity_Text_PtSign1,Veilstone City Hewn from Rock$,Ciudad Rocavelo: Tallada en la roca$,,SE
-VeilstoneCity_Text_PtSign2,Galactic Warehouse NO TRESPASSING!$,Almacén Galaxia ¡PROHIBIDO EL PASO!$,,SE
+VeilstoneCity_Text_PtSign1,Veilstone City Hewn from Rock$,Ciudad Rocavelo\nTallada en la roca$,,SE
+VeilstoneCity_Text_PtSign2,Galactic Warehouse NO TRESPASSING!$,Almacén Galaxia ¡Prohibido el paso!$,,SE
 VeilstoneCity_Text_PtSign3,Galactic Veilstone Building We Dream\nof the Universe!$,Edificio Galaxia de Rocavelo ¡Soñamos\ncon el universo!$,,SE
 VeilstoneCity_Text_PtSign4,Veilstone Department Store A Shop\nFull of Dreams!$,Centro Comercial de Rocavelo ¡Una\ntienda llena de sueños!$,,SE
-VeilstoneCity_Text_PtSign5,"Veilstone City POKéMON GYM LEADER:\nMaylene The Barefoot, Fighting\lGenius!$",LÍDER DEL GIMNASIO POKéMON DE CIUDAD\nROCAVELO: Brega ¡La genio descalza de\lla lucha!$,,SE
+VeilstoneCity_Text_PtSign5,"Veilstone City POKéMON GYM LEADER:\nMaylene The Barefoot, Fighting\lGenius!$",Gimnasio Pokémon de Ciudad Rocavelo\nLíder: Brega\p¡La genio descalza de la lucha!$,,SE
 VeilstoneCity_Text_PtSign6,Veilstone Game Corner Aim for an\nExplosion of Luck!$,Casino de Rocavelo ¡Busca una\nexplosión de suerte!$,,SE
 VeilstoneCity_Text_PtSign7,Prize Exchange Coins Exchanged for\nPrizes!$,Canje de Premios ¡Fichas a cambio de\npremios!$,,SE
 VeilstoneCity_Text_PtSign8,Visit Beautiful Lake Valor! Right off\nRt. 214!$,¡Visita el precioso Lago Valor! ¡Junto\na la Ruta 214!$,,SE

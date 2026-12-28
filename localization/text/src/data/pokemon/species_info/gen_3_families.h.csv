@@ -364,7 +364,7 @@ categoryName@3e241e9d,Clap,Aplauso,,PBH
 description@4d633eef,"It is completely covered with plushy fur.\nAs a result, it never feels the cold even\nwhen it is rolling about on ice floes or\ndiving in the sea.","Está cubierto por completo con un grueso\npelaje. Gracias a él, nunca siente frío:\nni cuando rueda sobre placas de hielo\nni cuando bucea en el mar.",,PBH
 [SPECIES_SEALEO].speciesName,Sealeo,Sealeo,,nombre
 categoryName@1ef4d4d4,Ball Roll,Rodabola,,PBH
-description@c30979a3,"Sealeo live in herds on ice floes. Using its\npowerful flippers, it shatters ice.\nIt dives into the sea to hunt prey five\ntimes a day.",Sealeo vive en manadas sobre placas\nde hielo. Puede romper el hielo usando\nsus potentes aletas y se zambulle en \nel mar cinco veces al día para pescar.,,PBH
+description@c30979a3,"Sealeo live in herds on ice floes. Using its\npowerful flippers, it shatters ice.\nIt dives into the sea to hunt prey five\ntimes a day.",Sealeo vive en manadas sobre placas\nde hielo. Puede romper el hielo usando\nsus potentes aletas y se zambulle en\nel mar cinco veces al día para pescar.,,PBH
 [SPECIES_WALREIN].speciesName,Walrein,Walrein,,nombre
 categoryName@54bfe5ef,Ice Break,Rompehielo,,PBH
 description@4d7d5e5f,"To protect its herd, the leader battles\nanything that invades its territory, even\nat the cost of its life. Its tusks may snap\noff in battle.","Para proteger a su manada, el líder luchará\nhasta el final contra todo lo que invada su\nterritorio. En el transcurso del combate,\nes posible que pierda los colmillos.",,PBH
@@ -392,7 +392,7 @@ description@2992ce55,It hardly eats while it awaits evolution.\nIt becomes hardi
 [SPECIES_SALAMENCE].speciesName,Salamence,Salamence,,nombre
 categoryName@596d66b5,Dragon,Dragón,,PBH
 description@bf57ffd5,"After many long years, its cellular\nstructure underwent a sudden mutation to\ngrow wings. When angered, it loses all\nthought and rampages out of control.","Después de muchos años, su estructura\ncelular sufrió una mutación repentina y\nle crecieron alas. Cuando se enfada, no\nse atiene a razones y entra en cólera.",,PBH
-description@61eaaa9a,"Mega Evolution fuels its brutality, and it\nmay even turn on the Trainer who raised it.\nIt's been dubbed the blood-soaked.\ncrescent.","La Mega alimenta su brutalidad, y\npuede incluso volverse contra el amo\nque lo crió. Se apodó como “el creciente\nempapado en sangre.”",,PBH
+description@61eaaa9a,"Mega Evolution fuels its brutality, and it\nmay even turn on the Trainer who raised it.\nIt's been dubbed the blood-soaked.\ncrescent.","La Mega alimenta su brutalidad, y\npuede incluso volverse contra el amo\nque lo crio. Se apodó como “el creciente\nempapado en sangre.”",,PBH
 [SPECIES_BELDUM].speciesName,Beldum,Beldum,,nombre
 categoryName@bc5dd472,Iron Ball,Bola hierro,,PBH
 description@86dc3440,"When Beldum gather in a swarm, they move\nin perfect unison as if they were but one\nPokémon. They communicate with each other\nusing brain waves.","Cuando los Beldum van en enjambre, se\nmueven al unísono en perfecta armonía,\ncomo si fueran un solo Pokémon.\nSe comunican por ondas cerebrales.",,PBH

@@ -58,7 +58,7 @@ description@f35ab574,It has eyes which can see through\nanything. Luxray's abili
 categoryName@9f8d7685,Head Butt,Cabezazo,,PBH
 description@2b717b61,"A lifelong jungle dweller from 100 million\nyears ago, its skull is as hard as iron. \nIt would snap obstructing trees with\nheadbutts.",En los estratos geológicos donde se\nencuentran fósiles de Cranidos también\naparecen fósiles de árboles destrozados.,,PBH
 [SPECIES_RAMPARDOS].speciesName,Rampardos,Rampardos,,nombre
-description@39de993f,"The result of repeated headbutts\nis a skull grown thick and hard.\nHowever, its brain has shrunk in size\ncompared with Cranidos's.","Tiene sesos pequeños porque su duro\ncráneo, que soporta cualquier golpe, \nles impide desarrollarse.",,PBH
+description@39de993f,"The result of repeated headbutts\nis a skull grown thick and hard.\nHowever, its brain has shrunk in size\ncompared with Cranidos's.","Tiene sesos pequeños porque su duro\ncráneo, que soporta cualquier golpe,\nles impide desarrollarse.",,PBH
 [SPECIES_SHIELDON].speciesName,Shieldon,Shieldon,,nombre
 categoryName@516fa640,Shield,Escudo,,PBH
 description@06c668d0,"This Pokémon lived in primeval jungles.\nFew enemies would have been willing to\nsquare off against its heavily armored\nface, so it's thought.","Gracias a su imponente protección facial,\npuede comer hierba y bayas donde quiera\nsin que le molesten.",,PBH
@@ -88,7 +88,7 @@ description@c69ec533,A pair may be seen rubbing their cheek\npouches together in
 categoryName@672e9a12,Sea Weasel,Nutria Mar.,,PBH
 description@1c5d77e3,"It inflates its flotation sac, keeping its\nface above water in order to watch for\nprey movement. It swims by rotating its\ntwo tails like a screw.",Hincha el flotador de su cuerpo para\nflotar y saca la cabeza de la superficie\ndel agua para explorar sus alrededores.,,PBH
 [SPECIES_FLOATZEL].speciesName,Floatzel,Floatzel,,nombre
-description@1eaa9deb,Its flotation sac developed as a result\nof pursuing aquatic prey. It can double\nas a rubber raft. It assists in the rescues\nof drowning people.,"Habita en los puertos pesqueros, \nayudando a rescatar a personas o\ntrasladando presas.",,PBH
+description@1eaa9deb,Its flotation sac developed as a result\nof pursuing aquatic prey. It can double\nas a rubber raft. It assists in the rescues\nof drowning people.,"Habita en los puertos pesqueros,\nayudando a rescatar a personas o\ntrasladando presas.",,PBH
 [SPECIES_CHERUBI].speciesName,Cherubi,Cherubi,,nombre
 categoryName@37d5c9f3,Cherry,Cereza,,PBH
 description@218899a3,"The small ball holds the nutrients needed\nfor evolution. Apparently, it is also very\nsweet and tasty. Pokémon like Starly and\nTaillow try to peck it off.",Esta pequeña esfera está llena de\nnutrientes y está tan rica que los Starly\nsiempre intentan comérsela.,,PBH
@@ -123,7 +123,7 @@ categoryName@60f0ed69,Tiger Cat,Tigre gato,,PBH
 description@71bf03d2,It is a brazen brute that barges its way\ninto another Pokémon's nest and claims\nit as its own. It binds its body with its\ntails to make itself look bigger.,"Rodea su cuerpo con las colas para\nparecer más grande. Si fija la\nmirada, no se perderá un detalle.",,PBH
 [SPECIES_STUNKY].speciesName,Stunky,Stunky,,nombre
 categoryName@a9985fa3,Skunk,Mofeta,,PBH
-description@a284c385,"It protects itself by spraying a\nnose-curling, stinky fluid from its rear\nto repel attackers. The stench lingers\nfor 24 hours.",Expulsa un fluido maloliente por sus\ncuartos traseros. El hedor repele \nPokémon en un radio de 2 km.,,PBH
+description@a284c385,"It protects itself by spraying a\nnose-curling, stinky fluid from its rear\nto repel attackers. The stench lingers\nfor 24 hours.",Expulsa un fluido maloliente por sus\ncuartos traseros. El hedor repele\nPokémon en un radio de 2 km.,,PBH
 [SPECIES_SKUNTANK].speciesName,Skuntank,Skuntank,,nombre
 description@b8470a63,It attacks by spraying a horribly smelly\nfluid from the tip of its tail. The fluid\nsmells worse the longer it is allowed\nto fester.,Ataca emitiendo un fluido maloliente\npor la punta de su cola. Los ataques\naéreos le confunden.,,PBH
 [SPECIES_BRONZOR].speciesName,Bronzor,Bronzor,,nombre
@@ -209,7 +209,7 @@ description@b38df005,"This Pokémon is said to have endowed\nhumans with the det
 [SPECIES_DIALGA].speciesName,Dialga,Dialga,,nombre
 [SPECIES_DIALGA].categoryName,Temporal,Temporal,,SE
 description@152723c9,A Pokémon spoken of in legend.\nIt completely controls the flow of time.\nIt uses its power to travel at will\nthrough the past and future.,Tiene el poder de controlar el tiempo.\nAparece en los mitos de Sinnoh como una\nvieja deidad.,,PBH
-description@16c7bf81,Radiant light caused Dialga to take on a\nform bearing a striking resemblance to the\ncreator Pokémon. It wields such a colossal\nstrength that this might be its true form.,Radiant light caused Dialga to take on a\nform bearing a striking resemblance to the\ncreator Pokémon. It wields such a Colosal\nstrength that this might be its true form.,,PBH
+description@16c7bf81,Radiant light caused Dialga to take on a\nform bearing a striking resemblance to the\ncreator Pokémon. It wields such a colossal\nstrength that this might be its true form.,Una luz radiante hizo que Dialga\nadoptara una forma muy parecida\na la del Pokémon creador. Su fuerza\nes tan colosal que podría ser su\nverdadera forma.,,PBH
 [SPECIES_PALKIA].speciesName,Palkia,Palkia,,nombre
 [SPECIES_PALKIA].categoryName,Spatial,Espacial,,PBH adapted
 description@29d356e5,Palkia has the ability to distort space.\nIts total control over the boundaries of\nspace enable it to transport itself to\nfaraway places and other dimensions.,Tiene la habilidad de distorsionar el\nespacio. La mitología de Sinnoh lo\ndescribe como una deidad.,,PBH
@@ -236,7 +236,7 @@ description@1be909cd,"When the water warms, they inflate the\nflotation sac on t
 description@e17f8071,Water makes up 80% of its body.\nIt starts its life with a wondrous power\nthat permits it to bond with any kind\nof Pokémon.,Nace con un maravilloso poder que le\npermite establecer vínculos con cualquier\ntipo de Pokémon.,,PBH
 [SPECIES_DARKRAI].speciesName,Darkrai,Darkrai,,nombre
 categoryName@88bfae06,Pitch-Black,Oscuridad,,PBH
-description@2ecf548e,"It chases people and Pokémon from its\nterritory by causing them to experience\ndeep, nightmarish slumbers. However,\nit means no harm.",Para protegerse causa pesadillas a\nlos que le rodean. Pero no lo \nhace con intención de hacer daño.,,PBH
+description@2ecf548e,"It chases people and Pokémon from its\nterritory by causing them to experience\ndeep, nightmarish slumbers. However,\nit means no harm.",Para protegerse causa pesadillas a\nlos que le rodean. Pero no lo\nhace con intención de hacer daño.,,PBH
 description@39ac6245,"Its dark power blocks out the sun,\nplunging the surrounding area into\ndarkness. There is no escaping its\nevil eye.",Su poder oscuro tapa el sol y sume en\nla oscuridad lo que lo rodea. Nadie\nescapa de su mirada maligna.,,SE
 [SPECIES_SHAYMIN_LAND].speciesName,Shaymin,Shaymin,,nombre
 categoryName@4e154bd2,Gratitude,Gratitud,,PBH

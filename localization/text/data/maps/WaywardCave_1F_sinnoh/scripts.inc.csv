@@ -19,7 +19,7 @@ WaywardCave_1F_Text_TerryDefeat,You didn't have a single Pokémon I\nwanted… Y
 WaywardCave_1F_Text_TerryIntro,You look like you might just have the\nPokémon I've been looking for!$,¡Parece que tienes justo el Pokémon\nque estaba buscando!$,,SE
 WaywardCave_1F_Text_AnaPost,Why have a picnic here? I don't know.\nThere's no deep meaning to it.$,¿Por qué hacer un pícnic aquí? No lo sé.\nNo tiene ningún significado profundo.$,,SE
 WaywardCave_1F_Text_AnaDefeat,That wasn't any fun for me!$,¡Eso no ha tenido ninguna gracia!$,,SE
-WaywardCave_1F_Text_AnaIntro,"What every good picnic needs is a cute\nsetting, good food, and a fun\pbattle!$","Lo que necesita todo buen pícnic es un\nsitio mono, buena comida y un\pcombate divertido.$",,SE
+WaywardCave_1F_Text_AnaIntro,"What every good picnic needs is a cute\nsetting, good food, and a fun\pbattle!$","Lo que necesita todo buen pícnic es un\nsitio mono, buena comida y un combate\ldivertido.$",,SE
 WaywardCave_1F_Text_ParkerPost,"I got separated from my friends…\pI've got my Pokémon with me, so I'm OK,\nbut…$","Me he separado de mis amigos…\pTengo a mis Pokémon conmigo, así que\nestoy bien, pero…$",,SE
 WaywardCave_1F_Text_ParkerDefeat,Lost? There's nothing lost about this\nkid!$,¿Perderme? ¡Aquí nadie se ha perdido!$,,SE
 WaywardCave_1F_Text_ParkerIntro,Huh? Are you lost too? No? It doesn't\nmatter.\pLet's have a quick Pokémon battle!$,¿Eh? ¿Tú también te has perdido? ¿No?\nDa igual.\p¡Tengamos un combate Pokémon rápido!$,,SE

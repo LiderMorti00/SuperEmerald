@@ -60,8 +60,8 @@ sBattleDomeOpponentStatsTexts@63d3bfb7,Emphasizes ATTACK and SP. DEFENSE.,Se cen
 sBattleDomeOpponentStatsTexts@1f37f636,Emphasizes DEFENSE and SPEED.,Se centra en la Defensa y la Velocidad.,,HnS adapted
 sBattleDomeOpponentStatsTexts@cc9a30e8,Emphasizes DEFENSE and SP. ATTACK.,Se centra en la Defensa y el Ataque Esp.,,HnS adapted
 sBattleDomeOpponentStatsTexts@3cbf018b,Emphasizes DEFENSE and SP. DEFENSE.,Se centra en la Defensa y la Def. Esp.,,HnS adapted
-sBattleDomeOpponentStatsTexts@233eeeee,Emphasizes SPEED and SP. ATTACK.,Prioriza VELOCIDAD y AT. ESP.,,SE
-sBattleDomeOpponentStatsTexts@9c60debc,Emphasizes SPEED and SP. DEFENSE.,Prioriza VELOCIDAD y DEF. ESP.,,SE
+sBattleDomeOpponentStatsTexts@233eeeee,Emphasizes SPEED and SP. ATTACK.,Prioriza Velocidad y At. Esp.,,SE
+sBattleDomeOpponentStatsTexts@9c60debc,Emphasizes SPEED and SP. DEFENSE.,Prioriza Velocidad y Def. Esp.,,SE
 pponentStatsTexts,Emphasizes SP. ATTACK and SP. DEFENSE.,Se centra en el At. Esp. y la Def. Esp.,,HnS adapted
 COMPOUND_STRING@7b46e871,Emphasizes HP.,Se centra en los PS.,,HnS
 COMPOUND_STRING@68a077d0,Emphasizes ATTACK.,Se centra en el Ataque.,,HnS adapted

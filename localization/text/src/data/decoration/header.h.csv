@@ -1,7 +1,7 @@
 key,en,es,status,notes
 [0].name,SMALL DESK,MESA PEQUEÑA,,PBH adapted
 [0].description,A small desk built\nfor one.,Mesa pequeña para\nuna sola persona.,,PBH adapted
-[2].name,POKéMON DESK,MESA POKéMON,,PBH adapted
+[2].name,POKéMON DESK,MESA POKÉMON,,PBH adapted
 [2].description,A small desk built in\nthe shape of a POKé\nBALL.,Mesa pequeña con\nforma de Poké Ball.,,PBH adapted
 [3].name,HEAVY DESK,MESA PESADA,,PBH adapted
 [3].description,A large desk made\nof steel. Put some\ndecorations on it.,Mesa grande de\nacero. Decórala.,,PBH adapted
@@ -19,7 +19,7 @@ key,en,es,status,notes
 [9].description,A huge desk made\nof rocks. Holds\nmany decorations.,Mesa enorme de\npiedra. Decórala\ncon muchas cosas.,,PBH adapted
 [10].name,SMALL CHAIR,SILLA PEQUEÑA,,PBH adapted
 [10].description,A small chair made\nfor one.,Silla pequeña para\nuna persona.,,PBH adapted
-[11].name,POKéMON CHAIR,SILLA POKéMON,,PBH adapted
+[11].name,POKéMON CHAIR,SILLA POKÉMON,,PBH adapted
 [11].description,A small chair built\nin the shape of a\nPOKé BALL.,Silla pequeña con\nforma de Poké Ball.,,PBH adapted
 [12].name,HEAVY CHAIR,SILLA PESADA,,PBH adapted
 [12].description,A small chair made\nof steel.,Silla pequeña\nde acero.,,PBH adapted
@@ -64,9 +64,9 @@ key,en,es,status,notes
 [32].name,BLUE TENT,TIENDA AZUL,,PBH adapted
 [32].description,A large blue tent.\nYou can hide inside\nit.,Tienda grande azul.\nSirve de escondite.,,PBH adapted
 [33].name,SOLID BOARD,TABLA,,PBH adapted
-[33].description,Place over a hole to\ncross to the other\nside.,Colócala sobre un\nagujero y cruza  \nal otro lado.,,PBH adapted
+[33].description,Place over a hole to\ncross to the other\nside.,Colócala sobre un\nagujero y cruza\nal otro lado.,,PBH adapted
 [34].name,SLIDE,TOBOGÁN,,PBH adapted
-[34].description,Use to slide down\nfrom the platform.,Sirve para \ndeslizarse desde\nuna plataforma.,,PBH adapted
+[34].description,Use to slide down\nfrom the platform.,Sirve para\ndeslizarse desde\nuna plataforma.,,PBH adapted
 [35].name,FENCE LENGTH,VALLA LARGA,,PBH adapted
 [35].description,A small fence that\nblocks passage.,Pequeña valla que\nbloquea el paso.,,PBH adapted
 [36].name,FENCE WIDTH,VALLA ANCHA,,PBH adapted
@@ -79,11 +79,11 @@ key,en,es,status,notes
 [40].name,BREAKABLE DOOR,PUERTA RARA,,PBH adapted
 [40].description,A weird door that\npeople can walk\nright through.,"Es extraña, pero\npuede atravesarse\nsin problema.",,PBH adapted
 [41].name,SAND ORNAMENT,ADORNO ARENA,,PBH adapted
-[41].description,An ornament made\nof sand. Crumbles if\ntouched.,Adorno de arena\nque se desmorona\ncon sólo tocarlo.,,PBH adapted
+[41].description,An ornament made\nof sand. Crumbles if\ntouched.,Adorno de arena\nque se desmorona\ncon solo tocarlo.,,PBH adapted
 [42].name,SILVER SHIELD,ESCUDO PLATA,,PBH adapted
-[42].description,Awarded for 50\nstraight wins at\nthe BATTLE TOWER.,Se gana al vencer \n50 veces seguidas \nen Torre Batalla.,,PBH adapted
+[42].description,Awarded for 50\nstraight wins at\nthe BATTLE TOWER.,Se gana al vencer\n50 veces seguidas\nen Torre Batalla.,,PBH adapted
 [43].name,GOLD SHIELD,ESCUDO DE ORO,,PBH adapted
-[43].description,Awarded for 100\nstraight wins at\nthe BATTLE TOWER.,Premio por 100 \nvictorias seguidas\nen Torre Batalla.,,PBH adapted
+[43].description,Awarded for 100\nstraight wins at\nthe BATTLE TOWER.,Premio por 100\nvictorias seguidas\nen Torre Batalla.,,PBH adapted
 [44].name,GLASS ORNAMENT,ADORNO CRISTAL,,PBH adapted
 [44].description,A glass replica of\na famous sculpture\nat the ART MUSEUM.,Réplica en cristal\nde una escultura\ndel Museo de Arte.,,PBH adapted
 [45].name,TV,TELEVISIÓN,,PBH adapted
@@ -128,7 +128,7 @@ key,en,es,status,notes
 [64].description,A mat designed with\na FISSURE image.\nPut items on top.,Tapete con dibujo\nde Fisura.\nPonle cosas encima.,,PBH adapted
 [65].name,SPIKES MAT,TAPETE PÚAS,,PBH adapted
 [65].description,A mat designed with\na SPIKES image.\nPut items on top.,Tapete con dibujo\nde Púas.\nPonle cosas encima.,,PBH adapted
-[66].name,BALL POSTER,P. POKé BALL,,PBH adapted
+[66].name,BALL POSTER,P. POKÉ BALL,,PBH adapted
 [66].description,A small poster\nprinted with POKé\nBALLS.,Póster pequeño de\nPoké Ball.,,PBH adapted
 [67].name,GREEN POSTER,PÓSTER VERDE,,PBH adapted
 [67].description,A small poster with\na TREECKO print.,Póster pequeño\nde Treecko.,,PBH adapted

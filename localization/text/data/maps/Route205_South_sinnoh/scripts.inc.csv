@@ -25,4 +25,4 @@ Route205_South_Text_ZackaryDefeat,Wawawaah! I'm out of Pokémon that can\ngo!$,�
 Route205_South_Text_ZackaryIntro,"It's a long way between Floaroma and\nEterna City. So, let's battle!$","Entre Aromaflor y Ciudad Vetusta hay\nmucho camino. Así que, ¡luchemos!$",,SE
 Route205_South_Text_PtNpc1,"Many Poison-type Pokémon make the\nEterna Forest their home.\pBut I didn't buy any Antidotes. What\nshould I do?\pDo I press on, or do I go back?$",Muchos Pokémon de tipo Veneno viven en\nel Bosque Vetusto.\pPero no he comprado Antídotos. ¿Qué\nhago?\p¿Sigo adelante o me vuelvo?$,,SE
 Route205_South_Text_Sign1,Route 205\pFloaroma Town / Eterna Forest$,Ruta 205\pPueblo Aromaflor / Bosque Vetusto$,,SE
-Route205_South_Text_Sign2,TRAINER TIPS\pSome trees can be cut down with\nthe HM move CUT.$,CONSEJOS PARA ENTRENADORES\pAlgunos árboles se pueden talar con el\nmovimiento de MO CORTE.$,,SE
+Route205_South_Text_Sign2,TRAINER TIPS\pSome trees can be cut down with\nthe HM move CUT.$,CONSEJOS PARA ENTRENADORES\pAlgunos árboles se pueden talar con el\nmovimiento de MO Corte.$,,SE

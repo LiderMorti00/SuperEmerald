@@ -34,7 +34,7 @@ categoryName@f1b3cb32,Tiny Robin,Petirrojo,,PBH
 description@9df3dafc,"This amiable Pokémon is easy to train.\nBut when battle is joined, it shows its\nferocious side. It's merciless to\nintruders that enter its territory.",Es muy amigable y se comunica con\nsus aliados mediante melodiosos gorjeos\ny el movimiento de su cola y sus\ngráciles alas.,,PBH
 [SPECIES_FLETCHINDER].speciesName,Fletchinder,Fletchinder,,nombre
 categoryName@cace221a,Ember,Lumbre,,PBH
-description@cc0bdcfb,"From its beak, it expels embers that set\nthe tall grass on fire. Then it pounces on\nany bewildered Pokémon that pop out of\nthe grass.","No tolera bajo ningún concepto que \notro Fletchinder invada su territorio,\ncuyo radio abarca varios kilómetros.",,PBH
+description@cc0bdcfb,"From its beak, it expels embers that set\nthe tall grass on fire. Then it pounces on\nany bewildered Pokémon that pop out of\nthe grass.","No tolera bajo ningún concepto que\notro Fletchinder invada su territorio,\ncuyo radio abarca varios kilómetros.",,PBH
 [SPECIES_TALONFLAME].speciesName,Talonflame,Talonflame,,nombre
 categoryName@0baab152,Scorching,Flamígero,,PBH
 description@473ef5b9,"In the fever of an exciting battle, it\nshowers embers from the gaps between its\nfeathers and takes to the air. It finishes\nits prey off with a colossal kick.","Si se exalta durante un combate reñido,\narroja chispas y ascuas de los\nintersticios entre su plumaje\nmientras vuela.",,PBH
@@ -190,7 +190,7 @@ description@4ef4a0bf,"Born from the high temperatures and\npressures deep underg
 categoryName@7dcd920d,Soft Tissue,Molusco,,PBH adapted
 description@cfb8a918,"Its source of protection is its slimy,\ngerm-laden mucous membrane. Anyone\nwho touches it will need some thorough\nhand-washing.",Palpa los alrededores con sus cuernos.\nEstos son tan sensibles que se queda\nparalizado si alguien se los agarra.,,PBH
 [SPECIES_SLIGGOO].speciesName,Sliggoo,Sliggoo,,nombre
-description@8a1e810f,"This Pokémon's mucous can dissolve\nanything. Toothless, it sprays mucous\non its prey. Once they're nicely dissolved,\nit slurps them up.",Sus cuatro antenas constituyen un radar\nde gran potencia. Hacen las veces de \nnariz y oídos para percibir tanto ruidos\ncomo olores.,,PBH
+description@8a1e810f,"This Pokémon's mucous can dissolve\nanything. Toothless, it sprays mucous\non its prey. Once they're nicely dissolved,\nit slurps them up.",Sus cuatro antenas constituyen un radar\nde gran potencia. Hacen las veces de\nnariz y oídos para percibir tanto ruidos\ncomo olores.,,PBH
 [SPECIES_GOODRA].speciesName,Goodra,Goodra,,nombre
 categoryName@596d66b5,Dragon,Dragón,,PBH adapted
 description@07bb3c38,"It gets picked on because it's meek.\nBut then, whoever teased it gets to feel\nthe full force of its horns and a good\nswatting from its thick tail.",Golpea con sus antenas retráctiles y\nderriba con su gruesa cola a aquellos\nque se burlan de él creyendo que es\ninofensivo.,,PBH

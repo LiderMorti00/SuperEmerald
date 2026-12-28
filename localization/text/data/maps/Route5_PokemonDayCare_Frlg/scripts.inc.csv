@@ -9,7 +9,7 @@ Route5_PokemonDayCare_Text_MonNeedsToSpendMoreTime,You're back already?\pYour {S
 Route5_PokemonDayCare_Text_OweMeXForMonsReturn,You owe me ¥{STR_VAR_2} for the return\nof this Pokémon.$,Me debes {STR_VAR_2}¥ por devolverte\neste Pokémon.$,,HnS adapted
 Route5_PokemonDayCare_Text_ThankYouHeresMon,Thank you!\nHere's your Pokémon.$,¡Gracias!\n¡Aquí está tu Pokémon!$,,HnS adapted
 Route5_PokemonDayCare_Text_PlayerGotMonBack,{PLAYER} got {STR_VAR_1} back\nfrom the DAY-CARE MAN.$,{PLAYER} recuperó a {STR_VAR_1}\ndel Cuidador.$,,HnS adapted
-Route5_PokemonDayCare_Text_OnlyHaveOneMonWithYou,Oh? You only have one Pokémon\nwith you.$,Sólo tienes un Pokémon contigo.$,,HnS adapted
+Route5_PokemonDayCare_Text_OnlyHaveOneMonWithYou,Oh? You only have one Pokémon\nwith you.$,Solo tienes un Pokémon contigo.$,,HnS adapted
 Route5_PokemonDayCare_Text_WhatWillYouBattleWith,"If you leave me that Pokémon,\nwhat will you battle with?$","Si me dejas ese Pokémon, no\npodrás entablar combates.$",,HnS adapted
 Route5_PokemonDayCare_Text_MonHasGrownByXLevels,"Your {STR_VAR_1} has grown a lot.\nYes, quite a lot, I'd say.\pLet me see…\nBy level, it's grown by {STR_VAR_2}.\pAren't I great?$",¡Tu {STR_VAR_1} ha crecido mucho!\p¡Su nivel ha subido {STR_VAR_2}!\p¿No soy genial?$,,HnS
 Route5_PokemonDayCare_Text_YouveGotNoRoomForIt,You can't take this Pokémon back\nif you've got no room for it.$,¡No tienes sitio para este Pokémon!$,,HnS adapted

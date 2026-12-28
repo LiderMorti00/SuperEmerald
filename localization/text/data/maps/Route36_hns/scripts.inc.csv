@@ -9,5 +9,5 @@ Route36_Text_PsychicMarkSeen,I'm going to read your thoughts!$,¡Voy a leerte el
 Route36_Text_SchoolboyAlan1Seen,"Thanks to my studies, I'm ready\nfor any Pokémon!$","¡Gracias a mis estudios, estoy listo\npara cualquier Pokémon!$",,SE
 Route36_Text_SchoolboyAlan1Beaten,Oops! Computation error?$,¡Uy! ¿Error de cálculo?$,,SE
 Route36_Text_SchoolboyAlanAfter,Darn. I study five hours a day too.\pThere's more to learning than just\nreading books.$,Vaya. Y eso que estudio cinco horas\nal día.\pAprender no es solo leer libros.$,,SE
-Route36_Text_Sign_RuinsNorth,Ruins of Alph\nNORTH ENTRANCE$,Ruinas Alfa\nENTRADA NORTE$,,SE
-Route36_Text_Tips1,"TRAINER TIPS\nPOKéMON stats vary--even within\lthe same species.\pTheir stats may be similar at first.\pHowever, differences will become\npronounced as the POKéMON grow.$","CONSEJOS PARA ENTRENADORES\nLas características de los POKéMON\lvarían, incluso dentro de una especie.\pAl principio pueden ser parecidas.\pPero las diferencias se notarán más\na medida que los POKéMON crezcan.$",,SE
+Route36_Text_Sign_RuinsNorth,Ruins of Alph\nNORTH ENTRANCE$,Ruinas Alfa\nentrada norte$,,SE
+Route36_Text_Tips1,"TRAINER TIPS\nPOKéMON stats vary--even within\lthe same species.\pTheir stats may be similar at first.\pHowever, differences will become\npronounced as the POKéMON grow.$","CONSEJOS PARA ENTRENADORES\nLas características de los Pokémon\lvarían, incluso dentro de una especie.\pAl principio pueden ser parecidas.\pPero las diferencias se notarán más\na medida que los Pokémon crezcan.$",,SE

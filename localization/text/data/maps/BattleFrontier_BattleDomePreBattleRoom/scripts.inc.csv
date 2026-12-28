@@ -1,18 +1,18 @@
 key,en,es,status,notes
-BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound1,Your 1st-round match is next.\nAre you ready?$,La 1.ª ronda está a punto de comenzar. \nTodos te esperan tras esta puerta.\p¿Qué quieres hacer?$,,PBH
-BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound2,Your 2nd-round match is next.\nAre you ready?$,La 2.ª ronda está a punto de comenzar. \nTodos te esperan tras esta puerta.\p¿Qué quieres hacer?$,,PBH
-BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForSemifinals,Your semifinal match is next.\nAre you ready?$,La semifinal está a punto de comenzar. \nTodos te esperan tras esta puerta.\p¿Qué quieres hacer?$,,PBH
-BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForFinals,Your final match is next.\nAre you ready?$,¡La final está a punto de comenzar! \nTodos te esperan tras esta puerta.\p¿Qué quieres hacer?$,,PBH
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound1,Your 1st-round match is next.\nAre you ready?$,La 1.ª ronda está a punto de comenzar.\nTodos te esperan tras esta puerta.\p¿Qué quieres hacer?$,,PBH
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound2,Your 2nd-round match is next.\nAre you ready?$,La 2.ª ronda está a punto de comenzar.\nTodos te esperan tras esta puerta.\p¿Qué quieres hacer?$,,PBH
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForSemifinals,Your semifinal match is next.\nAre you ready?$,La semifinal está a punto de comenzar.\nTodos te esperan tras esta puerta.\p¿Qué quieres hacer?$,,PBH
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForFinals,Your final match is next.\nAre you ready?$,¡La final está a punto de comenzar!\nTodos te esperan tras esta puerta.\p¿Qué quieres hacer?$,,PBH
 BattleFrontier_BattleDomePreBattleRoom_Text_ChooseTwoMons,Please choose the two Pokémon\nthat are to appear in battle.$,Elige ahora los dos Pokémon\ncon los que vas a combatir.$,,PBH adapted
 BattleFrontier_BattleDomePreBattleRoom_Text_RightThisWay,"Right this way, please.$","Por aquí, por favor.$",,PBH
 BattleFrontier_BattleDomePreBattleRoom_Text_RestoreMonsToFullHealth,Thank you for competing!\pI'll restore your Pokémon to\nfull health.$,¡Gracias por poner tanto esfuerzo!\nVoy a devolver la forma a tus Pokémon.$,,PBH adapted
-BattleFrontier_BattleDomePreBattleRoom_Text_Round1Complete,All 1st-round matches have been\ncompleted.\pThese are the teams that advanced!$,La 1.ª ronda ha concluido para todos.\n¡Éstos son los equipos que continúan!$,,PBH
-BattleFrontier_BattleDomePreBattleRoom_Text_Round2Complete,All 2nd-round matches have been\ncompleted.\pThese are the teams that advanced!$,La 2.ª ronda ha concluido para todos.\n¡Éstos son los equipos que continúan!$,,PBH
-BattleFrontier_BattleDomePreBattleRoom_Text_SemifinalsComplete,All semifinal matches have been\ncompleted.\pThese are the teams that advanced!$,La semifinal ha concluido para todos.\n¡Éstos son los equipos que continúan!$,,PBH
+BattleFrontier_BattleDomePreBattleRoom_Text_Round1Complete,All 1st-round matches have been\ncompleted.\pThese are the teams that advanced!$,La 1.ª ronda ha concluido para todos.\n¡Estos son los equipos que continúan!$,,PBH
+BattleFrontier_BattleDomePreBattleRoom_Text_Round2Complete,All 2nd-round matches have been\ncompleted.\pThese are the teams that advanced!$,La 2.ª ronda ha concluido para todos.\n¡Estos son los equipos que continúan!$,,PBH
+BattleFrontier_BattleDomePreBattleRoom_Text_SemifinalsComplete,All semifinal matches have been\ncompleted.\pThese are the teams that advanced!$,La semifinal ha concluido para todos.\n¡Estos son los equipos que continúan!$,,PBH
 BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForRound2,Congratulations for getting through\nthe 1st round.\pThe 2nd round is next.\nAre you ready?$,Enhorabuena por superar\nla primera ronda.\pAhora viene la segunda.\n¿Todo listo?$,,SE
 BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForSemifinals,Congratulations for advancing\nto the semifinals.\pThe best four teams meet in this round.\nAre you ready?$,Enhorabuena por llegar\na las semifinales.\pEn esta ronda se enfrentan los cuatro\nmejores equipos. ¿Todo listo?$,,SE
-BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForFinals,Congratulations for advancing\nto the final match.\pYou're one win from the championship.\nAre you ready?$,Congratulations for advancing\nto the final match.\pYou’re one win from the championship.\nAre you ready?$,,PBH
-BattleFrontier_BattleDomePreBattleRoom_Text_PlayersNextOpponentIsTrainer,{PLAYER}'s next opponent\nis this trainer.$,Éste es el próximo rival de {PLAYER}:$,,PBH adapted
+BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForFinals,Congratulations for advancing\nto the final match.\pYou're one win from the championship.\nAre you ready?$,¡Enhorabuena por llegar a la final!\p¡Solo te queda una victoria para\nproclamarte campeón!\l¿Te ves preparad{OA}?$,,PBH
+BattleFrontier_BattleDomePreBattleRoom_Text_PlayersNextOpponentIsTrainer,{PLAYER}'s next opponent\nis this trainer.$,Este es el próximo rival de {PLAYER}:$,,PBH adapted
 BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound1,The tournament is in the 1st round.$,Estamos en la 1.ª ronda del torneo.$,,PBH
 BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound2,The tournament is in the 2nd round.$,Estamos en la 2.ª ronda del torneo.$,,PBH
 BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInSemifinals,The tournament is in the semifinals.$,Estamos en las semifinales del torneo.$,,PBH

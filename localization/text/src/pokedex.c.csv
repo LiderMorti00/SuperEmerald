@@ -15,7 +15,7 @@ sText_SelectPokedexMode,Select the POKéDEX mode.,Elegir el modo de la Pokédex.
 sText_SelectPokedexListingMode,Select the POKéDEX listing mode.,Elegir el modo de ordenar la Pokédex.,,PBH adapted
 sText_ListByFirstLetter,List by the first letter in the name.\nSpotted POKéMON only.,Ordenar por la inicial del nombre.\nPokémon capturados y avistados.,,PBH adapted
 sText_ListByBodyColor,List by body color.\nSpotted POKéMON only.,Ordenar por colores.\nPokémon capturados y avistados.,,PBH adapted
-sText_ListByType,List by type.\nOwned POKéMON only.,Ordenar por tipo.\nSólo Pokémon capturados.,,PBH adapted
+sText_ListByType,List by type.\nOwned POKéMON only.,Ordenar por tipo.\nSolo Pokémon capturados.,,PBH adapted
 sText_ExecuteSearchSwitch,Execute search/switch.,Realizar la búsqueda.,,PBH adapted
 sText_DexSearchDontSpecify,DON'T SPECIFY.,Cualquiera,,PBH adapted
 sText_DexSearchTypeNone,NONE,NINGUNO,,SE
@@ -23,9 +23,9 @@ sText_DexSearchTypeNone,NONE,NINGUNO,,SE
 [DEX_MODE_HOENN]@8e2e5ff6,HOENN DEX,Dex Hoenn,,PBH adapted
 [DEX_MODE_NATIONAL]@6d6b06d2,National edition POKéDEX,Edición nacional de Pokédex,,PBH adapted
 [DEX_MODE_NATIONAL]@83f8ad51,NATIONAL DEX,Dex Nacional,,PBH adapted
-[ORDER_NUMERICAL]@8272c442,POKéMON are listed according to their\nnumber.,Pokémon ordenados según \nsu numeración.,,PBH adapted
+[ORDER_NUMERICAL]@8272c442,POKéMON are listed according to their\nnumber.,Pokémon ordenados según\nsu numeración.,,PBH adapted
 [ORDER_NUMERICAL]@af0de939,NUMERICAL MODE,Numérico,,PBH adapted
-[ORDER_ALPHABETICAL]@28e884f1,Spotted and owned POKéMON are listed\nalphabetically.,Pokémon capturados y avistados \nordenados alfabéticamente.,,PBH adapted
+[ORDER_ALPHABETICAL]@28e884f1,Spotted and owned POKéMON are listed\nalphabetically.,Pokémon capturados y avistados\nordenados alfabéticamente.,,PBH adapted
 [ORDER_ALPHABETICAL]@a5041479,A TO Z MODE,Alfabético,,PBH adapted
 [ORDER_HEAVIEST]@bf91f884,Owned POKéMON are listed from the\nheaviest to the lightest.,Pokémon capturados ordenados\nde mayor a menor peso.,,PBH adapted
 [ORDER_HEAVIEST]@7d81712d,HEAVIEST MODE,Más pesados,,PBH adapted

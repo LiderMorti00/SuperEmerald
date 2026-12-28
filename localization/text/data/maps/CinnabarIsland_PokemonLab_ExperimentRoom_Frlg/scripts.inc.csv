@@ -1,8 +1,8 @@
 key,en,es,status,notes
-Text_MetronomeTeach,"Tch-tch-tch!\nI'll teach you a nifty move.\pTeach it to a Pokémon, and watch\nthe fun unfold!\pIt's a move called METRONOME.\nDoes it strike your fancy?$","¡Tic-tic-tic!\nTe enseñaré un movimiento genial.\pEnséñaselo a un Pokémon, ¡y verás qué\ndiversión!\pEs un movimiento llamado METRÓNOMO.\n¿Te apetece?$",,SE
+Text_MetronomeTeach,"Tch-tch-tch!\nI'll teach you a nifty move.\pTeach it to a Pokémon, and watch\nthe fun unfold!\pIt's a move called METRONOME.\nDoes it strike your fancy?$","¡Tic-tic-tic!\nTe enseñaré un movimiento genial.\pEnséñaselo a un Pokémon, ¡y verás qué\ndiversión!\pEs un movimiento llamado Metrónomo.\n¿Te apetece?$",,SE
 Text_MetronomeDeclined,"I tell you, it's a lot of fun!$","¡Te lo digo yo, es muy divertido!$",,SE
 Text_MetronomeWhichMon,Okay!\nWhich Pokémon should I teach?$,¡Vale!\n¿A qué Pokémon se lo enseño?$,,SE
-Text_MetronomeTaught,Tch-tch-tch!\nThat's the sound of a METRONOME.\pIt tweaks your Pokémon's brain into\nusing moves it doesn't even know.$,¡Tic-tic-tic!\nEse es el sonido de un METRÓNOMO.\pHace que tu Pokémon use movimientos\nque ni siquiera conoce.$,,SE
+Text_MetronomeTaught,Tch-tch-tch!\nThat's the sound of a METRONOME.\pIt tweaks your Pokémon's brain into\nusing moves it doesn't even know.$,¡Tic-tic-tic!\nEse es el sonido de un Metrónomo.\pHace que tu Pokémon use movimientos\nque ni siquiera conoce.$,,SE
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_HaveYouAFossilForMe,"Hiya!\pI am important doctor.\nYes, very much so, indeed.\pHere, I study rare Pokémon fossils.\nAll the time, I study.\pYou!\nHave you a fossil for me?$","¡Hola!\pYo ser doctor importante.\nSí, muy importante, de verdad.\pAquí yo estudiar fósiles de Pokémon\nraros. Siempre estudiar.\p¡Tú!\n¿Tienes fósil para mí?$",,SE
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_NoIsTooBad,No!\nIs too bad!$,¡No!\n¡Qué pena!$,,SE
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilMonBackToLife,You late.\nWhere were you?\pYour fossil is back to life!\nIt was {STR_VAR_1} like I think!$,"Tú tarde.\n¿Dónde estar?\p¡Tu fósil volver a la vida!\n¡Ser {STR_VAR_1}, como yo pensar!$",,SE

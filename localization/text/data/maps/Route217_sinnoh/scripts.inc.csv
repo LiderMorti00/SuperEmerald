@@ -26,6 +26,6 @@ Route217_Text_DaltonIntro,This cold is but nothing compared to\nthe fire that bu
 Route217_Text_OliviaPost,"Around these parts, perhaps because\nof all the snow, there are many\lfolktales of hauntings…$","Por esta zona, quizá por tanta nieve,\nhay muchas leyendas de fantasmas…$",,SE
 Route217_Text_OliviaDefeat,"Whew… You are alive, aren't you?$","Uf… Estás vivit{OA}, ¿verdad?$",,SE
 Route217_Text_OliviaIntro,Wh-what is it? P-Pokémon battle?!$,¿Q-qué pasa? ¿¡U-un combate Pokémon!?$,,SE
-Route217_Text_PtNpc1_0,I'm using the DOWSING MACHINE on my\nPokéNav.\pI'm looking for things buried under the\nsnow.$,Estoy usando el ZAHORÍ de mi PokéNav.\pBusco cosas enterradas bajo la nieve.$,,SE
+Route217_Text_PtNpc1_0,I'm using the DOWSING MACHINE on my\nPokéNav.\pI'm looking for things buried under the\nsnow.$,Estoy usando el Zahorí de mi PokéNav.\pBusco cosas enterradas bajo la nieve.$,,SE
 Route217_EventScript_SNIceRock_Text,The boulder is encrusted with ice. It is\nbone chilling to touch.$,La roca está cubierta de hielo. Tocarla\nte hiela los huesos.$,,SE
 Route217_Text_PtSign1,Rt. 217 Lake Acuity$,Ruta 217 Lago Agudeza$,,SE

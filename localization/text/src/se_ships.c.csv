@@ -5,17 +5,17 @@ key,en,es,status,notes
 [4],CANALAVE,CANAL,,SE
 [5],SEVII ISLANDS,ISLAS SETE,,SE
 [6],LILYCOVE,CALAGUA,,SE
-[7],BATTLE FRONTIER,Frente Batalla,,PBH adapted
+[7],BATTLE FRONTIER,Frente de Batalla,,PBH adapted
 [8]@071f826f,SOUTHERN ISLAND,Isla del sur,,PBH adapted
 [9],BIRTH ISLAND,Isla Origen,,PBH adapted
 [10],FARAWAY ISLAND,Isla Suprema,,PBH adapted
 [11],NAVEL ROCK,Roca Ombligo,,PBH adapted
 switch,Ask Norman,Pregunta a Norman,,SE
-text@46f32792,After JOHTO LEAGUE,Tras la LIGA DE JOHTO,,SE
+text@46f32792,After JOHTO LEAGUE,Tras la Liga de Johto,,SE
 FlagGet@e56d3ffc,Ask Prof. Birch,Pregunta al Prof. Abedul,,SE
 text@9966c7f7,Pass from Bill,Pase de Bill,,SE
 FlagGet@2cfb782f,Meet Scott aboard,Habla con Scott a bordo,,SE
-text@e8f59d00,After HOENN LEAGUE,Tras la LIGA DE HOENN,,SE
+text@e8f59d00,After HOENN LEAGUE,Tras la Liga de Hoenn,,SE
 GetPortForMapSec,SLATEPORT HARBOR,PUERTO DE PORTUAL,,SE
 text@81f91e09,LILYCOVE HARBOR,PUERTO DE CALAGUA,,SE
 text@fc2f6978,VERMILION HARBOR,PUERTO DE CARMÍN,,SE
@@ -48,8 +48,8 @@ sText_AgainTomorrow,  Again tomorrow,  Mañana otra vez,,SE
 [8]@7e2a294e,VOLKNER,LECTRO,,SE
 AddLine@8cb276da,Ships sail after the,Los barcos zarpan tras la,,SE
 AddLine@f2231ba7,HOENN LEAGUE.,LIGA DE HOENN.,,SE
-AddLine@d9955428,the S.S. Tidal,el M.S. Marea,,SE
+AddLine@d9955428,the S.S. Tidal,el S.S. Marea,,SE
 AddRematch@67867d3c,ELITE FOUR,ALTO MANDO,,SE
 AddRematch@13ec2222,ORO (outside),ORO (fuera),,SE
-AddLine@120c80ec,At the DOJO today:,Hoy en el DOJO:,,SE
+AddLine@120c80ec,At the DOJO today:,Hoy en el Dojo:,,SE
 AddRematch@f03b97aa,LUCAS,LEÓN,,SE

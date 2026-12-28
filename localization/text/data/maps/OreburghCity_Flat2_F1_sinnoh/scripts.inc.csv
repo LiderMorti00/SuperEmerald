@@ -1,5 +1,5 @@
 key,en,es,status,notes
-OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Thanks,Thank you! Please take good care of my\nPOKéMON!$,"¡Gracias! ¡Cuida bien de mi POKéMON,\npor favor!$",,SE
+OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Thanks,Thank you! Please take good care of my\nPOKéMON!$,"¡Gracias! ¡Cuida bien de mi Pokémon,\npor favor!$",,SE
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_WrongT,That's not a {STR_VAR_1}…$,Eso no es un {STR_VAR_1}…$,,SE
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_NoT,Oh… That's too bad.$,Oh… Qué pena.$,,SE
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Ask,Do you have a {STR_VAR_1}? Would you\ntrade it for my {STR_VAR_2}?$,¿Tienes un {STR_VAR_1}? ¿Me lo cambias\npor mi {STR_VAR_2}?$,,SE

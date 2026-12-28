@@ -1,7 +1,7 @@
 key,en,es,status,notes
 Text_UltimateMoveThatMon,I perfected the ultimate move of\nits type…\pBut will no one take it for\nfuture use?\p…Hm? Hmmm!\pY-you…\nTh-that {STR_VAR_1}…$,"He perfeccionado el último\nmovimiento de este tipo...\pBueno, y ahora, ¿a quién se lo\nenseño?\pMmmm...\pEse {STR_VAR_1} tuyo...$",,HnS
 Text_JustMistaken,…No…\nI was just mistaken.$,"No, no...\nMe he equivocado...$",,HnS
-Text_AllowMeToTeachMonUltimateMove,Oh! This is the one!\nThis is the Pokémon!\pThis {STR_VAR_1} is worthy of\nlearning my ultimate move!\pWill you allow it?\pWill you allow your {STR_VAR_1} to\nlearn my {STR_VAR_2}?$,"¡Anda, éste es!\n¡Éste es el Pokémon!\p¡Este {STR_VAR_1} se merece\naprender mi último movimiento!\p¿Te parece bien?\p¿Quieres que le enseñe\nmi {STR_VAR_2} a tu {STR_VAR_1}?$",,HnS adapted
+Text_AllowMeToTeachMonUltimateMove,Oh! This is the one!\nThis is the Pokémon!\pThis {STR_VAR_1} is worthy of\nlearning my ultimate move!\pWill you allow it?\pWill you allow your {STR_VAR_1} to\nlearn my {STR_VAR_2}?$,"¡Anda, este es!\n¡Este es el Pokémon!\p¡Este {STR_VAR_1} se merece\naprender mi último movimiento!\p¿Te parece bien?\p¿Quieres que le enseñe\nmi {STR_VAR_2} a tu {STR_VAR_1}?$",,HnS adapted
 Text_YouRejectIt,"Gaah! You reject it?\nNo, I won't be dissuaded!$","¡Aah! ¿Lo rechazas?\n¡No, no me disuadirás!$",,HnS
 Text_LetMeConferUltimateMove,"You will allow it?\pThen, let me confer my ultimate\n{STR_VAR_2} on your {STR_VAR_1}.\pGgggrah-awooo!$","¿Lo permites?\pEntonces, déjame conferir mi\n{STR_VAR_2} definitivo a tu\l{STR_VAR_1}.\p¡Ggggrah-auuuu!$",,HnS
 Text_TaughtMove,"Gasp, gasp, gasp…\pI didn't think I could teach that\nmove while I still lived…$",Qué emoción...\pNo pensé que llegara a enseñar\nal final el movimiento...$,,HnS

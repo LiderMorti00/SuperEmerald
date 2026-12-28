@@ -51,7 +51,7 @@ text@fb91f013,Speak to Wallace outside the Gym.\nHe has Waterfall for you.,Habla
 text@1033883f,Challenge Wallace at the Sootopolis\nCity Gym.,Desafía a Plubio en el Gimnasio de\nArrecípolis.,,SE
 place@6204b6af,HOENN · EVER GRANDE CITY,HOENN · CIUDAD COLOSALIA,,SE
 text@6ccd857c,Challenge the Pokémon League. Surf\nto Ever Grande City on Route 128\nand cross Victory Road.,Desafía a la Liga Pokémon. Surfea\nhasta Ciudad Colosalia por la Ruta\n128 y cruza la Calle Victoria.,,SE
-text@18c5fe63,Visit Norman at the Petalburg City\nGym. He wants to talk to the new\nchampion.,Visita a Norman en el Gimnasio de\nCiudad Petalia. Quiere hablar con\nquien es campeón.,,SE
+text@18c5fe63,Visit Norman at the Petalburg City\nGym. He wants to talk to the new\nchampion.,Visita a Norman en el Gimnasio de\nCiudad Petalia. Quiere hablar con\nquien es Campeón.,,SE
 place@14af8ee9,HOENN,Hoenn,,PBH adapted
 text@f9e091d2,You are the champion of Hoenn.,Tienes el título de Campeón de\nHoenn.,,SE
 sJohtoGyms@abbef0a4,JOHTO · OLIVINE CITY,JOHTO · CIUDAD OLIVO,,SE
@@ -85,7 +85,7 @@ sKantoGyms@7e4aa8e6,"Challenge Janine at the Fuchsia City\nGym, in the south of 
 COMPOUND_STRING@2999633c,KANTO · CINNABAR ISLAND,KANTO · ISLA CANELA,,SE
 COMPOUND_STRING@e64694f4,Challenge Blaine at the Cinnabar\nIsland Gym. Surf south from Pallet\nTown or Fuchsia City.,Desafía a Blaine en el Gimnasio de\nIsla Canela. Surfea al sur desde\nPueblo Paleta o Ciudad Fucsia.,,SE
 COMPOUND_STRING@6e74e107,KANTO · VIRIDIAN CITY,KANTO · CIUDAD VERDE,,SE
-COMPOUND_STRING@f9e60eeb,Challenge the leader of the Viridian\nCity Gym. It opens once you have the\nother seven Kanto badges.,Desafía al Líder del Gimnasio de\nCiudad Verde. Abre cuando tengas las\notras siete medallas de Kanto.,,SE
+COMPOUND_STRING@f9e60eeb,Challenge the leader of the Viridian\nCity Gym. It opens once you have the\nother seven Kanto badges.,Desafía al Líder del Gimnasio de\nCiudad Verde. Abre cuando tengas las\notras siete Medallas de Kanto.,,SE
 sSinnohGyms@9c4f7942,SINNOH · OREBURGH CITY,SINNOH · CIUDAD PIRITA,,SE
 sSinnohGyms@6ce00d8f,Challenge Roark at the Oreburgh City\nGym. Go east from Jubilife through\nOreburgh Gate.,Desafía a Roco en el Gimnasio de\nCiudad Pirita. Ve al este desde\nJubileo por la Puerta Pirita.,,SE
 sSinnohGyms@12cea4be,SINNOH · ETERNA CITY,SINNOH · CIUDAD VETUSTA,,SE
@@ -127,7 +127,7 @@ text@128bd97a,You need the Canalave Ticket. Get it\nfrom Prof. Birch at his lab 
 text@c3e31b54,"Sail to Canalave City, in Sinnoh.\nShips leave from Slateport, Olivine\nand Vermilion.","Navega a Ciudad Canal, en Sinnoh.\nHay barcos desde Portual, Olivo y\nCarmín.",,SE
 place@e7980e22,SINNOH · SANDGEM TOWN,SINNOH · PUEBLO ARENA,,SE
 text@f442d43e,"Visit Prof. Rowan in Sandgem Town.\nGo east from Canalave to Jubilife\nCity, then south.",Visita al Prof. Serbal en Pueblo\nArena. Ve al este desde Canal hasta\nCiudad Jubileo y luego al sur.,,SE
-place@2b4214be,SINNOH · POKéMON LEAGUE,SINNOH · LIGA POKéMON,,SE
+place@2b4214be,SINNOH · POKéMON LEAGUE,SINNOH · LIGA POKÉMON,,SE
 text@f326533c,Challenge the Pokémon League. Surf\nnorth from Sunyshore on Route 223\nto Victory Road.,Desafía a la Liga Pokémon. Surfea al\nnorte desde Ciudad Marina por la\nRuta 223 hasta la Calle Victoria.,,SE
 place@d53fe695,SINNOH,SINNOH,,SE
 text@a0c582b2,You are the champion of Sinnoh.,Tienes el título de Campeón de\nSinnoh.,,SE
@@ -139,11 +139,11 @@ text@50bb72bb,"Find Petrel at the Lake of Rage,\nnorth of Mahogany Town.","Busca
 text@522c89bb,Find Ariana in the storage room of\nGoldenrod's Underground.,Busca a Atenea en el almacén del\nsubterráneo de Ciudad Trigal.,,SE
 text@9d624559,Stop Archer at the Goldenrod Radio\nTower.,Detén a Atlas en la Torre Radio de\nCiudad Trigal.,,SE
 text@b074df8a,Enter the Rocket hideout under\nMahogany Town's souvenir shop.,Entra en la guarida Rocket bajo la\ntienda de recuerdos de Pueblo Caoba.,,SE
-text@632abb07,You need a ferry pass for Five\nIsland. Ask Bill at his cottage\nnorth of Cerulean City.,Necesitas un pase de ferri para\nIsla Inta. Pregunta a Bill en su\ncasa al norte de Ciudad Celeste.,,SE
+text@632abb07,You need a ferry pass for Five\nIsland. Ask Bill at his cottage\nnorth of Cerulean City.,Necesitas un pase de ferry para\nIsla Inta. Pregunta a Bill en su\ncasa al norte de Ciudad Celeste.,,SE
 place@d11689a6,SEVII · FIVE ISLAND,SETE · ISLA INTA,,SE
-text@c6400184,Search the warehouse on Five Island.\nThe ferry leaves from Vermilion\nCity.,Registra el almacén de Isla Inta.\nEl ferri sale de Ciudad Carmín.,,SE
+text@c6400184,Search the warehouse on Five Island.\nThe ferry leaves from Vermilion\nCity.,Registra el almacén de Isla Inta.\nEl ferry sale de Ciudad Carmín.,,SE
 text@484da8ca,Find Giovanni in the hideout under\nthe Celadon Game Corner.,Busca a Giovanni en la guarida bajo\nel Casino de Ciudad Azulona.,,SE
-text@5a9a3a71,The case is closed. Visit the Silph\nCo. president in Saffron City.,El caso está cerrado. Visita al\npresidente de Silph S.A. en Ciudad\nAzafrán.,,SE
+text@5a9a3a71,The case is closed. Visit the Silph\nCo. president in Saffron City.,El caso está cerrado. Visita al\npresidente de Silph S. A. en Ciudad\nAzafrán.,,SE
 place@b93ee0d0,JOHTO AND KANTO,JOHTO Y KANTO,,SE
 text@e3a061f6,Team Rocket is gone for good.,El Team Rocket se ha ido para\nsiempre.,,SE
 SE_Journal_Add@40ceb509,Looker's Last Case,El último caso de Handsome,,SE
@@ -204,8 +204,8 @@ COMPOUND_STRING@28414662,"After the Sinnoh League, search the\nsecond basement o
 COMPOUND_STRING@bd8b1020,HOENN · FIERY PATH,HOENN · SENDA ÍGNEA,,
 COMPOUND_STRING@0be317d7,"After the Sinnoh League, explore\nFiery Path.","Tras la Liga Sinnoh, explora la\nSenda Ígnea.",,
 COMPOUND_STRING@1a6e61bf,NAVEL ROCK,ROCA OMBLIGO,,
-COMPOUND_STRING@04ee7a51,Take Wally's Mystic Ticket to the\nLilycove ferry. Look at the summit.,Lleva el Misti-ticket de Blasco al\nferri de Calagua. Mira en la cima.,,
-COMPOUND_STRING@b82a06b3,Take Wally's Mystic Ticket to the\nLilycove ferry. Look downstairs.,Lleva el Misti-ticket de Blasco al\nferri de Calagua. Mira abajo.,,
+COMPOUND_STRING@04ee7a51,Take Wally's Mystic Ticket to the\nLilycove ferry. Look at the summit.,Lleva el Misti-ticket de Blasco al\nferry de Calagua. Mira en la cima.,,SE
+COMPOUND_STRING@b82a06b3,Take Wally's Mystic Ticket to the\nLilycove ferry. Look downstairs.,Lleva el Misti-ticket de Blasco al\nferry de Calagua. Mira abajo.,,SE
 COMPOUND_STRING@bf510680,JOHTO · WHIRL ISLANDS,JOHTO · ISLAS REMOLINO,,SE
 COMPOUND_STRING@01c30beb,Take Jasmine's Silver Wing into the\nWhirl Islands and find the deepest\nchamber.,Lleva el Ala Plateada de Yasmina a\nlas Islas Remolino y encuentra la\ncámara más profunda.,,SE
 COMPOUND_STRING@7fb82352,JOHTO · BELL TOWER,JOHTO · TORRE CAMPANA,,SE

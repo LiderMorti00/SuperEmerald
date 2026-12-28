@@ -5,7 +5,7 @@ Route45_Text_HikerErikSeen,Be prepared for anything!\pLet me see if your Pokémo
 Route45_Text_CooltrainermRyanAfter,I see you're raising your Pokémon\nwith care.\pThe bond you build will save you\nin tough situations.$,Veo que crías a tus Pokémon con\ncariño.\pEl vínculo que creas te salvará en\nsituaciones difíciles.$,,SE
 Route45_Text_CooltrainermRyanBeaten,You've won my respect.$,Te has ganado mi respeto.$,,SE
 Route45_Text_CooltrainermRyanSeen,What are your thoughts on\nraising Pokémon?$,¿Qué opinas sobre la crianza de\nPokémon?$,,SE
-Route45_Text_HikerMichaelAfter,"Boy, do I love HP UP! Mmmm, yum!\pI keep drinking my Pokémon's!\pI can't help it!$","¡Cómo me gusta el MÁS PS! ¡Mmm, qué rico!\p¡Me bebo los de mis Pokémon!\p¡No lo puedo evitar!$",,SE
+Route45_Text_HikerMichaelAfter,"Boy, do I love HP UP! Mmmm, yum!\pI keep drinking my Pokémon's!\pI can't help it!$","¡Cómo me gusta el Más PS! ¡Mmm, qué rico!\p¡Me bebo los de mis Pokémon!\p¡No lo puedo evitar!$",,SE
 Route45_Text_HikerMichaelBeaten,My Pokémon weren't spunky enough!$,¡Mis Pokémon no tenían bastante brío!$,,SE
 Route45_Text_HikerMichaelSeen,"Yo! You're spunky! But you know\nwhat?\pWhen it comes to sheer\nspunkiness, I'm the man!$","¡Eh! ¡Tienes brío! ¿Pero sabes qué?\p¡En cuestión de brío puro,\nno me gana nadie!$",,SE
 Route45_Text_CooltrainerfKellyAfter,"I'm not in favor of overly\npowerful moves.\pI want to win, but I also don't\nwant to harm Pokémon.$","No me gustan los movimientos\ndemasiado poderosos.\pQuiero ganar, pero tampoco quiero\nhacer daño a los Pokémon.$",,SE
@@ -23,4 +23,4 @@ Route45_Text_ParryRematchIntro,My Pokémon are power packed!$,¡Mis Pokémon est
 Route45_Text_CamperQuentinAfter,"Have you been to the Trainer Hill?\pI never, ever lose there, but…$","¿Has estado en la Colina Desafío?\pAllí no pierdo nunca, pero…$",,SE
 Route45_Text_CamperQuentinBeaten,I was tough at the Trainer Hill…$,En la Colina Desafío era fuerte…$,,SE
 Route45_Text_CamperQuentinSeen,"I'm really, really tough!$","¡Soy muy, muy fuerte!$",,SE
-Route45_Text_Sign,Route 45\nMOUNTAIN RD. AHEAD$,Ruta 45\nCAMINO DE MONTAÑA ADELANTE$,,SE
+Route45_Text_Sign,Route 45\nMOUNTAIN RD. AHEAD$,Ruta 45\nCamino de Montaña más adelante$,,SE

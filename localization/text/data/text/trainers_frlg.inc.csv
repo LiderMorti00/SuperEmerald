@@ -10,14 +10,14 @@ Route3_Text_RobinRematchIntro,Eek!\nDid you push me?$,¡Ay!\n¿Me has empujado?$
 Route4_Text_CrissyRematchIntro,I always catch mushroom Pokémon\non Mt. Moon.$,Siempre capturo Pokémon seta\nen el Monte Moon.$,,SE
 Route6_Text_RickyRematchIntro,Oh! You're that nosy kid who\neavesdropped on us!$,¡Oh! ¡Tú nos estabas escuchando\na escondidas!$,,SE
 Route6_Text_NancyRematchIntro,"Excuse me! Didn't I tell you that\nthis is a private conversation?\pYou shouldn't be listening in,\nyou uncouth person!$","¡Perdona! ¿No te dije que esta\nconversación es privada?\p¡No deberías escuchar a escondidas,\nmaleducad{OA}!$",,SE
-Route6_Text_KeigoRematchIntro,"I'm trying to find something good\nthat's not a BUG Pokémon, but…$","Intento encontrar algo bueno que\nno sea un Pokémon BICHO, pero…$",,SE
+Route6_Text_KeigoRematchIntro,"I'm trying to find something good\nthat's not a BUG Pokémon, but…$","Intento encontrar algo bueno que\nno sea un Pokémon Bicho, pero…$",,SE
 Route6_Text_JeffRematchIntro,Huh?\nYou want to go with me again?$,¿Eh?\n¿Quieres volver a jugar conmigo?$,,SE
 Route6_Text_IsabelleRematchIntro,"Me?\nWell, okay. I'll play this once.$","¿Yo?\nBueno, vale. Jugaré esta vez.$",,SE
 Route6_Text_ElijahRematchIntro,"Hey, long time!\nHave you gotten better?$","¡Eh, cuánto tiempo!\n¿Has mejorado?$",,SE
 Route8_Text_AidanRematchIntro,"You are good at Pokémon, but how\nis your chemistry grade?$","Se te dan bien los Pokémon, pero\n¿qué tal vas en química?$",,SE
 Route8_Text_StanRematchIntro,All right!\nLet's play another game!$,¡Muy bien!\n¡Juguemos otra partida!$,,SE
 Route8_Text_GlennRematchIntro,You need strategy to win at\nbattling.\pAre you following my advice?$,Para ganar combates hace falta\nestrategia.\p¿Sigues mis consejos?$,,SE
-Route8_Text_PaigeRematchIntro,"I've collected many NIDORAN.\nI don't want them to evolve, but…$","He reunido muchos NIDORAN.\nNo quiero que evolucionen, pero…$",,SE
+Route8_Text_PaigeRematchIntro,"I've collected many NIDORAN.\nI don't want them to evolve, but…$","He reunido muchos Nidoran.\nNo quiero que evolucionen, pero…$",,SE
 Route8_Text_LeslieRematchIntro,"School is fun, but I still think\nPokémon are fun, too.$","El colegio es divertido, pero\nlos Pokémon también lo son.$",,SE
 Route8_Text_AndreaRematchIntro,"Meowth and Persian are so cute,\nmeow, meow, meow!$","¡Meowth y Persian son tan monos,\nmiau, miau, miau!$",,SE
 Route8_Text_MeganRematchIntro,"We may look silly standing here\nlike this, but I can still battle.$","Puede que parezcamos tontos aquí\nplantados, pero sé luchar.$",,SE
@@ -35,8 +35,8 @@ Route9_Text_JeremyRematchIntro,"Bwahaha!\nGreat! I was bored again, eh!$",¡Buaj
 Route9_Text_BriceRematchIntro,"Hahaha!\nA little toughie, as always!$","¡Jajaja!\n¡Duro de pelar, como siempre!$",,SE
 Route9_Text_BrentRematchIntro,I got up early every day to train\nmy Pokémon from cocoons!$,¡Me levantaba temprano cada día para\nentrenar a mis Pokémon desde capullos!$,,SE
 Route9_Text_AlanRematchIntro,Hahahaha!\nI'll win this time!$,¡Jajajaja!\n¡Esta vez ganaré yo!$,,SE
-Route9_Text_ConnerRematchIntro,"Go win, my super BUG Pokémon!$","¡Ganad, mis súper Pokémon BICHO!$",,SE
-Route10_Text_MarkRematchIntro,"Wow, you came here again?\nMaybe you're a POKéMANIAC, too?\lWant to see my collection?$","Vaya, ¿has vuelto?\n¿Quizá a ti también te\lchiflan los POKéMON?\l¿Quieres ver mi colección?$",,SE
+Route9_Text_ConnerRematchIntro,"Go win, my super BUG Pokémon!$","¡Ganad, mis súper Pokémon Bicho!$",,SE
+Route10_Text_MarkRematchIntro,"Wow, you came here again?\nMaybe you're a POKéMANIAC, too?\lWant to see my collection?$","Vaya, ¿has vuelto?\n¿Quizá a ti también te\lchiflan los Pokémon?\l¿Quieres ver mi colección?$",,SE
 Route10_Text_ClarkRematchIntro,Ha-hahah-ah-ha!\nI can't stop sneezing!$,¡Ja-jajaj-aj-ja!\n¡No paro de estornudar!$,,SE
 Route10_Text_HermanRematchIntro,"Hi, kid!\nDid I show you my Pokémon?$","¡Hola, chaval!\n¿Te he enseñado mis Pokémon?$",,SE
 Route10_Text_HeidiRematchIntro,I went out to a Pokémon gym again.\p…But I lost as usual.$,"He vuelto a ir a un Gimnasio Pokémon.\p…Pero he perdido, como siempre.$",,SE
@@ -54,18 +54,18 @@ Route11_Text_BernieRematchIntro,Keep your eyes out for live wires!$,¡Cuidado co
 Route11_Text_DaveRematchIntro,"I raised my Pokémon carefully.\nThey should be ready by now.\lThis time, they should win, too.$",He criado a mis Pokémon con cuidado.\nYa deberían estar listos.\lEsta vez también deberían ganar.$,,SE
 Route12_Text_NedRematchIntro,"Yeah!\nI got a bite, here!\lTh-this might be the real thing!$",¡Sí!\n¡Han picado!\l¡E-esto podría ser algo gordo!$,,SE
 Route12_Text_ChipRematchIntro,You're finally here.\nFishing is a waiting game.$,Por fin llegas.\nPescar es cuestión de paciencia.$,,SE
-Route12_Text_JustinRematchIntro,Still can't find a MOON STONE…\nHave you found one?$,Sigo sin encontrar una PIEDRA LUNAR…\n¿Tú has encontrado alguna?$,,SE
+Route12_Text_JustinRematchIntro,Still can't find a MOON STONE…\nHave you found one?$,Sigo sin encontrar una Piedra Lunar…\n¿Tú has encontrado alguna?$,,SE
 Route12_Text_LucaRematchIntro,"Electricity has always been my\nspecialty.\pI don't know a thing about Pokémon\nof the sea, though.$",La electricidad siempre ha sido mi\nespecialidad.\pAunque no sé nada de los Pokémon\ndel mar.$,,SE
-Route12_Text_HankRematchIntro,"The FISHING FOOL vs. Pokémon KID!\nAnother round, fight!$","¡El LOCO DE LA PESCA contra el NIÑO\nPokémon! ¡Otro asalto, a luchar!$",,SE
+Route12_Text_HankRematchIntro,"The FISHING FOOL vs. Pokémon KID!\nAnother round, fight!$","¡El Loco de la pesca contra el niño\nPokémon! ¡Otro asalto, a luchar!$",,SE
 Route12_Text_ElliotRematchIntro,"I love fishing, don't get me wrong.\nBut, I wish I had more work…\l…It's hard to give up fishing!$","Me encanta pescar, no me\nmalinterpretes. Pero ojalá tuviera más\ltrabajo… …¡Es difícil dejar la pesca!$",,SE
 Route12_Text_AndrewRematchIntro,What's catching?\pYou'll never know unless you beat\nme!$,¿Qué pica por aquí?\p¡Nunca lo sabrás si no me ganas!$,,SE
 Route12_Text_JesRematchIntro,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll win here today and\npropose to my Gia.$,{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hoy ganaré aquí y le pediré\nmatrimonio a mi Gia.$,,SE
 Route12_Text_GiaRematchIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, Jes…\nI've been waiting a long time now.\pIf we win today, I'll marry you!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oye, Jes…\nLlevo mucho tiempo esperando.\p¡Si hoy ganamos, me caso contigo!$",,SE
 Route13_Text_SebastianRematchIntro,My bird Pokémon remember you!$,¡Mis Pokémon pájaro te recuerdan!$,,SE
 Route13_Text_SusieRematchIntro,I want to be the best trainer \nwhile I'm a kid!$,¡Quiero ser el mejor Entrenador\nmientras soy niño!$,,SE
-Route13_Text_ValerieRematchIntro,Wow!\nYou got more cool badges!$,¡Hala!\n¡Tienes más medallas chulas!$,,SE
+Route13_Text_ValerieRematchIntro,Wow!\nYou got more cool badges!$,¡Hala!\n¡Tienes más Medallas chulas!$,,SE
 Route13_Text_GwenRematchIntro,My cutely grown Pokémon wish to\nbecome reacquainted with you.$,"Mis Pokémon, que han crecido tan\nmonos, quieren volver a verte.$",,SE
-Route13_Text_AlmaRematchIntro,I cleaned out my savings and\nbought more CARBOS.$,Me he gastado todos mis ahorros\ny he comprado más CARBURANTE.$,,SE
+Route13_Text_AlmaRematchIntro,I cleaned out my savings and\nbought more CARBOS.$,Me he gastado todos mis ahorros\ny he comprado más Carburante.$,,SE
 Route13_Text_PerryRematchIntro,I'm not going to lose this time.\nThe wind's blowing my way!$,Esta vez no voy a perder.\n¡El viento sopla a mi favor!$,,SE
 Route13_Text_LolaRematchIntro,"Oh, you're back?\pSure, I'll play again with you,\nsweetie.$","Ah, ¿has vuelto?\pClaro, volveré a jugar contigo,\ncariño.$",,SE
 Route13_Text_SheilaRematchIntro,Can't you forget that you battled\nwith me?$,¿No puedes olvidar que luchaste\nconmigo?$,,SE
@@ -74,7 +74,7 @@ Route13_Text_RobertRematchIntro,I always go with bird Pokémon.\nI've dedicated 
 Route14_Text_CarterRematchIntro,I used TMs to teach good moves\nto my Pokémon.$,Usé MT para enseñar buenos\nmovimientos a mis Pokémon.$,,SE
 Route14_Text_MitchRematchIntro,My bird Pokémon should be ready\nfor battle this time.$,Esta vez mis Pokémon pájaro deberían\nestar listos para luchar.$,,SE
 Route14_Text_BeckRematchIntro,Are you using TMs on Pokémon?\nJust holding them is useless.$,¿Usas MT con tus Pokémon?\nNo sirven de nada si solo las guardas.$,,SE
-Route14_Text_MarlonRematchIntro,Have you taught your bird Pokémon\nhow to FLY?\pYou'll be able to soar with it into\nthe sky! Give it a try.$,¿Has enseñado VUELO a tu Pokémon\npájaro?\p¡Podrás surcar el cielo con él!\n¡Pruébalo!$,,SE
+Route14_Text_MarlonRematchIntro,Have you taught your bird Pokémon\nhow to FLY?\pYou'll be able to soar with it into\nthe sky! Give it a try.$,¿Has enseñado Vuelo a tu Pokémon\npájaro?\p¡Podrás surcar el cielo con él!\n¡Pruébalo!$,,SE
 Route14_Text_DonaldRematchIntro,"The legend of the winged mirages…\nYou've heard it, right?$","La leyenda de los espejismos alados…\nLa conoces, ¿verdad?$",,SE
 Route14_Text_BennyRematchIntro,"I'm really not into it, but okay.\nLet's go!$","No me apetece mucho, pero vale.\n¡Vamos!$",,SE
 Route14_Text_LukasRematchIntro,"Hey!\nI remember you!\pC'mon, c'mon.\nLet's go, let's go, let's go!$","¡Eh!\n¡Me acuerdo de ti!\p¡Venga, venga!\n¡Vamos, vamos, vamos!$",,SE
@@ -96,7 +96,7 @@ Route15_Text_YazminRematchIntro,Want to play with my Pokémon\nagain?$,¿Quieres
 Route15_Text_MyaRematchIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, we keep meeting,\ndon't we?\pHelp me train my little brother\nagain?$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hola, no paramos de\nencontrarnos, ¿eh?\p¿Me ayudas otra vez a entrenar\na mi hermano pequeño?$",,SE
 Route15_Text_RonRematchIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My sister's gotten more\npowerful…$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi hermana se ha vuelto\nmás fuerte…$,,SE
 Route16_Text_LaoRematchIntro,What do you want?$,¿Qué quieres?$,,SE
-Route16_Text_KojiRematchIntro,Nice BIKE!\nHand it over quick!$,¡Bonita BICI!\n¡Dámela ya!$,,SE
+Route16_Text_KojiRematchIntro,Nice BIKE!\nHand it over quick!$,¡Bonita Bici!\n¡Dámela ya!$,,SE
 Route16_Text_LukeRematchIntro,"Come out and play, little mouse.\nI'll treat you right!$","Sal a jugar, ratoncito.\n¡Te trataré bien!$",,SE
 Route16_Text_HideoRematchIntro,"Hey, wait a second!\nDon't call me and then run away!$","¡Eh, espera!\n¡No me llames y luego salgas corriendo!$",,SE
 Route16_Text_CamronRematchIntro,I'm feeling hungry and mean!\nI really need a punching bag!$,¡Tengo hambre y mala leche!\n¡Necesito un saco de boxeo!$,,SE
@@ -106,12 +106,12 @@ Route16_Text_LeaRematchIntro,"{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Lea:{TEXT_COL
 Route17_Text_RaulRematchIntro,"I told you, there's no getting rich\nquick in battling kids.$",Ya te lo dije: no te haces rico\nde la noche a la mañana luchando\lcontra niños.$,,SE
 Route17_Text_IsaiahRematchIntro,"I'm mighty proud of my bod, kiddo.\nCome on!$","Estoy muy orgulloso de mi cuerpo,\nchaval. ¡Vamos!$",,SE
 Route17_Text_VirgilRematchIntro,You out for a stroll?$,¿Has salido a dar un paseo?$,,SE
-Route17_Text_BillyRematchIntro,"We're BIKERS!\nWe rule the roads, man!$","¡Somos MOTORISTAS!\n¡Mandamos en las carreteras, tío!$",,SE
+Route17_Text_BillyRematchIntro,"We're BIKERS!\nWe rule the roads, man!$","¡Somos Motoristas!\n¡Mandamos en las carreteras, tío!$",,SE
 Route17_Text_NikolasRematchIntro,Voltorb's going to seriously\nelectrify you today!$,¡Hoy Voltorb te va a electrocutar\nde verdad!$,,SE
 Route17_Text_ZeekRematchIntro,"I leveled up my Pokémon, but it\nabsolutely won't evolve. Why?$","He subido de nivel a mi Pokémon, pero no\nevoluciona de ninguna manera. ¿Por qué?$",,SE
 Route17_Text_JamalRematchIntro,Gaah! I really need to exercise\nand seriously trim some flab!$,¡Agh! ¡Necesito hacer ejercicio y\nquitarme estos michelines!$,,SE
 Route17_Text_CoreyRematchIntro,Be a rebel!$,¡Sé rebelde!$,,SE
-Route17_Text_JaxonRematchIntro,"Yep, that's a nice BIKE!\nHow's it handle?$","¡Sí, qué bonita BICI!\n¿Qué tal va?$",,SE
+Route17_Text_JaxonRematchIntro,"Yep, that's a nice BIKE!\nHow's it handle?$","¡Sí, qué bonita Bici!\n¿Qué tal va?$",,SE
 Route17_Text_WilliamRematchIntro,"Get lost, kid!\nI'm bushed!$","¡Lárgate, chaval!\n¡Estoy reventado!$",,SE
 Route18_Text_WiltonRematchIntro,I've been checking every grassy\narea for new Pokémon.\pBut it's not always easy…$,He estado revisando cada zona de\nhierba en busca de Pokémon nuevos.\pPero no siempre es fácil…$,,SE
 Route18_Text_RamiroRematchIntro,Koorukukukoo!\nIs my birdcall getting better?$,¡Kurukukukú!\n¿Me sale mejor el reclamo de pájaro?$,,SE
@@ -137,7 +137,7 @@ Route20_Text_DarrinRematchIntro,Why are you riding a Pokémon?\nHaven't you lear
 Route20_Text_RogerRematchIntro,I rode my bird Pokémon here.$,He venido montado en mi Pokémon\npájaro.$,,SE
 Route20_Text_NoraRematchIntro,"My boyfriend gave me big pearls.\nAnd, they've grown bigger!$",Mi novio me regaló unas perlas\nenormes. ¡Y han crecido!$,,SE
 Route20_Text_MissyRematchIntro,"I swam here from Cinnabar Island.\nIt wasn't easy, like I said.$","He venido nadando desde Isla Canela.\nNo fue fácil, como te dije.$",,SE
-Route20_Text_MelissaRematchIntro,"Cinnabar, in the west, has a LAB\nfor Pokémon.\pMy daddy works there.$","En Canela, al oeste, hay un\nLABORATORIO Pokémon.\pMi papá trabaja allí.$",,SE
+Route20_Text_MelissaRematchIntro,"Cinnabar, in the west, has a LAB\nfor Pokémon.\pMy daddy works there.$","En Canela, al oeste, hay un\nLaboratorio Pokémon.\pMi papá trabaja allí.$",,SE
 Route21_North_Text_RonaldRematchIntro,You want to know if the fish are\nbiting?$,¿Quieres saber si pican los peces?$,,SE
 Route21_North_Text_WadeRematchIntro,I got a big haul again!\nWanna go for it once more?$,¡Otra vez una buena captura!\n¿Lo intentamos otra vez?$,,SE
 Route21_North_Text_SpencerRematchIntro,The sea cleanses my body and soul!$,¡El mar me limpia cuerpo y alma!$,,SE
@@ -155,14 +155,14 @@ Route25_Text_KelseyRematchIntro,Hi!\nMy boyfriend is cool!\lMy conditioning's go
 Route25_Text_ChadRematchIntro,I had this feeling…\nI knew I had to battle you again!$,Tenía el presentimiento… ¡Sabía que\ntenía que volver a luchar contigo!$,,SE
 Route25_Text_HaleyRematchIntro,My friend has many cute Pokémon.\nI'm so jealous!$,Mi amiga tiene muchos Pokémon monos.\n¡Qué envidia!$,,SE
 Route25_Text_FranklinRematchIntro,"I just trained up on Mt. Moon,\nbut I've still got gas in the tank!$","Acabo de entrenar en el Monte Moon,\n¡pero todavía me quedan fuerzas!$",,SE
-Route25_Text_NobRematchIntro,A POKéMANIAC lives on the cape.\nHave you seen his collection?$,En el cabo vive un POKéMANÍACO.\n¿Has visto su colección?$,,SE
+Route25_Text_NobRematchIntro,A POKéMANIAC lives on the cape.\nHave you seen his collection?$,En el cabo vive un Pokémaníaco.\n¿Has visto su colección?$,,SE
 Route25_Text_WayneRematchIntro,"You're going to see Bill again?\nFirst, we battle!$","¿Vas a ver a Bill otra vez?\n¡Antes, luchemos!$",,SE
 Route24_Text_ShaneRematchIntro,I saw your feat from the grass!$,¡Vi tu hazaña desde la hierba!$,,SE
 Route24_Text_EthanRematchIntro,Okay!\nI'll stomp you!$,¡Vale!\n¡Te aplastaré!$,,SE
 Route24_Text_ReliRematchIntro,You always look so busy…\nAren't you getting tired?$,Siempre se te ve muy ocupad{OA}…\n¿No te cansas?$,,SE
-Route24_Text_TimmyRematchIntro,You really must love coming to\nNUGGET BRIDGE.$,De verdad que te encanta venir\nal PUENTE PEPITA.$,,SE
+Route24_Text_TimmyRematchIntro,You really must love coming to\nNUGGET BRIDGE.$,De verdad que te encanta venir\nal Puente Pepita.$,,SE
 Route24_Text_AliRematchIntro,"The time we battled…\pEven though I was the second in\nline, I was the best, wasn't I?$","Cuando luchamos…\pAunque fui el segundo de la fila,\nfui el mejor, ¿verdad?$",,SE
-Route24_Text_CaleRematchIntro,"People call this the NUGGET\nBRIDGE!\pYou've already beaten us, so you're\nnot allowed to take the challenge…\p…But, you're welcome to battle with\nus again.$","¡A esto lo llaman el PUENTE PEPITA!\pComo ya nos has vencido, no puedes\nvolver a hacer el desafío…\p…Pero puedes volver a luchar\ncon nosotros.$",,SE
+Route24_Text_CaleRematchIntro,"People call this the NUGGET\nBRIDGE!\pYou've already beaten us, so you're\nnot allowed to take the challenge…\p…But, you're welcome to battle with\nus again.$","¡A esto lo llaman el Puente Pepita!\pComo ya nos has vencido, no puedes\nvolver a hacer el desafío…\p…Pero puedes volver a luchar\ncon nosotros.$",,SE
 OneIsland_TreasureBeach_Text_AmaraRematchIntro,"Lying back, rocked by the waves…\nI don't notice time slipping by…$","Tumbado, mecido por las olas…\nNo noto cómo pasa el tiempo…$",,SE
 OneIsland_KindleRoad_Text_MariaRematchIntro,The weather's gorgeous!\nI'll try not to spoil it.$,¡Hace un tiempo espléndido!\nIntentaré no estropearlo.$,,SE
 OneIsland_KindleRoad_Text_AbigailRematchIntro,My sunburn is starting to hurt…$,Me empiezan a doler las quemaduras\ndel sol…$,,SE
@@ -192,18 +192,18 @@ FiveIsland_ResortGorgeous_Text_JackiRematchIntro,"Oh, you will give me another\n
 FiveIsland_ResortGorgeous_Text_GillianRematchIntro,They're almost finished making the\npool for my Pokémon.\pYou must drop in for a visit.$,Casi han terminado de construir la\npiscina para mis Pokémon.\pTienes que venir a verla.$,,SE
 FiveIsland_ResortGorgeous_Text_DestinRematchIntro,I'm a good runner.\nI've gotten even faster!$,Corro muy bien.\n¡Y ahora soy aún más rápido!$,,SE
 FiveIsland_ResortGorgeous_Text_TobyRematchIntro,"I say, friend!\nLet us enjoy our time together!$","¡Escucha, amigo!\n¡Disfrutemos de nuestro tiempo juntos!$",,SE
-FiveIsland_MemorialPillar_Text_MiloRematchIntro,"I'm the eldest of the BIRD\nBROTHERS. Remember me?\pThat's right, I'm the one who loves\nbirds for their beaks!$","Soy el mayor de los HERMANOS\nPÁJARO. ¿Te acuerdas de mí?\p¡Así es, el que adora a los pájaros\npor sus picos!$",,SE
-FiveIsland_MemorialPillar_Text_ChazRematchIntro,I'm the middle kid of the BIRD\nBROTHERS.\pI'm the one that loves wings.\nLet's battle again!$,Soy el mediano de los HERMANOS\nPÁJARO.\pSoy el que adora las alas.\n¡Luchemos otra vez!$,,SE
-FiveIsland_MemorialPillar_Text_HaroldRematchIntro,I'm the youngest of the BIRD\nBROTHERS.\pI love birds for their down.\nI didn't think I'd see you again!$,Soy el pequeño de los HERMANOS\nPÁJARO.\pAdoro a los pájaros por su plumón.\n¡No pensé que volvería a verte!$,,SE
+FiveIsland_MemorialPillar_Text_MiloRematchIntro,"I'm the eldest of the BIRD\nBROTHERS. Remember me?\pThat's right, I'm the one who loves\nbirds for their beaks!$","Soy el mayor de los Hermanos\nPájaro. ¿Te acuerdas de mí?\p¡Así es, el que adora a los pájaros\npor sus picos!$",,SE
+FiveIsland_MemorialPillar_Text_ChazRematchIntro,I'm the middle kid of the BIRD\nBROTHERS.\pI'm the one that loves wings.\nLet's battle again!$,Soy el mediano de los Hermanos\nPájaro.\pSoy el que adora las alas.\n¡Luchemos otra vez!$,,SE
+FiveIsland_MemorialPillar_Text_HaroldRematchIntro,I'm the youngest of the BIRD\nBROTHERS.\pI love birds for their down.\nI didn't think I'd see you again!$,Soy el pequeño de los Hermanos\nPájaro.\pAdoro a los pájaros por su plumón.\n¡No pensé que volvería a verte!$,,SE
 SixIsland_OutcastIsland_Text_TylorRematchIntro,I'm still having no luck at all.\nA battle'd be a change of pace!$,Sigo sin tener nada de suerte.\n¡Un combate sería un cambio de aires!$,,SE
 SixIsland_OutcastIsland_Text_MymoRematchIntro,Gasp… Gasp…\pI swam here from Six Island's port\nin one go again.$,Uf… Uf…\pHe vuelto a venir nadando de un\ntirón desde el puerto de Isla Exta.$,,SE
 SixIsland_OutcastIsland_Text_NicoleRematchIntro,You always come along while I'm\nswimming.$,Siempre apareces cuando estoy\nnadando.$,,SE
 SixIsland_OutcastIsland_Text_AvaRematchIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ava:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Let's have another\ntwo-on-two marine battle today!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ava:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hagamos hoy otro combate\nmarino de dos contra dos!$,,SE
 SixIsland_OutcastIsland_Text_GebRematchIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Geb:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My big sister and I are way\ntougher than before!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Geb:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Mi hermana mayor y yo somos\nmucho más duros que antes!$,,SE
-SixIsland_GreenPath_Text_JaclynRematchIntro,"…Huh?\pI envision my house, but TELEPORT\nalways brings me here!$","…¿Eh?\p¡Pienso en mi casa, pero\nTELETRANSPORTE siempre me trae aquí!$",,SE
+SixIsland_GreenPath_Text_JaclynRematchIntro,"…Huh?\pI envision my house, but TELEPORT\nalways brings me here!$","…¿Eh?\p¡Pienso en mi casa, pero\nTeletransporte siempre me trae aquí!$",,SE
 SixIsland_WaterPath_Text_RoseRematchIntro,"Oh, hello.\nA pleasant breeze is blowing again.$","Ah, hola.\nVuelve a soplar una brisa agradable.$",,SE
 SixIsland_WaterPath_Text_EdwardRematchIntro,"Hehehe, I'm practicing in secret\nagain.$","Je, je, je, vuelvo a practicar\nen secreto.$",,SE
-SixIsland_WaterPath_Text_SamirRematchIntro,"What, you're sick of seeing\nSWIMMERS like me?\pAww, don't be hatin'!\nBattle with me again.$","¿Qué, te has hartado de ver\nNADADORES como yo?\p¡Jo, no seas así!\nVuelve a luchar conmigo.$",,SE
+SixIsland_WaterPath_Text_SamirRematchIntro,"What, you're sick of seeing\nSWIMMERS like me?\pAww, don't be hatin'!\nBattle with me again.$","¿Qué, te has hartado de ver\nNadadores como yo?\p¡Jo, no seas así!\nVuelve a luchar conmigo.$",,SE
 SixIsland_WaterPath_Text_DeniseRematchIntro,Sigh…\nMy boyfriend's busy again…$,Ay…\nMi novio vuelve a estar ocupado…$,,SE
 SixIsland_WaterPath_Text_EarlRematchIntro,"Come on, tell me, where are the\nmountains around these parts?$","Venga, dime, ¿dónde están las\nmontañas por aquí?$",,SE
 SixIsland_WaterPath_Text_MiuRematchIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, Pokémon!\nIt's time to play again!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, Pokémon!\n¡Es hora de volver a jugar!$",,SE

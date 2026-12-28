@@ -6,8 +6,8 @@ BlackthornCity_MeetSantosText,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Santos:{TEXT_CO
 BlackthornCooltrainerF2Text,"Wow, you came through the Ice Path?\pYou must be a real hotshot trainer!$",¡Hala! ¿Has venido por la Ruta Helada?\p¡Debes de entrenar muy bien!$,,SE
 BlackthornCooltrainerF1Text,Are you going to make your Pokémon\nremember some moves?$,¿Vas a hacer que tus Pokémon recuerden\nalgún movimiento?$,,SE
 BlackBeltText_VoicesInMyHead,Arooo! Voices in my head!\pHuh? I'm listening to my radio!$,¡Auuu! ¡Voces en mi cabeza!\p¿Eh? ¡Si es mi radio!$,,SE
-BlackthornGrampsGrantsEntryText,"If Clair allows it, her grand-\nfather--our MASTER--will also.\pYou may enter.$","Si Débora lo permite, su abuelo,\nnuestro MAESTRO, también lo hará.\pPuedes entrar.$",,SE
-BlackthornCity_Text_DragonDenSign,Dragon's Den AHEAD$,Guarida Dragón ADELANTE$,,SE
-BlackthornGymSignText,Blackthorn City POKéMON GYM\nLeader: Clair\pThe Blessed User of Dragon POKéMON$,GIMNASIO POKéMON DE CIUDAD ENDRINO\nLíder: Débora\pLa bendita usuaria de Pokémon DRAGÓN$,,SE
+BlackthornGrampsGrantsEntryText,"If Clair allows it, her grand-\nfather--our MASTER--will also.\pYou may enter.$","Si Débora lo permite, su abuelo,\nnuestro Maestro, también lo hará.\pPuedes entrar.$",,SE
+BlackthornCity_Text_DragonDenSign,Dragon's Den AHEAD$,Guarida Dragón\nMás adelante$,,SE
+BlackthornGymSignText,Blackthorn City POKéMON GYM\nLeader: Clair\pThe Blessed User of Dragon POKéMON$,Gimnasio Pokémon de Ciudad Endrino\nLíder: Débora\pLa bendecida domadora de dragones$,,SE
 BlackthornCity_Text_MoveDeletersHouseSign,MOVE BROS' HOUSE$,CASA DE LOS HERMANOS MOVIMIENTO$,,SE
 BlackthornCitySignText,Blackthorn City\pA Quiet Mountain Retreat$,Ciudad Endrino\pUn tranquilo retiro de montaña$,,SE

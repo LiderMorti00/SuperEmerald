@@ -1,7 +1,7 @@
 key,en,es,status,notes
 gText_SaveFileCorrupted,The save file is corrupted. The\nprevious save file will be loaded.,La partida está dañada. Se\ncargará la partida previa.,,PBH
 gText_SaveFileErased,The save file has been erased\ndue to corruption or damage.,Se ha borrado la partida\npor corrupción o daño.,,PBH
-gText_BatteryRunDry,"The internal battery has run dry.\nThe game can be played.\pHowever, clock-based events will\nno longer occur.","Se ha agotado la pila itnerna.\nPuedes seguir jugando.\pSin embargo, no habrá más\neventos temporales.",,PBH
+gText_BatteryRunDry,"The internal battery has run dry.\nThe game can be played.\pHowever, clock-based events will\nno longer occur.","Se ha agotado la pila interna.\nPuedes seguir jugando.\pSin embargo, no habrá más\neventos temporales.",,PBH
 gText_MainMenuNewGame,NEW GAME,Nueva partida,,PBH
 gText_MainMenuContinue,CONTINUE,Continuar,,PBH
 gText_MainMenuOption,OPTION,Opciones,,PBH

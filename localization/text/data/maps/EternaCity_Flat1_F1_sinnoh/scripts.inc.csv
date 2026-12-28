@@ -1,5 +1,5 @@
 key,en,es,status,notes
-EternaCity_Flat1_F1_EventScript_SNTradeCharap_Thanks,Thank you! Please take good care of my\nPOKéMON!$,"¡Gracias! ¡Cuida bien de mi POKéMON,\npor favor!$",,SE
+EternaCity_Flat1_F1_EventScript_SNTradeCharap_Thanks,Thank you! Please take good care of my\nPOKéMON!$,"¡Gracias! ¡Cuida bien de mi Pokémon,\npor favor!$",,SE
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_WrongT,That's not a {STR_VAR_1}…$,Eso no es un {STR_VAR_1}…$,,SE
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_NoT,Oh… That's too bad.$,Oh… Qué pena.$,,SE
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_Ask,Do you have a {STR_VAR_1}? Would you\ntrade it for my {STR_VAR_2}?$,¿Tienes un {STR_VAR_1}? ¿Me lo cambias\npor mi {STR_VAR_2}?$,,SE

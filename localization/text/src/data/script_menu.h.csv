@@ -147,9 +147,9 @@ gText_SwapNotes,Swap: NOTES,El trueque,,PBH adapted
 MultichoiceList_BattlePyramidRules@831f42c0,Pyramid: POKéMON,Pirámide: Pokémon,,PBH adapted
 MultichoiceList_BattlePyramidRules@7f08476d,Pyramid: TRAINERS,Pirámide: Entrenadores,,PBH adapted
 MultichoiceList_BattlePyramidRules@b5819ce9,Pyramid: MAZE,Pirámide: Laberinto,,PBH adapted
-MultichoiceList_BattlePikeRules@bcd5be2c,POKéNAV AND BAG,POKéNAV Y MOCHILA,,PBH
+MultichoiceList_BattlePikeRules@bcd5be2c,POKéNAV AND BAG,PokéNav Y MOCHILA,,PBH
 MultichoiceList_BattlePikeRules@e3820fad,HELD ITEMS,OBJETOS EQUIPADOS,,PBH
-MultichoiceList_BattlePikeRules@d8b3c737,POKéMON ORDER,ORDEN POKéMON,,PBH
+MultichoiceList_BattlePikeRules@d8b3c737,POKéMON ORDER,ORDEN POKÉMON,,PBH
 gText_GoOn,GO ON,Adelante,,PBH adapted
 MultichoiceList_TVLati@9ff1de19,Red,Rojo,,PBH adapted
 MultichoiceList_TVLati@ecf3d3a7,Blue,Azul,,PBH adapted
@@ -236,7 +236,7 @@ sText_Victories,VICTORIES,VICTORIAS,,HnS
 [13],TOUGH,Dureza,,PBH adapted
 [14],ITEMS,Objetos,,PBH adapted
 [15],KEY ITEMS,Obj. clave,,PBH adapted
-[16],POKé BALLS,POKé BALLS,,SE
+[16],POKé BALLS,POKÉ BALLS,,SE
 [17],TMs & HMs,MT / MO,,PBH adapted
 [18],BERRIES,Bayas,,PBH adapted
 [19],SINGLE,Individual,,PBH adapted

@@ -48,7 +48,7 @@ description@342f9dca,The pads of its paws are electricity-\ndischarging organs. 
 description@e19530c2,"When its group is attacked, Pawmo\nis the first to leap into battle,\ndefeating enemies with a fighting\ntechnique that utilizes electric shocks.","Cuando su grupo es atacado, Pawmo es\nel primero en saltar al combate, venciendo\na los enemigos con una técnica de lucha\nque utiliza descargas eléctricas.",,PBH
 [SPECIES_PAWMOT].speciesName,Pawmot,Pawmot,,nombre
 categoryName@76e8f610,Hands-On,Palmada,,PBH
-description@71968cdc,"This Pokémon normally is slow to\nreact, but once it enters battle, it\nwill strike down its enemies with\nlightning-fast movements.","Normalmente, este Pokémon es lento para\nreaccionar, pero una vez que entra en\nbatalla,abatirá a sus enemigos con\nmovimientos de una rapidez sorprendente.",,PBH
+description@71968cdc,"This Pokémon normally is slow to\nreact, but once it enters battle, it\nwill strike down its enemies with\nlightning-fast movements.","Normalmente, este Pokémon es lento para\nreaccionar, pero una vez que entra en\nbatalla, abatirá a sus enemigos con\nmovimientos de una rapidez sorprendente.",,PBH
 [SPECIES_TANDEMAUS].speciesName,Tandemaus,Tandemaus,,nombre
 [SPECIES_TANDEMAUS].categoryName,Couple,Pareja,,PBH
 description@23346417,"Exhibiting great teamwork, they\nuse their incisors to cut pieces out\nof any material that might be useful\nfor a nest, then make off with them.","Mostrando gran coordinación, usan sus\nincisivos para cortar cualquier material\nque pueda ser útil para un nido y\nluego se llevarselas consigo.",,PBH
@@ -157,10 +157,10 @@ description@9307a929,"The hammer tops 220 pounds, yet it\ngets swung around easi
 categoryName@24b5a3f9,Garden Eel,Cóngrido,,PBH adapted
 description@92b625d3,This Pokémon can pick up the scent\nof a Veluza just over 65 feet away\nand will hide itself in the sand.,Este Pokémon puede percibir el olor de\nuna Veluza a poco más de 20 ms. de\ndistancia y se esconderá en la arena.,,PBH
 [SPECIES_WUGTRIO].speciesName,Wugtrio,Wugtrio,,nombre
-description@cc74f8b9,"A variety of fish Pokémon, Wugtrio\nwas once considered to be a\nregional form of Dugtrio.","Una variedad de Pokémon de tipo agua,\nWugtrio,fue considerado alguna vez\ncomo una forma regional de Dugtrio.",,PBH
+description@cc74f8b9,"A variety of fish Pokémon, Wugtrio\nwas once considered to be a\nregional form of Dugtrio.","Una variedad de Pokémon de tipo agua,\nWugtrio, fue considerado alguna vez\ncomo una forma regional de Dugtrio.",,PBH
 [SPECIES_BOMBIRDIER].speciesName,Bombirdier,Bombirdier,,nombre
 categoryName@3130b772,Item Drop,Arrojador,,PBH
-description@ba43e2e5,"Bombirdier uses the apron on its\nchest to bundle up food, which it\ncarries back to its nest. It enjoys\ndropping things that make loud noises.","Bombirdier utiliza el delantal en su pecho\npara envolver comida, que lleva de vuelta a\nsu nido.Le gusta soltar cosas que\nhagan ruido fuerte.",,PBH
+description@ba43e2e5,"Bombirdier uses the apron on its\nchest to bundle up food, which it\ncarries back to its nest. It enjoys\ndropping things that make loud noises.","Bombirdier utiliza el delantal en su pecho\npara envolver comida, que lleva de vuelta a\nsu nido. Le gusta soltar cosas que\nhagan ruido fuerte.",,PBH
 [SPECIES_FINIZEN].speciesName,Finizen,Finizen,,nombre
 categoryName@266e2222,Dolphin,Delfín,,PBH adapted
 description@0d504627,Its water ring is made from\nseawater mixed with a sticky fluid that\nFinizen secretes from its blowhole.,Su anillo está formado por agua\nmarina mezclada con un fluido pegajoso\nque Finizen segrega por su espiráculo.,,PBH

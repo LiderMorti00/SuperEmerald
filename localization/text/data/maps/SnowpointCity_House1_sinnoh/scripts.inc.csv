@@ -1,5 +1,5 @@
 key,en,es,status,notes
-SnowpointCity_House1_EventScript_SNTradeGaspar_Thanks,Thank you! Please take good care of my\nPOKéMON!$,"¡Gracias! ¡Cuida bien de mi POKéMON,\npor favor!$",,SE
+SnowpointCity_House1_EventScript_SNTradeGaspar_Thanks,Thank you! Please take good care of my\nPOKéMON!$,"¡Gracias! ¡Cuida bien de mi Pokémon,\npor favor!$",,SE
 SnowpointCity_House1_EventScript_SNTradeGaspar_WrongT,That's not a {STR_VAR_1}…$,Eso no es un {STR_VAR_1}…$,,SE
 SnowpointCity_House1_EventScript_SNTradeGaspar_NoT,Oh… That's too bad.$,Oh… Qué pena.$,,SE
 SnowpointCity_House1_EventScript_SNTradeGaspar_Ask,Do you have a {STR_VAR_1}? Would you\ntrade it for my {STR_VAR_2}?$,¿Tienes un {STR_VAR_1}? ¿Me lo cambias\npor mi {STR_VAR_2}?$,,SE

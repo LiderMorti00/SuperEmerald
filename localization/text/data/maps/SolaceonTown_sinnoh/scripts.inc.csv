@@ -9,5 +9,5 @@ SolaceonTown_Text_PtNpc6,"There used to be nothing here but a\nroad that went st
 SolaceonTown_EventScript_SNMon1Buneary_Text,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bun! Buneary!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Bun! ¡Buneary!$,,SE
 SolaceonTown_EventScript_SNMonPachirisu_Text,{TEXT_COLORS RED LIGHT_RED WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pachi! Pachiri!$,{TEXT_COLORS RED LIGHT_RED WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pachi! ¡Pachiri!$,,SE
 SolaceonTown_Text_PtSign1,Solaceon Town Free of Worry!$,Pueblo Sosiego ¡Sin preocupaciones!$,,SE
-SolaceonTown_Text_PtSign2,POKéMON Day Care Let Us Raise Your\nPOKéMON$,GUARDERÍA POKéMON Deja que criemos a\ntus POKéMON$,,SE
-SolaceonTown_Text_PtSign3,POKéMON News Press Wanted: Pro\nPOKéMON Catcher!$,Prensa de Noticias POKéMON Se busca:\n¡Capturador profesional de POKéMON!$,,SE
+SolaceonTown_Text_PtSign2,POKéMON Day Care Let Us Raise Your\nPOKéMON$,Guardería Pokémon Deja que criemos a\ntus Pokémon$,,SE
+SolaceonTown_Text_PtSign3,POKéMON News Press Wanted: Pro\nPOKéMON Catcher!$,Prensa de Noticias Pokémon Se busca:\n¡Capturador profesional de Pokémon!$,,SE

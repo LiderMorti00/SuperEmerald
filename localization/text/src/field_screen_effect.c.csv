@@ -1,5 +1,5 @@
 key,en,es,status,notes
-sText_PlayerScurriedFromSafari,"{PLAYER} scurried away,\nprotecting the exhausted and fainted\nPOKéMON from further harm…\p",{PLAYER} se alejó a toda prisa\nprotegiendo a los POKéMON agotados\ny debilitados…\p,,SE
+sText_PlayerScurriedFromSafari,"{PLAYER} scurried away,\nprotecting the exhausted and fainted\nPOKéMON from further harm…\p",{PLAYER} se alejó a toda prisa\nprotegiendo a los Pokémon agotados\ny debilitados…\p,,SE
 sText_PlayerScurriedToCenter,"{PLAYER} scurried to a POKéMON CENTER,\nprotecting the exhausted and fainted\nPOKéMON from further harm…\p",{PLAYER} ha salido corriendo hacia un\nCentro Pokémon para que su cansado y\ldebilitado equipo Pokémon no sufra\lmás daños…\p,,HnS adapted
 sText_PlayerScurriedBackHome,"{PLAYER} scurried back home, protecting\nthe exhausted and fainted POKéMON from\nfurther harm…\p",{PLAYER} se ha ido corriendo a casa\npara que su cansado y debilitado\lequipo Pokémon no sufra más daños…\p,,HnS adapted
 sText_PlayerRegroupCenter,"{PLAYER} scurried to a POKéMON CENTER,\nto regroup and reconsider the battle\nstrategy…\p",{PLAYER} ha salido corriendo hacia un\nCentro Pokémon para reagruparse y\lreplantear la estrategia…\p,,HnS adapted

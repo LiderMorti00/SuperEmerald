@@ -1,6 +1,6 @@
 key,en,es,status,notes
 VermilionCity_PokemonFanClub_Text_AdmirePikachusTail,Won't you admire my Pikachu's\nadorable tail?$,¿No te gusta la adorable cola\nde mi Pikachu?$,,HnS adapted
-VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute,Humph!\pMy Pikachu is twice as cute as\nthat one!$,¡Mi Pikachu es el doble\nde gracioso que ése!$,,HnS adapted
+VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute,Humph!\pMy Pikachu is twice as cute as\nthat one!$,¡Mi Pikachu es el doble\nde gracioso que ese!$,,HnS adapted
 VermilionCity_PokemonFanClub_Text_AdoreMySeel,"I just adore my Seel!\nIt's so lovable!\pIt squeals, “Kyuuuh,” when I\nhug it!$",¡Me encanta mi Seel!\p¡Chilla cuando lo abrazo!$,,HnS adapted
 VermilionCity_PokemonFanClub_Text_SeelFarMoreAttractive,"Oh, dear!\pMy Seel is far more attractive.\nBy double, I would say.$",¡Por favor!\p¡Mi Seel es mucho más atractivo!\n¡El doble de atractivo!$,,HnS adapted
 VermilionCity_PokemonFanClub_Text_Pikachu,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chu! Pikachu!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Chu! ¡Pikachu!$,,SE
@@ -15,4 +15,4 @@ VermilionCity_PokemonFanClub_Text_MakeRoomForThis,Make room for this!$,¡No tien
 VermilionCity_PokemonFanClub_Text_ChairmanVeryVocalAboutPokemon,Our CHAIRMAN is very vocal about\nPokémon.$,El Presidente habla mucho\nde los Pokémon.$,,HnS adapted
 VermilionCity_PokemonFanClub_Text_ListenPolitelyToOtherTrainers,Let's all listen politely to other\nTRAINERS!$,¡Escuchemos con atención a otros\nEntrenadores!$,,HnS adapted
 VermilionCity_PokemonFanClub_Text_SomeoneBragsBragBack,"If someone brags, brag right back!$","¡Si alguien presume, presume tú\nde vuelta!$",,HnS
-VermilionCity_PokemonFanClub_Text_ChairmanReallyAdoresHisMons,"Our CHAIRMAN really does adore his\nPokémon.\pBut the person who is most liked by\nPokémon is Daisy, I think.$","A nuestro Presidente le encantan\nsus Pokémon.\pPero los Pokémon a quien más\nquieren es a Dalia, creo.$",,HnS adapted
+VermilionCity_PokemonFanClub_Text_ChairmanReallyAdoresHisMons,"Our CHAIRMAN really does adore his\nPokémon.\pBut the person who is most liked by\nPokémon is Daisy, I think.$","A nuestro Presidente le encantan\nsus Pokémon.\pPero los Pokémon a quien más\nquieren es a Daisy, creo.$",,HnS adapted

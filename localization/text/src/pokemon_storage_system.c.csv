@@ -1,12 +1,12 @@
 key,en,es,status,notes
-gText_JustOnePkmn,There is just one POKéMON with you.,Sólo llevas contigo un Pokémon.,,HnS adapted
+gText_JustOnePkmn,There is just one POKéMON with you.,Solo llevas contigo un Pokémon.,,HnS adapted
 gText_PartyFull,Your party is full!,¡Tu equipo está completo!,,HnS
 gText_Box,BOX,CAJA,,HnS
-[OPTION_WITHDRAW]@7ed6456c,WITHDRAW POKéMON,RETIRAR POKéMON,,PBH
+[OPTION_WITHDRAW]@7ed6456c,WITHDRAW POKéMON,RETIRAR POKÉMON,,PBH
 [OPTION_WITHDRAW]@a021c58c,Move POKéMON stored in BOXES to\nyour party.,Mueve el Pokémon almacenado en las Cajas\na tu equipo.,,PBH adapted
-[OPTION_DEPOSIT]@7d135b06,DEPOSIT POKéMON,DEPOSITAR POKéMON,,PBH
+[OPTION_DEPOSIT]@7d135b06,DEPOSIT POKéMON,DEPOSITAR POKÉMON,,PBH
 [OPTION_DEPOSIT]@d7def5cd,Store POKéMON in your party in BOXES.,Guarda un Pokémon de tu equipo en las Cajas.,,PBH adapted
-[OPTION_MOVE_MONS]@1dfd9033,MOVE POKéMON,MOVER POKéMON,,PBH
+[OPTION_MOVE_MONS]@1dfd9033,MOVE POKéMON,MOVER POKÉMON,,PBH
 [OPTION_MOVE_MONS]@6a27fcf1,Organize the POKéMON in BOXES and\nin your party.,Organiza los Pokémon en las Cajas\ny en tu equipo.,,PBH adapted
 [OPTION_MOVE_ITEMS]@0455cde6,MOVE ITEMS,MOVER OBJETOS,,PBH
 [OPTION_MOVE_ITEMS]@9bb01d05,Move items held by any POKéMON\nin a BOX or your party.,Mueve los objetos que tenga algún Pokémon\nen una Caja o en tu equipo.,,PBH adapted
@@ -23,13 +23,13 @@ gText_PkmnIsSelected,{DYNAMIC 0} is selected.,Has elegido a {DYNAMIC 0}.,,PBH
 [MSG_BOX_IS_FULL],The BOX is full.,La caja está llena.,,PBH
 [MSG_RELEASE_POKE],Release this POKéMON?,¿Quieres soltar este Pokémon?,,PBH
 [MSG_WAS_RELEASED],{DYNAMIC 0} was released.,{DYNAMIC 0} fue liberado.,,PBH
-[MSG_BYE_BYE],"Bye-bye, {DYNAMIC 0}!","Adiós, {DYNAMIC 0}!",,PBH
+[MSG_BYE_BYE],"Bye-bye, {DYNAMIC 0}!","¡Adiós, {DYNAMIC 0}!",,PBH
 [MSG_MARK_POKE],Mark your POKéMON.,Marca tu Pokémon.,,PBH
 [MSG_LAST_POKE],That's your last POKéMON!,¡Ese es tu último Pokémon!,,PBH
 [MSG_HOLDING_POKE],You're holding a POKéMON!,¡Ya llevas un Pokémon!,,PBH
 [MSG_WHICH_ONE_WILL_TAKE],Which one will you take?,¿Cuál quieres llevar?,,PBH
 [MSG_CANT_RELEASE_EGG],You can't release an EGG.,No puedes soltar un huevo.,,PBH
-[MSG_CANT_RELEASE_FUSED_MON],Can't release a fused POKéMON.,No puedes liberar un POKéMON fusionado.,,SE
+[MSG_CANT_RELEASE_FUSED_MON],Can't release a fused POKéMON.,No puedes liberar un Pokémon fusionado.,,SE
 [MSG_CONTINUE_BOX],Continue BOX operations?,¿Hacer más cambios?,,PBH
 [MSG_CAME_BACK],{DYNAMIC 0} came back!,¡{DYNAMIC 0} volvió!,,PBH
 [MSG_WORRIED],Was it worried about you?,¿Estaba preocupado por ti?,,PBH
@@ -76,7 +76,7 @@ gPCText_Give,GIVE,Dar,,PBH adapted
 [MENU_RIVER],RIVER,RÍO,,PBH
 [MENU_SKY],SKY,CIELO,,PBH
 [MENU_POLKADOT],POLKA-DOT,POLO-PUNTOS,,PBH
-[MENU_POKECENTER],POKéCENTER,POKéCENTRO,,PBH
+[MENU_POKECENTER],POKéCENTER,POKÉCENTRO,,PBH
 [MENU_MACHINE],MACHINE,MAQUINA,,PBH
 [MENU_SIMPLE],SIMPLE,SENCILLO,,PBH
 [MENU_SELECT],SELECT,ELEGIR,,HnS

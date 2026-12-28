@@ -1,5 +1,5 @@
 key,en,es,status,notes
-MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner,This is Mauville Game Corner.$,Éste es el Casino de Malvalona.$,,PBH adapted
+MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner,This is Mauville Game Corner.$,Este es el Casino de Malvalona.$,,PBH adapted
 MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins,"Okay, you wanted some COINS for\nthe games?\pBut you don't have a COIN CASE for\nstowing the COINS.$","¿Querías algunas Fichas para\njugar?\pLástima, no tienes un Monedero\npara guardarlas…$",,PBH adapted
 MauvilleCity_GameCorner_Text_WereYouLookingForCoins,Were you looking for COINS?\pIt's ¥1000 for 50 COINS.\nWould you like some?$,¿Quieres Fichas?\p50 Fichas cuestan 1.000¥.\n¿Te interesa?$,,PBH adapted
 MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins,Thank you very much!\nHere are your COINS!$,Muchas gracias.\nAquí tienes tus Fichas.$,,PBH adapted
@@ -11,11 +11,11 @@ MauvilleCity_GameCorner_Text_WhichPrize,Which prize would you like?$,¿Qué prem
 MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX,So your choice is\nthe {STR_VAR_1} {STR_VAR_2}?$,¿Así que quieres\n{STR_VAR_1} {STR_VAR_2}?$,,PBH
 MauvilleCity_GameCorner_Text_SendToYourHomePC,Thank you!\nWe'll send it to your PC at home.$,Estupendo. El envío llegará\ndirectamente a tu PC.$,,PBH
 MauvilleCity_GameCorner_Text_NotEnoughCoins,You don't have enough COINS.$,"Lo siento, pero no tienes\nbastantes Fichas.$",,PBH adapted
-MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor,There isn't any room available for\nplacing {STR_VAR_1}.$,There isn’t any room available for\nplacing {STR_VAR_1}.$,,PBH
+MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor,There isn't any room available for\nplacing {STR_VAR_1}.$,No queda sitio para guardar\n{STR_VAR_1}.$,,PBH
 MauvilleCity_GameCorner_Text_OhIsThatSo,"Oh, is that so? \nYou need to save some COINS before\lcoming back here.$","Como quieras… En cualquier caso, si\ncambias de opinión y vuelves, asegúrate\lde tener ahorradas suficientes Fichas.$",,PBH adapted
 MauvilleCity_GameCorner_Text_SoYourChoiceIsX,So your choice is {STR_VAR_1}?$,¿Así que quieres {STR_VAR_1}?$,,PBH
 MauvilleCity_GameCorner_Text_HereYouGo,Here you go!$,¡Aquí tienes!$,,PBH
-MauvilleCity_GameCorner_Text_CantCarryAnyMore,"Oh, you can't carry any more than that.$","Oh, you can’t carry any more than that.$",,PBH
+MauvilleCity_GameCorner_Text_CantCarryAnyMore,"Oh, you can't carry any more than that.$","Vaya, no puedes llevar más.$",,PBH
 MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne,I made a mistake and got two of\nthe same DOLLS.\pWould you like one of them?$,Me he equivocado y ahora tengo\ndos Muñecos iguales.\p¿Quieres uno?$,,PBH adapted
 MauvilleCity_GameCorner_Text_YouWantItButNotNow,"Huh?\nYou want it, but not right now?$","¿Qué? ¿Que sí lo quieres,\npero no ahora mismo?$",,PBH
 MauvilleCity_GameCorner_Text_DontBeNegative,"Oh, don't be so negative!\nYou can have this!$","Venga, no seas aguafiestas.\n¡Si te lo estoy regalando!$",,PBH

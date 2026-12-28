@@ -204,7 +204,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SCREECH].name,Screech,Chirrido,,PBH
 [MOVE_SCREECH].description,Emits a screech to harshly\nlower the foe's Defense.,Emite un chirrido que baja\nmucho la Defensa del rival.,,SE
 [MOVE_DOUBLE_TEAM].name,Double Team,Doble Equipo,,PBH
-[MOVE_DOUBLE_TEAM].description,Creates illusory copies to\nraise evasiveness.,Crea espejismos para \nmejorar la evasión.,,PBH
+[MOVE_DOUBLE_TEAM].description,Creates illusory copies to\nraise evasiveness.,Crea espejismos para\nmejorar la evasión.,,PBH
 [MOVE_RECOVER].name,Recover,Recuperación,,PBH
 [MOVE_RECOVER].description,Recovers up to half the\nuser's maximum HP.,Restaura hasta la mitad\nde los PS máximos.,,PBH
 [MOVE_HARDEN].name,Harden,Fortaleza,,PBH
@@ -295,7 +295,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_PSYWAVE].name,Psywave,Psicoonda,,PBH
 [MOVE_PSYWAVE].description,Attacks with a psychic\nwave of varying intensity.,Ataque con onda psíquica\nde intensidad variable.,,PBH
 [MOVE_SPLASH].name,Splash,Salpicadura,,PBH
-[MOVE_SPLASH].description,It's just a splash...\nHas no effect whatsoever.,No tiene ningún efecto.\nSólo salpica.,,PBH
+[MOVE_SPLASH].description,It's just a splash...\nHas no effect whatsoever.,No tiene ningún efecto.\nSolo salpica.,,PBH
 [MOVE_ACID_ARMOR].name,Acid Armor,Armadura Ácida,,PBH
 [MOVE_ACID_ARMOR].description,Liquifies the user's body\nto sharply raise Defense.,Te hace líquido y aumenta\nbastante tu defensa.,,PBH
 [MOVE_CRABHAMMER].name,Crabhammer,Martillazo,,PBH
@@ -324,7 +324,7 @@ gNotDoneYetDescription,This move can't be used.\nIts effect is in development.,E
 [MOVE_SUBSTITUTE].name,Substitute,Sustituto,,PBH
 [MOVE_SUBSTITUTE].description,Creates a decoy using 1/4\nof the user's maximum HP.,Crea un señuelo con\n1/4 de tus PS máximos.,,PBH
 [MOVE_STRUGGLE].name,Struggle,Forcejeo,,PBH
-[MOVE_STRUGGLE].description,Used only if all PP are gone.\nAlso hurts the user a little.,Sólo se usa al acabarse\nlos PP. Te hiere un poco.,,PBH
+[MOVE_STRUGGLE].description,Used only if all PP are gone.\nAlso hurts the user a little.,Solo se usa al acabarse\nlos PP. Te hiere un poco.,,PBH
 [MOVE_SKETCH].name,Sketch,Esquema,,PBH
 [MOVE_SKETCH].description,Copies the foe's last move\npermanently.,Copia siempre el último\nataque del rival.,,PBH
 [MOVE_TRIPLE_KICK].name,Triple Kick,Triple Patada,,PBH

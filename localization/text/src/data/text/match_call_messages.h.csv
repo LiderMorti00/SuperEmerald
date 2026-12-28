@@ -42,7 +42,7 @@ gText_MatchCallHexManiac_Valerie_Intro2,can't see...,no pueden ver.,,PBH
 gText_MatchCallLady_Cindy_Strategy,Anything to win.,Todo vale para ganar.,,PBH
 gText_MatchCallLady_Cindy_Pokemon,Gorgeous type!,¡Los mejores de todos!,,PBH
 gText_MatchCallLady_Cindy_Intro1,I have a pool specially for,En casa tengo un jacuzzi,,PBH
-gText_MatchCallLady_Cindy_Intro2,my Pokémon at home.,sólo para mis Pokémon.,,PBH adapted
+gText_MatchCallLady_Cindy_Intro2,my Pokémon at home.,solo para mis Pokémon.,,PBH adapted
 gText_MatchCallBeauty_Thalia_Strategy,You'll fall under my spell!,Envolver con mi encanto.,,PBH
 gText_MatchCallBeauty_Thalia_Pokemon,Mature WATER type.,Los de tipo Agua expertos.,,PBH adapted
 gText_MatchCallBeauty_Thalia_Intro1,I dream of cruising around,Sueño con dar la vuelta al,,PBH
@@ -146,7 +146,7 @@ gText_MatchCallFisherman_Elliot_Intro2,catch a huge Pokémon!,un Pokémon enorme
 gText_MatchCallTriathlete_Isaiah_Strategy,Exploit the environment!,¡Aprovechar el entorno!,,PBH
 gText_MatchCallTriathlete_Isaiah_Pokemon,All hail the WATER type!,Los de tipo Agua.,,PBH adapted
 gText_MatchCallTriathlete_Isaiah_Intro1,I won't be beaten by some,¡A mí no me gana ningún,,PBH
-gText_MatchCallTriathlete_Isaiah_Intro2,beach bum SWIMMER!,Nadador playero!,,PBH adapted
+gText_MatchCallTriathlete_Isaiah_Intro2,beach bum SWIMMER!,¡Nadador playero!,,PBH adapted
 gText_MatchCallTriathlete_Maria_Strategy,Speed above all!,¡La velocidad manda!,,PBH
 gText_MatchCallTriathlete_Maria_Pokemon,I use a speedy Pokémon.,Utilizo Pokémon rápidos.,,PBH adapted
 gText_MatchCallTriathlete_Maria_Intro1,A marathon is a challenge,Una maratón es un reto,,PBH
@@ -221,7 +221,7 @@ gText_MatchCallPkmnBreeder_Lydia_Intro1,It takes knowledge and,Entrenar Pokémon
 gText_MatchCallPkmnBreeder_Lydia_Intro2,love to raise Pokémon.,amor y sabiduría.,,PBH adapted
 gText_MatchCallPkmnBreeder_Isaac_Strategy,Full-on attack!,¡Ofensiva total!,,PBH
 gText_MatchCallPkmnBreeder_Isaac_Pokemon,Anything. I'll raise it.,Entreno lo que sea.,,PBH
-gText_MatchCallPkmnBreeder_Isaac_Intro1,I give them {POKEBLOCK}S for,Les doy {POKEBLOCK}S para,,PBH
+gText_MatchCallPkmnBreeder_Isaac_Intro1,I give them {POKEBLOCK}S for,Les doy Pokécubos para,,PBH
 gText_MatchCallPkmnBreeder_Isaac_Intro2,going after contest titles.,ganar en los Concursos.,,PBH adapted
 gText_MatchCallPkmnBreeder_Gabrielle_Strategy,I raise Pokémon with care.,Criar mis Pokémon con amor.,,PBH adapted
 gText_MatchCallPkmnBreeder_Gabrielle_Pokemon,Fun-to-raise Pokémon.,Los que son divertidos.,,PBH adapted

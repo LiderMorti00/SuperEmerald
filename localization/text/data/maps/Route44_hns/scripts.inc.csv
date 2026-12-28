@@ -11,7 +11,7 @@ Route44_Text_FisherWiltonHugePoliwag,That Poliwag that got away…\nit was huge.
 Route44_Text_PokemaniacZachAfter,"If a Pokémon has different colors\nfrom usual, it's more valuable.\pWhat? You mean that's not true?$","Si un Pokémon tiene colores distintos\nde lo normal, vale más.\p¿Qué? ¿Que eso no es verdad?$",,SE
 Route44_Text_PokemaniacZachBeaten,"Oooh, your Pokémon are so\nappealing.$","Oooh, tus Pokémon son tan atractivos.$",,SE
 Route44_Text_PokemaniacZachSeen,I'll do anything to get my hands\non rare Pokémon!$,¡Haría cualquier cosa por conseguir\nPokémon raros!$,,SE
-Route44_Text_CooltrainermAllenAfter,Wow. You have a lot of badges.\pNo wonder you're so tough.\pI wonder if Ecruteak GYM's Morty\nis still in training?\pHe really hammered me.$,"Hala. Tienes muchas medallas.\pNo me extraña que seas tan fuerte.\p¿Seguirá entrenando Morti, el del\nGIMNASIO de Ciudad Iris?\pMe dio una buena paliza.$",,SE
+Route44_Text_CooltrainermAllenAfter,Wow. You have a lot of badges.\pNo wonder you're so tough.\pI wonder if Ecruteak GYM's Morty\nis still in training?\pHe really hammered me.$,"Hala. Tienes muchas Medallas.\pNo me extraña que seas tan fuerte.\p¿Seguirá entrenando Morti, el del\nGimnasio de Ciudad Iris?\pMe dio una buena paliza.$",,SE
 Route44_Text_CooltrainermAllenBeaten,Tch! It's a total loss on my part.$,¡Tch! He perdido por completo.$,,SE
 Route44_Text_CooltrainermAllenSeen,"I can tell you're a good trainer\nby looking at you.\pI'm good at Pokémon, and I can\nsee that you are too.$","Se nota a simple vista que entrenas\nbien.\pSe me dan bien los Pokémon, y veo\nque a ti también.$",,SE
 Route44_Text_CooltrainerfCybilAfter,We all get better by experiencing\nmany battles.\pI battled a lot to become what I\nam today--an elite.$,Todos mejoramos viviendo muchos\ncombates.\pLuché mucho para llegar a lo que soy\nhoy: la élite.$,,SE
@@ -20,5 +20,5 @@ Route44_Text_CooltrainerfCybilSeen,You look strong.\pGood trainers seek tough\no
 Route44_Text_BirdKeeperVanceBirds,"Articuno, Zapdos and Moltres are\nthe three legendary bird Pokémon.\pI heard there are other legendary\nbirds, though.$","Articuno, Zapdos y Moltres son los tres\nPokémon pájaro legendarios.\pAunque dicen que hay otros pájaros\nlegendarios.$",,SE
 Route44_Text_VanceRematchDefeat,Whew! You're hot stuff.$,¡Uf! Eres lo más.$,,SE
 Route44_Text_VanceRematchIntro,Do you know about the legendary\nbird Pokémon?$,¿Conoces a los Pokémon pájaro\nlegendarios?$,,SE
-Route44_Text_Sign1,Route 44\nIce Path AHEAD$,Ruta 44\nRuta Helada ADELANTE$,,SE
+Route44_Text_Sign1,Route 44\nIce Path AHEAD$,Ruta 44\nRuta Helada más adelante$,,SE
 Route44_Text_Sign2,Route 44\pMahogany Town - Blackthorn City$,Ruta 44\pPueblo Caoba - Ciudad Endrino$,,SE

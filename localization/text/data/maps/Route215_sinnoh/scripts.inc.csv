@@ -11,7 +11,7 @@ Route215_Text_NathanielIntro,Every drop of sweat I shed makes me\nthat much stro
 Route215_Text_ScottPost,"Bye-huff now-huff. Huff-huff,\nhuff-huff.$","Adiós-uf ya-uf. Uf-uf, uf-uf.$",,SE
 Route215_Text_ScottDefeat,"Huff-huff, we-huff lose-huff.$","Uf-uf, hemos-uf perdido-uf.$",,SE
 Route215_Text_ScottIntro,"Hufff-huff, huff-huff. Want-huff a\nbattle-huff?$","Uf-uf, uf-uf. ¿Quieres-uf un\ncombate-uf?$",,SE
-Route215_Text_CalvinPost,"If one's after treasures, maybe the\nUNDERGROUND is the better choice.$","Si buscas tesoros, quizá el SUBSUELO\nsea mejor opción.$",,SE
+Route215_Text_CalvinPost,"If one's after treasures, maybe the\nUNDERGROUND is the better choice.$","Si buscas tesoros, quizá el Subsuelo\nsea mejor opción.$",,SE
 Route215_Text_CalvinDefeat,I can't win. You're too strong for me\nto win.$,No puedo ganar. Eres demasiado fuerte\npara mí.$,,SE
 Route215_Text_CalvinIntro,"I'm a treasure hunter.\pToday, the loot is a victory from you!$",Soy cazatesoros.\p¡Hoy el botín es una victoria contra ti!$,,SE
 Route215_Text_DennisPost,"In a Pokémon battle, it doesn't matter\nhow old or young you are.\pYour gender doesn't matter, either.\nNothing like that means anything!$",En un combate Pokémon da igual lo mayor\no joven que seas.\pTu género tampoco importa. ¡Nada de eso\nsignifica nada!$,,SE
@@ -25,4 +25,4 @@ Route215_Text_CraigDefeat,My pace is completely off…$,He perdido completamente
 Route215_Text_CraigIntro,"If I battle now, won't it mess up my\nusual pace?$","Si lucho ahora, ¿no me descolocará mi\nritmo habitual?$",,SE
 Route215_Text_PtSign1,Celestic Town Solaceon Town$,Pueblo Caelestis Pueblo Sosiego$,,SE
 Route215_Text_PtSign2,Rt. 215 Veilstone City$,Ruta 215 Ciudad Rocavelo$,,SE
-Route215_Text_PtSign3,"TRAINER Tips POKéMON attacks are\nclassified as being either physical or\lspecial.\pA physical attack is based on the\nAttack stat of the POKéMON.\pLikewise, a special attack is based on\nthe Special Attack stat.$","CONSEJOS PARA ENTRENADORES Los\nataques POKéMON se clasifican en\lfísicos o especiales.\pUn ataque físico se basa en el Ataque\ndel POKéMON.\pDel mismo modo, un ataque especial se\nbasa en el Ataque Especial.$",,SE
+Route215_Text_PtSign3,"TRAINER Tips POKéMON attacks are\nclassified as being either physical or\lspecial.\pA physical attack is based on the\nAttack stat of the POKéMON.\pLikewise, a special attack is based on\nthe Special Attack stat.$","CONSEJOS PARA ENTRENADORES\pLos ataques Pokémon se clasifican en\nfísicos o especiales.\pUn ataque físico se basa en el Ataque\ndel Pokémon.\pDel mismo modo, un ataque especial se\nbasa en el Ataque Especial.$",,SE

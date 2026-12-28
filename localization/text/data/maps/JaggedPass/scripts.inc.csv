@@ -1,5 +1,5 @@
 key,en,es,status,notes
-JaggedPass_Text_EricIntro,Mt. Chimney's Jagged Pass…\pNow this is what I've always wanted\nin a mountain.\pThis jagged bumpiness…\nIt rocks my soul!$,El Desfiladero del Monte Cenizo…\pSiempre he querido encontrar\nuna montaña como ésta.\pEsta superficie irregular…\n¡Me hace dar botes de alegría!$,,PBH adapted
+JaggedPass_Text_EricIntro,Mt. Chimney's Jagged Pass…\pNow this is what I've always wanted\nin a mountain.\pThis jagged bumpiness…\nIt rocks my soul!$,El Desfiladero del Monte Cenizo…\pSiempre he querido encontrar\nuna montaña como esta.\pEsta superficie irregular…\n¡Me hace dar botes de alegría!$,,PBH adapted
 JaggedPass_Text_EricDefeat,Losing left me bitter!$,Perder me deja hecho polvo…$,,PBH
 JaggedPass_Text_EricPostBattle,"Yes, I did lose at Pokémon…\pBut, when it comes to the love of\nthe mountains, I have you beat!$","Sí, he perdido en el combate Pokémon…\p¡Pero seguro que llego a cualquier\ncima antes que tú!$",,PBH adapted
 JaggedPass_Text_DianaIntro,This place isn't your casual hike.\nIt's not suited for a picnic.$,Este lugar no es el típico al que viene\nla gente a hacer picnics.$,,PBH
@@ -7,7 +7,7 @@ JaggedPass_Text_DianaDefeat,"Ohhh, no!\nThe ground is too bumpy…$","¡Ooooh, n
 JaggedPass_Text_DianaPostBattle,Did you know?\pSome people cleverly ride their\nbicycles up this horribly bumpy pass.$,¿Sabes una cosa?\pHay gente muy habilidosa que sube\nen bici por este horrible camino\llleno de baches.$,,PBH
 JaggedPass_Text_DianaRegister,"Will you ever be back in this area?\nIf you do return, I'd like a rematch.$","¿Piensas volver por aquí?\nEn ese caso, quiero mi revancha.$",,PBH
 JaggedPass_Text_DianaRematchIntro,Picnics are fun wherever you go.\nJust like Pokémon!$,"Los picnics son siempre divertidos,\n¡pero los Pokémon lo son aún más!$",,PBH adapted
-JaggedPass_Text_DianaRematchDefeat,I only lost because the ground is\ntoo bumpy!$,"¡He perdido, pero sólo porque\nhe metido el pie en un bache!$",,PBH
+JaggedPass_Text_DianaRematchDefeat,I only lost because the ground is\ntoo bumpy!$,"¡He perdido, pero solo porque\nhe metido el pie en un bache!$",,PBH
 JaggedPass_Text_DianaPostRematch,I'll forget about losing and just\nenjoy this bumpy hike.$,"Mejor no pienso en la derrota y disfruto\nde este paseo accidentado, ja, ja, ja.$",,PBH
 JaggedPass_Text_EthanIntro,Jagged Pass is hard to walk on.\nIt's a good place for training.$,"Es difícil caminar por el Desfiladero,\npero es lo mejor para entrenarse.$",,PBH adapted
 JaggedPass_Text_EthanDefeat,It was all over while we were still\ntrying to find a good footing…$,"¡Oye, no es justo, que todavía estaba\nintentando mantener el equilibrio!$",,PBH

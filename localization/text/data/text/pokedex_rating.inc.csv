@@ -4,14 +4,14 @@ gBirchDexRatingText_Cancel,"Hm? Oh, you haven't caught enough\nPokémon to make 
 gBirchDexRatingText_SoYouveSeenAndCaught,"Hmhm…\pSo, you've seen {STR_VAR_1} Pokémon,\nand you've caught {STR_VAR_2} Pokémon…$",Mmmm…\pAsí que has visto {STR_VAR_1} Pokémon\ny has atrapado {STR_VAR_2} Pokémon.$,,PBH adapted
 gBirchDexRatingText_LessThan10,Go into grassy areas more and look\nfor Pokémon more carefully.$,Deberías ir más a las zonas de\nhierba alta para buscar Pokémon.$,,PBH adapted
 gBirchDexRatingText_LessThan20,"I guess you're getting the hang\nof it. But, it gets harder from here.$","Vas cogiéndole el tranquillo, pero a\npartir de ahora cuesta más…$",,PBH
-gBirchDexRatingText_LessThan30,Some Pokémon only appear in\ncertain areas.\lYou must be persistent.$,Algunos Pokémon sólo aparecen en\nciertas zonas. Tienes que insistir.$,,PBH adapted
+gBirchDexRatingText_LessThan30,Some Pokémon only appear in\ncertain areas.\lYou must be persistent.$,Algunos Pokémon solo aparecen en\nciertas zonas. Tienes que insistir.$,,PBH adapted
 gBirchDexRatingText_LessThan40,"Well, it could use more quantity,\nbut this is looking more like\la Pokédex now.$","Bueno, podría estar más llena, pero\nya empieza a parecer una Pokédex.$",,PBH adapted
 gBirchDexRatingText_LessThan50,This is coming along pretty good.\nKeep up the effort.$,Esto va sobre ruedas.\nSigue así.$,,PBH
 gBirchDexRatingText_LessThan60,Are you using any RODS?\nThere are many Pokémon in the sea.$,¿Estás usando Cañas?\nHay muchos Pokémon en el mar…$,,PBH adapted
 gBirchDexRatingText_LessThan70,"Instead of just catching Pokémon,\nhow about making them evolve, too?$","En vez de limitarte a atrapar\nPokémon, ¿por qué no los haces\levolucionar?$",,PBH adapted
 gBirchDexRatingText_LessThan80,This is going to be a fantastic\nPokédex.\lThat's the feeling I'm getting.$,Esta Pokédex va a ser fantástica.\nLo presiento…$,,PBH adapted
-gBirchDexRatingText_LessThan90,You've collected this many…\nYour talent is remarkable!$,Has atrapado todos éstos…\n¡Tienes buena mano!$,,PBH
-gBirchDexRatingText_LessThan100,Have you visited the Safari Zone?\pI hear there are some Pokémon that\ncan only be caught there.$,¿Has visitado la Zona Safari?\pDicen que hay algunos Pokémon\nque sólo se pueden atrapar allí.$,,PBH adapted
+gBirchDexRatingText_LessThan90,You've collected this many…\nYour talent is remarkable!$,Has atrapado todos estos…\n¡Tienes buena mano!$,,PBH
+gBirchDexRatingText_LessThan100,Have you visited the Safari Zone?\pI hear there are some Pokémon that\ncan only be caught there.$,¿Has visitado la Zona Safari?\pDicen que hay algunos Pokémon\nque solo se pueden atrapar allí.$,,PBH adapted
 gBirchDexRatingText_LessThan110,You've finally reached\nthe 100-kind mark.\pThis is an impressive Pokédex!$,Por fin has llegado al número 100.\n¡Esta Pokédex es impresionante!$,,PBH adapted
 gBirchDexRatingText_LessThan120,There might be Pokémon that can be\nfound using ROCK SMASH.$,¿Sabes que se pueden encontrar\nciertos Pokémon usando\lGolpe Roca?$,,PBH adapted
 gBirchDexRatingText_LessThan130,You should get some more Pokémon\nby trading with others.$,Intercambiar Pokémon con tus\namigos es una manera fácil de\lconseguir más.$,,PBH adapted
@@ -27,11 +27,11 @@ gBirchDexRatingText_OnANationwideBasis,"Hmhm…\nOn a nationwide basis…\pYou'v
 PokedexRating_Text_HowIsPokedexComingAlong,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good to see you!\nHow is your Pokédex coming along?\pHere, let me take a look.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Qué alegría verte!\n¿Qué tal va tu Pokédex?\pA ver, déjame echar un vistazo.$",,SE
 PokedexRating_Text_SeenXOwnedY,The amount of progress you've made\non your Pokédex is:\p{STR_VAR_1} Pokémon seen and\n{STR_VAR_2} Pokémon owned.\p{FONT_NORMAL}Prof. Oak's rating:$,Tu progreso con la Pokédex\nes el siguiente:\p{STR_VAR_1} Pokémon vistos y\n{STR_VAR_2} Pokémon capturados.\p{FONT_NORMAL}Valoración del Prof. Oak:$,,SE
 PokedexRating_Text_LessThan10,You still have lots to do.\pGo into every patch of grass you\nsee and look for Pokémon!$,Aún te queda mucho por hacer.\p¡Métete en cada zona de hierba\nque veas y busca Pokémon!$,,SE
-PokedexRating_Text_LessThan20,It looks as if you're getting on\nthe right track!\pI've given one of my AIDES a FLASH\nHM. Make sure you go get it!$,¡Parece que vas por buen camino!\pLe he dado a uno de mis AYUDANTES\nla MO de DESTELLO. ¡Ve a por ella!$,,SE
+PokedexRating_Text_LessThan20,It looks as if you're getting on\nthe right track!\pI've given one of my AIDES a FLASH\nHM. Make sure you go get it!$,¡Parece que vas por buen camino!\pLe he dado a uno de mis Ayudantes\nla MO de Destello. ¡Ve a por ella!$,,SE
 PokedexRating_Text_LessThan30,Your Pokédex could use a bit more\nvolume still!\pTry to catch other species of\nPokémon!$,¡A tu Pokédex aún le falta\nvolumen!\p¡Intenta capturar otras especies\nde Pokémon!$,,SE
-PokedexRating_Text_LessThan40,"Good, it's apparent that you're\ntrying hard!\pI've given one of my AIDES an\nDowsing Machine. Go pick it up!$","¡Bien, se nota que te esfuerzas!\pLe he dado a uno de mis AYUDANTES\nun Zahorí. ¡Ve a recogerlo!$",,SE
-PokedexRating_Text_LessThan50,Your Pokédex is coming along quite\nwell!\pI've given one of my AIDES an\nAMULET COIN. Be sure to get it!$,¡Tu Pokédex va bastante bien!\pLe he dado a uno de mis AYUDANTES\nuna MONEDA AMULETO. ¡Ve a por ella!$,,SE
-PokedexRating_Text_LessThan60,"Ah, you've finally topped 50\nspecies!\pI've given one of my AIDES an EXP.\nSHARE. Be sure to go get it!$","¡Ah, por fin has superado las\n50 especies!\pLe he dado a uno de mis AYUDANTES\nun REPARTIR EXP. ¡Ve a por él!$",,SE
+PokedexRating_Text_LessThan40,"Good, it's apparent that you're\ntrying hard!\pI've given one of my AIDES an\nDowsing Machine. Go pick it up!$","¡Bien, se nota que te esfuerzas!\pLe he dado a uno de mis Ayudantes\nun Zahorí. ¡Ve a recogerlo!$",,SE
+PokedexRating_Text_LessThan50,Your Pokédex is coming along quite\nwell!\pI've given one of my AIDES an\nAMULET COIN. Be sure to get it!$,¡Tu Pokédex va bastante bien!\pLe he dado a uno de mis Ayudantes\nuna Moneda Amuleto. ¡Ve a por ella!$,,SE
+PokedexRating_Text_LessThan60,"Ah, you've finally topped 50\nspecies!\pI've given one of my AIDES an EXP.\nSHARE. Be sure to go get it!$","¡Ah, por fin has superado las\n50 especies!\pLe he dado a uno de mis Ayudantes\nun Repartir Exp. ¡Ve a por él!$",,SE
 PokedexRating_Text_LessThan70,Hoho! This is turning into quite the\nrespectable Pokédex!$,"¡Jo, jo! ¡Esto se está convirtiendo\nen una Pokédex respetable!$",,SE
 PokedexRating_Text_LessThan80,Very good!\pI think you'll collect even more\nPokémon by going fishing!$,¡Muy bien!\p¡Creo que capturarás aún más\nPokémon si vas a pescar!$,,SE
 PokedexRating_Text_LessThan90,"Wonderful! Let me guess… You\nlike to collect things, don't you?$","¡Maravilloso! Deja que adivine…\nTe gusta coleccionar cosas, ¿eh?$",,SE
@@ -42,8 +42,8 @@ PokedexRating_Text_LessThan130,Excellent! Trade with friends to\nget some more!$
 PokedexRating_Text_LessThan140,Outstanding!\nYou've become a real pro at this!$,¡Extraordinario!\n¡Ya dominas esto de maravilla!$,,SE
 PokedexRating_Text_LessThan150,I have nothing left to say!\nYou're the Pokémon professor now!$,¡No tengo nada más que decir!\n¡Ahora tú eres el profesor Pokémon!$,,SE
 PokedexRating_Text_Complete,Your Pokédex is entirely complete!\nCongratulations!!$,¡Tu Pokédex está completa!\n¡¡Enhorabuena!!$,,SE
-PokedexRating_Text_NationalDexSeenXOwnedY,And your NATIONAL Pokédex is:\p{STR_VAR_1} Pokémon seen and\n{STR_VAR_2} Pokémon owned.$,Y tu Pokédex NACIONAL tiene:\p{STR_VAR_1} Pokémon vistos y\n{STR_VAR_2} Pokémon capturados.$,,SE
-PokedexRating_Text_LookForwardToFilledNationalDex,I'll be looking forward to seeing\nyou fill the NATIONAL Pokédex!$,¡Estoy deseando ver cómo completas\nla Pokédex NACIONAL!$,,SE
+PokedexRating_Text_NationalDexSeenXOwnedY,And your NATIONAL Pokédex is:\p{STR_VAR_1} Pokémon seen and\n{STR_VAR_2} Pokémon owned.$,Y tu Pokédex Nacional tiene:\p{STR_VAR_1} Pokémon vistos y\n{STR_VAR_2} Pokémon capturados.$,,SE
+PokedexRating_Text_LookForwardToFilledNationalDex,I'll be looking forward to seeing\nyou fill the NATIONAL Pokédex!$,¡Estoy deseando ver cómo completas\nla Pokédex Nacional!$,,SE
 PokedexRating_Text_YouveCompletedDex,"Finally…\pYou've finally completed the\nPokédex!\pIt's magnificent!\nTruly, this is a fantastic feat!$",Por fin…\p¡Por fin has completado la Pokédex!\p¡Es magnífica! ¡Una hazaña\nverdaderamente fantástica!$,,SE
 PokedexRating_Text_Wroooaaarrr,Wroooooooaaaaaarrrr!$,¡Grooooooaaaaaarrrr!$,,SE
 PokedexRating_Text_ThankYouMadeDreamReality,"Thank you, {PLAYER}!\nSincerely, thank you!\lYou've made my dream a reality!$","¡Gracias, {PLAYER}!\n¡De verdad, muchas gracias!\l¡Has hecho realidad mi sueño!$",,SE

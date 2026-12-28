@@ -23,7 +23,7 @@ DayCare_Text_YourPartyIsFull,"Your Pokémon party is full.\nMake room, then come
 DayCare_Text_ItWillCostX,"If you want your {STR_VAR_1} back,\nit will cost ¥{STR_VAR_2}.$","Si quieres llevarte a tu {STR_VAR_1},\ntendrás que pagar {STR_VAR_2}¥.$",,PBH adapted
 DayCare_Text_HeresYourMon,Perfect!\nHere's your Pokémon.$,¡Perfecto!\nAquí tienes a tu Pokémon.$,,PBH adapted
 DayCare_Text_TookBackMon,{PLAYER} took back {STR_VAR_1} from\nthe DAY-CARE LADY.$,{PLAYER} recogió a {STR_VAR_1} de\nla Guardería Pokémon.$,,PBH adapted
-DayCare_Text_YouHaveJustOneMon,Oh? But you have just one\nPokémon.\pCome back another time.$,"Anda, pero si sólo tienes un Pokémon…\pVuelve cuando tengas alguno más.$",,PBH adapted
+DayCare_Text_YouHaveJustOneMon,Oh? But you have just one\nPokémon.\pCome back another time.$,"Anda, pero si solo tienes un Pokémon…\pVuelve cuando tengas alguno más.$",,PBH adapted
 DayCare_Text_TakeYourMonBack,Will you take your Pokémon back?$,¿Quieres recoger un Pokémon?$,,PBH adapted
 DayCare_Text_WhatWillYouBattleWith,"If you leave me that Pokémon,\nwhat will you battle with?\pCome back another time.$","Si me dejas ese Pokémon,\nno podrás entablar combates.\pVuelve en otra ocasión.$",,PBH adapted
 DayCare_Text_Huh,Huh?$,¿Y esto?$,,PBH adapted

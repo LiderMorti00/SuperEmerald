@@ -69,8 +69,8 @@ sText_TrainerAppearsBusy,……\nThe TRAINER appears to be busy…\p,(?)… Pare
 sText_WaitForBattleMale,"A battle, huh?\nAll right, just give me some time.","Quieres luchar, ¿eh?\nVale, pero dame un poco de tiempo.",,PBH
 sText_WaitForChatMale,"You want to chat, huh?\nSure, just wait a little.","¿Quieres chatear?\nGenial, pero espera un momento.",,PBH
 sText_ShowTrainerCardMale,"Sure thing! As my “Greetings,”\nhere's my TRAINER CARD.",¿Te gusta mi Ficha de Entrenador?,,PBH adapted
-sText_WaitForBattleFemale,"A battle? Of course, but I need\ntime to get ready.",¿Un combate? ¡Hecho!\nDeja sólo que me prepare.,,PBH
-sText_WaitForChatFemale,"Did you want to chat?\nOkay, but please wait a moment.","¿Chatear? ¡Por mí, perfecto!\nDame sólo un segundo.",,PBH
+sText_WaitForBattleFemale,"A battle? Of course, but I need\ntime to get ready.",¿Un combate? ¡Hecho!\nDeja solo que me prepare.,,PBH
+sText_WaitForChatFemale,"Did you want to chat?\nOkay, but please wait a moment.","¿Chatear? ¡Por mí, perfecto!\nDame solo un segundo.",,PBH
 sText_ShowTrainerCardFemale,"As my introduction, I'll show you\nmy TRAINER CARD.","Mira, te dejo que veas mi Ficha\nde Entrenador.",,PBH adapted
 sText_DoneWaitingBattleMale,Thanks for waiting!\nLet's get our battle started!{PAUSE 60},¡Gracias por esperar!\n¡Empecemos el combate!{PAUSE 60},,PBH
 sText_DoneWaitingChatMale,All right!\nLet's chat!{PAUSE 60},"¡Bueno, a chatear se ha dicho!{PAUSE 60}",,PBH
@@ -97,7 +97,7 @@ sText_UsedGoodMoveMale,You used that move?\nThat's good strategy!\p,¡Qué movim
 sText_BattleSurpriseMale,Way to go!\nThat was an eye-opener!\p,¡Qué pasada!\n¡Alucinante!\p,,PBH
 sText_SwitchedMonsMale,Oh! How could you use that\nPOKéMON in that situation?\p,¿Pero cómo se puede usar a\nese Pokémon en una situación así?\p,,PBH adapted
 sText_YoureToughFemale,That POKéMON…\nIt's been raised really well!\p,Ese Pokémon sí que está bien\nentrenado…\p,,PBH adapted
-sText_UsedGoodMoveFemale,That's it!\nThis is the right move now!\p,¡Eso es! ¡Ése es el movimiento\nque hay que usar aquí!\p,,PBH
+sText_UsedGoodMoveFemale,That's it!\nThis is the right move now!\p,¡Eso es! ¡Ese es el movimiento\nque hay que usar aquí!\p,,PBH
 sText_BattleSurpriseFemale,That's awesome!\nYou can battle that way?\p,¡Es impresionante!\n¿Pero cómo se puede luchar así?\p,,PBH
 sText_SwitchedMonsFemale,You have exquisite timing for\nswitching POKéMON!\p,¡No se puede cambiar de Pokémon\nen un momento mejor!\p,,PBH adapted
 sText_LearnedSomethingMale,"Oh, I see!\nThis is educational!\p",¡Hay cosas que se aprenden\ndesde pequeño!\p,,PBH
@@ -117,7 +117,7 @@ sText_MaleTraded2,"Finally, a trade got me that\nPOKéMON I'd wanted a long time
 sText_FemaleTraded1,I'm trading POKéMON right now.\p,¡Estoy intercambiando Pokémon!\p,,PBH adapted
 sText_FemaleTraded2,I finally got that POKéMON I\nwanted in a trade!\p,¡Qué ganas de tener ese Pokémon!\p,,PBH adapted
 sText_XCheckedTradingBoard,{STR_VAR_1} checked the\nTRADING BOARD.\p,{STR_VAR_1} echó un ojo al Panel\nde los Intercambios.\p,,PBH adapted
-sText_RegisterMonAtTradingBoard,Welcome to the TRADING BOARD.\pYou may register your POKéMON\nand offer it up for a trade.\pWould you like to register one of\nyour POKéMON?,Éste es el Panel de los\nIntercambios.\pAquí se pueden registrar Pokémon\ny ofrecerlos para intercambio.\p¿Quieres registrar a algún\nPokémon?,,PBH adapted
+sText_RegisterMonAtTradingBoard,Welcome to the TRADING BOARD.\pYou may register your POKéMON\nand offer it up for a trade.\pWould you like to register one of\nyour POKéMON?,Este es el Panel de los\nIntercambios.\pAquí se pueden registrar Pokémon\ny ofrecerlos para intercambio.\p¿Quieres registrar a algún\nPokémon?,,PBH adapted
 sText_TradingBoardInfo,"This TRADING BOARD is used for\noffering a POKéMON for a trade.\pAll you need to do is register a\nPOKéMON for a trade.\pAnother TRAINER may offer a party\nPOKéMON in return for the trade.\pWe hope you will register POKéMON\nand trade them with many, many\lother TRAINERS.\pWould you like to register one of\nyour POKéMON?","El Panel de los Intercambios\nse usa para ofrecer Pokémon\lpara intercambio.\pLo único que hay que hacer es\nregistrar al Pokémon que quieras\lintercambiar.\pHabrá algún Entrenador\nque ofrezca otro a cambio.\pEsperamos que registres a muchos\ny hagas un montón de intercambios.\p¿Qué, te animas?",,PBH adapted
 sText_ThankYouForRegistering,We have registered your POKéMON for\ntrade on the TRADING BOARD.\pThank you for using this service!\p,Hemos registrado tus Pokémon para\nintercambiarlos en el Tablón de Cambios.\p¡Gracias por usar este servicio!\p,,HnS adapted
 sText_NobodyHasRegistered,Nobody has registered any POKéMON\nfor trade on the TRADING BOARD.\p\n,Nadie ha registrado Pokémon para\nintercambiar en el Tablón de Cambios.\p\n,,HnS adapted
@@ -180,25 +180,25 @@ sText_PokemonTrades,POKéMON TRADES,INTERCAMBIOS PKMN,,PBH
 sText_Cards,CARDS,TARJETAS,,PBH
 sText_WonderCards,WONDER CARDS,TARJETAS MIST.,,PBH
 sText_WonderNews,WONDER NEWS,NOTICIAS MIST.,,PBH
-sText_PokemonJump,POKéMON JUMP,SALTO POKéMON,,PBH
+sText_PokemonJump,POKéMON JUMP,SALTO POKÉMON,,PBH
 sText_BerryCrush,BERRY CRUSH,MACHACABAYAS,,PBH
 sText_BerryPicking,BERRY-PICKING,A POR BAYAS,,PBH
 sText_Search,SEARCH,BUSCAR,,PBH
 sText_BerryBlender,BERRY BLENDER,LICUABAYAS,,PBH
-sText_RecordCorner,RECORD CORNER,CENTRO de RÉCORDS,,PBH
+sText_RecordCorner,RECORD CORNER,Centro de récords,,PBH
 sText_CoolContest,COOL CONTEST,CONCURSO CARISMA,,PBH
 sText_BeautyContest,BEAUTY CONTEST,CONCURSO BELLEZA,,PBH
 sText_CuteContest,CUTE CONTEST,CONCURSO DULZURA,,PBH
 sText_SmartContest,SMART CONTEST,CONCURSO INGENIO,,PBH
 sText_ToughContest,TOUGH CONTEST,CONCURSO DUREZA,,PBH
-sText_BattleTowerLv50,BATTLE TOWER LV. 50,Nv. 50 de TORRE BATALLA,,PBH
-sText_BattleTowerOpenLv,BATTLE TOWER OPEN LEVEL,Nv. LIBRE de TORRE BATALLA,,PBH
+sText_BattleTowerLv50,BATTLE TOWER LV. 50,Nv. 50 de Torre Batalla,,PBH
+sText_BattleTowerOpenLv,BATTLE TOWER OPEN LEVEL,Nv. libre de Torre Batalla,,PBH
 sText_ItsNormalCard,It's a NORMAL CARD.,¡Es Normal!,,PBH adapted
 sText_ItsBronzeCard,It's a BRONZE CARD!,¡Es de color Bronce!,,PBH adapted
 sText_ItsCopperCard,It's a COPPER CARD!,¡Es de color Cobre!,,PBH adapted
 sText_ItsSilverCard,It's a SILVER CARD!,¡Es de color Plata!,,PBH adapted
 sText_ItsGoldCard,It's a GOLD CARD!,¡Es de color Oro!,,PBH adapted
-sText_TrainerCardInfoPage1,This is {DYNAMIC 0} {DYNAMIC 1}'s\nTRAINER CARD…\l{DYNAMIC 2}\pPOKéDEX: {DYNAMIC 3}\nTIME:    {DYNAMIC 4}:{DYNAMIC 5}\p,Ésta es la Ficha de Entrenador\nde {DYNAMIC 0} {DYNAMIC 1}…\l{DYNAMIC 2}\pPokédex: {DYNAMIC 3}\nTiempo J.:    {DYNAMIC 4}:{DYNAMIC 5}\p,,PBH adapted
+sText_TrainerCardInfoPage1,This is {DYNAMIC 0} {DYNAMIC 1}'s\nTRAINER CARD…\l{DYNAMIC 2}\pPOKéDEX: {DYNAMIC 3}\nTIME:    {DYNAMIC 4}:{DYNAMIC 5}\p,Esta es la Ficha de Entrenador\nde {DYNAMIC 0} {DYNAMIC 1}…\l{DYNAMIC 2}\pPokédex: {DYNAMIC 3}\nTiempo J.:    {DYNAMIC 4}:{DYNAMIC 5}\p,,PBH adapted
 sText_TrainerCardInfoPage2,BATTLES: WINS: {DYNAMIC 0}  LOSSES: {DYNAMIC 2}\nTRADES: {DYNAMIC 3}\p“{DYNAMIC 4} {DYNAMIC 5}\n{DYNAMIC 6} {DYNAMIC 7}”\p,COMBATES: {DYNAMIC 0} V  {DYNAMIC 2} D\nINTERCAMBIOS:  {DYNAMIC 3}\p“{DYNAMIC 4} {DYNAMIC 5}\n{DYNAMIC 6} {DYNAMIC 7}”\p,,PBH
 sText_GladToMeetYouMale,{DYNAMIC 1}: Glad to have met you!{PAUSE 60},{DYNAMIC 1}: ¡Me alegro de conocerte!{PAUSE 60},,PBH
 sText_GladToMeetYouFemale,{DYNAMIC 1}: Glad to meet you!{PAUSE 60},{DYNAMIC 1}: ¡Es un placer conocerte!{PAUSE 60},,PBH

@@ -1,5 +1,5 @@
 key,en,es,status,notes
-TrainerTower_Lobby_Text_WelcomeToTrainerTower,Hello!\pWelcome to Trainer Tower where\ntrainers gather from all over!$,"¡Hola!\p¡Ésta es la Torre Desafío, punto\nde encuentro de Entrenadores\lde todos sitios!$",,HnS adapted
+TrainerTower_Lobby_Text_WelcomeToTrainerTower,Hello!\pWelcome to Trainer Tower where\ntrainers gather from all over!$,"¡Hola!\p¡Esta es la Torre Desafío, punto\nde encuentro de Entrenadores\lde todos sitios!$",,HnS adapted
 TrainerTower_Lobby_Text_TrainersUpToFloorNum,"Trainers from all over the world\ngather here to battle.\pLet me see…\pRight now, there are trainers only\nup to Floor {STR_VAR_1}.$","Aquí vienen Entrenadores de todo\nel mundo para luchar.\pA ver, ahora mismo...\pHay Entrenadores hasta\nel piso {STR_VAR_1}.$",,HnS adapted
 TrainerTower_Lobby_Text_TrainersUpEighthFloor,Trainers are awaiting your\nchallenge up to the eighth floor.$,Hay Entrenadores esperándote\npara luchar hasta el octavo piso.$,,HnS adapted
 TrainerTower_Lobby_Text_LikeToChallengeTrainers,Would you like to challenge the\nwaiting trainers?$,¿Quieres enfrentarte a ellos?$,,PBH adapted

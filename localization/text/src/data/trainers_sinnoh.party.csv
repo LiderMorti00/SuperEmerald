@@ -15,7 +15,7 @@ key,en,es,status,notes
 [2164].trainerName,Brandon,Brandon,,nombre
 [2165].trainerName,Taylor,Taylor,,nombre
 [2166].trainerName,Liv & Liz,Liv & Liz,,nombre
-[2167].trainerName,Liv and Li,Liv and Li,,nombre
+[2167].trainerName,Liv and Li,Liv y Li,,nombre
 [2168].trainerName,Andrew,Andrew,,nombre
 [2169].trainerName,Joseph,Joseph,,nombre
 [2170].trainerName,Zachary,Zachary,,nombre
@@ -283,8 +283,8 @@ key,en,es,status,notes
 [2463].trainerName,Omar,Omar,,nombre
 [2464].trainerName,Sydney,Sydney,,nombre
 [2465].trainerName,Clayton,Clayton,,nombre
-[2466].trainerName,Al and Kay,Al and Kay,,nombre
-[2467].trainerName,Jo and Pat,Jo and Pat,,nombre
+[2466].trainerName,Al and Kay,Al y Kay,,nombre
+[2467].trainerName,Jo and Pat,Jo y Pat,,nombre
 [2468].trainerName,Ondrej,Ondrej,,nombre
 [2469].trainerName,Valencia,Valencia,,nombre
 [2470].trainerName,Henry,Henry,,nombre

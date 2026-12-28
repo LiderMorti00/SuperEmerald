@@ -19,7 +19,7 @@ Route15_Text_OliviaDefeat,Pokémon isn't about winning or\nlosing for me.$,"Para
 Route15_Text_OliviaPostBattle,I love having my Pokémon greet me\nwhen I get home.\pIt's so reassuring.$,¡Me gusta ir a casa para estar\ncon mis Pokémon!\pEs una tranquilidad...$,,HnS adapted
 Route15_Text_ErnestIntro,"Hey, kid! C'mon!\nI just got these off some loser!$",¡Oye! ¡Ven aquí!\n¡Mira esto!$,,HnS
 Route15_Text_ErnestDefeat,Why not?$,¿Por qué no?$,,HnS
-Route15_Text_ErnestPostBattle,Life's too short.\nIt's cool to live as an outlaw.\lTeam Rocket RULES!$,"¡Sólo se vive una vez, y yo vivo\ncomo un forajido!\l¡Normas del Team Rocket!$",,HnS adapted
+Route15_Text_ErnestPostBattle,Life's too short.\nIt's cool to live as an outlaw.\lTeam Rocket RULES!$,"¡Solo se vive una vez, y yo vivo\ncomo un forajido!\l¡Normas del Team Rocket!$",,HnS adapted
 Route15_Text_AlexIntro,"Fork over all your cash when you\nlose to me, kid!$","¡Suelta todo tu dinero si pierdes\ncontra mí, chaval!$",,HnS
 Route15_Text_AlexDefeat,That can't be true!$,¡No puede ser!$,,HnS
 Route15_Text_AlexPostBattle,I was just joking about the money.\nDon't take me all serious.$,"¡Oye, que lo del dinero era broma!\n¡No me hagas caso!$",,HnS
@@ -31,7 +31,7 @@ Route15_Text_YazminDefeat,I was too impatient!$,¡Estaba demasiado impaciente!$,
 Route15_Text_YazminPostBattle,I'll go train with weaker people.$,¡Me entrenaré con gente más débil!$,,HnS
 Route15_Text_RouteSign,Route 15\nWest to Fuchsia City$,"Ruta 15:\nCiudad Fucsia, al oeste$",,HnS adapted
 Route15_Text_MyaIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're perfect.\nHelp me train my little brother?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Justo lo que buscaba.\n¿Me ayudas a entrenar a mi hermano?$,,SE
-Route15_Text_MyaDefeat,"Mya: Ron, you have to focus!\nConcentrate on what you're doing!$","Mya: ¡Ron, tienes que centrarte!\n¡Concéntrate en lo que haces!$",,SE
+Route15_Text_MyaDefeat,"Mya: Ron, you have to focus!\nConcentrate on what you're doing!$","{TEXT_COLORS RED LIGHT_RED WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ron, tienes que centrarte!\n¡Concéntrate en lo que haces!$",,SE
 Route15_Text_MyaPostBattle,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, we'll turn it up.\nI'll add to our training menu!$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vale, subiremos el ritmo.\n¡Añadiré más entrenamiento!$",,SE
 Route15_Text_MyaNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you want to challenge us?\nYou'll need two Pokémon, though.$",{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Quieres desafiarnos?\nAunque necesitarás dos Pokémon.$,,SE
 Route15_Text_RonIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My sister gets scary when we\nlose.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi hermana da miedo cuando\nperdemos.$,,SE

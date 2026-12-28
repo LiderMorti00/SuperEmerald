@@ -1,7 +1,7 @@
 key,en,es,status,notes
-Text_WantToCut,This tree looks like it can be\nCUT down!\pWould you like to CUT it?$,Parece que puedes Cortar este árbol.\p¿Usas Corte?$,,PBH adapted
+Text_WantToCut,This tree looks like it can be\nCUT down!\pWould you like to CUT it?$,Parece que se puede cortar este árbol.\p¿Usas Corte?$,,PBH adapted
 Text_MonUsedFieldMove,{STR_VAR_1} used {STR_VAR_2}!$,{STR_VAR_1} usó {STR_VAR_2}.$,,PBH
-Text_CantCut,This tree looks like it can be\nCUT down!$,Parece que puedes Cortar este árbol.$,,PBH adapted
+Text_CantCut,This tree looks like it can be\nCUT down!$,Parece que se puede cortar este árbol.$,,PBH adapted
 Text_WantToSmash,This rock appears to be breakable.\nWould you like to use ROCK SMASH?$,Parece que se puede romper esta roca.\n¿Usas Golpe Roca?$,,PBH adapted
 Text_CantSmash,"It's a rugged rock, but a Pokémon\nmay be able to smash it.$","Es una roca muy dura, pero un\nPokémon podría hacerla añicos.$",,PBH adapted
 Text_WantToStrength,"It's a big boulder, but a Pokémon\nmay be able to push it aside.\pWould you like to use STRENGTH?$","Es una roca enorme, pero un\nPokémon podría moverla.\p¿Usas Fuerza?$",,PBH adapted

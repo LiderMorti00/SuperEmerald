@@ -10,9 +10,9 @@ sText_WasMade, was made!, preparado.,,HnS
 sText_CommunicationStandby,Communication standby…,Esperando conexión…,,PBH adapted
 sText_WouldLikeToBlendAnotherBerry,Would you like to blend another BERRY?,¿Quieres echar otra Baya?,,HnS adapted
 sText_RunOutOfBerriesForBlending,You've run out of BERRIES for\nblending in the BERRY BLENDER.\p,Te has quedado sin Bayas\npara echar en la Licuabayas.\p,,HnS adapted
-sText_YourPokeblockCaseIsFull,Your {POKEBLOCK} CASE is full.\p,El Tubo de {POKEBLOCK}S está lleno.\p,,HnS adapted
+sText_YourPokeblockCaseIsFull,Your {POKEBLOCK} CASE is full.\p,El Tubo de Pokécubos está lleno.\p,,HnS adapted
 sText_HasNoBerriesToPut, has no BERRIES to put in\nthe BERRY BLENDER., no tiene Bayas para echar\nen la Licuabayas.,,HnS adapted
-sText_ApostropheSPokeblockCaseIsFull,'s {POKEBLOCK} CASE is full.\p, tiene el Tubo de {POKEBLOCK}S lleno.\p,,HnS adapted
+sText_ApostropheSPokeblockCaseIsFull,'s {POKEBLOCK} CASE is full.\p, tiene el Tubo de Pokécubos lleno.\p,,HnS adapted
 sText_BlendingResults,RESULTS OF BLENDING,RESULTADOS DE LA MEZCLA,,HnS
 sText_SpaceBerry, BERRY, BAYA,,HnS
 sText_Time,Time:,Tiempo:,,HnS

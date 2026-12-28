@@ -29,10 +29,10 @@ StarkMountain_Room2_Text_ChelseyIntro,I'll use my mystifying psychic power to\np
 StarkMountain_Room2_Text_SterlingPost,Is my sense of premonition nothing to\nwrite home about?$,¿Mi sentido de la premonición no es\npara tanto?$,,SE
 StarkMountain_Room2_Text_SterlingDefeat,There's nothing wonderful about this!$,¡Esto no tiene nada de maravilloso!$,,SE
 StarkMountain_Room2_Text_SterlingIntro,I had a revelation this morning.\pI knew that I would have a wonderful\nencounter here today.$,Esta mañana tuve una revelación.\pSabía que hoy tendría un encuentro\nmaravilloso aquí.$,,SE
-StarkMountain_Room2_Text_KrystalPost,The HM FLY isn't useful inside caves.\nIt's such a shame.$,La MO VUELO no sirve dentro de las\ncuevas. Es una pena.$,,SE
+StarkMountain_Room2_Text_KrystalPost,The HM FLY isn't useful inside caves.\nIt's such a shame.$,La MO Vuelo no sirve dentro de las\ncuevas. Es una pena.$,,SE
 StarkMountain_Room2_Text_KrystalDefeat,We failed to get off the ground…$,No hemos conseguido despegar…$,,SE
 StarkMountain_Room2_Text_KrystalIntro,"With one mighty flap, my birds blow\naway the embers of aggression!$","¡Con un poderoso aleteo, mis pájaros\napagan las brasas de la agresividad!$",,SE
-StarkMountain_Room2_Text_RayPost,"Even though my team could break bricks\nand shatter boulders, they\pfailed to dent your spirits!$","Aunque mi equipo podía romper ladrillos\ny hacer añicos rocas,\pno ha conseguido mellar tu ánimo.$",,SE
+StarkMountain_Room2_Text_RayPost,"Even though my team could break bricks\nand shatter boulders, they\pfailed to dent your spirits!$","Aunque mi equipo podía romper ladrillos\ny hacer añicos rocas, no ha conseguido\lmellar tu ánimo.$",,SE
 StarkMountain_Room2_Text_RayDefeat,We weren't up to the task!$,¡No hemos estado a la altura!$,,SE
 StarkMountain_Room2_Text_RayIntro,My Pokémon can destroy anything. And\nyou think you can win?!$,Mis Pokémon pueden destruir cualquier\ncosa. ¿Y crees que puedes ganar?$,,SE
 StarkMountain_Room2_Text_AbelPost,The Pokémon you'll meet here won't\nmake it easy for you to move onward.$,Los Pokémon que encuentres aquí no te\nlo pondrán fácil para avanzar.$,,SE
@@ -41,7 +41,7 @@ StarkMountain_Room2_Text_AbelIntro,The trainers and Pokémon that gather\nhere a
 StarkMountain_Room2_Text_MoniquePost,We came completely unprepared for this\nlittle adventure…$,Vinimos sin ninguna preparación a esta\npequeña aventura…$,,SE
 StarkMountain_Room2_Text_MoniqueDefeat,Aww… I'm out of useful items!$,Jo… ¡Me he quedado sin objetos útiles!$,,SE
 StarkMountain_Room2_Text_MoniqueIntro,We're all good to go! We just have to\nbattle now!$,¡Estamos listos! ¡Ahora solo queda\nluchar!$,,SE
-StarkMountain_Room2_Text_HarlanPost,"You may find it odd, but the stink of\nsulfur from the volcanic gas\pis what draws me here.$","Puede que te parezca raro, pero el\nolor a azufre del gas volcánico\pes lo que me atrae aquí.$",,SE
+StarkMountain_Room2_Text_HarlanPost,"You may find it odd, but the stink of\nsulfur from the volcanic gas\pis what draws me here.$","Puede que te parezca raro, pero el olor\na azufre del gas volcánico es lo que me\latrae aquí.$",,SE
 StarkMountain_Room2_Text_HarlanDefeat,You've earned the right to be here.\nBoth you and your Pokémon.$,Te has ganado el derecho a estar aquí.\nTus Pokémon y tú.$,,SE
 StarkMountain_Room2_Text_HarlanIntro,What do you expect to achieve here?\nI'll be the one to make that call!$,¿Qué esperas conseguir aquí?\n¡Eso lo decidiré yo!$,,SE
 StarkMountain_Room2_Text_KennyPost,The mythical Pokémon that sleeps deep\nin a volcano…\pCould it be a dragon Pokémon?$,El Pokémon mítico que duerme en lo\nhondo de un volcán…\p¿Será un Pokémon dragón?$,,SE

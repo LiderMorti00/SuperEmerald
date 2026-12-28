@@ -71,7 +71,7 @@ key,en,es,status,notes
 [ITEM_MAX_REVIVE].description,Revives a fainted\nPokémon with all\nits HP.,Revive a un Pokémon\ndebilitado con todos\nsus PS.,,PBH adapted
 [ITEM_FRESH_WATER].name,Fresh Water,Agua Fresca,,PBH
 [ITEM_FRESH_WATER].description,A mineral water\nthat restores HP\nby 30 points.,Agua mineral que\nrestaura 30 PS.,,SE
-[ITEM_SODA_POP].name,Soda Pop,Soda,,PBH
+[ITEM_SODA_POP].name,Soda Pop,Refresco,,PBH
 [ITEM_SODA_POP].description,A fizzy soda drink\nthat restores HP\nby 50 points.,Refresco con gas\nque restaura\n50 PS.,,SE
 [ITEM_LEMONADE].name,Lemonade,Limonada,,PBH
 [ITEM_LEMONADE].description,A very sweet drink\nthat restores HP\nby 70 points.,Bebida muy dulce\nque restaura\n70 PS.,,SE
@@ -1570,7 +1570,7 @@ key,en,es,status,notes
 [ITEM_FAME_CHECKER].name,Fame Checker,Memorín,,PBH
 [ITEM_FAME_CHECKER].description,Stores information\non famous people\nfor instant recall.,Guarda datos sobre\npersonas famosas\npara consultarlos.,,PBH
 [ITEM_TEACHY_TV].name,Teachy TV,Poké Tele,,PBH
-[ITEM_TEACHY_TV].description,A TV set tuned to\nan advice program\nfor Trainers.,Tele con un programa\nde consejos para\nENTRENADORES.,,PBH
+[ITEM_TEACHY_TV].description,A TV set tuned to\nan advice program\nfor Trainers.,Tele con un programa\nde consejos para\nEntrenadores.,,PBH
 [ITEM_SS_TICKET].name,S.S. Ticket,Ticket del Barco,,PBH
 [ITEM_SS_TICKET].description,The ticket required\nfor sailing on a\nferry.,El ticket necesario\npara navegar en un\nferry.,,PBH
 [ITEM_EON_TICKET].name,Eon Ticket,Ticket Eón,,PBH
@@ -1582,7 +1582,7 @@ key,en,es,status,notes
 [ITEM_OLD_SEA_MAP].name,Old Sea Map,Mapa Viejo,,PBH
 [ITEM_OLD_SEA_MAP].description,A faded sea chart\nthat shows the way\nto a certain island.,Carta náutica vieja\nque indica el camino\na cierta isla.,,PBH
 [ITEM_LETTER].name,Letter,Carta a Máximo,,PBH
-[ITEM_LETTER].description,A letter to Steven\nfrom the President\nof the Devon Corp.,Una carta de Máximo\ndel Presidente de\nDevon S.a.,,PBH adapted
+[ITEM_LETTER].description,A letter to Steven\nfrom the President\nof the Devon Corp.,Una carta de Máximo\ndel Presidente de\nDevon S. A.,,PBH adapted
 [ITEM_DEVON_PARTS].name,Devon Parts,Piezas Devon,,PBH
 [ITEM_DEVON_PARTS].description,A package that\ncontains Devon's\nmachine parts.,Paquete con piezas\nde una máquina de\nDevon.,,PBH
 [ITEM_GO_GOGGLES].name,Go-Goggles,Gafas Aislantes,,PBH
@@ -1627,10 +1627,10 @@ key,en,es,status,notes
 [ITEM_SILPH_SCOPE].description,Silph Co's scope\nmakes unseeable\nPokémon visible.,Hace que los Pokémon\ninvisibles sean\nvisibles.,,PBH adapted
 [ITEM_TRI_PASS].name,Tri-Pass,Tri-ticket,,PBH
 [ITEM_TRI_PASS].pluralName,Tri-Passes,Tri-ticketes,,
-[ITEM_TRI_PASS].description,"A pass for ferries\nbetween One, Two,\nand Three Island.","Billete de ferri\npara las Islas Prima,\nSecunda y Tera.",,PBH
+[ITEM_TRI_PASS].description,"A pass for ferries\nbetween One, Two,\nand Three Island.","Billete de ferry\npara las Islas Prima,\nSecunda y Tera.",,PBH
 [ITEM_RAINBOW_PASS].name,Rainbow Pass,Iris-ticket,,PBH
 [ITEM_RAINBOW_PASS].pluralName,Rainbow Passes,Iris-ticketes,,
-[ITEM_RAINBOW_PASS].description,For ferries serving\nVermilion and the\nSevii Islands.,Para los ferris que\nvan a Ciudad Carmín\ny Archi7.,,PBH
+[ITEM_RAINBOW_PASS].description,For ferries serving\nVermilion and the\nSevii Islands.,Para los ferrys que\nvan a Ciudad Carmín\ny Archi7.,,PBH
 [ITEM_TEA].name,Tea,Té,,PBH
 [ITEM_TEA].description,A thirst-quenching\ntea prepared by an\nold lady.,Un té que quita la\nsed preparado por\nuna anciana.,,PBH
 [ITEM_RUBY].name,Ruby,Rubí,,PBH
@@ -1760,11 +1760,11 @@ key,en,es,status,notes
 [ITEM_CANALAVE_TICKET].name,Canalave Ticket,Ticket Canal,,SE
 [ITEM_CANALAVE_TICKET].description,A ticket for the\nship's voyage to\nCanalave City.,Billete del barco\npara viajar a\nCiudad Canal.,,SE
 [ITEM_COUPON_1].name,Coupon 1,Cupón 1,,SE
-[ITEM_COUPON_1].description,A coupon from the\nPOKéNAV campaign.\nCollect all three!,Cupón de la campaña\ndel POKéNAV. ¡Reúne\nlos tres!,,SE
+[ITEM_COUPON_1].description,A coupon from the\nPOKéNAV campaign.\nCollect all three!,Cupón de la campaña\ndel PokéNav. ¡Reúne\nlos tres!,,SE
 [ITEM_COUPON_2].name,Coupon 2,Cupón 2,,SE
 [ITEM_COUPON_3].name,Coupon 3,Cupón 3,,SE
 [ITEM_SECRET_POTION].name,SecretPotion,Poción Secreta,,HnS adapted
-[ITEM_SECRET_POTION].description,A rare medicine\nmade at the\nPokémon CENTER.,Medicina rara\nhecha en el\nCENTRO POKéMON.,,SE
+[ITEM_SECRET_POTION].description,A rare medicine\nmade at the\nPokémon CENTER.,Medicina rara\nhecha en el\nCentro Pokémon.,,SE
 [ITEM_LUNAR_WING].name,Lunar Wing,Pluma Lunar,,SE
 [ITEM_LUNAR_WING].description,A feather that\nglows like the moon.\nWards off dreams.,Pluma que brilla como\nla luna. Ahuyenta las\npesadillas.,,SE
 [ITEM_SUITE_KEY].name,Suite Key,Llave Suite,,SE

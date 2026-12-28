@@ -22,10 +22,10 @@ BattlePyramid_Text_ExitHintUp5,The exit?\nIt's that {UP_ARROW} way.$,"¿La salid
 BattlePyramid_Text_ExitHintLeft5,The exit?\nIt's that {LEFT_ARROW} way.$,"¿La salida, dices?\nPor ahí: {LEFT_ARROW}.$",,PBH
 BattlePyramid_Text_ExitHintRight5,The exit?\nIt's that {RIGHT_ARROW} way.$,"¿La salida, dices?\nPor ahí: {RIGHT_ARROW}.$",,PBH
 BattlePyramid_Text_ExitHintDown5,The exit?\nIt's that {DOWN_ARROW} way.$,"¿La salida, dices?\nPor ahí: {DOWN_ARROW}.$",,PBH
-BattlePyramid_Text_ExitHintUp6,The exit happens to be in\nthe {UP_ARROW} direction.$,La salida resulta que está \nen la dirección: {UP_ARROW}.$,,PBH
-BattlePyramid_Text_ExitHintLeft6,The exit happens to be in\nthe {LEFT_ARROW} direction.$,La salida resulta que está \nen la dirección: {LEFT_ARROW}.$,,PBH
-BattlePyramid_Text_ExitHintRight6,The exit happens to be in\nthe {RIGHT_ARROW} direction.$,La salida resulta que está \nen la dirección: {RIGHT_ARROW}.$,,PBH
-BattlePyramid_Text_ExitHintDown6,The exit happens to be in\nthe {DOWN_ARROW} direction.$,La salida resulta que está \nen la dirección: {DOWN_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintUp6,The exit happens to be in\nthe {UP_ARROW} direction.$,La salida resulta que está\nen la dirección: {UP_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintLeft6,The exit happens to be in\nthe {LEFT_ARROW} direction.$,La salida resulta que está\nen la dirección: {LEFT_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintRight6,The exit happens to be in\nthe {RIGHT_ARROW} direction.$,La salida resulta que está\nen la dirección: {RIGHT_ARROW}.$,,PBH
+BattlePyramid_Text_ExitHintDown6,The exit happens to be in\nthe {DOWN_ARROW} direction.$,La salida resulta que está\nen la dirección: {DOWN_ARROW}.$,,PBH
 BattlePyramid_Text_EightItemsRemaining1,Are you looking for items?\pThere are eight items left to\nbe found.$,¿Buscas objetos?\pPues todavía te quedan 8 por aquí.$,,PBH
 BattlePyramid_Text_SevenItemsRemaining1,Are you looking for items?\pThere are seven items left to\nbe found.$,¿Buscas objetos?\pPues todavía te quedan 7 por aquí.$,,PBH
 BattlePyramid_Text_SixItemsRemaining1,Are you looking for items?\pThere are six items left to\nbe found.$,¿Buscas objetos?\pPues todavía te quedan 6 por aquí.$,,PBH
@@ -42,7 +42,7 @@ BattlePyramid_Text_FiveItemsRemaining2,"Because you won, I'll tell you\na little
 BattlePyramid_Text_FourItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere are four items left\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pHay 4 objetos más desperdigados\npor aquí.$",,PBH
 BattlePyramid_Text_ThreeItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere are three items left\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pHay 3 objetos más desperdigados\npor aquí.$",,PBH
 BattlePyramid_Text_TwoItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere are two items left\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pHay 2 objetos más desperdigados\npor aquí.$",,PBH
-BattlePyramid_Text_OneItemRemaining2,"Because you won, I'll tell you\na little secret!\pThere is just one item\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pSólo queda 1 objeto más por aquí.$",,PBH
+BattlePyramid_Text_OneItemRemaining2,"Because you won, I'll tell you\na little secret!\pThere is just one item\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pSolo queda 1 objeto más por aquí.$",,PBH
 BattlePyramid_Text_ZeroItemsRemaining2,"Because you won, I'll tell you\na little secret!\pThere isn't anything left\nlying around here.$","Ya que has ganado,\n¡te contaré un secreto!\pYa no queda ningún objeto más por aquí.$",,PBH
 BattlePyramid_Text_EightItemsRemaining3,How's your stock of items holding up?\pI reckon there are eight items left\nwaiting to be found on this floor.$,¿Cómo vas de objetos?\pPues todavía quedan 8 en este nivel.$,,PBH
 BattlePyramid_Text_SevenItemsRemaining3,How's your stock of items holding up?\pI reckon there are seven items left\nwaiting to be found on this floor.$,¿Cómo vas de objetos?\pPues todavía quedan 7 en este nivel.$,,PBH

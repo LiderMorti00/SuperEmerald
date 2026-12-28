@@ -5,14 +5,14 @@ Route210_South_Text_FabianIntro,I am one of the Ninja Trio! Being\ndiscovered me
 Route210_South_Text_BrennanPost,"While I hid in the tall grass, I sensed\nPokémon all around me!\pFurtive sounds of movement… Stifled\ncries… I heard them!$","Mientras me escondía en la hierba alta,\n¡noté Pokémon a mi alrededor!\pRuidos furtivos… Gritos ahogados…\n¡Los oí!$",,SE
 Route210_South_Text_TeriTiaPost,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Our mommy is a twin, too.$",{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nuestra mamá también es gemela.$,,SE
 Route210_South_Text_TeriTiaNotEnough,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We want to battle with lots of\nPokémon.$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Queremos luchar con muchos\nPokémon.$,,SE
-Route210_South_Text_TeriTiaDefeat,"Teri: We tried really hard together,\nbut we lost anyway.$","Teri: Nos esforzamos mucho juntas, pero\naun así perdimos.$",,SE
+Route210_South_Text_TeriTiaDefeat,"Teri: We tried really hard together,\nbut we lost anyway.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nos esforzamos mucho juntas, pero\naun así perdimos.$",,SE
 Route210_South_Text_TeriTiaIntro,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yay! We're gonna battle with lots\nof Pokémon!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Teri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Bien! ¡Vamos a luchar con\nmuchos Pokémon!$,,SE
 Route210_South_Text_BrucePost,"A Pokémon TRAINER's good at finding\nstuff, I guess.$",Supongo que quien entrena Pokémon\nencuentra bien las cosas.$,,SE
 Route210_South_Text_BruceIntro,"I am one of the Ninja Trio! Being\ndiscovered means I must battle!\pBut how did you discover me? Don't\ntell me you're a ninja, too!$","¡Soy del Trío Ninja! ¡Si me descubren,\ndebo luchar!\p¿Pero cómo me has descubierto? ¡No me\ndigas que también eres ninja!$",,SE
 Route210_South_Text_WyattPost,I wish I could just run from all this…\nJust joking.$,Ojalá pudiera huir de todo esto…\nEs broma.$,,SE
 Route210_South_Text_WyattDefeat,"…Oh, serious woe. I wasn't prepared\nemotionally for this.$","…Oh, qué penita. No estaba preparado\nemocionalmente para esto.$",,SE
 Route210_South_Text_WyattIntro,I'm warmed up and limber. I'm OK to\nbattle!$,He calentado y estoy suelto. ¡Puedo\nluchar!$,,SE
-Route210_South_Text_KahlilPost,The Veilstone Department Store is\npretty impressive!\pDid you know they even sell POKéBLOCKS?$,¡El Centro Comercial de Rocavelo es\nimpresionante!\p¿Sabías que incluso venden POKéCUBOS?$,,SE
+Route210_South_Text_KahlilPost,The Veilstone Department Store is\npretty impressive!\pDid you know they even sell POKéBLOCKS?$,¡El Centro Comercial de Rocavelo es\nimpresionante!\p¿Sabías que incluso venden Pokécubos?$,,SE
 Route210_South_Text_KahlilDefeat,"Hey, hey, did you take a good look?$","Eh, eh, ¿lo has visto bien?$",,SE
 Route210_South_Text_KahlilIntro,"Hey, check this out! Look at the\nluster of my Pokémon's fur!$","¡Eh, mira esto! ¡Mira el brillo del pelaje\nde mi Pokémon!$",,SE
 Route210_South_Text_AmberPost,"The best way to raise Pokémon?\p…Hmm, when it comes right down to it,\nisn't it all about love?$","¿La mejor forma de criar Pokémon?\p…Mmm, en el fondo, ¿no se trata todo de\ncariño?$",,SE
@@ -27,4 +27,4 @@ Route210_South_Text_MarcoDefeat,Hahahah! Your Pokémon sure can be\ncounted on!$
 Route210_South_Text_MarcoIntro,My Pokémon toughened up while working\non the ranch.\pI'm right proud of them!$,Mis Pokémon se fortalecieron\ntrabajando en el rancho.\p¡Estoy muy orgulloso de ellos!$,,SE
 Route210_South_EventScript_SNPtACETRAINERF_Text,"If they had to keep flying forever,\nbird Pokémon would eventually crash.$","Si tuvieran que volar para siempre, los\nPokémon pájaro acabarían\lestrellándose.$",,SE
 Route210_South_Text_PtSign1,Rt. 210 Solaceon Town$,Ruta 210 Pueblo Sosiego$,,SE
-Route210_South_Text_PtSign2,Café Cabin Freshly Squeezed Milk$,Café Cabaña: Leche recién ordeñada$,,SE
+Route210_South_Text_PtSign2,Café Cabin Freshly Squeezed Milk$,Café Cabaña\nLeche recién ordeñada$,,SE

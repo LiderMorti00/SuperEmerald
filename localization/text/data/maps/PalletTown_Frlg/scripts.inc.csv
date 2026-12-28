@@ -3,7 +3,7 @@ PalletTown_Text_OakDontGoOut,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS
 PalletTown_Text_OakGrassUnsafeNeedMon,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's unsafe!\nWild Pokémon live in tall grass!\pYou need your own Pokémon for\nyour protection.\pI know!\nHere, come with me!$",{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Es peligroso!\n¡En la hierba alta viven Pokémon\lsalvajes!\pNecesitas tu propio Pokémon para\nprotegerte.\p¡Ya sé!\n¡Ven conmigo!$,,SE
 PalletTown_Text_RaisingMonsToo,"I'm raising Pokémon, too.\pWhen they get strong, they can\nprotect me.$","Yo también estoy criando Pokémon.\pCuando sean fuertes, podrán\nprotegerme.$",,SE
 PalletTown_Text_CanStoreItemsAndMonsInPC,Technology is incredible!\pYou can now store and recall items\nand Pokémon as data via PC.$,¡La tecnología es increíble!\pAhora puedes guardar y sacar objetos\ny Pokémon como datos en el PC.$,,SE
-PalletTown_Text_OakPokemonResearchLab,Oak Pokémon RESEARCH LAB$,LABORATORIO DE INVESTIGACIÓN POKéMON\nde Oak$,,SE
+PalletTown_Text_OakPokemonResearchLab,Oak Pokémon RESEARCH LAB$,Laboratorio de investigación Pokémon\nde Oak$,,SE
 PalletTown_Text_PlayersHouse,Red's house$,Casa de Rojo$,,SE
 PalletTown_Text_RivalsHouse,Blue and Daisy's house$,Casa de Azul y Daisy$,,SE
 PalletTown_Text_TownSign,Pallet Town\nShades of your journey await!$,Pueblo Paleta\n¡Te esperan los matices de tu viaje!$,,SE
@@ -14,7 +14,7 @@ PalletTown_Text_OakYouEnjoyingTraveling,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:
 PalletTown_Text_HmmIsThatRight,Hmm…\nIs that right…$,"Mmm…\n¿Ah, sí…?$",,SE
 PalletTown_Text_OhLookLook,"Oh!\nLook, look!$","¡Oh!\n¡Mira, mira!$",,SE
 PalletTown_Text_ReadItReadIt,"Read it, read it!$","¡Léelo, léelo!$",,SE
-PalletTown_Text_PressStartToOpenMenu,Trainer TIPS\pPress START to open the MENU!$,CONSEJOS PARA ENTRENADORES\p¡Pulsa START para abrir el MENÚ!$,,SE
+PalletTown_Text_PressStartToOpenMenu,Trainer TIPS\pPress START to open the MENU!$,CONSEJOS PARA ENTRENADORES\p¡Pulsa START para abrir el menú!$,,SE
 PalletTown_Text_SignsAreUsefulArentThey,"Signs are useful, aren't they?$","Los carteles son útiles, ¿verdad?$",,SE
-PalletTown_Text_LookCopiedTrainerTipsSign,"Look, look!\pI copied what it said on one of\nthose TRAINER TIPS signs!$","¡Mira, mira!\p¡He copiado lo que ponía en uno de esos\ncarteles de CONSEJOS PARA\lENTRENADORES!$",,SE
-PalletTown_Text_PressStartToOpenMenuCopy,Trainer TIPS!\pPress START to open the MENU!$,¡CONSEJOS PARA ENTRENADORES!\p¡Pulsa START para abrir el MENÚ!$,,SE
+PalletTown_Text_LookCopiedTrainerTipsSign,"Look, look!\pI copied what it said on one of\nthose TRAINER TIPS signs!$","¡Mira, mira!\p¡He copiado lo que ponía en uno de esos\ncarteles de Consejos para\lEntrenadores!$",,SE
+PalletTown_Text_PressStartToOpenMenuCopy,Trainer TIPS!\pPress START to open the MENU!$,¡CONSEJOS PARA ENTRENADORES!\p¡Pulsa START para abrir el menú!$,,SE

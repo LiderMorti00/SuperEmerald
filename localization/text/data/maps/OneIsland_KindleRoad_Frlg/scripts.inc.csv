@@ -10,7 +10,7 @@ OneIsland_KindleRoad_Text_FinnDefeat,"Well, aren't you tough?$","Vaya, ¿qué fu
 OneIsland_KindleRoad_Text_FinnPostBattle,The sky is immense around these\nparts.$,Por aquí el cielo es inmenso.$,,SE
 OneIsland_KindleRoad_Text_GarrettIntro,"I took a break from swimming,\nonly to have you challenge me?$","Me tomo un descanso de nadar, ¿y\nvienes a retarme?$",,SE
 OneIsland_KindleRoad_Text_GarrettDefeat,"Hey, what the…\nYou're good, you!$","Eh, pero qué…\n¡Qué bien lo haces!$",,SE
-OneIsland_KindleRoad_Text_GarrettPostBattle,"Instead of using SURF all the time,\nyou should swim some.$","En vez de usar SURF todo el rato,\ndeberías nadar un poco.$",,SE
+OneIsland_KindleRoad_Text_GarrettPostBattle,"Instead of using SURF all the time,\nyou should swim some.$","En vez de usar Surf todo el rato,\ndeberías nadar un poco.$",,SE
 OneIsland_KindleRoad_Text_TommyIntro,Wait! Wait a second!\nI think I've hooked a big one!$,¡Espera! ¡Espera un momento!\n¡Creo que ha picado uno gordo!$,,SE
 OneIsland_KindleRoad_Text_TommyDefeat,I've lost it all again…$,Lo he vuelto a perder todo…$,,SE
 OneIsland_KindleRoad_Text_TommyPostBattle,"Not only did I lose, the big one\ngot away from me, too!$","¡No solo he perdido, también se me ha\nescapado el gordo!$",,SE
@@ -37,7 +37,7 @@ OneIsland_KindleRoad_Text_KiaDefeat,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT
 OneIsland_KindleRoad_Text_KiaPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How could there be anyone\nbetter than my big brother?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cómo puede haber alguien\nmejor que mi hermano mayor?$,,SE
 OneIsland_KindleRoad_Text_KiaNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to battle with\nus, you have to bring at least two\lPokémon with you.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si quieres luchar con\nnosotros, tienes que traer al menos\ldos Pokémon.$",,SE
 OneIsland_KindleRoad_Text_MikIntro,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Together with Kia, I'm afraid\nof nothing!$",{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Con Kia a mi lado no temo\na nada!$,,SE
-OneIsland_KindleRoad_Text_MikDefeat,Mik: Whoa!\nThat's too much!$,Mik: ¡Hala!\n¡Eso es demasiado!$,,SE
+OneIsland_KindleRoad_Text_MikDefeat,Mik: Whoa!\nThat's too much!$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hala!\n¡Eso es demasiado!$,,SE
 OneIsland_KindleRoad_Text_MikPostBattle,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How could my combination\nwith Kia fail?$,{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cómo ha podido fallar mi\ncombinación con Kia?$,,SE
 OneIsland_KindleRoad_Text_MikNotEnoughMons,"{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, do you want to battle\nwith us two?\pBring two or more Pokémon with\nyou, then.$","{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eh, ¿quieres luchar contra\nnosotros dos?\pEntonces trae dos o más Pokémon.$",,SE
 OneIsland_KindleRoad_Text_RouteSign,This is Kindle Road.\pGo straight for Mt. Ember.$,Este es el Camino Candente.\pSigue recto hasta el Monte Ascuas.$,,SE

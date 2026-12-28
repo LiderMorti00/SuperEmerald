@@ -5,7 +5,7 @@ Route12_Text_NedIntro,Yeah!\nI got a bite here!$,¡Sí!\n¡Ha picado algo!$,,HnS
 Route12_Text_NedDefeat,Tch!\nJust a small fry…$,¡Bah!\nSolo un pececillo…$,,HnS
 Route12_Text_NedPostBattle,Hang on!\nMy line's snagged!$,¡Alto!\n¡Mi sedal está enganchado!$,,HnS
 Route12_Text_ChipIntro,Be patient.\nFishing is a waiting game.$,¡Ten paciencia!\n¡Pescar requiere tiempo!$,,HnS
-Route12_Text_ChipDefeat,That one got away!$,¡Ése se escapó!$,,HnS
+Route12_Text_ChipDefeat,That one got away!$,¡Ese se escapó!$,,HnS
 Route12_Text_ChipPostBattle,"With a better Rod, I could catch\nbetter Pokémon…$",¡Con una Caña mejor podría pescar\nmejores Pokémon!$,,HnS adapted
 Route12_Text_JustinIntro,I'm searching for a MOON STONE.\nHave you found one?$,¿Has encontrado una Piedra Lunar?$,,HnS adapted
 Route12_Text_JustinDefeat,Oww!$,¡Auuuu!$,,HnS

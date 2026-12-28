@@ -1,11 +1,11 @@
 key,en,es,status,notes
 Route223_Text_WesleyPost,It's OK. Just let me float away like\ndriftwood…$,No pasa nada. Déjame flotar a la deriva\ncomo un tronco…$,,SE
 Route223_Text_WesleyDefeat,Blblblblugh…$,Blblblblub…$,,SE
-Route223_Text_WesleyIntro,I've decided! I'm off to the Pokémon\nLEAGUE if I win!$,"¡Lo he decidido! ¡Si gano, me voy a la\nLIGA Pokémon!$",,SE
+Route223_Text_WesleyIntro,I've decided! I'm off to the Pokémon\nLEAGUE if I win!$,"¡Lo he decidido! ¡Si gano, me voy a la\nLiga Pokémon!$",,SE
 Route223_Text_RicardoPost,But you can be sure that there will be\nbigger challenges in front of you.\pGo! Go as far as you can! You alone can\nbroaden your horizons.$,Pero ten por seguro que te esperan\nretos mayores.\p¡Adelante! ¡Llega tan lejos como\npuedas! Solo tú puedes ampliar tus\lhorizontes.$,,SE
 Route223_Text_RicardoDefeat,You've got the upper hand on me.$,Me llevas ventaja.$,,SE
 Route223_Text_RicardoIntro,"It might not look like it, but I'm\ntraveling now.$","Puede que no lo parezca, pero ahora\nmismo estoy de viaje.$",,SE
-Route223_Text_FranciscoPost,What? You've got that many gym\nbadges? No wonder you're so tough…$,¿Qué? ¿Tienes tantas medallas? No me\nextraña que seas tan fuerte…$,,SE
+Route223_Text_FranciscoPost,What? You've got that many gym\nbadges? No wonder you're so tough…$,¿Qué? ¿Tienes tantas Medallas? No me\nextraña que seas tan fuerte…$,,SE
 Route223_Text_FranciscoDefeat,The world is so harsh…$,El mundo es tan duro…$,,SE
 Route223_Text_FranciscoIntro,The sea around these parts is harsh.\nAs am I!$,El mar de esta zona es duro. ¡Igual que\nyo!$,,SE
 Route223_Text_ColtonPost,What is the sea like in places like the\nKanto and Hoenn regions?$,¿Cómo será el mar en sitios como las\nregiones de Kanto y Hoenn?$,,SE
@@ -19,7 +19,7 @@ Route223_Text_OscarDefeat,"Master Wake… I mean, Crasher Wake,\nsorry!$","Maest
 Route223_Text_OscarIntro,"I train at a Pokémon gym, too.\pDon't think you're going to win easily!$",Yo también entreno en un Gimnasio\nPokémon.\p¡No creas que ganarás fácilmente!$,,SE
 Route223_Text_MirandaPost,"Losing won't make me quit. I mean, this\nis my dream!\pThe Pokémon League isn't going\nanywhere, either.$",Perder no hará que lo deje. ¡Es mi sueño!\pY la Liga Pokémon no se va a ir a\nninguna parte.$,,SE
 Route223_Text_MirandaDefeat,Th-this is so hard…$,E-esto es tan difícil…$,,SE
-Route223_Text_MirandaIntro,"I'm determined to go to the Pokémon\nLEAGUE, no matter how hard it is.$","Estoy decidido a ir a la LIGA Pokémon,\npor difícil que sea.$",,SE
+Route223_Text_MirandaIntro,"I'm determined to go to the Pokémon\nLEAGUE, no matter how hard it is.$","Estoy decidido a ir a la Liga Pokémon,\npor difícil que sea.$",,SE
 Route223_Text_AubreePost,"When I'm in my bikini, I'm at a loss\nabout where to carry my Poké Balls!$","¡Cuando llevo biquini, no sé dónde\nllevar las Poké Balls!$",,SE
 Route223_Text_AubreeDefeat,"Was I multitasking too much, battling\nand swimming at the same time?$","¿Hacía demasiadas cosas a la vez,\nluchando y nadando al mismo tiempo?$",,SE
 Route223_Text_AubreeIntro,Excuse me for wearing my bikini!$,¡Perdona por llevar biquini!$,,SE
@@ -35,6 +35,6 @@ Route223_Text_CassandraIntro,"Did you know, I was crowned the\nchampion of a swi
 Route223_Text_GabriellePost,"Don't get me wrong, it's not as if I\ndon't like mountain men.\pBut, you know, my most favorite kind\nof guy looks great with Pokémon!$","No me malinterpretes, no es que no me\ngusten los montañeros.\pPero, ¿sabes?, mi tipo de chico favorito\nes el que queda genial con Pokémon.$",,SE
 Route223_Text_GabrielleDefeat,The tide is going out…$,La marea está bajando…$,,SE
 Route223_Text_GabrielleIntro,My favorite kind of guy is someone\nthat looks good out on the open sea!$,¡Mi tipo de chico favorito es el que\nqueda bien en alta mar!$,,SE
-Route223_Text_ZachariahPost,"The way I battle now, well, I can only\nlook at the Pokémon League!\pYou, go on! You go to the Pokémon\nLEAGUE for me, too!$","Tal como lucho ahora, ¡solo puedo\nmirar la Liga Pokémon de lejos!\p¡Tú, adelante! ¡Ve a la LIGA Pokémon\ntambién por mí!$",,SE
+Route223_Text_ZachariahPost,"The way I battle now, well, I can only\nlook at the Pokémon League!\pYou, go on! You go to the Pokémon\nLEAGUE for me, too!$","Tal como lucho ahora, ¡solo puedo\nmirar la Liga Pokémon de lejos!\p¡Tú, adelante! ¡Ve a la Liga Pokémon\ntambién por mí!$",,SE
 Route223_Text_ZachariahDefeat,"I'm shocked… No, really, I am.$","Estoy en shock… No, de verdad.$",,SE
 Route223_Text_ZachariahIntro,I came out here because I wanted to\nsee the Pokémon League for myself.$,Vine aquí porque quería ver la Liga\nPokémon con mis propios ojos.$,,SE
