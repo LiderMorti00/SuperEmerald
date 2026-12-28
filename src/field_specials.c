@@ -6222,3 +6222,15 @@ u16 SE_ChangePikachuCostume(void)
     SE_CompactMoves(mon);
     return 1;
 }
+
+bool32 SE_CanReceiveGenesectDrives(void)
+{
+    static const enum Item drives[] = {ITEM_DOUSE_DRIVE, ITEM_SHOCK_DRIVE, ITEM_BURN_DRIVE, ITEM_CHILL_DRIVE};
+    return CheckBagHasSpaceForItemBundle(drives, ARRAY_COUNT(drives));
+}
+
+bool32 SE_CanReceiveElmMegaStones(void)
+{
+    static const enum Item stones[] = {ITEM_MEGANIUMITE, ITEM_FERALIGITE};
+    return CheckBagHasSpaceForItemBundle(stones, ARRAY_COUNT(stones));
+}

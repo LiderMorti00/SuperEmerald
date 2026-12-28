@@ -356,6 +356,22 @@ u32 GetFreeSpaceForItemInBag(enum Item itemId)
     return BagPocket_GetFreeSpaceForItem(&gBagPockets[id], itemId);
 }
 
+// All items in the bundle are distinct, with one of each in the Items pocket.
+bool32 CheckBagHasSpaceForItemBundle(const enum Item *items, u32 count)
+{
+    u32 emptySlots = 0;
+    for (u32 slot = 0; slot < gBagPockets[POCKET_ITEMS].capacity; slot++)
+        emptySlots += GetBagItemId(POCKET_ITEMS, slot) == ITEM_NONE;
+
+    // Each item sees the same empty slots. Only count items that cannot
+    // be added to an existing stack.
+    u32 neededSlots = 0;
+    for (u32 i = 0; i < count; i++)
+        neededSlots += GetFreeSpaceForItemInBag(items[i]) == emptySlots * MAX_BAG_ITEM_CAPACITY;
+
+    return emptySlots >= neededSlots;
+}
+
 static inline bool32 NONNULL CheckSlotAndUpdateCount(struct BagPocket *pocket, enum Item itemId, u32 pocketPos, u32 *nextPocketPos, u16 *count, u16 *tempPocketSlotQuantities)
 {
     struct ItemSlot tempItem = BagPocket_GetSlotData(pocket, pocketPos);

@@ -36,7 +36,7 @@ SE_EventScript_GenesectScientistAwake::
 
 SE_EventScript_GenesectScientistDrives::
 	msgbox SE_Text_GenesectScientistThanks, MSGBOX_DEFAULT
-	checkitemspace ITEM_DOUSE_DRIVE, 4
+	specialvar VAR_RESULT, SE_CanReceiveGenesectDrives
 	goto_if_eq VAR_RESULT, FALSE, SE_EventScript_GenesectScientistNoRoom
 	giveitem ITEM_DOUSE_DRIVE
 	giveitem ITEM_SHOCK_DRIVE

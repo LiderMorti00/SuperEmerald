@@ -49,9 +49,7 @@ NewBarkTown_Lab_EventScript_ElmRocket::
 @ Super Emerald: Mega Stones for the Johto starters, once per save
 NewBarkTown_Lab_EventScript_ElmMegaStones::
 	msgbox NewBarkTown_Lab_Text_ElmMegaStones, MSGBOX_DEFAULT
-	checkitemspace ITEM_MEGANIUMITE, 1
-	goto_if_eq VAR_RESULT, FALSE, NewBarkTown_Lab_EventScript_ElmMegaStonesNoRoom
-	checkitemspace ITEM_FERALIGITE, 1
+	specialvar VAR_RESULT, SE_CanReceiveElmMegaStones
 	goto_if_eq VAR_RESULT, FALSE, NewBarkTown_Lab_EventScript_ElmMegaStonesNoRoom
 	giveitem ITEM_MEGANIUMITE
 	giveitem ITEM_FERALIGITE
