@@ -276,7 +276,8 @@ bool32 SE_ShouldHideLegend(u16 flagId, mapsec_u16_t mapSection)
     case FLAG_SE_LEG_IRON_CROWN:
     case FLAG_SE_LEG_RAGING_BOLT:
     case FLAG_SE_LEG_GOUGING_FIRE:
-        return FlagGet(flagId) || !FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED);
+        return FlagGet(flagId) || !FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED);    case FLAG_SE_LEG_GENESECT: // Cinnabar Pokémon Lab, after the Kanto League rematch
+        return FlagGet(flagId) || !FlagGet(FLAG_SE_KANTO_CHAMPION);
     }
 
     if (flagId < FLAG_SE_LEGENDS_START || flagId > FLAG_SE_LEGENDS_END)
@@ -309,6 +310,7 @@ void SE_LetLastTalkedLegendReturn(void)
                                                      gSaveBlock1Ptr->location.mapNum,
                                                      gSaveBlock1Ptr->location.mapGroup);
     if ((flagId >= FLAG_SE_LEGENDS_START && flagId <= FLAG_SE_LEGENDS_END)
-     || (flagId >= FLAG_SE_LEG_ARTICUNO_GALAR && flagId <= FLAG_SE_LEG_MOLTRES_GALAR))
+     || (flagId >= FLAG_SE_LEG_ARTICUNO_GALAR && flagId <= FLAG_SE_LEG_MOLTRES_GALAR)
+     || flagId == FLAG_SE_LEG_GENESECT)
         FlagClear(flagId);
 }

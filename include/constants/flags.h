@@ -107,7 +107,7 @@
 #define FLAG_LEGENDARIES_IN_SOOTOPOLIS           0x53
 
 #define FLAG_SE_RECEIVED_COSPLAY_PIKACHU 0x54 // Super Emerald: Cosplay Pikachu from the Lilycove Contest Lobby
-#define FLAG_UNUSED_0x055                    0x55  // Unused Flag
+#define FLAG_SE_LEG_GENESECT 0x55 // Super Emerald: Genesect in the Cinnabar Pokémon Lab, set once caught
 
 #define FLAG_HIDE_CONTEST_POKE_BALL          0x56  // Always set after new game, object it hides is added directly
 #define FLAG_MET_RIVAL_MOM                   0x57
@@ -128,7 +128,7 @@
 #define FLAG_MOSSDEEP_GYM_SWITCH_3           0x66 //
 #define FLAG_MOSSDEEP_GYM_SWITCH_4           0x67 //
 
-#define FLAG_UNUSED_0x068                    0x68  // Unused Flag
+#define FLAG_SE_RECEIVED_GENESECT_DRIVES 0x68 // Super Emerald: the four Drives from the Cinnabar Lab scientist
 
 #define FLAG_OCEANIC_MUSEUM_MET_REPORTER     0x69
 #define FLAG_RECEIVED_HM_STRENGTH            0x6A

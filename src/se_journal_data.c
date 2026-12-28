@@ -547,6 +547,8 @@ static const struct JournalLegend sJournalLegends[] =
         "Follow the water on Route 10\nto the Power Plant."),
     LEGEND(MEWTWO, FLAG_SE_KANTO_CHAMPION, FLAG_FOUGHT_MEWTWO, "KANTO · CERULEAN CAVE",
         "Surf to the cave northwest of\nCerulean City and explore the\nlowest floor."),
+    LEGEND(GENESECT, FLAG_SE_KANTO_CHAMPION, FLAG_SE_LEG_GENESECT, "KANTO · CINNABAR LAB",
+        "After the League rematch, visit the\nPokémon Lab on Cinnabar Island."),
     LEGEND(TAPU_KOKO, FLAG_SE_ZQ_REPORTED, FLAG_SE_LEG_TAPU_KOKO, "SEVII · KINDLE ROAD",
         "After Burnet's report, look along\nKindle Road on One Island."),
     LEGEND(TAPU_FINI, FLAG_SE_ZQ_REPORTED, FLAG_SE_LEG_TAPU_FINI, "SEVII · TREASURE BEACH",
@@ -635,6 +637,7 @@ static const u16 sLegendsKanto[] = {
     SPECIES_TORNADUS,
     SPECIES_KYUREM,
     SPECIES_VIRIZION,
+    SPECIES_GENESECT,
 };
 static const u16 sLegendsSevii[] = {
     SPECIES_MAGEARNA,
