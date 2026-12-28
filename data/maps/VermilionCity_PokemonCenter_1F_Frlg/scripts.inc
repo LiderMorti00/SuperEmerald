@@ -29,17 +29,18 @@ VermilionCity_PokemonCenter_1F_EventScript_Youngster::
 VermilionCity_PokemonCenter_1F_EventScript_VSSeekerWoman::
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_VS_SEEKER, VermilionCity_PokemonCenter_1F_EventScript_ExplainVSSeeker
-	msgbox VermilionCity_PokemonCenter_1F_Text_UrgeToBattleSomeoneAgain
-	giveitem ITEM_VS_SEEKER
-	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
-	setflag FLAG_GOT_VS_SEEKER
-	msgbox VermilionCity_PokemonCenter_1F_Text_UseDeviceForRematches
+	@ Super Emerald: the Vs. Seeker doesn't work in this game (its feature would turn off Match
+	@ Call), so she no longer gives it out and takes back the one from older saves.
+	checkitem ITEM_VS_SEEKER
+	goto_if_eq VAR_RESULT, TRUE, VermilionCity_PokemonCenter_1F_EventScript_TakeBackVSSeeker
+	msgbox VermilionCity_PokemonCenter_1F_Text_RematchAdvice, MSGBOX_DEFAULT
 	release
 	end
 
-VermilionCity_PokemonCenter_1F_EventScript_ExplainVSSeeker::
-	msgbox VermilionCity_PokemonCenter_1F_Text_ExplainVSSeeker
+VermilionCity_PokemonCenter_1F_EventScript_TakeBackVSSeeker::
+	msgbox VermilionCity_PokemonCenter_1F_Text_VSSeekerBroken, MSGBOX_DEFAULT
+	removeitem ITEM_VS_SEEKER
+	msgbox VermilionCity_PokemonCenter_1F_Text_RematchAdvice, MSGBOX_DEFAULT
 	release
 	end
 
@@ -62,28 +63,17 @@ VermilionCity_PokemonCenter_1F_Text_AllMonWeakToSpecificTypes::
 	.string "So, there appears to be no\n"
 	.string "universally strong Pokémon.$"
 
-VermilionCity_PokemonCenter_1F_Text_UrgeToBattleSomeoneAgain::
+VermilionCity_PokemonCenter_1F_Text_RematchAdvice::
 	.string "The urge to battle with someone\n"
 	.string "you've tangled with before…\p"
-	.string "Have you ever had that urge?\n"
-	.string "I'm sure you have.\p"
-	.string "I wanted to battle certain people\n"
-	.string "again over and over, too.\p"
-	.string "So, I've been giving these away.\n"
-	.string "Please, take one!$"
+	.string "In Hoenn, trainers call you on your\n"
+	.string "PokéNav when they want a rematch.\p"
+	.string "And after the League, Gym Leaders\n"
+	.string "from Johto and Kanto battle every\l"
+	.string "day at the Saffron City Dojo!$"
 
-VermilionCity_PokemonCenter_1F_Text_UseDeviceForRematches::
-	.string "Use that device and you'll find\n"
-	.string "trainers looking for a rematch.\p"
-	.string "You have to charge its battery to\n"
-	.string "use it, though.$"
-
-VermilionCity_PokemonCenter_1F_Text_ExplainVSSeeker::
-	.string "How do you use the VS SEEKER?\n"
-	.string "There's nothing to it.\p"
-	.string "Use it like beep-beep-beep, and\n"
-	.string "trainers around you will notice.\p"
-	.string "If any trainer wants a rematch,\n"
-	.string "it will let you know immediately.\p"
-	.string "Charge its battery and use it\n"
-	.string "while you're on a road.$"
+VermilionCity_PokemonCenter_1F_Text_VSSeekerBroken:
+	.string "Oh, that Vs. Seeker I gave you…\n"
+	.string "It turns out the whole batch was\l"
+	.string "broken. I'm so sorry!\p"
+	.string "I'll take it back.$"
