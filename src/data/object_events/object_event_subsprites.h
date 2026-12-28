@@ -2544,7 +2544,7 @@ static const struct SubspriteTable sOamTables_32x24[] = {
 // Makes the top 32 pixels priority 1,
 // so that very tall Pokémon's heads
 // will appear on top of buildings, etc.
-static const struct SubspriteTable sOamTables_64x64_Tall[] = {
+const struct SubspriteTable sOamTables_64x64_Tall[] = {
     {}, // unused
     SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_Follower), // elevation 3
     SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_1), // elevation 4

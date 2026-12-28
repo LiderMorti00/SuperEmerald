@@ -60,7 +60,7 @@
     .tracks = _tracks,                                                                                                                  \
     .compressionMode = COMP,                                                                                                            \
     .oam = (_size == SIZE_32x32 ? &gObjectEventBaseOam_32x32 : &gObjectEventBaseOam_64x64),                                             \
-    .subspriteTables = (_size == SIZE_32x32 ? sOamTables_32x32 : sOamTables_64x64),                                                     \
+    .subspriteTables = (_size == SIZE_32x32 ? sOamTables_32x32 : sOamTables_64x64_Tall),                                                     \
     .anims = _anims,                                                                                                                    \
     .images = picTable,                                                                                                                 \
 }
