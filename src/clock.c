@@ -85,7 +85,7 @@ void DoDailyEvents(u32 daysSince)
     DailyResetApricornTrees();
     for (i = 0; i < ARRAY_COUNT(sSEDailyFlags); i++)
         FlagClear(sSEDailyFlags[i]);
-    for (i = FLAG_DAILY_SE_DOJO_BROCK; i <= FLAG_DAILY_SE_DOJO_CLAIR; i++)
+    for (i = FLAG_DAILY_SE_LEADER_CALL_START; i <= FLAG_DAILY_SE_LEADER_CALL_END; i++)
         FlagClear(i);
     for (i = FLAG_DAILY_SE_HOTEL_GUEST_0; i <= FLAG_DAILY_SE_HOTEL_GUEST_4; i++)
         FlagClear(i);

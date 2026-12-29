@@ -37,6 +37,9 @@
 #define FLAG_DAILY_BUG_CONTEST_COMPLETED     0x2726 // cleared every day
 #define FLAG_SE_HEARD_SAFARI_EXPANSION       0x2727 // Elm told the player about the new Safari Zone area
 #define FLAG_SE_RECEIVED_ZYGARDE_CUBE        0x2728 // got the Zygarde Cube after catching Zygarde
+// One per Gym Leader / Trial Captain of gen_se_leader_rematches.py (31): called today with Match Call
+#define FLAG_DAILY_SE_LEADER_CALL_START      0x2740
+#define FLAG_DAILY_SE_LEADER_CALL_END        0x275E
 
 // Johto Fly destinations
 #define FLAG_SE_VISITED_NEW_BARK_TOWN        0x2730

@@ -78,6 +78,25 @@ bool32 IsSeRematchLocked(u32 idx)
     return flag != 0 && !FlagGet(flag);
 }
 
+STATIC_ASSERT(SE_REMATCH_COUNT - SE_REMATCH_LEADERS_START == FLAG_DAILY_SE_LEADER_CALL_END - FLAG_DAILY_SE_LEADER_CALL_START + 1, SeLeaderCallFlagsCount);
+
+// Calling a Gym Leader (or Trial Captain...) with Match Call: once a day, after their region's
+// League, they ask for a rematch and wait in their Gym. TRUE if they want one after the call.
+bool32 SE_TryLeaderCallRematch(u32 idx)
+{
+    u32 flag;
+
+    if (!IsSeRematchIndex(idx) || idx < SE_REMATCH_START + SE_REMATCH_LEADERS_START)
+        return FALSE;
+    if (IsSeRematchLocked(idx) || !IsRematchIndexRegistered(idx))
+        return FALSE;
+    flag = FLAG_DAILY_SE_LEADER_CALL_START + idx - SE_REMATCH_START - SE_REMATCH_LEADERS_START;
+    if (FlagGet(flag))
+        return FALSE;
+    FlagSet(flag);
+    return TRUE;
+}
+
 // Script special. In: VAR_0x8004 = the trainer's first battle. VAR_RESULT: TRUE if the trainer
 // (a Gym Leader outside Hoenn, a Trial Captain...) is registered and wants a rematch now.
 bool8 SE_TrainerWantsRematch(void)

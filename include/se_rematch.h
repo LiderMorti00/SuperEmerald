@@ -31,6 +31,7 @@ void SetRematchState(u32 idx, u32 value);
 bool32 IsRematchIndexRegistered(u32 idx);
 bool32 IsSeRematchLocked(u32 idx);
 bool8 SE_TrainerWantsRematch(void);
+bool32 SE_TryLeaderCallRematch(u32 idx);
 s32 FindRematchIndexByFirstTrainer(u16 trainerId);
 s32 FindRematchIndexByAnyTrainer(u16 trainerId);
 const u8 *GetSeRematchFlavorText(u32 idx, u32 checkPageEntry);

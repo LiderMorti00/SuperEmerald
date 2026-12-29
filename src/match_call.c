@@ -1596,9 +1596,16 @@ bool32 SelectMatchCallMessage(int trainerId, u8 *str)
     matchCallId = GetTrainerMatchCallId(trainerId);
     sBattleFrontierStreakInfo.facilityId = 0;
 
+    // Super Emerald: a Gym Leader outside Hoenn called by the player asks for a rematch (once a day)
+    if (SE_TryLeaderCallRematch(matchCallId))
+    {
+        matchCallText = GetDifferentRouteMatchCallText(matchCallId, str);
+        newRematchRequest = TRUE;
+        UpdateRematchIfDefeated(matchCallId);
+    }
     // If the player is on the same route as the trainer
     // and they can be rematched, they will always request a battle
-    if (TrainerIsEligibleForRematch(matchCallId)
+    else if (TrainerIsEligibleForRematch(matchCallId)
      && GetRematchTrainerLocation(matchCallId) == gMapHeader.regionMapSectionId)
     {
         matchCallText = GetSameRouteMatchCallText(matchCallId, str);
