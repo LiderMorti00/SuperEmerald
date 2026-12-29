@@ -9,3 +9,5 @@ SE_Text_StarterNoRoom,"Oh, you'll need room for three\nPokémon in your party or
 SE_Text_StartersGiven,They grow strong with a trainer\nwho travels as much as you do!$,¡Se hacen fuertes con alguien que\nviaja tanto como tú!$,,SE
 SE_Text_StartersAfter,How are the three Pokémon doing?\nI'm sure they're in good hands.$,¿Qué tal están los tres Pokémon?\nSeguro que están en buenas manos.$,,SE
 SE_Text_LegendFled,{STR_VAR_1} vanished…\nIt might come back here later.$,{STR_VAR_1} ha desaparecido…\nPuede que vuelva aquí más tarde.$,,SE
+SE_Text_ZygardeCubeFound,Something was left where Zygarde\nwas standing…$,Algo se ha quedado donde estaba\nZygarde…$,,
+SE_Text_ZygardeCubeExplain,"Use the Zygarde Cube on Zygarde to\nchange its Form or its Ability.\pWith Power Construct, it becomes\nits Complete Forme in battle!$","Usa el Arca de Zygarde con Zygarde\npara cambiar su forma o su habilidad.\pCon Agrupamiento, ¡adopta su\nForma Completa en combate!$",,

@@ -38,14 +38,14 @@ sText_AgainTomorrow,  Again tomorrow,  Mañana otra vez,,SE
 [16]@7357c0d3,JASMINE,YASMINA,,SE
 [16]@386bdd7e,PRYCE,FREDO,,SE
 [16]@7bc242f0,CLAIR,DÉBORA,,SE
-[8]@f092d1b3,ROARK,ROCO,,SE
-[8]@cfc482eb,GARDENIA,GARDENIA,,SE
-[8]@9f8bcb02,WAKE,MANANTI,,SE
-[8]@9cf6cbe7,MAYLENE,BREGA,,SE
-[8]@e74874d9,FANTINA,FANTINA,,SE
-[8]@eaf17e81,CANDICE,INVERNA,,SE
-[8]@e55e81a1,BYRON,ACERÓN,,SE
-[8]@7e2a294e,VOLKNER,LECTRO,,SE
+[8]@bc218db5,LEON,LIONEL,,
+[8]@693d01b6,DIANTHA,DIANTA,,
+[8]@cd638299,RAIHAN,ROY,,
+[8]@81d4da98,MARNIE,ROXY,,
+[8]@72ec59d1,IRIS,IRIS,,
+[8]@120292d0,IONO,E-NIGMA,,
+[8]@7e716cd3,ALDER,MIRTO,,
+[8]@dda51802,LARRY,LAUREANO,,
 AddLine@8cb276da,Ships sail after the,Los barcos zarpan tras la,,SE
 AddLine@f2231ba7,HOENN LEAGUE.,LIGA DE HOENN.,,SE
 AddLine@d9955428,the S.S. Tidal,el S.S. Marea,,SE
@@ -53,3 +53,11 @@ AddRematch@67867d3c,ELITE FOUR,ALTO MANDO,,SE
 AddRematch@13ec2222,ORO (outside),ORO (fuera),,SE
 AddLine@120c80ec,At the DOJO today:,Hoy en el Dojo:,,SE
 AddRematch@f03b97aa,LUCAS,LEÓN,,SE
+[8]@f092d1b3,ROARK,ROCO,obsolete,SE
+[8]@cfc482eb,GARDENIA,GARDENIA,obsolete,SE
+[8]@9f8bcb02,WAKE,MANANTI,obsolete,SE
+[8]@9cf6cbe7,MAYLENE,BREGA,obsolete,SE
+[8]@e74874d9,FANTINA,FANTINA,obsolete,SE
+[8]@eaf17e81,CANDICE,INVERNA,obsolete,SE
+[8]@e55e81a1,BYRON,ACERÓN,obsolete,SE
+[8]@7e2a294e,VOLKNER,LECTRO,obsolete,SE
