@@ -68,9 +68,9 @@ VermilionCity_PokemonCenter_1F_Text_RematchAdvice::
 	.string "you've tangled with before…\p"
 	.string "In Hoenn, trainers call you on your\n"
 	.string "PokéNav when they want a rematch.\p"
-	.string "And after the League, Gym Leaders\n"
-	.string "from Johto and Kanto battle every\l"
-	.string "day at the Saffron City Dojo!$"
+	.string "Gym Leaders call you too, once\n"
+	.string "you've beaten their region's League.\l"
+	.string "Then they wait for you in their Gyms!$"
 
 VermilionCity_PokemonCenter_1F_Text_VSSeekerBroken:
 	.string "Oh, that Vs. Seeker I gave you…\n"

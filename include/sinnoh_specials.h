@@ -19,7 +19,6 @@ void SinnohHoneyClear(void);
 void SinnohHoneyAdvanceDay(void);
 void SinnohDayOfWeek(void);
 void SinnohBattlegroundSelect(void);
-void SE_DojoSelectLeaders(void);
 void SinnohBattlegroundMsgSet(void);
 void SinnohMaidTarget(void);
 void SinnohAddBattleTurns(void);
@@ -33,5 +32,4 @@ void SinnohCountAllMons(void);
 
 void SE_SetTransferredSpeciesFromBox(void);
 u32 SeGetBattlegroundLeadersToday(u32 *seedPtr);
-void SeGetDojoLeadersToday(u8 *leaders);
 #endif // GUARD_SINNOH_SPECIALS_H

@@ -709,7 +709,6 @@ gSpecials::
 	def_special SinnohHoneySlather
 	def_special SinnohDayOfWeek
 	def_special SinnohBattlegroundSelect
-	def_special SE_DojoSelectLeaders
 	def_special SE_ZQ_ChooseKukuiCrystal
 	def_special SE_ZQ_PickPrimaCrystal
 	def_special SE_ZQ_MarkPrimaCrystal

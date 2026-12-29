@@ -170,7 +170,6 @@ u32 SeGetPokenavCardType(u32 mapSecId)
     switch (mapSecId)
     {
     case MAPSEC_INDIGO_PLATEAU:
-    case MAPSEC_SAFFRON_CITY:
         if (FlagGet(FLAG_SE_KANTO_CHAMPION))
             return SE_CARD_REMATCHES;
         break;
@@ -203,14 +202,6 @@ static u32 AddRematch(struct SePokenavCardLine *lines, u32 n, const u8 *name, bo
     n = AddLine(lines, n, name, SE_CARD_LINE_CLOSED);
     return AddLine(lines, n, sText_AgainTomorrow, SE_CARD_LINE_NOTE);
 }
-
-static const u8 *const sDojoLeaderNames[16] =
-{
-    COMPOUND_STRING("BROCK"), COMPOUND_STRING("MISTY"), COMPOUND_STRING("LT. SURGE"), COMPOUND_STRING("ERIKA"),
-    COMPOUND_STRING("KOGA"), COMPOUND_STRING("SABRINA"), COMPOUND_STRING("BLAINE"), COMPOUND_STRING("BLUE"),
-    COMPOUND_STRING("FALKNER"), COMPOUND_STRING("BUGSY"), COMPOUND_STRING("WHITNEY"), COMPOUND_STRING("MORTY"),
-    COMPOUND_STRING("CHUCK"), COMPOUND_STRING("JASMINE"), COMPOUND_STRING("PRYCE"), COMPOUND_STRING("CLAIR"),
-};
 
 // Same order as sBattlegroundLeaderFlags in sinnoh_specials.c (the guests in those leaders' places)
 static const struct { const u8 *name; u16 dailyFlag; } sBattlegroundLeaders[8] =
@@ -271,15 +262,6 @@ u32 SeBuildPokenavCard(u32 mapSecId, struct SePokenavCardLine *lines)
     case MAPSEC_POKEMON_LEAGUE_SINNOH:
         n = AddRematch(lines, n, COMPOUND_STRING("ELITE FOUR"), FlagGet(FLAG_DAILY_SE_SINNOH_LEAGUE));
         break;
-    case MAPSEC_SAFFRON_CITY:
-    {
-        u8 leaders[4];
-        SeGetDojoLeadersToday(leaders);
-        n = AddLine(lines, n, COMPOUND_STRING("At the DOJO today:"), SE_CARD_LINE_NOTE);
-        for (i = 0; i < 4; i++)
-            n = AddRematch(lines, n, sDojoLeaderNames[leaders[i]], FlagGet(FLAG_DAILY_SE_DOJO_BROCK + leaders[i]));
-        break;
-    }
     case MAPSEC_SURVIVAL_AREA:
     {
         u32 picked = SeGetBattlegroundLeadersToday(NULL);
