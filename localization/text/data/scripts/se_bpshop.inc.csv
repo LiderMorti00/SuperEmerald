@@ -44,6 +44,8 @@ SE_BPShop_Text_Tower_HONDEW_BERRY,Hondew Berry 2BP$,Baya Meluce 2PB$,,SE
 SE_BPShop_Text_Tower_JABOCA_BERRY,Jaboca Berry 8BP$,Baya Jaboca 8PB$,,SE
 SE_BPShop_Text_Tower_ROWAP_BERRY,Rowap Berry 8BP$,Baya Magua 8PB$,,SE
 SE_BPShop_Text_Tower_ENIGMA_BERRY,Enigma Berry 8BP$,Baya Enigma 8PB$,,SE
+SE_BPShop_Text_BOTTLE_CAP,Bottle Cap 25BP$,Chapa Plateada 25 PB$,,
+SE_BPShop_Text_GOLD_BOTTLE_CAP,Gold Bottle Cap 100BP$,Chapa Dorada 100 PB$,,
 SE_BPShop_Text_Welcome,"Welcome! I trade Battle Points\nfor rare items.\pYou won't find these anywhere\nelse, not even in the shops!$","¡Bienvenida la visita! Cambio Puntos\nde Batalla por objetos raros.\p¡No los encontrarás en ningún\notro sitio, ni siquiera en las tiendas!$",,SE
 SE_BPShop_Text_WhichPrize,Which item would you like?$,¿Qué objeto quieres?$,,SE
 SE_BPShop_Text_Confirm,The {STR_VAR_1} for {STR_VAR_2} BP.\nIs that correct?$,{STR_VAR_1} por {STR_VAR_2} PB.\n¿Es correcto?$,,SE
