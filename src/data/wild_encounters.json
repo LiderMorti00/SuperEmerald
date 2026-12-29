@@ -3040,7 +3040,7 @@
               {
                 "min_level": 10,
                 "max_level": 12,
-                "species": "SPECIES_GEODUDE"
+                "species": "SPECIES_NOSEPASS"
               },
               {
                 "min_level": 10,
@@ -4135,7 +4135,7 @@
               {
                 "min_level": 35,
                 "max_level": 35,
-                "species": "SPECIES_CARVANHA"
+                "species": "SPECIES_FEEBAS"
               },
               {
                 "min_level": 35,
