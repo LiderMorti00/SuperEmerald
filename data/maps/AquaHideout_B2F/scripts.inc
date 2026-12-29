@@ -3,6 +3,7 @@ AquaHideout_B2F_MapScripts::
 	.byte 0
 
 AquaHideout_B2F_OnTransition:
+	call SE_EventScript_RepairAquaHideoutGrunts
 	call_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, AquaHideout_B2F_EventScript_PreventMattNoticing
 	end
 
@@ -48,6 +49,7 @@ AquaHideout_B2F_EventScript_SubmarineEscape::
 	msgbox AquaHideout_B2F_Text_MattPostBattle, MSGBOX_DEFAULT
 	setflag FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE
 	setflag FLAG_HIDE_LILYCOVE_CITY_AQUA_GRUNTS
+	call_if_set FLAG_BADGE07_GET, SE_EventScript_HideAquaHideoutGrunts @ Super Emerald
 	release
 	end
 
@@ -157,3 +159,15 @@ AquaHideout_B2F_Text_Grunt8Defeat:
 AquaHideout_B2F_Text_Grunt8PostBattle:
 	.string "I'll have to learn about how I can\n"
 	.string "battle more effectively…$"
+
+@ Super Emerald: the Aqua Hideout grunts (and Matt) are hidden after the Mossdeep Gym. If that
+@ happened before Team Aqua left in the submarine, the hideout was empty and the game froze
+@ at Matt's spot. They now stay until the submarine has left, and broken saves get them back.
+SE_EventScript_HideAquaHideoutGrunts::
+	setflag FLAG_HIDE_AQUA_HIDEOUT_GRUNTS
+	return
+
+SE_EventScript_RepairAquaHideoutGrunts::
+	goto_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, Common_EventScript_NopReturn
+	clearflag FLAG_HIDE_AQUA_HIDEOUT_GRUNTS
+	return

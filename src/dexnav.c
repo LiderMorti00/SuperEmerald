@@ -827,7 +827,10 @@ static u8 GetSearchLevel(enum Species species)
 #if USE_DEXNAV_SEARCH_LEVELS == TRUE
     searchLevel = gSaveBlock3Ptr->dexNavSearchLevels[species];
 #else
-    searchLevel = 0;
+    // Super Emerald: there's no room in the save for a search level per species, so the
+    // current chain (DexNav encounters in a row on this map) works as the search level:
+    // the longer the chain, the more the search window shows and the better the Pokémon
+    searchLevel = gSaveBlock3Ptr->dexNavChain;
 #endif
     return searchLevel;
 }

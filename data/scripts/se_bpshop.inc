@@ -39,6 +39,8 @@ SE_BPShop_EventScript_PwtMenu::
 	dynmultipush SE_BPShop_Text_Pwt_DELPHOXITE, 25
 	dynmultipush SE_BPShop_Text_Pwt_GRENINJITE, 26
 	dynmultipush SE_BPShop_Text_Pwt_LUCARIONITE_Z, 27
+	dynmultipush SE_BPShop_Text_BOTTLE_CAP, 28
+	dynmultipush SE_BPShop_Text_GOLD_BOTTLE_CAP, 29
 	dynmultipush gText_Cancel, 255
 	dynmultistack 14, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	goto_if_eq VAR_RESULT, 0, SE_BPShop_EventScript_Pwt_POWER_WEIGHT
@@ -69,6 +71,8 @@ SE_BPShop_EventScript_PwtMenu::
 	goto_if_eq VAR_RESULT, 25, SE_BPShop_EventScript_Pwt_DELPHOXITE
 	goto_if_eq VAR_RESULT, 26, SE_BPShop_EventScript_Pwt_GRENINJITE
 	goto_if_eq VAR_RESULT, 27, SE_BPShop_EventScript_Pwt_LUCARIONITE_Z
+	goto_if_eq VAR_RESULT, 28, SE_BPShop_EventScript_BOTTLE_CAP
+	goto_if_eq VAR_RESULT, 29, SE_BPShop_EventScript_GOLD_BOTTLE_CAP
 	goto SE_BPShop_EventScript_Goodbye
 
 SE_BPShop_EventScript_Pwt_POWER_WEIGHT:
@@ -297,6 +301,8 @@ SE_BPShop_EventScript_TowerMenu::
 	dynmultipush SE_BPShop_Text_Tower_JABOCA_BERRY, 14
 	dynmultipush SE_BPShop_Text_Tower_ROWAP_BERRY, 15
 	dynmultipush SE_BPShop_Text_Tower_ENIGMA_BERRY, 16
+	dynmultipush SE_BPShop_Text_BOTTLE_CAP, 18
+	dynmultipush SE_BPShop_Text_GOLD_BOTTLE_CAP, 19
 	dynmultipush SE_HyperTraining_Text_Option, 17
 	dynmultipush gText_Cancel, 255
 	dynmultistack 14, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
@@ -318,6 +324,8 @@ SE_BPShop_EventScript_TowerMenu::
 	goto_if_eq VAR_RESULT, 15, SE_BPShop_EventScript_Tower_ROWAP_BERRY
 	goto_if_eq VAR_RESULT, 16, SE_BPShop_EventScript_Tower_ENIGMA_BERRY
 	goto_if_eq VAR_RESULT, 17, SE_HyperTraining_EventScript_Start
+	goto_if_eq VAR_RESULT, 18, SE_BPShop_EventScript_BOTTLE_CAP
+	goto_if_eq VAR_RESULT, 19, SE_BPShop_EventScript_GOLD_BOTTLE_CAP
 	goto SE_BPShop_EventScript_Goodbye
 
 SE_BPShop_EventScript_Tower_EXP_CANDY_S:
@@ -439,6 +447,23 @@ SE_BPShop_Text_Tower_ROWAP_BERRY:
 	.string "Rowap Berry 8BP$"
 SE_BPShop_Text_Tower_ENIGMA_BERRY:
 	.string "Enigma Berry 8BP$"
+
+@ Bottle Caps for Hyper Training (both clerks)
+SE_BPShop_EventScript_BOTTLE_CAP:
+	setvar VAR_0x8009, ITEM_BOTTLE_CAP
+	setvar VAR_0x8008, 25
+	goto SE_BPShop_EventScript_Confirm
+
+SE_BPShop_EventScript_GOLD_BOTTLE_CAP:
+	setvar VAR_0x8009, ITEM_GOLD_BOTTLE_CAP
+	setvar VAR_0x8008, 100
+	goto SE_BPShop_EventScript_Confirm
+
+SE_BPShop_Text_BOTTLE_CAP:
+	.string "Bottle Cap 25BP$"
+
+SE_BPShop_Text_GOLD_BOTTLE_CAP:
+	.string "Gold Bottle Cap 100BP$"
 
 SE_BPShop_EventScript_BackToMenu::
 	goto_if_eq VAR_TEMP_2, 1, SE_BPShop_EventScript_TowerMenu
