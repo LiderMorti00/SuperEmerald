@@ -126,7 +126,6 @@ Route35_EventScript_RegisterIrwin::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route35_Text_IrwinRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_IRWIN_HNS
 	release
 	end
 
@@ -182,7 +181,6 @@ Route35_EventScript_RegisterArnie::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route35_Text_ArnieRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_ARNIE_HNS
 	release
 	end
 

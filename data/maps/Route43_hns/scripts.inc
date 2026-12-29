@@ -49,7 +49,6 @@ Route43_EventScript_RegisterTiffany::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route43_Text_TiffanyRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_TIFFANY_HNS
 	release
 	end
 
@@ -157,7 +156,6 @@ Route43_EventScript_RegisterBrent::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route43_Text_BrentRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_BRENT_HNS
 	release
 	end
 

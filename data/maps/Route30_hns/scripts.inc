@@ -77,7 +77,6 @@ Route30_EventScript_RegisterJoey::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route30_Text_JoeyRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_JOEY_HNS
 	release
 	end
 

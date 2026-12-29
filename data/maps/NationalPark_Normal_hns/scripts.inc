@@ -133,7 +133,6 @@ NationalPark_Normal_EventScript_RegisterJack::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox NationalPark_Normal_Text_JackRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_JACK_HNS
 	release
 	end
 

@@ -298,7 +298,8 @@ enum
     POKENAV_MC_FUNC_CHECK_PAGE_UP,
     POKENAV_MC_FUNC_CHECK_PAGE_DOWN,
     POKENAV_MC_FUNC_EXIT_CHECK_PAGE,
-    POKENAV_MC_FUNC_EXIT
+    POKENAV_MC_FUNC_EXIT,
+    POKENAV_MC_FUNC_SORT, // Super Emerald: START reorders the trainer list
 };
 
 enum
@@ -459,6 +460,16 @@ mapsec_u8_t GetMatchTableMapSectionId(int rematchIndex);
 int GetIndexDeltaOfNextCheckPageDown(int index);
 int GetIndexDeltaOfNextCheckPageUp(int index);
 bool32 IsRematchEntryRegistered(int rematchIndex);
+// Super Emerald: trainer list order, changed with START
+enum MatchCallSortMode
+{
+    MATCH_CALL_SORT_DEFAULT,
+    MATCH_CALL_SORT_NAME,
+    MATCH_CALL_SORT_CLASS,
+    MATCH_CALL_SORT_LOCATION,
+    MATCH_CALL_SORT_COUNT
+};
+enum MatchCallSortMode GetMatchCallSortMode(void);
 
 // pokenav_match_call_gfx.c
 bool32 OpenMatchCall(void);

@@ -122,7 +122,6 @@ Route38_EventScript_RegisterChad::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route38_Text_ChadRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_CHAD_HNS
 	release
 	end
 

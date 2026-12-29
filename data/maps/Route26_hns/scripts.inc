@@ -94,7 +94,6 @@ Route26_EventScript_RegisterGaven::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route26_Text_GavenRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_GAVEN_HNS
 	release
 	end
 
@@ -142,7 +141,6 @@ Route26_EventScript_RegisterBeth::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route26_Text_BethRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_BETH_HNS
 	release
 	end
 

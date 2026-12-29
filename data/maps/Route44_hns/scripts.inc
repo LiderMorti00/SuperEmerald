@@ -159,7 +159,6 @@ Route44_EventScript_RegisterVance::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route44_Text_VanceRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_VANCE_HNS
 	release
 	end
 

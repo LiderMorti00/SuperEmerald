@@ -158,7 +158,6 @@ Route45_EventScript_RegisterParry::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route45_Text_ParryRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_PARRY_HNS
 	release
 	end
 

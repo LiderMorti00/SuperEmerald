@@ -56,7 +56,6 @@ Route46_EventScript_RegisterErin::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route46_Text_ErinRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_ERIN_HNS
 	release
 	end
 

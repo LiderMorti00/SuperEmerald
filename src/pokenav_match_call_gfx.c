@@ -113,6 +113,7 @@ static u32 ShowCheckPageUp(s32);
 static u32 ShowCheckPageDown(s32);
 static u32 ExitCheckPage(s32);
 static u32 ExitMatchCall(s32);
+static u32 SortMatchCallList(s32);
 
 static const u16 sMatchCallUI_Pal[] = INCGFX_U16("graphics/pokenav/match_call/ui.png", ".gbapal");
 static const u32 sMatchCallUI_Gfx[] = INCGFX_U32("graphics/pokenav/match_call/ui.png", ".4bpp.smol", "-num_tiles 13 -Wnum_tiles");
@@ -177,7 +178,8 @@ static const LoopedTask sMatchCallLoopTaskFuncs[] =
     [POKENAV_MC_FUNC_CHECK_PAGE_UP]       = ShowCheckPageUp,
     [POKENAV_MC_FUNC_CHECK_PAGE_DOWN]     = ShowCheckPageDown,
     [POKENAV_MC_FUNC_EXIT_CHECK_PAGE]     = ExitCheckPage,
-    [POKENAV_MC_FUNC_EXIT]                = ExitMatchCall
+    [POKENAV_MC_FUNC_EXIT]                = ExitMatchCall,
+    [POKENAV_MC_FUNC_SORT]                = SortMatchCallList,
 };
 
 static const struct WindowTemplate sMatchCallLocationWindowTemplate =
@@ -864,6 +866,41 @@ static u32 ExitMatchCall(s32 state)
         break;
     }
 
+    return LT_FINISH;
+}
+
+// Super Emerald: START reorders the trainer list (sorted in pokenav_match_call_list.c)
+static u32 SortMatchCallList(s32 state)
+{
+    static const u8 *const sSortModeTexts[MATCH_CALL_SORT_COUNT] =
+    {
+        [MATCH_CALL_SORT_DEFAULT]  = COMPOUND_STRING("DEFAULT ORDER"),
+        [MATCH_CALL_SORT_NAME]     = COMPOUND_STRING("SORTED BY NAME"),
+        [MATCH_CALL_SORT_CLASS]    = COMPOUND_STRING("SORTED BY CLASS"),
+        [MATCH_CALL_SORT_LOCATION] = COMPOUND_STRING("SORTED BY AREA"),
+    };
+    struct Pokenav_MatchCallGfx *gfx = GetSubstructPtr(POKENAV_SUBSTRUCT_MATCH_CALL_OPEN);
+
+    switch (state)
+    {
+    case 0:
+        PlaySE(SE_SELECT);
+        DestroyMatchCallList();
+        CreateMatchCallList();
+        return LT_INC_AND_PAUSE;
+    case 1:
+        if (IsCreatePokenavListTaskActive())
+            return LT_PAUSE;
+        SetPokeballIconsFlashing(TRUE);
+        UpdateMatchCallInfoBox(gfx);
+        PrintMatchCallLocation(gfx, 0);
+        PrintHelpBarString(sSortModeTexts[GetMatchCallSortMode()]);
+        return LT_INC_AND_PAUSE;
+    case 2:
+        if (WaitForHelpBar())
+            return LT_PAUSE;
+        break;
+    }
     return LT_FINISH;
 }
 

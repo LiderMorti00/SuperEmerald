@@ -100,7 +100,6 @@ Route32_EventScript_RegisterLiz::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route32_Text_LizRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_LIZ_HNS
 	release
 	end
 
@@ -166,7 +165,6 @@ Route32_EventScript_RegisterRalph::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route32_Text_RalphRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_RALPH_HNS
 	release
 	end
 

@@ -20,6 +20,7 @@
 #include "sound.h"
 #include "sprite.h"
 #include "string_util.h"
+#include "task.h"
 #include "text.h"
 #include "trig.h"
 #include "unbound_start_menu.h"
@@ -152,6 +153,9 @@ struct UsmState
 static EWRAM_DATA struct UsmState *sMenu;
 static EWRAM_DATA u8 sLastActionPlusOne;
 static EWRAM_DATA u8 sLastQuickActionPlusOne;
+// Super Emerald: the banner's BG palette is restored a few frames after closing,
+// once the restored tilemap has surely reached VRAM (see Usm_Close)
+static EWRAM_DATA u16 sPendingOldPalette[16];
 
 STATIC_ASSERT(sizeof(gSaveBlock3Ptr->seStartMenuOrder) == MENU_ACTION_COUNT, StartMenuOrderSize);
 
@@ -615,6 +619,18 @@ u8 Usm_HandleQuickInput(void)
     return action - MENU_ACTION_COUNT;
 }
 
+#define tDelay data[0]
+static void Task_RestoreBannerPalette(u8 taskId)
+{
+    if (++gTasks[taskId].tDelay < 3)
+        return;
+    // Only if nothing (a message box, another menu) has loaded this palette since
+    if (!memcmp(gPlttBufferUnfaded + BG_PLTT_ID(USM_BG_PALETTE), sBgPalette, sizeof(sPendingOldPalette)))
+        LoadPalette(sPendingOldPalette, BG_PLTT_ID(USM_BG_PALETTE), sizeof(sPendingOldPalette));
+    DestroyTask(taskId);
+}
+#undef tDelay
+
 void Usm_Close(void)
 {
     for (u32 i = 0; i < USM_ICON_COUNT; i++)
@@ -645,7 +661,13 @@ void Usm_Close(void)
             CpuCopy16(sMenu->oldMap[i], map + (USM_BANNER_TOP + i) * 32, sizeof(sMenu->oldMap[i]));
         ScheduleBgCopyTilemapToVram(0);
         ResetPaletteColorMapType(USM_BG_PALETTE);
-        LoadPalette(sMenu->oldPalette, BG_PLTT_ID(USM_BG_PALETTE), sizeof(sMenu->oldPalette));
+        // Super Emerald: restoring the old palette right away could reach the screen
+        // a frame before the restored tilemap (the tilemap copy waits in the DMA
+        // queue when VBlank is busy), drawing the banner with the old colors: a brief
+        // purple flash. Keep the banner colors until the tilemap is back.
+        CpuCopy16(sMenu->oldPalette, sPendingOldPalette, sizeof(sPendingOldPalette));
+        if (FindTaskIdByFunc(Task_RestoreBannerPalette) == TASK_NONE)
+            CreateTask(Task_RestoreBannerPalette, 80);
     }
     if (sMenu->flash)
     {

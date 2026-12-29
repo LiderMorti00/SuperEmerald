@@ -137,7 +137,6 @@ Route27_EventScript_RegisterReena::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route27_Text_ReenaRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_REENA_HNS
 	release
 	end
 

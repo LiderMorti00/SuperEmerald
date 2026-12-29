@@ -35,7 +35,6 @@ Route33_EventScript_RegisterAnthony::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route33_Text_AnthonyRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_ANTHONY_HNS
 	release
 	end
 

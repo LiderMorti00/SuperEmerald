@@ -62,7 +62,6 @@ OlivineLighthouse_EventScript_RegisterHuey::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox OlivineLighthouse_Text_HueyRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_HUEY_HNS
 	release
 	end
 
