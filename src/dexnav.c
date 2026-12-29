@@ -72,6 +72,7 @@ enum WindowIds
 {
     WINDOW_INFO,
     WINDOW_REGISTERED,
+    WINDOW_WATER_LABEL, // Super Emerald: "FISHING" over the water row's label
     WINDOW_COUNT,
 };
 
@@ -121,6 +122,14 @@ struct DexNavGUI
     enum Species landSpecies[NUM_LAND_MONS_ENCOUNTER_SLOTS];
     enum Species waterSpecies[NUM_WATER_MONS_ENCOUNTER_SLOTS];
     enum Species hiddenSpecies[NUM_HIDDEN_MONS_ENCOUNTER_SLOTS];
+    // Super Emerald: fishing species, shown in the water row with START
+    enum Species fishSpecies[NUM_FISHING_MONS_ENCOUNTER_SLOTS];
+    u8 fishRods[NUM_FISHING_MONS_ENCOUNTER_SLOTS]; // 1 << OLD_ROD, GOOD_ROD, SUPER_ROD
+    u8 numFish;
+    u8 fishPage;
+    u8 waterIconSpriteIds[COL_WATER_COUNT];
+    bool8 waterIconIsMon[COL_WATER_COUNT];
+    u8 waterCaughtAllSpriteId;
     u8 cursorRow;
     u8 cursorCol;
     u8 environment;
@@ -221,6 +230,16 @@ static const struct WindowTemplate sDexNavGuiWindowTemplates[] =
         .paletteNum = 15,
         .baseBlock = 200,
     },
+    [WINDOW_WATER_LABEL] =
+    {
+        .bg = 0,
+        .tilemapLeft = 1,
+        .tilemapTop = 1,
+        .width = 16,
+        .height = 2,
+        .paletteNum = 15,
+        .baseBlock = 252,
+    },
     DUMMY_WIN_TEMPLATE
 };
 
@@ -228,6 +247,17 @@ static const struct WindowTemplate sDexNavGuiWindowTemplates[] =
 // Super Emerald: WINDOW_INFO starts one tile left of the info column (see the template)
 #define INFO_X 8
 static EWRAM_DATA bool8 sDexNavShowItems = FALSE;
+// Super Emerald: the water row shows the fishing species (START)
+static EWRAM_DATA bool8 sDexNavFishingMode = FALSE;
+static const u16 sDexNavWaterLabelColors[2] = {RGB(11, 12, 12), RGB(11, 22, 26)}; // TEXT_COLOR_BLUE, TEXT_COLOR_LIGHT_BLUE
+static void DrawWaterRowIcons(void);
+static void PrintWaterRowLabel(void);
+static void UpdateWaterCaughtAllSymbol(void);
+static enum Species GetWaterRowSpecies(u32 col);
+static bool32 CapturedAllFishMons(void);
+static void PrintSearchableSpecies(enum Species species);
+static void PrintRegisteredLine(void);
+static void PrintItemLabel(u32 y, const u8 *label);
 static const u16 sDexNavLabelRed = RGB(27, 9, 9);
 static void PrintSpeciesHeldItems(enum Species species, bool32 caught);
 static const u8 sFontColor_Black[3] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY};
@@ -1608,6 +1638,7 @@ static bool8 DexNav_LoadGraphics(void)
     case 2:
         LoadPalette(sDexNavGuiPal, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
         LoadPalette(&sDexNavLabelRed, BG_PLTT_ID(15) + TEXT_COLOR_RED, PLTT_SIZEOF(1)); // Super Emerald
+        LoadPalette(sDexNavWaterLabelColors, BG_PLTT_ID(15) + TEXT_COLOR_BLUE, PLTT_SIZEOF(2));
         sDexNavUiDataPtr->state++;
         break;
     default:
@@ -1784,11 +1815,27 @@ static void DexNavLoadCapturedAllSymbols(void)
     if (CapturedAllLandMons(headerId))
         CreateSprite(&sCaptureAllMonsSpriteTemplate, 152, 58, 0);
 
-    if (CapturedAllWaterMons(headerId))
-        CreateSprite(&sCaptureAllMonsSpriteTemplate, 139, 17, 0);
+    sDexNavUiDataPtr->waterCaughtAllSpriteId = MAX_SPRITES;
+    UpdateWaterCaughtAllSymbol();
 
     if (CapturedAllHiddenMons(headerId))
         CreateSprite(&sCaptureAllMonsSpriteTemplate, 114, 123, 0);
+}
+
+// Super Emerald: the water row's "caught them all" mark follows the surfing/fishing view
+static void UpdateWaterCaughtAllSymbol(void)
+{
+    u32 headerId = GetCurrentMapWildMonHeaderId();
+    bool32 all;
+
+    if (sDexNavUiDataPtr->waterCaughtAllSpriteId < MAX_SPRITES)
+        DestroySprite(&gSprites[sDexNavUiDataPtr->waterCaughtAllSpriteId]);
+    sDexNavUiDataPtr->waterCaughtAllSpriteId = MAX_SPRITES;
+    if (headerId == HEADER_NONE)
+        return;
+    all = sDexNavFishingMode ? CapturedAllFishMons() : CapturedAllWaterMons(headerId);
+    if (all)
+        sDexNavUiDataPtr->waterCaughtAllSpriteId = CreateSprite(&sCaptureAllMonsSpriteTemplate, 139, 17, 0);
 }
 
 //#define WIN_DETAILS_TILE        0x3a3
@@ -1930,6 +1977,35 @@ static void DexNavLoadEncounterData(void)
         }
     }
 
+    // Super Emerald: fishing mons, unique, in rod order
+    {
+        enum TimeOfDay fishTime = GetTimeOfDayForEncounters(headerId, WILD_AREA_FISHING);
+        const struct WildPokemonInfo *fishingMonsInfo = gWildMonHeaders[headerId].encounterTypes[fishTime].fishingMonsInfo;
+
+        memset(sDexNavUiDataPtr->fishSpecies, 0, sizeof(sDexNavUiDataPtr->fishSpecies));
+        memset(sDexNavUiDataPtr->fishRods, 0, sizeof(sDexNavUiDataPtr->fishRods));
+        sDexNavUiDataPtr->numFish = 0;
+        if (fishingMonsInfo != NULL)
+        {
+            for (i = 0; i < NUM_FISHING_MONS_ENCOUNTER_SLOTS; i++)
+            {
+                u32 j;
+                u32 rod = (i < 2) ? OLD_ROD : (i < 5) ? GOOD_ROD : SUPER_ROD;
+                species = fishingMonsInfo->wildPokemon[i].species;
+                if (species == SPECIES_NONE)
+                    continue;
+                for (j = 0; j < sDexNavUiDataPtr->numFish; j++)
+                {
+                    if (sDexNavUiDataPtr->fishSpecies[j] == species)
+                        break;
+                }
+                if (j == sDexNavUiDataPtr->numFish)
+                    sDexNavUiDataPtr->fishSpecies[sDexNavUiDataPtr->numFish++] = species;
+                sDexNavUiDataPtr->fishRods[j] |= 1 << rod;
+            }
+        }
+    }
+
     // hidden mons
     if (hiddenMonsInfo != NULL) // no encounter rate check since 0 means land, 1 means water encounters
     {
@@ -1942,14 +2018,91 @@ static void DexNavLoadEncounterData(void)
     }
 }
 
-static void TryDrawIconInSlot(enum Species species, s16 x, s16 y)
+static u8 TryDrawIconInSlot(enum Species species, s16 x, s16 y)
 {
     if (species == SPECIES_NONE || species > NUM_SPECIES)
-        CreateNoDataIcon(x, y);   //'X' in slot
+        return CreateSprite(&sNoDataIconTemplate, x, y, 0);   //'X' in slot
     else if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_SEEN))
-        CreateMonIcon(SPECIES_NONE, SpriteCB_MonIcon, x, y, 0, 0xFFFFFFFF); //question mark
+        return CreateMonIcon(SPECIES_NONE, SpriteCB_MonIcon, x, y, 0, 0xFFFFFFFF); //question mark
     else
-        CreateMonIcon(species, SpriteCB_MonIcon, x, y, 0, 0xFFFFFFFF);
+        return CreateMonIcon(species, SpriteCB_MonIcon, x, y, 0, 0xFFFFFFFF);
+}
+
+static enum Species GetWaterRowSpecies(u32 col)
+{
+    if (sDexNavFishingMode)
+    {
+        u32 index = sDexNavUiDataPtr->fishPage * COL_WATER_COUNT + col;
+        return index < sDexNavUiDataPtr->numFish ? sDexNavUiDataPtr->fishSpecies[index] : SPECIES_NONE;
+    }
+    return sDexNavUiDataPtr->waterSpecies[col];
+}
+
+// Super Emerald: the water row is redrawn when switching between surfing and fishing
+static void DrawWaterRowIcons(void)
+{
+    u32 i;
+    for (i = 0; i < COL_WATER_COUNT; i++)
+    {
+        u8 id = sDexNavUiDataPtr->waterIconSpriteIds[i];
+        if (id < MAX_SPRITES)
+        {
+            if (sDexNavUiDataPtr->waterIconIsMon[i])
+                FreeAndDestroyMonIconSprite(&gSprites[id]);
+            else
+                DestroySprite(&gSprites[id]);
+        }
+    }
+    for (i = 0; i < COL_WATER_COUNT; i++)
+    {
+        enum Species species = GetWaterRowSpecies(i);
+        sDexNavUiDataPtr->waterIconIsMon[i] = !(species == SPECIES_NONE || species > NUM_SPECIES);
+        sDexNavUiDataPtr->waterIconSpriteIds[i] = TryDrawIconInSlot(species, ROW_WATER_ICON_X + 24 * i, ROW_WATER_ICON_Y);
+    }
+}
+
+static void PrintWaterRowLabel(void)
+{
+    static const u8 sLabelColors[3] = {TEXT_COLOR_LIGHT_BLUE, TEXT_COLOR_WHITE, TEXT_COLOR_BLUE};
+
+    const u8 *hint;
+
+    FillWindowPixelBuffer(WINDOW_WATER_LABEL, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+    if (sDexNavFishingMode)
+    {
+        const u8 *label = COMPOUND_STRING("FISHING");
+        if (sDexNavUiDataPtr->numFish > COL_WATER_COUNT)
+            label = sDexNavUiDataPtr->fishPage == 0 ? COMPOUND_STRING("FISHING 1/2") : COMPOUND_STRING("FISHING 2/2");
+        FillWindowPixelRect(WINDOW_WATER_LABEL, PIXEL_FILL(TEXT_COLOR_LIGHT_BLUE), 3, 5, 56, 9);
+        AddTextPrinterParameterized3(WINDOW_WATER_LABEL, FONT_SMALL, 4, 4, sLabelColors, 0, label);
+        hint = COMPOUND_STRING("{START_BUTTON}SURF");
+    }
+    else
+    {
+        hint = COMPOUND_STRING("{START_BUTTON}FISH");
+    }
+    // the START hint, only where there are fishing species
+    if (sDexNavUiDataPtr->numFish != 0)
+    {
+        u32 width = GetStringWidth(FONT_SMALL, hint, 0);
+        FillWindowPixelRect(WINDOW_WATER_LABEL, PIXEL_FILL(TEXT_COLOR_LIGHT_BLUE), 124 - width - 2, 5, width + 3, 9);
+        AddTextPrinterParameterized3(WINDOW_WATER_LABEL, FONT_SMALL, 124 - width, 4, sLabelColors, 0, hint);
+    }
+    PutWindowTilemap(WINDOW_WATER_LABEL);
+    CopyWindowToVram(WINDOW_WATER_LABEL, COPYWIN_FULL);
+}
+
+static bool32 CapturedAllFishMons(void)
+{
+    u32 i;
+    if (sDexNavUiDataPtr->numFish == 0)
+        return FALSE;
+    for (i = 0; i < sDexNavUiDataPtr->numFish; i++)
+    {
+        if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(sDexNavUiDataPtr->fishSpecies[i]), FLAG_GET_CAUGHT))
+            return FALSE;
+    }
+    return TRUE;
 }
 
 static void DrawSpeciesIcons(void)
@@ -1967,13 +2120,9 @@ static void DrawSpeciesIcons(void)
         TryDrawIconInSlot(species, x, y);
     }
 
-    for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
-    {
-        species = sDexNavUiDataPtr->waterSpecies[i];
-        x = ROW_WATER_ICON_X + 24 * i;
-        y = ROW_WATER_ICON_Y;
-        TryDrawIconInSlot(species, x, y);
-    }
+    for (i = 0; i < COL_WATER_COUNT; i++)
+        sDexNavUiDataPtr->waterIconSpriteIds[i] = MAX_SPRITES;
+    DrawWaterRowIcons();
 
     for (i = 0; i < NUM_HIDDEN_MONS_ENCOUNTER_SLOTS; i++)
     {
@@ -1996,7 +2145,7 @@ static enum Species DexNavGetSpecies(void)
     switch (sDexNavUiDataPtr->cursorRow)
     {
     case ROW_WATER:
-        species = sDexNavUiDataPtr->waterSpecies[sDexNavUiDataPtr->cursorCol];
+        species = GetWaterRowSpecies(sDexNavUiDataPtr->cursorCol);
         break;
     case ROW_LAND_TOP:
         species = sDexNavUiDataPtr->landSpecies[sDexNavUiDataPtr->cursorCol];
@@ -2127,8 +2276,37 @@ static void PrintCurrentSpeciesInfo(void)
     }
 
     //current chain
-    ConvertIntToDecimalStringN(gStringVar1, gSaveBlock3Ptr->dexNavChain, STR_CONV_MODE_LEFT_ALIGN, 3);
-    AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, CHAIN_BONUS_Y, sFontColor_Black, 0, gStringVar1);
+    if (sDexNavFishingMode && sDexNavUiDataPtr->cursorRow == ROW_WATER)
+    {
+        // Super Emerald: in the fishing view, the rods that can hook this species
+        u32 index = sDexNavUiDataPtr->fishPage * COL_WATER_COUNT + sDexNavUiDataPtr->cursorCol;
+        u8 rods = index < sDexNavUiDataPtr->numFish ? sDexNavUiDataPtr->fishRods[index] : 0;
+
+        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("ROD"));
+        gStringVar1[0] = EOS;
+        if (rods & (1 << OLD_ROD))
+            StringAppend(gStringVar1, COMPOUND_STRING("Old"));
+        if (rods & (1 << GOOD_ROD))
+        {
+            if (gStringVar1[0] != EOS)
+                StringAppend(gStringVar1, COMPOUND_STRING("/"));
+            StringAppend(gStringVar1, COMPOUND_STRING("Good"));
+        }
+        if (rods & (1 << SUPER_ROD))
+        {
+            if (gStringVar1[0] != EOS)
+                StringAppend(gStringVar1, COMPOUND_STRING("/"));
+            StringAppend(gStringVar1, COMPOUND_STRING("Super"));
+        }
+        if (gStringVar1[0] == EOS)
+            StringCopy(gStringVar1, sText_DexNav_NoInfo);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, CHAIN_BONUS_Y, sFontColor_Black, 0, gStringVar1);
+    }
+    else
+    {
+        ConvertIntToDecimalStringN(gStringVar1, gSaveBlock3Ptr->dexNavChain, STR_CONV_MODE_LEFT_ALIGN, 3);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, CHAIN_BONUS_Y, sFontColor_Black, 0, gStringVar1);
+    }
 
     if (sDexNavShowItems)
         PrintSpeciesHeldItems(species, species != SPECIES_NONE && GetSetPokedexFlag(dexNum, FLAG_GET_CAUGHT));
@@ -2144,6 +2322,28 @@ static void PrintMapName(void)
                                  GetStringRightAlignXOffset(1, gStringVar3, MAP_NAME_LENGTH * GetFontAttribute(1, FONTATTR_MAX_LETTER_WIDTH)),
                                  0, sFontColor_White, 0, gStringVar3);
     CopyWindowToVram(WINDOW_REGISTERED, 3);
+}
+
+static bool32 IsFishingTargetOnThisMap(void)
+{
+    u16 mapKey = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    return VarGet(VAR_SE_DEXNAV_FISH_SPECIES) != SPECIES_NONE && VarGet(VAR_SE_DEXNAV_FISH_MAP) == mapKey;
+}
+
+// Super Emerald: in the fishing view, the top line shows the species fished for on this map
+static void PrintRegisteredLine(void)
+{
+    if (sDexNavFishingMode && IsFishingTargetOnThisMap())
+    {
+        FillWindowPixelBuffer(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+        PutWindowTilemap(WINDOW_REGISTERED);
+        StringCopy(gStringVar1, GetSpeciesName(VarGet(VAR_SE_DEXNAV_FISH_SPECIES)));
+        StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Fish {STR_VAR_1}"));
+        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 0, 0, sFontColor_White, TEXT_SKIP_DRAW, gStringVar4);
+        PrintMapName();
+        return;
+    }
+    PrintSearchableSpecies(VarGet(DN_VAR_SPECIES) & DEXNAV_MASK_SPECIES);
 }
 
 static void PrintSearchableSpecies(enum Species species)
@@ -2228,11 +2428,16 @@ static bool8 DexNav_DoGfxSetup(void)
         sDexNavUiDataPtr->cursorRow = ROW_LAND_TOP;
         sDexNavUiDataPtr->cursorCol = 0;
         sDexNavUiDataPtr->environment = ENCOUNTER_TYPE_LAND;
+        sDexNavUiDataPtr->waterCaughtAllSpriteId = MAX_SPRITES;
+        sDexNavUiDataPtr->fishPage = 0;
         gMain.state++;
         break;
     case 7:
-        PrintSearchableSpecies(VarGet(DN_VAR_SPECIES) & DEXNAV_MASK_SPECIES);
         DexNavLoadEncounterData();
+        if (sDexNavUiDataPtr->numFish == 0)
+            sDexNavFishingMode = FALSE;
+        PrintRegisteredLine();
+        PrintWaterRowLabel();
         gMain.state++;
         break;
     case 8:
@@ -2374,6 +2579,13 @@ static void Task_DexNavMain(u8 taskId)
             {
             case ROW_WATER:
                 sDexNavUiDataPtr->cursorCol = COL_WATER_MAX;
+                if (sDexNavFishingMode && sDexNavUiDataPtr->numFish > COL_WATER_COUNT)
+                {
+                    // Super Emerald: the other page of fishing species
+                    sDexNavUiDataPtr->fishPage ^= 1;
+                    DrawWaterRowIcons();
+                    PrintWaterRowLabel();
+                }
                 break;
             case ROW_HIDDEN:
                 sDexNavUiDataPtr->cursorCol = COL_HIDDEN_MAX;
@@ -2397,9 +2609,20 @@ static void Task_DexNavMain(u8 taskId)
         {
         case ROW_WATER:
             if (sDexNavUiDataPtr->cursorCol == COL_WATER_MAX)
+            {
                 sDexNavUiDataPtr->cursorCol = 0;
+                if (sDexNavFishingMode && sDexNavUiDataPtr->numFish > COL_WATER_COUNT)
+                {
+                    // Super Emerald: the other page of fishing species
+                    sDexNavUiDataPtr->fishPage ^= 1;
+                    DrawWaterRowIcons();
+                    PrintWaterRowLabel();
+                }
+            }
             else
+            {
                 sDexNavUiDataPtr->cursorCol++;
+            }
             break;
         case ROW_HIDDEN:
             if (sDexNavUiDataPtr->cursorCol == COL_HIDDEN_MAX)
@@ -2424,6 +2647,47 @@ static void Task_DexNavMain(u8 taskId)
         sDexNavShowItems ^= TRUE;
         PlaySE(SE_SELECT);
         PrintCurrentSpeciesInfo();
+    }
+    else if (JOY_NEW(START_BUTTON))
+    {
+        // Super Emerald: the water row switches between surfing and fishing
+        if (sDexNavUiDataPtr->numFish == 0 && !sDexNavFishingMode)
+        {
+            PlaySE(SE_FAILURE);
+        }
+        else
+        {
+            sDexNavFishingMode ^= TRUE;
+            sDexNavUiDataPtr->fishPage = 0;
+            DrawWaterRowIcons();
+            PrintWaterRowLabel();
+            UpdateWaterCaughtAllSymbol();
+            PrintRegisteredLine();
+            PlaySE(SE_SELECT);
+            PrintCurrentSpeciesInfo();
+        }
+    }
+    else if (JOY_NEW(A_BUTTON | R_BUTTON) && sDexNavFishingMode && sDexNavUiDataPtr->cursorRow == ROW_WATER)
+    {
+        // Super Emerald: register the species to fish for on this map (again to clear it)
+        species = DexNavGetSpecies();
+        if (IsFishingTargetOnThisMap() && (species == SPECIES_NONE || VarGet(VAR_SE_DEXNAV_FISH_SPECIES) == species))
+        {
+            VarSet(VAR_SE_DEXNAV_FISH_SPECIES, SPECIES_NONE);
+            VarSet(VAR_SE_DEXNAV_FISH_MAP, 0);
+            PlaySE(SE_SELECT);
+        }
+        else if (species != SPECIES_NONE)
+        {
+            VarSet(VAR_SE_DEXNAV_FISH_SPECIES, species);
+            VarSet(VAR_SE_DEXNAV_FISH_MAP, (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum);
+            PlayCry_Script(species, 0);
+        }
+        else
+        {
+            PlaySE(SE_FAILURE);
+        }
+        PrintRegisteredLine();
     }
     else if (JOY_NEW(R_BUTTON))
     {
@@ -2741,4 +3005,74 @@ static void PrintSpeciesHeldItems(enum Species species, bool32 caught)
     {
         AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_X, CHAIN_BONUS_Y, sFontColor_Black, 0, gText_None);
     }
+}
+
+// Super Emerald: fishing with the DexNav. The species registered in the fishing view
+// always bites on its map when the rod can hook it, and is often the one hooked,
+// with the DexNav bonuses (search level, egg move, hidden ability, perfect IVs).
+static bool32 GetFishingTargetLevels(u8 rod, u8 *minLevel, u8 *maxLevel)
+{
+    enum Species species = VarGet(VAR_SE_DEXNAV_FISH_SPECIES);
+    u16 mapKey = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    u32 headerId, i, first, last;
+    const struct WildPokemonInfo *info;
+    bool32 found = FALSE;
+
+    if (species == SPECIES_NONE || VarGet(VAR_SE_DEXNAV_FISH_MAP) != mapKey)
+        return FALSE;
+    headerId = GetCurrentMapWildMonHeaderId();
+    if (headerId == HEADER_NONE)
+        return FALSE;
+    info = gWildMonHeaders[headerId].encounterTypes[GetTimeOfDayForEncounters(headerId, WILD_AREA_FISHING)].fishingMonsInfo;
+    if (info == NULL)
+        return FALSE;
+
+    first = (rod == OLD_ROD) ? 0 : (rod == GOOD_ROD) ? 2 : 5;
+    last = (rod == OLD_ROD) ? 2 : (rod == GOOD_ROD) ? 5 : NUM_FISHING_MONS_ENCOUNTER_SLOTS;
+    *minLevel = MAX_LEVEL;
+    *maxLevel = 1;
+    for (i = first; i < last; i++)
+    {
+        if (info->wildPokemon[i].species != species)
+            continue;
+        found = TRUE;
+        *minLevel = min(*minLevel, info->wildPokemon[i].minLevel);
+        *maxLevel = max(*maxLevel, info->wildPokemon[i].maxLevel);
+    }
+    return found;
+}
+
+bool32 DexNav_IsFishingTarget(u8 rod)
+{
+    u8 minLevel, maxLevel;
+    return GetFishingTargetLevels(rod, &minLevel, &maxLevel);
+}
+
+bool32 DexNav_TryCreateFishingMon(u8 rod)
+{
+    enum Species species = VarGet(VAR_SE_DEXNAV_FISH_SPECIES);
+    enum Move moves[MAX_MON_MOVES];
+    u8 minLevel, maxLevel, searchLevel, level;
+    u32 chance;
+
+    if (!GetFishingTargetLevels(rod, &minLevel, &maxLevel))
+        return FALSE;
+
+    searchLevel = GetSearchLevel(species);
+    chance = 50 + min(searchLevel, 50) / 2; // 50% to 75% with the search level
+    if (Random() % 100 >= chance)
+        return FALSE;
+
+    level = minLevel + (maxLevel > minLevel ? Random() % (maxLevel - minLevel + 1) : 0);
+    level += gSaveBlock3Ptr->dexNavChain / 5;
+    if (Random() % 100 < 4)
+        level += 10;
+    if (level > MAX_LEVEL)
+        level = MAX_LEVEL;
+
+    DexNavGenerateMoveset(species, searchLevel, level, (u16 *)moves);
+    gDexNavSpecies = species;
+    CreateDexNavWildMon(species, DexNavGeneratePotential(searchLevel), level,
+                        DexNavGetAbilityNum(species, searchLevel), DexNavGenerateHeldItem(species, searchLevel), moves);
+    return TRUE;
 }

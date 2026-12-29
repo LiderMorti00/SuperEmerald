@@ -1,4 +1,5 @@
 #include "global.h"
+#include "se_rematch.h"
 #include "battle_setup.h"
 #include "data.h"
 #include "event_data.h"
@@ -717,7 +718,7 @@ static u32 MatchCallGetFunctionIndex(match_call_t matchCall)
 
 u32 GetTrainerIdxByRematchIdx(u32 rematchIdx)
 {
-    return gRematchTable[rematchIdx].trainerIds[0];
+    return GetRematchEntry(rematchIdx)->trainerIds[0];
 }
 
 s32 GetRematchIdxByTrainerIdx(s32 trainerIdx)

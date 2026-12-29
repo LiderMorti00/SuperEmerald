@@ -3304,3 +3304,639 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Dark Pulse
 - Flash Cannon
+
+=== TRAINER_ANTHONY_HNS_2 ===
+Name: Anthony
+Class: Hiker Frlg
+Pic: Hiker
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_GOLEM
+Level: 54
+
+SPECIES_MACHAMP
+Level: 54
+
+=== TRAINER_ANTHONY_HNS_3 ===
+Name: Anthony
+Class: Hiker Frlg
+Pic: Hiker
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_GOLEM
+Level: 58
+
+SPECIES_MACHAMP
+Level: 58
+
+=== TRAINER_ARNIE_HNS_2 ===
+Name: Arnie
+Class: Bug Catcher Frlg
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_YANMEGA
+Level: 56
+
+SPECIES_VENOMOTH
+Level: 56
+
+=== TRAINER_ARNIE_HNS_3 ===
+Name: Arnie
+Class: Bug Catcher Frlg
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_YANMEGA
+Level: 60
+
+SPECIES_VENOMOTH
+Level: 60
+
+=== TRAINER_BETH_HNS_2 ===
+Name: Beth
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_RAPIDASH
+Level: 64
+
+SPECIES_AMPHAROS
+Level: 64
+
+SPECIES_MILTANK
+Level: 64
+
+SPECIES_LANTURN
+Level: 64
+
+SPECIES_GENGAR
+Level: 64
+
+=== TRAINER_BETH_HNS_3 ===
+Name: Beth
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_RAPIDASH
+Level: 68
+
+SPECIES_AMPHAROS
+Level: 68
+
+SPECIES_MILTANK
+Level: 68
+
+SPECIES_LANTURN
+Level: 68
+
+SPECIES_GENGAR
+Level: 68
+
+=== TRAINER_BRENT_HNS_2 ===
+Name: Brent
+Class: Pokemaniac Frlg
+Pic: Pokemaniac
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_LICKILICKY
+Level: 58
+
+SPECIES_VENUSAUR
+Level: 58
+
+=== TRAINER_BRENT_HNS_3 ===
+Name: Brent
+Class: Pokemaniac Frlg
+Pic: Pokemaniac
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_LICKILICKY
+Level: 62
+
+SPECIES_VENUSAUR
+Level: 62
+
+=== TRAINER_CHAD_HNS_2 ===
+Name: Chad
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_MR_MIME
+Level: 57
+
+SPECIES_MAGNEZONE
+Level: 57
+
+=== TRAINER_CHAD_HNS_3 ===
+Name: Chad
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_MR_MIME
+Level: 61
+
+SPECIES_MAGNEZONE
+Level: 61
+
+=== TRAINER_ERIN_HNS_2 ===
+Name: Erin
+Class: Picnicker Frlg
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_RAPIDASH
+Level: 63
+
+SPECIES_NIDOQUEEN
+Level: 62
+
+SPECIES_RAICHU
+Level: 62
+
+SPECIES_RAPIDASH
+Level: 63
+
+=== TRAINER_ERIN_HNS_3 ===
+Name: Erin
+Class: Picnicker Frlg
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_RAPIDASH
+Level: 67
+
+SPECIES_NIDOQUEEN
+Level: 66
+
+SPECIES_RAICHU
+Level: 66
+
+SPECIES_RAPIDASH
+Level: 67
+
+=== TRAINER_GAVEN_HNS_2 ===
+Name: Gaven
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_VICTREEBEL
+Level: 66
+
+SPECIES_KINGLER
+Level: 66
+
+SPECIES_FLAREON
+Level: 66
+
+SPECIES_DONPHAN
+Level: 66
+
+SPECIES_DRAGONITE
+Level: 66
+
+=== TRAINER_GAVEN_HNS_3 ===
+Name: Gaven
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_VICTREEBEL
+Level: 70
+
+SPECIES_KINGLER
+Level: 70
+
+SPECIES_FLAREON
+Level: 70
+
+SPECIES_DONPHAN
+Level: 70
+
+SPECIES_DRAGONITE
+Level: 70
+
+=== TRAINER_GINA_HNS_2 ===
+Name: Gina
+Class: Picnicker Frlg
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_JUMPLUFF
+Level: 55
+
+SPECIES_VENUSAUR
+Level: 55
+
+=== TRAINER_GINA_HNS_3 ===
+Name: Gina
+Class: Picnicker Frlg
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_JUMPLUFF
+Level: 59
+
+SPECIES_VENUSAUR
+Level: 59
+
+=== TRAINER_HUEY_HNS_2 ===
+Name: Huey
+Class: Sailor Frlg
+Pic: Sailor
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_POLIWRATH
+Level: 57
+
+SPECIES_MACHAMP
+Level: 57
+
+=== TRAINER_HUEY_HNS_3 ===
+Name: Huey
+Class: Sailor Frlg
+Pic: Sailor
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_POLIWRATH
+Level: 61
+
+SPECIES_MACHAMP
+Level: 61
+
+=== TRAINER_IRWIN_HNS_2 ===
+Name: Irwin
+Class: Juggler Frlg
+Pic: Juggler Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_ELECTRODE
+Level: 55
+
+SPECIES_FORRETRESS
+Level: 55
+
+SPECIES_ELECTRODE
+Level: 55
+
+=== TRAINER_IRWIN_HNS_3 ===
+Name: Irwin
+Class: Juggler Frlg
+Pic: Juggler Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_ELECTRODE
+Level: 59
+
+SPECIES_FORRETRESS
+Level: 59
+
+SPECIES_ELECTRODE
+Level: 59
+
+=== TRAINER_JACK_HNS_2 ===
+Name: Jack
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_SUNFLORA
+Level: 55
+
+SPECIES_ELECTRODE
+Level: 56
+
+=== TRAINER_JACK_HNS_3 ===
+Name: Jack
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_SUNFLORA
+Level: 59
+
+SPECIES_ELECTRODE
+Level: 60
+
+=== TRAINER_JOEY_HNS_2 ===
+Name: Joey
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_RATICATE
+Level: 52
+
+=== TRAINER_JOEY_HNS_3 ===
+Name: Joey
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_RATICATE
+Level: 56
+
+=== TRAINER_LIZ_HNS_2 ===
+Name: Liz
+Class: Picnicker Frlg
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_NIDOQUEEN
+Level: 53
+
+=== TRAINER_LIZ_HNS_3 ===
+Name: Liz
+Class: Picnicker Frlg
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_NIDOQUEEN
+Level: 57
+
+=== TRAINER_PARRY_HNS_2 ===
+Name: Parry
+Class: Hiker Frlg
+Pic: Hiker
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_MAMOSWINE
+Level: 64
+
+SPECIES_DUGTRIO
+Level: 64
+
+SPECIES_STEELIX
+Level: 65
+
+=== TRAINER_PARRY_HNS_3 ===
+Name: Parry
+Class: Hiker Frlg
+Pic: Hiker
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_MAMOSWINE
+Level: 68
+
+SPECIES_DUGTRIO
+Level: 68
+
+SPECIES_STEELIX
+Level: 69
+
+=== TRAINER_RALPH_HNS_2 ===
+Name: Ralph
+Class: Fisherman Frlg
+Pic: Fisherman
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_SEAKING
+Level: 53
+
+=== TRAINER_RALPH_HNS_3 ===
+Name: Ralph
+Class: Fisherman Frlg
+Pic: Fisherman
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_SEAKING
+Level: 57
+
+=== TRAINER_REENA_HNS_2 ===
+Name: Reena
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_STARMIE
+Level: 64
+
+SPECIES_NIDOQUEEN
+Level: 64
+
+SPECIES_VILEPLUME
+Level: 64
+
+SPECIES_ELECTRODE
+Level: 64
+
+SPECIES_STARMIE
+Level: 64
+
+=== TRAINER_REENA_HNS_3 ===
+Name: Reena
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_STARMIE
+Level: 68
+
+SPECIES_NIDOQUEEN
+Level: 68
+
+SPECIES_VILEPLUME
+Level: 68
+
+SPECIES_ELECTRODE
+Level: 68
+
+SPECIES_STARMIE
+Level: 68
+
+=== TRAINER_TIFFANY_HNS_2 ===
+Name: Tiffany
+Class: Picnicker Frlg
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_CLEFABLE
+Level: 57
+
+SPECIES_WIGGLYTUFF
+Level: 58
+
+=== TRAINER_TIFFANY_HNS_3 ===
+Name: Tiffany
+Class: Picnicker Frlg
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_CLEFABLE
+Level: 61
+
+SPECIES_WIGGLYTUFF
+Level: 62
+
+=== TRAINER_TODD_HNS_2 ===
+Name: Todd
+Class: Camper Frlg
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_AZUMARILL
+Level: 55
+
+=== TRAINER_TODD_HNS_3 ===
+Name: Todd
+Class: Camper Frlg
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_AZUMARILL
+Level: 59
+
+=== TRAINER_VANCE_HNS_2 ===
+Name: Vance
+Class: Bird Keeper Frlg
+Pic: Bird Keeper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_PIDGEOT
+Level: 62
+
+SPECIES_HONCHKROW
+Level: 62
+
+SPECIES_XATU
+Level: 62
+
+SPECIES_SKARMORY
+Level: 62
+
+=== TRAINER_VANCE_HNS_3 ===
+Name: Vance
+Class: Bird Keeper Frlg
+Pic: Bird Keeper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+SPECIES_PIDGEOT
+Level: 66
+
+SPECIES_HONCHKROW
+Level: 66
+
+SPECIES_XATU
+Level: 66
+
+SPECIES_SKARMORY
+Level: 66

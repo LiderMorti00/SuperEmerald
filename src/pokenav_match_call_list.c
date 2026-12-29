@@ -1,4 +1,5 @@
 #include "global.h"
+#include "se_rematch.h"
 #include "battle_setup.h"
 #include "data.h"
 #include "event_data.h"
@@ -27,7 +28,7 @@ struct Pokenav_MatchCallMenu
     bool32 initFinished;
     u32 loopedTaskId;
     u32 (*callback)(struct Pokenav_MatchCallMenu *);
-    struct PokenavMatchCallEntry matchCallEntries[MAX_REMATCH_ENTRIES - 1];
+    struct PokenavMatchCallEntry matchCallEntries[MC_HEADER_COUNT + REMATCH_TOTAL_ENTRIES]; // Super Emerald: + trainers outside Hoenn
 };
 
 static u32 CB2_HandleMatchCallInput(struct Pokenav_MatchCallMenu *);
@@ -260,7 +261,7 @@ static u32 LoopedTask_BuildMatchCallList(s32 taskState)
                 state->numRegistered++;
             }
 
-            if (++state->headerId > REMATCH_TABLE_ENTRIES - 1)
+            if (++state->headerId > REMATCH_TOTAL_ENTRIES - 1)
                 return LT_INC_AND_CONTINUE;
         }
 
@@ -387,10 +388,7 @@ static void SortMatchCallList(struct Pokenav_MatchCallMenu *state)
 
 bool32 IsRematchEntryRegistered(int rematchIndex)
 {
-    if (rematchIndex < REMATCH_TABLE_ENTRIES)
-        return FlagGet(TRAINER_REGISTERED_FLAGS_START + rematchIndex);
-
-    return FALSE;
+    return IsRematchIndexRegistered(rematchIndex);
 }
 
 int IsMatchCallListInitFinished(void)
@@ -451,7 +449,7 @@ bool32 ShouldDrawRematchPokeballIcon(int index)
     if (index == REMATCH_TABLE_ENTRIES)
         return FALSE;
 
-    return gSaveBlock1Ptr->trainerRematches[index] != 0;
+    return GetRematchState(index) != 0;
 #else
     return FALSE;
 #endif //FREE_MATCH_CALL
@@ -508,6 +506,8 @@ const u8 *GetMatchCallFlavorText(int index, int checkPageEntry)
     else
     {
         rematchId = state->matchCallEntries[index].headerId;
+        if (IsSeRematchIndex(rematchId))
+            return GetSeRematchFlavorText(rematchId, checkPageEntry);
     }
 
     return gMatchCallFlavorTexts[rematchId][checkPageEntry];
@@ -558,8 +558,8 @@ void BufferMatchCallNameAndDesc(struct PokenavMatchCallEntry *matchCallEntry, u8
 
 mapsec_u8_t GetMatchTableMapSectionId(int rematchIndex)
 {
-    int mapGroup = gRematchTable[rematchIndex].mapGroup;
-    int mapNum = gRematchTable[rematchIndex].mapNum;
+    int mapGroup = GetRematchEntry(rematchIndex)->mapGroup;
+    int mapNum = GetRematchEntry(rematchIndex)->mapNum;
     return Overworld_GetMapHeaderByGroupAndId(mapGroup, mapNum)->regionMapSectionId;
 }
 
@@ -602,9 +602,9 @@ static bool32 UNUSED HasRematchEntry(void)
 #if FREE_MATCH_CALL == FALSE
     int i;
 
-    for (i = 0; i < REMATCH_TABLE_ENTRIES; i++)
+    for (i = 0; i < REMATCH_TOTAL_ENTRIES; i++)
     {
-        if (IsRematchEntryRegistered(i) && gSaveBlock1Ptr->trainerRematches[i])
+        if (IsRematchEntryRegistered(i) && GetRematchState(i))
             return TRUE;
     }
 
@@ -631,7 +631,7 @@ static bool32 ShouldDoNearbyMessage(void)
     {
         if (GetMatchCallMapSec(selection) == gMapHeader.regionMapSectionId)
         {
-            if (!gSaveBlock1Ptr->trainerRematches[state->matchCallEntries[selection].headerId])
+            if (!GetRematchState(state->matchCallEntries[selection].headerId))
                 return TRUE;
         }
     }

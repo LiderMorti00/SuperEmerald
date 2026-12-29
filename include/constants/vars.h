@@ -278,8 +278,8 @@
 #define VAR_UNUSED_0x40FB                                0x40FB // Unused Var
 #define VAR_UNUSED_0x40FC                                0x40FC // Unused Var
 #define VAR_UNUSED_0x40FD                                0x40FD // Unused Var
-#define VAR_UNUSED_0x40FE                                0x40FE // Unused Var
-#define VAR_UNUSED_0x40FF                                0x40FF // Unused Var
+#define VAR_SE_DEXNAV_FISH_SPECIES                        0x40FE // Super Emerald: species registered in the DexNav to fish for
+#define VAR_SE_DEXNAV_FISH_MAP                            0x40FF // Super Emerald: map (group << 8 | num) where that species is fished for
 
 #ifdef SFR_GEN_VARS
 #define VARS_END                                         0x40FF

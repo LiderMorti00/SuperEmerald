@@ -14,6 +14,7 @@
 #include "tv.h"
 #include "wild_encounter.h"
 #include "config/fishing.h"
+#include "dexnav.h"
 
 static void Task_Fishing(u8);
 static bool32 Fishing_Init(struct Task *);
@@ -273,6 +274,10 @@ static bool32 Fishing_CheckForBite(struct Task *task)
 
     if (!bite)
         bite = Fishing_RollForBite(task->tFishingRod, firstMonHasSuctionOrSticky);
+
+    // Super Emerald: the species registered in the DexNav's fishing view always bites
+    if (!bite)
+        bite = DexNav_IsFishingTarget(task->tFishingRod);
 
     if (!bite)
         task->tStep = FISHING_NOT_EVEN_NIBBLE;

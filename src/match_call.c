@@ -10,6 +10,7 @@
 #include "field_player_avatar.h"
 #include "main.h"
 #include "match_call.h"
+#include "se_rematch.h"
 #include "menu.h"
 #include "new_game.h"
 #include "overworld.h"
@@ -136,6 +137,7 @@ static u32 GetCurrentTotalMinutes(struct Time *);
 static u32 GetNumRegisteredTrainers(void);
 static u32 GetActiveMatchCallTrainerId(u32);
 static int GetTrainerMatchCallId(int);
+static const struct MatchCallTrainerTextInfo *GetMatchCallTrainerInfo(int);
 static mapsec_u16_t GetRematchTrainerLocation(int);
 static bool32 TrainerIsEligibleForRematch(int);
 static void StartMatchCall(void);
@@ -1125,9 +1127,9 @@ static bool32 SelectMatchCallTrainer(void)
 static u32 GetNumRegisteredTrainers(void)
 {
     u32 i, count;
-    for (i = 0, count = 0; i < REMATCH_SPECIAL_TRAINER_START; i++)
+    for (i = 0, count = 0; i < REMATCH_TOTAL_ENTRIES; i++)
     {
-        if (FlagGet(TRAINER_REGISTERED_FLAGS_START + i))
+        if (IsNormalRematchIndex(i) && IsRematchIndexRegistered(i))
             count++;
     }
 
@@ -1137,12 +1139,12 @@ static u32 GetNumRegisteredTrainers(void)
 static u32 GetActiveMatchCallTrainerId(u32 activeMatchCallId)
 {
     u32 i;
-    for (i = 0; i < REMATCH_SPECIAL_TRAINER_START; i++)
+    for (i = 0; i < REMATCH_TOTAL_ENTRIES; i++)
     {
-        if (FlagGet(TRAINER_REGISTERED_FLAGS_START + i))
+        if (IsNormalRematchIndex(i) && IsRematchIndexRegistered(i))
         {
             if (!activeMatchCallId)
-                return gRematchTable[i].trainerIds[0];
+                return GetRematchEntry(i)->trainerIds[0];
 
             activeMatchCallId--;
         }
@@ -1540,7 +1542,7 @@ static void Task_SpinPokenavIcon(u8 taskId)
 static bool32 TrainerIsEligibleForRematch(int matchCallId)
 {
 #if FREE_MATCH_CALL == FALSE
-    return gSaveBlock1Ptr->trainerRematches[matchCallId] > 0;
+    return GetRematchState(matchCallId) > 0;
 #else
     return FALSE;
 #endif //FREE_MATCH_CALL
@@ -1548,16 +1550,16 @@ static bool32 TrainerIsEligibleForRematch(int matchCallId)
 
 static mapsec_u16_t GetRematchTrainerLocation(int matchCallId)
 {
-    const struct MapHeader *mapHeader = Overworld_GetMapHeaderByGroupAndId(gRematchTable[matchCallId].mapGroup, gRematchTable[matchCallId].mapNum);
+    const struct MapHeader *mapHeader = Overworld_GetMapHeaderByGroupAndId(GetRematchEntry(matchCallId)->mapGroup, GetRematchEntry(matchCallId)->mapNum);
     return mapHeader->regionMapSectionId;
 }
 
 static u32 GetNumRematchTrainersFought(void)
 {
     u32 i, count;
-    for (i = 0, count = 0; i < REMATCH_SPECIAL_TRAINER_START; i++)
+    for (i = 0, count = 0; i < REMATCH_TOTAL_ENTRIES; i++)
     {
-        if (HasTrainerBeenFought(gRematchTable[i].trainerIds[0]))
+        if (IsNormalRematchIndex(i) && HasTrainerBeenFought(GetRematchEntry(i)->trainerIds[0]))
             count++;
     }
 
@@ -1571,9 +1573,9 @@ static u32 GetNthRematchTrainerFought(int n)
 {
     u32 i, count;
 
-    for (i = 0, count = 0; i < REMATCH_TABLE_ENTRIES; i++)
+    for (i = 0, count = 0; i < REMATCH_TOTAL_ENTRIES; i++)
     {
-        if (HasTrainerBeenFought(gRematchTable[i].trainerIds[0]))
+        if (HasTrainerBeenFought(GetRematchEntry(i)->trainerIds[0]))
         {
             if (count == n)
                 return i;
@@ -1627,19 +1629,44 @@ bool32 SelectMatchCallMessage(int trainerId, u8 *str)
 
 static int GetTrainerMatchCallId(int trainerId)
 {
-    int i = 0;
-    while (1)
+    int i;
+    for (i = 0; i < (int)ARRAY_COUNT(sMatchCallTrainers); i++)
     {
         if (sMatchCallTrainers[i].trainerId == trainerId)
             return i;
-        else
-            i++;
     }
+    // Super Emerald: trainers outside Hoenn, by their rematch index
+    i = FindRematchIndexByFirstTrainer(trainerId);
+    if (i >= 0 && IsSeRematchIndex(i))
+        return i;
+    return 0;
+}
+
+// Super Emerald: the call texts of the trainers outside Hoenn come from the same topics,
+// with a personality chosen from their trainer id. Their "general" call is a battle topic.
+static const struct MatchCallTrainerTextInfo *GetMatchCallTrainerInfo(int matchCallId)
+{
+    static EWRAM_DATA struct MatchCallTrainerTextInfo sSeInfo = {0};
+    u32 personality;
+
+    if (!IsSeRematchIndex(matchCallId))
+        return &sMatchCallTrainers[matchCallId];
+
+    sSeInfo.trainerId = GetRematchEntry(matchCallId)->trainerIds[0];
+    personality = (sSeInfo.trainerId % 14) + 1;
+    sSeInfo.battleTopicTextIds[0] = TEXT_ID(B_TOPIC_WILD, personality);
+    sSeInfo.battleTopicTextIds[1] = TEXT_ID(B_TOPIC_NEGATIVE, personality);
+    sSeInfo.battleTopicTextIds[2] = TEXT_ID(B_TOPIC_POSITIVE, personality);
+    sSeInfo.generalTextId = 0;
+    sSeInfo.battleFrontierRecordStreakTextIndex = personality;
+    sSeInfo.sameRouteMatchCallTextId = TEXT_ID(REQ_TOPIC_SAME_ROUTE, personality);
+    sSeInfo.differentRouteMatchCallTextId = TEXT_ID(REQ_TOPIC_DIFF_ROUTE, personality);
+    return &sSeInfo;
 }
 
 static const struct MatchCallText *GetSameRouteMatchCallText(int matchCallId, u8 *str)
 {
-    u16 textId = sMatchCallTrainers[matchCallId].sameRouteMatchCallTextId;
+    u16 textId = GetMatchCallTrainerInfo(matchCallId)->sameRouteMatchCallTextId;
     int mask = 0xFF;
     u32 topic = (textId >> 8) - 1;
     u32 id = (textId & mask) - 1;
@@ -1648,7 +1675,7 @@ static const struct MatchCallText *GetSameRouteMatchCallText(int matchCallId, u8
 
 static const struct MatchCallText *GetDifferentRouteMatchCallText(int matchCallId, u8 *str)
 {
-    u16 textId = sMatchCallTrainers[matchCallId].differentRouteMatchCallTextId;
+    u16 textId = GetMatchCallTrainerInfo(matchCallId)->differentRouteMatchCallTextId;
     int mask = 0xFF;
     u32 topic = (textId >> 8) - 1;
     u32 id = (textId & mask) - 1;
@@ -1661,7 +1688,7 @@ static const struct MatchCallText *GetBattleMatchCallText(int matchCallId, u8 *s
     u32 textId, topic, id;
 
     topic = Random() % 3;
-    textId = sMatchCallTrainers[matchCallId].battleTopicTextIds[topic];
+    textId = GetMatchCallTrainerInfo(matchCallId)->battleTopicTextIds[topic];
     if (!textId)
         SpriteCallbackDummy(NULL); // leftover debugging ???
 
@@ -1706,13 +1733,15 @@ static const struct MatchCallText *GetGeneralMatchCallText(int matchCallId, u8 *
             }
 
             sBattleFrontierStreakInfo.facilityId = i;
-            id = sMatchCallTrainers[matchCallId].battleFrontierRecordStreakTextIndex - 1;
+            id = GetMatchCallTrainerInfo(matchCallId)->battleFrontierRecordStreakTextIndex - 1;
             return &sMatchCallGeneralTopics[topic][id];
         }
     }
 
-    topic = (sMatchCallTrainers[matchCallId].generalTextId >> 8) - 1;
-    id = (sMatchCallTrainers[matchCallId].generalTextId & 0xFF) - 1;
+    if (GetMatchCallTrainerInfo(matchCallId)->generalTextId == 0)
+        return GetBattleMatchCallText(matchCallId, str);
+    topic = (GetMatchCallTrainerInfo(matchCallId)->generalTextId >> 8) - 1;
+    id = (GetMatchCallTrainerInfo(matchCallId)->generalTextId & 0xFF) - 1;
     return &sMatchCallGeneralTopics[topic][id];
 }
 
@@ -1760,7 +1789,7 @@ static const struct MultiTrainerMatchCallText sMultiTrainerMatchCallTexts[] =
 static void PopulateTrainerName(int matchCallId, u8 *destStr)
 {
     u32 i;
-    u16 trainerId = sMatchCallTrainers[matchCallId].trainerId;
+    u16 trainerId = GetMatchCallTrainerInfo(matchCallId)->trainerId;
     for (i = 0; i < ARRAY_COUNT(sMultiTrainerMatchCallTexts); i++)
     {
         if (sMultiTrainerMatchCallTexts[i].trainerId == trainerId)
@@ -1790,8 +1819,8 @@ static void PopulateSpeciesFromTrainerLocation(int matchCallId, u8 *destStr)
     {
         while (gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED))
         {
-            if (gWildMonHeaders[i].mapGroup == gRematchTable[matchCallId].mapGroup
-             && gWildMonHeaders[i].mapNum == gRematchTable[matchCallId].mapNum)
+            if (gWildMonHeaders[i].mapGroup == GetRematchEntry(matchCallId)->mapGroup
+             && gWildMonHeaders[i].mapNum == GetRematchEntry(matchCallId)->mapNum)
                 break;
 
             i++;
@@ -1834,7 +1863,7 @@ static void PopulateSpeciesFromTrainerParty(int matchCallId, u8 *destStr)
     u8 monId;
     const u8 *speciesName;
 
-    trainerId = GetLastBeatenRematchTrainerId(sMatchCallTrainers[matchCallId].trainerId);
+    trainerId = GetLastBeatenRematchTrainerId(GetMatchCallTrainerInfo(matchCallId)->trainerId);
     party = GetTrainerPartyFromId(trainerId);
     monId = Random() % GetTrainerPartySizeFromId(trainerId);
     if (party != NULL)
@@ -2055,7 +2084,7 @@ void SetTrainerRematchStepCounter(u32 value)
 u32 GetActiveTrainerRematches(u32 matchCallId)
 {
 #if FREE_MATCH_CALL == FALSE
-    return gSaveBlock1Ptr->trainerRematches[matchCallId];
+    return GetRematchState(matchCallId);
 #else
     return 0;
 #endif
@@ -2064,6 +2093,6 @@ u32 GetActiveTrainerRematches(u32 matchCallId)
 void SetActiveTrainerRematches(u32 matchCallId, u32 value)
 {
 #if FREE_MATCH_CALL == FALSE
-    gSaveBlock1Ptr->trainerRematches[matchCallId] = value;
+    SetRematchState(matchCallId, value);
 #endif
 }

@@ -78,6 +78,9 @@ bool32 TryFindHiddenPokemon(void);
 u32 CalculateDexNavShinyRolls(void);
 void IncrementDexNavChain(void);
 bool32 OnStep_DexNavSearch(void);
+// Super Emerald: fishing with the DexNav
+bool32 DexNav_IsFishingTarget(u8 rod);
+bool32 DexNav_TryCreateFishingMon(u8 rod);
 
 extern enum Species gDexNavSpecies;
 
