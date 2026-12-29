@@ -11,6 +11,7 @@
 #include "sound.h"
 #include "string_util.h"
 #include "text.h"
+#include "text_window.h"
 #include "se_journal.h"
 #include "regions.h"
 #include "constants/songs.h"
@@ -30,6 +31,7 @@ enum
 
 #define JOURNAL_HOME_ITEMS (1 + JOURNAL_SECTION_COUNT)
 #define LIST_ROWS 5
+#define JOURNAL_FRAME_TILE (2 + 28 * 15) // after the page's tiles
 
 struct Pokenav_Journal
 {
@@ -105,7 +107,7 @@ static const u8 *const sSectionNames[JOURNAL_SECTION_COUNT] =
     [JOURNAL_SECTION_SIDE]       = COMPOUND_STRING("Side Quests"),
     [JOURNAL_SECTION_HELP]       = COMPOUND_STRING("Helping People"),
     [JOURNAL_SECTION_ACTIVITIES] = COMPOUND_STRING("Activities"),
-    [JOURNAL_SECTION_LEGENDARIES] = COMPOUND_STRING("Legendary Pokemon"),
+    [JOURNAL_SECTION_LEGENDARIES] = COMPOUND_STRING("Legendary Pokémon"),
 };
 
 // The place line starts with the region's name ("KANTO · CELADON CITY"); the Sevii Islands count as Kanto
@@ -345,6 +347,9 @@ static u32 LoopedTask_OpenJournal(s32 state)
         LoadPalette(gStandardMenuPalette, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
         journal->winId = AddWindow(&sJournalWindowTemplate);
         PutWindowTilemap(journal->winId);
+        // Super Emerald: a frame around the page, so it doesn't look like a bare patch on the dots
+        LoadUserWindowBorderGfx(journal->winId, JOURNAL_FRAME_TILE, BG_PLTT_ID(14));
+        DrawStdFrameWithCustomTileAndPalette(journal->winId, FALSE, JOURNAL_FRAME_TILE, 14);
         DrawJournal(journal);
         CopyBgTilemapBufferToVram(1);
         return LT_INC_AND_PAUSE;
