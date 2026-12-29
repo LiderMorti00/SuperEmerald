@@ -2331,6 +2331,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/se_ballshop.inc" @ Super Emerald
 	.include "data/scripts/se_cruise.inc" @ Super Emerald
 	.include "data/scripts/se_dexfill.inc" @ Super Emerald
+	.include "data/scripts/se_leader_rematches.inc" @ Super Emerald
 	.include "data/scripts/se_navel_rock.inc" @ Super Emerald
 	.include "data/scripts/se_quests.inc" @ Super Emerald
 	.include "data/scripts/se_leaf.inc" @ Super Emerald: Leaf, the Kanto rival

@@ -67,6 +67,28 @@ bool32 IsRematchIndexRegistered(u32 idx)
     return FALSE;
 }
 
+// Gym Leaders, Trial Captains...: no rematch before the League of their region
+bool32 IsSeRematchLocked(u32 idx)
+{
+    u16 flag;
+
+    if (!IsSeRematchIndex(idx))
+        return FALSE;
+    flag = gSeRematchGateFlags[idx - SE_REMATCH_START];
+    return flag != 0 && !FlagGet(flag);
+}
+
+// Script special. In: VAR_0x8004 = the trainer's first battle. VAR_RESULT: TRUE if the trainer
+// (a Gym Leader outside Hoenn, a Trial Captain...) is registered and wants a rematch now.
+bool8 SE_TrainerWantsRematch(void)
+{
+    s32 idx = FindRematchIndexByFirstTrainer(gSpecialVar_0x8004);
+
+    if (idx < 0 || IsSeRematchLocked(idx) || !IsRematchIndexRegistered(idx))
+        return FALSE;
+    return GetRematchState(idx) != 0;
+}
+
 s32 FindRematchIndexByFirstTrainer(u16 trainerId)
 {
     u32 i;

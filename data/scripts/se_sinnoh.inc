@@ -421,6 +421,9 @@ SE_Text_LucasVictoryRoadAfter:
 
 SE_EventScript_SinnohLeader_Roark::
 	trainerbattle_single TRAINER_SE_LEADER_ROARK, SE_Text_RoarkIntro, SE_Text_RoarkDefeat, SE_EventScript_RoarkDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_ROARK
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_ROARK
 	goto_if_unset FLAG_SE_RECEIVED_SINNOH_TM1, SE_EventScript_RoarkGiveTM
 	msgbox SE_Text_RoarkPost, MSGBOX_DEFAULT
 	release
@@ -456,6 +459,9 @@ SE_Text_ReceivedRoarkBadge:
 
 SE_EventScript_SinnohLeader_Gardenia::
 	trainerbattle_single TRAINER_SE_LEADER_GARDENIA, SE_Text_GardeniaIntro, SE_Text_GardeniaDefeat, SE_EventScript_GardeniaDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_GARDENIA
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_GARDENIA
 	goto_if_unset FLAG_SE_RECEIVED_SINNOH_TM2, SE_EventScript_GardeniaGiveTM
 	msgbox SE_Text_GardeniaPost, MSGBOX_DEFAULT
 	release
@@ -491,6 +497,9 @@ SE_Text_ReceivedGardeniaBadge:
 
 SE_EventScript_SinnohLeader_Maylene::
 	trainerbattle_single TRAINER_SE_LEADER_MAYLENE, SE_Text_MayleneIntro, SE_Text_MayleneDefeat, SE_EventScript_MayleneDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_MAYLENE
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_MAYLENE
 	goto_if_unset FLAG_SE_RECEIVED_SINNOH_TM3, SE_EventScript_MayleneGiveTM
 	msgbox SE_Text_MaylenePost, MSGBOX_DEFAULT
 	release
@@ -526,6 +535,9 @@ SE_Text_ReceivedMayleneBadge:
 
 SE_EventScript_SinnohLeader_Wake::
 	trainerbattle_single TRAINER_SE_LEADER_WAKE, SE_Text_WakeIntro, SE_Text_WakeDefeat, SE_EventScript_WakeDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_WAKE
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_WAKE
 	goto_if_unset FLAG_SE_RECEIVED_SINNOH_TM4, SE_EventScript_WakeGiveTM
 	msgbox SE_Text_WakePost, MSGBOX_DEFAULT
 	release
@@ -561,6 +573,9 @@ SE_Text_ReceivedWakeBadge:
 
 SE_EventScript_SinnohLeader_Fantina::
 	trainerbattle_single TRAINER_SE_LEADER_FANTINA, SE_Text_FantinaIntro, SE_Text_FantinaDefeat, SE_EventScript_FantinaDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_FANTINA
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_FANTINA
 	goto_if_unset FLAG_SE_RECEIVED_SINNOH_TM5, SE_EventScript_FantinaGiveTM
 	msgbox SE_Text_FantinaPost, MSGBOX_DEFAULT
 	release
@@ -596,6 +611,9 @@ SE_Text_ReceivedFantinaBadge:
 
 SE_EventScript_SinnohLeader_Byron::
 	trainerbattle_single TRAINER_SE_LEADER_BYRON, SE_Text_ByronIntro, SE_Text_ByronDefeat, SE_EventScript_ByronDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_BYRON
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_BYRON
 	goto_if_unset FLAG_SE_RECEIVED_SINNOH_TM6, SE_EventScript_ByronGiveTM
 	msgbox SE_Text_ByronPost, MSGBOX_DEFAULT
 	release
@@ -631,6 +649,9 @@ SE_Text_ReceivedByronBadge:
 
 SE_EventScript_SinnohLeader_Candice::
 	trainerbattle_single TRAINER_SE_LEADER_CANDICE, SE_Text_CandiceIntro, SE_Text_CandiceDefeat, SE_EventScript_CandiceDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_CANDICE
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_CANDICE
 	goto_if_unset FLAG_SE_RECEIVED_SINNOH_TM7, SE_EventScript_CandiceGiveTM
 	msgbox SE_Text_CandicePost, MSGBOX_DEFAULT
 	release
@@ -666,6 +687,9 @@ SE_Text_ReceivedCandiceBadge:
 
 SE_EventScript_SinnohLeader_Volkner::
 	trainerbattle_single TRAINER_SE_LEADER_VOLKNER, SE_Text_VolknerIntro, SE_Text_VolknerDefeat, SE_EventScript_VolknerDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_VOLKNER
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_VOLKNER
 	goto_if_unset FLAG_SE_RECEIVED_SINNOH_TM8, SE_EventScript_VolknerGiveTM
 	msgbox SE_Text_VolknerPost, MSGBOX_DEFAULT
 	release

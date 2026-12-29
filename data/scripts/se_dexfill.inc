@@ -473,7 +473,10 @@ SE_EventScript_Leg_ZYGARDE::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, SE_EventScript_LegendFled
 	setflag FLAG_SE_LEG_ZYGARDE
-	goto Common_EventScript_RemoveStaticPokemon
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	fadescreenswapbuffers FADE_FROM_BLACK
+	goto SE_EventScript_GiveZygardeCube
 	end
 
 SE_EventScript_Leg_DIANCIE::
@@ -1434,3 +1437,24 @@ SE_EventScript_Leg_NAGANADEL::
 	goto Common_EventScript_RemoveStaticPokemon
 	end
 
+
+@ Super Emerald: the Zygarde Cube comes with Zygarde, so it can change between
+@ its 10% and 50% Forms and between Aura Break and Power Construct.
+SE_EventScript_GiveZygardeCube::
+	msgbox SE_Text_ZygardeCubeFound, MSGBOX_DEFAULT
+	giveitem ITEM_ZYGARDE_CUBE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_SE_RECEIVED_ZYGARDE_CUBE
+	msgbox SE_Text_ZygardeCubeExplain, MSGBOX_DEFAULT
+	release
+	end
+
+SE_Text_ZygardeCubeFound:
+	.string "Something was left where Zygarde\n"
+	.string "was standing…$"
+
+SE_Text_ZygardeCubeExplain:
+	.string "Use the Zygarde Cube on Zygarde to\n"
+	.string "change its Form or its Ability.\p"
+	.string "With Power Construct, it becomes\n"
+	.string "its Complete Forme in battle!$"

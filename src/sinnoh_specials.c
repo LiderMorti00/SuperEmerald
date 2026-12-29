@@ -361,7 +361,8 @@ void SinnohCountAllMons(void)
     gSpecialVar_Result = n;
 }
 
-// Campo de Batalla: cada día salen hasta tres líderes y un entrenador más (como en Platino).
+// Campo de Batalla: cada día salen tres invitados de otras regiones (en los sitios de los líderes)
+// y un entrenador más.
 // Se llama después de las comprobaciones de visibilidad; oculta a los que no tocan hoy.
 static const u16 sBattlegroundLeaderFlags[] = {
     FLAG_SN_HIDE_BG_ROARK, FLAG_SN_HIDE_BG_GARDENIA, FLAG_SN_HIDE_BG_WAKE, FLAG_SN_HIDE_BG_MAYLENE,

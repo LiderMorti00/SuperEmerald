@@ -4,6 +4,9 @@ SaffronCity_Gym_Frlg_MapScripts::
 SaffronCity_Gym_EventScript_Sabrina::
 	famechecker FAMECHECKER_SABRINA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_SABRINA, SaffronCity_Gym_Text_SabrinaIntro, SaffronCity_Gym_Text_SabrinaDefeat, SaffronCity_Gym_EventScript_DefeatedSabrina, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_LEADER_SABRINA
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_SABRINA
 	goto_if_unset FLAG_GOT_TM04_FROM_SABRINA, SaffronCity_Gym_EventScript_GiveTM04
 	msgbox SaffronCity_Gym_Text_ExplainTM04
 	release

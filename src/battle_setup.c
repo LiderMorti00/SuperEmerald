@@ -1969,7 +1969,7 @@ s32 TrainerIdToRematchTableId(const struct RematchTrainer *table, u16 trainerId)
 static inline bool32 IsRematchForbidden(s32 rematchTableId)
 {
     if (IsSeRematchIndex(rematchTableId))
-        return FALSE;
+        return IsSeRematchLocked(rematchTableId);
     if (rematchTableId >= REMATCH_ELITE_FOUR_ENTRIES)
         return TRUE;
     else if (rematchTableId == REMATCH_WALLY_VR)

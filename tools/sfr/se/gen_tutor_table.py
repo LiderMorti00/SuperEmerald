@@ -41,13 +41,13 @@ for mv, t in [('THUNDER_WAVE', 'SILPH'), ('DREAM_EATER', 'VIRIDIAN'), ('SOFT_BOI
               ('COUNTER', 'CELADON_DEPT'), ('METRONOME', 'CINNABAR')]:
     offers.append(('MOVE_' + mv, t, '0', 0, 0, []))
 offers.append(('MOVE_MIMIC', 'SAFFRON', '0', 0, 0, [('ITEM_POKE_DOLL', 1)]))
-# Hoenn (Emerald) tutors: free, once per save
+# Hoenn (Emerald) tutors: free, as many times as you like (Super Emerald)
 for mv, t, f in [('SWAGGER', 'SLATEPORT', 'SWAGGER'), ('ROLLOUT', 'MAUVILLE', 'ROLLOUT'),
                  ('FURY_CUTTER', 'VERDANTURF', 'FURY_CUTTER'), ('MIMIC', 'LAVARIDGE', 'MIMIC'),
                  ('METRONOME', 'FALLARBOR', 'METRONOME'), ('SLEEP_TALK', 'FORTREE', 'SLEEP_TALK'),
                  ('SUBSTITUTE', 'LILYCOVE', 'SUBSTITUTE'), ('DYNAMIC_PUNCH', 'MOSSDEEP', 'DYNAMICPUNCH'),
                  ('DOUBLE_EDGE', 'SOOTOPOLIS', 'DOUBLE_EDGE'), ('EXPLOSION', 'PACIFIDLOG', 'EXPLOSION')]:
-    offers.append(('MOVE_' + mv, t, 'FLAG_MOVE_TUTOR_TAUGHT_' + f, 0, 0, []))
+    offers.append(('MOVE_' + mv, t, '0', 0, 0, []))
 # Sinnoh shard tutors
 for t, m in [('ROUTE212', 'Route212_House_sinnoh'), ('SNOWPOINT', 'SnowpointCity_House2_sinnoh'),
              ('SURVIVAL', 'SurvivalArea_House1_sinnoh')]:

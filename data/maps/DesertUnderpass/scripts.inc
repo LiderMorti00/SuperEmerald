@@ -1,6 +1,22 @@
 DesertUnderpass_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, DesertUnderpass_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, DesertUnderpass_OnFrame
 	.byte 0
+
+@ Super Emerald: saves that caught Zygarde before the Zygarde Cube was added get it here
+DesertUnderpass_OnFrame:
+	map_script_2 VAR_TEMP_1, 0, DesertUnderpass_EventScript_CheckZygardeCube
+	.2byte 0
+
+DesertUnderpass_EventScript_CheckZygardeCube::
+	setvar VAR_TEMP_1, 1
+	goto_if_unset FLAG_SE_LEG_ZYGARDE, DesertUnderpass_EventScript_NoCube
+	goto_if_set FLAG_SE_RECEIVED_ZYGARDE_CUBE, DesertUnderpass_EventScript_NoCube
+	lockall
+	goto SE_EventScript_GiveZygardeCube
+
+DesertUnderpass_EventScript_NoCube::
+	end
 
 DesertUnderpass_OnTransition:
 	setflag FLAG_LANDMARK_DESERT_UNDERPASS

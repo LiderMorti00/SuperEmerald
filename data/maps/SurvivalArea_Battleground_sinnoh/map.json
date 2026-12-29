@@ -31,7 +31,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SINNOH_ROARK",
+      "graphics_id": "OBJ_EVENT_GFX_SE_LEON",
       "x": 1,
       "y": 2,
       "elevation": 3,
@@ -40,12 +40,12 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SurvivalArea_Battleground_EventScript_SNRoark",
+      "script": "SurvivalArea_Battleground_EventScript_SNLeon",
       "flag": "FLAG_SN_HIDE_BG_ROARK"
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SINNOH_GARDENIA",
+      "graphics_id": "OBJ_EVENT_GFX_SE_DIANTHA",
       "x": 1,
       "y": 6,
       "elevation": 3,
@@ -54,12 +54,12 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SurvivalArea_Battleground_EventScript_SNGardenia",
+      "script": "SurvivalArea_Battleground_EventScript_SNDiantha",
       "flag": "FLAG_SN_HIDE_BG_GARDENIA"
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SINNOH_FANTINA",
+      "graphics_id": "OBJ_EVENT_GFX_SE_IRIS",
       "x": 1,
       "y": 7,
       "elevation": 3,
@@ -68,12 +68,12 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SurvivalArea_Battleground_EventScript_SNFantina",
+      "script": "SurvivalArea_Battleground_EventScript_SNIris",
       "flag": "FLAG_SN_HIDE_BG_FANTINA"
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SINNOH_MAYLENE",
+      "graphics_id": "OBJ_EVENT_GFX_SE_MARNIE",
       "x": 4,
       "y": 2,
       "elevation": 3,
@@ -82,12 +82,12 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SurvivalArea_Battleground_EventScript_SNMaylene",
+      "script": "SurvivalArea_Battleground_EventScript_SNMarnie",
       "flag": "FLAG_SN_HIDE_BG_MAYLENE"
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SINNOH_WAKE",
+      "graphics_id": "OBJ_EVENT_GFX_SE_RAIHAN",
       "x": 4,
       "y": 6,
       "elevation": 3,
@@ -96,12 +96,12 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SurvivalArea_Battleground_EventScript_SNWake",
+      "script": "SurvivalArea_Battleground_EventScript_SNRaihan",
       "flag": "FLAG_SN_HIDE_BG_WAKE"
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SINNOH_BYRON",
+      "graphics_id": "OBJ_EVENT_GFX_SE_ALDER",
       "x": 4,
       "y": 7,
       "elevation": 3,
@@ -110,12 +110,12 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SurvivalArea_Battleground_EventScript_SNByron",
+      "script": "SurvivalArea_Battleground_EventScript_SNAlder",
       "flag": "FLAG_SN_HIDE_BG_BYRON"
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SINNOH_CANDICE",
+      "graphics_id": "OBJ_EVENT_GFX_SE_IONO",
       "x": 4,
       "y": 3,
       "elevation": 3,
@@ -124,12 +124,12 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SurvivalArea_Battleground_EventScript_SNCandice",
+      "script": "SurvivalArea_Battleground_EventScript_SNIono",
       "flag": "FLAG_SN_HIDE_BG_CANDICE"
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SINNOH_VOLKNER",
+      "graphics_id": "OBJ_EVENT_GFX_SE_LARRY",
       "x": 1,
       "y": 3,
       "elevation": 3,
@@ -138,7 +138,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SurvivalArea_Battleground_EventScript_SNVolkner",
+      "script": "SurvivalArea_Battleground_EventScript_SNLarry",
       "flag": "FLAG_SN_HIDE_BG_VOLKNER"
     },
     {

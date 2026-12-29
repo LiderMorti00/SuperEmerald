@@ -271,6 +271,9 @@ SE_Text_OlivineNeighborAgain:
 @ Johto Gym Leaders (Super Emerald teams, HGSS-era Gym badges)
 SE_EventScript_JohtoLeader_Falkner::
 	trainerbattle_single TRAINER_SE_LEADER_FALKNER, SE_Text_FalknerIntro, SE_Text_FalknerDefeat, SE_EventScript_FalknerDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_FALKNER
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_FALKNER
 	goto_if_unset FLAG_SE_RECEIVED_JOHTO_TM1, SE_EventScript_FalknerGiveTM
 	msgbox SE_Text_FalknerPost, MSGBOX_DEFAULT
 	release
@@ -306,6 +309,9 @@ SE_Text_ReceivedFalknerBadge:
 
 SE_EventScript_JohtoLeader_Bugsy::
 	trainerbattle_single TRAINER_SE_LEADER_BUGSY, SE_Text_BugsyIntro, SE_Text_BugsyDefeat, SE_EventScript_BugsyDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_BUGSY
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_BUGSY
 	goto_if_unset FLAG_SE_RECEIVED_JOHTO_TM2, SE_EventScript_BugsyGiveTM
 	msgbox SE_Text_BugsyPost, MSGBOX_DEFAULT
 	release
@@ -341,6 +347,9 @@ SE_Text_ReceivedBugsyBadge:
 
 SE_EventScript_JohtoLeader_Whitney::
 	trainerbattle_single TRAINER_SE_LEADER_WHITNEY, SE_Text_WhitneyIntro, SE_Text_WhitneyDefeat, SE_EventScript_WhitneyDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_WHITNEY
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_WHITNEY
 	goto_if_unset FLAG_SE_RECEIVED_JOHTO_TM3, SE_EventScript_WhitneyGiveTM
 	msgbox SE_Text_WhitneyPost, MSGBOX_DEFAULT
 	release
@@ -376,6 +385,9 @@ SE_Text_ReceivedWhitneyBadge:
 
 SE_EventScript_JohtoLeader_Morty::
 	trainerbattle_single TRAINER_SE_LEADER_MORTY, SE_Text_MortyIntro, SE_Text_MortyDefeat, SE_EventScript_MortyDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_MORTY
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_MORTY
 	goto_if_unset FLAG_SE_RECEIVED_JOHTO_TM4, SE_EventScript_MortyGiveTM
 	goto SE_EventScript_MortyPostOrWing
 	end
@@ -427,6 +439,9 @@ SE_Text_ReceivedMortyBadge:
 
 SE_EventScript_JohtoLeader_Chuck::
 	trainerbattle_single TRAINER_SE_LEADER_CHUCK, SE_Text_ChuckIntro, SE_Text_ChuckDefeat, SE_EventScript_ChuckDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_CHUCK
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_CHUCK
 	goto_if_unset FLAG_SE_RECEIVED_JOHTO_TM5, SE_EventScript_ChuckGiveTM
 	msgbox SE_Text_ChuckPost, MSGBOX_DEFAULT
 	release
@@ -462,6 +477,9 @@ SE_Text_ReceivedChuckBadge:
 
 SE_EventScript_JohtoLeader_Jasmine::
 	trainerbattle_single TRAINER_SE_LEADER_JASMINE, SE_Text_JasmineIntro, SE_Text_JasmineDefeat, SE_EventScript_JasmineDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_JASMINE
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_JASMINE
 	goto_if_unset FLAG_SE_RECEIVED_JOHTO_TM6, SE_EventScript_JasmineGiveTM
 	goto SE_EventScript_JasminePostOrWing
 	end
@@ -528,6 +546,9 @@ SE_Text_ReceivedJasmineBadge:
 
 SE_EventScript_JohtoLeader_Pryce::
 	trainerbattle_single TRAINER_SE_LEADER_PRYCE, SE_Text_PryceIntro, SE_Text_PryceDefeat, SE_EventScript_PryceDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_PRYCE
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_PRYCE
 	goto_if_unset FLAG_SE_RECEIVED_JOHTO_TM7, SE_EventScript_PryceGiveTM
 	msgbox SE_Text_PrycePost, MSGBOX_DEFAULT
 	release
@@ -563,6 +584,9 @@ SE_Text_ReceivedPryceBadge:
 
 SE_EventScript_JohtoLeader_Clair::
 	trainerbattle_single TRAINER_SE_LEADER_CLAIR, SE_Text_ClairIntro, SE_Text_ClairDefeat, SE_EventScript_ClairDefeated, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_SE_LEADER_CLAIR
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_CLAIR
 	goto_if_unset FLAG_SE_RECEIVED_JOHTO_TM8, SE_EventScript_ClairGiveTM
 	msgbox SE_Text_ClairPost, MSGBOX_DEFAULT
 	release

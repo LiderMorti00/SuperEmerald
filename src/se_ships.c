@@ -212,17 +212,17 @@ static const u8 *const sDojoLeaderNames[16] =
     COMPOUND_STRING("CHUCK"), COMPOUND_STRING("JASMINE"), COMPOUND_STRING("PRYCE"), COMPOUND_STRING("CLAIR"),
 };
 
-// Same order as sBattlegroundLeaderFlags in sinnoh_specials.c
+// Same order as sBattlegroundLeaderFlags in sinnoh_specials.c (the guests in those leaders' places)
 static const struct { const u8 *name; u16 dailyFlag; } sBattlegroundLeaders[8] =
 {
-    { COMPOUND_STRING("ROARK"),    FLAG_DAILY_SN_BG_ROARK },
-    { COMPOUND_STRING("GARDENIA"), FLAG_DAILY_SN_BG_GARDENIA },
-    { COMPOUND_STRING("WAKE"),     FLAG_DAILY_SN_BG_WAKE },
-    { COMPOUND_STRING("MAYLENE"),  FLAG_DAILY_SN_BG_MAYLENE },
-    { COMPOUND_STRING("FANTINA"),  FLAG_DAILY_SN_BG_FANTINA },
-    { COMPOUND_STRING("CANDICE"),  FLAG_DAILY_SN_BG_CANDICE },
-    { COMPOUND_STRING("BYRON"),    FLAG_DAILY_SN_BG_BYRON },
-    { COMPOUND_STRING("VOLKNER"),  FLAG_DAILY_SN_BG_VOLKNER },
+    { COMPOUND_STRING("LEON"),     FLAG_DAILY_SN_BG_ROARK },
+    { COMPOUND_STRING("DIANTHA"),  FLAG_DAILY_SN_BG_GARDENIA },
+    { COMPOUND_STRING("RAIHAN"),   FLAG_DAILY_SN_BG_WAKE },
+    { COMPOUND_STRING("MARNIE"),   FLAG_DAILY_SN_BG_MAYLENE },
+    { COMPOUND_STRING("IRIS"),     FLAG_DAILY_SN_BG_FANTINA },
+    { COMPOUND_STRING("IONO"),     FLAG_DAILY_SN_BG_CANDICE },
+    { COMPOUND_STRING("ALDER"),    FLAG_DAILY_SN_BG_BYRON },
+    { COMPOUND_STRING("LARRY"),    FLAG_DAILY_SN_BG_VOLKNER },
 };
 
 u32 SeBuildPokenavCard(u32 mapSecId, struct SePokenavCardLine *lines)

@@ -904,6 +904,9 @@ SE_ZQ_EventScript_MallowReward::
 
 SE_ZQ_EventScript_MallowDone::
 	goto_if_unset FLAG_SE_ZC_GOT_GRASSIUM, SE_ZQ_EventScript_MallowReward
+	setvar VAR_0x8004, TRAINER_CAPTAIN_MALLOW
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_MALLOW
 	msgbox SE_ZQ_Text_MallowDone
 	release
 	end
@@ -971,6 +974,9 @@ SE_ZQ_EventScript_LanaReward::
 
 SE_ZQ_EventScript_LanaDone::
 	goto_if_unset FLAG_SE_ZC_GOT_WATERIUM, SE_ZQ_EventScript_LanaReward
+	setvar VAR_0x8004, TRAINER_CAPTAIN_LANA
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_LANA
 	msgbox SE_ZQ_Text_LanaDone
 	release
 	end
@@ -1075,6 +1081,9 @@ SE_ZQ_EventScript_MarkMoon::
 SE_ZQ_EventScript_OliviaDone::
 	goto_if_unset FLAG_SE_ZQ_OLIVIA_MARK_SUN, SE_ZQ_EventScript_OliviaDoneOld
 	goto_if_unset FLAG_SE_ZC_OLIVIA_REWARD, SE_ZQ_EventScript_OliviaReward
+	setvar VAR_0x8004, TRAINER_KAHUNA_OLIVIA
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_OLIVIA
 	msgbox SE_ZQ_Text_OliviaDone
 	release
 	end
@@ -1174,6 +1183,9 @@ SE_ZQ_EventScript_MinaReward::
 
 SE_ZQ_EventScript_MinaDone::
 	goto_if_unset FLAG_SE_ZC_GOT_FAIRIUM, SE_ZQ_EventScript_MinaReward
+	setvar VAR_0x8004, TRAINER_CAPTAIN_MINA
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_MINA
 	msgbox SE_ZQ_Text_MinaDone
 	release
 	end
@@ -1598,6 +1610,9 @@ SE_ZQ_EventScript_SophoclesBottleCap::
 
 SE_ZQ_EventScript_SophoclesDone::
 	goto_if_unset FLAG_SE_ZC_GOT_SOPHOCLES, SE_ZQ_EventScript_SophoclesReward
+	setvar VAR_0x8004, TRAINER_CAPTAIN_SOPHOCLES
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_SOPHOCLES
 	msgbox SE_ZQ_Text_SophoclesDone
 	release
 	end
@@ -1736,6 +1751,9 @@ SE_ZQ_EventScript_IlimaBottleCap::
 
 SE_ZQ_EventScript_IlimaDone::
 	goto_if_unset FLAG_SE_ZC_GOT_ILIMA, SE_ZQ_EventScript_IlimaReward
+	setvar VAR_0x8004, TRAINER_CAPTAIN_ILIMA
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_ILIMA
 	msgbox SE_ZQ_Text_IlimaDone
 	release
 	end
@@ -1859,6 +1877,9 @@ SE_ZQ_EventScript_KiaweBottleCap::
 SE_ZQ_EventScript_KiaweDone::
 	goto_if_unset FLAG_SE_ZC_GOT_KIAWE, SE_ZQ_EventScript_KiaweReward
 	goto_if_unset FLAG_SE_ZC_MT_EMBER_BALL, SE_ZQ_EventScript_KiaweEmberCrystal
+	setvar VAR_0x8004, TRAINER_CAPTAIN_KIAWE
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_KIAWE
 	msgbox SE_ZQ_Text_KiaweDone
 	release
 	end

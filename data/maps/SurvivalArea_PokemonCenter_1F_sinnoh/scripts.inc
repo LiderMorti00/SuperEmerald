@@ -21,8 +21,8 @@ SurvivalArea_PokemonCenter_1F_EventScript_PtNpc1::
 
 SurvivalArea_PokemonCenter_1F_Text_PtNpc1_0::
 	.string "The building next door?\p"
-	.string "I see gym leaders go in and out every\n"
-	.string "so often.$"
+	.string "I see famous trainers from far-off\n"
+	.string "regions go in and out every so often.$"
 
 SurvivalArea_PokemonCenter_1F_EventScript_PtNpc1_ChallengeWithoutOwnPokemon::
 	msgbox SurvivalArea_PokemonCenter_1F_Text_PtNpc1_1, MSGBOX_DEFAULT

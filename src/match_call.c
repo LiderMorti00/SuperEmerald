@@ -1927,6 +1927,8 @@ static bool32 ShouldTrainerRequestBattle(int matchCallId)
 
     if (GetNumOwnedBadges() < 5)
         return FALSE;
+    if (IsSeRematchLocked(matchCallId)) // Super Emerald: leaders wait for their region's League
+        return FALSE;
 
     dayCount = RtcGetLocalDayCount();
     otId = GetTrainerId(gSaveBlock2Ptr->playerTrainerId) & 0xFFFF;

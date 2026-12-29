@@ -4,6 +4,9 @@ ViridianCity_Gym_Frlg_MapScripts::
 ViridianCity_Gym_EventScript_Giovanni::
 	famechecker FAMECHECKER_GIOVANNI, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_GIOVANNI, ViridianCity_Gym_Text_GiovanniIntro, ViridianCity_Gym_Text_GiovanniDefeat, ViridianCity_Gym_EventScript_DefeatedGiovanni, NO_MUSIC
+	setvar VAR_0x8004, TRAINER_LEADER_GIOVANNI
+	specialvar VAR_RESULT, SE_TrainerWantsRematch
+	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_GIOVANNI
 	goto_if_unset FLAG_GOT_TM26_FROM_GIOVANNI, ViridianCity_Gym_EventScript_GiveTM26
 	goto_if_set FLAG_SE_KANTO_CHAMPION, ViridianCity_Gym_EventScript_BlueAfterLeague
 	msgbox ViridianCity_Gym_Text_GiovanniPostBattle

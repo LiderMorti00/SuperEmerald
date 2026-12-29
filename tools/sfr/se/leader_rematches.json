@@ -1,0 +1,336 @@
+[
+ {
+  "first": "TRAINER_LEADER_BROCK",
+  "tiers": [
+   "TRAINER_SFR_BROCK_REMATCH",
+   "TRAINER_LRM_BROCK_3",
+   "TRAINER_LRM_BROCK_4"
+  ],
+  "map": "MAP_PEWTER_CITY_GYM",
+  "region": "KANTO",
+  "gate": "FLAG_SE_KANTO_CHAMPION"
+ },
+ {
+  "first": "TRAINER_LEADER_MISTY",
+  "tiers": [
+   "TRAINER_SFR_MISTY_REMATCH",
+   "TRAINER_LRM_MISTY_3",
+   "TRAINER_LRM_MISTY_4"
+  ],
+  "map": "MAP_CERULEAN_CITY_GYM",
+  "region": "KANTO",
+  "gate": "FLAG_SE_KANTO_CHAMPION"
+ },
+ {
+  "first": "TRAINER_LEADER_LT_SURGE",
+  "tiers": [
+   "TRAINER_SFR_LT_SURGE_REMATCH",
+   "TRAINER_LRM_LT_SURGE_3",
+   "TRAINER_LRM_LT_SURGE_4"
+  ],
+  "map": "MAP_VERMILION_CITY_GYM",
+  "region": "KANTO",
+  "gate": "FLAG_SE_KANTO_CHAMPION"
+ },
+ {
+  "first": "TRAINER_LEADER_ERIKA",
+  "tiers": [
+   "TRAINER_SFR_ERIKA_REMATCH",
+   "TRAINER_LRM_ERIKA_3",
+   "TRAINER_LRM_ERIKA_4"
+  ],
+  "map": "MAP_CELADON_CITY_GYM",
+  "region": "KANTO",
+  "gate": "FLAG_SE_KANTO_CHAMPION"
+ },
+ {
+  "first": "TRAINER_LEADER_KOGA",
+  "tiers": [
+   "TRAINER_SFR_KOGA_REMATCH",
+   "TRAINER_LRM_KOGA_3",
+   "TRAINER_LRM_KOGA_4"
+  ],
+  "map": "MAP_FUCHSIA_CITY_GYM",
+  "region": "KANTO",
+  "gate": "FLAG_SE_KANTO_CHAMPION"
+ },
+ {
+  "first": "TRAINER_LEADER_SABRINA",
+  "tiers": [
+   "TRAINER_SFR_SABRINA_REMATCH",
+   "TRAINER_LRM_SABRINA_3",
+   "TRAINER_LRM_SABRINA_4"
+  ],
+  "map": "MAP_SAFFRON_CITY_GYM",
+  "region": "KANTO",
+  "gate": "FLAG_SE_KANTO_CHAMPION"
+ },
+ {
+  "first": "TRAINER_LEADER_BLAINE",
+  "tiers": [
+   "TRAINER_SFR_BLAINE_REMATCH",
+   "TRAINER_LRM_BLAINE_3",
+   "TRAINER_LRM_BLAINE_4"
+  ],
+  "map": "MAP_CINNABAR_ISLAND_GYM",
+  "region": "KANTO",
+  "gate": "FLAG_SE_KANTO_CHAMPION"
+ },
+ {
+  "first": "TRAINER_LEADER_GIOVANNI",
+  "tiers": [
+   "TRAINER_SE_BLUE_REMATCH",
+   "TRAINER_LRM_GIOVANNI_3",
+   "TRAINER_LRM_GIOVANNI_4"
+  ],
+  "map": "MAP_VIRIDIAN_CITY_GYM",
+  "region": "KANTO",
+  "gate": "FLAG_SE_KANTO_CHAMPION"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_FALKNER",
+  "tiers": [
+   "TRAINER_SE_LEADER_FALKNER_REMATCH",
+   "TRAINER_LRM_FALKNER_3",
+   "TRAINER_LRM_FALKNER_4"
+  ],
+  "map": "MAP_VIOLET_CITY_GYM_HNS",
+  "region": "JOHTO",
+  "gate": "FLAG_SE_JOHTO_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_BUGSY",
+  "tiers": [
+   "TRAINER_SE_LEADER_BUGSY_REMATCH",
+   "TRAINER_LRM_BUGSY_3",
+   "TRAINER_LRM_BUGSY_4"
+  ],
+  "map": "MAP_AZALEA_TOWN_GYM_HNS",
+  "region": "JOHTO",
+  "gate": "FLAG_SE_JOHTO_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_WHITNEY",
+  "tiers": [
+   "TRAINER_SE_LEADER_WHITNEY_REMATCH",
+   "TRAINER_LRM_WHITNEY_3",
+   "TRAINER_LRM_WHITNEY_4"
+  ],
+  "map": "MAP_GOLDENROD_CITY_GYM_HNS",
+  "region": "JOHTO",
+  "gate": "FLAG_SE_JOHTO_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_MORTY",
+  "tiers": [
+   "TRAINER_SE_LEADER_MORTY_REMATCH",
+   "TRAINER_LRM_MORTY_3",
+   "TRAINER_LRM_MORTY_4"
+  ],
+  "map": "MAP_ECRUTEAK_CITY_GYM_HNS",
+  "region": "JOHTO",
+  "gate": "FLAG_SE_JOHTO_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_CHUCK",
+  "tiers": [
+   "TRAINER_SE_LEADER_CHUCK_REMATCH",
+   "TRAINER_LRM_CHUCK_3",
+   "TRAINER_LRM_CHUCK_4"
+  ],
+  "map": "MAP_CIANWOOD_GYM_HNS",
+  "region": "JOHTO",
+  "gate": "FLAG_SE_JOHTO_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_JASMINE",
+  "tiers": [
+   "TRAINER_SE_LEADER_JASMINE_REMATCH",
+   "TRAINER_LRM_JASMINE_3",
+   "TRAINER_LRM_JASMINE_4"
+  ],
+  "map": "MAP_OLIVINE_CITY_GYM_HNS",
+  "region": "JOHTO",
+  "gate": "FLAG_SE_JOHTO_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_PRYCE",
+  "tiers": [
+   "TRAINER_SE_LEADER_PRYCE_REMATCH",
+   "TRAINER_LRM_PRYCE_3",
+   "TRAINER_LRM_PRYCE_4"
+  ],
+  "map": "MAP_MAHOGANY_TOWN_GYM_HNS",
+  "region": "JOHTO",
+  "gate": "FLAG_SE_JOHTO_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_CLAIR",
+  "tiers": [
+   "TRAINER_SE_LEADER_CLAIR_REMATCH",
+   "TRAINER_LRM_CLAIR_3",
+   "TRAINER_LRM_CLAIR_4"
+  ],
+  "map": "MAP_BLACKTHORN_CITY_GYM_HNS",
+  "region": "JOHTO",
+  "gate": "FLAG_SE_JOHTO_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_ROARK",
+  "tiers": [
+   "TRAINER_SE_LEADER_ROARK_REMATCH",
+   "TRAINER_LRM_ROARK_3",
+   "TRAINER_LRM_ROARK_4"
+  ],
+  "map": "MAP_OREBURGH_CITY_GYM_SINNOH",
+  "region": "SINNOH",
+  "gate": "FLAG_SE_SINNOH_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_GARDENIA",
+  "tiers": [
+   "TRAINER_SE_LEADER_GARDENIA_REMATCH",
+   "TRAINER_LRM_GARDENIA_3",
+   "TRAINER_LRM_GARDENIA_4"
+  ],
+  "map": "MAP_ETERNA_CITY_GYM_SINNOH",
+  "region": "SINNOH",
+  "gate": "FLAG_SE_SINNOH_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_MAYLENE",
+  "tiers": [
+   "TRAINER_SE_LEADER_MAYLENE_REMATCH",
+   "TRAINER_LRM_MAYLENE_3",
+   "TRAINER_LRM_MAYLENE_4"
+  ],
+  "map": "MAP_VEILSTONE_CITY_GYM_SINNOH",
+  "region": "SINNOH",
+  "gate": "FLAG_SE_SINNOH_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_WAKE",
+  "tiers": [
+   "TRAINER_SE_LEADER_WAKE_REMATCH",
+   "TRAINER_LRM_WAKE_3",
+   "TRAINER_LRM_WAKE_4"
+  ],
+  "map": "MAP_PASTORIA_CITY_GYM_SINNOH",
+  "region": "SINNOH",
+  "gate": "FLAG_SE_SINNOH_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_FANTINA",
+  "tiers": [
+   "TRAINER_SE_LEADER_FANTINA_REMATCH",
+   "TRAINER_LRM_FANTINA_3",
+   "TRAINER_LRM_FANTINA_4"
+  ],
+  "map": "MAP_HEARTHOME_CITY_GYM_SINNOH",
+  "region": "SINNOH",
+  "gate": "FLAG_SE_SINNOH_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_BYRON",
+  "tiers": [
+   "TRAINER_SE_LEADER_BYRON_REMATCH",
+   "TRAINER_LRM_BYRON_3",
+   "TRAINER_LRM_BYRON_4"
+  ],
+  "map": "MAP_CANALAVE_CITY_GYM_SINNOH",
+  "region": "SINNOH",
+  "gate": "FLAG_SE_SINNOH_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_CANDICE",
+  "tiers": [
+   "TRAINER_SE_LEADER_CANDICE_REMATCH",
+   "TRAINER_LRM_CANDICE_3",
+   "TRAINER_LRM_CANDICE_4"
+  ],
+  "map": "MAP_SNOWPOINT_CITY_GYM_1F_SINNOH",
+  "region": "SINNOH",
+  "gate": "FLAG_SE_SINNOH_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_SE_LEADER_VOLKNER",
+  "tiers": [
+   "TRAINER_SE_LEADER_VOLKNER_REMATCH",
+   "TRAINER_LRM_VOLKNER_3",
+   "TRAINER_LRM_VOLKNER_4"
+  ],
+  "map": "MAP_SUNYSHORE_CITY_GYM_SINNOH",
+  "region": "SINNOH",
+  "gate": "FLAG_SE_SINNOH_LEAGUE_CLEARED"
+ },
+ {
+  "first": "TRAINER_CAPTAIN_MALLOW",
+  "tiers": [
+   "TRAINER_LRM_MALLOW_2",
+   "TRAINER_LRM_MALLOW_3"
+  ],
+  "map": "MAP_THREE_ISLAND_BERRY_FOREST",
+  "region": "SEVII",
+  "gate": "0"
+ },
+ {
+  "first": "TRAINER_CAPTAIN_LANA",
+  "tiers": [
+   "TRAINER_LRM_LANA_2",
+   "TRAINER_LRM_LANA_3"
+  ],
+  "map": "MAP_FOUR_ISLAND",
+  "region": "SEVII",
+  "gate": "0"
+ },
+ {
+  "first": "TRAINER_KAHUNA_OLIVIA",
+  "tiers": [
+   "TRAINER_LRM_OLIVIA_2",
+   "TRAINER_LRM_OLIVIA_3"
+  ],
+  "map": "MAP_SIX_ISLAND_RUIN_VALLEY",
+  "region": "SEVII",
+  "gate": "0"
+ },
+ {
+  "first": "TRAINER_CAPTAIN_MINA",
+  "tiers": [
+   "TRAINER_LRM_MINA_2",
+   "TRAINER_LRM_MINA_3"
+  ],
+  "map": "MAP_SEVEN_ISLAND",
+  "region": "SEVII",
+  "gate": "0"
+ },
+ {
+  "first": "TRAINER_CAPTAIN_SOPHOCLES",
+  "tiers": [
+   "TRAINER_LRM_SOPHOCLES_2",
+   "TRAINER_LRM_SOPHOCLES_3"
+  ],
+  "map": "MAP_TWO_ISLAND_CAPE_BRINK",
+  "region": "SEVII",
+  "gate": "0"
+ },
+ {
+  "first": "TRAINER_CAPTAIN_ILIMA",
+  "tiers": [
+   "TRAINER_LRM_ILIMA_2",
+   "TRAINER_LRM_ILIMA_3"
+  ],
+  "map": "MAP_FIVE_ISLAND",
+  "region": "SEVII",
+  "gate": "0"
+ },
+ {
+  "first": "TRAINER_CAPTAIN_KIAWE",
+  "tiers": [
+   "TRAINER_LRM_KIAWE_2",
+   "TRAINER_LRM_KIAWE_3"
+  ],
+  "map": "MAP_MT_EMBER_SUMMIT",
+  "region": "SEVII",
+  "gate": "0"
+ }
+]

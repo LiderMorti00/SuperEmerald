@@ -3305,6 +3305,3810 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dark Pulse
 - Flash Cannon
 
+=== TRAINER_BG_GUEST_LEON ===
+Name: Leon
+Class: Champion
+Pic: SE Leon
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Mr. Rime @ Choice Specs
+Level: 93
+Ability: Screen Cleaner
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Freeze-Dry
+- Psychic
+- Focus Blast
+- Ice Beam
+
+Rillaboom @ Choice Band
+Level: 93
+Ability: Grassy Surge
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Wood Hammer
+- High Horsepower
+- Knock Off
+- U-turn
+
+Gengar @ Focus Sash
+Level: 93
+Ability: Cursed Body
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Shadow Ball
+- Sludge Wave
+- Focus Blast
+- Nasty Plot
+
+Inteleon @ Life Orb
+Level: 93
+Ability: Sniper
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Snipe Shot
+- Ice Beam
+- Dark Pulse
+- Air Slash
+
+Cinderace @ Heavy-Duty Boots
+Level: 94
+Ability: Libero
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Pyro Ball
+- High Jump Kick
+- Sucker Punch
+- U-turn
+
+Charizard @ Life Orb
+Level: 95
+Ability: Solar Power
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Flamethrower
+- Air Slash
+- Solar Beam
+- Dragon Pulse
+
+=== TRAINER_BG_GUEST_RAIHAN ===
+Name: Raihan
+Class: Leader
+Pic: SE Raihan
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Torkoal @ Heat Rock
+Level: 93
+Ability: Drought
+Bold Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+- Lava Plume
+- Stealth Rock
+- Yawn
+- Rapid Spin
+
+Turtonator @ White Herb
+Level: 93
+Ability: Shell Armor
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+- Shell Smash
+- Flamethrower
+- Draco Meteor
+- Solar Beam
+
+Sandaconda @ Leftovers
+Level: 93
+Ability: Shed Skin
+Impish Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Atk / 252 Def
+- Earthquake
+- Coil
+- Rest
+- Stone Edge
+
+Gigalith @ Choice Band
+Level: 93
+Ability: Sand Stream
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 Def
+- Stone Edge
+- Earthquake
+- Heavy Slam
+- Explosion
+
+Kingdra @ Choice Specs
+Level: 94
+Ability: Sniper
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Hydro Pump
+- Draco Meteor
+- Ice Beam
+- Flip Turn
+
+Archaludon @ Assault Vest
+Level: 95
+Ability: Stamina
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+- Electro Shot
+- Draco Meteor
+- Flash Cannon
+- Body Press
+
+=== TRAINER_BG_GUEST_MARNIE ===
+Name: Marnie
+Class: Leader
+Pic: SE Marnie
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Liepard @ Focus Sash
+Level: 93
+Ability: Prankster
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Foul Play
+- Thunder Wave
+- Encore
+- Fake Out
+
+Scrafty @ Sitrus Berry
+Level: 93
+Ability: Intimidate
+Careful Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Atk / 252 SpD
+- Drain Punch
+- Knock Off
+- Bulk Up
+- Fake Out
+
+Mandibuzz @ Leftovers
+Level: 93
+Ability: Overcoat
+Impish Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+- Foul Play
+- Roost
+- Toxic
+- U-turn
+
+Obstagoon @ Flame Orb
+Level: 93
+Ability: Guts
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Facade
+- Obstruct
+- Knock Off
+- Close Combat
+
+Kingambit @ Black Glasses
+Level: 94
+Ability: Supreme Overlord
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 Def
+- Kowtow Cleave
+- Iron Head
+- Sucker Punch
+- Swords Dance
+
+Grimmsnarl @ Light Clay
+Level: 95
+Ability: Prankster
+Careful Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Atk / 252 SpD
+- Spirit Break
+- Reflect
+- Light Screen
+- Thunder Wave
+
+=== TRAINER_BG_GUEST_DIANTHA ===
+Name: Diantha
+Class: Champion
+Pic: SE Diantha
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Talonflame @ Heavy-Duty Boots
+Level: 93
+Ability: Gale Wings
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Brave Bird
+- Flare Blitz
+- Swords Dance
+- Roost
+
+Malamar @ Leftovers
+Level: 93
+Ability: Contrary
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 Def
+- Superpower
+- Knock Off
+- Psycho Cut
+- Rest
+
+Dragalge @ Black Sludge
+Level: 93
+Ability: Adaptability
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+- Sludge Bomb
+- Draco Meteor
+- Focus Blast
+- Toxic Spikes
+
+Trevenant @ Sitrus Berry
+Level: 93
+Ability: Harvest
+Impish Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpD
+- Horn Leech
+- Poltergeist
+- Will-O-Wisp
+- Leech Seed
+
+Noivern @ Choice Specs
+Level: 94
+Ability: Infiltrator
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Boomburst
+- Draco Meteor
+- Flamethrower
+- Hurricane
+
+Gardevoir @ Life Orb
+Level: 95
+Ability: Trace
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Moonblast
+- Psychic
+- Mystical Fire
+- Calm Mind
+
+=== TRAINER_BG_GUEST_IRIS ===
+Name: Iris
+Class: Champion
+Pic: SE Iris
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Kingdra @ Life Orb
+Level: 93
+Ability: Swift Swim
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Surf
+- Draco Meteor
+- Ice Beam
+- Rain Dance
+
+Baxcalibur @ Loaded Dice
+Level: 93
+Ability: Thermal Exchange
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Glaive Rush
+- Icicle Spear
+- Earthquake
+- Dragon Dance
+
+Salamence @ Choice Band
+Level: 93
+Ability: Intimidate
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Outrage
+- Earthquake
+- Double-Edge
+- Fire Fang
+
+Garchomp @ Rocky Helmet
+Level: 93
+Ability: Rough Skin
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Earthquake
+- Dragon Claw
+- Stealth Rock
+- Swords Dance
+
+Dragonite @ Heavy-Duty Boots
+Level: 94
+Ability: Multiscale
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Extreme Speed
+- Dragon Dance
+- Earthquake
+- Fire Punch
+
+Haxorus @ Lum Berry
+Level: 95
+Ability: Mold Breaker
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Outrage
+- Close Combat
+- Poison Jab
+- Dragon Dance
+
+=== TRAINER_BG_GUEST_ALDER ===
+Name: Alder
+Class: Champion
+Pic: SE Alder
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Accelgor @ Focus Sash
+Level: 93
+Ability: Sticky Hold
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Bug Buzz
+- Focus Blast
+- Spikes
+- Final Gambit
+
+Bouffalant @ Choice Band
+Level: 93
+Ability: Sap Sipper
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 Def
+- Head Charge
+- Earthquake
+- Megahorn
+- Wild Charge
+
+Escavalier @ Assault Vest
+Level: 93
+Ability: Overcoat
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 SpD
+- Megahorn
+- Iron Head
+- Drill Run
+- Knock Off
+
+Vanilluxe @ Never-Melt Ice
+Level: 93
+Ability: Snow Warning
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Blizzard
+- Freeze-Dry
+- Flash Cannon
+- Aurora Veil
+
+Druddigon @ Rocky Helmet
+Level: 94
+Ability: Rough Skin
+Impish Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Atk / 252 Def
+- Dragon Tail
+- Gunk Shot
+- Stealth Rock
+- Glare
+
+Volcarona @ Heavy-Duty Boots
+Level: 95
+Ability: Flame Body
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Quiver Dance
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
+
+=== TRAINER_BG_GUEST_IONO ===
+Name: Iono
+Class: Leader
+Pic: SE Iono
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Luxray @ Choice Band
+Level: 93
+Ability: Intimidate
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Wild Charge
+- Crunch
+- Ice Fang
+- Play Rough
+
+Pawmot @ Life Orb
+Level: 93
+Ability: Iron Fist
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Double Shock
+- Close Combat
+- Mach Punch
+- Revival Blessing
+
+Toxtricity @ Throat Spray
+Level: 93
+Ability: Punk Rock
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Overdrive
+- Boomburst
+- Sludge Bomb
+- Volt Switch
+
+Magnezone @ Air Balloon
+Level: 93
+Ability: Magnet Pull
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 4 SpD
+- Thunderbolt
+- Flash Cannon
+- Body Press
+- Volt Switch
+
+Electivire @ Expert Belt
+Level: 94
+Ability: Motor Drive
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Thunder Punch
+- Ice Punch
+- Cross Chop
+- Earthquake
+
+Bellibolt @ Leftovers
+Level: 95
+Ability: Electromorphosis
+Tera Type: Electric
+Bold Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Def / 4 SpA
+- Discharge
+- Muddy Water
+- Slack Off
+- Toxic
+
+=== TRAINER_BG_GUEST_LARRY ===
+Name: Larry
+Class: Elite Four
+Pic: SE Larry
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Komala @ Choice Band
+Level: 93
+Ability: Comatose
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 Def
+- Double-Edge
+- Wood Hammer
+- Earthquake
+- Sucker Punch
+
+Bombirdier @ Rocky Helmet
+Level: 93
+Ability: Rocky Payload
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Knock Off
+- Brave Bird
+- Stone Edge
+- U-turn
+
+Oinkologne @ Leftovers
+Level: 93
+Ability: Thick Fat
+Careful Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Atk / 252 SpD
+- Body Slam
+- High Horsepower
+- Yawn
+- Protect
+
+Snorlax @ Chesto Berry
+Level: 93
+Ability: Thick Fat
+Careful Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 4 Atk / 252 SpD
+- Body Slam
+- Curse
+- Rest
+- Heavy Slam
+
+Ursaluna @ Flame Orb
+Level: 94
+Ability: Guts
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Atk / 4 Def
+- Facade
+- Headlong Rush
+- Swords Dance
+- Fire Punch
+
+Staraptor @ Choice Scarf
+Level: 95
+Ability: Reckless
+Tera Type: Normal
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 4 Def / 252 Spe
+- Brave Bird
+- Double-Edge
+- Close Combat
+- U-turn
+
+=== TRAINER_LRM_BROCK_3 ===
+Name: Brock
+Class: Leader Frlg
+Pic: Leader Brock Frlg
+Gender: Male
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Golem
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sandstorm
+- Rock Slide
+- Rock Polish
+- Earthquake
+
+Relicanth @ Lum Berry
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Head Smash
+- Aqua Tail
+- Earthquake
+- Rest
+
+Omastar
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ancient Power
+- Brine
+- Protect
+- Sandstorm
+
+Onix @ Sitrus Berry
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stealth Rock
+- Rock Slide
+- Rock Polish
+- Sandstorm
+
+Kabutops
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- Aqua Jet
+- Endure
+- Giga Drain
+
+Rampardos
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Stone Edge
+- Avalanche
+- Rock Polish
+
+=== TRAINER_LRM_BROCK_4 ===
+Name: Brock
+Class: Leader Frlg
+Pic: Leader Brock Frlg
+Gender: Male
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Golem
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sandstorm
+- Rock Slide
+- Rock Polish
+- Earthquake
+
+Relicanth @ Lum Berry
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Head Smash
+- Aqua Tail
+- Earthquake
+- Rest
+
+Omastar
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ancient Power
+- Brine
+- Protect
+- Sandstorm
+
+Onix @ Sitrus Berry
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stealth Rock
+- Rock Slide
+- Rock Polish
+- Sandstorm
+
+Kabutops
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- Aqua Jet
+- Endure
+- Giga Drain
+
+Rampardos
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Stone Edge
+- Avalanche
+- Rock Polish
+
+=== TRAINER_LRM_MISTY_3 ===
+Name: Misty
+Class: Leader Frlg
+Pic: Leader Misty Frlg
+Gender: Female
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Starmie @ Colbur Berry
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Psychic
+- Ice Beam
+- Surf
+
+Quagsire
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+- Amnesia
+- Earthquake
+- Rain Dance
+
+Lapras
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Perish Song
+- Blizzard
+- Rain Dance
+
+Lanturn
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Confuse Ray
+- Thunderbolt
+- Surf
+- Thunder Wave
+
+Floatzel
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Agility
+- Ice Fang
+- Waterfall
+- Baton Pass
+
+Milotic
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hydro Pump
+- Ice Beam
+- Rest
+- Sleep Talk
+
+=== TRAINER_LRM_MISTY_4 ===
+Name: Misty
+Class: Leader Frlg
+Pic: Leader Misty Frlg
+Gender: Female
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Starmie @ Colbur Berry
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Psychic
+- Ice Beam
+- Surf
+
+Quagsire
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+- Amnesia
+- Earthquake
+- Rain Dance
+
+Lapras
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Perish Song
+- Blizzard
+- Rain Dance
+
+Lanturn
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Confuse Ray
+- Thunderbolt
+- Surf
+- Thunder Wave
+
+Floatzel
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Agility
+- Ice Fang
+- Waterfall
+- Baton Pass
+
+Milotic
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hydro Pump
+- Ice Beam
+- Rest
+- Sleep Talk
+
+=== TRAINER_LRM_LT_SURGE_3 ===
+Name: Lt. Surge
+Class: Leader Frlg
+Pic: Leader Lt Surge Frlg
+Gender: Male
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Raichu
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Wave
+- Quick Attack
+- Thunderbolt
+- Grass Knot
+
+Manectric @ Pinap Berry
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Wave
+- Natural Gift
+- Discharge
+- Overheat
+
+Magnezone
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Double Team
+- Magnet Rise
+- Mirror Shot
+
+Electrode
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Wave
+- Double Team
+- Thunderbolt
+- Explosion
+
+Pachirisu
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Quick Attack
+- Super Fang
+- Discharge
+- Sweet Kiss
+
+Electivire @ Sitrus Berry
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Cross Chop
+- Ice Punch
+- Earthquake
+
+=== TRAINER_LRM_LT_SURGE_4 ===
+Name: Lt. Surge
+Class: Leader Frlg
+Pic: Leader Lt Surge Frlg
+Gender: Male
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Raichu
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Wave
+- Quick Attack
+- Thunderbolt
+- Grass Knot
+
+Manectric @ Pinap Berry
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Wave
+- Natural Gift
+- Discharge
+- Overheat
+
+Magnezone
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Double Team
+- Magnet Rise
+- Mirror Shot
+
+Electrode
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Wave
+- Double Team
+- Thunderbolt
+- Explosion
+
+Pachirisu
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Quick Attack
+- Super Fang
+- Discharge
+- Sweet Kiss
+
+Electivire @ Sitrus Berry
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Cross Chop
+- Ice Punch
+- Earthquake
+
+=== TRAINER_LRM_ERIKA_3 ===
+Name: Erika
+Class: Leader Frlg
+Pic: Leader Erika Frlg
+Gender: Female
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Shiftry
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Storm
+- Sucker Punch
+- Explosion
+- Sunny Day
+
+Jumpluff
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- U Turn
+- Memento
+- Sleep Powder
+- Giga Drain
+
+Victreebel @ Kelpsy Berry
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Natural Gift
+- Sludge Bomb
+- Leaf Storm
+- Leaf Blade
+
+Bellossom
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sunny Day
+- Solar Beam
+- Giga Drain
+- Attract
+
+Tangrowth
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Swords Dance
+- Power Whip
+- Rock Slide
+- Earthquake
+
+Roserade
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Weather Ball
+- Energy Ball
+- Sludge Bomb
+- Stun Spore
+
+=== TRAINER_LRM_ERIKA_4 ===
+Name: Erika
+Class: Leader Frlg
+Pic: Leader Erika Frlg
+Gender: Female
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Shiftry
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Storm
+- Sucker Punch
+- Explosion
+- Sunny Day
+
+Jumpluff
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- U Turn
+- Memento
+- Sleep Powder
+- Giga Drain
+
+Victreebel @ Kelpsy Berry
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Natural Gift
+- Sludge Bomb
+- Leaf Storm
+- Leaf Blade
+
+Bellossom
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sunny Day
+- Solar Beam
+- Giga Drain
+- Attract
+
+Tangrowth
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Swords Dance
+- Power Whip
+- Rock Slide
+- Earthquake
+
+Roserade
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Weather Ball
+- Energy Ball
+- Sludge Bomb
+- Stun Spore
+
+=== TRAINER_LRM_KOGA_3 ===
+Name: Janine
+Class: Leader Frlg
+Pic: Leader Janine
+Gender: Female
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Crobat
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Cross Poison
+- Confuse Ray
+- U Turn
+
+Weezing
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Sludge Bomb
+- Toxic
+- Explosion
+
+Toxicroak
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Cross Chop
+- Poison Jab
+- Attract
+- Substitute
+
+Ariados
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Toxic
+- Bounce
+- Swagger
+- Night Shade
+
+Venomoth @ Sitrus Berry
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sleep Powder
+- Double Team
+- Bug Buzz
+- Psychic
+
+Drapion
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Cross Poison
+- Confuse Ray
+- Crunch
+- Swords Dance
+
+=== TRAINER_LRM_KOGA_4 ===
+Name: Janine
+Class: Leader Frlg
+Pic: Leader Janine
+Gender: Female
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Crobat
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Cross Poison
+- Confuse Ray
+- U Turn
+
+Weezing
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Sludge Bomb
+- Toxic
+- Explosion
+
+Toxicroak
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Cross Chop
+- Poison Jab
+- Attract
+- Substitute
+
+Ariados
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Toxic
+- Bounce
+- Swagger
+- Night Shade
+
+Venomoth @ Sitrus Berry
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sleep Powder
+- Double Team
+- Bug Buzz
+- Psychic
+
+Drapion
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Cross Poison
+- Confuse Ray
+- Crunch
+- Swords Dance
+
+=== TRAINER_LRM_SABRINA_3 ===
+Name: Sabrina
+Class: Leader Frlg
+Pic: Leader Sabrina Frlg
+Gender: Female
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Alakazam
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gravity
+- Focus Blast
+- Energy Ball
+- Psychic
+
+Espeon
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Calm Mind
+- Baton Pass
+- Shadow Ball
+- Psychic
+
+Mr Mime
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Reflect
+- Skill Swap
+- Thunder
+- Psychic
+
+Jynx
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Blizzard
+- Perish Song
+- Psychic
+- Focus Blast
+
+Wobbuffet
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Counter
+- Mirror Coat
+- Destiny Bond
+- Encore
+
+Gallade @ Sitrus Berry
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Psycho Cut
+- Night Slash
+- Stone Edge
+
+=== TRAINER_LRM_SABRINA_4 ===
+Name: Sabrina
+Class: Leader Frlg
+Pic: Leader Sabrina Frlg
+Gender: Female
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Alakazam
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gravity
+- Focus Blast
+- Energy Ball
+- Psychic
+
+Espeon
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Calm Mind
+- Baton Pass
+- Shadow Ball
+- Psychic
+
+Mr Mime
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Reflect
+- Skill Swap
+- Thunder
+- Psychic
+
+Jynx
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Blizzard
+- Perish Song
+- Psychic
+- Focus Blast
+
+Wobbuffet
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Counter
+- Mirror Coat
+- Destiny Bond
+- Encore
+
+Gallade @ Sitrus Berry
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Psycho Cut
+- Night Slash
+- Stone Edge
+
+=== TRAINER_LRM_BLAINE_3 ===
+Name: Blaine
+Class: Leader Frlg
+Pic: Leader Blaine Frlg
+Gender: Male
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Torkoal
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sunny Day
+- Yawn
+- Body Slam
+- Overheat
+
+Camerupt
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Eruption
+- Solar Beam
+- Sunny Day
+
+Rapidash
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Megahorn
+- Quick Attack
+- Overheat
+- Flare Blitz
+
+Magcargo
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Curse
+- Gyro Ball
+- Overheat
+- Stone Edge
+
+Houndoom
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Dark Pulse
+- Flamethrower
+- Sucker Punch
+
+Magmortar
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Low Kick
+- Flamethrower
+- Confuse Ray
+
+=== TRAINER_LRM_BLAINE_4 ===
+Name: Blaine
+Class: Leader Frlg
+Pic: Leader Blaine Frlg
+Gender: Male
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Torkoal
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sunny Day
+- Yawn
+- Body Slam
+- Overheat
+
+Camerupt
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Eruption
+- Solar Beam
+- Sunny Day
+
+Rapidash
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Megahorn
+- Quick Attack
+- Overheat
+- Flare Blitz
+
+Magcargo
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Curse
+- Gyro Ball
+- Overheat
+- Stone Edge
+
+Houndoom
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Dark Pulse
+- Flamethrower
+- Sucker Punch
+
+Magmortar
+Level: 83
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Low Kick
+- Flamethrower
+- Confuse Ray
+
+=== TRAINER_LRM_GIOVANNI_3 ===
+Name: Blue
+Class: Leader Frlg
+Pic: Champion Rival Frlg
+Gender: Male
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Exeggutor
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Storm
+- Psychic
+- Explosion
+- Trick Room
+
+Machamp @ Iron Ball
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dynamic Punch
+- Stone Edge
+- Fling
+- Attract
+
+Rhyperior
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Megahorn
+- Stone Edge
+- Thunder Fang
+- Earthquake
+
+Arcanine
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Extreme Speed
+- Thunder Fang
+- Crunch
+
+Tyranitar
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Low Kick
+- Fire Fang
+- Rock Slide
+- Earthquake
+
+Pidgeot @ Sitrus Berry
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Return
+- Double Team
+- Air Slash
+- Steel Wing
+
+=== TRAINER_LRM_GIOVANNI_4 ===
+Name: Blue
+Class: Leader Frlg
+Pic: Champion Rival Frlg
+Gender: Male
+Music: Serious
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Exeggutor
+Level: 84
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Storm
+- Psychic
+- Explosion
+- Trick Room
+
+Machamp @ Iron Ball
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dynamic Punch
+- Stone Edge
+- Fling
+- Attract
+
+Rhyperior
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Megahorn
+- Stone Edge
+- Thunder Fang
+- Earthquake
+
+Arcanine
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Extreme Speed
+- Thunder Fang
+- Crunch
+
+Tyranitar
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Low Kick
+- Fire Fang
+- Rock Slide
+- Earthquake
+
+Pidgeot @ Sitrus Berry
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Return
+- Double Team
+- Air Slash
+- Steel Wing
+
+=== TRAINER_LRM_FALKNER_3 ===
+Name: Falkner
+Class: Leader
+Pic: Leader Falkner
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Staraptor
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Attract
+- Brave Bird
+- Close Combat
+- U Turn
+
+Noctowl
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Roost
+- Air Slash
+- Shadow Ball
+- Feather Dance
+
+Swellow @ Flame Orb
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Facade
+- Protect
+- Double Team
+- Endeavor
+
+Honchkrow
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Night Slash
+- Sucker Punch
+- Thunder Wave
+- Dark Pulse
+
+Pelipper
+Level: 74
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Tailwind
+- Ice Beam
+- Hidden Power
+
+Pidgeot
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Return
+- Double Team
+- Swagger
+- Roost
+
+=== TRAINER_LRM_FALKNER_4 ===
+Name: Falkner
+Class: Leader
+Pic: Leader Falkner
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Staraptor
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Attract
+- Brave Bird
+- Close Combat
+- U Turn
+
+Noctowl
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Roost
+- Air Slash
+- Shadow Ball
+- Feather Dance
+
+Swellow @ Flame Orb
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Facade
+- Protect
+- Double Team
+- Endeavor
+
+Honchkrow
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Night Slash
+- Sucker Punch
+- Thunder Wave
+- Dark Pulse
+
+Pelipper
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Tailwind
+- Ice Beam
+- Hidden Power
+
+Pidgeot
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Return
+- Double Team
+- Swagger
+- Roost
+
+=== TRAINER_LRM_BUGSY_3 ===
+Name: Bugsy
+Class: Leader
+Pic: Leader Bugsy
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Scizor @ Sitrus Berry
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bullet Punch
+- X Scissor
+- Swords Dance
+- Superpower
+
+Shedinja
+Level: 74
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Toxic
+- X Scissor
+- Shadow Sneak
+- Swagger
+
+Yanmega
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Detect
+- Bug Buzz
+- Air Slash
+- Ancient Power
+
+Pinsir
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Guillotine
+- X Scissor
+- Rock Tomb
+
+Heracross
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Megahorn
+- Stone Edge
+- Counter
+
+Vespiquen @ Sitrus Berry
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Protect
+- Confuse Ray
+- Attack Order
+- Defend Order
+
+=== TRAINER_LRM_BUGSY_4 ===
+Name: Bugsy
+Class: Leader
+Pic: Leader Bugsy
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Scizor @ Sitrus Berry
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bullet Punch
+- X Scissor
+- Swords Dance
+- Superpower
+
+Shedinja
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Toxic
+- X Scissor
+- Shadow Sneak
+- Swagger
+
+Yanmega
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Detect
+- Bug Buzz
+- Air Slash
+- Ancient Power
+
+Pinsir
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Guillotine
+- X Scissor
+- Rock Tomb
+
+Heracross
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Megahorn
+- Stone Edge
+- Counter
+
+Vespiquen @ Sitrus Berry
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Protect
+- Confuse Ray
+- Attack Order
+- Defend Order
+
+=== TRAINER_LRM_WHITNEY_3 ===
+Name: Whitney
+Class: Leader
+Pic: Leader Whitney
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Girafarig
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Shadow Ball
+- Calm Mind
+- Baton Pass
+
+Lickilicky
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Wring Out
+- Flamethrower
+- Ice Beam
+- Thunderbolt
+
+Bibarel
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Double Team
+- Charge Beam
+- Surf
+- Ice Beam
+
+Delcatty
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Assist
+- Calm Mind
+- Baton Pass
+
+Clefable
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Blizzard
+- Thunder
+- Fire Blast
+- Calm Mind
+
+Miltank @ Lum Berry
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Attract
+- Sleep Talk
+- Rest
+
+=== TRAINER_LRM_WHITNEY_4 ===
+Name: Whitney
+Class: Leader
+Pic: Leader Whitney
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Girafarig
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Shadow Ball
+- Calm Mind
+- Baton Pass
+
+Lickilicky
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Wring Out
+- Flamethrower
+- Ice Beam
+- Thunderbolt
+
+Bibarel
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Double Team
+- Charge Beam
+- Surf
+- Ice Beam
+
+Delcatty
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Assist
+- Calm Mind
+- Baton Pass
+
+Clefable
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Blizzard
+- Thunder
+- Fire Blast
+- Calm Mind
+
+Miltank @ Lum Berry
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Attract
+- Sleep Talk
+- Rest
+
+=== TRAINER_LRM_MORTY_3 ===
+Name: Morty
+Class: Leader
+Pic: Leader Morty
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Drifblim @ Sitrus Berry
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Destiny Bond
+- Substitute
+- Thunderbolt
+- Shadow Ball
+
+Dusknoir
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Pain Split
+- Will O Wisp
+- Substitute
+- Payback
+
+Sableye
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sucker Punch
+- Brick Break
+- Ice Punch
+- Fake Out
+
+Mismagius
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Perish Song
+- Mean Look
+- Confuse Ray
+- Astonish
+
+Gengar
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hypnosis
+- Confuse Ray
+- Shadow Ball
+- Focus Blast
+
+Gengar
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Substitute
+- Shadow Ball
+- Thunderbolt
+- Destiny Bond
+
+=== TRAINER_LRM_MORTY_4 ===
+Name: Morty
+Class: Leader
+Pic: Leader Morty
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Drifblim @ Sitrus Berry
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Destiny Bond
+- Substitute
+- Thunderbolt
+- Shadow Ball
+
+Dusknoir
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Pain Split
+- Will O Wisp
+- Substitute
+- Payback
+
+Sableye
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sucker Punch
+- Brick Break
+- Ice Punch
+- Fake Out
+
+Mismagius
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Perish Song
+- Mean Look
+- Confuse Ray
+- Astonish
+
+Gengar
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hypnosis
+- Confuse Ray
+- Shadow Ball
+- Focus Blast
+
+Gengar
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Substitute
+- Shadow Ball
+- Thunderbolt
+- Destiny Bond
+
+=== TRAINER_LRM_CHUCK_3 ===
+Name: Chuck
+Class: Leader
+Pic: Leader Chuck
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Medicham @ Sitrus Berry
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Jump Kick
+- Psycho Cut
+- Attract
+- Thunder Punch
+
+Hitmonchan
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Mach Punch
+- Swagger
+- Focus Punch
+- Double Team
+
+Hitmonlee
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Jump Kick
+- Fake Out
+- Blaze Kick
+- Bulk Up
+
+Breloom @ Toxic Orb
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Substitute
+- Focus Punch
+- Drain Punch
+- Stone Edge
+
+Primeape
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Payback
+- Thunder Punch
+- Swagger
+
+Poliwrath @ Sitrus Berry
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Double Team
+- Waterfall
+- Focus Punch
+- Substitute
+
+=== TRAINER_LRM_CHUCK_4 ===
+Name: Chuck
+Class: Leader
+Pic: Leader Chuck
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Medicham @ Sitrus Berry
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Jump Kick
+- Psycho Cut
+- Attract
+- Thunder Punch
+
+Hitmonchan
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Mach Punch
+- Swagger
+- Focus Punch
+- Double Team
+
+Hitmonlee
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Jump Kick
+- Fake Out
+- Blaze Kick
+- Bulk Up
+
+Breloom @ Toxic Orb
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Substitute
+- Focus Punch
+- Drain Punch
+- Stone Edge
+
+Primeape
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Payback
+- Thunder Punch
+- Swagger
+
+Poliwrath @ Sitrus Berry
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Double Team
+- Waterfall
+- Focus Punch
+- Substitute
+
+=== TRAINER_LRM_JASMINE_3 ===
+Name: Jasmine
+Class: Leader
+Pic: Leader Jasmine
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Metagross
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Meteor Mash
+- Bullet Punch
+- Gravity
+- Explosion
+
+Magnezone
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Zap Cannon
+- Lock On
+- Mirror Coat
+- Metal Sound
+
+Skarmory
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Air Slash
+- Spikes
+- Night Slash
+- Steel Wing
+
+Bronzong
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gyro Ball
+- Hypnosis
+- Dream Eater
+- Gravity
+
+Empoleon
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hydro Pump
+- Blizzard
+- Aqua Jet
+- Roar
+
+Steelix
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stone Edge
+- Stealth Rock
+- Roar
+- Iron Tail
+
+=== TRAINER_LRM_JASMINE_4 ===
+Name: Jasmine
+Class: Leader
+Pic: Leader Jasmine
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Metagross
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Meteor Mash
+- Bullet Punch
+- Gravity
+- Explosion
+
+Magnezone
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Zap Cannon
+- Lock On
+- Mirror Coat
+- Metal Sound
+
+Skarmory
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Air Slash
+- Spikes
+- Night Slash
+- Steel Wing
+
+Bronzong
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gyro Ball
+- Hypnosis
+- Dream Eater
+- Gravity
+
+Empoleon
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hydro Pump
+- Blizzard
+- Aqua Jet
+- Roar
+
+Steelix
+Level: 83
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stone Edge
+- Stealth Rock
+- Roar
+- Iron Tail
+
+=== TRAINER_LRM_PRYCE_3 ===
+Name: Pryce
+Class: Leader
+Pic: Leader Pryce
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Abomasnow
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Shard
+- Wood Hammer
+- Earthquake
+- Blizzard
+
+Dewgong @ Lum Berry
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dive
+- Sheer Cold
+- Sleep Talk
+- Rest
+
+Glalie
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Payback
+- Torment
+- Attract
+- Blizzard
+
+Froslass
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Shard
+- Confuse Ray
+- Attract
+- Blizzard
+
+Walrein
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hail
+- Body Slam
+- Swagger
+- Blizzard
+
+Mamoswine @ Sitrus Berry
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Avalanche
+- Stone Edge
+- Double Team
+
+=== TRAINER_LRM_PRYCE_4 ===
+Name: Pryce
+Class: Leader
+Pic: Leader Pryce
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Abomasnow
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Shard
+- Wood Hammer
+- Earthquake
+- Blizzard
+
+Dewgong @ Lum Berry
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dive
+- Sheer Cold
+- Sleep Talk
+- Rest
+
+Glalie
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Payback
+- Torment
+- Attract
+- Blizzard
+
+Froslass
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Shard
+- Confuse Ray
+- Attract
+- Blizzard
+
+Walrein
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hail
+- Body Slam
+- Swagger
+- Blizzard
+
+Mamoswine @ Sitrus Berry
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Avalanche
+- Stone Edge
+- Double Team
+
+=== TRAINER_LRM_CLAIR_3 ===
+Name: Clair
+Class: Leader
+Pic: Leader Clair
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Gyarados @ Wacan Berry
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Dance
+- Earthquake
+- Waterfall
+- Dragon Pulse
+
+Dragonair
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Wave
+- Dragon Rush
+- Thunderbolt
+- Flamethrower
+
+Aerodactyl
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Thunder Fang
+- Rock Slide
+- Roar
+
+Kingdra
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Yawn
+- Hydro Pump
+- Ice Beam
+- Dragon Breath
+
+Charizard
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Claw
+- Air Slash
+- Dragon Claw
+- Fire Fang
+
+Dragonite @ Sitrus Berry
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder
+- Safeguard
+- Dragon Breath
+- Hyper Beam
+
+=== TRAINER_LRM_CLAIR_4 ===
+Name: Clair
+Class: Leader
+Pic: Leader Clair
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+Gyarados @ Wacan Berry
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Dance
+- Earthquake
+- Waterfall
+- Dragon Pulse
+
+Dragonair
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Wave
+- Dragon Rush
+- Thunderbolt
+- Flamethrower
+
+Aerodactyl
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Thunder Fang
+- Rock Slide
+- Roar
+
+Kingdra
+Level: 81
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Yawn
+- Hydro Pump
+- Ice Beam
+- Dragon Breath
+
+Charizard
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Claw
+- Air Slash
+- Dragon Claw
+- Fire Fang
+
+Dragonite @ Sitrus Berry
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder
+- Safeguard
+- Dragon Breath
+- Hyper Beam
+
+=== TRAINER_LRM_ROARK_3 ===
+Name: Roark
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_ROARK
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_CRUSTLE
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_CRADILY
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_ARCANINE_HISUI
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLARE_BLITZ
+- MOVE_STONE_EDGE
+- MOVE_EXTREME_SPEED
+- MOVE_CRUNCH
+
+SPECIES_GOLEM
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_STONE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_BRICK_BREAK
+- MOVE_FLAMETHROWER
+
+SPECIES_RAMPARDOS
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_HEAD_SMASH
+- MOVE_ZEN_HEADBUTT
+- MOVE_AVALANCHE
+- MOVE_EARTHQUAKE
+
+SPECIES_TYRANITAR @ ITEM_SITRUS_BERRY
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_STONE_EDGE
+- MOVE_CRUNCH
+- MOVE_AERIAL_ACE
+- MOVE_FIRE_FANG
+
+=== TRAINER_LRM_ROARK_4 ===
+Name: Roark
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_ROARK
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_CRUSTLE
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_CRADILY
+Level: 97
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_ARCANINE_HISUI
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLARE_BLITZ
+- MOVE_STONE_EDGE
+- MOVE_EXTREME_SPEED
+- MOVE_CRUNCH
+
+SPECIES_GOLEM
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_STONE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_BRICK_BREAK
+- MOVE_FLAMETHROWER
+
+SPECIES_RAMPARDOS
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_HEAD_SMASH
+- MOVE_ZEN_HEADBUTT
+- MOVE_AVALANCHE
+- MOVE_EARTHQUAKE
+
+SPECIES_TYRANITAR @ ITEM_SITRUS_BERRY
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_STONE_EDGE
+- MOVE_CRUNCH
+- MOVE_AERIAL_ACE
+- MOVE_FIRE_FANG
+
+=== TRAINER_LRM_GARDENIA_3 ===
+Name: Gardenia
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_GARDENIA
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_SIMISAGE
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_LILLIGANT_HISUI
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_VICTORY_DANCE
+- MOVE_AXE_KICK
+- MOVE_LEAF_BLADE
+- MOVE_DRAIN_PUNCH
+
+SPECIES_LEAVANNY
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_FERROTHORN
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_SAWSBUCK_SPRING
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_ROSERADE @ ITEM_SITRUS_BERRY
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SHADOW_BALL
+- MOVE_LEAF_STORM
+- MOVE_SLUDGE_BOMB
+- MOVE_HYPER_BEAM
+
+=== TRAINER_LRM_GARDENIA_4 ===
+Name: Gardenia
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_GARDENIA
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_SIMISAGE
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_LILLIGANT_HISUI
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_VICTORY_DANCE
+- MOVE_AXE_KICK
+- MOVE_LEAF_BLADE
+- MOVE_DRAIN_PUNCH
+
+SPECIES_LEAVANNY
+Level: 97
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_FERROTHORN
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_SAWSBUCK_SPRING
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_ROSERADE @ ITEM_SITRUS_BERRY
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SHADOW_BALL
+- MOVE_LEAF_STORM
+- MOVE_SLUDGE_BOMB
+- MOVE_HYPER_BEAM
+
+=== TRAINER_LRM_MAYLENE_3 ===
+Name: Maylene
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_MAYLENE
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_PANGORO
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_SNEASLER
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DIRE_CLAW
+- MOVE_CLOSE_COMBAT
+- MOVE_SHADOW_CLAW
+- MOVE_SWORDS_DANCE
+
+SPECIES_HERACROSS
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_BRELOOM
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_STONE_EDGE
+- MOVE_SPORE
+- MOVE_MACH_PUNCH
+- MOVE_SEED_BOMB
+
+SPECIES_MACHAMP
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_CROSS_CHOP
+- MOVE_ROCK_CLIMB
+- MOVE_EARTHQUAKE
+- MOVE_STONE_EDGE
+
+SPECIES_LUCARIO
+Level: 97
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DRAIN_PUNCH
+- MOVE_CLOSE_COMBAT
+- MOVE_EXTREME_SPEED
+- MOVE_BONE_RUSH
+
+=== TRAINER_LRM_MAYLENE_4 ===
+Name: Maylene
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_MAYLENE
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_PANGORO
+Level: 99
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_SNEASLER
+Level: 97
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DIRE_CLAW
+- MOVE_CLOSE_COMBAT
+- MOVE_SHADOW_CLAW
+- MOVE_SWORDS_DANCE
+
+SPECIES_HERACROSS
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_BRELOOM
+Level: 97
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_STONE_EDGE
+- MOVE_SPORE
+- MOVE_MACH_PUNCH
+- MOVE_SEED_BOMB
+
+SPECIES_MACHAMP
+Level: 99
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_CROSS_CHOP
+- MOVE_ROCK_CLIMB
+- MOVE_EARTHQUAKE
+- MOVE_STONE_EDGE
+
+SPECIES_LUCARIO
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DRAIN_PUNCH
+- MOVE_CLOSE_COMBAT
+- MOVE_EXTREME_SPEED
+- MOVE_BONE_RUSH
+
+=== TRAINER_LRM_WAKE_3 ===
+Name: Wake
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_WAKE
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_CARRACOSTA
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_BASCULEGION_M
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_WAVE_CRASH
+- MOVE_SHADOW_BALL
+- MOVE_AQUA_JET
+- MOVE_CRUNCH
+
+SPECIES_QUAGSIRE
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_EARTHQUAKE
+- MOVE_STONE_EDGE
+- MOVE_YAWN
+- MOVE_SURF
+
+SPECIES_GYARADOS
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_AQUA_TAIL
+- MOVE_AVALANCHE
+- MOVE_BITE
+- MOVE_GIGA_IMPACT
+
+SPECIES_FLOATZEL
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_BRINE
+- MOVE_ICE_FANG
+- MOVE_CRUNCH
+- MOVE_AQUA_JET
+
+SPECIES_LUDICOLO @ ITEM_SITRUS_BERRY
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SURF
+- MOVE_ICE_BEAM
+- MOVE_ENERGY_BALL
+- MOVE_FOCUS_BLAST
+
+=== TRAINER_LRM_WAKE_4 ===
+Name: Wake
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_WAKE
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_CARRACOSTA
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_BASCULEGION_M
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_WAVE_CRASH
+- MOVE_SHADOW_BALL
+- MOVE_AQUA_JET
+- MOVE_CRUNCH
+
+SPECIES_QUAGSIRE
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_EARTHQUAKE
+- MOVE_STONE_EDGE
+- MOVE_YAWN
+- MOVE_SURF
+
+SPECIES_GYARADOS
+Level: 97
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_AQUA_TAIL
+- MOVE_AVALANCHE
+- MOVE_BITE
+- MOVE_GIGA_IMPACT
+
+SPECIES_FLOATZEL
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_BRINE
+- MOVE_ICE_FANG
+- MOVE_CRUNCH
+- MOVE_AQUA_JET
+
+SPECIES_LUDICOLO @ ITEM_SITRUS_BERRY
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SURF
+- MOVE_ICE_BEAM
+- MOVE_ENERGY_BALL
+- MOVE_FOCUS_BLAST
+
+=== TRAINER_LRM_FANTINA_3 ===
+Name: Fantina
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_FANTINA
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_CHANDELURE
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_ZOROARK_HISUI
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_BITTER_MALICE
+- MOVE_SHADOW_BALL
+- MOVE_FOCUS_BLAST
+- MOVE_NASTY_PLOT
+
+SPECIES_POLTEAGEIST_PHONY
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_HOUNDSTONE
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_BASCULEGION_M
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_GENGAR @ ITEM_SITRUS_BERRY
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SHADOW_BALL
+- MOVE_PSYCHIC
+- MOVE_FOCUS_BLAST
+- MOVE_THUNDER
+
+=== TRAINER_LRM_FANTINA_4 ===
+Name: Fantina
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_FANTINA
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_CHANDELURE
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_ZOROARK_HISUI
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_BITTER_MALICE
+- MOVE_SHADOW_BALL
+- MOVE_FOCUS_BLAST
+- MOVE_NASTY_PLOT
+
+SPECIES_POLTEAGEIST_PHONY
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_HOUNDSTONE
+Level: 97
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_BASCULEGION_M
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_GENGAR @ ITEM_SITRUS_BERRY
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SHADOW_BALL
+- MOVE_PSYCHIC
+- MOVE_FOCUS_BLAST
+- MOVE_THUNDER
+
+=== TRAINER_LRM_BYRON_3 ===
+Name: Byron
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_BYRON
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_KLEFKI
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_GOODRA_HISUI
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DRAGON_PULSE
+- MOVE_FLASH_CANNON
+- MOVE_THUNDERBOLT
+- MOVE_FIRE_BLAST
+
+SPECIES_STEELIX
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_GYRO_BALL
+- MOVE_ICE_FANG
+- MOVE_DRAGON_BREATH
+- MOVE_SANDSTORM
+
+SPECIES_MAGNEZONE
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLASH_CANNON
+- MOVE_THUNDERBOLT
+- MOVE_SUPERSONIC
+- MOVE_THUNDER_WAVE
+
+SPECIES_BASTIODON
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_METAL_BURST
+- MOVE_ANCIENT_POWER
+- MOVE_IRON_DEFENSE
+- MOVE_REST
+
+SPECIES_AGGRON @ ITEM_SITRUS_BERRY
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_METAL_BURST
+- MOVE_STONE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_AVALANCHE
+
+=== TRAINER_LRM_BYRON_4 ===
+Name: Byron
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_BYRON
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_KLEFKI
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_GOODRA_HISUI
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DRAGON_PULSE
+- MOVE_FLASH_CANNON
+- MOVE_THUNDERBOLT
+- MOVE_FIRE_BLAST
+
+SPECIES_STEELIX
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_GYRO_BALL
+- MOVE_ICE_FANG
+- MOVE_DRAGON_BREATH
+- MOVE_SANDSTORM
+
+SPECIES_MAGNEZONE
+Level: 97
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLASH_CANNON
+- MOVE_THUNDERBOLT
+- MOVE_SUPERSONIC
+- MOVE_THUNDER_WAVE
+
+SPECIES_BASTIODON
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_METAL_BURST
+- MOVE_ANCIENT_POWER
+- MOVE_IRON_DEFENSE
+- MOVE_REST
+
+SPECIES_AGGRON @ ITEM_SITRUS_BERRY
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_METAL_BURST
+- MOVE_STONE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_AVALANCHE
+
+=== TRAINER_LRM_CANDICE_3 ===
+Name: Candice
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_CANDICE
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_ARCTOVISH
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_WEAVILE
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_AVALANCHE
+- MOVE_SLASH
+- MOVE_FEINT_ATTACK
+- MOVE_TAUNT
+
+SPECIES_AVALUGG_HISUI
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_MOUNTAIN_GALE
+- MOVE_STONE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_CRUNCH
+
+SPECIES_ABOMASNOW
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_AVALANCHE
+- MOVE_WOOD_HAMMER
+- MOVE_GRASS_WHISTLE
+- MOVE_INGRAIN
+
+SPECIES_FROSLASS
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_BLIZZARD
+- MOVE_CONFUSE_RAY
+- MOVE_OMINOUS_WIND
+- MOVE_HAIL
+
+SPECIES_GLACEON @ ITEM_SITRUS_BERRY
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_BLIZZARD
+- MOVE_MIRROR_COAT
+- MOVE_SHADOW_BALL
+- MOVE_WATER_PULSE
+
+=== TRAINER_LRM_CANDICE_4 ===
+Name: Candice
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_CANDICE
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_ARCTOVISH
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_WEAVILE
+Level: 97
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_AVALANCHE
+- MOVE_SLASH
+- MOVE_FEINT_ATTACK
+- MOVE_TAUNT
+
+SPECIES_AVALUGG_HISUI
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_MOUNTAIN_GALE
+- MOVE_STONE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_CRUNCH
+
+SPECIES_ABOMASNOW
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_AVALANCHE
+- MOVE_WOOD_HAMMER
+- MOVE_GRASS_WHISTLE
+- MOVE_INGRAIN
+
+SPECIES_FROSLASS
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_BLIZZARD
+- MOVE_CONFUSE_RAY
+- MOVE_OMINOUS_WIND
+- MOVE_HAIL
+
+SPECIES_GLACEON @ ITEM_SITRUS_BERRY
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_BLIZZARD
+- MOVE_MIRROR_COAT
+- MOVE_SHADOW_BALL
+- MOVE_WATER_PULSE
+
+=== TRAINER_LRM_VOLKNER_3 ===
+Name: Volkner
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_VOLKNER
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_AMPHAROS
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_ELECTRODE_HISUI
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_CHLOROBLAST
+- MOVE_THUNDERBOLT
+- MOVE_ENERGY_BALL
+- MOVE_TAUNT
+
+SPECIES_VIKAVOLT
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_LUXRAY
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ICE_FANG
+- MOVE_THUNDER_FANG
+- MOVE_CRUNCH
+- MOVE_FIRE_FANG
+
+SPECIES_LANTURN
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DISCHARGE
+- MOVE_SIGNAL_BEAM
+- MOVE_SURF
+- MOVE_ICE_BEAM
+
+SPECIES_ELECTIVIRE @ ITEM_SITRUS_BERRY
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_THUNDER_PUNCH
+- MOVE_FIRE_PUNCH
+- MOVE_BRICK_BREAK
+- MOVE_GIGA_IMPACT
+
+=== TRAINER_LRM_VOLKNER_4 ===
+Name: Volkner
+Class: Leader
+Pic: TRAINER_PIC_SINNOH_LEADER_VOLKNER
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: SE Boss
+
+SPECIES_AMPHAROS
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_ELECTRODE_HISUI
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_CHLOROBLAST
+- MOVE_THUNDERBOLT
+- MOVE_ENERGY_BALL
+- MOVE_TAUNT
+
+SPECIES_VIKAVOLT
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+SPECIES_LUXRAY
+Level: 97
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ICE_FANG
+- MOVE_THUNDER_FANG
+- MOVE_CRUNCH
+- MOVE_FIRE_FANG
+
+SPECIES_LANTURN
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DISCHARGE
+- MOVE_SIGNAL_BEAM
+- MOVE_SURF
+- MOVE_ICE_BEAM
+
+SPECIES_ELECTIVIRE @ ITEM_SITRUS_BERRY
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_THUNDER_PUNCH
+- MOVE_FIRE_PUNCH
+- MOVE_BRICK_BREAK
+- MOVE_GIGA_IMPACT
+
+=== TRAINER_LRM_MALLOW_2 ===
+Name: Mallow
+Class: Captain
+Pic: SE Mallow
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Green
+
+Shiinotic
+Level: 68
+- Spore
+- Moonblast
+- Giga Drain
+- Strength Sap
+
+Tsareena
+Level: 69
+Ability: Queenly Majesty
+- Trop Kick
+- High Jump Kick
+- Triple Axel
+- U-turn
+
+Lurantis @ Grassium Z
+Level: 70
+Ability: Contrary
+- Leaf Blade
+- Superpower
+- X-Scissor
+- Synthesis
+
+=== TRAINER_LRM_MALLOW_3 ===
+Name: Mallow
+Class: Captain
+Pic: SE Mallow
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Green
+
+Shiinotic
+Level: 72
+- Spore
+- Moonblast
+- Giga Drain
+- Strength Sap
+
+Tsareena
+Level: 73
+Ability: Queenly Majesty
+- Trop Kick
+- High Jump Kick
+- Triple Axel
+- U-turn
+
+Lurantis @ Grassium Z
+Level: 74
+Ability: Contrary
+- Leaf Blade
+- Superpower
+- X-Scissor
+- Synthesis
+
+=== TRAINER_LRM_LANA_2 ===
+Name: Lana
+Class: Captain
+Pic: SE Lana
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Blue
+
+Wishiwashi
+Level: 68
+Ability: Schooling
+- Hydro Pump
+- Earthquake
+- Ice Beam
+- Endeavor
+
+Lanturn
+Level: 69
+- Scald
+- Thunderbolt
+- Ice Beam
+- Thunder Wave
+
+Araquanid @ Waterium Z
+Level: 70
+Ability: Water Bubble
+- Liquidation
+- Leech Life
+- Sticky Web
+- Mirror Coat
+
+=== TRAINER_LRM_LANA_3 ===
+Name: Lana
+Class: Captain
+Pic: SE Lana
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Blue
+
+Wishiwashi
+Level: 72
+Ability: Schooling
+- Hydro Pump
+- Earthquake
+- Ice Beam
+- Endeavor
+
+Lanturn
+Level: 73
+- Scald
+- Thunderbolt
+- Ice Beam
+- Thunder Wave
+
+Araquanid @ Waterium Z
+Level: 74
+Ability: Water Bubble
+- Liquidation
+- Leech Life
+- Sticky Web
+- Mirror Coat
+
+=== TRAINER_LRM_OLIVIA_2 ===
+Name: Olivia
+Class: Kahuna
+Pic: SE Olivia
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Pink
+
+Golem-Alola
+Level: 69
+Ability: Galvanize
+- Double-Edge
+- Rock Slide
+- Earthquake
+- Stealth Rock
+
+Probopass
+Level: 69
+Ability: Sturdy
+- Power Gem
+- Flash Cannon
+- Earth Power
+- Thunder Wave
+
+Carbink
+Level: 69
+- Diamond Storm
+- Moonblast
+- Reflect
+- Light Screen
+
+Lycanroc-Midnight @ Rockium Z
+Level: 71
+Ability: No Guard
+- Stone Edge
+- Close Combat
+- Crunch
+- Swords Dance
+
+=== TRAINER_LRM_OLIVIA_3 ===
+Name: Olivia
+Class: Kahuna
+Pic: SE Olivia
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Pink
+
+Golem-Alola
+Level: 73
+Ability: Galvanize
+- Double-Edge
+- Rock Slide
+- Earthquake
+- Stealth Rock
+
+Probopass
+Level: 73
+Ability: Sturdy
+- Power Gem
+- Flash Cannon
+- Earth Power
+- Thunder Wave
+
+Carbink
+Level: 73
+- Diamond Storm
+- Moonblast
+- Reflect
+- Light Screen
+
+Lycanroc-Midnight @ Rockium Z
+Level: 75
+Ability: No Guard
+- Stone Edge
+- Close Combat
+- Crunch
+- Swords Dance
+
+=== TRAINER_LRM_MINA_2 ===
+Name: Mina
+Class: Captain
+Pic: SE Mina
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Pink
+
+Klefki
+Level: 69
+Ability: Prankster
+- Play Rough
+- Flash Cannon
+- Thunder Wave
+- Spikes
+
+Granbull
+Level: 69
+Ability: Intimidate
+- Play Rough
+- Crunch
+- Close Combat
+- Bulk Up
+
+Ribombee
+Level: 70
+- Moonblast
+- Bug Buzz
+- Quiver Dance
+- Psychic
+
+Wigglytuff @ Fairium Z
+Level: 71
+- Dazzling Gleam
+- Hyper Voice
+- Fire Blast
+- Sing
+
+=== TRAINER_LRM_MINA_3 ===
+Name: Mina
+Class: Captain
+Pic: SE Mina
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Pink
+
+Klefki
+Level: 73
+Ability: Prankster
+- Play Rough
+- Flash Cannon
+- Thunder Wave
+- Spikes
+
+Granbull
+Level: 73
+Ability: Intimidate
+- Play Rough
+- Crunch
+- Close Combat
+- Bulk Up
+
+Ribombee
+Level: 74
+- Moonblast
+- Bug Buzz
+- Quiver Dance
+- Psychic
+
+Wigglytuff @ Fairium Z
+Level: 75
+- Dazzling Gleam
+- Hyper Voice
+- Fire Blast
+- Sing
+
+=== TRAINER_LRM_SOPHOCLES_2 ===
+Name: Sophocles
+Class: Captain
+Pic: SE Sophocles
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Yellow
+
+Togedemaru
+Level: 68
+Ability: Sturdy
+- Zing Zap
+- Iron Head
+- U-turn
+- Spiky Shield
+
+Raichu-Alola
+Level: 69
+Ability: Surge Surfer
+- Thunderbolt
+- Psychic
+- Focus Blast
+- Nasty Plot
+
+Magnezone
+Level: 69
+Ability: Sturdy
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Thunder Wave
+
+Vikavolt @ Electrium Z
+Level: 71
+Ability: Levitate
+- Thunderbolt
+- Bug Buzz
+- Energy Ball
+- Sticky Web
+
+=== TRAINER_LRM_SOPHOCLES_3 ===
+Name: Sophocles
+Class: Captain
+Pic: SE Sophocles
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Yellow
+
+Togedemaru
+Level: 72
+Ability: Sturdy
+- Zing Zap
+- Iron Head
+- U-turn
+- Spiky Shield
+
+Raichu-Alola
+Level: 73
+Ability: Surge Surfer
+- Thunderbolt
+- Psychic
+- Focus Blast
+- Nasty Plot
+
+Magnezone
+Level: 73
+Ability: Sturdy
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Thunder Wave
+
+Vikavolt @ Electrium Z
+Level: 75
+Ability: Levitate
+- Thunderbolt
+- Bug Buzz
+- Energy Ball
+- Sticky Web
+
+=== TRAINER_LRM_ILIMA_2 ===
+Name: Ilima
+Class: Captain
+Pic: SE Ilima
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Yellow
+
+Smeargle
+Level: 68
+Ability: Own Tempo
+- Spore
+- Fake Out
+- Rock Slide
+- Sticky Web
+
+Komala
+Level: 69
+Ability: Comatose
+- Wood Hammer
+- Sucker Punch
+- Earthquake
+- Rapid Spin
+
+Bewear
+Level: 69
+Ability: Fluffy
+- Double-Edge
+- Hammer Arm
+- Shadow Claw
+- Swords Dance
+
+Gumshoos @ Normalium Z
+Level: 71
+Ability: Stakeout
+- Hyper Fang
+- Crunch
+- Earthquake
+- Thunder Fang
+
+=== TRAINER_LRM_ILIMA_3 ===
+Name: Ilima
+Class: Captain
+Pic: SE Ilima
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Yellow
+
+Smeargle
+Level: 72
+Ability: Own Tempo
+- Spore
+- Fake Out
+- Rock Slide
+- Sticky Web
+
+Komala
+Level: 73
+Ability: Comatose
+- Wood Hammer
+- Sucker Punch
+- Earthquake
+- Rapid Spin
+
+Bewear
+Level: 73
+Ability: Fluffy
+- Double-Edge
+- Hammer Arm
+- Shadow Claw
+- Swords Dance
+
+Gumshoos @ Normalium Z
+Level: 75
+Ability: Stakeout
+- Hyper Fang
+- Crunch
+- Earthquake
+- Thunder Fang
+
+=== TRAINER_LRM_KIAWE_2 ===
+Name: Kiawe
+Class: Captain
+Pic: SE Kiawe
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Yellow
+
+Arcanine
+Level: 69
+Ability: Intimidate
+- Flare Blitz
+- Extreme Speed
+- Wild Charge
+- Close Combat
+
+Turtonator
+Level: 69
+Ability: Shell Armor
+- Flamethrower
+- Dragon Pulse
+- Earth Power
+- Shell Smash
+
+Salazzle
+Level: 69
+Ability: Corrosion
+- Flamethrower
+- Sludge Wave
+- Nasty Plot
+- Toxic
+
+Marowak-Alola @ Firium Z
+Level: 71
+Ability: Lightning Rod
+- Flare Blitz
+- Shadow Bone
+- Bonemerang
+- Swords Dance
+
+=== TRAINER_LRM_KIAWE_3 ===
+Name: Kiawe
+Class: Captain
+Pic: SE Kiawe
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Yellow
+
+Arcanine
+Level: 73
+Ability: Intimidate
+- Flare Blitz
+- Extreme Speed
+- Wild Charge
+- Close Combat
+
+Turtonator
+Level: 73
+Ability: Shell Armor
+- Flamethrower
+- Dragon Pulse
+- Earth Power
+- Shell Smash
+
+Salazzle
+Level: 73
+Ability: Corrosion
+- Flamethrower
+- Sludge Wave
+- Nasty Plot
+- Toxic
+
+Marowak-Alola @ Firium Z
+Level: 75
+Ability: Lightning Rod
+- Flare Blitz
+- Shadow Bone
+- Bonemerang
+- Swords Dance
+
 === TRAINER_ANTHONY_HNS_2 ===
 Name: Anthony
 Class: Hiker Frlg
