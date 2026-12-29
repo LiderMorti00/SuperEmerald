@@ -1,27 +1,27 @@
 key,en,es,status,notes
-desc@76dbd161,DEVON PRES,Pdte. Devon,,PBH
+desc@faa4001d,Devon Pres.,Pdte. Devon,,PBH
 name@9b28853f,Mr. Stone,Señor Peñas,,PBH adapted
-desc@cd7404e3,RELIABLE ONE,De confianza,,PBH
+desc@bf877c28,Reliable One,De confianza,,PBH
 name@e0955c19,Dad,Papá,,PBH adapted
-desc@7b85c447,{PKMN} PROF.,Profesor {PKMN},,PBH
+desc@8f9da553,{PKMN} Prof.,Profesor {PKMN},,PBH
 name@141a9fad,Prof. Birch,Birch,,PBH adapted
-desc@6ac64beb,CALM & KIND,Calma y cariño,,PBH
+desc@75a9b35b,Calm & Kind,Calma y cariño,,PBH
 name@1e118019,Mom,Mamá,,PBH adapted
-desc@caa61505,HARD AS ROCK,Duro como acero,,PBH
+desc@670548f4,Hard as Rock,Duro como acero,,PBH
 name@3835f1a4,Steven,Máximo,,PBH adapted
-gText_MayBrendanMatchCallDesc,RAD NEIGHBOR,VECINA GUAY,,HnS
-desc@e10e8c4d,{PKMN} LOVER,Amante {PKMN},,PBH
-desc@50842fcd,ELUSIVE EYES,Ojos huidizos,,PBH
+gText_MayBrendanMatchCallDesc,Rad Neighbor,Vecina guay,,HnS
+desc@4dc58b45,{PKMN} Lover,Amante {PKMN},,PBH
+desc@ce6e6de2,Elusive Eyes,Ojos huidizos,,PBH
 name@7d543662,Scott,Treto,,PBH adapted
-desc@e1e07270,ROCKIN' WHIZ,Rocosa,,PBH
-desc@369c49c7,THE BIG HIT,Luchador,,PBH
-desc@bf009be8,SWELL SHOCK,Electrizante,,PBH
-desc@56e22e85,PASSION BURN,Ardiente,,PBH
-desc@36ca8f22,SKY TAMER,Celestial,,PBH
-desc@ffefe657,MYSTIC DUO,Dúo místico,,PBH
-desc@a2371457,DANDY CHARM,Don Juan,,PBH
-gText_EliteFourMatchCallDesc,ELITE FOUR,Alto Mando,,PBH
-desc@0b726a05,CHAMPION,Campeón,,PBH
+desc@5b173cfc,Rockin' Whiz,Rocosa,,PBH
+desc@e1a12198,The Big Hit,Luchador,,PBH
+desc@8e3a3845,Swell Shock,Electrizante,,PBH
+desc@235faabc,Passion Burn,Ardiente,,PBH
+desc@84155f5d,Sky Tamer,Celestial,,PBH
+desc@2fc5988d,Mystic Duo,Dúo místico,,PBH
+desc@5bd212fd,Dandy Charm,Don Juan,,PBH
+gText_EliteFourMatchCallDesc,Elite Four,Alto Mando,,PBH
+desc@c74b0807,Champion,Campeón,,PBH
 gText_MatchCallSteven_Strategy,Attack the weak points!,¡Ataca los puntos débiles!,,PBH
 gText_MatchCallSteven_Pokemon,Ultimate STEEL POKéMON.,Pokémon Acero definitivos.,,PBH
 gText_MatchCallBrendan_Strategy,Battle with knowledge!,¡Lucha con inteligencia!,,PBH
