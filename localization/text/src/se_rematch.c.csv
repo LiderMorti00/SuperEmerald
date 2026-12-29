@@ -1,0 +1,5 @@
+key,en,es,status,notes
+StringExpandPlaceholders@f3cd9169,Mostly {STR_VAR_1}-type Pokémon.,Sobre todo tipo {STR_VAR_1}.,,SE
+StringCopy,Uses a varied team.,Usa un equipo variado.,,SE
+StringExpandPlaceholders@251a3e12,We battled in {STR_VAR_1}.,Luchamos en {STR_VAR_1}.,,SE
+StringExpandPlaceholders@c775e488,Rematches won: {STR_VAR_1}/{STR_VAR_2},Revanchas ganadas: {STR_VAR_1}/{STR_VAR_2},,SE
