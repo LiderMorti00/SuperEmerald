@@ -118,6 +118,7 @@ SE_ZQ_Text_SpeakerSophocles,Sophocles$,Chris$,,SE
 SE_ZQ_Text_SpeakerIlima,Ilima$,Liam$,,SE
 SE_ZQ_Text_SpeakerKiawe,Kiawe$,Kiawe$,,SE
 SE_ZQ_Text_TrialReturnToBurnet,Tell Burnet you cleared this trial!$,¡Dile a Pimpinela que has superado\nesta prueba!$,,SE
+SE_ZQ_Text_SignatureCrystal,"{STR_VAR_3}Whoa, your {STR_VAR_2}!\nIt has a special power of its own.\pHere, this was made for a Pokémon\njust like it. Take it!$","{STR_VAR_3}¡Anda, tu {STR_VAR_2}!\nTiene un poder especial propio.\pToma, esto se hizo para un\nPokémon como ese. ¡Es tuyo!$",,SE
 SE_ZQ_Text_KarateFanAsk,I came to Sevii to train like the\nBlack Belts of the canyon!\pShow me a Pokémon that knows a\nFighting-type move!$,¡He venido a las Sete a entrenar como\nlos karatekas del cañón!\pEnséñame un Pokémon que conozca un\nmovimiento de tipo Lucha.$,,SE
 SE_ZQ_Text_KarateFanNotYet,None of your Pokémon knows one?\nCome back when one does!$,¿Ninguno de tus Pokémon conoce uno?\n¡Vuelve cuando lo conozca!$,,SE
 SE_ZQ_Text_KarateFanThanks,"Hiyah! What form! Take this crystal,\nit's wasted on me!$","¡Hiyah! ¡Qué técnica! Toma este\ncristal, conmigo se desperdicia.$",,SE

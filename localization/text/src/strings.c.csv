@@ -89,6 +89,7 @@ gText_ReturnToVar1,Return to\n{STR_VAR_1}.,Volver\n{STR_VAR_1}.,,PBH
 [POCKET_TM_HM],TMs & HMs,MT / MO,,PBH
 [POCKET_BERRIES],BERRIES,Bayas,,PBH
 [POCKET_KEY_ITEMS],KEY ITEMS,Obj. clave,,PBH
+[POCKET_SE_GEAR],BATTLE GEAR,Equipo,,SE
 gText_ShopBuy,BUY,Comprar,,PBH
 gText_ShopSell,SELL,Vender,,PBH
 gText_ShopQuit,QUIT,Salir,,PBH
