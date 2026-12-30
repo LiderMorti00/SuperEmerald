@@ -1374,7 +1374,8 @@ static bool8 LoadGraphics(void)
         gMain.state++;
         break;
     case 15:
-        UpdateMoveRelearnerState();
+        if (sMonSummaryScreen->mode != SUMMARY_MODE_SELECT_MOVE) // Super Emerald: keep the move relearner's list
+            UpdateMoveRelearnerState();
         PutPageWindowTilemaps(sMonSummaryScreen->currPageIndex);
         gMain.state++;
         break;
@@ -2062,7 +2063,9 @@ static void Task_ChangeSummaryMon(u8 taskId)
             ChangeStatLabel(SUMMARY_SKILLS_MODE_STATS);
         }
 
-        if (P_SUMMARY_SCREEN_MOVE_RELEARNER && IS_MOVE_PAGE(sMonSummaryScreen->currPageIndex))
+        // Super Emerald: choosing a move to forget for the move relearner keeps its list (egg moves etc.)
+        if (P_SUMMARY_SCREEN_MOVE_RELEARNER && IS_MOVE_PAGE(sMonSummaryScreen->currPageIndex)
+         && sMonSummaryScreen->mode != SUMMARY_MODE_SELECT_MOVE)
         {
             gMoveRelearnerState = MOVE_RELEARNER_LEVEL_UP_MOVES;
             UpdateMoveRelearnerState();

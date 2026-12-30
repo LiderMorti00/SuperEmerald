@@ -193,8 +193,9 @@ SE_Text_ZinniaFarewell:
 	.string "a Pokémon from space.\p"
 	.string "And if your Rayquaza remembers\n"
 	.string "Dragon Ascent, it can Mega Evolve.\p"
-	.string "The Move Tutor of Fallarbor can\n"
-	.string "help with that.\p"
+	.string "It can relearn it from its summary,\n"
+	.string "on the moves page, or with the\l"
+	.string "Move Tutor of Fallarbor.\p"
 	.string "Farewell, Champion. Take care of\n"
 	.string "the sky for me!$"
 

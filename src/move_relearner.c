@@ -408,6 +408,20 @@ static void CB2_InitLearnMove_Basic(void)
     case 3:
         StoreMoveText();
         CreateLearnableMovesList();
+        // Super Emerald: never resume past the end of the list (it can be shorter after the summary screen)
+        if (sMoveRelearnerScrollState.listOffset + sMoveRelearnerScrollState.listRow >= sMoveRelearnerStruct->numMenuChoices)
+        {
+            sMoveRelearnerScrollState.listOffset = 0;
+            sMoveRelearnerScrollState.listRow = 0;
+        }
+        else if (sMoveRelearnerScrollState.listOffset > 0
+              && sMoveRelearnerScrollState.listOffset + sMoveRelearnerStruct->numToShowAtOnce > sMoveRelearnerStruct->numMenuChoices)
+        {
+            u32 shift = sMoveRelearnerScrollState.listOffset + sMoveRelearnerStruct->numToShowAtOnce - sMoveRelearnerStruct->numMenuChoices;
+            shift = min(shift, sMoveRelearnerScrollState.listOffset);
+            sMoveRelearnerScrollState.listOffset -= shift;
+            sMoveRelearnerScrollState.listRow += shift;
+        }
         sMoveRelearnerStruct->moveListMenuTask = ListMenuInit(&gMultiuseListMenuTemplate, sMoveRelearnerScrollState.listOffset, sMoveRelearnerScrollState.listRow);
         gMain.state++;
         break;

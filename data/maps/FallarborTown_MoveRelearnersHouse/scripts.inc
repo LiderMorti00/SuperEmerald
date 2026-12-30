@@ -29,6 +29,10 @@ FallarborTown_MoveRelearnersHouse_EventScript_ChooseMon::
 	special IsSelectedMonEgg
 	goto_if_eq VAR_RESULT, TRUE, FallarborTown_MoveRelearnersHouse_EventScript_CantTeachEgg
 	special Special_HasMoveToRelearn
+	goto_if_eq VAR_RESULT, TRUE, FallarborTown_MoveRelearnersHouse_EventScript_ChooseMove
+	@ Super Emerald: no Egg Moves left, so teach the moves it learns by level (like Rayquaza's Dragon Ascent)
+	setmoverelearnerstate MOVE_RELEARNER_LEVEL_UP_MOVES
+	special Special_HasMoveToRelearn
 	goto_if_eq VAR_RESULT, FALSE, FallarborTown_MoveRelearnersHouse_EventScript_NoMoveToTeachMon
 	goto FallarborTown_MoveRelearnersHouse_EventScript_ChooseMove
 	end
