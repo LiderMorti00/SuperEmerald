@@ -2675,6 +2675,7 @@ void CB2_ContinueSavedGame(void)
 {
     SE_MoveTMHMPocket(); // Super Emerald: the TM/HM pocket moved to SaveBlock3
     SE_MoveItemPockets(); // Super Emerald: bigger Items and Key Items pockets
+    SE_MoveGearItems(); // Super Emerald: the Battle Gear pocket
     RestoreEmptyHiddenItemPickups();
     FixSavedPositionsForMapVersion();
     u8 trainerHillMapId;

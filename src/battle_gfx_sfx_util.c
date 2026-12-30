@@ -524,6 +524,10 @@ bool8 TryHandleLaunchBattleTableAnimation(u8 activeBattler, u8 atkBattler, u8 de
     if (tableId == B_ANIM_ILLUSION_OFF)
         gBattleStruct->illusion[activeBattler].state = ILLUSION_OFF;
 
+    // SE: with battle animations turned off, skip the stat-change arrows too
+    if (tableId == B_ANIM_STATS_CHANGE && (gHitMarker & HITMARKER_NO_ANIMATIONS))
+        return TRUE;
+
     gBattleAnimAttacker = atkBattler;
     gBattleAnimTarget = defBattler;
     gBattleSpritesDataPtr->animationData->animArg = argument;

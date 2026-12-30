@@ -795,6 +795,7 @@ static bool8 SetupBagMenu(void)
     case 13:
         PrintPocketNames(gPocketNamesStringsTable[gBagPosition.pocket], 0);
         CopyPocketNameToWindow(0);
+        DrawPocketIndicatorSquare(POCKET_SE_GEAR, FALSE); // Super Emerald: the tilemap only has 5 squares
         DrawPocketIndicatorSquare(gBagPosition.pocket, TRUE);
         gMain.state++;
         break;
@@ -1727,6 +1728,7 @@ static void OpenContextMenu(u8 taskId)
                 }
                 break;
             case POCKET_POKE_BALLS:
+            case POCKET_SE_GEAR:
                 gBagMenu->contextMenuItemsPtr = sContextMenuItems_BallsPocket;
                 gBagMenu->contextMenuNumItems = ARRAY_COUNT(sContextMenuItems_BallsPocket);
                 break;

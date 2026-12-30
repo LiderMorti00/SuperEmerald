@@ -9,6 +9,9 @@
 #define FLAG_SE_ZINNIA_SPACE_CENTER      0x26A3 // Zinnia explained the meteoroid at the Space Center
 #define FLAG_SE_ZINNIA_SKY_PILLAR        0x26A4 // beat Zinnia at the top of Sky Pillar; Rayquaza destroyed the meteoroid
 #define FLAG_SE_ZINNIA_EPILOGUE          0x26A5 // the Space Center scientist told of the signal near Birth Island
+#define FLAG_SE_AZ_ASKED                 0x26A6 // AZ, in Sootopolis after the Hall of Fame, asked the player to find his Floette
+#define FLAG_SE_AZ_FLOETTE_FOUND         0x26A7 // the player found Floette by House 7 and it flew back to AZ
+#define FLAG_SE_AZ_FLOETTE_GIVEN         0x26A8 // AZ gave the player his Eternal Floette
 
 // Objects shown or hidden by SE_HOENN_IsObjectHidden (se_hoenn.c), not by their own value
 #define FLAG_SE_HOBJ_START               0x26B0
@@ -17,6 +20,8 @@
 #define FLAG_SE_HOBJ_ZINNIA_FALLS        0x26B2 // Meteor Falls, after the Hall of Fame until beaten
 #define FLAG_SE_HOBJ_ZINNIA_SPACE_CENTER 0x26B3 // Mossdeep Space Center 1F, until she has spoken
 #define FLAG_SE_HOBJ_ZINNIA_SKY_PILLAR   0x26B4 // Sky Pillar top, until beaten
+#define FLAG_SE_HOBJ_AZ                  0x26B5 // Sootopolis City, after the Hall of Fame
+#define FLAG_SE_HOBJ_AZ_FLOETTE          0x26B6 // Sootopolis City by House 7, once AZ asked, until found
 #define FLAG_SE_HOBJ_END                 0x26BF
 
 #endif // GUARD_CONSTANTS_FLAGS_SE_HOENN_H

@@ -8,6 +8,7 @@ enum Pocket
     POCKET_TM_HM,
     POCKET_BERRIES,
     POCKET_KEY_ITEMS,
+    POCKET_SE_GEAR, // Super Emerald: Mega Stones, Z-Crystals, Plates, Drives, Memories, Orbs, Tera Shards
     POCKETS_COUNT,
     POCKET_DUMMY = POCKETS_COUNT,
 };

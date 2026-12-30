@@ -1274,6 +1274,7 @@ struct SaveBlock1
     struct ItemSlot seItems[SE_BAG_ITEMS_PRIMARY_COUNT];
     struct ItemSlot seKeyItems[SE_BAG_KEYITEMS_PRIMARY_COUNT];
     u8 seItemPocketsMoved;
+    u8 seGearCounts[SE_GEAR_SAVE_BYTES]; // Super Emerald: the Battle Gear pocket, packed (see item.c)
     // sizeof: 0x3???
 };
 

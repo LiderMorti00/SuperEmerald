@@ -298,6 +298,8 @@ SE_ZQ_EventScript_Kukui::
 	call_if_set FLAG_SE_ZQ_RING_PENDING, SE_ZQ_EventScript_GiveRingAgain
 	call_if_set FLAG_SE_ZQ_CRYSTAL_PENDING, SE_ZQ_EventScript_GiveCrystalAgain
 	call_if_set FLAG_SE_ZQ_KUKUI_BURNET_WON, SE_ZQ_EventScript_KukuiCheckReward
+	setvar VAR_0x8004, 7
+	call SE_ZQ_EventScript_SignatureCrystals
 	goto_if_ge VAR_SE_ZQ_STATE, 3, SE_ZQ_EventScript_KukuiMenuReported
 	msgbox SE_ZQ_Text_KukuiHello
 	dynmultichoice 0, 0, FALSE, 4, 0, DYN_MULTICHOICE_CB_NONE, SE_ZQ_Text_ChoiceZMoves, SE_ZQ_Text_ChoiceStarters, SE_ZQ_Text_ChoiceBye
@@ -904,6 +906,8 @@ SE_ZQ_EventScript_MallowReward::
 
 SE_ZQ_EventScript_MallowDone::
 	goto_if_unset FLAG_SE_ZC_GOT_GRASSIUM, SE_ZQ_EventScript_MallowReward
+	setvar VAR_0x8004, 0
+	call SE_ZQ_EventScript_SignatureCrystals
 	setvar VAR_0x8004, TRAINER_CAPTAIN_MALLOW
 	specialvar VAR_RESULT, SE_TrainerWantsRematch
 	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_MALLOW
@@ -974,6 +978,8 @@ SE_ZQ_EventScript_LanaReward::
 
 SE_ZQ_EventScript_LanaDone::
 	goto_if_unset FLAG_SE_ZC_GOT_WATERIUM, SE_ZQ_EventScript_LanaReward
+	setvar VAR_0x8004, 1
+	call SE_ZQ_EventScript_SignatureCrystals
 	setvar VAR_0x8004, TRAINER_CAPTAIN_LANA
 	specialvar VAR_RESULT, SE_TrainerWantsRematch
 	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_LANA
@@ -1081,6 +1087,8 @@ SE_ZQ_EventScript_MarkMoon::
 SE_ZQ_EventScript_OliviaDone::
 	goto_if_unset FLAG_SE_ZQ_OLIVIA_MARK_SUN, SE_ZQ_EventScript_OliviaDoneOld
 	goto_if_unset FLAG_SE_ZC_OLIVIA_REWARD, SE_ZQ_EventScript_OliviaReward
+	setvar VAR_0x8004, 6
+	call SE_ZQ_EventScript_SignatureCrystals
 	setvar VAR_0x8004, TRAINER_KAHUNA_OLIVIA
 	specialvar VAR_RESULT, SE_TrainerWantsRematch
 	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_OLIVIA
@@ -1183,6 +1191,8 @@ SE_ZQ_EventScript_MinaReward::
 
 SE_ZQ_EventScript_MinaDone::
 	goto_if_unset FLAG_SE_ZC_GOT_FAIRIUM, SE_ZQ_EventScript_MinaReward
+	setvar VAR_0x8004, 5
+	call SE_ZQ_EventScript_SignatureCrystals
 	setvar VAR_0x8004, TRAINER_CAPTAIN_MINA
 	specialvar VAR_RESULT, SE_TrainerWantsRematch
 	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_MINA
@@ -1274,6 +1284,27 @@ SE_ZQ_Text_SpeakerKiawe:
 
 SE_ZQ_Text_TrialReturnToBurnet::
 	.string "Tell Burnet you cleared this trial!$"
+
+@ ---------------------------------------------------------------------------------------------
+@ Signature Z-Crystals: given for the right Pokémon in the party (VAR_0x8004 = giver, see se_zquest.c)
+SE_ZQ_EventScript_SignatureCrystals::
+	copyvar VAR_0x800A, VAR_0x8004
+	special SE_ZQ_SignatureCrystal
+	goto_if_eq VAR_RESULT, ITEM_NONE, SE_ZQ_EventScript_SignatureCrystalsEnd
+	copyvar VAR_0x8009, VAR_RESULT
+	msgbox SE_ZQ_Text_SignatureCrystal
+	giveitem VAR_0x8009
+	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_SignatureCrystalsEnd
+	copyvar VAR_0x8004, VAR_0x800A
+	goto SE_ZQ_EventScript_SignatureCrystals
+SE_ZQ_EventScript_SignatureCrystalsEnd:
+	return
+
+SE_ZQ_Text_SignatureCrystal:
+	.string "{STR_VAR_3}Whoa, your {STR_VAR_2}!\n"
+	.string "It has a special power of its own.\p"
+	.string "Here, this was made for a Pokémon\n"
+	.string "just like it. Take it!$"
 
 @ ---------------------------------------------------------------------------------------------
 @ Z-Crystals found on the isles (object flag = FLAG_SE_ZC_*)
@@ -1382,6 +1413,8 @@ SE_ZQ_EventScript_LusamineReward::
 	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_TrialNoRoom
 	setflag FLAG_SE_ZC_GOT_PSYCHIUM
 SE_ZQ_EventScript_LusamineAfter::
+	setvar VAR_0x8004, 9
+	call SE_ZQ_EventScript_SignatureCrystals
 	msgbox SE_ZQ_Text_LusamineAfter
 	release
 	end
@@ -1476,6 +1509,8 @@ SE_ZQ_EventScript_GladionReward::
 	goto_if_eq VAR_RESULT, FALSE, SE_ZQ_EventScript_TrialNoRoom
 	setflag FLAG_SE_ZC_GOT_DARKINIUM
 SE_ZQ_EventScript_GladionAfter::
+	setvar VAR_0x8004, 8
+	call SE_ZQ_EventScript_SignatureCrystals
 	msgbox SE_ZQ_Text_GladionAfter
 	release
 	end
@@ -1610,6 +1645,8 @@ SE_ZQ_EventScript_SophoclesBottleCap::
 
 SE_ZQ_EventScript_SophoclesDone::
 	goto_if_unset FLAG_SE_ZC_GOT_SOPHOCLES, SE_ZQ_EventScript_SophoclesReward
+	setvar VAR_0x8004, 3
+	call SE_ZQ_EventScript_SignatureCrystals
 	setvar VAR_0x8004, TRAINER_CAPTAIN_SOPHOCLES
 	specialvar VAR_RESULT, SE_TrainerWantsRematch
 	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_SOPHOCLES
@@ -1751,6 +1788,8 @@ SE_ZQ_EventScript_IlimaBottleCap::
 
 SE_ZQ_EventScript_IlimaDone::
 	goto_if_unset FLAG_SE_ZC_GOT_ILIMA, SE_ZQ_EventScript_IlimaReward
+	setvar VAR_0x8004, 4
+	call SE_ZQ_EventScript_SignatureCrystals
 	setvar VAR_0x8004, TRAINER_CAPTAIN_ILIMA
 	specialvar VAR_RESULT, SE_TrainerWantsRematch
 	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_ILIMA
@@ -1877,6 +1916,8 @@ SE_ZQ_EventScript_KiaweBottleCap::
 SE_ZQ_EventScript_KiaweDone::
 	goto_if_unset FLAG_SE_ZC_GOT_KIAWE, SE_ZQ_EventScript_KiaweReward
 	goto_if_unset FLAG_SE_ZC_MT_EMBER_BALL, SE_ZQ_EventScript_KiaweEmberCrystal
+	setvar VAR_0x8004, 2
+	call SE_ZQ_EventScript_SignatureCrystals
 	setvar VAR_0x8004, TRAINER_CAPTAIN_KIAWE
 	specialvar VAR_RESULT, SE_TrainerWantsRematch
 	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_KIAWE

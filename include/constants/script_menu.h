@@ -233,6 +233,7 @@ enum
 #define STDSTRING_MINERAL_BADGE 44
 #define STDSTRING_GLACIER_BADGE 45
 #define STDSTRING_RISING_BADGE 46
+#define STDSTRING_BATTLE_GEAR 47 // Super Emerald
 
 // Dynamic Multichoice Callbacks
 

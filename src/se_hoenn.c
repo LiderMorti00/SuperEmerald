@@ -21,6 +21,10 @@ bool32 SE_HOENN_IsObjectHidden(u16 flagId)
         return !FlagGet(FLAG_SE_ZINNIA_MET_FALLS) || FlagGet(FLAG_SE_ZINNIA_SPACE_CENTER);
     case FLAG_SE_HOBJ_ZINNIA_SKY_PILLAR:
         return !FlagGet(FLAG_SE_ZINNIA_SPACE_CENTER) || FlagGet(FLAG_SE_ZINNIA_SKY_PILLAR);
+    case FLAG_SE_HOBJ_AZ:
+        return !champion;
+    case FLAG_SE_HOBJ_AZ_FLOETTE:
+        return !FlagGet(FLAG_SE_AZ_ASKED) || FlagGet(FLAG_SE_AZ_FLOETTE_FOUND);
     }
     return FALSE;
 }

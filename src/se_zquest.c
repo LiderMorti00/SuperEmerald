@@ -8,6 +8,7 @@
 #include "battle.h"
 #include "battle_main.h"
 #include "move.h"
+#include "party_menu.h"
 #include "string_util.h"
 #include "constants/items.h"
 #include "constants/metatile_labels.h"
@@ -313,4 +314,114 @@ void SE_LetLastTalkedLegendReturn(void)
      || (flagId >= FLAG_SE_LEG_ARTICUNO_GALAR && flagId <= FLAG_SE_LEG_MOLTRES_GALAR)
      || flagId == FLAG_SE_LEG_GENESECT)
         FlagClear(flagId);
+}
+
+// Signature Z-Crystals (and the Necrozma items): the captains, Kukui, Gladion and Lusamine give
+// them to a player who brings the right Pokémon. In: VAR_0x8004 = giver. Out: VAR_RESULT = the
+// item (ITEM_NONE if nothing is due); STR_VAR_2 = the Pokémon's name, STR_VAR_3 = the name bar.
+enum
+{
+    SE_ZQ_GIVER_MALLOW,
+    SE_ZQ_GIVER_LANA,
+    SE_ZQ_GIVER_KIAWE,
+    SE_ZQ_GIVER_SOPHOCLES,
+    SE_ZQ_GIVER_ILIMA,
+    SE_ZQ_GIVER_MINA,
+    SE_ZQ_GIVER_OLIVIA,
+    SE_ZQ_GIVER_KUKUI,
+    SE_ZQ_GIVER_GLADION,
+    SE_ZQ_GIVER_LUSAMINE,
+};
+
+struct SignatureGift
+{
+    u8 giver;
+    u16 item;
+    u16 species[4]; // a party Pokémon of one of these species (or of their forms) qualifies
+};
+
+static const struct SignatureGift sSignatureGifts[] =
+{
+    {SE_ZQ_GIVER_MALLOW,    ITEM_DECIDIUM_Z,       {SPECIES_DECIDUEYE}},
+    {SE_ZQ_GIVER_LANA,      ITEM_PRIMARIUM_Z,      {SPECIES_PRIMARINA}},
+    {SE_ZQ_GIVER_KIAWE,     ITEM_INCINIUM_Z,       {SPECIES_INCINEROAR}},
+    {SE_ZQ_GIVER_SOPHOCLES, ITEM_PIKANIUM_Z,       {SPECIES_PIKACHU}},
+    {SE_ZQ_GIVER_SOPHOCLES, ITEM_PIKASHUNIUM_Z,    {SPECIES_PIKACHU}},
+    {SE_ZQ_GIVER_SOPHOCLES, ITEM_ALORAICHIUM_Z,    {SPECIES_RAICHU_ALOLA}},
+    {SE_ZQ_GIVER_ILIMA,     ITEM_EEVIUM_Z,         {SPECIES_EEVEE}},
+    {SE_ZQ_GIVER_ILIMA,     ITEM_SNORLIUM_Z,       {SPECIES_SNORLAX}},
+    {SE_ZQ_GIVER_MINA,      ITEM_MIMIKIUM_Z,       {SPECIES_MIMIKYU}},
+    {SE_ZQ_GIVER_MINA,      ITEM_TAPUNIUM_Z,       {SPECIES_TAPU_KOKO, SPECIES_TAPU_LELE, SPECIES_TAPU_BULU, SPECIES_TAPU_FINI}},
+    {SE_ZQ_GIVER_OLIVIA,    ITEM_LYCANIUM_Z,       {SPECIES_LYCANROC}},
+    {SE_ZQ_GIVER_OLIVIA,    ITEM_KOMMONIUM_Z,      {SPECIES_KOMMO_O}},
+    {SE_ZQ_GIVER_KUKUI,     ITEM_MEWNIUM_Z,        {SPECIES_MEW}},
+    {SE_ZQ_GIVER_KUKUI,     ITEM_MARSHADIUM_Z,     {SPECIES_MARSHADOW}},
+    {SE_ZQ_GIVER_GLADION,   ITEM_SOLGANIUM_Z,      {SPECIES_SOLGALEO}},
+    {SE_ZQ_GIVER_GLADION,   ITEM_LUNALIUM_Z,       {SPECIES_LUNALA}},
+    {SE_ZQ_GIVER_LUSAMINE,  ITEM_N_SOLARIZER,      {SPECIES_NECROZMA}},
+    {SE_ZQ_GIVER_LUSAMINE,  ITEM_N_LUNARIZER,      {SPECIES_NECROZMA}},
+    {SE_ZQ_GIVER_LUSAMINE,  ITEM_ULTRANECROZIUM_Z, {SPECIES_NECROZMA}},
+};
+
+static const u8 *const sSignatureGiverNames[] =
+{
+    [SE_ZQ_GIVER_MALLOW]    = COMPOUND_STRING("{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} "),
+    [SE_ZQ_GIVER_LANA]      = COMPOUND_STRING("{TEXT_COLORS RED LIGHT_RED WHITE}Lana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} "),
+    [SE_ZQ_GIVER_KIAWE]     = COMPOUND_STRING("{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} "),
+    [SE_ZQ_GIVER_SOPHOCLES] = COMPOUND_STRING("{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} "),
+    [SE_ZQ_GIVER_ILIMA]     = COMPOUND_STRING("{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} "),
+    [SE_ZQ_GIVER_MINA]      = COMPOUND_STRING("{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} "),
+    [SE_ZQ_GIVER_OLIVIA]    = COMPOUND_STRING("{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} "),
+    [SE_ZQ_GIVER_KUKUI]     = COMPOUND_STRING("{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} "),
+    [SE_ZQ_GIVER_GLADION]   = COMPOUND_STRING("{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} "),
+    [SE_ZQ_GIVER_LUSAMINE]  = COMPOUND_STRING("{TEXT_COLORS RED LIGHT_RED WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} "),
+};
+
+static bool32 PlayerOwnsItem(u16 item)
+{
+    if (CheckBagHasItem(item, 1))
+        return TRUE;
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        if (GetMonData(&gPlayerParty[i], MON_DATA_HELD_ITEM) == item)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+static s32 FindPartyMonOfSpecies(const u16 *list)
+{
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        u32 species = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES);
+        if (species == SPECIES_NONE || GetMonData(&gPlayerParty[i], MON_DATA_IS_EGG))
+            continue;
+        for (u32 j = 0; j < 4 && list[j] != SPECIES_NONE; j++)
+        {
+            if (species == list[j] || GetBaseSpecies(species) == list[j])
+                return i;
+        }
+    }
+    return -1;
+}
+
+void SE_ZQ_SignatureCrystal(void)
+{
+    gSpecialVar_Result = ITEM_NONE;
+    if (gSpecialVar_0x8004 >= ARRAY_COUNT(sSignatureGiverNames))
+        return;
+    StringCopy(gStringVar3, sSignatureGiverNames[gSpecialVar_0x8004]);
+    for (u32 i = 0; i < ARRAY_COUNT(sSignatureGifts); i++)
+    {
+        const struct SignatureGift *gift = &sSignatureGifts[i];
+        s32 slot;
+        if (gift->giver != gSpecialVar_0x8004 || PlayerOwnsItem(gift->item))
+            continue;
+        slot = FindPartyMonOfSpecies(gift->species);
+        if (slot < 0)
+            continue;
+        GetMonNickname(&gPlayerParty[slot], gStringVar2);
+        gSpecialVar_Result = gift->item;
+        return;
+    }
 }

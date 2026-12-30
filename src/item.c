@@ -22,6 +22,7 @@
 #include "constants/moves.h"
 #include "constants/item_effects.h"
 #include "constants/hold_effects.h"
+#include "constants/se_gear.h"
 
 #define DUMMY_PC_BAG_POCKET                 \
 {                                           \
@@ -42,6 +43,18 @@ EWRAM_DATA struct BagPocket gBagPockets[POCKETS_COUNT] = {0};
 
 #include "data/pokemon/item_effects.h"
 #include "data/items.h"
+
+// Super Emerald: the Battle Gear pocket. The bag keeps it as normal slots in RAM; the save only keeps
+// a packed count per item (src/data/se_gear_pocket.h), which is all that fits in SaveBlock1.
+struct SeGearItem
+{
+    u16 itemId;
+    u8 bits;
+};
+#include "data/se_gear_pocket.h"
+STATIC_ASSERT(ARRAY_COUNT(sSeGearItems) == SE_GEAR_ITEMS_COUNT, SeGearItemsCount);
+STATIC_ASSERT(SE_GEAR_BITS_USED <= SE_GEAR_SAVE_BYTES * 8, SeGearFitsSave);
+EWRAM_DATA struct ItemSlot gSeGearSlots[SE_GEAR_ITEMS_COUNT] = {0};
 
 #define UNPACK_TM_ITEM_ID(_tm) [CAT(ENUM_TM_HM_, _tm) + 1] = { CAT(ITEM_TM_, _tm), CAT(MOVE_, _tm) },
 #define UNPACK_HM_ITEM_ID(_hm) [CAT(ENUM_TM_HM_, _hm) + 1] = { CAT(ITEM_HM_, _hm), CAT(MOVE_, _hm) },
@@ -110,6 +123,7 @@ struct ItemSlot NONNULL BagPocket_GetSlotData(struct BagPocket *pocket, u32 pock
     case POCKET_POKE_BALLS:
     case POCKET_TM_HM:
     case POCKET_BERRIES:
+    case POCKET_SE_GEAR:
         return BagPocket_GetSlotDataGeneric(pocket, pocketPos);
     case POCKET_DUMMY:
         return BagPocket_GetSlotDataPC(pocket, pocketPos);
@@ -133,6 +147,7 @@ void NONNULL BagPocket_SetSlotData(struct BagPocket *pocket, u32 pocketPos, stru
     case POCKET_POKE_BALLS:
     case POCKET_TM_HM:
     case POCKET_BERRIES:
+    case POCKET_SE_GEAR:
         BagPocket_SetSlotDataGeneric(pocket, pocketPos, newSlot);
         break;
     case POCKET_DUMMY:
@@ -205,6 +220,96 @@ void SetBagItemsPointers(void)
     gBagPockets[POCKET_POKE_BALLS].capacity = SE_BAG_POKEBALLS_COUNT;
     gBagPockets[POCKET_BERRIES].extraSlots = gSaveBlock1Ptr->bag.TMsHMs + SE_BAG_POKEBALLS_COUNT - BAG_POKEBALLS_COUNT;
     gBagPockets[POCKET_BERRIES].capacity = SE_BAG_BERRIES_COUNT;
+    InitializeBagPocket(POCKET_SE_GEAR, SE_GEAR_ITEMS_COUNT, gSeGearSlots); // Super Emerald
+}
+
+static s32 SE_GearIndex(enum Item itemId)
+{
+    for (u32 i = 0; i < SE_GEAR_ITEMS_COUNT; i++)
+    {
+        if (sSeGearItems[i].itemId == itemId)
+            return i;
+    }
+    return -1;
+}
+
+static u32 SE_GearMax(u32 index)
+{
+    return min((1u << sSeGearItems[index].bits) - 1, MAX_BAG_ITEM_CAPACITY);
+}
+
+// Before a save: the RAM slots -> the packed counts in SaveBlock1
+void SE_PackGearPocket(void)
+{
+    u16 counts[SE_GEAR_ITEMS_COUNT] = {0};
+    u32 i, bit = 0;
+
+    for (i = 0; i < SE_GEAR_ITEMS_COUNT; i++)
+    {
+        struct ItemSlot slot = BagPocket_GetSlotData(&gBagPockets[POCKET_SE_GEAR], i);
+        s32 index = SE_GearIndex(slot.itemId);
+        if (slot.itemId != ITEM_NONE && index >= 0)
+            counts[index] = min(counts[index] + slot.quantity, SE_GearMax(index));
+    }
+    memset(gSaveBlock1Ptr->seGearCounts, 0, sizeof(gSaveBlock1Ptr->seGearCounts));
+    for (i = 0; i < SE_GEAR_ITEMS_COUNT; i++)
+    {
+        for (u32 b = 0; b < sSeGearItems[i].bits; b++, bit++)
+        {
+            if (counts[i] & (1 << b))
+                gSaveBlock1Ptr->seGearCounts[bit / 8] |= 1 << (bit % 8);
+        }
+    }
+}
+
+// After a load: the packed counts -> the RAM slots, in table order
+void SE_UnpackGearPocket(void)
+{
+    u32 i, slot = 0, bit = 0;
+
+    memset(gSeGearSlots, 0, sizeof(gSeGearSlots));
+    for (i = 0; i < SE_GEAR_ITEMS_COUNT; i++)
+    {
+        u32 count = 0;
+        for (u32 b = 0; b < sSeGearItems[i].bits; b++, bit++)
+        {
+            if (gSaveBlock1Ptr->seGearCounts[bit / 8] & (1 << (bit % 8)))
+                count |= 1 << b;
+        }
+        count = min(count, SE_GearMax(i));
+        if (count != 0)
+            BagPocket_SetSlotItemIdAndCount(&gBagPockets[POCKET_SE_GEAR], slot++, sSeGearItems[i].itemId, count);
+    }
+}
+
+// Saves from before the pocket existed: Battle Gear in the Items or Key Items pocket moves there.
+// Anything over the pocket's limit goes to the PC.
+void SE_MoveGearItems(void)
+{
+    static const u8 sPockets[] = {POCKET_ITEMS, POCKET_KEY_ITEMS};
+
+    for (u32 p = 0; p < ARRAY_COUNT(sPockets); p++)
+    {
+        struct BagPocket *pocket = &gBagPockets[sPockets[p]];
+        bool32 moved = FALSE;
+        for (u32 i = 0; i < pocket->capacity; i++)
+        {
+            struct ItemSlot slot = BagPocket_GetSlotData(pocket, i);
+            s32 index = SE_GearIndex(slot.itemId);
+            if (slot.itemId == ITEM_NONE || index < 0)
+                continue;
+            BagPocket_SetSlotItemIdAndCount(pocket, i, ITEM_NONE, 0);
+            moved = TRUE;
+            u32 space = GetFreeSpaceForItemInBag(slot.itemId);
+            u32 add = min(space, slot.quantity);
+            if (add != 0)
+                AddBagItem(slot.itemId, add);
+            if (slot.quantity > add)
+                AddPCItem(slot.itemId, slot.quantity - add);
+        }
+        if (moved)
+            CompactItemsInBagPocket(sPockets[p]);
+    }
 }
 
 u8 *CopyItemName(enum Item itemId, u8 *dst)
@@ -352,6 +457,20 @@ u32 GetFreeSpaceForItemInBag(enum Item itemId)
         return 0;
     if (id == POCKET_TM_HM || id == POCKET_BERRIES)
         return GetFreeSpaceForMachineOrBerry(&gBagPockets[id], itemId);
+    if (id == POCKET_SE_GEAR)
+    {
+        s32 index = SE_GearIndex(itemId);
+        u32 held = 0;
+        if (index < 0)
+            return 0;
+        for (u32 i = 0; i < gBagPockets[id].capacity; i++)
+        {
+            struct ItemSlot slot = BagPocket_GetSlotData(&gBagPockets[id], i);
+            if (slot.itemId == itemId)
+                held += slot.quantity;
+        }
+        return held >= SE_GearMax(index) ? 0 : SE_GearMax(index) - held;
+    }
 
     return BagPocket_GetFreeSpaceForItem(&gBagPockets[id], itemId);
 }
@@ -448,7 +567,7 @@ bool32 AddBagItem(enum Item itemId, u16 count)
         return AddPyramidBagItem(itemId, count);
 
     enum Pocket id = GetItemPocket(itemId);
-    if ((id == POCKET_TM_HM || id == POCKET_BERRIES) && GetFreeSpaceForItemInBag(itemId) < count)
+    if ((id == POCKET_TM_HM || id == POCKET_BERRIES || id == POCKET_SE_GEAR) && GetFreeSpaceForItemInBag(itemId) < count)
         return FALSE;
 
     return BagPocket_AddItem(&gBagPockets[id], itemId, count);
@@ -654,6 +773,8 @@ void ClearBag(void)
     memset(gSaveBlock3Ptr->seTMsHMs, 0, sizeof(gSaveBlock3Ptr->seTMsHMs)); // Super Emerald
     memset(gSaveBlock1Ptr->seItems, 0, sizeof(gSaveBlock1Ptr->seItems));
     memset(gSaveBlock1Ptr->seKeyItems, 0, sizeof(gSaveBlock1Ptr->seKeyItems));
+    memset(gSeGearSlots, 0, sizeof(gSeGearSlots)); // Super Emerald
+    memset(gSaveBlock1Ptr->seGearCounts, 0, sizeof(gSaveBlock1Ptr->seGearCounts));
 }
 
 static inline u16 NONNULL BagPocket_CountTotalItemQuantity(struct BagPocket *pocket, enum Item itemId)

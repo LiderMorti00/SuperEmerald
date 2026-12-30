@@ -1113,6 +1113,8 @@ static void Task_BuyHowManyDialogueInit(u8 taskId)
         sShopData->maxQuantity = MAX_BAG_ITEM_CAPACITY;
     else
         sShopData->maxQuantity = maxQuantity;
+    if (GetItemPocket(tItemId) == POCKET_SE_GEAR) // Super Emerald: the Battle Gear pocket holds a few of each
+        sShopData->maxQuantity = max(1, min(sShopData->maxQuantity, GetFreeSpaceForItemInBag(tItemId)));
 
     gTasks[taskId].func = Task_BuyHowManyDialogueHandleInput;
 }

@@ -34,6 +34,7 @@ static const u16 sTeraShards[NUMBER_OF_MON_TYPES] =
     [TYPE_DRAGON]   = ITEM_DRAGON_TERA_SHARD,
     [TYPE_DARK]     = ITEM_DARK_TERA_SHARD,
     [TYPE_FAIRY]    = ITEM_FAIRY_TERA_SHARD,
+    [TYPE_STELLAR]  = ITEM_STELLAR_TERA_SHARD,
 };
 
 static bool32 IsShardType(u32 type)

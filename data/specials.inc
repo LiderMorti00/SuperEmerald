@@ -712,6 +712,7 @@ gSpecials::
 	def_special SE_ZQ_ChooseKukuiCrystal
 	def_special SE_ZQ_PickPrimaCrystal
 	def_special SE_ZQ_MarkPrimaCrystal
+	def_special SE_ZQ_SignatureCrystal
 	def_special SE_ZQ_CheckPractice
 	def_special SE_ZQ_CountTrials
 	def_special SE_ZQ_SensorsChecked

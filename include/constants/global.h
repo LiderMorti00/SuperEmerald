@@ -160,6 +160,7 @@ enum BagCounts
     SE_BAG_KEYITEMS_COUNT = SE_BAG_KEYITEMS_PRIMARY_COUNT + BAG_KEYITEMS_COUNT,
     SE_BAG_POKEBALLS_COUNT = 32,
     SE_BAG_BERRIES_COUNT = 72,
+    SE_GEAR_SAVE_BYTES = 80, // Super Emerald: packed Battle Gear counts (src/data/se_gear_pocket.h)
     SE_BAG_TMHM_COUNT = 120, // Super Emerald: the TM/HM pocket lives in SaveBlock3 (all TMs and HMs fit)
 };
 

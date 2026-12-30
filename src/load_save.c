@@ -1,4 +1,5 @@
 #include "global.h"
+#include "constants/se_gear.h"
 #include "se_pwt.h"
 #include "malloc.h"
 #include "berry_powder.h"
@@ -33,6 +34,7 @@ struct LoadedSaveData
     struct ItemSlot seItems[SE_BAG_ITEMS_PRIMARY_COUNT];
     struct ItemSlot seKeyItems[SE_BAG_KEYITEMS_PRIMARY_COUNT];
     struct ItemSlot seTMsHMs[SE_BAG_TMHM_COUNT];
+    struct ItemSlot seGear[SE_GEAR_ITEMS_COUNT];
 };
 
 // EWRAM DATA
@@ -254,12 +256,14 @@ void LoadObjectEvents(void)
 
 void CopyPartyAndObjectsToSave(void)
 {
+    SE_PackGearPocket(); // Super Emerald: the Battle Gear pocket
     SavePlayerParty();
     SaveObjectEvents();
 }
 
 void CopyPartyAndObjectsFromSave(void)
 {
+    SE_UnpackGearPocket(); // Super Emerald: the Battle Gear pocket
     LoadPlayerParty();
     LoadObjectEvents();
 }
@@ -273,6 +277,7 @@ void LoadPlayerBag(void)
     memcpy(gLoadedSaveData.seItems, gSaveBlock1Ptr->seItems, sizeof(gLoadedSaveData.seItems)); // Super Emerald
     memcpy(gLoadedSaveData.seKeyItems, gSaveBlock1Ptr->seKeyItems, sizeof(gLoadedSaveData.seKeyItems));
     memcpy(gLoadedSaveData.seTMsHMs, gSaveBlock3Ptr->seTMsHMs, sizeof(gLoadedSaveData.seTMsHMs));
+    memcpy(gLoadedSaveData.seGear, gSeGearSlots, sizeof(gLoadedSaveData.seGear));
 
     // load mail.
     for (i = 0; i < MAIL_COUNT; i++)
@@ -291,6 +296,7 @@ void SavePlayerBag(void)
     memcpy(gSaveBlock1Ptr->seItems, gLoadedSaveData.seItems, sizeof(gLoadedSaveData.seItems)); // Super Emerald
     memcpy(gSaveBlock1Ptr->seKeyItems, gLoadedSaveData.seKeyItems, sizeof(gLoadedSaveData.seKeyItems));
     memcpy(gSaveBlock3Ptr->seTMsHMs, gLoadedSaveData.seTMsHMs, sizeof(gLoadedSaveData.seTMsHMs));
+    memcpy(gSeGearSlots, gLoadedSaveData.seGear, sizeof(gLoadedSaveData.seGear));
 
     // save mail.
     for (i = 0; i < MAIL_COUNT; i++)

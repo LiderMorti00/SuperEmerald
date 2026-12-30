@@ -2336,6 +2336,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/se_quests.inc" @ Super Emerald
 	.include "data/scripts/se_leaf.inc" @ Super Emerald: Leaf, the Kanto rival
 	.include "data/scripts/se_cosplay_pikachu.inc" @ Super Emerald: Cosplay Pikachu
+	.include "data/scripts/se_az.inc" @ Super Emerald: AZ and his Eternal Floette
 	.include "data/scripts/se_genesect.inc" @ Super Emerald: Genesect in the Cinnabar Lab
 	.include "data/scripts/se_quests2.inc" @ Super Emerald
 	.include "data/scripts/se_zquest.inc" @ Super Emerald

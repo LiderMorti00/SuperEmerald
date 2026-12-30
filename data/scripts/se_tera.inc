@@ -200,11 +200,12 @@ SE_TERA_EventScript_ChooseType::
 	dynmultipush SE_TERA_Text_TypeDark, TYPE_DARK
 	dynmultipush SE_TERA_Text_TypeSteel, TYPE_STEEL
 	dynmultipush SE_TERA_Text_TypeFairy, TYPE_FAIRY
+	dynmultipush SE_TERA_Text_TypeStellar, TYPE_STELLAR
 	dynmultipush gText_Cancel, 255
 	dynmultistack 0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	closemessage
 	copyvar VAR_0x8005, VAR_RESULT
-	goto_if_le VAR_RESULT, TYPE_FAIRY, SE_TERA_EventScript_ChooseTypeEnd
+	goto_if_le VAR_RESULT, TYPE_STELLAR, SE_TERA_EventScript_ChooseTypeEnd
 	setvar VAR_0x8005, TYPE_NONE  @ Cancel or B
 SE_TERA_EventScript_ChooseTypeEnd:
 	return
@@ -419,5 +420,8 @@ SE_TERA_Text_TypeSteel:
 	.string "Steel$"
 SE_TERA_Text_TypeFairy:
 	.string "Fairy$"
+
+SE_TERA_Text_TypeStellar:
+	.string "Stellar$"
 
 .include "data/scripts/se_paradox_research.inc"
