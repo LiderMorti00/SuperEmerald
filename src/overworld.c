@@ -1933,7 +1933,7 @@ void CB1_Overworld(void)
         DoCB1_Overworld(gMain.newKeys, gMain.heldKeys);
 }
 
-#define TINT_NIGHT Q_8_8(0.456) | Q_8_8(0.456) << 8 | Q_8_8(0.615) << 16
+#define TINT_NIGHT Q_8_8(0.62) | Q_8_8(0.62) << 8 | Q_8_8(0.78) << 16 // Super Emerald: lighter than expansion's 0.456/0.615 so trees and grass stay readable
 
 const struct BlendSettings gTimeOfDayBlend[] =
 {
