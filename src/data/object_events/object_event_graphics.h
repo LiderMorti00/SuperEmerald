@@ -842,6 +842,7 @@ const u32 gObjectEventPic_SEGrusha[] = INCGFX_U32("graphics/object_events/pics/p
 const u32 gObjectEventPic_SEGeeta[] = INCGFX_U32("graphics/object_events/pics/people/se/geeta.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_SEZinnia[] = INCGFX_U32("graphics/object_events/pics/people/se/zinnia.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_SEDreamer[] = INCGFX_U32("graphics/object_events/pics/people/se/dreamer.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_SEAZ[] = INCGFX_U32("graphics/object_events/pics/people/se/az.png", ".4bpp", "-mwidth 4 -mheight 8");
 const u32 gObjectEventPic_SEHoneyTree[] = INCGFX_U32("graphics/object_events/pics/misc/se/honey_tree.png", ".4bpp", "-mwidth 8 -mheight 8");
 const u16 gObjectEventPal_SinnohAaron[] = INCGFX_U16("graphics/object_events/palettes/sinnoh/aaron.pal", ".gbapal");
 const u16 gObjectEventPal_SinnohAceTrainerF[] = INCGFX_U16("graphics/object_events/palettes/sinnoh/ace_trainer_f.pal", ".gbapal");
@@ -1003,6 +1004,7 @@ const u16 gObjectEventPal_SEGrusha[] = INCGFX_U16("graphics/object_events/palett
 const u16 gObjectEventPal_SEGeeta[] = INCGFX_U16("graphics/object_events/palettes/se/geeta.pal", ".gbapal");
 const u16 gObjectEventPal_SEZinnia[] = INCGFX_U16("graphics/object_events/palettes/se/zinnia.pal", ".gbapal");
 const u16 gObjectEventPal_SEDreamer[] = INCGFX_U16("graphics/object_events/palettes/se/dreamer.pal", ".gbapal");
+const u16 gObjectEventPal_SEAZ[] = INCGFX_U16("graphics/object_events/palettes/se/az.pal", ".gbapal");
 const u16 gObjectEventPal_SEHoneyTree[] = INCGFX_U16("graphics/object_events/palettes/se/honey_tree.pal", ".gbapal");
 
 // Super Emerald: hns (moved here from hns/graphics.h so Porymap can find these sprites)

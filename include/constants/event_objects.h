@@ -701,6 +701,8 @@ enum
     // Super Emerald: Dreamer trainer class
     OBJ_EVENT_GFX_SE_DREAMER,
     OBJ_EVENT_GFX_SE_RECEPTIONIST_COUNTER,
+    // Super Emerald: AZ (Sootopolis, after the League)
+    OBJ_EVENT_GFX_SE_AZ,
     // Super Emerald: Sinnoh end
     NUM_OBJ_EVENT_GFX,
 };
@@ -1148,6 +1150,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_SINNOH_ACE_TRAINER_F          0x12A0
 #define OBJ_EVENT_PAL_TAG_SE_ZINNIA                     0x12A1
 #define OBJ_EVENT_PAL_TAG_SE_DREAMER                    0x12A2
+#define OBJ_EVENT_PAL_TAG_SE_AZ                         0x12A3
 // Super Emerald: Sinnoh end (tags)
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
 
