@@ -22,9 +22,15 @@ SafariZone_South_OnTransition:
 	call_if_eq VAR_SAFARI_WARP_STATE, SAFARI_WARP_ENTERING, SafariZone_South_EventScript_SetExitAttendantAside
 	end
 
+@ Super Emerald: VAR_SAFARI_WARP_STATE stays at SAFARI_WARP_ENTERING for the whole visit, so only walk
+@ the player in when arriving through the entrance door, not when crossing over from another area
 SafariZone_South_EventScript_SetExitAttendantAside::
+	getplayerxy VAR_TEMP_2, VAR_TEMP_3
+	goto_if_ne VAR_TEMP_2, 32, SafariZone_South_EventScript_NotFromDoor
+	goto_if_ne VAR_TEMP_3, 33, SafariZone_South_EventScript_NotFromDoor
 	setvar VAR_TEMP_0, 1
 	setobjectxyperm LOCALID_SAFARI_EXIT_ATTENDANT, 31, 34
+SafariZone_South_EventScript_NotFromDoor:
 	return
 
 SafariZone_South_Movement_PlayerEnter:
