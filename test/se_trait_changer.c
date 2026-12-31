@@ -33,6 +33,7 @@ TEST("SE Trait: swapping gender keeps species, moves, IVs, item, ability, shinin
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
     MakeMon(mon, SPECIES_GARCHOMP, 0x12345600, shiny);
     u32 gender = GetMonGender(mon), nature = GetMonData(mon, MON_DATA_HIDDEN_NATURE);
+    u32 originalNature = GetNature(mon);
     u32 exp = GetMonData(mon, MON_DATA_EXP), otId = GetMonData(mon, MON_DATA_OT_ID);
     gSpecialVar_0x8004 = 0;
     SE_TraitSwapGender();
@@ -45,11 +46,48 @@ TEST("SE Trait: swapping gender keeps species, moves, IVs, item, ability, shinin
     EXPECT_EQ(GetMonData(mon, MON_DATA_ABILITY_NUM), 1);
     EXPECT_EQ(GetMonData(mon, MON_DATA_IS_SHINY), shiny);
     EXPECT_EQ(GetMonData(mon, MON_DATA_HIDDEN_NATURE), nature);
+    EXPECT_EQ(GetNature(mon), originalNature);
     EXPECT_EQ(GetMonData(mon, MON_DATA_EXP), exp);
     EXPECT_EQ(GetMonData(mon, MON_DATA_OT_ID), otId);
     EXPECT_EQ(GetMonData(mon, MON_DATA_SANITY_IS_BAD_EGG), FALSE);
     SE_TraitSwapGender();
     EXPECT_EQ(GetMonGender(mon), gender);
+    EXPECT_EQ(GetNature(mon), originalNature);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_SANITY_IS_BAD_EGG), FALSE);
+}
+
+TEST("SE Trait: gender change keeps the original nature and legacy personality-derived Tera Type")
+{
+    enum Species species;
+    u32 personality;
+    PARAMETRIZE { species = SPECIES_GARCHOMP; personality = 0x1234567E; }
+    PARAMETRIZE { species = SPECIES_GARCHOMP; personality = 0x123456FF; }
+    PARAMETRIZE { species = SPECIES_LITLEO; personality = 0x123456DE; }
+    PARAMETRIZE { species = SPECIES_EEVEE; personality = 0x1234561E; }
+    PARAMETRIZE { species = SPECIES_TOXEL; personality = 0x1234567E; }
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    MakeMon(mon, species, personality, TRUE);
+
+    enum Type unsetTera = TYPE_NONE;
+    SetMonData(mon, MON_DATA_TERA_TYPE, &unsetTera);
+    u32 oldTera = GetMonData(mon, MON_DATA_TERA_TYPE);
+    u32 nature = GetNature(mon);
+    u32 gender = GetMonGender(mon);
+    gSpecialVar_0x8004 = 0;
+
+    SE_TraitSwapGender();
+    EXPECT_EQ(gSpecialVar_Result, TRUE);
+    EXPECT_NE(GetMonGender(mon), gender);
+    EXPECT_EQ(GetNature(mon), nature);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_TERA_TYPE), oldTera);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_IS_SHINY), TRUE);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_SANITY_IS_BAD_EGG), FALSE);
+
+    SE_TraitSwapGender();
+    EXPECT_EQ(gSpecialVar_Result, TRUE);
+    EXPECT_EQ(GetMonGender(mon), gender);
+    EXPECT_EQ(GetNature(mon), nature);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_TERA_TYPE), oldTera);
     EXPECT_EQ(GetMonData(mon, MON_DATA_SANITY_IS_BAD_EGG), FALSE);
 }
 

@@ -1817,6 +1817,7 @@ void SE_SetBoxMonPersonality(struct BoxPokemon *boxMon, u32 personality)
     u32 oldPersonality = boxMon->personality;
     bool32 isShiny = GetBoxMonData(boxMon, MON_DATA_IS_SHINY);
     u32 nature = GetBoxMonData(boxMon, MON_DATA_HIDDEN_NATURE);
+    enum Type teraType = GetBoxMonData(boxMon, MON_DATA_TERA_TYPE);
     u32 i;
 
     if (personality == oldPersonality)
@@ -1830,6 +1831,10 @@ void SE_SetBoxMonPersonality(struct BoxPokemon *boxMon, u32 personality)
     EncryptBoxMon(boxMon);
     SetBoxMonData(boxMon, MON_DATA_IS_SHINY, &isShiny);
     SetBoxMonData(boxMon, MON_DATA_HIDDEN_NATURE, &nature);
+    // Older Pokémon with an unset Tera Type derive it from personality parity.
+    // Materialize the old type only if changing personality would change it.
+    if (GetBoxMonData(boxMon, MON_DATA_TERA_TYPE) != teraType)
+        SetBoxMonData(boxMon, MON_DATA_TERA_TYPE, &teraType);
 }
 
 u8 GetGenderFromSpeciesAndPersonality(enum Species species, u32 personality)

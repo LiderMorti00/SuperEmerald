@@ -60,10 +60,31 @@ void SE_TraitSwapGender(void)
         gSpecialVar_Result = FALSE;
         return;
     }
-    if (GetMonGender(mon) == MON_FEMALE)
-        low = ratio + (0xFF - ratio) / 2;  // a byte >= ratio: male
-    else
-        low = ratio / 2;                   // a byte < ratio: female
+    // Gender uses the low byte, but the original nature uses the full
+    // personality modulo NUM_NATURES (e.g. Toxel's evolution and flavor).
+    // Choose the closest byte of the opposite gender with the same remainder.
+    u32 oldLow = personality & 0xFF;
+    u32 bestDistance = 0x100;
+    low = oldLow;
+    bool32 wasFemale = GetMonGender(mon) == MON_FEMALE;
+    for (u32 candidate = oldLow % NUM_NATURES; candidate <= 0xFF; candidate += NUM_NATURES)
+    {
+        if ((candidate < ratio) == wasFemale)
+            continue;
+        u32 distance = candidate > oldLow ? candidate - oldLow : oldLow - candidate;
+        if (distance < bestDistance)
+        {
+            low = candidate;
+            bestDistance = distance;
+        }
+    }
+    // Every mixed-gender ratio currently in the game has a range of at least
+    // NUM_NATURES bytes. If a custom ratio ever violates this, do not change nature.
+    if (low == oldLow)
+    {
+        gSpecialVar_Result = FALSE;
+        return;
+    }
     SE_SetBoxMonPersonality(&mon->box, (personality & ~0xFFu) | low);
     StringCopy(gStringVar2, GetMonGender(mon) == MON_FEMALE ? sText_Female : sText_Male);
     gSpecialVar_Result = TRUE;
