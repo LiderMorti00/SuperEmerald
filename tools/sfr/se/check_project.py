@@ -189,6 +189,16 @@ for mid, j in maps.items():
         if g.startswith('OBJ_EVENT_GFX_') and g not in gfx and '+' not in g and '(' not in g:
             err('object', '%s: unknown graphics %s' % (j['name'], g))
 
+# Catch copy/paste mistakes where a graphics info points to another character's
+# image table even though its own table exists (e.g. FRLG Tuber using Hoenn art).
+# Graphics infos deliberately sharing a table with no matching name remain valid.
+pic_tables = set(re.findall(r'\bsPicTable_(\w+)\[\]', open('src/data/object_events/object_event_pic_tables.h').read()))
+graphics_infos = open('src/data/object_events/object_event_graphics_info.h').read()
+for name, body in re.findall(r'const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_(\w+)\s*=\s*\{(.*?)\n\};', graphics_infos, re.S):
+    match = re.search(r'\.images\s*=\s*sPicTable_(\w+)', body)
+    if match and name in pic_tables and match.group(1) != name:
+        err('object', '%s uses %s instead of its own image table' % (name, match.group(1)))
+
 # duplicated SE flags / vars
 for files, pre in ((glob.glob('include/constants/flags_se*.h'), 'FLAG_'), (['include/constants/vars.h'], 'VAR_SE_')):
     seen = defaultdict(set)
