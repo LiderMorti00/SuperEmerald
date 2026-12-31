@@ -4,6 +4,7 @@
 #include "item.h"
 #include "pokedex.h"
 #include "se_journal.h"
+#include "se_ships.h"
 #include "malloc.h"
 #include "string_util.h"
 #include "constants/items.h"
@@ -38,6 +39,24 @@ static const struct JournalEntry *FindEntry(const u8 *title)
 static bool32 PlaceIs(const struct JournalEntry *e, const u8 *place)
 {
     return e != NULL && e->place != NULL && StringCompare(e->place, place) == 0;
+}
+
+TEST("SE journal: Battle Frontier stays locked until Scott opens the actual ferry route")
+{
+    const u8 *title = COMPOUND_STRING("Battle Frontier");
+    FlagSet(FLAG_SYS_GAME_CLEAR);
+    EXPECT_EQ(FindEntry(title)->status, JOURNAL_STATUS_DISCOVERED);
+    EXPECT(!SeIsShipRouteOpen(SE_PORT_SLATEPORT, SE_PORT_FRONTIER));
+
+    FlagSet(FLAG_RECEIVED_SS_TICKET);
+    AddBagItem(ITEM_SS_TICKET, 1);
+    EXPECT_EQ(FindEntry(title)->status, JOURNAL_STATUS_DISCOVERED);
+    EXPECT_EQ(StringCompare(FindEntry(title)->text, COMPOUND_STRING("Meet Scott aboard the S.S. Tidal\non a trip between Slateport and\nLilycove to unlock the ferry route.")), 0);
+    EXPECT(!SeIsShipRouteOpen(SE_PORT_SLATEPORT, SE_PORT_FRONTIER));
+
+    FlagSet(FLAG_MET_SCOTT_ON_SS_TIDAL);
+    EXPECT(SeIsShipRouteOpen(SE_PORT_SLATEPORT, SE_PORT_FRONTIER));
+    EXPECT_EQ(FindEntry(title)->status, JOURNAL_STATUS_ACTIVE);
 }
 
 static void SetUpJohtoLeagueCleared(void)

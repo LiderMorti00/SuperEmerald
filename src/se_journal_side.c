@@ -6,6 +6,7 @@
 #include "roamer.h"
 #include "string_util.h"
 #include "se_journal.h"
+#include "se_ships.h"
 #include "constants/items.h"
 #include "constants/se_wonder_trade.h"
 #include "constants/se_bikes.h"
@@ -658,7 +659,8 @@ void SE_Journal_BuildActivities(struct JournalBuilder *b)
     bool32 hasDynamaxBand = FlagGet(FLAG_SE_DMAX_GOT_BAND);
     bool32 sinnohChampion = FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED);
     bool32 frontierKnown = FlagGet(FLAG_SYS_GAME_CLEAR) || FlagGet(FLAG_LANDMARK_BATTLE_FRONTIER);
-    bool32 frontierOpen = FlagGet(FLAG_RECEIVED_SS_TICKET) || FlagGet(FLAG_LANDMARK_BATTLE_FRONTIER);
+    bool32 frontierOpen = SeIsShipRouteOpen(SE_PORT_SLATEPORT, SE_PORT_FRONTIER);
+    bool32 hasSSTicket = FlagGet(FLAG_RECEIVED_SS_TICKET) || CheckBagHasItem(ITEM_SS_TICKET, 1);
 
     Activity(b, COMPOUND_STRING("Contests"), COMPOUND_STRING("HOENN · LILYCOVE CITY"),
              COMPOUND_STRING("Enter your Pokémon in Cool, Beauty,\nCute, Smart or Tough contests at the\nContest Hall."),
@@ -683,7 +685,8 @@ void SE_Journal_BuildActivities(struct JournalBuilder *b)
              FlagGet(FLAG_VISITED_LILYCOVE_CITY), TRUE);
     Activity(b, COMPOUND_STRING("Battle Frontier"), COMPOUND_STRING("HOENN · BATTLE FRONTIER"),
              frontierOpen ? COMPOUND_STRING("Seven facilities with their Frontier\nBrains. Sail there from Slateport\nor Lilycove.")
-                          : COMPOUND_STRING("You need the S.S. Ticket to sail to\nthe Battle Frontier. Your dad has it\nfor you at home in Littleroot Town."),
+                          : hasSSTicket ? COMPOUND_STRING("Meet Scott aboard the S.S. Tidal\non a trip between Slateport and\nLilycove to unlock the ferry route.")
+                                        : COMPOUND_STRING("Your dad has the S.S. Ticket for\nyou at home in Littleroot Town.\nThen meet Scott aboard the ship."),
              frontierKnown, frontierOpen);
     Activity(b, COMPOUND_STRING("World Tournament"), COMPOUND_STRING("JOHTO · ROUTE 40"),
              COMPOUND_STRING("Six-on-six cups at level 50 under\nStandard, Tactical or Free rules.\nThe Alola cup needs Burnet's report."),
