@@ -6,8 +6,10 @@ GalacticHQ_ControlRoom_EventScript_PtSign1::
 	end
 
 GalacticHQ_ControlRoom_Text_PtSign1::
-	.string "It's Team Galactic's sinister machine.\n"
-	.string "Uxie had been sealed inside it.$"
+	.string "It's a report on Team Galactic's\n"
+	.string "sinister machines.\p"
+	.string "Uxie, Mesprit and Azelf had been\n"
+	.string "sealed inside them.$"
 
 GalacticHQ_ControlRoom_EventScript_PtSign2::
 	msgbox GalacticHQ_ControlRoom_Text_PtSign2, MSGBOX_SIGN
