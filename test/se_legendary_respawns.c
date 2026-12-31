@@ -86,7 +86,14 @@ TEST("SE Southern Island: recover the other encounter after catching the Hoenn r
     // Southern Island's script uses the opposite species to InitRoamer.
     u16 roamer = choice == 0 ? SPECIES_LATIAS : SPECIES_LATIOS;
     u16 island = choice == 0 ? SPECIES_LATIOS : SPECIES_LATIAS;
+    // FunctionTest_Run reuses the save blocks between PARAMETRIZE cases.
+    // Start each case with neither Eon Pokémon caught.
+    ResetPokedex();
+    FlagClear(FLAG_CAUGHT_LATIAS_OR_LATIOS);
+    FlagClear(FLAG_DEFEATED_LATIAS_OR_LATIOS);
     VarSet(VAR_ROAMER_POKEMON, choice);
+    EXPECT_EQ(VarGet(VAR_ROAMER_POKEMON), choice);
+    EXPECT(!GetSetPokedexFlag(SpeciesToNationalPokedexNum(island), FLAG_GET_CAUGHT));
     GetSetPokedexFlag(SpeciesToNationalPokedexNum(roamer), FLAG_SET_CAUGHT);
     FlagSet(FLAG_DEFEATED_LATIAS_OR_LATIOS);
     LoadLegendMap(MAP_SOUTHERN_ISLAND_INTERIOR);
