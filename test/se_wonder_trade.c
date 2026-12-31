@@ -135,6 +135,9 @@ TEST("SE Wonder Trade: refuse fused Pokemon and keep their stored partners and t
     ZeroPlayerPartyMons();
     CreateMon(&gParties[B_TRAINER_PLAYER][0], fusedSpecies, 70, 0, OTID_STRUCT_PLAYER_ID);
     CreateMon(&gParties[B_TRAINER_PLAYER][1], SPECIES_PIKACHU, 30, 0, OTID_STRUCT_PLAYER_ID);
+    // CreateMon leaves HP/stats unset; both party members must be able to battle.
+    CalculateMonStats(&gParties[B_TRAINER_PLAYER][0]);
+    CalculateMonStats(&gParties[B_TRAINER_PLAYER][1]);
     const struct Fusion *fusion = gFusionTablePointers[fusedSpecies];
     EXPECT(fusion != NULL);
     while (fusion->fusionStorageIndex != FUSION_TERMINATOR && fusion->fusingIntoMon != fusedSpecies)
