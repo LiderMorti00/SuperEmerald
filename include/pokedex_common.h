@@ -139,11 +139,16 @@ struct PokemonStats
     u8 friendship;
 };
 
+#define DEX_EVO_MAX_ROWS 10
+#define DEX_EVO_MAX_PRE_EVOLUTIONS 2
+#define DEX_EVO_MAX_TARGET_ICONS 8
+
 struct EvoScreenData
 {
-    u32 arrowSpriteDist[10];
-    enum Species targetSpecies[10];
-    bool8 seen[10];
+    u32 arrowSpriteDist[DEX_EVO_MAX_ROWS];
+    enum Species targetSpecies[DEX_EVO_MAX_ROWS];
+    bool8 seen[DEX_EVO_MAX_ROWS];
+    u8 iconSpriteIds[1 + DEX_EVO_MAX_PRE_EVOLUTIONS + DEX_EVO_MAX_TARGET_ICONS];
     bool8 fromEvoPage;
     bool8 isMega;
     u8 numAllEvolutions;
@@ -152,9 +157,14 @@ struct EvoScreenData
     u8 arrowSpriteId;
 };
 
+#define DEX_FORMS_PER_PAGE 13
+#define DEX_MAX_ALTERNATE_FORMS 63
+
 struct FromScreenData
 {
-    u16 formIds[30];
+    u16 formIds[DEX_MAX_ALTERNATE_FORMS + 1];
+    u8 iconSpriteIds[DEX_FORMS_PER_PAGE + 1];
+    u8 page;
     bool8 inSubmenu;
     u8 numForms;
     u8 menuPos;

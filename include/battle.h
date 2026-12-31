@@ -495,8 +495,10 @@ struct LostItem
     enum Item originalItem;
     u16 stolen:1;
     u16 restoreAfterBattle:1;
-    u16 wildItemPending:1;
+    u16 pendingWildItem:14; // actual stolen item, not necessarily this mon's original item
 };
+STATIC_ASSERT(ITEMS_COUNT <= (1 << 14), LostItemPendingIdCapacity);
+STATIC_ASSERT(sizeof(struct LostItem) == 4, LostItemSize);
 
 struct BattleVideo {
     u32 battleTypeFlags;

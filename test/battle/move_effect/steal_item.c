@@ -284,3 +284,66 @@ WILD_BATTLE_TEST("Thief and Covet do not remove a wild held item when its Bag st
         ClearBag();
     }
 }
+
+WILD_BATTLE_TEST("Thief and Covet recover a player's transferred berry even when the wild mon is caught")
+{
+    enum Move exchange, steal;
+    bool32 catchMon;
+    PARAMETRIZE { exchange = MOVE_TRICK; steal = MOVE_THIEF; catchMon = FALSE; }
+    PARAMETRIZE { exchange = MOVE_TRICK; steal = MOVE_THIEF; catchMon = TRUE; }
+    PARAMETRIZE { exchange = MOVE_SWITCHEROO; steal = MOVE_COVET; catchMon = FALSE; }
+    PARAMETRIZE { exchange = MOVE_SWITCHEROO; steal = MOVE_COVET; catchMon = TRUE; }
+    GIVEN {
+        WITH_CONFIG(B_STEAL_WILD_ITEMS, GEN_9);
+        ClearBag();
+        PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_ORAN_BERRY); }
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(200); HP(200); }
+    } WHEN {
+        TURN { MOVE(player, exchange); }
+        TURN { MOVE(player, steal); }
+        if (catchMon)
+            TURN { USE_ITEM(player, ITEM_MASTER_BALL); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, exchange, player);
+        ANIMATION(ANIM_TYPE_MOVE, steal, player);
+        HP_BAR(opponent);
+        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_ITEM_STEAL, opponent);
+    } THEN {
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_NONE);
+        EXPECT(CheckBagHasItem(ITEM_ORAN_BERRY, 1));
+        EXPECT(!CheckBagHasItem(ITEM_ORAN_BERRY, 2));
+        if (catchMon)
+            EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_HELD_ITEM), ITEM_NONE);
+        ClearBag();
+    }
+}
+
+WILD_BATTLE_TEST("Thief does not duplicate a transferred non-berry already restored to its original holder")
+{
+    bool32 catchMon;
+    PARAMETRIZE { catchMon = FALSE; }
+    PARAMETRIZE { catchMon = TRUE; }
+    GIVEN {
+        WITH_CONFIG(B_STEAL_WILD_ITEMS, GEN_9);
+        ASSUME(B_RESTORE_HELD_BATTLE_ITEMS >= GEN_9 || B_TRAINERS_KNOCK_OFF_ITEMS);
+        ClearBag();
+        PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_LEFTOVERS); }
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(200); HP(200); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_TRICK); }
+        TURN { MOVE(player, MOVE_THIEF); }
+        if (catchMon)
+            TURN { USE_ITEM(player, ITEM_MASTER_BALL); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_TRICK, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_THIEF, player);
+        HP_BAR(opponent);
+        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_ITEM_STEAL, opponent);
+    } THEN {
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_LEFTOVERS);
+        EXPECT(!CheckBagHasItem(ITEM_LEFTOVERS, 1));
+        if (catchMon)
+            EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_HELD_ITEM), ITEM_NONE);
+        ClearBag();
+    }
+}

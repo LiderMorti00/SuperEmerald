@@ -5105,18 +5105,26 @@ static enum MoveEndResult MoveEndMoveBlock(struct BattleCalcValues *cv)
             else
             {
                 bool32 addStolenWildItemToBag = GetConfig(B_STEAL_WILD_ITEMS) >= GEN_9 && !HasAnyBattleFlags(BATTLE_TYPE_TRAINER | BATTLE_TYPE_PALACE);
-                // The wild item will be delivered after battle. If the pocket is
-                // already full, leave it on the target rather than silently losing it.
-                if (addStolenWildItemToBag && !IsOnPlayerSide(battlerDef)
-                 && !CheckBagHasSpace(gBattleMons[battlerDef].item, 1))
+                struct LostItem *lostItem = GetLostItemState(GetBattlerTrainer(battlerDef), gBattlerPartyIndexes[battlerDef]);
+                enum Item stolenItem = gBattleMons[battlerDef].item;
+                bool32 stealingWildItem = addStolenWildItemToBag && !IsOnPlayerSide(battlerDef);
+                // A transferred non-berry is already returned to its original holder
+                // by Gen9 item restoration. A transferred berry is not, so taking it
+                // back must send the actual berry to the Bag.
+                bool32 queueForBag = stealingWildItem
+                    && (stolenItem == lostItem->originalItem || !lostItem->restoreAfterBattle
+                     || GetItemPocket(stolenItem) == POCKET_BERRIES);
+
+                // Leave the item on the wild target if the Bag cannot receive it,
+                // or if this target already has an outstanding stolen item.
+                if (queueForBag && (lostItem->pendingWildItem != ITEM_NONE || !CheckBagHasSpace(stolenItem, 1)))
                     continue;
                 StealTargetItem(cv->battlerAtk, battlerDef, ITEM_NONE, addStolenWildItemToBag);  // Attacker steals target item
 
-                struct LostItem *lostItem = GetLostItemState(GetBattlerTrainer(battlerDef), gBattlerPartyIndexes[battlerDef]);
-
-                if (addStolenWildItemToBag && !IsOnPlayerSide(battlerDef))
+                if (stealingWildItem)
                 {
-                    lostItem->wildItemPending = TRUE;
+                    if (queueForBag)
+                        lostItem->pendingWildItem = stolenItem;
                 }
                 else
                 {

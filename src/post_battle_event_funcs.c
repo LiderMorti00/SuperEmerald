@@ -15,7 +15,7 @@
 // the player enters its map. One that was knocked out comes back after the next HALL OF FAME entry
 // (any league), as Emerald already did for MEW, LATIAS/LATIOS, DEOXYS, LUGIA and HO-OH. A species
 // the player has caught stays gone, which also keeps the captures of older saves.
-// Not here: the story ones (KYOGRE, GROUDON, RAYQUAZA, DIALGA, PALKIA, SUICUNE...) and the ones that
+// Not here: the story ones (KYOGRE, GROUDON, RAYQUAZA, SUICUNE...) and the ones that
 // only ever leave when caught (the SE_LEG encounters, SOLGALEO/LUNALA, which already reset above).
 struct SeLegendRespawn
 {
@@ -48,6 +48,11 @@ static const struct SeLegendRespawn sSeLegendRespawns[] =
     { SPECIES_GIRATINA,  { FLAG_SN_DONE_GIRATINA,        FLAG_SN_HIDE_GIRATINA } },
     { SPECIES_SHAYMIN,   { FLAG_SN_DONE_SHAYMIN,         FLAG_SN_HIDE_SHAYMIN } },
     { SPECIES_ARCEUS,    { FLAG_SN_DONE_ARCEUS,          FLAG_SN_HIDE_ARCEUS } },
+    // Spear Pillar and the two interactable encounters also set DONE on a KO.
+    { SPECIES_DIALGA,    { FLAG_SN_DONE_DIALGA,          FLAG_SN_HIDE_DIALGA } },
+    { SPECIES_PALKIA,    { FLAG_SN_DONE_PALKIA,          FLAG_SN_HIDE_PALKIA } },
+    { SPECIES_ROTOM,     { FLAG_SN_DONE_ROTOM } },
+    { SPECIES_SPIRITOMB, { FLAG_SN_DONE_SPIRITOMB } },
 };
 
 void SeRespawnDefeatedLegendaries(void)
@@ -63,7 +68,8 @@ void SeRespawnDefeatedLegendaries(void)
         if (GetSetPokedexFlag(SpeciesToNationalPokedexNum(legend->species), FLAG_GET_CAUGHT))
             continue;
         FlagClear(legend->flags[0]);
-        FlagClear(legend->flags[1]);
+        if (legend->flags[1] != 0)
+            FlagClear(legend->flags[1]);
         if (legend->flags[2] != 0)
             FlagClear(legend->flags[2]);
     }

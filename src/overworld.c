@@ -680,7 +680,7 @@ static const u16 sSEDoneLegendFlags[][3] =
     {FLAG_DEFEATED_MEW,               SPECIES_MEW,       SPECIES_NONE},
     {FLAG_DEFEATED_DEOXYS,            SPECIES_DEOXYS,    SPECIES_NONE},
     {FLAG_DEOXYS_FLEW_AWAY,           SPECIES_DEOXYS,    SPECIES_NONE},
-    {FLAG_DEFEATED_LATIAS_OR_LATIOS,  SPECIES_LATIAS,    SPECIES_LATIOS},
+    {FLAG_SE_LEG_NAGANADEL,          SPECIES_NAGANADEL, SPECIES_NONE},
     {FLAG_FOUGHT_ARTICUNO,            SPECIES_ARTICUNO,  SPECIES_NONE},
     {FLAG_FOUGHT_ZAPDOS,              SPECIES_ZAPDOS,    SPECIES_NONE},
     {FLAG_FOUGHT_MOLTRES,             SPECIES_MOLTRES,   SPECIES_NONE},
@@ -696,6 +696,14 @@ static bool32 SESpeciesCaught(u16 species)
 
 static void SyncUncaughtLegendFlags(void)
 {
+    // Southern Island has the opposite species from the Hoenn roamer.
+    // Match its encounter script's zero/nonzero choice, even on a legacy save.
+    // Catching the roaming Pokémon must not block recovery of an island KO.
+    if (FlagGet(FLAG_DEFEATED_LATIAS_OR_LATIOS)
+     && !FlagGet(FLAG_CAUGHT_LATIAS_OR_LATIOS)
+     && !SESpeciesCaught(VarGet(VAR_ROAMER_POKEMON) == 0 ? SPECIES_LATIOS : SPECIES_LATIAS))
+        FlagClear(FLAG_DEFEATED_LATIAS_OR_LATIOS);
+
     for (u32 i = 0; i < ARRAY_COUNT(sSEDoneLegendFlags); i++)
     {
         if (FlagGet(sSEDoneLegendFlags[i][0])

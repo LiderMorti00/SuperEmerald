@@ -9417,9 +9417,10 @@ void TryRestoreHeldItems(void)
             struct LostItem *lostItem = GetLostItemState(trainer, i);
             enum Item originaItem = lostItem->originalItem;
 
-            if (lostItem->wildItemPending)
+            if (lostItem->pendingWildItem != ITEM_NONE)
             {
-                AddBagItem(originaItem, 1);
+                if (AddBagItem(lostItem->pendingWildItem, 1))
+                    lostItem->pendingWildItem = ITEM_NONE;
                 continue;
             }
 
@@ -9452,11 +9453,15 @@ void RestoreCaughtWildMonHeldItem(struct Pokemon *mon, enum BattlerId battler)
                                   && itemToRestore != ITEM_NONE
                                   && GetItemPocket(itemToRestore) != POCKET_BERRIES;
 
-    if (lostItem->wildItemPending || shouldRestoreBattleItem)
-    {
+    // Only the caught Pokémon's own stolen item belongs back on it. If the
+    // stolen item came from the player (e.g. a berry given with Trick), keep
+    // the pending Bag delivery instead of discarding it on capture.
+    bool32 returningStolenOriginal = lostItem->pendingWildItem != ITEM_NONE
+                                  && lostItem->pendingWildItem == itemToRestore;
+    if (returningStolenOriginal || shouldRestoreBattleItem)
         SetMonData(mon, MON_DATA_HELD_ITEM, &itemToRestore);
-        lostItem->wildItemPending = FALSE;
-    }
+    if (returningStolenOriginal)
+        lostItem->pendingWildItem = ITEM_NONE;
 }
 
 bool32 CanStealItem(enum BattlerId battlerStealing, enum BattlerId battlerItem, enum Item item)
