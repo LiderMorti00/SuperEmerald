@@ -51,7 +51,8 @@ void SE_TraitSetNature(void)
 void SE_TraitSwapGender(void)
 {
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
-    u32 ratio = gSpeciesInfo[GetMonData(mon, MON_DATA_SPECIES)].genderRatio;
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+    u32 ratio = gSpeciesInfo[species].genderRatio;
     u32 personality = GetMonData(mon, MON_DATA_PERSONALITY);
     u32 low;
 
@@ -62,12 +63,15 @@ void SE_TraitSwapGender(void)
     }
     // Gender uses the low byte, but the original nature uses the full
     // personality modulo NUM_NATURES (e.g. Toxel's evolution and flavor).
-    // Choose the closest byte of the opposite gender with the same remainder.
+    // Dunsparce also uses the full personality modulo 100 for its rare
+    // three-segment evolution. With its 50/50 ratio both genders have
+    // candidates preserving that remainder (and hence the nature).
+    u32 modulus = species == SPECIES_DUNSPARCE ? 100 : NUM_NATURES;
     u32 oldLow = personality & 0xFF;
     u32 bestDistance = 0x100;
     low = oldLow;
     bool32 wasFemale = GetMonGender(mon) == MON_FEMALE;
-    for (u32 candidate = oldLow % NUM_NATURES; candidate <= 0xFF; candidate += NUM_NATURES)
+    for (u32 candidate = oldLow % modulus; candidate <= 0xFF; candidate += modulus)
     {
         if ((candidate < ratio) == wasFemale)
             continue;
@@ -79,7 +83,7 @@ void SE_TraitSwapGender(void)
         }
     }
     // Every mixed-gender ratio currently in the game has a range of at least
-    // NUM_NATURES bytes. If a custom ratio ever violates this, do not change nature.
+    // NUM_NATURES bytes; Dunsparce has at least 100. If a custom ratio ever violates this, do not change nature.
     if (low == oldLow)
     {
         gSpecialVar_Result = FALSE;

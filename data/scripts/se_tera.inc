@@ -79,6 +79,8 @@ SE_TERA_EventScript_GeetaRoute26::
 	lock
 	faceplayer
 	textcolor NPC_TEXT_COLOR_FEMALE
+	call SE_EventScript_CheckJohtoBadges
+	goto_if_eq VAR_RESULT, FALSE, SE_TERA_EventScript_GeetaRoute26BeforeBadges
 	msgbox SE_TERA_Text_GeetaRoute26, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SE_TERA_EventScript_GeetaRoute26Later
 	msgbox SE_TERA_Text_GeetaRoute26Go
@@ -92,6 +94,15 @@ SE_TERA_EventScript_GeetaRoute26::
 	removeobject VAR_LAST_TALKED
 	release
 	end
+
+SE_TERA_EventScript_GeetaRoute26BeforeBadges::
+	msgbox SE_TERA_Text_GeetaRoute26BeforeBadges
+	release
+	end
+
+SE_TERA_Text_GeetaRoute26BeforeBadges:
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come back once you have all\n"
+	.string "eight Johto badges.$"
 
 SE_TERA_EventScript_GeetaRoute26Later::
 	msgbox SE_TERA_Text_GeetaRoute26Later

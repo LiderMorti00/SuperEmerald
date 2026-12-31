@@ -88,7 +88,12 @@ bool32 SE_TERA_IsObjectHidden(u16 flagId)
     case FLAG_SE_TOBJ_GEETA_BLACKTHORN:
         return !FlagGet(FLAG_SE_TERA_GEETA_MET) || FlagGet(FLAG_SE_TERA_GEETA_BLACKTHORN) || FlagGet(FLAG_SE_TERA_GEETA_REMATCH);
     case FLAG_SE_TOBJ_GEETA_ROUTE26:
-        return !FlagGet(FLAG_SE_TERA_GEETA_MET) || FlagGet(FLAG_SE_TERA_GEETA_REMATCH);
+        if (!FlagGet(FLAG_SE_TERA_GEETA_MET) || FlagGet(FLAG_SE_TERA_GEETA_REMATCH))
+            return TRUE;
+        for (u32 flag = FLAG_JOHTO_BADGE1_GET; flag <= FLAG_JOHTO_BADGE8_GET; flag++)
+            if (!FlagGet(flag))
+                return TRUE;
+        return FALSE;
     case FLAG_SE_TOBJ_TERA_RESEARCHER:
         return !CheckBagHasItem(ITEM_TERA_ORB, 1);
     }

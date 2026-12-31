@@ -91,6 +91,27 @@ TEST("SE Trait: gender change keeps the original nature and legacy personality-d
     EXPECT_EQ(GetMonData(mon, MON_DATA_SANITY_IS_BAD_EGG), FALSE);
 }
 
+TEST("SE Trait: changing Dunsparce gender never changes its rare evolution")
+{
+    u32 personality;
+    PARAMETRIZE { personality = 100; }
+    PARAMETRIZE { personality = 200; }
+    PARAMETRIZE { personality = 0x113; }
+    PARAMETRIZE { personality = 0x190; }
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    MakeMon(mon, SPECIES_DUNSPARCE, personality, TRUE);
+    u32 nature = GetNature(mon);
+    u32 gender = GetMonGender(mon);
+    gSpecialVar_0x8004 = 0;
+    SE_TraitSwapGender();
+    EXPECT_EQ(gSpecialVar_Result, TRUE);
+    EXPECT_NE(GetMonGender(mon), gender);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_PERSONALITY) % 100, personality % 100);
+    EXPECT_EQ(GetNature(mon), nature);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_IS_SHINY), TRUE);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_SANITY_IS_BAD_EGG), FALSE);
+}
+
 TEST("SE Trait: single-gender and genderless species are refused")
 {
     enum Species species = SPECIES_NONE;

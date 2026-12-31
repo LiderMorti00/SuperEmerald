@@ -9,6 +9,7 @@
 #include "se_favourites.h"
 #include "sound.h"
 #include "constants/items.h"
+#include "constants/maps.h"
 #include "constants/songs.h"
 
 // Super Emerald: Rydel's errands (one per bike, in any order, swapping bikes in between)
@@ -91,6 +92,9 @@ void SE_BikeErrandStep(u16 metatileBehavior)
 
     if (!HasState(SE_RYDEL_ERRANDS_GIVEN) || HasState(SE_RYDEL_ACRO_DONE))
         return;
+    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_ROUTE119)
+     || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_ROUTE119))
+        return;
     if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE) || (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE))
         return;
     if (!MetatileBehavior_IsVerticalRail(metatileBehavior) && !MetatileBehavior_IsHorizontalRail(metatileBehavior)
@@ -110,7 +114,8 @@ void SE_BikeErrandStep(u16 metatileBehavior)
 // Mach errand: the Cycling Road challenge (Mach Bike only) in under a minute
 void SE_CyclingRoadFinished(u32 numFrames)
 {
-    if (HasState(SE_RYDEL_ERRANDS_GIVEN) && numFrames < SE_RYDEL_CYCLING_FRAMES)
+    if (HasState(SE_RYDEL_ERRANDS_GIVEN) && numFrames < SE_RYDEL_CYCLING_FRAMES
+     && (gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE)) == PLAYER_AVATAR_FLAG_MACH_BIKE)
         SetState(SE_RYDEL_MACH_DONE);
 }
 

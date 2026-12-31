@@ -6,6 +6,7 @@
 #include "se_bikes.h"
 #include "se_favourites.h"
 #include "constants/items.h"
+#include "constants/maps.h"
 #include "constants/metatile_behaviors.h"
 
 // Super Emerald: Rydel's errands and the Combined Bike.
@@ -17,12 +18,17 @@ u16 SE_GetPlayerBikeKind(void);
 
 TEST("SE bikes: the errands count only once Rydel has asked, in any order")
 {
+    gPlayerAvatar.flags = PLAYER_AVATAR_FLAG_MACH_BIKE;
     SE_CyclingRoadFinished(30 * 60);
     EXPECT_EQ(SE_GetRydelStatus(), SE_RYDEL_STATUS_NOT_OFFERED);
     SE_RydelOfferErrands();
     EXPECT_EQ(SE_GetRydelStatus(), SE_RYDEL_STATUS_NONE_DONE);
     SE_CyclingRoadFinished(SE_RYDEL_CYCLING_FRAMES); // a minute is too slow
     EXPECT_EQ(SE_GetRydelStatus(), SE_RYDEL_STATUS_NONE_DONE);
+    gPlayerAvatar.flags = PLAYER_AVATAR_FLAG_ACRO_BIKE;
+    SE_CyclingRoadFinished(SE_RYDEL_CYCLING_FRAMES - 1);
+    EXPECT_EQ(SE_GetRydelStatus(), SE_RYDEL_STATUS_NONE_DONE);
+    gPlayerAvatar.flags = PLAYER_AVATAR_FLAG_MACH_BIKE;
     SE_CyclingRoadFinished(SE_RYDEL_CYCLING_FRAMES - 1);
     EXPECT_EQ(SE_GetRydelStatus(), SE_RYDEL_STATUS_MACH_DONE);
 }
@@ -32,6 +38,14 @@ TEST("SE bikes: 20 rail steps on the Acro Bike finish the Acro errand")
     u32 i;
     SE_RydelOfferErrands();
     gPlayerAvatar.flags = PLAYER_AVATAR_FLAG_ACRO_BIKE;
+    gSaveBlock1Ptr->location.mapGroup = MAP_GROUP(MAP_ROUTE110);
+    gSaveBlock1Ptr->location.mapNum = MAP_NUM(MAP_ROUTE110);
+    for (i = 0; i < SE_RYDEL_RAIL_STEPS_GOAL; i++)
+        SE_BikeErrandStep(MB_HORIZONTAL_RAIL);
+    EXPECT_EQ(SE_GetRydelStatus(), SE_RYDEL_STATUS_NONE_DONE);
+
+    gSaveBlock1Ptr->location.mapGroup = MAP_GROUP(MAP_ROUTE119);
+    gSaveBlock1Ptr->location.mapNum = MAP_NUM(MAP_ROUTE119);
     for (i = 0; i < SE_RYDEL_RAIL_STEPS_GOAL - 1; i++)
         SE_BikeErrandStep(MB_HORIZONTAL_RAIL);
     SE_BikeErrandStep(MB_NORMAL); // not a rail
