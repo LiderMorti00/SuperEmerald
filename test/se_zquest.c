@@ -482,3 +482,47 @@ TEST("SE Z-quest: signature crystals held by fused-away Pokemon are not granted 
         EXPECT_EQ(gSpecialVar_Result, ITEM_PIKANIUM_Z);
     }
 }
+
+TEST("SE map saves: the Valley Windworks TM24 is moved off the roof without reviving the duplicate")
+{
+    const u8 group = MAP_GROUP(MAP_VALLEY_WINDWORKS_SINNOH);
+    const u8 num = MAP_NUM(MAP_VALLEY_WINDWORKS_SINNOH);
+    gSaveBlock1Ptr->location.mapGroup = group;
+    gSaveBlock1Ptr->location.mapNum = num;
+    gMapHeader = *Overworld_GetMapHeaderByGroupAndId(group, num);
+    LoadObjEventTemplatesFromHeader();
+    struct ObjectEventTemplate *templates = gSaveBlock1Ptr->objectEventTemplates;
+    const u8 duplicate = 0, tm = 5;
+    EXPECT_EQ(templates[duplicate].flagId, FLAG_SE_DUPLICATE_ITEM_REMOVED);
+    EXPECT_EQ(templates[tm].flagId, FLAG_ITEM_SN_VALLEYWINDWORKS_TM24);
+    templates[duplicate].x = 19;
+    templates[duplicate].y = 73;
+    templates[duplicate].elevation = 1;
+    templates[tm].x = 20;
+    templates[tm].y = 73;
+    templates[tm].elevation = 1;
+    templates[3].x = 21; // unrelated Drifloon position
+    for (u32 i = 0; i < 2; i++)
+    {
+        gObjectEvents[i].active = TRUE;
+        gObjectEvents[i].isPlayer = FALSE;
+        gObjectEvents[i].mapGroup = group;
+        gObjectEvents[i].mapNum = num;
+        gObjectEvents[i].localId = templates[i == 0 ? duplicate : tm].localId;
+    }
+    FlagSet(FLAG_SE_DUPLICATE_ITEM_REMOVED);
+    FlagSet(FLAG_ITEM_SN_VALLEYWINDWORKS_TM24);
+    EXPECT(SE_RefreshSavedMapObjects());
+    EXPECT_EQ(templates[duplicate].x, 23);
+    EXPECT_EQ(templates[duplicate].y, 81);
+    EXPECT_EQ(templates[duplicate].elevation, 3);
+    EXPECT_EQ(templates[tm].x, 24);
+    EXPECT_EQ(templates[tm].y, 81);
+    EXPECT_EQ(templates[tm].elevation, 3);
+    EXPECT_EQ(templates[3].x, 21);
+    EXPECT(!gObjectEvents[0].active);
+    EXPECT(!gObjectEvents[1].active);
+    EXPECT(FlagGet(FLAG_SE_DUPLICATE_ITEM_REMOVED));
+    EXPECT(FlagGet(FLAG_ITEM_SN_VALLEYWINDWORKS_TM24));
+    EXPECT(!SE_RefreshSavedMapObjects());
+}

@@ -2581,6 +2581,29 @@ bool32 SE_RefreshSavedMapObjects(void)
         return TRUE;
     }
 
+    // Valley Windworks had two TM24 templates on the roof. Keep both local
+    // IDs (the duplicate stays hidden), and refresh their floor positions on Continue.
+    if (map == MAP_VALLEY_WINDWORKS_SINNOH)
+    {
+        for (u32 i = 0; i < events->objectEventCount && i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
+        {
+            const struct ObjectEventTemplate *rom = &events->objectEvents[i];
+            struct ObjectEventTemplate *saved = &templates[i];
+            u8 objectEventId;
+
+            if (rom->graphicsId != OBJ_EVENT_GFX_ITEM_BALL
+             || (rom->flagId != FLAG_ITEM_SN_VALLEYWINDWORKS_TM24 && rom->flagId != FLAG_SE_DUPLICATE_ITEM_REMOVED)
+             || saved->localId != rom->localId || saved->graphicsId != rom->graphicsId
+             || (saved->x == rom->x && saved->y == rom->y && saved->elevation == rom->elevation))
+                continue;
+            if (!TryGetObjectEventIdByLocalIdAndMap(saved->localId, location->mapNum, location->mapGroup, &objectEventId))
+                gObjectEvents[objectEventId].active = FALSE;
+            CopyMapObjectTemplate(saved, rom);
+            changed = TRUE;
+        }
+        return changed;
+    }
+
     u16 movedObjectFlag = 0;
     switch (map)
     {
