@@ -53,7 +53,7 @@ EternaCity_UndergroundManHouse_Text_Man::
 	.string "tunnels under all of Sinnoh!\p"
 	.string "The UNDERGROUND is closed to\n"
 	.string "visitors for now, but come back\l"
-	.string "someday. There are treasures down\n"
+	.string "someday. There are treasures down\l"
 	.string "there!$"
 
 EternaCity_UndergroundManHouse_EventScript_SNFossilGift_End::

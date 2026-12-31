@@ -7,7 +7,8 @@ Route207_EventScript_Anthony::
 	end
 
 Route207_Text_AnthonyPost::
-	.string "Dig for Fossils in the UNDERGROUND.\p"
+	.string "The Underground Man in Eterna digs\n"
+	.string "up Fossils every day.\p"
 	.string "The mining museum might be able to\n"
 	.string "bring back the ancient Pokémon!$"
 

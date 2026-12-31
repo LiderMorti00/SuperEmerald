@@ -10,10 +10,9 @@ SolaceonTown_Mart_EventScript_PtNpc1::
 	end
 
 SolaceonTown_Mart_Text_PtNpc1_0::
-	.string "Someone gave me a Seal Case. Now, I'm\n"
-	.string "off to a Pokémon Center.\p"
-	.string "You see, you need to use a PC to put\n"
-	.string "Seals on your Poké Balls.$"
+	.string "I'm off to the Pokémon Center.\p"
+	.string "I need to get my team ready\n"
+	.string "before exploring the ruins.$"
 
 SolaceonTown_Mart_EventScript_PtNpc2::
 	lock

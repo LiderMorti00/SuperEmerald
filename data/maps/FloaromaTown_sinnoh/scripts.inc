@@ -86,12 +86,10 @@ FloaromaTown_EventScript_PtNpc5::
 	end
 
 FloaromaTown_Text_PtNpc5::
-	.string "The Berries you pick can be used as\n"
-	.string "food for Pokémon.\p"
-	.string "You can also trade them in at the\n"
+	.string "You can get Berries from the\n"
 	.string "florist's.\p"
-	.string "They'll exchange Berries for\n"
-	.string "Accessories to dress up your Pokémon.$"
+	.string "Plant them in soft soil to grow\n"
+	.string "your own Berries.$"
 
 FloaromaTown_EventScript_PtNpc6::
 	msgbox FloaromaTown_Text_PtNpc6, MSGBOX_NPC

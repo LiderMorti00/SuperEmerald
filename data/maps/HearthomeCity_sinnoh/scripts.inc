@@ -147,9 +147,9 @@ HearthomeCity_EventScript_PtNpc7::
 	end
 
 HearthomeCity_Text_PtNpc7::
-	.string "I can't decide what Accessories I\n"
-	.string "should dress up Pokémon with.\p"
-	.string "There are just so many kinds.$"
+	.string "I can't decide what Pokéblocks I\n"
+	.string "should give my Pokémon.\p"
+	.string "There are so many kinds.$"
 
 HearthomeCity_EventScript_PtNpc8::
 	msgbox HearthomeCity_Text_PtNpc8, MSGBOX_NPC
@@ -216,10 +216,9 @@ HearthomeCity_EventScript_PtNpc14::
 	end
 
 HearthomeCity_Text_PtNpc14::
-	.string "I put my VS. SEEKER through its paces\n"
-	.string "a lot.\p"
+	.string "I like training with other trainers.\p"
 	.string "I battled this one intriguing trainer\n"
-	.string "over and over using it.\p"
+	.string "over and over.\p"
 	.string "She asked me, “Do you like me?” Like,\n"
 	.string "oops! Hahahahah!$"
 

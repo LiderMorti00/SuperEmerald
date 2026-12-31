@@ -35,8 +35,8 @@ JubilifeCity_JubilifeTV_F2_EventScript_PtNpc4::
 
 JubilifeCity_JubilifeTV_F2_Text_PtNpc4::
 	.string "That's a fine look!\p"
-	.string "I hope you get into collecting\n"
-	.string "Accessories for your Pokémon!$"
+	.string "I hope you try entering your\n"
+	.string "Pokémon in a Contest!$"
 
 JubilifeCity_JubilifeTV_F2_EventScript_PtNpc5::
 	msgbox JubilifeCity_JubilifeTV_F2_Text_PtNpc5, MSGBOX_NPC

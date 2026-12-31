@@ -103,8 +103,8 @@ PastoriaCity_EventScript_SNPtPARASOLLADY::
 PastoriaCity_EventScript_SNPtPARASOLLADY_Text::
 	.string "Someone gave me a Berry, so I planted\n"
 	.string "it and grew some more.\p"
-	.string "Then, I took the Berries and cooked\n"
-	.string "them into Poffins.\p"
+	.string "Then, I used the Berries to make\n"
+	.string "Pokéblocks.\p"
 	.string "All the work is worth it when I see how\n"
 	.string "happy they make my Pokémon!$"
 

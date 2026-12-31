@@ -43,12 +43,9 @@ SolaceonTown_PokemonCenter_1F_EventScript_PtNpc3::
 	end
 
 SolaceonTown_PokemonCenter_1F_Text_PtNpc3_0::
-	.string "The Hidden Machine DEFOG can be found\n"
-	.string "in the Solaceon Ruins.\p"
-	.string "But my Pokémon can't learn the hidden\n"
-	.string "move.\p"
-	.string "I'm going to give the ruins a miss, this\n"
-	.string "time.$"
+	.string "The Solaceon Ruins are full of\n"
+	.string "mysterious inscriptions.\p"
+	.string "I wonder what they mean?$"
 
 SE_SolaceonTown_PC_OnTransition::
 	setrespawn HEAL_LOCATION_SOLACEON_TOWN_SINNOH

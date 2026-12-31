@@ -65,8 +65,8 @@ Route208_EventScript_Kyle::
 Route208_Text_KylePost::
 	.string "It's obvious I need to train myself\n"
 	.string "and my Pokémon harder.\p"
-	.string "Hey, if you've got a VS. SEEKER, you'd\n"
-	.string "better put it to good use.\p"
+	.string "Hey, take every chance you get to\n"
+	.string "battle other trainers.\p"
 	.string "Nothing beats some repeated battling\n"
 	.string "for toughening up your Pokémon.$"
 

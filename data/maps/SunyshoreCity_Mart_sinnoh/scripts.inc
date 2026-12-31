@@ -25,7 +25,6 @@ SunyshoreCity_Mart_EventScript_PtNpc2::
 	end
 
 SunyshoreCity_Mart_Text_PtNpc2_0::
-	.string "I shall buy Seals for decorating Poké\n"
-	.string "Balls at the Sunyshore Market.\p"
-	.string "Using those Seals in a cool way will be\n"
-	.string "sure to impress my Pokémon!$"
+	.string "I shall visit the Sunyshore Market\n"
+	.string "for supplies before my next trip.\p"
+	.string "It never hurts to be prepared!$"

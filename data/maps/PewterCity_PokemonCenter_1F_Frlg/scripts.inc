@@ -47,7 +47,7 @@ PewterCity_PokemonCenter_1F_EventScript_GBAKid2::
 PewterCity_PokemonCenter_1F_Text_TeamRocketMtMoonImOnPhone::
 	.string "What!?\p"
 	.string "Clefairy were seen dancing at\n"
-	.string "Mt. Moon last night?\n"
+	.string "Mt. Moon last night?\l"
 	.string "Huh?\p"
 	.string "I'm on the phone!\n"
 	.string "Scram!$"

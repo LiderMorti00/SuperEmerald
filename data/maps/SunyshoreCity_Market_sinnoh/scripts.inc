@@ -16,7 +16,7 @@ SunyshoreCity_Market_EventScript_PtNpc2::
 	end
 
 SunyshoreCity_Market_Text_PtNpc2::
-	.string "See the Seal Merchant there?$"
+	.string "See the shopkeeper there?$"
 
 SunyshoreCity_Market_EventScript_PtNpc3::
 	lock
@@ -26,8 +26,8 @@ SunyshoreCity_Market_EventScript_PtNpc3::
 	end
 
 SunyshoreCity_Market_Text_PtNpc3_0::
-	.string "Sunyshore Market is best known for its\n"
-	.string "big selection of Seals.$"
+	.string "The Sunyshore Market is a handy\n"
+	.string "place to stock up before traveling.$"
 
 SunyshoreCity_Market_EventScript_PtNpc4::
 	msgbox SunyshoreCity_Market_Text_PtNpc4, MSGBOX_NPC
@@ -36,9 +36,8 @@ SunyshoreCity_Market_EventScript_PtNpc4::
 SunyshoreCity_Market_Text_PtNpc4::
 	.string "Ah, please, allow me a little of your\n"
 	.string "time, if you will.\p"
-	.string "…Oh, but, no, no, no! You have no Seal\n"
-	.string "Case? What a shame! They're quite\l"
-	.string "hard to come by these days.$"
+	.string "Make sure to have enough supplies\n"
+	.string "before you set out on a long trip.$"
 
 SunyshoreCity_Market_EventScript_PtNpc5::
 	lock
@@ -48,7 +47,6 @@ SunyshoreCity_Market_EventScript_PtNpc5::
 	end
 
 SunyshoreCity_Market_Text_PtNpc5_0::
-	.string "I love Tap Toys! Plaza Games are great,\n"
-	.string "too!\p"
+	.string "I love playing games!\p"
 	.string "I'm a huge fan of the Game Corner in\n"
 	.string "Veilstone, so I'm promoting it!$"

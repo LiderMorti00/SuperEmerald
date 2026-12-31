@@ -439,7 +439,7 @@
     {
       "type": "sign",
       "x": 48,
-      "y": 42,
+      "y": 43,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "HearthomeCity_EventScript_PtSign2"

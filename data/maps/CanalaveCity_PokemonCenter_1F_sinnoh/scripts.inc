@@ -19,12 +19,10 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "I was lucky enough to get a STRENGTH\n"
-	.string "HM from Iron Island.\p"
-	.string "But I can't use it for moving boulders\n"
-	.string "until I beat Byron, the gym leader.\p"
+	.string "I went to Iron Island to train\n"
+	.string "my Pokémon.\p"
 	.string "I'd better train a little more\n"
-	.string "before I challenge him.$"
+	.string "before I challenge Byron.$"
 
 CanalaveCity_PokemonCenter_1F_EventScript_PtNpc2::
 	lock

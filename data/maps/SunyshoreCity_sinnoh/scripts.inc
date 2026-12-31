@@ -55,7 +55,7 @@ SunyshoreCity_EventScript_PtSign1::
 
 SunyshoreCity_Text_PtSign1::
 	.string "Sunyshore Market\n"
-	.string "Seals from around the world$"
+	.string "Supplies for Pokémon Trainers$"
 
 SunyshoreCity_EventScript_PtSign2::
 	msgbox SunyshoreCity_Text_PtSign2, MSGBOX_SIGN

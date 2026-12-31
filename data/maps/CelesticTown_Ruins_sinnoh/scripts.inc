@@ -58,7 +58,7 @@ SE_Coronet_Text_CynthiaPillar:
 
 SE_Coronet_Text_CynthiaCave:
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Check the stones in the\n"
-	.string "deepest room of Turnback Cave, near\n"
+	.string "deepest room of Turnback Cave, near\l"
 	.string "Sendoff Spring.$"
 
 SE_Coronet_Text_CynthiaConclusion:
@@ -67,7 +67,7 @@ SE_Coronet_Text_CynthiaConclusion:
 	.string "The cave remembers a third, on the\n"
 	.string "other side. See the same shape here?\p"
 	.string "Cyrus read the altar as instructions.\n"
-	.string "I think the people who carved it\n"
+	.string "I think the people who carved it\l"
 	.string "meant it as a warning.\p"
 	.string "I'll make sure both accounts stay\n"
 	.string "here in Celestic. Thank you.$"

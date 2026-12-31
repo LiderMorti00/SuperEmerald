@@ -74,10 +74,8 @@ SnowpointCity_PokemonCenter_1F_EventScript_SNMayleneAfter::
 SnowpointCity_PokemonCenter_1F_Text_PtNpc4::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh! That's the Icicle badge!\n"
 	.string "You must have beaten Candice.\p"
-	.string "With that badge, aren't you allowed to\n"
-	.string "use the hidden move ROCK CLIMB?\p"
-	.string "Rock Climb can be learned by Rock-type\n"
-	.string "or Fighting-type Pokémon, I think.$"
+	.string "Congratulations! Good luck with\n"
+	.string "the rest of your Gym challenge.$"
 
 SE_SnowpointCity_PC_OnTransition::
 	setrespawn HEAL_LOCATION_SNOWPOINT_CITY_SINNOH

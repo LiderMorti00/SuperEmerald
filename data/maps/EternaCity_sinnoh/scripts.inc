@@ -78,10 +78,9 @@ EternaCity_EventScript_PtNpc9::
 	end
 
 EternaCity_Text_PtNpc9::
-	.string "Oh, don't tell me you don't have an\n"
-	.string "Explorer Kit?\p"
-	.string "You should have a word with the man\n"
-	.string "next door to the Pokémon CENTER.$"
+	.string "Have you met the Underground Man?\p"
+	.string "He lives next door to the Pokémon\n"
+	.string "CENTER and digs up Fossils.$"
 
 EternaCity_EventScript_Sign1::
 	msgbox EternaCity_Text_Sign1, MSGBOX_SIGN

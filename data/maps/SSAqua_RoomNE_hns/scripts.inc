@@ -24,11 +24,9 @@ SSAqua_RoomNE_EventScript_Ethan::
 	end
 
 SSAqua_RoomNE_Text_PokemaniacEthanAfterBattle::
-    .string "LILY's nice, but\n"
-    .string "Mary's the best!\n"
-    .string "I want to check\n"
-    .string "out Johto's radio\n"
-    .string "programs!$"
+	.string "LILY's nice, but Mary's the best!\p"
+	.string "I want to check out Johto's\n"
+	.string "radio programs!$"
 
 SSAqua_RoomNE_Text_PokemaniacEthanBeaten::
     .string "Gyaaaah!$"

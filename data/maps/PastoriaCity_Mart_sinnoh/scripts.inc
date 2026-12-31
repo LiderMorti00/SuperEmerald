@@ -23,11 +23,10 @@ PastoriaCity_Mart_EventScript_PtNpc2::
 	end
 
 PastoriaCity_Mart_Text_PtNpc2_0::
-	.string "Put Seals on the Capsule, then put it\n"
-	.string "on a Poké Ball…\p"
-	.string "And done! Another Poké Ball made by\n"
-	.string "me! It's one of a kind!\p"
-	.string "Giggle… Are you using Ball Capsules?$"
+	.string "I love the different kinds of\n"
+	.string "Poké Balls!\p"
+	.string "I always choose one that suits\n"
+	.string "the Pokémon I want to catch.$"
 
 PastoriaCity_Mart_EventScript_PtSign1::
 	msgbox PastoriaCity_Mart_Text_PtSign1, MSGBOX_SIGN
