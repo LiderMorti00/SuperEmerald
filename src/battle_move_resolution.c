@@ -5105,6 +5105,11 @@ static enum MoveEndResult MoveEndMoveBlock(struct BattleCalcValues *cv)
             else
             {
                 bool32 addStolenWildItemToBag = GetConfig(B_STEAL_WILD_ITEMS) >= GEN_9 && !HasAnyBattleFlags(BATTLE_TYPE_TRAINER | BATTLE_TYPE_PALACE);
+                // The wild item will be delivered after battle. If the pocket is
+                // already full, leave it on the target rather than silently losing it.
+                if (addStolenWildItemToBag && !IsOnPlayerSide(battlerDef)
+                 && !CheckBagHasSpace(gBattleMons[battlerDef].item, 1))
+                    continue;
                 StealTargetItem(cv->battlerAtk, battlerDef, ITEM_NONE, addStolenWildItemToBag);  // Attacker steals target item
 
                 struct LostItem *lostItem = GetLostItemState(GetBattlerTrainer(battlerDef), gBattlerPartyIndexes[battlerDef]);

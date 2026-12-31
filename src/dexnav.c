@@ -615,6 +615,15 @@ static bool8 DexNavPickTile(enum EncounterType environment, u8 areaX, u8 areaY, 
     u32 iter = 0;
     bool32 ret = FALSE;
 
+    if (xPos == NULL || yPos == NULL)
+    {
+        if (xPos != NULL)
+            Free(xPos);
+        if (yPos != NULL)
+            Free(yPos);
+        return FALSE;
+    }
+
     // loop through every tile in area and evaluate
     while (topY < botY)
     {
@@ -660,7 +669,7 @@ static bool8 DexNavPickTile(enum EncounterType environment, u8 areaX, u8 areaY, 
                     if (currMapType == MAP_TYPE_UNDERGROUND)
                     {
                         // inside (cave)
-                        if (IsElevationMismatchAt(gObjectEvents[gPlayerAvatar.spriteId].currentElevation, topX, topY))
+                        if (IsElevationMismatchAt(gObjectEvents[gPlayerAvatar.objectEventId].currentElevation, topX, topY))
                             break; //occurs at same z coord
 
                         // Super Emerald: same odds as grass. Upstream used 440 - ... in a u8, which
@@ -681,7 +690,7 @@ static bool8 DexNavPickTile(enum EncounterType environment, u8 areaX, u8 areaY, 
                 if (MetatileBehavior_IsSurfableWaterOrUnderwater(tileBehaviour))
                 {
                     u8 scale = 320 - (smallScan * 200) - (GetPlayerDistance(topX, topY) / 2);
-                    if (IsElevationMismatchAt(gObjectEvents[gPlayerAvatar.spriteId].currentElevation, topX, topY))
+                    if (IsElevationMismatchAt(gObjectEvents[gPlayerAvatar.objectEventId].currentElevation, topX, topY))
                         break;
 
                     weight = (Random() % scale <= 1) && !MapGridGetCollisionAt(topX, topY);
@@ -1235,6 +1244,9 @@ static enum Move GetRandomEggMove(enum Species species)
     for (u32 i = 0; eggMoveLearnset[i] != MOVE_UNAVAILABLE; i++)
         numEggMoves++;
 
+    if (numEggMoves == 0)
+        return MOVE_NONE;
+
     enum Move result = *(const u16 *)(RandomElementArray(RNG_DEXNAV_RANDOM_EGG_MOVE, eggMoveLearnset, sizeof(u16), numEggMoves));
     return result;
 }
@@ -1286,7 +1298,11 @@ static void DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encou
 
     // set first move slot to a random egg move if search level is good enough
     if (genMove)
-        moveDst[0] = GetRandomEggMove(GetEggSpecies(species));
+    {
+        enum Move eggMove = GetRandomEggMove(GetEggSpecies(species));
+        if (eggMove != MOVE_NONE)
+            moveDst[0] = eggMove;
+    }
 }
 
 static enum Item DexNavGenerateHeldItem(enum Species species, u8 searchLevel)
@@ -2729,11 +2745,36 @@ static void Task_DexNavMain(u8 taskId)
 /////////////////////////
 //// HIDDEN POKEMON /////
 /////////////////////////
+// Hidden and ordinary encounter tables can use different time-of-day fallbacks.
+// A detector roll must not dereference an absent ordinary habitat table.
+static enum Species GetDetectorOrdinarySpecies(u32 headerId, enum EncounterType environment)
+{
+    const struct WildPokemonInfo *info;
+    enum TimeOfDay timeOfDay;
+
+    if (environment == ENCOUNTER_TYPE_LAND)
+    {
+        timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_LAND);
+        info = gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo;
+        if (info != NULL)
+            return info->wildPokemon[ChooseWildMonIndex_Land()].species;
+    }
+    else if (environment == ENCOUNTER_TYPE_WATER)
+    {
+        timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_WATER);
+        info = gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo;
+        if (info != NULL)
+            return info->wildPokemon[ChooseWildMonIndex_Water()].species;
+    }
+    return SPECIES_NONE;
+}
+
 bool32 TryFindHiddenPokemon(void)
 {
     u16 *stepPtr = GetVarPointer(DN_VAR_STEP_COUNTER);
 
     if (DEXNAV_ENABLED == 0
+            || stepPtr == NULL
             || sDexNavSearchDataPtr != NULL // Super Emerald: upstream had == NULL, so no hidden Pokémon was ever found
             || !FlagGet(DN_FLAG_DETECTOR_MODE)
             || FlagGet(DN_FLAG_SEARCHING)
@@ -2783,8 +2824,8 @@ bool32 TryFindHiddenPokemon(void)
             }
             else
             {
-                species = gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo->wildPokemon[ChooseWildMonIndex_Land()].species;
                 environment = ENCOUNTER_TYPE_LAND;
+                species = GetDetectorOrdinarySpecies(headerId, environment);
             }
             break;
         case 1: // water
@@ -2801,8 +2842,8 @@ bool32 TryFindHiddenPokemon(void)
                 }
                 else
                 {
-                    species = gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo->wildPokemon[ChooseWildMonIndex_Water()].species;
                     environment = ENCOUNTER_TYPE_WATER;
+                    species = GetDetectorOrdinarySpecies(headerId, environment);
 
                 }
             }
@@ -2820,6 +2861,8 @@ bool32 TryFindHiddenPokemon(void)
             return FALSE;
 
         sDexNavSearchDataPtr = AllocZeroed(sizeof(struct DexNavSearch));
+        if (sDexNavSearchDataPtr == NULL)
+            return FALSE;
         FlagSet(DN_FLAG_SEARCHING);
         // init search data
         sDexNavSearchDataPtr->isHiddenMon = isHiddenMon;

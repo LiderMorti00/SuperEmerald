@@ -513,6 +513,33 @@ void SE_PwtRestoreHeldItems(void)
     }
 }
 
+// PWT order entries are already original party slots, unlike the Dome's
+// choice of two out of three. Never index the four-slot Frontier selection
+// with them: an Egg or a banned species can leave gaps in the original party.
+void SE_PwtResetSketchedMoves(void)
+{
+    u32 count = SE_PwtBuildPartyOrder();
+    for (u32 i = 0; i < count; i++)
+    {
+        u32 slot = gSelectedOrderFromParty[i] - 1;
+        struct Pokemon *saved = GetSavedPlayerPartyMon(slot);
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+
+        // A stale or inconsistent selection must never replace a player's real Pokémon.
+        if (GetMonData(saved, MON_DATA_PERSONALITY) != GetMonData(mon, MON_DATA_PERSONALITY)
+         || GetMonData(saved, MON_DATA_SPECIES) != GetMonData(mon, MON_DATA_SPECIES)
+         || GetMonData(saved, MON_DATA_OT_ID) != GetMonData(mon, MON_DATA_OT_ID))
+            continue;
+        for (u32 moveSlot = 0; moveSlot < MAX_MON_MOVES; moveSlot++)
+        {
+            enum Move original = GetMonData(saved, MON_DATA_MOVE1 + moveSlot);
+            if (GetMonData(mon, MON_DATA_MOVE1 + moveSlot) != original)
+                SetMonMoveSlot(mon, original, moveSlot);
+        }
+        SavePlayerPartyMon(slot, mon);
+    }
+}
+
 // The opponent's 6 Pokemon, straight from its PWT team.
 // Formats with Dynamax: the AI keeps it for its eligible ace.
 bool32 SE_PwtFillOpponentParty(u16 trainerId, struct Pokemon *party, struct FacilityMonGenerator *generator)

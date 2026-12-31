@@ -10,6 +10,7 @@
 #include "battle_pyramid.h"
 #include "battle_pyramid_bag.h"
 #include "bg.h"
+#include "bug_contest.h"
 #include "contest.h"
 #include "data.h"
 #include "decompress.h"
@@ -3022,7 +3023,9 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
     if (CountPartyMonFieldMoves(&mons[slotId], NULL) != 0)
         AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_HM_LIST);
 
-    if (!InBattlePike())
+    // The contest retains the original lead in slot 0 and restores the saved
+    // party afterwards. Reordering it or moving held items would duplicate or lose them.
+    if (!InBattlePike() && !GetBugContestFlag())
     {
         if (GetMonData(&mons[1], MON_DATA_SPECIES) != SPECIES_NONE)
             AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_SWITCH);

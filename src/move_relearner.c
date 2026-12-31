@@ -381,6 +381,30 @@ static void Task_WaitForFadeOut(u8 taskId)
 #define tRecoverPp  data[3]
 #define tCategory   data[4]
 
+// A list can shrink when a move is learned or after returning from the
+// summary screen. Keep both the offset and row valid before ListMenuInit.
+static void ClampRelearnerScroll(void)
+{
+    u32 choices = sMoveRelearnerStruct->numMenuChoices;
+    u32 visible = min(sMoveRelearnerStruct->numToShowAtOnce, choices);
+    if (choices == 0 || visible == 0)
+    {
+        sMoveRelearnerScrollState.listOffset = 0;
+        sMoveRelearnerScrollState.listRow = 0;
+        return;
+    }
+    u32 selected = sMoveRelearnerScrollState.listOffset + sMoveRelearnerScrollState.listRow;
+    if (selected >= choices)
+        selected = choices - 1;
+    u32 offset = min(sMoveRelearnerScrollState.listOffset, choices - visible);
+    if (selected < offset)
+        offset = selected;
+    else if (selected >= offset + visible)
+        offset = selected - visible + 1;
+    sMoveRelearnerScrollState.listOffset = offset;
+    sMoveRelearnerScrollState.listRow = selected - offset;
+}
+
 static void CB2_InitLearnMove_Basic(void)
 {
     switch (gMain.state)
@@ -408,20 +432,7 @@ static void CB2_InitLearnMove_Basic(void)
     case 3:
         StoreMoveText();
         CreateLearnableMovesList();
-        // Super Emerald: never resume past the end of the list (it can be shorter after the summary screen)
-        if (sMoveRelearnerScrollState.listOffset + sMoveRelearnerScrollState.listRow >= sMoveRelearnerStruct->numMenuChoices)
-        {
-            sMoveRelearnerScrollState.listOffset = 0;
-            sMoveRelearnerScrollState.listRow = 0;
-        }
-        else if (sMoveRelearnerScrollState.listOffset > 0
-              && sMoveRelearnerScrollState.listOffset + sMoveRelearnerStruct->numToShowAtOnce > sMoveRelearnerStruct->numMenuChoices)
-        {
-            u32 shift = sMoveRelearnerScrollState.listOffset + sMoveRelearnerStruct->numToShowAtOnce - sMoveRelearnerStruct->numMenuChoices;
-            shift = min(shift, sMoveRelearnerScrollState.listOffset);
-            sMoveRelearnerScrollState.listOffset -= shift;
-            sMoveRelearnerScrollState.listRow += shift;
-        }
+        ClampRelearnerScroll();
         sMoveRelearnerStruct->moveListMenuTask = ListMenuInit(&gMultiuseListMenuTemplate, sMoveRelearnerScrollState.listOffset, sMoveRelearnerScrollState.listRow);
         gMain.state++;
         break;
@@ -586,8 +597,7 @@ static void UIShowMoveList(u8 taskId)
 static void RedrawMoveList(void)
 {
     CreateLearnableMovesList();
-    if (sMoveRelearnerScrollState.listOffset > sMoveRelearnerStruct->numMenuChoices - sMoveRelearnerStruct->numToShowAtOnce)
-        sMoveRelearnerScrollState.listOffset = sMoveRelearnerStruct->numMenuChoices - sMoveRelearnerStruct->numToShowAtOnce;
+    ClampRelearnerScroll();
     DestroyListMenuTask(sMoveRelearnerStruct->moveListMenuTask, NULL, NULL);
     sMoveRelearnerStruct->moveListMenuTask = ListMenuInit(&gMultiuseListMenuTemplate, sMoveRelearnerScrollState.listOffset, sMoveRelearnerScrollState.listRow);
     ShowTeachMoveText();
@@ -771,7 +781,10 @@ static void Task_MoveRelearner_HandleInput(u8 taskId)
         if (SE_UsingExtendedLists())
         {
             s32 index = SE_GetSelectedIndex();
-            if (sMoveRelearnerStruct->seStatus[index] != SE_ENTRY_OK)
+            if (index < 0 || index >= sMoveRelearnerStruct->numMenuChoices - 1
+             || sMoveRelearnerStruct->seStatus[index] != SE_ENTRY_OK
+             || (gMoveRelearnerState == MOVE_RELEARNER_TUTOR_MOVES
+              && sMoveRelearnerStruct->seAux[index] >= ARRAY_COUNT(sSeTutorOffers)))
             {
                 PlaySE(SE_FAILURE);
                 SE_PrintEntryStatus(index);
@@ -818,7 +831,10 @@ static void Task_MoveRelearner_HandleInput(u8 taskId)
 
 static s32 GetCurrentSelectedMove(void)
 {
-    return sMoveRelearnerStruct->menuItems[sMoveRelearnerScrollState.listRow + sMoveRelearnerScrollState.listOffset].id;
+    u32 index = sMoveRelearnerScrollState.listRow + sMoveRelearnerScrollState.listOffset;
+    if (index >= sMoveRelearnerStruct->numMenuChoices)
+        return LIST_CANCEL;
+    return sMoveRelearnerStruct->menuItems[index].id;
 }
 
 static void ShowTeachMoveText(void)
@@ -1506,7 +1522,6 @@ static void SE_PrintEntryStatus(s32 index)
         return;
     }
     status = sMoveRelearnerStruct->seStatus[index];
-    offer = &sSeTutorOffers[sMoveRelearnerStruct->seAux[index]];
 
     switch (gMoveRelearnerState)
     {
@@ -1529,6 +1544,10 @@ static void SE_PrintEntryStatus(s32 index)
             dst = StringCopy(dst, COMPOUND_STRING(" is in your BAG.\n{A_BUTTON} Teach it"));
         break;
     case MOVE_RELEARNER_TUTOR_MOVES:
+        // TM/HM aux values are machine IDs, not indices into the tutor offers.
+        if (sMoveRelearnerStruct->seAux[index] >= ARRAY_COUNT(sSeTutorOffers))
+            return;
+        offer = &sSeTutorOffers[sMoveRelearnerStruct->seAux[index]];
         if (status == SE_ENTRY_KNOWN)
         {
             dst = StringCopy(dst, COMPOUND_STRING("{STR_VAR_1} already\nknows this move."));

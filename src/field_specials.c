@@ -6011,13 +6011,14 @@ bool8 SeBufferStarterMegaStone(void)
 
 // Super Emerald: the L-button quick menu's Portable PC. It is refused where a
 // facility controls the party (Battle Frontier, Trainer Hill, Battle Tents,
-// Safari Zone) and in link rooms.
+// Safari Zone, Bug-Catching Contest) and in link rooms.
 #include "battle_pike.h"
 #include "battle_pyramid.h"
 #include "safari_zone.h"
 #include "trainer_hill.h"
 #include "battle_tent.h"
 #include "battle_factory.h"
+#include "bug_contest.h"
 void SE_CanUsePortablePC(void)
 {
     u32 mapsec = gMapHeader.regionMapSectionId;
@@ -6025,7 +6026,7 @@ void SE_CanUsePortablePC(void)
     gSpecialVar_Result = TRUE;
     if (mapsec == MAPSEC_BATTLE_FRONTIER || mapsec == MAPSEC_TRAINER_HILL
      || InBattlePyramid() || InBattlePike() || InTrainerHill() || GetSafariZoneFlag()
-     || InUnionRoom() || InSlateportBattleTent() || InBattleFactory())
+     || GetBugContestFlag() || InUnionRoom() || InSlateportBattleTent() || InBattleFactory())
         gSpecialVar_Result = FALSE;
 }
 

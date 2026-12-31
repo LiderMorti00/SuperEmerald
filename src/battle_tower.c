@@ -1161,6 +1161,36 @@ static void GetRecordMixFriendMultiPartnerParty(u16 trainerId)
     } while (gFrontierTempParty[2] == gFrontierTempParty[3]);
 }
 
+// Only one partner is chosen. If the optional cross-candidate variety rule
+// exhausts a small roster, choose a legal pair for this partner instead.
+static bool32 FindMultiPartnerPair(u16 trainerId, enum FrontierLevelMode lvlMode, enum Species player1, enum Species player2, u16 *pair)
+{
+    const u16 *set = gFacilityTrainers[trainerId].monSet;
+    for (u32 a = 0; set[a] != 0xFFFF; a++)
+    {
+        u16 first = set[a];
+        if (lvlMode == FRONTIER_LVL_50 && first > FRONTIER_MONS_HIGH_TIER)
+            continue;
+        enum Species species = gFacilityTrainerMons[first].species;
+        if (species == player1 || species == player2)
+            continue;
+        for (u32 b = a + 1; set[b] != 0xFFFF; b++)
+        {
+            u16 second = set[b];
+            if (lvlMode == FRONTIER_LVL_50 && second > FRONTIER_MONS_HIGH_TIER)
+                continue;
+            enum Species other = gFacilityTrainerMons[second].species;
+            if (other == species || other == player1 || other == player2
+             || gFacilityTrainerMons[first].heldItem == gFacilityTrainerMons[second].heldItem)
+                continue;
+            pair[0] = first;
+            pair[1] = second;
+            return TRUE;
+        }
+    }
+    return FALSE;
+}
+
 static void LoadMultiPartnerCandidatesData(void)
 {
     s32 i, j, k;
@@ -1174,12 +1204,18 @@ static void LoadMultiPartnerCandidatesData(void)
     enum Species species1, species2;
     struct ObjectEventTemplate *objEventTemplates;
 
+    // A cold entry through the Multi lobby has not yet initialized the facility tables.
+    SetFacilityPtrsGetLevel();
     objEventTemplates = gSaveBlock1Ptr->objectEventTemplates;
     lvlMode = gSaveBlock2Ptr->frontier.lvlMode;
     battleMode = VarGet(VAR_FRONTIER_BATTLE_MODE);
     challengeNum = gSaveBlock2Ptr->frontier.towerWinStreaks[battleMode][lvlMode] / FRONTIER_STAGES_PER_CHALLENGE;
-    species1 = GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_SPECIES);
-    species2 = GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_SPECIES);
+    // The lobby restores the whole party before the elevator; the player may
+    // have chosen slots other than the first two for this Multi challenge.
+    u16 firstSlot = gSaveBlock2Ptr->frontier.selectedPartyMons[0];
+    u16 secondSlot = gSaveBlock2Ptr->frontier.selectedPartyMons[1];
+    species1 = GetMonData(firstSlot > 0 && firstSlot <= PARTY_SIZE ? GetSavedPlayerPartyMon(firstSlot - 1) : &gParties[B_TRAINER_PLAYER][0], MON_DATA_SPECIES);
+    species2 = GetMonData(secondSlot > 0 && secondSlot <= PARTY_SIZE ? GetSavedPlayerPartyMon(secondSlot - 1) : &gParties[B_TRAINER_PLAYER][1], MON_DATA_SPECIES);
 
     j = 0;
     do
@@ -1204,27 +1240,46 @@ static void LoadMultiPartnerCandidatesData(void)
     {
         trainerId = gSaveBlock2Ptr->frontier.trainerIds[i];
         objEventTemplates[i + 1].graphicsId = GetBattleFacilityTrainerGfxId(trainerId);
+        s32 pairStart = r10;
         for (j = 0; j < 2; j++)
         {
-            while (1)
+            bool32 found = FALSE;
+            for (u32 attempt = 0; attempt < 128; attempt++)
             {
                 monId = GetRandomFrontierMonFromSet(trainerId);
+                enum Species species = gFacilityTrainerMons[monId].species;
+                if (species == species1 || species == species2)
+                    continue;
                 if (j % 2 != 0 && gFacilityTrainerMons[gSaveBlock2Ptr->frontier.trainerIds[r10 - 1]].heldItem == gFacilityTrainerMons[monId].heldItem)
                     continue;
 
                 for (k = 8; k < r10; k++)
                 {
-                    if (gFacilityTrainerMons[gSaveBlock2Ptr->frontier.trainerIds[k]].species == gFacilityTrainerMons[monId].species)
-                        break;
-                    if (species1 == gFacilityTrainerMons[monId].species)
-                        break;
-                    if (species2 == gFacilityTrainerMons[monId].species)
+                    u16 previous = gSaveBlock2Ptr->frontier.trainerIds[k];
+                    if (previous != 0xFFFF && gFacilityTrainerMons[previous].species == species)
                         break;
                 }
                 if (k == r10)
+                {
+                    found = TRUE;
                     break;
+                }
             }
 
+            if (!found)
+            {
+                // Current trainer data guarantees a legal pair even after excluding
+                // both player species. Keep the two-Pokémon species/item clauses.
+                u16 *pair = &gSaveBlock2Ptr->frontier.trainerIds[pairStart];
+                if (!FindMultiPartnerPair(trainerId, lvlMode, species1, species2, pair))
+                {
+                    // A future malformed roster should not hang the field script.
+                    pair[0] = pair[1] = 0xFFFF;
+                    FlagSet(FLAG_HIDE_BATTLE_TOWER_MULTI_BATTLE_PARTNER_1 + i);
+                }
+                r10 = pairStart + 2;
+                break;
+            }
             gSaveBlock2Ptr->frontier.trainerIds[r10] = monId;
             r10++;
         }

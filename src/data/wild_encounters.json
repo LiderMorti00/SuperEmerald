@@ -2010,7 +2010,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 30,
@@ -4562,7 +4562,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 25,
@@ -5417,7 +5417,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 30,
@@ -5526,7 +5526,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 30,
@@ -5635,7 +5635,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 30,
@@ -5744,7 +5744,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 30,
@@ -5853,7 +5853,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 30,
@@ -6027,7 +6027,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 30,
@@ -6136,7 +6136,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 30,
@@ -6245,7 +6245,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 30,
@@ -6354,7 +6354,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 30,
@@ -6463,7 +6463,7 @@
             ]
           },
           "hidden_mons": {
-            "encounter_rate": 0,
+            "encounter_rate": 1,
             "mons": [
               {
                 "min_level": 30,

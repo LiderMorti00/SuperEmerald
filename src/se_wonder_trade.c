@@ -1,6 +1,7 @@
 #include "global.h"
 #include "event_data.h"
 #include "item.h"
+#include "party_menu.h"
 #include "pokedex.h"
 #include "pokemon.h"
 #include "random.h"
@@ -235,10 +236,17 @@ void SE_WonderTradeToggleClockMode(void)
 u16 SE_WonderTradeCheckMon(void)
 {
     u32 i, others = 0;
+    if (gSpecialVar_0x8004 >= PARTY_SIZE)
+        return SE_WT_MON_LAST;
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
-
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+    if (species == SPECIES_NONE)
+        return SE_WT_MON_LAST;
     if (GetMonData(mon, MON_DATA_IS_EGG))
         return SE_WT_MON_EGG;
+    // The other half of a fusion is stored in this save, not in the traded mon.
+    if (IsAFusedMon(species))
+        return SE_WT_MON_FUSED;
     for (i = 0; i < PARTY_SIZE; i++)
     {
         struct Pokemon *other = &gParties[B_TRAINER_PLAYER][i];
@@ -272,7 +280,7 @@ u16 SE_WonderTradeCreate(void)
     u16 species = SPECIES_NONE;
     u8 otGender, metLocation = METLOC_IN_GAME_TRADE;
 
-    if (phase < 0)
+    if (phase < 0 || SE_WonderTradeCheckMon() != SE_WT_MON_OK)
         return FALSE;
     for (tries = 0; tries < 20 && !IsTradeableSpecies(species); tries++)
     {

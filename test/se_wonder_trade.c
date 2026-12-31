@@ -3,6 +3,7 @@
 #include "daycare.h"
 #include "event_data.h"
 #include "pokemon.h"
+#include "pokemon_storage_system.h"
 #include "constants/flags.h"
 #include "constants/se_wonder_trade.h"
 
@@ -118,4 +119,40 @@ TEST("SE Wonder Trade: no eggs, never the last Pokemon able to battle, cancel ke
     EXPECT_EQ(SE_WonderTradeCheckMon(), SE_WT_MON_EGG);
     SE_WonderTradeDone(); // nothing was created: the turn is not used
     EXPECT_EQ(SE_WonderTradeState(), SE_WT_STATE_READY);
+}
+
+
+TEST("SE Wonder Trade: refuse fused Pokemon and keep their stored partners and turn")
+{
+    enum Species fusedSpecies = SPECIES_NONE;
+    PARAMETRIZE { fusedSpecies = SPECIES_KYUREM_WHITE; }
+    PARAMETRIZE { fusedSpecies = SPECIES_KYUREM_BLACK; }
+    PARAMETRIZE { fusedSpecies = SPECIES_NECROZMA_DUSK_MANE; }
+    PARAMETRIZE { fusedSpecies = SPECIES_NECROZMA_DAWN_WINGS; }
+    PARAMETRIZE { fusedSpecies = SPECIES_CALYREX_ICE; }
+    PARAMETRIZE { fusedSpecies = SPECIES_CALYREX_SHADOW; }
+    FlagSet(FLAG_DELIVERED_DEVON_GOODS);
+    ZeroPlayerPartyMons();
+    CreateMon(&gParties[B_TRAINER_PLAYER][0], fusedSpecies, 70, 0, OTID_STRUCT_PLAYER_ID);
+    CreateMon(&gParties[B_TRAINER_PLAYER][1], SPECIES_PIKACHU, 30, 0, OTID_STRUCT_PLAYER_ID);
+    const struct Fusion *fusion = gFusionTablePointers[fusedSpecies];
+    EXPECT(fusion != NULL);
+    while (fusion->fusionStorageIndex != FUSION_TERMINATOR && fusion->fusingIntoMon != fusedSpecies)
+        fusion++;
+    EXPECT_NE(fusion->fusionStorageIndex, FUSION_TERMINATOR);
+    struct Pokemon *stored = &gPokemonStoragePtr->fusions[fusion->fusionStorageIndex];
+    CreateMon(stored, fusion->targetSpecies2, 70, 0, OTID_STRUCT_PLAYER_ID);
+    struct Pokemon original = *stored;
+    gSpecialVar_0x8000 = SE_WT_SLATEPORT;
+    gSpecialVar_0x8004 = 0;
+    EXPECT_EQ(SE_WonderTradeCheckMon(), SE_WT_MON_FUSED);
+    EXPECT(!SE_WonderTradeCreate());
+    SE_WonderTradeDone();
+    EXPECT_EQ(SE_WonderTradeState(), SE_WT_STATE_READY);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_SPECIES), fusedSpecies);
+    EXPECT_EQ(memcmp(stored, &original, sizeof(original)), 0);
+    gSpecialVar_0x8004 = 1;
+    EXPECT_EQ(SE_WonderTradeCheckMon(), SE_WT_MON_OK);
+    gSpecialVar_0x8004 = PARTY_SIZE;
+    EXPECT(!SE_WonderTradeCreate());
 }

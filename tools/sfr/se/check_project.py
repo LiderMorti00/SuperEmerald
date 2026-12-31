@@ -719,6 +719,23 @@ def _tilefn(l):
         return ((int.from_bytes(a, 'little') & (0x1ff if fr else 0xff)) if a else 0, (v >> 10) & 3, v >> 12)
     return tile
 
+# Visually confirmed map-collision fixes. Update the fixture only when a
+# deliberate map redesign changes the intended permission of one of these cells.
+_collision_cases = json.load(open('tools/sfr/se/data/collision_regressions.json'))
+for d, cases in _collision_cases.items():
+    if _inc is not None and d not in _inc:
+        continue
+    j = _bydir.get(d)
+    tile = _tilefn(_layouts.get(j['layout'])) if j else None
+    if not tile:
+        err('collision', '%s: missing layout for regression check' % d)
+        continue
+    for x, y, blocked in cases:
+        v = tile(x, y)
+        if v is None or bool(v[1]) != blocked:
+            err('collision', '%s (%d,%d) should be %s' %
+                (d, x, y, 'blocked' if blocked else 'walkable'))
+
 _MB = re.findall(r'^\s+(MB_\w+)', open('include/constants/metatile_behaviors.h').read(), re.M)
 # An indoor exit onto a surfable metatile mounts the player automatically.
 # The Aqua Hideout really does open onto water. Ordinary doors should not.

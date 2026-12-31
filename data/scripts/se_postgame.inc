@@ -921,8 +921,19 @@ SE_EventScript_OakConfirmKantoStarter::
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, SE_EventScript_OakKantoStarterParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, SE_EventScript_OakKantoStarterPC
 	msgbox gText_NoMoreRoomForPokemon, MSGBOX_DEFAULT
+	closemessage
+	call_if_eq VAR_SE_KANTO_ARRIVAL, 1, SE_EventScript_OakKantoStarterWaitForRoom
 	releaseall
 	end
+
+@ Do not re-trigger the arrival scene every frame when both party and PC are full.
+@ The normal waiting Oak lets the player make room and claim the Pokémon later.
+SE_EventScript_OakKantoStarterWaitForRoom::
+	removeobject LOCALID_VERMILION_SE_OAK
+	setvar VAR_SE_KANTO_ARRIVAL, 3
+	call SE_EventScript_VermilionShowOak
+	addobject LOCALID_VERMILION_SE_OAK
+	return
 
 SE_EventScript_OakKantoStarterParty::
 	call SE_EventScript_OakReceivedKantoStarter

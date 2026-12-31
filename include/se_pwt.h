@@ -44,6 +44,7 @@ u32 SE_PwtBuildPartyOrder(void);
 void SE_PwtEnterWholeParty(void);
 void SE_PwtReduceParty(void);
 void SE_PwtRestoreHeldItems(void);
+void SE_PwtResetSketchedMoves(void);
 struct FacilityMonGenerator;
 bool32 SE_PwtFillOpponentParty(u16 trainerId, struct Pokemon *party, struct FacilityMonGenerator *generator);
 

@@ -56,6 +56,7 @@ SE_EventScript_WonderPokefan::
 	specialvar VAR_RESULT, SE_WonderTradeCheckMon
 	goto_if_eq VAR_RESULT, SE_WT_MON_EGG, SE_EventScript_WonderNoEgg
 	goto_if_eq VAR_RESULT, SE_WT_MON_LAST, SE_EventScript_WonderNoLast
+	goto_if_eq VAR_RESULT, SE_WT_MON_FUSED, SE_EventScript_WonderNoFused
 	bufferpartymonnick STR_VAR_1, VAR_0x8004
 	msgbox SE_Text_WonderConfirm, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SE_EventScript_WonderBye
@@ -142,6 +143,11 @@ SE_EventScript_WonderNoLast::
 	release
 	end
 
+SE_EventScript_WonderNoFused::
+	msgbox SE_Text_WonderNoFused, MSGBOX_DEFAULT
+	release
+	end
+
 SE_EventScript_WonderBye::
 	msgbox SE_Text_WonderBye, MSGBOX_DEFAULT
 	release
@@ -218,6 +224,10 @@ SE_Text_WonderNoEgg:
 SE_Text_WonderNoLast:
 	.string "If you sent that one, you'd have\n"
 	.string "no POKéMON left that can battle!$"
+
+SE_Text_WonderNoFused:
+	.string "You must unfuse that POKéMON\n"
+	.string "before trading it!$"
 
 SE_Text_WonderBye:
 	.string "Okay. Come back whenever you want\n"

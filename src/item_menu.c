@@ -8,6 +8,7 @@
 #include "battle_pyramid_bag.h"
 #include "berry_tag_screen.h"
 #include "bg.h"
+#include "bug_contest.h"
 #include "data.h"
 #include "decompress.h"
 #include "event_data.h"
@@ -2098,7 +2099,12 @@ static void ItemMenu_Register(u8 taskId)
 static void ItemMenu_Give(u8 taskId)
 {
     RemoveContextWindow();
-    if (!IsWritingMailAllowed(gSpecialVar_ItemId))
+    // The contest's temporary party is restored at the end; never move Bag items into it.
+    if (GetBugContestFlag())
+    {
+        DisplayItemMessage(taskId, FONT_NORMAL, gText_CantUseHere, HandleErrorMessage);
+    }
+    else if (!IsWritingMailAllowed(gSpecialVar_ItemId))
     {
         DisplayItemMessage(taskId, FONT_NORMAL, gText_CantWriteMail, HandleErrorMessage);
     }

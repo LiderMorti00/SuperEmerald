@@ -1,5 +1,6 @@
 #include "global.h"
 #include "test/battle.h"
+#include "item.h"
 
 ASSUMPTIONS
 {
@@ -252,5 +253,34 @@ SINGLE_BATTLE_TEST("Thief and Covet: Berries that activate on a Status activate 
         ABILITY_POPUP(player, ABILITY_POISON_TOUCH);
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_HELD_ITEM_BERRY, opponent);
         NOT ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_ITEM_STEAL, opponent);
+    }
+}
+
+
+WILD_BATTLE_TEST("Thief and Covet do not remove a wild held item when its Bag stack is full")
+{
+    enum Move move;
+    PARAMETRIZE { move = MOVE_THIEF; }
+    PARAMETRIZE { move = MOVE_COVET; }
+    GIVEN {
+        WITH_CONFIG(B_STEAL_WILD_ITEMS, GEN_9);
+        // Berries only permit a single stack. The test runner restores this
+        // inventory before beginning the actual battle.
+        ClearBag();
+        GIVE_PLAYER_ITEM(ITEM_ORAN_BERRY, MAX_BAG_ITEM_CAPACITY);
+        PLAYER(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(200); HP(200); Item(ITEM_ORAN_BERRY); }
+    } WHEN {
+        TURN { MOVE(player, move); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, move, player);
+        HP_BAR(opponent);
+        NOT ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_ITEM_STEAL, opponent);
+    } THEN {
+        EXPECT_EQ(player->item, ITEM_NONE);
+        EXPECT_EQ(opponent->item, ITEM_ORAN_BERRY);
+        EXPECT(CheckBagHasItem(ITEM_ORAN_BERRY, MAX_BAG_ITEM_CAPACITY));
+        EXPECT(!CheckBagHasSpace(ITEM_ORAN_BERRY, 1));
+        ClearBag();
     }
 }

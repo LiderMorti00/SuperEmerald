@@ -265,9 +265,9 @@ Route35NationalParkGate_Text_OfficerExplainRules:
 	.string "bug Pokémon is the winner.\p"
 	.string "If you run out of SPORT BALLS,\n"
 	.string "you're done.\p"
-	.string "You can catch up to 5 Pokémon. The\n"
-	.string "last one caught will be the only\l"
-	.string "one kept and placed in the contest.\p"
+	.string "You can catch up to 5 Pokémon.\p"
+	.string "At the end, choose one to enter in\n"
+	.string "the contest and keep.\p"
 	.string "Go out and catch the strongest bug\n"
 	.string "Pokémon you can find!$"
 

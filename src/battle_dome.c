@@ -5865,6 +5865,12 @@ static void ResetSketchedMoves(void)
 {
     int i, moveSlot;
 
+    if (SE_IsPwt())
+    {
+        SE_PwtResetSketchedMoves();
+        return;
+    }
+
     for (i = 0; i < DOME_BATTLE_PARTY_SIZE; i++)
     {
         int playerMonId = gSaveBlock2Ptr->frontier.selectedPartyMons[gSelectedOrderFromParty[i] - 1] - 1;

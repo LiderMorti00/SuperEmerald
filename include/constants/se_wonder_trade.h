@@ -21,5 +21,6 @@
 #define SE_WT_MON_OK    0
 #define SE_WT_MON_EGG   1
 #define SE_WT_MON_LAST  2
+#define SE_WT_MON_FUSED 3
 
 #endif // GUARD_CONSTANTS_SE_WONDER_TRADE_H

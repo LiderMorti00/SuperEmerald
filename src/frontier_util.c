@@ -2315,6 +2315,12 @@ static void ResetSketchedMoves(void)
 {
     u8 i, j, k;
 
+    if (SE_IsPwt())
+    {
+        SE_PwtResetSketchedMoves();
+        return;
+    }
+
     for (i = 0; i < MAX_FRONTIER_PARTY_SIZE; i++)
     {
         u16 monId = gSaveBlock2Ptr->frontier.selectedPartyMons[i] - 1;

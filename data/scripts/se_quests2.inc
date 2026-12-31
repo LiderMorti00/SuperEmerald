@@ -599,13 +599,14 @@ SE_Text_RocketOfficerDone:
 	.string "one, champion!$"
 
 SE_Text_ProtonIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Proton:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You again? We're only here\n"
-	.string "for a few SLOWPOKETAILS…\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Proton:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Johto's new Champion, eh?\p"
+	.string "We're only here for a few\n"
+	.string "SLOWPOKETAILS…\p"
 	.string "Team Rocket needs money to bring\n"
 	.string "back Giovanni. Get lost!$"
 
 SE_Text_ProtonDefeat:
-	.string "Still the same nasty brat…$"
+	.string "Another strong brat…$"
 
 SE_Text_ProtonAfter:
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Proton:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fine, fine… But Petrel's plan\n"

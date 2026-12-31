@@ -4,6 +4,7 @@
 #include "fieldmap.h"
 #include "metatile_behavior.h"
 #include "overworld.h"
+#include "pokemon.h"
 #include "random.h"
 #include "sinnoh_specials.h"
 #include "wild_encounter.h"
@@ -87,4 +88,55 @@ TEST("SE Sweet Scent: empty tall-grass encounters do not start a battle in Viole
 TEST("SE wild encounters: a missing habitat table cannot generate an opponent")
 {
     EXPECT(!TryGenerateWildMon(NULL, WILD_AREA_LAND, 0));
+}
+
+
+TEST("SE Infinite Repel: Ice Path obeys the lead level on all five floors")
+{
+    static const u16 maps[] = {
+        MAP_ICE_PATH_1F_HNS, MAP_ICE_PATH_B1F_HNS, MAP_ICE_PATH_B2F_HNS,
+        MAP_ICE_PATH_B3F_HNS, MAP_ICE_PATH_B4F_HNS,
+    };
+    VarSet(VAR_REPEL_STEP_COUNT, 0);
+    FlagSet(FLAG_SE_INFINITE_REPEL);
+
+    CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_MUDKIP, 60, 0, OTID_STRUCT_PLAYER_ID);
+    EXPECT(!IsWildLevelAllowedByRepel(59));
+    EXPECT(IsWildLevelAllowedByRepel(60));
+    EXPECT(IsWildLevelAllowedByRepel(61));
+
+    // The main entrance has Lv.57–58 encounters; the lower floors are Lv.63–65.
+    // Repel is infinite in duration, not a way to turn off all encounters.
+    for (u32 i = 0; i < ARRAY_COUNT(maps); i++)
+    {
+        SetMap(maps[i]);
+        u16 header = GetCurrentMapWildMonHeaderId();
+        EXPECT_NE(header, HEADER_NONE);
+        enum TimeOfDay time = GetTimeOfDayForEncounters(header, WILD_AREA_LAND);
+        const struct WildPokemonInfo *land = gWildMonHeaders[header].encounterTypes[time].landMonsInfo;
+        EXPECT(land != NULL);
+        SeedRng(12);
+        for (u32 j = 0; j < 32; j++)
+            EXPECT_EQ(TryGenerateWildMon(land, WILD_AREA_LAND, WILD_CHECK_REPEL), i != 0);
+    }
+
+    CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_MUDKIP, 66, 0, OTID_STRUCT_PLAYER_ID);
+    for (u32 i = 0; i < ARRAY_COUNT(maps); i++)
+    {
+        SetMap(maps[i]);
+        u16 header = GetCurrentMapWildMonHeaderId();
+        EXPECT_NE(header, HEADER_NONE);
+        enum TimeOfDay time = GetTimeOfDayForEncounters(header, WILD_AREA_LAND);
+        const struct WildPokemonInfo *land = gWildMonHeaders[header].encounterTypes[time].landMonsInfo;
+        EXPECT(land != NULL);
+        SeedRng(12);
+        for (u32 j = 0; j < 32; j++)
+            EXPECT(!TryGenerateWildMon(land, WILD_AREA_LAND, WILD_CHECK_REPEL));
+    }
+
+    FlagClear(FLAG_SE_INFINITE_REPEL);
+    EXPECT(IsWildLevelAllowedByRepel(1));
+    VarSet(VAR_REPEL_STEP_COUNT, 10);
+    EXPECT(!IsWildLevelAllowedByRepel(65));
+    EXPECT(IsWildLevelAllowedByRepel(66));
 }

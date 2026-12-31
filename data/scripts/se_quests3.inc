@@ -92,7 +92,7 @@ SE_EventScript_EeveeFanSkipGLACEON:
 	setflag FLAG_SE_EEVEE_FAN_SYLVEON
 	addvar VAR_0x8008, 1
 SE_EventScript_EeveeFanSkipSYLVEON:
-	goto_if_eq VAR_0x8008, 0, SE_EventScript_EeveeFanNothing
+	@ The final prize can be collected even on a later visit with no new evolution shown.
 	goto_if_unset FLAG_SE_EEVEE_FAN_VAPOREON, SE_EventScript_EeveeFanMore
 	goto_if_unset FLAG_SE_EEVEE_FAN_JOLTEON, SE_EventScript_EeveeFanMore
 	goto_if_unset FLAG_SE_EEVEE_FAN_FLAREON, SE_EventScript_EeveeFanMore
@@ -109,6 +109,7 @@ SE_EventScript_EeveeFanSkipSYLVEON:
 	release
 	end
 SE_EventScript_EeveeFanMore:
+	goto_if_eq VAR_0x8008, 0, SE_EventScript_EeveeFanNothing
 	msgbox SE_Text_EeveeFanMore, MSGBOX_DEFAULT
 	release
 	end

@@ -2,6 +2,12 @@
 #include "test/test.h"
 #include "battle_frontier.h"
 #include "event_data.h"
+#include "daycare.h"
+#include "load_save.h"
+#include "pokemon.h"
+#include "party_menu.h"
+#include "constants/battle_dome.h"
+#include "constants/moves.h"
 #include "se_pwt.h"
 #include "constants/battle_frontier.h"
 #include "constants/se_pwt.h"
@@ -10,6 +16,8 @@
 #include "constants/trainers.h"
 #include "frontier_util.h"
 #include "constants/frontier_util.h"
+
+void CallBattleDomeFunction(void);
 
 // Super Emerald: Galar, Paldea and Alola cups of the PWT and the bigger World Cup (AUDIT pass 40)
 static void EnterPwtCup(u32 cup)
@@ -194,4 +202,75 @@ TEST("SE PWT: resuming an old tournament preserves each rival's selected team sl
     EXPECT_EQ(frontier->domeMonIds[1][0], team[0]);
     EXPECT_EQ(frontier->domeMonIds[1][1], team[5]);
     EXPECT_EQ(frontier->domeMonIds[1][2], team[2]);
+}
+
+
+TEST("SE PWT: resetting moves preserves every original party slot, even with banned mons and Eggs")
+{
+    bool32 gaps = FALSE;
+    PARAMETRIZE { gaps = FALSE; }
+    PARAMETRIZE { gaps = TRUE; }
+    static const enum Species species[PARTY_SIZE] = {
+        SPECIES_BULBASAUR, SPECIES_CHARMANDER, SPECIES_SQUIRTLE,
+        SPECIES_PIKACHU, SPECIES_SMEARGLE, SPECIES_EEVEE,
+    };
+    struct Pokemon original[PARTY_SIZE];
+    EnterPwtCup(SE_PWT_CUP_WORLD);
+    gSEPwtPartyScaled = FALSE;
+    ZeroPlayerPartyMons();
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        CreateMon(&gParties[B_TRAINER_PLAYER][i], species[i], 20 + i, 100 + i, OTID_STRUCT_PLAYER_ID);
+        SetMonMoveSlot(&gParties[B_TRAINER_PLAYER][i], MOVE_SKETCH, 0);
+    }
+    if (gaps)
+    {
+        CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_MEWTWO, 70, 555, OTID_STRUCT_PLAYER_ID);
+        CreateEgg(&gParties[B_TRAINER_PLAYER][2], SPECIES_TORCHIC, TRUE);
+    }
+    CalculatePlayerPartyCount();
+    SavePlayerParty();
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+        original[i] = *GetSavedPlayerPartyMon(i);
+
+    u32 count = SE_PwtBuildPartyOrder();
+    EXPECT_EQ(count, gaps ? PARTY_SIZE - 2 : PARTY_SIZE);
+    // The vanilla Frontier save stores at most four indices, but the PWT can enter six.
+    for (u32 i = 0; i < MAX_FRONTIER_PARTY_SIZE; i++)
+        gSaveBlock2Ptr->frontier.selectedPartyMons[i] = gSelectedOrderFromParty[i];
+    SE_PwtReduceParty();
+    EXPECT_EQ(gPartiesCount[B_TRAINER_PLAYER], count);
+
+    // Exercise both dispatchers used by the real PWT scripts, before and after each round.
+    for (u32 phase = 0; phase < 2; phase++)
+    {
+        for (u32 i = 0; i < count; i++)
+            SetMonMoveSlot(&gParties[B_TRAINER_PLAYER][i], MOVE_PROTECT, 0);
+        if (phase == 0)
+        {
+            gSpecialVar_0x8004 = FRONTIER_UTIL_FUNC_RESET_SKETCH_MOVES;
+            CallFrontierUtilFunc();
+        }
+        else
+        {
+            SE_PwtRestoreHeldItems();
+            gSpecialVar_0x8004 = BATTLE_DOME_FUNC_RESET_SKETCH;
+            CallBattleDomeFunction();
+        }
+        for (u32 i = 0; i < count; i++)
+        {
+            EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MOVE1), MOVE_SKETCH);
+            EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_LEVEL), 50);
+        }
+        for (u32 slot = 0; slot < PARTY_SIZE; slot++)
+        {
+            struct Pokemon *saved = GetSavedPlayerPartyMon(slot);
+            EXPECT_EQ(GetMonData(saved, MON_DATA_PERSONALITY), GetMonData(&original[slot], MON_DATA_PERSONALITY));
+            EXPECT_EQ(GetMonData(saved, MON_DATA_SPECIES_OR_EGG), GetMonData(&original[slot], MON_DATA_SPECIES_OR_EGG));
+            EXPECT_EQ(GetMonData(saved, MON_DATA_EXP), GetMonData(&original[slot], MON_DATA_EXP));
+            EXPECT_EQ(GetMonData(saved, MON_DATA_LEVEL), GetMonData(&original[slot], MON_DATA_LEVEL));
+            EXPECT_EQ(GetMonData(saved, MON_DATA_MOVE1), GetMonData(&original[slot], MON_DATA_MOVE1));
+        }
+    }
+    LoadPlayerParty();
 }

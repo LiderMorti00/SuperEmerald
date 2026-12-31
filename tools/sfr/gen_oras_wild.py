@@ -185,7 +185,10 @@ def main():
                         lo, hi = levels(h['level'])
                         hidden.append({'min_level': curve(lo), 'max_level': curve(hi), 'species': s})
             if hidden:
-                enc['hidden_mons'] = {'encounter_rate': 0, 'mons': hidden[:3]}
+                # Detector habitat (0 land, 1 water). Route 130's land table is
+                # Mirage Island Wynaut; its ORAS hidden species are aquatic.
+                water_hidden = 'water_mons' in enc and ('land_mons' not in enc or enc['map'] == 'MAP_ROUTE130')
+                enc['hidden_mons'] = {'encounter_rate': int(water_hidden), 'mons': hidden[:3]}
                 stats['hidden'] += 1
         else:
             stats['curve'] += 1
