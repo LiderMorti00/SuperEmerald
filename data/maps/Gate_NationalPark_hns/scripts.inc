@@ -4,6 +4,8 @@ Gate_NationalPark_hns_MapScripts::
 Gate_NationalPark_EventScript_Attendant::
 	lockall
 	faceplayer
+	dotimebasedevents
+	goto_if_ne VAR_BUG_CONTEST_PENDING_PRIZE, ITEM_NONE, BugContest_EventScript_ClaimPrize
 	goto_if_set FLAG_DAILY_BUG_CONTEST_COMPLETED, Gate_NationalPark_EventScript_AttendantAlreadyPlayed
 	msgbox Route35NationalParkGate_Text_OfficerAskToParticipate, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, TRUE, Gate_NationalPark_EventScript_AttendantStart
@@ -138,6 +140,8 @@ Gate_NationalPark_Movement_Player_EnterParkBot:
 Gate_NationalPark_EventScript_BAttendant::
 	lockall
 	faceplayer
+	dotimebasedevents
+	goto_if_ne VAR_BUG_CONTEST_PENDING_PRIZE, ITEM_NONE, BugContest_EventScript_ClaimPrize
 	goto_if_set FLAG_DAILY_BUG_CONTEST_COMPLETED, Gate_NationalPark_EventScript_AttendantAlreadyPlayed
 	msgbox Route35NationalParkGate_Text_OfficerAskToParticipate, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, TRUE, Gate_NationalPark_EventScript_BAttendantStart
@@ -373,8 +377,8 @@ Route35NationalParkGate_Text_YoungsterWonders:
 	.string "going to be?$"
 
 Route35NationalParkGate_Text_ContestExplanation:
-	.string "The Bug-Catching Contest is held on\n"
-	.string "Tuesday, Thursday and Saturday.\p"
+	.string "The Bug-Catching Contest is held\n"
+	.string "once a day.\p"
 	.string "Not only do you earn a prize just\n"
 	.string "for participating,\p"
 	.string "you also get to keep the bug Pokémon\n"

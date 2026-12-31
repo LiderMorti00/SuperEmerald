@@ -53,7 +53,7 @@ TEST("SE move lists: egg moves come from the first stage and are for reference")
     EXPECT_EQ(StatusOf(&mon.box, MOVE_RELEARNER_EGG_MOVES, MOVE_WISH), SE_ENTRY_EGG);
 }
 
-TEST("SE move lists: a tutor is locked until met, then once-only lessons get used up")
+TEST("SE move lists: a free Hoenn tutor is locked until met, then remains reusable")
 {
     struct Pokemon mon;
     CreateMon(&mon, SPECIES_PIKACHU, 50, 0, OTID_STRUCT_PRESET(0));
@@ -62,8 +62,8 @@ TEST("SE move lists: a tutor is locked until met, then once-only lessons get use
     EXPECT_EQ(StatusOf(&mon.box, MOVE_RELEARNER_TUTOR_MOVES, MOVE_ROLLOUT), SE_ENTRY_LOCKED);
     VarSet(VAR_SE_TUTORS_MET_LO, 1 << 1); // Mauville
     EXPECT_EQ(StatusOf(&mon.box, MOVE_RELEARNER_TUTOR_MOVES, MOVE_ROLLOUT), SE_ENTRY_OK);
-    FlagSet(FLAG_MOVE_TUTOR_TAUGHT_ROLLOUT);
-    EXPECT_EQ(StatusOf(&mon.box, MOVE_RELEARNER_TUTOR_MOVES, MOVE_ROLLOUT), SE_ENTRY_USED);
+    FlagSet(FLAG_MOVE_TUTOR_TAUGHT_ROLLOUT); // a legacy save may have this old once-only flag
+    EXPECT_EQ(StatusOf(&mon.box, MOVE_RELEARNER_TUTOR_MOVES, MOVE_ROLLOUT), SE_ENTRY_OK);
 }
 
 TEST("SE move lists: shard and BP tutors need the price in hand")

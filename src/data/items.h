@@ -3510,9 +3510,9 @@ const struct ItemInfo gItemsInfo[] =
             "dry slower, but\n"
             "slows Berry growth."),
         #else
-            "Slows Berry growth,\n"
-            "giving more time\n"
-            "to water each stage."),
+            "Slows growth.\n"
+            "More time to water\n"
+            "at each stage."),
         #endif
     #else
         .description = COMPOUND_STRING(

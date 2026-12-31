@@ -425,6 +425,8 @@
 #define SE_MAPVIEW_VERSION            8      // redraw the repaired Blackthorn, Route 45 and Lake of Rage cliffs
 #define VAR_BUG_CONTEST_SPORT_BALLS   0x5037 // Sport Balls owned before the loan, plus one (0 = unknown)
 #define VAR_BUG_CONTEST_GATE          0x5038 // 0 legacy/none, 1 south entrance, 2 side entrance
+#define VAR_BUG_CONTEST_PENDING_PRIZE 0x5039 // Contest prize owed if the Bag was full (0 none)
+#define VAR_BUG_CONTEST_SELECTED_MON  0x503A // Chosen caught Pokémon slot, survives transition to judging
 
 #define VAR_SE_SINNOH_STATE_VERSION   0x5040 // Super Emerald: bump SE_SINNOH_STATE_VERSION when the Sinnoh state changes
 #define SE_SINNOH_STATE_VERSION       5

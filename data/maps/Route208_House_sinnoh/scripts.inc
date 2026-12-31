@@ -7,10 +7,10 @@ Route208_House_EventScript_PtNpc2::
 	end
 
 Route208_House_Text_PtNpc2::
-	.string "Did you know? Soft soil turns dark\n"
-	.string "when it has plenty of water.\p"
-	.string "That's how you know your Berries\n"
-	.string "are growing happily!$"
+	.string "Did you know? Water your Berries\n"
+	.string "at each stage of their growth.\p"
+	.string "You'll harvest more Berries if\n"
+	.string "you take good care of them!$"
 
 Route208_House_EventScript_SNMulch::
 	lock
@@ -42,11 +42,11 @@ Route208_House_EventScript_BerryMaster::
 	lock
 	faceplayer
 	dotimebasedevents
-	goto_if_set FLAG_DAILY_BERRY_MASTER_RECEIVED_BERRY, Route123_BerryMastersHouse_EventScript_ReceivedBerryToday
+	goto_if_set FLAG_DAILY_SE_SINNOH_BERRY_MASTER, Route123_BerryMastersHouse_EventScript_ReceivedBerryToday
 	msgbox Route123_BerryMastersHouse_Text_YoureDeservingOfBerry, MSGBOX_DEFAULT
 	giverandomberry BERRY_ID_POMEG, BERRY_ID_NOMEL
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_DAILY_BERRY_MASTER_RECEIVED_BERRY
+	setflag FLAG_DAILY_SE_SINNOH_BERRY_MASTER
 	msgbox Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother, MSGBOX_DEFAULT
 	giverandomberry BERRY_ID_POMEG, BERRY_ID_NOMEL
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull

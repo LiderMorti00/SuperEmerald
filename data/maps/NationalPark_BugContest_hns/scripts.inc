@@ -76,7 +76,9 @@ NationalPark_BugContest_EventScript_Trash::
 
 NationalPark_BugContest_EventScript_JudgeScene::
 	special ShowBugContestChosenMon
+	goto_if_eq VAR_RESULT, 0, NationalPark_BugContest_EventScript_JudgeOtherPositions
 	setobjectxyperm VAR_RESULT, 20, 29
+NationalPark_BugContest_EventScript_JudgeOtherPositions::
 	setobjectxyperm LOCALID_BUGCONTEST_BUG1, 24, 29
 	setobjectxyperm LOCALID_BUGCONTEST_BUG2, 22, 29
 	setobjectxyperm LOCALID_BUGCONTEST_BUG3, 18, 29

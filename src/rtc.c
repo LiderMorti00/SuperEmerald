@@ -78,6 +78,12 @@ u16 ConvertDateToDayCount(u8 year, u8 month, u8 day)
     s32 i;
     u16 dayCount = 0;
 
+    // A corrupt RTC sample must not index beyond the month table.
+    // The Gen 3 calendar is one-based (1 January 2000 is day 1).
+    if (year > 99 || month < MONTH_JAN || month > MONTH_DEC
+     || day == 0 || day > sNumDaysInMonths[month - 1] + (month == MONTH_FEB && IsLeapYear(year)))
+        return 1;
+
     for (i = year - 1; i >= 0; i--)
     {
         dayCount += 365;
@@ -197,33 +203,25 @@ u16 RtcCheckInfo(struct SiiRtcInfo *rtc)
 
     value = ConvertBcdToBinary(rtc->day);
 
-    if (value == 0xFF)
+    if (value == 0 || value == 0xFF)
         errorFlags |= RTC_ERR_INVALID_DAY;
-
-    if (month == MONTH_FEB)
-    {
-        if (value > IsLeapYear(year) + sNumDaysInMonths[month - 1])
-            errorFlags |= RTC_ERR_INVALID_DAY;
-    }
-    else
-    {
-        if (value > sNumDaysInMonths[month - 1])
-            errorFlags |= RTC_ERR_INVALID_DAY;
-    }
+    else if (month >= MONTH_JAN && month <= MONTH_DEC
+          && value > sNumDaysInMonths[month - 1] + (month == MONTH_FEB && IsLeapYear(year)))
+        errorFlags |= RTC_ERR_INVALID_DAY;
 
     value = ConvertBcdToBinary(rtc->hour);
 
-    if (value > HOURS_PER_DAY)
+    if (value >= HOURS_PER_DAY)
         errorFlags |= RTC_ERR_INVALID_HOUR;
 
     value = ConvertBcdToBinary(rtc->minute);
 
-    if (value > MINUTES_PER_HOUR)
+    if (value >= MINUTES_PER_HOUR)
         errorFlags |= RTC_ERR_INVALID_MINUTE;
 
     value = ConvertBcdToBinary(rtc->second);
 
-    if (value > SECONDS_PER_MINUTE)
+    if (value >= SECONDS_PER_MINUTE)
         errorFlags |= RTC_ERR_INVALID_SECOND;
 
     return errorFlags;

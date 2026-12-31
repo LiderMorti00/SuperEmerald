@@ -227,9 +227,8 @@ Route208_EventScript_PtSign4::
 	end
 
 Route208_Text_PtSign4::
-	.string "TRAINER Tips After a Berry is planted,\n"
-	.string "watch the color of the soil.\p"
-	.string "If the soil is dark, it means it has\n"
-	.string "plenty of moisture.\p"
-	.string "If the soil is lighter in color, water it\n"
-	.string "with your Sprayduck.$"
+	.string "TRAINER TIPS\p"
+	.string "After planting a Berry, water it\n"
+	.string "with your Wailmer Pail.\p"
+	.string "Water it during each growth stage\n"
+	.string "for a bigger harvest.$"

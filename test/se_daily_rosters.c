@@ -58,21 +58,26 @@ TEST("SE Hotel: loading the saved floor refreshes the guests and their graphics"
     EXPECT(FlagGet(FLAG_DAILY_SE_HOTEL_GUEST_0));
 }
 
-TEST("SE Saffron Dojo: loading the saved dojo refreshes the leaders and their graphics")
+TEST("SE Saffron Dojo: the restored FRLG trainers and prizes are static")
 {
-    SetMapWithSavedGuest(MAP_SAFFRON_CITY_DOJO);
-    VarSet(VAR_TEMP_4, 0xFFFF);
-    FlagClear(FLAG_SE_KANTO_CHAMPION);
-    RunOnLoadMapScript();
-    EXPECT(FlagGet(FLAG_TEMP_11));
+    const struct MapHeader *header = Overworld_GetMapHeaderByGroupAndId(MAP_GROUP(MAP_SAFFRON_CITY_DOJO), MAP_NUM(MAP_SAFFRON_CITY_DOJO));
+    u32 trainers = 0, gifts = 0;
 
-    FlagSet(FLAG_SE_KANTO_CHAMPION);
-    RunOnLoadMapScript();
-    EXPECT(!FlagGet(FLAG_TEMP_11));
-    EXPECT_EQ(VarGet(VAR_TEMP_8), 10);
-    EXPECT(VarGet(VAR_TEMP_4) < 16);
-    EXPECT_EQ(gObjectEvents[0].graphicsId, VarGet(VAR_OBJ_GFX_ID_0));
-    EXPECT(gObjectEvents[0].graphicsId != OBJ_EVENT_GFX_POKE_BALL);
+    for (u32 i = 0; i < header->events->objectEventCount; i++)
+    {
+        const struct ObjectEventTemplate *obj = &header->events->objectEvents[i];
+        EXPECT_NE(obj->graphicsId, OBJ_EVENT_GFX_VAR_0);
+        if (obj->graphicsId == OBJ_EVENT_GFX_BLACK_BELT_FRLG)
+        {
+            EXPECT_EQ(obj->flagId, 0);
+            trainers++;
+        }
+        else if (obj->graphicsId == OBJ_EVENT_GFX_ITEM_BALL)
+            gifts++;
+    }
+
+    EXPECT_EQ(trainers, 5);
+    EXPECT_EQ(gifts, 2);
 }
 
 TEST("SE Valor restaurant: loading the map assigns the day's diners to tables")
@@ -152,4 +157,22 @@ TEST("SE honey trees: two trees and the pending tree from an older save stay ind
     SinnohHoneyState();
     EXPECT_EQ(gSpecialVar_Result, 2);
     EXPECT_EQ(VarGet(VAR_SN_HONEY_TREE), 0);
+}
+
+TEST("SE berry masters: Hoenn and Sinnoh have independent daily gifts")
+{
+    FlagClear(FLAG_DAILY_BERRY_MASTER_RECEIVED_BERRY);
+    FlagClear(FLAG_DAILY_SE_SINNOH_BERRY_MASTER);
+
+    FlagSet(FLAG_DAILY_BERRY_MASTER_RECEIVED_BERRY);
+    EXPECT(!FlagGet(FLAG_DAILY_SE_SINNOH_BERRY_MASTER));
+
+    FlagSet(FLAG_DAILY_SE_SINNOH_BERRY_MASTER);
+    FlagClear(FLAG_DAILY_BERRY_MASTER_RECEIVED_BERRY);
+    EXPECT(FlagGet(FLAG_DAILY_SE_SINNOH_BERRY_MASTER));
+
+    FlagSet(FLAG_DAILY_BERRY_MASTER_RECEIVED_BERRY);
+    DoDailyEvents(1);
+    EXPECT(!FlagGet(FLAG_DAILY_BERRY_MASTER_RECEIVED_BERRY));
+    EXPECT(!FlagGet(FLAG_DAILY_SE_SINNOH_BERRY_MASTER));
 }

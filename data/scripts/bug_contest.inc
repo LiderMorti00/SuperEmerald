@@ -25,7 +25,7 @@ BugContest_EventScript_TimesUp::
 	BugContest_EventScript_TimesUp2::
 	special ChoosePartyMon
 	goto_if_ge VAR_0x8004, PARTY_SIZE, BugContest_EventScript_ConfirmNoSubmission
-	copyvar VAR_0x800A, VAR_0x8004
+	copyvar VAR_BUG_CONTEST_SELECTED_MON, VAR_0x8004
 	goto_if_eq VAR_0x8004, 0, BugContest_EventScript_WrongChoiceMon
 	fadescreen FADE_TO_BLACK
 	warp MAP_NATIONAL_PARK_BUG_CONTEST_HNS, 5
@@ -54,19 +54,48 @@ BugContestEventScript_Judging::
 	msgbox BugContest_Text_Judging1, MSGBOX_DEFAULT
 	closemessage
 	special JudgeBugContestMon
+	goto_if_eq VAR_RESULT, 0, BugContest_EventScript_Didntcatch
+	copyvar VAR_BUG_CONTEST_PENDING_PRIZE, VAR_0x8005
 	call_if_eq VAR_RESULT, 1, BugContest_EventScript_First
 	call_if_eq VAR_RESULT, 2, BugContest_EventScript_Second
 	call_if_eq VAR_RESULT, 3, BugContest_EventScript_Third
 	special TransferBugContestMon
 	call BugContest_EventScript_ShowTransferResult
 	delay 20
-	giveitem VAR_0x8005
+	call BugContest_EventScript_TryGivePrize
 	playse SE_SUCCESS
 	waitse
 	msgbox BugContest_Text_TakePartInFuture, MSGBOX_DEFAULT
 	closemessage
 	goto BugContest_EventScript_End
 	end
+
+@ Keep the earned prize until it is actually delivered. Both entrances can
+@ redeem it on a later visit, before allowing another contest to start.
+BugContest_EventScript_TryGivePrize::
+	giveitem VAR_BUG_CONTEST_PENDING_PRIZE
+	goto_if_eq VAR_RESULT, FALSE, BugContest_EventScript_PrizePending
+	setvar VAR_BUG_CONTEST_PENDING_PRIZE, ITEM_NONE
+	return
+
+BugContest_EventScript_PrizePending::
+	msgbox BugContest_Text_PrizePending, MSGBOX_DEFAULT
+	return
+
+BugContest_EventScript_ClaimPrize::
+	msgbox BugContest_Text_ClaimPrize, MSGBOX_DEFAULT
+	call BugContest_EventScript_TryGivePrize
+	releaseall
+	end
+
+BugContest_Text_PrizePending:
+	.string "Your Bag is full, so I'll hold on\n"
+	.string "to your prize. Speak to a contest\l"
+	.string "attendant when you have room.$"
+
+BugContest_Text_ClaimPrize:
+	.string "I kept your prize from the last\n"
+	.string "contest. Here you go!$"
 
 BugContest_EventScript_ShowTransferResult::
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, BugContest_EventScript_TransferToParty

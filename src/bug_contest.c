@@ -41,6 +41,7 @@ void EnterBugContestMode(void)
 
     VarSet(VAR_BUG_CONTEST_SPORT_BALLS, count >= BUG_CONTEST_SPORT_BALLS
         ? count - BUG_CONTEST_SPORT_BALLS + 1 : 0);
+    VarSet(VAR_BUG_CONTEST_SELECTED_MON, 0);
     FlagSet(FLAG_SYS_BUG_CONTEST_MODE);
     sBugContestStartTime = gMain.vblankCounter1;
     sBugContestTimerActive = TRUE;
@@ -49,6 +50,7 @@ void EnterBugContestMode(void)
 void ExitBugContestMode(void)
 {
     FlagClear(FLAG_SYS_BUG_CONTEST_MODE);
+    VarSet(VAR_BUG_CONTEST_SELECTED_MON, 0);
     sBugContestTimerActive = FALSE;
 }
 
@@ -102,11 +104,26 @@ void SE_BugContestCleanupOnLeave(void)
     VarSet(VAR_BUG_CONTEST_GATE, 0);
 }
 
+// Special variables can be reused by field scripts during the judging warp.
+static struct Pokemon *GetBugContestChosenMon(void)
+{
+    u16 slot = VarGet(VAR_BUG_CONTEST_SELECTED_MON);
+    if (slot == 0 || slot >= PARTY_SIZE)
+        return NULL;
+    if (GetMonData(&gParties[B_TRAINER_PLAYER][slot], MON_DATA_SPECIES) == SPECIES_NONE)
+        return NULL;
+    return &gParties[B_TRAINER_PLAYER][slot];
+}
+
 bool8 TransferBugContestMon(void)
 {
-    u8 monIndex = VarGet(VAR_0x8004);
-    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][monIndex];
+    struct Pokemon *mon = GetBugContestChosenMon();
 
+    if (mon == NULL)
+    {
+        gSpecialVar_Result = MON_CANT_GIVE;
+        return FALSE;
+    }
     if (CopyMonToPC(mon) == MON_GIVEN_TO_PC)
     {
         ZeroMonData(mon);
@@ -131,7 +148,13 @@ bool8 TransferBugContestMon(void)
 // contestants' rolls. VAR_RESULT = place (1-3), VAR_0x8005 = prize.
 bool8 JudgeBugContestMon(void)
 {
-    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][VarGet(VAR_0x8004)];
+    struct Pokemon *mon = GetBugContestChosenMon();
+    if (mon == NULL)
+    {
+        gSpecialVar_Result = 0;
+        VarSet(VAR_0x8005, ITEM_NONE);
+        return FALSE;
+    }
     u32 species = GetMonData(mon, MON_DATA_SPECIES);
     u32 score = GetMonData(mon, MON_DATA_LEVEL);
     u32 ivs = GetMonData(mon, MON_DATA_HP_IV) + GetMonData(mon, MON_DATA_ATK_IV) + GetMonData(mon, MON_DATA_DEF_IV)
@@ -205,7 +228,13 @@ bool8 RemoveSportBalls(void)
 
 bool8 ShowBugContestChosenMon(void)
 {
-    u16 species = GetMonData(&gParties[B_TRAINER_PLAYER][VarGet(VAR_0x8004)], MON_DATA_SPECIES);
+    struct Pokemon *mon = GetBugContestChosenMon();
+    if (mon == NULL)
+    {
+        gSpecialVar_Result = 0;
+        return FALSE;
+    }
+    u16 species = GetMonData(mon, MON_DATA_SPECIES);
 
     StringCopy(gStringVar1, GetSpeciesName(species));
     switch (species)

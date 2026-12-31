@@ -50,7 +50,7 @@ UnionCave_B2F_EventScript_CooltrainerfEmma::
 	end
 
 UnionCave_B2F_Text_CooltrainerfEmmaAfter::
-	.string "Just once a week, a Pokémon comes to\n"
+	.string "A rare Pokémon comes to\n"
 	.string "the water's edge.\p"
 	.string "I wanted to see that Pokémon…$"
 

@@ -283,7 +283,7 @@ Route32_Text_BirdKeeperPeter_Seen::
 	.string "bird Pokémon!$"
 
 Route32_Text_MeetFrieda::
-    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Frieda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yahoo! Friday at last!\p"
+    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Frieda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Friday is my favorite day!\p"
     .string "After a long week, I like to come\n"
     .string "down here and watch the anglers.$"
 

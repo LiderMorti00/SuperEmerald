@@ -46,10 +46,10 @@ FloaromaTown_FlowerShop_EventScript_SNSprayduck::
 
 FloaromaTown_FlowerShop_Text_SNSpray1::
 	.string "Trainer, please water Berries using\n"
-	.string "this Sprayduck watering can.$"
+	.string "this Wailmer Pail.$"
 
 FloaromaTown_FlowerShop_Text_SNSpray2::
-	.string "Use that Sprayduck to water the soil\n"
+	.string "Use the Wailmer Pail to water soil\n"
 	.string "where you've planted Berries.\p"
 	.string "You should also water Berry plants\n"
 	.string "while they are growing.$"
