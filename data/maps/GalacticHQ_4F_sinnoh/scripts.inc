@@ -121,7 +121,7 @@ GalacticHQ_4F_EventScript_PtSign1::
 
 GalacticHQ_4F_Text_PtSign1::
 	.string "Team Galactic Warp Panels!\p"
-	.string "The green warp panel returns you to\n"
+	.string "The warp panel in this room leads to\n"
 	.string "the ground floor.\p"
 	.string "Onward to a new universe! -Team\n"
 	.string "Galactic$"

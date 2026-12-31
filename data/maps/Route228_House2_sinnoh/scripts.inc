@@ -57,6 +57,7 @@ Route228_House2_Text_PtNpc1_0::
 
 Route228_House2_EventScript_PtSign1::
 	msgbox Route228_House2_Text_PtSign1, MSGBOX_SIGN
+	msgbox Route228_House2_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route228_House2_Text_PtSign1::
@@ -77,6 +78,7 @@ Route228_House2_Text_PtSign2::
 
 Route228_House2_EventScript_PtSign3::
 	msgbox Route228_House2_Text_PtSign3, MSGBOX_SIGN
+	msgbox Route228_House2_Text_PtSign4, MSGBOX_SIGN
 	end
 
 Route228_House2_Text_PtSign3::

@@ -42,9 +42,9 @@ VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc4::
 	end
 
 VeilstoneCity_DepartmentStore_1F_Text_PtNpc4::
-	.string "Look at this Seal!\p"
-	.string "It will give your Pokémon a different\n"
-	.string "look when it comes out of its BALL.$"
+	.string "Look at all these Poké Balls!\p"
+	.string "I like choosing the right Ball\n"
+	.string "for each Pokémon.$"
 
 VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc5::
 	lock
@@ -74,9 +74,9 @@ VeilstoneCity_DepartmentStore_1F_EventScript_PtSign2::
 	end
 
 VeilstoneCity_DepartmentStore_1F_Text_PtSign2::
-	.string "B1F: Food & Produce\p"
 	.string "1F: TRAINERS' Zone\p"
 	.string "2F: Battle Collection\p"
 	.string "3F: TM Corner\p"
 	.string "4F: Poké Dolls & Goods\p"
-	.string "5F: Rooftop Plaza$"
+	.string "5F: Rest Area\p"
+	.string "ROOFTOP: Vending Machines$"

@@ -191,14 +191,6 @@
   ],
   "bg_events": [
     {
-      "type": "sign",
-      "x": 41,
-      "y": 4,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "GalacticHQ_2F_EventScript_PtSign1"
-    },
-    {
       "type": "hidden_item",
       "x": 44,
       "y": 5,
@@ -219,15 +211,15 @@
       "x": 43,
       "y": 2,
       "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "GalacticHQ_2F_EventScript_PtSign2"
     },
     {
       "type": "sign",
-      "x": 32,
+      "x": 31,
       "y": 18,
       "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "GalacticHQ_2F_EventScript_PtSign3"
     },
     {
@@ -235,56 +227,8 @@
       "x": 10,
       "y": 19,
       "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "GalacticHQ_2F_EventScript_PtSign4"
-    },
-    {
-      "type": "sign",
-      "x": 40,
-      "y": 14,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "GalacticHQ_2F_EventScript_PtSign5"
-    },
-    {
-      "type": "sign",
-      "x": 42,
-      "y": 12,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "GalacticHQ_2F_EventScript_PtSign6"
-    },
-    {
-      "type": "sign",
-      "x": 43,
-      "y": 12,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "GalacticHQ_2F_EventScript_PtSign7"
-    },
-    {
-      "type": "sign",
-      "x": 41,
-      "y": 5,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "GalacticHQ_2F_EventScript_PtSign8"
-    },
-    {
-      "type": "sign",
-      "x": 45,
-      "y": 5,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "GalacticHQ_2F_EventScript_PtSign9"
-    },
-    {
-      "type": "sign",
-      "x": 45,
-      "y": 4,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "GalacticHQ_2F_EventScript_PtSign10"
     }
   ]
 }
