@@ -3563,9 +3563,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-            "Ups the times new\n"
-            "plants grow where\n"
-            "mature ones withered."),
+            "Plants regrow\n"
+            "more often after\n"
+            "they wither."),
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
@@ -3589,9 +3589,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-            "A fertilizer for\n"
-            "growing Berries that\n"
-            "increases the harvest."),
+            "Increases the\n"
+            "Berry harvest."),
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
@@ -3615,9 +3614,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-            "A fertilizer for\n"
-            "growing Berries that\n"
-            "causes mutations."),
+            "Causes mutations\n"
+            "in growing Berries."),
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
@@ -3641,9 +3639,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-            "Increases the Berry\n"
-            "harvest that can be\n"
-            "grown by watering."),
+            "Boosts Berry\n"
+            "yield gained by\n"
+            "watering."),
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
@@ -3667,9 +3665,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-            "A fertilizer with the\n"
-            "effects of Rich, Boost,\n"
-            "and Surprise Mulch."),
+            "Combines Rich,\n"
+            "Boost and\n"
+            "Surprise Mulch."),
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
