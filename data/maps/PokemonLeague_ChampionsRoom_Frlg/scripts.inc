@@ -235,7 +235,7 @@ PokemonLeague_ChampionsRoom_Text_RematchIntro::
 	.string "My dragons have grown stronger\n"
 	.string "while you were away.\p"
 	.string "Come! Show me the power of a\n"
-	.string "trainer who has seen three regions!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "trainer with eight Kanto Badges!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_ChampionsRoom_EventScript_RematchIntroFour::
 	msgbox PokemonLeague_ChampionsRoom_Text_RematchIntroFour

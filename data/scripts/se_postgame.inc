@@ -239,11 +239,12 @@ SFR_Text_KantoRematchAfter:
 	.string "Come challenge me again anytime.$"
 
 @ ---------------------------------------------------------------------------
-@ Prof. Oak after the Kanto League rematch: a Sinnoh starter, then the Shiny Charm
+@ Prof. Oak after the Kanto League rematch: an Unova starter, then the Shiny Charm
 @ ---------------------------------------------------------------------------
-@ Oak: Sinnoh starter and Shiny Charm
+@ Oak: Unova starter and Shiny Charm
 SFR_EventScript_OakAfterHoenn::
-	goto_if_unset FLAG_SFR_RECEIVED_SINNOH_STARTER, SFR_EventScript_OakSinnohStarter
+	@ The legacy gift flag stays the same: do not reopen an old save's redeemed reward.
+	goto_if_unset FLAG_SFR_RECEIVED_SINNOH_STARTER, SFR_EventScript_OakUnovaStarter
 	goto_if_set FLAG_SFR_RECEIVED_SHINY_CHARM, SFR_EventScript_OakAfterHoennDone
 	call_if_unset FLAG_SE_SINNOH_LEAGUE_CLEARED, SFR_EventScript_OakShinyCharmThree
 	call_if_set FLAG_SE_SINNOH_LEAGUE_CLEARED, SFR_EventScript_OakShinyCharmFour
@@ -262,94 +263,94 @@ SFR_EventScript_OakShinyCharmFour::
 	msgbox SFR_Text_OakShinyCharmFour, MSGBOX_DEFAULT
 	return
 
-SFR_EventScript_OakSinnohStarter::
-	call_if_unset FLAG_SE_SINNOH_LEAGUE_CLEARED, SFR_EventScript_OakSinnohIntroThree
-	call_if_set FLAG_SE_SINNOH_LEAGUE_CLEARED, SFR_EventScript_OakSinnohIntroFour
-	goto SFR_EventScript_OakSinnohStarterChoose
-SFR_EventScript_OakSinnohIntroThree::
-	msgbox SFR_Text_OakSinnohStarterIntro, MSGBOX_DEFAULT
+SFR_EventScript_OakUnovaStarter::
+	call_if_unset FLAG_SE_SINNOH_LEAGUE_CLEARED, SFR_EventScript_OakUnovaIntroThree
+	call_if_set FLAG_SE_SINNOH_LEAGUE_CLEARED, SFR_EventScript_OakUnovaIntroFour
+	goto SFR_EventScript_OakUnovaStarterChoose
+SFR_EventScript_OakUnovaIntroThree::
+	msgbox SFR_Text_OakUnovaStarterIntro, MSGBOX_DEFAULT
 	return
-SFR_EventScript_OakSinnohIntroFour::
-	msgbox SFR_Text_OakSinnohStarterIntroFour, MSGBOX_DEFAULT
+SFR_EventScript_OakUnovaIntroFour::
+	msgbox SFR_Text_OakUnovaStarterIntroFour, MSGBOX_DEFAULT
 	return
-SFR_EventScript_OakSinnohStarterChoose::
-	message SFR_Text_OakWhichSinnohStarter
+SFR_EventScript_OakUnovaStarterChoose::
+	message SFR_Text_OakWhichUnovaStarter
 	waitmessage
-	dynmultipush SFR_Text_Turtwig, 0
-	dynmultipush SFR_Text_Chimchar, 1
-	dynmultipush SFR_Text_Piplup, 2
+	dynmultipush SFR_Text_Snivy, 0
+	dynmultipush SFR_Text_Tepig, 1
+	dynmultipush SFR_Text_Oshawott, 2
 	dynmultistack 20, 4, TRUE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	switch VAR_RESULT
-	case 0, SFR_EventScript_OakTurtwig
-	case 1, SFR_EventScript_OakChimchar
-	setvar VAR_0x8004, SPECIES_PIPLUP
-	goto SFR_EventScript_OakConfirmSinnohStarter
+	case 0, SFR_EventScript_OakSnivy
+	case 1, SFR_EventScript_OakTepig
+	setvar VAR_0x8004, SPECIES_OSHAWOTT
+	goto SFR_EventScript_OakConfirmUnovaStarter
 	end
 
-SFR_EventScript_OakTurtwig::
-	setvar VAR_0x8004, SPECIES_TURTWIG
-	goto SFR_EventScript_OakConfirmSinnohStarter
+SFR_EventScript_OakSnivy::
+	setvar VAR_0x8004, SPECIES_SNIVY
+	goto SFR_EventScript_OakConfirmUnovaStarter
 	end
 
-SFR_EventScript_OakChimchar::
-	setvar VAR_0x8004, SPECIES_CHIMCHAR
-	goto SFR_EventScript_OakConfirmSinnohStarter
+SFR_EventScript_OakTepig::
+	setvar VAR_0x8004, SPECIES_TEPIG
+	goto SFR_EventScript_OakConfirmUnovaStarter
 	end
 
-SFR_EventScript_OakConfirmSinnohStarter::
+SFR_EventScript_OakConfirmUnovaStarter::
 	bufferspeciesname STR_VAR_1, VAR_0x8004
 	showmonpic VAR_0x8004, 10, 3
 	msgbox SFR_Text_OakSoYouWant, MSGBOX_YESNO
 	hidemonpic
-	goto_if_eq VAR_RESULT, NO, SFR_EventScript_OakSinnohStarterChoose
+	goto_if_eq VAR_RESULT, NO, SFR_EventScript_OakUnovaStarterChoose
 	givemon VAR_0x8004, 45, ITEM_EVERSTONE
-	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, SFR_EventScript_OakSinnohStarterParty
-	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, SFR_EventScript_OakSinnohStarterPC
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, SFR_EventScript_OakUnovaStarterParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, SFR_EventScript_OakUnovaStarterPC
 	msgbox gText_NoMoreRoomForPokemon, MSGBOX_DEFAULT
 	release
 	end
 
-SFR_EventScript_OakSinnohStarterParty::
-	call SFR_EventScript_OakReceivedSinnohStarter
+SFR_EventScript_OakUnovaStarterParty::
+	call SFR_EventScript_OakReceivedUnovaStarter
 	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, SFR_EventScript_OakSinnohStarterEnd
+	goto_if_eq VAR_RESULT, NO, SFR_EventScript_OakUnovaStarterEnd
 	call Common_EventScript_GetGiftMonPartySlot
 	call Common_EventScript_NameReceivedPartyMon
-	goto SFR_EventScript_OakSinnohStarterEnd
+	goto SFR_EventScript_OakUnovaStarterEnd
 	end
 
-SFR_EventScript_OakSinnohStarterPC::
-	call SFR_EventScript_OakReceivedSinnohStarter
+SFR_EventScript_OakUnovaStarterPC::
+	call SFR_EventScript_OakReceivedUnovaStarter
 	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, SFR_EventScript_OakSinnohStarterSent
+	goto_if_eq VAR_RESULT, NO, SFR_EventScript_OakUnovaStarterSent
 	call Common_EventScript_NameReceivedBoxMon
-SFR_EventScript_OakSinnohStarterSent::
+SFR_EventScript_OakUnovaStarterSent::
 	call Common_EventScript_TransferredToPC
-	goto SFR_EventScript_OakSinnohStarterEnd
+	goto SFR_EventScript_OakUnovaStarterEnd
 	end
 
-SFR_EventScript_OakReceivedSinnohStarter::
+SFR_EventScript_OakReceivedUnovaStarter::
 	setflag FLAG_SFR_RECEIVED_SINNOH_STARTER
 	playfanfare MUS_OBTAIN_ITEM
-	message SFR_Text_ReceivedSinnohStarter
+	message SFR_Text_ReceivedUnovaStarter
 	waitmessage
 	waitfanfare
 	return
 
-SFR_EventScript_OakSinnohStarterEnd::
-	msgbox SFR_Text_OakAfterSinnohStarter, MSGBOX_DEFAULT
+SFR_EventScript_OakUnovaStarterEnd::
+	msgbox SFR_Text_OakAfterUnovaStarter, MSGBOX_DEFAULT
 	call SFR_EventScript_OakAfterHoenn
 	release
 	end
 
-SFR_Text_Turtwig:
-	.string "Turtwig$"
-SFR_Text_Chimchar:
-	.string "Chimchar$"
-SFR_Text_Piplup:
-	.string "Piplup$"
+SFR_Text_Snivy:
+	.string "Snivy$"
+SFR_Text_Tepig:
+	.string "Tepig$"
+SFR_Text_Oshawott:
+	.string "Oshawott$"
 
-SFR_Text_OakSinnohStarterIntro:
+SFR_Text_OakUnovaStarterIntro:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You earned all\n"
 	.string "sixteen badges of Johto and Kanto\l"
 	.string "and beat the LEAGUE again!\p"
@@ -357,34 +358,34 @@ SFR_Text_OakSinnohStarterIntro:
 	.string "Hoenn. Three regions conquered!\l"
 	.string "Remarkable!\p"
 	.string "To celebrate, I have a gift for you.\p"
-	.string "A friend of mine, Prof. Rowan, sent\n"
-	.string "me three Pokémon from Sinnoh.\p"
+	.string "A friend of mine, Prof. Juniper,\n"
+	.string "sent me three Pokémon from Unova.\p"
 	.string "Like the others, they hold an\n"
 	.string "EVERSTONE.$"
 
-SFR_Text_OakSinnohStarterIntroFour:
+SFR_Text_OakUnovaStarterIntroFour:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You earned all\n"
 	.string "sixteen badges of Johto and Kanto\l"
 	.string "and beat the LEAGUE again!\p"
 	.string "Hoenn, Johto, Kanto and Sinnoh…\n"
 	.string "Four regions conquered! Remarkable!\p"
 	.string "To celebrate, I have a gift for you.\p"
-	.string "Prof. Rowan, whom you've met in\n"
-	.string "Sinnoh, sent me three Pokémon.\p"
+	.string "Prof. Juniper sent me three Pokémon\n"
+	.string "from the Unova region.\p"
 	.string "Like the others, they hold an\n"
 	.string "EVERSTONE.$"
 
-SFR_Text_OakWhichSinnohStarter:
+SFR_Text_OakWhichUnovaStarter:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Which one will you choose?$"
 
 SFR_Text_OakSoYouWant:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So, you want {STR_VAR_1}?$"
 
-SFR_Text_ReceivedSinnohStarter:
+SFR_Text_ReceivedUnovaStarter:
 	.string "{PLAYER} received the {STR_VAR_1}\n"
 	.string "from Prof. Oak!$"
 
-SFR_Text_OakAfterSinnohStarter:
+SFR_Text_OakAfterUnovaStarter:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There are so many Pokémon out\n"
 	.string "there, from every corner of the world.\p"
 	.string "Oh, and there's one more thing\n"
@@ -915,7 +916,7 @@ SE_EventScript_OakConfirmKantoStarter::
 	msgbox SFR_Text_OakSoYouWant, MSGBOX_YESNO
 	hidemonpic
 	goto_if_eq VAR_RESULT, NO, SE_EventScript_VermilionOakChoose
-	call SE_EventScript_LeafStoreStarter
+	copyvar VAR_TEMP_TRANSFERRED_SPECIES, VAR_0x8004
 	givemon VAR_0x8004, 45, ITEM_EVERSTONE
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, SE_EventScript_OakKantoStarterParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, SE_EventScript_OakKantoStarterPC
@@ -943,6 +944,7 @@ SE_EventScript_OakKantoStarterSent::
 	end
 
 SE_EventScript_OakReceivedKantoStarter::
+	call SE_EventScript_LeafStoreStarter
 	setvar VAR_SE_KANTO_ARRIVAL, 2
 	playfanfare MUS_OBTAIN_ITEM
 	message SE_Text_ReceivedKantoStarter
@@ -1157,10 +1159,10 @@ SE_Text_OroRematch:
 	.string "show up here sooner or later.\p"
 	.string "I've been training on Mt. Silver.\n"
 	.string "My team's never been stronger!\p"
-	.string "Come on, one more battle!$"
+	.string "Come on, let's battle!$"
 
 SE_Text_OroRematchDefeat:
-	.string "Argh! You're still ahead of me!$"
+	.string "Argh! I've still got work to do!$"
 
 SE_Text_OroRematchDone:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gold:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That was awesome! I'll be here\n"
@@ -1177,7 +1179,7 @@ SE_Text_LucasRematch:
 	.string "Will you battle me?$"
 
 SE_Text_LucasRematchDefeat:
-	.string "You're amazing, as always!$"
+	.string "You're amazing, {PLAYER}!$"
 
 SE_Text_LucasRematchDone:
 	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thanks for the battle!\n"

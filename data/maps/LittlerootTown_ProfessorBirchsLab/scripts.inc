@@ -330,7 +330,6 @@ LittlerootTown_ProfessorBirchsLab_EventScript_TakeYourTime::
 LittlerootTown_ProfessorBirchsLab_EventScript_GiveCyndaquil::
 	bufferspeciesname STR_VAR_1, SPECIES_CYNDAQUIL
 	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CYNDAQUIL
-	setvar VAR_SE_JOHTO_STARTER, 1 @ Super Emerald: Oro picks the starter strong against it
 	givemon SPECIES_CYNDAQUIL, 45, ITEM_EVERSTONE @ Super Emerald
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, LittlerootTown_ProfessorBirchsLab_EventScript_SendCyndaquilToParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, LittlerootTown_ProfessorBirchsLab_EventScript_SendCyndaquilToPC
@@ -373,7 +372,6 @@ LittlerootTown_ProfessorBirchsLab_EventScript_ReceivedCyndaquil::
 LittlerootTown_ProfessorBirchsLab_EventScript_GiveTotodile::
 	bufferspeciesname STR_VAR_1, SPECIES_TOTODILE
 	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_TOTODILE
-	setvar VAR_SE_JOHTO_STARTER, 2 @ Super Emerald: Oro picks the starter strong against it
 	givemon SPECIES_TOTODILE, 45, ITEM_EVERSTONE @ Super Emerald
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, LittlerootTown_ProfessorBirchsLab_EventScript_SendTotodileToParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, LittlerootTown_ProfessorBirchsLab_EventScript_SendTotodileToPC
@@ -416,7 +414,6 @@ LittlerootTown_ProfessorBirchsLab_EventScript_ReceivedTotodile::
 LittlerootTown_ProfessorBirchsLab_EventScript_GiveChikorita::
 	bufferspeciesname STR_VAR_1, SPECIES_CHIKORITA
 	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHIKORITA
-	setvar VAR_SE_JOHTO_STARTER, 3 @ Super Emerald: Oro picks the starter strong against it
 	givemon SPECIES_CHIKORITA, 45, ITEM_EVERSTONE @ Super Emerald
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, LittlerootTown_ProfessorBirchsLab_EventScript_SendChikoritaToParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, LittlerootTown_ProfessorBirchsLab_EventScript_SendChikoritaToPC
@@ -456,7 +453,28 @@ LittlerootTown_ProfessorBirchsLab_EventScript_ReceivedChikorita::
 	releaseall
 	end
 
+
+LittlerootTown_ProfessorBirchsLab_EventScript_RecordJohtoStarter::
+	goto_if_defeated TRAINER_SE_ORO_REMATCH_FERALIGATR, Common_EventScript_NopReturn
+	goto_if_defeated TRAINER_SE_ORO_REMATCH_MEGANIUM, Common_EventScript_NopReturn
+	goto_if_defeated TRAINER_SE_ORO_REMATCH_TYPHLOSION, Common_EventScript_NopReturn
+	setvar VAR_SE_JOHTO_STARTER, 1
+	call_if_eq VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_TOTODILE, LittlerootTown_ProfessorBirchsLab_EventScript_RecordTotodile
+	call_if_eq VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHIKORITA, LittlerootTown_ProfessorBirchsLab_EventScript_RecordChikorita
+	return
+
+LittlerootTown_ProfessorBirchsLab_EventScript_RecordTotodile::
+	setvar VAR_SE_JOHTO_STARTER, 2
+	return
+
+LittlerootTown_ProfessorBirchsLab_EventScript_RecordChikorita::
+	setvar VAR_SE_JOHTO_STARTER, 3
+	return
+
 LittlerootTown_ProfessorBirchsLab_EventScript_ReceivedJohtoStarter::
+	@ Only record a successfully received gift, and preserve Gold's team
+	@ if the player already had a rival encounter before visiting Birch.
+	call_if_eq VAR_SE_ORO_STATE, 0, LittlerootTown_ProfessorBirchsLab_EventScript_RecordJohtoStarter
 	playfanfare MUS_OBTAIN_ITEM
 	message LittlerootTown_ProfessorBirchsLab_Text_ReceivedJohtoStarter
 	waitmessage

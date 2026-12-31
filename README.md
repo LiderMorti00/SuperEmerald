@@ -53,7 +53,7 @@ The PokéNav has a **Travel Journal** (JOURNAL in its menu). It opens on your NE
 - Prof. Oak waits for you at the Vermilion City dock with a Kanto starter, whichever way you arrive.
 - Leaders in the HGSS order: Blue leads Viridian and Janine leads Fuchsia.
 - HGSS wild Pokémon by time of day, and HGSS trainers in the FireRed trainer spots, all on a postgame level curve.
-- With the eight Kanto badges, the League rematch is stronger and Mt. Silver opens, with Red at the summit. Gym Leader rematches come after Red.
+- With the eight Kanto badges, the League rematch is stronger and Mt. Silver opens, with Red at the summit. Gym Leader rematches come after Red. After the Kanto League, Prof. Oak gives one Unova starter (level 45, holding an Everstone) and the Shiny Charm.
 - The old Pokémon Mansion on Cinnabar Island is now the Pokémon Mansion Hotel, run with Agatha's help: staff, guests, daily Trainers from eight regions on the terraces, and Agatha herself on the top floor.
 
 **Sevii Islands**
@@ -82,7 +82,7 @@ The PokéNav has a **Travel Journal** (JOURNAL in its menu). It opens on your NE
   - **Paldea:** Sprigatito, Fuecoco and Quaxly in the top-left, bottom-middle and top-right areas of Johto's Safari Zone respectively.
 - **Egg Moves and Contest training.** The Move Tutor in Fallarbor teaches Egg Moves for a Heart Scale. A Hex Maniac at each Contest Hall in Lilycove and Hearthome can clear a Pokémon's Contest condition and Sheen so it can start over with Pokéblocks.
 - **Pokémon World Tournament** (Johto, Route 40): your whole party, six against six at level 50. Kanto, Johto, Hoenn, Sinnoh, Kalos, Galar and Paldea Leaders cups, the Alola Trials Cup (captains, kahuna Olivia, Molayne and Kahili; after Burnet's report), a Champions Cup (now with Leon, Alder and Geeta) and a World Cup with Gym Leaders, Elite Four, Champions, rivals, Palmer and guests from Alola, Galar and Paldea. Three rule sets: **Standard** (Mega Evolution and Z-Moves), **Tactical** (one Mega Evolution, Z-Move, Dynamax or Terastallization per battle) and **Free** (one of each per battle). Opponents follow the same rules.
-- **Sinnoh Battle Tower** (Fight Area), with a **Dynamax Challenge** that keeps its own streak.
+- **Sinnoh Battle Tower** (Fight Area), with Standard, Tactical and Free formats in Singles and Doubles; each format keeps its own records. Dynamax is available with the Dynamax Band in Tactical and Free.
 
 **Quality of life**
 - Press **L** on the map for a quick menu: PC boxes, Auto Run, Infinite Repel and, when a party member can use Fly, Fly.

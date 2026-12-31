@@ -76,8 +76,9 @@ Route215_EventScript_Calvin::
 	end
 
 Route215_Text_CalvinPost::
-	.string "If one's after treasures, maybe the\n"
-	.string "UNDERGROUND is the better choice.$"
+	.string "If you're after fossils, ask the\n"
+	.string "Underground Man in Eterna City.\p"
+	.string "He still digs them up every day.$"
 
 Route215_Text_CalvinDefeat::
 	.string "I can't win. You're too strong for me\n"

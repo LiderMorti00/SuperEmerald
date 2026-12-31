@@ -270,7 +270,7 @@ static void Main_Kanto(struct JournalBuilder *b)
     else if (!HasTrainerBeenFought(TRAINER_SE_RED))
         SET(e, "JOHTO · MT. SILVER", "Climb Mt. Silver. Its path starts at\nthe League Reception Gate, west on\nRoute 28.");
     else if (!FlagGet(FLAG_SFR_RECEIVED_SINNOH_STARTER) || !FlagGet(FLAG_SFR_RECEIVED_SHINY_CHARM))
-        SET(e, "KANTO · PALLET TOWN", "Visit Prof. Oak at his lab in Pallet\nTown.");
+        SET(e, "KANTO · PALLET TOWN", "Visit Prof. Oak at his lab in Pallet\nTown for your League reward.");
     else
     {
         SET(e, "KANTO", "You are the champion of Kanto.");

@@ -881,7 +881,13 @@ SE_EventScript_OroGoldenrodTyphlosion::
 	goto SE_EventScript_OroGoldenrodWon
 
 SE_EventScript_OroGoldenrodWon::
+	goto_if_set FLAG_SE_JOHTO_LEAGUE_CLEARED, SE_EventScript_OroGoldenrodChampion
 	msgbox SE_Text_OroGoldenrodAfter, MSGBOX_DEFAULT
+	goto SE_EventScript_OroGoldenrodFinish
+
+SE_EventScript_OroGoldenrodChampion::
+	msgbox SE_Text_OroGoldenrodChampion, MSGBOX_DEFAULT
+SE_EventScript_OroGoldenrodFinish::
 	closemessage
 	setvar VAR_SE_ORO_STATE, 2
 	fadescreen FADE_TO_BLACK
@@ -904,7 +910,18 @@ SE_EventScript_OroVictoryRoad::
 	lock
 	faceplayer
 	playbgm MUS_HG_ENCOUNTER_RIVAL, FALSE
+	goto_if_eq VAR_SE_ORO_STATE, 0, SE_EventScript_OroVictoryRoadFirst
+	goto_if_eq VAR_SE_ORO_STATE, 1, SE_EventScript_OroVictoryRoadAfterNewBark
 	msgbox SE_Text_OroVictoryRoadIntro, MSGBOX_DEFAULT
+	goto SE_EventScript_OroVictoryRoadBattle
+
+SE_EventScript_OroVictoryRoadFirst::
+	msgbox SE_Text_OroVictoryRoadFirst, MSGBOX_DEFAULT
+	goto SE_EventScript_OroVictoryRoadBattle
+
+SE_EventScript_OroVictoryRoadAfterNewBark::
+	msgbox SE_Text_OroVictoryRoadAfterNewBark, MSGBOX_DEFAULT
+SE_EventScript_OroVictoryRoadBattle::
 	goto_if_eq VAR_SE_JOHTO_STARTER, 2, SE_EventScript_OroVictoryRoadMeganium
 	goto_if_eq VAR_SE_JOHTO_STARTER, 3, SE_EventScript_OroVictoryRoadTyphlosion
 	trainerbattle_no_intro TRAINER_SE_ORO_3_FERALIGATR, SE_Text_OroVictoryRoadDefeat
@@ -919,7 +936,13 @@ SE_EventScript_OroVictoryRoadTyphlosion::
 	goto SE_EventScript_OroVictoryRoadWon
 
 SE_EventScript_OroVictoryRoadWon::
+	goto_if_set FLAG_SE_JOHTO_LEAGUE_CLEARED, SE_EventScript_OroVictoryRoadChampion
 	msgbox SE_Text_OroVictoryRoadAfter, MSGBOX_DEFAULT
+	goto SE_EventScript_OroVictoryRoadFinish
+
+SE_EventScript_OroVictoryRoadChampion::
+	msgbox SE_Text_OroVictoryRoadChampion, MSGBOX_DEFAULT
+SE_EventScript_OroVictoryRoadFinish::
 	closemessage
 	setvar VAR_SE_ORO_STATE, 3
 	fadescreen FADE_TO_BLACK
@@ -937,8 +960,8 @@ SE_Text_OroNewBarkIntro:
 	.string "Olivine before moving to Hoenn.\p"
 	.string "And now you're the Hoenn champion?\n"
 	.string "No way I'm letting that slide!\p"
-	.string "I'm going to beat every Johto Gym\n"
-	.string "before you do. But first…\p"
+	.string "I'm going to prove I can be as\n"
+	.string "strong as any champion!\p"
 	.string "I want to know how someone who\n"
 	.string "already won a LEAGUE battles.\l"
 	.string "Let's see what a CHAMPION's got!$"
@@ -972,19 +995,37 @@ SE_Text_OroGoldenrodAfter:
 	.string "LEAGUE. Don't you dare lose\l"
 	.string "before then!$"
 
+SE_Text_OroGoldenrodChampion:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gold:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're tough, {PLAYER}.\p"
+	.string "So that's the strength of the\n"
+	.string "Johto champion! I've still got\l"
+	.string "a lot of training to do.$"
+
+SE_Text_OroVictoryRoadFirst:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gold:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey! You're {PLAYER}, right?\p"
+	.string "I'm Gold, from New Bark Town.\n"
+	.string "I've been training all over Johto.\p"
+	.string "I've heard how strong you are.\n"
+	.string "Let's see how my team measures up!$"
+
+SE_Text_OroVictoryRoadAfterNewBark:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gold:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There you are, {PLAYER}!\p"
+	.string "Ever since our battle in New Bark,\n"
+	.string "I've been training my own way.\p"
+	.string "Now it's time to see how far\n"
+	.string "we've come! Let's battle!$"
+
 SE_Text_OroVictoryRoadIntro:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gold:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There you are, {PLAYER}!\p"
-	.string "Past Victory Road is the Pokémon\n"
-	.string "LEAGUE.\p"
-	.string "I'm not going to let you through\n"
-	.string "without one more battle.\p"
+	.string "I've been training hard since\n"
+	.string "we met in Goldenrod.\p"
 	.string "No copying, no tricks. This is my\n"
 	.string "own way of battling now.\p"
 	.string "Everything I've got. Let's go!$"
 
 SE_Text_OroVictoryRoadDefeat:
 	.string "…That's it. You win.\n"
-	.string "I mean it this time.$"
+	.string "You're the real deal.$"
 
 SE_Text_OroVictoryRoadAfter:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gold:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You and your Pokémon trust each\n"
@@ -993,6 +1034,13 @@ SE_Text_OroVictoryRoadAfter:
 	.string "Show them what Hoenn's champion\l"
 	.string "can do!\p"
 	.string "I'll be cheering for you.$"
+
+SE_Text_OroVictoryRoadChampion:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gold:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You and your Pokémon are\n"
+	.string "completely in sync. I get it now.\p"
+	.string "No wonder you beat the Elite Four\n"
+	.string "and Lance! I've got some catching\l"
+	.string "up to do!$"
 
 @ ---------------------------------------------------------------------------
 @ Magnet Train: Goldenrod <-> Saffron, open once the Johto League is beaten

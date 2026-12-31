@@ -49,12 +49,12 @@ GalacticHQ_1F_EventScript_PtNpc2_ThisIsWhereWeWork::
 	end
 
 GalacticHQ_1F_Text_PtNpc2_1::
-	.string "This is where we, Team Galactic, work.\n"
-	.string "What are we supposed to do?\p"
-	.string "I'm not sure how, but we're supposed to\n"
-	.string "chase our dream.\p"
-	.string "Our dream of making a wonderful new\n"
-	.string "world!$"
+	.string "This is where Team Galactic worked.\n"
+	.string "What are we supposed to do now?\p"
+	.string "We dreamed of making a wonderful\n"
+	.string "new world.\p"
+	.string "Now we're trying to find a new\n"
+	.string "purpose.$"
 
 GalacticHQ_1F_EventScript_PtNpc3::
 	lock

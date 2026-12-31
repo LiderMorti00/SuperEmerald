@@ -75,5 +75,5 @@ VeilstoneCity_House2_Text_PtNpc2_0::
 	.string "The way it moves meaninglessly…\p"
 	.string "I don't understand their idea of\n"
 	.string "“awesomely fashionable” at all.\p"
-	.string "Still, Team Galactic does seem to have\n"
+	.string "Still, Team Galactic must have had\n"
 	.string "a huge supply of energy.$"

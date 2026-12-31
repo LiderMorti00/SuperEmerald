@@ -710,8 +710,7 @@ void SE_Journal_BuildActivities(struct JournalBuilder *b)
              COMPOUND_STRING("Sinnoh's Safari Zone. Look for rare\nPokémon in the mud with Safari\nBalls."),
              FlagGet(FLAG_SE_VISITED_PASTORIA_CITY_SINNOH), TRUE);
     Activity(b, COMPOUND_STRING("Battle Tower"), COMPOUND_STRING("SINNOH · FIGHT AREA"),
-             hasDynamaxBand ? COMPOUND_STRING("Build win streaks in Singles,\nDoubles or the Dynamax Challenge.")
-                            : COMPOUND_STRING("Build win streaks in Singles or\nDoubles. The Dynamax Challenge\nrequires the Dynamax Band."),
+             COMPOUND_STRING("Singles and Doubles have three\nformats. Dynamax with a Band in\nTACTICAL or FREE."),
              FlagGet(FLAG_SE_VISITED_FIGHT_AREA_SINNOH), TRUE);
     Activity(b, COMPOUND_STRING("Battle Park"), COMPOUND_STRING("SINNOH · FIGHT AREA"),
              hasDynamaxBand ? COMPOUND_STRING("Dynamax battles with Hop and Leon,\nnext to the Battle Tower.")

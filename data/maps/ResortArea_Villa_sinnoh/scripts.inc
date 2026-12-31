@@ -9,8 +9,9 @@ ResortArea_Villa_EventScript_PtNpc1::
 ResortArea_Villa_Text_PtNpc1::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Whoa, a VILLA! You're the\n"
 	.string "real deal, champion!\p"
-	.string "Next time, I'm beating you! If I\n"
-	.string "don't, I'm fining myself $1 billion!$"
+	.string "I've got to train even harder!\p"
+	.string "If I skip a day of training,\n"
+	.string "I'm fining myself $1 billion!$"
 
 ResortArea_Villa_EventScript_PtNpc2::
 	msgbox ResortArea_Villa_Text_PtNpc2, MSGBOX_NPC
@@ -96,7 +97,7 @@ ResortArea_Villa_EventScript_PtNpc9::
 	end
 
 ResortArea_Villa_Text_PtNpc9::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey! {PLAYER} told me to come.\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey! I heard about this villa.\p"
 	.string "This is some spread you've got here!\n"
 	.string "It's spectacular, yeah!\p"
 	.string "How would I put it now…?\p"

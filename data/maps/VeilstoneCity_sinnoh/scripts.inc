@@ -6,11 +6,9 @@ VeilstoneCity_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_Text_PtNpc1::
-	.string "Yeah, Team Galactic is hiding all\n"
-	.string "sorts of good stuff in their\l"
-	.string "warehouse.\p"
-	.string "I hear they even have a Hidden\n"
-	.string "Machine in there!$"
+	.string "Team Galactic used to hide all\n"
+	.string "sorts of things in its warehouse.\p"
+	.string "I wonder what they left behind.$"
 
 VeilstoneCity_EventScript_PtNpc2::
 	msgbox VeilstoneCity_Text_PtNpc2, MSGBOX_NPC

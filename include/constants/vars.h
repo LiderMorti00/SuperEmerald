@@ -394,8 +394,8 @@
 
 #define VAR_SE_JOHTO_STATE_VERSION    0x5000 // Super Emerald: bump SE_JOHTO_STATE_VERSION when the Johto state changes
 #define SE_JOHTO_STATE_VERSION        4
-#define VAR_SE_JOHTO_STARTER          0x5002 // 1 Cyndaquil, 2 Totodile, 3 Chikorita (0 = unknown)
-#define VAR_SE_ORO_STATE              0x5003 // Oro (Gold) rival battles won: 0-3
+#define VAR_SE_JOHTO_STARTER          0x5002 // Gold team choice: 1 Cyndaquil, 2 Totodile, 3 Chikorita (0 = default)
+#define VAR_SE_ORO_STATE              0x5003 // Oro (Gold) furthest completed encounter: 0-3
 #define VAR_BUG_CONTEST_STATE         0x5004 // Bug-Catching Contest (Heart & Soul scripts)
 #define VAR_BLACKTHORN_GYM_STATE      0x5005 // Blackthorn Gym bridges built: 0-4 (Heart & Soul scripts)
 #define VAR_SE_ELEVATOR               0x5006 // 1 = just rode the Goldenrod Dept. Store elevator
@@ -464,8 +464,8 @@
 #define VAR_SN_HONEY_PENDING          0x506C // 21 tree bits over two variables: slathered today
 #define VAR_SN_HONEY_READY            0x506E // 21 tree bits over two variables: ready to check
 #define VAR_SE_QUICK_MENU_ORDER       0x5070 // five quick menu icons, three bits per position
-#define VAR_SE_LEAF_QUEST             0x5071 // Leaf, the Kanto rival: battles won (0 none, 1 Vermilion, 2 Indigo Plateau, 3 Pallet Town)
-#define VAR_SE_KANTO_STARTER          0x5072 // Prof. Oak's Kanto starter: 1 Bulbasaur, 2 Charmander, 3 Squirtle (0 = unknown, older save)
+#define VAR_SE_LEAF_QUEST             0x5071 // Leaf, the Kanto rival: furthest completed encounter (0 none, 1 Vermilion, 2 Indigo Plateau, 3 Pallet Town)
+#define VAR_SE_KANTO_STARTER          0x5072 // Leaf team choice: 1 Bulbasaur, 2 Charmander, 3 Squirtle (0 = default)
 #define VAR_SE_DMAX_TOWER_DATA        0x5064 // 0x5064-0x5068: Sinnoh Battle Tower Dynamax challenge records (swapped with the singles slot)
 
 #define SPECIAL_VARS_START            0x8000

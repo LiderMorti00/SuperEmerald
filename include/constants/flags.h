@@ -79,7 +79,7 @@
 #define FLAG_SFR_HIDE_SHOAL_CAVE_ARCHIE          0x39 // Super Fire Red
 #define FLAG_SFR_HIDE_MT_CHIMNEY_MAXIE           0x3A // Super Fire Red
 #define FLAG_SFR_DEFEATED_WALLY_VERDANTURF       0x3B // Super Fire Red
-#define FLAG_SFR_RECEIVED_SINNOH_STARTER         0x3C // Super Fire Red
+#define FLAG_SFR_RECEIVED_SINNOH_STARTER         0x3C // Oak postgame starter reward (now Unova; legacy save flag)
 #define FLAG_SFR_RECEIVED_SHINY_CHARM            0x3D // Super Fire Red
 #define FLAG_SFR_HIDE_REGIELEKI                  0x3E // Super Fire Red
 #define FLAG_SFR_HIDE_REGIDRAGO                  0x3F // Super Fire Red

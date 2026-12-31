@@ -27,8 +27,10 @@ Twinleaf_Town_RivalsHouse_F1_EventScript_PtNpc1_S2::
 	end
 
 Twinleaf_Town_RivalsHouse_F1_Text_SNFriends::
-	.string "{RIVAL}'s mom: Oh, you've become\n"
-	.string "friends with a Pokémon, too.$"
+	.string "{RIVAL}'s mom: Oh, you're the\n"
+	.string "champion from Hoenn!\p"
+	.string "Barry's out training with his\n"
+	.string "friend Lucas. He never sits still!$"
 
 Twinleaf_Town_RivalsHouse_F1_EventScript_PtNpc1_S1::
 	msgbox Twinleaf_Town_RivalsHouse_F1_Text_SNRocketed, MSGBOX_DEFAULT

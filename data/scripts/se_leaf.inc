@@ -2,13 +2,15 @@
 @ She meets the player at the Vermilion dock after Prof. Oak's Kanto starter, waits at Indigo
 @ Plateau with the eight Kanto badges and gives a last battle in Pallet Town after the League
 @ rematch. Then she goes home to Viridian City. VAR_SE_LEAF_QUEST counts her lost battles and
-@ she takes the starter that beats the player's (VAR_SE_KANTO_STARTER), as in FireRed / LeafGreen.
+@ she takes the starter that beats the player's if received before their first battle.
 
-@ Called before Prof. Oak hands over the Kanto starter (VAR_0x8004 = species)
+@ Called only after Prof. Oak successfully gives the starter.
+@ If Leaf already battled, keep her existing team choice.
 SE_EventScript_LeafStoreStarter::
+	goto_if_ne VAR_SE_LEAF_QUEST, 0, Common_EventScript_NopReturn
 	setvar VAR_SE_KANTO_STARTER, 3
-	call_if_eq VAR_0x8004, SPECIES_BULBASAUR, SE_EventScript_LeafStarterBulbasaur
-	call_if_eq VAR_0x8004, SPECIES_CHARMANDER, SE_EventScript_LeafStarterCharmander
+	call_if_eq VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_BULBASAUR, SE_EventScript_LeafStarterBulbasaur
+	call_if_eq VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHARMANDER, SE_EventScript_LeafStarterCharmander
 	return
 
 SE_EventScript_LeafStarterBulbasaur::
@@ -22,11 +24,18 @@ SE_EventScript_LeafStarterCharmander::
 @ ---------------------------------------------------------------------------
 @ Vermilion City
 SE_EventScript_LeafVermilionScene::
+	@ Older saves may reach Indigo or Pallet before Oak's starter scene.
+	@ Match the dock's visibility rule and never send Leaf back a stage.
+	goto_if_ne VAR_SE_LEAF_QUEST, 0, SE_EventScript_LeafVermilionAlreadyPassed
 	addobject LOCALID_VERMILION_SE_LEAF
 	playse SE_PIN
 	applymovement LOCALID_VERMILION_SE_LEAF, Common_Movement_ExclamationMark
 	waitmovement 0
 	goto SE_EventScript_LeafVermilionStart
+	end
+
+SE_EventScript_LeafVermilionAlreadyPassed::
+	releaseall
 	end
 
 SE_EventScript_LeafVermilionTalk::
@@ -52,7 +61,13 @@ SE_EventScript_Leaf1Blastoise::
 	end
 
 SE_EventScript_LeafVermilionAfter::
+	goto_if_set FLAG_SE_KANTO_CHAMPION, SE_EventScript_LeafVermilionChampion
 	msgbox SE_Text_LeafVermilionAfter, MSGBOX_DEFAULT
+	goto SE_EventScript_LeafVermilionFinish
+
+SE_EventScript_LeafVermilionChampion::
+	msgbox SE_Text_LeafVermilionChampion, MSGBOX_DEFAULT
+SE_EventScript_LeafVermilionFinish::
 	setvar VAR_SE_LEAF_QUEST, 1
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
@@ -66,7 +81,13 @@ SE_EventScript_LeafVermilionAfter::
 SE_EventScript_LeafIndigoTalk::
 	lockall
 	faceplayer
+	goto_if_eq VAR_SE_LEAF_QUEST, 0, SE_EventScript_LeafIndigoFirst
 	msgbox SE_Text_LeafIndigoIntro, MSGBOX_YESNO
+	goto SE_EventScript_LeafIndigoBattle
+
+SE_EventScript_LeafIndigoFirst::
+	msgbox SE_Text_LeafIndigoFirst, MSGBOX_YESNO
+SE_EventScript_LeafIndigoBattle::
 	goto_if_eq VAR_RESULT, NO, SE_EventScript_LeafNotNow
 	switch VAR_SE_KANTO_STARTER
 	case 1, SE_EventScript_Leaf2Charizard
@@ -105,7 +126,18 @@ SE_EventScript_LeafNotNow::
 SE_EventScript_LeafPalletTalk::
 	lockall
 	faceplayer
+	goto_if_eq VAR_SE_LEAF_QUEST, 0, SE_EventScript_LeafPalletFirst
+	goto_if_eq VAR_SE_LEAF_QUEST, 1, SE_EventScript_LeafPalletAfterVermilion
 	msgbox SE_Text_LeafPalletIntro, MSGBOX_YESNO
+	goto SE_EventScript_LeafPalletBattle
+
+SE_EventScript_LeafPalletFirst::
+	msgbox SE_Text_LeafPalletFirst, MSGBOX_YESNO
+	goto SE_EventScript_LeafPalletBattle
+
+SE_EventScript_LeafPalletAfterVermilion::
+	msgbox SE_Text_LeafPalletAfterVermilion, MSGBOX_YESNO
+SE_EventScript_LeafPalletBattle::
 	goto_if_eq VAR_RESULT, NO, SE_EventScript_LeafNotNow
 	switch VAR_SE_KANTO_STARTER
 	case 1, SE_EventScript_Leaf3Charizard
@@ -168,7 +200,7 @@ SE_Text_LeafVermilionIntro:
 	.string "and Blue runs the Viridian Gym now.\p"
 	.string "But I'm still traveling all over\n"
 	.string "Kanto!\p"
-	.string "You just got a Kanto starter, right?\n"
+	.string "Prof. Oak gave you a starter?\n"
 	.string "Let me show you how strong one can\l"
 	.string "get!$"
 
@@ -177,9 +209,23 @@ SE_Text_LeafVermilionDefeat:
 
 SE_Text_LeafVermilionAfter:
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kanto has eight Gyms.\n"
-	.string "Collect all their Badges, and I'll\l"
-	.string "be waiting at Indigo Plateau.\p"
+	.string "Once you have all eight Badges,\l"
+	.string "I'll be at Indigo Plateau.\p"
 	.string "See you there!$"
+
+SE_Text_LeafVermilionChampion:
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You've already conquered the\n"
+	.string "Kanto League? That's amazing!\p"
+	.string "Come to Pallet Town sometime.\n"
+	.string "I'd love to battle you there!$"
+
+SE_Text_LeafIndigoFirst:
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! You're {PLAYER}, right?\p"
+	.string "I'm Leaf, from Viridian City.\n"
+	.string "I traveled with Red and Blue.\p"
+	.string "You've earned all eight Badges!\n"
+	.string "How about a battle before you face\l"
+	.string "the League? Ready?$"
 
 SE_Text_LeafIndigoIntro:
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There you are! Eight\n"
@@ -200,6 +246,21 @@ SE_Text_LeafIndigoAfter:
 SE_Text_LeafNotNow:
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} OK! Come back when\n"
 	.string "you're ready.$"
+
+SE_Text_LeafPalletFirst:
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, {PLAYER}!\p"
+	.string "You're the Kanto champion, right?\p"
+	.string "I'm Leaf, from Viridian City.\n"
+	.string "I began my journey here with\l"
+	.string "Red and Blue.\p"
+	.string "I'd love to see how you battle!\n"
+	.string "How about a battle? Ready?$"
+
+SE_Text_LeafPalletAfterVermilion:
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You made it through\n"
+	.string "the League! That's great.\p"
+	.string "This is where my journey started.\n"
+	.string "How about a battle here? Ready?$"
 
 SE_Text_LeafPalletIntro:
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Champion of Kanto…\n"

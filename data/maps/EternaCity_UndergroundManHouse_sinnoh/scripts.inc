@@ -9,8 +9,9 @@ EternaCity_UndergroundManHouse_EventScript_PtNpc1::
 EternaCity_UndergroundManHouse_Text_PtNpc1::
 	.string "The underground tunnels go\n"
 	.string "everywhere!\p"
-	.string "Grab your friends and let's play\n"
-	.string "together someday!$"
+	.string "The tunnels are closed to visitors,\n"
+	.string "but the Underground Man still digs\l"
+	.string "up fossils every day.$"
 
 EternaCity_UndergroundManHouse_EventScript_PtNpc2::
 	msgbox EternaCity_UndergroundManHouse_Text_PtNpc2, MSGBOX_NPC

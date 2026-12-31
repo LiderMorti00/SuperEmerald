@@ -330,9 +330,9 @@ SE_Text_WallyKantoDefeat:
 SE_Text_WallyKantoAfter:
 	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Haha… I still lost, but it\n"
 	.string "was closer than last time, right?\p"
-	.string "In Ecruteak I only attacked. Here I\n"
-	.string "learned to switch out and wait for\l"
-	.string "the right moment.\p"
+	.string "At Victory Road I only attacked.\n"
+	.string "Here I learned to switch out and\l"
+	.string "wait for the right moment.\p"
 	.string "Here, take these. They really helped\n"
 	.string "my team while I trained.$"
 
@@ -504,8 +504,8 @@ SE_Text_RequestKantoDone:
 	.string "Sinnoh, is studying Kanto Pokémon.$"
 
 SE_Text_RequestSinnohIntro:
-	.string "Wow, a trainer who's been to Hoenn,\n"
-	.string "Johto and Kanto!\p"
+	.string "Wow! The champion of Hoenn and\n"
+	.string "Johto, here in Sinnoh!\p"
 	.string "I'm writing a book about Pokémon\n"
 	.string "from Kanto. Could you help me?\p"
 	.string "Show me the Pokémon I ask for,\n"

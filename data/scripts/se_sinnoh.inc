@@ -324,7 +324,13 @@ SE_EventScript_LucasHearthomeTorterra::
 	goto SE_EventScript_LucasHearthomeWon
 
 SE_EventScript_LucasHearthomeWon::
+	goto_if_set FLAG_SE_SINNOH_LEAGUE_CLEARED, SE_EventScript_LucasHearthomeChampion
 	msgbox SE_Text_LucasHearthomeAfter, MSGBOX_DEFAULT
+	goto SE_EventScript_LucasHearthomeFinish
+
+SE_EventScript_LucasHearthomeChampion::
+	msgbox SE_Text_LucasHearthomeChampion, MSGBOX_DEFAULT
+SE_EventScript_LucasHearthomeFinish::
 	closemessage
 	setvar VAR_SE_LUCAS_STATE, 2
 	fadescreen FADE_TO_BLACK
@@ -338,7 +344,18 @@ SE_EventScript_LucasVictoryRoad::
 	lock
 	faceplayer
 	playbgm MUS_ENCOUNTER_BRENDAN, FALSE
+	goto_if_eq VAR_SE_LUCAS_STATE, 0, SE_EventScript_LucasVictoryRoadFirst
+	goto_if_eq VAR_SE_LUCAS_STATE, 1, SE_EventScript_LucasVictoryRoadAfterSandgem
 	msgbox SE_Text_LucasVictoryRoadIntro, MSGBOX_DEFAULT
+	goto SE_EventScript_LucasVictoryRoadBattle
+
+SE_EventScript_LucasVictoryRoadFirst::
+	msgbox SE_Text_LucasVictoryRoadFirst, MSGBOX_DEFAULT
+	goto SE_EventScript_LucasVictoryRoadBattle
+
+SE_EventScript_LucasVictoryRoadAfterSandgem::
+	msgbox SE_Text_LucasVictoryRoadAfterSandgem, MSGBOX_DEFAULT
+SE_EventScript_LucasVictoryRoadBattle::
 	goto_if_eq VAR_SE_SINNOH_STARTER, 2, SE_EventScript_LucasVictoryRoadEmpoleon
 	goto_if_eq VAR_SE_SINNOH_STARTER, 3, SE_EventScript_LucasVictoryRoadTorterra
 	trainerbattle_no_intro TRAINER_SE_LUCAS_3_INFERNAPE, SE_Text_LucasVictoryRoadDefeat
@@ -353,7 +370,13 @@ SE_EventScript_LucasVictoryRoadTorterra::
 	goto SE_EventScript_LucasVictoryRoadWon
 
 SE_EventScript_LucasVictoryRoadWon::
+	goto_if_set FLAG_SE_SINNOH_LEAGUE_CLEARED, SE_EventScript_LucasVictoryRoadChampion
 	msgbox SE_Text_LucasVictoryRoadAfter, MSGBOX_DEFAULT
+	goto SE_EventScript_LucasVictoryRoadFinish
+
+SE_EventScript_LucasVictoryRoadChampion::
+	msgbox SE_Text_LucasVictoryRoadChampion, MSGBOX_DEFAULT
+SE_EventScript_LucasVictoryRoadFinish::
 	closemessage
 	setvar VAR_SE_LUCAS_STATE, 3
 	fadescreen FADE_TO_BLACK
@@ -399,15 +422,40 @@ SE_Text_LucasHearthomeAfter:
 	.string "I'll see you near the Pokémon\n"
 	.string "LEAGUE. Don't lose before then!$"
 
+SE_Text_LucasHearthomeChampion:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You and your Pokémon are\n"
+	.string "really something else.\p"
+	.string "I see how you became champion!\n"
+	.string "I'll keep up my field study.$"
+
+SE_Text_LucasVictoryRoadFirst:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, you're {PLAYER}, right?\p"
+	.string "I'm Lucas. I help Prof. Rowan\n"
+	.string "with his Pokédex.\p"
+	.string "I've been studying how Pokémon\n"
+	.string "adapt to the places they live.\p"
+	.string "You've traveled to other regions.\n"
+	.string "Will you help me test my findings\l"
+	.string "with a battle?$"
+
+SE_Text_LucasVictoryRoadAfterSandgem:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! Remember the study\n"
+	.string "I mentioned in Sandgem Town?\p"
+	.string "Pokémon adapt to their homes,\n"
+	.string "and Trainers do too.\p"
+	.string "You've trained in region after\n"
+	.string "region, so let's test my findings\l"
+	.string "with a battle!$"
+
 SE_Text_LucasVictoryRoadIntro:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There you are, {PLAYER}.\p"
 	.string "I finished my study. My conclusion:\n"
 	.string "Pokémon grow to fit where they live,\l"
-	.string "and trainers do too.\p"
+	.string "and Trainers do too.\p"
 	.string "You've trained in region after\n"
 	.string "region, so you're the perfect test.\p"
-	.string "The Pokémon League is right behind\n"
-	.string "me. One last battle before you go!$"
+	.string "Let's see how far we've both come\n"
+	.string "with one more battle!$"
 
 SE_Text_LucasVictoryRoadDefeat:
 	.string "…Okay. You win, fair and square.$"
@@ -418,6 +466,12 @@ SE_Text_LucasVictoryRoadAfter:
 	.string "Go show the Elite Four and Cynthia\n"
 	.string "what you can do.\p"
 	.string "Prof. Rowan will be proud of us both!$"
+
+SE_Text_LucasVictoryRoadChampion:
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My conclusion holds!\n"
+	.string "I'll send it to Prof. Rowan today.\p"
+	.string "After seeing you battle, I'm not\n"
+	.string "surprised you defeated Cynthia!$"
 
 SE_EventScript_SinnohLeader_Roark::
 	trainerbattle_single TRAINER_SE_LEADER_ROARK, SE_Text_RoarkIntro, SE_Text_RoarkDefeat, SE_EventScript_RoarkDefeated, NO_MUSIC

@@ -285,3 +285,16 @@ TEST("SE journal: the regional legend counters count Pokédex catches and the Ga
     EXPECT_EQ(FindEntry(sinnoh)->progress, 1);
     EXPECT_EQ(FindEntry(sinnoh)->total, 29);
 }
+
+TEST("SE journal: the Sinnoh Battle Tower describes current formats, with or without the Band")
+{
+    const u8 *title = COMPOUND_STRING("Battle Tower");
+    const u8 *description = COMPOUND_STRING("Singles and Doubles have three\nformats. Dynamax with a Band in\nTACTICAL or FREE.");
+
+    FlagSet(FLAG_SE_VISITED_FIGHT_AREA_SINNOH);
+    EXPECT(PlaceIs(FindEntry(title), COMPOUND_STRING("SINNOH · FIGHT AREA")));
+    EXPECT(StringCompare(FindEntry(title)->text, description) == 0);
+
+    FlagSet(FLAG_SE_DMAX_GOT_BAND);
+    EXPECT(StringCompare(FindEntry(title)->text, description) == 0);
+}

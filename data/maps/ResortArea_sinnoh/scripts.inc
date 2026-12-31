@@ -15,10 +15,10 @@ ResortArea_EventScript_PtNpc3::
 	end
 
 ResortArea_Text_PtNpc3::
-	.string "You know how you can dig up cool stuff\n"
-	.string "in the UNDERGROUND?\p"
-	.string "People are saying they're digging up\n"
-	.string "new, different stuff.$"
+	.string "Researchers keep finding treasures\n"
+	.string "down in the UNDERGROUND.\p"
+	.string "The tunnels are still closed to\n"
+	.string "visitors, though.$"
 
 ResortArea_EventScript_PtNpc4::
 	msgbox ResortArea_Text_PtNpc4, MSGBOX_NPC
