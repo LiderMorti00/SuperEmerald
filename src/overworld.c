@@ -2605,6 +2605,7 @@ bool32 SE_RefreshSavedMapObjects(void)
     }
 
     u16 movedObjectFlag = 0;
+    u16 movedObjectFlag2 = 0;
     switch (map)
     {
     case MAP_BELLCHIME_TRAIL_HNS:
@@ -2621,6 +2622,7 @@ bool32 SE_RefreshSavedMapObjects(void)
         break;
     case MAP_ROUTE210_NORTH_SINNOH:
         movedObjectFlag = FLAG_ITEM_SN_ROUTE210_NORTH_TM30;
+        movedObjectFlag2 = FLAG_SN_ITEM_JAGGED_PASS_BURN_HEAL;
         break;
     case MAP_ROUTE225_SINNOH:
         movedObjectFlag = FLAG_SN_ITEM_ROUTE_121_REVIVE;
@@ -2637,6 +2639,37 @@ bool32 SE_RefreshSavedMapObjects(void)
     case MAP_GREAT_MARSH_SINNOH:
         movedObjectFlag = FLAG_ITEM_GREATMARSH_GREEN_SHARD;
         break;
+    case MAP_FUEGO_IRONWORKS_INSIDE_SINNOH:
+        movedObjectFlag = FLAG_ITEM_FUEGOIRONWORKS_INSIDE_RED_SHARD;
+        break;
+    case MAP_LAVARIDGE_TOWN:
+        movedObjectFlag = FLAG_SFR_ITEM_HOUNDOOMINITE;
+        break;
+    case MAP_MAUVILLE_CITY:
+        movedObjectFlag = FLAG_SFR_ITEM_LOPUNNITE;
+        break;
+    case MAP_NEW_MAUVILLE_INSIDE:
+        movedObjectFlag = FLAG_SFR_ITEM_AMPHAROSITE;
+        break;
+    case MAP_ROCKET_HIDEOUT_B3F:
+        movedObjectFlag = FLAG_HIDE_ROCKET_HIDEOUT_B3F_TM21;
+        break;
+    case MAP_CANALAVE_CITY_SINNOH:
+        movedObjectFlag = FLAG_ITEM_CANALAVECITY_TM_U_TURN;
+        break;
+    case MAP_ROUTE116:
+        movedObjectFlag = FLAG_ITEM_ROUTE_116_REPEL;
+        break;
+    case MAP_ROUTE102:
+        movedObjectFlag = FLAG_ITEM_ROUTE_102_POTION;
+        break;
+    case MAP_ROUTE209_SINNOH:
+        movedObjectFlag = FLAG_SN_ITEM_TRICK_HOUSE_PUZZLE_2_HARBOR_MAIL;
+        movedObjectFlag2 = FLAG_ITEM_SN_ROUTE209_TM47;
+        break;
+    case MAP_FIVE_ISLAND_MEADOW:
+        movedObjectFlag = FLAG_HIDE_FIVE_ISLAND_MEADOW_MAX_POTION;
+        break;
     }
     if (movedObjectFlag != 0 || map == MAP_ROUTE206_SINNOH || map == MAP_ROUTE47_HNS)
     {
@@ -2652,7 +2685,7 @@ bool32 SE_RefreshSavedMapObjects(void)
                 continue;
             if (movedObjectFlag != 0)
             {
-                if (rom->flagId != movedObjectFlag)
+                if (rom->flagId != movedObjectFlag && (movedObjectFlag2 == 0 || rom->flagId != movedObjectFlag2))
                     continue;
             }
             else if (map == MAP_ROUTE47_HNS)
@@ -2668,9 +2701,9 @@ bool32 SE_RefreshSavedMapObjects(void)
             if (!TryGetObjectEventIdByLocalIdAndMap(saved->localId, location->mapNum, location->mapGroup, &objectEventId))
                 gObjectEvents[objectEventId].active = FALSE;
             CopyMapObjectTemplate(saved, rom);
-            return TRUE;
+            changed = TRUE;
         }
-        return FALSE;
+        return changed;
     }
 
     if (VarGet(VAR_SE_MAPVIEW_VERSION) >= 6)
