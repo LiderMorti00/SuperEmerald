@@ -447,6 +447,21 @@ void ReconsiderGimmick(enum BattlerId battlerAtk, enum BattlerId battlerDef, enu
 
     if (gBattleStruct->gimmick.usableGimmick[battlerAtk] == GIMMICK_TERA && GetMoveEffect(move) == EFFECT_PROTECT)
         SetAIUsingGimmick(battlerAtk, NO_GIMMICK);
+
+    // Fake Out's first-turn utility is lost if it becomes Max Strike.
+    // Save Dynamax for the next turn when the original move can actually flinch.
+    if (gBattleStruct->gimmick.usableGimmick[battlerAtk] == GIMMICK_DYNAMAX
+     && move == MOVE_FAKE_OUT
+     && IsBattlersFirstTurn(battlerAtk)
+     && !IsBattlerAlly(battlerAtk, battlerDef)
+     && GetActiveGimmick(battlerDef) != GIMMICK_DYNAMAX
+     && !Ai_IsPriorityBlocked(battlerAtk, battlerDef, move, gAiLogicData)
+     && IsFlinchGuaranteed(battlerAtk, battlerDef, move))
+    {
+        enum MoveSlot slot = GetMoveIndex(battlerAtk, move);
+        if (slot < MAX_MON_MOVES && gAiLogicData->effectiveness[battlerAtk][battlerDef][slot] != UQ_4_12(0.0))
+            SetAIUsingGimmick(battlerAtk, NO_GIMMICK);
+    }
 }
 
 bool32 IsThinkingBeforePartner(enum BattlerId battler, enum BattlerId battlerPartner)
