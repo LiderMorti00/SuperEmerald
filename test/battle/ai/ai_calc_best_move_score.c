@@ -2,6 +2,17 @@
 #include "test/battle.h"
 #include "battle_ai_util.h"
 
+AI_SINGLE_BATTLE_TEST("AI uses its only available move even if the target is immune")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT);
+        PLAYER(SPECIES_GASTLY) { Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_WOBBUFFET) { MovesWithPP({MOVE_THUNDERBOLT, 0}, {MOVE_SCRATCH, 20}); }
+    } WHEN {
+        TURN { EXPECT_MOVE(opponent, MOVE_SCRATCH); }
+    }
+}
+
 AI_SINGLE_BATTLE_TEST("AI will not further increase Attack / Sp. Atk stat if it knows it faints to target: AI faster")
 {
     enum Move move;

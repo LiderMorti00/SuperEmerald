@@ -489,7 +489,8 @@ static struct ChosenAction ChooseMoveOrAction(enum BattlerId battler)
 {
     if (IsDoubleBattle())
     {
-        if (gAiThinkingStruct->aiFlags[battler] & AI_FLAG_DEEP_PARTNER_THINKING)
+        if ((gAiThinkingStruct->aiFlags[battler] & AI_FLAG_DEEP_PARTNER_THINKING)
+         && IsBattlerAlive(GetPartnerBattler(battler)))
         {
             return ChooseMoveOrAction_DoublesDeep(battler);
         }
@@ -991,9 +992,9 @@ static void DoAIScoreProcessing(enum BattlerId battlerAtk, enum BattlerId battle
 
 static struct ChosenAction ChooseMoveOrAction_Singles(enum BattlerId battler)
 {
-    u8 currentMoveArray[MAX_MON_MOVES];
+    s32 bestScore = INT32_MIN;
     enum MoveSlot consideredMoveArray[MAX_MON_MOVES];
-    u32 numOfBestMoves;
+    u32 numOfBestMoves = 0;
     enum BattlerId opposingBattler = GetOppositeBattler(battler);
     gAiLogicData->partnerMove = MOVE_NONE;   // no ally
 
@@ -1001,31 +1002,26 @@ static struct ChosenAction ChooseMoveOrAction_Singles(enum BattlerId battler)
 
     for (u32 moveIndex = 0; moveIndex < MAX_MON_MOVES; moveIndex++)
     {
-        gAiBattleData->finalScore[battler][opposingBattler][moveIndex] = gAiThinkingStruct->score[moveIndex];
-    }
+        s32 score = gAiThinkingStruct->score[moveIndex];
+        gAiBattleData->finalScore[battler][opposingBattler][moveIndex] = score;
 
-    numOfBestMoves = 1;
-    currentMoveArray[0] = gAiThinkingStruct->score[0];
-    consideredMoveArray[0] = 0;
+        // A disabled or empty move must not win merely because every legal move scored poorly.
+        if (IsMoveUnusable(moveIndex, gBattleMons[battler].moves[moveIndex], gAiLogicData->moveLimitations[battler]))
+            continue;
 
-    for (u32 moveIndex = 1; moveIndex < MAX_MON_MOVES; moveIndex++)
-    {
-        if (gBattleMons[battler].moves[moveIndex] != MOVE_NONE)
+        // Scores are signed 32-bit values; never narrow them to u8.
+        if (numOfBestMoves == 0 || score > bestScore)
         {
-            // In ruby, the order of these if statements is reversed.
-            if (currentMoveArray[0] == gAiThinkingStruct->score[moveIndex])
-            {
-                currentMoveArray[numOfBestMoves] = gAiThinkingStruct->score[moveIndex];
-                consideredMoveArray[numOfBestMoves++] = moveIndex;
-            }
-            if (currentMoveArray[0] < gAiThinkingStruct->score[moveIndex])
-            {
-                numOfBestMoves = 1;
-                currentMoveArray[0] = gAiThinkingStruct->score[moveIndex];
-                consideredMoveArray[0] = moveIndex;
-            }
+            bestScore = score;
+            numOfBestMoves = 0;
         }
+        if (score == bestScore)
+            consideredMoveArray[numOfBestMoves++] = moveIndex;
     }
+
+    // The battle controller handles Struggle when all moves are unavailable.
+    if (numOfBestMoves == 0)
+        consideredMoveArray[numOfBestMoves++] = MOVESLOT_0;
 
     #if TESTING
     gBattleTestRunnerState->data.trial.scoreTieCount = numOfBestMoves;
@@ -1041,7 +1037,7 @@ static struct ChosenAction ChooseMoveOrAction_Singles(enum BattlerId battler)
 
 static void BattleAI_DeepPartnerThinking(enum BattlerId battler, enum BattlerId battlerPartner, enum Move *bestMoves, enum BattlerId *bestTargets)
 {
-    s32 highestMoveScore = 0;
+    s32 highestMoveScore = INT32_MIN;
     enum Move *allyMoves = GetMovesArray(battlerPartner);
     u32 arrayPos = 0;
 
@@ -1201,9 +1197,9 @@ static struct ChosenAction ChooseMoveOrAction_Doubles(enum BattlerId battlerAtk)
 
 static struct ChosenAction ChooseMoveOrAction_DoublesDeep(enum BattlerId battlerAtk)
 {
-    enum Move mostViableMove = MOVE_NONE;
-    enum BattlerId mostViableTarget = B_BATTLER_0;
-    s32 comboBestScore = 0;
+    struct ChosenAction bestAction = {0};
+    s32 comboBestScore = INT32_MIN;
+    bool32 foundAction = FALSE;
     enum Move partnerBestMoves[MAX_MON_MOVES * MAX_BATTLERS_COUNT + 1] = {MOVE_NONE};
     enum BattlerId partnerBestTargets[MAX_MON_MOVES * MAX_BATTLERS_COUNT + 1] = {B_BATTLER_0};
     enum BattlerId battlerPartner = GetPartnerBattler(battlerAtk);
@@ -1224,15 +1220,28 @@ static struct ChosenAction ChooseMoveOrAction_DoublesDeep(enum BattlerId battler
         struct ChosenAction interimAction = ChooseMoveOrAction_Doubles(battlerAtk);
         gAiLogicData->partnerMoveSimulation = FALSE;
 
-        if (comboBestScore < gAiThinkingStruct->score[interimAction.moveIndex])
+        if (interimAction.target >= MAX_BATTLERS_COUNT || interimAction.moveIndex >= MAX_MON_MOVES)
+            continue;
+
+        // The doubles scorer leaves scratch scores for its last examined target.
+        // Compare the selected move's saved score for the target it will actually hit.
+        s32 actionScore = gAiBattleData->finalScore[battlerAtk][interimAction.target][interimAction.moveIndex];
+        if (!foundAction || comboBestScore < actionScore)
         {
-            comboBestScore = gAiThinkingStruct->score[interimAction.moveIndex];
-            mostViableMove = gBattleMons[battlerAtk].moves[interimAction.moveIndex];
-            mostViableTarget = interimAction.target;
+            foundAction = TRUE;
+            comboBestScore = actionScore;
+            bestAction = interimAction;
 
             // Store scores found when testing best move
             memcpy(tempFinalScore, gAiBattleData->finalScore[battlerAtk], sizeof(gAiBattleData->finalScore[battlerAtk]));
         }
+    }
+
+    // If no partner action could be evaluated, use the normal doubles choice.
+    if (!foundAction)
+    {
+        gAiLogicData->partnerMove = MOVE_NONE;
+        return ChooseMoveOrAction_Doubles(battlerAtk);
     }
 
     memcpy(gAiBattleData->finalScore[battlerAtk], tempFinalScore, sizeof(tempFinalScore));
@@ -1243,10 +1252,7 @@ static struct ChosenAction ChooseMoveOrAction_DoublesDeep(enum BattlerId battler
     gBattleTestRunnerState->data.trial.targetTieCount = 1;
     #endif
 
-    struct ChosenAction chosen = {0};
-    chosen.target = mostViableTarget;
-    chosen.moveIndex = GetMoveIndex(battlerAtk, mostViableMove);
-    return chosen;
+    return bestAction;
 }
 
 static inline bool32 ShouldConsiderMoveForBattler(enum BattlerId battlerAi, enum BattlerId battlerDef, enum Move move)
@@ -4111,6 +4117,8 @@ static s32 AI_DoubleBattle(enum BattlerId battlerAtk, enum BattlerId battlerDef,
                 if (partnerEffect == EFFECT_TRUMP_CARD && GetMoveEffect(gLastMoves[battlerDef]) == EFFECT_TRUMP_CARD)
                 {
                     enum MoveSlot partnerSlot = GetMoveIndex(battlerDef, aiData->partnerMove);
+                    if (partnerSlot >= MAX_MON_MOVES)
+                        break;
                     u32 pp = gBattleMons[battlerDef].pp[partnerSlot];
                     u32 ppToDeduct = GetConfig(B_PP_REDUCED_BY_SPITE) >= GEN_4 ? 4 : 5; // Assume max deduction if Gen3-
 
@@ -4118,7 +4126,8 @@ static s32 AI_DoubleBattle(enum BattlerId battlerAtk, enum BattlerId battlerDef,
                     {
                         ppToDeduct++;
                     }
-                    if (pp - ppToDeduct >= 1)
+                    // Unsigned subtraction would wrap if Spite exhausted the remaining PP.
+                    if (pp > ppToDeduct)
                     {
                         ADJUST_SCORE(DECENT_EFFECT);
                     }

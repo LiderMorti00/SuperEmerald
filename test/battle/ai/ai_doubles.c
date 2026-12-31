@@ -715,6 +715,21 @@ AI_DOUBLE_BATTLE_TEST("AI will choose Earthquake if partner is not alive")
     }
 }
 
+AI_DOUBLE_BATTLE_TEST("AI deep partner thinking still chooses a valid move after its partner faints")
+{
+    GIVEN {
+        ASSUME(GetMoveTarget(MOVE_EARTHQUAKE) == TARGET_FOES_AND_ALLY);
+        AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT | AI_FLAG_DEEP_PARTNER_THINKING);
+        PLAYER(SPECIES_WOBBUFFET);
+        PLAYER(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_EARTHQUAKE, MOVE_SCRATCH, MOVE_CELEBRATE, MOVE_SPLASH); }
+        OPPONENT(SPECIES_PIKACHU) { HP(1); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(playerLeft, MOVE_SCRATCH, target: opponentRight); }
+        TURN { EXPECT_MOVE(opponentLeft, MOVE_EARTHQUAKE); }
+    }
+}
+
 AI_DOUBLE_BATTLE_TEST("AI will choose Earthquake if it kills one opposing mon and does not kill the partner needlessly")
 {
     u32 currentHP;
@@ -1467,15 +1482,19 @@ AI_DOUBLE_BATTLE_TEST("Spite: AI will use Spite on its ally to boost Trump Card 
 
     PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_SPITE;     pp = 6;  config = GEN_4; speed = 6; }
     PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_WATER_GUN; pp = 5;  config = GEN_4; speed = 6; }
+    PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_WATER_GUN; pp = 4;  config = GEN_4; speed = 6; }
     PARAMETRIZE { atkMove = MOVE_SCRATCH;    aiMove = MOVE_WATER_GUN; pp = 20; config = GEN_4; speed = 6; }
     PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_SPITE;     pp = 7;  config = GEN_4; speed = 8; }
     PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_WATER_GUN; pp = 6;  config = GEN_4; speed = 8; }
+    PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_WATER_GUN; pp = 5;  config = GEN_4; speed = 8; }
 
     PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_SPITE;     pp = 7;  config = GEN_3; speed = 6; }
     PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_WATER_GUN; pp = 6;  config = GEN_3; speed = 6; }
+    PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_WATER_GUN; pp = 5;  config = GEN_3; speed = 6; }
     PARAMETRIZE { atkMove = MOVE_SCRATCH;    aiMove = MOVE_WATER_GUN; pp = 20; config = GEN_3; speed = 6; }
     PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_SPITE;     pp = 8;  config = GEN_3; speed = 8; }
     PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_WATER_GUN; pp = 7;  config = GEN_3; speed = 8; }
+    PARAMETRIZE { atkMove = MOVE_TRUMP_CARD; aiMove = MOVE_WATER_GUN; pp = 6;  config = GEN_3; speed = 8; }
 
     ASSUME(GetMoveEffect(MOVE_TRUMP_CARD) == EFFECT_TRUMP_CARD);
     ASSUME(GetMoveEffect(MOVE_SPITE) == EFFECT_SPITE);
