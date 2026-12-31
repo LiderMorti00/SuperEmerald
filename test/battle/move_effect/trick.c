@@ -229,3 +229,27 @@ SINGLE_BATTLE_TEST("Trick removes the user's choice lock if both the target and 
         ANIMATION(ANIM_TYPE_MOVE, MOVE_CELEBRATE, player);
     }
 }
+
+AI_DOUBLE_BATTLE_TEST("Trainer battle cleanup does not duplicate restored ally items or destroy transferred ally berries")
+{
+    enum Item item;
+    PARAMETRIZE { item = ITEM_LEFTOVERS; }
+    PARAMETRIZE { item = ITEM_ORAN_BERRY; }
+    GIVEN {
+        ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
+        AI_FLAGS(0);
+        ASSUME(B_RESTORE_HELD_BATTLE_ITEMS >= GEN_9 || B_TRAINERS_KNOCK_OFF_ITEMS);
+        PLAYER(SPECIES_WOBBUFFET) { Item(item); }
+        PLAYER(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(playerLeft, MOVE_TRICK, target: playerRight); MOVE(playerRight, MOVE_CELEBRATE); EXPECT_MOVE(opponentLeft, MOVE_CELEBRATE); EXPECT_MOVE(opponentRight, MOVE_CELEBRATE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_TRICK, playerLeft);
+    } THEN {
+        EXPECT_EQ(playerRight->item, item);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), item == ITEM_LEFTOVERS ? item : ITEM_NONE);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_HELD_ITEM), item == ITEM_ORAN_BERRY ? item : ITEM_NONE);
+    }
+}

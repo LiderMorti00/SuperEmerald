@@ -771,6 +771,8 @@ struct BattleStruct
     u8 intimidateActivated:1;
     u8 allowPartingShot:1;
     u8 adrenalineOrbActivated:1; // prevents looping after an adrenaline stat changed
+    // A flung Berry was eaten, not held; keep it separate from Recycle/Pickup history.
+    enum Item cudChewFlungBerry[MAX_BATTLERS_COUNT];
 };
 
 struct AiBattleData

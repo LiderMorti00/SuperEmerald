@@ -2921,6 +2921,8 @@ static void BattleStartClearSetData(void)
 
 static void ClearSetDataOnLeave(enum BattlerId battlerLeavingField)
 {
+    gBattleStruct->cudChewFlungBerry[battlerLeavingField] = ITEM_NONE;
+
     // Clear Rage Fist stacks
     if (GetConfig(B_RAGE_FIST) >= GEN_CHAMPIONS)
         GetBattlerPartyState(battlerLeavingField)->timesGotHit = 0;

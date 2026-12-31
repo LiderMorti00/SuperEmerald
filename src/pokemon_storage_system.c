@@ -856,6 +856,8 @@ static void TilemapUtil_Draw(u8);
 
 // Form changing
 void SetMonFormPSS(struct BoxPokemon *boxMon, enum FormChanges method);
+static void SetPartyMonFormPSS(struct Pokemon *mon, enum FormChanges method);
+static void SetPartyMonFormPSS_ItemHold(struct Pokemon *mon);
 void SetMonFormPSS_ItemHold(struct BoxPokemon *boxMon);
 void UpdateSpeciesSpritePSS(struct BoxPokemon *boxmon);
 
@@ -3808,7 +3810,7 @@ static void GiveChosenBagItem(void)
         {
             struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][pos];
             SetMonData(&gParties[B_TRAINER_PLAYER][pos], MON_DATA_HELD_ITEM, &itemId);
-            SetMonFormPSS_ItemHold(&mon->box);
+            SetPartyMonFormPSS_ItemHold(mon);
         }
         else
         {
@@ -6466,7 +6468,7 @@ static void SetPlacedMonData(u8 boxId, u8 position)
         struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][position];
         if (mon == GetFirstLiveMon())
             gFollowerSteps = 0;
-        SetMonFormPSS(&mon->box, FORM_CHANGE_WITHDRAW);
+        SetPartyMonFormPSS(mon, FORM_CHANGE_WITHDRAW);
     }
     else
     {
@@ -6980,6 +6982,23 @@ void SetMonFormPSS(struct BoxPokemon *boxMon, enum FormChanges method)
 {
     if (TryBoxMonFormChange(boxMon, method))
         sRefreshDisplayMonGfx = TRUE;
+}
+
+// A party mon keeps cached stats outside its BoxPokemon. Recalculate them
+// whenever the PC changes its form, so the new species and stats agree.
+static void SetPartyMonFormPSS(struct Pokemon *mon, enum FormChanges method)
+{
+    if (TryBoxMonFormChange(&mon->box, method))
+    {
+        CalculateMonStats(mon);
+        sRefreshDisplayMonGfx = TRUE;
+    }
+}
+
+static void SetPartyMonFormPSS_ItemHold(struct Pokemon *mon)
+{
+    SetPartyMonFormPSS(mon, FORM_CHANGE_ITEM_HOLD);
+    UpdateSpeciesSpritePSS(&mon->box);
 }
 
 void SetMonFormPSS_ItemHold(struct BoxPokemon *boxMon)
@@ -8975,7 +8994,7 @@ static void TakeItemFromMon(u8 cursorArea, u8 cursorPos)
         struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][cursorPos];
         SetMonData(&gParties[B_TRAINER_PLAYER][cursorPos], MON_DATA_HELD_ITEM, &itemId);
         SetPartyMonIconObjMode(cursorPos, ST_OAM_OBJ_BLEND);
-        SetMonFormPSS_ItemHold(&mon->box);
+        SetPartyMonFormPSS_ItemHold(mon);
     }
 
     sStorage->movingItemId = sStorage->displayMonItemId;
@@ -9018,7 +9037,7 @@ static void SwapItemsWithMon(u8 cursorArea, u8 cursorPos)
         itemId = GetMonData(&gParties[B_TRAINER_PLAYER][cursorPos], MON_DATA_HELD_ITEM);
         SetMonData(&gParties[B_TRAINER_PLAYER][cursorPos], MON_DATA_HELD_ITEM, &sStorage->movingItemId);
         sStorage->movingItemId = itemId;
-        SetMonFormPSS_ItemHold(&mon->box);
+        SetPartyMonFormPSS_ItemHold(mon);
     }
 
     id = GetItemIconIdxByPosition(CURSOR_AREA_IN_HAND, 0);
@@ -9047,7 +9066,7 @@ static void GiveItemToMon(u8 cursorArea, u8 cursorPos)
         struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][cursorPos];
         SetMonData(&gParties[B_TRAINER_PLAYER][cursorPos], MON_DATA_HELD_ITEM, &sStorage->movingItemId);
         SetPartyMonIconObjMode(cursorPos, ST_OAM_OBJ_NORMAL);
-        SetMonFormPSS_ItemHold(&mon->box);
+        SetPartyMonFormPSS_ItemHold(mon);
     }
 }
 
@@ -9074,7 +9093,7 @@ static void MoveItemFromMonToBag(u8 cursorArea, u8 cursorPos)
         struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][cursorPos];
         SetMonData(&gParties[B_TRAINER_PLAYER][cursorPos], MON_DATA_HELD_ITEM, &itemId);
         SetPartyMonIconObjMode(cursorPos, ST_OAM_OBJ_BLEND);
-        SetMonFormPSS_ItemHold(&mon->box);
+        SetPartyMonFormPSS_ItemHold(mon);
     }
 }
 

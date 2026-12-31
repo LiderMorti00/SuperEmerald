@@ -3084,7 +3084,12 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
                         {
                             move = gBattleMons[i].moves[j];
                             enum BattleMoveEffects moveEffect = GetMoveEffect(move);
-                            moveType = GetBattleMoveType(move);
+                            // Hidden Power's type comes from the opposing user's IVs,
+                            // not from the last move executed by another battler.
+                            if (moveEffect == EFFECT_HIDDEN_POWER)
+                                moveType = CheckDynamicMoveType(GetBattlerMon(i), move, i, MON_IN_BATTLE);
+                            else
+                                moveType = GetBattleMoveType(move);
 
                             ctx.battlerAtk = i;
                             ctx.battlerDef = battler;
@@ -3644,8 +3649,16 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
                 if (gBattleMons[battler].volatiles.cudChewTimer > 0 && --gBattleMons[battler].volatiles.cudChewTimer == 0)
                 {
                     gBattleScripting.battler = battler;
-                    gLastUsedItem = GetBattlerPartyState(battler)->usedHeldItem;
-                    GetBattlerPartyState(battler)->usedHeldItem = ITEM_NONE;
+                    if (gBattleStruct->cudChewFlungBerry[battler] != ITEM_NONE)
+                    {
+                        gLastUsedItem = gBattleStruct->cudChewFlungBerry[battler];
+                        gBattleStruct->cudChewFlungBerry[battler] = ITEM_NONE;
+                    }
+                    else
+                    {
+                        gLastUsedItem = GetBattlerPartyState(battler)->usedHeldItem;
+                        GetBattlerPartyState(battler)->usedHeldItem = ITEM_NONE;
+                    }
                     BattleScriptCall(BattleScript_CudChewActivates);
                     effect++;
                 }
@@ -9408,6 +9421,64 @@ void SetItemsToRestoreAfterBattle(enum BattleTrainer trainer, u32 partySlot)
     lostItem->restoreAfterBattle = B_RESTORE_HELD_BATTLE_ITEMS >= GEN_9 || B_TRAINERS_KNOCK_OFF_ITEMS;
 }
 
+// A trainer's held item can change hands several times (Trick, Thief,
+// Recycle, switching). The player must not end up with extra copies of
+// items originating on an NPC, or copies of their own restored items.
+static void RemoveBorrowedTrainerItems(void)
+{
+    if (B_RETURN_STOLEN_NPC_ITEMS < GEN_5 || !IsTrainerBattle()
+     || HasAnyBattleFlags(BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK
+                       | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL
+                       | BATTLE_TYPE_EREADER_TRAINER | BATTLE_TYPE_SECRET_BASE))
+        return;
+
+    for (u32 slot = 0; slot < gPartiesCount[B_TRAINER_PLAYER]; slot++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][slot];
+        enum Item item = GetMonData(mon, MON_DATA_HELD_ITEM);
+        u32 originalCount = 0, currentCount = 0;
+        bool32 returnedItem = FALSE;
+
+        // The original holder may keep its own item. This also protects
+        // legitimately transferred player berries when their count did not grow.
+        if (item == ITEM_NONE || item == GetLostItemState(B_TRAINER_PLAYER, slot)->originalItem)
+            continue;
+        for (u32 i = 0; i < gPartiesCount[B_TRAINER_PLAYER]; i++)
+        {
+            struct LostItem *lost = GetLostItemState(B_TRAINER_PLAYER, i);
+            if (lost->originalItem == item)
+            {
+                originalCount++;
+                if ((lost->stolen || lost->restoreAfterBattle) && GetItemPocket(item) != POCKET_BERRIES)
+                    returnedItem = TRUE;
+            }
+            currentCount += GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_HELD_ITEM) == item;
+        }
+        if (currentCount <= originalCount)
+            continue;
+
+        // Include NPC partners and both opponents; an item can have moved
+        // through a different Pokémon or have been consumed and Recycled.
+        for (enum BattleTrainer trainer = B_TRAINER_OPPONENT_A; trainer < MAX_BATTLE_TRAINERS && !returnedItem; trainer++)
+        {
+            // Inactive trainer parties can still contain data from an earlier battle.
+            if (trainer == B_TRAINER_PARTNER && !HasAnyBattleFlags(BATTLE_TYPE_INGAME_PARTNER | BATTLE_TYPE_MULTI))
+                continue;
+            if (trainer == B_TRAINER_OPPONENT_B && (!HasAnyBattleFlags(BATTLE_TYPE_TWO_OPPONENTS | BATTLE_TYPE_MULTI) || IsMultiVsOneOpponentBattle()))
+                continue;
+            for (u32 i = 0; i < gPartiesCount[trainer]; i++)
+                if (GetLostItemState(trainer, i)->originalItem == item)
+                    returnedItem = TRUE;
+        }
+
+        if (returnedItem)
+        {
+            enum Item noItem = ITEM_NONE;
+            SetMonData(mon, MON_DATA_HELD_ITEM, &noItem);
+        }
+    }
+}
+
 void TryRestoreHeldItems(void)
 {
     for (enum BattleTrainer trainer = 0; trainer < gBattlersCount; trainer++)
@@ -9436,6 +9507,7 @@ void TryRestoreHeldItems(void)
             SetMonData(&gParties[trainer][i], MON_DATA_HELD_ITEM, &originaItem);
         }
     }
+    RemoveBorrowedTrainerItems();
 }
 
 void RestoreCaughtWildMonHeldItem(struct Pokemon *mon, enum BattlerId battler)

@@ -1085,22 +1085,21 @@ SE_ZQ_EventScript_MarkMoon::
 	end
 
 SE_ZQ_EventScript_OliviaDone::
-	goto_if_unset FLAG_SE_ZQ_OLIVIA_MARK_SUN, SE_ZQ_EventScript_OliviaDoneOld
 	goto_if_unset FLAG_SE_ZC_OLIVIA_REWARD, SE_ZQ_EventScript_OliviaReward
 	setvar VAR_0x8004, 6
 	call SE_ZQ_EventScript_SignatureCrystals
 	setvar VAR_0x8004, TRAINER_KAHUNA_OLIVIA
 	specialvar VAR_RESULT, SE_TrainerWantsRematch
 	goto_if_eq VAR_RESULT, TRUE, SE_EventScript_LeaderRematch_OLIVIA
+	goto_if_unset FLAG_SE_ZQ_OLIVIA_MARK_SUN, SE_ZQ_EventScript_OliviaDoneOld
 	msgbox SE_ZQ_Text_OliviaDone
 	release
 	end
 
 @ A save that beat her before pass 41 (when her trial was elsewhere): she only says it was passed, and
-@ gives a pending prize here. Her trial only exists in Ruin Valley now.
+@ shares the same pending prize, signature crystal and rematch checks above, but has different dialogue.
 SE_ZQ_EventScript_OliviaDoneOld::
 	msgbox SE_ZQ_Text_OliviaDoneOld
-	goto_if_unset FLAG_SE_ZC_OLIVIA_REWARD, SE_ZQ_EventScript_OliviaReward
 	release
 	end
 

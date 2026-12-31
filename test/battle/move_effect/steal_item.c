@@ -347,3 +347,70 @@ WILD_BATTLE_TEST("Thief does not duplicate a transferred non-berry already resto
         ClearBag();
     }
 }
+
+AI_SINGLE_BATTLE_TEST("Trainer held items cannot leave the battle via a previously empty player slot")
+{
+    enum Move move;
+    enum Item item;
+    PARAMETRIZE { move = MOVE_THIEF; item = ITEM_LEFTOVERS; }
+    PARAMETRIZE { move = MOVE_COVET; item = ITEM_ORAN_BERRY; }
+    PARAMETRIZE { move = MOVE_TRICK; item = ITEM_LEFTOVERS; }
+    PARAMETRIZE { move = MOVE_SWITCHEROO; item = ITEM_ORAN_BERRY; }
+    GIVEN {
+        ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
+        AI_FLAGS(0);
+        PLAYER(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(200); HP(200); Item(item); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(player, move); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, move, player);
+    } THEN {
+        // During the battle the transfer happened, but NPC items are temporary.
+        EXPECT_EQ(player->item, item);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_NONE);
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Switching out before battle end cannot make a borrowed trainer item permanent")
+{
+    GIVEN {
+        ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
+        AI_FLAGS(0);
+        PLAYER(SPECIES_WOBBUFFET);
+        PLAYER(SPECIES_DITTO);
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(200); HP(200); Item(ITEM_LEFTOVERS); Ability(ABILITY_TELEPATHY); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_THIEF); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { SWITCH(player, 1); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_THIEF, player);
+        HP_BAR(opponent);
+        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_ITEM_STEAL, opponent);
+    } THEN {
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_NONE);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_HELD_ITEM), ITEM_NONE);
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Recycling a borrowed trainer berry does not make it permanent")
+{
+    GIVEN {
+        ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
+        AI_FLAGS(0);
+        PLAYER(SPECIES_WOBBUFFET) { MaxHP(200); HP(100); }
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(200); HP(200); Item(ITEM_ORAN_BERRY); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_THIEF); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_RECYCLE); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_THIEF, player);
+        HP_BAR(opponent);
+        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_ITEM_STEAL, opponent);
+        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_HELD_ITEM_BERRY, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_RECYCLE, player);
+    } THEN {
+        EXPECT_EQ(player->item, ITEM_ORAN_BERRY);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_NONE);
+    }
+}

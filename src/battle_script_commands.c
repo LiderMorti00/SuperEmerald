@@ -3888,9 +3888,12 @@ static void Cmd_removeitem(void)
      && GetMoveEffect(gCurrentMove) != EFFECT_CORROSIVE_GAS)
         GetBattlerPartyState(battler)->usedHeldItem = itemId; // Remember if switched out
 
-    if (GetItemPocket(itemId) == POCKET_BERRIES && GetBattlerAbility(battler) == ABILITY_CUD_CHEW)
+    if (!(gBattleStruct->flungItem == FLUNG_ITEM_REMOVE && GetMoveEffect(gCurrentMove) == EFFECT_FLING)
+     && GetItemPocket(itemId) == POCKET_BERRIES
+     && GetBattlerAbility(battler) == ABILITY_CUD_CHEW)
     {
         gBattleMons[battler].volatiles.cudChewTimer = 2;
+        gBattleStruct->cudChewFlungBerry[battler] = ITEM_NONE;
     }
     gBattleMons[battler].item = ITEM_NONE;
     gBattleStruct->battlerState[battler].canPickupItem = TRUE;
@@ -8713,7 +8716,24 @@ void BS_ConsumeBerry(void)
     }
     gBattleScripting.overrideBerryRequirements = 1;
 
-    if (ItemBattleEffects(battler, 0, GetItemHoldEffect(gLastUsedItem), IsOnBerryActivation))
+    // Only the Fling script consumes a Berry from BS_TARGET. It can count
+    // as eaten even if its immediate effect is unnecessary.
+    enum Item berry = gLastUsedItem;
+    bool32 fromFling = cmd->battler == BS_TARGET && !cmd->fromBattler;
+    bool32 ateBerryBefore = gSpecialStatuses[battler].ateBerry;
+    if (fromFling)
+        gSpecialStatuses[battler].ateBerry = FALSE;
+    enum ItemEffect effect = ItemBattleEffects(battler, 0, GetItemHoldEffect(berry), IsOnBerryActivation);
+    if (fromFling)
+    {
+        if (gSpecialStatuses[battler].ateBerry && GetBattlerAbility(battler) == ABILITY_CUD_CHEW)
+        {
+            gBattleMons[battler].volatiles.cudChewTimer = 2;
+            gBattleStruct->cudChewFlungBerry[battler] = berry;
+        }
+        gSpecialStatuses[battler].ateBerry |= ateBerryBefore;
+    }
+    if (effect)
     {
         gBattleScripting.overrideBerryRequirements = 2;
         return;

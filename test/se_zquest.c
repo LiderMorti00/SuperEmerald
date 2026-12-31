@@ -455,3 +455,30 @@ TEST("SE Z-quest: signature crystals already in the item PC or a Pokemon box are
     memcpy(gSaveBlock1Ptr->pcItems, savedPc, sizeof(savedPc));
     memcpy(party, saved, sizeof(saved));
 }
+
+TEST("SE Z-quest: signature crystals held by fused-away Pokemon are not granted again")
+{
+    extern void SE_ZQ_SignatureCrystal(void);
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    const u16 crystal = ITEM_PIKANIUM_Z;
+
+    memset(party, 0, PARTY_SIZE * sizeof(*party));
+    memset(gPokemonStoragePtr->fusions, 0, sizeof(gPokemonStoragePtr->fusions));
+    ClearBag();
+    CreateMonWithIVs(&party[0], SPECIES_PIKACHU, 30, 0, OTID_STRUCT_PRESET(0), 0);
+    gSpecialVar_0x8004 = 3; // Sophocles
+    SE_ZQ_SignatureCrystal();
+    EXPECT_EQ(gSpecialVar_Result, ITEM_PIKANIUM_Z);
+
+    for (u32 i = 0; i < MAX_FUSION_STORAGE; i++)
+    {
+        struct Pokemon *holder = &gPokemonStoragePtr->fusions[i];
+        CreateMonWithIVs(holder, SPECIES_SOLGALEO, 50, 0, OTID_STRUCT_PRESET(0), 0);
+        SetMonData(holder, MON_DATA_HELD_ITEM, &crystal);
+        SE_ZQ_SignatureCrystal();
+        EXPECT_EQ(gSpecialVar_Result, ITEM_PIKASHUNIUM_Z); // separate, still unclaimed
+        memset(holder, 0, sizeof(*holder));
+        SE_ZQ_SignatureCrystal();
+        EXPECT_EQ(gSpecialVar_Result, ITEM_PIKANIUM_Z);
+    }
+}

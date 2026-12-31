@@ -3169,6 +3169,33 @@ static void CB_ExitFlyMap(void)
     }
 }
 
+// The north and south Pokémon Centers share a map section, but are separated
+// by Victory Road. Visiting the south entrance must not unlock the north exit.
+static bool32 SE_HasReachedSinnohLeagueNorth(void)
+{
+    const struct WarpData *location = &gSaveBlock1Ptr->location;
+
+    if (FlagGet(FLAG_SE_VISITED_SINNOH_LEAGUE_NORTH)
+     || FlagGet(FLAG_SN_ENTERED_ELITE_FOUR)
+     || FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED)
+     || VarGet(VAR_SE_HEAL_SINNOH) == HEAL_LOCATION_POKEMON_LEAGUE_NORTH_SINNOH
+     || GetHealLocationIndexByWarpData(&gSaveBlock1Ptr->lastHealLocation) == HEAL_LOCATION_POKEMON_LEAGUE_NORTH_SINNOH)
+        return TRUE;
+
+    if (location->mapGroup == MAP_GROUP(MAP_POKEMON_LEAGUE_NORTH_POKEMON_CENTER_1F_SINNOH)
+     && location->mapNum == MAP_NUM(MAP_POKEMON_LEAGUE_NORTH_POKEMON_CENTER_1F_SINNOH))
+        return TRUE;
+    if (location->mapGroup == MAP_GROUP(MAP_POKEMON_LEAGUE_NORTH_POKEMON_CENTER_2F_SINNOH)
+     && location->mapNum == MAP_NUM(MAP_POKEMON_LEAGUE_NORTH_POKEMON_CENTER_2F_SINNOH))
+        return TRUE;
+
+    // The impassable cliff spans rows 48-57. Ignore the sea at the map edges.
+    return location->mapGroup == MAP_GROUP(MAP_POKMON_LEAGUE_SINNOH)
+        && location->mapNum == MAP_NUM(MAP_POKMON_LEAGUE_SINNOH)
+        && gSaveBlock1Ptr->pos.y >= 10 && gSaveBlock1Ptr->pos.y < 48
+        && gSaveBlock1Ptr->pos.x >= 4 && gSaveBlock1Ptr->pos.x <= 28;
+}
+
 u32 FilterFlyDestination(struct RegionMap* regionMap)
 {
     switch (regionMap->mapSecId)
@@ -3177,6 +3204,9 @@ u32 FilterFlyDestination(struct RegionMap* regionMap)
         return HEAL_LOCATION_SOUTHERN_ISLAND_EXTERIOR;
     case MAPSEC_BATTLE_FRONTIER:
         return HEAL_LOCATION_BATTLE_FRONTIER_OUTSIDE_EAST;
+    case MAPSEC_POKEMON_LEAGUE_SINNOH:
+        return SE_HasReachedSinnohLeagueNorth() ? HEAL_LOCATION_POKEMON_LEAGUE_NORTH_SINNOH
+            : HEAL_LOCATION_POKEMON_LEAGUE_SOUTH_POKEMON_CENTER_1F_SINNOH;
     case MAPSEC_LITTLEROOT_TOWN:
         return (gSaveBlock2Ptr->playerGender == MALE ? HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE : HEAL_LOCATION_LITTLEROOT_TOWN_MAYS_HOUSE);
     case MAPSEC_EVER_GRANDE_CITY:
@@ -3241,6 +3271,11 @@ static u8 SE_GetJohtoMapsecType(mapsec_u16_t mapSecId)
 void SE_SetSinnohVisitedFlag(void)
 {
     u32 i;
+    if (SE_HasReachedSinnohLeagueNorth())
+    {
+        FlagSet(FLAG_SE_VISITED_SINNOH_LEAGUE_NORTH);
+        FlagSet(FLAG_SE_VISITED_POKEMON_LEAGUE_SINNOH);
+    }
     for (i = 0; i < ARRAY_COUNT(sFlyLocations); i++)
     {
         if (sFlyLocations[i].regionMapType == REGION_MAP_SINNOH && sFlyLocations[i].mapsec == gMapHeader.regionMapSectionId)

@@ -393,6 +393,11 @@ static bool32 PlayerOwnsItem(u16 item)
             if (GetBoxMonDataAt(box, pos, MON_DATA_SPECIES) != SPECIES_NONE
              && GetBoxMonDataAt(box, pos, MON_DATA_HELD_ITEM) == item)
                 return TRUE;
+    // A fused-away partner still owns its held item until unfused.
+    for (u32 i = 0; i < MAX_FUSION_STORAGE; i++)
+        if (GetMonData(&gPokemonStoragePtr->fusions[i], MON_DATA_SPECIES) != SPECIES_NONE
+         && GetMonData(&gPokemonStoragePtr->fusions[i], MON_DATA_HELD_ITEM) == item)
+            return TRUE;
     for (u32 i = 0; i < DAYCARE_MON_COUNT; i++)
         if (GetBoxMonData(&gSaveBlock1Ptr->daycare.mons[i].mon, MON_DATA_HELD_ITEM) == item)
             return TRUE;

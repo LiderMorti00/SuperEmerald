@@ -73,6 +73,7 @@
 
 // 0x3239 and 0x323A were used for lunar island visits in an earlier build.
 #define FLAG_SE_SNOWPOINT_TEMPLE_APPROVED     0x323B
+#define FLAG_SE_VISITED_SINNOH_LEAGUE_NORTH     0x323C // reached the north side of Victory Road
 
 // Daily rematches: Gym Leaders of Kanto and Johto at the Saffron Dojo, and the two Leagues.
 // Cleared every day in DoDailyEvents (src/clock.c).
