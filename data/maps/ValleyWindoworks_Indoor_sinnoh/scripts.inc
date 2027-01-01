@@ -20,8 +20,8 @@ ValleyWindoworks_Indoor_EventScript_WorkerAfter::
 ValleyWindoworks_Indoor_Text_WorkerAfter::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Papa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, yes, a balloon Pokémon\n"
 	.string "appears in front of the windworks.\p"
-	.string "It's always a certain day of the week,\n"
-	.string "but I'm not sure which day.\p"
+	.string "It can appear on any day of the week,\n"
+	.string "so keep an eye out.\p"
 	.string "Could its appearance have something\n"
 	.string "to do with this windworks using\p"
 	.string "wind-generated energy?$"
