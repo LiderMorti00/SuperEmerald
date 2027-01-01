@@ -4,6 +4,25 @@
 Route228_sinnoh_MapScripts::
 	.byte 0
 
+@ Super Emerald: same post-Sinnoh-League gate as the Iceberg Ruins entrance.
+@ The only approach is from the south; a failed entry steps back to (8,33).
+Route228_EventScript_SERockPeakDoor::
+	lockall
+	goto_if_unset FLAG_SE_SINNOH_LEAGUE_CLEARED, Route228_EventScript_SERockPeakSealed
+	playse SE_EXIT
+	warp MAP_ROCK_PEAK_RUINS_SINNOH, 0
+	waitstate
+	releaseall
+	end
+
+Route228_EventScript_SERockPeakSealed::
+	msgbox SE_Text_RuinsEntranceSealed, MSGBOX_DEFAULT
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkDown
+	waitmovement 0
+	releaseall
+	end
+
 
 Route228_EventScript_Jose::
 	trainerbattle_single TRAINER_MAY_ROUTE_119_TREECKO_SINNOH, Route228_Text_JoseIntro, Route228_Text_JoseDefeat
