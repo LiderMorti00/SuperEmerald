@@ -191,7 +191,7 @@ SE_EventScript_DreamerAurora::
 	end
 
 SE_Text_AuroraIntro:
-	.string "The fog on this route feels like\n"
+	.string "This quiet route feels like\n"
 	.string "a dream, doesn't it?\p"
 	.string "Let's see if you wake up!$"
 
@@ -199,5 +199,5 @@ SE_Text_AuroraDefeat:
 	.string "I woke up from my dream…$"
 
 SE_Text_AuroraPostBattle:
-	.string "When the fog lifts, I always\n"
+	.string "When I leave this route, I\n"
 	.string "wish I were still dreaming.$"
