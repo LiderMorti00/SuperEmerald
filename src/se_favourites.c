@@ -141,6 +141,18 @@ static void CloseSelector(u8 taskId)
     RemoveWindow(gTasks[taskId].tWindowId);
 }
 
+// Keep the field locked until the direction used to select a favourite is released.
+// Otherwise held D-pad input can turn or move the player as soon as the item task unlocks.
+static void Task_UseFavouriteAfterDirectionRelease(u8 taskId)
+{
+    if (JOY_HELD(DPAD_UP | DPAD_LEFT | DPAD_RIGHT | DPAD_DOWN))
+        return;
+
+    u16 item = gTasks[taskId].data[1];
+    DestroyTask(taskId);
+    UseFavourite(item);
+}
+
 static void Task_FavouriteSelector(u8 taskId)
 {
     u32 i;
@@ -170,8 +182,8 @@ static void Task_FavouriteSelector(u8 taskId)
                 return;
             }
             CloseSelector(taskId);
-            DestroyTask(taskId);
-            UseFavourite(item);
+            gTasks[taskId].data[1] = item;
+            gTasks[taskId].func = Task_UseFavouriteAfterDirectionRelease;
             return;
         }
     }
