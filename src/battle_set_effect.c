@@ -624,6 +624,7 @@ static void HandleSetEffectIncinerate(struct BattleCalcValues *cv, struct SetEff
     {
         gLastUsedItem = gBattleMons[se->effectBattler].item;
         gBattleMons[se->effectBattler].item = ITEM_NONE;
+        GetBattlerPartyState(se->effectBattler)->heldItemFromNpc = FALSE;
         CheckSetUnburden(se->effectBattler);
 
         BtlController_EmitSetMonData(se->effectBattler, B_COMM_TO_CONTROLLER, REQUEST_HELDITEM_BATTLE, 0, sizeof(gBattleMons[se->effectBattler].item), &gBattleMons[se->effectBattler].item);
@@ -646,6 +647,7 @@ static void HandleSetEffectBugBite(struct BattleCalcValues *cv, struct SetEffect
         // target loses their berry
         gLastUsedItem = gBattleMons[se->effectBattler].item;
         gBattleMons[se->effectBattler].item = ITEM_NONE;
+        GetBattlerPartyState(se->effectBattler)->heldItemFromNpc = FALSE;
         CheckSetUnburden(se->effectBattler);
 
         BtlController_EmitSetMonData(se->effectBattler, B_COMM_TO_CONTROLLER, REQUEST_HELDITEM_BATTLE, 0, sizeof(gBattleMons[se->effectBattler].item), &gBattleMons[se->effectBattler].item);
@@ -1569,16 +1571,18 @@ static void HandleSetEffectAuroraVeil(struct BattleCalcValues *cv, struct SetEff
 
 static void HandleSetEffectRecycle(struct BattleCalcValues *cv, struct SetEffect *se)
 {
-    enum Item *usedHeldItem = &GetBattlerPartyState(se->effectBattler)->usedHeldItem;
+    struct PartyState *partyState = GetBattlerPartyState(se->effectBattler);
 
-    if (*usedHeldItem == ITEM_NONE || gBattleMons[se->effectBattler].item != ITEM_NONE)
+    if (partyState->usedHeldItem == ITEM_NONE || gBattleMons[se->effectBattler].item != ITEM_NONE)
     {
         SetEffectFail(BattleScript_ButItFailedRet, cv->isStatusMove);
     }
     else if (!cv->onlyChecking)
     {
-        gLastUsedItem = *usedHeldItem;
-        *usedHeldItem = ITEM_NONE;
+        gLastUsedItem = partyState->usedHeldItem;
+        partyState->usedHeldItem = ITEM_NONE;
+        partyState->heldItemFromNpc = partyState->usedHeldItemFromNpc;
+        partyState->usedHeldItemFromNpc = FALSE;
         gBattleMons[se->effectBattler].item = gLastUsedItem;
         gBattleMons[se->effectBattler].volatiles.unburdenActive = FALSE;
 
@@ -3273,6 +3277,11 @@ static void HandleSetEffectTrick(struct BattleCalcValues *cv, struct SetEffect *
     }
     else if (!cv->onlyChecking)
     {
+        struct PartyState *partyStateAtk = GetBattlerPartyState(cv->battlerAtk);
+        struct PartyState *partyStateDef = GetBattlerPartyState(se->effectBattler);
+        bool32 oldItemAtkFromNpc = partyStateAtk->heldItemFromNpc;
+        partyStateAtk->heldItemFromNpc = partyStateDef->heldItemFromNpc;
+        partyStateDef->heldItemFromNpc = oldItemAtkFromNpc;
         gBattleMons[cv->battlerAtk].item = oldItemDef;
         gBattleMons[se->effectBattler].item = oldItemAtk;
 

@@ -3638,6 +3638,7 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
                     gLastUsedItem = gLastUsedBall;
                     gBattleScripting.battler = battler;
                     gBattleMons[battler].item = gLastUsedItem;
+                    GetBattlerPartyState(battler)->heldItemFromNpc = FALSE; // Ball Fetch recovers a used player's Ball.
                     BtlController_EmitSetMonData(battler, B_COMM_TO_CONTROLLER, REQUEST_HELDITEM_BATTLE, 0, 2, &gLastUsedItem);
                     MarkBattlerForControllerExec(battler);
                     gHasFetchedBall = TRUE;
@@ -3658,6 +3659,7 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
                     {
                         gLastUsedItem = GetBattlerPartyState(battler)->usedHeldItem;
                         GetBattlerPartyState(battler)->usedHeldItem = ITEM_NONE;
+                        GetBattlerPartyState(battler)->usedHeldItemFromNpc = FALSE;
                     }
                     BattleScriptCall(BattleScript_CudChewActivates);
                     effect++;
@@ -9414,10 +9416,13 @@ struct LostItem *GetLostItemState(enum BattleTrainer trainer, u32 slot)
 
 void SetItemsToRestoreAfterBattle(enum BattleTrainer trainer, u32 partySlot)
 {
-    gBattleStruct->partyState[trainer][partySlot].usedHeldItem = ITEM_NONE;
+    struct PartyState *partyState = &gBattleStruct->partyState[trainer][partySlot];
+    partyState->usedHeldItem = ITEM_NONE;
+    partyState->usedHeldItemFromNpc = FALSE;
 
     struct LostItem *lostItem = GetLostItemState(trainer, partySlot);
     lostItem->originalItem = GetMonData(&gParties[trainer][partySlot], MON_DATA_HELD_ITEM);
+    partyState->heldItemFromNpc = trainer != B_TRAINER_PLAYER && lostItem->originalItem != ITEM_NONE;
     lostItem->restoreAfterBattle = B_RESTORE_HELD_BATTLE_ITEMS >= GEN_9 || B_TRAINERS_KNOCK_OFF_ITEMS;
 }
 
@@ -9439,9 +9444,20 @@ static void RemoveBorrowedTrainerItems(void)
         u32 originalCount = 0, currentCount = 0;
         bool32 returnedItem = FALSE;
 
-        // The original holder may keep its own item. This also protects
-        // legitimately transferred player berries when their count did not grow.
-        if (item == ITEM_NONE || item == GetLostItemState(B_TRAINER_PLAYER, slot)->originalItem)
+        if (item == ITEM_NONE)
+            continue;
+        // Item IDs alone cannot distinguish an original berry from the same
+        // berry stolen after consuming the player's original copy.
+        if (gBattleStruct->partyState[B_TRAINER_PLAYER][slot].heldItemFromNpc)
+        {
+            enum Item noItem = ITEM_NONE;
+            SetMonData(mon, MON_DATA_HELD_ITEM, &noItem);
+            gBattleStruct->partyState[B_TRAINER_PLAYER][slot].heldItemFromNpc = FALSE;
+            continue;
+        }
+        // Keep the existing count-based guard for original non-berry items
+        // restored to a different party slot after an ally transfer.
+        if (item == GetLostItemState(B_TRAINER_PLAYER, slot)->originalItem)
             continue;
         for (u32 i = 0; i < gPartiesCount[B_TRAINER_PLAYER]; i++)
         {
@@ -9505,6 +9521,9 @@ void TryRestoreHeldItems(void)
                 continue;
 
             SetMonData(&gParties[trainer][i], MON_DATA_HELD_ITEM, &originaItem);
+            // A restored original item belongs to that trainer, not the NPC
+            // whose item might have occupied this slot during the battle.
+            gBattleStruct->partyState[trainer][i].heldItemFromNpc = trainer != B_TRAINER_PLAYER;
         }
     }
     RemoveBorrowedTrainerItems();
@@ -10446,6 +10465,8 @@ bool32 TrySymbiosis(enum BattlerId battler, enum Item itemId, const u8 *nextInst
 void BestowItem(enum BattlerId battlerAtk, enum BattlerId battlerDef)
 {
     gLastUsedItem = gBattleMons[battlerAtk].item;
+    GetBattlerPartyState(battlerDef)->heldItemFromNpc = GetBattlerPartyState(battlerAtk)->heldItemFromNpc;
+    GetBattlerPartyState(battlerAtk)->heldItemFromNpc = FALSE;
 
     gBattleMons[battlerAtk].item = ITEM_NONE;
     BtlController_EmitSetMonData(battlerAtk, B_COMM_TO_CONTROLLER, REQUEST_HELDITEM_BATTLE, 0, sizeof(gBattleMons[battlerAtk].item), &gBattleMons[battlerAtk].item);

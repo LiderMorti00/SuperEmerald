@@ -1271,6 +1271,9 @@ void StealTargetItem(enum BattlerId battlerStealer, enum BattlerId itemBattler, 
     {
         gLastUsedItem = gBattleMons[itemBattler].item;
         gBattleMons[itemBattler].item = ITEM_NONE;
+        if (!stealWildItem)
+            GetBattlerPartyState(battlerStealer)->heldItemFromNpc = GetBattlerPartyState(itemBattler)->heldItemFromNpc;
+        GetBattlerPartyState(itemBattler)->heldItemFromNpc = FALSE;
     }
 
     if (!stealWildItem)
@@ -3886,7 +3889,10 @@ static void Cmd_removeitem(void)
     // Corroded items cannot be restored either.
     if (GetBattlerHoldEffect(battler) != HOLD_EFFECT_AIR_BALLOON
      && GetMoveEffect(gCurrentMove) != EFFECT_CORROSIVE_GAS)
+    {
         GetBattlerPartyState(battler)->usedHeldItem = itemId; // Remember if switched out
+        GetBattlerPartyState(battler)->usedHeldItemFromNpc = GetBattlerPartyState(battler)->heldItemFromNpc;
+    }
 
     if (!(gBattleStruct->flungItem == FLUNG_ITEM_REMOVE && GetMoveEffect(gCurrentMove) == EFFECT_FLING)
      && GetItemPocket(itemId) == POCKET_BERRIES
@@ -3896,6 +3902,7 @@ static void Cmd_removeitem(void)
         gBattleStruct->cudChewFlungBerry[battler] = ITEM_NONE;
     }
     gBattleMons[battler].item = ITEM_NONE;
+    GetBattlerPartyState(battler)->heldItemFromNpc = FALSE;
     gBattleStruct->battlerState[battler].canPickupItem = TRUE;
     gBattleStruct->adrenalineOrbActivated = FALSE;
     CheckSetUnburden(battler);
@@ -5423,16 +5430,18 @@ static void Cmd_tryrecycleitem(void)
 {
     CMD_ARGS(const u8 *failInstr);
 
-    enum Item *usedHeldItem;
+    struct PartyState *sourcePartyState;
 
     if (gCurrentMove == MOVE_NONE && GetBattlerAbility(gBattlerAttacker) == ABILITY_PICKUP)
-        usedHeldItem = &GetBattlerPartyState(gBattlerTarget)->usedHeldItem;
+        sourcePartyState = GetBattlerPartyState(gBattlerTarget);
     else
-        usedHeldItem = &GetBattlerPartyState(gBattlerAttacker)->usedHeldItem;
-    if (*usedHeldItem != ITEM_NONE && gBattleMons[gBattlerAttacker].item == ITEM_NONE)
+        sourcePartyState = GetBattlerPartyState(gBattlerAttacker);
+    if (sourcePartyState->usedHeldItem != ITEM_NONE && gBattleMons[gBattlerAttacker].item == ITEM_NONE)
     {
-        gLastUsedItem = *usedHeldItem;
-        *usedHeldItem = ITEM_NONE;
+        gLastUsedItem = sourcePartyState->usedHeldItem;
+        sourcePartyState->usedHeldItem = ITEM_NONE;
+        GetBattlerPartyState(gBattlerAttacker)->heldItemFromNpc = sourcePartyState->usedHeldItemFromNpc;
+        sourcePartyState->usedHeldItemFromNpc = FALSE;
         gBattleMons[gBattlerAttacker].item = gLastUsedItem;
         gBattleMons[gBattlerAttacker].volatiles.unburdenActive = FALSE;
 

@@ -414,3 +414,140 @@ AI_SINGLE_BATTLE_TEST("Recycling a borrowed trainer berry does not make it perma
         EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_NONE);
     }
 }
+AI_SINGLE_BATTLE_TEST("An NPC berry identical to a player's consumed berry still cannot leave a trainer battle")
+{
+    GIVEN {
+        ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
+        AI_FLAGS(0);
+        PLAYER(SPECIES_WOBBUFFET) { MaxHP(200); HP(100); Item(ITEM_ORAN_BERRY); }
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(500); HP(500); Item(ITEM_ORAN_BERRY); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_THIEF); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_THIEF, player);
+        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_ITEM_STEAL, opponent);
+    } THEN {
+        EXPECT_EQ(player->item, ITEM_ORAN_BERRY);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_NONE);
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Recycling the player's own original berry preserves it after a trainer battle")
+{
+    GIVEN {
+        ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
+        AI_FLAGS(0);
+        PLAYER(SPECIES_WOBBUFFET) { MaxHP(200); HP(100); Item(ITEM_ORAN_BERRY); }
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(500); HP(500); Item(ITEM_ORAN_BERRY); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_RECYCLE); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_RECYCLE, player);
+    } THEN {
+        EXPECT_EQ(player->item, ITEM_ORAN_BERRY);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_ORAN_BERRY);
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("The player's own berry recovered after swapping identical berries is not confiscated")
+{
+    GIVEN {
+        ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
+        AI_FLAGS(0);
+        PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_ORAN_BERRY); }
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(500); HP(500); Item(ITEM_ORAN_BERRY); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_TRICK); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_FLING); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_THIEF); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_TRICK, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_FLING, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_THIEF, player);
+    } THEN {
+        EXPECT_EQ(player->item, ITEM_ORAN_BERRY);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_ORAN_BERRY);
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Recycling an identically named borrowed berry remains temporary")
+{
+    GIVEN {
+        ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
+        AI_FLAGS(0);
+        PLAYER(SPECIES_WOBBUFFET) { MaxHP(200); HP(90); Item(ITEM_ORAN_BERRY); }
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(500); HP(500); Item(ITEM_ORAN_BERRY); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_THIEF); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_RECYCLE); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_THIEF, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_RECYCLE, player);
+    } THEN {
+        EXPECT_EQ(player->item, ITEM_ORAN_BERRY);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_NONE);
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Pickup cannot keep an NPC berry identical to the player's consumed berry")
+{
+    GIVEN {
+        ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
+        AI_FLAGS(0);
+        PLAYER(SPECIES_ZIGZAGOON) { Ability(ABILITY_PICKUP); MaxHP(200); HP(100); Item(ITEM_ORAN_BERRY); }
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(200); HP(100); Item(ITEM_ORAN_BERRY); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+    } SCENE {
+        ABILITY_POPUP(player, ABILITY_PICKUP);
+    } THEN {
+        EXPECT_EQ(player->item, ITEM_ORAN_BERRY);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_NONE);
+    }
+}
+
+AI_DOUBLE_BATTLE_TEST("A borrowed berry stays temporary when bestowed onto a player slot with the same original item ID")
+{
+    GIVEN {
+        ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
+        AI_FLAGS(0);
+        PLAYER(SPECIES_WOBBUFFET) { MaxHP(200); HP(100); Item(ITEM_ORAN_BERRY); }
+        PLAYER(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(500); HP(500); Item(ITEM_ORAN_BERRY); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(playerLeft, MOVE_CELEBRATE); MOVE(playerRight, MOVE_THIEF, target: opponentLeft); EXPECT_MOVE(opponentLeft, MOVE_CELEBRATE); EXPECT_MOVE(opponentRight, MOVE_CELEBRATE); }
+        TURN { MOVE(playerLeft, MOVE_CELEBRATE); MOVE(playerRight, MOVE_BESTOW, target: playerLeft); EXPECT_MOVE(opponentLeft, MOVE_CELEBRATE); EXPECT_MOVE(opponentRight, MOVE_CELEBRATE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_BESTOW, playerRight);
+    } THEN {
+        EXPECT_EQ(playerLeft->item, ITEM_ORAN_BERRY);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_NONE);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_HELD_ITEM), ITEM_NONE);
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Harvest preserves borrowed origin when restoring a berry with the same original item ID")
+{
+    GIVEN {
+        ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
+        AI_FLAGS(0);
+        PLAYER(SPECIES_WOBBUFFET) { Ability(ABILITY_TELEPATHY); MaxHP(200); HP(100); Item(ITEM_ORAN_BERRY); }
+        OPPONENT(SPECIES_WOBBUFFET) { Ability(ABILITY_HARVEST); MaxHP(500); HP(500); Item(ITEM_ORAN_BERRY); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_THIEF); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_SKILL_SWAP); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_SUNNY_DAY); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_FLING); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_FLING, player);
+        ABILITY_POPUP(player, ABILITY_HARVEST);
+    } THEN {
+        EXPECT_EQ(player->item, ITEM_ORAN_BERRY);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM), ITEM_NONE);
+    }
+}

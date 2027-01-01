@@ -572,7 +572,10 @@ struct PartyState
     u32 sentOut:1;
     u32 isKnockedOff:1;
     u32 freezeTurns:2;
-    u32 padding:3;
+    // Per-party-slot provenance survives switches and Recycle/Pickup. No save layout change.
+    u32 heldItemFromNpc:1;
+    u32 usedHeldItemFromNpc:1;
+    u32 padding:1;
     enum Item usedHeldItem;
 };
 

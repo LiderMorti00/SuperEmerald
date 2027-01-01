@@ -5043,6 +5043,7 @@ static enum MoveEndResult MoveEndMoveBlock(struct BattleCalcValues *cv)
                 // In Gen 5+, Knock Off removes the target's item rather than rendering it unusable
                 if (B_KNOCK_OFF_REMOVAL >= GEN_5)
                 {
+                    GetBattlerPartyState(battlerDef)->heldItemFromNpc = FALSE;
                     BtlController_EmitSetMonData(battlerDef, B_COMM_TO_CONTROLLER, REQUEST_HELDITEM_BATTLE, 0, sizeof(gBattleMons[battlerDef].item), &gBattleMons[battlerDef].item);
                     MarkBattlerForControllerExec(battlerDef);
                     // Mark item as stolen so it will be restored after battle
@@ -5753,6 +5754,9 @@ static enum MoveEndResult MoveEndPickpocket(struct BattleCalcValues *cv)
                     {
                         struct LostItem *lostItem = GetLostItemState(GetBattlerTrainer(cv->battlerAtk), originalAttackerPartyId);
                         StealTargetItem(battlerDef, cv->battlerAtk, itemToSteal, FALSE); // Don't change cv->battlerAtk's item
+                        struct PartyState *originalPartyState = &gBattleStruct->partyState[GetBattlerTrainer(cv->battlerAtk)][originalAttackerPartyId];
+                        GetBattlerPartyState(battlerDef)->heldItemFromNpc = originalPartyState->heldItemFromNpc;
+                        originalPartyState->heldItemFromNpc = FALSE;
                         PREPARE_MON_NICK_WITH_PREFIX_LOWER_BUFFER(gBattleTextBuff2, cv->battlerAtk, originalAttackerPartyId);
 
                         if (B_TRAINERS_KNOCK_OFF_ITEMS == TRUE
