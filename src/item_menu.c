@@ -687,6 +687,11 @@ void GoToBagMenu(u8 location, u8 pocket, MainCallback exitCallback)
          || gBagPosition.location == ITEMMENULOCATION_BERRY_TREE_MULCH
          || gBagPosition.location == ITEMMENULOCATION_RAIDEND)
             gBagMenu->pocketSwitchDisabled = TRUE;
+        // Berry Blender/Crush require a berry once the session has started.
+        // Do not display a CLOSE BAG row that the mandatory selector rejects.
+        if (gBagPosition.location == ITEMMENULOCATION_BERRY_BLENDER_CRUSH
+         && IsBagPocketNonEmpty(POCKET_BERRIES))
+            gBagMenu->hideCloseBagText = TRUE;
         gBagMenu->newScreenCallback = NULL;
         gBagMenu->toSwapPos = NOT_SWAPPING;
         gBagMenu->pocketScrollArrowsTask = TASK_NONE;
@@ -1307,7 +1312,7 @@ static void Task_BagMenu_HandleInput(u8 taskId)
             }
             else if (JOY_NEW(START_BUTTON))
             {
-                if ((gBagMenu->numItemStacks[gBagPosition.pocket] - 1) <= 1) //can't sort with 0 or 1 item in bag
+                if (gBagMenu->numItemStacks[gBagPosition.pocket] <= 1 + !gBagMenu->hideCloseBagText) //can't sort with 0 or 1 item in bag
                 {
                     static const u8 sText_NothingToSort[] = _("There's nothing to sort!");
                     PlaySE(SE_FAILURE);
