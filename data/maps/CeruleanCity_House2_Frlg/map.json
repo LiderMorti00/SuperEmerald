@@ -78,10 +78,10 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 9,
-      "y": 0,
+      "x": 4,
+      "y": 1,
       "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "CeruleanCity_House2_EventScript_WallHole"
     }
   ],
