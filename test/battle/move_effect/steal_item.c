@@ -498,10 +498,12 @@ AI_SINGLE_BATTLE_TEST("Pickup cannot keep an NPC berry identical to the player's
         ASSUME(B_RETURN_STOLEN_NPC_ITEMS >= GEN_5);
         AI_FLAGS(0);
         PLAYER(SPECIES_ZIGZAGOON) { Ability(ABILITY_PICKUP); MaxHP(200); HP(100); Item(ITEM_ORAN_BERRY); }
-        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(200); HP(100); Item(ITEM_ORAN_BERRY); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_WOBBUFFET) { MaxHP(200); HP(101); Item(ITEM_ORAN_BERRY); Moves(MOVE_CELEBRATE); }
     } WHEN {
         TURN { MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_SCRATCH); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
     } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, player);
         ABILITY_POPUP(player, ABILITY_PICKUP);
     } THEN {
         EXPECT_EQ(player->item, ITEM_ORAN_BERRY);
@@ -538,10 +540,9 @@ AI_SINGLE_BATTLE_TEST("Harvest preserves borrowed origin when restoring a berry 
         PLAYER(SPECIES_WOBBUFFET) { Ability(ABILITY_TELEPATHY); MaxHP(200); HP(100); Item(ITEM_ORAN_BERRY); }
         OPPONENT(SPECIES_WOBBUFFET) { Ability(ABILITY_HARVEST); MaxHP(500); HP(500); Item(ITEM_ORAN_BERRY); Moves(MOVE_CELEBRATE); }
     } WHEN {
-        TURN { MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { MOVE(player, MOVE_SUNNY_DAY); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
         TURN { MOVE(player, MOVE_THIEF); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
         TURN { MOVE(player, MOVE_SKILL_SWAP); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
-        TURN { MOVE(player, MOVE_SUNNY_DAY); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
         TURN { MOVE(player, MOVE_FLING); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_FLING, player);
