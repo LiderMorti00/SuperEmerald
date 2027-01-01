@@ -181,8 +181,8 @@ VeilstoneCity_EventScript_PtSign7::
 	end
 
 VeilstoneCity_Text_PtSign7::
-	.string "Prize Exchange Coins Exchanged for\n"
-	.string "Prizes!$"
+	.string "Prize Exchange counters are now\n"
+	.string "inside the Game Corner.$"
 
 VeilstoneCity_EventScript_PtSign8::
 	msgbox VeilstoneCity_Text_PtSign8, MSGBOX_SIGN
