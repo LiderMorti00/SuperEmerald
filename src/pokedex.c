@@ -4176,8 +4176,12 @@ static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
     else
         value = num;
 
-    ConvertIntToDecimalStringN(StringCopy(str, gText_NumberClear01), value, STR_CONV_MODE_LEADING_ZEROS, digitCount);
-    PrintInfoScreenText(str, 0x60, 0x19);
+    // Species outside the regional Dex have no regional number.
+    if (value != 0 && value != 0xFFFF)
+    {
+        ConvertIntToDecimalStringN(StringCopy(str, gText_NumberClear01), value, STR_CONV_MODE_LEADING_ZEROS, digitCount);
+        PrintInfoScreenText(str, 0x60, 0x19);
+    }
     species = NationalPokedexNumToSpeciesForm(num);
     if (species)
         name = GetSpeciesName(species);
