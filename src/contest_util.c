@@ -2466,6 +2466,57 @@ bool8 IsContestDebugActive(void)
     return FALSE; // gUnknown_0203856C in pokeruby
 }
 
+// The crowd and overworld actors can occupy all sixteen OBJ palette slots.
+// A failed allocation otherwise gives the portrait slot 15, and closing the
+// portrait frees the spectator's palette. Borrow an invisible actor's palette
+// (typically the hidden follower) only for the lifetime of the portrait.
+#define TAG_CONTEST_ENTRY_MON_PAL 0x7F00
+static EWRAM_DATA u16 sContestEntrySavedPalette[16] = {0};
+static EWRAM_DATA u16 sContestEntrySavedPaletteTag = 0;
+static EWRAM_DATA u8 sContestEntryBorrowedPalette = 0;
+
+static bool8 LoadContestEntryPalette(const u16 *palette)
+{
+    s32 slot;
+    sContestEntryBorrowedPalette = 0xFF;
+    if (LoadSpritePaletteWithTag(palette, TAG_CONTEST_ENTRY_MON_PAL) != 0xFF)
+        return TRUE;
+
+    for (slot = 15; slot >= gReservedSpritePaletteCount; slot--)
+    {
+        u32 i;
+        for (i = 0; i < MAX_SPRITES; i++)
+            if (gSprites[i].inUse && !gSprites[i].invisible && gSprites[i].oam.paletteNum == slot)
+                break;
+        if (i == MAX_SPRITES)
+        {
+            const struct SpritePalette entryPalette = {palette, TAG_CONTEST_ENTRY_MON_PAL};
+            sContestEntryBorrowedPalette = slot;
+            sContestEntrySavedPaletteTag = GetSpritePaletteTagByPaletteNum(slot);
+            memcpy(sContestEntrySavedPalette, &gPlttBufferUnfaded[OBJ_PLTT_ID(slot)], PLTT_SIZE_4BPP);
+            LoadSpritePaletteInSlot(&entryPalette, slot);
+            return TRUE;
+        }
+    }
+    // Never recolor or free an unrelated visible sprite if even the hidden
+    // palette slots are occupied. The contest itself can still proceed.
+    return FALSE;
+}
+
+static void ReleaseContestEntryPalette(void)
+{
+    if (sContestEntryBorrowedPalette != 0xFF)
+    {
+        const struct SpritePalette savedPalette = {sContestEntrySavedPalette, sContestEntrySavedPaletteTag};
+        LoadSpritePaletteInSlot(&savedPalette, sContestEntryBorrowedPalette);
+        sContestEntryBorrowedPalette = 0xFF;
+    }
+    else
+    {
+        FreeSpritePaletteByTag(TAG_CONTEST_ENTRY_MON_PAL);
+    }
+}
+
 void ShowContestEntryMonPic(void)
 {
     u32 personality;
@@ -2483,15 +2534,24 @@ void ShowContestEntryMonPic(void)
         species = gContestMons[gSpecialVar_0x8006].species;
         personality = gContestMons[gSpecialVar_0x8006].personality;
         isShiny = gContestMons[gSpecialVar_0x8006].isShiny;
+        if (!LoadContestEntryPalette(GetMonSpritePalFromSpeciesAndPersonality(species, isShiny, personality)))
+        {
+            FreeMonSpritesGfx();
+            return;
+        }
+        HandleLoadSpecialPokePic(TRUE, gMonSpritesGfxPtr->spritesGfx[B_POSITION_OPPONENT_LEFT], species, personality);
+        SetMultiuseSpriteTemplateToPokemon(species, B_POSITION_OPPONENT_LEFT);
+        gMultiuseSpriteTemplate.paletteTag = TAG_CONTEST_ENTRY_MON_PAL;
+        spriteId = CreateSpriteUnchecked(&gMultiuseSpriteTemplate, (left + 1) * 8 + 32, (top * 8) + 40, 0);
+        if (spriteId == MAX_SPRITES)
+        {
+            ReleaseContestEntryPalette();
+            FreeMonSpritesGfx();
+            return;
+        }
         taskId = CreateTask(Task_ShowContestEntryMonPic, 0x50);
         gTasks[taskId].data[0] = 0;
         gTasks[taskId].data[1] = species;
-        HandleLoadSpecialPokePic(TRUE, gMonSpritesGfxPtr->spritesGfx[B_POSITION_OPPONENT_LEFT], species, personality);
-
-        LoadSpritePaletteWithTag(GetMonSpritePalFromSpeciesAndPersonality(species, isShiny, personality), species);
-        SetMultiuseSpriteTemplateToPokemon(species, B_POSITION_OPPONENT_LEFT);
-        gMultiuseSpriteTemplate.paletteTag = species;
-        spriteId = CreateSprite(&gMultiuseSpriteTemplate, (left + 1) * 8 + 32, (top * 8) + 40, 0);
 
         if (gLinkContestFlags & LINK_CONTEST_FLAG_IS_LINK)
         {
@@ -2540,12 +2600,11 @@ static void Task_ShowContestEntryMonPic(u8 taskId)
         break;
     case 3:
         sprite = &gSprites[task->data[2]];
-        FreeSpritePaletteByTag(GetSpritePaletteTagByPaletteNum(sprite->oam.paletteNum));
-
         if (sprite->oam.affineMode)
             FreeOamMatrix(sprite->oam.matrixNum);
 
         DestroySprite(sprite);
+        ReleaseContestEntryPalette();
         task->data[0]++;
         break;
     case 4:
