@@ -42,6 +42,9 @@ PalletTown_OnFrame::
 PalletTown_EventScript_OakRatingScene::
 	lockall
 	textcolor NPC_TEXT_COLOR_MALE
+	goto_if_set FLAG_SE_KANTO_CHAMPION, PalletTown_EventScript_OakChampionWelcome
+	specialvar VAR_RESULT, IsNationalPokedexEnabled
+	goto_if_eq VAR_RESULT, TRUE, PalletTown_EventScript_OakWelcomeDone
 	setobjectxyperm LOCALID_PALLET_PROF_OAK, 14, 14
 	setobjectmovementtype LOCALID_PALLET_PROF_OAK, MOVEMENT_TYPE_FACE_LEFT
 	addobject LOCALID_PALLET_PROF_OAK
@@ -76,6 +79,48 @@ PalletTown_EventScript_OakRatingScene::
 	waitstate
 	releaseall
 	end
+
+@ Super Emerald: the Kanto Champion wakes up two tiles in front of Oak's lab.
+@ Old saves can still have the legacy scene queued at Red's house; skip the
+@ movement there rather than walking an NPC to a location the player is not at.
+PalletTown_EventScript_OakChampionWelcome::
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	goto_if_ne VAR_TEMP_0, 16, PalletTown_EventScript_OakWelcomeDone
+	goto_if_ne VAR_TEMP_1, 15, PalletTown_EventScript_OakWelcomeDone
+	turnobject LOCALID_PLAYER, DIR_NORTH
+	setobjectxyperm LOCALID_PALLET_PROF_OAK, 16, 13
+	setobjectmovementtype LOCALID_PALLET_PROF_OAK, MOVEMENT_TYPE_FACE_DOWN
+	opendoor 16, 13
+	waitdooranim
+	addobject LOCALID_PALLET_PROF_OAK
+	applymovement LOCALID_PALLET_PROF_OAK, PalletTown_Movement_OakLeaveLab
+	waitmovement 0
+	closedoor 16, 13
+	waitdooranim
+	msgbox PalletTown_Text_OakChampionWelcome
+	closemessage
+	opendoor 16, 13
+	waitdooranim
+	applymovement LOCALID_PALLET_PROF_OAK, PalletTown_Movement_OakEnterLab
+	waitmovement 0
+	removeobject LOCALID_PALLET_PROF_OAK
+	closedoor 16, 13
+	waitdooranim
+	setflag FLAG_HIDE_OAK_IN_PALLET_TOWN
+PalletTown_EventScript_OakWelcomeDone::
+	setvar VAR_MAP_SCENE_PALLET_TOWN_OAK, 3
+	releaseall
+	end
+
+PalletTown_Movement_OakLeaveLab::
+	walk_down
+	step_end
+
+PalletTown_Text_OakChampionWelcome::
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Congratulations,\n"
+	.string "{PLAYER}! You've conquered Kanto!\p"
+	.string "Come see me inside my lab.\n"
+	.string "I have something for you.$"
 
 PalletTown_EventScript_EndOakRatingScene::
 	closemessage

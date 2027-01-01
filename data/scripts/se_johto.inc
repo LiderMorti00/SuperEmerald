@@ -764,8 +764,13 @@ SE_JohtoSafari_OpenExpansion::
 	return
 
 SE_EventScript_KantoLeagueCleared::
+	call_if_unset FLAG_SE_KANTO_CHAMPION, SE_EventScript_PrepareOakChampionWelcome
 	setflag FLAG_SE_KANTO_CHAMPION
 	setflag FLAG_HIDE_CERULEAN_CAVE_GUARD @ as in HGSS, Cerulean Cave opens after the rematch
+	return
+
+SE_EventScript_PrepareOakChampionWelcome::
+	setvar VAR_MAP_SCENE_PALLET_TOWN_OAK, 2
 	return
 
 SE_EventScript_KantoRibbonRegion::
@@ -775,11 +780,11 @@ SE_EventScript_KantoRibbonRegion::
 
 SE_EventScript_HallOfFameRespawn::
 	goto_if_set FLAG_SE_KANTO_COMPLETE, SE_EventScript_HallOfFameRespawnKanto
-	setrespawn HEAL_LOCATION_NEW_BARK_TOWN_HNS
+	setrespawn HEAL_LOCATION_NEW_BARK_TOWN_LAB_HNS
 	return
 
 SE_EventScript_HallOfFameRespawnKanto::
-	setrespawn HEAL_LOCATION_PALLET_TOWN
+	setrespawn HEAL_LOCATION_PALLET_TOWN_LAB
 	return
 
 @ ---------------------------------------------------------------------------

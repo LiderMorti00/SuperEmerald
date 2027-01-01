@@ -631,6 +631,22 @@
       "y": 22,
       "respawn_map": "MAP_CANALAVE_CITY_POKEMON_CENTER_1F_SINNOH",
       "respawn_npc": "LOCALID_CANALAVE_CITY_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALLET_TOWN_LAB",
+      "map": "MAP_PALLET_TOWN",
+      "x": 16,
+      "y": 15,
+      "respawn_map": "MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB",
+      "respawn_npc": "LOCALID_NONE"
+    },
+    {
+      "id": "HEAL_LOCATION_NEW_BARK_TOWN_LAB_HNS",
+      "map": "MAP_NEW_BARK_TOWN_HNS",
+      "x": 10,
+      "y": 11,
+      "respawn_map": "MAP_NEW_BARK_TOWN_LAB_HNS",
+      "respawn_npc": "LOCALID_NONE"
     }
   ]
 }
