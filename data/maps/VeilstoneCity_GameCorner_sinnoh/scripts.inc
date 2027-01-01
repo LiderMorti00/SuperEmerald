@@ -115,12 +115,10 @@ VeilstoneCity_GameCorner_EventScript_Cook::
 	end
 
 VeilstoneCity_GameCorner_Text_EasyToLoseTrackOfTime::
-	.string "When a Poké Ball appears, it's a chance\n"
-	.string "to line up slot marks.\p"
-	.string "Replays and Pikachu line up even if\n"
-	.string "you don't make an effort.\p"
-	.string "But you need to aim for better marks,\n"
-	.string "like Poké Balls and Moon Stones.$"
+	.string "Press SELECT at a slot machine to\n"
+	.string "read the instructions.\p"
+	.string "You can see which symbols pay out\n"
+	.string "before you play.$"
 
 SE_S_VeilstoneCity_GameCorner_VeilstoneCity_GameCorner_EventScript_PrizeCornerTMs::
 	msgbox VeilstoneCity_GameCorner_Text_ExchangeCoinsForPrizes, MSGBOX_NPC
@@ -145,10 +143,9 @@ VeilstoneCity_GameCorner_EventScript_Maniac::
 	end
 
 VeilstoneCity_GameCorner_Text_DifficultToStopOn7::
-	.string "Listen, when Clefairy appears, that's\n"
-	.string "your chance to line up sevens.\p"
-	.string "Line those babies up and you're into\n"
-	.string "the bonus round!$"
+	.string "Listen, try lining up three sevens!\p"
+	.string "Three of the same color can win\n"
+	.string "you a big payout.$"
 
 VeilstoneCity_GameCorner_EventScript_Woman::
 	lock
@@ -158,13 +155,10 @@ VeilstoneCity_GameCorner_EventScript_Woman::
 	end
 
 VeilstoneCity_GameCorner_Text_HeresSomeSlotsInfo::
-	.string "Shoot for 10! Line up those bonus\n"
-	.string "rounds!\p"
-	.string "If you complete 10 uninterrupted\n"
-	.string "bonus rounds, please go to the\l"
-	.string "counter.\p"
-	.string "You will be presented with a\n"
-	.string "fabulous prize!$"
+	.string "You can use up to three Coins\n"
+	.string "per game.\p"
+	.string "Using more Coins opens more lines\n"
+	.string "on the reels.$"
 
 VeilstoneCity_GameCorner_EventScript_SlotMachine0::
 	lockall
