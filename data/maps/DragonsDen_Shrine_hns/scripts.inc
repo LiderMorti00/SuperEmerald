@@ -17,7 +17,7 @@ DragonsDen_Shrine_Text_Elder2::
     .string "It's been quite some time since a\n"
     .string "trainer has gained our MASTER's\l"
     .string "rare approval.\p"
-    .string "In fact, not since Master Lance.$"
+    .string "In fact, not since Gold.$"
 
 DragonsDen_Shrine_EventScript_Elder3::
 	msgbox DragonsDen_Shrine_Text_Elder3, MSGBOX_NPC
