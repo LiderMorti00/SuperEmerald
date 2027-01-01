@@ -3805,8 +3805,14 @@ BattleScript_FriskActivates::
 BattleScript_ImposterActivates::
 	call BattleScript_AbilityPopUp
 	transformdataexecution
+	saveattacker
+	savetarget
+	copybyte gBattlerAttacker, gEffectBattler
+	copybyte gBattlerTarget, sBATTLER
 	playmoveanimation MOVE_TRANSFORM
 	waitanimation
+	restoreattacker
+	restoretarget
 	printstring STRINGID_IMPOSTERTRANSFORM
 	waitmessage B_WAIT_TIME_LONG
 	return
