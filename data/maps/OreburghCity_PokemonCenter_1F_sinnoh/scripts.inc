@@ -75,19 +75,19 @@ OreburghCity_PokemonCenter_1F_EventScript_PtNpc5::
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc5::
-	.string "You know how you can battle a friend\n"
-	.string "using a link cable?\p"
-	.string "Well now, you can capture it as a\n"
-	.string "Battle Video using a Vs. Recorder!$"
+	.string "You can battle a friend upstairs\n"
+	.string "using a link cable!\p"
+	.string "Talk to the attendant to choose\n"
+	.string "your battle rules.$"
 
 OreburghCity_PokemonCenter_1F_EventScript_PtNpc6::
 	msgbox OreburghCity_PokemonCenter_1F_Text_PtNpc6, MSGBOX_NPC
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc6::
-	.string "I want to get a Vs. Recorder!\p"
-	.string "Then I could record all my great\n"
-	.string "battles and watch them again!$"
+	.string "I like trading Pokémon with friends!\p"
+	.string "Some Pokémon evolve when you trade\n"
+	.string "them with another trainer.$"
 
 SE_OreburghCity_PC_OnTransition::
 	setrespawn HEAL_LOCATION_OREBURGH_CITY_SINNOH
