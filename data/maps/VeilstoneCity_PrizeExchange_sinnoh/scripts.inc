@@ -8,8 +8,8 @@ VeilstoneCity_PrizeExchange_EventScript_PtNpc1::
 
 VeilstoneCity_PrizeExchange_Text_PtNpc1::
 	.string "Welcome!\p"
-	.string "You may exchange your Coins for\n"
-	.string "fabulous prizes here!$"
+	.string "You can exchange your Coins for\n"
+	.string "prizes inside the Game Corner.$"
 
 VeilstoneCity_PrizeExchange_EventScript_PtNpc2::
 	msgbox VeilstoneCity_PrizeExchange_Text_PtNpc2, MSGBOX_NPC
