@@ -1769,8 +1769,12 @@ static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
         value = NationalToRegionalOrder(num);
     else
         value = num;
-    ConvertIntToDecimalStringN(StringCopy(str, gText_NumberClear01), value, STR_CONV_MODE_LEADING_ZEROS, digitCount);
-    PrintInfoScreenTextWhite(str, 123, 17);
+    // Species outside the regional Dex have no regional number.
+    if (value != 0 && value != 0xFFFF)
+    {
+        ConvertIntToDecimalStringN(StringCopy(str, gText_NumberClear01), value, STR_CONV_MODE_LEADING_ZEROS, digitCount);
+        PrintInfoScreenTextWhite(str, 123, 17);
+    }
     species = NationalPokedexNumToSpeciesForm(num);
     if (species)
         name = GetSpeciesName(species);
@@ -2455,8 +2459,11 @@ static void PrintStatsScreen_NameGender(u8 taskId, u32 num, u32 value)
         value = NationalToRegionalOrder(num);
     else
         value = num;
-    ConvertIntToDecimalStringN(StringCopy(str, gText_NumberClear01), value, STR_CONV_MODE_LEADING_ZEROS, 4);
-    PrintStatsScreenTextSmall(WIN_STATS_NAME_GENDER, str, base_x, base_y + 10);
+    if (value != 0 && value != 0xFFFF)
+    {
+        ConvertIntToDecimalStringN(StringCopy(str, gText_NumberClear01), value, STR_CONV_MODE_LEADING_ZEROS, 4);
+        PrintStatsScreenTextSmall(WIN_STATS_NAME_GENDER, str, base_x, base_y + 10);
+    }
 
     //Gender ratio //MON_GENDERLESS == 0xFF
     gender_x = base_x;
