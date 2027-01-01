@@ -324,6 +324,6 @@ HearthomeCity_Gym_Text_HintRoom2::
 	.string "symbol.$"
 
 HearthomeCity_Gym_Text_HintRoom3::
-	.string "Candles burn beside the false door.\p"
-	.string "Choose the symbol that no flame\n"
-	.string "lights.$"
+	.string "A flame marks the false door.\p"
+	.string "Follow the light in the night\n"
+	.string "sky.$"
