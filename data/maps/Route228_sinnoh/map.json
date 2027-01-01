@@ -342,7 +342,17 @@
       "dest_warp_id": "1"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 32,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "Route228_EventScript_SERockPeakDoor"
+    }
+  ],
   "bg_events": [
     {
       "type": "sign",
@@ -410,10 +420,10 @@
     },
     {
       "type": "sign",
-      "x": 9,
+      "x": 8,
       "y": 32,
       "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_SOUTH",
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "SE_EventScript_RockPeakRuinsEntrance"
     }
   ]
