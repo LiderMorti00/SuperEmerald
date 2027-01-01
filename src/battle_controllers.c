@@ -250,25 +250,27 @@ static void InitBtlControllersInternal(void)
 
         if (isLink)
         {
+            // Select controllers by local position, not by the link battler ID.
+            // On a non-master client player and opponent positions are swapped.
             if (isDouble && isMulti && !isMaster)
-                SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_0), SetControllerToLinkPartner);
+                SetBattlerControllerFunc(B_POSITION_PLAYER_LEFT, SetControllerToLinkPartner);
             else
-                SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_0), SetControllerToPlayer);
+                SetBattlerControllerFunc(B_POSITION_PLAYER_LEFT, SetControllerToPlayer);
 
             if (!isDouble || !isMulti || !isMaster)
             {
-                SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_1), SetControllerToLinkOpponent);
+                SetBattlerControllerFunc(B_POSITION_OPPONENT_LEFT, SetControllerToLinkOpponent);
                 if (isDouble)
                 {
-                    SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_2), SetControllerToPlayer);
-                    SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_3), SetControllerToLinkOpponent);
+                    SetBattlerControllerFunc(B_POSITION_PLAYER_RIGHT, SetControllerToPlayer);
+                    SetBattlerControllerFunc(B_POSITION_OPPONENT_RIGHT, SetControllerToLinkOpponent);
                 }
             }
             else
             {
-                SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_1), SetControllerToOpponent);
-                SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_2), SetControllerToLinkPartner);
-                SetBattlerControllerFunc(GetBattlerPosition(B_BATTLER_3), SetControllerToOpponent);
+                SetBattlerControllerFunc(B_POSITION_OPPONENT_LEFT, SetControllerToOpponent);
+                SetBattlerControllerFunc(B_POSITION_PLAYER_RIGHT, SetControllerToLinkPartner);
+                SetBattlerControllerFunc(B_POSITION_OPPONENT_RIGHT, SetControllerToOpponent);
             }
 
             // Set gBattlerBattleController early for link multis so GetBattlerTrainer can use it
