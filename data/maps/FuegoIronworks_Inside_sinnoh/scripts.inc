@@ -25,8 +25,8 @@ FuegoIronworks_Inside_EventScript_Holden::
 	end
 
 FuegoIronworks_Inside_Text_HoldenPost::
-	.string "The floor panels move automatically.\n"
-	.string "We're pretty proud of them here!$"
+	.string "The machinery fills the ironworks.\n"
+	.string "We're pretty proud of it here!$"
 
 FuegoIronworks_Inside_Text_HoldenDefeat::
 	.string "Fire! And once more, only because I\n"
@@ -52,8 +52,8 @@ FuegoIronworks_Inside_Text_ConradDefeat::
 	.string "I'm going down in flames!$"
 
 FuegoIronworks_Inside_Text_ConradIntro::
-	.string "Are you maybe getting annoyed by\n"
-	.string "where the floor panels take you?$"
+	.string "Are you getting lost among all the\n"
+	.string "machines and pipes?$"
 
 FuegoIronworks_Inside_EventScript_SNFuego::
 	lock
