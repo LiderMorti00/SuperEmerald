@@ -207,10 +207,9 @@ Route210_North_EventScript_PtNpc1::
 	end
 
 Route210_North_Text_PtNpc1::
-	.string "The fog is so thick I can barely\n"
-	.string "see anything.\p"
-	.string "Don't bird and bug Pokémon flap\n"
-	.string "their wings to blow fog away?$"
+	.string "This route was once covered in fog.\p"
+	.string "Now the road to Celestic Town\n"
+	.string "is much easier to see.$"
 
 Route210_North_EventScript_PtSign1::
 	msgbox Route210_North_Text_PtSign1, MSGBOX_SIGN
