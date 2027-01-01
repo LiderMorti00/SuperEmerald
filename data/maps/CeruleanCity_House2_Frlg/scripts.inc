@@ -40,7 +40,9 @@ CeruleanCity_House2_Text_TeachDiglettDigWithoutTM::
 
 CeruleanCity_House2_Text_TeamRocketTryingToDigIntoNoGood::
 	.string "Team Rocket dug right through our\n"
-	.string "wall back then. We never fixed it.$"
+	.string "wall back then.\p"
+	.string "We fixed it and made a garden\n"
+	.string "out back.$"
 
 CeruleanCity_House2_Text_TeamRocketLeftWayOut::
 	.string "A hole Team Rocket dug long ago.$"
