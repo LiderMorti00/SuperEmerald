@@ -865,8 +865,37 @@ static void LoadSaveblockMapHeader(void)
     gMapHeader.mapLayout = GetMapLayout(gSaveBlock1Ptr->mapLayoutId);
 }
 
+// Turnback's side and south arrow warps are on the cave wall/lip.
+// Spawn on the adjacent interior tile, facing into the new chamber,
+// while retaining the actual warp ID for direction history and backtracking.
+static bool8 GetTurnbackCaveDoorArrival(s16 *x, s16 *y, enum Direction *direction)
+{
+    static const s8 dx[] = {0, -1, 0, 1};
+    static const s8 dy[] = {1, 0, -1, 0};
+    static const enum Direction inward[] = {DIR_SOUTH, DIR_WEST, DIR_NORTH, DIR_EAST};
+    u16 map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    s8 door = gSaveBlock1Ptr->location.warpId;
+    if (map < MAP_TURNBACK_CAVE_ENTRANCE_SINNOH || map > MAP_TURNBACK_CAVE_GIRATINA_ROOM_SINNOH
+     || door < 0 || door >= 4 || door >= gMapHeader.events->warpCount)
+        return FALSE;
+
+    *x = gMapHeader.events->warps[door].x + dx[door];
+    *y = gMapHeader.events->warps[door].y + dy[door];
+    *direction = inward[door];
+    return TRUE;
+}
+
 static void SetPlayerCoordsFromWarp(void)
 {
+    s16 x, y;
+    enum Direction inward;
+    if (GetTurnbackCaveDoorArrival(&x, &y, &inward))
+    {
+        gSaveBlock1Ptr->pos.x = x;
+        gSaveBlock1Ptr->pos.y = y;
+        return;
+    }
+
     if (gSaveBlock1Ptr->location.warpId >= 0 && gSaveBlock1Ptr->location.warpId < gMapHeader.events->warpCount)
     {
         // warpId is a valid warp for this map, use the coords of that warp.
@@ -1317,6 +1346,12 @@ bool8 MetatileBehavior_IsSurfableInSeafoamIslands(u16 metatileBehavior)
 
 static enum Direction GetAdjustedInitialDirection(struct InitialPlayerAvatarState *playerStruct, u8 transitionFlags, u16 metatileBehavior, enum MapType mapType)
 {
+    s16 x, y;
+    enum Direction inward;
+    if (GetTurnbackCaveDoorArrival(&x, &y, &inward)
+     && gSaveBlock1Ptr->pos.x == x && gSaveBlock1Ptr->pos.y == y)
+        return inward;
+
     if (FlagGet(FLAG_SYS_CRUISE_MODE) && mapType == MAP_TYPE_OCEAN_ROUTE)
         return DIR_EAST;
     else if (MetatileBehavior_IsDeepSouthWarp(metatileBehavior) == TRUE)
