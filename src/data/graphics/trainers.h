@@ -678,6 +678,17 @@ const u32 gTrainerFrontPic_SinnohPokefanF[] = INCGFX_U32("graphics/trainers/fron
 const u16 gTrainerPalette_SinnohPokefanF[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/pokefan_f.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohPokeKid[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/poke_kid.png", ".4bpp.smol");
 const u16 gTrainerPalette_SinnohPokeKid[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/poke_kid.png", ".gbapal");
+const u32 gTrainerFrontPic_SinnohBuck[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/buck.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohBuck[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/buck.png", ".gbapal");
+const u32 gTrainerFrontPic_SinnohCheryl[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/cheryl.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohCheryl[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/cheryl.png", ".gbapal");
+const u32 gTrainerFrontPic_SinnohRiley[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/riley.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohRiley[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/riley.png", ".gbapal");
+const u32 gTrainerFrontPic_SinnohMarley[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/marley.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohMarley[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/marley.png", ".gbapal");
+const u32 gTrainerFrontPic_SinnohMira[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/mira.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohMira[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/mira.png", ".gbapal");
+
 const u32 gTrainerFrontPic_SinnohAceTrainerM[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/ace_trainer_m.png", ".4bpp.smol");
 const u16 gTrainerPalette_SinnohAceTrainerM[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/ace_trainer_m.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohAceTrainerF[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/ace_trainer_f.png", ".4bpp.smol");
@@ -900,6 +911,14 @@ const u16 gTrainerBackPicPalette_SinnohBuck[] = INCGFX_U16("graphics/trainers/ba
 const u8 gTrainerBackPic_SinnohMira[] = INCGFX_U8("graphics/trainers/back_pics/sinnoh/mira.png", ".4bpp");
 const u16 gTrainerBackPicPalette_SinnohMira[] = INCGFX_U16("graphics/trainers/back_pics/sinnoh/mira.png", ".gbapal");
 // Super Emerald: Sinnoh end
+const u32 gTrainerFrontPic_SinnohBelleAndPa[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/belle_and_pa.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohBelleAndPa[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/belle_and_pa.png", ".gbapal");
+const u32 gTrainerFrontPic_SinnohCameraman[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/cameraman.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohCameraman[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/cameraman.png", ".gbapal");
+const u32 gTrainerFrontPic_SinnohReporter[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/reporter.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohReporter[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/reporter.png", ".gbapal");
+const u32 gTrainerFrontPic_SinnohMaid[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/maid.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohMaid[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/maid.png", ".gbapal");
 const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
 {
     [TRAINER_PIC_NONE] =
@@ -1883,22 +1902,27 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     },
     [TRAINER_PIC_SINNOH_CHERYL] =
     {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohCheryl, gTrainerPalette_SinnohCheryl),
         .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_SinnohCheryl, gTrainerBackPicPalette_SinnohCheryl, sBackAnims_Hoenn),
     },
     [TRAINER_PIC_SINNOH_RILEY] =
     {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohRiley, gTrainerPalette_SinnohRiley),
         .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_SinnohRiley, gTrainerBackPicPalette_SinnohRiley, sBackAnims_Hoenn),
     },
     [TRAINER_PIC_SINNOH_MARLEY] =
     {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohMarley, gTrainerPalette_SinnohMarley),
         .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_SinnohMarley, gTrainerBackPicPalette_SinnohMarley, sBackAnims_Hoenn),
     },
     [TRAINER_PIC_SINNOH_BUCK] =
     {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohBuck, gTrainerPalette_SinnohBuck),
         .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_SinnohBuck, gTrainerBackPicPalette_SinnohBuck, sBackAnims_Hoenn),
     },
     [TRAINER_PIC_SINNOH_MIRA] =
     {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohMira, gTrainerPalette_SinnohMira),
         .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_SinnohMira, gTrainerBackPicPalette_SinnohMira, sBackAnims_Hoenn),
     },
     // Super Emerald: Sinnoh end
@@ -2133,5 +2157,21 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_SE_PROTON] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SEProton, gTrainerPalette_SEProton),
+    },
+    [TRAINER_PIC_SINNOH_BELLE_AND_PA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohBelleAndPa, gTrainerPalette_SinnohBelleAndPa),
+    },
+    [TRAINER_PIC_SINNOH_CAMERAMAN] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohCameraman, gTrainerPalette_SinnohCameraman),
+    },
+    [TRAINER_PIC_SINNOH_REPORTER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohReporter, gTrainerPalette_SinnohReporter),
+    },
+    [TRAINER_PIC_SINNOH_MAID] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohMaid, gTrainerPalette_SinnohMaid),
     },
 };

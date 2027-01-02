@@ -1179,6 +1179,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_SE_TRAINER_RICH_BOY                        0x12B1
 #define OBJ_EVENT_PAL_TAG_SE_TRAINER_RUNNING_TRIATHLETE_M            0x12B2
 #define OBJ_EVENT_PAL_TAG_SE_TRAINER_PAINTER_FRLG               0x12B3
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_LASS                    0x12B4
 // Super Emerald: Sinnoh end (tags)
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
 
