@@ -468,6 +468,7 @@
 #define VAR_SE_QUICK_MENU_ORDER       0x5070 // five quick menu icons, three bits per position
 #define VAR_SE_LEAF_QUEST             0x5071 // Leaf, the Kanto rival: furthest completed encounter (0 none, 1 Vermilion, 2 Indigo Plateau, 3 Pallet Town)
 #define VAR_SE_KANTO_STARTER          0x5072 // Leaf team choice: 1 Bulbasaur, 2 Charmander, 3 Squirtle (0 = default)
+#define VAR_SE_TURNBACK_PATH           0x5073 // Turnback Cave door history: seven 2-bit directions and a valid bit
 #define VAR_SE_DMAX_TOWER_DATA        0x5064 // 0x5064-0x5068: Sinnoh Battle Tower Dynamax challenge records (swapped with the singles slot)
 
 #define SPECIAL_VARS_START            0x8000

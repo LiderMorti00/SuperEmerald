@@ -1142,11 +1142,87 @@ static s8 GetWarpEventAtMapPosition(struct MapHeader *mapHeader, struct MapPosit
     return GetWarpEventAtPosition(mapHeader, position->x - MAP_OFFSET, position->y - MAP_OFFSET, position->elevation);
 }
 
+// The four doors in every Turnback room are ordered north/east/south/west.
+// Store the direction used for each of the seven links, rather than always
+// spawning at the north door. The opposite side is the real way back.
+// The high bit marks a saved route; older saves in the cave entered from
+// the north, so their default route is south for each previous link.
+#define TURNBACK_PATH_VALID (1 << 15)
+#define TURNBACK_LEGACY_PATH (TURNBACK_PATH_VALID | 0x2AAA)
+
+static bool8 TrySetupTurnbackCaveWarp(s8 warpEventId, struct MapPosition *position)
+{
+    static const u16 maps[] =
+    {
+        MAP_TURNBACK_CAVE_ENTRANCE_SINNOH,
+        MAP_TURNBACK_CAVE_ROOM1_SINNOH,
+        MAP_TURNBACK_CAVE_PILLAR1_SINNOH,
+        MAP_TURNBACK_CAVE_ROOM2_SINNOH,
+        MAP_TURNBACK_CAVE_PILLAR2_SINNOH,
+        MAP_TURNBACK_CAVE_ROOM3_SINNOH,
+        MAP_TURNBACK_CAVE_PILLAR3_SINNOH,
+        MAP_TURNBACK_CAVE_GIRATINA_ROOM_SINNOH,
+    };
+    u16 currentMap = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    u16 path, destination;
+    u8 room;
+    u8 shift;
+    u8 destinationDoor;
+
+    for (room = 0; room < ARRAY_COUNT(maps); room++)
+        if (maps[room] == currentMap)
+            break;
+
+    if (room == ARRAY_COUNT(maps))
+        return FALSE;
+
+    // The entrance's central staircase is the normal exit to Sendoff Spring.
+    if (warpEventId < 0 || warpEventId >= 4)
+    {
+        if (room == 0 && warpEventId == 4)
+            VarSet(VAR_SE_TURNBACK_PATH, 0);
+        return FALSE;
+    }
+
+    path = VarGet(VAR_SE_TURNBACK_PATH);
+    if (room == 0 || !(path & TURNBACK_PATH_VALID))
+        path = TURNBACK_LEGACY_PATH;
+
+    // Door IDs form opposite pairs 0/2 and 1/3.
+    destinationDoor = warpEventId ^ 2;
+    if (room > 0 && warpEventId == (((path >> ((room - 1) * 2)) & 3) ^ 2))
+    {
+        // Going back through the door we just entered is always reversible.
+        destination = maps[room - 1];
+    }
+    else if (room == ARRAY_COUNT(maps) - 1)
+    {
+        // Other doors in the final chamber are the shortcut to the entrance.
+        destination = maps[0];
+        path = 0;
+    }
+    else
+    {
+        // Every other door progresses to the next chamber or pillar.
+        shift = room * 2;
+        path = (path & ~(3 << shift)) | (warpEventId << shift);
+        destination = maps[room + 1];
+    }
+
+    VarSet(VAR_SE_TURNBACK_PATH, path);
+    SetWarpDestinationToMapWarp(MAP_GROUP(destination), MAP_NUM(destination), destinationDoor);
+    UpdateEscapeWarp(position->x, position->y);
+    return TRUE;
+}
+
 static void SetupWarp(struct MapHeader *unused, s8 warpEventId, struct MapPosition *position)
 {
     const struct WarpEvent *warpEvent;
 
     u8 trainerHillMapId = GetCurrentTrainerHillMapId();
+
+    if (TrySetupTurnbackCaveWarp(warpEventId, position))
+        return;
 
     if (trainerHillMapId)
     {
