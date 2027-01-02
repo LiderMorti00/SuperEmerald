@@ -89,7 +89,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_ROCKER",
+      "graphics_id": "OBJ_EVENT_GFX_BIRD_KEEPER_FRLG",
       "x": 13,
       "y": 92,
       "elevation": 3,
@@ -173,7 +173,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_BEAUTY_FRLG",
+      "graphics_id": "OBJ_EVENT_GFX_YOUNG_COUPLE_F_FRLG",
       "x": 19,
       "y": 64,
       "elevation": 3,
@@ -187,7 +187,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_MAN",
+      "graphics_id": "OBJ_EVENT_GFX_YOUNG_COUPLE_M_FRLG",
       "x": 19,
       "y": 63,
       "elevation": 3,

@@ -484,7 +484,7 @@ Level: 68
 === TRAINER_FREDRICK_SINNOH ===
 Name: Taylor
 Class: Aroma Lady
-Pic: Sinnoh Aroma Lady
+Pic: Aroma Lady Frlg
 Gender: Female
 Music: Female
 Double Battle: No
@@ -607,7 +607,7 @@ Level: 68
 === TRAINER_FELIX_SINNOH ===
 Name: Elizabeth
 Class: Aroma Lady
-Pic: Sinnoh Aroma Lady
+Pic: Aroma Lady Frlg
 Gender: Female
 Music: Female
 Double Battle: No
@@ -664,7 +664,7 @@ Level: 68
 === TRAINER_AUSTINA_SINNOH ===
 Name: Kelsey
 Class: Battle Girl
-Pic: Sinnoh Battle Girl
+Pic: Battle Girl
 Gender: Female
 Music: Female
 Double Battle: No
@@ -907,7 +907,7 @@ Level: 69
 === TRAINER_LEROY_SINNOH ===
 Name: Helen
 Class: TRAINER_CLASS_BATTLE_GIRL
-Pic: TRAINER_PIC_SINNOH_BATTLE_GIRL
+Pic: TRAINER_PIC_BATTLE_GIRL
 Gender: Female
 Music: Intense
 Double Battle: No
@@ -997,7 +997,7 @@ Level: 72
 === TRAINER_NAOMI_SINNOH ===
 Name: Hannah
 Class: TRAINER_CLASS_AROMA_LADY
-Pic: TRAINER_PIC_SINNOH_AROMA_LADY
+Pic: TRAINER_PIC_AROMA_LADY_FRLG
 Gender: Female
 Music: Female
 Double Battle: No
@@ -1594,7 +1594,7 @@ Level: 68
 === TRAINER_ATSUSHI_SINNOH ===
 Name: Jason
 Class: TRAINER_CLASS_RICH_BOY
-Pic: TRAINER_PIC_SINNOH_RICH_BOY
+Pic: TRAINER_PIC_RICH_BOY
 Gender: Male
 Music: Rich
 Double Battle: No
@@ -2694,7 +2694,7 @@ Level: 73
 === TRAINER_LUNG_SINNOH ===
 Name: Tony
 Class: TRAINER_CLASS_GUITARIST
-Pic: TRAINER_PIC_SINNOH_GUITARIST
+Pic: TRAINER_PIC_GUITARIST
 Gender: Male
 Music: Intense
 Double Battle: No
@@ -3117,7 +3117,7 @@ Level: 75
 === TRAINER_KAYLEE_SINNOH ===
 Name: Trey
 Class: TRAINER_CLASS_RICH_BOY
-Pic: TRAINER_PIC_SINNOH_RICH_BOY
+Pic: TRAINER_PIC_RICH_BOY
 Gender: Male
 Music: Rich
 Double Battle: No
@@ -4931,7 +4931,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 === TRAINER_DUSTY_3_SINNOH ===
 Name: Tyler
 Class: TRAINER_CLASS_BATTLE_GIRL
-Pic: TRAINER_PIC_SINNOH_BATTLE_GIRL
+Pic: TRAINER_PIC_BATTLE_GIRL
 Gender: Female
 Music: Intense
 Double Battle: No
@@ -7182,7 +7182,7 @@ Level: 71
 === TRAINER_MAY_RUSTBORO_TREECKO_SINNOH ===
 Name: Alison
 Class: TRAINER_CLASS_AROMA_LADY
-Pic: TRAINER_PIC_SINNOH_AROMA_LADY
+Pic: TRAINER_PIC_AROMA_LADY_FRLG
 Gender: Female
 Music: Female
 Double Battle: No
@@ -7224,7 +7224,7 @@ Level: 71
 === TRAINER_LEONEL_SINNOH ===
 Name: Roman
 Class: TRAINER_CLASS_RICH_BOY
-Pic: TRAINER_PIC_SINNOH_RICH_BOY
+Pic: TRAINER_PIC_RICH_BOY
 Gender: Male
 Music: Rich
 Items: ITEM_FULL_RESTORE
@@ -7357,7 +7357,7 @@ Level: 72
 === TRAINER_BRANDEN_SINNOH ===
 Name: Liam
 Class: TRAINER_CLASS_RICH_BOY
-Pic: TRAINER_PIC_SINNOH_RICH_BOY
+Pic: TRAINER_PIC_RICH_BOY
 Gender: Male
 Music: Rich
 Items: ITEM_FULL_RESTORE
@@ -7507,7 +7507,7 @@ Level: 68
 === TRAINER_OWEN_SINNOH ===
 Name: Jenna
 Class: Aroma Lady
-Pic: Sinnoh Aroma Lady
+Pic: Aroma Lady Frlg
 Gender: Female
 Music: Female
 Double Battle: No
@@ -7525,7 +7525,7 @@ Level: 68
 === TRAINER_WARREN_SINNOH ===
 Name: Angela
 Class: Aroma Lady
-Pic: Sinnoh Aroma Lady
+Pic: Aroma Lady Frlg
 Gender: Female
 Music: Female
 Double Battle: No
@@ -9209,7 +9209,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 === TRAINER_MIGUEL_5_SINNOH ===
 Name: Jerry
 Class: TRAINER_CLASS_GUITARIST
-Pic: TRAINER_PIC_SINNOH_GUITARIST
+Pic: TRAINER_PIC_GUITARIST
 Gender: Male
 Music: Intense
 Double Battle: No
@@ -9280,7 +9280,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 === TRAINER_ISABEL_3_SINNOH ===
 Name: Preston
 Class: TRAINER_CLASS_GUITARIST
-Pic: TRAINER_PIC_SINNOH_GUITARIST
+Pic: TRAINER_PIC_GUITARIST
 Gender: Male
 Music: Intense
 Double Battle: No
@@ -9297,7 +9297,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 === TRAINER_ISABEL_4_SINNOH ===
 Name: Lonnie
 Class: TRAINER_CLASS_GUITARIST
-Pic: TRAINER_PIC_SINNOH_GUITARIST
+Pic: TRAINER_PIC_GUITARIST
 Gender: Male
 Music: Intense
 Double Battle: No

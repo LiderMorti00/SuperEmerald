@@ -1163,3 +1163,38 @@ const u16 gObjectEventPal_Train_hns[] = INCGFX_U16("graphics/object_events/palet
 const u16 gObjectEventPal_Whirlpool_hns[] = INCGFX_U16("graphics/object_events/palettes/whirlpool_hns.pal", ".gbapal");
 const u16 gObjectEventPal_Whitney_hns[] = INCGFX_U16("graphics/object_events/palettes/whitney_hns.pal", ".gbapal");
 const u16 gObjectEventPal_Will_hns[] = INCGFX_U16("graphics/object_events/palettes/will_hns.pal", ".gbapal");
+
+const u32 gObjectEventPic_SETrainerBirdKeeperFrlg[] = INCGFX_U32("graphics/object_events/pics/people/se_bird_keeper_frlg.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u32 gObjectEventPic_SETrainerHoennBugManiac[] = INCGFX_U32("graphics/object_events/pics/people/se_hoenn_bug_maniac.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u32 gObjectEventPic_SETrainerHoennBreederF[] = INCGFX_U32("graphics/object_events/pics/people/se_hoenn_breeder_f.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u32 gObjectEventPic_SETrainerHoennBreederM[] = INCGFX_U32("graphics/object_events/pics/people/se_hoenn_breeder_m.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u32 gObjectEventPic_SETrainerHoennCooltrainerF[] = INCGFX_U32("graphics/object_events/pics/people/se_hoenn_cooltrainer_f.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u32 gObjectEventPic_SETrainerHoennCooltrainerM[] = INCGFX_U32("graphics/object_events/pics/people/se_hoenn_cooltrainer_m.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u32 gObjectEventPic_SETrainerLadyFrlg[] = INCGFX_U32("graphics/object_events/pics/people/se_lady_frlg.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u32 gObjectEventPic_SETrainerHoennLady[] = INCGFX_U32("graphics/object_events/pics/people/se_hoenn_lady.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u32 gObjectEventPic_SETrainerYoungCoupleFFrlg[] = INCGFX_U32("graphics/object_events/pics/people/se_young_couple_f_frlg.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u32 gObjectEventPic_SETrainerYoungCoupleMFrlg[] = INCGFX_U32("graphics/object_events/pics/people/se_young_couple_m_frlg.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_SETrainerBirdKeeperFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_bird_keeper_frlg.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerHoennBugManiac[] = INCGFX_U16("graphics/object_events/palettes/se_hoenn_bug_maniac.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerBurglarHns[] = INCGFX_U16("graphics/object_events/palettes/se_burglar_hns.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerHoennBreederF[] = INCGFX_U16("graphics/object_events/palettes/se_hoenn_breeder_f.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerHoennBreederM[] = INCGFX_U16("graphics/object_events/palettes/se_hoenn_breeder_m.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerHoennCooltrainerF[] = INCGFX_U16("graphics/object_events/palettes/se_hoenn_cooltrainer_f.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerHoennCooltrainerM[] = INCGFX_U16("graphics/object_events/palettes/se_hoenn_cooltrainer_m.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerLadyFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_lady_frlg.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerHoennLady[] = INCGFX_U16("graphics/object_events/palettes/se_hoenn_lady.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerSwimmerFLand[] = INCGFX_U16("graphics/object_events/palettes/se_swimmer_f_land.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerYoungCoupleFFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_young_couple_f_frlg.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerYoungCoupleMFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_young_couple_m_frlg.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerPokeManiacFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_poke_maniac_frlg.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerRichBoy[] = INCGFX_U16("graphics/object_events/palettes/se_rich_boy.pal", ".gbapal");
+const u16 gObjectEventPal_SETrainerRunningTriathleteM[] = INCGFX_U16("graphics/object_events/palettes/se_running_triathlete_m.pal", ".gbapal");

@@ -29,7 +29,7 @@ static const u16 sSEHotelGuestGfx[SE_HOTEL_GUESTS] =
     OBJ_EVENT_GFX_SINNOH_ARTIST, // Carmen (Unova)
     OBJ_EVENT_GFX_SINNOH_WORKER, // Gus (Unova)
     OBJ_EVENT_GFX_SINNOH_RANGER_F, // Ava (Unova)
-    OBJ_EVENT_GFX_SINNOH_LADY, // Camille (Kalos)
+    OBJ_EVENT_GFX_LADY_FRLG, // Camille (Kalos)
     OBJ_EVENT_GFX_COOLTRAINER_M_HNS, // Aurélien (Kalos)
     OBJ_EVENT_GFX_SINNOH_BEAUTY, // Sylvie (Kalos)
     OBJ_EVENT_GFX_BEAUTY_FRLG, // Malia (Alola)

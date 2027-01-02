@@ -31,7 +31,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SINNOH_MIDDLE_AGED_WOMAN",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_AROMA_LADY",
       "x": 17,
       "y": 4,
       "elevation": 3,
@@ -45,7 +45,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_SINNOH_MIDDLE_AGED_WOMAN",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_AROMA_LADY",
       "x": 3,
       "y": 4,
       "elevation": 3,

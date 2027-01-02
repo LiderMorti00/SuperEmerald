@@ -87,7 +87,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_HOENN_COOLTRAINER_F",
       "x": 16,
       "y": 39,
       "elevation": 0,
@@ -114,7 +114,7 @@
       "flag": "FLAG_HIDE_LAKE_OF_RAGE_GYARADOS"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_HOENN_COOLTRAINER_M",
       "x": 42,
       "y": 2,
       "elevation": 0,

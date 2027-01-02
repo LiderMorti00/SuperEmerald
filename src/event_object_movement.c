@@ -668,6 +668,21 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_SEZinnia, OBJ_EVENT_PAL_TAG_SE_ZINNIA},
     {gObjectEventPal_SEDreamer, OBJ_EVENT_PAL_TAG_SE_DREAMER},
     {gObjectEventPal_SEAZ, OBJ_EVENT_PAL_TAG_SE_AZ},
+    {gObjectEventPal_SETrainerRunningTriathleteM, OBJ_EVENT_PAL_TAG_SE_TRAINER_RUNNING_TRIATHLETE_M},
+    {gObjectEventPal_SETrainerRichBoy, OBJ_EVENT_PAL_TAG_SE_TRAINER_RICH_BOY},
+    {gObjectEventPal_SETrainerPokeManiacFrlg, OBJ_EVENT_PAL_TAG_SE_TRAINER_POKE_MANIAC_FRLG},
+    {gObjectEventPal_SETrainerYoungCoupleMFrlg, OBJ_EVENT_PAL_TAG_SE_TRAINER_YOUNG_COUPLE_M_FRLG},
+    {gObjectEventPal_SETrainerYoungCoupleFFrlg, OBJ_EVENT_PAL_TAG_SE_TRAINER_YOUNG_COUPLE_F_FRLG},
+    {gObjectEventPal_SETrainerSwimmerFLand, OBJ_EVENT_PAL_TAG_SE_TRAINER_SWIMMER_F_LAND},
+    {gObjectEventPal_SETrainerHoennLady, OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_LADY},
+    {gObjectEventPal_SETrainerLadyFrlg, OBJ_EVENT_PAL_TAG_SE_TRAINER_LADY_FRLG},
+    {gObjectEventPal_SETrainerHoennCooltrainerM, OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_COOLTRAINER_M},
+    {gObjectEventPal_SETrainerHoennCooltrainerF, OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_COOLTRAINER_F},
+    {gObjectEventPal_SETrainerHoennBreederM, OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_BREEDER_M},
+    {gObjectEventPal_SETrainerHoennBreederF, OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_BREEDER_F},
+    {gObjectEventPal_SETrainerBurglarHns, OBJ_EVENT_PAL_TAG_SE_TRAINER_BURGLAR_HNS},
+    {gObjectEventPal_SETrainerHoennBugManiac, OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_BUG_MANIAC},
+    {gObjectEventPal_SETrainerBirdKeeperFrlg, OBJ_EVENT_PAL_TAG_SE_TRAINER_BIRD_KEEPER_FRLG},
     {gObjectEventPal_SEHoneyTree, OBJ_EVENT_PAL_TAG_SE_HONEY_TREE},
 // Super Emerald: Sinnoh end
 // Super Emerald: HnS begin
@@ -3634,7 +3649,7 @@ const struct ObjectEventGraphicsInfo *GetObjectEventGraphicsInfo(u16 graphicsId)
     if (graphicsId & OBJ_EVENT_MON)
         return SpeciesToGraphicsInfo(graphicsId & OBJ_EVENT_MON_SPECIES_MASK, graphicsId & OBJ_EVENT_MON_SHINY, graphicsId & OBJ_EVENT_MON_FEMALE);
 
-    if (graphicsId >= NUM_OBJ_EVENT_GFX)
+    if (graphicsId >= NUM_OBJ_EVENT_GFX || gObjectEventGraphicsInfoPointers[graphicsId] == NULL)
         graphicsId = OBJ_EVENT_GFX_NINJA_BOY;
 
     return gObjectEventGraphicsInfoPointers[graphicsId];

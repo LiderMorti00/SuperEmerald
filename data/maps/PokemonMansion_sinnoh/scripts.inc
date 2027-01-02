@@ -94,7 +94,7 @@ PokemonMansion_EventScript_SNMAsk::
 	random 2
 	copyvar VAR_0x8007, VAR_RESULT
 	goto_if_eq VAR_0x8007, 1, PokemonMansion_EventScript_SNMCeleste
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_SINNOH_RICH_BOY
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RICH_BOY
 	msgbox PokemonMansion_Text_SNMLiamHit, MSGBOX_DEFAULT
 	goto PokemonMansion_EventScript_SNMBoss
 

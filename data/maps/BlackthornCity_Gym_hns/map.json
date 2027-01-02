@@ -44,7 +44,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_HOENN_COOLTRAINER_F",
       "x": 22,
       "y": 17,
       "elevation": 0,
@@ -114,7 +114,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_HOENN_COOLTRAINER_F",
       "x": 21,
       "y": 42,
       "elevation": 0,

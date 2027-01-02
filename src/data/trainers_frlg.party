@@ -8123,8 +8123,8 @@ Level: 57
 === TRAINER_SWIMMER_FEMALE_ABIGAIL ===
 Name: Abigail
 Class: Swimmer F Frlg
-Pic: Swimmer F Frlg
-Gender: Male
+Pic: Swimmer F
+Gender: Female
 Music: Cute
 Double Battle: No
 AI: Check Bad Move
@@ -11865,7 +11865,7 @@ Level: 61
 === TRAINER_SWIMMER_MARINA ===
 Name: Marina
 Class: Swimmer F Frlg
-Pic: Swimmer F Frlg
+Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No

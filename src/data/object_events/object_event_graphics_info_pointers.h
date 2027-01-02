@@ -684,6 +684,16 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEGrusha;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEGeeta;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEZinnia;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEAZ;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerYoungCoupleMFrlg;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerYoungCoupleFFrlg;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennLady;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerLadyFrlg;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennCooltrainerM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennCooltrainerF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennBreederM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennBreederF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennBugManiac;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerBirdKeeperFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEDreamer;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEHoneyTree;
 // Super Emerald: Sinnoh end
@@ -851,6 +861,16 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_SE_ZINNIA] = &gObjectEventGraphicsInfo_SEZinnia,
     [OBJ_EVENT_GFX_SE_DREAMER] = &gObjectEventGraphicsInfo_SEDreamer,
     [OBJ_EVENT_GFX_SE_AZ] = &gObjectEventGraphicsInfo_SEAZ,
+    [OBJ_EVENT_GFX_YOUNG_COUPLE_M_FRLG] = &gObjectEventGraphicsInfo_SETrainerYoungCoupleMFrlg,
+    [OBJ_EVENT_GFX_YOUNG_COUPLE_F_FRLG] = &gObjectEventGraphicsInfo_SETrainerYoungCoupleFFrlg,
+    [OBJ_EVENT_GFX_HOENN_LADY] = &gObjectEventGraphicsInfo_SETrainerHoennLady,
+    [OBJ_EVENT_GFX_LADY_FRLG] = &gObjectEventGraphicsInfo_SETrainerLadyFrlg,
+    [OBJ_EVENT_GFX_HOENN_COOLTRAINER_M] = &gObjectEventGraphicsInfo_SETrainerHoennCooltrainerM,
+    [OBJ_EVENT_GFX_HOENN_COOLTRAINER_F] = &gObjectEventGraphicsInfo_SETrainerHoennCooltrainerF,
+    [OBJ_EVENT_GFX_HOENN_BREEDER_M] = &gObjectEventGraphicsInfo_SETrainerHoennBreederM,
+    [OBJ_EVENT_GFX_HOENN_BREEDER_F] = &gObjectEventGraphicsInfo_SETrainerHoennBreederF,
+    [OBJ_EVENT_GFX_HOENN_BUG_MANIAC] = &gObjectEventGraphicsInfo_SETrainerHoennBugManiac,
+    [OBJ_EVENT_GFX_BIRD_KEEPER_FRLG] = &gObjectEventGraphicsInfo_SETrainerBirdKeeperFrlg,
     [OBJ_EVENT_GFX_SE_RECEPTIONIST_COUNTER] = &gObjectEventGraphicsInfo_SEReceptionistCounter,
     [OBJ_EVENT_GFX_SE_HONEY_TREE] = &gObjectEventGraphicsInfo_SEHoneyTree,
     // Super Emerald: Sinnoh end

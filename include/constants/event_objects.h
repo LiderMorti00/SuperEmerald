@@ -703,6 +703,17 @@ enum
     OBJ_EVENT_GFX_SE_RECEPTIONIST_COUNTER,
     // Super Emerald: AZ (Sootopolis, after the League)
     OBJ_EVENT_GFX_SE_AZ,
+    // Save-compatible extension: leave the old dynamic graphics IDs reserved.
+    OBJ_EVENT_GFX_BIRD_KEEPER_FRLG = OBJ_EVENT_GFX_SE_AZ + 18,
+    OBJ_EVENT_GFX_HOENN_BUG_MANIAC,
+    OBJ_EVENT_GFX_HOENN_BREEDER_F,
+    OBJ_EVENT_GFX_HOENN_BREEDER_M,
+    OBJ_EVENT_GFX_HOENN_COOLTRAINER_F,
+    OBJ_EVENT_GFX_HOENN_COOLTRAINER_M,
+    OBJ_EVENT_GFX_LADY_FRLG,
+    OBJ_EVENT_GFX_HOENN_LADY,
+    OBJ_EVENT_GFX_YOUNG_COUPLE_F_FRLG,
+    OBJ_EVENT_GFX_YOUNG_COUPLE_M_FRLG,
     // Super Emerald: Sinnoh end
     NUM_OBJ_EVENT_GFX,
 };
@@ -719,7 +730,7 @@ enum
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
 // More info about them in include/constants/vars.h
-#define OBJ_EVENT_GFX_VARS   (NUM_OBJ_EVENT_GFX + 1)
+#define OBJ_EVENT_GFX_VARS   (OBJ_EVENT_GFX_SE_AZ + 2)
 #define OBJ_EVENT_GFX_VAR_0  (OBJ_EVENT_GFX_VARS + 0x0)
 #define OBJ_EVENT_GFX_VAR_1  (OBJ_EVENT_GFX_VARS + 0x1)
 #define OBJ_EVENT_GFX_VAR_2  (OBJ_EVENT_GFX_VARS + 0x2)
@@ -1151,6 +1162,21 @@ enum
 #define OBJ_EVENT_PAL_TAG_SE_ZINNIA                     0x12A1
 #define OBJ_EVENT_PAL_TAG_SE_DREAMER                    0x12A2
 #define OBJ_EVENT_PAL_TAG_SE_AZ                         0x12A3
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_BIRD_KEEPER_FRLG                0x12A4
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_BUG_MANIAC                0x12A5
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_BURGLAR_HNS                     0x12A6
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_BREEDER_F                 0x12A7
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_BREEDER_M                 0x12A8
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_COOLTRAINER_F             0x12A9
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_COOLTRAINER_M             0x12AA
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_LADY_FRLG                       0x12AB
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_LADY                      0x12AC
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_SWIMMER_F_LAND                  0x12AD
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_YOUNG_COUPLE_F_FRLG             0x12AE
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_YOUNG_COUPLE_M_FRLG             0x12AF
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_POKE_MANIAC_FRLG                0x12B0
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_RICH_BOY                        0x12B1
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_RUNNING_TRIATHLETE_M            0x12B2
 // Super Emerald: Sinnoh end (tags)
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
 
