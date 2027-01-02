@@ -4503,3 +4503,7 @@ static const struct SpriteFrameImage sPicTable_SETrainerYoungCoupleFFrlg[] = {
 static const struct SpriteFrameImage sPicTable_SETrainerYoungCoupleMFrlg[] = {
     overworld_ascending_frames(gObjectEventPic_SETrainerYoungCoupleMFrlg, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_SETrainerPainterFrlg[] = {
+    overworld_ascending_frames(gObjectEventPic_SETrainerPainterFrlg, 2, 4),
+};

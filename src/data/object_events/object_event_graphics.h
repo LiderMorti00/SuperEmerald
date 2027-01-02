@@ -1198,3 +1198,6 @@ const u16 gObjectEventPal_SETrainerYoungCoupleMFrlg[] = INCGFX_U16("graphics/obj
 const u16 gObjectEventPal_SETrainerPokeManiacFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_poke_maniac_frlg.pal", ".gbapal");
 const u16 gObjectEventPal_SETrainerRichBoy[] = INCGFX_U16("graphics/object_events/palettes/se_rich_boy.pal", ".gbapal");
 const u16 gObjectEventPal_SETrainerRunningTriathleteM[] = INCGFX_U16("graphics/object_events/palettes/se_running_triathlete_m.pal", ".gbapal");
+
+const u32 gObjectEventPic_SETrainerPainterFrlg[] = INCGFX_U32("graphics/object_events/pics/people/se_painter_frlg.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_SETrainerPainterFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_painter_frlg.pal", ".gbapal");

@@ -26,7 +26,7 @@ static const u16 sSEHotelGuestGfx[SE_HOTEL_GUESTS] =
     OBJ_EVENT_GFX_SINNOH_AROMA_LADY, // Ivy (Sinnoh)
     OBJ_EVENT_GFX_SINNOH_PSYCHIC_F, // Selene (Sinnoh)
     OBJ_EVENT_GFX_SINNOH_RUIN_MANIAC, // Hector (Sinnoh)
-    OBJ_EVENT_GFX_SINNOH_ARTIST, // Carmen (Unova)
+    OBJ_EVENT_GFX_PAINTER_FRLG, // Carmen (Unova)
     OBJ_EVENT_GFX_SINNOH_WORKER, // Gus (Unova)
     OBJ_EVENT_GFX_SINNOH_RANGER_F, // Ava (Unova)
     OBJ_EVENT_GFX_LADY_FRLG, // Camille (Kalos)

@@ -714,6 +714,7 @@ enum
     OBJ_EVENT_GFX_HOENN_LADY,
     OBJ_EVENT_GFX_YOUNG_COUPLE_F_FRLG,
     OBJ_EVENT_GFX_YOUNG_COUPLE_M_FRLG,
+    OBJ_EVENT_GFX_PAINTER_FRLG,
     // Super Emerald: Sinnoh end
     NUM_OBJ_EVENT_GFX,
 };
@@ -1177,6 +1178,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_SE_TRAINER_POKE_MANIAC_FRLG                0x12B0
 #define OBJ_EVENT_PAL_TAG_SE_TRAINER_RICH_BOY                        0x12B1
 #define OBJ_EVENT_PAL_TAG_SE_TRAINER_RUNNING_TRIATHLETE_M            0x12B2
+#define OBJ_EVENT_PAL_TAG_SE_TRAINER_PAINTER_FRLG               0x12B3
 // Super Emerald: Sinnoh end (tags)
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
 

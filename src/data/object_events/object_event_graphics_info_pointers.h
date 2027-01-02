@@ -684,6 +684,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEGrusha;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEGeeta;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEZinnia;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEAZ;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerPainterFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerYoungCoupleMFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerYoungCoupleFFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennLady;
@@ -861,6 +862,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_SE_ZINNIA] = &gObjectEventGraphicsInfo_SEZinnia,
     [OBJ_EVENT_GFX_SE_DREAMER] = &gObjectEventGraphicsInfo_SEDreamer,
     [OBJ_EVENT_GFX_SE_AZ] = &gObjectEventGraphicsInfo_SEAZ,
+    [OBJ_EVENT_GFX_PAINTER_FRLG] = &gObjectEventGraphicsInfo_SETrainerPainterFrlg,
     [OBJ_EVENT_GFX_YOUNG_COUPLE_M_FRLG] = &gObjectEventGraphicsInfo_SETrainerYoungCoupleMFrlg,
     [OBJ_EVENT_GFX_YOUNG_COUPLE_F_FRLG] = &gObjectEventGraphicsInfo_SETrainerYoungCoupleFFrlg,
     [OBJ_EVENT_GFX_HOENN_LADY] = &gObjectEventGraphicsInfo_SETrainerHoennLady,
