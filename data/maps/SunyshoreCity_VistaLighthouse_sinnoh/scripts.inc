@@ -20,8 +20,8 @@ SunyshoreCity_VistaLighthouse_EventScript_PtNpc2::
 	end
 
 SunyshoreCity_VistaLighthouse_Text_PtNpc2_0::
-	.string "I love how far away you can see with\n"
-	.string "the binoculars.\p"
+	.string "I love how far you can see from up\n"
+	.string "here.\p"
 	.string "I'm going to go that far away with my\n"
 	.string "Pokémon one day!$"
 
