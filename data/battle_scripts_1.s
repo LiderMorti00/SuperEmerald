@@ -1482,6 +1482,8 @@ BattleScript_FaintedMonTryChoose:
 	resetswitchinabilitybits
 	hpthresholds2 BS_ATTACKER
 	printstring STRINGID_RETURNMON
+	undodynamax BS_ATTACKER
+	waitstate
 	switchoutabilities BS_ATTACKER
 	waitstate
 	returnatktoball
