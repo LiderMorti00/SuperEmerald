@@ -75,8 +75,8 @@ PastoriaCity_EventScript_PtNpc6::
 	end
 
 PastoriaCity_Text_PtNpc6::
-	.string "I can't use the hidden move SURF until\n"
-	.string "I beat the local gym leader.$"
+	.string "I'm training hard so I can beat the\n"
+	.string "local gym leader.$"
 
 PastoriaCity_EventScript_PtNpc7::
 	msgbox PastoriaCity_Text_PtNpc7, MSGBOX_NPC

@@ -145,15 +145,14 @@ PastoriaCity_GreatMarshGate_Text_SNReturnBalls:
 
 
 PastoriaCity_GreatMarshGate_EventScript_PtNpc1::
-	lock
-	faceplayer
+	lockall
 	goto_if_set FLAG_SN_MARSH_FIVE_PRIZE, PastoriaCity_GreatMarshGate_EventScript_PtNpc1_ExplainMatchupChecker
 	goto_if_set FLAG_SN_MARSH_FIVE, PastoriaCity_GreatMarshGate_EventScript_SNCowgirlPrize
 	msgbox PastoriaCity_GreatMarshGate_Text_PtNpc1_0, MSGBOX_DEFAULT
 	goto PastoriaCity_GreatMarshGate_EventScript_PtNpc1_CowgirlEnd
 
 PastoriaCity_GreatMarshGate_EventScript_PtNpc1_CowgirlEnd::
-	release
+	releaseall
 	end
 
 PastoriaCity_GreatMarshGate_Text_PtNpc1_0::
@@ -192,13 +191,11 @@ PastoriaCity_GreatMarshGate_Text_SNCowgirlWin::
 	.string "Well, here you are, then.$"
 
 PastoriaCity_GreatMarshGate_EventScript_SNAttendant::
-	lock
-	faceplayer
+	lockall
 	msgbox PastoriaCity_GreatMarshGate_Text_SNFirst, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, PastoriaCity_GreatMarshGate_EventScript_SNNotFirst
 	msgbox PastoriaCity_GreatMarshGate_Text_SNExplain, MSGBOX_DEFAULT
-	release
-	end
+	goto PastoriaCity_GreatMarshGate_EventScript_SNOfferBinoculars
 
 PastoriaCity_GreatMarshGate_Text_SNExplain::
 	.string "When you enter the Great Marsh, you\n"
@@ -213,8 +210,20 @@ PastoriaCity_GreatMarshGate_Text_SNExplain::
 
 PastoriaCity_GreatMarshGate_EventScript_SNNotFirst::
 	msgbox PastoriaCity_GreatMarshGate_Text_SNEnjoy, MSGBOX_DEFAULT
-	release
+	goto PastoriaCity_GreatMarshGate_EventScript_SNOfferBinoculars
+
+PastoriaCity_GreatMarshGate_EventScript_SNOfferBinoculars::
+	msgbox PastoriaCity_GreatMarshGate_Text_SNOfferBinoculars, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PastoriaCity_GreatMarshGate_EventScript_SNDeclineBinoculars
+	goto PastoriaCity_GreatMarshGate_EventScript_SNBinoculars
+
+PastoriaCity_GreatMarshGate_EventScript_SNDeclineBinoculars::
+	releaseall
 	end
+
+PastoriaCity_GreatMarshGate_Text_SNOfferBinoculars::
+	.string "Would you like to look through\n"
+	.string "the binoculars?$"
 
 PastoriaCity_GreatMarshGate_Text_SNEnjoy::
 	.string "I see. Enjoy your Safari Game!$"
@@ -224,7 +233,6 @@ PastoriaCity_GreatMarshGate_Text_SNFirst::
 	.string "your first Safari Game?$"
 
 PastoriaCity_GreatMarshGate_EventScript_SNBinoculars::
-	lockall
 	msgbox PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T1, MSGBOX_DEFAULT
 	specialvar VAR_RESULT, SinnohMarshBinoculars
 	goto_if_eq VAR_RESULT, SPECIES_NONE, PastoriaCity_GreatMarshGate_EventScript_SNBinocularsEmpty
@@ -248,5 +256,5 @@ PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T2::
 PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T1::
 	.string "Use a pair of binoculars to look out\n"
 	.string "over the Great Marsh.\p"
-	.string "You can see what kinds of Pokémon can\n"
-	.string "be caught, and where they are.$"
+	.string "You can see some of the Pokémon\n"
+	.string "that can be caught here.$"

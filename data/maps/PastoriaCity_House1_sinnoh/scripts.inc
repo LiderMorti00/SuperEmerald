@@ -10,10 +10,9 @@ PastoriaCity_House1_EventScript_PtNpc1::
 	end
 
 PastoriaCity_House1_Text_PtNpc1_0::
-	.string "In the Great Marsh, Quick Trams on\n"
-	.string "rails are used for transportation.\p"
-	.string "They prevent damage to the GREAT\n"
-	.string "MARSH's ecosystem.$"
+	.string "The paths in the Great Marsh let\n"
+	.string "you explore carefully.\p"
+	.string "Please protect the marsh ecosystem.$"
 
 PastoriaCity_House1_EventScript_PtNpc2::
 	lock
@@ -34,7 +33,6 @@ PastoriaCity_House1_EventScript_PtNpc3::
 	end
 
 PastoriaCity_House1_Text_PtNpc3_0::
-	.string "Though the name says “Quick,” their\n"
-	.string "movements are anything but!\p"
-	.string "They're the Quick Trams that traverse\n"
-	.string "the Great Marsh.$"
+	.string "The Great Marsh is a big place!\p"
+	.string "Watch your steps so you don't run\n"
+	.string "out before reaching the north.$"

@@ -10,11 +10,10 @@ GreatMarsh_EventScript_PtNpc1::
 	end
 
 GreatMarsh_Text_PtNpc1_0::
-	.string "Go upstairs in the Observatory before\n"
-	.string "you start your Safari Game.\p"
-	.string "Check the marsh with the binoculars to\n"
-	.string "see where the Pokémon you want\p"
-	.string "happen to be. That's how you win!$"
+	.string "Ask the attendant at the entrance\n"
+	.string "about the Safari Game.\p"
+	.string "You can look through the binoculars\n"
+	.string "to see a Pokémon you may find here.$"
 
 GreatMarsh_EventScript_PtNpc2::
 	lock
@@ -36,15 +35,10 @@ GreatMarsh_EventScript_PtNpc3::
 	end
 
 GreatMarsh_Text_PtNpc3_0::
-	.string "Throwing food at Pokémon makes them\n"
-	.string "more likely to bolt.\p"
-	.string "But when they're eating, it makes them\n"
-	.string "easier to catch.\p"
-	.string "If you throw mud at them, they get\n"
-	.string "harder to catch…\p"
-	.string "But they also get less likely to bolt\n"
-	.string "out of anger.\p"
-	.string "Urgh, what to do…?$"
+	.string "You can offer a Pokéblock or get\n"
+	.string "closer to a wild Pokémon.\p"
+	.string "Getting closer may make catching it\n"
+	.string "easier, but it might run away!$"
 
 GreatMarsh_EventScript_PtNpc4::
 	lock
@@ -67,11 +61,10 @@ GreatMarsh_EventScript_PtNpc5::
 	end
 
 GreatMarsh_Text_PtNpc5_0::
-	.string "Quick, quick, out in the sticks. To and\n"
-	.string "fro we go, we're quick~?\p"
 	.string "If you're thinking about going deep\n"
-	.string "into the marsh, I recommend you take\p"
-	.string "the Great Marsh Quick Trams.$"
+	.string "into the marsh, watch your step count.\p"
+	.string "The Safari Game ends when you run\n"
+	.string "out of steps.$"
 
 GreatMarsh_EventScript_PtNpc6::
 	msgbox GreatMarsh_Text_PtNpc6, MSGBOX_NPC
