@@ -35,8 +35,8 @@
   "bg_events": [
     {
       "type": "hidden_item",
-      "x": 11,
-      "y": 9,
+      "x": 13,
+      "y": 14,
       "elevation": 3,
       "item": "ITEM_FULL_RESTORE",
       "flag": "FLAG_HIDDEN_ITEM_SNOWPOINTTEMPLE_B3F_FULL_RESTORE"
