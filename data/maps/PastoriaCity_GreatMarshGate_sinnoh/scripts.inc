@@ -13,7 +13,7 @@ PastoriaCity_GreatMarshGate_OnFrame::
 	.2byte 0
 
 PastoriaCity_GreatMarshGate_EventScript_SNCheckFive::
-	specialvar VAR_RESULT, SinnohCountAllMons
+	special SinnohCountAllMons
 	subvar VAR_RESULT, VAR_SN_SAFARI_START
 	goto_if_lt VAR_RESULT, 5, Common_EventScript_NopReturn
 	setflag FLAG_SN_MARSH_FIVE
@@ -77,7 +77,7 @@ PastoriaCity_GreatMarshGate_EventScript_SNRoom::
 	msgbox PastoriaCity_GreatMarshGate_Text_SNEnjoyMarsh, MSGBOX_DEFAULT
 	closemessage
 	hidemoneybox
-	specialvar VAR_RESULT, SinnohCountAllMons
+	special SinnohCountAllMons
 	copyvar VAR_SN_SAFARI_START, VAR_RESULT
 	applymovement OBJ_EVENT_ID_PLAYER, PastoriaCity_GreatMarshGate_Movement_SNEnter
 	waitmovement 0
