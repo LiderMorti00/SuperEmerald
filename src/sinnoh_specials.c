@@ -458,11 +458,15 @@ void SinnohMaidTarget(void)
     ConvertIntToDecimalStringN(gStringVar1, t, STR_CONV_MODE_LEFT_ALIGN, 2);
 }
 
-// Suma a VAR_0x8005 los turnos del último combate y pone el total en STR_VAR_2.
+// The battle engine reuses special vars and string buffers. Keep the target and
+// total in this map's temporary vars, and rebuild both display strings.
 void SinnohAddBattleTurns(void)
 {
-    gSpecialVar_0x8005 += gBattleResults.battleTurnCounter;
-    ConvertIntToDecimalStringN(gStringVar2, gSpecialVar_0x8005, STR_CONV_MODE_LEFT_ALIGN, 3);
+    // battleTurnCounter advances only after a non-finishing turn.
+    u16 total = VarGet(VAR_TEMP_9) + gBattleResults.battleTurnCounter + 1;
+    VarSet(VAR_TEMP_9, total);
+    ConvertIntToDecimalStringN(gStringVar1, VarGet(VAR_TEMP_8), STR_CONV_MODE_LEFT_ALIGN, 2);
+    ConvertIntToDecimalStringN(gStringVar2, total, STR_CONV_MODE_LEFT_ALIGN, 4);
 }
 
 // Restaurante del Lago Valor: cada día se sientan cinco de las nueve parejas.

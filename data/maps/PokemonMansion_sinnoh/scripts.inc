@@ -30,7 +30,7 @@ PokemonMansion_EventScript_SNMAsk::
 	closemessage
 	applymovement LOCALID_MAID_FAR_WEST, PokemonMansion_Movement_SNMAside
 	waitmovement 0
-	setvar VAR_0x8005, 0
+	setvar VAR_TEMP_9, 0
 	setobjectxyperm LOCALID_SN_MAID_KNOCKOUT, 2, 8
 	clearflag FLAG_SN_HIDE_MAID_KNOCKOUT
 	addobject LOCALID_SN_MAID_KNOCKOUT
@@ -90,7 +90,7 @@ PokemonMansion_EventScript_SNMAsk::
 	applymovement LOCALID_MAID_FAR_WEST, PokemonMansion_Movement_SNMBack
 	waitmovement 0
 	msgbox PokemonMansion_Text_SNMResult, MSGBOX_DEFAULT
-	goto_if_ne VAR_0x8005, VAR_0x8006, PokemonMansion_EventScript_SNMFail
+	goto_if_ne VAR_TEMP_9, VAR_TEMP_8, PokemonMansion_EventScript_SNMFail
 	random 2
 	copyvar VAR_0x8007, VAR_RESULT
 	goto_if_eq VAR_0x8007, 1, PokemonMansion_EventScript_SNMCeleste
@@ -107,7 +107,7 @@ PokemonMansion_EventScript_PtNpc3::
 	applymovement LOCALID_MAID_FAR_WEST, Common_Movement_FaceRight
 	waitmovement 0
 	special SinnohMaidTarget
-	copyvar VAR_0x8006, VAR_RESULT
+	copyvar VAR_TEMP_8, VAR_RESULT
 	goto_if_set FLAG_SN_MAID_EXPLAINED, PokemonMansion_EventScript_SNMAsk
 	setflag FLAG_SN_MAID_EXPLAINED
 	msgbox PokemonMansion_Text_SNMExplain, MSGBOX_DEFAULT
