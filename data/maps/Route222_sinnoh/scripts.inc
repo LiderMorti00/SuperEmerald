@@ -285,5 +285,5 @@ Route222_EventScript_PtSign4::
 	end
 
 Route222_Text_PtSign4::
-	.string "POKéMON Size CONTEST Big POKéMON\n"
-	.string "Wanted!$"
+	.string "Remoraid Enthusiast’s\n"
+	.string "House$"
