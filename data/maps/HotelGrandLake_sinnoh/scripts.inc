@@ -15,8 +15,19 @@ HotelGrandLake_Text_PtNpc1_0::
 	.string "me away for a honeymoon here!$"
 
 HotelGrandLake_EventScript_PtNpc2::
-	msgbox HotelGrandLake_Text_PtNpc2, MSGBOX_NPC
+	lockall
+	msgbox HotelGrandLake_Text_PtNpc2, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	special HealPlayerParty
+	fadescreen FADE_FROM_BLACK
+	msgbox HotelGrandLake_Text_Rested, MSGBOX_DEFAULT
+	releaseall
 	end
+
+HotelGrandLake_Text_Rested::
+	.string "Your Pokémon have rested and are\n"
+	.string "ready to travel again.$"
 
 HotelGrandLake_Text_PtNpc2::
 	.string "Ah, hello. You wish to stay a night? Ah,\n"
