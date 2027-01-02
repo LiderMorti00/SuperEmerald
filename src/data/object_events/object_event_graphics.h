@@ -1202,3 +1202,43 @@ const u16 gObjectEventPal_SETrainerRunningTriathleteM[] = INCGFX_U16("graphics/o
 
 const u32 gObjectEventPic_SETrainerPainterFrlg[] = INCGFX_U32("graphics/object_events/pics/people/se_painter_frlg.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPal_SETrainerPainterFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_painter_frlg.pal", ".gbapal");
+
+const u16 gObjectEventPal_SETrainerBreederFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_breeder_frlg.pal", ".gbapal");
+
+const u32 gObjectEventPic_SETrainerBreederFrlg[] = INCGFX_U32("graphics/object_events/pics/people/se_breeder_frlg.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u16 gObjectEventPal_SETrainerHexManiac[] = INCGFX_U16("graphics/object_events/palettes/se_hex_maniac.pal", ".gbapal");
+
+const u16 gObjectEventPal_SETrainerHoennParasolLady[] = INCGFX_U16("graphics/object_events/palettes/se_hoenn_parasol_lady.pal", ".gbapal");
+
+const u32 gObjectEventPic_SETrainerHoennParasolLady[] = INCGFX_U32("graphics/object_events/pics/people/se_hoenn_parasol_lady.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u16 gObjectEventPal_SETrainerRockerFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_rocker_frlg.pal", ".gbapal");
+
+const u32 gObjectEventPic_SETrainerRockerFrlg[] = INCGFX_U32("graphics/object_events/pics/people/se_rocker_frlg.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u16 gObjectEventPal_SETrainerHoennSchoolKidF[] = INCGFX_U16("graphics/object_events/palettes/se_hoenn_school_kid_f.pal", ".gbapal");
+
+const u32 gObjectEventPic_SETrainerHoennSchoolKidF[] = INCGFX_U32("graphics/object_events/pics/people/se_hoenn_school_kid_f.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u16 gObjectEventPal_SETrainerTamerFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_tamer_frlg.pal", ".gbapal");
+
+const u32 gObjectEventPic_SETrainerTamerFrlg[] = INCGFX_U32("graphics/object_events/pics/people/se_tamer_frlg.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u16 gObjectEventPal_SETrainerCoolCoupleFrlgPaired[] = INCGFX_U16("graphics/object_events/palettes/se_cool_couple_frlg_paired.pal", ".gbapal");
+
+const u32 gObjectEventPic_SETrainerCoolCoupleFrlgPaired[] = INCGFX_U32("graphics/object_events/pics/people/se_cool_couple_frlg_paired.png", ".4bpp", "-mwidth 4 -mheight 4");
+
+const u16 gObjectEventPal_SETrainerHoennKindler[] = INCGFX_U16("graphics/object_events/palettes/se_hoenn_kindler.pal", ".gbapal");
+
+const u32 gObjectEventPic_SETrainerHoennKindler[] = INCGFX_U32("graphics/object_events/pics/people/se_hoenn_kindler.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u16 gObjectEventPal_SETrainerHoennYoungCoupleF[] = INCGFX_U16("graphics/object_events/palettes/se_hoenn_young_couple_f.pal", ".gbapal");
+
+const u32 gObjectEventPic_SETrainerHoennYoungCoupleF[] = INCGFX_U32("graphics/object_events/pics/people/se_hoenn_young_couple_f.png", ".4bpp", "-mwidth 4 -mheight 4");
+
+const u16 gObjectEventPal_SETrainerHoennYoungCoupleM[] = INCGFX_U16("graphics/object_events/palettes/se_hoenn_young_couple_m.pal", ".gbapal");
+
+const u32 gObjectEventPic_SETrainerHoennYoungCoupleM[] = INCGFX_U32("graphics/object_events/pics/people/se_hoenn_young_couple_m.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+const u16 gObjectEventPal_SETrainerRunningTriathleteF[] = INCGFX_U16("graphics/object_events/palettes/se_running_triathlete_f.pal", ".gbapal");

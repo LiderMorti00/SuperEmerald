@@ -52,7 +52,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F",
       "x": 15,
       "y": 19,
       "elevation": 0,
@@ -65,7 +65,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F",
       "x": 34,
       "y": 29,
       "elevation": 0,
@@ -78,7 +78,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F",
       "x": 64,
       "y": 34,
       "elevation": 0,
@@ -117,7 +117,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F",
       "x": 63,
       "y": 62,
       "elevation": 0,
@@ -143,7 +143,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F",
       "x": 35,
       "y": 54,
       "elevation": 0,

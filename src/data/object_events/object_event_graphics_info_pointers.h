@@ -685,6 +685,15 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEGeeta;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEZinnia;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SEAZ;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerPainterFrlg;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennYoungCoupleM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennYoungCoupleF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennKindler;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerCoolCoupleFrlgPaired;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerTamerFrlg;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennSchoolKidF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerRockerFrlg;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennParasolLady;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerBreederFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerYoungCoupleMFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerYoungCoupleFFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SETrainerHoennLady;
@@ -863,6 +872,15 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_SE_DREAMER] = &gObjectEventGraphicsInfo_SEDreamer,
     [OBJ_EVENT_GFX_SE_AZ] = &gObjectEventGraphicsInfo_SEAZ,
     [OBJ_EVENT_GFX_PAINTER_FRLG] = &gObjectEventGraphicsInfo_SETrainerPainterFrlg,
+    [OBJ_EVENT_GFX_HOENN_YOUNG_COUPLE_M] = &gObjectEventGraphicsInfo_SETrainerHoennYoungCoupleM,
+    [OBJ_EVENT_GFX_HOENN_YOUNG_COUPLE_F] = &gObjectEventGraphicsInfo_SETrainerHoennYoungCoupleF,
+    [OBJ_EVENT_GFX_HOENN_KINDLER] = &gObjectEventGraphicsInfo_SETrainerHoennKindler,
+    [OBJ_EVENT_GFX_COOL_COUPLE_FRLG_PAIRED] = &gObjectEventGraphicsInfo_SETrainerCoolCoupleFrlgPaired,
+    [OBJ_EVENT_GFX_TAMER_FRLG] = &gObjectEventGraphicsInfo_SETrainerTamerFrlg,
+    [OBJ_EVENT_GFX_HOENN_SCHOOL_KID_F] = &gObjectEventGraphicsInfo_SETrainerHoennSchoolKidF,
+    [OBJ_EVENT_GFX_ROCKER_FRLG] = &gObjectEventGraphicsInfo_SETrainerRockerFrlg,
+    [OBJ_EVENT_GFX_HOENN_PARASOL_LADY] = &gObjectEventGraphicsInfo_SETrainerHoennParasolLady,
+    [OBJ_EVENT_GFX_BREEDER_FRLG] = &gObjectEventGraphicsInfo_SETrainerBreederFrlg,
     [OBJ_EVENT_GFX_YOUNG_COUPLE_M_FRLG] = &gObjectEventGraphicsInfo_SETrainerYoungCoupleMFrlg,
     [OBJ_EVENT_GFX_YOUNG_COUPLE_F_FRLG] = &gObjectEventGraphicsInfo_SETrainerYoungCoupleFFrlg,
     [OBJ_EVENT_GFX_HOENN_LADY] = &gObjectEventGraphicsInfo_SETrainerHoennLady,

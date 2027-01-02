@@ -4506,3 +4506,39 @@ static const struct SpriteFrameImage sPicTable_SETrainerYoungCoupleMFrlg[] = {
 static const struct SpriteFrameImage sPicTable_SETrainerPainterFrlg[] = {
     overworld_ascending_frames(gObjectEventPic_SETrainerPainterFrlg, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_SETrainerBreederFrlg[] = {
+    overworld_ascending_frames(gObjectEventPic_SETrainerBreederFrlg, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SETrainerHoennParasolLady[] = {
+    overworld_ascending_frames(gObjectEventPic_SETrainerHoennParasolLady, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SETrainerRockerFrlg[] = {
+    overworld_ascending_frames(gObjectEventPic_SETrainerRockerFrlg, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SETrainerHoennSchoolKidF[] = {
+    overworld_ascending_frames(gObjectEventPic_SETrainerHoennSchoolKidF, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SETrainerTamerFrlg[] = {
+    overworld_ascending_frames(gObjectEventPic_SETrainerTamerFrlg, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SETrainerCoolCoupleFrlgPaired[] = {
+    overworld_ascending_frames(gObjectEventPic_SETrainerCoolCoupleFrlgPaired, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SETrainerHoennKindler[] = {
+    overworld_ascending_frames(gObjectEventPic_SETrainerHoennKindler, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SETrainerHoennYoungCoupleF[] = {
+    overworld_ascending_frames(gObjectEventPic_SETrainerHoennYoungCoupleF, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SETrainerHoennYoungCoupleM[] = {
+    overworld_ascending_frames(gObjectEventPic_SETrainerHoennYoungCoupleM, 2, 4),
+};
