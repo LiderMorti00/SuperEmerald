@@ -107,7 +107,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "ValorLakefront_EventScript_SNSuiteLady",
-      "flag": "0"
+      "flag": "FLAG_SN_RETURNED_SUITE_KEY"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SE_HONEY_TREE",

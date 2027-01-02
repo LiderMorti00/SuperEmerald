@@ -187,13 +187,30 @@ ValorLakefront_EventScript_SNSuiteLady_T1::
 	.string "lakefront.$"
 
 ValorLakefront_EventScript_SNSuiteLady_Key::
+	goto_if_set FLAG_RECEIVED_SN_GRAND_LAKE_VALOR_LAKEFRONT_EAST_HOUSE_WHITE_FLUTE, ValorLakefront_EventScript_SNSuiteLady_AlreadyRewarded
 	msgbox ValorLakefront_EventScript_SNSuiteLady_T2, MSGBOX_DEFAULT
 	giveitem ITEM_WHITE_FLUTE
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	goto ValorLakefront_EventScript_SNSuiteLady_Finish
+
+ValorLakefront_EventScript_SNSuiteLady_AlreadyRewarded::
+	msgbox ValorLakefront_EventScript_SNSuiteLady_AlreadyRewardedText, MSGBOX_DEFAULT
+
+ValorLakefront_EventScript_SNSuiteLady_Finish::
 	removeitem ITEM_SUITE_KEY
 	setflag FLAG_SN_RETURNED_SUITE_KEY
+	msgbox ValorLakefront_EventScript_SNSuiteLady_InsideText, MSGBOX_DEFAULT
+	closemessage
+	removeobject VAR_LAST_TALKED
 	release
 	end
+
+ValorLakefront_EventScript_SNSuiteLady_AlreadyRewardedText::
+	.string "Oh! That's my SUITE KEY!\p"
+	.string "Thank you so much for finding it!$"
+
+ValorLakefront_EventScript_SNSuiteLady_InsideText::
+	.string "Now I can finally get inside.$"
 
 ValorLakefront_EventScript_SNSuiteLady_T2::
 	.string "Oh! That's my SUITE KEY! You found it\n"
