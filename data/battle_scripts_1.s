@@ -3249,6 +3249,8 @@ BattleScript_EmergencyExit::
 	return
 
 BattleScript_SwitchOutEffects::
+	undodynamax BS_SCRIPTING
+	waitstate
 	returntoball BS_SCRIPTING, FALSE
 	switchoutabilities BS_SCRIPTING
 	return
