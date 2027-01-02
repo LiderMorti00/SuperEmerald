@@ -319,7 +319,98 @@
       "dest_warp_id": "1"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 46,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SE_DMAX_EventScript_MagnoliaScene"
+    },
+    {
+      "type": "trigger",
+      "x": 47,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SE_DMAX_EventScript_MagnoliaScene"
+    },
+    {
+      "type": "trigger",
+      "x": 48,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SE_DMAX_EventScript_MagnoliaScene"
+    },
+    {
+      "type": "trigger",
+      "x": 49,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SE_DMAX_EventScript_MagnoliaScene"
+    },
+    {
+      "type": "trigger",
+      "x": 50,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SE_DMAX_EventScript_MagnoliaScene"
+    },
+    {
+      "type": "trigger",
+      "x": 51,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SE_DMAX_EventScript_MagnoliaScene"
+    },
+    {
+      "type": "trigger",
+      "x": 52,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SE_DMAX_EventScript_MagnoliaScene"
+    },
+    {
+      "type": "trigger",
+      "x": 53,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SE_DMAX_EventScript_MagnoliaScene"
+    },
+    {
+      "type": "trigger",
+      "x": 54,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SE_DMAX_EventScript_MagnoliaScene"
+    },
+    {
+      "type": "trigger",
+      "x": 55,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "SE_DMAX_EventScript_MagnoliaScene"
+    }
+  ],
   "bg_events": [],
   "floor_number": 0
 }
