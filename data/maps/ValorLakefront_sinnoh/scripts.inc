@@ -222,7 +222,10 @@ ValorLakefront_EventScript_SNSuiteKey::
 	goto_if_set FLAG_SN_SUITE_KEY_FOUND, ValorLakefront_EventScript_SNSuiteKey_End
 	lockall
 	finditem ITEM_SUITE_KEY
+	goto_if_eq VAR_RESULT, FALSE, ValorLakefront_EventScript_SNSuiteKey_Release
 	setflag FLAG_SN_SUITE_KEY_FOUND
+
+ValorLakefront_EventScript_SNSuiteKey_Release::
 	releaseall
 
 ValorLakefront_EventScript_SNSuiteKey_End::
