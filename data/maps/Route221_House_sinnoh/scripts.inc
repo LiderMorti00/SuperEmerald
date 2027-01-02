@@ -29,10 +29,6 @@ Route221_House_EventScript_PtSign1::
 	end
 
 Route221_House_Text_PtSign1::
-	.string "Win Items from Me!\p"
-	.string "Black Belt: Powers up Fighting-type\n"
-	.string "moves.\p"
-	.string "Expert Belt: Powers up moves if they\n"
-	.string "are super effective.\p"
-	.string "Focus Sash: The bearer avoids a\n"
-	.string "one-hit KO if its HP is full.$"
+	.string "A gift for Trainers!\p"
+	.string "Expert Belt: Powers up moves that\n"
+	.string "are super effective.$"

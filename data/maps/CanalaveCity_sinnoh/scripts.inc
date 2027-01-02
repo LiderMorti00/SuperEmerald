@@ -12,7 +12,7 @@ CanalaveCity_EventScript_PtNpc1::
 CanalaveCity_Text_PtNpc1::
 	.string "What's up? Your clothes look damp.\p"
 	.string "Maybe you took the boat to Iron\n"
-	.string "ISLAND to get a Hidden Machine, right?$"
+	.string "Island to explore the old mine?$"
 
 CanalaveCity_EventScript_PtNpc1_SNVar0::
 	msgbox CanalaveCity_EventScript_PtNpc1_Text_SNVar0, MSGBOX_DEFAULT

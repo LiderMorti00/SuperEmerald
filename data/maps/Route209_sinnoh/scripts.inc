@@ -259,11 +259,10 @@ Route209_EventScript_PtSign3::
 	end
 
 Route209_Text_PtSign3::
-	.string "TRAINER Tips You may register one of\n"
-	.string "the Key Items in your Bag for instant\l"
-	.string "use.\p"
-	.string "Simply press the Y Button to use the\n"
-	.string "registered item instantly.$"
+	.string "TRAINER TIPS\p"
+	.string "Register a Key Item in your Bag\n"
+	.string "for instant use.\p"
+	.string "Press SELECT to use it.$"
 
 Route209_EventScript_SNTower::
 	lock

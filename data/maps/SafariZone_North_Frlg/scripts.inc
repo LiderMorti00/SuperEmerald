@@ -39,6 +39,6 @@ SafariZone_North_Text_ZigzagThroughTallGrass::
 
 SafariZone_North_Text_WinFreeHMFindSecretHouse::
 	.string "TRAINER TIPS\p"
-	.string "Win a free HM for finding the\n"
+	.string "Win an Ability Capsule at the\n"
 	.string "SECRET HOUSE.$"
 
