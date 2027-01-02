@@ -65,7 +65,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ROCKER_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_BIRD_KEEPER",
       "x": 13,
       "y": 28,
       "elevation": 0,
@@ -78,7 +78,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_LITTLE_BOY_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
       "x": 2,
       "y": 7,
       "elevation": 0,

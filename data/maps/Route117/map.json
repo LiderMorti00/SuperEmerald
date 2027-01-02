@@ -300,7 +300,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_LASS",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_PSYCHIC_F",
       "x": 15,
       "y": 4,
       "elevation": 3,
@@ -313,7 +313,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_GIRL_3",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_BATTLE_GIRL",
       "x": 21,
       "y": 4,
       "elevation": 3,

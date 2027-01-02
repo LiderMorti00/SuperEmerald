@@ -31,7 +31,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_LITTLE_BOY_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
       "x": 10,
       "y": 11,
       "elevation": 0,
@@ -45,7 +45,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_WOMAN_3_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_EXPERT_F",
       "x": 7,
       "y": 11,
       "elevation": 0,
@@ -59,7 +59,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_LITTLE_BOY_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
       "x": 7,
       "y": 12,
       "elevation": 0,

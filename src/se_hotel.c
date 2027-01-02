@@ -25,10 +25,10 @@ static const u16 sSEHotelGuestGfx[SE_HOTEL_GUESTS] =
     OBJ_EVENT_GFX_SWIMMER_F_LAND, // Marina (Hoenn)
     OBJ_EVENT_GFX_SINNOH_AROMA_LADY, // Ivy (Sinnoh)
     OBJ_EVENT_GFX_SINNOH_PSYCHIC_F, // Selene (Sinnoh)
-    OBJ_EVENT_GFX_SINNOH_HIKER, // Hector (Sinnoh)
+    OBJ_EVENT_GFX_SINNOH_RUIN_MANIAC, // Hector (Sinnoh)
     OBJ_EVENT_GFX_SINNOH_ARTIST, // Carmen (Unova)
-    OBJ_EVENT_GFX_WORKER_M_HNS, // Gus (Unova)
-    OBJ_EVENT_GFX_COOLTRAINER_F, // Ava (Unova)
+    OBJ_EVENT_GFX_SINNOH_WORKER, // Gus (Unova)
+    OBJ_EVENT_GFX_SINNOH_RANGER_F, // Ava (Unova)
     OBJ_EVENT_GFX_SINNOH_LADY, // Camille (Kalos)
     OBJ_EVENT_GFX_COOLTRAINER_M_HNS, // Aurélien (Kalos)
     OBJ_EVENT_GFX_SINNOH_BEAUTY, // Sylvie (Kalos)
@@ -40,7 +40,7 @@ static const u16 sSEHotelGuestGfx[SE_HOTEL_GUESTS] =
     OBJ_EVENT_GFX_SAILOR_HNS, // Nigel (Galar)
     OBJ_EVENT_GFX_COOLTRAINER_M, // Ren (Paldea)
     OBJ_EVENT_GFX_LASS_HNS, // Nemi (Paldea)
-    OBJ_EVENT_GFX_SCIENTIST_M_HNS, // Jacques (Paldea)
+    OBJ_EVENT_GFX_SINNOH_SCIENTIST_M, // Jacques (Paldea)
 };
 
 void SE_HotelSelectGuests(void)

@@ -87,7 +87,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_BEAUTY_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_PARASOL_LADY",
       "x": 11,
       "y": 27,
       "elevation": 0,
@@ -101,7 +101,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_LITTLE_BOY_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
       "x": 25,
       "y": 30,
       "elevation": 0,
@@ -129,7 +129,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_BALDING_MAN_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_POKEFAN_M",
       "x": 25,
       "y": 9,
       "elevation": 0,
