@@ -112,3 +112,12 @@ EternaCity_EventScript_Sign4::
 
 EternaCity_Text_Sign4::
 	.string "UNDERGROUND MAN'S HOUSE$"
+
+EternaCity_EventScript_PtGymSign::
+	msgbox EternaCity_Text_PtGymSign, MSGBOX_SIGN
+	end
+
+EternaCity_Text_PtGymSign::
+	.string "Eterna City POKéMON GYM\p"
+	.string "Leader: Gardenia\p"
+	.string "Master of GRASS-type POKéMON!$"

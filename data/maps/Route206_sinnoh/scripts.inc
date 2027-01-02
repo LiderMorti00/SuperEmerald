@@ -251,3 +251,11 @@ Route206_EventScript_PtSign1::
 
 Route206_Text_PtSign1::
 	.string "Rt. 206 Oreburgh City$"
+
+Route206_EventScript_PtSignEterna::
+	msgbox Route206_Text_PtSignEterna, MSGBOX_SIGN
+	end
+
+Route206_Text_PtSignEterna::
+	.string "Route 206\n"
+	.string "North: Eterna City$"

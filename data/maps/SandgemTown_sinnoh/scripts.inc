@@ -61,16 +61,17 @@ SandgemTown_EventScript_Sign4::
 SandgemTown_Text_Sign4::
 	.string "TRAINER TIPS\p"
 	.string "Heal your POKéMON for free at any\n"
-	.string "POKéMON CENTER.$"
+	.string "POKéMON CENTER.\p"
+	.string "Talk to people you meet. They may\n"
+	.string "give you useful hints or items!$"
 
 SandgemTown_EventScript_Sign2::
 	msgbox SandgemTown_Text_Sign2, MSGBOX_SIGN
 	end
 
 SandgemTown_Text_Sign2::
-	.string "TRAINER TIPS\p"
-	.string "Talk to people you meet. They may\n"
-	.string "give you useful hints or items!$"
+	.string "POKéMON CENTER\p"
+	.string "Heal your POKéMON!$"
 
 SandgemTown_EventScript_Sign5::
 	msgbox SandgemTown_Text_Sign5, MSGBOX_SIGN

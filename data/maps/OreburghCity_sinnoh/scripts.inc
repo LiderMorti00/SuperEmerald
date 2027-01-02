@@ -186,9 +186,8 @@ OreburghCity_EventScript_Sign6::
 	end
 
 OreburghCity_Text_Sign6::
-	.string "Oreburgh City POKéMON GYM\p"
-	.string "Leader: Roark\p"
-	.string "The rock-solid POKéMON pro!$"
+	.string "POKéMON CENTER\p"
+	.string "Heal your POKéMON!$"
 
 OreburghCity_EventScript_Sign7::
 	msgbox OreburghCity_Text_Sign7, MSGBOX_SIGN

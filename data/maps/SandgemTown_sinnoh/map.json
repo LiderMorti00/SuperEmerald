@@ -157,10 +157,10 @@
     },
     {
       "type": "sign",
-      "x": 18,
+      "x": 16,
       "y": 8,
       "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "SandgemTown_EventScript_Sign2"
     },
     {
