@@ -5022,7 +5022,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_OldMan1 = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WorkerM = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_WHITE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_GREEN,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -11145,7 +11145,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GoldNormal_hns = {
     .compressionMode = OBJECT_EVENT_COMPRESSION_NONE,
     .oam = &gObjectEventBaseOam_16x32,
     .subspriteTables = sOamTables_16x32,
-    .anims = sAnimTable_BrendanMayNormal,
+    .anims = sAnimTable_Standard,
     .images = sPicTable_GoldNormal_hns,
     .affineAnims = NULL,
 };
@@ -12501,7 +12501,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WorkerF_hns = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WorkerM_hns = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_1_HNS,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_4_HNS,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,

@@ -1555,7 +1555,6 @@ static const struct SpriteFrameImage sPicTable_OldMan2[] = {
     overworld_frame(gObjectEventPic_OldMan2, 2, 4, 1),
     overworld_frame(gObjectEventPic_OldMan2, 2, 4, 2),
     overworld_frame(gObjectEventPic_OldMan2, 2, 4, 2),
-    overworld_frame(gObjectEventPic_OldWoman, 2, 4, 0),
 };
 
 static const struct SpriteFrameImage sPicTable_OldManLyingDown[] = {
