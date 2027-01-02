@@ -160,11 +160,13 @@ EventScript_PickUpItem::
 	goto_if_eq VAR_RESULT, PYRAMID_LOCATION_FLOOR, EventScript_PutBattlePyramidItemInBag
 	msgbox gText_PutItemInPocket, MSGBOX_DEFAULT
 	hideitemdescription
+	setvar VAR_RESULT, TRUE
 	return
 
 EventScript_PutBattlePyramidItemInBag::
 	msgbox gText_PlayerPutItemInBag, MSGBOX_DEFAULT
 	hideitemdescription
+	setvar VAR_RESULT, TRUE
 	return
 
 EventScript_FoundTMHM::
