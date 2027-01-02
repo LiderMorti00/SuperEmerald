@@ -146,6 +146,19 @@ static const struct WindowTemplate sMoveRelearnerWindowTemplates[] =
         .paletteNum = 15,
         .baseBlock = 0x202
     },
+    // Keep BG0's tilemap allocated while the Yes/No popup is closed.
+    // EraseYesNoWindow queues a DMA copy, and removing the last BG0 window
+    // would free that tilemap before the queued copy finishes. This invisible
+    // 1x1 window is never put on the tilemap and is freed on screen exit.
+    {
+        .bg = 0,
+        .tilemapLeft = 0,
+        .tilemapTop = 0,
+        .width = 1,
+        .height = 1,
+        .paletteNum = 15,
+        .baseBlock = 0x26E
+    },
     DUMMY_WIN_TEMPLATE
 };
 
