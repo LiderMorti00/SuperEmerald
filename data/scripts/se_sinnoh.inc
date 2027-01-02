@@ -1051,7 +1051,7 @@ SE_EventScript_RileyEggNoRoom::
 
 SE_Text_RileyEgg:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you're the champion from\n"
-	.string "Hoenn challenging Sinnoh. I'm Riley.\p"
+	.string "Hoenn. I'm Riley.\p"
 	.string "I have a Pokémon egg here.\n"
 	.string "Would you take it with you?$"
 
