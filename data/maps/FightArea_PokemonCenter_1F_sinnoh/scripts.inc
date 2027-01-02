@@ -19,9 +19,9 @@ FightArea_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 FightArea_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "The Battle Frontier's as tough as they\n"
+	.string "The Battle Tower is as tough as they\n"
 	.string "say…\p"
-	.string "None of the facilities are cakewalks,\n"
+	.string "Singles and Doubles are no cakewalk,\n"
 	.string "that's for sure.$"
 
 FightArea_PokemonCenter_1F_EventScript_PtNpc2::

@@ -27,8 +27,8 @@ ResortArea_House_EventScript_PtNpc2::
 
 ResortArea_House_Text_PtNpc2_0::
 	.string "The best trainers from all over\n"
-	.string "congregate at the Battle Frontier.\p"
-	.string "It's not limited to Sinnoh, no.\p"
+	.string "gather at the Battle Park.\p"
+	.string "It is not limited to Sinnoh, no.\p"
 	.string "It must be a happy achievement to be\n"
 	.string "able to win there with your favorite\p"
 	.string "Pokémon you've caught yourself.$"

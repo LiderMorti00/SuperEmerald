@@ -1027,6 +1027,6 @@ SurvivalArea_Battleground_Text_SNBuckIntro::
 	.string "toughest trainers--I'm serious.\p"
 	.string "You're supposed to be introduced by a\n"
 	.string "gym leader, but you're special.\p"
-	.string "Well, I'm off to the Battle Frontier.\p"
+	.string "Well, I'm off to the Battle Park.\p"
 	.string "I feel like seeing how far I can go up\n"
 	.string "the Tower.$"

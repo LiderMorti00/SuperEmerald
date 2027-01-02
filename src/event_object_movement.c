@@ -670,6 +670,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_SEDreamer, OBJ_EVENT_PAL_TAG_SE_DREAMER},
     {gObjectEventPal_SEAZ, OBJ_EVENT_PAL_TAG_SE_AZ},
     {gObjectEventPal_SETrainerPainterFrlg, OBJ_EVENT_PAL_TAG_SE_TRAINER_PAINTER_FRLG},
+    {gObjectEventPal_SETrainerSwimmerFWaterFrlg, OBJ_EVENT_PAL_TAG_SE_TRAINER_SWIMMER_F_WATER_FRLG},
     {gObjectEventPal_SETrainerRunningTriathleteF, OBJ_EVENT_PAL_TAG_SE_TRAINER_RUNNING_TRIATHLETE_F},
     {gObjectEventPal_SETrainerHoennYoungCoupleM, OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_YOUNG_COUPLE_M},
     {gObjectEventPal_SETrainerHoennYoungCoupleF, OBJ_EVENT_PAL_TAG_SE_TRAINER_HOENN_YOUNG_COUPLE_F},

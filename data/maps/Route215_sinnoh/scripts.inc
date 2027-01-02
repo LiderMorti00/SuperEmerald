@@ -24,7 +24,7 @@ Route215_EventScript_Gregory::
 
 Route215_Text_GregoryPost::
 	.string "If I lose here, I wouldn't stand a\n"
-	.string "chance at the Battle Frontier.\p"
+	.string "chance at the Battle Tower.\p"
 	.string "Not against those hard-core pros, I\n"
 	.string "wouldn't!$"
 

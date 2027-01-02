@@ -545,6 +545,7 @@ const u16 gObjectEventPic_Channeler[] = INCGFX_U16("graphics/object_events/pics/
 const u16 gObjectEventPic_RocketF[] = INCGFX_U16("graphics/object_events/pics/people/rocket_f.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPic_SwimmerMWater[] = INCGFX_U16("graphics/object_events/pics/people/swimmer_m_water.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPic_SwimmerFWater[] = INCGFX_U16("graphics/object_events/pics/people/swimmer_f_water.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_SETrainerSwimmerFWaterFrlg[] = INCGFX_U16("graphics/object_events/palettes/se_swimmer_f_water_frlg.pal", ".gbapal");
 const u16 gObjectEventPic_SwimmerMLand[] = INCGFX_U16("graphics/object_events/pics/people/swimmer_m_land.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPic_SwimmerFLand[] = INCGFX_U16("graphics/object_events/pics/people/swimmer_f_land.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPic_BlackBeltFrlg[] = INCGFX_U16("graphics/object_events/pics/people/black_belt_frlg.png", ".4bpp", "-mwidth 2 -mheight 4");
