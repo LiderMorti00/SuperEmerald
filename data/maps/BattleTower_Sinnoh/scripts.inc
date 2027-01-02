@@ -12,3 +12,22 @@ BattleTower_Sinnoh_OnTransition:
 	setflag FLAG_SE_SINNOH_TOWER
 	special SE_UseSinnohTowerData
 	goto SE_BattleTowerLobby_OnTransition
+
+@ Sinnoh offers Singles and Doubles, not Hoenn's Multi and Link Multi modes.
+BattleTower_Sinnoh_EventScript_RulesBoard::
+	lockall
+	msgbox BattleTower_Sinnoh_Text_RulesBoard, MSGBOX_DEFAULT
+	msgbox SE_Text_PwtExplainFormats, MSGBOX_DEFAULT
+	releaseall
+	end
+
+BattleTower_Sinnoh_Text_RulesBoard:
+	.string "The Battle Tower offers Single\n"
+	.string "and Double Battles.\p"
+	.string "Bring three Pokémon for Singles\n"
+	.string "or four for Doubles.\p"
+	.string "Choose Level 50 or Open Level.\n"
+	.string "Pokémon above Lv. 50 cannot enter\l"
+	.string "the Level 50 challenge.\p"
+	.string "Each rule set has its own records.\n"
+	.string "Check the boards in the lobby.$"
