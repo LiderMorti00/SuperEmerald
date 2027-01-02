@@ -12,7 +12,7 @@ PokemonMansion_Office_EventScript_SNBacklot::
 	lock
 	faceplayer
 	goto_if_set FLAG_DAILY_SN_TROPHY, PokemonMansion_Office_EventScript_SNBCute
-	special IsNationalPokedexEnabled
+	specialvar VAR_RESULT, IsNationalPokedexEnabled
 	goto_if_eq VAR_RESULT, FALSE, PokemonMansion_Office_EventScript_SNBWelcome
 	msgbox PokemonMansion_Office_Text_SNEnvious, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, PokemonMansion_Office_EventScript_SNBIKnow
@@ -138,7 +138,7 @@ PokemonMansion_Office_EventScript_PtNpc2::
 	lock
 	faceplayer
 	goto_if_set FLAG_DAILY_SN_TROPHY, PokemonMansion_Office_EventScript_SNButlerSaw
-	special IsNationalPokedexEnabled
+	specialvar VAR_RESULT, IsNationalPokedexEnabled
 	goto_if_eq VAR_RESULT, TRUE, PokemonMansion_Office_EventScript_SNButlerHow
 	goto_if_set FLAG_SYS_GAME_CLEAR, PokemonMansion_Office_EventScript_SNButlerEnjoys
 	msgbox PokemonMansion_Office_Text_SNWonderful, MSGBOX_DEFAULT
